@@ -13585,5 +13585,89 @@
     "added_at": "2026-11-29",
     "last_reviewed": "2026-11-29",
     "featured": false
+  },
+  {
+    "id": "sharex-sharex",
+    "name": "ShareX",
+    "url": "https://github.com/ShareX/ShareX",
+    "category": "Productivity & Learning",
+    "kind": "app",
+    "description": "Free open-source Windows tool for screen capture, GIF and video recording, annotation, OCR, QR scanning, color picking and automated upload and sharing workflows.",
+    "tags": [
+      "screenshot",
+      "screen-recorder",
+      "ocr",
+      "windows",
+      "automation"
+    ],
+    "use_when": "Use when you need fast screenshots or recordings to hand to an AI, with OCR and sharing built in.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "bubkoo-html-to-image",
+    "name": "html-to-image",
+    "url": "https://github.com/bubkoo/html-to-image",
+    "category": "Developer Tools",
+    "kind": "library",
+    "description": "JavaScript library that turns a DOM node into an image (PNG, JPEG or SVG) in the browser, a maintained successor to dom-to-image.",
+    "tags": [
+      "screenshot",
+      "dom",
+      "png",
+      "svg",
+      "javascript"
+    ],
+    "use_when": "Use when an app or agent needs to capture a rendered page element as an image.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "redsiege-eyewitness",
+    "name": "EyeWitness",
+    "url": "https://github.com/RedSiege/EyeWitness",
+    "category": "Security & Compliance",
+    "kind": "security-tool",
+    "description": "Takes screenshots of websites, collects server header info and identifies default credentials where known, now powered by headless Chromium on Windows, Linux and macOS.",
+    "tags": [
+      "screenshots",
+      "recon",
+      "web",
+      "chromium",
+      "pentest"
+    ],
+    "use_when": "Use in authorised assessments to screenshot many web hosts quickly and triage them visually.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "kyriecheungyep-ky-design-to-html-skill",
+    "name": "KY Design to HTML skill",
+    "url": "https://github.com/KyrieCheungYep/ky-design-to-html-skill",
+    "category": "Design & UI",
+    "kind": "agent-skill",
+    "description": "Codex and Claude skill that restores an existing UI screenshot or design as HTML and CSS, focused on separating assets, fitting the canvas, verifying with screenshots and correcting visual error.",
+    "tags": [
+      "design-to-code",
+      "screenshot",
+      "html-css",
+      "agent-skill",
+      "verification"
+    ],
+    "use_when": "Use when you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
   }
 ]
