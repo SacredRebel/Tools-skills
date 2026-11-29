@@ -13669,5 +13669,156 @@
     "added_at": "2026-11-29",
     "last_reviewed": "2026-11-29",
     "featured": false
+  },
+  {
+    "id": "tomayac-svgcode",
+    "name": "SVGcode",
+    "url": "https://github.com/tomayac/SVGcode",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard.",
+    "tags": [
+      "svg",
+      "vectorize",
+      "pwa",
+      "image-tracing",
+      "browser"
+    ],
+    "use_when": "Use when you need to turn a bitmap into an SVG without installing anything.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "lingdong-linedraw",
+    "name": "linedraw",
+    "url": "https://github.com/LingDong-/linedraw",
+    "category": "Creative Apps & Editors",
+    "kind": "utility",
+    "description": "Converts images to vectorized line drawings for pen plotters, exporting polyline-only SVG with optimized stroke order and an optional sketchy Perlin-noise style.",
+    "tags": [
+      "svg",
+      "plotter",
+      "line-art",
+      "python",
+      "vectorize"
+    ],
+    "use_when": "Use when you want a plotter-ready line drawing from a photo.",
+    "source": "github",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "christiansafka-img2vec",
+    "name": "img2vec",
+    "url": "https://github.com/christiansafka/img2vec",
+    "category": "Research & Data",
+    "kind": "library",
+    "description": "PyTorch library that extracts a feature vector for any image, for ranking in recommenders, clustering and similarity search.",
+    "tags": [
+      "embeddings",
+      "pytorch",
+      "image-features",
+      "clustering",
+      "python"
+    ],
+    "use_when": "Use when an agent needs image embeddings for similarity or clustering.",
+    "source": "github",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "bgrabitmap-lazpaint",
+    "name": "LazPaint",
+    "url": "https://github.com/bgrabitmap/lazpaint",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Free cross-platform raster and vector image editor written in Lazarus (Free Pascal), similar to Paint.NET, for Windows, Mac and Linux.",
+    "tags": [
+      "image-editor",
+      "raster",
+      "cross-platform",
+      "paint",
+      "free"
+    ],
+    "use_when": "Use when you want a lightweight free image editor with layers and filters.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "ximinng-pytorch-svgrender",
+    "name": "PyTorch-SVGRender",
+    "url": "https://github.com/ximinng/PyTorch-SVGRender",
+    "category": "Research & Data",
+    "kind": "library",
+    "description": "Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG.",
+    "tags": [
+      "svg",
+      "diffvg",
+      "text-to-svg",
+      "pytorch",
+      "research"
+    ],
+    "use_when": "Use when you want to try generating or optimizing SVGs with text or image guidance.",
+    "source": "github",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "smarttoolfactory-compose-cropper",
+    "name": "Compose-Cropper",
+    "url": "https://github.com/SmartToolFactory/Compose-Cropper",
+    "category": "Developer Tools",
+    "kind": "library",
+    "description": "Jetpack Compose image-cropping library with static and dynamic crop behavior and custom shapes, vectors or PNGs as crop masks.",
+    "tags": [
+      "android",
+      "jetpack-compose",
+      "image-crop",
+      "kotlin",
+      "ui"
+    ],
+    "use_when": "Use when an Android app needs a customizable image cropper.",
+    "source": "github",
+    "language": "Kotlin",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "fromtheexchange-image2svg-awesome",
+    "name": "image2svg-awesome",
+    "url": "https://github.com/fromtheexchange/image2svg-awesome",
+    "category": "Creative Apps & Editors",
+    "kind": "collection",
+    "description": "Curated list of tools and apps for converting raster images (JPG, PNG) to vector SVG through image tracing, with tips for preprocessing low-resolution images.",
+    "tags": [
+      "svg",
+      "vectorize",
+      "awesome-list",
+      "image-tracing",
+      "tools"
+    ],
+    "use_when": "Use when you are choosing a raster-to-vector tool and want a survey of options.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
   }
 ]
