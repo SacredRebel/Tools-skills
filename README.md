@@ -19,6 +19,7 @@ A living searchable library for the websites, code repositories, skills, AI agen
 ## Workflows
 
 - [Concept image → vector print files → Printify/Printful](workflows/concept-to-print.md): ordered stages with the catalog tools to use at each step.
+- [Garment design and print placement (CLO3D and alternatives)](workflows/garment-design-and-print-placement.md): CLO3D MCP servers, free alternatives, concept-to-pattern AI, and rules for where artwork lands on real cuts.
 
 ## Start locally
 

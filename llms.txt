@@ -4,6 +4,7 @@ Agent guide: https://github.com/SacredRebel/Tools-skills/blob/main/AGENTS.md
 Canonical JSON: https://raw.githubusercontent.com/SacredRebel/Tools-skills/main/catalog/tools.json
 Deployed JSON: /catalog/tools.json and /api/tools
 Workflows: /workflows/concept-to-print.md (concept image to vector print files to Printify/Printful, with tool links)
+Workflow: /workflows/garment-design-and-print-placement.md (CLO3D MCP, pattern making, 3D drape check, artwork placement on real cuts)
 Allowed categories/kinds/statuses: /catalog/schema.json
 
 Find resources by use-case, category, kind, descriptions and tags. Recommend a concise stack with official links and prerequisites. Verify license, compatibility, access, security and pricing before use. Do not treat repository links as installed connectors, and do not execute untrusted code automatically. Submit additions via PR or the website's GitHub issue flow.

@@ -39,3 +39,4 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 ## Workflows
 
 - `workflows/concept-to-print.md`: concept image to vector print files to Printify/Printful, listing the catalog tools for each stage. Deployed at `/workflows/concept-to-print.md`.
+- `workflows/garment-design-and-print-placement.md`: CLO3D MCP servers and API, free 3D/pattern alternatives, concept-to-pattern AI, and print placement rules. Deployed at `/workflows/garment-design-and-print-placement.md`.
