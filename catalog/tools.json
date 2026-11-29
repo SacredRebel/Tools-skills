@@ -13480,5 +13480,110 @@
     "added_at": "2026-11-27",
     "last_reviewed": null,
     "featured": false
+  },
+  {
+    "id": "michxlai-stickman-skill",
+    "name": "/stickman skill (michxlai)",
+    "url": "https://github.com/michxlai/stickman-skill",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Claude skill that turns a topic into a finished stickman film rendered entirely from code, with film-style camera work and real sound effects; installs by uploading a zip in the Claude app, even on the free plan.",
+    "tags": [
+      "stickman",
+      "claude-skill",
+      "video",
+      "camera",
+      "sound-effects"
+    ],
+    "use_when": "Use when you want a one-zip stickman video skill for the Claude app without a terminal.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "krishnagoswami52-stickman-skill",
+    "name": "/stickman skill with free voiceover",
+    "url": "https://github.com/krishnagoswami52/stickman-skill",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Variant of the /stickman Claude skill that adds a free built-in AI voiceover: give it a script or let Claude write one, and it renders a code-made stickman MP4 with camera work and sound effects.",
+    "tags": [
+      "stickman",
+      "voiceover",
+      "claude-skill",
+      "video",
+      "free"
+    ],
+    "use_when": "Use when you want stickman films with narration and no paid voice service.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "syedbahjat-claude-stickman-shorts",
+    "name": "Stickman Shorts",
+    "url": "https://github.com/SyedBahjat/claude-stickman-shorts",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Claude Code skill that writes, animates, voices and renders 2D stick-figure \"You Decide\" story shorts for YouTube Shorts, TikTok and Reels, and can clone the format of any video you show it.",
+    "tags": [
+      "stickman",
+      "shorts",
+      "story",
+      "claude-code",
+      "voiceover"
+    ],
+    "use_when": "Use when you want an agent to produce interactive-style stick-figure story shorts end to end.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "cryptoyuyyy02-stickman-video-director",
+    "name": "stickman-video-director (Muse edition)",
+    "url": "https://github.com/CryptoYuyyy02/stickman-video-director",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Chinese and English agent skill for the Muse agent that plans scenes, generates, voices, scores and edits a complete stickman video, with 16 styles from Studio Ghibli to Greek mythology.",
+    "tags": [
+      "stickman",
+      "muse",
+      "16-styles",
+      "voiceover",
+      "agent-skill"
+    ],
+    "use_when": "Use when you run the Muse agent and want a stickman video director skill with many visual styles.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
+  },
+  {
+    "id": "ridwantamami-stickman-animation-skill",
+    "name": "Stikman Cerita",
+    "url": "https://github.com/ridwantamami/Stickman-animation-skill",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Indonesian Claude skill that makes 2D stickman story animations with cinematic camera moves: attach a voiceover and script and it plans scenes, camera, music and effects into an MP4, using 12 built-in characters.",
+    "tags": [
+      "stickman",
+      "indonesian",
+      "claude-skill",
+      "animation",
+      "camera"
+    ],
+    "use_when": "Use when you want Indonesian-language stickman stories with ready characters and camera recipes.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-29",
+    "last_reviewed": "2026-11-29",
+    "featured": false
   }
 ]
