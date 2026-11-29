@@ -16,6 +16,10 @@ A living searchable library for the websites, code repositories, skills, AI agen
 - GitHub-backed source and a Save-to-GitHub issue submission route for permanent additions.
 - Agent-ready raw JSON, `AGENTS.md`, and `llms.txt` to share with other LLMs.
 
+## Workflows
+
+- [Concept image → vector print files → Printify/Printful](workflows/concept-to-print.md): ordered stages with the catalog tools to use at each step.
+
 ## Start locally
 
 ```bash

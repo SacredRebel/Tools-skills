@@ -35,3 +35,7 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - Browser favorites and "save locally" entries are **only in that browser**, not synchronized across devices.
 - The dashboard's "Save to GitHub" button opens an issue for human submission. The ingestion action imports only issues submitted by the repo owner, if GitHub Actions can write to `main`. Otherwise commit manually via PR.
 - Avoid secrets, private data or invented claims. De-duplicate URLs and ids. Validate with `npm run validate`.
+
+## Workflows
+
+- `workflows/concept-to-print.md`: concept image to vector print files to Printify/Printful, listing the catalog tools for each stage. Deployed at `/workflows/concept-to-print.md`.
