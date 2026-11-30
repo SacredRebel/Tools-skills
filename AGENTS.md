@@ -43,3 +43,4 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/ai-fashion-platform-guides.md`: which AI fashion platform to use for which job, and how to use Caimera, Raspberry AI and Genpire. Deployed at `/workflows/ai-fashion-platform-guides.md`.
 - `workflows/ai-calling-agents.md`: AI phone and cold-calling agents: platforms, frameworks, compliance warnings and setup steps. Deployed at `/workflows/ai-calling-agents.md`.
 - `workflows/affiliate-marketing.md`: how to start affiliate marketing, compliance rules, and tools by job. Deployed at `/workflows/affiliate-marketing.md`.
+- `workflows/youtube-clipping-and-video-automation.md`: bulk clipping, captioning, reframing and YouTube publishing with agent tools. Deployed at `/workflows/youtube-clipping-and-video-automation.md`.
