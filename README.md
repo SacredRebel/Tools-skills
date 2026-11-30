@@ -26,6 +26,7 @@ A living searchable library for the websites, code repositories, skills, AI agen
 
 - [Affiliate marketing](workflows/affiliate-marketing.md): how to start, rules (FTC and Google), program and tool choices, and agent workflow.
 - [Video clipping and YouTube automation](workflows/youtube-clipping-and-video-automation.md): clip long videos into shorts in bulk, caption, reframe and publish with agents.
+- [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).
 
 ## Start locally
 

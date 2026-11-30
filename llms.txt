@@ -9,6 +9,7 @@ Workflow: /workflows/ai-fashion-platform-guides.md (Caimera, Raspberry AI, Genpi
 Workflow: /workflows/ai-calling-agents.md (AI phone and cold-calling agents, platforms, frameworks, compliance)
 Workflow: /workflows/affiliate-marketing.md (affiliate marketing start guide, rules, networks, tools, MCP servers)
 Workflow: /workflows/youtube-clipping-and-video-automation.md (bulk video clipping, captions, reframing, YouTube upload tools)
+Workflow: /workflows/website-to-api-reverse-engineering.md (website traffic to API clients and MCP servers)
 Allowed categories/kinds/statuses: /catalog/schema.json
 
 Find resources by use-case, category, kind, descriptions and tags. Recommend a concise stack with official links and prerequisites. Verify license, compatibility, access, security and pricing before use. Do not treat repository links as installed connectors, and do not execute untrusted code automatically. Submit additions via PR or the website's GitHub issue flow.
