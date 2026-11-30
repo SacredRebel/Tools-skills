@@ -18722,5 +18722,48 @@
     "added_at": "2026-11-30",
     "last_reviewed": "2026-11-30",
     "featured": false
+  },
+  {
+    "id": "cheaper-inference-omniroute",
+    "name": "OmniRoute",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "category": "Developer Tools",
+    "kind": "platform",
+    "description": "Free MIT AI gateway: one endpoint that routes coding agents such as Claude Code across hundreds of providers, many with free tiers, with fallbacks. Installed with npm install -g omniroute. Created by Diego Souza.",
+    "tags": [
+      "ai-gateway",
+      "router",
+      "claude-code",
+      "free-tokens",
+      "proxy"
+    ],
+    "use_when": "Use when you want Claude Code or another agent to keep working across many providers and free quotas through one endpoint.",
+    "license": "MIT",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "blader-humanizer",
+    "name": "Humanizer",
+    "url": "https://github.com/blader/humanizer",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Agent skill that removes signs of AI-generated writing from text, based on Wikipedia's Signs of AI writing guide, without changing the meaning. Install in Claude Code as a plugin or clone into the skills folder. It edits for readers and does not aim to beat AI detectors.",
+    "tags": [
+      "writing",
+      "humanizer",
+      "claude-skill",
+      "editing",
+      "copywriting"
+    ],
+    "use_when": "Use when drafts for product pages, captions or emails sound machine-written and need a natural rewrite.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
   }
 ]
