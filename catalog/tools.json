@@ -18491,5 +18491,236 @@
     "added_at": "2026-11-30",
     "last_reviewed": "2026-11-30",
     "featured": false
+  },
+  {
+    "id": "caimera-ai",
+    "name": "Caimera",
+    "url": "https://www.caimera.ai/",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "AI visual production platform for fashion teams: sketch to image, image to editable vector sketch (SVG), print designer with seamless repeats, recolor, AI models, catalog and editorial images, video, and tech packs from one product image. Exports PNG, SVG, TIFF, layered PSD, PDF and AI.",
+    "tags": [
+      "fashion",
+      "vector",
+      "tech-pack",
+      "prints",
+      "catalog"
+    ],
+    "use_when": "Use when you need concept images turned into vector sketches, repeat prints and a tech pack in one tool.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "caimera-tech-pack-guide",
+    "name": "Caimera guide: tech pack from one product image",
+    "url": "https://help.caimera.ai/en/article/how-to-create-a-complete-tech-pack-from-a-single-product-image-1q1hy2o",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Caimera's how-to: set up your materials library and measurements (POM) sheets, upload one product image, pick a template, and get an editable tech pack with construction details, sample measurements and full grading, downloadable as PDF or AI.",
+    "tags": [
+      "caimera",
+      "tech-pack",
+      "guide",
+      "grading",
+      "how-to"
+    ],
+    "use_when": "Use when you want step-by-step instructions for generating a tech pack from an image with Caimera.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "caimera-what-is",
+    "name": "Caimera help center: what is Caimera",
+    "url": "https://help.caimera.ai/en/article/what-is-caimera-1ql1g8q",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Overview of Caimera's tools (Sketch to Image, Image to Sketch with SVG output, Print Designer, Recolor, Tech Pack, Workflows) and note that Workflows can be chained into batch pipelines including from Claude or ChatGPT.",
+    "tags": [
+      "caimera",
+      "help",
+      "workflows",
+      "overview",
+      "fashion"
+    ],
+    "use_when": "Use when you want a map of what each Caimera tool does before choosing one.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "raspberry-ai",
+    "name": "Raspberry AI",
+    "url": "https://www.raspberry.ai/",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "Agentic product creation platform for retail and fashion: sketch to render, prints and seamless patterns, graphics and placement prints, colorways, design editor, on-model photography, video, trends and tech packs. SOC 2 Type II; integrates with Browzwear, Pantone, Adobe, Shopify and DAM tools.",
+    "tags": [
+      "fashion",
+      "prints",
+      "placement-prints",
+      "tech-pack",
+      "agents"
+    ],
+    "use_when": "Use when you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "raspberry-ai-graphics-placement",
+    "name": "Raspberry AI: Graphics & Placement Prints",
+    "url": "https://www.raspberry.ai/products/ai-graphics-and-placement-prints",
+    "category": "Marketing & Launch",
+    "kind": "website",
+    "description": "Raspberry AI product page for drafting placement prints and graphics and seeing them on the garment, such as an embroidered monogram placement shown full and in close-up.",
+    "tags": [
+      "placement-print",
+      "graphics",
+      "garment",
+      "raspberry",
+      "apparel"
+    ],
+    "use_when": "Use when you want to see how a graphic or logo placement looks on a garment before production.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "raspberry-ai-tech-packs",
+    "name": "Raspberry AI: Tech Packs announcement",
+    "url": "https://www.raspberry.ai/blog/introducing-tech-packs",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Explains Raspberry's Tech Packs: generate multi-view flats, colorways, callouts, an artwork page, POM and BOM from product imagery, edit page by page, regenerate one view, and export PDF, PNG or JPEG.",
+    "tags": [
+      "raspberry",
+      "tech-pack",
+      "flats",
+      "callouts",
+      "guide"
+    ],
+    "use_when": "Use when you want to know exactly what Raspberry's tech pack output contains and how to iterate on it.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "raspberry-ai-agents-docs",
+    "name": "Raspberry AI help: Agents overview",
+    "url": "https://www.raspberry.ai/help-docs/user-guide/boards/agents-overview",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Raspberry AI user guide page on how Agents plan and run a brief on a Board, running several outputs such as a lifestyle shot, an on-body render and colorways in parallel.",
+    "tags": [
+      "raspberry",
+      "agents",
+      "boards",
+      "guide",
+      "fashion"
+    ],
+    "use_when": "Use when you want to learn how to drive Raspberry's agents from a written brief.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "genpire",
+    "name": "Genpire",
+    "url": "https://www.genpire.com/",
+    "category": "Business Operations",
+    "kind": "platform",
+    "description": "AI product development platform: describe a product or upload sketches and get designs, collections, factory-ready tech packs, then request quotes from manufacturers. Its chat can also make print files, vectorize an image, make a pattern, make an embroidery file and match Pantone colours. Free to start.",
+    "tags": [
+      "tech-pack",
+      "vectorize",
+      "pattern",
+      "manufacturing",
+      "apparel"
+    ],
+    "use_when": "Use when you want idea to tech pack to factory quote with built-in vectorize, print file and pattern steps.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "genpire-mcp-reference",
+    "name": "Genpire MCP server reference",
+    "url": "https://www.genpire.com/integrations/ai-assistants/developers",
+    "category": "AI Agents & Skills",
+    "kind": "api",
+    "description": "Developer reference for Genpire's MCP server and OAuth: tools to create and change products, apply brand styles, make tech documents and tech packs, write descriptions, explore ideas, and read products, jobs and plan usage. Design tools use part of your plan usage.",
+    "tags": [
+      "mcp",
+      "oauth",
+      "tech-pack",
+      "genpire",
+      "products"
+    ],
+    "use_when": "Use when Claude should create products and tech packs in Genpire through MCP.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "genpire-getting-started-guide",
+    "name": "Genpire getting started guide",
+    "url": "https://www.genpire.com/guide",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Genpire's step-by-step guide: describe or sketch a product, add key info, let the AI build the tech pack with visuals, measurements and BOM, then edit and download PDF, Excel or SVG or request manufacturing help; covers Product Editor, Collection, Brand DNA and Try-On Studio.",
+    "tags": [
+      "genpire",
+      "guide",
+      "tech-pack",
+      "brand-dna",
+      "how-to"
+    ],
+    "use_when": "Use when you want Genpire's own walkthrough from idea to downloadable tech pack.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "genpire-help-what-it-does",
+    "name": "Genpire help: what does Genpire do",
+    "url": "https://help.genpire.com/getting-started/what-does-genpire-do",
+    "category": "Productivity & Learning",
+    "kind": "website",
+    "description": "Genpire help article explaining the three-part flow: give the vision as text or images, receive a tech pack to review and refine, then use Request Quote to send it to selected manufacturers.",
+    "tags": [
+      "genpire",
+      "help",
+      "manufacturing",
+      "tech-pack",
+      "quotes"
+    ],
+    "use_when": "Use when you need the plain explanation of how Genpire gets from idea to a factory quote.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
   }
 ]
