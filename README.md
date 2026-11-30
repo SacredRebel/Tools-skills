@@ -22,6 +22,8 @@ A living searchable library for the websites, code repositories, skills, AI agen
 - [Garment design and print placement (CLO3D and alternatives)](workflows/garment-design-and-print-placement.md): CLO3D MCP servers, free alternatives, concept-to-pattern AI, and rules for where artwork lands on real cuts.
 - [Using AI fashion platforms](workflows/ai-fashion-platform-guides.md): Caimera, Raspberry AI, Genpire, Beforewear, The New Black AI and fashionINSTA, with how to use each.
 
+- [AI calling agents](workflows/ai-calling-agents.md): phone and cold-calling agents, platforms, frameworks, setup steps and the consent rules to follow first.
+
 ## Start locally
 
 ```bash
