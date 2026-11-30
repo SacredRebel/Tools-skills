@@ -18239,5 +18239,257 @@
     "added_at": "2026-11-29",
     "last_reviewed": "2026-11-29",
     "featured": false
+  },
+  {
+    "id": "sparkit-fashion-agents",
+    "name": "Sparkit",
+    "url": "https://www.spaarkd.com/",
+    "category": "Business Operations",
+    "kind": "platform",
+    "description": "Commercial agentic platform for building a fashion brand: 17 AI agents (creative director, pattern maker, sourcing, production) take a prompt to a tech pack, then production through partner factories, with a Marketplace MCP. Vendor claims, so verify factories and pricing.",
+    "tags": [
+      "fashion-brand",
+      "ai-agents",
+      "tech-pack",
+      "manufacturing",
+      "mcp"
+    ],
+    "use_when": "Use when you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "beforewear-platform",
+    "name": "Beforewear",
+    "url": "https://beforewear.com/",
+    "category": "3D & Immersive",
+    "kind": "platform",
+    "description": "Generative AI grounded in garment physics: turns an idea into a sewn, draped 3D garment, then artwork on the flat pieces, mockups on its own models, tech packs and print files. Studio is free to start; build-your-own-garment is announced as coming.",
+    "tags": [
+      "garment",
+      "3d",
+      "cloth-physics",
+      "mockups",
+      "print-files"
+    ],
+    "use_when": "Use when you want AI-generated garments whose prints stay locked to the cloth across seams and folds.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "beforewear-mcp-sdk",
+    "name": "Beforewear MCP server and Python SDK",
+    "url": "https://beforewear.com/developers",
+    "category": "AI Agents & Skills",
+    "kind": "api",
+    "description": "Developer preview of Beforewear's MCP server (mcp.beforewear.com) and Python SDK: list garments, create designs, place artwork or lettering on named areas, generate artwork, render mockups on its models and export print files as one PNG per piece at 150 dpi.",
+    "tags": [
+      "mcp",
+      "sdk",
+      "garment",
+      "print-files",
+      "mockups"
+    ],
+    "use_when": "Use when Claude should put your artwork on a built garment and export per-piece print files through MCP or code.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "the-new-black-ai-mcp",
+    "name": "The New Black AI MCP connector",
+    "url": "https://thenewblack.ai/clothing_fashion_api_integrations/mcp",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits.",
+    "tags": [
+      "mcp",
+      "fashion",
+      "tech-pack",
+      "virtual-try-on",
+      "shopify"
+    ],
+    "use_when": "Use when Claude should generate fashion designs and visuals and publish them to a Shopify store from chat.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "the-new-black-ai",
+    "name": "The New Black AI",
+    "url": "https://thenewblack.ai/",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month.",
+    "tags": [
+      "fashion",
+      "ai-design",
+      "tech-pack",
+      "api",
+      "shopify"
+    ],
+    "use_when": "Use when you want one account that covers AI design, mockups, tech packs and store publishing.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "fashioninsta-pattern-mcp",
+    "name": "fashionINSTA Parametric Patterns MCP",
+    "url": "https://app.fashioninsta.ai/mcp",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "MCP connector for Claude and other clients that drafts made-to-measure sewing patterns, grades full size runs and exports production DXF from chat; part of a graph of agents for pattern, BOM, costing, feasibility, tech pack and renders.",
+    "tags": [
+      "mcp",
+      "sewing-patterns",
+      "dxf",
+      "grading",
+      "tech-pack"
+    ],
+    "use_when": "Use when Claude should generate real DXF sewing patterns and size runs from chat.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "fashioninsta",
+    "name": "fashionINSTA",
+    "url": "https://fashioninsta.ai/",
+    "category": "Business Operations",
+    "kind": "platform",
+    "description": "AI product-development platform for fashion: retrieves or generates DXF patterns, auto-builds tech packs, estimates cost, checks manufacturing feasibility and renders spin videos, with an MCP server for Claude, ChatGPT and Gemini.",
+    "tags": [
+      "pattern-making",
+      "tech-pack",
+      "costing",
+      "dxf",
+      "mcp"
+    ],
+    "use_when": "Use when you want pattern, BOM, cost and tech pack automation behind one MCP.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "clothink",
+    "name": "clothink",
+    "url": "https://clothink.ai/",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "UK AI product-development workspace for apparel: sketches from words or photos, colour palettes, artwork, photoreal mockups, and AI-drafted editable tech packs (BOM, size chart, construction notes) exported as PDF or Excel. Not pattern CAD or physics 3D.",
+    "tags": [
+      "tech-pack",
+      "sketch",
+      "mockups",
+      "apparel",
+      "ai"
+    ],
+    "use_when": "Use when you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "atelia-app",
+    "name": "Atelia",
+    "url": "https://www.atelia.app/",
+    "category": "Business Operations",
+    "kind": "platform",
+    "description": "Mobile app where you describe a garment, AI designs it front and back, generates a factory-ready tech pack, lets you try it on your photo and sends it to partner factories for samples and small runs.",
+    "tags": [
+      "ai-design",
+      "tech-pack",
+      "virtual-try-on",
+      "manufacturing",
+      "small-run"
+    ],
+    "use_when": "Use when you want a prompt-to-sample route through partner factories for a first product.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "skema3d",
+    "name": "Skema3D",
+    "url": "https://www.skema3d.com/",
+    "category": "Business Operations",
+    "kind": "platform",
+    "description": "AI fashion platform that designs through conversation, produces tech packs with BOM and colorways, makes AI photoshoots and helps source factories and fabric; claims a prompt-to-production timeline of weeks.",
+    "tags": [
+      "ai-design",
+      "tech-pack",
+      "photoshoot",
+      "sourcing",
+      "apparel"
+    ],
+    "use_when": "Use when you want to compare a chat-driven design to tech pack to factory flow.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "refabric",
+    "name": "Refabric",
+    "url": "https://www.refabric.com/",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "Agentic AI platform for fashion professionals: AI design canvas with trends and brand archives, AI tech packs from a product image, and e-commerce and campaign photoshoots at scale.",
+    "tags": [
+      "ai-design",
+      "tech-pack",
+      "photoshoot",
+      "trends",
+      "brand"
+    ],
+    "use_when": "Use when a brand or manufacturer needs design, tech packs and product imagery in one tool.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
+  },
+  {
+    "id": "style3d-fashion-ai",
+    "name": "Style3D",
+    "url": "https://www.style3d.com/",
+    "category": "3D & Immersive",
+    "kind": "platform",
+    "description": "AI plus 3D fashion ecosystem covering garment design, digital sampling, fabric digitisation and manufacturing collaboration, with AI-to-3D from sketch or image and an agent MCP in Studio.",
+    "tags": [
+      "style3d",
+      "3d-fashion",
+      "ai",
+      "sampling",
+      "mcp"
+    ],
+    "use_when": "Use when you want an AI-forward 3D garment pipeline from sketch to production files.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-11-30",
+    "last_reviewed": "2026-11-30",
+    "featured": false
   }
 ]

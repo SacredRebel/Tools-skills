@@ -44,6 +44,17 @@ CLO3D is commercial software, so the agent controls your installed copy through 
 5. Export flat pieces with grain lines and notches (DXF-AAMA/ASTM) when sending to a cut-and-sew maker; export PNG or vector print files per piece for sublimation.
 6. Verify the final vector files from `workflows/concept-to-print.md` render back to PNG and fit inside the print area before upload.
 
+## All-in-one AI platforms (idea to tech pack to factory)
+
+Commercial services that take a prompt, sketch or photo through design, mockups and a tech pack, and some through manufacturing. Several expose MCP or an API so Claude can drive them. These are vendor-described capabilities; test with one product, check pricing and credits, and confirm factory terms yourself. For print on demand, Beforewear (print files per garment piece) and The New Black AI (Shopify publishing) are the closest fits. They do not replace your Printify or Printful connection.
+
+- Beforewear (`beforewear.com`, MCP and Python SDK at `beforewear.com/developers`): garment physics, artwork on flat pieces, mockups, print files per piece.
+- The New Black AI (`thenewblack.ai`, MCP connector page in the catalog): design, try-on, tech packs, Shopify publishing.
+- fashionINSTA (`fashioninsta.ai`, MCP at `app.fashioninsta.ai/mcp`): DXF patterns, grading, BOM, costing, tech packs.
+- Sparkit (`spaarkd.com`): 17 agents from design to partner factories, with a marketplace MCP.
+- clothink, Atelia, Skema3D, Refabric, Style3D: design, mockup and tech pack workspaces.
+- Open-source building blocks for the same job: `tryonlabs/opentryon` (try-on, fashion image models, MCP server).
+
 ## Helper tools
 
 - Flatten or tile patterns: `cfcurtis/pdfstitcher` (tiled pattern PDFs), `osresearch/papercraft` (unfold 3D to flat cuts), `pricklygorse/Inkscape-Unroll-to-Straight-Extension` (measure and unroll seam lengths), `Klowner/inkscape-applytransforms`.
