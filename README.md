@@ -24,6 +24,8 @@ A living searchable library for the websites, code repositories, skills, AI agen
 
 - [AI calling agents](workflows/ai-calling-agents.md): phone and cold-calling agents, platforms, frameworks, setup steps and the consent rules to follow first.
 
+- [Affiliate marketing](workflows/affiliate-marketing.md): how to start, rules (FTC and Google), program and tool choices, and agent workflow.
+
 ## Start locally
 
 ```bash

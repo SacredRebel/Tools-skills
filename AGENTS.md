@@ -42,3 +42,4 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/garment-design-and-print-placement.md`: CLO3D MCP servers and API, free 3D/pattern alternatives, concept-to-pattern AI, and print placement rules. Deployed at `/workflows/garment-design-and-print-placement.md`.
 - `workflows/ai-fashion-platform-guides.md`: which AI fashion platform to use for which job, and how to use Caimera, Raspberry AI and Genpire. Deployed at `/workflows/ai-fashion-platform-guides.md`.
 - `workflows/ai-calling-agents.md`: AI phone and cold-calling agents: platforms, frameworks, compliance warnings and setup steps. Deployed at `/workflows/ai-calling-agents.md`.
+- `workflows/affiliate-marketing.md`: how to start affiliate marketing, compliance rules, and tools by job. Deployed at `/workflows/affiliate-marketing.md`.
