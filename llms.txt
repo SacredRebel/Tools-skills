@@ -9,6 +9,7 @@ Workflow: /workflows/ai-fashion-platform-guides.md (Caimera, Raspberry AI, Genpi
 Workflow: /workflows/ai-calling-agents.md (AI phone and cold-calling agents, platforms, frameworks, compliance)
 Workflow: /workflows/affiliate-marketing.md (affiliate marketing start guide, rules, networks, tools, MCP servers)
 Workflow: /workflows/youtube-clipping-and-video-automation.md (bulk video clipping, captions, reframing, YouTube upload tools)
+Workflow: /workflows/motion-design-toolkit.md (motion design skills, animation libraries, render-from-code tools)
 Workflow: /workflows/website-to-api-reverse-engineering.md (website traffic to API clients and MCP servers)
 Allowed categories/kinds/statuses: /catalog/schema.json
 
