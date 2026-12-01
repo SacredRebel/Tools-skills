@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 98 across 7 categories
+- Entries: 117 across 8 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,10 +31,11 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../wo
 
 ## Everything tagged for this topic
 
-Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (33) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
+### Agent skills and collections (35) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
+- **ai-clipping-skill** (agent-skill): an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. `id:social-media-skills-ai-clipping-skill`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
 - **/stickman skill (michxlai)** (agent-skill): you want a one-zip stickman video skill for the Claude app without a terminal. `id:michxlai-stickman-skill`
 - **/stickman skill with free voiceover** (agent-skill): you want stickman films with narration and no paid voice service. `id:krishnagoswami52-stickman-skill`
@@ -57,6 +58,7 @@ Large list (98 entries): every entry is listed below in brief. Open the group fi
 - **Motion Video Kit** (agent-skill): an agent should make a polished product commercial and have its own cut critiqued before delivery. `id:echris6-motion-video-kit`
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
+- **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **REM (Reverse Engineer Motion)** (agent-skill): you need measured timing and ease numbers from a video animation before rebuilding it. `id:sidart10-rem`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **Stickman Shorts** (agent-skill): you want an agent to produce interactive-style stick-figure story shorts end to end. `id:syedbahjat-claude-stickman-shorts`
@@ -100,32 +102,46 @@ Large list (98 entries): every entry is listed below in brief. Open the group fi
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (37) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (53) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **ClipMint** (app): you want clip finding, captions and YouTube upload in one local tool. `id:klez799-clipmint`
 - **ClippyMe** (platform): you want unattended clipping of channels or streams with scheduled posting. `id:fralapo-clippyme`
+- **Content Rewards** (platform): you want the most open clipping campaigns on any given day. `id:content-rewards`
 - **FFmpeg** (utility): Exact cuts, 9:16 crops, watermarks, joining parts and frame stills for Shorts and clips. `id:github-ffmpeg-ffmpeg`
+- **HopVisor** (platform): choosing which clipping campaigns are worth your time instead of opening each listing. `id:hopvisor`
+- **HopVisor MCP (Claude and ChatGPT)** (api): an agent should find the best clipping campaigns and prepare clips that follow each campaign's rules. `id:hopvisor-mcp-claude-and-chatgpt`
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
+- **Vues** (platform): comparing a second clipping board for higher rates; vet the campaign category first. `id:vues`
+- **Vyro** (platform): you want to clip big-creator and entertainment content for pay. `id:vyro`
 - **yt-dlp** (utility): Read a video's captions, chapters, tags, storyboard sprites or a playlist's view counts as text/images without pulling the media; download media only  `id:github-yt-dlp-yt-dlp`
 - **Advanced YouTube SEO Generator** (utility): Use only as a reference for generating YouTube SEO text; the repository looks stale, so check it before relying on it. `id:github-avinashricky211-advanced-youtube-seo-generator`
 - **AI clipping ComfyUI nodes** (utility): your video pipeline already lives in ComfyUI. `id:anil-matcha-ai-clipping-comfyui`
 - **Auto-Editor app** (app): you want a GUI first pass that removes dead air. `id:auto-editor-app`
 - **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
+- **ClipPay** (website): you want a quick public view of available clipping campaigns and basic guides. `id:clippay`
 - **Clips Kitty (clips-studio)** (app): you want a local clipper with active development. `id:colingpt9-clips-studio`
+- **Clipster** (platform): you want music-label style campaigns with moderated view checks. `id:clipster`
+- **creator-analytics** (app): you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. `id:benabdou1001-creator-analytics`
+- **Crilly: best clipping platforms** (website): you need payout mechanics, minimums and fees side by side. `id:crilly-best-clipping-platforms`
 - **Cutawan** (app): you want a polished desktop clipper that also hands off to a pro editor. `id:jeremysnr-cutawan`
+- **DareBay: best clipping platforms** (website): your country or payout method limits which platforms you can use. `id:darebay-best-clipping-platforms`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **Edits by Instagram** (app): you want a free creator editing app with captions and direct Instagram publishing. `id:instagram-edits`
 - **Google Flow** (platform): you want scene-based AI video creation with Google's models. `id:google-flow`
+- **Growthr: clipping sites like Whop** (website): comparing clipping platforms before choosing where to post. `id:growthr-clipping-sites-like-whop`
 - **HeyGen** (platform): you need avatar videos or dubbed translations. `id:heygen`
 - **HotClip** (app): clipping live-stream replays or posting to Douyin, Bilibili or Xiaohongshu. `id:xixihhhh-hotclip`
 - **igedits** (platform): you want a self-hosted clipping service your agents can call. `id:tass055-igedits`
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
+- **JoinBrands** (platform): you want to earn from UGC briefs without a big following. `id:joinbrands`
+- **juzpost-cli** (utility): you want to schedule short-form videos from the terminal through the JuzPost service. `id:juzpost-juzpost-cli`
 - **Klap** (platform): you want a hosted clipper to benchmark against open-source ones. `id:klap-app`
 - **Kling AI** (platform): you need generated video clips from prompts or stills. `id:kling-ai`
 - **Krea** (platform): you want fast iterative visual exploration and upscaling. `id:krea`
+- **Kreatli: best clipping platforms** (website): you want clipping options beyond per-view marketplaces, such as paid editing jobs. `id:kreatli-best-clipping-platforms`
 - **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
 - **OpenClipper** (app): you want to review and edit AI-picked clips before export. `id:grepcut-openclipper`
 - **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
@@ -133,10 +149,12 @@ Large list (98 entries): every entry is listed below in brief. Open the group fi
 - **Predis AI** (platform): you need social content at volume. `id:predis-ai`
 - **Replicate** (platform): you want to call image, video or audio models without hosting them. `id:replicate`
 - **Runway** (platform): you need generative video and AI editing tools. `id:runway`
+- **ShortsCrop-AutoVerticalVideo** (utility): you need to convert 16:9 gameplay or podcast clips to 9:16 quickly. `id:springmagecairn-shortscrop-autoverticalvideo`
 - **Shorty** (app): you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. `id:shorty`
 - **Submagic** (platform): you want polished animated captions without running your own pipeline. `id:submagic`
 - **Synthesia** (platform): you need talking-avatar videos without filming. Follow consent rules for likenesses. `id:synthesia`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
+- **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 - **Vizard** (platform): you want a hosted clipper with editing tools. `id:vizard-ai`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 
@@ -144,8 +162,9 @@ Large list (98 entries): every entry is listed below in brief. Open the group fi
 
 - **PersonaLive** (research): Study expressive portrait animation for live streaming, with consent from people whose images are processed. `id:github-gvclab-personalive`
 
-### Learning, examples and other (2) - full detail: [video-editing-and-clipping/learning-examples-and-other.md](video-editing-and-clipping/learning-examples-and-other.md)
+### Learning, examples and other (3) - full detail: [video-editing-and-clipping/learning-examples-and-other.md](video-editing-and-clipping/learning-examples-and-other.md)
 
 - **amazon-affiliate** (example): studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. `id:profullstack-amazon-affiliate`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
+- **n8n-youtube-to-shorts-workflow** (example): you want an n8n workflow that turns long YouTube videos into scheduled Shorts. `id:mismai-li-n8n-youtube-to-shorts-workflow`
 

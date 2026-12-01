@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 158 across 28 categories
+- Entries: 161 across 29 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (158 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (161 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (15) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -148,15 +148,17 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (44) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (47) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
+- **HopVisor MCP (Claude and ChatGPT)** (api): an agent should find the best clipping campaigns and prepare clips that follow each campaign's rules. `id:hopvisor-mcp-claude-and-chatgpt`
 - **impact.com** (platform): you want brands such as software and retail names and API access to your own stats. `id:impact-com`
 - **impact.com MCP quick start** (api): you promote brands on impact.com and want Claude to pull earnings and build tracking links. `id:impact-mcp-quick-start`
 - **next-ai-draw-io** (app): an agent should generate and edit editable draw.io diagrams from text. `id:dayuanjiang-next-ai-draw-io`
 - **registry** (platform): you want the official registry for discovering MCP servers. `id:modelcontextprotocol-registry`
+- **trypost** (platform): AI agents should create and schedule posts to many networks through a large MCP server or REST API. `id:trypostit-trypost`
 - **8 best MCP servers for affiliate marketing (ChatAds)** (website): choosing which affiliate MCP server fits your networks. `id:affiliate-mcp-servers-roundup`
 - **Agent-friendly voice AI platform comparison (Bland)** (website): choosing a voice platform and checking which ones an agent can set up by itself. `id:bland-agent-friendly-voice-ai`
 - **Apify: Website to OpenAPI Spec actor** (api): you want a hosted one-shot website-to-OpenAPI run. `id:apify-network-to-openapi`
@@ -164,6 +166,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
 - **Blender Lab MCP Server** (website): Claude should drive Blender for cloth, UV and mockup work. `id:blender-lab-mcp-server`
 - **changedetection.io** (app): Track changes to permitted public web pages and receive alerts without manually checking sites. `id:github-dgtlmoon-changedetection-io`
+- **creator-analytics** (app): you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. `id:benabdou1001-creator-analytics`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **fashionINSTA** (platform): you want pattern, BOM, cost and tech pack automation behind one MCP. `id:fashioninsta`

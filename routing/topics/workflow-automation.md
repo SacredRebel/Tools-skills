@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 40 across 11 categories
+- Entries: 42 across 12 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -51,7 +51,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
 - **swarms** (framework, Apache-2.0) Enterprise-oriented multi-agent orchestration framework in Python with many swarm patterns. _Use when:_ you need multi-agent orchestration patterns in Python. <https://github.com/kyegomez/swarms> `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (22)
+### Apps, platforms, APIs and websites (23)
 
 - **activepieces** (platform) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents _Use when:_ you want Zapier-style automation with hundreds of MCP servers. <https://github.com/activepieces/activepieces> `id:activepieces-activepieces`
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
@@ -72,12 +72,14 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **Gumloop** (platform) No-code platform for building AI automations and agent workflows. _Use when:_ you want drag-and-drop AI workflows. <https://www.gumloop.com/> `id:gumloop`
 - **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`
 - **Make** (platform) Visual automation platform for building multi-step scenarios across apps. _Use when:_ you want visual, branching workflows across SaaS apps. <https://www.make.com/> `id:make`
+- **postiz-n8n** (utility, MIT) This is the Postiz n8n custom node repository _Use when:_ n8n workflows should create Postiz posts. <https://github.com/gitroomhq/postiz-n8n> `id:gitroomhq-postiz-n8n`
 - **sim** (platform, Apache-2.0) Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders. _Use when:_ building, deploying and monitoring agent workflows together. <https://github.com/simstudioai/sim> `id:simstudioai-sim`
 - **windmill** (platform) Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n. _Use when:_ turning scripts into workflows and internal tools. <https://github.com/windmill-labs/windmill> `id:windmill-labs-windmill`
 - **Zapier** (platform) No-code automation connecting thousands of apps, with AI and MCP features. _Use when:_ you want hosted app-to-app automation without coding. <https://zapier.com/> `id:zapier`
 
-### Learning, examples and other (2)
+### Learning, examples and other (3)
 
 - **claude-code-best-practice** (repository, MIT) from vibe coding to agentic engineering - practice makes claude perfect _Use when:_ you want proven Claude Code habits for moving from vibe coding to agentic engineering. <https://github.com/shanraisshan/claude-code-best-practice> `id:shanraisshan-claude-code-best-practice`
 - **GoHighLevel + n8n AI calling agent** (example) Autonomous AI call agent for GoHighLevel using n8n: calls leads, qualifies them and books appointments. _Use when:_ you want a lead-calling workflow wired into a GoHighLevel CRM. <https://github.com/TuguiDragos/ghl-n8n-ai-calling-agent> `id:tuguidragos-ghl-n8n-ai-calling-agent`
+- **n8n-youtube-to-shorts-workflow** (example, MIT) Automate video repurposing: Convert long YouTube videos into multiple scheduled Shorts with this n8n workflow. _Use when:_ you want an n8n workflow that turns long YouTube videos into scheduled Shorts. <https://github.com/mismai-li/n8n-youtube-to-shorts-workflow> `id:mismai-li-n8n-youtube-to-shorts-workflow`
 

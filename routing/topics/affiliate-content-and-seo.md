@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 66 across 6 categories
+- Entries: 67 across 6 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (16)
+### Agent skills and collections (17)
 
 - **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
 - **Open SEO MCP Skills** (agent-skill) SEO and GEO skills with MCP integration for search and marketing data. _Use when:_ an agent needs SEO and GEO skills wired to search and marketing data through MCP. <https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills> `id:open-seo-mcp-skills`
@@ -44,6 +44,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 - **founder-marketing-skills** (collection, MIT) Open-source marketing skills for founders. Keyword research, growth strategy, social search audit, competitor analysis. Install with npx skills. _Use when:_ a founder needs open-source marketing skills from keyword research to social. <https://github.com/ScaleBrick/founder-marketing-skills> `id:scalebrick-founder-marketing-skills`
 - **growth-tools** (collection, MIT) Curated list of 100+ growth tools for startups covering influencer management, SEO analysis, social outreach and more (Chinese and English). _Use when:_ you need a curated list of growth tools for SEO, social and outreach. <https://github.com/Gingiris/growth-tools> `id:gingiris-growth-tools`
 - **Marketing Skills for Claude** (agent-skill, unknown) Collection of Claude marketing skills for Google Ads, Meta Ads, SEO and AI-search visibility, plus optional Ryze advertising MCP integrations. _Use when:_ Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP permissions before connecting. <https://github.com/irinabuht12-oss/marketing-skills> `id:irinabuht12-oss-marketing-skills`
+- **postiz-content-skills** (agent-skill, MIT) Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz _Use when:_ Claude Code should turn one article into an SEO post and a short video script. <https://github.com/gitroomhq/postiz-content-skills> `id:gitroomhq-postiz-content-skills`
 - **seo skills** (agent-skill, unknown) 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO. _Use when:_ you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. <https://github.com/Illyism/seo-skills> `id:illyism-seo-skills`
 - **seo-landing** (agent-skill, MIT) SEO Landing: Give your AI coding agent the capabilities of a senior Technical SEO engineer. An agent skill for building high-performance, technically optimized SEO landing pages. Turn an AI coding agent into a technical SEO specialist. Build and improve landing pages with: • 🚀 100/100 Google PageSpeed target • ⚡ Core Web Vitals optimization _Use when:_ an AI coding agent should apply technical SEO to landing pages. <https://github.com/aleksandr-alhoff/seo-landing> `id:aleksandr-alhoff-seo-landing`
 - **seobuild-onpage** (agent-skill, MIT) SEOBuild Onpage - The first AI agent that writes pages Google ranks AND LLMs cite. One command in, ranking page out. Built on DeerFlow, powered by 2026 SEO + GEO strategies tested / working. Forensic competitive analysis, 500-token chunk architecture, entity consensus, verification tags. BYOK GSC, DataforSEO. Works w/ OpenClaw, Claude Code, Codex _Use when:_ an agent writes pages meant to rank in Google and be cited by LLMs. <https://github.com/gbessoni/seobuild-onpage> `id:gbessoni-seobuild-onpage`

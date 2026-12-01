@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 59 across 7 categories
+- Entries: 60 across 7 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -62,7 +62,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (26)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -84,6 +84,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **Speechify** (platform) Text-to-speech reader app with natural voices. _Use when:_ you want documents read aloud. <https://speechify.com/> `id:speechify`
 - **Tactiq** (platform) Chrome extension that transcribes video meetings and summarizes them. _Use when:_ you want meeting transcripts without a bot joining. <https://tactiq.io/> `id:tactiq`
 - **Unpod** (platform, MIT) Open-source CPaaS for contact center teams, with AI agents for voice and messaging. _Use when:_ you want an open-source contact-center layer to run AI callers beside humans. <https://github.com/unpod-ai/unpod> `id:unpod-ai-unpod`
+- **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`
 - **voder-proxy** (utility) Rust proxy in front of the backend voder and TTS service. _Use when:_ studying how a TTS backend was fronted by a proxy. <https://github.com/storytold/voder-proxy> `id:storytold-voder-proxy`
 - **voice-pro** (app, GPL-3.0) Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation. _Use when:_ creators want a local web UI for TTS and voice cloning. Clone only with consent. <https://github.com/abus-aikorea/voice-pro> `id:abus-aikorea-voice-pro`
 - **VoiceStudio** (app, AGPL-3.0) Locally run open-source voice studio for speech synthesis, voice design or cloning, transcription, dubbing and audiobooks; a proposed ElevenLabs alternative. _Use when:_ Create synthetic voiceovers, transcribe speech or dub videos on local hardware; check model requirements and consent. <https://github.com/debpalash/VoiceStudio> `id:debpalash-voicestudio`

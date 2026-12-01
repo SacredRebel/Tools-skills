@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 27 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 28 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,4 +31,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tl;dv** (platform) Meeting recorder that transcribes and summarizes video calls. _Use when:_ you want automatic meeting notes. Get consent before recording. <https://tldv.io/> `id:tl-dv`
 - **Vane (formerly Perplexica)** (platform, MIT) Open-source, self-hostable AI answer engine for web research with cited sources, configurable models and retrieval modes. _Use when:_ Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. <https://github.com/ItzCrazyKns/Vane> `id:github-itzcrazykns-vane`
 - **Vibe-Trading** (app, MIT) Personal trading-research agent project. Research only, not financial advice; check the README before use. _Use when:_ exploring an agent-based personal trading research tool. Not financial advice. <https://github.com/HKUDS/Vibe-Trading> `id:hkuds-vibe-trading`
+- **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`
 

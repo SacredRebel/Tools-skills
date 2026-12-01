@@ -2,7 +2,7 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 73 | Featured: 4
+- Entries: 74 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Frameworks, libraries and SDKs (7) - full detail: [ai-image-and-video/frameworks-libraries-and-sdks.md](ai-image-and-video/frameworks-libraries-and-sdks.md)
 
@@ -37,7 +37,7 @@ Large list (73 entries): every entry is listed below in brief. Open the group fi
 - **swin2sr** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:mv-lab-swin2sr`
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 
-### Apps, platforms, APIs and websites (33) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **Real-ESRGAN** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan`
 - **upscayl** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-upscayl`
@@ -62,6 +62,7 @@ Large list (73 entries): every entry is listed below in brief. Open the group fi
 - **Open Generative AI** (app): you want an open-source AI image and video studio you can modify; check API costs before relying on it. `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield** (app): you want one studio to generate images and video with unified controls across several models. `id:open-higgsfield`
 - **Open Higgsfield AI** (app): you want a self-hostable image-generation studio that supports multiple models. `id:open-higgsfield-ai`
+- **Open-AI-UGC** (app): you want a self-hosted AI UGC video ad studio; disclose AI-generated people where required. `id:anil-matcha-open-ai-ugc`
 - **Real-ESRGAN-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan-ncnn-vulkan`
 - **RealScaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:djdefrag-realscaler`
 - **Recraft** (platform): you need AI-generated vectors and design assets. `id:recraft`

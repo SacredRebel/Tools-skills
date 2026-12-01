@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 81 across 17 categories
+- Entries: 82 across 17 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (82 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (27) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (28) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -94,6 +94,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **tl;dv** (platform): you want automatic meeting notes. Get consent before recording. `id:tl-dv`
 - **Vane (formerly Perplexica)** (platform): Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. `id:github-itzcrazykns-vane`
 - **Vibe-Trading** (app): exploring an agent-based personal trading research tool. Not financial advice. `id:hkuds-vibe-trading`
+- **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 
 ### Models, research and datasets (21) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
 

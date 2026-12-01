@@ -2,8 +2,8 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 96 | Featured: 20
-- Related topics (cross-category, read these too when they match): [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
+- Entries: 107 | Featured: 25
+- Related topics (cross-category, read these too when they match): [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -30,20 +30,25 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 - **Dub** (platform) Open-source link management and attribution platform with analytics, QR codes and partner and affiliate program features. _Use when:_ you want modern link tracking and partner programs in one open-source tool. <https://github.com/dubinc/dub> `id:dubinc-dub`
 - **impact.com** (platform) Partnership platform used by many large brands, with a partner marketplace, API and MCP server. _Use when:_ you want brands such as software and retail names and API access to your own stats. <https://impact.com/> `id:impact-com`
 - **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
+- **mixpost** (platform, MIT) Self-hosted social media scheduler and manager (a Buffer alternative) with no subscriptions or limits, team workspaces and analytics. _Use when:_ you want a self-hosted Buffer-style scheduler with team workspaces. <https://github.com/inovector/mixpost> `id:inovector-mixpost`
 - **Open Affiliate registry** (website) Open registry of affiliate programs with commission and cookie data, built for developers and AI agents; backs the Affitor skills. _Use when:_ an agent needs live affiliate program data to compare offers. <https://openaffiliate.dev/> `id:open-affiliate-registry`
 - **open-affiliate** (repository) The open registry of affiliate programs. Built for developers and AI agents. _Use when:_ you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. <https://github.com/Affitor/open-affiliate> `id:affitor-open-affiliate`
+- **OpenPost** (platform, MIT) Open-source social media post scheduler. Alternative to Buffer, Hypefury, Typefully. Built with Preact + Tailwind + Hono + D1. _Use when:_ you want a small deployable scheduler with per-channel versions of each post. <https://github.com/clawnify/OpenPost> `id:clawnify-openpost`
 - **PartnerStack** (platform) Affiliate network focused on SaaS and B2B software, where many programs pay recurring commission. _Use when:_ your audience buys software and you want recurring income. <https://partnerstack.com/> `id:partnerstack`
+- **postiz-agent** (agent-tool) CLI that connects Claude or other agents to Postiz so they can schedule social media posts. _Use when:_ Claude or another agent should schedule social posts through Postiz from the command line. <https://github.com/gitroomhq/postiz-agent> `id:gitroomhq-postiz-agent`
+- **postiz-app** (platform, AGPL-3.0) Social media management platform for scheduling, automating and analyzing posts across dozens of networks, with calendar, public API, AI features and agent tooling. Self-host (AGPL-3.0) or use the cloud. _Use when:_ you want a self-hostable scheduler for dozens of social platforms with a public API and agent support. <https://github.com/gitroomhq/postiz-app> `id:gitroomhq-postiz-app`
 - **PriceGhost** (app) Self-hosted price tracking app that monitors product prices from many stores. _Use when:_ you need price history for comparison or deal content. <https://github.com/clucraft/PriceGhost> `id:clucraft-priceghost`
 - **Raspberry AI** (platform) Agentic product creation platform for retail and fashion: sketch to render, prints and seamless patterns, graphics and placement prints, colorways, design editor, on-model photography, video, trends and tech packs. SOC 2 Type II; integrates with Browzwear, Pantone, Adobe, Shopify and DAM tools. _Use when:_ you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. <https://www.raspberry.ai/> `id:raspberry-ai`
 - **Shlink** (platform, MIT) Self-hosted URL shortener with analytics, QR codes and API, useful for branded short links and click tracking. _Use when:_ you want branded affiliate short links with your own click stats. <https://github.com/shlinkio/shlink> `id:shlinkio-shlink`
+- **trypost** (platform, AGPL-3.0) Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer your team will love. _Use when:_ AI agents should create and schedule posts to many networks through a large MCP server or REST API. <https://github.com/trypostit/trypost> `id:trypostit-trypost`
 - **Where to Submit Your Startup** (repository) Startup directories, submission opportunities and launch-planning references. _Use when:_ planning a launch and you need a list of startup directories and submission sites. <https://github.com/mmmmingos/where-to-submit-your-startup> `id:where-to-submit-your-startup`
 - **wiseurl** (platform, MIT) The Privacy-First, Self-Hosted Affiliate Link Manager. Open-source, self-hosted, and analytics-ready. Built with Next.js & Supabase. _Use when:_ you want a privacy-first self-hosted link manager with source analytics for affiliate short links. <https://github.com/netwisemedia/wiseurl> `id:netwisemedia-wiseurl`
 
 ## Full list by group (every entry in this category)
 
-Large list (96 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (14) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
+### Agent skills and collections (15) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -56,16 +61,21 @@ Large list (96 entries): every entry is listed below in brief. Open the group fi
 - **growth-tools** (collection): you need a curated list of growth tools for SEO, social and outreach. `id:gingiris-growth-tools`
 - **Marketing for Engineers** (collection): Discover practical marketing references for technical products or indie startups; check that linked resources are still current. `id:goabstract-marketing-for-engineers`
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
+- **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
 - **skills** (agent-skill): you want Claude Code skills for copywriting, SEO and design. `id:boraoztunc-skills`
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
+
+### MCP servers and agent tools (1) - full detail: [marketing-and-launch/mcp-servers-and-agent-tools.md](marketing-and-launch/mcp-servers-and-agent-tools.md)
+
+- **postiz-agent** (agent-tool): Claude or another agent should schedule social posts through Postiz from the command line. `id:gitroomhq-postiz-agent`
 
 ### Frameworks, libraries and SDKs (2) - full detail: [marketing-and-launch/frameworks-libraries-and-sdks.md](marketing-and-launch/frameworks-libraries-and-sdks.md)
 
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (69) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (78) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -75,11 +85,15 @@ Large list (96 entries): every entry is listed below in brief. Open the group fi
 - **Discount Bandit** (app): you run a deals site or want price-drop alerts to feed affiliate content. `id:cybrarist-discount-bandit`
 - **Dub** (platform): you want modern link tracking and partner programs in one open-source tool. `id:dubinc-dub`
 - **impact.com** (platform): you want brands such as software and retail names and API access to your own stats. `id:impact-com`
+- **mixpost** (platform): you want a self-hosted Buffer-style scheduler with team workspaces. `id:inovector-mixpost`
 - **Open Affiliate registry** (website): an agent needs live affiliate program data to compare offers. `id:open-affiliate-registry`
+- **OpenPost** (platform): you want a small deployable scheduler with per-channel versions of each post. `id:clawnify-openpost`
 - **PartnerStack** (platform): your audience buys software and you want recurring income. `id:partnerstack`
+- **postiz-app** (platform): you want a self-hostable scheduler for dozens of social platforms with a public API and agent support. `id:gitroomhq-postiz-app`
 - **PriceGhost** (app): you need price history for comparison or deal content. `id:clucraft-priceghost`
 - **Raspberry AI** (platform): you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. `id:raspberry-ai`
 - **Shlink** (platform): you want branded affiliate short links with your own click stats. `id:shlinkio-shlink`
+- **trypost** (platform): AI agents should create and schedule posts to many networks through a large MCP server or REST API. `id:trypostit-trypost`
 - **wiseurl** (platform): you want a privacy-first self-hosted link manager with source analytics for affiliate short links. `id:netwisemedia-wiseurl`
 - **AdCreative.ai** (platform): you need many ad variants to test. `id:adcreative-ai`
 - **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
@@ -95,9 +109,11 @@ Large list (96 entries): every entry is listed below in brief. Open the group fi
 - **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
 - **HubSpot AI** (platform): your CRM and marketing already run on HubSpot. `id:hubspot-ai`
 - **Jasper** (platform): a marketing team needs on-brand content at volume. `id:jasper`
+- **juzpost-cli** (utility): you want to schedule short-form videos from the terminal through the JuzPost service. `id:juzpost-juzpost-cli`
 - **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
 - **Kutt** (platform): you need custom-domain short links with an API. `id:thedevs-network-kutt`
 - **link-cloaker** (utility): you need clean redirect paths for tracking links (follow network rules on link cloaking). `id:brandonhimpfen-link-cloaker`
+- **MagicSync** (platform): you want an open-source social and content management platform. `id:leamsigc-magicsync`
 - **Meta Ad Library** (website): you want to study what ads a competitor or niche is running before writing copy. `id:meta-ad-library`
 - **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
 - **Metricool** (platform): you need cross-network analytics and scheduling. `id:metricool`
@@ -109,6 +125,8 @@ Large list (96 entries): every entry is listed below in brief. Open the group fi
 - **Orbitra.link** (platform): you run paid or CPA traffic and want a self-hosted tracker with click and conversion stats. `id:fenjo26-orbitra-link`
 - **Partnerize** (platform): a brand you target runs its program on Partnerize. `id:partnerize`
 - **PerkRadar** (app): building a deals feed for a deal-focused affiliate site. `id:luobinger-perkradar`
+- **postiz-cheap** (platform): you want a free self-hosted scheduler with an AI post writer; publishing runs through a third-party service. `id:samuraigpt-postiz-cheap`
+- **postiz-n8n** (utility): n8n workflows should create Postiz posts. `id:gitroomhq-postiz-n8n`
 - **Postwise** (platform): you grow a personal brand on X with AI drafts. `id:postwise`
 - **Pozy** (platform): you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. `id:pozy`
 - **Predis AI** (platform): you need social content at volume. `id:predis-ai`
@@ -126,6 +144,7 @@ Large list (96 entries): every entry is listed below in brief. Open the group fi
 - **Shopify: affiliate networks guide** (website): choosing which networks to apply to first. `id:shopify-affiliate-networks-guide`
 - **Simple Kuma** (app): you want to track clicks, conversions and campaign stats on your own server. `id:kumatrk-initialrelease`
 - **Skimlinks** (platform): you want automatic monetization without applying merchant by merchant. `id:skimlinks`
+- **social-media-kit** (app): you want a tool to create, format and post content across social platforms. `id:terrytangyuan-social-media-kit`
 - **supaffi** (platform): you want the simplest self-hosted affiliate tool for a small SaaS. `id:ugolbck-supaffi`
 - **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
 - **telegram-bot-amazon** (utility): a community shares Amazon links and you want your tag applied where policy allows. `id:lucatnt-telegram-bot-amazon`

@@ -1,6 +1,6 @@
 # AI Image & Video: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
+Full detail for 34 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Open Generative AI** (app, MIT) Open-source generative image and video studio, named in a video as a free Higgsfield alternative. Generation may need a MuAPI key, so it is not necessarily free to run. _Use when:_ you want an open-source AI image and video studio you can modify; check API costs before relying on it. <https://github.com/Anil-matcha/Open-Generative-AI> `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield** (app) Image-and-video generation studio with unified model controls. _Use when:_ you want one studio to generate images and video with unified controls across several models. <https://github.com/wide-trace/open-higgsfield> `id:open-higgsfield`
 - **Open Higgsfield AI** (app) Self-hostable AI image-generation studio supporting multiple models. _Use when:_ you want a self-hostable image-generation studio that supports multiple models. <https://github.com/ClabstreamTeam/Open-Higgsfield-AI> `id:open-higgsfield-ai`
+- **Open-AI-UGC** (app, MIT) Open AI UGC — free, open-source alternative to Arcads and MakeUGC. Generate AI UGC video ads with realistic AI actors using Veo 3.1, Seedance 2, Grok Video, and Happy Horse 1. Self-host on Next.js + Stripe + MUAPI. Seedance 3.0 API & Spicy updates. _Use when:_ you want a self-hosted AI UGC video ad studio; disclose AI-generated people where required. <https://github.com/Anil-matcha/Open-AI-UGC> `id:anil-matcha-open-ai-ugc`
 - **Real-ESRGAN-ncnn-vulkan** (app) NCNN implementation of Real-ESRGAN. Real-ESRGAN aims at developing Practical Algorithms for General Image Restoration. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan> `id:xinntao-real-esrgan-ncnn-vulkan`
 - **RealScaler** (app, MIT) RealScaler - image/video AI upscaler app (Real-ESRGAN) _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/Djdefrag/RealScaler> `id:djdefrag-realscaler`
 - **Recraft** (platform) AI image generator known for vector and brand-consistent output. _Use when:_ you need AI-generated vectors and design assets. <https://www.recraft.ai/> `id:recraft`

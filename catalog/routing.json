@@ -119,6 +119,15 @@
     "tsparticles-tsparticles"
    ]
   },
+  "Creator Economy & Monetization": {
+   "summary": "Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creator analytics and monetization platforms.",
+   "start_with": [
+    "hopvisor",
+    "content-rewards",
+    "vyro",
+    "hopvisor-mcp-claude-and-chatgpt"
+   ]
+  },
   "Data & Analytics": {
    "summary": "Dashboards, BI, data tooling and geospatial analysis.",
    "start_with": [
@@ -435,6 +444,57 @@
     "petrovicistefan-mcp-dealfinder"
    ],
    "cautions": "Show current prices only as allowed by the program (Amazon has price display rules); disclose links."
+  },
+  {
+   "id": "clipping-campaigns-income",
+   "intent": "Find and pick pay-per-view clipping campaigns (Content Rewards, Vyro, Vues) and make clips for them",
+   "keywords": [
+    "clipping campaigns",
+    "whop",
+    "content rewards",
+    "pay per view",
+    "cpm",
+    "ugc",
+    "hopvisor"
+   ],
+   "categories": [
+    "Creator Economy & Monetization",
+    "Video & Motion"
+   ],
+   "start_with": [
+    "hopvisor",
+    "hopvisor-mcp-claude-and-chatgpt",
+    "content-rewards",
+    "vyro",
+    "vues",
+    "social-media-skills-ai-clipping-skill"
+   ],
+   "workflow": "workflows/clipping-campaigns-and-ugc-income.md",
+   "cautions": "Income is variable; read each brief; never buy views; use only provided footage; follow platform and country rules."
+  },
+  {
+   "id": "social-scheduling",
+   "intent": "Schedule and cross-post content with open-source or agent-friendly schedulers",
+   "keywords": [
+    "scheduler",
+    "cross-post",
+    "postiz",
+    "social media",
+    "calendar",
+    "mcp"
+   ],
+   "categories": [
+    "Marketing & Launch",
+    "Creator Economy & Monetization"
+   ],
+   "start_with": [
+    "gitroomhq-postiz-app",
+    "gitroomhq-postiz-agent",
+    "trypostit-trypost",
+    "inovector-mixpost",
+    "clawnify-openpost"
+   ],
+   "cautions": "Self-hosting needs your own platform developer apps; follow each platform's automation rules; owner approves what is posted."
   },
   {
    "id": "coding-agent-setup",
@@ -2151,6 +2211,34 @@
    ],
    "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
    "cautions": "Thin or mass-produced AI content can hurt rankings; add first-hand experience and sources."
+  },
+  "creator-economy-and-clipping-income": {
+   "title": "Creator economy, clipping campaigns and UGC income",
+   "summary": "Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social schedulers and clip-making tools used to earn from short-form video.",
+   "categories": [
+    "Creator Economy & Monetization",
+    "Video & Motion",
+    "Marketing & Launch"
+   ],
+   "match_tags": [
+    "whop",
+    "content-rewards",
+    "ugc",
+    "influencer",
+    "campaigns",
+    "creator-economy",
+    "clipping-campaigns"
+   ],
+   "start_here": [
+    "hopvisor",
+    "hopvisor-mcp-claude-and-chatgpt",
+    "content-rewards",
+    "vyro",
+    "social-media-skills-ai-clipping-skill",
+    "gitroomhq-postiz-app"
+   ],
+   "workflow": "workflows/clipping-campaigns-and-ugc-income.md",
+   "cautions": "Income varies; never buy views; follow platform, brief and country rules; use only provided footage."
   }
  }
 }
