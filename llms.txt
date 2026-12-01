@@ -2,15 +2,13 @@
 Repository: https://github.com/SacredRebel/Tools-skills
 Live site: https://tools-skills.vercel.app
 
-## ROUTING (read this first, cheapest path)
-1. /catalog/routing.json — 40+ intent routes (intent, keywords, categories, start_with ids, workflow, cautions) plus a one-paragraph guide per category. Match the task to a route and open its start_with entries.
-2. /catalog/categories.json — all 33 categories with counts, summaries and file links.
-3. /catalog/by-category/<slug>.json — full entries for one category (slug = lowercase, "&" -> "and", non-alphanumerics -> "-").
-4. /catalog/index.json — compact one-line-per-entry index for free-text filtering (id, name, url, category, kind, tags, summary, use_when).
-5. /catalog/featured.json — curated top picks across all categories.
-6. /llms-full.txt — routes and featured picks as plain text (about 60 KB) for one-shot loading.
-7. /catalog/tools.json (alias /api/tools) — full source of truth, about 1,300 entries.
-Fast examples: coding agent setup -> route coding-agent-setup (ECC, superpowers, anthropics/skills); RAG -> build-rag; browser agents -> browser-agents; local models -> run-local-llm; evals -> evals-and-observability; clipping videos -> clip-videos-in-bulk; print-on-demand -> concept-to-print.
+## ROUTING (read ROUTER.md first)
+Entry point: https://tools-skills.vercel.app/ROUTER.md (repo: routing/ROUTER.md). It tells you to classify the task, open the matching TOPIC files (cross-category) and CATEGORY files, follow the reading protocol, and answer with a TOOL PLAN that also names the tools you rejected.
+- /routing/topics/<topic>.md: every relevant entry across categories for one kind of job (for example motion, video-editing-and-clipping, vector-and-image-prep, rag-memory-documents). Entries show what the tool does and when to use it.
+- /routing/categories/<category-slug>.md: every entry in one category, grouped by type, featured picks first.
+- Tasks often need several topics or categories; read all that apply.
+Machine-friendly files: /catalog/routing.json (intent routes, topics, category guides), /catalog/categories.json, /catalog/by-category/<slug>.json, /catalog/index.json (compact), /catalog/featured.json, /llms-full.txt, /catalog/tools.json (full source, alias /api/tools).
+Example: "I need to create motion" -> topics/motion.md + categories/video-and-motion.md (+ creative-coding.md for web animation); pick a motion-principles skill, a renderer, a library, an audio tool; output the TOOL PLAN.
 
 ## Agent guide and workflows
 Agent guide: https://github.com/SacredRebel/Tools-skills/blob/main/AGENTS.md

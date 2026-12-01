@@ -1,0 +1,16 @@
+# Developer Tools: Agent skills and collections
+
+Full detail for 9 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **reverse api engineer** (agent-skill, MIT) Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. _Use when:_ Generate a typed client from APIs you own or are authorized to access; avoid bypassing access controls. <https://github.com/kalil0321/reverse-api-engineer> `id:github-kalil0321-reverse-api-engineer`
+- **CADCraft Corpus** (collection, MIT OR Apache-2.0) Real DXF and DWG test drawings that CADCraft opens, saves in both formats, reopens and compares, reporting what each round trip changed. _Use when:_ you need sample DXF and DWG files for testing CAD import and export. <https://github.com/storytold/cadcraft-corpus> `id:storytold-cadcraft-corpus`
+- **Claude Quickstarts** (collection) Anthropic's collection of starter projects for building with the Claude API, such as a customer support agent, each meant as a foundation to customise. _Use when:_ you want a working Claude API app to start from instead of building from scratch. <https://github.com/anthropics/claude-quickstarts> `id:anthropics-claude-quickstarts`
+- **Craft Contrib** (collection) Shared rules, standards and RFCs for the Craft apps, with no application code; open to comments from users, developers and newcomers, including AI-assisted contributions. _Use when:_ you want to take part in decisions about the Craft apps or see how they are governed. <https://github.com/storytold/craft-contrib> `id:storytold-craft-contrib`
+- **github-media** (collection) Temporary repository holding videos and images for the ArtCraft READMEs. _Use when:_ you want the intro videos and screenshots used in ArtCraft READMEs. <https://github.com/storytold/github-media> `id:storytold-github-media`
+- **launchpad** (agent-skill) Claude Code plugin that takes an app through a production checklist: cloud builds, signing, release channel, secrets vault, crash reports, analytics, uptime alerts and store paperwork, with a local Mission Control dashboard. Paid one-time licence. _Use when:_ you want Claude Code to walk an app from a laptop to live hosting, payments and analytics step by step. <https://github.com/shiplaunchpad/launchpad> `id:shiplaunchpad-launchpad`
+- **OpenCloth** (collection) Collection of source code implementing cloth simulation algorithms in OpenGL. _Use when:_ learning how cloth simulation works. <https://github.com/mmmovania/opencloth> `id:mmmovania-opencloth`
+- **PhotoCraft Corpus** (collection, MIT OR Apache-2.0) Test PSD files produced in Adobe Photoshop by scripts, each storing Photoshop's own rendering so PhotoCraft's tests can compare output file by file; pinned by commit and sha256. _Use when:_ you need ground-truth PSD files to test a PSD reader or renderer. <https://github.com/storytold/photocraft-corpus> `id:storytold-photocraft-corpus`
+- **system design primer** (collection) Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. _Use when:_ you are learning large-scale system design or preparing for a system design interview. <https://github.com/donnemartin/system-design-primer> `id:donnemartin-system-design-primer`
+

@@ -25,7 +25,7 @@ test("rejects http urls, unknown fields, too few tags",()=>{
  const e=lint({...good,url:"http://example.com/x",extra:1,tags:["a"]}).join();
  assert.match(e,/https/);assert.match(e,/unknown field/);assert.match(e,/tags/)});
 test("flags tiny categories",()=>assert.match(lintCatalog([good],{...tiny,limits:{...tiny.limits,min_per_category:3}}).join(),/minimum 3/));
-import {lintRouting,buildIndexes,slug} from "./routing.mjs";
+import {lintRouting,buildIndexes,slug,buildRoutingDocs} from "./routing.mjs";
 const routing=JSON.parse(fs.readFileSync("catalog/routing.json","utf8"));
 test("shipped routing is valid",()=>assert.deepEqual(lintRouting(real,routing,schema),[]));
 test("routing rejects unknown ids, categories and missing workflow",()=>{
@@ -40,3 +40,18 @@ test("buildIndexes writes compact files",()=>{
  assert.equal(idx.length,real.length);
  assert.ok(fs.existsSync(dir+"/llms-full.txt"));
  assert.equal(JSON.parse(fs.readFileSync(dir+"/catalog/categories.json","utf8")).categories.length,schema.categories.length)});
+
+test("committed routing docs are up to date (run npm run routing)",()=>{
+ const files=buildRoutingDocs(real,routing,schema);
+ for(const [f,c] of Object.entries(files))assert.equal(fs.readFileSync("routing/"+f,"utf8"),c+"\n","routing/"+f+" is stale");
+ const onDisk=(d)=>fs.readdirSync(d,{recursive:true}).filter(x=>x.endsWith(".md")).length;
+ assert.equal(onDisk("routing/categories")+onDisk("routing/topics")+1,Object.keys(files).length,"routing/ has extra or missing files");
+});
+test("every catalog entry appears in its category routing file",()=>{
+ const files=buildRoutingDocs(real,routing,schema);
+ const byCat={};for(const [f,c] of Object.entries(files))if(f.startsWith("categories/"))(byCat[f.split("/")[1].replace(/\.md$/,"")]??=[]).push(c);
+ for(const e of real)assert.ok(byCat[slug(e.category)].some(c=>c.includes("`id:"+e.id+"`")),e.id);
+});
+test("every topic has members and a start_here list",()=>{
+ for(const [k,t] of Object.entries(routing.topics)){assert.ok(t.start_here.length>=2,k);assert.ok(buildRoutingDocs(real,routing,schema)["topics/"+k+".md"])}
+});

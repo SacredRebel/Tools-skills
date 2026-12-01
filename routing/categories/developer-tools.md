@@ -1,0 +1,189 @@
+# Category: Developer Tools
+
+General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
+
+- Entries: 138 | Featured: 11
+- Related topics (cross-category, read these too when they match): [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Shortlist: featured picks (read first)
+
+- **ai** (sdk) The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents _Use when:_ building AI features in TypeScript apps with one provider-agnostic SDK. <https://github.com/vercel/ai> `id:vercel-ai`
+- **Chrome DevTools MCP** (agent-tool, Apache-2.0) Official Chrome DevTools MCP server that lets coding agents inspect network requests, console, performance and the DOM in a live Chrome. _Use when:_ an agent should read real network calls and debug pages in Chrome. <https://github.com/ChromeDevTools/chrome-devtools-mcp> `id:chromedevtools-chrome-devtools-mcp`
+- **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
+- **mitmproxy2swagger** (utility) Converts mitmproxy captures or HAR files into an OpenAPI 3.0 spec to reverse-engineer REST APIs. _Use when:_ you have captured traffic and want an OpenAPI spec without an LLM. <https://github.com/alufers/mitmproxy2swagger> `id:alufers-mitmproxy2swagger`
+- **next.js** (framework, MIT) The React framework from Vercel for full-stack web apps with routing, server rendering and API routes. _Use when:_ building a React app with server rendering and routing. <https://github.com/vercel/next.js> `id:vercel-next-js`
+- **Ollama** (app) Runs and manages open models such as Llama, Qwen and Mistral locally with a simple CLI and local API. _Use when:_ an agent or app needs a local model endpoint with no cloud dependency. <https://github.com/ollama/ollama> `id:ollama-ollama`
+- **playwright mcp** (agent-tool, Apache-2.0) Playwright MCP server _Use when:_ Give coding agents controlled browser interaction and UI testing through Playwright MCP. <https://github.com/microsoft/playwright-mcp> `id:github-microsoft-playwright-mcp`
+- **reverse api engineer** (agent-skill, MIT) Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. _Use when:_ Generate a typed client from APIs you own or are authorized to access; avoid bypassing access controls. <https://github.com/kalil0321/reverse-api-engineer> `id:github-kalil0321-reverse-api-engineer`
+- **tailwindcss** (framework, MIT) A utility-first CSS framework for rapid UI development. _Use when:_ styling with utility classes. <https://github.com/tailwindlabs/tailwindcss> `id:tailwindlabs-tailwindcss`
+- **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
+- **vite** (utility, MIT) Fast frontend build tool and dev server with instant hot reload, the default for many modern JS projects. _Use when:_ you want a fast frontend dev server and build tool. <https://github.com/vitejs/vite> `id:vitejs-vite`
+
+## Full list by group (every entry in this category)
+
+Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (9) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
+
+- **reverse api engineer** (agent-skill): Generate a typed client from APIs you own or are authorized to access; avoid bypassing access controls. `id:github-kalil0321-reverse-api-engineer`
+- **CADCraft Corpus** (collection): you need sample DXF and DWG files for testing CAD import and export. `id:storytold-cadcraft-corpus`
+- **Claude Quickstarts** (collection): you want a working Claude API app to start from instead of building from scratch. `id:anthropics-claude-quickstarts`
+- **Craft Contrib** (collection): you want to take part in decisions about the Craft apps or see how they are governed. `id:storytold-craft-contrib`
+- **github-media** (collection): you want the intro videos and screenshots used in ArtCraft READMEs. `id:storytold-github-media`
+- **launchpad** (agent-skill): you want Claude Code to walk an app from a laptop to live hosting, payments and analytics step by step. `id:shiplaunchpad-launchpad`
+- **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
+- **PhotoCraft Corpus** (collection): you need ground-truth PSD files to test a PSD reader or renderer. `id:storytold-photocraft-corpus`
+- **system design primer** (collection): you are learning large-scale system design or preparing for a system design interview. `id:donnemartin-system-design-primer`
+
+### MCP servers and agent tools (10) - full detail: [developer-tools/mcp-servers-and-agent-tools.md](developer-tools/mcp-servers-and-agent-tools.md)
+
+- **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
+- **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
+- **AutoCraft** (agent-tool): an open-source repo has a huge issue and PR backlog that models could triage under strict write checks. `id:storytold-autocraft`
+- **fast-anything** (agent-tool): an app is slow in a few hot functions and a full rewrite is too risky or expensive. `id:el4cteo-fast-anything`
+- **firecrawl mcp server** (agent-tool): Connect agents to web search, page extraction and crawl workflows through Firecrawl MCP; verify API quota. `id:github-firecrawl-firecrawl-mcp-server`
+- **GitMCP** (agent-tool): an AI coding tool keeps guessing at a library's API and you want it to read the repo's own docs via MCP. `id:idosal-git-mcp`
+- **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
+- **mcp chrome** (agent-tool): Let a trusted agent interact with the user's browser tabs using a Chrome extension and MCP; review browser permissions. `id:github-hangwin-mcp-chrome`
+- **Netlify MCP server** (agent-tool): Claude should deploy a finished static site straight to Netlify. `id:netlify-mcp-server`
+- **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
+
+### Frameworks, libraries and SDKs (60) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+
+- **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
+- **next.js** (framework): building a React app with server rendering and routing. `id:vercel-next-js`
+- **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
+- **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
+- **amazon-paapi** (sdk): you need Amazon product data for review or comparison pages. `id:jorgerosal-amazon-paapi`
+- **Android-Image-Cropper** (library): an Android app needs cropping, as an alternative to Compose-Cropper. `id:arthurhub-android-image-cropper`
+- **Android-Image-Cropper** (library): you want the actively maintained Android cropper. `id:canhub-android-image-cropper`
+- **astro** (framework): building fast content-focused sites. `id:withastro-astro`
+- **AsyncAPI Generator** (library): you need documentation or code generated from AsyncAPI specifications for event-driven APIs. `id:asyncapi-generator`
+- **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
+- **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
+- **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
+- **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
+- **Craft Extensions** (library): you want to build themes or plug-ins for the Craft apps. `id:storytold-craft-extensions`
+- **Craft Fonts** (library): a Rust app needs the bundled, redistributable fonts the Craft apps use. `id:storytold-craft-fonts`
+- **Craft Libs** (library): you want to reuse or study the Rust building blocks behind the Craft apps. `id:storytold-craft-libs`
+- **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
+- **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
+- **cypress** (framework): writing end-to-end browser tests. `id:cypress-io-cypress`
+- **drizzle-orm** (library): you want a typed SQL toolkit for TypeScript. `id:drizzle-team-drizzle-orm`
+- **ElevenLabs Python SDK** (sdk): scripting ElevenLabs agents and voices from Python. `id:elevenlabs-elevenlabs-python`
+- **expo** (framework): building mobile apps with React Native tooling. `id:expo-expo`
+- **fabric.js** (library): building an in-browser image or design editor. `id:fabricjs-fabric-js`
+- **fastapi** (framework): building Python APIs with automatic OpenAPI docs. `id:fastapi-fastapi`
+- **filerobot-image-editor** (library): you want to embed a full image editor in a web app. `id:scaleflex-filerobot-image-editor`
+- **flask** (framework): you want a minimal Python web framework. `id:pallets-flask`
+- **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
+- **flutter_image_cropper** (library): a Flutter app needs native cropping. `id:hnvn-flutter-image-cropper`
+- **FreeSewing** (library): an agent should generate custom-fit garment patterns programmatically. `id:freesewing-freesewing`
+- **har-to-openapi** (library): you want a deterministic HAR to OpenAPI step in a pipeline. `id:jonluca-har-to-openapi`
+- **hono** (framework): building small fast APIs on edge runtimes. `id:honojs-hono`
+- **html-to-image** (library): an app or agent needs to capture a rendered page element as an image. `id:bubkoo-html-to-image`
+- **indd-utils** (library): you must read or convert InDesign documents on a machine without Adobe software. `id:storytold-indd-utils`
+- **libvips** (library): you need very fast, low-memory image processing. `id:libvips-libvips`
+- **lunasvg** (library): a C++ project needs to render or edit SVG. `id:sammycage-lunasvg`
+- **Nice Vibrations** (sdk): Use only for reference: archived haptic tooling and SDK code for mobile vibration. `id:nice-vibrations`
+- **node-potrace** (library): a Node script or agent tool needs to vectorize bitmaps. `id:iwsfg-node-potrace`
+- **paapi5-php-sdk** (sdk): a PHP site pulls Amazon product data for affiliate content. `id:thewirecutter-paapi5-php-sdk`
+- **paper.js** (library): you want scriptable vector drawing on the web. `id:paperjs-paper-js`
+- **PhoneNumberKit** (library): Parse, validate and format international telephone numbers in Swift apps. `id:github-marmelroy-phonenumberkit`
+- **photon** (library): you want image filters running in WebAssembly. `id:silvia-odwyer-photon`
+- **potrace** (library): a web page must vectorize images client-side. `id:kilobtye-potrace`
+- **potrace** (library): you want the reference Potrace tracer as a dependency. `id:skyrpex-potrace`
+- **Prisma** (library): you want a popular typed ORM with a schema file and migrations. `id:prisma-prisma`
+- **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
+- **python-amazonify** (library): a script must turn product URLs into your tagged Amazon links. `id:rdegges-python-amazonify`
+- **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
+- **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
+- **ros2** (framework): building robots on the standard open robotics stack. `id:ros2-ros2`
+- **rough** (library): diagrams or charts should look hand drawn. `id:rough-stuff-rough`
+- **satori** (library): an agent must render a layout to SVG or an OG image without a browser. `id:vercel-satori`
+- **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
+- **sharp** (library): an agent or app needs fast image conversion and resizing in Node. `id:lovell-sharp`
+- **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
+- **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
+- **svgpathtools** (library): a script must analyze, simplify or transform SVG paths programmatically. `id:mathandy-svgpathtools`
+- **text-to-svg** (library): you need text outlined as SVG paths. `id:shrhdk-text-to-svg`
+- **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
+- **Vapi TypeScript server SDK** (sdk): you script Vapi call campaigns from code. `id:vapiai-server-sdk-typescript`
+- **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
+
+### Apps, platforms, APIs and websites (47) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+
+- **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
+- **mitmproxy2swagger** (utility): you have captured traffic and want an OpenAPI spec without an LLM. `id:alufers-mitmproxy2swagger`
+- **Ollama** (app): an agent or app needs a local model endpoint with no cloud dependency. `id:ollama-ollama`
+- **vite** (utility): you want a fast frontend dev server and build tool. `id:vitejs-vite`
+- **bun** (utility): you want a fast JavaScript runtime and package manager. `id:oven-sh-bun`
+- **cli** (utility): scripting GitHub from the terminal. `id:cli-cli`
+- **codehygiene** (utility): you want a fast offline readability check on code, locally or as a skill inside a coding agent. `id:brianbell-x-codehygiene`
+- **Craft ARC Runner** (utility): you want a minimal self-hosted Actions runner image for Rust CI. `id:storytold-craft-arc-runner`
+- **Craft Common Actions** (utility): you want a worked example of shared release pipelines for a family of native apps. `id:storytold-craft-common-actions`
+- **Craft i18n** (utility): you want to translate or reuse the shared UI strings of the Craft apps. `id:storytold-craft-i18n`
+- **Craft PR Review** (app): you review a lot of PRs across several repositories. `id:storytold-craft-pr-review-tool`
+- **Craft Repo Status** (app): you maintain many repos and want a tray view of PR and build health. `id:storytold-craft-repo-status-app`
+- **DeepWiki** (website): you want generated documentation and a Q&A chat to learn a large codebase quickly. `id:deepwiki`
+- **deno** (utility): you want a secure TypeScript runtime. `id:denoland-deno`
+- **Discord GitHub Ticket Relay** (app): your community lives in Discord but your bugs live in GitHub. `id:storytold-discord-github-ticket-relay`
+- **FreeSewing developer docs** (website): an agent needs to generate or customise sewing patterns in code. `id:freesewing-dev`
+- **Git** (utility): Version anything locally, or pull the stored GitHub credential (`git credential fill`) to authenticate API calls when gh isn't logged in. `id:git-scm`
+- **GitDiagram** (app): you need to understand how an unfamiliar codebase fits together before reading the files. `id:ahmedkhaleel2004-gitdiagram`
+- **GitHub CLI (gh)** (utility): Read or write files in a GitHub repo without a local clone — `gh api repos/.../contents/...` PUTs updated JSON straight to main. `id:github-cli`
+- **GitHub1s** (app): you want to read a repo in a VS Code-like view without cloning it. `id:conwnet-github1s`
+- **Gitingest** (utility): you want to paste a whole repository into an LLM as one text block, locally or via the URL trick. `id:coderamp-labs-gitingest`
+- **GitReverse** (app): you want to recreate or learn from an existing project by reverse-engineering the prompt that could build it. `id:filiksyos-gitreverse`
+- **googleapis** (api): you need the public protobuf interface definitions for Google APIs to generate clients or inspect services. `id:googleapis-googleapis`
+- **impact.com integrations hub and API reference** (api): scripting impact.com partner tracking and reporting. `id:impact-integrations-hub`
+- **IRSA Manager** (utility): pods on a self-managed Kubernetes cluster need AWS IAM roles. `id:storytold-irsa-manager`
+- **jambonz feature server** (platform): you want an open-source phone platform to connect AI agents to carriers. `id:jambonz-jambonz-feature-server`
+- **jq** (utility): agents must slice JSON on the command line. `id:jqlang-jq`
+- **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
+- **mitmproxy** (utility): capturing your own app or device traffic for API analysis. `id:mitmproxy-mitmproxy`
+- **Netlify CLI** (utility): an agent has shell access and should run deploys with a CLI. `id:netlify-cli`
+- **Netlify MCP and agent setup docs** (website): you need current connection steps for the Netlify MCP server in a specific agent. `id:netlify-mcp-docs`
+- **OmniRoute** (platform): you want Claude Code or another agent to keep working across many providers and free quotas through one endpoint. `id:cheaper-inference-omniroute`
+- **openapi-mcp-generator** (utility): you have an OpenAPI spec and want an MCP server for it. `id:harsha-iiiv-openapi-mcp-generator`
+- **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
+- **Python** (platform): Script the connective tissue of a media workflow — parse captions, split storyboard MHTML into sprite images, embed base64 frames, or drive CLI tools  `id:python`
+- **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`
+- **Routr** (platform): you need to run your own SIP routing under a voice-agent project. `id:fonoster-routr`
+- **ruff** (utility): linting and formatting Python quickly. `id:astral-sh-ruff`
+- **scour** (utility): you want a Python-based SVG minifier. `id:scour-project-scour`
+- **Supabase** (platform): an agent-built app needs a ready backend with auth and a database. `id:supabase-supabase`
+- **svg2tikz** (utility): SVG artwork must be embedded in a LaTeX document as vector TikZ. `id:xyz2tex-svg2tikz`
+- **svgexport** (utility): you want a quick SVG-to-bitmap export step in a script. `id:piqnt-svgexport`
+- **svgo** (utility): generated or traced SVGs need to be made small and clean. `id:svg-svgo`
+- **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
+- **uithub** (app): you need a quick, filterable text dump of a repo to give an AI assistant as context. `id:janwilmake-uithub`
+- **uv** (utility): you want fast Python environments and installs. `id:astral-sh-uv`
+- **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
+
+### Learning, examples and other (12) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
+
+- **Adobe CEP Samples** (example): you want working examples of scripted extension panels for Adobe Creative Cloud apps, such as Premiere Pro or After Effects. `id:adobe-cep-samples`
+- **AWS Observability Accelerator (Terraform fork)** (repository): you want opinionated Terraform modules for AWS monitoring; for current releases prefer the upstream repository. `id:storytold-terraform-aws-observability-accelerator`
+- **crafthub** (repository): Use only to follow ArtCraft repository history; it holds no tools. `id:storytold-crafthub`
+- **egui (fork)** (repository): you want a simple, fast Rust GUI that also runs in the browser; for current releases prefer the upstream repository. `id:storytold-egui`
+- **Frequency Anti-Cheat** (repository): you want a basic game anti-cheat reference; it has nothing to do with audio frequency. `id:frequency-anti-cheat`
+- **HarfBuzz (fork)** (repository): you want the shaping engine the Craft apps' text stack depends on; for current releases prefer the upstream repository. `id:storytold-harfbuzz`
+- **HEAD** (repository): you need a quick guide to which HTML head elements to include and why. `id:joshbuchea-head`
+- **html_test** (example): Use only as a scratch HTML example; it has no documentation. `id:storytold-html-test`
+- **HTML5 Drag and Drop Anything** (example): learning or teaching HTML5 drag-and-drop with working code and slides. `id:html5-drag-and-drop-anything`
+- **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
+- **winit (fork)** (repository): building native Rust apps that need windows and input on every OS; for current releases prefer the upstream repository. `id:storytold-winit`
+- **winprint.rs (fork)** (repository): a Rust app must print to Windows printers; for current releases prefer the upstream repository. `id:storytold-winprint-rs`
+

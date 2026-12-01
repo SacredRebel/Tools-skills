@@ -1,0 +1,137 @@
+# Topic: Motion design and animation
+
+Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
+
+- Entries: 86 across 7 categories
+- Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## Start here (editor's picks for this topic)
+
+- **motion-design-skill (LottieFiles)** (agent-skill, MIT) Universal motion design principles for AI agents: timing, easing, choreography and the Disney animation principles, so generated animation feels right. _Use when:_ an agent animates UI or video and needs good timing, easing and entry and exit sequences. <https://github.com/LottieFiles/motion-design-skill> `id:lottiefiles-motion-design-skill`
+- **remotion** (framework) 🎥 Make videos programmatically with React _Use when:_ Programmatically render editable video compositions and motion graphics using React. <https://github.com/remotion-dev/remotion> `id:github-remotion-dev-remotion`
+- **hyperframes** (app, Apache-2.0) AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame. _Use when:_ Generate and refine code-editable videos and motion designs using the HyperFrames editor. <https://github.com/heygen-com/hyperframes> `id:github-heygen-com-hyperframes`
+- **gsap skills** (agent-skill, MIT) Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. _Use when:_ an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. <https://github.com/greensock/gsap-skills> `id:greensock-gsap-skills`
+- **iart-ai/motion-skills** (collection, MIT) About 50 open-source skills in installable packs that teach coding agents motion graphics: kinetic typography, data-viz, explainers, WebGL/Three.js, Manim math animation and Remotion video. MIT licensed. _Use when:_ you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. <https://github.com/iart-ai/motion-skills> `id:iart-ai-motion-skills`
+- **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
+
+Step-by-step guide: [`workflows/motion-design-toolkit.md`](../workflows/motion-design-toolkit.md)
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Everything tagged for this topic
+
+Large list (86 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (36) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
+
+- **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
+- **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
+- **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
+- **motion-design-skill (LottieFiles)** (agent-skill): an agent animates UI or video and needs good timing, easing and entry and exit sequences. `id:lottiefiles-motion-design-skill`
+- **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
+- **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
+- **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
+- **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
+- **cinetic** (agent-skill): an agent should make polished product launch videos from code. `id:leonxlnx-cinetic`
+- **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
+- **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
+- **claude-remotion-skill** (agent-skill): Claude should write Remotion video code. `id:haidrrrry-claude-remotion-skill`
+- **claude-shorts** (agent-skill): Claude should turn long videos into short-form clips with Remotion graphics. `id:agricidaniel-claude-shorts`
+- **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **Huashu Art Motion** (agent-skill): you want an agent to animate in a named art style (Monet-like, ink, pixel and others) or build a narrated explainer. `id:alchaincyf-huashu-art-motion`
+- **huashu-motion** (agent-skill): you want a launch video generated and then revised by pointing at frames. `id:alchaincyf-huashu-motion`
+- **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
+- **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
+- **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
+- **Lottie generator (Diffusion Studio)** (agent-skill): an agent should produce Lottie animations for web or apps. `id:diffusionstudio-lottie`
+- **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
+- **Motion Video Kit** (agent-skill): an agent should make a polished product commercial and have its own cut critiqued before delivery. `id:echris6-motion-video-kit`
+- **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
+- **motionmaxxing** (agent-skill): an AI-generated video looks flat and you want an agent to raise it to motion-design quality. `id:tejashmakwana-motionmaxxing`
+- **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
+- **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
+- **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
+- **REM (Reverse Engineer Motion)** (agent-skill): you need measured timing and ease numbers from a video animation before rebuilding it. `id:sidart10-rem`
+- **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
+- **Remotion templates** (collection): starting a Remotion project from ready effects. `id:reactvideoeditor-remotion-templates`
+- **scroll-world** (agent-skill): you want an immersive scroll-driven landing page generated by an agent. `id:oso95-scroll-world`
+- **skills** (collection): an agent should follow a respected designer-engineer's UI and animation craft rules. `id:emilkowalski-skills`
+- **Stikman Cerita** (agent-skill): you want Indonesian-language stickman stories with ready characters and camera recipes. `id:ridwantamami-stickman-animation-skill`
+- **video-shotcraft** (agent-skill): you want an agent to turn your real product pages into a cinematic, editable promo video. `id:vincentwei1021-video-shotcraft`
+- **video-talkcraft** (agent-skill): a script and finished voiceover should become a video whose visuals sync word by word. `id:vincentwei1021-video-talkcraft`
+- **YouTube AI Motion Graphics** (collection): making animated explainer visuals for YouTube. `id:sirioberati-youtube-ai-motion-graphics`
+
+### MCP servers and agent tools (1) - full detail: [motion/mcp-servers-and-agent-tools.md](motion/mcp-servers-and-agent-tools.md)
+
+- **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
+
+### Frameworks, libraries and SDKs (22) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+
+- **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
+- **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **remotion** (framework): Programmatically render editable video compositions and motion graphics using React. `id:github-remotion-dev-remotion`
+- **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
+- **AIEV** (framework): you want Claude to direct a full motion-graphics edit. `id:notivn-aiev`
+- **Animate.css** (library): you need quick CSS animation classes. `id:animate-css-animate-css`
+- **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
+- **AnimXYZ** (library): you want composable CSS animations. `id:ingram-projects-animxyz`
+- **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
+- **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
+- **dotLottie web** (library): playing compact Lottie files in the browser. `id:lottiefiles-dotlottie-web`
+- **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
+- **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
+- **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
+- **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
+- **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
+- **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
+- **Revideo** (framework): you need code-driven video rendered via an API. `id:midrender-revideo`
+- **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
+- **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
+- **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
+- **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
+
+### Apps, platforms, APIs and websites (12) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
+
+- **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
+- **Motion** (website): animating web UI with a modern library. `id:motion-dev`
+- **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
+- **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
+- **EffectCraft** (app): you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. `id:storytold-effectcraft`
+- **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
+- **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
+- **LottieFiles** (platform): you need ready Lottie animations. `id:lottiefiles-site`
+- **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
+- **OpenMotion** (app): you want to copy the editing style of a reel you like with your own assets. `id:nexu-io-openmotion`
+- **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
+- **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
+
+### Models, research and datasets (1) - full detail: [motion/models-research-and-datasets.md](motion/models-research-and-datasets.md)
+
+- **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
+
+### Learning, examples and other (14) - full detail: [motion/learning-examples-and-other.md](motion/learning-examples-and-other.md)
+
+- **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **animata** (repository): you want copy-paste animation and interaction snippets for a React site. `id:codse-animata`
+- **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
+- **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`
+- **motion** (repository): you want animation composables and directives for Vue components. `id:vueuse-motion`
+- **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
+- **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
+- **motion graphics** (repository): you want your coding agent to produce motion-graphics work, with skills for both Claude Code and Codex. `id:barty-bart-motion-graphics`
+- **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
+- **react motion** (repository): you want spring-based animation for React components. `id:chenglou-react-motion`
+- **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
+- **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
+- **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
+

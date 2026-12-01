@@ -1,0 +1,65 @@
+# Category: Email & Outreach
+
+Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.
+
+- Entries: 23 | Featured: 4
+- Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Shortlist: featured picks (read first)
+
+- **Instantly MCP server** (agent-tool) Hosted MCP server (mcp.instantly.ai) exposing the full Instantly V2 API: email accounts, campaigns, leads, replies and analytics. _Use when:_ Claude should load leads and run or pause email campaigns in Instantly. <https://developer.instantly.ai/mcp/introduction> `id:instantly-mcp`
+- **OpenOutreach** (repository, Apache-2.0) Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install. _Use when:_ you want a self-hosted AI agent that finds B2B leads from a product description and emails them from your own mailbox. <https://github.com/eracle/OpenOutreach> `id:eracle-openoutreach`
+- **react email** (repository, MIT) 💌 Build and send emails using React _Use when:_ you want to build and send emails with React components. <https://github.com/resend/react-email> `id:resend-react-email`
+- **sendportal** (repository, MIT) Open-source self-hosted email marketing. Manage your own newsletters at a fraction of the cost. _Use when:_ you want self-hosted newsletter and email-marketing software that avoids per-subscriber SaaS costs. <https://github.com/mettle/sendportal> `id:mettle-sendportal`
+
+## Full list by group (every entry in this category)
+
+### Agent skills and collections (6)
+
+- **awesome email marketing** (collection, MIT) A curated list of tools, templates, platforms, and resources for email marketing, covering newsletter creation, automation, analytics, deliverability, AI copywriting, and more. _Use when:_ you want a curated list of email-marketing tools, templates, platforms and deliverability resources. <https://github.com/marketinguys/awesome-email-marketing> `id:marketinguys-awesome-email-marketing`
+- **awesome email marketing** (collection, MIT) ✉️ An awesome list of resources for email marketing. _Use when:_ you want another curated list of email-marketing resources. <https://github.com/LLazyEmail/awesome-email-marketing> `id:llazyemail-awesome-email-marketing`
+- **email blueprints** (collection, unknown) Email Blueprints is a collection of HTML email templates that can serve as a solid foundation and starting point for the design of emails _Use when:_ you need solid starting HTML email templates from Mailchimp. <https://github.com/mailchimp/email-blueprints> `id:mailchimp-email-blueprints`
+- **email marketing bible** (collection, MIT) Email marketing skill for AI agents, by George Hartley (founded SmartrMail). Plans, writes, audits and sends email with hard send-safety gates. Works in Claude, ChatGPT, Codex and Cursor. Free, MIT, vendor-neutral. _Use when:_ you want an email-marketing skill that plans, writes, audits and sends with strict send-safety checks. <https://github.com/CosmoBlk/email-marketing-bible> `id:cosmoblk-email-marketing-bible`
+- **email marketing regulations** (collection, unknown) A repository of email marketing legislation around the world, compiled by EmailOctopus. _Use when:_ you need a reference to email-marketing laws around the world before you send campaigns. <https://github.com/threeheartsdigital/email-marketing-regulations> `id:threeheartsdigital-email-marketing-regulations`
+- **emailoctopus templates** (collection, MIT) Beautiful responsive HTML email marketing templates for use in marketing campaigns. Brought to you by EmailOctopus. _Use when:_ you need responsive HTML email templates for marketing campaigns. <https://github.com/threeheartsdigital/emailoctopus-templates> `id:threeheartsdigital-emailoctopus-templates`
+
+### MCP servers and agent tools (1)
+
+- **Instantly MCP server** (agent-tool) Hosted MCP server (mcp.instantly.ai) exposing the full Instantly V2 API: email accounts, campaigns, leads, replies and analytics. _Use when:_ Claude should load leads and run or pause email campaigns in Instantly. <https://developer.instantly.ai/mcp/introduction> `id:instantly-mcp`
+
+### Frameworks, libraries and SDKs (1)
+
+- **EmailValidator** (library, MIT) PHP Email address validator _Use when:_ a PHP app needs to validate email addresses. <https://github.com/egulias/EmailValidator> `id:egulias-emailvalidator`
+
+### Apps, platforms, APIs and websites (3)
+
+- **Instantly developer docs (API v2)** (api) Instantly's API v2 reference with TypeScript SDK, CLI, OAuth account connection and webhook events. _Use when:_ you are building an integration or automation on top of Instantly. <https://developer.instantly.ai/> `id:instantly-api-v2-docs`
+- **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
+- **Resend** (platform) Email API for developers covering transactional and marketing email, inbound mail, an MCP server, skills and SDKs. Free plan of 3,000 emails a month. _Use when:_ an app or agent needs to send or receive email through an API, with a free tier to start. <https://resend.com/> `id:resend`
+
+### Learning, examples and other (12)
+
+- **OpenOutreach** (repository, Apache-2.0) Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install. _Use when:_ you want a self-hosted AI agent that finds B2B leads from a product description and emails them from your own mailbox. <https://github.com/eracle/OpenOutreach> `id:eracle-openoutreach`
+- **react email** (repository, MIT) 💌 Build and send emails using React _Use when:_ you want to build and send emails with React components. <https://github.com/resend/react-email> `id:resend-react-email`
+- **sendportal** (repository, MIT) Open-source self-hosted email marketing. Manage your own newsletters at a fraction of the cost. _Use when:_ you want self-hosted newsletter and email-marketing software that avoids per-subscriber SaaS costs. <https://github.com/mettle/sendportal> `id:mettle-sendportal`
+- **ai marketing claude** (repository, MIT) AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports. _Use when:_ you want 15 Claude Code marketing skills with parallel subagents for site audits, copy, email, ads and content calendars. <https://github.com/zubair-trabzada/ai-marketing-claude> `id:zubair-trabzada-ai-marketing-claude`
+- **claude email** (repository, MIT) AI-powered email management and marketing skill for Claude Code. Inbox triage, composition, quality review, deliverability audit, automation sequences, and marketing strategy. _Use when:_ you want Claude Code to triage your inbox, write and review email, audit deliverability and plan sequences. <https://github.com/AgriciDaniel/claude-email> `id:agricidaniel-claude-email`
+- **colossus** (repository, MIT) Self-hosted email marketing solution _Use when:_ you want self-hosted email-marketing software you control. <https://github.com/vitorfs/colossus> `id:vitorfs-colossus`
+- **email** (repository, MIT) Robust and flexible email library for Go _Use when:_ a Go program needs to build and send email. <https://github.com/jordan-wright/email> `id:jordan-wright-email`
+- **email landing page** (repository, unknown) Bootstrap-based, Heroku-ready, easily customizable marketing landing page that integrates with MailChimp. Simple Sinatra server app. _Use when:_ you want a Bootstrap email-capture landing page that connects to MailChimp and deploys to Heroku. <https://github.com/quartzmo/email-landing-page> `id:quartzmo-email-landing-page`
+- **Email Marketing** (repository) 📪 Super customizable Emailing - Personalized Email & Mass emailing & Email CRM & CRM in your Inbox _Use when:_ you want customisable mass-emailing with personalised email and a built-in CRM. <https://github.com/Email-Dashboard/Email-Marketing> `id:email-dashboard-email-marketing`
+- **GoHighLevel + n8n AI calling agent** (example) Autonomous AI call agent for GoHighLevel using n8n: calls leads, qualifies them and books appointments. _Use when:_ you want a lead-calling workflow wired into a GoHighLevel CRM. <https://github.com/TuguiDragos/ghl-n8n-ai-calling-agent> `id:tuguidragos-ghl-n8n-ai-calling-agent`
+- **marketing** (repository, AGPL-3.0) A new kind of email client _Use when:_ you want to explore Caley's new kind of email client. <https://github.com/caley-io/marketing> `id:caley-io-marketing`
+- **responsive html email template** (repository, MIT) A free simple responsive HTML email template _Use when:_ you want a free starting template for a transactional or marketing email that renders well on phones. <https://github.com/leemunroe/responsive-html-email-template> `id:leemunroe-responsive-html-email-template`
+

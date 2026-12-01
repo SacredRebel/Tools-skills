@@ -1,0 +1,78 @@
+# Category: Finance & Trading
+
+Market data, quant research and trading research agents. Research only, not financial advice.
+
+- Entries: 29 | Featured: 8
+- Related topics (cross-category, read these too when they match): [`finance-and-trading`](../topics/finance-and-trading.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Shortlist: featured picks (read first)
+
+- **actual** (app, MIT) Local-first personal finance and budgeting app with optional sync and bank import. _Use when:_ you want a local-first personal budgeting app. <https://github.com/actualbudget/actual> `id:actualbudget-actual`
+- **FinGPT** (model, MIT) FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace. _Use when:_ you need open financial language models. For research only, not financial advice. <https://github.com/AI4Finance-Foundation/FinGPT> `id:ai4finance-foundation-fingpt`
+- **freqtrade** (framework, GPL-3.0) Free open-source crypto trading bot with backtesting and strategy optimization. Trading carries risk; not financial advice. _Use when:_ backtesting crypto strategies. Trading carries risk; not financial advice. <https://github.com/freqtrade/freqtrade> `id:freqtrade-freqtrade`
+- **OpenBB** (platform) AI-ready financial research platform giving market data and analysis through a Python SDK, CLI and agent integrations. _Use when:_ an agent needs structured market data and analysis tools. <https://github.com/OpenBB-finance/OpenBB> `id:openbb-finance-openbb`
+- **qlib** (framework, MIT) Microsoft's AI-oriented quantitative investment platform for research, supporting supervised learning, market dynamics modeling and reinforcement learning. _Use when:_ doing AI-oriented quantitative research and backtests. <https://github.com/microsoft/qlib> `id:microsoft-qlib`
+- **TradingAgents** (framework, Apache-2.0) Multi-agent LLM framework for financial research and trading analysis. Research code only, not financial advice. _Use when:_ studying multi-agent LLM financial research. For research only, not financial advice. <https://github.com/TauricResearch/TradingAgents> `id:tauricresearch-tradingagents`
+- **vectorbt** (library) The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one. _Use when:_ testing thousands of strategy variants fast. Research only, not financial advice. <https://github.com/polakowo/vectorbt> `id:polakowo-vectorbt`
+- **yfinance** (library, Apache-2.0) Python library that downloads market data, prices and fundamentals from Yahoo Finance. _Use when:_ you need free Yahoo Finance market data in Python. <https://github.com/ranaroussi/yfinance> `id:ranaroussi-yfinance`
+
+## Full list by group (every entry in this category)
+
+### Agent skills and collections (1)
+
+- **day trader skill** (agent-skill, MIT) 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. _Use when:_ Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. <https://github.com/Jakeschincariol/day-trader-skill> `id:github-jakeschincariol-day-trader-skill`
+
+### MCP servers and agent tools (2)
+
+- **alpaca-mcp-server** (agent-tool, MIT) Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs _Use when:_ an agent should read market data or place orders via Alpaca. Use paper trading first. <https://github.com/alpacahq/alpaca-mcp-server> `id:alpacahq-alpaca-mcp-server`
+- **yahoo-finance-mcp** (agent-tool, MIT) This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news. _Use when:_ an agent should look up stock data through MCP. <https://github.com/Alex2Yang97/yahoo-finance-mcp> `id:alex2yang97-yahoo-finance-mcp`
+
+### Frameworks, libraries and SDKs (10)
+
+- **freqtrade** (framework, GPL-3.0) Free open-source crypto trading bot with backtesting and strategy optimization. Trading carries risk; not financial advice. _Use when:_ backtesting crypto strategies. Trading carries risk; not financial advice. <https://github.com/freqtrade/freqtrade> `id:freqtrade-freqtrade`
+- **qlib** (framework, MIT) Microsoft's AI-oriented quantitative investment platform for research, supporting supervised learning, market dynamics modeling and reinforcement learning. _Use when:_ doing AI-oriented quantitative research and backtests. <https://github.com/microsoft/qlib> `id:microsoft-qlib`
+- **TradingAgents** (framework, Apache-2.0) Multi-agent LLM framework for financial research and trading analysis. Research code only, not financial advice. _Use when:_ studying multi-agent LLM financial research. For research only, not financial advice. <https://github.com/TauricResearch/TradingAgents> `id:tauricresearch-tradingagents`
+- **vectorbt** (library) The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one. _Use when:_ testing thousands of strategy variants fast. Research only, not financial advice. <https://github.com/polakowo/vectorbt> `id:polakowo-vectorbt`
+- **yfinance** (library, Apache-2.0) Python library that downloads market data, prices and fundamentals from Yahoo Finance. _Use when:_ you need free Yahoo Finance market data in Python. <https://github.com/ranaroussi/yfinance> `id:ranaroussi-yfinance`
+- **backtesting.py** (library, AGPL-3.0) Small Python library for backtesting trading strategies on historical data with interactive charts. _Use when:_ you want simple strategy backtests in Python. Not financial advice. <https://github.com/kernc/backtesting.py> `id:kernc-backtesting-py`
+- **ccxt** (library, MIT) A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust _Use when:_ you need one API across many crypto exchanges. <https://github.com/ccxt/ccxt> `id:ccxt-ccxt`
+- **Lean** (framework, Apache-2.0) Lean Algorithmic Trading Engine by QuantConnect (Python, C#) _Use when:_ you want a professional open-source algorithmic trading engine. <https://github.com/QuantConnect/Lean> `id:quantconnect-lean`
+- **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
+- **StockSharp** (framework) Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). _Use when:_ building algorithmic trading systems in C#. Trading carries risk. <https://github.com/StockSharp/StockSharp> `id:stocksharp-stocksharp`
+
+### Apps, platforms, APIs and websites (13)
+
+- **actual** (app, MIT) Local-first personal finance and budgeting app with optional sync and bank import. _Use when:_ you want a local-first personal budgeting app. <https://github.com/actualbudget/actual> `id:actualbudget-actual`
+- **OpenBB** (platform) AI-ready financial research platform giving market data and analysis through a Python SDK, CLI and agent integrations. _Use when:_ an agent needs structured market data and analysis tools. <https://github.com/OpenBB-finance/OpenBB> `id:openbb-finance-openbb`
+- **akaunting** (platform) Free open-source online accounting software for invoices, expenses and reports aimed at small businesses. _Use when:_ a small business needs free online accounting. <https://github.com/akaunting/akaunting> `id:akaunting-akaunting`
+- **erpnext** (platform, GPL-3.0) Free and Open Source Enterprise Resource Planning (ERP) _Use when:_ you need a full open-source ERP with accounting. <https://github.com/frappe/erpnext> `id:frappe-erpnext`
+- **firefly-iii** (app, AGPL-3.0) Self-hosted personal finance manager with budgets, rules, reports and an API. _Use when:_ you want a self-hosted personal finance manager with an API. <https://github.com/firefly-iii/firefly-iii> `id:firefly-iii-firefly-iii`
+- **Ghostfolio** (app, AGPL-3.0) Open-source wealth and portfolio management application for tracking investments, net worth and asset performance. _Use when:_ Track personal investment holdings and portfolio performance with a self-hosted wealth dashboard. <https://github.com/ghostfolio/ghostfolio> `id:github-ghostfolio-ghostfolio`
+- **Hummingbot** (platform) Open-source infrastructure for algorithmic crypto trading bots. _Use when:_ you want open-source infrastructure to build and run algorithmic crypto trading bots. <https://github.com/hummingbot/hummingbot> `id:hummingbot`
+- **OctoBot** (app, GPL-3.0) Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface. _Use when:_ automating crypto strategies. High risk; not financial advice. <https://github.com/Drakkar-Software/OctoBot> `id:drakkar-software-octobot`
+- **OpenBB** (platform) Open financial data and analytical tooling platform for researchers, analysts and AI agents, with integrations across financial data sources. _Use when:_ Collect and analyze supported financial market data for research workflows; coverage and licensed feeds are not equivalent to a Bloomberg Terminal. <https://github.com/openbq-org/OpenBB> `id:github-openbq-org-openbb`
+- **QuantDinger** (platform, Apache-2.0) The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. _Use when:_ exploring a self-hosted agentic trading research platform. Not financial advice. <https://github.com/OpenByteInc/QuantDinger> `id:openbyteinc-quantdinger`
+- **sure** (app, AGPL-3.0) Community-maintained open-source personal finance app for tracking accounts, budgets and net worth. _Use when:_ you want a community-run personal finance app. <https://github.com/we-promise/sure> `id:we-promise-sure`
+- **Vibe-Trading** (app, MIT) Personal trading-research agent project. Research only, not financial advice; check the README before use. _Use when:_ exploring an agent-based personal trading research tool. Not financial advice. <https://github.com/HKUDS/Vibe-Trading> `id:hkuds-vibe-trading`
+- **wealthfolio** (app, AGPL-3.0) A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. _Use when:_ you want a private investment and net worth tracker. <https://github.com/wealthfolio/wealthfolio> `id:wealthfolio-wealthfolio`
+
+### Models, research and datasets (2)
+
+- **FinGPT** (model, MIT) FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace. _Use when:_ you need open financial language models. For research only, not financial advice. <https://github.com/AI4Finance-Foundation/FinGPT> `id:ai4finance-foundation-fingpt`
+- **HFT** (research) Code exploring high-frequency market making. _Use when:_ you are learning how market-making strategies behave at very high trading speeds. <https://github.com/jshellen/HFT> `id:hft`
+
+### Learning, examples and other (1)
+
+- **machine-learning-for-trading** (repository, MIT) Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. _Use when:_ learning machine learning for trading from worked code. Education only. <https://github.com/stefan-jansen/machine-learning-for-trading> `id:stefan-jansen-machine-learning-for-trading`
+

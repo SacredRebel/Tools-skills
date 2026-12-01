@@ -1242,5 +1242,720 @@
     "github-hesreallyhim-awesome-claude-code"
    ]
   }
- ]
+ ],
+ "topics": {
+  "motion": {
+   "title": "Motion design and animation",
+   "summary": "Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.",
+   "categories": [
+    "Video & Motion",
+    "Creative Coding",
+    "AI Agents & Skills",
+    "3D & Immersive",
+    "Audio & Music"
+   ],
+   "match_tags": [
+    "motion",
+    "animation",
+    "motion-graphics",
+    "motion-design",
+    "remotion",
+    "lottie",
+    "gsap",
+    "kinetic-typography",
+    "hyperframes",
+    "rive",
+    "easing",
+    "motion-canvas",
+    "animations"
+   ],
+   "start_here": [
+    "lottiefiles-motion-design-skill",
+    "github-remotion-dev-remotion",
+    "github-heygen-com-hyperframes",
+    "greensock-gsap-skills",
+    "iart-ai-motion-skills",
+    "airbnb-lottie-web"
+   ],
+   "exclude_ids": [
+    "motion-project-motion",
+    "sackmotion-motion",
+    "motioneye-project-motioneye",
+    "bingeljell-image-to-3dlab",
+    "ericguo5513-text-to-motion",
+    "storytold-motion-capture-data",
+    "storytold-animationtest",
+    "mobbin-design-inspiration",
+    "patatap-sound-animation"
+   ],
+   "workflow": "workflows/motion-design-toolkit.md"
+  },
+  "video-editing-and-clipping": {
+   "title": "Video editing, clipping and YouTube automation",
+   "summary": "Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.",
+   "categories": [
+    "Video & Motion",
+    "AI Agents & Skills",
+    "Voice & Speech"
+   ],
+   "match_tags": [
+    "clipping",
+    "shorts",
+    "ffmpeg",
+    "captions",
+    "video-editing",
+    "reels",
+    "scene-detection",
+    "silence-removal",
+    "youtube",
+    "video"
+   ],
+   "start_here": [
+    "anil-matcha-ai-youtube-shorts-generator",
+    "zhouxiaoka-autoclip",
+    "klez799-clipmint",
+    "wyattblue-auto-editor",
+    "maowiz-video-studio-editor",
+    "github-yt-dlp-yt-dlp"
+   ],
+   "exclude_ids": [
+    "0x5eba-video-meeting",
+    "blader-humanizer",
+    "agent-reach",
+    "mvanhorn-last30days-skill"
+   ],
+   "workflow": "workflows/youtube-clipping-and-video-automation.md",
+   "cautions": "Clip only content you own or have rights to; follow platform automation rules."
+  },
+  "vector-and-image-prep": {
+   "title": "Vectorizing, upscaling and cutting out images",
+   "summary": "Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.",
+   "categories": [
+    "AI Image & Video",
+    "Creative Apps & Editors",
+    "Research & Data"
+   ],
+   "match_tags": [
+    "svg",
+    "vectorize",
+    "upscale",
+    "super-resolution",
+    "segmentation",
+    "background-removal",
+    "potrace",
+    "vector",
+    "rembg",
+    "image-to-svg"
+   ],
+   "start_here": [
+    "visioncortex-vtracer",
+    "xinntao-real-esrgan",
+    "zhengpeng7-birefnet",
+    "facebookresearch-segment-anything",
+    "upscayl-upscayl"
+   ],
+   "workflow": "workflows/concept-to-print.md"
+  },
+  "print-on-demand-and-fashion": {
+   "title": "Print on demand, garments and fashion",
+   "summary": "Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement.",
+   "categories": [
+    "Business Operations",
+    "Marketing & Launch",
+    "3D & Immersive",
+    "Research & Data",
+    "AI Image & Video"
+   ],
+   "match_tags": [
+    "print-on-demand",
+    "merch",
+    "garment",
+    "fashion",
+    "clo3d",
+    "tech-pack",
+    "apparel",
+    "printful",
+    "printify"
+   ],
+   "start_here": [
+    "purple-horizons-printful-mcp",
+    "tsavo-printify-mcp",
+    "ubani-studio-clo3d-mcp",
+    "caimera-ai",
+    "raspberry-ai"
+   ],
+   "workflow": "workflows/garment-design-and-print-placement.md",
+   "cautions": "AI platform claims are vendor claims; test before relying."
+  },
+  "voice-and-calling-agents": {
+   "title": "Voice, speech and AI calling agents",
+   "summary": "Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.",
+   "categories": [
+    "Voice & Speech",
+    "Business Operations",
+    "Audio & Music"
+   ],
+   "match_tags": [
+    "voice-agent",
+    "tts",
+    "stt",
+    "whisper",
+    "calling",
+    "speech",
+    "asr",
+    "transcription",
+    "dictation"
+   ],
+   "start_here": [
+    "livekit-agents",
+    "pipecat-ai-pipecat",
+    "github-systran-faster-whisper",
+    "ggml-org-whisper-cpp",
+    "elevenlabs"
+   ],
+   "workflow": "workflows/ai-calling-agents.md",
+   "cautions": "Never cold-call, record or text without consent; check TCPA and local law; clone voices only with consent."
+  },
+  "affiliate-and-marketing": {
+   "title": "Affiliate, marketing and SEO",
+   "summary": "Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.",
+   "categories": [
+    "Marketing & Launch",
+    "SEO & Analytics",
+    "Email & Outreach"
+   ],
+   "match_tags": [
+    "affiliate",
+    "marketing",
+    "seo",
+    "email-outreach",
+    "tracking-links",
+    "copywriting",
+    "social",
+    "ads"
+   ],
+   "start_here": [
+    "github-affitor-affiliate-skills",
+    "bobberrisford-affiliatemcp",
+    "coreyhaines31-marketingskills",
+    "agricidaniel-claude-seo"
+   ],
+   "workflow": "workflows/affiliate-marketing.md",
+   "cautions": "Disclose affiliate links (FTC); tag rel=sponsored; get consent for email and calls."
+  },
+  "coding-agents-and-skills": {
+   "title": "Coding agents, harnesses and skills",
+   "summary": "Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.",
+   "categories": [
+    "Coding Agents & Harnesses",
+    "AI Agents & Skills",
+    "Learning & Prompt Engineering"
+   ],
+   "match_tags": [
+    "claude-code",
+    "codex",
+    "harness",
+    "skills",
+    "agent-skills",
+    "coding-agent",
+    "cursor",
+    "agent-skill",
+    "claude-skills"
+   ],
+   "start_here": [
+    "affaan-m-ecc",
+    "github-obra-superpowers",
+    "github-anthropics-skills",
+    "anthropics-claude-code",
+    "addyosmani-agent-skills"
+   ],
+   "cautions": "Skills, hooks and rules run with your permissions; read before installing."
+  },
+  "mcp-servers": {
+   "title": "MCP servers and tooling",
+   "summary": "MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.",
+   "categories": [
+    "AI Agents & Skills",
+    "Developer Tools",
+    "Browser & Web Automation"
+   ],
+   "match_tags": [
+    "mcp",
+    "model-context-protocol"
+   ],
+   "start_here": [
+    "github-punkpeye-awesome-mcp-servers",
+    "modelcontextprotocol-servers",
+    "modelcontextprotocol-registry",
+    "prefecthq-fastmcp"
+   ],
+   "cautions": "An MCP link is not an installed connector; check permissions and secrets."
+  },
+  "rag-memory-documents": {
+   "title": "RAG, memory and document parsing",
+   "summary": "Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.",
+   "categories": [
+    "RAG, Memory & Documents",
+    "Visual Development & OCR",
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "match_tags": [
+    "rag",
+    "memory",
+    "vector-database",
+    "documents",
+    "pdf",
+    "embeddings",
+    "knowledge-graph",
+    "parser"
+   ],
+   "start_here": [
+    "microsoft-markitdown",
+    "run-llama-llama-index",
+    "mem0ai-mem0",
+    "qdrant-qdrant",
+    "infiniflow-ragflow"
+   ]
+  },
+  "browser-and-web-automation": {
+   "title": "Browser agents, scraping and web automation",
+   "summary": "Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.",
+   "categories": [
+    "Browser & Web Automation",
+    "Developer Tools",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "browser",
+    "browser-agent",
+    "scraping",
+    "crawler",
+    "playwright",
+    "puppeteer",
+    "web-automation"
+   ],
+   "start_here": [
+    "browser-use-browser-use",
+    "browserbase-stagehand",
+    "github-microsoft-playwright-mcp",
+    "unclecode-crawl4ai",
+    "apify-crawlee"
+   ],
+   "workflow": "workflows/website-to-api-reverse-engineering.md",
+   "cautions": "Respect site terms; do not bypass logins, CAPTCHAs or bot protection; do not scrape personal data."
+  },
+  "llm-infrastructure": {
+   "title": "LLM infrastructure and fine-tuning",
+   "summary": "Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.",
+   "categories": [
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "match_tags": [
+    "inference",
+    "serving",
+    "fine-tuning",
+    "gateway",
+    "training",
+    "gguf",
+    "local-llm",
+    "lora"
+   ],
+   "start_here": [
+    "ollama-ollama",
+    "vllm-project-vllm",
+    "ggml-org-llama-cpp",
+    "berriai-litellm",
+    "unslothai-unsloth"
+   ]
+  },
+  "evals-and-security": {
+   "title": "Evals, observability and security",
+   "summary": "LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning.",
+   "categories": [
+    "Evals, Observability & Safety",
+    "Security & Compliance"
+   ],
+   "match_tags": [
+    "evals",
+    "observability",
+    "red-teaming",
+    "secrets",
+    "scanner",
+    "tracing",
+    "vulnerability",
+    "llmops"
+   ],
+   "start_here": [
+    "langfuse-langfuse",
+    "promptfoo-promptfoo",
+    "nvidia-garak",
+    "affaan-m-agentshield",
+    "gitleaks-gitleaks"
+   ],
+   "cautions": "Only test systems you own or are authorised to test."
+  },
+  "workflow-automation": {
+   "title": "Workflow automation and orchestration",
+   "summary": "Visual and code workflow engines, app connectors, automation templates and durable job runners.",
+   "categories": [
+    "Workflow Automation",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "n8n",
+    "workflows",
+    "workflow",
+    "orchestration",
+    "integrations",
+    "durable"
+   ],
+   "start_here": [
+    "n8n-io-n8n",
+    "langgenius-dify",
+    "activepieces-activepieces",
+    "composiohq-composio",
+    "temporalio-temporal"
+   ]
+  },
+  "web-3d-and-creative-coding": {
+   "title": "Web 3D and creative coding",
+   "summary": "three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.",
+   "categories": [
+    "3D & Immersive",
+    "Creative Coding",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "threejs",
+    "webgl",
+    "3d",
+    "particles",
+    "blender",
+    "p5",
+    "generative",
+    "shaders",
+    "r3f",
+    "physics"
+   ],
+   "start_here": [
+    "mrdoob-three-js",
+    "pmndrs-react-three-fiber",
+    "cloudai-x-threejs-skills",
+    "impertio-studio-threejs-claude-skill-package",
+    "ahujasid-blender-mcp"
+   ]
+  },
+  "ui-design-and-design-to-code": {
+   "title": "UI design and design-to-code",
+   "summary": "Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.",
+   "categories": [
+    "Design & UI",
+    "Visual Development & OCR",
+    "Developer Tools",
+    "Creative Apps & Editors"
+   ],
+   "match_tags": [
+    "ui",
+    "design",
+    "components",
+    "tailwind",
+    "figma",
+    "design-to-code",
+    "landing-page",
+    "design-system",
+    "anti-slop"
+   ],
+   "start_here": [
+    "shadcn-ui-ui",
+    "tailwindlabs-tailwindcss",
+    "magicuidesign-magicui",
+    "abi-screenshot-to-code",
+    "glips-figma-context-mcp"
+   ]
+  },
+  "audio-and-music": {
+   "title": "Audio, music and sound effects",
+   "summary": "Music generation, sound effects, audio analysis, DAWs and audio libraries.",
+   "categories": [
+    "Audio & Music",
+    "Voice & Speech"
+   ],
+   "match_tags": [
+    "audio",
+    "music",
+    "sound-effects",
+    "music-generation",
+    "midi",
+    "daw",
+    "synthesis",
+    "beat"
+   ],
+   "start_here": [
+    "librosa-librosa",
+    "facebookresearch-audiocraft",
+    "leonxlnx-earshot",
+    "spotify-pedalboard",
+    "wordpress-openverse"
+   ],
+   "exclude_ids": [
+    "numpy",
+    "alchaincyf-huashu-motion",
+    "storytold-ue4-osc",
+    "nvidia-audio2face-3d",
+    "michxlai-stickman-skill",
+    "huggingface-transformers",
+    "evolvinglmms-lab-lmms-eval",
+    "reactbits-tools",
+    "storytold-runtimeaudioimporter",
+    "soundswitch",
+    "lishuangqiang-mixbar"
+   ],
+   "cautions": "Check licences before commercial use of generated music and sounds."
+  },
+  "ecommerce": {
+   "title": "E-commerce and online stores",
+   "summary": "Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.",
+   "categories": [
+    "E-commerce & Dropshipping",
+    "Business Operations",
+    "Developer Tools"
+   ],
+   "match_tags": [
+    "ecommerce",
+    "commerce",
+    "store",
+    "headless",
+    "shopify",
+    "inventory",
+    "payments",
+    "dropshipping"
+   ],
+   "start_here": [
+    "medusajs-medusa",
+    "saleor-saleor",
+    "spree-spree",
+    "shopify-hydrogen",
+    "nexscope-ai-ecommerce-skills"
+   ],
+   "exclude_ids": [
+    "amanraj1608-google-meet-scheduler",
+    "lightpanda-io-browser",
+    "puppeteer-puppeteer"
+   ]
+  },
+  "cad-and-hardware": {
+   "title": "CAD, 3D printing and electronics",
+   "summary": "Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code.",
+   "categories": [
+    "CAD & Parametric Design",
+    "3D & Immersive"
+   ],
+   "match_tags": [
+    "cad",
+    "parametric",
+    "openscad",
+    "3d-printing",
+    "kicad",
+    "pcb",
+    "electronics",
+    "slicer",
+    "freecad"
+   ],
+   "start_here": [
+    "cadquery-cadquery",
+    "openscad-openscad",
+    "neka-nat-freecad-mcp",
+    "adam-cad-cadam",
+    "freecad-freecad"
+   ]
+  },
+  "finance-and-trading": {
+   "title": "Finance, trading and accounting",
+   "summary": "Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice.",
+   "categories": [
+    "Finance & Trading",
+    "Business Operations"
+   ],
+   "match_tags": [
+    "finance",
+    "trading",
+    "quant",
+    "backtesting",
+    "market-data",
+    "portfolio",
+    "personal-finance",
+    "accounting",
+    "crypto"
+   ],
+   "start_here": [
+    "ranaroussi-yfinance",
+    "polakowo-vectorbt",
+    "microsoft-qlib",
+    "actualbudget-actual",
+    "tauricresearch-tradingagents"
+   ],
+   "exclude_ids": [
+    "frequency-connectedness",
+    "hft",
+    "invoiceshelf-invoiceshelf",
+    "lightdash-lightdash"
+   ],
+   "cautions": "Research only; trading carries risk; not financial advice. Use paper trading first."
+  },
+  "data-and-analytics": {
+   "title": "Data, BI and analytics",
+   "summary": "Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.",
+   "categories": [
+    "Data & Analytics",
+    "Storytelling & Visualization"
+   ],
+   "match_tags": [
+    "sql",
+    "dashboard",
+    "bi",
+    "dataframe",
+    "analytics",
+    "data-engineering",
+    "notebook",
+    "labeling",
+    "text-to-sql",
+    "gis"
+   ],
+   "start_here": [
+    "duckdb-duckdb",
+    "github-metabase-metabase",
+    "marimo-team-marimo",
+    "canner-wrenai",
+    "apache-airflow"
+   ],
+   "exclude_ids": [
+    "pozy",
+    "storytold-craft-repo-status-app",
+    "storytold-storyteller-ml",
+    "drdroidlab-voicesummary",
+    "kumatrk-initialrelease",
+    "nerin81-netizen-threads-affiliate-automation",
+    "shlinkio-shlink",
+    "thedevs-network-kutt",
+    "dubinc-dub",
+    "buffer",
+    "metricool",
+    "github-adityaarsharma-youtube-marketing-skills",
+    "github-pauling-ai-youtube-mcp-server",
+    "zubeidhendricks-youtube-mcp-server",
+    "surendranb-google-search-console-mcp",
+    "dashboard-tools-reference",
+    "tremorlabs-tremor",
+    "ant-design-ant-design-pro",
+    "oil-oil-draw-ui",
+    "github-openbq-org-openbb"
+   ]
+  },
+  "storytelling-and-visualization": {
+   "title": "Storytelling, visualization and diagrams",
+   "summary": "Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.",
+   "categories": [
+    "Storytelling & Visualization",
+    "Data & Analytics",
+    "Video & Motion"
+   ],
+   "match_tags": [
+    "storytelling",
+    "visualization",
+    "charts",
+    "diagrams",
+    "screenwriting",
+    "visual-novel",
+    "infographic",
+    "worldbuilding",
+    "whiteboard",
+    "diagram-as-code"
+   ],
+   "start_here": [
+    "d3-d3",
+    "mermaid-js-mermaid",
+    "excalidraw-excalidraw",
+    "apache-echarts",
+    "renpy-renpy"
+   ],
+   "exclude_ids": [
+    "motion-canvas-motion-canvas",
+    "felipebasurto-unslop-ui"
+   ]
+  },
+  "architecture-and-bim": {
+   "title": "Architecture, BIM and construction",
+   "summary": "IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.",
+   "categories": [
+    "Architecture & Construction",
+    "CAD & Parametric Design"
+   ],
+   "match_tags": [
+    "bim",
+    "ifc",
+    "revit",
+    "aec",
+    "architecture",
+    "construction",
+    "floor-plan"
+   ],
+   "start_here": [
+    "ifcopenshell-ifcopenshell",
+    "revit-mcp-original",
+    "thatopen-engine-web-ifc",
+    "pyrevitlabs-pyrevit"
+   ],
+   "exclude_ids": [
+    "neuzhou-awesome-ai-anatomy",
+    "ahmedkhaleel2004-gitdiagram"
+   ]
+  },
+  "learning-and-prompting": {
+   "title": "Learning AI, prompts and cookbooks",
+   "summary": "Courses, cookbooks, prompt guides, curated lists and best-practice repos.",
+   "categories": [
+    "Learning & Prompt Engineering",
+    "Productivity & Learning"
+   ],
+   "match_tags": [
+    "course",
+    "tutorial",
+    "prompt-engineering",
+    "prompts",
+    "education",
+    "cookbook",
+    "awesome-list",
+    "learning"
+   ],
+   "start_here": [
+    "dair-ai-prompt-engineering-guide",
+    "anthropics-claude-cookbooks",
+    "mlabonne-llm-course",
+    "shanraisshan-claude-code-best-practice"
+   ]
+  },
+  "research-and-knowledge": {
+   "title": "Research and knowledge tools",
+   "summary": "Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.",
+   "categories": [
+    "Research & Data",
+    "Productivity & Learning",
+    "RAG, Memory & Documents"
+   ],
+   "match_tags": [
+    "research",
+    "papers",
+    "citations",
+    "search",
+    "notes",
+    "literature-review"
+   ],
+   "start_here": [
+    "perplexity",
+    "notebooklm",
+    "consensus",
+    "elicit"
+   ]
+  }
+ }
 }

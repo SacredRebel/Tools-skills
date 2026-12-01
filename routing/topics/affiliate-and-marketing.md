@@ -1,0 +1,140 @@
+# Topic: Affiliate, marketing and SEO
+
+Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
+
+- Entries: 92 across 9 categories
+- Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## Start here (editor's picks for this topic)
+
+- **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
+- **affiliate-networks-mcp** (agent-tool, MIT) Open-source MCP server with 86 adapters across 72 affiliate network families (Awin and many more): earnings, transactions, tracking links and link audits using your own network credentials kept local. Maturity varies and most adapters are marked experimental. _Use when:_ Claude should read earnings and generate tracking links across several affiliate networks you already belong to. <https://github.com/bobberrisford/affiliatemcp> `id:bobberrisford-affiliatemcp`
+- **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
+- **claude seo** (repository, MIT) Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data. _Use when:_ you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. <https://github.com/AgriciDaniel/claude-seo> `id:agricidaniel-claude-seo`
+
+Step-by-step guide: [`workflows/affiliate-marketing.md`](../workflows/affiliate-marketing.md)
+
+**Cautions:** Disclose affiliate links (FTC); tag rel=sponsored; get consent for email and calls.
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Everything tagged for this topic
+
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (20) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+
+- **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
+- **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
+- **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
+- **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
+- **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **awesome email marketing** (collection): you want a curated list of email-marketing tools, templates, platforms and deliverability resources. `id:marketinguys-awesome-email-marketing`
+- **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
+- **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
+- **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
+- **email blueprints** (collection): you need solid starting HTML email templates from Mailchimp. `id:mailchimp-email-blueprints`
+- **email marketing bible** (collection): you want an email-marketing skill that plans, writes, audits and sends with strict send-safety checks. `id:cosmoblk-email-marketing-bible`
+- **email marketing regulations** (collection): you need a reference to email-marketing laws around the world before you send campaigns. `id:threeheartsdigital-email-marketing-regulations`
+- **emailoctopus templates** (collection): you need responsive HTML email templates for marketing campaigns. `id:threeheartsdigital-emailoctopus-templates`
+- **Humanizer** (agent-skill): drafts for product pages, captions or emails sound machine-written and need a natural rewrite. `id:blader-humanizer`
+- **Marketing for Engineers** (collection): Discover practical marketing references for technical products or indie startups; check that linked resources are still current. `id:goabstract-marketing-for-engineers`
+- **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
+- **Salesably Marketplace** (collection): you want Claude to follow established sales and marketing playbooks via installable plugins. `id:salesably-salesably-marketplace`
+- **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
+- **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
+- **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
+
+### MCP servers and agent tools (5) - full detail: [affiliate-and-marketing/mcp-servers-and-agent-tools.md](affiliate-and-marketing/mcp-servers-and-agent-tools.md)
+
+- **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
+- **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
+- **DataForSEO MCP server** (agent-tool): you want pay-as-you-go keyword and SERP research for affiliate niches. `id:skobyn-dataforseo-mcp-server`
+- **Google Search Console MCP** (agent-tool): Claude should find which affiliate pages gain or lose search traffic. `id:surendranb-google-search-console-mcp`
+- **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
+
+### Frameworks, libraries and SDKs (4) - full detail: [affiliate-and-marketing/frameworks-libraries-and-sdks.md](affiliate-and-marketing/frameworks-libraries-and-sdks.md)
+
+- **advertools** (library): Bulk SEO and keyword analysis in Python notebooks or scripts. `id:github-eliasdabbas-advertools`
+- **EmailValidator** (library): a PHP app needs to validate email addresses. `id:egulias-emailvalidator`
+- **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
+- **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
+
+### Apps, platforms, APIs and websites (44) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+
+- **FTC Endorsement Guides: what people are asking** (website): writing any affiliate content, before publishing a single link. `id:ftc-endorsement-guides-faq`
+- **impact.com MCP quick start** (api): you promote brands on impact.com and want Claude to pull earnings and build tracking links. `id:impact-mcp-quick-start`
+- **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
+- **8 best MCP servers for affiliate marketing (ChatAds)** (website): choosing which affiliate MCP server fits your networks. `id:affiliate-mcp-servers-roundup`
+- **AdCreative.ai** (platform): you need many ad variants to test. `id:adcreative-ai`
+- **Advanced YouTube SEO Generator** (utility): Use only as a reference for generating YouTube SEO text; the repository looks stale, so check it before relying on it. `id:github-avinashricky211-advanced-youtube-seo-generator`
+- **Ahrefs: affiliate marketing guide for beginners** (website): you want a practical start-to-finish overview from an SEO company. `id:ahrefs-affiliate-guide`
+- **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
+- **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
+- **Arvow** (platform): you want automated SEO blog drafts; review for quality and originality. `id:arvow`
+- **Awin help: affiliate marketing basics** (website): learning how a major affiliate network works before joining. `id:awin-basics-docs`
+- **Buffer** (platform): you schedule posts across social accounts. `id:buffer`
+- **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
+- **Copy.ai** (platform): you want hosted AI copywriting and sales content workflows. `id:copy-ai`
+- **Dub** (platform): you want modern link tracking and partner programs in one open-source tool. `id:dubinc-dub`
+- **Frase** (platform): planning and writing SEO content briefs. `id:frase`
+- **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
+- **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
+- **HubSpot AI** (platform): your CRM and marketing already run on HubSpot. `id:hubspot-ai`
+- **impact.com integrations hub and API reference** (api): scripting impact.com partner tracking and reporting. `id:impact-integrations-hub`
+- **Instantly developer docs (API v2)** (api): you are building an integration or automation on top of Instantly. `id:instantly-api-v2-docs`
+- **Jasper** (platform): a marketing team needs on-brand content at volume. `id:jasper`
+- **Junia AI** (platform): you want SEO blog drafts to edit and publish. `id:junia-ai`
+- **Koala AI** (platform): you want long-form SEO drafts with built-in research. `id:koala-ai`
+- **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
+- **Meta Ad Library** (website): you want to study what ads a competitor or niche is running before writing copy. `id:meta-ad-library`
+- **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
+- **Metricool** (platform): you need cross-network analytics and scheduling. `id:metricool`
+- **Ocoya** (platform): you plan and schedule social posts with AI help. `id:ocoya`
+- **Open SEO** (app): you want an open-source SEO research platform as an alternative to commercial suites. `id:open-seo`
+- **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
+- **Originality.ai** (platform): checking content, never as sole proof of authorship. `id:originality-ai`
+- **Postwise** (platform): you grow a personal brand on X with AI drafts. `id:postwise`
+- **Predis AI** (platform): you need social content at volume. `id:predis-ai`
+- **RedInk** (app): Generate social media copy and visuals for Xiaohongshu campaigns; screenshot match to Red Ink is plausible but unconfirmed. `id:github-hismax-redink`
+- **Refferq** (platform): you sell a SaaS and want self-hosted affiliate and referral tracking. `id:refferq-refferq`
+- **RefRef** (platform): you want to run your own affiliate or referral program with your own tracking. `id:amicalhq-refref`
+- **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
+- **Simple Kuma** (app): you want to track clicks, conversions and campaign stats on your own server. `id:kumatrk-initialrelease`
+- **Sovrn Commerce MCP docs** (api): you monetize content with Sovrn Commerce and want Claude to build links and read earnings. `id:sovrn-commerce-mcp-docs`
+- **Surfer AI** (platform): optimizing articles against search competitors. `id:surfer-ai`
+- **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
+- **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
+- **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
+
+### Learning, examples and other (19) - full detail: [affiliate-and-marketing/learning-examples-and-other.md](affiliate-and-marketing/learning-examples-and-other.md)
+
+- **claude seo** (repository): you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. `id:agricidaniel-claude-seo`
+- **OpenOutreach** (repository): you want a self-hosted AI agent that finds B2B leads from a product description and emails them from your own mailbox. `id:eracle-openoutreach`
+- **react email** (repository): you want to build and send emails with React components. `id:resend-react-email`
+- **sendportal** (repository): you want self-hosted newsletter and email-marketing software that avoids per-subscriber SaaS costs. `id:mettle-sendportal`
+- **Ad Library API Script Repository** (example): you want working code for fetching and saving Ad Library data. `id:facebookresearch-ad-library-api-script-repository`
+- **ai marketing claude** (repository): you want 15 Claude Code marketing skills with parallel subagents for site audits, copy, email, ads and content calendars. `id:zubair-trabzada-ai-marketing-claude`
+- **claude email** (repository): you want Claude Code to triage your inbox, write and review email, audit deliverability and plan sequences. `id:agricidaniel-claude-email`
+- **colossus** (repository): you want self-hosted email-marketing software you control. `id:vitorfs-colossus`
+- **email** (repository): a Go program needs to build and send email. `id:jordan-wright-email`
+- **email landing page** (repository): you want a Bootstrap email-capture landing page that connects to MailChimp and deploys to Heroku. `id:quartzmo-email-landing-page`
+- **Email Marketing** (repository): you want customisable mass-emailing with personalised email and a built-in CRM. `id:email-dashboard-email-marketing`
+- **geo seo claude** (repository): you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. `id:zubair-trabzada-geo-seo-claude`
+- **HEAD** (repository): you need a quick guide to which HTML head elements to include and why. `id:joshbuchea-head`
+- **marketing** (repository): you want to explore Caley's new kind of email client. `id:caley-io-marketing`
+- **marketing os** (repository): you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. `id:yuzzyuk-marketing-os`
+- **pseo-next** (example): you plan many comparison or best-of pages from a dataset; keep content genuinely useful. `id:agamm-pseo-next`
+- **responsive html email template** (repository): you want a free starting template for a transactional or marketing email that renders well on phones. `id:leemunroe-responsive-html-email-template`
+- **seotools** (repository): a Laravel app needs SEO tooling such as meta and social tags. `id:artesaos-seotools`
+- **Threads affiliate automation** (example): studying how to automate affiliate posting; follow platform and FTC rules. `id:nerin81-netizen-threads-affiliate-automation`
+

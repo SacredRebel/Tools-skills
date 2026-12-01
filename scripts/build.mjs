@@ -1,11 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import {checkCatalog,loadSchema} from "./validate.mjs";
-import {buildIndexes} from "./routing.mjs";
+import {buildIndexes,writeRoutingDocs} from "./routing.mjs";
 const data=checkCatalog();
 fs.rmSync("dist",{recursive:true,force:true});fs.mkdirSync("dist/catalog",{recursive:true});
 for(const f of ["index.html","app.js","styles.css","favicon.svg","robots.txt","llms.txt","AGENTS.md"])fs.copyFileSync(f,path.join("dist",f));
 fs.cpSync("workflows","dist/workflows",{recursive:true});
 for(const f of ["tools.json","schema.json"])fs.copyFileSync("catalog/"+f,"dist/catalog/"+f);
+const routing=JSON.parse(fs.readFileSync("catalog/routing.json","utf8"));
+writeRoutingDocs(data,routing,loadSchema(),"routing");
+fs.cpSync("routing","dist/routing",{recursive:true});fs.copyFileSync("routing/ROUTER.md","dist/ROUTER.md");
 buildIndexes(data,JSON.parse(fs.readFileSync("catalog/routing.json","utf8")),loadSchema(),"dist");
 console.log("Production files generated in dist/");

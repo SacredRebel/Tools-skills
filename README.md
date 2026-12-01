@@ -10,7 +10,7 @@ A living searchable library for the websites, code repositories, skills, AI agen
 
 ## LLM routing
 
-Agents should start at [`catalog/routing.json`](catalog/routing.json) (42 intent routes and a guide per category), then `/catalog/categories.json`, `/catalog/by-category/<slug>.json` or the compact `/catalog/index.json`. `/llms-full.txt` bundles routes and featured picks as text. See [AGENTS.md](AGENTS.md).
+Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task, points to topic files (cross-category, for example `motion`) and category files that list every tool with what it does and when to use it, and asks for a TOOL PLAN that also names rejected tools. Regenerate with `npm run routing`. Machine-readable versions: [`catalog/routing.json`](catalog/routing.json), `/catalog/categories.json`, `/catalog/index.json`. See [AGENTS.md](AGENTS.md).
 
 ## What is included
 

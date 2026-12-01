@@ -1,0 +1,19 @@
+# Motion design and animation: Apps, platforms, APIs and websites
+
+Full detail for 12 entries. Back to the index: [../motion.md](../motion.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **hyperframes** (app, Apache-2.0) AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame. _Use when:_ Generate and refine code-editable videos and motion designs using the HyperFrames editor. <https://github.com/heygen-com/hyperframes> `id:github-heygen-com-hyperframes`
+- **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
+- **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
+- **Diffusion Studio editor** (app, MPL-2.0) Desktop video editor built for agents: Claude Code, Codex and others cut clips, remove filler words, add subtitles, motion graphics and render, registering an MCP server and skills. _Use when:_ you want an agent-driven editor you can also hand-edit. <https://github.com/diffusionstudio/editor> `id:diffusionstudio-editor`
+- **EffectCraft** (app, MIT OR Apache-2.0) Open-source compositor for motion graphics and visual effects: compositions, layers, keyframes, 308 effects, expressions, 3D cameras and lights and a render queue. Young but usable. _Use when:_ you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. <https://github.com/storytold/effectcraft> `id:storytold-effectcraft`
+- **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
+- **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
+- **LottieFiles** (platform) Marketplace, editor and tools for Lottie animations, with a large free library. Check each file's licence. _Use when:_ you need ready Lottie animations. <https://lottiefiles.com/> `id:lottiefiles-site`
+- **ManimGX documentation** (website) Docs, gallery and API reference for ManimGX, including an llms-full.txt with step-by-step instructions written for an AI agent making a video. _Use when:_ an agent needs ManimGX's install steps and API before writing a scene. <https://manimgx.academa.ai/> `id:manimgx-docs`
+- **OpenMotion** (app, Apache-2.0) Open-source agentic video studio and Claude Motion alternative: recreate a reference video with your brand kit using Motion.md guides, edit in Studio, and export MP4. Works with 22 agents including Claude Code. _Use when:_ you want to copy the editing style of a reel you like with your own assets. <https://github.com/nexu-io/openmotion> `id:nexu-io-openmotion`
+- **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
+- **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
+
