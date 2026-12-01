@@ -25,3 +25,18 @@ test("rejects http urls, unknown fields, too few tags",()=>{
  const e=lint({...good,url:"http://example.com/x",extra:1,tags:["a"]}).join();
  assert.match(e,/https/);assert.match(e,/unknown field/);assert.match(e,/tags/)});
 test("flags tiny categories",()=>assert.match(lintCatalog([good],{...tiny,limits:{...tiny.limits,min_per_category:3}}).join(),/minimum 3/));
+import {lintRouting,buildIndexes,slug} from "./routing.mjs";
+const routing=JSON.parse(fs.readFileSync("catalog/routing.json","utf8"));
+test("shipped routing is valid",()=>assert.deepEqual(lintRouting(real,routing,schema),[]));
+test("routing rejects unknown ids, categories and missing workflow",()=>{
+ const bad={...routing,routes:[{id:"x",intent:"A long enough intent",keywords:["a","b","c"],categories:["Nope"],start_with:["nope","nope2"],workflow:"workflows/none.md"}]};
+ const e=lintRouting(real,bad,schema).join("\n");
+ assert.match(e,/unknown start_with/);assert.match(e,/categories must exist/);assert.match(e,/workflow file not found/)});
+test("every category has a guide",()=>{for(const c of schema.categories)assert.ok(routing.category_guide[c],c)});
+test("slug is stable",()=>assert.equal(slug("RAG, Memory & Documents"),"rag-memory-and-documents"));
+test("buildIndexes writes compact files",()=>{
+ const dir=fs.mkdtempSync("/tmp/idx-");buildIndexes(real,routing,schema,dir);
+ const idx=JSON.parse(fs.readFileSync(dir+"/catalog/index.json","utf8"));
+ assert.equal(idx.length,real.length);
+ assert.ok(fs.existsSync(dir+"/llms-full.txt"));
+ assert.equal(JSON.parse(fs.readFileSync(dir+"/catalog/categories.json","utf8")).categories.length,schema.categories.length)});

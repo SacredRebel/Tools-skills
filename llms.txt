@@ -1,8 +1,20 @@
 # Tools & Skills — public AI resource directory
 Repository: https://github.com/SacredRebel/Tools-skills
+Live site: https://tools-skills.vercel.app
+
+## ROUTING (read this first, cheapest path)
+1. /catalog/routing.json — 40+ intent routes (intent, keywords, categories, start_with ids, workflow, cautions) plus a one-paragraph guide per category. Match the task to a route and open its start_with entries.
+2. /catalog/categories.json — all 33 categories with counts, summaries and file links.
+3. /catalog/by-category/<slug>.json — full entries for one category (slug = lowercase, "&" -> "and", non-alphanumerics -> "-").
+4. /catalog/index.json — compact one-line-per-entry index for free-text filtering (id, name, url, category, kind, tags, summary, use_when).
+5. /catalog/featured.json — curated top picks across all categories.
+6. /llms-full.txt — routes and featured picks as plain text (about 60 KB) for one-shot loading.
+7. /catalog/tools.json (alias /api/tools) — full source of truth, about 1,300 entries.
+Fast examples: coding agent setup -> route coding-agent-setup (ECC, superpowers, anthropics/skills); RAG -> build-rag; browser agents -> browser-agents; local models -> run-local-llm; evals -> evals-and-observability; clipping videos -> clip-videos-in-bulk; print-on-demand -> concept-to-print.
+
+## Agent guide and workflows
 Agent guide: https://github.com/SacredRebel/Tools-skills/blob/main/AGENTS.md
 Canonical JSON: https://raw.githubusercontent.com/SacredRebel/Tools-skills/main/catalog/tools.json
-Deployed JSON: /catalog/tools.json and /api/tools
 Workflows: /workflows/concept-to-print.md (concept image to vector print files to Printify/Printful, with tool links)
 Workflow: /workflows/garment-design-and-print-placement.md (CLO3D MCP, pattern making, 3D drape check, artwork placement on real cuts)
 Workflow: /workflows/ai-fashion-platform-guides.md (Caimera, Raspberry AI, Genpire and other AI fashion platforms, how to use each)

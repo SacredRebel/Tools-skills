@@ -7,6 +7,11 @@ A living searchable library for the websites, code repositories, skills, AI agen
 **AI operating instructions:** [AGENTS.md](AGENTS.md)  
 **Machine discovery:** [llms.txt](llms.txt) and deployed `/api/tools`.
 
+
+## LLM routing
+
+Agents should start at [`catalog/routing.json`](catalog/routing.json) (42 intent routes and a guide per category), then `/catalog/categories.json`, `/catalog/by-category/<slug>.json` or the compact `/catalog/index.json`. `/llms-full.txt` bundles routes and featured picks as text. See [AGENTS.md](AGENTS.md).
+
 ## What is included
 
 - Continuously expanded collection: the original links, [dashboard-tools-](https://github.com/SacredRebel/dashboard-tools-) reference, and curated additions spanning CAD, architecture, 3D, UI/UX, agent skills, calendars, email, SEO and more.

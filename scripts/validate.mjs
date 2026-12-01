@@ -1,5 +1,6 @@
 import fs from "node:fs";
-const CATALOG="catalog/tools.json",SCHEMA="catalog/schema.json";
+import {lintRouting} from "./routing.mjs";
+const CATALOG="catalog/tools.json",SCHEMA="catalog/schema.json",ROUTING="catalog/routing.json";
 const REQUIRED=["id","name","url","category","kind","description","tags","use_when","source","status","added_at","last_reviewed","featured"];
 const OPTIONAL=["language","license","homepage","comparison","access","verification_note"];
 const ID_RE=/^[a-z0-9][a-z0-9-]*$/,TAG_RE=/^[a-z0-9][a-z0-9.+#-]*$/,DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
@@ -55,6 +56,7 @@ return errs;
 }
 export function checkCatalog(){
 const data=JSON.parse(fs.readFileSync(CATALOG,"utf8")),errs=lintCatalog(data);
+if(fs.existsSync(ROUTING))errs.push(...lintRouting(data,JSON.parse(fs.readFileSync(ROUTING,"utf8")),loadSchema()));else errs.push("catalog/routing.json is missing");
 if(errs.length)throw Error(errs.length+" catalog problem(s):\n - "+errs.slice(0,40).join("\n - ")+(errs.length>40?"\n ...and "+(errs.length-40)+" more":""));
 console.log("Validated "+data.length+" resources in "+new Set(data.map(x=>x.category)).size+" categories");return data;
 }

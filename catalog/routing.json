@@ -1,0 +1,1246 @@
+{
+ "version": 1,
+ "updated": "2026-12-01",
+ "how_to_route": [
+  "1. Match the user's task to a route below by intent or keywords. If one matches, open its start_with entries first.",
+  "2. If no route matches, read /catalog/categories.json, pick the 1-2 closest categories, then load /catalog/by-category/<slug>.json.",
+  "3. For free-text search use /catalog/index.json (compact) and filter on tags, name and use_when.",
+  "4. Prefer capabilities over brand names; propose 3-7 tools with URL, why it fits and tradeoffs.",
+  "5. If the route has a workflow, read it for step-by-step guidance. Obey the cautions.",
+  "6. Links are not installed connectors. Verify licence, security, pricing and maintenance upstream and ask the user before installing or paying."
+ ],
+ "category_guide": {
+  "3D & Immersive": {
+   "summary": "3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.",
+   "start_with": [
+    "mrdoob-three-js",
+    "pmndrs-react-three-fiber",
+    "ahujasid-blender-mcp",
+    "cloudai-x-threejs-skills",
+    "impertio-studio-threejs-claude-skill-package"
+   ]
+  },
+  "AI Agents & Skills": {
+   "summary": "Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.",
+   "start_with": [
+    "github-anthropics-skills",
+    "github-obra-superpowers",
+    "affaan-m-ecc",
+    "modelcontextprotocol-servers",
+    "langchain-ai-langgraph"
+   ]
+  },
+  "AI Image & Video": {
+   "summary": "Image and video generation, upscaling, background removal and segmentation models and tools.",
+   "start_with": [
+    "facebookresearch-segment-anything",
+    "xinntao-real-esrgan",
+    "zhengpeng7-birefnet",
+    "upscayl-upscayl"
+   ]
+  },
+  "Architecture & Construction": {
+   "summary": "BIM, Revit MCP, architectural design agents and construction tools.",
+   "start_with": [
+    "revit-mcp-original",
+    "ifcopenshell-ifcopenshell",
+    "architectural-design-pipeline"
+   ]
+  },
+  "Audio & Music": {
+   "summary": "Music and audio generation, analysis and sound libraries.",
+   "start_with": [
+    "librosa-librosa",
+    "facebookresearch-audiocraft",
+    "spotify-pedalboard",
+    "wordpress-openverse"
+   ]
+  },
+  "Browser & Web Automation": {
+   "summary": "Browser agents, headless browsers, crawlers and scrapers for letting LLMs use and read the web.",
+   "start_with": [
+    "browser-use-browser-use",
+    "browserbase-stagehand",
+    "github-microsoft-playwright-mcp",
+    "unclecode-crawl4ai",
+    "apify-crawlee"
+   ]
+  },
+  "Business Operations": {
+   "summary": "Invoicing, documents, support, internal tools and print-on-demand business operations.",
+   "start_with": [
+    "docusealco-docuseal",
+    "chatwoot-chatwoot",
+    "appsmithorg-appsmith",
+    "purple-horizons-printful-mcp"
+   ]
+  },
+  "CAD & Parametric Design": {
+   "summary": "Code-driven and text-to-CAD tools for parts and products.",
+   "start_with": [
+    "cadquery-cadquery",
+    "openscad-openscad",
+    "gumyr-build123d",
+    "freecad-freecad"
+   ]
+  },
+  "Calendar & Scheduling": {
+   "summary": "Calendar APIs, scheduling and Google Calendar MCP tools.",
+   "start_with": [
+    "calcom-cal-com",
+    "nspady-google-calendar-mcp",
+    "insanum-gcalcli"
+   ]
+  },
+  "Coding Agents & Harnesses": {
+   "summary": "Terminal and IDE coding agents, agent harnesses, orchestration and context tools. Start here to pick or upgrade the agent that writes code.",
+   "start_with": [
+    "affaan-m-ecc",
+    "anthropics-claude-code",
+    "google-gemini-gemini-cli",
+    "github-openhands-openhands",
+    "github-wshobson-agents"
+   ]
+  },
+  "Creative Apps & Editors": {
+   "summary": "Image, vector and design editors, including the SVG and vector toolchain.",
+   "start_with": [
+    "visioncortex-vtracer",
+    "photopea-photopea",
+    "abey79-vpype"
+   ]
+  },
+  "Creative Coding": {
+   "summary": "Animation libraries, generative art, physics and particles for the web.",
+   "start_with": [
+    "processing-p5-js",
+    "greensock-gsap",
+    "motion-dev",
+    "tsparticles-tsparticles"
+   ]
+  },
+  "Data & Analytics": {
+   "summary": "Dashboards, BI, data tooling and geospatial analysis.",
+   "start_with": [
+    "github-metabase-metabase",
+    "apache-superset",
+    "duckdb-duckdb",
+    "grafana-grafana"
+   ]
+  },
+  "Design & UI": {
+   "summary": "Component libraries, design systems, design-to-code and UI skills.",
+   "start_with": [
+    "shadcn-ui-ui",
+    "tailwindlabs-tailwindcss",
+    "magicuidesign-magicui",
+    "smoothui"
+   ]
+  },
+  "Developer Tools": {
+   "summary": "General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.",
+   "start_with": [
+    "github-microsoft-playwright-mcp",
+    "vercel-next-js",
+    "vitejs-vite",
+    "vercel-ai"
+   ]
+  },
+  "E-commerce & Dropshipping": {
+   "summary": "Open-source commerce platforms and storefront backends.",
+   "start_with": [
+    "spree-spree",
+    "medusajs-medusa",
+    "saleor-saleor"
+   ]
+  },
+  "Email & Outreach": {
+   "summary": "Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.",
+   "start_with": [
+    "resend-react-email",
+    "instantly-mcp",
+    "eracle-openoutreach"
+   ]
+  },
+  "Evals, Observability & Safety": {
+   "summary": "LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production.",
+   "start_with": [
+    "langfuse-langfuse",
+    "promptfoo-promptfoo",
+    "nvidia-garak",
+    "affaan-m-agentshield",
+    "confident-ai-deepeval"
+   ]
+  },
+  "Finance & Trading": {
+   "summary": "Market data, quant research and trading research agents. Research only, not financial advice.",
+   "start_with": [
+    "openbb-finance-openbb",
+    "microsoft-qlib",
+    "tauricresearch-tradingagents",
+    "freqtrade-freqtrade"
+   ]
+  },
+  "Game Development & Engines": {
+   "summary": "Game engines, physics, navigation and game-dev agent skills.",
+   "start_with": [
+    "gamedev-skills-awesome-gamedev-agent-skills",
+    "jrouwe-joltphysics",
+    "coding-solo-godot-mcp"
+   ]
+  },
+  "LLM Infrastructure & Fine-tuning": {
+   "summary": "Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits.",
+   "start_with": [
+    "ollama-ollama",
+    "vllm-project-vllm",
+    "ggml-org-llama-cpp",
+    "berriai-litellm",
+    "unslothai-unsloth"
+   ]
+  },
+  "Learning & Prompt Engineering": {
+   "summary": "Courses, cookbooks, prompt guides and curated lists for learning AI engineering.",
+   "start_with": [
+    "dair-ai-prompt-engineering-guide",
+    "anthropics-claude-cookbooks",
+    "mlabonne-llm-course",
+    "microsoft-ai-agents-for-beginners"
+   ]
+  },
+  "Marketing & Launch": {
+   "summary": "Marketing skills, launch lists, affiliate and fashion-business tools.",
+   "start_with": [
+    "coreyhaines31-marketingskills",
+    "where-to-submit-your-startup",
+    "github-affitor-affiliate-skills"
+   ]
+  },
+  "Productivity & Learning": {
+   "summary": "Notes, docs, workspace MCPs and reference guides.",
+   "start_with": [
+    "appflowy-io-appflowy",
+    "taylorwilsdon-google-workspace-mcp",
+    "notion"
+   ]
+  },
+  "RAG, Memory & Documents": {
+   "summary": "Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.",
+   "start_with": [
+    "microsoft-markitdown",
+    "run-llama-llama-index",
+    "mem0ai-mem0",
+    "qdrant-qdrant",
+    "infiniflow-ragflow"
+   ]
+  },
+  "Research & Data": {
+   "summary": "Research data, OSINT-style lookups, vector-graphics and garment research code.",
+   "start_with": [
+    "github-opensanctions-opensanctions",
+    "joanrod-star-vector",
+    "google-maps-grounding-lite-mcp"
+   ]
+  },
+  "SEO & Analytics": {
+   "summary": "SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.",
+   "start_with": [
+    "agricidaniel-claude-seo",
+    "surendranb-google-search-console-mcp",
+    "open-seo-mcp-skills"
+   ]
+  },
+  "Security & Compliance": {
+   "summary": "Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only.",
+   "start_with": [
+    "gitleaks-gitleaks",
+    "trufflesecurity-trufflehog",
+    "semgrep-semgrep",
+    "aquasecurity-trivy"
+   ]
+  },
+  "Storytelling & Visualization": {
+   "summary": "Charts, diagrams, whiteboards and visual explainers.",
+   "start_with": [
+    "d3-d3",
+    "mermaid-js-mermaid",
+    "excalidraw-excalidraw",
+    "apache-echarts"
+   ]
+  },
+  "Video & Motion": {
+   "summary": "Video editing and clipping, programmatic video, motion design and animation skills.",
+   "start_with": [
+    "github-remotion-dev-remotion",
+    "github-heygen-com-hyperframes",
+    "github-yt-dlp-yt-dlp",
+    "github-ffmpeg-ffmpeg",
+    "lottiefiles-motion-design-skill"
+   ]
+  },
+  "Visual Development & OCR": {
+   "summary": "OCR, screenshot-to-code and design-to-code tools.",
+   "start_with": [
+    "paddlepaddle-paddleocr",
+    "tesseract-ocr-tesseract",
+    "abi-screenshot-to-code"
+   ]
+  },
+  "Voice & Speech": {
+   "summary": "Speech-to-text, text-to-speech and voice agent frameworks.",
+   "start_with": [
+    "github-systran-faster-whisper",
+    "ggml-org-whisper-cpp",
+    "livekit-agents",
+    "pipecat-ai-pipecat"
+   ]
+  },
+  "Workflow Automation": {
+   "summary": "Visual and code workflow engines, app connectors and automation templates.",
+   "start_with": [
+    "n8n-io-n8n",
+    "langgenius-dify",
+    "composiohq-composio",
+    "temporalio-temporal"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "coding-agent-setup",
+   "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
+   "keywords": [
+    "claude code",
+    "codex",
+    "cursor",
+    "harness",
+    "setup",
+    "agent config"
+   ],
+   "categories": [
+    "Coding Agents & Harnesses",
+    "AI Agents & Skills"
+   ],
+   "start_with": [
+    "affaan-m-ecc",
+    "github-obra-superpowers",
+    "github-anthropics-skills",
+    "anthropics-claude-code",
+    "addyosmani-agent-skills",
+    "github-hesreallyhim-awesome-claude-code"
+   ],
+   "cautions": "Review any hooks, rules or skills before installing; they run with your permissions."
+  },
+  {
+   "id": "find-agent-skills",
+   "intent": "Find an agent skill, plugin or subagent for a task",
+   "keywords": [
+    "skill",
+    "plugin",
+    "subagent",
+    "claude skills",
+    "agent skills"
+   ],
+   "categories": [
+    "AI Agents & Skills"
+   ],
+   "start_with": [
+    "github-anthropics-skills",
+    "composiohq-awesome-claude-skills",
+    "voltagent-awesome-agent-skills",
+    "sickn33-agentic-awesome-skills",
+    "davila7-claude-code-templates",
+    "github-wshobson-agents"
+   ],
+   "cautions": "Skills are code and instructions; read them before use."
+  },
+  {
+   "id": "find-or-build-mcp",
+   "intent": "Find an existing MCP server, or build one",
+   "keywords": [
+    "mcp",
+    "model context protocol",
+    "server",
+    "connector",
+    "tool"
+   ],
+   "categories": [
+    "AI Agents & Skills"
+   ],
+   "start_with": [
+    "github-punkpeye-awesome-mcp-servers",
+    "modelcontextprotocol-servers",
+    "modelcontextprotocol-registry",
+    "prefecthq-fastmcp",
+    "modelcontextprotocol-python-sdk",
+    "modelcontextprotocol-typescript-sdk"
+   ],
+   "cautions": "An MCP link is not an installed connector; check permissions and secrets handling."
+  },
+  {
+   "id": "build-agent-app",
+   "intent": "Build an LLM agent or multi-agent application",
+   "keywords": [
+    "agent framework",
+    "langgraph",
+    "crewai",
+    "multi-agent",
+    "orchestration"
+   ],
+   "categories": [
+    "AI Agents & Skills",
+    "Workflow Automation"
+   ],
+   "start_with": [
+    "langchain-ai-langgraph",
+    "crewaiinc-crewai",
+    "microsoft-autogen",
+    "google-adk-python",
+    "openai-openai-agents-python",
+    "pydantic-pydantic-ai"
+   ]
+  },
+  {
+   "id": "build-rag",
+   "intent": "Build retrieval-augmented generation (RAG) over documents",
+   "keywords": [
+    "rag",
+    "retrieval",
+    "vector database",
+    "embeddings",
+    "knowledge base"
+   ],
+   "categories": [
+    "RAG, Memory & Documents"
+   ],
+   "start_with": [
+    "run-llama-llama-index",
+    "infiniflow-ragflow",
+    "hkuds-lightrag",
+    "qdrant-qdrant",
+    "chroma-core-chroma",
+    "microsoft-markitdown"
+   ]
+  },
+  {
+   "id": "agent-memory",
+   "intent": "Give an agent persistent memory",
+   "keywords": [
+    "memory",
+    "long-term memory",
+    "knowledge graph",
+    "context",
+    "personalization"
+   ],
+   "categories": [
+    "RAG, Memory & Documents"
+   ],
+   "start_with": [
+    "mem0ai-mem0",
+    "getzep-graphiti",
+    "topoteretes-cognee",
+    "memvid-memvid"
+   ]
+  },
+  {
+   "id": "parse-documents",
+   "intent": "Convert PDFs and Office files into clean text or Markdown for an LLM",
+   "keywords": [
+    "pdf",
+    "markdown",
+    "parse",
+    "docx",
+    "ocr",
+    "document"
+   ],
+   "categories": [
+    "RAG, Memory & Documents",
+    "Visual Development & OCR"
+   ],
+   "start_with": [
+    "microsoft-markitdown",
+    "opendatalab-mineru",
+    "datalab-to-marker",
+    "docling-project-docling",
+    "unstructured-io-unstructured",
+    "paddlepaddle-paddleocr"
+   ]
+  },
+  {
+   "id": "run-local-llm",
+   "intent": "Run open models locally or serve them",
+   "keywords": [
+    "local llm",
+    "ollama",
+    "inference",
+    "gguf",
+    "serving",
+    "self-hosted"
+   ],
+   "categories": [
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "start_with": [
+    "ollama-ollama",
+    "ggml-org-llama-cpp",
+    "vllm-project-vllm",
+    "open-webui-open-webui",
+    "nomic-ai-gpt4all"
+   ]
+  },
+  {
+   "id": "fine-tune-model",
+   "intent": "Fine-tune an open model",
+   "keywords": [
+    "fine-tune",
+    "lora",
+    "training",
+    "sft",
+    "unsloth"
+   ],
+   "categories": [
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "start_with": [
+    "unslothai-unsloth",
+    "hiyouga-llamafactory",
+    "axolotl-ai-cloud-axolotl",
+    "huggingface-peft"
+   ]
+  },
+  {
+   "id": "llm-gateway",
+   "intent": "Route many LLM providers through one API with cost control",
+   "keywords": [
+    "gateway",
+    "proxy",
+    "litellm",
+    "routing",
+    "openai compatible"
+   ],
+   "categories": [
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "start_with": [
+    "berriai-litellm",
+    "portkey-ai-gateway",
+    "maximhq-bifrost"
+   ]
+  },
+  {
+   "id": "evals-and-observability",
+   "intent": "Test, trace and monitor prompts, agents and RAG",
+   "keywords": [
+    "eval",
+    "observability",
+    "tracing",
+    "monitoring",
+    "testing llm"
+   ],
+   "categories": [
+    "Evals, Observability & Safety"
+   ],
+   "start_with": [
+    "langfuse-langfuse",
+    "promptfoo-promptfoo",
+    "confident-ai-deepeval",
+    "arize-ai-phoenix",
+    "comet-ml-opik",
+    "vibrantlabsai-ragas"
+   ]
+  },
+  {
+   "id": "agent-security",
+   "intent": "Scan agents, MCP servers and LLMs for security problems",
+   "keywords": [
+    "security",
+    "red team",
+    "vulnerability",
+    "mcp security",
+    "secrets"
+   ],
+   "categories": [
+    "Evals, Observability & Safety",
+    "Security & Compliance"
+   ],
+   "start_with": [
+    "affaan-m-agentshield",
+    "nvidia-garak",
+    "gitleaks-gitleaks",
+    "trufflesecurity-trufflehog",
+    "semgrep-semgrep",
+    "promptfoo-promptfoo"
+   ],
+   "cautions": "Only test systems you own or are authorised to test."
+  },
+  {
+   "id": "browser-agents",
+   "intent": "Let an LLM operate a real browser",
+   "keywords": [
+    "browser agent",
+    "playwright",
+    "automation",
+    "logged in",
+    "web tasks"
+   ],
+   "categories": [
+    "Browser & Web Automation"
+   ],
+   "start_with": [
+    "browser-use-browser-use",
+    "browserbase-stagehand",
+    "github-microsoft-playwright-mcp",
+    "skyvern-ai-skyvern",
+    "nanobrowser-nanobrowser",
+    "chromedevtools-chrome-devtools-mcp"
+   ],
+   "cautions": "Respect site terms; do not bypass logins, CAPTCHAs or bot protection."
+  },
+  {
+   "id": "scrape-web-for-llm",
+   "intent": "Crawl or scrape pages into LLM-ready data",
+   "keywords": [
+    "scrape",
+    "crawl",
+    "web data",
+    "markdown",
+    "extract"
+   ],
+   "categories": [
+    "Browser & Web Automation"
+   ],
+   "start_with": [
+    "unclecode-crawl4ai",
+    "github-firecrawl-firecrawl",
+    "apify-crawlee",
+    "scrapy-scrapy",
+    "apify-apify-mcp-server",
+    "scrapegraphai-scrapegraph-ai"
+   ],
+   "cautions": "Check robots.txt, terms and privacy law; do not scrape personal data."
+  },
+  {
+   "id": "website-to-api",
+   "intent": "Turn a site's network traffic into an API client or MCP server",
+   "keywords": [
+    "reverse engineer",
+    "har",
+    "api",
+    "network traffic",
+    "mcp"
+   ],
+   "categories": [
+    "Developer Tools",
+    "AI Agents & Skills"
+   ],
+   "start_with": [
+    "github-kalil0321-reverse-api-engineer",
+    "spectral-mcp-spectral",
+    "danielthedm-browse2mcp",
+    "xuxu777xu-har-mcp",
+    "alufers-mitmproxy2swagger"
+   ],
+   "workflow": "workflows/website-to-api-reverse-engineering.md",
+   "cautions": "Only for sites and accounts you own or may automate."
+  },
+  {
+   "id": "workflow-automation",
+   "intent": "Automate business workflows with AI",
+   "keywords": [
+    "workflow",
+    "n8n",
+    "automation",
+    "zapier alternative",
+    "integrations"
+   ],
+   "categories": [
+    "Workflow Automation"
+   ],
+   "start_with": [
+    "n8n-io-n8n",
+    "langgenius-dify",
+    "activepieces-activepieces",
+    "czlonkowski-n8n-mcp",
+    "composiohq-composio"
+   ]
+  },
+  {
+   "id": "durable-jobs",
+   "intent": "Run long-lived reliable jobs and agents",
+   "keywords": [
+    "durable",
+    "background jobs",
+    "retries",
+    "orchestration",
+    "temporal"
+   ],
+   "categories": [
+    "Workflow Automation"
+   ],
+   "start_with": [
+    "temporalio-temporal",
+    "triggerdotdev-trigger-dev",
+    "conductor-oss-conductor",
+    "dagster-io-dagster"
+   ]
+  },
+  {
+   "id": "learn-prompting",
+   "intent": "Learn prompt and context engineering",
+   "keywords": [
+    "prompt",
+    "prompt engineering",
+    "context engineering",
+    "cookbook",
+    "tutorial"
+   ],
+   "categories": [
+    "Learning & Prompt Engineering"
+   ],
+   "start_with": [
+    "dair-ai-prompt-engineering-guide",
+    "anthropics-claude-cookbooks",
+    "linshenkx-prompt-optimizer",
+    "humanlayer-12-factor-agents"
+   ]
+  },
+  {
+   "id": "learn-ai-engineering",
+   "intent": "Learn to build with LLMs and agents from scratch",
+   "keywords": [
+    "course",
+    "learn",
+    "llm",
+    "agents",
+    "beginners"
+   ],
+   "categories": [
+    "Learning & Prompt Engineering"
+   ],
+   "start_with": [
+    "mlabonne-llm-course",
+    "rasbt-llms-from-scratch",
+    "huggingface-agents-course",
+    "microsoft-ai-agents-for-beginners",
+    "microsoft-mcp-for-beginners",
+    "patchy631-ai-engineering-hub"
+   ]
+  },
+  {
+   "id": "build-voice-agent",
+   "intent": "Build a voice or AI phone agent (inbound or outbound)",
+   "keywords": [
+    "voice agent",
+    "phone",
+    "calling",
+    "tts",
+    "stt",
+    "receptionist"
+   ],
+   "categories": [
+    "Voice & Speech",
+    "Business Operations"
+   ],
+   "start_with": [
+    "livekit-agents",
+    "pipecat-ai-pipecat",
+    "dograh-hq-dograh",
+    "vocodedev-vocode-core",
+    "github-systran-faster-whisper",
+    "ggml-org-whisper-cpp"
+   ],
+   "workflow": "workflows/ai-calling-agents.md",
+   "cautions": "Never cold-call, record or text without consent; check TCPA and local law."
+  },
+  {
+   "id": "speech-to-text",
+   "intent": "Transcribe audio with word timing",
+   "keywords": [
+    "transcribe",
+    "whisper",
+    "subtitles",
+    "captions",
+    "diarization"
+   ],
+   "categories": [
+    "Voice & Speech"
+   ],
+   "start_with": [
+    "github-systran-faster-whisper",
+    "github-openai-whisper",
+    "ggml-org-whisper-cpp",
+    "m-bain-whisperx",
+    "quentinfuxa-whisperlivekit"
+   ]
+  },
+  {
+   "id": "text-to-speech",
+   "intent": "Generate speech or narration",
+   "keywords": [
+    "tts",
+    "voice",
+    "narration",
+    "speech synthesis",
+    "kokoro"
+   ],
+   "categories": [
+    "Voice & Speech"
+   ],
+   "start_with": [
+    "hexgrad-kokoro",
+    "remsky-kokoro-fastapi",
+    "nari-labs-dia",
+    "rany2-edge-tts",
+    "qwenaudio-cosyvoice"
+   ],
+   "cautions": "Only clone voices with the speaker's consent."
+  },
+  {
+   "id": "clip-videos-in-bulk",
+   "intent": "Clip, caption and reframe long videos into shorts in bulk",
+   "keywords": [
+    "clip",
+    "shorts",
+    "reels",
+    "captions",
+    "reframe",
+    "opus clip"
+   ],
+   "categories": [
+    "Video & Motion"
+   ],
+   "start_with": [
+    "anil-matcha-ai-youtube-shorts-generator",
+    "zhouxiaoka-autoclip",
+    "klez799-clipmint",
+    "fralapo-clippyme",
+    "wyattblue-auto-editor",
+    "maowiz-video-studio-editor"
+   ],
+   "workflow": "workflows/youtube-clipping-and-video-automation.md",
+   "cautions": "Clip only content you own or have rights to."
+  },
+  {
+   "id": "motion-design",
+   "intent": "Make motion graphics, animation and programmatic video",
+   "keywords": [
+    "motion design",
+    "animation",
+    "remotion",
+    "lottie",
+    "gsap",
+    "kinetic typography"
+   ],
+   "categories": [
+    "Video & Motion",
+    "Creative Coding"
+   ],
+   "start_with": [
+    "lottiefiles-motion-design-skill",
+    "github-remotion-dev-remotion",
+    "github-heygen-com-hyperframes",
+    "greensock-gsap-skills",
+    "iart-ai-motion-skills",
+    "airbnb-lottie-web"
+   ],
+   "workflow": "workflows/motion-design-toolkit.md"
+  },
+  {
+   "id": "video-download-and-edit",
+   "intent": "Download, cut and encode video from the command line",
+   "keywords": [
+    "yt-dlp",
+    "ffmpeg",
+    "encode",
+    "download",
+    "cut"
+   ],
+   "categories": [
+    "Video & Motion"
+   ],
+   "start_with": [
+    "github-yt-dlp-yt-dlp",
+    "github-ffmpeg-ffmpeg",
+    "kajisho5-ffmpeg-skill",
+    "mifi-editly",
+    "breakthrough-pyscenedetect"
+   ],
+   "cautions": "Download only content you have rights to."
+  },
+  {
+   "id": "concept-to-print",
+   "intent": "Turn concept images into vector print files and publish to Printify or Printful",
+   "keywords": [
+    "print on demand",
+    "vectorize",
+    "upscale",
+    "printify",
+    "printful",
+    "svg"
+   ],
+   "categories": [
+    "AI Image & Video",
+    "Creative Apps & Editors",
+    "Business Operations"
+   ],
+   "start_with": [
+    "visioncortex-vtracer",
+    "xinntao-real-esrgan",
+    "zhengpeng7-birefnet",
+    "purple-horizons-printful-mcp",
+    "tsavo-printify-mcp",
+    "facebookresearch-segment-anything"
+   ],
+   "workflow": "workflows/concept-to-print.md"
+  },
+  {
+   "id": "garment-and-fashion",
+   "intent": "Design garments, patterns and fashion products with 3D and AI",
+   "keywords": [
+    "clo3d",
+    "garment",
+    "pattern",
+    "fashion",
+    "tech pack"
+   ],
+   "categories": [
+    "Research & Data",
+    "3D & Immersive",
+    "Marketing & Launch"
+   ],
+   "start_with": [
+    "ubani-studio-clo3d-mcp",
+    "benproj-clo-atelier",
+    "adriendelmas-clo3d-mcp-extended",
+    "caimera-ai",
+    "raspberry-ai"
+   ],
+   "workflow": "workflows/garment-design-and-print-placement.md",
+   "cautions": "AI platform claims are vendor claims; test before relying."
+  },
+  {
+   "id": "affiliate-marketing",
+   "intent": "Start and run affiliate marketing with agents",
+   "keywords": [
+    "affiliate",
+    "tracking links",
+    "commission",
+    "amazon associates",
+    "impact"
+   ],
+   "categories": [
+    "Marketing & Launch",
+    "SEO & Analytics"
+   ],
+   "start_with": [
+    "github-affitor-affiliate-skills",
+    "bobberrisford-affiliatemcp",
+    "impact-mcp-quick-start",
+    "shlinkio-shlink",
+    "ftc-endorsement-guides-faq"
+   ],
+   "workflow": "workflows/affiliate-marketing.md",
+   "cautions": "Disclose affiliate links clearly (FTC) and tag rel=sponsored; no income promises."
+  },
+  {
+   "id": "seo-and-keywords",
+   "intent": "Research keywords and audit SEO with an agent",
+   "keywords": [
+    "seo",
+    "keywords",
+    "search console",
+    "audit",
+    "rankings"
+   ],
+   "categories": [
+    "SEO & Analytics"
+   ],
+   "start_with": [
+    "agricidaniel-claude-seo",
+    "surendranb-google-search-console-mcp",
+    "skobyn-dataforseo-mcp-server",
+    "open-seo-mcp-skills",
+    "googlechrome-lighthouse"
+   ]
+  },
+  {
+   "id": "design-to-code-and-ui",
+   "intent": "Build or restyle a UI quickly with agents",
+   "keywords": [
+    "ui",
+    "components",
+    "design to code",
+    "tailwind",
+    "shadcn",
+    "landing page"
+   ],
+   "categories": [
+    "Design & UI",
+    "Visual Development & OCR",
+    "Developer Tools"
+   ],
+   "start_with": [
+    "shadcn-ui-ui",
+    "tailwindlabs-tailwindcss",
+    "magicuidesign-magicui",
+    "abi-screenshot-to-code",
+    "glips-figma-context-mcp",
+    "smoothui"
+   ]
+  },
+  {
+   "id": "web-3d",
+   "intent": "Build interactive 3D for the web",
+   "keywords": [
+    "three.js",
+    "webgl",
+    "r3f",
+    "3d",
+    "particles",
+    "postprocessing"
+   ],
+   "categories": [
+    "3D & Immersive",
+    "Creative Coding"
+   ],
+   "start_with": [
+    "mrdoob-three-js",
+    "pmndrs-react-three-fiber",
+    "cloudai-x-threejs-skills",
+    "impertio-studio-threejs-claude-skill-package",
+    "alchemist0823-three-quarks",
+    "pmndrs-postprocessing"
+   ]
+  },
+  {
+   "id": "blender-3d-control",
+   "intent": "Drive Blender or 3D tools with an agent",
+   "keywords": [
+    "blender",
+    "3d",
+    "mcp",
+    "modeling",
+    "render"
+   ],
+   "categories": [
+    "3D & Immersive",
+    "AI Agents & Skills"
+   ],
+   "start_with": [
+    "ahujasid-blender-mcp",
+    "blender-lab-blender-mcp",
+    "el4cteo-blender-skills",
+    "arjun988-blender-skills",
+    "achimala-dream-loop"
+   ]
+  },
+  {
+   "id": "cad-and-3d-printing",
+   "intent": "Generate parametric CAD or printable parts from code or text",
+   "keywords": [
+    "cad",
+    "parametric",
+    "openscad",
+    "step",
+    "3d printing"
+   ],
+   "categories": [
+    "CAD & Parametric Design"
+   ],
+   "start_with": [
+    "cadquery-cadquery",
+    "openscad-openscad",
+    "gumyr-build123d",
+    "freecad-freecad",
+    "zoo-text-to-cad-ui"
+   ]
+  },
+  {
+   "id": "data-analysis-and-bi",
+   "intent": "Analyze data and build dashboards",
+   "keywords": [
+    "sql",
+    "dashboard",
+    "bi",
+    "dataframe",
+    "analytics"
+   ],
+   "categories": [
+    "Data & Analytics"
+   ],
+   "start_with": [
+    "duckdb-duckdb",
+    "github-metabase-metabase",
+    "apache-superset",
+    "pola-rs-polars",
+    "dbt-labs-dbt-core"
+   ]
+  },
+  {
+   "id": "diagrams-and-charts",
+   "intent": "Draw diagrams and charts from text or data",
+   "keywords": [
+    "diagram",
+    "chart",
+    "mermaid",
+    "visualization",
+    "whiteboard"
+   ],
+   "categories": [
+    "Storytelling & Visualization"
+   ],
+   "start_with": [
+    "mermaid-js-mermaid",
+    "d3-d3",
+    "apache-echarts",
+    "excalidraw-excalidraw",
+    "dayuanjiang-next-ai-draw-io"
+   ]
+  },
+  {
+   "id": "ecommerce-store",
+   "intent": "Set up an online store backend",
+   "keywords": [
+    "store",
+    "commerce",
+    "headless",
+    "shop",
+    "checkout"
+   ],
+   "categories": [
+    "E-commerce & Dropshipping"
+   ],
+   "start_with": [
+    "medusajs-medusa",
+    "saleor-saleor",
+    "spree-spree",
+    "vendure-ecommerce-vendure"
+   ]
+  },
+  {
+   "id": "finance-research",
+   "intent": "Research markets with data and agents (research only)",
+   "keywords": [
+    "trading",
+    "market data",
+    "quant",
+    "backtest",
+    "finance"
+   ],
+   "categories": [
+    "Finance & Trading"
+   ],
+   "start_with": [
+    "openbb-finance-openbb",
+    "microsoft-qlib",
+    "tauricresearch-tradingagents",
+    "freqtrade-freqtrade",
+    "ai4finance-foundation-fingpt"
+   ],
+   "cautions": "Research only; not financial advice."
+  },
+  {
+   "id": "game-dev-agents",
+   "intent": "Make games with agent help",
+   "keywords": [
+    "game",
+    "godot",
+    "unity",
+    "unreal",
+    "physics"
+   ],
+   "categories": [
+    "Game Development & Engines"
+   ],
+   "start_with": [
+    "gamedev-skills-awesome-gamedev-agent-skills",
+    "coding-solo-godot-mcp",
+    "jrouwe-joltphysics",
+    "donchitos-claude-code-game-studios"
+   ]
+  },
+  {
+   "id": "email-and-outreach",
+   "intent": "Send or manage email campaigns responsibly",
+   "keywords": [
+    "email",
+    "outreach",
+    "newsletter",
+    "cold email",
+    "campaign"
+   ],
+   "categories": [
+    "Email & Outreach"
+   ],
+   "start_with": [
+    "resend-react-email",
+    "instantly-mcp",
+    "eracle-openoutreach",
+    "mettle-sendportal"
+   ],
+   "cautions": "Get consent and follow CAN-SPAM and GDPR."
+  },
+  {
+   "id": "calendar-and-scheduling",
+   "intent": "Read and book calendars with an agent",
+   "keywords": [
+    "calendar",
+    "scheduling",
+    "booking",
+    "google calendar",
+    "meetings"
+   ],
+   "categories": [
+    "Calendar & Scheduling"
+   ],
+   "start_with": [
+    "calcom-cal-com",
+    "nspady-google-calendar-mcp",
+    "insanum-gcalcli"
+   ]
+  },
+  {
+   "id": "ocr-and-screenshots",
+   "intent": "Extract text or code from images and screenshots",
+   "keywords": [
+    "ocr",
+    "screenshot",
+    "image to text",
+    "handwriting",
+    "scan"
+   ],
+   "categories": [
+    "Visual Development & OCR"
+   ],
+   "start_with": [
+    "paddlepaddle-paddleocr",
+    "tesseract-ocr-tesseract",
+    "jaidedai-easyocr",
+    "datalab-to-surya",
+    "abi-screenshot-to-code"
+   ]
+  },
+  {
+   "id": "learn-claude-code",
+   "intent": "Learn how to get the most from Claude Code and agent harnesses",
+   "keywords": [
+    "claude code",
+    "best practice",
+    "harness",
+    "tutorial",
+    "tips"
+   ],
+   "categories": [
+    "Learning & Prompt Engineering",
+    "Coding Agents & Harnesses"
+   ],
+   "start_with": [
+    "shanraisshan-claude-code-best-practice",
+    "shareai-lab-learn-claude-code",
+    "affaan-m-ecc",
+    "github-obra-superpowers",
+    "github-hesreallyhim-awesome-claude-code"
+   ]
+  }
+ ]
+}
