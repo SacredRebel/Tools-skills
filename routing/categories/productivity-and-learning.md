@@ -2,7 +2,7 @@
 
 Notes, docs, workspace MCPs and reference guides.
 
-- Entries: 43 | Featured: 4
+- Entries: 44 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Notes, docs, workspace MCPs and reference guides.
 
 - **Google Workspace MCP (workspace-mcp)** (agent-tool, MIT) Community MCP server and CLI covering Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts and Chat with multi-user support. _Use when:_ an agent needs to edit Sheets, Docs and Calendar as well as Gmail, not just read mail. <https://github.com/taylorwilsdon/google_workspace_mcp> `id:taylorwilsdon-google-workspace-mcp`
 
-### Apps, platforms, APIs and websites (41)
+### Apps, platforms, APIs and websites (42)
 
 - **AppFlowy** (app, AGPL-3.0) Open-source collaborative documents, knowledge bases, wikis, project boards and AI-assisted workspace; an alternative to Notion. _Use when:_ Build a team wiki, notes, or project workspace with control over deployment and data. <https://github.com/AppFlowy-IO/AppFlowy> `id:appflowy-io-appflowy`
 - **FTC Endorsement Guides: what people are asking** (website) US FTC Q and A on endorsements including affiliate marketing: disclose clearly and conspicuously near each link, in videos and descriptions; 'affiliate link' alone or a buy-now button is not adequate. General guidance, not legal advice. _Use when:_ writing any affiliate content, before publishing a single link. <https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking> `id:ftc-endorsement-guides-faq`
@@ -66,6 +66,7 @@ Notes, docs, workspace MCPs and reference guides.
 - **Raspberry AI: Tech Packs announcement** (website) Explains Raspberry's Tech Packs: generate multi-view flats, colorways, callouts, an artwork page, POM and BOM from product imagery, edit page by page, regenerate one view, and export PDF, PNG or JPEG. _Use when:_ you want to know exactly what Raspberry's tech pack output contains and how to iterate on it. <https://www.raspberry.ai/blog/introducing-tech-packs> `id:raspberry-ai-tech-packs`
 - **Sapling AI detector** (platform) Free AI-generated text detector from Sapling. Detectors are imperfect. _Use when:_ Use for a quick signal on text origin, not proof. <https://sapling.ai/ai-content-detector> `id:sapling-ai-detector`
 - **ShareX** (app) Free open-source Windows tool for screen capture, GIF and video recording, annotation, OCR, QR scanning, color picking and automated upload and sharing workflows. _Use when:_ you need fast screenshots or recordings to hand to an AI, with OCR and sharing built in. <https://github.com/ShareX/ShareX> `id:sharex-sharex`
+- **Shopify: affiliate marketing for beginners** (website) Beginner guide covering niche, platform, programs, content, audience and FTC disclosure. _Use when:_ you want a quick overview before starting. <https://www.shopify.com/blog/affiliate-marketing-for-beginners> `id:shopify-affiliate-marketing-for-beginners`
 - **Slides AI** (platform) Tool that turns text into slides for Google Slides and PowerPoint. _Use when:_ you have text and need slides quickly. <https://www.slidesai.io/> `id:slides-ai`
 - **Tactiq** (platform) Chrome extension that transcribes video meetings and summarizes them. _Use when:_ you want meeting transcripts without a bot joining. <https://tactiq.io/> `id:tactiq`
 - **tl;dv** (platform) Meeting recorder that transcribes and summarizes video calls. _Use when:_ you want automatic meeting notes. Get consent before recording. <https://tldv.io/> `id:tl-dv`

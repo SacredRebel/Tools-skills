@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 59 across 17 categories
+- Entries: 62 across 19 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,10 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (30)
+### Agent skills and collections (33)
 
 - **Awesome Claude Skills** (collection) Curated list of 1000+ Claude skills and plugins for Claude.ai, Claude Code and other coding agents, from Composio. _Use when:_ you want to browse a large directory of ready-made Claude skills before writing your own. <https://github.com/ComposioHQ/awesome-claude-skills> `id:composiohq-awesome-claude-skills`
+- **awesome-affiliates** (collection, CC0-1.0) A curated list of awesome affiliate programs _Use when:_ you want a human-curated list of affiliate programs to shortlist from. <https://github.com/lbalceda/awesome-affiliates> `id:lbalceda-awesome-affiliates`
 - **awesome-agent-skills** (collection, MIT) A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. _Use when:_ hunting for agent skills from official dev teams and the community. <https://github.com/VoltAgent/awesome-agent-skills> `id:voltagent-awesome-agent-skills`
 - **claude-cookbooks** (collection, MIT) A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. _Use when:_ you want official runnable examples for building with Claude. <https://github.com/anthropics/claude-cookbooks> `id:anthropics-claude-cookbooks`
 - **Awesome 3D Garments** (collection) Curated list of research papers and datasets on 3D garment digitisation. _Use when:_ you want a map of the 3D garment research landscape. <https://github.com/Shanthika/Awesome-3D-Garments> `id:shanthika-awesome-3d-garments`
@@ -46,6 +47,8 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 - **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`
 - **awesome-openclaw-skills** (collection, MIT) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 _Use when:_ you need skills for OpenClaw or a broad filtered skills list. <https://github.com/VoltAgent/awesome-openclaw-skills> `id:voltagent-awesome-openclaw-skills`
 - **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`
+- **awesome-seo** (collection, MIT) Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization. _Use when:_ you need a curated map of SEO and AI-search resources. <https://github.com/i365dev/awesome-seo> `id:i365dev-awesome-seo`
+- **awesome-seo-tools** (collection) Curated list of awesome SEO tools _Use when:_ choosing SEO tools for a niche site. <https://github.com/serpapi/awesome-seo-tools> `id:serpapi-awesome-seo-tools`
 - **Awesome-Story-Generation** (collection) This repository collects an extensive list of awesome papers about Story Generation / Storytelling, exclusively focusing on the era of Large Language Models (LLMs). _Use when:_ researching LLM story generation methods. <https://github.com/yingpengma/Awesome-Story-Generation> `id:yingpengma-awesome-story-generation`
 - **awesome-vector-tools** (collection, MIT) A curated list of tools, libraries, and resources for working with SVG, vector graphics, and image-to-vector conversion _Use when:_ you want a curated map of SVG and vector tools to choose from. <https://github.com/Vectosolve/awesome-vector-tools> `id:vectosolve-awesome-vector-tools`
 - **Claude Code System Prompts** (collection, MIT) All parts of Claude Code's system prompt, built-in tool descriptions and subagent prompts, extracted from each release with token counts and a changelog. _Use when:_ you want to see exactly what Claude Code is instructed to do and how that changes between versions. <https://github.com/Piebald-AI/claude-code-system-prompts> `id:piebald-ai-claude-code-system-prompts`

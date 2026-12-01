@@ -1,12 +1,13 @@
 # MCP servers and tooling: Apps, platforms, APIs and websites
 
-Full detail for 43 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 44 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **activepieces** (platform) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents _Use when:_ you want Zapier-style automation with hundreds of MCP servers. <https://github.com/activepieces/activepieces> `id:activepieces-activepieces`
 - **AutoClip** (app, MIT) Local-first open-source desktop AI clipper: finds best moments, tracks the speaker, burns captions, makes covers and titles, with a built-in MCP server for agents. Can run offline with Ollama and Whisper. _Use when:_ you want an agent-drivable clipper that runs on your own machine. <https://github.com/zhouxiaoka/autoclip> `id:zhouxiaoka-autoclip`
 - **GetLayers AI** (platform) Design library and AI studio for components, backgrounds and agent-accessible assets. _Use when:_ you need design components, backgrounds or assets that an AI agent can pull in directly. <https://www.getlayers.ai/> `id:getlayers-ai`
+- **impact.com** (platform) Partnership platform used by many large brands, with a partner marketplace, API and MCP server. _Use when:_ you want brands such as software and retail names and API access to your own stats. <https://impact.com/> `id:impact-com`
 - **impact.com MCP quick start** (api) Official impact.com MCP server (mcp.impact.com/mcp) with OAuth: query campaigns, reports, partners, invoices and payouts and, for partner accounts, create tracking links. An account admin must enable MCP access first; it is in beta. _Use when:_ you promote brands on impact.com and want Claude to pull earnings and build tracking links. <https://integrations.impact.com/ai-solutions/mcp-quick-start> `id:impact-mcp-quick-start`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
 - **registry** (platform) A community driven registry service for Model Context Protocol (MCP) servers. _Use when:_ you want the official registry for discovering MCP servers. <https://github.com/modelcontextprotocol/registry> `id:modelcontextprotocol-registry`

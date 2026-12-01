@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 80 across 17 categories
+- Entries: 81 across 17 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (26) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (27) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -80,6 +80,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **Fireflies** (platform): meeting notes should flow into CRM and task tools. `id:fireflies`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
 - **Gemini Notebook (formerly NotebookLM)** (platform): Summarize, explore and study a curated set of documents or research sources using Google's notebook assistant. `id:gemini-notebook`
+- **Google Trends** (website): sanity-checking niche demand and seasonality. `id:google-trends`
 - **Granola** (platform): you want notes without a visible meeting bot. `id:granola`
 - **Grok** (platform): you want xAI's model for chat and live X context. `id:grok`
 - **meilisearch** (platform): you need fast typo-tolerant and hybrid search for a site or app. `id:meilisearch-meilisearch`

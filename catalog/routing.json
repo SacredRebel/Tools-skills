@@ -307,6 +307,136 @@
  },
  "routes": [
   {
+   "id": "affiliate-zero-to-30-days",
+   "intent": "Start affiliate marketing from zero and aim for first revenue in 30 days (plan, lanes, tools)",
+   "keywords": [
+    "affiliate",
+    "30 days",
+    "first commission",
+    "from zero",
+    "niche site",
+    "beginner"
+   ],
+   "categories": [
+    "Marketing & Launch",
+    "SEO & Analytics",
+    "Email & Outreach"
+   ],
+   "start_with": [
+    "affitor-open-affiliate",
+    "github-affitor-affiliate-skills",
+    "partnerstack",
+    "awin",
+    "amazon-associates",
+    "google-write-high-quality-product-reviews"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "First revenue in 30 days is possible but not guaranteed; no income claims; disclose links (FTC) and tag rel=sponsored; owner approves every publish."
+  },
+  {
+   "id": "affiliate-find-programs",
+   "intent": "Find and compare affiliate programs and networks",
+   "keywords": [
+    "affiliate program",
+    "network",
+    "commission",
+    "cookie",
+    "directory",
+    "partnerstack"
+   ],
+   "categories": [
+    "Marketing & Launch"
+   ],
+   "start_with": [
+    "affitor-open-affiliate",
+    "open-affiliate-registry",
+    "partnerstack",
+    "awin",
+    "cj-affiliate",
+    "impact-com",
+    "lbalceda-awesome-affiliates"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "Check commission, cookie length, refund rules and payout threshold on the official page; vendor blogs are not neutral."
+  },
+  {
+   "id": "affiliate-link-tracking",
+   "intent": "Create, shorten, cloak responsibly and track affiliate links",
+   "keywords": [
+    "tracking links",
+    "short links",
+    "link manager",
+    "sub id",
+    "click analytics",
+    "utm"
+   ],
+   "categories": [
+    "Marketing & Launch"
+   ],
+   "start_with": [
+    "dubinc-dub",
+    "shlinkio-shlink",
+    "netwisemedia-wiseurl",
+    "afftester-affeasy",
+    "brandonhimpfen-affiliate-link-manager",
+    "bobberrisford-affiliatemcp"
+   ],
+   "workflow": "workflows/affiliate-marketing.md",
+   "cautions": "Verify your own affiliate ID is in every link; follow network rules on cloaking."
+  },
+  {
+   "id": "affiliate-content-site",
+   "intent": "Build an affiliate content site: blog template, SEO, keywords, newsletter",
+   "keywords": [
+    "blog",
+    "seo",
+    "keywords",
+    "astro",
+    "content site",
+    "newsletter",
+    "programmatic seo"
+   ],
+   "categories": [
+    "SEO & Analytics",
+    "Developer Tools",
+    "Email & Outreach"
+   ],
+   "start_with": [
+    "saicaca-fuwari",
+    "jktrn-astro-erudite",
+    "tryghost-ghost",
+    "seranking-seo-skills",
+    "agricidaniel-claude-seo",
+    "google-search-console"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "Thin AI content can hurt a site; add first-hand experience; follow Google's review and helpful-content guidance."
+  },
+  {
+   "id": "affiliate-deals-and-price-tracking",
+   "intent": "Run deal posts and price-drop alerts that feed affiliate content",
+   "keywords": [
+    "deals",
+    "price tracker",
+    "price drop",
+    "coupons",
+    "amazon monitor",
+    "alerts"
+   ],
+   "categories": [
+    "Research & Data",
+    "Marketing & Launch"
+   ],
+   "start_with": [
+    "jez500-pricebuddy",
+    "cybrarist-discount-bandit",
+    "clucraft-priceghost",
+    "spikehd-amazonmonitor",
+    "petrovicistefan-mcp-dealfinder"
+   ],
+   "cautions": "Show current prices only as allowed by the program (Amazon has price display rules); disclose links."
+  },
+  {
    "id": "coding-agent-setup",
    "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
    "keywords": [
@@ -1956,6 +2086,71 @@
     "consensus",
     "elicit"
    ]
+  },
+  "affiliate-programs-and-tracking": {
+   "title": "Affiliate programs, networks, links and tracking",
+   "summary": "Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API libraries and affiliate MCP servers.",
+   "categories": [
+    "Marketing & Launch",
+    "Developer Tools",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "affiliate",
+    "tracking-links",
+    "referral",
+    "url-shortener",
+    "link-manager",
+    "affiliate-links",
+    "associates",
+    "commissions",
+    "partnerships"
+   ],
+   "start_here": [
+    "affitor-open-affiliate",
+    "github-affitor-affiliate-skills",
+    "bobberrisford-affiliatemcp",
+    "dubinc-dub",
+    "netwisemedia-wiseurl",
+    "partnerstack"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "Disclose affiliate links (FTC); tag rel=sponsored; follow each program's terms; no income claims."
+  },
+  "affiliate-content-and-seo": {
+   "title": "Affiliate content, SEO, blogs and newsletters",
+   "summary": "SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.",
+   "categories": [
+    "SEO & Analytics",
+    "Developer Tools",
+    "Email & Outreach",
+    "Marketing & Launch"
+   ],
+   "match_tags": [
+    "seo",
+    "keywords",
+    "blog",
+    "programmatic-seo",
+    "geo",
+    "technical-seo",
+    "search-console",
+    "newsletter",
+    "keyword-research",
+    "broken-links"
+   ],
+   "start_here": [
+    "google-write-high-quality-product-reviews",
+    "google-helpful-people-first-content",
+    "saicaca-fuwari",
+    "tryghost-ghost",
+    "seranking-seo-skills",
+    "google-search-console"
+   ],
+   "exclude_ids": [
+    "motion-project-motion"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "Thin or mass-produced AI content can hurt rankings; add first-hand experience and sources."
   }
  }
 }

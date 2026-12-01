@@ -2,8 +2,8 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 54 | Featured: 6
-- Related topics (cross-category, read these too when they match): [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md)
+- Entries: 96 | Featured: 20
+- Related topics (cross-category, read these too when they match): [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -18,75 +18,136 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Shortlist: featured picks (read first)
 
+- **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
+- **affiliate-link-manager** (library, MIT) A lightweight utility for centralizing and resolving affiliate links. _Use when:_ a site or script should refer to stable link keys instead of hard-coded affiliate URLs. <https://github.com/brandonhimpfen/affiliate-link-manager> `id:brandonhimpfen-affiliate-link-manager`
 - **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
+- **Amazon Associates program** (website) Amazon's affiliate program, the easiest first program for physical goods; approval needs qualifying sales soon after signup and links must follow Associates rules. _Use when:_ starting affiliate marketing with physical products and a trusted store. <https://affiliate-program.amazon.com/> `id:amazon-associates`
+- **awesome-affiliates** (collection, CC0-1.0) A curated list of awesome affiliate programs _Use when:_ you want a human-curated list of affiliate programs to shortlist from. <https://github.com/lbalceda/awesome-affiliates> `id:lbalceda-awesome-affiliates`
+- **Awin** (platform) Large global affiliate network; ShareASale publishers moved onto it. Joining needs a website or social handle plus a small refundable deposit; check current terms. _Use when:_ starting with a big multi-merchant network that accepts beginners. <https://www.awin.com/> `id:awin`
 - **Caimera** (platform) AI visual production platform for fashion teams: sketch to image, image to editable vector sketch (SVG), print designer with seamless repeats, recolor, AI models, catalog and editorial images, video, and tech packs from one product image. Exports PNG, SVG, TIFF, layered PSD, PDF and AI. _Use when:_ you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. <https://www.caimera.ai/> `id:caimera-ai`
+- **CJ Affiliate** (platform) Long-running affiliate network with big brands and a developer API for link and report automation. Individual advertisers may reject new sites. _Use when:_ you want established brands and API access once your site has some content. <https://www.cj.com/> `id:cj-affiliate`
+- **Discount Bandit** (app) Self-hosted multi-user price tracker for Amazon, AliExpress, eBay and many other stores with alerts. _Use when:_ you run a deals site or want price-drop alerts to feed affiliate content. <https://github.com/Cybrarist/Discount-Bandit> `id:cybrarist-discount-bandit`
+- **Dub** (platform) Open-source link management and attribution platform with analytics, QR codes and partner and affiliate program features. _Use when:_ you want modern link tracking and partner programs in one open-source tool. <https://github.com/dubinc/dub> `id:dubinc-dub`
+- **impact.com** (platform) Partnership platform used by many large brands, with a partner marketplace, API and MCP server. _Use when:_ you want brands such as software and retail names and API access to your own stats. <https://impact.com/> `id:impact-com`
 - **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
+- **Open Affiliate registry** (website) Open registry of affiliate programs with commission and cookie data, built for developers and AI agents; backs the Affitor skills. _Use when:_ an agent needs live affiliate program data to compare offers. <https://openaffiliate.dev/> `id:open-affiliate-registry`
+- **open-affiliate** (repository) The open registry of affiliate programs. Built for developers and AI agents. _Use when:_ you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. <https://github.com/Affitor/open-affiliate> `id:affitor-open-affiliate`
+- **PartnerStack** (platform) Affiliate network focused on SaaS and B2B software, where many programs pay recurring commission. _Use when:_ your audience buys software and you want recurring income. <https://partnerstack.com/> `id:partnerstack`
+- **PriceGhost** (app) Self-hosted price tracking app that monitors product prices from many stores. _Use when:_ you need price history for comparison or deal content. <https://github.com/clucraft/PriceGhost> `id:clucraft-priceghost`
 - **Raspberry AI** (platform) Agentic product creation platform for retail and fashion: sketch to render, prints and seamless patterns, graphics and placement prints, colorways, design editor, on-model photography, video, trends and tech packs. SOC 2 Type II; integrates with Browzwear, Pantone, Adobe, Shopify and DAM tools. _Use when:_ you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. <https://www.raspberry.ai/> `id:raspberry-ai`
 - **Shlink** (platform, MIT) Self-hosted URL shortener with analytics, QR codes and API, useful for branded short links and click tracking. _Use when:_ you want branded affiliate short links with your own click stats. <https://github.com/shlinkio/shlink> `id:shlinkio-shlink`
 - **Where to Submit Your Startup** (repository) Startup directories, submission opportunities and launch-planning references. _Use when:_ planning a launch and you need a list of startup directories and submission sites. <https://github.com/mmmmingos/where-to-submit-your-startup> `id:where-to-submit-your-startup`
+- **wiseurl** (platform, MIT) The Privacy-First, Self-Hosted Affiliate Link Manager. Open-source, self-hosted, and analytics-ready. Built with Next.js & Supabase. _Use when:_ you want a privacy-first self-hosted link manager with source analytics for affiliate short links. <https://github.com/netwisemedia/wiseurl> `id:netwisemedia-wiseurl`
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (9)
+Large list (96 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
-- **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
-- **AI Business Skills (Marketing & Dropshipping)** (agent-skill, MIT) Collection of bilingual marketing and business AI agent skills including branding, performance marketing, dropshipping and design workflows. _Use when:_ Explore a broader marketing skill library for developing and promoting a commerce brand. <https://github.com/minhnv0807/ai-business-skills> `id:minhnv0807-ai-business-skills`
-- **ai marketing skills** (agent-skill, MIT) Open-source AI marketing skills for coding agents like Claude Code, Cursor, and Codex. Do SEO, copywriting, competitor research, ad campaigns, marketing strategy, and more. _Use when:_ you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. <https://github.com/superamped/ai-marketing-skills> `id:superamped-ai-marketing-skills`
-- **copywrite skill** (agent-skill, unknown) Skill for B2B SaaS startup copywriting — social posts, landing pages, emails, blog/SEO, launch campaigns, and content calendars. Powered by Schwartz's awareness model and Hopkins' scientific advertising. _Use when:_ you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. <https://github.com/yabasha/copywrite-skill> `id:yabasha-copywrite-skill`
-- **Marketing for Engineers** (collection) Archived curated collection of marketing articles, guides and tools for developers, indie makers and technical product founders. _Use when:_ Discover practical marketing references for technical products or indie startups; check that linked resources are still current. <https://github.com/goabstract/Marketing-for-Engineers> `id:goabstract-marketing-for-engineers`
-- **Marketing Skills for Claude** (agent-skill, unknown) Collection of Claude marketing skills for Google Ads, Meta Ads, SEO and AI-search visibility, plus optional Ryze advertising MCP integrations. _Use when:_ Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP permissions before connecting. <https://github.com/irinabuht12-oss/marketing-skills> `id:irinabuht12-oss-marketing-skills`
-- **rymac skills** (agent-skill, MIT) Drop-in Claude Code skills by RyMac — copywriting, sales pages, VSLs, SEO/AEO, code audit. Grab one or all. _Use when:_ you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. <https://github.com/oathdriven/rymac-skills> `id:oathdriven-rymac-skills`
-- **skills** (agent-skill, MIT) Claude Code skills for copywriting, SEO, design, and more _Use when:_ you want Claude Code skills for copywriting, SEO and design. <https://github.com/boraoztunc/skills> `id:boraoztunc-skills`
+### Agent skills and collections (14) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
-### Apps, platforms, APIs and websites (38)
+- **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
+- **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
+- **marketingskills** (agent-skill): you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. `id:coreyhaines31-marketingskills`
+- **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
+- **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
+- **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
+- **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
+- **growth-tools** (collection): you need a curated list of growth tools for SEO, social and outreach. `id:gingiris-growth-tools`
+- **Marketing for Engineers** (collection): Discover practical marketing references for technical products or indie startups; check that linked resources are still current. `id:goabstract-marketing-for-engineers`
+- **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
+- **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
+- **skills** (agent-skill): you want Claude Code skills for copywriting, SEO and design. `id:boraoztunc-skills`
+- **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
 
-- **Caimera** (platform) AI visual production platform for fashion teams: sketch to image, image to editable vector sketch (SVG), print designer with seamless repeats, recolor, AI models, catalog and editorial images, video, and tech packs from one product image. Exports PNG, SVG, TIFF, layered PSD, PDF and AI. _Use when:_ you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. <https://www.caimera.ai/> `id:caimera-ai`
-- **Raspberry AI** (platform) Agentic product creation platform for retail and fashion: sketch to render, prints and seamless patterns, graphics and placement prints, colorways, design editor, on-model photography, video, trends and tech packs. SOC 2 Type II; integrates with Browzwear, Pantone, Adobe, Shopify and DAM tools. _Use when:_ you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. <https://www.raspberry.ai/> `id:raspberry-ai`
-- **Shlink** (platform, MIT) Self-hosted URL shortener with analytics, QR codes and API, useful for branded short links and click tracking. _Use when:_ you want branded affiliate short links with your own click stats. <https://github.com/shlinkio/shlink> `id:shlinkio-shlink`
-- **AdCreative.ai** (platform) AI generator for ad creatives and copy. _Use when:_ you need many ad variants to test. <https://www.adcreative.ai/> `id:adcreative-ai`
-- **Amacapy** (app) Bot that scrapes Amazon and publishes offers with affiliate links to Telegram channels. _Use when:_ running a Telegram deals channel; follow Amazon Associates and Telegram rules. <https://github.com/sulasoft/Amacapy-Bot-Telegram-Amazon-Affiliates> `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
-- **Amazon Associates program** (website) Amazon's affiliate program, the easiest first program for physical goods; approval needs qualifying sales soon after signup and links must follow Associates rules. _Use when:_ starting affiliate marketing with physical products and a trusted store. <https://affiliate-program.amazon.com/> `id:amazon-associates`
-- **Buffer** (platform) Social media scheduling and analytics tool with AI assistant. _Use when:_ you schedule posts across social accounts. <https://buffer.com/> `id:buffer`
-- **clothink** (platform) UK AI product-development workspace for apparel: sketches from words or photos, colour palettes, artwork, photoreal mockups, and AI-drafted editable tech packs (BOM, size chart, construction notes) exported as PDF or Excel. Not pattern CAD or physics 3D. _Use when:_ you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. <https://clothink.ai/> `id:clothink`
-- **Copy.ai** (platform) Commercial AI writing and go-to-market workflow platform for marketing copy. _Use when:_ you want hosted AI copywriting and sales content workflows. <https://www.copy.ai/> `id:copy-ai`
-- **Discount Bandit** (app) Self-hosted multi-user price tracker for Amazon, AliExpress, eBay and many other stores with alerts. _Use when:_ you run a deals site or want price-drop alerts to feed affiliate content. <https://github.com/Cybrarist/Discount-Bandit> `id:cybrarist-discount-bandit`
-- **Dub** (platform) Open-source link management and attribution platform with analytics, QR codes and partner and affiliate program features. _Use when:_ you want modern link tracking and partner programs in one open-source tool. <https://github.com/dubinc/dub> `id:dubinc-dub`
-- **HubSpot AI** (platform) HubSpot's AI features across its CRM, marketing and sales tools. _Use when:_ your CRM and marketing already run on HubSpot. <https://www.hubspot.com/artificial-intelligence> `id:hubspot-ai`
-- **Jasper** (platform) Commercial AI platform for marketing content with brand voice controls. _Use when:_ a marketing team needs on-brand content at volume. <https://www.jasper.ai/> `id:jasper`
-- **Krypt Marketo** (app) Free desktop hub (Windows, macOS) that lets any AI drive Instagram, X, TikTok and YouTube Shorts accounts and render 1080x1920 reels with on-device narration, through an MCP server and built-in chat. Closed binary; the vendor says to scan it first, and automated account growth can breach platform terms. _Use when:_ studying agent-run reel production and posting; check each platform's automation rules before use. <https://krypt.cc/tools/marketo> `id:krypt-marketo`
-- **Kutt** (platform, MIT) Modern open-source URL shortener with custom domains, analytics and an API. _Use when:_ you need custom-domain short links with an API. <https://github.com/thedevs-network/kutt> `id:thedevs-network-kutt`
-- **Meta Ad Library** (website) Meta's public, searchable database of ads running across Facebook, Instagram and other Meta products, with start dates, platforms and creative. _Use when:_ you want to study what ads a competitor or niche is running before writing copy. <https://www.facebook.com/ads/library/> `id:meta-ad-library`
-- **Meta Ad Library API** (api) Official Graph API endpoint (ads_archive) for querying the Ad Library: political and issue ads worldwide, plus all ad types delivered in the UK and EU. _Use when:_ an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. <https://www.facebook.com/ads/library/api> `id:meta-ad-library-api`
-- **Metricool** (platform) Social media planner and analytics platform. _Use when:_ you need cross-network analytics and scheduling. <https://metricool.com/> `id:metricool`
-- **MoneyPrinter V2** (app, AGPL-3.0) Python app that automates online income workflows: a scheduled Twitter bot, YouTube Shorts automation, Amazon-and-Twitter affiliate marketing and local-business cold outreach. Needs Python 3.12; AGPL-3.0. _Use when:_ you want to study or run scheduled short-video and social automation; check platform rules and AGPL terms. <https://github.com/FujiwaraChoki/MoneyPrinterV2> `id:fujiwarachoki-moneyprinterv2`
-- **Ocoya** (platform) AI social media content creation and scheduling tool. _Use when:_ you plan and schedule social posts with AI help. <https://www.ocoya.com/> `id:ocoya`
-- **PerkRadar** (app, MIT) Self-hosted deals aggregator that fetches freebies and limited-time offers. _Use when:_ building a deals feed for a deal-focused affiliate site. <https://github.com/luobinger/PerkRadar> `id:luobinger-perkradar`
-- **Postwise** (platform) AI tool for writing and scheduling posts for X and LinkedIn. _Use when:_ you grow a personal brand on X with AI drafts. <https://postwise.ai/> `id:postwise`
-- **Pozy** (platform) Marketing connector for AI agents: a hosted MCP server and API to post, reply, run ads and read analytics across 28+ platforms from Claude or ChatGPT. Paid plans from $29 a month after a 7-day trial. _Use when:_ you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. <https://pozy.ai/> `id:pozy`
-- **Predis AI** (platform) AI tool that generates social posts, carousels and short videos. _Use when:_ you need social content at volume. <https://predis.ai/> `id:predis-ai`
-- **PriceGhost** (app) Self-hosted price tracking app that monitors product prices from many stores. _Use when:_ you need price history for comparison or deal content. <https://github.com/clucraft/PriceGhost> `id:clucraft-priceghost`
-- **Raspberry AI: Graphics & Placement Prints** (website) Raspberry AI product page for drafting placement prints and graphics and seeing them on the garment, such as an embroidered monogram placement shown full and in close-up. _Use when:_ you want to see how a graphic or logo placement looks on a garment before production. <https://www.raspberry.ai/products/ai-graphics-and-placement-prints> `id:raspberry-ai-graphics-placement`
-- **RedInk** (app) Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images." _Use when:_ Generate social media copy and visuals for Xiaohongshu campaigns; screenshot match to Red Ink is plausible but unconfirmed. <https://github.com/HisMax/RedInk> `id:github-hismax-redink`
-- **Refabric** (platform) Agentic AI platform for fashion professionals: AI design canvas with trends and brand archives, AI tech packs from a product image, and e-commerce and campaign photoshoots at scale. _Use when:_ a brand or manufacturer needs design, tech packs and product imagery in one tool. <https://www.refabric.com/> `id:refabric`
-- **Refferq** (platform, MIT) Open-source referral and affiliate marketing platform for SaaS businesses. _Use when:_ you sell a SaaS and want self-hosted affiliate and referral tracking. <https://github.com/Refferq/Refferq> `id:refferq-refferq`
-- **RefRef** (platform, AGPL-3.0) Open-source referral and affiliate marketing platform for launching referral or affiliate programs. _Use when:_ you want to run your own affiliate or referral program with your own tracking. <https://github.com/amicalhq/refref> `id:amicalhq-refref`
-- **Simple Kuma** (app, AGPL-3.0) Self-hosted affiliate tracker with campaign stats and ad-platform integrations. _Use when:_ you want to track clicks, conversions and campaign stats on your own server. <https://github.com/kumatrk/initialrelease> `id:kumatrk-initialrelease`
-- **telegram-bot-amazon** (utility) Telegram bot that replaces Amazon affiliate tags in shared links. _Use when:_ a community shares Amazon links and you want your tag applied where policy allows. <https://github.com/LucaTNT/telegram-bot-amazon> `id:lucatnt-telegram-bot-amazon`
-- **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`
-- **Tweet Hunter** (platform) Tool for finding viral tweets, writing posts and scheduling on X. _Use when:_ you plan X content from proven examples. <https://tweethunter.io/> `id:tweet-hunter`
-- **Typefully** (platform) Writing and scheduling tool for X threads and other social networks. _Use when:_ drafting and scheduling threads. <https://typefully.com/> `id:typefully`
-- **WoopSocial MCP for agents** (api) MCP for AI agents that posts and schedules to TikTok, Instagram, YouTube, Facebook, LinkedIn, X, Threads and Bluesky via each platform's own API; free plan covers 2 accounts. _Use when:_ an agent should schedule finished clips across several platforms after your approval. <https://woopsocial.com/agents> `id:woopsocial-agents`
-- **YellowTDS** (app) Free traffic distribution system (TDS) for affiliate marketing that routes visitors to different offers. _Use when:_ you need to split traffic between offers or landing pages. <https://github.com/dvygolov/YellowTDS> `id:dvygolov-yellowtds`
-- **YOURLS** (platform, MIT) Self-hosted, customizable URL shortener with plugins and stats. _Use when:_ you want a simple self-hosted link shortener for affiliate links. <https://github.com/YOURLS/YOURLS> `id:yourls-yourls`
+### Frameworks, libraries and SDKs (2) - full detail: [marketing-and-launch/frameworks-libraries-and-sdks.md](marketing-and-launch/frameworks-libraries-and-sdks.md)
 
-### Learning, examples and other (7)
+- **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
+- **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-- **Where to Submit Your Startup** (repository) Startup directories, submission opportunities and launch-planning references. _Use when:_ planning a launch and you need a list of startup directories and submission sites. <https://github.com/mmmmingos/where-to-submit-your-startup> `id:where-to-submit-your-startup`
-- **Ad Library API Script Repository** (example) Meta Research's example scripts and a simple command-line interface for the Ad Library API. _Use when:_ you want working code for fetching and saving Ad Library data. <https://github.com/facebookresearch/Ad-Library-API-Script-Repository> `id:facebookresearch-ad-library-api-script-repository`
-- **ai growth stack** (repository, unknown) A curated collection of my top AI-powered APIs for website optimization, SEO, conversions, and social media growth. This stack covers everything from data extraction and copywriting to landing page optimization and automated social content generation. Built for developers, marketers, and founders who want real growth tools — not fluff. _Use when:_ you want a curated set of AI-powered APIs for site optimisation, SEO, conversion and social growth. <https://github.com/cporter202/ai-growth-stack> `id:cporter202-ai-growth-stack`
-- **copywriterproai backend** (repository, Apache-2.0) World’s first Open Source AI content writing platform that empowers users to create SEO-friendly blog posts, ad copy for social media, website landing pages, and more. _Use when:_ you want an open-source AI platform for SEO blog posts, social ad copy and landing-page text. <https://github.com/CopywriterPro-ai/copywriterproai-backend> `id:copywriterpro-ai-copywriterproai-backend`
-- **marketing os** (repository, MIT) An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor. _Use when:_ you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. <https://github.com/Yuzzyuk/marketing-os> `id:yuzzyuk-marketing-os`
-- **Places To Post Your Startup** (repository) Community-curated list of places to promote a startup and reach early adopters. _Use when:_ looking for communities and channels where early adopters will see your startup. <https://github.com/mmccaff/PlacesToPostYourStartup> `id:places-to-post-your-startup`
-- **Threads affiliate automation** (example, MIT) Open-source Threads affiliate marketing and automation toolkit with a local dashboard. Check Threads and affiliate program rules before automating posts. _Use when:_ studying how to automate affiliate posting; follow platform and FTC rules. <https://github.com/nerin81-netizen/threads-affiliate-automation> `id:nerin81-netizen-threads-affiliate-automation`
+### Apps, platforms, APIs and websites (69) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+
+- **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
+- **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
+- **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
+- **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
+- **CJ Affiliate** (platform): you want established brands and API access once your site has some content. `id:cj-affiliate`
+- **Discount Bandit** (app): you run a deals site or want price-drop alerts to feed affiliate content. `id:cybrarist-discount-bandit`
+- **Dub** (platform): you want modern link tracking and partner programs in one open-source tool. `id:dubinc-dub`
+- **impact.com** (platform): you want brands such as software and retail names and API access to your own stats. `id:impact-com`
+- **Open Affiliate registry** (website): an agent needs live affiliate program data to compare offers. `id:open-affiliate-registry`
+- **PartnerStack** (platform): your audience buys software and you want recurring income. `id:partnerstack`
+- **PriceGhost** (app): you need price history for comparison or deal content. `id:clucraft-priceghost`
+- **Raspberry AI** (platform): you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. `id:raspberry-ai`
+- **Shlink** (platform): you want branded affiliate short links with your own click stats. `id:shlinkio-shlink`
+- **wiseurl** (platform): you want a privacy-first self-hosted link manager with source analytics for affiliate short links. `id:netwisemedia-wiseurl`
+- **AdCreative.ai** (platform): you need many ad variants to test. `id:adcreative-ai`
+- **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
+- **Amazon Associates operating agreement** (website): you promote Amazon products, to avoid violations that can close an account. `id:amazon-associates-operating-agreement`
+- **Buffer** (platform): you schedule posts across social accounts. `id:buffer`
+- **ClickBank** (platform): promoting digital products; avoid hype claims and vet refund rates. `id:clickbank`
+- **clothink** (platform): you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. `id:clothink`
+- **Copy.ai** (platform): you want hosted AI copywriting and sales content workflows. `id:copy-ai`
+- **Digistore24** (platform): promoting digital products to European audiences. `id:digistore24`
+- **eBay Partner Network** (platform): your content covers collectibles, used goods or electronics. `id:ebay-partner-network`
+- **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`
+- **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
+- **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
+- **HubSpot AI** (platform): your CRM and marketing already run on HubSpot. `id:hubspot-ai`
+- **Jasper** (platform): a marketing team needs on-brand content at volume. `id:jasper`
+- **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
+- **Kutt** (platform): you need custom-domain short links with an API. `id:thedevs-network-kutt`
+- **link-cloaker** (utility): you need clean redirect paths for tracking links (follow network rules on link cloaking). `id:brandonhimpfen-link-cloaker`
+- **Meta Ad Library** (website): you want to study what ads a competitor or niche is running before writing copy. `id:meta-ad-library`
+- **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
+- **Metricool** (platform): you need cross-network analytics and scheduling. `id:metricool`
+- **MoneyPrinter V2** (app): you want to study or run scheduled short-video and social automation; check platform rules and AGPL terms. `id:fujiwarachoki-moneyprinterv2`
+- **numok** (platform): you sell a SaaS on Stripe and want to run a self-hosted affiliate program. `id:dfg-ar-numok`
+- **Ocoya** (platform): you plan and schedule social posts with AI help. `id:ocoya`
+- **openpromoter** (platform): you want an open-source alternative to paid affiliate software for a SaaS. `id:openpromoter-openpromoter`
+- **openshortlink** (platform): you want a serverless open-source URL shortener for branded links. `id:idhamsy-openshortlink`
+- **Orbitra.link** (platform): you run paid or CPA traffic and want a self-hosted tracker with click and conversion stats. `id:fenjo26-orbitra-link`
+- **Partnerize** (platform): a brand you target runs its program on Partnerize. `id:partnerize`
+- **PerkRadar** (app): building a deals feed for a deal-focused affiliate site. `id:luobinger-perkradar`
+- **Postwise** (platform): you grow a personal brand on X with AI drafts. `id:postwise`
+- **Pozy** (platform): you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. `id:pozy`
+- **Predis AI** (platform): you need social content at volume. `id:predis-ai`
+- **raider** (platform): you run your own affiliate program and want affiliates to generate tracking codes and see their stats. `id:valeriansaliou-raider`
+- **Rakuten Advertising** (platform): your content suits big consumer brands and you have some traffic. `id:rakuten-advertising`
+- **Raspberry AI: Graphics & Placement Prints** (website): you want to see how a graphic or logo placement looks on a garment before production. `id:raspberry-ai-graphics-placement`
+- **RedInk** (app): Generate social media copy and visuals for Xiaohongshu campaigns; screenshot match to Red Ink is plausible but unconfirmed. `id:github-hismax-redink`
+- **Refabric** (platform): a brand or manufacturer needs design, tech packs and product imagery in one tool. `id:refabric`
+- **refearnapp** (platform): you need self-hostable affiliate and referral tracking at scale. `id:zak123dsfdf-refearnapp`
+- **Refersion** (platform): you run your own store's affiliate program and want hosted tools. `id:refersion`
+- **Refferq** (platform): you sell a SaaS and want self-hosted affiliate and referral tracking. `id:refferq-refferq`
+- **RefRef** (platform): you want to run your own affiliate or referral program with your own tracking. `id:amicalhq-refref`
+- **Rewardful** (platform): you sell a SaaS on Stripe and want hosted affiliate tracking. `id:rewardful`
+- **SaaS Goldmine: where to find affiliates** (website): hunting for SaaS affiliate programs and how they are typically structured. `id:saas-goldmine-where-to-find-affiliates`
+- **Shopify: affiliate networks guide** (website): choosing which networks to apply to first. `id:shopify-affiliate-networks-guide`
+- **Simple Kuma** (app): you want to track clicks, conversions and campaign stats on your own server. `id:kumatrk-initialrelease`
+- **Skimlinks** (platform): you want automatic monetization without applying merchant by merchant. `id:skimlinks`
+- **supaffi** (platform): you want the simplest self-hosted affiliate tool for a small SaaS. `id:ugolbck-supaffi`
+- **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
+- **telegram-bot-amazon** (utility): a community shares Amazon links and you want your tag applied where policy allows. `id:lucatnt-telegram-bot-amazon`
+- **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
+- **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
+- **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
+- **Typefully** (platform): drafting and scheduling threads. `id:typefully`
+- **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
+- **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
+- **YOURLS** (platform): you want a simple self-hosted link shortener for affiliate links. `id:yourls-yourls`
+
+### Learning, examples and other (11) - full detail: [marketing-and-launch/learning-examples-and-other.md](marketing-and-launch/learning-examples-and-other.md)
+
+- **open-affiliate** (repository): you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. `id:affitor-open-affiliate`
+- **Where to Submit Your Startup** (repository): planning a launch and you need a list of startup directories and submission sites. `id:where-to-submit-your-startup`
+- **Ad Library API Script Repository** (example): you want working code for fetching and saving Ad Library data. `id:facebookresearch-ad-library-api-script-repository`
+- **ai growth stack** (repository): you want a curated set of AI-powered APIs for site optimisation, SEO, conversion and social growth. `id:cporter202-ai-growth-stack`
+- **copywriterproai backend** (repository): you want an open-source AI platform for SEO blog posts, social ad copy and landing-page text. `id:copywriterpro-ai-copywriterproai-backend`
+- **marketing os** (repository): you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. `id:yuzzyuk-marketing-os`
+- **Places To Post Your Startup** (repository): looking for communities and channels where early adopters will see your startup. `id:places-to-post-your-startup`
+- **Rakuten affiliate blog pipeline** (example): you want a worked pipeline: product API to Claude drafts to an automatic quality gate to a static Astro site updated daily. `id:aech22-rakuten-affiliate-blog`
+- **referral** (repository): studying a production referral program implementation. `id:teamraccoons-referral`
+- **tara-bot** (example): studying a Telegram agent that compares prices and adds affiliate links; disclose them. `id:thaolst-tara-bot`
+- **Threads affiliate automation** (example): studying how to automate affiliate posting; follow platform and FTC rules. `id:nerin81-netizen-threads-affiliate-automation`
 

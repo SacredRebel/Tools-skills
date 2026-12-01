@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 109 | Featured: 17
+- Entries: 110 | Featured: 17
 - Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (109 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (35) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
@@ -152,9 +152,10 @@ Large list (109 entries): every entry is listed below in brief. Open the group f
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
 - **text to motion** (research): you want research code that generates diverse, natural 3D human motion from text (CVPR 2022). `id:ericguo5513-text-to-motion`
 
-### Learning, examples and other (12) - full detail: [video-and-motion/learning-examples-and-other.md](video-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (13) - full detail: [video-and-motion/learning-examples-and-other.md](video-and-motion/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **amazon-affiliate** (example): studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. `id:profullstack-amazon-affiliate`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
 - **DepthFlow** (repository): you want to turn a still image into a 3D parallax video. `id:brokensource-depthflow`
 - **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`

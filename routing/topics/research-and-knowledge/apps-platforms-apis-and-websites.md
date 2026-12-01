@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 26 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 27 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Fireflies** (platform) AI meeting notetaker that records, transcribes and pushes notes to other tools. _Use when:_ meeting notes should flow into CRM and task tools. <https://fireflies.ai/> `id:fireflies`
 - **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
 - **Gemini Notebook (formerly NotebookLM)** (platform) Google's source-grounded AI research and study notebook, formerly called NotebookLM, for working with uploaded documents and other supported source materials. _Use when:_ Summarize, explore and study a curated set of documents or research sources using Google's notebook assistant. <https://notebook.google/> `id:gemini-notebook`
+- **Google Trends** (website) Free tool for comparing search interest over time and by region. _Use when:_ sanity-checking niche demand and seasonality. <https://trends.google.com/trends/> `id:google-trends`
 - **Granola** (platform) AI notepad that enhances your meeting notes using the transcript. _Use when:_ you want notes without a visible meeting bot. <https://www.granola.ai/> `id:granola`
 - **Grok** (platform) xAI's AI assistant. _Use when:_ you want xAI's model for chat and live X context. <https://grok.com/> `id:grok`
 - **meilisearch** (platform) A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. _Use when:_ you need fast typo-tolerant and hybrid search for a site or app. <https://github.com/meilisearch/meilisearch> `id:meilisearch-meilisearch`

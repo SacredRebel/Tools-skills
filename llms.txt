@@ -18,6 +18,7 @@ Workflow: /workflows/garment-design-and-print-placement.md (CLO3D MCP, pattern m
 Workflow: /workflows/ai-fashion-platform-guides.md (Caimera, Raspberry AI, Genpire and other AI fashion platforms, how to use each)
 Workflow: /workflows/ai-calling-agents.md (AI phone and cold-calling agents, platforms, frameworks, compliance)
 Workflow: /workflows/affiliate-marketing.md (affiliate marketing start guide, rules, networks, tools, MCP servers)
+Workflow: /workflows/affiliate-zero-to-revenue-30-days.md (affiliate 30-day plan, programs, tracking, content, scaling)
 Workflow: /workflows/youtube-clipping-and-video-automation.md (bulk video clipping, captions, reframing, YouTube upload tools)
 Workflow: /workflows/motion-design-toolkit.md (motion design skills, animation libraries, render-from-code tools)
 Workflow: /workflows/website-to-api-reverse-engineering.md (website traffic to API clients and MCP servers)

@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 97 across 7 categories
+- Entries: 98 across 7 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../wo
 
 ## Everything tagged for this topic
 
-Large list (97 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (33) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
@@ -144,7 +144,8 @@ Large list (97 entries): every entry is listed below in brief. Open the group fi
 
 - **PersonaLive** (research): Study expressive portrait animation for live streaming, with consent from people whose images are processed. `id:github-gvclab-personalive`
 
-### Learning, examples and other (1) - full detail: [video-editing-and-clipping/learning-examples-and-other.md](video-editing-and-clipping/learning-examples-and-other.md)
+### Learning, examples and other (2) - full detail: [video-editing-and-clipping/learning-examples-and-other.md](video-editing-and-clipping/learning-examples-and-other.md)
 
+- **amazon-affiliate** (example): studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. `id:profullstack-amazon-affiliate`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
 

@@ -1,10 +1,11 @@
 # Video & Motion: Learning, examples and other
 
-Full detail for 12 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 13 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **amazon-affiliate** (example) Example pipeline that creates Amazon affiliate videos with AI voiceover and publishes them to YouTube. Disclose affiliate links and follow Amazon's rules. _Use when:_ studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. <https://github.com/profullstack/amazon-affiliate> `id:profullstack-amazon-affiliate`
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`
 - **DepthFlow** (repository, AGPL-3.0) 🌊 Images to 3D parallax videos _Use when:_ you want to turn a still image into a 3D parallax video. <https://github.com/BrokenSource/DepthFlow> `id:brokensource-depthflow`
 - **motion** (repository, MIT) A modern animation library for React and JavaScript _Use when:_ you want a modern animation library for React or plain JavaScript (formerly Framer Motion). <https://github.com/motiondivision/motion> `id:motiondivision-motion`

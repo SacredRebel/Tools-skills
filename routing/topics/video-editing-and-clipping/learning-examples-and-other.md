@@ -1,8 +1,9 @@
 # Video editing, clipping and YouTube automation: Learning, examples and other
 
-Full detail for 1 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 2 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **amazon-affiliate** (example) Example pipeline that creates Amazon affiliate videos with AI voiceover and publishes them to YouTube. Disclose affiliate links and follow Amazon's rules. _Use when:_ studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. <https://github.com/profullstack/amazon-affiliate> `id:profullstack-amazon-affiliate`
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`
 

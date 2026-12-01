@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: MCP servers and agent tools
 
-Full detail for 5 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 7 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,5 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **apify-mcp-server** (agent-tool, MIT) The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. _Use when:_ an agent should call thousands of ready scrapers through MCP. <https://github.com/apify/apify-mcp-server> `id:apify-apify-mcp-server`
 - **DataForSEO MCP server** (agent-tool, MIT) Comprehensive stdio MCP server for the DataForSEO API: SERP, keyword and backlink data, paid by usage. _Use when:_ you want pay-as-you-go keyword and SERP research for affiliate niches. <https://github.com/Skobyn/dataforseo-mcp-server> `id:skobyn-dataforseo-mcp-server`
 - **Google Search Console MCP** (agent-tool, MIT) MCP server that lets Claude query Google Search Console data for rankings, queries and pages. _Use when:_ Claude should find which affiliate pages gain or lose search traffic. <https://github.com/surendranb/google-search-console-mcp> `id:surendranb-google-search-console-mcp`
+- **mcp-dealfinder** (agent-tool, MIT) MCP server that turns your affiliate feeds (Awin, Amazon, CJ, Impact, 2Performant) into AI shopping answers with your tracked links and a clear disclosure. _Use when:_ an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. <https://github.com/petrovicistefan/mcp-dealfinder> `id:petrovicistefan-mcp-dealfinder`
+- **ads-mcp** (agent-tool, MIT) MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works with ChatGPT, Claude, Gemini CLI, Cursor, Codex, and Windsurf. _Use when:_ an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. <https://github.com/amekala/ads-mcp> `id:amekala-ads-mcp`
 - **Semrush MCP** (agent-tool, MIT) MCP server exposing Semrush SEO APIs such as keyword and domain data to MCP clients; needs a Semrush API key. _Use when:_ Claude should research keywords and competitor affiliate sites. <https://github.com/mrkooblu/semrush-mcp> `id:mrkooblu-semrush-mcp`
 

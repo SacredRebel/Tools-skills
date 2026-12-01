@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 21 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 22 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenMausBot** (app) Open-source chat app that gives you a team of AI bots, each a Claude or Codex agent running locally with its own personality, model, cloud computer and connected apps. _Use when:_ you want several persistent agents you can talk to like contacts and approve actions for. <https://github.com/milind-soni/OpenMausBot> `id:milind-soni-openmausbot`
 - **OpenMotion** (app, Apache-2.0) Open-source agentic video studio and Claude Motion alternative: recreate a reference video with your brand kit using Motion.md guides, edit in Studio, and export MP4. Works with 22 agents including Claude Code. _Use when:_ you want to copy the editing style of a reel you like with your own assets. <https://github.com/nexu-io/openmotion> `id:nexu-io-openmotion`
 - **qwen-code** (app, Apache-2.0) An open-source AI coding agent that lives in your terminal. _Use when:_ you want a terminal coding agent tuned for Qwen and other open models. <https://github.com/QwenLM/qwen-code> `id:qwenlm-qwen-code`
+- **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
 - **T3 Code** (app) Interface that runs coding agents on your machine (Claude Code, Codex, Cursor, OpenCode and any ACP agent) with desktop, web and phone clients and threads that can hand tasks between agents. _Use when:_ you want one fast front end for several coding agents instead of separate terminals. <https://github.com/pingdotgg/t3code> `id:pingdotgg-t3code`
 - **vibe kanban** (app, Apache-2.0) Get 10X more out of Claude Code, Codex or any coding agent _Use when:_ Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. <https://github.com/BloopAI/vibe-kanban> `id:github-bloopai-vibe-kanban`

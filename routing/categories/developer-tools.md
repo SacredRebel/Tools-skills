@@ -2,8 +2,8 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 138 | Featured: 11
-- Related topics (cross-category, read these too when they match): [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md)
+- Entries: 146 | Featured: 14
+- Related topics (cross-category, read these too when they match): [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -19,7 +19,10 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 ## Shortlist: featured picks (read first)
 
 - **ai** (sdk) The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents _Use when:_ building AI features in TypeScript apps with one provider-agnostic SDK. <https://github.com/vercel/ai> `id:vercel-ai`
+- **astro-erudite** (example, MIT) An opinionated, unstyled static blogging template built with Astro and native CSS. _Use when:_ you want an unstyled Astro blog template to restyle for your niche. <https://github.com/jktrn/astro-erudite> `id:jktrn-astro-erudite`
 - **Chrome DevTools MCP** (agent-tool, Apache-2.0) Official Chrome DevTools MCP server that lets coding agents inspect network requests, console, performance and the DOM in a live Chrome. _Use when:_ an agent should read real network calls and debug pages in Chrome. <https://github.com/ChromeDevTools/chrome-devtools-mcp> `id:chromedevtools-chrome-devtools-mcp`
+- **fuwari** (example, MIT) Static blog template built with Astro, fast and easy to restyle for a content site. _Use when:_ you want a fast static Astro blog template for an affiliate content site. <https://github.com/saicaca/fuwari> `id:saicaca-fuwari`
+- **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
 - **mitmproxy2swagger** (utility) Converts mitmproxy captures or HAR files into an OpenAPI 3.0 spec to reverse-engineer REST APIs. _Use when:_ you have captured traffic and want an OpenAPI spec without an LLM. <https://github.com/alufers/mitmproxy2swagger> `id:alufers-mitmproxy2swagger`
 - **next.js** (framework, MIT) The React framework from Vercel for full-stack web apps with routing, server rendering and API routes. _Use when:_ building a React app with server rendering and routing. <https://github.com/vercel/next.js> `id:vercel-next-js`
@@ -32,7 +35,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (146 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -59,19 +62,22 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **Netlify MCP server** (agent-tool): Claude should deploy a finished static site straight to Netlify. `id:netlify-mcp-server`
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
 
-### Frameworks, libraries and SDKs (60) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (64) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **next.js** (framework): building a React app with server rendering and routing. `id:vercel-next-js`
 - **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
 - **amazon-paapi** (sdk): you need Amazon product data for review or comparison pages. `id:jorgerosal-amazon-paapi`
+- **amw** (library): you want drop-in Amazon product widgets for a website. `id:ltoinel-amw`
 - **Android-Image-Cropper** (library): an Android app needs cropping, as an alternative to Compose-Cropper. `id:arthurhub-android-image-cropper`
 - **Android-Image-Cropper** (library): you want the actively maintained Android cropper. `id:canhub-android-image-cropper`
+- **apaapi** (library): a PHP site must call Amazon's affiliate product API. `id:jakiboy-apaapi`
 - **astro** (framework): building fast content-focused sites. `id:withastro-astro`
 - **AsyncAPI Generator** (library): you need documentation or code generated from AsyncAPI specifications for event-driven APIs. `id:asyncapi-generator`
 - **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
 - **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
+- **bloggrify** (framework): you want to run a blog from Markdown files with themes, SEO and a newsletter. `id:bloggrify-bloggrify`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
 - **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
 - **Craft Extensions** (library): you want to build themes or plug-ins for the Craft apps. `id:storytold-craft-extensions`
@@ -106,6 +112,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **potrace** (library): you want the reference Potrace tracer as a dependency. `id:skyrpex-potrace`
 - **Prisma** (library): you want a popular typed ORM with a schema file and migrations. `id:prisma-prisma`
 - **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
+- **python-amazon-paapi** (library): a Python script needs Amazon product data and affiliate links. `id:sergioteula-python-amazon-paapi`
 - **python-amazonify** (library): a script must turn product URLs into your tagged Amazon links. `id:rdegges-python-amazonify`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
@@ -122,8 +129,9 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **Vapi TypeScript server SDK** (sdk): you script Vapi call campaigns from code. `id:vapiai-server-sdk-typescript`
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 
-### Apps, platforms, APIs and websites (47) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (48) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
+- **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
 - **mitmproxy2swagger** (utility): you have captured traffic and want an OpenAPI spec without an LLM. `id:alufers-mitmproxy2swagger`
 - **Ollama** (app): an agent or app needs a local model endpoint with no cloud dependency. `id:ollama-ollama`
@@ -172,8 +180,10 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **uv** (utility): you want fast Python environments and installs. `id:astral-sh-uv`
 - **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
 
-### Learning, examples and other (12) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
+### Learning, examples and other (15) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
 
+- **astro-erudite** (example): you want an unstyled Astro blog template to restyle for your niche. `id:jktrn-astro-erudite`
+- **fuwari** (example): you want a fast static Astro blog template for an affiliate content site. `id:saicaca-fuwari`
 - **Adobe CEP Samples** (example): you want working examples of scripted extension panels for Adobe Creative Cloud apps, such as Premiere Pro or After Effects. `id:adobe-cep-samples`
 - **AWS Observability Accelerator (Terraform fork)** (repository): you want opinionated Terraform modules for AWS monitoring; for current releases prefer the upstream repository. `id:storytold-terraform-aws-observability-accelerator`
 - **crafthub** (repository): Use only to follow ArtCraft repository history; it holds no tools. `id:storytold-crafthub`
@@ -183,6 +193,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **HEAD** (repository): you need a quick guide to which HTML head elements to include and why. `id:joshbuchea-head`
 - **html_test** (example): Use only as a scratch HTML example; it has no documentation. `id:storytold-html-test`
 - **HTML5 Drag and Drop Anything** (example): learning or teaching HTML5 drag-and-drop with working code and slides. `id:html5-drag-and-drop-anything`
+- **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
 - **winit (fork)** (repository): building native Rust apps that need windows and input on every OS; for current releases prefer the upstream repository. `id:storytold-winit`
 - **winprint.rs (fork)** (repository): a Rust app must print to Windows printers; for current releases prefer the upstream repository. `id:storytold-winprint-rs`

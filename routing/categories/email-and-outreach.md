@@ -2,8 +2,8 @@
 
 Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.
 
-- Entries: 23 | Featured: 4
-- Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md)
+- Entries: 27 | Featured: 4
+- Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -42,10 +42,14 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 
 - **EmailValidator** (library, MIT) PHP Email address validator _Use when:_ a PHP app needs to validate email addresses. <https://github.com/egulias/EmailValidator> `id:egulias-emailvalidator`
 
-### Apps, platforms, APIs and websites (3)
+### Apps, platforms, APIs and websites (7)
 
+- **BillionMail** (platform, AGPL-3.0) BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr _Use when:_ you want a self-hosted mail server and newsletter tool; follow consent and anti-spam rules. <https://github.com/Billionmail/BillionMail> `id:billionmail-billionmail`
 - **Instantly developer docs (API v2)** (api) Instantly's API v2 reference with TypeScript SDK, CLI, OAuth account connection and webhook events. _Use when:_ you are building an integration or automation on top of Instantly. <https://developer.instantly.ai/> `id:instantly-api-v2-docs`
+- **keila** (platform, AGPL-3.0) Open Source Newsletter Tool. _Use when:_ you want an open-source newsletter tool for your audience list. <https://github.com/pentacent/keila> `id:pentacent-keila`
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
+- **mailtrain** (platform, GPL-3.0) Self-hosted newsletter application for managing lists and campaigns. _Use when:_ you want a long-running self-hosted newsletter app. <https://github.com/Mailtrain-org/mailtrain> `id:mailtrain-org-mailtrain`
+- **notifuse** (platform) Open-source, self-hosted newsletter, email marketing and transactional email platform. Visual MJML editor, Liquid templating, 7 sending providers. _Use when:_ you want self-hosted email marketing plus transactional email. <https://github.com/Notifuse/notifuse> `id:notifuse-notifuse`
 - **Resend** (platform) Email API for developers covering transactional and marketing email, inbound mail, an MCP server, skills and SDKs. Free plan of 3,000 emails a month. _Use when:_ an app or agent needs to send or receive email through an API, with a free tier to start. <https://resend.com/> `id:resend`
 
 ### Learning, examples and other (12)

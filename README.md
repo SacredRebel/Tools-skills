@@ -30,6 +30,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [AI calling agents](workflows/ai-calling-agents.md): phone and cold-calling agents, platforms, frameworks, setup steps and the consent rules to follow first.
 
 - [Affiliate marketing](workflows/affiliate-marketing.md): how to start, rules (FTC and Google), program and tool choices, and agent workflow.
+- [Affiliate: zero to revenue in 30 days](workflows/affiliate-zero-to-revenue-30-days.md): lanes, day-by-day plan, tools, and the 1-to-2-to-3 path.
 - [Video clipping and YouTube automation](workflows/youtube-clipping-and-video-automation.md): clip long videos into shorts in bulk, caption, reframe and publish with agents.
 - [Motion design toolkit](workflows/motion-design-toolkit.md): motion skills, render-from-code tools, animation libraries, 3D effects and audio sync by job.
 - [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).

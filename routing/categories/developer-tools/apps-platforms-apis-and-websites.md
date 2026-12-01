@@ -1,9 +1,10 @@
 # Developer Tools: Apps, platforms, APIs and websites
 
-Full detail for 47 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 48 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
 - **mitmproxy2swagger** (utility) Converts mitmproxy captures or HAR files into an OpenAPI 3.0 spec to reverse-engineer REST APIs. _Use when:_ you have captured traffic and want an OpenAPI spec without an LLM. <https://github.com/alufers/mitmproxy2swagger> `id:alufers-mitmproxy2swagger`
 - **Ollama** (app) Runs and manages open models such as Llama, Qwen and Mistral locally with a simple CLI and local API. _Use when:_ an agent or app needs a local model endpoint with no cloud dependency. <https://github.com/ollama/ollama> `id:ollama-ollama`

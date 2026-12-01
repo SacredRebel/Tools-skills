@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 198 across 23 categories
+- Entries: 202 across 23 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (198 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (202 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (129) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (132) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -51,6 +51,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
 - **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
 - **marketingskills** (agent-skill): you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. `id:coreyhaines31-marketingskills`
+- **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
 - **skills** (agent-skill): Official examples and specifications for reusable agent skills. `id:github-anthropics-skills`
 - **superpowers** (agent-skill): Agentic software development methodologies and reusable coding skills. `id:github-obra-superpowers`
 - **Three.js Claude Skill Package** (agent-skill): Claude should write correct Three.js scenes and animation. `id:impertio-studio-threejs-claude-skill-package`
@@ -90,6 +91,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **claude-skills** (collection): you want specialist skills for full-stack development tasks. `id:jeffallan-claude-skills`
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **Craft Skills** (collection): an agent will work on or drive the Craft apps and needs the maintainers' shared skills. `id:storytold-craft-skills`
+- **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **day trader skill** (agent-skill): Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. `id:github-jakeschincariol-day-trader-skill`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
 - **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
@@ -98,6 +100,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **everything claude code** (agent-skill): Review a community Claude Code toolkit of agent instructions, skills, rules, hooks and commands; exact video source is uncertain. `id:github-worldflowai-everything-claude-code`
 - **Everything Claude Code** (agent-skill): you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. `id:affaan-m-everything-claude-code`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
+- **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
 - **Graphify** (agent-skill): an agent keeps re-reading a large project and you want reusable structured context across sessions. `id:safishamsi-graphify`
@@ -201,7 +204,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **oh-my-openagent** (framework): you want a heavy multi-agent orchestration layer for OpenCode-style agents. `id:code-yeongyu-oh-my-openagent`
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
 
-### Apps, platforms, APIs and websites (21) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (22) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
 - **gemini-cli** (app): you want Google's open-source terminal agent as a Claude Code alternative. `id:google-gemini-gemini-cli`
@@ -221,6 +224,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **OpenMausBot** (app): you want several persistent agents you can talk to like contacts and approve actions for. `id:milind-soni-openmausbot`
 - **OpenMotion** (app): you want to copy the editing style of a reel you like with your own assets. `id:nexu-io-openmotion`
 - **qwen-code** (app): you want a terminal coding agent tuned for Qwen and other open models. `id:qwenlm-qwen-code`
+- **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **vibe kanban** (app): Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. `id:github-bloopai-vibe-kanban`

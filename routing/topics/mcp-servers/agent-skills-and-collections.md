@@ -1,6 +1,6 @@
 # MCP servers and tooling: Agent skills and collections
 
-Full detail for 14 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 15 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **blender-skills (arjun988)** (agent-skill, MIT) 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, with MCP-powered control. _Use when:_ an agent should drive Blender for 3D and motion work. <https://github.com/arjun988/blender-skills> `id:arjun988-blender-skills`
 - **ffmpeg-skill** (agent-skill) Skill and MCP server giving agents 42 local FFmpeg video tools (cut, captions, reframe and more) with a review page; no cloud and no API keys. _Use when:_ an agent should edit footage locally with FFmpeg and check its own output. <https://github.com/kajisho5/ffmpeg-skill> `id:kajisho5-ffmpeg-skill`
 - **Open SEO MCP Skills** (agent-skill) SEO and GEO skills with MCP integration for search and marketing data. _Use when:_ an agent needs SEO and GEO skills wired to search and marketing data through MCP. <https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills> `id:open-seo-mcp-skills`
+- **seo-skills** (agent-skill, MIT) Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. _Use when:_ Claude should run SEO research through the SE Ranking MCP. <https://github.com/seranking/seo-skills> `id:seranking-seo-skills`
 - **servers** (collection) Official reference MCP servers (filesystem, git, fetch, memory and more) plus links to the wider server ecosystem. _Use when:_ you want the official reference MCP servers to study or run. <https://github.com/modelcontextprotocol/servers> `id:modelcontextprotocol-servers`
 - **ArtCraft Skills** (agent-skill, MIT) Third-party agent skills for the ArtCraft Rust creative suite, one per app, written against specific releases and driving each app through its CLI, MCP server or local JSON channel. _Use when:_ an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. <https://github.com/midasmatterhorn/artcraft-skills> `id:midasmatterhorn-artcraft-skills`
 - **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`

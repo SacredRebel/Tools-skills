@@ -2,8 +2,8 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 230 | Featured: 40
-- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md)
+- Entries: 231 | Featured: 41
+- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -46,6 +46,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 - **impact.com MCP quick start** (api) Official impact.com MCP server (mcp.impact.com/mcp) with OAuth: query campaigns, reports, partners, invoices and payouts and, for partner accounts, create tracking links. An account admin must enable MCP access first; it is in beta. _Use when:_ you promote brands on impact.com and want Claude to pull earnings and build tracking links. <https://integrations.impact.com/ai-solutions/mcp-quick-start> `id:impact-mcp-quick-start`
 - **LangGraph** (framework) Library for building reliable, stateful agent workflows as graphs, with persistence, human-in-the-loop and streaming. _Use when:_ an agent workflow needs explicit control flow, state and recovery. <https://github.com/langchain-ai/langgraph> `id:langchain-ai-langgraph`
 - **llama_index** (framework, MIT) LlamaIndex is the document processing platform for AI _Use when:_ building RAG and agents over your documents. <https://github.com/run-llama/llama_index> `id:run-llama-llama-index`
+- **mcp-dealfinder** (agent-tool, MIT) MCP server that turns your affiliate feeds (Awin, Amazon, CJ, Impact, 2Performant) into AI shopping answers with your tracked links and a clear disclosure. _Use when:_ an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. <https://github.com/petrovicistefan/mcp-dealfinder> `id:petrovicistefan-mcp-dealfinder`
 - **motion-design-skill (LottieFiles)** (agent-skill, MIT) Universal motion design principles for AI agents: timing, easing, choreography and the Disney animation principles, so generated animation feels right. _Use when:_ an agent animates UI or video and needs good timing, easing and entry and exit sequences. <https://github.com/LottieFiles/motion-design-skill> `id:lottiefiles-motion-design-skill`
 - **openai-agents-python** (framework, MIT) A lightweight, powerful framework for multi-agent workflows _Use when:_ building multi-agent flows with OpenAI's official SDK. <https://github.com/openai/openai-agents-python> `id:openai-openai-agents-python`
 - **OpenHands** (platform, MIT) 🙌 OpenHands: AI-Driven Development _Use when:_ Explore an open-source AI software engineering agent to implement and maintain code with human review. <https://github.com/OpenHands/OpenHands> `id:github-openhands-openhands`
@@ -61,7 +62,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (230 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (231 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (92) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
@@ -158,7 +159,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
 
-### MCP servers and agent tools (73) - full detail: [ai-agents-and-skills/mcp-servers-and-agent-tools.md](ai-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (74) - full detail: [ai-agents-and-skills/mcp-servers-and-agent-tools.md](ai-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **browse2mcp** (agent-tool): you want a quick MCP server built from a recorded browsing session. `id:danielthedm-browse2mcp`
@@ -168,6 +169,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **clo3d-mcp-extended** (agent-tool): you need the widest control of CLO3D from an agent, including grading and fabric layout. `id:adriendelmas-clo3d-mcp-extended`
 - **Figma-Context-MCP** (agent-tool): a coding agent should read a Figma design to implement it accurately. `id:glips-figma-context-mcp`
 - **har-mcp** (agent-tool): Claude must analyze a large HAR capture to understand an API. `id:xuxu777xu-har-mcp`
+- **mcp-dealfinder** (agent-tool): an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. `id:petrovicistefan-mcp-dealfinder`
 - **Spectral** (agent-tool): you want MCP tools for an app that has no public API, for an account and service you are allowed to automate. `id:spectral-mcp-spectral`
 - **Adobe Premiere Pro MCP** (agent-tool): an agent should edit in Premiere Pro. `id:hetpatel-11-adobe-premiere-pro-mcp`
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`

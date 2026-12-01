@@ -1,6 +1,6 @@
 # AI Agents & Skills: MCP servers and agent tools
 
-Full detail for 73 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 74 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **clo3d-mcp-extended** (agent-tool, MIT) CLO3D MCP server with about 170 tools covering patterns, sewing, simulation, materials, avatars, grading, nesting, visuals and files; designed to pair with pattern-making-skill. _Use when:_ you need the widest control of CLO3D from an agent, including grading and fabric layout. <https://github.com/adriendelmas/clo3d-mcp-extended> `id:adriendelmas-clo3d-mcp-extended`
 - **Figma-Context-MCP** (agent-tool, MIT) MCP server to provide Figma layout information to AI coding agents like Cursor _Use when:_ a coding agent should read a Figma design to implement it accurately. <https://github.com/GLips/Figma-Context-MCP> `id:glips-figma-context-mcp`
 - **har-mcp** (agent-tool) MCP server that loads HAR files into SQLite and gives an agent 17 tools to query traffic, analyze auth flows, detect encrypted parameters, replay requests and export curl, Python or JavaScript. _Use when:_ Claude must analyze a large HAR capture to understand an API. <https://github.com/xuxu777xu/har-mcp> `id:xuxu777xu-har-mcp`
+- **mcp-dealfinder** (agent-tool, MIT) MCP server that turns your affiliate feeds (Awin, Amazon, CJ, Impact, 2Performant) into AI shopping answers with your tracked links and a clear disclosure. _Use when:_ an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. <https://github.com/petrovicistefan/mcp-dealfinder> `id:petrovicistefan-mcp-dealfinder`
 - **Spectral** (agent-tool, MIT) Captures traffic while you browse a web, Android or desktop app (Chrome extension or MITM proxy), uses an LLM to understand each call, and generates MCP tools plus OpenAPI and GraphQL specs. Generated tools call the API directly and self-repair on failure. _Use when:_ you want MCP tools for an app that has no public API, for an account and service you are allowed to automate. <https://github.com/spectral-mcp/spectral> `id:spectral-mcp-spectral`
 - **Adobe Premiere Pro MCP** (agent-tool, MIT) MCP server for controlling Adobe Premiere Pro from an agent. Needs a Premiere install. _Use when:_ an agent should edit in Premiere Pro. <https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP> `id:hetpatel-11-adobe-premiere-pro-mcp`
 - **After Effects MCP** (agent-tool, MIT) MCP server for Adobe After Effects: remote control of compositions, text, shapes and more. Needs a licensed After Effects install. _Use when:_ an agent should script After Effects projects. <https://github.com/Dakkshin/after-effects-mcp> `id:dakkshin-after-effects-mcp`

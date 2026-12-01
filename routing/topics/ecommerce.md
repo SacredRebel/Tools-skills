@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 34 across 5 categories
+- Entries: 35 across 5 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -45,7 +45,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 - **Stripe agent toolkit** (sdk, MIT) Official Stripe toolkit that lets agents create payments, products, prices and invoices through function calling and MCP. _Use when:_ agents must handle Stripe operations; start in test mode and restrict API key permissions. <https://github.com/stripe/agent-toolkit> `id:stripe-agent-toolkit`
 - **vue-storefront** (framework) Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to deliver exceptional customer experiences quickly and easily. _Use when:_ you need a composable storefront frontend over any commerce backend. <https://github.com/vuestorefront/vue-storefront> `id:vuestorefront-vue-storefront`
 
-### Apps, platforms, APIs and websites (11)
+### Apps, platforms, APIs and websites (12)
 
 - **medusa** (platform) The world's most flexible commerce platform for agents and developers _Use when:_ you want a headless Node.js commerce backend you can customize. <https://github.com/medusajs/medusa> `id:medusajs-medusa`
 - **saleor** (platform, BSD-3-Clause) Saleor Core: the high performance, composable, headless commerce API. _Use when:_ you want a GraphQL-first headless commerce platform. <https://github.com/saleor/saleor> `id:saleor-saleor`
@@ -54,6 +54,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 - **erpnext** (platform, GPL-3.0) Free and Open Source Enterprise Resource Planning (ERP) _Use when:_ you need a full open-source ERP with accounting. <https://github.com/frappe/erpnext> `id:frappe-erpnext`
 - **InvenTree** (platform, MIT) Open-source inventory management system for parts, stock levels, suppliers and builds, with a REST API. _Use when:_ you track stock and parts for a physical product business. <https://github.com/inventree/InvenTree> `id:inventree-inventree`
 - **PrestaShop** (platform) PrestaShop is the universal open-source software platform to build your e-commerce solution. _Use when:_ you want a mature self-hosted PHP store with a module ecosystem. <https://github.com/PrestaShop/PrestaShop> `id:prestashop-prestashop`
+- **Refersion** (platform) Commercial affiliate tracking software mainly for e-commerce brands. _Use when:_ you run your own store's affiliate program and want hosted tools. <https://www.refersion.com/> `id:refersion`
 - **solidus** (platform, BSD-3-Clause) Solidus, the open-source eCommerce framework for industry trailblazers. _Use when:_ you want a flexible Rails-based commerce framework. <https://github.com/solidusio/solidus> `id:solidusio-solidus`
 - **Sylius** (platform, MIT) Headless open-source eCommerce platform on top of PHP/Symfony/API Platform _Use when:_ you want an API-first PHP e-commerce platform. <https://github.com/Sylius/Sylius> `id:sylius-sylius`
 - **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`

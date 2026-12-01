@@ -2,7 +2,7 @@
 
 Research data, OSINT-style lookups, vector-graphics and garment research code.
 
-- Entries: 45 | Featured: 8
+- Entries: 48 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -18,6 +18,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 
 ## Shortlist: featured picks (read first)
 
+- **AmazonMonitor** (app, GPL-3.0) Amazon price checker, item monitor and stock monitor, all shoved into a Discord bot _Use when:_ you want Amazon price and stock alerts in a Discord community. <https://github.com/SpikeHD/AmazonMonitor> `id:spikehd-amazonmonitor`
 - **Consensus** (platform) AI search engine over scientific papers that summarizes evidence. _Use when:_ you need evidence from peer-reviewed research. <https://consensus.app/> `id:consensus`
 - **Crawl4AI** (framework, Apache-2.0) Open-source web crawler and scraper that outputs LLM-ready markdown and structured data, with a hosted cloud option. _Use when:_ pages can be read directly and you need clean text for an agent. <https://github.com/unclecode/crawl4ai> `id:unclecode-crawl4ai`
 - **Elicit** (platform) AI research assistant that finds papers and extracts data for literature reviews. _Use when:_ doing systematic literature reviews. <https://elicit.com/> `id:elicit`
@@ -25,15 +26,17 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **NotebookLM** (platform) Google's source-grounded notebook that answers from documents you upload and can create audio summaries. _Use when:_ you want answers grounded only in your own documents. <https://notebooklm.google/> `id:notebooklm`
 - **opensanctions** (dataset, MIT) An open database of international sanctions data, persons of interest and politically exposed persons _Use when:_ Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. <https://github.com/opensanctions/opensanctions> `id:github-opensanctions-opensanctions`
 - **Perplexity** (platform) AI answer engine that searches the web and cites sources. _Use when:_ you want quick cited research answers. <https://www.perplexity.ai/> `id:perplexity`
+- **pricebuddy** (app, GPL-3.0) A self hostable app that tracks prices and sends you notifications when prices match your preferences _Use when:_ you want a self-hosted price tracker to power deal posts and price-drop alerts. <https://github.com/jez500/pricebuddy> `id:jez500-pricebuddy`
 - **star-vector** (model, Apache-2.0) StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and textual inputs to produce high-quality SVG code with remarkable precision. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/joanrod/star-vector> `id:joanrod-star-vector`
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (3)
+### Agent skills and collections (4)
 
 - **Awesome 3D Garments** (collection) Curated list of research papers and datasets on 3D garment digitisation. _Use when:_ you want a map of the 3D garment research landscape. <https://github.com/Shanthika/Awesome-3D-Garments> `id:shanthika-awesome-3d-garments`
 - **awesome ai anatomy** (agent-skill, MIT) Source code teardowns of 15 AI coding agents. What is actually inside Claude Code, Dify, OpenHands, Cline, MemPalace, oh-my-codex, Goose, Codex CLI, and 7 more. Architecture diagrams, design patterns. Every claim fact-checked. _Use when:_ you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. <https://github.com/NeuZhou/awesome-ai-anatomy> `id:neuzhou-awesome-ai-anatomy`
 - **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
+- **rare-big-deal** (collection) App deals for Black Friday/Cyber Monday etc. Free to submit yours! _Use when:_ sourcing software and app deals for seasonal deal roundups. <https://github.com/danmindru/rare-big-deal> `id:danmindru-rare-big-deal`
 
 ### MCP servers and agent tools (1)
 
@@ -49,12 +52,14 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **Soup — LLM Fine-tuning** (framework, Apache-2.0) Fine-tune LLMs from YAML configurations with layer-streaming techniques intended to reduce GPU memory needs; upstream claims 8B-model training with a 4 GB GPU. _Use when:_ Experiment with low-memory LLM fine-tuning; independently verify hardware, performance and model compatibility. <https://github.com/MakazhanAlpamys/Soup> `id:makazhanalpamys-soup`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (8)
+### Apps, platforms, APIs and websites (10)
 
+- **AmazonMonitor** (app, GPL-3.0) Amazon price checker, item monitor and stock monitor, all shoved into a Discord bot _Use when:_ you want Amazon price and stock alerts in a Discord community. <https://github.com/SpikeHD/AmazonMonitor> `id:spikehd-amazonmonitor`
 - **Consensus** (platform) AI search engine over scientific papers that summarizes evidence. _Use when:_ you need evidence from peer-reviewed research. <https://consensus.app/> `id:consensus`
 - **Elicit** (platform) AI research assistant that finds papers and extracts data for literature reviews. _Use when:_ doing systematic literature reviews. <https://elicit.com/> `id:elicit`
 - **NotebookLM** (platform) Google's source-grounded notebook that answers from documents you upload and can create audio summaries. _Use when:_ you want answers grounded only in your own documents. <https://notebooklm.google/> `id:notebooklm`
 - **Perplexity** (platform) AI answer engine that searches the web and cites sources. _Use when:_ you want quick cited research answers. <https://www.perplexity.ai/> `id:perplexity`
+- **pricebuddy** (app, GPL-3.0) A self hostable app that tracks prices and sends you notifications when prices match your preferences _Use when:_ you want a self-hosted price tracker to power deal posts and price-drop alerts. <https://github.com/jez500/pricebuddy> `id:jez500-pricebuddy`
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **Gemini Notebook (formerly NotebookLM)** (platform) Google's source-grounded AI research and study notebook, formerly called NotebookLM, for working with uploaded documents and other supported source materials. _Use when:_ Summarize, explore and study a curated set of documents or research sources using Google's notebook assistant. <https://notebook.google/> `id:gemini-notebook`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`

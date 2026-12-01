@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 154 across 28 categories
+- Entries: 158 across 28 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,14 +27,15 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (154 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (158 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (14) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
+### Agent skills and collections (15) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
 - **awesome mcp servers** (collection): Discover and compare MCP servers for specific tools and workflows; review source trust. `id:github-punkpeye-awesome-mcp-servers`
 - **blender-skills (arjun988)** (agent-skill): an agent should drive Blender for 3D and motion work. `id:arjun988-blender-skills`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
 - **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
+- **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
 - **servers** (collection): you want the official reference MCP servers to study or run. `id:modelcontextprotocol-servers`
 - **ArtCraft Skills** (agent-skill): an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. `id:midasmatterhorn-artcraft-skills`
 - **awesome-mcp-servers** (collection): Use as a second MCP server list to cross-check availability. `id:wong2-awesome-mcp-servers`
@@ -46,7 +47,7 @@ Large list (154 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (87) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (89) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
@@ -68,6 +69,7 @@ Large list (154 entries): every entry is listed below in brief. Open the group f
 - **Google Workspace MCP (workspace-mcp)** (agent-tool): an agent needs to edit Sheets, Docs and Calendar as well as Gmail, not just read mail. `id:taylorwilsdon-google-workspace-mcp`
 - **har-mcp** (agent-tool): Claude must analyze a large HAR capture to understand an API. `id:xuxu777xu-har-mcp`
 - **Instantly MCP server** (agent-tool): Claude should load leads and run or pause email campaigns in Instantly. `id:instantly-mcp`
+- **mcp-dealfinder** (agent-tool): an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. `id:petrovicistefan-mcp-dealfinder`
 - **n8n-mcp** (agent-tool): Claude should build and debug n8n workflows directly. `id:czlonkowski-n8n-mcp`
 - **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
 - **printful-mcp** (agent-tool): Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. `id:purple-horizons-printful-mcp`
@@ -76,6 +78,7 @@ Large list (154 entries): every entry is listed below in brief. Open the group f
 - **Spectral** (agent-tool): you want MCP tools for an app that has no public API, for an account and service you are allowed to automate. `id:spectral-mcp-spectral`
 - **Video Studio Editor** (agent-tool): Claude should cut, caption and reformat videos by itself and check its own output. `id:maowiz-video-studio-editor`
 - **Adobe Premiere Pro MCP** (agent-tool): an agent should edit in Premiere Pro. `id:hetpatel-11-adobe-premiere-pro-mcp`
+- **ads-mcp** (agent-tool): an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. `id:amekala-ads-mcp`
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **alpaca-mcp-server** (agent-tool): an agent should read market data or place orders via Alpaca. Use paper trading first. `id:alpacahq-alpaca-mcp-server`
@@ -145,11 +148,12 @@ Large list (154 entries): every entry is listed below in brief. Open the group f
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (43) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (44) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
+- **impact.com** (platform): you want brands such as software and retail names and API access to your own stats. `id:impact-com`
 - **impact.com MCP quick start** (api): you promote brands on impact.com and want Claude to pull earnings and build tracking links. `id:impact-mcp-quick-start`
 - **next-ai-draw-io** (app): an agent should generate and edit editable draw.io diagrams from text. `id:dayuanjiang-next-ai-draw-io`
 - **registry** (platform): you want the official registry for discovering MCP servers. `id:modelcontextprotocol-registry`
