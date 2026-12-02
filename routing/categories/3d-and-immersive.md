@@ -2,8 +2,8 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 84 | Featured: 15
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md)
+- Entries: 92 | Featured: 18
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -22,10 +22,13 @@
 - **Blender Lab MCP Server (official)** (agent-tool, GPL-3.0) Blender Lab's official MCP server and add-on: a natural-language interface to Blender's Python API with bundled docs, scene summaries, screenshots and code execution. Needs Blender 5.1 or newer; GPL-3.0. _Use when:_ you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. <https://projects.blender.org/lab/blender_mcp> `id:blender-lab-blender-mcp`
 - **Blender MCP** (agent-tool, MIT) Third-party MCP integration for prompt-assisted 3D modelling, scene creation and manipulation in Blender. Not made by the Blender project; the PyPI package is now mcp-for-blender. _Use when:_ you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. <https://github.com/ahujasid/blender-mcp> `id:ahujasid-blender-mcp`
 - **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
+- **blender-agent-studio** (agent-tool, MIT) Free open-source Blender AI plugin: twelve specialist skills plus a local MCP server for asset inspection, multiview evidence renders, reference-image overlays and camera fitting, topology checks and a setup doctor. Tested on Blender 5.2 LTS; needs Bun; installers for Claude Code and Codex. _Use when:_ an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor check. <https://github.com/ifBars/blender-agent-studio> `id:ifbars-blender-agent-studio`
+- **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
 - **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
 - **Drapewright** (website) Free browser and iPad tool that opens sewing patterns (PDF, SVG, DXF), sews them on a 3D figure from your measurements and drapes them to check fit, with an open JSON project format. Built for home sewing, not catalogue rendering; source code was announced as coming. _Use when:_ you need a free way to see how a pattern drapes in 3D before cutting. <https://drapewright.com/> `id:drapewright`
 - **FashionCraft** (app, MIT) Open-source 3D garment design app in Rust: draw 2D patterns, sew them and drape with GPU cloth simulation. Opens and saves DXF-AAMA and DXF-ASTM, SVG and exports glTF, FBX, OBJ and more; Windows, macOS and Linux. _Use when:_ you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. <https://github.com/opopina/fashioncraft> `id:opopina-fashioncraft`
 - **glTF-Transform** (library, MIT) glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. _Use when:_ shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. <https://github.com/donmccurdy/glTF-Transform> `id:donmccurdy-gltf-transform`
+- **glTF-Validator** (utility, Apache-2.0) Official Khronos validator that checks glTF and GLB files for errors before use. _Use when:_ checking that a GLB is valid before uploading to a store. <https://github.com/KhronosGroup/glTF-Validator> `id:khronosgroup-gltf-validator`
 - **model-viewer** (library, Apache-2.0) Google's web component for displaying interactive 3D models on the web and in AR; Shopify's 3D product viewer is built on it. _Use when:_ a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. <https://github.com/google/model-viewer> `id:google-model-viewer`
 - **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
 - **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
@@ -36,26 +39,31 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (6) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (7) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
+- **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **awesome 3DReconstruction list** (collection): you want a reading list of papers and resources on 3D reconstruction from images. `id:openmvg-awesome-3dreconstruction-list`
 - **Awesome Text to 3D** (collection): you want a reading list of text-to-3D and diffusion-to-3D research. `id:yyeboah-awesome-text-to-3d`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-### MCP servers and agent tools (5) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (9) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
 - **Blender MCP** (agent-tool): you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. `id:ahujasid-blender-mcp`
+- **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
+- **ellmos-blender-use-mcp** (agent-tool): you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. `id:ellmos-ai-ellmos-blender-use-mcp`
+- **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 
-### Frameworks, libraries and SDKs (19) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (21) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
 - **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
@@ -72,15 +80,18 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **FineTrainers (conditioning fork)** (library): you want to fine-tune open video-generation models with LoRA. `id:storytold-finetrainers-conditioning`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
 - **k4a-sys (Linux patch)** (library): you need Azure Kinect Rust bindings that compile on Linux. `id:storytold-k4a-sys-temp`
+- **KTX-Software** (library): GLB textures must be compressed to KTX2 to hit a size budget. `id:khronosgroup-ktx-software`
 - **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **OpenUSD** (library): you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. `id:pixaranimationstudios-openusd`
 - **react-postprocessing** (library): a React three.js scene needs a cinematic look. `id:pmndrs-react-postprocessing`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 
-### Apps, platforms, APIs and websites (31) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (32) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
+- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
 - **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
@@ -92,7 +103,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **cloudcam** (app): you want a Rust pipeline from depth cameras to point-cloud streams. `id:storytold-cloudcam`
 - **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
-- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
+- **glTF-Sample-Viewer** (app): you want Khronos's reference PBR renderer to cross-check how a GLB should look. `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
 - **LiveScan3D** (app): you want multi-sensor live 3D capture of a person or room. `id:storytold-livescan3d`

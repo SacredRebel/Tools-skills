@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 75 across 12 categories
+- Entries: 80 across 13 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,12 +26,13 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (75 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (13) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
+### Agent skills and collections (14) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
+- **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **blender-skills (arjun988)** (agent-skill): an agent should drive Blender for 3D and motion work. `id:arjun988-blender-skills`
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
@@ -44,13 +45,17 @@ Large list (75 entries): every entry is listed below in brief. Open the group fi
 - **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-### MCP servers and agent tools (5) - full detail: [web-3d-and-creative-coding/mcp-servers-and-agent-tools.md](web-3d-and-creative-coding/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (9) - full detail: [web-3d-and-creative-coding/mcp-servers-and-agent-tools.md](web-3d-and-creative-coding/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
 - **Blender MCP** (agent-tool): you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. `id:ahujasid-blender-mcp`
+- **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
+- **ellmos-blender-use-mcp** (agent-tool): you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. `id:ellmos-ai-ellmos-blender-use-mcp`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
+- **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
 ### Frameworks, libraries and SDKs (19) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 

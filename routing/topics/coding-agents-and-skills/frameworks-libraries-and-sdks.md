@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Frameworks, libraries and SDKs
 
-Full detail for 12 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 13 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,5 +15,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **oh-my-openagent** (framework) OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. _Use when:_ you want a heavy multi-agent orchestration layer for OpenCode-style agents. <https://github.com/code-yeongyu/oh-my-openagent> `id:code-yeongyu-oh-my-openagent`
 - **pi-dynamic-workflows** (framework, MIT) Claude Code–style dynamic workflows for Pi: code-mode subagents with real model routing, journaled resume, git-worktree isolation, cost accounting, an interactive /workflows TUI, an /ultracode standing opt-in, and deep research. _Use when:_ you want Claude Code style dynamic workflows with real model routing on the Pi agent. <https://github.com/QuintinShaw/pi-dynamic-workflows> `id:quintinshaw-pi-dynamic-workflows`
 - **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
+- **SuperClaude_Framework** (framework, MIT) Configuration framework that adds commands, cognitive personas and methodologies to Claude Code. Claude Code specific; a TypeScript plugin rewrite was in development when checked. _Use when:_ you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. <https://github.com/SuperClaude-Org/SuperClaude_Framework> `id:superclaude-org-superclaude-framework`
 - **zenith** (framework, Apache-2.0) Zenith: a continuous-improvement harness for long-running agent tasks. Turns Claude Code, Codex, or Hermes into a multi-agent mission orchestrator via MCP/ACP. _Use when:_ you need a harness that turns agent tasks into continuous improvement loops. <https://github.com/Intelligent-Internet/zenith> `id:intelligent-internet-zenith`
 

@@ -1,10 +1,11 @@
 # MCP servers and tooling: Agent skills and collections
 
-Full detail for 16 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 17 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **awesome mcp servers** (collection, MIT) A collection of MCP servers. _Use when:_ Discover and compare MCP servers for specific tools and workflows; review source trust. <https://github.com/punkpeye/awesome-mcp-servers> `id:github-punkpeye-awesome-mcp-servers`
+- **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
 - **blender-skills (arjun988)** (agent-skill, MIT) 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, with MCP-powered control. _Use when:_ an agent should drive Blender for 3D and motion work. <https://github.com/arjun988/blender-skills> `id:arjun988-blender-skills`
 - **ffmpeg-skill** (agent-skill) Skill and MCP server giving agents 42 local FFmpeg video tools (cut, captions, reframe and more) with a review page; no cloud and no API keys. _Use when:_ an agent should edit footage locally with FFmpeg and check its own output. <https://github.com/kajisho5/ffmpeg-skill> `id:kajisho5-ffmpeg-skill`
 - **Open SEO MCP Skills** (agent-skill) SEO and GEO skills with MCP integration for search and marketing data. _Use when:_ an agent needs SEO and GEO skills wired to search and marketing data through MCP. <https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills> `id:open-seo-mcp-skills`

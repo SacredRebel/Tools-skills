@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 42 across 6 categories
+- Entries: 45 across 6 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,16 +26,19 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (5)
+### Agent skills and collections (6)
 
+- **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
 - **eCommerce-Skills** (collection, MIT) E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. _Use when:_ agents need e-commerce skills for product research, marketing and supply chain. <https://github.com/nexscope-ai/eCommerce-Skills> `id:nexscope-ai-ecommerce-skills`
 - **awesome-headless-commerce** (collection, CC0-1.0) A community curated list of headless commerce APIs, products, and services. A heads-up for modern store builders. _Use when:_ comparing headless commerce backends and services. <https://github.com/notrab/awesome-headless-commerce> `id:notrab-awesome-headless-commerce`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill) Repository describing 15 branded-dropshipping skills. Its connection to the video screenshot is unconfirmed; inspect contents and licensing before use. _Use when:_ Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. <https://github.com/piotrnien/branded-dropshipping> `id:piotrnien-branded-dropshipping`
 - **DSers Agent Skills** (agent-skill, MIT-0) Official DSers agent skills for checking product profit, suppliers, orders, listings and pre-launch checks; pairs with DSers MCP. _Use when:_ Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. <https://github.com/dsers/dsers-agent-skills> `id:dsers-dsers-agent-skills`
 - **PrintKK Agent Skill** (agent-skill, MIT) Agent skill for using the PrintKK print-on-demand API from Claude Code, Codex, Cursor and other coding agents. _Use when:_ Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. <https://github.com/pizzzzzza/printkk-agent-skill> `id:pizzzzzza-printkk-agent-skill`
 
-### MCP servers and agent tools (1)
+### MCP servers and agent tools (3)
 
+- **blender-mcp** (agent-tool, Apache-2.0) Headless Blender MCP server over stdio: inspect, convert between GLB, FBX, OBJ, USD and more, optimize, render previews and run bpy scripts, with no add-on. The run-Python tool can be disabled with an environment variable. _Use when:_ you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. <https://github.com/nirholas/blender-mcp> `id:nirholas-blender-mcp`
+- **ellmos-blender-use-mcp** (agent-tool, MIT) Local-first MCP server for headless Blender asset QA: verifies that an exported FBX reimports cleanly and renders four views to catch geometry problems. No add-on, no TCP port. _Use when:_ you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. <https://github.com/ellmos-ai/ellmos-blender-use-mcp> `id:ellmos-ai-ellmos-blender-use-mcp`
 - **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
 
 ### Frameworks, libraries and SDKs (5)

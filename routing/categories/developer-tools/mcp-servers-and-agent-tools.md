@@ -1,6 +1,6 @@
 # Developer Tools: MCP servers and agent tools
 
-Full detail for 10 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 11 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,4 +14,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mcp chrome** (agent-tool, MIT) Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search. _Use when:_ Let a trusted agent interact with the user's browser tabs using a Chrome extension and MCP; review browser permissions. <https://github.com/hangwin/mcp-chrome> `id:github-hangwin-mcp-chrome`
 - **Netlify MCP server** (agent-tool) Netlify's official MCP server that lets agents create, build, deploy and manage Netlify projects, env vars, forms and access controls. _Use when:_ Claude should deploy a finished static site straight to Netlify. <https://github.com/netlify/netlify-mcp> `id:netlify-mcp-server`
 - **REA** (agent-tool) Agent-based reverse engineering of application behavior and software. _Use when:_ you want an agent to reverse engineer how an application or piece of software behaves. <https://github.com/morluto/rea> `id:rea`
+- **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 

@@ -2,8 +2,8 @@
 
 Terminal and IDE coding agents, agent harnesses, orchestration and context tools. Start here to pick or upgrade the agent that writes code.
 
-- Entries: 103 | Featured: 14
-- Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
+- Entries: 115 | Featured: 16
+- Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`token-and-cost-management`](../topics/token-and-cost-management.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -25,6 +25,8 @@ Terminal and IDE coding agents, agent harnesses, orchestration and context tools
 - **Claude Code dynamic workflows (announcement)** (website) Anthropic's announcement of dynamic workflows: Claude writes orchestration scripts that fan out tens to hundreds of parallel subagents and verify results. The ultracode setting sets xhigh effort and lets Claude decide when to run a workflow. Anthropic warns it can use substantially more tokens, so start on a scoped task. _Use when:_ planning very large Claude Code jobs such as migrations or codebase-wide audits and you want the official behavior and token warning. <https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code> `id:claude-code-dynamic-workflows-announcement`
 - **Claude-Code-Usage-Monitor** (utility, MIT) Real-time Claude Code usage monitor with predictions and warnings _Use when:_ you want real-time Claude Code usage with predictions and warnings before limits. <https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor> `id:maciek-roboblog-claude-code-usage-monitor`
 - **context-mode** (agent-tool) Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. _Use when:_ long tool output is flooding your coding agent's context window. <https://github.com/mksglu/context-mode> `id:mksglu-context-mode`
+- **Devin CLI configuration file reference** (website) Reference for the Devin CLI config: default model, subagent_model, pinned models, permission mode, permissions and read_config_from imports from Claude Code, Cursor, Codex and others. Windows user config lives in %APPDATA%\devin. _Use when:_ routing models and importing Claude Code skills, rules and MCP servers into Devin CLI. <https://docs.devin.ai/cli/reference/configuration/config-file> `id:devin-cli-configuration-file-reference`
+- **Devin CLI subagents** (website) How Devin CLI delegates to foreground and background subagents with their own profiles, permissions and optional model, including custom subagents as markdown files in .devin/agents. Background subagents cannot prompt for permissions, so pre-approve tools. _Use when:_ splitting work across a QA, reviewer or researcher subagent in the local Devin. <https://docs.devin.ai/cli/subagents> `id:devin-cli-subagents`
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
 - **gemini-cli** (app, Apache-2.0) An open-source AI agent that brings the power of Gemini directly into your terminal. _Use when:_ you want Google's open-source terminal agent as a Claude Code alternative. <https://github.com/google-gemini/gemini-cli> `id:google-gemini-gemini-cli`
 - **GodMode (NoobyGains)** (agent-skill, MIT) Engineering discipline for AI coding agents: question the request, verify against current docs, plan, build test-first on the cheapest capable model, review with a second model family, prove it before saying done. One repo for Claude Code, Codex, Antigravity, Cursor, Gemini CLI and OpenCode. _Use when:_ you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, cross-review, then prove it works. <https://github.com/NoobyGains/godmode> `id:noobygains-godmode`
@@ -35,7 +37,7 @@ Terminal and IDE coding agents, agent harnesses, orchestration and context tools
 
 ## Full list by group (every entry in this category)
 
-Large list (103 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (115 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (23) - full detail: [coding-agents-and-harnesses/agent-skills-and-collections.md](coding-agents-and-harnesses/agent-skills-and-collections.md)
 
@@ -71,7 +73,7 @@ Large list (103 entries): every entry is listed below in brief. Open the group f
 - **plugin-ultracode** (agent-tool): you want an ultracode-style plugin for the Codex CLI. `id:just-every-plugin-ultracode`
 - **spec-workflow-mcp** (agent-tool): you want an MCP server and dashboard for structured spec, design and task approval flows. `id:pimzino-spec-workflow-mcp`
 
-### Frameworks, libraries and SDKs (23) - full detail: [coding-agents-and-harnesses/frameworks-libraries-and-sdks.md](coding-agents-and-harnesses/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (25) - full detail: [coding-agents-and-harnesses/frameworks-libraries-and-sdks.md](coding-agents-and-harnesses/frameworks-libraries-and-sdks.md)
 
 - **BMAD-METHOD** (framework): you want a full agile agent team method with analyst, PM, architect and dev roles from PRD to code. `id:bmad-code-org-bmad-method`
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
@@ -81,6 +83,7 @@ Large list (103 entries): every entry is listed below in brief. Open the group f
 - **agent-os** (framework): you want to inject your codebase standards into agents and write better specs. `id:buildermethods-agent-os`
 - **Archon** (framework): you want YAML-defined agent workflows with one worktree per run. `id:coleam00-archon`
 - **ccswarm** (framework): you want repeatable YAML coding flows with quorum review. `id:nwiizo-ccswarm`
+- **claude-task-master** (framework): a long project needs an AI task manager that turns a PRD into tracked tasks; licence is MIT with Commons Clause (you may sell products built with it,  `id:eyaltoledano-claude-task-master`
 - **Continuous-Claude-v3** (framework): long projects lose context between sessions and you want ledgers and handoffs. `id:parcadei-continuous-claude-v3`
 - **deepagents** (framework): you want a batteries-included agent harness with planning and subagents in LangChain. `id:langchain-ai-deepagents`
 - **deepseek-harness** (framework): you want DeepSeek's own plugin-based agent harness; read its README for scope. `id:deepseek-ai-deepseek-harness`
@@ -94,15 +97,18 @@ Large list (103 entries): every entry is listed below in brief. Open the group f
 - **ralph-loop-agent** (library): you want continuous autonomy built on the AI SDK. `id:vercel-labs-ralph-loop-agent`
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
 - **spec-kitty** (framework): you want spec-driven development with organizational governance and per-task worktrees. `id:spec-kitty-spec-kitty`
+- **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **SWE-agent** (framework): you want an agent that fixes GitHub issues and a research baseline. `id:swe-agent-swe-agent`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (46) - full detail: [coding-agents-and-harnesses/apps-platforms-apis-and-websites.md](coding-agents-and-harnesses/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (56) - full detail: [coding-agents-and-harnesses/apps-platforms-apis-and-websites.md](coding-agents-and-harnesses/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
 - **Claude Code dynamic workflows (announcement)** (website): planning very large Claude Code jobs such as migrations or codebase-wide audits and you want the official behavior and token warning. `id:claude-code-dynamic-workflows-announcement`
 - **Claude-Code-Usage-Monitor** (utility): you want real-time Claude Code usage with predictions and warnings before limits. `id:maciek-roboblog-claude-code-usage-monitor`
+- **Devin CLI configuration file reference** (website): routing models and importing Claude Code skills, rules and MCP servers into Devin CLI. `id:devin-cli-configuration-file-reference`
+- **Devin CLI subagents** (website): splitting work across a QA, reviewer or researcher subagent in the local Devin. `id:devin-cli-subagents`
 - **gemini-cli** (app): you want Google's open-source terminal agent as a Claude Code alternative. `id:google-gemini-gemini-cli`
 - **parallel-code** (app): you want to run many agent CLIs in separate worktrees and review each diff before merging. `id:johannesjo-parallel-code`
 - **agent-monitor** (utility): you want traces and token breakdowns for subagents. `id:donvito-agent-monitor`
@@ -121,6 +127,14 @@ Large list (103 entries): every entry is listed below in brief. Open the group f
 - **crush** (app): you want a polished terminal coding agent with many model providers. `id:charmbracelet-crush`
 - **Cursor** (platform): you want an AI IDE rather than a terminal agent. `id:cursor`
 - **Devin** (platform): you want to delegate whole tickets to a hosted coding agent. `id:devin`
+- **Devin advanced capabilities (managed Devins)** (website): a task is code-only and parallelizable; cloud VMs cannot use a local GPU or Blender install. `id:devin-advanced-capabilities-managed-devins`
+- **Devin CLI extensibility overview** (website): deciding which Devin CLI extension fits a job. `id:devin-cli-extensibility-overview`
+- **Devin CLI permissions** (website): pre-approving safe commands and denying risky ones such as editing artwork or running sudo. `id:devin-cli-permissions`
+- **Devin CLI quickstart** (website): setting up or checking what the local Devin agent can do on a Windows PC. `id:devin-cli-quickstart`
+- **Devin CLI rules and AGENTS.md** (website): writing the project rules Devin reads at the start of every session. `id:devin-cli-rules-and-agents-md`
+- **Devin MCP marketplace and plugins** (website): adding Blender, Playwright or GitHub MCP servers to Devin. `id:devin-mcp-marketplace-and-plugins`
+- **Devin MCP server** (website): an agent should start or monitor cloud Devin sessions. `id:devin-mcp-server`
+- **Devin playbooks and skills** (website): turning a repeated workflow into a reusable Devin skill. `id:devin-playbooks-and-skills`
 - **GitHub Copilot** (platform): your team already works in GitHub and VS Code. `id:github-copilot`
 - **goose** (app): you want an extensible local agent that installs, runs and tests code and uses MCP. `id:aaif-goose-goose`
 - **helmor** (app): you want a local workbench for multi-agent software development. `id:dohooo-helmor`

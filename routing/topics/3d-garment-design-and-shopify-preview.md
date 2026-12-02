@@ -2,7 +2,7 @@
 
 Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
 
-- Entries: 116 across 11 categories
+- Entries: 121 across 11 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,27 +36,30 @@ Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (3) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
+### Agent skills and collections (4) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
 
+- **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
 
-### MCP servers and agent tools (9) - full detail: [3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md](3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (11) - full detail: [3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md](3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **CLO Atelier** (agent-tool): you want Claude to build a garment in CLO from scratch: pieces, seams, fabric, simulation and export. `id:benproj-clo-atelier`
 - **clo3d-mcp** (agent-tool): Claude should drive CLO3D, which you already install on your computer, to swap fabrics, simulate and export. `id:ubani-studio-clo3d-mcp`
 - **clo3d-mcp-extended** (agent-tool): you need the widest control of CLO3D from an agent, including grading and fabric layout. `id:adriendelmas-clo3d-mcp-extended`
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
 - **fashionINSTA Parametric Patterns MCP** (agent-tool): Claude should generate real DXF sewing patterns and size runs from chat. `id:fashioninsta-pattern-mcp`
+- **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
-### Frameworks, libraries and SDKs (9) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (10) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
 
 - **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
 - **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
@@ -66,13 +69,15 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **OpenUSD** (library): you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. `id:pixaranimationstudios-openusd`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 
-### Apps, platforms, APIs and websites (65) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (66) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
+- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
 - **Raspberry AI** (platform): you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. `id:raspberry-ai`
 - **Shopify: 3D modeling standards checklist** (website): checking a draped garment model before upload. `id:shopify-3d-modeling-standards-checklist`
 - **Shopify: product media types (3D models)** (website): preparing a 3D garment for a Shopify product page and you need the exact limits. `id:shopify-product-media-types-3d-models`
@@ -103,7 +108,7 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **Genpire help: what does Genpire do** (website): you need the plain explanation of how Genpire gets from idea to a factory quote. `id:genpire-help-what-it-does`
 - **Genpire MCP server reference** (api): Claude should create products and tech packs in Genpire through MCP. `id:genpire-mcp-reference`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
-- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
+- **glTF-Sample-Viewer** (app): you want Khronos's reference PBR renderer to cross-check how a GLB should look. `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
 - **Inkscape Unroll to Straight** (utility): you need seam or trim lengths measured and flattened in Inkscape. `id:pricklygorse-inkscape-unroll-to-straight-extension`
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`

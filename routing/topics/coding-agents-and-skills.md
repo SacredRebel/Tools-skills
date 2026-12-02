@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 265 across 25 categories
+- Entries: 271 across 25 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (265 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (271 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (162) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
@@ -195,8 +195,9 @@ Large list (265 entries): every entry is listed below in brief. Open the group f
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
 
-### MCP servers and agent tools (29) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (30) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
 
+- **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool): you want the agent that most of this catalog's skills, plugins and MCP servers plug into. `id:anthropics-claude-code`
 - **context-mode** (agent-tool): long tool output is flooding your coding agent's context window. `id:mksglu-context-mode`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
@@ -227,7 +228,7 @@ Large list (265 entries): every entry is listed below in brief. Open the group f
 - **serena** (agent-tool): Enable semantic code retrieval and targeted edits through an MCP coding toolkit. `id:github-oraios-serena`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 
-### Frameworks, libraries and SDKs (12) - full detail: [coding-agents-and-skills/frameworks-libraries-and-sdks.md](coding-agents-and-skills/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (13) - full detail: [coding-agents-and-skills/frameworks-libraries-and-sdks.md](coding-agents-and-skills/frameworks-libraries-and-sdks.md)
 
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
 - **ccswarm** (framework): you want repeatable YAML coding flows with quorum review. `id:nwiizo-ccswarm`
@@ -240,9 +241,10 @@ Large list (265 entries): every entry is listed below in brief. Open the group f
 - **oh-my-openagent** (framework): you want a heavy multi-agent orchestration layer for OpenCode-style agents. `id:code-yeongyu-oh-my-openagent`
 - **pi-dynamic-workflows** (framework): you want Claude Code style dynamic workflows with real model routing on the Pi agent. `id:quintinshaw-pi-dynamic-workflows`
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
+- **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (41) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (45) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -267,6 +269,10 @@ Large list (265 entries): every entry is listed below in brief. Open the group f
 - **continuous-claude** (utility): you want Claude Code looping continuously and opening PRs. `id:anandchowdhary-continuous-claude`
 - **crush** (app): you want a polished terminal coding agent with many model providers. `id:charmbracelet-crush`
 - **Cursor** (platform): you want an AI IDE rather than a terminal agent. `id:cursor`
+- **Devin advanced capabilities (managed Devins)** (website): a task is code-only and parallelizable; cloud VMs cannot use a local GPU or Blender install. `id:devin-advanced-capabilities-managed-devins`
+- **Devin CLI extensibility overview** (website): deciding which Devin CLI extension fits a job. `id:devin-cli-extensibility-overview`
+- **Devin CLI rules and AGENTS.md** (website): writing the project rules Devin reads at the start of every session. `id:devin-cli-rules-and-agents-md`
+- **Devin playbooks and skills** (website): turning a repeated workflow into a reusable Devin skill. `id:devin-playbooks-and-skills`
 - **FreeLLMAPI** (platform): Experiment with a unified endpoint for multiple free-tier LLM providers; verify current limits, provider credentials and allowed use. `id:tashfeenahmed-freellmapi`
 - **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
 - **multi-agents** (utility): you want agent teams in isolated worktrees with budgets and a benchmark of team versus solo. `id:bichengwang-multi-agents`

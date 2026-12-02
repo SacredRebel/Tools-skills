@@ -610,6 +610,36 @@
    "cautions": "Set a budget per stage; agent teams and dynamic workflows are the most expensive modes."
   },
   {
+   "id": "devin-3d-pipeline-agent-team",
+   "intent": "Set up an agent team, QA tools and a cached pipeline for Devin on the 3D garment pipeline",
+   "keywords": [
+    "devin",
+    "subagents",
+    "blender headless",
+    "qa report",
+    "taskfile",
+    "ssim",
+    "delta e",
+    "glb budgets"
+   ],
+   "categories": [
+    "Coding Agents & Harnesses",
+    "3D & Immersive",
+    "Developer Tools"
+   ],
+   "start_with": [
+    "devin-cli-subagents",
+    "kajisho5-blender-skill",
+    "ifbars-blender-agent-studio",
+    "go-task-task",
+    "opencv-opencv",
+    "colour-science-colour",
+    "github-obra-superpowers"
+   ],
+   "workflow": "workflows/agent-team-for-devin-3d-pipeline.md",
+   "cautions": "Ask the owner before installing; nothing paid; no Shopify, Printful or theme changes."
+  },
+  {
    "id": "coding-agent-setup",
    "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
    "keywords": [
@@ -2574,6 +2604,81 @@
    ],
    "workflow": "workflows/deep-development-with-agent-orchestration.md",
    "cautions": "Measure before scaling; cap every autonomous run; dynamic workflows and agent teams use far more tokens than a normal session."
+  },
+  "agent-team-for-devin-3d-pipeline": {
+   "title": "Agent team and tools for Devin's 3D clothing pipeline",
+   "summary": "Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM and colour difference, task runners with caching for Windows, and quality skill packs for a local coding agent doing 3D garment previews.",
+   "categories": [
+    "Coding Agents & Harnesses",
+    "3D & Immersive",
+    "Developer Tools",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "devin",
+    "task-runner",
+    "visual-regression",
+    "image-diff",
+    "delta-e",
+    "ssim",
+    "ktx2",
+    "budgets",
+    "taskfile"
+   ],
+   "start_here": [
+    "devin-cli-subagents",
+    "kajisho5-blender-skill",
+    "ifbars-blender-agent-studio",
+    "go-task-task",
+    "github-obra-superpowers",
+    "opencv-opencv",
+    "colour-science-colour",
+    "donmccurdy-gltf-transform",
+    "khronosgroup-gltf-validator",
+    "devin-cli-configuration-file-reference"
+   ],
+   "exclude_ids": [
+    "shopify-affiliate-networks-guide",
+    "github-x1xhlol-system-prompts-and-models-of-ai-tools"
+   ],
+   "workflow": "workflows/agent-team-for-devin-3d-pipeline.md",
+   "cautions": "Tools run with Devin's permissions; ask the owner before installing anything; install nothing paid; keep tokens in gitignored local config.",
+   "include_ids": [
+    "kajisho5-blender-skill",
+    "ifbars-blender-agent-studio",
+    "nirholas-blender-mcp",
+    "ellmos-ai-ellmos-blender-use-mcp",
+    "glbforge-glbforge",
+    "dmitriygolub-threejs-devtools-mcp",
+    "ahujasid-blender-mcp",
+    "donmccurdy-gltf-transform",
+    "zeux-meshoptimizer",
+    "khronosgroup-gltf-validator",
+    "khronosgroup-gltf-sample-viewer",
+    "khronosgroup-ktx-software",
+    "pixaranimationstudios-openusd",
+    "mapbox-pixelmatch",
+    "opencv-opencv",
+    "scikit-image-scikit-image",
+    "colour-science-colour",
+    "github-microsoft-playwright-mcp",
+    "microsoft-playwright",
+    "chromedevtools-chrome-devtools-mcp",
+    "github-github-github-mcp-server",
+    "github-obra-superpowers",
+    "addyosmani-agent-skills",
+    "forrestchang-andrej-karpathy-skills",
+    "github-spec-kit",
+    "affaan-m-ecc",
+    "eyaltoledano-claude-task-master",
+    "superclaude-org-superclaude-framework",
+    "bmad-code-org-bmad-method",
+    "ruvnet-ruflo",
+    "noobygains-godmode",
+    "github-ffmpeg-ffmpeg",
+    "astral-sh-uv",
+    "khronosgroup-gltf-blender-io"
+   ]
   }
  }
 }

@@ -33,6 +33,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Affiliate: zero to revenue in 30 days](workflows/affiliate-zero-to-revenue-30-days.md): lanes, day-by-day plan, tools, and the 1-to-2-to-3 path.
 - [Video clipping and YouTube automation](workflows/youtube-clipping-and-video-automation.md): clip long videos into shorts in bulk, caption, reframe and publish with agents.
 - [Deep development with agent orchestration](workflows/deep-development-with-agent-orchestration.md): ultracode, god-mode skills, spec-driven development, worktrees, token discipline.
+- [Agent team for Devin's 3D pipeline](workflows/agent-team-for-devin-3d-pipeline.md): Devin CLI subagents, headless Blender QA, task runners, shortlist and a ready prompt.
 - [Free 3D garment preview to Shopify](workflows/free-3d-garment-preview-to-shopify.md): CLO3D alternatives, drape and export a GLB, upload to Shopify.
 - [Clipping campaigns and UGC income](workflows/clipping-campaigns-and-ugc-income.md): find pay-per-view clipping campaigns (HopVisor), make clips, post and track.
 - [Motion design toolkit](workflows/motion-design-toolkit.md): motion skills, render-from-code tools, animation libraries, 3D effects and audio sync by job.

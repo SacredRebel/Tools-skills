@@ -34,6 +34,13 @@ Patterns and bodies: Seamly2D, FreeSewing (MIT patterns such as the Teagan tee a
 - Use a base GLB tee in Blender and apply the print as a decal texture, with no cloth simulation.
 - For live artwork placement on the storefront, study `iosorin/cup-demo` (Three.js plus Fabric.js configurator) and `google/model-viewer`.
 
+## Automation and QA add-on (for agent-run pipelines)
+See `workflows/agent-team-for-devin-3d-pipeline.md` for the researched shortlist. Short version by step:
+- Step 6 to 7 (export, optimize, validate): headless checks and budgets with `kajisho5/blender-skill` (convert with verify, optimize, bake AO, budget check, USDZ structure check), `glbforge` for versioned budgets, then gltf-transform, gltfpack and the Khronos validator.
+- Visual QA: Playwright `toHaveScreenshot` or pixelmatch for model-viewer screenshots; OpenCV landmark offsets, scikit-image SSIM and colour-science ΔE 2000 against Printful mockups; turntables with blender-skill and ffmpeg.
+- Long runs: a Taskfile (`go-task/task`) that skips unchanged stages (the drape) by source and output checksums, plus a doctor check before every run. Drape once and bake colourways as texture swaps in parallel.
+- Assumptions: add a test that panel pixels divided by dpi times 2.54 equals the Printful template size in cm, so a 150 versus 180 dpi mistake fails loudly.
+
 ## Rules and cautions
 - Check each tool's licence for commercial use of exports. AGPL covers the software, not your outputs, but self-hosting changes and sharing the app does trigger AGPL duties.
 - Use only assets you may use: MakeHuman CC0 bodies, CC0 textures, your own artwork. Do not import other brands' garments or CLO sample files into a public store.

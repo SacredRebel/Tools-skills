@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 57 across 15 categories
+- Entries: 58 across 15 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 
 - **reanimate** (agent-skill, MIT) Claude Code skill that reverse-engineers any animation from a live site, recording, gif or Lottie file frame by frame, then records the copy and compares until timing and easing match. _Use when:_ you want to rebuild an animation you like in your own code and prove it moves the same. <https://github.com/NiazMorshed2007/reanimate> `id:niazmorshed2007-reanimate`
 
-### MCP servers and agent tools (10)
+### MCP servers and agent tools (11)
 
 - **apify-mcp-server** (agent-tool, MIT) The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. _Use when:_ an agent should call thousands of ready scrapers through MCP. <https://github.com/apify/apify-mcp-server> `id:apify-apify-mcp-server`
 - **browse2mcp** (agent-tool, MIT) Records API traffic while you use a site in a browser and generates a TypeScript MCP server with one tool per REST or GraphQL endpoint, with token handling and a login tool. _Use when:_ you want a quick MCP server built from a recorded browsing session. <https://github.com/danielthedm/browse2mcp> `id:danielthedm-browse2mcp`
@@ -45,6 +45,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **mcp-playwright** (agent-tool, MIT) Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌 _Use when:_ you want a Playwright MCP with extra browser and API testing tools. <https://github.com/executeautomation/mcp-playwright> `id:executeautomation-mcp-playwright`
 - **OpenCLI** (agent-tool, Apache-2.0) Make Any Website into CLI & Use your logged-in browser by AI agent. _Use when:_ you want any website exposed as a CLI using your logged-in browser. <https://github.com/jackwener/OpenCLI> `id:jackwener-opencli`
 - **rever-browser** (agent-tool, MIT) Rust desktop browser pairing a real tab with an agent through 170+ MCP tools for traffic capture, request diffing, JavaScript and WASM analysis and replay. Work in progress and builds from source only. _Use when:_ reversing signed or obfuscated site APIs that need script and bundle analysis. <https://github.com/greekr4/rever-browser> `id:greekr4-rever-browser`
+- **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool, Apache-2.0) Agent-native browser and MCP server for lightweight, Chrome-free web discovery with explicit escalation to a full browser. _Use when:_ agents need cheap page discovery without launching Chrome. <https://github.com/protostatis/unbrowser> `id:protostatis-unbrowser`
 
 ### Frameworks, libraries and SDKs (18)

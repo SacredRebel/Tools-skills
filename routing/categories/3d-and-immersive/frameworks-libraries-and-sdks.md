@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 19 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 21 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,7 +19,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **FineTrainers (conditioning fork)** (library, Apache-2.0) storytold's copy of Hugging Face's finetrainers (formerly cogvideox-factory): accessible training of video models, with LoRA training for LTX-Video, HunyuanVideo and CogVideoX in Diffusers. _Use when:_ you want to fine-tune open video-generation models with LoRA. <https://github.com/storytold/FineTrainers-Conditioning> `id:storytold-finetrainers-conditioning`
 - **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
 - **k4a-sys (Linux patch)** (library, MIT) Fork of the k4a-sys Rust bindings for Azure Kinect, patched so they build on Linux. _Use when:_ you need Azure Kinect Rust bindings that compile on Linux. <https://github.com/storytold/k4a-sys-temp> `id:storytold-k4a-sys-temp`
+- **KTX-Software** (library) Khronos KTX texture library and tools for creating and transcoding KTX2 compressed textures. _Use when:_ GLB textures must be compressed to KTX2 to hit a size budget. <https://github.com/KhronosGroup/KTX-Software> `id:khronosgroup-ktx-software`
 - **NvidiaWarp-GarmentCode** (library) Extension of NVIDIA Warp with cloth-simulation improvements used to drape GarmentCode garments on GPU. _Use when:_ you need local GPU cloth simulation for generated garments. <https://github.com/maria-korosteleva/NvidiaWarp-GarmentCode> `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`
 - **react-postprocessing** (library, MIT) Postprocessing for react-three-fiber: bloom, depth of field and film looks. _Use when:_ a React three.js scene needs a cinematic look. <https://github.com/pmndrs/react-postprocessing> `id:pmndrs-react-postprocessing`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
 - **trimesh** (library, MIT) Python library for loading and using triangular meshes. _Use when:_ scripting mesh cleanup and conversion in Python. <https://github.com/mikedh/trimesh> `id:mikedh-trimesh`

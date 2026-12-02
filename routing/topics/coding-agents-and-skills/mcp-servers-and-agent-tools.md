@@ -1,9 +1,10 @@
 # Coding agents, harnesses and skills: MCP servers and agent tools
 
-Full detail for 29 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 30 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **blender-agent-studio** (agent-tool, MIT) Free open-source Blender AI plugin: twelve specialist skills plus a local MCP server for asset inspection, multiview evidence renders, reference-image overlays and camera fitting, topology checks and a setup doctor. Tested on Blender 5.2 LTS; needs Bun; installers for Claude Code and Codex. _Use when:_ an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor check. <https://github.com/ifBars/blender-agent-studio> `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool) Anthropic's agentic coding tool that lives in the terminal, understands your codebase and handles routine tasks, explanations and git workflows through natural language. Needs a Claude plan or API access. _Use when:_ you want the agent that most of this catalog's skills, plugins and MCP servers plug into. <https://github.com/anthropics/claude-code> `id:anthropics-claude-code`
 - **context-mode** (agent-tool) Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. _Use when:_ long tool output is flooding your coding agent's context window. <https://github.com/mksglu/context-mode> `id:mksglu-context-mode`
 - **earshot** (agent-tool, MIT) Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source. _Use when:_ a coding agent should generate sound effects from plain-language requests, for video or UI sound. <https://github.com/Leonxlnx/earshot> `id:leonxlnx-earshot`
