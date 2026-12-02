@@ -1,0 +1,174 @@
+# Topic: 3D garment design and Shopify previews (free CLO3D alternatives)
+
+Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
+
+- Entries: 116 across 11 categories
+- Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## Start here (editor's picks for this topic)
+
+- **vitryne** (app, AGPL-3.0) Open-source browser-based alternative to CLO3D, Browzwear and Style3D: draw precise patterns, sew pieces together, drape on an avatar with GPU cloth simulation, and customize fabrics. Rust and React, AGPL-3.0, self-hostable; what you make with it is yours. _Use when:_ you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hosted. <https://github.com/H4kken/vitryne> `id:h4kken-vitryne`
+- **FashionCraft** (app, MIT) Open-source 3D garment design app in Rust: draw 2D patterns, sew them and drape with GPU cloth simulation. Opens and saves DXF-AAMA and DXF-ASTM, SVG and exports glTF, FBX, OBJ and more; Windows, macOS and Linux. _Use when:_ you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. <https://github.com/opopina/fashioncraft> `id:opopina-fashioncraft`
+- **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
+- **Drapewright** (website) Free browser and iPad tool that opens sewing patterns (PDF, SVG, DXF), sews them on a 3D figure from your measurements and drapes them to check fit, with an open JSON project format. Built for home sewing, not catalogue rendering; source code was announced as coming. _Use when:_ you need a free way to see how a pattern drapes in 3D before cutting. <https://drapewright.com/> `id:drapewright`
+- **Shopify: product media types (3D models)** (website) Shopify's official rules for product media: 3D models as GLB or USDZ up to 500 MB, files over 15 MB auto-optimized, both formats generated, theme must support 3D. _Use when:_ preparing a 3D garment for a Shopify product page and you need the exact limits. <https://help.shopify.com/en/manual/products/product-media/product-media-types> `id:shopify-product-media-types-3d-models`
+- **Shopify: 3D modeling standards checklist** (website) Shopify's checklist for merchant-ready 3D models: PBR textures, about 4 MB total, one material, quad meshes, and soft products shown with realistic folds. _Use when:_ checking a draped garment model before upload. <https://help.shopify.com/en/partners/resources/creating-media/3d-models/creating-3d-models/3d-modeling-checklist> `id:shopify-3d-modeling-standards-checklist`
+- **model-viewer** (library, Apache-2.0) Google's web component for displaying interactive 3D models on the web and in AR; Shopify's 3D product viewer is built on it. _Use when:_ a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. <https://github.com/google/model-viewer> `id:google-model-viewer`
+- **glTF-Transform** (library, MIT) glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. _Use when:_ shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. <https://github.com/donmccurdy/glTF-Transform> `id:donmccurdy-gltf-transform`
+- **Blender glTF exporter (Khronos)** (agent-tool, Apache-2.0) Official Khronos glTF 2.0 importer and exporter for Blender, the standard way to export a garment as GLB. _Use when:_ exporting a Blender garment to GLB for Shopify and the web. <https://github.com/KhronosGroup/glTF-Blender-IO> `id:khronosgroup-gltf-blender-io`
+- **pattern-making-skill** (agent-skill, MIT) Agent skill for garment pattern making: blocks from measurements, darts, flare, grading, 1:1 printable SVG, DXF and CLO3D-ready JSON with exact curves and named edges. Works with clo3d-mcp-extended. _Use when:_ an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. <https://github.com/adriendelmas/pattern-making-skill> `id:adriendelmas-pattern-making-skill`
+- **FreeSewing** (library, MIT) JavaScript library and monorepo for parametric sewing patterns: designs are code, driven by measurements and options, with sampling, SVG output and a developer API. Development moved to Codeberg; GitHub holds the original repo. _Use when:_ an agent should generate custom-fit garment patterns programmatically. <https://github.com/freesewing/freesewing> `id:freesewing-freesewing`
+
+Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../workflows/free-3d-garment-preview-to-shopify.md)
+
+**Cautions:** Check each tool's licence for commercial use of exports; do not use cracked software; Style3D free tier is non-commercial; label 3D as a preview; owner approves store changes.
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Everything tagged for this topic
+
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (3) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
+
+- **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
+- **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
+- **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
+
+### MCP servers and agent tools (9) - full detail: [3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md](3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md)
+
+- **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
+- **CLO Atelier** (agent-tool): you want Claude to build a garment in CLO from scratch: pieces, seams, fabric, simulation and export. `id:benproj-clo-atelier`
+- **clo3d-mcp** (agent-tool): Claude should drive CLO3D, which you already install on your computer, to swap fabrics, simulate and export. `id:ubani-studio-clo3d-mcp`
+- **clo3d-mcp-extended** (agent-tool): you need the widest control of CLO3D from an agent, including grading and fabric layout. `id:adriendelmas-clo3d-mcp-extended`
+- **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
+- **fashionINSTA Parametric Patterns MCP** (agent-tool): Claude should generate real DXF sewing patterns and size runs from chat. `id:fashioninsta-pattern-mcp`
+- **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
+- **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
+
+### Frameworks, libraries and SDKs (9) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
+
+- **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
+- **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
+- **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
+- **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
+- **DiffCloth** (library): fitting cloth parameters by gradient descent. `id:omegaiota-diffcloth`
+- **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
+- **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
+
+### Apps, platforms, APIs and websites (65) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
+
+- **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
+- **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
+- **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
+- **Raspberry AI** (platform): you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. `id:raspberry-ai`
+- **Shopify: 3D modeling standards checklist** (website): checking a draped garment model before upload. `id:shopify-3d-modeling-standards-checklist`
+- **Shopify: product media types (3D models)** (website): preparing a 3D garment for a Shopify product page and you need the exact limits. `id:shopify-product-media-types-3d-models`
+- **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
+- **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
+- **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
+- **Atelia** (platform): you want a prompt-to-sample route through partner factories for a first product. `id:atelia-app`
+- **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
+- **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
+- **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
+- **Blender Seams to Sewing Pattern** (utility): you want to flatten a 3D garment model into printable pattern pieces in Blender. `id:artyredd-blender-seams-to-sewing-pattern`
+- **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
+- **Browzwear VStitcher API** (api): automating a Browzwear workflow or learning how artwork placement data is exported. `id:browzwear-vstitcher-api`
+- **Caimera guide: tech pack from one product image** (website): you want step-by-step instructions for generating a tech pack from an image with Caimera. `id:caimera-tech-pack-guide`
+- **Caimera help center: what is Caimera** (website): you want a map of what each Caimera tool does before choosing one. `id:caimera-what-is`
+- **CLO 3D** (website): you want the official source for CLO downloads, plans and learning material. `id:clo3d-site`
+- **CLO API and SDK documentation** (api): an agent or developer needs the official way to automate or extend CLO3D. `id:clo3d-api-docs`
+- **clothink** (platform): you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. `id:clothink`
+- **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
+- **Clothware** (app): you want to convert a flat clothing image into a 3D garment through an API. `id:cameronking4-clothware-io`
+- **compress-glb: add 3D models to Shopify and keep them fast** (website): your exported garment GLB is too heavy for a product page. `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
+- **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
+- **Custom-Mockup-Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:raj-srikar-custom-mockup-generator`
+- **fashionINSTA** (platform): you want pattern, BOM, cost and tech pack automation behind one MCP. `id:fashioninsta`
+- **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
+- **Genpire** (platform): you want idea to tech pack to factory quote with built-in vectorize, print file and pattern steps. `id:genpire`
+- **Genpire getting started guide** (website): you want Genpire's own walkthrough from idea to downloadable tech pack. `id:genpire-getting-started-guide`
+- **Genpire help: what does Genpire do** (website): you need the plain explanation of how Genpire gets from idea to a factory quote. `id:genpire-help-what-it-does`
+- **Genpire MCP server reference** (api): Claude should create products and tech packs in Genpire through MCP. `id:genpire-mcp-reference`
+- **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
+- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
+- **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
+- **Inkscape Unroll to Straight** (utility): you need seam or trim lengths measured and flattened in Inkscape. `id:pricklygorse-inkscape-unroll-to-straight-extension`
+- **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
+- **MakeHuman community** (website): you need a free avatar base for garments with no licence trouble. `id:makehuman-community`
+- **makehuman2** (app): you need a free adjustable human body base for draping garments; alpha status. `id:makehumancommunity-makehuman2`
+- **Marvelous Designer Python API docs** (api): you need to script Marvelous Designer or learn the API shared in spirit with CLO. `id:marvelous-designer-api-docs`
+- **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
+- **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
+- **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
+- **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`
+- **papercraft** (utility): a 3D shape must be flattened into cut pieces. `id:osresearch-papercraft`
+- **Patternfy** (utility): you need to map a texture or design onto flat pattern pieces. `id:caretdashcaret-patternfy`
+- **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
+- **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
+- **Raspberry AI help: Agents overview** (website): you want to learn how to drive Raspberry's agents from a written brief. `id:raspberry-ai-agents-docs`
+- **Raspberry AI: Graphics & Placement Prints** (website): you want to see how a graphic or logo placement looks on a garment before production. `id:raspberry-ai-graphics-placement`
+- **Raspberry AI: Tech Packs announcement** (website): you want to know exactly what Raspberry's tech pack output contains and how to iterate on it. `id:raspberry-ai-tech-packs`
+- **Refabric** (platform): a brand or manufacturer needs design, tech packs and product imagery in one tool. `id:refabric`
+- **Seamly** (website): you want downloads and community help for Seamly2D. `id:seamly-site`
+- **Seamly2D** (app): you need to draft parametric patterns that regrade automatically for every size. `id:fashionfreedom-seamly2d`
+- **Shopify: 3D ecommerce guide** (website): deciding whether and how to add 3D and AR to a store. `id:shopify-3d-ecommerce-guide`
+- **Shopify: creating 3D models for merchants** (website): exporting a Blender garment to a Shopify-ready GLB. `id:shopify-creating-3d-models-for-merchants`
+- **Shopify: no-code 3D viewer settings** (website): polishing how a 3D product looks on the product page. `id:shopify-no-code-3d-viewer-settings`
+- **Skema3D** (platform): you want to compare a chat-driven design to tech pack to factory flow. `id:skema3d`
+- **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
+- **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
+- **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
+- **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
+- **The New Black AI: CLO3D alternatives** (website): picking tools by whether you need simulation, patterns or just product images. `id:the-new-black-ai-clo3d-alternatives`
+- **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
+- **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
+
+### Models, research and datasets (20) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
+
+- **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
+- **CatVTON-Page** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:zheng-chong-catvton-page`
+- **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
+- **Deep Fashion3D** (dataset): you need 3D garment examples for training or evaluation. `id:gap-lab-cuhk-sz-deepfashion3d`
+- **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
+- **FitDiT** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:boyuanjiang-fitdit`
+- **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
+- **Garment-Pattern-Generator** (dataset): you need garment sewing-pattern data and code for apparel research. `id:maria-korosteleva-garment-pattern-generator`
+- **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
+- **IDM-VTON** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:yisol-idm-vton`
+- **IMAGDressing** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:muzishen-imagdressing`
+- **IMAGGarment** (research): researching controllable garment image generation. `id:muzishen-imaggarment`
+- **ISP (Implicit Sewing Patterns)** (model): studying how to drape layered garments from learned sewing patterns. `id:liren2515-isp`
+- **NeuralClothSim** (model): exploring learned cloth models faster than physics solvers. `id:hbertiche-neuralclothsim`
+- **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
+- **OOTDiffusion** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:levihsu-ootdiffusion`
+- **opentryon** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:tryonlabs-opentryon`
+- **OutfitAnyone** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:humanaigc-outfitanyone`
+- **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
+- **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
+
+### Learning, examples and other (10) - full detail: [3d-garment-design-and-shopify-preview/learning-examples-and-other.md](3d-garment-design-and-shopify-preview/learning-examples-and-other.md)
+
+- **AI-Tshirts** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:th3ssalus-ai-tshirts`
+- **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
+- **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
+- **dawn** (repository): you need Shopify's reference theme as a base for theme work. `id:shopify-dawn`
+- **etsy-engine** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:oguzhankayan-etsy-engine`
+- **etsy-store-full-auto** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:28axe-etsy-store-full-auto`
+- **pod-automation-system** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:kristynamarie99-pod-automation-system`
+- **print_on_demand_printify_automation** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:incomestreamsurfer-print-on-demand-printify-automation`
+- **skyprint** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:peppajoke-skyprint`
+- **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
+

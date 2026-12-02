@@ -3,7 +3,7 @@
 Research data, OSINT-style lookups, vector-graphics and garment research code.
 
 - Entries: 48 | Featured: 10
-- Related topics (cross-category, read these too when they match): [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

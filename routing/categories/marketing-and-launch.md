@@ -3,7 +3,7 @@
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
 - Entries: 107 | Featured: 25
-- Related topics (cross-category, read these too when they match): [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 72 across 21 categories
+- Entries: 74 across 21 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (42) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -96,7 +96,7 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **Whiteboard AI Tutor** (app): you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. `id:molly554-whiteboard-ai-tutor`
 - **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
 
-### Learning, examples and other (15) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+### Learning, examples and other (17) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
 
 - **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
 - **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
@@ -104,6 +104,7 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **llm-course** (repository): you want a structured path into LLM engineering. `id:mlabonne-llm-course`
 - **LLMs-from-scratch** (repository): you want to understand LLMs by building one. `id:rasbt-llms-from-scratch`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
+- **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
 - **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
 - **generative-ai-for-beginners** (repository): onboarding someone to building with generative AI. `id:microsoft-generative-ai-for-beginners`
 - **llama-cookbook** (repository): building with Llama models using official examples. `id:meta-llama-llama-cookbook`
@@ -113,4 +114,5 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **Prompt Engineering Interactive Tutorial** (example): you or an agent need a structured, hands-on way to learn prompt engineering for Claude. `id:anthropics-prompt-eng-interactive-tutorial`
 - **Prompt_Engineering** (repository): you want runnable prompt engineering notebooks. `id:nirdiamant-prompt-engineering`
 - **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
+- **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
 

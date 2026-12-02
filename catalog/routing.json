@@ -527,6 +527,33 @@
    "cautions": "Check commercial-use terms; disclose AI people; consent for likenesses and voices; licensed assets only."
   },
   {
+   "id": "free-3d-garment-preview",
+   "intent": "Create free 3D garment previews (CLO3D alternatives) for Printful or Printify products and show them on Shopify",
+   "keywords": [
+    "clo3d alternative",
+    "3d garment",
+    "3d preview",
+    "shopify 3d",
+    "glb",
+    "vitryne",
+    "blender cloth"
+   ],
+   "categories": [
+    "3D & Immersive",
+    "E-commerce & Dropshipping"
+   ],
+   "start_with": [
+    "h4kken-vitryne",
+    "opopina-fashioncraft",
+    "marcellomorettoni-opensew-2",
+    "drapewright",
+    "shopify-product-media-types-3d-models",
+    "google-model-viewer"
+   ],
+   "workflow": "workflows/free-3d-garment-preview-to-shopify.md",
+   "cautions": "Check licences for commercial use of exports; Style3D free tier is non-commercial; label 3D as a preview."
+  },
+  {
    "id": "coding-agent-setup",
    "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
    "keywords": [
@@ -1529,6 +1556,68 @@
    ],
    "workflow": "workflows/brand-image-and-video-studio.md",
    "cautions": "Check each model's commercial-use terms; disclose AI-generated people where required; get consent for likenesses and cloned voices; use only licensed or owned footage, stock and music.",
+   "featured": true
+  },
+  "3d-garment-design-and-shopify-preview": {
+   "title": "3D garment design and Shopify previews (free CLO3D alternatives)",
+   "summary": "Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.",
+   "categories": [
+    "3D & Immersive",
+    "E-commerce & Dropshipping",
+    "Research & Data",
+    "Business Operations",
+    "Marketing & Launch"
+   ],
+   "match_tags": [
+    "garment",
+    "clo3d",
+    "clo3d-alternative",
+    "sewing",
+    "cloth",
+    "cloth-simulation",
+    "shopify",
+    "glb",
+    "gltf",
+    "3d-models",
+    "model-viewer",
+    "makehuman",
+    "pbr",
+    "product-configurator",
+    "pattern",
+    "virtual-try-on",
+    "fashion",
+    "apparel",
+    "tech-pack",
+    "drape",
+    "avatars",
+    "usdz"
+   ],
+   "start_here": [
+    "h4kken-vitryne",
+    "opopina-fashioncraft",
+    "marcellomorettoni-opensew-2",
+    "drapewright",
+    "shopify-product-media-types-3d-models",
+    "shopify-3d-modeling-standards-checklist",
+    "google-model-viewer",
+    "donmccurdy-gltf-transform",
+    "khronosgroup-gltf-blender-io",
+    "adriendelmas-pattern-making-skill",
+    "freesewing-freesewing"
+   ],
+   "exclude_ids": [
+    "nvidia-audio2face-3d",
+    "synthesia",
+    "heygen",
+    "bingeljell-image-to-3dlab",
+    "storytold-texturecraft",
+    "storytold-materialcraft",
+    "shopify-affiliate-networks-guide",
+    "shopify-affiliate-marketing-for-beginners",
+    "activemerchant-active-merchant"
+   ],
+   "workflow": "workflows/free-3d-garment-preview-to-shopify.md",
+   "cautions": "Check each tool's licence for commercial use of exports; do not use cracked software; Style3D free tier is non-commercial; label 3D as a preview; owner approves store changes.",
    "featured": true
   },
   "motion": {

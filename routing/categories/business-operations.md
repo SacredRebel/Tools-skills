@@ -3,7 +3,7 @@
 Invoicing, documents, support, internal tools and print-on-demand business operations.
 
 - Entries: 39 | Featured: 5
-- Related topics (cross-category, read these too when they match): [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`ecommerce`](../topics/ecommerce.md), [`finance-and-trading`](../topics/finance-and-trading.md)
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`ecommerce`](../topics/ecommerce.md), [`finance-and-trading`](../topics/finance-and-trading.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

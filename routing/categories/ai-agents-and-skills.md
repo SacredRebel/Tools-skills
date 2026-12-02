@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 231 | Featured: 41
+- Entries: 231 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -50,6 +50,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 - **motion-design-skill (LottieFiles)** (agent-skill, MIT) Universal motion design principles for AI agents: timing, easing, choreography and the Disney animation principles, so generated animation feels right. _Use when:_ an agent animates UI or video and needs good timing, easing and entry and exit sequences. <https://github.com/LottieFiles/motion-design-skill> `id:lottiefiles-motion-design-skill`
 - **openai-agents-python** (framework, MIT) A lightweight, powerful framework for multi-agent workflows _Use when:_ building multi-agent flows with OpenAI's official SDK. <https://github.com/openai/openai-agents-python> `id:openai-openai-agents-python`
 - **OpenHands** (platform, MIT) 🙌 OpenHands: AI-Driven Development _Use when:_ Explore an open-source AI software engineering agent to implement and maintain code with human review. <https://github.com/OpenHands/OpenHands> `id:github-openhands-openhands`
+- **pattern-making-skill** (agent-skill, MIT) Agent skill for garment pattern making: blocks from measurements, darts, flare, grading, 1:1 printable SVG, DXF and CLO3D-ready JSON with exact curves and named edges. Works with clo3d-mcp-extended. _Use when:_ an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. <https://github.com/adriendelmas/pattern-making-skill> `id:adriendelmas-pattern-making-skill`
 - **pydantic-ai** (framework, MIT) How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. _Use when:_ you want typed, validated agents in Python. <https://github.com/pydantic/pydantic-ai> `id:pydantic-pydantic-ai`
 - **python-sdk** (sdk, MIT) The official Python SDK for Model Context Protocol servers and clients _Use when:_ building MCP servers or clients in Python with the official SDK. <https://github.com/modelcontextprotocol/python-sdk> `id:modelcontextprotocol-python-sdk`
 - **registry** (platform) A community driven registry service for Model Context Protocol (MCP) servers. _Use when:_ you want the official registry for discovering MCP servers. <https://github.com/modelcontextprotocol/registry> `id:modelcontextprotocol-registry`
@@ -78,6 +79,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
 - **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
 - **motion-design-skill (LottieFiles)** (agent-skill): an agent animates UI or video and needs good timing, easing and entry and exit sequences. `id:lottiefiles-motion-design-skill`
+- **pattern-making-skill** (agent-skill): an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. `id:adriendelmas-pattern-making-skill`
 - **servers** (collection): you want the official reference MCP servers to study or run. `id:modelcontextprotocol-servers`
 - **skills** (agent-skill): Official examples and specifications for reusable agent skills. `id:github-anthropics-skills`
 - **superpowers** (agent-skill): Agentic software development methodologies and reusable coding skills. `id:github-obra-superpowers`
@@ -134,7 +136,6 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **obsidian-skills** (collection): an agent should read and write Obsidian vaults and open formats correctly. `id:obsidianmd-obsidian-skills`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
-- **pattern-making-skill** (agent-skill): an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. `id:adriendelmas-pattern-making-skill`
 - **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
 - **planning with files** (agent-skill): Persist multi-step agent plans and state in files so work can resume reliably. `id:github-othmanadi-planning-with-files`
 - **pm-skills** (collection): you want agent skills for product discovery, strategy and execution. `id:phuryn-pm-skills`

@@ -15,6 +15,7 @@ Agent guide: https://github.com/SacredRebel/Tools-skills/blob/main/AGENTS.md
 Canonical JSON: https://raw.githubusercontent.com/SacredRebel/Tools-skills/main/catalog/tools.json
 Workflows: /workflows/concept-to-print.md (concept image to vector print files to Printify/Printful, with tool links)
 Workflow: /workflows/garment-design-and-print-placement.md (CLO3D MCP, pattern making, 3D drape check, artwork placement on real cuts)
+Workflow: /workflows/free-3d-garment-preview-to-shopify.md (free CLO3D alternatives, 3D garment drape, GLB for Shopify)
 Workflow: /workflows/ai-fashion-platform-guides.md (Caimera, Raspberry AI, Genpire and other AI fashion platforms, how to use each)
 Workflow: /workflows/ai-calling-agents.md (AI phone and cold-calling agents, platforms, frameworks, compliance)
 Workflow: /workflows/affiliate-marketing.md (affiliate marketing start guide, rules, networks, tools, MCP servers)

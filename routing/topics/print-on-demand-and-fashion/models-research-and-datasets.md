@@ -1,6 +1,6 @@
 # Print on demand, garments and fashion: Models, research and datasets
 
-Full detail for 17 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
+Full detail for 18 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GarmentDiffusion** (model) Official implementation of a generative diffusion model for sewing patterns, for generating garment pattern pieces. _Use when:_ you want a diffusion approach to producing sewing patterns. <https://github.com/Shenfu-Research/GarmentDiffusion> `id:shenfu-research-garmentdiffusion`
 - **IDM-VTON** (model) [ECCV2024] IDM-VTON : Improving Diffusion Models for Authentic Virtual Try-on in the Wild _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/yisol/IDM-VTON> `id:yisol-idm-vton`
 - **IMAGDressing** (model, Apache-2.0) [AAAI 2025] IMAGDressing : Interactive Modular Apparel Generation for Virtual Dressing. It enables customizable human image generation with flexible garment, pose, and scene control, ensuring high fidelity and garment consistency for virtual dressing. _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/muzishen/IMAGDressing> `id:muzishen-imagdressing`
+- **IMAGGarment** (research, Apache-2.0) TVCG 2026 research code for fine-grained controllable garment generation from structure, color and logo conditions. _Use when:_ researching controllable garment image generation. <https://github.com/muzishen/IMAGGarment> `id:muzishen-imaggarment`
 - **ISP (Implicit Sewing Patterns)** (model) Code for multi-layered garment draping with implicit sewing patterns. _Use when:_ studying how to drape layered garments from learned sewing patterns. <https://github.com/liren2515/ISP> `id:liren2515-isp`
 - **NeuralClothSim** (model) Neural cloth simulation research code for fast learned garment drape. _Use when:_ exploring learned cloth models faster than physics solvers. <https://github.com/hbertiche/NeuralClothSim> `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`

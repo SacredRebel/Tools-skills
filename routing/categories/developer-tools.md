@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 146 | Featured: 14
+- Entries: 146 | Featured: 15
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -21,6 +21,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 - **ai** (sdk) The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents _Use when:_ building AI features in TypeScript apps with one provider-agnostic SDK. <https://github.com/vercel/ai> `id:vercel-ai`
 - **astro-erudite** (example, MIT) An opinionated, unstyled static blogging template built with Astro and native CSS. _Use when:_ you want an unstyled Astro blog template to restyle for your niche. <https://github.com/jktrn/astro-erudite> `id:jktrn-astro-erudite`
 - **Chrome DevTools MCP** (agent-tool, Apache-2.0) Official Chrome DevTools MCP server that lets coding agents inspect network requests, console, performance and the DOM in a live Chrome. _Use when:_ an agent should read real network calls and debug pages in Chrome. <https://github.com/ChromeDevTools/chrome-devtools-mcp> `id:chromedevtools-chrome-devtools-mcp`
+- **FreeSewing** (library, MIT) JavaScript library and monorepo for parametric sewing patterns: designs are code, driven by measurements and options, with sampling, SVG output and a developer API. Development moved to Codeberg; GitHub holds the original repo. _Use when:_ an agent should generate custom-fit garment patterns programmatically. <https://github.com/freesewing/freesewing> `id:freesewing-freesewing`
 - **fuwari** (example, MIT) Static blog template built with Astro, fast and easy to restyle for a content site. _Use when:_ you want a fast static Astro blog template for an affiliate content site. <https://github.com/saicaca/fuwari> `id:saicaca-fuwari`
 - **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
@@ -65,6 +66,7 @@ Large list (146 entries): every entry is listed below in brief. Open the group f
 ### Frameworks, libraries and SDKs (64) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
+- **FreeSewing** (library): an agent should generate custom-fit garment patterns programmatically. `id:freesewing-freesewing`
 - **next.js** (framework): building a React app with server rendering and routing. `id:vercel-next-js`
 - **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
@@ -95,7 +97,6 @@ Large list (146 entries): every entry is listed below in brief. Open the group f
 - **flask** (framework): you want a minimal Python web framework. `id:pallets-flask`
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **flutter_image_cropper** (library): a Flutter app needs native cropping. `id:hnvn-flutter-image-cropper`
-- **FreeSewing** (library): an agent should generate custom-fit garment patterns programmatically. `id:freesewing-freesewing`
 - **har-to-openapi** (library): you want a deterministic HAR to OpenAPI step in a pipeline. `id:jonluca-har-to-openapi`
 - **hono** (framework): building small fast APIs on edge runtimes. `id:honojs-hono`
 - **html-to-image** (library): an app or agent needs to capture a rendered page element as an image. `id:bubkoo-html-to-image`

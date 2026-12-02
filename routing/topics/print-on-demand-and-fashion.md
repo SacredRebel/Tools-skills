@@ -2,7 +2,7 @@
 
 Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement.
 
-- Entries: 90 across 10 categories
+- Entries: 101 across 10 categories
 - Categories to also check: [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Research & Data`](../categories/research-and-data.md), [`AI Image & Video`](../categories/ai-image-and-video.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/garment-design-and-print-placement.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (101 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [print-on-demand-and-fashion/agent-skills-and-collections.md](print-on-demand-and-fashion/agent-skills-and-collections.md)
 
@@ -38,11 +38,12 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`
 
-### MCP servers and agent tools (8) - full detail: [print-on-demand-and-fashion/mcp-servers-and-agent-tools.md](print-on-demand-and-fashion/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (9) - full detail: [print-on-demand-and-fashion/mcp-servers-and-agent-tools.md](print-on-demand-and-fashion/mcp-servers-and-agent-tools.md)
 
 - **CLO Atelier** (agent-tool): you want Claude to build a garment in CLO from scratch: pieces, seams, fabric, simulation and export. `id:benproj-clo-atelier`
 - **clo3d-mcp** (agent-tool): Claude should drive CLO3D, which you already install on your computer, to swap fabrics, simulate and export. `id:ubani-studio-clo3d-mcp`
 - **clo3d-mcp-extended** (agent-tool): you need the widest control of CLO3D from an agent, including grading and fabric layout. `id:adriendelmas-clo3d-mcp-extended`
+- **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
 - **printful-mcp** (agent-tool): Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. `id:purple-horizons-printful-mcp`
 - **printify-mcp** (agent-tool): Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. `id:tsavo-printify-mcp`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
@@ -61,10 +62,13 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **printify-sdk-js** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:spencerlepine-printify-sdk-js`
 - **printipy** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:lawrencemq-printipy`
 
-### Apps, platforms, APIs and websites (41) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (50) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
+- **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
+- **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
 - **Raspberry AI** (platform): you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. `id:raspberry-ai`
+- **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **Atelia** (platform): you want a prompt-to-sample route through partner factories for a first product. `id:atelia-app`
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
@@ -76,20 +80,24 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **CLO 3D** (website): you want the official source for CLO downloads, plans and learning material. `id:clo3d-site`
 - **CLO API and SDK documentation** (api): an agent or developer needs the official way to automate or extend CLO3D. `id:clo3d-api-docs`
 - **clothink** (platform): you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. `id:clothink`
+- **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
 - **Clothware** (app): you want to convert a flat clothing image into a 3D garment through an API. `id:cameronking4-clothware-io`
 - **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
 - **Custom-Mockup-Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:raj-srikar-custom-mockup-generator`
-- **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
 - **fashionINSTA** (platform): you want pattern, BOM, cost and tech pack automation behind one MCP. `id:fashioninsta`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **Genpire** (platform): you want idea to tech pack to factory quote with built-in vectorize, print file and pattern steps. `id:genpire`
 - **Genpire getting started guide** (website): you want Genpire's own walkthrough from idea to downloadable tech pack. `id:genpire-getting-started-guide`
 - **Genpire help: what does Genpire do** (website): you need the plain explanation of how Genpire gets from idea to a factory quote. `id:genpire-help-what-it-does`
 - **Genpire MCP server reference** (api): Claude should create products and tech packs in Genpire through MCP. `id:genpire-mcp-reference`
+- **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
 - **Marvelous Designer Python API docs** (api): you need to script Marvelous Designer or learn the API shared in spirit with CLO. `id:marvelous-designer-api-docs`
+- **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
+- **Printful: what are mockup images** (website): you need Printful's own product mockups to sit beside your 3D garment renders. `id:printful-what-are-mockup-images`
+- **Printify developer API** (api): automating Printify product creation and reading mockups from an agent. `id:printify-developer-api`
 - **Raspberry AI help: Agents overview** (website): you want to learn how to drive Raspberry's agents from a written brief. `id:raspberry-ai-agents-docs`
 - **Raspberry AI: Graphics & Placement Prints** (website): you want to see how a graphic or logo placement looks on a garment before production. `id:raspberry-ai-graphics-placement`
 - **Raspberry AI: Tech Packs announcement** (website): you want to know exactly what Raspberry's tech pack output contains and how to iterate on it. `id:raspberry-ai-tech-packs`
@@ -100,12 +108,14 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
 - **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
+- **The New Black AI: CLO3D alternatives** (website): picking tools by whether you need simulation, patterns or just product images. `id:the-new-black-ai-clo3d-alternatives`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
 - **TShirt-Design-Tool** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:soumya624-tshirt-design-tool`
 - **tshirt.designer** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:vnxx-tshirt-designer`
 - **TShirtDesigner** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:luciferreeves-tshirtdesigner`
+- **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 
-### Models, research and datasets (17) - full detail: [print-on-demand-and-fashion/models-research-and-datasets.md](print-on-demand-and-fashion/models-research-and-datasets.md)
+### Models, research and datasets (18) - full detail: [print-on-demand-and-fashion/models-research-and-datasets.md](print-on-demand-and-fashion/models-research-and-datasets.md)
 
 - **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
 - **CatVTON-Page** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:zheng-chong-catvton-page`
@@ -117,6 +127,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
 - **IDM-VTON** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:yisol-idm-vton`
 - **IMAGDressing** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:muzishen-imagdressing`
+- **IMAGGarment** (research): researching controllable garment image generation. `id:muzishen-imaggarment`
 - **ISP (Implicit Sewing Patterns)** (model): studying how to drape layered garments from learned sewing patterns. `id:liren2515-isp`
 - **NeuralClothSim** (model): exploring learned cloth models faster than physics solvers. `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`

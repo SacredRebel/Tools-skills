@@ -2,8 +2,8 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 54 | Featured: 8
-- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md)
+- Entries: 84 | Featured: 15
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -18,86 +18,125 @@
 
 ## Shortlist: featured picks (read first)
 
+- **Blender glTF exporter (Khronos)** (agent-tool, Apache-2.0) Official Khronos glTF 2.0 importer and exporter for Blender, the standard way to export a garment as GLB. _Use when:_ exporting a Blender garment to GLB for Shopify and the web. <https://github.com/KhronosGroup/glTF-Blender-IO> `id:khronosgroup-gltf-blender-io`
 - **Blender Lab MCP Server (official)** (agent-tool, GPL-3.0) Blender Lab's official MCP server and add-on: a natural-language interface to Blender's Python API with bundled docs, scene summaries, screenshots and code execution. Needs Blender 5.1 or newer; GPL-3.0. _Use when:_ you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. <https://projects.blender.org/lab/blender_mcp> `id:blender-lab-blender-mcp`
 - **Blender MCP** (agent-tool, MIT) Third-party MCP integration for prompt-assisted 3D modelling, scene creation and manipulation in Blender. Not made by the Blender project; the PyPI package is now mcp-for-blender. _Use when:_ you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. <https://github.com/ahujasid/blender-mcp> `id:ahujasid-blender-mcp`
 - **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
 - **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
+- **Drapewright** (website) Free browser and iPad tool that opens sewing patterns (PDF, SVG, DXF), sews them on a 3D figure from your measurements and drapes them to check fit, with an open JSON project format. Built for home sewing, not catalogue rendering; source code was announced as coming. _Use when:_ you need a free way to see how a pattern drapes in 3D before cutting. <https://drapewright.com/> `id:drapewright`
+- **FashionCraft** (app, MIT) Open-source 3D garment design app in Rust: draw 2D patterns, sew them and drape with GPU cloth simulation. Opens and saves DXF-AAMA and DXF-ASTM, SVG and exports glTF, FBX, OBJ and more; Windows, macOS and Linux. _Use when:_ you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. <https://github.com/opopina/fashioncraft> `id:opopina-fashioncraft`
+- **glTF-Transform** (library, MIT) glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. _Use when:_ shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. <https://github.com/donmccurdy/glTF-Transform> `id:donmccurdy-gltf-transform`
+- **model-viewer** (library, Apache-2.0) Google's web component for displaying interactive 3D models on the web and in AR; Shopify's 3D product viewer is built on it. _Use when:_ a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. <https://github.com/google/model-viewer> `id:google-model-viewer`
+- **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
 - **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
 - **React Three Fiber** (library, MIT) React renderer for three.js: build 3D scenes as declarative React components. _Use when:_ you want three.js scenes inside a React app, structured as components. <https://github.com/pmndrs/react-three-fiber> `id:pmndrs-react-three-fiber`
 - **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
 - **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
+- **vitryne** (app, AGPL-3.0) Open-source browser-based alternative to CLO3D, Browzwear and Style3D: draw precise patterns, sew pieces together, drape on an avatar with GPU cloth simulation, and customize fabrics. Rust and React, AGPL-3.0, self-hostable; what you make with it is yours. _Use when:_ you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hosted. <https://github.com/H4kken/vitryne> `id:h4kken-vitryne`
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (6)
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
-- **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
-- **awesome 3DReconstruction list** (collection, unknown) A curated list of papers & resources linked to 3D reconstruction from images. _Use when:_ you want a reading list of papers and resources on 3D reconstruction from images. <https://github.com/openMVG/awesome_3DReconstruction_list> `id:openmvg-awesome-3dreconstruction-list`
-- **Awesome Text to 3D** (collection, unknown) A growing curation of Text-to-3D, Diffusion-to-3D works. _Use when:_ you want a reading list of text-to-3D and diffusion-to-3D research. <https://github.com/yyeboah/Awesome-Text-to-3D> `id:yyeboah-awesome-text-to-3d`
-- **motion-capture-data** (collection) Data recorded in the team's motion-capture sessions. _Use when:_ you want raw mocap session data to experiment with. <https://github.com/storytold/motion-capture-data> `id:storytold-motion-capture-data`
-- **Spline Agent Skill (MCP)** (agent-skill) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
+### Agent skills and collections (6) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (2)
+- **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
+- **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
+- **awesome 3DReconstruction list** (collection): you want a reading list of papers and resources on 3D reconstruction from images. `id:openmvg-awesome-3dreconstruction-list`
+- **Awesome Text to 3D** (collection): you want a reading list of text-to-3D and diffusion-to-3D research. `id:yyeboah-awesome-text-to-3d`
+- **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
+- **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-- **Blender Lab MCP Server (official)** (agent-tool, GPL-3.0) Blender Lab's official MCP server and add-on: a natural-language interface to Blender's Python API with bundled docs, scene summaries, screenshots and code execution. Needs Blender 5.1 or newer; GPL-3.0. _Use when:_ you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. <https://projects.blender.org/lab/blender_mcp> `id:blender-lab-blender-mcp`
-- **Blender MCP** (agent-tool, MIT) Third-party MCP integration for prompt-assisted 3D modelling, scene creation and manipulation in Blender. Not made by the Blender project; the PyPI package is now mcp-for-blender. _Use when:_ you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. <https://github.com/ahujasid/blender-mcp> `id:ahujasid-blender-mcp`
+### MCP servers and agent tools (5) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (15)
+- **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
+- **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
+- **Blender MCP** (agent-tool): you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. `id:ahujasid-blender-mcp`
+- **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 
-- **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
-- **React Three Fiber** (library, MIT) React renderer for three.js: build 3D scenes as declarative React components. _Use when:_ you want three.js scenes inside a React app, structured as components. <https://github.com/pmndrs/react-three-fiber> `id:pmndrs-react-three-fiber`
-- **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
-- **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
-- **Audio2Face-3D** (sdk) NVIDIA's SDK that turns speech audio into 3D facial animation for characters. _Use when:_ a 3D character should lip-sync and emote from recorded or generated speech. <https://github.com/NVIDIA/Audio2Face-3D> `id:nvidia-audio2face-3d`
-- **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
-- **bevy-mocap** (library) Rust crate for Bevy that imports ARKit face-tracking data and uses it to drive shape keys; built for storyteller.ai. _Use when:_ a Bevy character should be driven by ARKit facial capture. <https://github.com/storytold/bevy-mocap> `id:storytold-bevy-mocap`
-- **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
-- **CloudCamPlugin** (library) Unreal Engine plugin that renders point clouds streamed from the cloudcam program. _Use when:_ you want live depth-camera point clouds rendered in Unreal. <https://github.com/storytold/CloudCamPlugin> `id:storytold-cloudcamplugin`
-- **FineTrainers (conditioning fork)** (library, Apache-2.0) storytold's copy of Hugging Face's finetrainers (formerly cogvideox-factory): accessible training of video models, with LoRA training for LTX-Video, HunyuanVideo and CogVideoX in Diffusers. _Use when:_ you want to fine-tune open video-generation models with LoRA. <https://github.com/storytold/FineTrainers-Conditioning> `id:storytold-finetrainers-conditioning`
-- **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
-- **k4a-sys (Linux patch)** (library, MIT) Fork of the k4a-sys Rust bindings for Azure Kinect, patched so they build on Linux. _Use when:_ you need Azure Kinect Rust bindings that compile on Linux. <https://github.com/storytold/k4a-sys-temp> `id:storytold-k4a-sys-temp`
-- **NvidiaWarp-GarmentCode** (library) Extension of NVIDIA Warp with cloth-simulation improvements used to drape GarmentCode garments on GPU. _Use when:_ you need local GPU cloth simulation for generated garments. <https://github.com/maria-korosteleva/NvidiaWarp-GarmentCode> `id:maria-korosteleva-nvidiawarp-garmentcode`
-- **react-postprocessing** (library, MIT) Postprocessing for react-three-fiber: bloom, depth of field and film looks. _Use when:_ a React three.js scene needs a cinematic look. <https://github.com/pmndrs/react-postprocessing> `id:pmndrs-react-postprocessing`
-- **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
+### Frameworks, libraries and SDKs (19) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (13)
+- **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
+- **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
+- **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
+- **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
+- **three.js** (library): you need to put interactive 3D graphics on a web page. `id:mrdoob-three-js`
+- **three.quarks** (library): a three.js scene needs particle trails, smoke or sparks. `id:alchemist0823-three-quarks`
+- **assimp** (library): converting between 3D formats such as OBJ, FBX and glTF in code. `id:assimp-assimp`
+- **Audio2Face-3D** (sdk): a 3D character should lip-sync and emote from recorded or generated speech. `id:nvidia-audio2face-3d`
+- **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
+- **bevy-mocap** (library): a Bevy character should be driven by ARKit facial capture. `id:storytold-bevy-mocap`
+- **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
+- **CloudCamPlugin** (library): you want live depth-camera point clouds rendered in Unreal. `id:storytold-cloudcamplugin`
+- **FineTrainers (conditioning fork)** (library): you want to fine-tune open video-generation models with LoRA. `id:storytold-finetrainers-conditioning`
+- **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **k4a-sys (Linux patch)** (library): you need Azure Kinect Rust bindings that compile on Linux. `id:storytold-k4a-sys-temp`
+- **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **react-postprocessing** (library): a React three.js scene needs a cinematic look. `id:pmndrs-react-postprocessing`
+- **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
+- **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 
-- **ac9_cloth_retopo** (utility, GPL-3.0) Blender add-on for retopologizing CLO and Marvelous Designer garment meshes in the viewport. _Use when:_ CLO garments exported as meshes need clean topology for rendering or games. <https://github.com/openfashion-labs/ac9_cloth_retopo> `id:openfashion-labs-ac9-cloth-retopo`
-- **Beforewear** (platform) Generative AI grounded in garment physics: turns an idea into a sewn, draped 3D garment, then artwork on the flat pieces, mockups on its own models, tech packs and print files. Studio is free to start; build-your-own-garment is announced as coming. _Use when:_ you want AI-generated garments whose prints stay locked to the cloth across seams and folds. <https://beforewear.com/> `id:beforewear-platform`
-- **Blender Seams to Sewing Pattern** (utility, GPL-3.0) Blender add-on that turns a 3D model's UV seams into a 2D sewing pattern with quick cloth simulation and SVG export for printing. _Use when:_ you want to flatten a 3D garment model into printable pattern pieces in Blender. <https://github.com/artyredd/blender-seams-to-sewing-pattern> `id:artyredd-blender-seams-to-sewing-pattern`
-- **cloud-worker** (utility) Tooling to run the MiniMax H3 open-weights video model (stereo audio, 24 fps, 5-15 s) on RunPod GPU machines through ComfyUI. _Use when:_ you want to run an open-weights video model on rented GPUs through ComfyUI. <https://github.com/storytold/cloud-worker> `id:storytold-cloud-worker`
-- **cloudcam** (app) Work-in-progress Rust program that polls depth cameras and generates point clouds for streaming into engines such as Unreal. _Use when:_ you want a Rust pipeline from depth cameras to point-cloud streams. <https://github.com/storytold/cloudcam> `id:storytold-cloudcam`
-- **Costumy** (app, GPL-3.0) Open-source prototype that turns 2D clothing patterns into 3D garments. _Use when:_ you want a lightweight reference for going from 2D pattern pieces to a 3D preview. <https://github.com/cdrinmatane/Costumy> `id:cdrinmatane-costumy`
-- **FashionCraft** (app, MIT) Open-source 3D garment design app in Rust: draw 2D patterns, sew them and drape with GPU cloth simulation. Opens and saves DXF-AAMA and DXF-ASTM, SVG and exports glTF, FBX, OBJ and more; Windows, macOS and Linux. _Use when:_ you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. <https://github.com/opopina/fashioncraft> `id:opopina-fashioncraft`
-- **LiveScan3D** (app, MIT) System for real-time 3D reconstruction using multiple Azure Kinect or Kinect v2 depth sensors, producing a coloured point cloud in one coordinate system. Fork of the original project. _Use when:_ you want multi-sensor live 3D capture of a person or room. <https://github.com/storytold/LiveScan3D> `id:storytold-livescan3d`
-- **point-generator** (utility) Deprecated Rust program that generated points to send to the Unreal Engine demo; superseded by cloudcam. _Use when:_ Use only as a historical reference for the earlier point-cloud demo. <https://github.com/storytold/point-generator> `id:storytold-point-generator`
-- **Polyfork** (website) Store of free, remixable low-poly 3D assets that are small programs with adjustable knobs, importable into three.js with one line or downloaded as GLB, FBX, USDZ and OBJ; includes an agent guide. _Use when:_ you need ready 3D models a coding agent can import and tweak. <https://polyfork.dev/> `id:polyfork-dev`
-- **ScanDot** (app, MIT) Experimental Android app for capturing and viewing ARCore depth point clouds, plus a separate workstation video-photogrammetry pipeline using FFmpeg and COLMAP. Early stage. _Use when:_ you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. <https://github.com/faizwashere/scandot> `id:faizwashere-scandot`
-- **Style3D** (platform) AI plus 3D fashion ecosystem covering garment design, digital sampling, fabric digitisation and manufacturing collaboration, with AI-to-3D from sketch or image and an agent MCP in Studio. _Use when:_ you want an AI-forward 3D garment pipeline from sketch to production files. <https://www.style3d.com/> `id:style3d-fashion-ai`
-- **xsens-packet-send** (utility) Rust tool that sends Xsens motion-capture packets (captured from Wireshark) to Unreal without needing Xsens hardware. _Use when:_ you want to replay recorded Xsens mocap traffic into Unreal for testing. <https://github.com/storytold/xsens-packet-send> `id:storytold-xsens-packet-send`
+### Apps, platforms, APIs and websites (31) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (3)
+- **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
+- **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
+- **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
+- **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
+- **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
+- **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
+- **Blender Seams to Sewing Pattern** (utility): you want to flatten a 3D garment model into printable pattern pieces in Blender. `id:artyredd-blender-seams-to-sewing-pattern`
+- **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
+- **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
+- **cloud-worker** (utility): you want to run an open-weights video model on rented GPUs through ComfyUI. `id:storytold-cloud-worker`
+- **cloudcam** (app): you want a Rust pipeline from depth cameras to point-cloud streams. `id:storytold-cloudcam`
+- **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
+- **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
+- **glTF-Validator** (utility): checking that a GLB is valid before uploading to a store. `id:khronosgroup-gltf-validator`
+- **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
+- **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
+- **LiveScan3D** (app): you want multi-sensor live 3D capture of a person or room. `id:storytold-livescan3d`
+- **MakeHuman community** (website): you need a free avatar base for garments with no licence trouble. `id:makehuman-community`
+- **makehuman2** (app): you need a free adjustable human body base for draping garments; alpha status. `id:makehumancommunity-makehuman2`
+- **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
+- **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`
+- **point-generator** (utility): Use only as a historical reference for the earlier point-cloud demo. `id:storytold-point-generator`
+- **Poly Haven** (website): you need free studio lighting HDRIs for garment renders. `id:poly-haven`
+- **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
+- **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
+- **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
+- **Style3D** (platform): you want an AI-forward 3D garment pipeline from sketch to production files. `id:style3d-fashion-ai`
+- **tgen** (utility): you need seamless procedural textures for fabrics and materials. `id:schalkt-tgen`
+- **The New Black AI: CLO3D alternatives** (website): picking tools by whether you need simulation, patterns or just product images. `id:the-new-black-ai-clo3d-alternatives`
+- **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
+- **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-- **FabricDiffusion** (model) SIGGRAPH Asia 2024 code for transferring a fabric texture from a clothing photo onto 3D garments with high fidelity. _Use when:_ you want to extract a print or fabric from a photo and apply it to a 3D garment. <https://github.com/humansensinglab/fabric-diffusion> `id:humansensinglab-fabric-diffusion`
-- **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`
-- **Polyfork catalog** (dataset) Public index of Polyfork's 3,600+ free low-poly 3D models and themed kits for three.js, games and the web, usable as GLB or ES modules, with a catalog.json for tools and agents. _Use when:_ an agent needs free 3D assets and a machine-readable list of what exists. <https://github.com/lucas-martinic/polyfork-catalog> `id:lucas-martinic-polyfork-catalog`
+### Models, research and datasets (5) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
-### Learning, examples and other (15)
+- **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
+- **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
+- **IMAGGarment** (research): researching controllable garment image generation. `id:muzishen-imaggarment`
+- **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
+- **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
 
-- **3DTopia** (repository, Apache-2.0) Text-to-3D Generation within 5 Minutes _Use when:_ you want research code for fast text-to-3D generation, in about five minutes per asset. <https://github.com/3DTopia/3DTopia> `id:3dtopia-3dtopia`
-- **Azure Kinect Sample for Unity** (example, MIT) Sample Unity project for the Azure Kinect SDK v1.4.1. Fork of the original sample. _Use when:_ you want a starting Unity project that reads an Azure Kinect. <https://github.com/storytold/Azure-Kinect-Sample-for-Unity> `id:storytold-azure-kinect-sample-for-unity`
-- **cube 3d text** (repository, MIT) A web tool to generate 3D cube text (in any language) _Use when:_ you need a web tool that renders 3D cube-style text in any language. <https://github.com/EaseCation/cube-3d-text> `id:easecation-cube-3d-text`
-- **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`
-- **Hunyuan3D 1** (repository) Tencent Hunyuan3D-1.0: A Unified Framework for Text-to-3D and Image-to-3D Generation _Use when:_ you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. <https://github.com/Tencent-Hunyuan/Hunyuan3D-1> `id:tencent-hunyuan-hunyuan3d-1`
-- **image to 3d bbox** (repository, unknown) Build a CNN network to predict 3D bounding box of car from 2D image. _Use when:_ you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. <https://github.com/experiencor/image-to-3d-bbox> `id:experiencor-image-to-3d-bbox`
-- **image to 3dlab** (repository, Apache-2.0) AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0. _Use when:_ you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. <https://github.com/Bingeljell/image-to-3dlab> `id:bingeljell-image-to-3dlab`
-- **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
-- **modly** (repository) Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU _Use when:_ you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. <https://github.com/lightningpixel/modly> `id:lightningpixel-modly`
-- **mvs texturing** (repository) Algorithm to texture 3D reconstructions from multi-view stereo images _Use when:_ you have a 3D reconstruction from multi-view stereo images and need an algorithm to texture it. <https://github.com/nmoehrle/mvs-texturing> `id:nmoehrle-mvs-texturing`
-- **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
-- **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
-- **stlTexturizer** (repository) Add a phyiscal texture to your 3D Print. _Use when:_ you want to add a physical surface texture to a 3D-print model. <https://github.com/CNCKitchen/stlTexturizer> `id:cnckitchen-stltexturizer`
-- **text2room** (repository, MIT) Text2Room generates textured 3D meshes from a given text prompt using 2D text-to-image models (ICCV2023). _Use when:_ you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). <https://github.com/lukasHoel/text2room> `id:lukashoel-text2room`
-- **Wonder3D** (repository, MIT) Single Image to 3D using Cross-Domain Diffusion for 3D Generation _Use when:_ you want research code that builds a 3D asset from a single image using cross-domain diffusion. <https://github.com/xxlong0/Wonder3D> `id:xxlong0-wonder3d`
+### Learning, examples and other (18) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+
+- **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
+- **Azure Kinect Sample for Unity** (example): you want a starting Unity project that reads an Azure Kinect. `id:storytold-azure-kinect-sample-for-unity`
+- **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
+- **cube 3d text** (repository): you need a web tool that renders 3D cube-style text in any language. `id:easecation-cube-3d-text`
+- **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
+- **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
+- **Hunyuan3D 1** (repository): you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. `id:tencent-hunyuan-hunyuan3d-1`
+- **image to 3d bbox** (repository): you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. `id:experiencor-image-to-3d-bbox`
+- **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
+- **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
+- **modly** (repository): you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. `id:lightningpixel-modly`
+- **mvs texturing** (repository): you have a 3D reconstruction from multi-view stereo images and need an algorithm to texture it. `id:nmoehrle-mvs-texturing`
+- **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
+- **stable dreamfusion** (repository): you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. `id:ashawkey-stable-dreamfusion`
+- **stlTexturizer** (repository): you want to add a physical surface texture to a 3D-print model. `id:cnckitchen-stltexturizer`
+- **text2room** (repository): you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). `id:lukashoel-text2room`
+- **Wonder3D** (repository): you want research code that builds a 3D asset from a single image using cross-domain diffusion. `id:xxlong0-wonder3d`
+- **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
 

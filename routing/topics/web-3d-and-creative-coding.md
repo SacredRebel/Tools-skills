@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 64 across 11 categories
+- Entries: 75 across 12 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,85 +26,98 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (13)
+Large list (75 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Awesome GameDev Agent Skills** (agent-skill, Apache-2.0) Collection of game-development AI agent skills and a skill router covering Godot, Unity, Unreal, Roblox, Three.js, Phaser and additional engines; upstream README describes 79 skills. _Use when:_ Equip a coding agent with game-engine-specific implementation, debugging and development guidance. <https://github.com/gamedev-skills/awesome-gamedev-agent-skills> `id:gamedev-skills-awesome-gamedev-agent-skills`
-- **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
-- **blender-skills (arjun988)** (agent-skill, MIT) 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, with MCP-powered control. _Use when:_ an agent should drive Blender for 3D and motion work. <https://github.com/arjun988/blender-skills> `id:arjun988-blender-skills`
-- **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
-- **dream-loop** (agent-skill, MIT) Agent skill for impressive 3D visuals using Blender, image generation and subagent critique. _Use when:_ an agent should iterate on 3D visuals with self-critique. <https://github.com/achimala/dream-loop> `id:achimala-dream-loop`
-- **iart-ai/motion-skills** (collection, MIT) About 50 open-source skills in installable packs that teach coding agents motion graphics: kinetic typography, data-viz, explainers, WebGL/Three.js, Manim math animation and Remotion video. MIT licensed. _Use when:_ you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. <https://github.com/iart-ai/motion-skills> `id:iart-ai-motion-skills`
-- **Three.js Claude Skill Package** (agent-skill, MIT) 24 skills for Three.js 3D web development with Claude Code: scene graph, materials, shaders, lighting, animation, post-processing, physics, React Three Fiber, Drei, WebGPU and XR, plus scene-builder and model-optimizer agents. _Use when:_ Claude should write correct Three.js scenes and animation. <https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package> `id:impertio-studio-threejs-claude-skill-package`
-- **anidoodle** (agent-skill, Apache-2.0) Art and animation written as code: illustrations, doodles, loops, interactive web art and launch videos for coding agents. _Use when:_ an agent should draw illustrations and looping animations in code. <https://github.com/alexgreensh/anidoodle> `id:alexgreensh-anidoodle`
-- **Claude Design Skillstack** (collection) Claude Code plugin marketplace of 22 3D, animation and web-design skills, including React Three Fiber, Rive, Lottie, Spline, PixiJS, PlayCanvas, Framer Motion and scroll-reveal libraries. _Use when:_ you want a broad pre-built set of 3D and animation skills installed into an agent in one go. <https://github.com/freshtechbro/claudedesignskills> `id:freshtechbro-claudedesignskills`
-- **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
-- **opus-video-skills** (agent-skill) Video-making skills for Claude Code where every frame and note is generated in code. _Use when:_ exploring code-generated video skills. <https://github.com/tuzhechen2005/opus-video-skills> `id:tuzhechen2005-opus-video-skills`
-- **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`
-- **Spline Agent Skill (MCP)** (agent-skill) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
+### Agent skills and collections (13) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (2)
+- **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
+- **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
+- **blender-skills (arjun988)** (agent-skill): an agent should drive Blender for 3D and motion work. `id:arjun988-blender-skills`
+- **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
+- **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
+- **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
+- **Three.js Claude Skill Package** (agent-skill): Claude should write correct Three.js scenes and animation. `id:impertio-studio-threejs-claude-skill-package`
+- **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
+- **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
+- **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
+- **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
+- **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-- **Blender Lab MCP Server (official)** (agent-tool, GPL-3.0) Blender Lab's official MCP server and add-on: a natural-language interface to Blender's Python API with bundled docs, scene summaries, screenshots and code execution. Needs Blender 5.1 or newer; GPL-3.0. _Use when:_ you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. <https://projects.blender.org/lab/blender_mcp> `id:blender-lab-blender-mcp`
-- **Blender MCP** (agent-tool, MIT) Third-party MCP integration for prompt-assisted 3D modelling, scene creation and manipulation in Blender. Not made by the Blender project; the PyPI package is now mcp-for-blender. _Use when:_ you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. <https://github.com/ahujasid/blender-mcp> `id:ahujasid-blender-mcp`
+### MCP servers and agent tools (5) - full detail: [web-3d-and-creative-coding/mcp-servers-and-agent-tools.md](web-3d-and-creative-coding/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (18)
+- **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
+- **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
+- **Blender MCP** (agent-tool): you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. `id:ahujasid-blender-mcp`
+- **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 
-- **Jolt Physics** (library, MIT) Multi-core friendly rigid body physics and collision detection library for games and VR. Used by Horizon Forbidden West and Death Stranding 2. _Use when:_ you need a production-proven C++ physics engine for a custom game engine or VR title. <https://github.com/jrouwe/JoltPhysics> `id:jrouwe-joltphysics`
-- **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
-- **React Three Fiber** (library, MIT) React renderer for three.js: build 3D scenes as declarative React components. _Use when:_ you want three.js scenes inside a React app, structured as components. <https://github.com/pmndrs/react-three-fiber> `id:pmndrs-react-three-fiber`
-- **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
-- **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
-- **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
-- **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
-- **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
-- **css-doodle** (library, MIT) Web component for drawing patterns with CSS and generating art. _Use when:_ generating pattern art and loops with CSS. <https://github.com/css-doodle/css-doodle> `id:css-doodle-css-doodle`
-- **ManimGX** (library, MIT) Animation engine for agents: math and 3D videos from Manim CE's Python API on a Rust and wgpu core, with an inspect command for layout checks, in-browser rendering and speech sync. _Use when:_ an agent must make mathematical or 3D explainer animations quickly. <https://github.com/academa-labs/manimgx> `id:academa-labs-manimgx`
-- **Matter.js** (library, MIT) JavaScript 2D rigid-body physics engine for the web. _Use when:_ a web animation, game or interactive piece needs believable 2D collisions and gravity. <https://github.com/liabru/matter-js> `id:liabru-matter-js`
-- **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
-- **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
-- **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
-- **Rapier** (library, Apache-2.0) Free open-source 2D and 3D physics engines in Rust for games, animation and robotics, with f32 and f64 variants. _Use when:_ you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. <https://github.com/dimforge/rapier> `id:dimforge-rapier`
-- **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
-- **Unlumen UI** (component-library) Animated shadcn-compatible React components with canvas and WebGL effects. _Use when:_ you need shadcn-compatible React components with canvas or WebGL effects. <https://ui.unlumen.com/> `id:unlumen-ui`
-- **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
+### Frameworks, libraries and SDKs (19) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (13)
+- **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
+- **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
+- **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
+- **three.js** (library): you need to put interactive 3D graphics on a web page. `id:mrdoob-three-js`
+- **three.quarks** (library): a three.js scene needs particle trails, smoke or sparks. `id:alchemist0823-three-quarks`
+- **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
+- **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
+- **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
+- **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
+- **ManimGX** (library): an agent must make mathematical or 3D explainer animations quickly. `id:academa-labs-manimgx`
+- **Matter.js** (library): a web animation, game or interactive piece needs believable 2D collisions and gravity. `id:liabru-matter-js`
+- **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
+- **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
+- **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
+- **Rapier** (library): you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. `id:dimforge-rapier`
+- **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
+- **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
+- **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
+- **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 
-- **ac9_cloth_retopo** (utility, GPL-3.0) Blender add-on for retopologizing CLO and Marvelous Designer garment meshes in the viewport. _Use when:_ CLO garments exported as meshes need clean topology for rendering or games. <https://github.com/openfashion-labs/ac9_cloth_retopo> `id:openfashion-labs-ac9-cloth-retopo`
-- **ArtCraft-X** (app) Tauri 2 app aimed at images, video, audio, 3D meshes and worlds, built with Rust and Node. Builds are listed as forthcoming. _Use when:_ following ArtCraft's next-generation app; there are no releases yet. <https://github.com/storytold/artcraftx> `id:storytold-artcraftx`
-- **Beforewear** (platform) Generative AI grounded in garment physics: turns an idea into a sewn, draped 3D garment, then artwork on the flat pieces, mockups on its own models, tech packs and print files. Studio is free to start; build-your-own-garment is announced as coming. _Use when:_ you want AI-generated garments whose prints stay locked to the cloth across seams and folds. <https://beforewear.com/> `id:beforewear-platform`
-- **Blender Lab MCP Server** (website) Blender's own lightweight MCP server page: a natural-language interface to Blender's Python API; it runs generated code without guards, so use a VM or isolated machine. _Use when:_ Claude should drive Blender for cloth, UV and mockup work. <https://www.blender.org/lab/mcp-server> `id:blender-lab-mcp-server`
-- **Blender Seams to Sewing Pattern** (utility, GPL-3.0) Blender add-on that turns a 3D model's UV seams into a 2D sewing pattern with quick cloth simulation and SVG export for printing. _Use when:_ you want to flatten a 3D garment model into printable pattern pieces in Blender. <https://github.com/artyredd/blender-seams-to-sewing-pattern> `id:artyredd-blender-seams-to-sewing-pattern`
-- **CAD_Sketcher** (utility, GPL-3.0) Blender add-on for constraint-based 2D sketching in the style of CAD software. _Use when:_ you need constraint-based CAD-style sketching inside Blender. <https://github.com/hlorus/CAD_Sketcher> `id:hlorus-cad-sketcher`
-- **Effekseer** (app, MIT) Particle effect editing tool and runtime for creating game visual effects, with plug-ins for many engines. _Use when:_ you want to author explosions, magic and other particle effects in an editor and play them in your game. <https://github.com/effekseer/Effekseer> `id:effekseer-effekseer`
-- **Garment Tool for Blender documentation** (website) Documentation for Garment Tool, a Blender add-on that turns 2D sewing pattern curves into simulated clothes, with stitching, cloth presets and a garment library. _Use when:_ you want a Blender-based way to build and simulate garments from pattern curves. <https://joseconseco.github.io/GarmentToolDocs> `id:garment-tool-blender-docs`
-- **ManimGX documentation** (website) Docs, gallery and API reference for ManimGX, including an llms-full.txt with step-by-step instructions written for an AI agent making a video. _Use when:_ an agent needs ManimGX's install steps and API before writing a scene. <https://manimgx.academa.ai/> `id:manimgx-docs`
-- **MaterialCraft** (app, MIT OR Apache-2.0) Builds procedural materials from primitives and functions in a node graph, updating live in 2D and on a 3D model, and exports maps for any engine. _Use when:_ you want a free node-based material authoring tool for games or 3D scenes. <https://github.com/storytold/materialcraft> `id:storytold-materialcraft`
-- **SolidCraft** (app, Apache-2.0) Open-source parametric 3D CAD in pure Rust: sketch, constrain and build solids with a feature timeline on desktop or in the browser, with a built-in MCP server for AI agents. Community app in the ArtCraft launcher. _Use when:_ you want free parametric 3D CAD that an AI agent can also drive through MCP. <https://github.com/tangency-labs/solidcraft> `id:tangency-labs-solidcraft`
-- **solvespace** (app, GPL-3.0) Small open-source parametric 2D and 3D CAD with a constraint solver, good for mechanical parts. _Use when:_ you want a small parametric CAD with constraint solving. <https://github.com/solvespace/solvespace> `id:solvespace-solvespace`
-- **TextureCraft** (app, MIT) Open-source 3D texture painting workflow: paint PBR materials onto models in layers with masks, bake mesh maps, use smart materials and export for any engine. Native and WebAssembly. _Use when:_ you need a free alternative to Substance Painter for texturing models. <https://github.com/storytold/texturecraft> `id:storytold-texturecraft`
+### Apps, platforms, APIs and websites (19) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (9)
+- **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
+- **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
+- **ArtCraft-X** (app): following ArtCraft's next-generation app; there are no releases yet. `id:storytold-artcraftx`
+- **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
+- **Blender Lab MCP Server** (website): Claude should drive Blender for cloth, UV and mockup work. `id:blender-lab-mcp-server`
+- **Blender Seams to Sewing Pattern** (utility): you want to flatten a 3D garment model into printable pattern pieces in Blender. `id:artyredd-blender-seams-to-sewing-pattern`
+- **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
+- **CAD_Sketcher** (utility): you need constraint-based CAD-style sketching inside Blender. `id:hlorus-cad-sketcher`
+- **Effekseer** (app): you want to author explosions, magic and other particle effects in an editor and play them in your game. `id:effekseer-effekseer`
+- **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
+- **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
+- **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
+- **MaterialCraft** (app): you want a free node-based material authoring tool for games or 3D scenes. `id:storytold-materialcraft`
+- **Shopify: 3D ecommerce guide** (website): deciding whether and how to add 3D and AR to a store. `id:shopify-3d-ecommerce-guide`
+- **Shopify: creating 3D models for merchants** (website): exporting a Blender garment to a Shopify-ready GLB. `id:shopify-creating-3d-models-for-merchants`
+- **SolidCraft** (app): you want free parametric 3D CAD that an AI agent can also drive through MCP. `id:tangency-labs-solidcraft`
+- **solvespace** (app): you want a small parametric CAD with constraint solving. `id:solvespace-solvespace`
+- **TextureCraft** (app): you need a free alternative to Substance Painter for texturing models. `id:storytold-texturecraft`
+- **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 
-- **bark** (model, MIT) Transformer text-to-audio model that generates speech, music-like audio, laughter and sound effects from text prompts. _Use when:_ generating speech, music-like audio and effects with a transformer model. <https://github.com/suno-ai/bark> `id:suno-ai-bark`
-- **deepsvg** (model, MIT) Official NeurIPS 2020 code for DeepSVG, a hierarchical generative network for vector graphics animation. _Use when:_ you want a learned model for generating or interpolating SVG icons. <https://github.com/alexandre01/deepsvg> `id:alexandre01-deepsvg`
-- **DeepVIV** (research) Deep-learning research on vortex-induced vibrations in fluid mechanics. _Use when:_ you want deep-learning research code for vortex-induced vibrations in fluid mechanics. <https://github.com/maziarraissi/DeepVIV> `id:deepviv`
-- **FabricDiffusion** (model) SIGGRAPH Asia 2024 code for transferring a fabric texture from a clothing photo onto 3D garments with high fidelity. _Use when:_ you want to extract a print or fabric from a photo and apply it to a 3D garment. <https://github.com/humansensinglab/fabric-diffusion> `id:humansensinglab-fabric-diffusion`
-- **GarmageNet** (model) Official implementation of a multimodal generative framework for sewing pattern design and garment modeling. _Use when:_ studying generative models that output complete sewing pattern sets. <https://github.com/Style3D/garmagenet-impl> `id:style3d-garmagenet-impl`
-- **Garment-Pattern-Generator** (dataset, MIT) Official implementation of Generating Datasets of 3D Garments with Sewing Patterns _Use when:_ you need garment sewing-pattern data and code for apparel research. <https://github.com/maria-korosteleva/Garment-Pattern-Generator> `id:maria-korosteleva-garment-pattern-generator`
-- **GarmentDiffusion** (model) Official implementation of a generative diffusion model for sewing patterns, for generating garment pattern pieces. _Use when:_ you want a diffusion approach to producing sewing patterns. <https://github.com/Shenfu-Research/GarmentDiffusion> `id:shenfu-research-garmentdiffusion`
-- **sketch-rnn** (model) Multilayer LSTM and mixture density network that models path-level SVG vector graphics, the sketch-rnn drawing model. _Use when:_ you want a classic model that draws strokes as vector paths. <https://github.com/hardmaru/sketch-rnn> `id:hardmaru-sketch-rnn`
-- **vto-garment-collisions** (model) Self-supervised collision handling via generative 3D garment models for virtual try-on. _Use when:_ you want garments to fit bodies without mesh intersections. <https://github.com/isantesteban/vto-garment-collisions> `id:isantesteban-vto-garment-collisions`
+### Models, research and datasets (9) - full detail: [web-3d-and-creative-coding/models-research-and-datasets.md](web-3d-and-creative-coding/models-research-and-datasets.md)
 
-### Learning, examples and other (9)
+- **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
+- **deepsvg** (model): you want a learned model for generating or interpolating SVG icons. `id:alexandre01-deepsvg`
+- **DeepVIV** (research): you want deep-learning research code for vortex-induced vibrations in fluid mechanics. `id:deepviv`
+- **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
+- **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
+- **Garment-Pattern-Generator** (dataset): you need garment sewing-pattern data and code for apparel research. `id:maria-korosteleva-garment-pattern-generator`
+- **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
+- **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`
+- **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-- **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
-- **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
-- **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`
-- **Hunyuan3D 1** (repository) Tencent Hunyuan3D-1.0: A Unified Framework for Text-to-3D and Image-to-3D Generation _Use when:_ you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. <https://github.com/Tencent-Hunyuan/Hunyuan3D-1> `id:tencent-hunyuan-hunyuan3d-1`
-- **image to 3dlab** (repository, Apache-2.0) AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0. _Use when:_ you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. <https://github.com/Bingeljell/image-to-3dlab> `id:bingeljell-image-to-3dlab`
-- **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
-- **modly** (repository) Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU _Use when:_ you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. <https://github.com/lightningpixel/modly> `id:lightningpixel-modly`
-- **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
-- **Studio in a Folder — elasthic** (digital-product) Creator-published Blender and Python cinematic-animation production workflow designed for AI coding agents such as Claude Code. Includes an art-direction approach and project materials; full package contents and purchase access are not independently verified. _Use when:_ Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, file contents and required Blender/Claude versions before use. <https://www.patreon.com/elasthicmotion/posts/studio-in-folder-176031342> `id:elasthic-studio-in-a-folder`
+### Learning, examples and other (10) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
+
+- **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
+- **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
+- **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
+- **Hunyuan3D 1** (repository): you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. `id:tencent-hunyuan-hunyuan3d-1`
+- **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
+- **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
+- **modly** (repository): you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. `id:lightningpixel-modly`
+- **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
+- **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
 
