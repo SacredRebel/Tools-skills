@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 49 across 14 categories
+- Entries: 53 across 14 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,19 +34,20 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 
 - **reanimate** (agent-skill, MIT) Claude Code skill that reverse-engineers any animation from a live site, recording, gif or Lottie file frame by frame, then records the copy and compares until timing and easing match. _Use when:_ you want to rebuild an animation you like in your own code and prove it moves the same. <https://github.com/NiazMorshed2007/reanimate> `id:niazmorshed2007-reanimate`
 
-### MCP servers and agent tools (9)
+### MCP servers and agent tools (10)
 
 - **apify-mcp-server** (agent-tool, MIT) The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. _Use when:_ an agent should call thousands of ready scrapers through MCP. <https://github.com/apify/apify-mcp-server> `id:apify-apify-mcp-server`
 - **browse2mcp** (agent-tool, MIT) Records API traffic while you use a site in a browser and generates a TypeScript MCP server with one tool per REST or GraphQL endpoint, with token handling and a login tool. _Use when:_ you want a quick MCP server built from a recorded browsing session. <https://github.com/danielthedm/browse2mcp> `id:danielthedm-browse2mcp`
 - **playwright mcp** (agent-tool, Apache-2.0) Playwright MCP server _Use when:_ Give coding agents controlled browser interaction and UI testing through Playwright MCP. <https://github.com/microsoft/playwright-mcp> `id:github-microsoft-playwright-mcp`
 - **BrowserForge MCP** (agent-tool, MIT) Local-first Chrome and Firefox extension plus MCP server that gives agents your real browser with human approval for consequential actions, and turns observed traffic into OpenAPI specs and Python, TypeScript, JavaScript or PHP clients. _Use when:_ an agent needs your logged-in browser with click-to-approve safety and API capture. <https://github.com/zoghlamimostafa/BrowserForge-MCP> `id:zoghlamimostafa-browserforge-mcp`
+- **FableCut** (agent-tool, MIT) Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI _Use when:_ an AI agent should drive a zero-dependency browser video editor through a JSON timeline and MCP. <https://github.com/ronak-create/FableCut> `id:ronak-create-fablecut`
 - **mcp** (agent-tool, Apache-2.0) Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser _Use when:_ an MCP client should control your local browser. <https://github.com/BrowserMCP/mcp> `id:browsermcp-mcp`
 - **mcp-playwright** (agent-tool, MIT) Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌 _Use when:_ you want a Playwright MCP with extra browser and API testing tools. <https://github.com/executeautomation/mcp-playwright> `id:executeautomation-mcp-playwright`
 - **OpenCLI** (agent-tool, Apache-2.0) Make Any Website into CLI & Use your logged-in browser by AI agent. _Use when:_ you want any website exposed as a CLI using your logged-in browser. <https://github.com/jackwener/OpenCLI> `id:jackwener-opencli`
 - **rever-browser** (agent-tool, MIT) Rust desktop browser pairing a real tab with an agent through 170+ MCP tools for traffic capture, request diffing, JavaScript and WASM analysis and replay. Work in progress and builds from source only. _Use when:_ reversing signed or obfuscated site APIs that need script and bundle analysis. <https://github.com/greekr4/rever-browser> `id:greekr4-rever-browser`
 - **unbrowser** (agent-tool, Apache-2.0) Agent-native browser and MCP server for lightweight, Chrome-free web discovery with explicit escalation to a full browser. _Use when:_ agents need cheap page discovery without launching Chrome. <https://github.com/protostatis/unbrowser> `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (17)
+### Frameworks, libraries and SDKs (18)
 
 - **browser-use** (framework, MIT) Browser Use: open source browser agent infrastructure _Use when:_ an LLM must operate a real browser to finish web tasks. <https://github.com/browser-use/browser-use> `id:browser-use-browser-use`
 - **Crawl4AI** (framework, Apache-2.0) Open-source web crawler and scraper that outputs LLM-ready markdown and structured data, with a hosted cloud option. _Use when:_ pages can be read directly and you need clean text for an agent. <https://github.com/unclecode/crawl4ai> `id:unclecode-crawl4ai`
@@ -59,6 +60,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **cropperjs** (library, MIT) JavaScript image cropper with a simple UI and rich options. _Use when:_ a web app needs a standard image cropping widget. <https://github.com/fengyuanchen/cropperjs> `id:fengyuanchen-cropperjs`
 - **Croppie** (library, MIT) JavaScript image cropper with a fast, easy-to-use interface. _Use when:_ you want a lightweight avatar-style cropper. <https://github.com/Foliotek/Croppie> `id:foliotek-croppie`
 - **cypress** (framework, MIT) Fast, easy and reliable testing for anything that runs in a browser. _Use when:_ writing end-to-end browser tests. <https://github.com/cypress-io/cypress> `id:cypress-io-cypress`
+- **ffmpeg.wasm** (library, MIT) FFmpeg for browser, powered by WebAssembly _Use when:_ a website must process video in the user's browser without a server. <https://github.com/ffmpegwasm/ffmpeg.wasm> `id:ffmpegwasm-ffmpeg-wasm`
 - **llm-scraper** (library, MIT) TypeScript library that turns any webpage into typed structured data using an LLM and a schema. _Use when:_ turning a webpage into typed structured data with an LLM. <https://github.com/mishushakov/llm-scraper> `id:mishushakov-llm-scraper`
 - **playwright** (framework, Apache-2.0) Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. _Use when:_ you need dependable cross-browser automation and end-to-end tests. <https://github.com/microsoft/playwright> `id:microsoft-playwright`
 - **potrace** (library, GPL-2.0) JavaScript port of Potrace for tracing bitmaps to SVG in the browser. _Use when:_ a web page must vectorize images client-side. <https://github.com/kilobtye/potrace> `id:kilobtye-potrace`
@@ -66,7 +68,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **Scrapling** (framework, BSD-3-Clause) 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev _Use when:_ Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. <https://github.com/D4Vinci/Scrapling> `id:github-d4vinci-scrapling`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (20)
+### Apps, platforms, APIs and websites (22)
 
 - **firecrawl** (platform, AGPL-3.0) Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. _Use when:_ Explore permitted web search, page extraction and structured crawl capabilities. <https://github.com/firecrawl/firecrawl> `id:github-firecrawl-firecrawl`
 - **nanobrowser** (app, Apache-2.0) Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks. _Use when:_ an agent should automate tasks in your own logged-in Chrome. <https://github.com/nanobrowser/nanobrowser> `id:nanobrowser-nanobrowser`
@@ -85,6 +87,8 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **linkinator** (utility, MIT) Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD. _Use when:_ auditing a site for broken links, including affiliate links. <https://github.com/JustinBeckwith/linkinator> `id:justinbeckwith-linkinator`
 - **maxun** (platform, AGPL-3.0) Turn any website into a structured API. Extract, automate, search and monitor the web. _Use when:_ you want to turn a site into structured data without code. <https://github.com/getmaxun/maxun> `id:getmaxun-maxun`
 - **miniPaint** (app) Online image editor that runs entirely in the browser with layers and filters. _Use when:_ you want a hackable open-source browser image editor. <https://github.com/viliusle/miniPaint> `id:viliusle-minipaint`
+- **OpenCut** (app, MIT) The open-source CapCut alternative _Use when:_ you want a free open-source video editor for hand finishing AI-made clips. <https://github.com/OpenCut-app/OpenCut> `id:opencut-app-opencut`
+- **openreel-video** (app, MIT) OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks. _Use when:_ you want a professional browser-based open-source editor. <https://github.com/Augani/openreel-video> `id:augani-openreel-video`
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`

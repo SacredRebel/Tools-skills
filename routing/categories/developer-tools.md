@@ -3,7 +3,7 @@
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
 - Entries: 146 | Featured: 14
-- Related topics (cross-category, read these too when they match): [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
+- Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 60 across 7 categories
+- Entries: 61 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -62,7 +62,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (26)
+### Apps, platforms, APIs and websites (27)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -81,6 +81,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **Murf** (platform) AI voiceover and text-to-speech studio. _Use when:_ you want studio-style voiceovers from text. <https://murf.ai/> `id:murf`
 - **OpenWhispr** (app, MIT) Privacy-first cross-platform voice dictation and transcription with local Whisper/Parakeet models or user-provided cloud keys; alternative to Wispr Flow. _Use when:_ Dictate into desktop applications and transcribe audio with local models or optional cloud services. <https://github.com/OpenWhispr/openwhispr> `id:openwhispr-openwhispr`
 - **Otter** (platform) AI meeting assistant with live transcription and summaries. _Use when:_ you need searchable meeting transcripts. <https://otter.ai/> `id:otter`
+- **Phosphene** (app, MIT) Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline. Run LTX-2.5 and MiniMax H3 (Hailuo) locally on Apple Silicon: text-to-video and image-to-video with sound, lip-sync, character LoRA training. Mac app or Pinokio. No cloud, no API key, no NVIDIA GPU. Works with Claude Code, Codex and any MCP agent. _Use when:_ you want a free local Mac app for AI video, images, speech and music. <https://github.com/mrbizarro/Phosphene> `id:mrbizarro-phosphene`
 - **Speechify** (platform) Text-to-speech reader app with natural voices. _Use when:_ you want documents read aloud. <https://speechify.com/> `id:speechify`
 - **Tactiq** (platform) Chrome extension that transcribes video meetings and summarizes them. _Use when:_ you want meeting transcripts without a bot joining. <https://tactiq.io/> `id:tactiq`
 - **Unpod** (platform, MIT) Open-source CPaaS for contact center teams, with AI agents for voice and messaging. _Use when:_ you want an open-source contact-center layer to run AI callers beside humans. <https://github.com/unpod-ai/unpod> `id:unpod-ai-unpod`

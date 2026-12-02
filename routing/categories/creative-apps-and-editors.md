@@ -3,7 +3,7 @@
 Image, vector and design editors, including the SVG and vector toolchain.
 
 - Entries: 79 | Featured: 3
-- Related topics (cross-category, read these too when they match): [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

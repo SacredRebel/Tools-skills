@@ -3,7 +3,7 @@
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
 - Entries: 231 | Featured: 41
-- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md)
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

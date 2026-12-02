@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Agent skills and collections
 
-Full detail for 8 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 9 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **diagram-design** (agent-skill) Agent skill that draws diagrams as one self-contained HTML and SVG file in your brand: 52 diagram types, imports from draw.io, Mermaid, Excalidraw and PlantUML. _Use when:_ you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. <https://github.com/cathrynlavery/diagram-design> `id:cathrynlavery-diagram-design`
 - **iart-ai/web-animation-skills** (collection) Claude Code plugin marketplace from iart.ai bundling web-animation skills (SVG, Lottie, GSAP-style web motion), installable with /plugin marketplace add. _Use when:_ you want web-motion skills installed as a Claude Code plugin rather than copied by hand. <https://github.com/iart-ai/web-animation-skills> `id:iart-ai-web-animation-skills`
 - **image2svg-awesome** (collection) Curated list of tools and apps for converting raster images (JPG, PNG) to vector SVG through image tracing, with tips for preprocessing low-resolution images. _Use when:_ you are choosing a raster-to-vector tool and want a survey of options. <https://github.com/fromtheexchange/image2svg-awesome> `id:fromtheexchange-image2svg-awesome`
+- **logo-generator-skill** (agent-skill) Agent skill that designs logo concepts and exports them as files, from a popular AI-design author. _Use when:_ an agent should design logo options and export them as files. <https://github.com/op7418/logo-generator-skill> `id:op7418-logo-generator-skill`
 - **pattern-making-skill** (agent-skill, MIT) Agent skill for garment pattern making: blocks from measurements, darts, flare, grading, 1:1 printable SVG, DXF and CLO3D-ready JSON with exact curves and named edges. Works with clo3d-mcp-extended. _Use when:_ an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. <https://github.com/adriendelmas/pattern-making-skill> `id:adriendelmas-pattern-making-skill`
 - **pixel2motion** (agent-skill, MIT) AI logo animation skill that turns raster logos into smooth SVG animation and animated HTML demos. _Use when:_ you want a logo animated for web or video. <https://github.com/nolangz/pixel2motion> `id:nolangz-pixel2motion`
 - **SVG-Claude-Skill** (agent-skill) Claude skill for creating SVG graphics. _Use when:_ you want Claude to follow a skill for producing clean SVGs. <https://github.com/DHSeaDev/SVG-Claude-Skill> `id:dhseadev-svg-claude-skill`

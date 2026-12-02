@@ -34,6 +34,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Video clipping and YouTube automation](workflows/youtube-clipping-and-video-automation.md): clip long videos into shorts in bulk, caption, reframe and publish with agents.
 - [Clipping campaigns and UGC income](workflows/clipping-campaigns-and-ugc-income.md): find pay-per-view clipping campaigns (HopVisor), make clips, post and track.
 - [Motion design toolkit](workflows/motion-design-toolkit.md): motion skills, render-from-code tools, animation libraries, 3D effects and audio sync by job.
+- [Brand image and video studio](workflows/brand-image-and-video-studio.md): brand kit, image prompting, image-to-video, Remotion edits and website delivery.
 - [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).
 
 ## Start locally

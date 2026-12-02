@@ -1,6 +1,6 @@
 # Motion design and animation: Learning, examples and other
 
-Full detail for 14 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 15 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
+- **creativly.ai-brand-video-remotion** (example, MIT) Creativly.ai brand video — 17 cinematic scenes, 13 transitions, 12,000+ lines of React. Built with Remotion + Claude Code + Remotion Best Practices Skill. _Use when:_ you want a full worked Remotion brand video with 17 scenes to study or adapt. <https://github.com/naveen-annam/creativly.ai-brand-video-remotion> `id:naveen-annam-creativly-ai-brand-video-remotion`
 - **motion** (repository, MIT) A modern animation library for React and JavaScript _Use when:_ you want a modern animation library for React or plain JavaScript (formerly Framer Motion). <https://github.com/motiondivision/motion> `id:motiondivision-motion`
 - **motion** (repository, MIT) 🤹 Vue Composables putting your components in motion _Use when:_ you want animation composables and directives for Vue components. <https://github.com/vueuse/motion> `id:vueuse-motion`
 - **Motion** (repository, MIT) A library used to create beautiful animations and transitions for iOS. _Use when:_ you want animations and transitions for an iOS app. <https://github.com/CosmicMind/Motion> `id:cosmicmind-motion`

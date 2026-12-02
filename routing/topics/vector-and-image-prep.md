@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 113 across 13 categories
+- Entries: 116 across 13 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,15 +28,16 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (8) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
+### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
 - **awesome-vector-tools** (collection): you want a curated map of SVG and vector tools to choose from. `id:vectosolve-awesome-vector-tools`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
 - **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
 - **image2svg-awesome** (collection): you are choosing a raster-to-vector tool and want a survey of options. `id:fromtheexchange-image2svg-awesome`
+- **logo-generator-skill** (agent-skill): an agent should design logo options and export them as files. `id:op7418-logo-generator-skill`
 - **pattern-making-skill** (agent-skill): an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. `id:adriendelmas-pattern-making-skill`
 - **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
 - **SVG-Claude-Skill** (agent-skill): you want Claude to follow a skill for producing clean SVGs. `id:dhseadev-svg-claude-skill`
@@ -80,7 +81,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **text-to-svg** (library): you need text outlined as SVG paths. `id:shrhdk-text-to-svg`
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 
-### Apps, platforms, APIs and websites (43) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (45) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Real-ESRGAN** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan`
@@ -92,6 +93,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **Blender Seams to Sewing Pattern** (utility): you want to flatten a 3D garment model into printable pattern pieces in Blender. `id:artyredd-blender-seams-to-sewing-pattern`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
 - **coltrace** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:arnehilmann-coltrace`
+- **ComfyUI-SeedVR2_VideoUpscaler** (utility): upscaling and restoring video inside ComfyUI. `id:numz-comfyui-seedvr2-videoupscaler`
 - **custom-models** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-custom-models`
 - **draw-your-font** (app): you want a personal handwriting font from a photograph. `id:danilo-znamerovszkij-draw-your-font`
 - **Final2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:eutropicai-final2x`
@@ -122,6 +124,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **Vectorizer.AI CLI** (utility): you want to batch convert bitmaps to vectors from scripts or CI through the official client. `id:clv-vectorizer-ai-cli`
 - **vectorizer.ai-automation** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:ramyodev-vectorizer-ai-automation`
 - **VectorMagic** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:matthewblam-vectormagic`
+- **video2x** (utility): upscaling or smoothing video with machine learning. `id:k4yt3x-video2x`
 - **waifu2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nagadomi-waifu2x`
 - **waifu2x-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`

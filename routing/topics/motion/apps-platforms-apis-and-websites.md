@@ -1,11 +1,12 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 12 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 13 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **hyperframes** (app, Apache-2.0) AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame. _Use when:_ Generate and refine code-editable videos and motion designs using the HyperFrames editor. <https://github.com/heygen-com/hyperframes> `id:github-heygen-com-hyperframes`
 - **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
+- **Runway: image to video prompting guide** (website) Runway's guide to animating a still image: prompts should focus almost entirely on motion. _Use when:_ animating brand images into short clips. <https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide> `id:runway-image-to-video-prompting-guide`
 - **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
 - **Diffusion Studio editor** (app, MPL-2.0) Desktop video editor built for agents: Claude Code, Codex and others cut clips, remove filler words, add subtitles, motion graphics and render, registering an MCP server and skills. _Use when:_ you want an agent-driven editor you can also hand-edit. <https://github.com/diffusionstudio/editor> `id:diffusionstudio-editor`
 - **EffectCraft** (app, MIT OR Apache-2.0) Open-source compositor for motion graphics and visual effects: compositions, layers, keyframes, 308 effects, expressions, 3D cameras and lights and a render queue. Young but usable. _Use when:_ you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. <https://github.com/storytold/effectcraft> `id:storytold-effectcraft`

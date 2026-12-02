@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 1624 tools, skills, MCP servers, repos and sites in 34 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 1693 tools, skills, MCP servers, repos and sites in 34 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -16,33 +16,34 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 
 | Topic | What it covers | Entries | File |
 |---|---|---|---|
-| `motion` | Motion design and animation: Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-gr | 86 | [topics/motion.md](topics/motion.md) |
-| `video-editing-and-clipping` | Video editing, clipping and YouTube automation: Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube | 117 | [topics/video-editing-and-clipping.md](topics/video-editing-and-clipping.md) |
-| `vector-and-image-prep` | Vectorizing, upscaling and cutting out images: Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SV | 113 | [topics/vector-and-image-prep.md](topics/vector-and-image-prep.md) |
-| `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 90 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
-| `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 60 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
-| `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 155 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
-| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 204 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
-| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 161 | [topics/mcp-servers.md](topics/mcp-servers.md) |
+| `brand-image-and-video-studio` | Brand image and video studio: Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, ima | 145 | [topics/brand-image-and-video-studio.md](topics/brand-image-and-video-studio.md) |
+| `motion` | Motion design and animation: Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-gr | 93 | [topics/motion.md](topics/motion.md) |
+| `video-editing-and-clipping` | Video editing, clipping and YouTube automation: Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube | 143 | [topics/video-editing-and-clipping.md](topics/video-editing-and-clipping.md) |
+| `vector-and-image-prep` | Vectorizing, upscaling and cutting out images: Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SV | 116 | [topics/vector-and-image-prep.md](topics/vector-and-image-prep.md) |
+| `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 23 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
+| `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 70 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
+| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 212 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
 | `rag-memory-documents` | RAG, memory and document parsing: Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory. | 56 | [topics/rag-memory-documents.md](topics/rag-memory-documents.md) |
-| `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 49 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
-| `llm-infrastructure` | LLM infrastructure and fine-tuning: Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits. | 35 | [topics/llm-infrastructure.md](topics/llm-infrastructure.md) |
+| `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 90 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
+| `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 61 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
+| `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 157 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
+| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 166 | [topics/mcp-servers.md](topics/mcp-servers.md) |
+| `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 53 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
+| `llm-infrastructure` | LLM infrastructure and fine-tuning: Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits. | 37 | [topics/llm-infrastructure.md](topics/llm-infrastructure.md) |
 | `evals-and-security` | Evals, observability and security: LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning. | 38 | [topics/evals-and-security.md](topics/evals-and-security.md) |
-| `workflow-automation` | Workflow automation and orchestration: Visual and code workflow engines, app connectors, automation templates and durable job runners. | 42 | [topics/workflow-automation.md](topics/workflow-automation.md) |
+| `workflow-automation` | Workflow automation and orchestration: Visual and code workflow engines, app connectors, automation templates and durable job runners. | 46 | [topics/workflow-automation.md](topics/workflow-automation.md) |
 | `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 64 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
-| `ui-design-and-design-to-code` | UI design and design-to-code: Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders. | 87 | [topics/ui-design-and-design-to-code.md](topics/ui-design-and-design-to-code.md) |
-| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 34 | [topics/audio-and-music.md](topics/audio-and-music.md) |
+| `ui-design-and-design-to-code` | UI design and design-to-code: Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders. | 92 | [topics/ui-design-and-design-to-code.md](topics/ui-design-and-design-to-code.md) |
+| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 36 | [topics/audio-and-music.md](topics/audio-and-music.md) |
 | `ecommerce` | E-commerce and online stores: Commerce platforms, storefronts, inventory, payments and e-commerce agent skills. | 35 | [topics/ecommerce.md](topics/ecommerce.md) |
 | `cad-and-hardware` | CAD, 3D printing and electronics: Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code. | 35 | [topics/cad-and-hardware.md](topics/cad-and-hardware.md) |
 | `finance-and-trading` | Finance, trading and accounting: Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice. | 27 | [topics/finance-and-trading.md](topics/finance-and-trading.md) |
 | `data-and-analytics` | Data, BI and analytics: Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis. | 38 | [topics/data-and-analytics.md](topics/data-and-analytics.md) |
 | `storytelling-and-visualization` | Storytelling, visualization and diagrams: Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding. | 36 | [topics/storytelling-and-visualization.md](topics/storytelling-and-visualization.md) |
 | `architecture-and-bim` | Architecture, BIM and construction: IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools. | 20 | [topics/architecture-and-bim.md](topics/architecture-and-bim.md) |
-| `learning-and-prompting` | Learning AI, prompts and cookbooks: Courses, cookbooks, prompt guides, curated lists and best-practice repos. | 62 | [topics/learning-and-prompting.md](topics/learning-and-prompting.md) |
-| `research-and-knowledge` | Research and knowledge tools: Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases. | 82 | [topics/research-and-knowledge.md](topics/research-and-knowledge.md) |
-| `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 70 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
+| `learning-and-prompting` | Learning AI, prompts and cookbooks: Courses, cookbooks, prompt guides, curated lists and best-practice repos. | 72 | [topics/learning-and-prompting.md](topics/learning-and-prompting.md) |
+| `research-and-knowledge` | Research and knowledge tools: Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases. | 83 | [topics/research-and-knowledge.md](topics/research-and-knowledge.md) |
 | `affiliate-content-and-seo` | Affiliate content, SEO, blogs and newsletters: SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics  | 67 | [topics/affiliate-content-and-seo.md](topics/affiliate-content-and-seo.md) |
-| `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 22 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
 
 ## Categories
 
@@ -50,7 +51,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 |---|---|---|---|
 | 3D & Immersive | 54 | 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender. | [categories/3d-and-immersive.md](categories/3d-and-immersive.md) |
 | AI Agents & Skills | 231 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
-| AI Image & Video | 74 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
+| AI Image & Video | 104 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
 | Architecture & Construction | 18 | BIM, Revit MCP, architectural design agents and construction tools. | [categories/architecture-and-construction.md](categories/architecture-and-construction.md) |
 | Audio & Music | 40 | Music and audio generation, analysis and sound libraries. | [categories/audio-and-music.md](categories/audio-and-music.md) |
 | Browser & Web Automation | 21 | Browser agents, headless browsers, crawlers and scrapers for letting LLMs use and read the web. | [categories/browser-and-web-automation.md](categories/browser-and-web-automation.md) |
@@ -62,7 +63,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Creative Coding | 23 | Animation libraries, generative art, physics and particles for the web. | [categories/creative-coding.md](categories/creative-coding.md) |
 | Creator Economy & Monetization | 21 | Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creat | [categories/creator-economy-and-monetization.md](categories/creator-economy-and-monetization.md) |
 | Data & Analytics | 34 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
-| Design & UI | 56 | Component libraries, design systems, design-to-code and UI skills. | [categories/design-and-ui.md](categories/design-and-ui.md) |
+| Design & UI | 64 | Component libraries, design systems, design-to-code and UI skills. | [categories/design-and-ui.md](categories/design-and-ui.md) |
 | Developer Tools | 146 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
 | E-commerce & Dropshipping | 19 | Open-source commerce platforms and storefront backends. | [categories/e-commerce-and-dropshipping.md](categories/e-commerce-and-dropshipping.md) |
 | Email & Outreach | 27 | Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first. | [categories/email-and-outreach.md](categories/email-and-outreach.md) |
@@ -78,7 +79,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | SEO & Analytics | 49 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 20 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |
 | Storytelling & Visualization | 38 | Charts, diagrams, whiteboards and visual explainers. | [categories/storytelling-and-visualization.md](categories/storytelling-and-visualization.md) |
-| Video & Motion | 114 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
+| Video & Motion | 145 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
 | Visual Development & OCR | 17 | OCR, screenshot-to-code and design-to-code tools. | [categories/visual-development-and-ocr.md](categories/visual-development-and-ocr.md) |
 | Voice & Speech | 66 | Speech-to-text, text-to-speech and voice agent frameworks. | [categories/voice-and-speech.md](categories/voice-and-speech.md) |
 | Workflow Automation | 19 | Visual and code workflow engines, app connectors and automation templates. | [categories/workflow-automation.md](categories/workflow-automation.md) |

@@ -2,8 +2,8 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 56 | Featured: 3
-- Related topics (cross-category, read these too when they match): [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
+- Entries: 64 | Featured: 4
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -18,26 +18,36 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Shortlist: featured picks (read first)
 
+- **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 - **GetLayers AI** (platform) Design library and AI studio for components, backgrounds and agent-accessible assets. _Use when:_ you need design components, backgrounds or assets that an AI agent can pull in directly. <https://www.getlayers.ai/> `id:getlayers-ai`
 - **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (12)
+### Agent skills and collections (17)
 
 - **anatomy** (agent-skill, MIT) An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. _Use when:_ you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. <https://github.com/wheresryan22/anatomy> `id:wheresryan22-anatomy`
+- **Awesome-Design-Tokens** (collection, Unlicense) A list of resources on all things to do with Design Tokens _Use when:_ learning or choosing tools for design tokens. <https://github.com/sturobson/Awesome-Design-Tokens> `id:sturobson-awesome-design-tokens`
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection, MIT) Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more _Use when:_ a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. <https://github.com/bradtraversy/design-resources-for-developers> `id:bradtraversy-design-resources-for-developers`
 - **Frontend Slides** (agent-skill) Claude Code plugin and SKILL.md that creates animation-rich HTML presentations from scratch or from PowerPoint files, with visual style discovery and zero dependencies. _Use when:_ you want an agent to produce a single-file web slide deck. <https://github.com/zarazhangrui/frontend-slides> `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill) Design skill from Together AI for Claude Code, Codex, Cursor and OpenCode with fifty themes, redesign and audit commands and browser-based linting, built to avoid AI-looking pages. _Use when:_ an agent builds pages and you want them to look designed rather than generic. <https://github.com/Nutlope/hallmark> `id:nutlope-hallmark`
 - **Interface skills (jakubkrehel)** (agent-skill) Collection of agent skills for UI quality: better-interface, better-ui, better-motion, better-typography and better-colors, with exact values for radius, easing, type scale and contrast. _Use when:_ an agent should review or polish an interface with concrete numeric rules. <https://github.com/jakubkrehel/skills> `id:jakubkrehel-skills`
 - **KY Design to HTML skill** (agent-skill) Codex and Claude skill that restores an existing UI screenshot or design as HTML and CSS, focused on separating assets, fitting the canvas, verifying with screenshots and correcting visual error. _Use when:_ you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. <https://github.com/KyrieCheungYep/ky-design-to-html-skill> `id:kyriecheungyep-ky-design-to-html-skill`
+- **logo-generator-skill** (agent-skill) Agent skill that designs logo concepts and exports them as files, from a popular AI-design author. _Use when:_ an agent should design logo options and export them as files. <https://github.com/op7418/logo-generator-skill> `id:op7418-logo-generator-skill`
+- **material-3-skill** (agent-skill, MIT) Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit _Use when:_ an agent should build UI that follows Material Design 3 rules. <https://github.com/hamen/material-3-skill> `id:hamen-material-3-skill`
+- **refactoring-ui-skill** (agent-skill) Unofficial Claude Skill derived from the book Refactoring UI — a design rulebook and diagnostic layer for web UI. 151 tracked rules, design token generation, and Tailwind mappings. _Use when:_ an agent should apply practical UI design rules to polish layouts. <https://github.com/edisonmbli/refactoring-ui-skill> `id:edisonmbli-refactoring-ui-skill`
 - **scroll-world** (agent-skill) Agent skill for Claude Code, Codex and other SKILL.md agents that builds a scroll-scrubbed fly-through landing page for any brand, moving from scene to scene with no cuts. _Use when:_ you want an immersive scroll-driven landing page generated by an agent. <https://github.com/oso95/scroll-world> `id:oso95-scroll-world`
 - **Stitch Design Skills** (agent-skill) Google Labs collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard, installable in Codex, Antigravity and other coding agents. _Use when:_ an agent should design or build interfaces through Google Stitch. <https://github.com/google-labs-code/stitch-skills> `id:google-labs-code-stitch-skills`
+- **stylekit** (collection, MIT) 149 curated web and UI design styles with copy-ready AI prompts, design tokens and examples. _Use when:_ you need a named visual style and a copy-ready AI prompt for web and UI design. <https://github.com/AnxForever/stylekit> `id:anxforever-stylekit`
 - **unslop** (agent-skill) A Claude skill that turns vibecoded, AI-looking UI into a designed interface _Use when:_ AI-generated UI looks generic and needs to be turned into a designed interface. <https://github.com/heydamir/unslop> `id:heydamir-unslop`
 - **unslop-anything** (agent-skill, MIT) Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. _Use when:_ you want an agent to find and fix AI-looking patterns across an app. <https://github.com/erkamyaman/unslop-anything> `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill, MIT) Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules. _Use when:_ dashboards and UI copy read like AI boilerplate. <https://github.com/felipebasurto/unslop-ui> `id:felipebasurto-unslop-ui`
+
+### MCP servers and agent tools (1)
+
+- **better-design** (agent-tool, MIT) Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility rules for Claude Code, Cursor, Codex and any MCP client. Browse the catalog at better-design.com/design-systems. _Use when:_ an agent should apply a consistent design system through an MCP server and shadcn registry. <https://github.com/marvkr/better-design> `id:marvkr-better-design`
 
 ### Frameworks, libraries and SDKs (14)
 
@@ -56,7 +66,7 @@ Component libraries, design systems, design-to-code and UI skills.
 - **tremor npm** (library, Apache-2.0) React components to build charts and dashboards _Use when:_ you want the @tremor/react package of chart and dashboard components, with Tailwind CSS set up. <https://github.com/tremorlabs/tremor-npm> `id:tremorlabs-tremor-npm`
 - **Unlumen UI** (component-library) Animated shadcn-compatible React components with canvas and WebGL effects. _Use when:_ you need shadcn-compatible React components with canvas or WebGL effects. <https://ui.unlumen.com/> `id:unlumen-ui`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (26)
 
 - **GetLayers AI** (platform) Design library and AI studio for components, backgrounds and agent-accessible assets. _Use when:_ you need design components, backgrounds or assets that an AI agent can pull in directly. <https://www.getlayers.ai/> `id:getlayers-ai`
 - **10Web** (platform) AI website builder and WordPress hosting platform. _Use when:_ you want AI-generated WordPress sites. <https://10web.io/> `id:10web`
@@ -69,6 +79,7 @@ Component libraries, design systems, design-to-code and UI skills.
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`
 - **Instatic** (platform, MIT) Self-hosted, MIT-licensed visual CMS and site builder: canvas editor, content engine, forms, plugins and publisher in one Bun server that outputs clean static HTML. Pre-1.0. _Use when:_ you want a Webflow- or WordPress-style visual site builder you host and own, with plain HTML output. <https://github.com/CoreBunch/Instatic> `id:corebunch-instatic`
 - **Kittl** (platform) Online design tool with AI features for logos, typography and print graphics. _Use when:_ you need typography-heavy graphics and merch designs. <https://www.kittl.com/> `id:kittl`
+- **logocreator** (app) A free + OSS logo generator powered by Flux on Together AI _Use when:_ you want a free open-source logo generator to start from. <https://github.com/Nutlope/logocreator> `id:nutlope-logocreator`
 - **Looka** (platform) AI logo and brand identity generator. _Use when:_ a new brand needs a quick logo and kit. <https://looka.com/> `id:looka`
 - **Magic Patterns** (platform) AI tool that turns prompts and screenshots into UI prototypes and components. _Use when:_ you want a fast UI prototype from a prompt. <https://www.magicpatterns.com/> `id:magic-patterns`
 - **Mobbin** (website) Searchable UI/UX design reference library featuring shipped mobile and web app screens, user flows, animations and interface patterns; also offers MCP access on eligible paid plans. _Use when:_ Research proven interface patterns, onboarding and checkout flows, screen layouts and animations before designing a new app or website; review plan requirements for AI-agent MCP access. <https://mobbin.com/> `id:mobbin-design-inspiration`
@@ -84,8 +95,9 @@ Component libraries, design systems, design-to-code and UI skills.
 - **vue-fabric-editor** (app, MIT) Open-source image and poster editor built on fabric.js and Vue with custom fonts, materials and templates. _Use when:_ you need a self-hosted Canva-like template editor. <https://github.com/ikuaitu/vue-fabric-editor> `id:ikuaitu-vue-fabric-editor`
 - **Wix AI website builder** (platform) Wix's AI builder that generates a full website from a prompt. _Use when:_ a non-technical user needs a site fast. <https://www.wix.com/ai-website-builder> `id:wix-ai-website-builder`
 
-### Learning, examples and other (5)
+### Learning, examples and other (6)
 
+- **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 - **AI Website Cloner Template** (repository, MIT) Template that lets a coding agent (best with Claude Code; also Codex, Cursor, OpenCode) recreate a website from a URL as a clean Next.js app. _Use when:_ you want an agent to rebuild an existing site's layout as editable code. <https://github.com/JCodesMore/ai-website-cloner-template> `id:jcodesmore-ai-website-cloner-template`
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **Dashboard Tools Reference** (repository) Personal dashboard toolkit, design rulebook and agent workflow catalog. _Use when:_ you want the author's dashboard toolkit, design rulebook and agent workflow catalog as a reference. <https://github.com/SacredRebel/dashboard-tools-> `id:dashboard-tools-reference`

@@ -1,6 +1,6 @@
 # AI Image & Video: Models, research and datasets
 
-Full detail for 32 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
+Full detail for 33 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IDM-VTON** (model) [ECCV2024] IDM-VTON : Improving Diffusion Models for Authentic Virtual Try-on in the Wild _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/yisol/IDM-VTON> `id:yisol-idm-vton`
 - **IMAGDressing** (model, Apache-2.0) [AAAI 2025] IMAGDressing : Interactive Modular Apparel Generation for Virtual Dressing. It enables customizable human image generation with flexible garment, pose, and scene control, ensuring high fidelity and garment consistency for virtual dressing. _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/muzishen/IMAGDressing> `id:muzishen-imagdressing`
 - **Inpaint-Anything** (model, Apache-2.0) Inpaint anything using Segment Anything and inpainting models. _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/geekyutao/Inpaint-Anything> `id:geekyutao-inpaint-anything`
+- **joycaption** (model, Apache-2.0) JoyCaption is an image captioning Visual Language Model (VLM) being built from the ground up as a free, open, and uncensored model for the community to use in training Diffusion models. _Use when:_ you need captions for images, for example to prepare LoRA training data. <https://github.com/fpgaminer/joycaption> `id:fpgaminer-joycaption`
 - **lang-segment-anything** (model, Apache-2.0) Segment Anything with text prompts: describe an object in words and get its mask, useful for isolating named design elements. _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/luca-medeiros/lang-segment-anything> `id:luca-medeiros-lang-segment-anything`
 - **magic-copy** (model, MIT) Magic Copy is a Chrome extension that uses Meta's Segment Anything Model to extract a foreground object from an image and copy it to the clipboard. _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/kevmo314/magic-copy> `id:kevmo314-magic-copy`
 - **Matte-Anything** (model, MIT) [Image and Vision Computing (Vol.147 Jul. '24)] Interactive Natural Image Matting with Segment Anything Models _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/hustvl/Matte-Anything> `id:hustvl-matte-anything`

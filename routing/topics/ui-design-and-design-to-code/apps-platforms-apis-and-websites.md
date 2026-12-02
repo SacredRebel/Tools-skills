@@ -1,6 +1,6 @@
 # UI design and design-to-code: Apps, platforms, APIs and websites
 
-Full detail for 35 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 36 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Custom-Mockup-Generator** (utility, MIT) Create and generate your own mockups for your designs. Allows full mockup customization. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/Raj-Srikar/Custom-Mockup-Generator> `id:raj-srikar-custom-mockup-generator`
 - **Dzine** (platform) AI image creation and editing studio. _Use when:_ you want generation plus editing in one design tool. <https://www.dzine.ai/> `id:dzine`
 - **Figma AI** (platform) Figma's AI features for generating and editing designs. _Use when:_ your design work already lives in Figma. <https://www.figma.com/ai/> `id:figma-ai`
+- **fluxgym** (app, MIT) Dead simple FLUX LoRA training UI with LOW VRAM support _Use when:_ you want to train a FLUX LoRA on your brand style or product with a simple UI. <https://github.com/cocktailpeanut/fluxgym> `id:cocktailpeanut-fluxgym`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
 - **goku-image-to-svg-tool** (utility, MIT) A Streamlit image-to-vector tool powered by the Vecto engine upload PNG/JPG and get clean, editable SVG with live side-by-side preview. Vecto SVG : , , SVG/PNG _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/goku-open/goku-image-to-svg-tool> `id:goku-open-goku-image-to-svg-tool`
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`

@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 155 across 10 categories
+- Entries: 157 across 10 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,19 +29,21 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../workflows/affiliate-
 
 ## Everything tagged for this topic
 
-Large list (155 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (157 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (33) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+### Agent skills and collections (35) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
 - **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
 - **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
+- **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
 - **awesome email marketing** (collection): you want a curated list of email-marketing tools, templates, platforms and deliverability resources. `id:marketinguys-awesome-email-marketing`
 - **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
+- **awesome-minimax-h3-prompts** (collection): you want example prompts for MiniMax video models. `id:beatapi-awesome-minimax-h3-prompts`
 - **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`

@@ -59,4 +59,5 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/youtube-clipping-and-video-automation.md`: bulk clipping, captioning, reframing and YouTube publishing with agent tools. Deployed at `/workflows/youtube-clipping-and-video-automation.md`.
 - `workflows/clipping-campaigns-and-ugc-income.md`: clipping campaigns (HopVisor, Content Rewards, Vyro), UGC marketplaces, clip-making and scheduling tools. Deployed at `/workflows/clipping-campaigns-and-ugc-income.md`.
 - `workflows/motion-design-toolkit.md`: motion design skills, libraries and render tools by job. Deployed at `/workflows/motion-design-toolkit.md`.
+- `workflows/brand-image-and-video-studio.md`: brand image and video production from brief to website-ready assets. Deployed at `/workflows/brand-image-and-video-studio.md`.
 - `workflows/website-to-api-reverse-engineering.md`: turn captured traffic into specs, clients and MCP servers. Deployed at `/workflows/website-to-api-reverse-engineering.md`.

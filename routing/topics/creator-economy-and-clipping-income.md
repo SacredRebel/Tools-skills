@@ -2,7 +2,7 @@
 
 Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social schedulers and clip-making tools used to earn from short-form video.
 
-- Entries: 22 across 5 categories
+- Entries: 23 across 6 categories
 - Categories to also check: [`Creator Economy & Monetization`](../categories/creator-economy-and-monetization.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,9 +31,10 @@ Step-by-step guide: [`workflows/clipping-campaigns-and-ugc-income.md`](../workfl
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (1)
+### Agent skills and collections (2)
 
 - **ai-clipping-skill** (agent-skill, MIT) AI clipping skill for Claude Code, Codex, Cursor and OpenClaw: automated clipping for Whop and Content Rewards clipping campaigns. One disclosed clip per account, checked against the brief, posted after your yes, with a 30-minute submit sheet and proof log. _Use when:_ an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. <https://github.com/social-media-skills/ai-clipping-skill> `id:social-media-skills-ai-clipping-skill`
+- **awesome-seedance-2-prompts** (collection) 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows. _Use when:_ you want a large library of Seedance 2.0 video prompts to adapt. <https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts> `id:youmind-openlab-awesome-seedance-2-prompts`
 
 ### MCP servers and agent tools (1)
 

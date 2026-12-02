@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 42 across 12 categories
+- Entries: 46 across 12 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,9 +26,11 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (4)
+### Agent skills and collections (6)
 
 - **awesome-n8n-templates** (collection) 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection. _Use when:_ you want ready n8n workflows to copy. <https://github.com/enescingoz/awesome-n8n-templates> `id:enescingoz-awesome-n8n-templates`
+- **ComfyUI_examples** (collection) Official example ComfyUI workflows you can load to learn nodes for images, upscaling, inpainting and video. _Use when:_ learning ComfyUI by loading official example workflows. <https://github.com/comfyanonymous/ComfyUI_examples> `id:comfyanonymous-comfyui-examples`
+- **comfyui-workflow-skill** (agent-skill) Natural language → ComfyUI workflow JSON. 34 built-in templates, 360+ node definitions, auto model download. Supports txt2img, img2img, txt2vid, img2vid, audio, 3D generation across SD1.5/SDXL/SD3/FLUX/Wan2.2/HunyuanVideo/LTXV/Mochi/Cosmos + LLM integration. Works as a skill for Claude Code, Cursor, and other AI coding agents. _Use when:_ an agent should turn a plain-language request into a ComfyUI workflow. <https://github.com/LingyiChen-AI/comfyui-workflow-skill> `id:lingyichen-ai-comfyui-workflow-skill`
 - **Everything Claude Code** (agent-skill, MIT) Plugin that gives a coding agent a coordinated engineering system: it plans before building, verifies with tests, reviews in fresh context and keeps memory. Installs as the ecc plugin. _Use when:_ you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. <https://github.com/affaan-m/everything-claude-code> `id:affaan-m-everything-claude-code`
 - **gstack** (agent-skill, MIT) Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA _Use when:_ Use opinionated role-based agent workflows for planning, design, code review and release management. <https://github.com/garrytan/gstack> `id:github-garrytan-gstack`
 - **n8n-skills** (agent-skill, MIT) n8n skillset for Claude Code to build flawless n8n workflows _Use when:_ Claude Code should build correct n8n workflows. <https://github.com/czlonkowski/n8n-skills> `id:czlonkowski-n8n-skills`
@@ -51,10 +53,11 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
 - **swarms** (framework, Apache-2.0) Enterprise-oriented multi-agent orchestration framework in Python with many swarm patterns. _Use when:_ you need multi-agent orchestration patterns in Python. <https://github.com/kyegomez/swarms> `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (23)
+### Apps, platforms, APIs and websites (24)
 
 - **activepieces** (platform) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents _Use when:_ you want Zapier-style automation with hundreds of MCP servers. <https://github.com/activepieces/activepieces> `id:activepieces-activepieces`
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
+- **ComfyUI** (app, GPL-3.0) The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. _Use when:_ you want a node-based pipeline for image and video diffusion models with an API. <https://github.com/Comfy-Org/ComfyUI> `id:comfy-org-comfyui`
 - **composio** (platform, MIT) Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action. _Use when:_ agents need 1000+ app integrations with managed auth. <https://github.com/ComposioHQ/composio> `id:composiohq-composio`
 - **conductor** (platform, Apache-2.0) Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents _Use when:_ you need durable event-driven workflow orchestration. <https://github.com/conductor-oss/conductor> `id:conductor-oss-conductor`
 - **dagster** (platform, Apache-2.0) An orchestration platform for the development, production, and observation of data assets. _Use when:_ orchestrating data pipelines and assets. <https://github.com/dagster-io/dagster> `id:dagster-io-dagster`
@@ -67,7 +70,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **AI clipping ComfyUI nodes** (utility, MIT) ComfyUI nodes for AI video clipping that turn long videos and podcasts into short clips, an Opus Clip alternative inside ComfyUI workflows. _Use when:_ your video pipeline already lives in ComfyUI. <https://github.com/Anil-matcha/ai-clipping-comfyui> `id:anil-matcha-ai-clipping-comfyui`
 - **AutoGPT** (platform) AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. _Use when:_ you want the original autonomous-agent platform to build or study. <https://github.com/Significant-Gravitas/AutoGPT> `id:significant-gravitas-autogpt`
 - **Caimera help center: what is Caimera** (website) Overview of Caimera's tools (Sketch to Image, Image to Sketch with SVG output, Print Designer, Recolor, Tech Pack, Workflows) and note that Workflows can be chained into batch pipelines including from Claude or ChatGPT. _Use when:_ you want a map of what each Caimera tool does before choosing one. <https://help.caimera.ai/en/article/what-is-caimera-1ql1g8q> `id:caimera-what-is`
-- **ComfyUI** (app, GPL-3.0) The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. _Use when:_ you want a node-based pipeline for image and video diffusion models with an API. <https://github.com/Comfy-Org/ComfyUI> `id:comfy-org-comfyui`
+- **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
 - **Craft Common Actions** (utility) Reusable GitHub Actions workflows and composite actions that unify CI and multi-platform release pipelines across the ArtCraft desktop and web apps. _Use when:_ you want a worked example of shared release pipelines for a family of native apps. <https://github.com/storytold/craft-common-actions> `id:storytold-craft-common-actions`
 - **Gumloop** (platform) No-code platform for building AI automations and agent workflows. _Use when:_ you want drag-and-drop AI workflows. <https://www.gumloop.com/> `id:gumloop`
 - **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`
@@ -77,9 +80,10 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **windmill** (platform) Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n. _Use when:_ turning scripts into workflows and internal tools. <https://github.com/windmill-labs/windmill> `id:windmill-labs-windmill`
 - **Zapier** (platform) No-code automation connecting thousands of apps, with AI and MCP features. _Use when:_ you want hosted app-to-app automation without coding. <https://zapier.com/> `id:zapier`
 
-### Learning, examples and other (3)
+### Learning, examples and other (4)
 
 - **claude-code-best-practice** (repository, MIT) from vibe coding to agentic engineering - practice makes claude perfect _Use when:_ you want proven Claude Code habits for moving from vibe coding to agentic engineering. <https://github.com/shanraisshan/claude-code-best-practice> `id:shanraisshan-claude-code-best-practice`
 - **GoHighLevel + n8n AI calling agent** (example) Autonomous AI call agent for GoHighLevel using n8n: calls leads, qualifies them and books appointments. _Use when:_ you want a lead-calling workflow wired into a GoHighLevel CRM. <https://github.com/TuguiDragos/ghl-n8n-ai-calling-agent> `id:tuguidragos-ghl-n8n-ai-calling-agent`
 - **n8n-youtube-to-shorts-workflow** (example, MIT) Automate video repurposing: Convert long YouTube videos into multiple scheduled Shorts with this n8n workflow. _Use when:_ you want an n8n workflow that turns long YouTube videos into scheduled Shorts. <https://github.com/mismai-li/n8n-youtube-to-shorts-workflow> `id:mismai-li-n8n-youtube-to-shorts-workflow`
+- **vision-video-in-a-weekend** (example) Ship a 2-3 min product vision video in a weekend — using only AI tools. No filming, no editing suite, no design chops needed. PASTOR framework + ElevenLabs + HeyGen + Remotion template + prompt libraries + worked example. _Use when:_ making a 2-3 minute product vision video with AI tools and no filming. <https://github.com/yuxuant2025/vision-video-in-a-weekend> `id:yuxuant2025-vision-video-in-a-weekend`
 

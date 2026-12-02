@@ -497,6 +497,36 @@
    "cautions": "Self-hosting needs your own platform developer apps; follow each platform's automation rules; owner approves what is posted."
   },
   {
+   "id": "brand-image-video-studio",
+   "intent": "Create professional brand images and videos for a website: prompting, image and video skills, motion, editing and delivery",
+   "keywords": [
+    "brand images",
+    "brand video",
+    "hero video",
+    "website assets",
+    "gpt image",
+    "remotion",
+    "image to video",
+    "chatgpt images"
+   ],
+   "categories": [
+    "AI Image & Video",
+    "Video & Motion",
+    "Design & UI"
+   ],
+   "start_with": [
+    "openai-image-prompting-guide",
+    "black-forest-labs-skills",
+    "github-remotion-dev-remotion",
+    "github-heygen-com-hyperframes",
+    "whystrohm-shotkit",
+    "kyanitelabs-kinocut",
+    "runway-image-to-video-prompting-guide"
+   ],
+   "workflow": "workflows/brand-image-and-video-studio.md",
+   "cautions": "Check commercial-use terms; disclose AI people; consent for likenesses and voices; licensed assets only."
+  },
+  {
    "id": "coding-agent-setup",
    "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
    "keywords": [
@@ -1434,6 +1464,73 @@
   }
  ],
  "topics": {
+  "brand-image-and-video-studio": {
+   "title": "Brand image and video studio",
+   "summary": "Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.",
+   "categories": [
+    "AI Image & Video",
+    "Video & Motion",
+    "Design & UI",
+    "Creative Apps & Editors",
+    "AI Agents & Skills",
+    "Audio & Music"
+   ],
+   "match_tags": [
+    "gpt-image",
+    "flux",
+    "nano-banana",
+    "image-generation",
+    "image-to-video",
+    "text-to-video",
+    "storyboard",
+    "brand-video",
+    "comfyui",
+    "remotion",
+    "hyperframes",
+    "upscale",
+    "background-removal",
+    "logo",
+    "design-tokens",
+    "captions",
+    "video-generation",
+    "video-editing",
+    "veo",
+    "kling",
+    "runway",
+    "seedance",
+    "lip-sync",
+    "frame-interpolation",
+    "branding",
+    "mockup",
+    "lora",
+    "video-upscaler",
+    "motion-graphics"
+   ],
+   "start_here": [
+    "openai-image-prompting-guide",
+    "black-forest-labs-skills",
+    "github-remotion-dev-remotion",
+    "github-heygen-com-hyperframes",
+    "whystrohm-shotkit",
+    "kyanitelabs-kinocut",
+    "lottiefiles-motion-design-skill",
+    "runway-image-to-video-prompting-guide",
+    "comfy-org-comfyui",
+    "design-tokens-community-group"
+   ],
+   "exclude_ids": [
+    "patatap-sound-animation",
+    "nvidia-audio2face-3d",
+    "huggingface-peft",
+    "github-jdepoix-youtube-transcript-api",
+    "comfyui-pascal-editor",
+    "storytold-cloud-worker",
+    "storytold-finetrainers-conditioning"
+   ],
+   "workflow": "workflows/brand-image-and-video-studio.md",
+   "cautions": "Check each model's commercial-use terms; disclose AI-generated people where required; get consent for likenesses and cloned voices; use only licensed or owned footage, stock and music.",
+   "featured": true
+  },
   "motion": {
    "title": "Motion design and animation",
    "summary": "Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.",
@@ -1478,7 +1575,8 @@
     "mobbin-design-inspiration",
     "patatap-sound-animation"
    ],
-   "workflow": "workflows/motion-design-toolkit.md"
+   "workflow": "workflows/motion-design-toolkit.md",
+   "featured": true
   },
   "video-editing-and-clipping": {
    "title": "Video editing, clipping and YouTube automation",
@@ -1515,7 +1613,8 @@
     "mvanhorn-last30days-skill"
    ],
    "workflow": "workflows/youtube-clipping-and-video-automation.md",
-   "cautions": "Clip only content you own or have rights to; follow platform automation rules."
+   "cautions": "Clip only content you own or have rights to; follow platform automation rules.",
+   "featured": true
   },
   "vector-and-image-prep": {
    "title": "Vectorizing, upscaling and cutting out images",
@@ -1544,7 +1643,124 @@
     "facebookresearch-segment-anything",
     "upscayl-upscayl"
    ],
-   "workflow": "workflows/concept-to-print.md"
+   "workflow": "workflows/concept-to-print.md",
+   "featured": true
+  },
+  "creator-economy-and-clipping-income": {
+   "title": "Creator economy, clipping campaigns and UGC income",
+   "summary": "Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social schedulers and clip-making tools used to earn from short-form video.",
+   "categories": [
+    "Creator Economy & Monetization",
+    "Video & Motion",
+    "Marketing & Launch"
+   ],
+   "match_tags": [
+    "whop",
+    "content-rewards",
+    "ugc",
+    "influencer",
+    "campaigns",
+    "creator-economy",
+    "clipping-campaigns"
+   ],
+   "start_here": [
+    "hopvisor",
+    "hopvisor-mcp-claude-and-chatgpt",
+    "content-rewards",
+    "vyro",
+    "social-media-skills-ai-clipping-skill",
+    "gitroomhq-postiz-app"
+   ],
+   "workflow": "workflows/clipping-campaigns-and-ugc-income.md",
+   "cautions": "Income varies; never buy views; follow platform, brief and country rules; use only provided footage.",
+   "featured": true
+  },
+  "affiliate-programs-and-tracking": {
+   "title": "Affiliate programs, networks, links and tracking",
+   "summary": "Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API libraries and affiliate MCP servers.",
+   "categories": [
+    "Marketing & Launch",
+    "Developer Tools",
+    "AI Agents & Skills"
+   ],
+   "match_tags": [
+    "affiliate",
+    "tracking-links",
+    "referral",
+    "url-shortener",
+    "link-manager",
+    "affiliate-links",
+    "associates",
+    "commissions",
+    "partnerships"
+   ],
+   "start_here": [
+    "affitor-open-affiliate",
+    "github-affitor-affiliate-skills",
+    "bobberrisford-affiliatemcp",
+    "dubinc-dub",
+    "netwisemedia-wiseurl",
+    "partnerstack"
+   ],
+   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
+   "cautions": "Disclose affiliate links (FTC); tag rel=sponsored; follow each program's terms; no income claims.",
+   "featured": true
+  },
+  "coding-agents-and-skills": {
+   "title": "Coding agents, harnesses and skills",
+   "summary": "Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.",
+   "categories": [
+    "Coding Agents & Harnesses",
+    "AI Agents & Skills",
+    "Learning & Prompt Engineering"
+   ],
+   "match_tags": [
+    "claude-code",
+    "codex",
+    "harness",
+    "skills",
+    "agent-skills",
+    "coding-agent",
+    "cursor",
+    "agent-skill",
+    "claude-skills"
+   ],
+   "start_here": [
+    "affaan-m-ecc",
+    "github-obra-superpowers",
+    "github-anthropics-skills",
+    "anthropics-claude-code",
+    "addyosmani-agent-skills"
+   ],
+   "cautions": "Skills, hooks and rules run with your permissions; read before installing.",
+   "featured": true
+  },
+  "rag-memory-documents": {
+   "title": "RAG, memory and document parsing",
+   "summary": "Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.",
+   "categories": [
+    "RAG, Memory & Documents",
+    "Visual Development & OCR",
+    "LLM Infrastructure & Fine-tuning"
+   ],
+   "match_tags": [
+    "rag",
+    "memory",
+    "vector-database",
+    "documents",
+    "pdf",
+    "embeddings",
+    "knowledge-graph",
+    "parser"
+   ],
+   "start_here": [
+    "microsoft-markitdown",
+    "run-llama-llama-index",
+    "mem0ai-mem0",
+    "qdrant-qdrant",
+    "infiniflow-ragflow"
+   ],
+   "featured": true
   },
   "print-on-demand-and-fashion": {
    "title": "Print on demand, garments and fashion",
@@ -1633,34 +1849,6 @@
    "workflow": "workflows/affiliate-marketing.md",
    "cautions": "Disclose affiliate links (FTC); tag rel=sponsored; get consent for email and calls."
   },
-  "coding-agents-and-skills": {
-   "title": "Coding agents, harnesses and skills",
-   "summary": "Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.",
-   "categories": [
-    "Coding Agents & Harnesses",
-    "AI Agents & Skills",
-    "Learning & Prompt Engineering"
-   ],
-   "match_tags": [
-    "claude-code",
-    "codex",
-    "harness",
-    "skills",
-    "agent-skills",
-    "coding-agent",
-    "cursor",
-    "agent-skill",
-    "claude-skills"
-   ],
-   "start_here": [
-    "affaan-m-ecc",
-    "github-obra-superpowers",
-    "github-anthropics-skills",
-    "anthropics-claude-code",
-    "addyosmani-agent-skills"
-   ],
-   "cautions": "Skills, hooks and rules run with your permissions; read before installing."
-  },
   "mcp-servers": {
    "title": "MCP servers and tooling",
    "summary": "MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.",
@@ -1680,32 +1868,6 @@
     "prefecthq-fastmcp"
    ],
    "cautions": "An MCP link is not an installed connector; check permissions and secrets."
-  },
-  "rag-memory-documents": {
-   "title": "RAG, memory and document parsing",
-   "summary": "Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.",
-   "categories": [
-    "RAG, Memory & Documents",
-    "Visual Development & OCR",
-    "LLM Infrastructure & Fine-tuning"
-   ],
-   "match_tags": [
-    "rag",
-    "memory",
-    "vector-database",
-    "documents",
-    "pdf",
-    "embeddings",
-    "knowledge-graph",
-    "parser"
-   ],
-   "start_here": [
-    "microsoft-markitdown",
-    "run-llama-llama-index",
-    "mem0ai-mem0",
-    "qdrant-qdrant",
-    "infiniflow-ragflow"
-   ]
   },
   "browser-and-web-automation": {
    "title": "Browser agents, scraping and web automation",
@@ -2147,36 +2309,6 @@
     "elicit"
    ]
   },
-  "affiliate-programs-and-tracking": {
-   "title": "Affiliate programs, networks, links and tracking",
-   "summary": "Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API libraries and affiliate MCP servers.",
-   "categories": [
-    "Marketing & Launch",
-    "Developer Tools",
-    "AI Agents & Skills"
-   ],
-   "match_tags": [
-    "affiliate",
-    "tracking-links",
-    "referral",
-    "url-shortener",
-    "link-manager",
-    "affiliate-links",
-    "associates",
-    "commissions",
-    "partnerships"
-   ],
-   "start_here": [
-    "affitor-open-affiliate",
-    "github-affitor-affiliate-skills",
-    "bobberrisford-affiliatemcp",
-    "dubinc-dub",
-    "netwisemedia-wiseurl",
-    "partnerstack"
-   ],
-   "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
-   "cautions": "Disclose affiliate links (FTC); tag rel=sponsored; follow each program's terms; no income claims."
-  },
   "affiliate-content-and-seo": {
    "title": "Affiliate content, SEO, blogs and newsletters",
    "summary": "SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.",
@@ -2211,34 +2343,6 @@
    ],
    "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
    "cautions": "Thin or mass-produced AI content can hurt rankings; add first-hand experience and sources."
-  },
-  "creator-economy-and-clipping-income": {
-   "title": "Creator economy, clipping campaigns and UGC income",
-   "summary": "Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social schedulers and clip-making tools used to earn from short-form video.",
-   "categories": [
-    "Creator Economy & Monetization",
-    "Video & Motion",
-    "Marketing & Launch"
-   ],
-   "match_tags": [
-    "whop",
-    "content-rewards",
-    "ugc",
-    "influencer",
-    "campaigns",
-    "creator-economy",
-    "clipping-campaigns"
-   ],
-   "start_here": [
-    "hopvisor",
-    "hopvisor-mcp-claude-and-chatgpt",
-    "content-rewards",
-    "vyro",
-    "social-media-skills-ai-clipping-skill",
-    "gitroomhq-postiz-app"
-   ],
-   "workflow": "workflows/clipping-campaigns-and-ugc-income.md",
-   "cautions": "Income varies; never buy views; follow platform, brief and country rules; use only provided footage."
   }
  }
 }

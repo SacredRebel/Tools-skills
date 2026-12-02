@@ -1,12 +1,13 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 22 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 24 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
 - **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
 - **remotion** (framework) 🎥 Make videos programmatically with React _Use when:_ Programmatically render editable video compositions and motion graphics using React. <https://github.com/remotion-dev/remotion> `id:github-remotion-dev-remotion`
+- **shotkit** (framework, Apache-2.0) Ship on-brand video at scale. Plan every shot on a board, check every frame, render every size. A Claude Code plugin and Canvas for Mac. _Use when:_ you want on-brand video at scale with shots planned on a board and every frame checked. <https://github.com/whystrohm/shotkit> `id:whystrohm-shotkit`
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`
 - **AIEV** (framework, MIT) Automatic AI video editing where Claude directs HyperFrames (HTML plus GSAP motion graphics) and Remotion. _Use when:_ you want Claude to direct a full motion-graphics edit. <https://github.com/notivn/AIEV> `id:notivn-aiev`
 - **Animate.css** (library) Ready-to-use cross-browser CSS animations library. _Use when:_ you need quick CSS animation classes. <https://github.com/animate-css/animate.css> `id:animate-css-animate-css`
@@ -21,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Motion for Vue** (library, MIT) Motion animation library for Vue. _Use when:_ animating a Vue app. <https://github.com/motiondivision/motion-vue> `id:motiondivision-motion-vue`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
+- **react-video-editor** (framework) Online react video editor using remotion. Capcut and canva clone. _Use when:_ you want to build a custom online video editor with Remotion. <https://github.com/openvideodev/react-video-editor> `id:openvideodev-react-video-editor`
 - **Revideo** (framework, MIT) Create videos programmatically with TypeScript, a Motion Canvas fork focused on rendering and APIs. _Use when:_ you need code-driven video rendered via an API. <https://github.com/midrender/revideo> `id:midrender-revideo`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`
 - **rive-react** (library, MIT) React runtime for Rive animations. _Use when:_ using Rive animations in a React app. <https://github.com/rive-app/rive-react> `id:rive-app-rive-react`

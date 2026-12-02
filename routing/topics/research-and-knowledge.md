@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 82 across 17 categories
+- Entries: 83 across 17 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (82 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (83 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -39,10 +39,11 @@ Large list (82 entries): every entry is listed below in brief. Open the group fi
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`
 
-### MCP servers and agent tools (3) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (4) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
 
 - **mcp-youtube** (agent-tool): an agent researches YouTube channels and videos cheaply. `id:kirbah-mcp-youtube`
 - **notion-mcp-server** (agent-tool): an agent should read and write your Notion workspace. `id:makenotion-notion-mcp-server`
+- **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
 ### Frameworks, libraries and SDKs (17) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)

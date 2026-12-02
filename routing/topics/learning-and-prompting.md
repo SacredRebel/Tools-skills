@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 62 across 19 categories
+- Entries: 72 across 21 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,80 +25,92 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (33)
+Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Awesome Claude Skills** (collection) Curated list of 1000+ Claude skills and plugins for Claude.ai, Claude Code and other coding agents, from Composio. _Use when:_ you want to browse a large directory of ready-made Claude skills before writing your own. <https://github.com/ComposioHQ/awesome-claude-skills> `id:composiohq-awesome-claude-skills`
-- **awesome-affiliates** (collection, CC0-1.0) A curated list of awesome affiliate programs _Use when:_ you want a human-curated list of affiliate programs to shortlist from. <https://github.com/lbalceda/awesome-affiliates> `id:lbalceda-awesome-affiliates`
-- **awesome-agent-skills** (collection, MIT) A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. _Use when:_ hunting for agent skills from official dev teams and the community. <https://github.com/VoltAgent/awesome-agent-skills> `id:voltagent-awesome-agent-skills`
-- **claude-cookbooks** (collection, MIT) A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. _Use when:_ you want official runnable examples for building with Claude. <https://github.com/anthropics/claude-cookbooks> `id:anthropics-claude-cookbooks`
-- **Awesome 3D Garments** (collection) Curated list of research papers and datasets on 3D garment digitisation. _Use when:_ you want a map of the 3D garment research landscape. <https://github.com/Shanthika/Awesome-3D-Garments> `id:shanthika-awesome-3d-garments`
-- **awesome 3DReconstruction list** (collection, unknown) A curated list of papers & resources linked to 3D reconstruction from images. _Use when:_ you want a reading list of papers and resources on 3D reconstruction from images. <https://github.com/openMVG/awesome_3DReconstruction_list> `id:openmvg-awesome-3dreconstruction-list`
-- **awesome ai anatomy** (agent-skill, MIT) Source code teardowns of 15 AI coding agents. What is actually inside Claude Code, Dify, OpenHands, Cline, MemPalace, oh-my-codex, Goose, Codex CLI, and 7 more. Architecture diagrams, design patterns. Every claim fact-checked. _Use when:_ you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. <https://github.com/NeuZhou/awesome-ai-anatomy> `id:neuzhou-awesome-ai-anatomy`
-- **awesome claude skills** (collection, unknown) A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code _Use when:_ Browse curated Claude skills and agent integration resources. <https://github.com/travisvn/awesome-claude-skills> `id:github-travisvn-awesome-claude-skills`
-- **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
-- **awesome email marketing** (collection, MIT) ✉️ An awesome list of resources for email marketing. _Use when:_ you want another curated list of email-marketing resources. <https://github.com/LLazyEmail/awesome-email-marketing> `id:llazyemail-awesome-email-marketing`
-- **Awesome GitHub Copilot** (collection, MIT) Community-created collection of custom agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot, with a learning hub. _Use when:_ you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. <https://github.com/github/awesome-copilot> `id:github-awesome-copilot`
-- **awesome-ai-engineering** (collection, MIT) A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. _Use when:_ you need a map of AI engineering resources. <https://github.com/dipakkr/awesome-ai-engineering> `id:dipakkr-awesome-ai-engineering`
-- **awesome-ai-voice** (collection, MIT) List of open-source TTS, voice cloning, and music generation models _Use when:_ surveying open-source voice and music generation models. <https://github.com/wildminder/awesome-ai-voice> `id:wildminder-awesome-ai-voice`
-- **awesome-claude-video-skills** (collection) Curated list of open-source skills and toolkits that let Claude Code, Codex and other agents edit and make video. _Use when:_ looking for more video and motion agent skills beyond this catalog. <https://github.com/zhuyansen/awesome-claude-video-skills> `id:zhuyansen-awesome-claude-video-skills`
-- **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
-- **awesome-headless-commerce** (collection, CC0-1.0) A community curated list of headless commerce APIs, products, and services. A heads-up for modern store builders. _Use when:_ comparing headless commerce backends and services. <https://github.com/notrab/awesome-headless-commerce> `id:notrab-awesome-headless-commerce`
-- **Awesome-LLMOps** (collection, CC0-1.0) An awesome & curated list of best LLMOps tools for developers _Use when:_ choosing LLMOps tools. <https://github.com/tensorchord/Awesome-LLMOps> `id:tensorchord-awesome-llmops`
-- **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`
-- **awesome-openclaw-skills** (collection, MIT) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 _Use when:_ you need skills for OpenClaw or a broad filtered skills list. <https://github.com/VoltAgent/awesome-openclaw-skills> `id:voltagent-awesome-openclaw-skills`
-- **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`
-- **awesome-seo** (collection, MIT) Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization. _Use when:_ you need a curated map of SEO and AI-search resources. <https://github.com/i365dev/awesome-seo> `id:i365dev-awesome-seo`
-- **awesome-seo-tools** (collection) Curated list of awesome SEO tools _Use when:_ choosing SEO tools for a niche site. <https://github.com/serpapi/awesome-seo-tools> `id:serpapi-awesome-seo-tools`
-- **Awesome-Story-Generation** (collection) This repository collects an extensive list of awesome papers about Story Generation / Storytelling, exclusively focusing on the era of Large Language Models (LLMs). _Use when:_ researching LLM story generation methods. <https://github.com/yingpengma/Awesome-Story-Generation> `id:yingpengma-awesome-story-generation`
-- **awesome-vector-tools** (collection, MIT) A curated list of tools, libraries, and resources for working with SVG, vector graphics, and image-to-vector conversion _Use when:_ you want a curated map of SVG and vector tools to choose from. <https://github.com/Vectosolve/awesome-vector-tools> `id:vectosolve-awesome-vector-tools`
-- **Claude Code System Prompts** (collection, MIT) All parts of Claude Code's system prompt, built-in tool descriptions and subagent prompts, extracted from each release with token counts and a changelog. _Use when:_ you want to see exactly what Claude Code is instructed to do and how that changes between versions. <https://github.com/Piebald-AI/claude-code-system-prompts> `id:piebald-ai-claude-code-system-prompts`
-- **claude howto** (agent-skill, MIT) A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value. _Use when:_ you want a visual, example-driven guide to Claude Code with copy-paste templates. <https://github.com/luongnv89/claude-howto> `id:luongnv89-claude-howto`
-- **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
-- **image2svg-awesome** (collection) Curated list of tools and apps for converting raster images (JPG, PNG) to vector SVG through image tracing, with tips for preprocessing low-resolution images. _Use when:_ you are choosing a raster-to-vector tool and want a survey of options. <https://github.com/fromtheexchange/image2svg-awesome> `id:fromtheexchange-image2svg-awesome`
-- **mg-styles-15** (collection, MIT) 15 motion design styles, each made by an AI model writing code from one prompt; a reference for style prompts. _Use when:_ you want proven style prompts for motion graphics. <https://github.com/Vincentwei1021/mg-styles-15> `id:vincentwei1021-mg-styles-15`
-- **OpenCloth** (collection) Collection of source code implementing cloth simulation algorithms in OpenGL. _Use when:_ learning how cloth simulation works. <https://github.com/mmmovania/opencloth> `id:mmmovania-opencloth`
-- **prompt-master** (agent-skill, MIT) A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention _Use when:_ you want a skill that writes tailored prompts for any AI tool. <https://github.com/nidhinjs/prompt-master> `id:nidhinjs-prompt-master`
-- **prompts.chat** (collection) f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. _Use when:_ you want a big community library of prompts. <https://github.com/f/prompts.chat> `id:f-prompts-chat`
-- **vibe coding toolkit** (agent-skill, MIT) A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. _Use when:_ you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. <https://github.com/soumatheusgomes/vibe-coding-toolkit> `id:soumatheusgomes-vibe-coding-toolkit`
+### Agent skills and collections (42) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (1)
+- **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
+- **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
+- **awesome-agent-skills** (collection): hunting for agent skills from official dev teams and the community. `id:voltagent-awesome-agent-skills`
+- **claude-cookbooks** (collection): you want official runnable examples for building with Claude. `id:anthropics-claude-cookbooks`
+- **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
+- **awesome 3DReconstruction list** (collection): you want a reading list of papers and resources on 3D reconstruction from images. `id:openmvg-awesome-3dreconstruction-list`
+- **awesome ai anatomy** (agent-skill): you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. `id:neuzhou-awesome-ai-anatomy`
+- **awesome claude skills** (collection): Browse curated Claude skills and agent integration resources. `id:github-travisvn-awesome-claude-skills`
+- **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
+- **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
+- **Awesome GitHub Copilot** (collection): you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. `id:github-awesome-copilot`
+- **awesome-ai-engineering** (collection): you need a map of AI engineering resources. `id:dipakkr-awesome-ai-engineering`
+- **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
+- **awesome-claude-video-skills** (collection): looking for more video and motion agent skills beyond this catalog. `id:zhuyansen-awesome-claude-video-skills`
+- **awesome-data-engineering** (collection): choosing data engineering tools. `id:igorbarinov-awesome-data-engineering`
+- **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
+- **awesome-gpt-image-2** (collection): you need tested example prompts for GPT image generation to adapt for brand work. `id:freestylefly-awesome-gpt-image-2`
+- **awesome-gpt-image-2** (collection): you want a large daily-updated GPT Image prompt library. `id:youmind-openlab-awesome-gpt-image-2`
+- **awesome-gpt-image-2-API-Prompts** (collection): you want GPT Image prompts with API usage examples. `id:evolink-ai-awesome-gpt-image-2-api-prompts`
+- **awesome-headless-commerce** (collection): comparing headless commerce backends and services. `id:notrab-awesome-headless-commerce`
+- **Awesome-LLMOps** (collection): choosing LLMOps tools. `id:tensorchord-awesome-llmops`
+- **awesome-mcp-servers** (collection): Use as a second MCP server list to cross-check availability. `id:wong2-awesome-mcp-servers`
+- **awesome-minimax-h3-prompts** (collection): you want example prompts for MiniMax video models. `id:beatapi-awesome-minimax-h3-prompts`
+- **awesome-nano-banana-pro-prompts** (collection): you want a very large prompt library for Nano Banana image generation. `id:youmind-openlab-awesome-nano-banana-pro-prompts`
+- **awesome-openclaw-skills** (collection): you need skills for OpenClaw or a broad filtered skills list. `id:voltagent-awesome-openclaw-skills`
+- **Awesome-Prompt-Engineering** (collection): you need curated prompt engineering resources. `id:promptslab-awesome-prompt-engineering`
+- **awesome-seedance-2-prompts** (collection): you want a large library of Seedance 2.0 video prompts to adapt. `id:youmind-openlab-awesome-seedance-2-prompts`
+- **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
+- **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
+- **Awesome-Story-Generation** (collection): researching LLM story generation methods. `id:yingpengma-awesome-story-generation`
+- **awesome-vector-tools** (collection): you want a curated map of SVG and vector tools to choose from. `id:vectosolve-awesome-vector-tools`
+- **Claude Code System Prompts** (collection): you want to see exactly what Claude Code is instructed to do and how that changes between versions. `id:piebald-ai-claude-code-system-prompts`
+- **claude howto** (agent-skill): you want a visual, example-driven guide to Claude Code with copy-paste templates. `id:luongnv89-claude-howto`
+- **data-engineer-handbook** (collection): you need a map of data engineering resources. `id:dataexpert-io-data-engineer-handbook`
+- **image2svg-awesome** (collection): you are choosing a raster-to-vector tool and want a survey of options. `id:fromtheexchange-image2svg-awesome`
+- **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
+- **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
+- **prompt-master** (agent-skill): you want a skill that writes tailored prompts for any AI tool. `id:nidhinjs-prompt-master`
+- **prompts.chat** (collection): you want a big community library of prompts. `id:f-prompts-chat`
+- **Seedance2-Storyboard-Generator** (agent-skill): you want a skill that writes scripts and storyboard prompts for Seedance 2.0. `id:liangdabiao-seedance2-storyboard-generator`
+- **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
+- **vibe coding toolkit** (agent-skill): you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. `id:soumatheusgomes-vibe-coding-toolkit`
 
-- **caveman** (agent-tool, Apache-2.0) why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. _Use when:_ Reduce agent token usage via concise responses and compressed tooling context. <https://github.com/JuliusBrussee/caveman> `id:github-juliusbrussee-caveman`
+### MCP servers and agent tools (1) - full detail: [learning-and-prompting/mcp-servers-and-agent-tools.md](learning-and-prompting/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (3)
+- **caveman** (agent-tool): Reduce agent token usage via concise responses and compressed tooling context. `id:github-juliusbrussee-caveman`
 
-- **p5.js** (library) Free, open-source JavaScript library for accessible creative coding, in the Processing tradition. _Use when:_ you want to sketch generative visuals or learn creative coding in the browser. <https://github.com/processing/p5.js> `id:processing-p5-js`
-- **promptfoo** (framework, MIT) Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. _Use when:_ testing prompts, agents and RAG, including red-team scans, in CI. <https://github.com/promptfoo/promptfoo> `id:promptfoo-promptfoo`
-- **Manim Community** (framework, MIT) Python animation engine for explanatory math videos, used to create precise animations programmatically as in 3Blue1Brown videos. _Use when:_ you need programmatic, precise animations for math, science or algorithm explainers. <https://github.com/ManimCommunity/manim> `id:manimcommunity-manim`
+### Frameworks, libraries and SDKs (3) - full detail: [learning-and-prompting/frameworks-libraries-and-sdks.md](learning-and-prompting/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (10)
+- **p5.js** (library): you want to sketch generative visuals or learn creative coding in the browser. `id:processing-p5-js`
+- **promptfoo** (framework): testing prompts, agents and RAG, including red-team scans, in CI. `id:promptfoo-promptfoo`
+- **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 
-- **langfuse** (platform) Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. _Use when:_ you need tracing, prompt management and evals for LLM apps. <https://github.com/langfuse/langfuse> `id:langfuse-langfuse`
-- **prompt-optimizer** (app) An AI prompt optimizer for writing better prompts and getting better AI results. _Use when:_ you want a tool that rewrites prompts to get better results. <https://github.com/linshenkx/prompt-optimizer> `id:linshenkx-prompt-optimizer`
-- **agenta** (platform) Agenta is a workspace where you and your team build agents and automations. _Use when:_ teams build and evaluate prompts and agents together. <https://github.com/Agenta-AI/agenta> `id:agenta-ai-agenta`
-- **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
-- **Awesome Copilot website** (website) Browsable website for the Awesome GitHub Copilot collection, with a skills listing and a learning hub. _Use when:_ you want to search Copilot skills and agents in a web UI instead of the repository. <https://awesome-copilot.github.com/> `id:awesome-copilot-site`
-- **GPTZero** (platform) AI-text detector popular in education. Detectors are imperfect and can wrongly flag human writing. _Use when:_ Use as one signal only, never as sole evidence. <https://gptzero.me/> `id:gptzero`
-- **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
-- **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
-- **Whiteboard AI Tutor** (app, MIT) Open-source AI tutor that writes, draws and erases on a whiteboard as it explains, with a benchmark of six models over 288 generation runs and 64 blind-reviewed boards. Early stage. _Use when:_ you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. <https://github.com/molly554/whiteboard-ai-tutor> `id:molly554-whiteboard-ai-tutor`
-- **Winston AI** (platform) AI-content detector for education and publishing. Detectors are imperfect. _Use when:_ Use as one signal when reviewing text origin. <https://gowinston.ai/> `id:winston-ai`
+### Apps, platforms, APIs and websites (11) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (15)
+- **langfuse** (platform): you need tracing, prompt management and evals for LLM apps. `id:langfuse-langfuse`
+- **prompt-optimizer** (app): you want a tool that rewrites prompts to get better results. `id:linshenkx-prompt-optimizer`
+- **agenta** (platform): teams build and evaluate prompts and agents together. `id:agenta-ai-agenta`
+- **Anki** (app): Turn notes and research concepts into spaced-repetition study cards for durable learning. `id:anki-flashcards`
+- **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
+- **GPTZero** (platform): Use as one signal only, never as sole evidence. `id:gptzero`
+- **Learn Anything — Explore** (website): Discover structured learning material, topic maps, and references across technical and general subjects. `id:learn-anything-explore`
+- **Luma: 50 AI video prompts** (website): you want prompt examples to adapt for brand videos. `id:luma-50-ai-video-prompts`
+- **sonic-pi** (app): making music by writing code. `id:sonic-pi-net-sonic-pi`
+- **Whiteboard AI Tutor** (app): you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. `id:molly554-whiteboard-ai-tutor`
+- **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
 
-- **agents-course** (repository, Apache-2.0) This repository contains the Hugging Face Agents Course. _Use when:_ learning agents with a hands-on free course. <https://github.com/huggingface/agents-course> `id:huggingface-agents-course`
-- **ai-agents-for-beginners** (repository, MIT) Microsoft's free 18-lesson course on building AI agents, with code samples. _Use when:_ onboarding someone to building AI agents. <https://github.com/microsoft/ai-agents-for-beginners> `id:microsoft-ai-agents-for-beginners`
-- **learn-claude-code** (repository, MIT) Educational repo that builds a minimal Claude Code style agent harness from scratch in bash, to teach how coding-agent harnesses work. _Use when:_ you want to understand how a Claude Code style harness works by building a tiny one. <https://github.com/shareAI-lab/learn-claude-code> `id:shareai-lab-learn-claude-code`
-- **llm-course** (repository, Apache-2.0) Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. _Use when:_ you want a structured path into LLM engineering. <https://github.com/mlabonne/llm-course> `id:mlabonne-llm-course`
-- **LLMs-from-scratch** (repository) Implement a ChatGPT-like LLM in PyTorch from scratch, step by step _Use when:_ you want to understand LLMs by building one. <https://github.com/rasbt/LLMs-from-scratch> `id:rasbt-llms-from-scratch`
-- **mcp-for-beginners** (repository, MIT) This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration. _Use when:_ learning the Model Context Protocol from scratch. <https://github.com/microsoft/mcp-for-beginners> `id:microsoft-mcp-for-beginners`
-- **data-engineering-zoomcamp** (repository) Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼 _Use when:_ learning data engineering from a free course. <https://github.com/DataTalksClub/data-engineering-zoomcamp> `id:datatalksclub-data-engineering-zoomcamp`
-- **generative-ai-for-beginners** (repository, MIT) 21 Lessons, Get Started Building with Generative AI _Use when:_ onboarding someone to building with generative AI. <https://github.com/microsoft/generative-ai-for-beginners> `id:microsoft-generative-ai-for-beginners`
-- **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`
-- **machine-learning-for-trading** (repository, MIT) Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. _Use when:_ learning machine learning for trading from worked code. Education only. <https://github.com/stefan-jansen/machine-learning-for-trading> `id:stefan-jansen-machine-learning-for-trading`
-- **Made-With-ML** (repository, MIT) Learn how to develop, deploy and iterate on production-grade ML applications. _Use when:_ learning to ship production ML applications. <https://github.com/GokuMohandas/Made-With-ML> `id:gokumohandas-made-with-ml`
-- **ponytail** (repository, MIT) Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. _Use when:_ you want an agent instruction set that biases it towards writing less code and reusing what exists. <https://github.com/DietrichGebert/ponytail> `id:dietrichgebert-ponytail`
-- **Prompt Engineering Interactive Tutorial** (example) Anthropic's step-by-step interactive course on engineering effective prompts for Claude: prompt structure, common failure modes and the 80/20 techniques. _Use when:_ you or an agent need a structured, hands-on way to learn prompt engineering for Claude. <https://github.com/anthropics/prompt-eng-interactive-tutorial> `id:anthropics-prompt-eng-interactive-tutorial`
-- **Prompt_Engineering** (repository) 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs. _Use when:_ you want runnable prompt engineering notebooks. <https://github.com/NirDiamant/Prompt_Engineering> `id:nirdiamant-prompt-engineering`
-- **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
+### Learning, examples and other (15) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+
+- **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
+- **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
+- **learn-claude-code** (repository): you want to understand how a Claude Code style harness works by building a tiny one. `id:shareai-lab-learn-claude-code`
+- **llm-course** (repository): you want a structured path into LLM engineering. `id:mlabonne-llm-course`
+- **LLMs-from-scratch** (repository): you want to understand LLMs by building one. `id:rasbt-llms-from-scratch`
+- **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
+- **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
+- **generative-ai-for-beginners** (repository): onboarding someone to building with generative AI. `id:microsoft-generative-ai-for-beginners`
+- **llama-cookbook** (repository): building with Llama models using official examples. `id:meta-llama-llama-cookbook`
+- **machine-learning-for-trading** (repository): learning machine learning for trading from worked code. Education only. `id:stefan-jansen-machine-learning-for-trading`
+- **Made-With-ML** (repository): learning to ship production ML applications. `id:gokumohandas-made-with-ml`
+- **ponytail** (repository): you want an agent instruction set that biases it towards writing less code and reusing what exists. `id:dietrichgebert-ponytail`
+- **Prompt Engineering Interactive Tutorial** (example): you or an agent need a structured, hands-on way to learn prompt engineering for Claude. `id:anthropics-prompt-eng-interactive-tutorial`
+- **Prompt_Engineering** (repository): you want runnable prompt engineering notebooks. `id:nirdiamant-prompt-engineering`
+- **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
 

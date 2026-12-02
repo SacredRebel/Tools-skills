@@ -151,7 +151,8 @@ export function buildIndexes(data,routing,schema,outDir){
  for(const c of cats)fs.writeFileSync(outDir+"/catalog/by-category/"+slug(c)+".json",JSON.stringify(byCat[c],null,1));
  fs.writeFileSync(outDir+"/catalog/index.json",JSON.stringify(data.map(compact)));
  fs.writeFileSync(outDir+"/catalog/featured.json",JSON.stringify(data.filter(t=>t.featured).map(compact),null,1));
- fs.writeFileSync(outDir+"/catalog/routing.json",JSON.stringify(routing,null,1));
+ const pub=JSON.parse(JSON.stringify(routing));for(const [k,t] of Object.entries(pub.topics||{}))t.count=topicMembers(data,routing.topics[k]).length;
+ fs.writeFileSync(outDir+"/catalog/routing.json",JSON.stringify(pub,null,1));
  const L=["# Tools & Skills: full index for LLMs","","Total resources: "+data.length+". Source of truth: /catalog/tools.json. Start with the ROUTES section, then open one category file only if needed.","","## ROUTES (intent -> where to look)",""];
  const name=Object.fromEntries(data.map(t=>[t.id,t]));
  for(const r of routing.routes){L.push("- **"+r.intent+"** (keywords: "+r.keywords.join(", ")+")");L.push("  - start with: "+r.start_with.map(i=>name[i].name+" <"+name[i].url+">").join("; "));L.push("  - categories: "+r.categories.join(", ")+(r.workflow?"; workflow: /"+r.workflow:"")+(r.cautions?"; caution: "+r.cautions:""))}

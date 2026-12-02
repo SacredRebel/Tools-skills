@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 34 across 5 categories
+- Entries: 36 across 7 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -53,15 +53,17 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 - **TarsosDSP** (library, GPL-3.0) Java framework for real-time audio analysis such as pitch detection, onset detection and effects. _Use when:_ you need real-time audio analysis in Java. <https://github.com/JorenSix/TarsosDSP> `id:jorensix-tarsosdsp`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (12)
+### Apps, platforms, APIs and websites (14)
 
 - **Openverse** (platform, MIT) Search engine for openly-licensed media, including images and audio such as sound effects. Check each item's licence. _Use when:_ sourcing free sound effects and images with clear licences. <https://github.com/WordPress/openverse> `id:wordpress-openverse`
 - **ace-step-ui** (app) The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno! _Use when:_ you want a friendly UI for local ACE-Step music generation. <https://github.com/fspecii/ace-step-ui> `id:fspecii-ace-step-ui`
 - **ardour** (app) Full-featured open-source digital audio workstation for recording, editing and mixing. _Use when:_ you need a full open-source digital audio workstation. <https://github.com/Ardour/ardour> `id:ardour-ardour`
 - **Clipster** (platform) Clipping platform where brands and music labels pay per verified view on TikTok, Reels and Shorts, with managed campaigns and review of posts. Withdrawal fee and minimum apply. _Use when:_ you want music-label style campaigns with moderated view checks. <https://clipster.com/> `id:clipster`
+- **Kling 4.0 prompt guide** (website) Kling's official prompt guide: core sentence, camera, timing, audio and constraints, with asset tagging. _Use when:_ writing structured, timed prompts for Kling. <https://kling.ai/document-api/api/usage-guide/kling-4-0-prompt-guide.md> `id:kling-4-0-prompt-guide`
 - **lmms** (app, GPL-2.0) Free cross-platform music production software for making beats, melodies and arrangements. _Use when:_ making beats with a free cross-platform DAW. <https://github.com/LMMS/lmms> `id:lmms-lmms`
 - **MuseScore** (app) MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests! _Use when:_ writing and exporting sheet music. <https://github.com/musescore/MuseScore> `id:musescore-musescore`
 - **Realtime Voice Conversion** (utility) Sidecar that streams audio from the microphone through a voice-conversion model to the speaker. _Use when:_ you want live voice conversion from mic to speaker. <https://github.com/storytold/realtime-voice-conversion> `id:storytold-realtime-voice-conversion`
+- **rhubarb-lip-sync** (utility) Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings. _Use when:_ a 2D character's mouth should follow recorded speech. <https://github.com/DanielSWolf/rhubarb-lip-sync> `id:danielswolf-rhubarb-lip-sync`
 - **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
 - **SoundCraft** (app) Open-source Rust digital audio workstation. _Use when:_ you want an open-source digital audio workstation written in Rust. <https://github.com/storytold/soundcraft> `id:soundcraft`
 - **SoundThread** (app) Node-based GUI for the Composers Desktop Project. _Use when:_ you want a node-based graphical interface for the Composers Desktop Project sound tools. <https://github.com/j-p-higgins/SoundThread> `id:soundthread`
