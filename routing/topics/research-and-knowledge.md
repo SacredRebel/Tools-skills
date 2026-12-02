@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 83 across 17 categories
+- Entries: 89 across 17 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,13 +25,14 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (83 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (89 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (9) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
+### Agent skills and collections (10) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
+- **Awesome-Context-Engineering** (collection): you want a survey and curated list on context engineering. `id:meirtz-awesome-context-engineering`
 - **Awesome-Prompt-Engineering** (collection): you need curated prompt engineering resources. `id:promptslab-awesome-prompt-engineering`
 - **Awesome-Story-Generation** (collection): researching LLM story generation methods. `id:yingpengma-awesome-story-generation`
 - **last30days-skill** (agent-skill): an agent should research what people said about a topic in the last 30 days across social sites. `id:mvanhorn-last30days-skill`
@@ -39,14 +40,15 @@ Large list (83 entries): every entry is listed below in brief. Open the group fi
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`
 
-### MCP servers and agent tools (4) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (5) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
 
 - **mcp-youtube** (agent-tool): an agent researches YouTube channels and videos cheaply. `id:kirbah-mcp-youtube`
 - **notion-mcp-server** (agent-tool): an agent should read and write your Notion workspace. `id:makenotion-notion-mcp-server`
+- **repo-context-mcp** (agent-tool): agents need token-aware context packs and code search over a repo. `id:nduc99911-repo-context-mcp`
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
-### Frameworks, libraries and SDKs (17) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (18) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
 
 - **qlib** (framework): doing AI-oriented quantitative research and backtests. `id:microsoft-qlib`
 - **TradingAgents** (framework): studying multi-agent LLM financial research. For research only, not financial advice. `id:tauricresearch-tradingagents`
@@ -62,11 +64,12 @@ Large list (83 entries): every entry is listed below in brief. Open the group fi
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
 - **StableSR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:iceclear-stablesr`
+- **SWE-agent** (framework): you want an agent that fixes GitHub issues and a research baseline. `id:swe-agent-swe-agent`
 - **swin2sr** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:mv-lab-swin2sr`
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (28) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (29) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -90,6 +93,7 @@ Large list (83 entries): every entry is listed below in brief. Open the group fi
 - **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
 - **Otter** (platform): you need searchable meeting transcripts. `id:otter`
 - **QuantDinger** (platform): exploring a self-hosted agentic trading research platform. Not financial advice. `id:openbyteinc-quantdinger`
+- **repo-map** (utility): you want a Markdown tree of a repo with notes on each file. `id:cyanheads-repo-map`
 - **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`
 - **Tactiq** (platform): you want meeting transcripts without a bot joining. `id:tactiq`
 - **tl;dv** (platform): you want automatic meeting notes. Get consent before recording. `id:tl-dv`
@@ -121,9 +125,11 @@ Large list (83 entries): every entry is listed below in brief. Open the group fi
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-### Learning, examples and other (4) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
+### Learning, examples and other (6) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
 
 - **Prompt-Engineering-Guide** (repository): learning prompt and context engineering methods. `id:dair-ai-prompt-engineering-guide`
+- **advanced-context-engineering-for-coding-agents** (repository): you want the advanced research-plan-implement approach for coding agents on large codebases. `id:humanlayer-advanced-context-engineering-for-coding-agents`
+- **Context-Engineering** (repository): you want a deep first-principles guide to context engineering. `id:jasontang-ai-context-engineering`
 - **GhostTrack** (security-tool): For consent-based education or authorized security research; do not use to track individuals without their permission. `id:github-hunxbyts-ghosttrack`
 - **ignorant** (security-tool): Analyze potential phone-account exposure only for your own numbers or with explicit authorization. `id:github-megadose-ignorant`
 - **phoneinfoga** (security-tool): Investigate phone-number metadata in an authorized privacy or fraud review; respect individual privacy. `id:github-sundowndev-phoneinfoga`

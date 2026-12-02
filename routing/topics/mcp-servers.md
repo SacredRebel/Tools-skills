@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 166 across 29 categories
+- Entries: 171 across 29 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,9 +27,9 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (166 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (171 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (15) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
+### Agent skills and collections (16) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
 - **awesome mcp servers** (collection): Discover and compare MCP servers for specific tools and workflows; review source trust. `id:github-punkpeye-awesome-mcp-servers`
 - **blender-skills (arjun988)** (agent-skill): an agent should drive Blender for 3D and motion work. `id:arjun988-blender-skills`
@@ -38,6 +38,7 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
 - **servers** (collection): you want the official reference MCP servers to study or run. `id:modelcontextprotocol-servers`
 - **ArtCraft Skills** (agent-skill): an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. `id:midasmatterhorn-artcraft-skills`
+- **awesome-claude-code-workflows** (collection): you want curated recipes that combine hooks, MCP, skills and agents. `id:ithiria894-awesome-claude-code-workflows`
 - **awesome-mcp-servers** (collection): Use as a second MCP server list to cross-check availability. `id:wong2-awesome-mcp-servers`
 - **claude plugins official** (collection): Find Anthropic-maintained Claude Code plugin listings. `id:github-anthropics-claude-plugins-official`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
@@ -47,7 +48,7 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (94) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (96) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
@@ -124,11 +125,13 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **postgres-mcp** (agent-tool): an agent should query and tune Postgres safely. `id:crystaldba-postgres-mcp`
 - **premiere-pro-mcp** (agent-tool): Use as an alternative Premiere MCP to compare. `id:leancoderkavy-premiere-pro-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
+- **repo-context-mcp** (agent-tool): agents need token-aware context packs and code search over a repo. `id:nduc99911-repo-context-mcp`
 - **Retell AI MCP server** (agent-tool): Claude should create Retell agents and calls; check against Retell's own hosted MCP. `id:abhaybabbar-retellai-mcp-server`
 - **rever-browser** (agent-tool): reversing signed or obfuscated site APIs that need script and bundle analysis. `id:greekr4-rever-browser`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 - **Sentry MCP** (agent-tool): an agent should triage production errors from Sentry while debugging. `id:getsentry-sentry-mcp`
 - **Slack MCP server** (agent-tool): an agent should search or summarize Slack conversations you have access to. `id:korotovsky-slack-mcp-server`
+- **spec-workflow-mcp** (agent-tool): you want an MCP server and dashboard for structured spec, design and task approval flows. `id:pimzino-spec-workflow-mcp`
 - **Supabase MCP** (agent-tool): an agent should manage a Supabase backend; use a dev project and read-only mode first. `id:supabase-community-supabase-mcp`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 - **terraform-mcp-server** (agent-tool): an agent writes or reviews Terraform with registry data. `id:hashicorp-terraform-mcp-server`
@@ -153,7 +156,7 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (47) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (48) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -171,6 +174,7 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
 - **Blender Lab MCP Server** (website): Claude should drive Blender for cloth, UV and mockup work. `id:blender-lab-mcp-server`
 - **changedetection.io** (app): Track changes to permitted public web pages and receive alerts without manually checking sites. `id:github-dgtlmoon-changedetection-io`
+- **cline** (app): you want an autonomous coding agent inside VS Code with human approval steps. `id:cline-cline`
 - **creator-analytics** (app): you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. `id:benabdou1001-creator-analytics`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
@@ -203,10 +207,11 @@ Large list (166 entries): every entry is listed below in brief. Open the group f
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 
-### Learning, examples and other (4) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
+### Learning, examples and other (5) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
 
 - **agentshield** (security-tool): auditing agent configs, MCP servers and tool permissions for vulnerabilities before you trust them. `id:affaan-m-agentshield`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
+- **agentic-engineering-handbook** (repository): you want a learning handbook covering Claude, MCP, harnesses, evals and production agents. `id:keyuchen21-agentic-engineering-handbook`
 - **AI-Infra-Guard** (security-tool): red-teaming AI infrastructure and MCP ecosystems you own. `id:tencent-ai-infra-guard`
 - **voice-mcp-agent** (example): you want a voice agent whose tools are MCP servers. `id:den-vasyliev-voice-mcp-agent`
 

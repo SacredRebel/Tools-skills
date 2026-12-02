@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 74 across 21 categories
+- Entries: 79 across 22 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,12 +25,13 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (42) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (46) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
+- **awesome-agent-orchestration** (collection): you want a map of agent orchestration tools instead of building your own. `id:anhermon-awesome-agent-orchestration`
 - **awesome-agent-skills** (collection): hunting for agent skills from official dev teams and the community. `id:voltagent-awesome-agent-skills`
 - **claude-cookbooks** (collection): you want official runnable examples for building with Claude. `id:anthropics-claude-cookbooks`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
@@ -42,7 +43,9 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **Awesome GitHub Copilot** (collection): you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. `id:github-awesome-copilot`
 - **awesome-ai-engineering** (collection): you need a map of AI engineering resources. `id:dipakkr-awesome-ai-engineering`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
+- **awesome-claude-code-mods** (collection): browsing Claude Code mods with notes on what each can access. `id:karanb192-awesome-claude-code-mods`
 - **awesome-claude-video-skills** (collection): looking for more video and motion agent skills beyond this catalog. `id:zhuyansen-awesome-claude-video-skills`
+- **Awesome-Context-Engineering** (collection): you want a survey and curated list on context engineering. `id:meirtz-awesome-context-engineering`
 - **awesome-data-engineering** (collection): choosing data engineering tools. `id:igorbarinov-awesome-data-engineering`
 - **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
 - **awesome-gpt-image-2** (collection): you need tested example prompts for GPT image generation to adapt for brand work. `id:freestylefly-awesome-gpt-image-2`
@@ -68,6 +71,7 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
 - **prompt-master** (agent-skill): you want a skill that writes tailored prompts for any AI tool. `id:nidhinjs-prompt-master`
 - **prompts.chat** (collection): you want a big community library of prompts. `id:f-prompts-chat`
+- **prp** (collection): you want product requirement prompts and workflows for agentic engineering. `id:wirasm-prp`
 - **Seedance2-Storyboard-Generator** (agent-skill): you want a skill that writes scripts and storyboard prompts for Seedance 2.0. `id:liangdabiao-seedance2-storyboard-generator`
 - **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
 - **vibe coding toolkit** (agent-skill): you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. `id:soumatheusgomes-vibe-coding-toolkit`
@@ -96,7 +100,7 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **Whiteboard AI Tutor** (app): you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. `id:molly554-whiteboard-ai-tutor`
 - **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
 
-### Learning, examples and other (17) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+### Learning, examples and other (18) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
 
 - **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
 - **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
@@ -104,6 +108,7 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **llm-course** (repository): you want a structured path into LLM engineering. `id:mlabonne-llm-course`
 - **LLMs-from-scratch** (repository): you want to understand LLMs by building one. `id:rasbt-llms-from-scratch`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
+- **claude-code-hooks-mastery** (example): learning to control Claude Code with hooks. `id:disler-claude-code-hooks-mastery`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
 - **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
 - **generative-ai-for-beginners** (repository): onboarding someone to building with generative AI. `id:microsoft-generative-ai-for-beginners`

@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 56 across 15 categories
+- Entries: 60 across 15 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,11 +26,12 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (3)
+### Agent skills and collections (4)
 
 - **Awesome LLM Apps** (collection, Apache-2.0) 100+ open-source AI agents, agent skills and RAG apps that work with Claude, Gemini, GPT, DeepSeek, Llama and Qwen, with step-by-step tutorials. _Use when:_ you want runnable example agents and RAG apps to copy from. <https://github.com/Shubhamsaboo/awesome-llm-apps> `id:shubhamsaboo-awesome-llm-apps`
 - **Graphify** (agent-skill, Apache-2.0) Turns a codebase, docs, PDFs, images and videos into a queryable knowledge graph via a /graphify command in AI coding assistants, so agents query instead of grepping. _Use when:_ an agent keeps re-reading a large project and you want reusable structured context across sessions. <https://github.com/safishamsi/graphify> `id:safishamsi-graphify`
 - **Paper2Anything** (agent-skill) Turn academic papers into slides, posters, webpages and social content. _Use when:_ you need an academic paper turned into slides, a poster, a web page or social posts. <https://github.com/QuZhan51496/paper2anything> `id:paper2anything`
+- **pro-workflow** (collection) Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills. _Use when:_ you want a workflow where Claude Code learns from your corrections. <https://github.com/rohitg00/pro-workflow> `id:rohitg00-pro-workflow`
 
 ### MCP servers and agent tools (3)
 
@@ -62,8 +63,9 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (27)
 
+- **Anthropic: effective context engineering for AI agents** (website) Anthropic's engineering post on managing context for agents: keeping it small and high-signal, compaction, notes outside the context window and subagent isolation. _Use when:_ long agent sessions waste tokens or lose track of the goal. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
 - **cognee** (platform, Apache-2.0) Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free _Use when:_ you want an open-source memory layer for agents. <https://github.com/topoteretes/cognee> `id:topoteretes-cognee`
 - **Dify** (platform) Open-source platform for building production AI apps and agent workflows with a visual interface, RAG, model management and deployment. _Use when:_ you want a self-hosted visual builder for LLM apps and agents. <https://github.com/langgenius/dify> `id:langgenius-dify`
@@ -87,13 +89,15 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **PdfCraft** (app, MIT OR Apache-2.0) Open-source PDF app in Rust to read, organise, combine, split and secure PDFs, native on macOS, Windows, Linux and FreeBSD and on the web. _Use when:_ you need an offline, native tool to merge, split, protect or read PDF files. <https://github.com/storytold/pdfcraft> `id:storytold-printcraft`
 - **PDFStitcher** (utility, MPL-2.0) Utility to stitch together and modify print-at-home sewing pattern PDFs that are tiled across pages. _Use when:_ you need to rejoin or edit tiled pattern PDFs. <https://github.com/cfcurtis/pdfstitcher> `id:cfcurtis-pdfstitcher`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
+- **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
 - **Stirling-PDF** (app) Web-accessible PDF processing toolkit supporting document editing, conversion, merging, splitting and other PDF workflows. _Use when:_ Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. <https://github.com/Stirling-Tools/Stirling-PDF> `id:github-stirling-tools-stirling-pdf`
 - **weaviate** (platform) Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. _Use when:_ you want a vector database that also stores objects and does hybrid search. <https://github.com/weaviate/weaviate> `id:weaviate-weaviate`
 
-### Learning, examples and other (4)
+### Learning, examples and other (5)
 
 - **ai-engineering-hub** (repository, MIT) In-depth tutorials on LLMs, RAGs and real-world AI agent applications. _Use when:_ you want deep tutorials on LLMs, RAG and agent apps. <https://github.com/patchy631/ai-engineering-hub> `id:patchy631-ai-engineering-hub`
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **ai-calling-agent (Twilio, OpenAI, Pinecone)** (example) AI calling agent built with Twilio, OpenAI, Pinecone and MongoDB, with a knowledge base the agent can look up during calls. _Use when:_ your caller needs to answer from a knowledge base. <https://github.com/revolutionarybukhari/ai-calling-agent> `id:revolutionarybukhari-ai-calling-agent`
+- **claude-code-memory-setup** (example, MIT) Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR included. _Use when:_ you want persistent project memory that cuts tokens per session. <https://github.com/lucasrosati/claude-code-memory-setup> `id:lucasrosati-claude-code-memory-setup`
 - **RAG_Techniques** (repository) This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial. _Use when:_ you want worked examples of advanced RAG methods. <https://github.com/NirDiamant/RAG_Techniques> `id:nirdiamant-rag-techniques`
 

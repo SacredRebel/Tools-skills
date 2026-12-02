@@ -1,6 +1,6 @@
 # MCP servers and tooling: Apps, platforms, APIs and websites
 
-Full detail for 47 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 48 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Beforewear MCP server and Python SDK** (api) Developer preview of Beforewear's MCP server (mcp.beforewear.com) and Python SDK: list garments, create designs, place artwork or lettering on named areas, generate artwork, render mockups on its models and export print files as one PNG per piece at 150 dpi. _Use when:_ Claude should put your artwork on a built garment and export per-piece print files through MCP or code. <https://beforewear.com/developers> `id:beforewear-mcp-sdk`
 - **Blender Lab MCP Server** (website) Blender's own lightweight MCP server page: a natural-language interface to Blender's Python API; it runs generated code without guards, so use a VM or isolated machine. _Use when:_ Claude should drive Blender for cloth, UV and mockup work. <https://www.blender.org/lab/mcp-server> `id:blender-lab-mcp-server`
 - **changedetection.io** (app, Apache-2.0) Self-hostable website change monitoring with alerts for page edits, restocks, prices and other tracked content; offers an MCP interface. _Use when:_ Track changes to permitted public web pages and receive alerts without manually checking sites. <https://github.com/dgtlmoon/changedetection.io> `id:github-dgtlmoon-changedetection-io`
+- **cline** (app, Apache-2.0) Autonomous coding agent as an SDK, IDE extension, or CLI assistant. _Use when:_ you want an autonomous coding agent inside VS Code with human approval steps. <https://github.com/cline/cline> `id:cline-cline`
 - **creator-analytics** (app, MIT) Self-hosted archive for YouTube, TikTok, Instagram and LinkedIn analytics, with an MCP server for AI agents. _Use when:_ you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. <https://github.com/BenAbdou1001/creator-analytics> `id:benabdou1001-creator-analytics`
 - **Cult UI MCP server docs** (website) Documentation for the Cult UI MCP server, which lets an agent browse and install Cult UI registry components. _Use when:_ an agent should pick and add Cult UI components itself. <https://www.cult-ui.com/docs/mcp-server> `id:cult-ui-mcp-server`
 - **Diffusion Studio editor** (app, MPL-2.0) Desktop video editor built for agents: Claude Code, Codex and others cut clips, remove filler words, add subtitles, motion graphics and render, registering an MCP server and skills. _Use when:_ you want an agent-driven editor you can also hand-edit. <https://github.com/diffusionstudio/editor> `id:diffusionstudio-editor`

@@ -1,12 +1,13 @@
 # Research and knowledge tools: Agent skills and collections
 
-Full detail for 9 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 10 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **eCommerce-Skills** (collection, MIT) E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. _Use when:_ agents need e-commerce skills for product research, marketing and supply chain. <https://github.com/nexscope-ai/eCommerce-Skills> `id:nexscope-ai-ecommerce-skills`
 - **Awesome 3D Garments** (collection) Curated list of research papers and datasets on 3D garment digitisation. _Use when:_ you want a map of the 3D garment research landscape. <https://github.com/Shanthika/Awesome-3D-Garments> `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
+- **Awesome-Context-Engineering** (collection, MIT) Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and implementation guides for LLMs and AI agents. _Use when:_ you want a survey and curated list on context engineering. <https://github.com/Meirtz/Awesome-Context-Engineering> `id:meirtz-awesome-context-engineering`
 - **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`
 - **Awesome-Story-Generation** (collection) This repository collects an extensive list of awesome papers about Story Generation / Storytelling, exclusively focusing on the era of Large Language Models (LLMs). _Use when:_ researching LLM story generation methods. <https://github.com/yingpengma/Awesome-Story-Generation> `id:yingpengma-awesome-story-generation`
 - **last30days-skill** (agent-skill, MIT) AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary _Use when:_ an agent should research what people said about a topic in the last 30 days across social sites. <https://github.com/mvanhorn/last30days-skill> `id:mvanhorn-last30days-skill`

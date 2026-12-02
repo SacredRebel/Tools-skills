@@ -2,8 +2,8 @@
 
 Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.
 
-- Entries: 26 | Featured: 13
-- Related topics (cross-category, read these too when they match): [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
+- Entries: 31 | Featured: 14
+- Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -30,14 +30,16 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **MinerU** (utility) Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. _Use when:_ complex PDFs and Office files must become LLM-ready Markdown or JSON. <https://github.com/opendatalab/MinerU> `id:opendatalab-mineru`
 - **qdrant** (platform, Apache-2.0) High-performance vector database and search engine written in Rust, with filtering and a cloud option. _Use when:_ you need a fast vector database with filtering. <https://github.com/qdrant/qdrant> `id:qdrant-qdrant`
 - **ragflow** (platform, Apache-2.0) RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. _Use when:_ you want a full RAG engine with document understanding. <https://github.com/infiniflow/ragflow> `id:infiniflow-ragflow`
+- **RepoMapper** (utility, MIT) A tool to produce a map of a codebase within a git repository. Based entirely on the "Repo Map" functionality in Aider.chat _Use when:_ you want a compact map of a repository so agents read less. <https://github.com/pdavis68/RepoMapper> `id:pdavis68-repomapper`
 - **unstructured** (library, Apache-2.0) Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding. _Use when:_ ingesting many document types into structured data. <https://github.com/Unstructured-IO/unstructured> `id:unstructured-io-unstructured`
 
 ## Full list by group (every entry in this category)
 
-### MCP servers and agent tools (3)
+### MCP servers and agent tools (4)
 
 - **claude-context** (agent-tool, MIT) Code search MCP for Claude Code. Make entire codebase the context for any coding agent. _Use when:_ Claude Code should search an entire codebase semantically through MCP. <https://github.com/zilliztech/claude-context> `id:zilliztech-claude-context`
 - **codebase-memory-mcp** (agent-tool, MIT) Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. _Use when:_ agents need a local graph and memory of your code, docs and infrastructure. <https://github.com/DeusData/codebase-memory-mcp> `id:deusdata-codebase-memory-mcp`
+- **repo-context-mcp** (agent-tool, MIT) MCP server: repo map, code search, and token-aware context packs for AI coding agents _Use when:_ agents need token-aware context packs and code search over a repo. <https://github.com/nduc99911/repo-context-mcp> `id:nduc99911-repo-context-mcp`
 - **semble** (agent-tool, MIT) Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read _Use when:_ agents burn tokens grepping code and you want fast accurate search instead. <https://github.com/MinishLab/semble> `id:minishlab-semble`
 
 ### Frameworks, libraries and SDKs (12)
@@ -55,7 +57,7 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
 
-### Apps, platforms, APIs and websites (11)
+### Apps, platforms, APIs and websites (15)
 
 - **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
 - **cognee** (platform, Apache-2.0) Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free _Use when:_ you want an open-source memory layer for agents. <https://github.com/topoteretes/cognee> `id:topoteretes-cognee`
@@ -64,8 +66,12 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **MinerU** (utility) Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. _Use when:_ complex PDFs and Office files must become LLM-ready Markdown or JSON. <https://github.com/opendatalab/MinerU> `id:opendatalab-mineru`
 - **qdrant** (platform, Apache-2.0) High-performance vector database and search engine written in Rust, with filtering and a cloud option. _Use when:_ you need a fast vector database with filtering. <https://github.com/qdrant/qdrant> `id:qdrant-qdrant`
 - **ragflow** (platform, Apache-2.0) RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. _Use when:_ you want a full RAG engine with document understanding. <https://github.com/infiniflow/ragflow> `id:infiniflow-ragflow`
+- **RepoMapper** (utility, MIT) A tool to produce a map of a codebase within a git repository. Based entirely on the "Repo Map" functionality in Aider.chat _Use when:_ you want a compact map of a repository so agents read less. <https://github.com/pdavis68/RepoMapper> `id:pdavis68-repomapper`
 - **khoj** (app, AGPL-3.0) Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. _Use when:_ you want a self-hostable AI assistant over your notes and the web. <https://github.com/khoj-ai/khoj> `id:khoj-ai-khoj`
 - **meilisearch** (platform) A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. _Use when:_ you need fast typo-tolerant and hybrid search for a site or app. <https://github.com/meilisearch/meilisearch> `id:meilisearch-meilisearch`
 - **milvus** (platform, Apache-2.0) Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search _Use when:_ you need a scalable vector database. <https://github.com/milvus-io/milvus> `id:milvus-io-milvus`
+- **python-repomix** (utility) python-repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, and Gemini. _Use when:_ you want to pack a whole repo into one AI-friendly file from Python. <https://github.com/AndersonBY/python-repomix> `id:andersonby-python-repomix`
+- **repo-map** (utility, Apache-2.0) Map a repository as a Markdown tree with LLM-written notes on each file. _Use when:_ you want a Markdown tree of a repo with notes on each file. <https://github.com/cyanheads/repo-map> `id:cyanheads-repo-map`
+- **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
 - **weaviate** (platform) Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. _Use when:_ you want a vector database that also stores objects and does hybrid search. <https://github.com/weaviate/weaviate> `id:weaviate-weaviate`
 

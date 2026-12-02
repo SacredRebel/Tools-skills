@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Learning, examples and other
 
-Full detail for 17 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 18 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **llm-course** (repository, Apache-2.0) Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. _Use when:_ you want a structured path into LLM engineering. <https://github.com/mlabonne/llm-course> `id:mlabonne-llm-course`
 - **LLMs-from-scratch** (repository) Implement a ChatGPT-like LLM in PyTorch from scratch, step by step _Use when:_ you want to understand LLMs by building one. <https://github.com/rasbt/LLMs-from-scratch> `id:rasbt-llms-from-scratch`
 - **mcp-for-beginners** (repository, MIT) This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration. _Use when:_ learning the Model Context Protocol from scratch. <https://github.com/microsoft/mcp-for-beginners> `id:microsoft-mcp-for-beginners`
+- **claude-code-hooks-mastery** (example) Tutorial repository for mastering Claude Code hooks: examples of intercepting prompts and tool calls to add safety, logging and automation. _Use when:_ learning to control Claude Code with hooks. <https://github.com/disler/claude-code-hooks-mastery> `id:disler-claude-code-hooks-mastery`
 - **Cloth-Simulation-WebGPU** (example) Cloth simulation using WebGPU compute shaders, a small example of how browser cloth solvers run on the GPU. _Use when:_ learning how browser cloth solvers work on the GPU. <https://github.com/nakjun/Cloth-Simulation-WebGPU> `id:nakjun-cloth-simulation-webgpu`
 - **data-engineering-zoomcamp** (repository) Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼 _Use when:_ learning data engineering from a free course. <https://github.com/DataTalksClub/data-engineering-zoomcamp> `id:datatalksclub-data-engineering-zoomcamp`
 - **generative-ai-for-beginners** (repository, MIT) 21 Lessons, Get Started Building with Generative AI _Use when:_ onboarding someone to building with generative AI. <https://github.com/microsoft/generative-ai-for-beginners> `id:microsoft-generative-ai-for-beginners`

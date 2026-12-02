@@ -1,6 +1,6 @@
 # MCP servers and tooling: Agent skills and collections
 
-Full detail for 15 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 16 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **seo-skills** (agent-skill, MIT) Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. _Use when:_ Claude should run SEO research through the SE Ranking MCP. <https://github.com/seranking/seo-skills> `id:seranking-seo-skills`
 - **servers** (collection) Official reference MCP servers (filesystem, git, fetch, memory and more) plus links to the wider server ecosystem. _Use when:_ you want the official reference MCP servers to study or run. <https://github.com/modelcontextprotocol/servers> `id:modelcontextprotocol-servers`
 - **ArtCraft Skills** (agent-skill, MIT) Third-party agent skills for the ArtCraft Rust creative suite, one per app, written against specific releases and driving each app through its CLI, MCP server or local JSON channel. _Use when:_ an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. <https://github.com/midasmatterhorn/artcraft-skills> `id:midasmatterhorn-artcraft-skills`
+- **awesome-claude-code-workflows** (collection, CC0-1.0) Curated workflow recipes that combine hooks, MCP servers, skills, agents, and CLAUDE.md to automate real Claude Code tasks _Use when:_ you want curated recipes that combine hooks, MCP, skills and agents. <https://github.com/ithiria894/awesome-claude-code-workflows> `id:ithiria894-awesome-claude-code-workflows`
 - **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`
 - **claude plugins official** (collection, Apache-2.0) Official, Anthropic-managed directory of high quality Claude Code Plugins. _Use when:_ Find Anthropic-maintained Claude Code plugin listings. <https://github.com/anthropics/claude-plugins-official> `id:github-anthropics-claude-plugins-official`
 - **Figma MCP Server Guide** (agent-skill) Figma's guide and agent skills for its MCP server, which gives coding agents design context from Figma files and can write to them. Rate limits apply by plan and seat. _Use when:_ an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. <https://github.com/figma/mcp-server-guide> `id:figma-mcp-server-guide`

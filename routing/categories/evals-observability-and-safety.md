@@ -3,7 +3,7 @@
 LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production.
 
 - Entries: 18 | Featured: 8
-- Related topics (cross-category, read these too when they match): [`evals-and-security`](../topics/evals-and-security.md)
+- Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`evals-and-security`](../topics/evals-and-security.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

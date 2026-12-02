@@ -554,6 +554,62 @@
    "cautions": "Check licences for commercial use of exports; Style3D free tier is non-commercial; label 3D as a preview."
   },
   {
+   "id": "deep-development-orchestration",
+   "intent": "Plan and build a large software project with architecture, specs, parallel agents and verification (ultracode, god mode, worktrees)",
+   "keywords": [
+    "ultracode",
+    "god mode",
+    "dynamic workflows",
+    "spec driven",
+    "worktrees",
+    "orchestrator",
+    "architecture",
+    "large codebase"
+   ],
+   "categories": [
+    "Coding Agents & Harnesses",
+    "Learning & Prompt Engineering"
+   ],
+   "start_with": [
+    "hesreallyhim-ultracode-workflows",
+    "claude-code-dynamic-workflows-announcement",
+    "noobygains-godmode",
+    "github-spec-kit",
+    "bmad-code-org-bmad-method",
+    "johannesjo-parallel-code",
+    "anhermon-awesome-agent-orchestration"
+   ],
+   "workflow": "workflows/deep-development-with-agent-orchestration.md",
+   "cautions": "Autonomous runs can burn tokens; start scoped with a cap; read plugins and hooks before installing."
+  },
+  {
+   "id": "token-and-cost-control",
+   "intent": "Monitor and reduce token usage and cost when running coding agents at scale",
+   "keywords": [
+    "tokens",
+    "usage",
+    "cost",
+    "prompt cache",
+    "budget",
+    "ccusage",
+    "context window"
+   ],
+   "categories": [
+    "Coding Agents & Harnesses",
+    "RAG, Memory & Documents"
+   ],
+   "start_with": [
+    "ccusage-ccusage",
+    "maciek-roboblog-claude-code-usage-monitor",
+    "karanb192-cache-tax",
+    "pdavis68-repomapper",
+    "mksglu-context-mode",
+    "anthropic-effective-context-engineering-for-ai-agents"
+   ],
+   "workflow": "workflows/deep-development-with-agent-orchestration.md",
+   "cautions": "Set a budget per stage; agent teams and dynamic workflows are the most expensive modes."
+  },
+  {
    "id": "coding-agent-setup",
    "intent": "Set up or upgrade a coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode)",
    "keywords": [
@@ -1558,6 +1614,59 @@
    "cautions": "Check each model's commercial-use terms; disclose AI-generated people where required; get consent for likenesses and cloned voices; use only licensed or owned footage, stock and music.",
    "featured": true
   },
+  "deep-development-and-agent-orchestration": {
+   "title": "Deep development, architecture and agent orchestration",
+   "summary": "Spec-driven development and architecture methods, ultracode and dynamic workflows, god-mode discipline skills, subagents, git worktree orchestrators, Ralph loops, context engineering, repo maps and observability for large structured software projects.",
+   "categories": [
+    "Coding Agents & Harnesses",
+    "AI Agents & Skills",
+    "Learning & Prompt Engineering",
+    "RAG, Memory & Documents",
+    "Evals, Observability & Safety"
+   ],
+   "match_tags": [
+    "spec-driven",
+    "sdd",
+    "worktrees",
+    "ralph-loop",
+    "context-engineering",
+    "ultracode",
+    "godmode",
+    "dynamic-workflows",
+    "subagents",
+    "long-running",
+    "agentic-engineering",
+    "parallel-agents",
+    "claude-md",
+    "handoffs",
+    "software-factory",
+    "bmad",
+    "openspec",
+    "orchestrator"
+   ],
+   "start_here": [
+    "hesreallyhim-ultracode-workflows",
+    "claude-code-dynamic-workflows-announcement",
+    "noobygains-godmode",
+    "github-spec-kit",
+    "bmad-code-org-bmad-method",
+    "fission-ai-openspec",
+    "johannesjo-parallel-code",
+    "anhermon-awesome-agent-orchestration",
+    "github-obra-superpowers",
+    "affaan-m-ecc"
+   ],
+   "exclude_ids": [
+    "valeriansaliou-raider",
+    "tt-a1i-archify",
+    "dair-ai-prompt-engineering-guide",
+    "zubair-trabzada-dataforseo-claude",
+    "openai-openai-agents-python"
+   ],
+   "workflow": "workflows/deep-development-with-agent-orchestration.md",
+   "cautions": "Plugins, hooks and workflow scripts run with your permissions; autonomous runs can burn budget; start on a scoped slice with a cap; commit often.",
+   "featured": true
+  },
   "3d-garment-design-and-shopify-preview": {
    "title": "3D garment design and Shopify previews (free CLO3D alternatives)",
    "summary": "Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.",
@@ -2432,6 +2541,39 @@
    ],
    "workflow": "workflows/affiliate-zero-to-revenue-30-days.md",
    "cautions": "Thin or mass-produced AI content can hurt rankings; add first-hand experience and sources."
+  },
+  "token-and-cost-management": {
+   "title": "Token, usage and cost management for coding agents",
+   "summary": "Usage and cost monitors, status lines, prompt-cache tools, repo maps and token-saving context tools, model routing discipline and guides for staying efficient on large agent runs.",
+   "categories": [
+    "Coding Agents & Harnesses",
+    "RAG, Memory & Documents",
+    "Learning & Prompt Engineering"
+   ],
+   "match_tags": [
+    "usage",
+    "tokens",
+    "prompt-cache",
+    "token-saver",
+    "statusline",
+    "repo-map",
+    "ccusage"
+   ],
+   "start_here": [
+    "ccusage-ccusage",
+    "maciek-roboblog-claude-code-usage-monitor",
+    "karanb192-cache-tax",
+    "anthropic-effective-context-engineering-for-ai-agents",
+    "pdavis68-repomapper",
+    "mksglu-context-mode"
+   ],
+   "exclude_ids": [
+    "valeriansaliou-raider",
+    "kirbah-mcp-youtube",
+    "hamen-material-3-skill"
+   ],
+   "workflow": "workflows/deep-development-with-agent-orchestration.md",
+   "cautions": "Measure before scaling; cap every autonomous run; dynamic workflows and agent teams use far more tokens than a normal session."
   }
  }
 }

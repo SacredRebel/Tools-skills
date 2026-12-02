@@ -1,6 +1,6 @@
 # Research and knowledge tools: Frameworks, libraries and SDKs
 
-Full detail for 17 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 18 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
 - **StableSR** (library) [IJCV2024] Exploiting Diffusion Prior for Real-World Image Super-Resolution _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/IceClear/StableSR> `id:iceclear-stablesr`
+- **SWE-agent** (framework, MIT) SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] _Use when:_ you want an agent that fixes GitHub issues and a research baseline. <https://github.com/SWE-agent/SWE-agent> `id:swe-agent-swe-agent`
 - **swin2sr** (library, Apache-2.0) [ECCV] Swin2SR: SwinV2 Transformer for Compressed Image Super-Resolution and Restoration. Advances in Image Manipulation (AIM) workshop ECCV 2022. Try it out! over 3.3M runs https://replicate.com/mv-lab/swin2sr _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/mv-lab/swin2sr> `id:mv-lab-swin2sr`
 - **SwinIR** (library, Apache-2.0) SwinIR: Image Restoration Using Swin Transformer (official repository) _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/JingyunLiang/SwinIR> `id:jingyunliang-swinir`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
