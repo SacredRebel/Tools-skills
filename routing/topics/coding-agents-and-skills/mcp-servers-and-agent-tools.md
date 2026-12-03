@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: MCP servers and agent tools
 
-Full detail for 30 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 31 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **claude hud** (agent-tool, MIT) A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress _Use when:_ Display Claude Code context usage, agent progress, tools and active tasks. <https://github.com/jarrodwatts/claude-hud> `id:github-jarrodwatts-claude-hud`
 - **claude mem** (agent-tool, Apache-2.0) Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More _Use when:_ Maintain persistent relevant context across agent coding sessions. <https://github.com/thedotmack/claude-mem> `id:github-thedotmack-claude-mem`
 - **claude-context** (agent-tool, MIT) Code search MCP for Claude Code. Make entire codebase the context for any coding agent. _Use when:_ Claude Code should search an entire codebase semantically through MCP. <https://github.com/zilliztech/claude-context> `id:zilliztech-claude-context`
+- **codexQIYU-image-workflow** (agent-tool) Codex plugin for cross-border e-commerce image production with eight workflows: quick generation, main and detail images, batches, one-to-one recreation, style variants, resizing, SKU batches and local transfer; includes prompt optimisation and per-image QC. _Use when:_ a Codex user wants a cross-border e-commerce image workflow (quick generation, main image and detail page batches, one-to-one recreation); docs mostly Chinese. <https://github.com/QIYU-JACKMAN/codexQIYU-image-workflow> `id:qiyu-jackman-codexqiyu-image-workflow`
 - **conductor** (agent-tool, Apache-2.0) A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. _Use when:_ you want a context-driven plan-then-build plugin for coding agents. <https://github.com/gemini-cli-extensions/conductor> `id:gemini-cli-extensions-conductor`
 - **context7** (agent-tool, MIT) Context7 Platform -- Up-to-date docs for AI agents _Use when:_ Retrieve up-to-date library documentation as context in an AI coding workflow. <https://github.com/upstash/context7> `id:github-upstash-context7`
 - **fast-anything** (agent-tool, MIT) Profiles a Python, Node, Ruby, Java, Go or similar app, has your coding agent port only the slowest functions to Rust, proves the port matches recorded real calls, then swaps it in reversibly. _Use when:_ an app is slow in a few hot functions and a full rewrite is too risky or expensive. <https://github.com/EL4CTEO/fast-anything> `id:el4cteo-fast-anything`

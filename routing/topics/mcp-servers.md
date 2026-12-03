@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 185 across 30 categories
+- Entries: 189 across 31 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (185 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (185 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (104) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (106) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
@@ -132,12 +132,14 @@ Large list (185 entries): every entry is listed below in brief. Open the group f
 - **NVIDIA SkillSpector** (agent-tool): Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. `id:nvidia-skillspector`
 - **postgres-mcp** (agent-tool): an agent should query and tune Postgres safely. `id:crystaldba-postgres-mcp`
 - **premiere-pro-mcp** (agent-tool): Use as an alternative Premiere MCP to compare. `id:leancoderkavy-premiere-pro-mcp`
+- **printify-mcp** (agent-tool): an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printif `id:plaaasma-printify-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 - **repo-context-mcp** (agent-tool): agents need token-aware context packs and code search over a repo. `id:nduc99911-repo-context-mcp`
 - **Retell AI MCP server** (agent-tool): Claude should create Retell agents and calls; check against Retell's own hosted MCP. `id:abhaybabbar-retellai-mcp-server`
 - **rever-browser** (agent-tool): reversing signed or obfuscated site APIs that need script and bundle analysis. `id:greekr4-rever-browser`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 - **Sentry MCP** (agent-tool): an agent should triage production errors from Sentry while debugging. `id:getsentry-sentry-mcp`
+- **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
 - **Slack MCP server** (agent-tool): an agent should search or summarize Slack conversations you have access to. `id:korotovsky-slack-mcp-server`
 - **spec-workflow-mcp** (agent-tool): you want an MCP server and dashboard for structured spec, design and task approval flows. `id:pimzino-spec-workflow-mcp`
 - **Supabase MCP** (agent-tool): an agent should manage a Supabase backend; use a dev project and read-only mode first. `id:supabase-community-supabase-mcp`
@@ -166,7 +168,7 @@ Large list (185 entries): every entry is listed below in brief. Open the group f
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (52) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (54) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -210,6 +212,7 @@ Large list (185 entries): every entry is listed below in brief. Open the group f
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **PhotoCraft** (app): you want a free, offline Photoshop-style editor, or one an AI agent can drive through MCP. `id:storytold-photocraft`
 - **Pozy** (platform): you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. `id:pozy`
+- **Printify MCP (official help article)** (website): you want Claude to create Printify products without any API key or code. `id:printify-mcp-official-help-article`
 - **Resend** (platform): an app or agent needs to send or receive email through an API, with a free tier to start. `id:resend`
 - **Retell Voice AI API** (platform): evaluating Retell for programmatic calling agents. `id:retell-voice-api`
 - **Shorty** (app): you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. `id:shorty`
@@ -218,6 +221,7 @@ Large list (185 entries): every entry is listed below in brief. Open the group f
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
 - **Style3D** (platform): you want an AI-forward 3D garment pipeline from sketch to production files. `id:style3d-fashion-ai`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
+- **Topview** (platform): you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). `id:topview`
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 

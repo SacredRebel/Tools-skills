@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 157 across 10 categories
+- Entries: 164 across 11 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../workflows/affiliate-
 
 ## Everything tagged for this topic
 
-Large list (157 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (164 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (35) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+### Agent skills and collections (39) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -41,8 +41,10 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **amazon-skills** (agent-skill): an agent should help an Amazon seller with product research, feature validation, listing audits and ads search-term analysis. `id:zach22-1999-amazon-skills`
 - **awesome email marketing** (collection): you want a curated list of email-marketing tools, templates, platforms and deliverability resources. `id:marketinguys-awesome-email-marketing`
 - **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
+- **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-minimax-h3-prompts** (collection): you want example prompts for MiniMax video models. `id:beatapi-awesome-minimax-h3-prompts`
 - **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
@@ -50,6 +52,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
+- **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **email blueprints** (collection): you need solid starting HTML email templates from Mailchimp. `id:mailchimp-email-blueprints`
 - **email marketing bible** (collection): you want an email-marketing skill that plans, writes, audits and sends with strict send-safety checks. `id:cosmoblk-email-marketing-bible`
@@ -66,6 +69,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **seo-landing** (agent-skill): an AI coding agent should apply technical SEO to landing pages. `id:aleksandr-alhoff-seo-landing`
 - **seobuild-onpage** (agent-skill): an agent writes pages meant to rank in Google and be cited by LLMs. `id:gbessoni-seobuild-onpage`
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
+- **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 
@@ -79,18 +83,19 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **ads-mcp** (agent-tool): an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. `id:amekala-ads-mcp`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 
-### Frameworks, libraries and SDKs (8) - full detail: [affiliate-and-marketing/frameworks-libraries-and-sdks.md](affiliate-and-marketing/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (9) - full detail: [affiliate-and-marketing/frameworks-libraries-and-sdks.md](affiliate-and-marketing/frameworks-libraries-and-sdks.md)
 
 - **advertools** (library): Bulk SEO and keyword analysis in Python notebooks or scripts. `id:github-eliasdabbas-advertools`
 - **amw** (library): you want drop-in Amazon product widgets for a website. `id:ltoinel-amw`
 - **apaapi** (library): a PHP site must call Amazon's affiliate product API. `id:jakiboy-apaapi`
 - **bloggrify** (framework): you want to run a blog from Markdown files with themes, SEO and a newsletter. `id:bloggrify-bloggrify`
+- **dramaclaw** (framework): you want a general AIGC video engine that takes a script to a finished film, including ads and product videos. `id:dramaclaw-dramaclaw`
 - **EmailValidator** (library): a PHP app needs to validate email addresses. `id:egulias-emailvalidator`
 - **python-amazon-paapi** (library): a Python script needs Amazon product data and affiliate links. `id:sergioteula-python-amazon-paapi`
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (84) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (86) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -125,6 +130,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **Digistore24** (platform): promoting digital products to European audiences. `id:digistore24`
 - **eBay Partner Network** (platform): your content covers collectibles, used goods or electronics. `id:ebay-partner-network`
 - **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`
+- **Flair.ai** (platform): you want to stage a product scene by hand with props and then let AI render it. `id:flair-ai`
 - **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
 - **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
@@ -171,6 +177,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **Sovrn Commerce MCP docs** (api): you monetize content with Sovrn Commerce and want Claude to build links and read earnings. `id:sovrn-commerce-mcp-docs`
 - **supaffi** (platform): you want the simplest self-hosted affiliate tool for a small SaaS. `id:ugolbck-supaffi`
 - **Surfer AI** (platform): optimizing articles against search competitors. `id:surfer-ai`
+- **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
 - **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
 - **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`

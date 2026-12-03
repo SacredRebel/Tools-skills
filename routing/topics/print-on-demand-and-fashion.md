@@ -2,7 +2,7 @@
 
 Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement.
 
-- Entries: 101 across 10 categories
+- Entries: 109 across 10 categories
 - Categories to also check: [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Research & Data`](../categories/research-and-data.md), [`AI Image & Video`](../categories/ai-image-and-video.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/garment-design-and-print-placement.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (101 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (109 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [print-on-demand-and-fashion/agent-skills-and-collections.md](print-on-demand-and-fashion/agent-skills-and-collections.md)
 
@@ -38,7 +38,7 @@ Large list (101 entries): every entry is listed below in brief. Open the group f
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`
 
-### MCP servers and agent tools (9) - full detail: [print-on-demand-and-fashion/mcp-servers-and-agent-tools.md](print-on-demand-and-fashion/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (10) - full detail: [print-on-demand-and-fashion/mcp-servers-and-agent-tools.md](print-on-demand-and-fashion/mcp-servers-and-agent-tools.md)
 
 - **CLO Atelier** (agent-tool): you want Claude to build a garment in CLO from scratch: pieces, seams, fabric, simulation and export. `id:benproj-clo-atelier`
 - **clo3d-mcp** (agent-tool): Claude should drive CLO3D, which you already install on your computer, to swap fabrics, simulate and export. `id:ubani-studio-clo3d-mcp`
@@ -48,6 +48,7 @@ Large list (101 entries): every entry is listed below in brief. Open the group f
 - **printify-mcp** (agent-tool): Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. `id:tsavo-printify-mcp`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
 - **fashionINSTA Parametric Patterns MCP** (agent-tool): Claude should generate real DXF sewing patterns and size runs from chat. `id:fashioninsta-pattern-mcp`
+- **printify-mcp** (agent-tool): an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printif `id:plaaasma-printify-mcp`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
 ### Frameworks, libraries and SDKs (9) - full detail: [print-on-demand-and-fashion/frameworks-libraries-and-sdks.md](print-on-demand-and-fashion/frameworks-libraries-and-sdks.md)
@@ -62,7 +63,7 @@ Large list (101 entries): every entry is listed below in brief. Open the group f
 - **printify-sdk-js** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:spencerlepine-printify-sdk-js`
 - **printipy** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:lawrencemq-printipy`
 
-### Apps, platforms, APIs and websites (50) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -74,9 +75,11 @@ Large list (101 entries): every entry is listed below in brief. Open the group f
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
+- **Botika** (platform): apparel or merch needs model photos without booking models; check that prints and text stay accurate. `id:botika`
 - **Browzwear VStitcher API** (api): automating a Browzwear workflow or learning how artwork placement data is exported. `id:browzwear-vstitcher-api`
 - **Caimera guide: tech pack from one product image** (website): you want step-by-step instructions for generating a tech pack from an image with Caimera. `id:caimera-tech-pack-guide`
 - **Caimera help center: what is Caimera** (website): you want a map of what each Caimera tool does before choosing one. `id:caimera-what-is`
+- **Claid.ai** (platform): you sell clothing and want on-model shots from flat or hanger photos, or an API to automate catalog images. `id:claid-ai`
 - **CLO 3D** (website): you want the official source for CLO downloads, plans and learning material. `id:clo3d-site`
 - **CLO API and SDK documentation** (api): an agent or developer needs the official way to automate or extend CLO3D. `id:clo3d-api-docs`
 - **clothink** (platform): you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. `id:clothink`
@@ -96,14 +99,19 @@ Large list (101 entries): every entry is listed below in brief. Open the group f
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
+- **Printful API** (platform): an agent or script should create Printful products and mockups programmatically. `id:printful-api`
+- **Printful mockup generator** (platform): you want free, accurate mockups of Printful products. `id:printful-mockup-generator`
 - **Printful: what are mockup images** (website): you need Printful's own product mockups to sit beside your 3D garment renders. `id:printful-what-are-mockup-images`
+- **Printify AI Mockups** (platform): you sell on Printify and want lifestyle mockups without another tool. `id:printify-ai-mockups`
 - **Printify developer API** (api): automating Printify product creation and reading mockups from an agent. `id:printify-developer-api`
+- **Printify MCP (official help article)** (website): you want Claude to create Printify products without any API key or code. `id:printify-mcp-official-help-article`
 - **Raspberry AI help: Agents overview** (website): you want to learn how to drive Raspberry's agents from a written brief. `id:raspberry-ai-agents-docs`
 - **Raspberry AI: Graphics & Placement Prints** (website): you want to see how a graphic or logo placement looks on a garment before production. `id:raspberry-ai-graphics-placement`
 - **Raspberry AI: Tech Packs announcement** (website): you want to know exactly what Raspberry's tech pack output contains and how to iterate on it. `id:raspberry-ai-tech-packs`
 - **Refabric** (platform): a brand or manufacturer needs design, tech packs and product imagery in one tool. `id:refabric`
 - **Seamly** (website): you want downloads and community help for Seamly2D. `id:seamly-site`
 - **Seamly2D** (app): you need to draft parametric patterns that regrade automatically for every size. `id:fashionfreedom-seamly2d`
+- **Shopify Help: generating content with Sidekick** (website): you want to know what Shopify's built-in AI can already do before buying another app. `id:shopify-help-generating-content-with-sidekick`
 - **Skema3D** (platform): you want to compare a chat-driven design to tech pack to factory flow. `id:skema3d`
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`

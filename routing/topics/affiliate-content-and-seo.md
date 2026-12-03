@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 67 across 6 categories
+- Entries: 69 across 7 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (17)
+### Agent skills and collections (18)
 
 - **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
 - **Open SEO MCP Skills** (agent-skill) SEO and GEO skills with MCP integration for search and marketing data. _Use when:_ an agent needs SEO and GEO skills wired to search and marketing data through MCP. <https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills> `id:open-seo-mcp-skills`
@@ -40,6 +40,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 - **awesome-seo-tools** (collection) Curated list of awesome SEO tools _Use when:_ choosing SEO tools for a niche site. <https://github.com/serpapi/awesome-seo-tools> `id:serpapi-awesome-seo-tools`
 - **beyondseo** (agent-skill, MIT) Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. _Use when:_ an AI agent should audit a site, write useful content and compare competitors. <https://github.com/beyondtahir/beyondseo> `id:beyondtahir-beyondseo`
 - **claude-youtube** (agent-skill, MIT) Claude Code skill for YouTube creators: channel audits, video SEO packages, retention scripts, hooks, thumbnail briefs, Shorts, competitor analysis and monetization, with algorithm and benchmark reference guides. _Use when:_ Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. <https://github.com/AgriciDaniel/claude-youtube> `id:github-agricidaniel-claude-youtube`
+- **cross-border-ecommerce-skills** (collection) 58 skills for cross-border e-commerce and DTC (Amazon operations, SEO and GEO, ad attribution, finance, affiliate, influencers, VOC, crowdfunding) with sourced, dated facts and evidence gates. English and Chinese. _Use when:_ you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. <https://github.com/noique/cross-border-ecommerce-skills> `id:noique-cross-border-ecommerce-skills`
 - **dataforseo-claude** (agent-skill, MIT) SEO Agency Killer for Claude Code — powered by DataForSEO. 13 skills + 5 subagents for keyword research, rank tracking, backlink audits, technical crawls, competitor analysis, and PDF reporting. One-command install. _Use when:_ Claude Code should run agency-style SEO work using DataForSEO data. <https://github.com/zubair-trabzada/dataforseo-claude> `id:zubair-trabzada-dataforseo-claude`
 - **founder-marketing-skills** (collection, MIT) Open-source marketing skills for founders. Keyword research, growth strategy, social search audit, competitor analysis. Install with npx skills. _Use when:_ a founder needs open-source marketing skills from keyword research to social. <https://github.com/ScaleBrick/founder-marketing-skills> `id:scalebrick-founder-marketing-skills`
 - **growth-tools** (collection, MIT) Curated list of 100+ growth tools for startups covering influencer management, SEO analysis, social outreach and more (Chinese and English). _Use when:_ you need a curated list of growth tools for SEO, social and outreach. <https://github.com/Gingiris/growth-tools> `id:gingiris-growth-tools`
@@ -65,7 +66,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 - **SEOstats** (library) PHP library for collecting SEO-related metrics; original repository is archived. _Use when:_ Use only for reference: a PHP SEO-metrics collector whose original repository is archived. <https://github.com/eyecatchup/SEOstats> `id:seostats`
 - **YoutubeTags** (library, MIT) Python tool that extracts a YouTube video's tags without the official API. _Use when:_ Look up competitors' tags; yt-dlp's tags field does the same. <https://github.com/nuhmanpk/YoutubeTags> `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (32)
+### Apps, platforms, APIs and websites (33)
 
 - **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **Google Search Console** (website) Free Google tool showing search queries, clicks, indexing status and page issues for your site. _Use when:_ you need to see which pages and queries earn search traffic. <https://search.google.com/search-console/about> `id:google-search-console`
@@ -98,6 +99,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 - **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
 - **Seonaut** (app) Open-source technical SEO auditing and website-crawling tool. _Use when:_ you want to self-host a technical SEO audit that crawls a site and reports issues. <https://github.com/StJudeWasHere/seonaut> `id:seonaut`
 - **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`
+- **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **trends-checker** (utility, MIT) Python CLI for Google Trends analysis with advanced rate limiting, cookie auth, and beautiful terminal output. Built on pytrends with enterprise features. _Use when:_ checking search demand trends before picking a niche. <https://github.com/akvise/trends-checker> `id:akvise-trends-checker`
 
 ### Learning, examples and other (10)

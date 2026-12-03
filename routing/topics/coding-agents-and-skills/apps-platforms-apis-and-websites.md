@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 45 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 46 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -43,6 +43,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **qwen-code** (app, Apache-2.0) An open-source AI coding agent that lives in your terminal. _Use when:_ you want a terminal coding agent tuned for Qwen and other open models. <https://github.com/QwenLM/qwen-code> `id:qwenlm-qwen-code`
 - **ribbon** (utility, MIT) A slim band above your Claude Code prompt: usage left, reset times, and whether the prompt cache is warm or cold. By Jay E | RoboNuggets _Use when:_ you want usage left and reset times shown above the Claude Code prompt. <https://github.com/robonuggets/ribbon> `id:robonuggets-ribbon`
 - **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
+- **Shopify AI Toolkit docs** (website) Shopify's AI Toolkit documentation: install the official skills with npx skills add Shopify/shopify-ai-toolkit, or connect the local Dev MCP server (no authentication) to Claude Code, Codex, Cursor and others. _Use when:_ giving an agent accurate Shopify API and theme knowledge. <https://shopify.dev/docs/api/ai-toolkit> `id:shopify-ai-toolkit-docs`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
 - **T3 Code** (app) Interface that runs coding agents on your machine (Claude Code, Codex, Cursor, OpenCode and any ACP agent) with desktop, web and phone clients and threads that can hand tasks between agents. _Use when:_ you want one fast front end for several coding agents instead of separate terminals. <https://github.com/pingdotgg/t3code> `id:pingdotgg-t3code`
 - **ultracodex** (utility, Apache-2.0) Run Claude Code workflow scripts, unmodified, on the OpenAI Codex CLI — fable plans, codex executes, fable verifies. Parallel agent fleets, builder–verifier loops, token budgets, full-screen TUI. _Use when:_ you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. <https://github.com/YuanpingSong/ultracodex> `id:yuanpingsong-ultracodex`

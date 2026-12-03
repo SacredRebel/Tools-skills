@@ -2,8 +2,8 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 104 | Featured: 8
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md)
+- Entries: 133 | Featured: 8
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -29,9 +29,9 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (133 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (8) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
+### Agent skills and collections (15) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
 
 - **skills** (agent-skill): an agent should prompt FLUX image and video models correctly, from the model's own makers. `id:black-forest-labs-skills`
 - **awesome-gpt-image-2** (collection): you need tested example prompts for GPT image generation to adapt for brand work. `id:freestylefly-awesome-gpt-image-2`
@@ -40,10 +40,18 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **awesome-nano-banana-pro-prompts** (collection): you want a very large prompt library for Nano Banana image generation. `id:youmind-openlab-awesome-nano-banana-pro-prompts`
 - **ComfyUI_examples** (collection): learning ComfyUI by loading official example workflows. `id:comfyanonymous-comfyui-examples`
 - **comfyui-workflow-skill** (agent-skill): an agent should turn a plain-language request into a ComfyUI workflow. `id:lingyichen-ai-comfyui-workflow-skill`
+- **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
+- **ecommerce-image-skills** (agent-skill): an agent should produce marketplace images (white-background main image, A+ content, scene and model shots) with GPT Image; docs mostly Chinese. `id:xianyu110-ecommerce-image-skills`
+- **ecommerce-skills** (agent-skill): you want composable agent skills that go from flat-lay photo to on-model shots, image sets, detail pages and main-image video. `id:dlazy-ai-ecommerce-skills`
 - **gpt-image-2-skill** (agent-skill): Claude Code or Codex should generate and edit images with GPT Image, with a CLI, web UI and desktop workbench. `id:wangnov-gpt-image-2-skill`
+- **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
+- **gpt-image2-ecommerce** (agent-skill): you want an e-commerce product image skill with 39 scenario templates routed to GPT Image models. `id:buluslan-gpt-image2-ecommerce`
+- **product-shots** (agent-skill): an agent should turn one product photo into a set of e-commerce visuals (main images, A+ detail pages and more) as Claude Code skills. `id:motiful-product-shots`
+- **shop-tryon-skill** (agent-skill): an agent should create try-on images from a garment photo and a model photo or a text description; docs Chinese. `id:wzj177-shop-tryon-skill`
 
-### MCP servers and agent tools (1) - full detail: [ai-image-and-video/mcp-servers-and-agent-tools.md](ai-image-and-video/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (2) - full detail: [ai-image-and-video/mcp-servers-and-agent-tools.md](ai-image-and-video/mcp-servers-and-agent-tools.md)
 
+- **codexQIYU-image-workflow** (agent-tool): a Codex user wants a cross-border e-commerce image workflow (quick generation, main image and detail page batches, one-to-one recreation); docs mostly `id:qiyu-jackman-codexqiyu-image-workflow`
 - **nanobanana-mcp-server** (agent-tool): an agent should generate or edit images with Google's Gemini image models through MCP. `id:zhongweili-nanobanana-mcp-server`
 
 ### Frameworks, libraries and SDKs (8) - full detail: [ai-image-and-video/frameworks-libraries-and-sdks.md](ai-image-and-video/frameworks-libraries-and-sdks.md)
@@ -57,7 +65,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **unsplash-js** (library): a site or agent should fetch licensed stock photos via the official Unsplash API. `id:unsplash-unsplash-js`
 
-### Apps, platforms, APIs and websites (53) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (71) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
 - **OpenAI image prompting guide** (website): working with ChatGPT or the API for images and you want the official prompt structure. `id:openai-image-prompting-guide`
@@ -66,13 +74,22 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **upscayl** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-upscayl`
 - **Adobe Firefly** (platform): you need commercially safer generative images in the Adobe ecosystem. `id:adobe-firefly`
 - **AI video prompt framework (8 layers)** (website): you want a reusable checklist for structuring video prompts. `id:ai-video-prompt-framework-8-layers`
+- **AI-Flow print-on-demand product photos** (platform): turning flat POD mockups into lifestyle images; check the print stays exact. `id:ai-flow-print-on-demand-product-photos`
+- **Botika** (platform): apparel or merch needs model photos without booking models; check that prints and text stay accurate. `id:botika`
+- **Claid.ai** (platform): you sell clothing and want on-model shots from flat or hanger photos, or an API to automate catalog images. `id:claid-ai`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
+- **clipforge** (app): you want an open-source app that takes one product image and produces a short-form sales video (selling points, script, voiceover); the interface and  `id:xixihhhh-clipforge`
+- **ComfyUI-Background-Replacement** (utility): a ComfyUI pipeline must swap a product photo's background. `id:meap158-comfyui-background-replacement`
 - **ComfyUI-fal-API** (utility): you want hosted fal.ai image and video models inside ComfyUI. `id:gokayfem-comfyui-fal-api`
 - **ComfyUI-Manager** (utility): you need to install and manage ComfyUI custom nodes. `id:comfy-org-comfyui-manager`
 - **ComfyUI-to-Python-Extension** (utility): you want to turn a ComfyUI workflow into a Python script for batch runs. `id:pydn-comfyui-to-python-extension`
+- **Creatify** (platform): you want many avatar ad drafts per SKU from product pages. `id:creatify`
 - **custom-models** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-custom-models`
 - **Dzine** (platform): you want generation plus editing in one design tool. `id:dzine`
+- **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`
+- **ecommerce-image-ai-processor** (app): you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chin `id:mf-yang-ecommerce-image-ai-processor`
 - **Final2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:eutropicai-final2x`
+- **Flair.ai** (platform): you want to stage a product scene by hand with props and then let AI render it. `id:flair-ai`
 - **fluxgym** (app): you want to train a FLUX LoRA on your brand style or product with a simple UI. `id:cocktailpeanut-fluxgym`
 - **Freepik AI** (platform): you want AI generation next to stock assets. `id:freepik-ai`
 - **FreeVideo** (app): you want to generate AI video on your own GPU instead of a paid cloud service. `id:flashml-org-freevideo`
@@ -80,6 +97,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Google Flow** (platform): you want scene-based AI video creation with Google's models. `id:google-flow`
 - **Google video generation prompt guide (Veo)** (website): writing prompts for Veo or Gemini video generation. `id:google-video-generation-prompt-guide-veo`
 - **Google: best practices for generating videos** (website): you need reliable video outputs from Veo and want the vendor's tips. `id:google-best-practices-for-generating-videos`
+- **GreenOnion AI** (platform): you want a no-prompt image set per marketplace from one photo. `id:greenonion-ai`
 - **HeyGen** (platform): you need avatar videos or dubbed translations. `id:heygen`
 - **Higgsfield AI** (platform): you want hosted top-tier video and image models inside Claude via MCP and accept a subscription. `id:higgsfield-ai`
 - **HiPixel** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:okooo5km-hipixel`
@@ -90,13 +108,18 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **LTX prompting guide** (website): generating video with LTX models, which differ from Kling-style prompts. `id:ltx-prompting-guide`
 - **Luma: 50 AI video prompts** (website): you want prompt examples to adapt for brand videos. `id:luma-50-ai-video-prompts`
 - **Luma: video generation API docs** (api): generating video through Luma's API with controlled camera moves. `id:luma-video-generation-api-docs`
+- **MakeUGC** (platform): you want an actor holding your product in a UGC-style ad; disclose AI people. `id:makeugc`
 - **Midjourney** (platform): you need stylized concept art and imagery. `id:midjourney`
 - **MuMuAINovel** (app): Open-source AI-assisted novel writing environment for outlines, characters, worldbuilding and chapters; likely the 'MooMoo AI Novel' shown in the scre `id:github-xiamuceer-j-mumuainovel`
+- **MxPage** (app): you want a local, self-hostable workbench for product main images and detail pages, batch image translation and agent workflows; docs mostly Chinese. `id:ziguishian-mxpage`
 - **Open Generative AI** (app): you want an open-source AI image and video studio you can modify; check API costs before relying on it. `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield** (app): you want one studio to generate images and video with unified controls across several models. `id:open-higgsfield`
 - **Open Higgsfield AI** (app): you want a self-hostable image-generation studio that supports multiple models. `id:open-higgsfield-ai`
 - **Open-AI-UGC** (app): you want a self-hosted AI UGC video ad studio; disclose AI-generated people where required. `id:anil-matcha-open-ai-ugc`
 - **Phosphene** (app): you want a free local Mac app for AI video, images, speech and music. `id:mrbizarro-phosphene`
+- **Photoroom** (platform): you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. `id:photoroom`
+- **Pippit** (platform): your main channel is TikTok Shop and you want cheap link-to-video drafts. `id:pippit`
+- **Pixelcut** (platform): you need cheap cutouts, white backgrounds and quick product shots, from a phone or the web. `id:pixelcut`
 - **Real-ESRGAN-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan-ncnn-vulkan`
 - **RealScaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:djdefrag-realscaler`
 - **Recraft** (platform): you need AI-generated vectors and design assets. `id:recraft`
@@ -105,6 +128,8 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Runway: introduction to prompting** (website): starting with Runway and you want the vendor's prompt structure. `id:runway-introduction-to-prompting`
 - **Runway: text to video prompting guide** (website): writing text-to-video prompts for Runway. `id:runway-text-to-video-prompting-guide`
 - **Synthesia** (platform): you need talking-avatar videos without filming. Follow consent rules for likenesses. `id:synthesia`
+- **Topview** (platform): you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). `id:topview`
+- **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
 - **Vectorizer.AI API** (api): a pipeline needs high-quality automatic bitmap-to-vector conversion; review pricing and terms first. `id:vectorizer-ai-api`
 - **Vectorizer.AI CLI** (utility): you want to batch convert bitmaps to vectors from scripts or CI through the official client. `id:clv-vectorizer-ai-cli`
 - **Vinc: camera language for AI video prompts** (website): you need correct camera terms that AI video models understand. `id:vinc-camera-language-for-ai-video-prompts`
@@ -112,11 +137,13 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **waifu2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nagadomi-waifu2x`
 - **waifu2x-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
+- **Zemith for ecommerce sellers** (platform): you want photos, listing text and a video ad from one subscription. `id:zemith-for-ecommerce-sellers`
 
-### Models, research and datasets (33) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
+### Models, research and datasets (36) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **Segment Anything (SAM)** (model): you need prompt-driven object masks, for example for cutouts, editing or dataset labelling. `id:facebookresearch-segment-anything`
+- **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
 - **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
 - **background-removal-js** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:imgly-background-removal-js`
 - **bg-remove** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:addyosmani-bg-remove`
@@ -135,6 +162,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **joycaption** (model): you need captions for images, for example to prepare LoRA training data. `id:fpgaminer-joycaption`
 - **lang-segment-anything** (model): an agent must find and separate every individual design element in a concept image. `id:luca-medeiros-lang-segment-anything`
 - **magic-copy** (model): an agent must find and separate every individual design element in a concept image. `id:kevmo314-magic-copy`
+- **Magic-TryOn** (model): you need research code for video virtual try-on; check its licence before any commercial use. `id:vivocameraresearch-magic-tryon`
 - **Matte-Anything** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:hustvl-matte-anything`
 - **OOTDiffusion** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:levihsu-ootdiffusion`
 - **opentryon** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:tryonlabs-opentryon`
@@ -146,6 +174,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **sam3** (model): an agent must find and separate every individual design element in a concept image. `id:facebookresearch-sam3`
 - **stable diffusion** (research): you want the original latent text-to-image diffusion model code and weights reference. `id:compvis-stable-diffusion`
 - **stable-diffusion-webui-rembg** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:automatic1111-stable-diffusion-webui-rembg`
+- **StableVITON** (model): you need research code for diffusion-based virtual try-on; check its licence before any commercial use. `id:rlawjdghek-stableviton`
 - **withoutbg-python** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:withoutbg-withoutbg-python`
 - **ZIM** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:naver-ai-zim`
 

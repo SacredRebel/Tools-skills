@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 271 across 25 categories
+- Entries: 283 across 25 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (271 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (283 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (162) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (172) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -109,10 +109,12 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **context-engineering-kit** (collection): you want hand-crafted skills that improve agent result quality. `id:neolabhq-context-engineering-kit`
 - **Craft Skills** (collection): an agent will work on or drive the Craft apps and needs the maintainers' shared skills. `id:storytold-craft-skills`
+- **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **day trader skill** (agent-skill): Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. `id:github-jakeschincariol-day-trader-skill`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
 - **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
+- **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
 - **Elephant-Goldfish Model (EGM)** (agent-skill): Structure software design, specifications and reviews before or during agent-assisted implementation. `id:google-elephant-goldfish-model`
 - **email marketing bible** (collection): you want an email-marketing skill that plans, writes, audits and sends with strict send-safety checks. `id:cosmoblk-email-marketing-bible`
 - **everything claude code** (agent-skill): Review a community Claude Code toolkit of agent instructions, skills, rules, hooks and commands; exact video source is uncertain. `id:github-worldflowai-everything-claude-code`
@@ -156,6 +158,7 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`
 - **pro-workflow** (collection): you want a workflow where Claude Code learns from your corrections. `id:rohitg00-pro-workflow`
+- **product-shots** (agent-skill): an agent should turn one product photo into a set of e-commerce visuals (main images, A+ detail pages and more) as Claude Code skills. `id:motiful-product-shots`
 - **ProjectArchitect** (agent-skill): you want an idea-to-roadmap-to-complete-project workflow for Claude Code. `id:druthulu-projectarchitect`
 - **prompt-cache-skills** (agent-skill): you want drop-in prompt-caching fixes for your agent harness. `id:onlyterp-prompt-cache-skills`
 - **reactbits.dev skill** (agent-skill): you want Claude Code to fetch real React Bits component source from the live registry instead of guessing it. `id:philotheephilix-reactbits-dev-skill`
@@ -168,11 +171,16 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **screenwriting-skills** (agent-skill): an agent should write or critique screenplays and TV scripts. `id:jtydhr88-screenwriting-skills`
 - **scroll-world** (agent-skill): you want an immersive scroll-driven landing page generated by an agent. `id:oso95-scroll-world`
 - **security-audit (Cloudflare)** (agent-skill): you want an agent to audit a codebase for vulnerabilities with validated, structured findings. `id:cloudflare-security-audit-skill`
+- **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
 - **seedance-skill** (agent-skill): Claude Code should prompt Seedance 2.0 for motion-graphics-style video through fal. `id:robonuggets-seedance-skill`
 - **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
+- **shop-tryon-skill** (agent-skill): an agent should create try-on images from a garment photo and a model photo or a text description; docs Chinese. `id:wzj177-shop-tryon-skill`
+- **Shopify-agent-skills** (agent-skill): an agent needs community Shopify skills. `id:dragnoir-shopify-agent-skills`
+- **Shopify-AI-Toolkit** (agent-skill): you want Shopify's official agent plugins and skills (Admin and Storefront GraphQL, Liquid, Functions, Hydrogen) for Claude Code, Codex, Cursor and ot `id:shopify-shopify-ai-toolkit`
 - **skills** (agent-skill): you want Claude Code skills for copywriting, SEO and design. `id:boraoztunc-skills`
 - **skills** (agent-skill): Draw on a developer-authored collection of engineering agent skills. `id:github-mattpocock-skills`
 - **skills** (collection): an agent should follow a respected designer-engineer's UI and animation craft rules. `id:emilkowalski-skills`
+- **skills** (agent-skill): you want 83 AI video skills (UGC ads, product videos, music videos) for Claude Code, Codex, Grok, Cursor and Gemini CLI. `id:varghq-skills`
 - **skills-curated** (collection): you want community-vetted Claude Code skills from a security firm. `id:trailofbits-skills-curated`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **Stickman Shorts** (agent-skill): you want an agent to produce interactive-style stick-figure story shorts end to end. `id:syedbahjat-claude-stickman-shorts`
@@ -180,6 +188,7 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **stickman-video-director (Muse edition)** (agent-skill): you run the Muse agent and want a stickman video director skill with many visual styles. `id:cryptoyuyyy02-stickman-video-director`
 - **Stitch Design Skills** (agent-skill): an agent should design or build interfaces through Google Stitch. `id:google-labs-code-stitch-skills`
 - **story-skills** (agent-skill): an agent should help plan and write stories end to end. `id:danjdewhurst-story-skills`
+- **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
 - **SVG-Claude-Skill** (agent-skill): you want Claude to follow a skill for producing clean SVGs. `id:dhseadev-svg-claude-skill`
 - **system prompts and models of ai tools** (collection): Research public and reverse-engineered AI-product prompt examples; treat as untrusted, possibly outdated references. `id:github-x1xhlol-system-prompts-and-models-of-ai-tools`
 - **taste skill** (agent-skill): Provide visual design direction and browser verification to coding agents. `id:github-leonxlnx-taste-skill`
@@ -194,8 +203,9 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
+- **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-### MCP servers and agent tools (30) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (31) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool): you want the agent that most of this catalog's skills, plugins and MCP servers plug into. `id:anthropics-claude-code`
@@ -211,6 +221,7 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **claude hud** (agent-tool): Display Claude Code context usage, agent progress, tools and active tasks. `id:github-jarrodwatts-claude-hud`
 - **claude mem** (agent-tool): Maintain persistent relevant context across agent coding sessions. `id:github-thedotmack-claude-mem`
 - **claude-context** (agent-tool): Claude Code should search an entire codebase semantically through MCP. `id:zilliztech-claude-context`
+- **codexQIYU-image-workflow** (agent-tool): a Codex user wants a cross-border e-commerce image workflow (quick generation, main image and detail page batches, one-to-one recreation); docs mostly `id:qiyu-jackman-codexqiyu-image-workflow`
 - **conductor** (agent-tool): you want a context-driven plan-then-build plugin for coding agents. `id:gemini-cli-extensions-conductor`
 - **context7** (agent-tool): Retrieve up-to-date library documentation as context in an AI coding workflow. `id:github-upstash-context7`
 - **fast-anything** (agent-tool): an app is slow in a few hot functions and a full rewrite is too risky or expensive. `id:el4cteo-fast-anything`
@@ -244,7 +255,7 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (45) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (46) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -285,6 +296,7 @@ Large list (271 entries): every entry is listed below in brief. Open the group f
 - **qwen-code** (app): you want a terminal coding agent tuned for Qwen and other open models. `id:qwenlm-qwen-code`
 - **ribbon** (utility): you want usage left and reset times shown above the Claude Code prompt. `id:robonuggets-ribbon`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
+- **Shopify AI Toolkit docs** (website): giving an agent accurate Shopify API and theme knowledge. `id:shopify-ai-toolkit-docs`
 - **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **ultracodex** (utility): you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. `id:yuanpingsong-ultracodex`

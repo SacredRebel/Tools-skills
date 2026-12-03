@@ -1,6 +1,6 @@
 # Print on demand, garments and fashion: MCP servers and agent tools
 
-Full detail for 9 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
+Full detail for 10 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,5 +12,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **printify-mcp** (agent-tool, ISC) A Model Context Protocol (MCP) server for integrating AI assistants with Printify's print-on-demand platform _Use when:_ Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. <https://github.com/TSavo/printify-mcp> `id:tsavo-printify-mcp`
 - **clo3d-mcp (Lilbonner)** (agent-tool, MIT) MCP server that lets Claude import CLO projects, dress avatars, assign fabrics, simulate, render and export, using a native C++ plugin or a Python listener inside CLO. _Use when:_ you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. <https://github.com/Lilbonner/clo3d-mcp> `id:lilbonner-clo3d-mcp`
 - **fashionINSTA Parametric Patterns MCP** (agent-tool) MCP connector for Claude and other clients that drafts made-to-measure sewing patterns, grades full size runs and exports production DXF from chat; part of a graph of agents for pattern, BOM, costing, feasibility, tech pack and renders. _Use when:_ Claude should generate real DXF sewing patterns and size runs from chat. <https://app.fashioninsta.ai/mcp> `id:fashioninsta-pattern-mcp`
+- **printify-mcp** (agent-tool, ISC) MCP server for Printify: product creation, cost-based pricing, Shopify sales-channel publishing, and ad creative _Use when:_ an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printify-mcp, one commit at time of checking. <https://github.com/Plaaasma/printify-mcp> `id:plaaasma-printify-mcp`
 - **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
 

@@ -2,8 +2,8 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 107 | Featured: 25
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md)
+- Entries: 110 | Featured: 25
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -46,15 +46,16 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (15) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
+### Agent skills and collections (17) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
 - **marketingskills** (agent-skill): you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. `id:coreyhaines31-marketingskills`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
 - **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
@@ -65,6 +66,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
 - **skills** (agent-skill): you want Claude Code skills for copywriting, SEO and design. `id:boraoztunc-skills`
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
+- **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
 
 ### MCP servers and agent tools (1) - full detail: [marketing-and-launch/mcp-servers-and-agent-tools.md](marketing-and-launch/mcp-servers-and-agent-tools.md)
 
@@ -75,7 +77,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (78) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (79) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -98,6 +100,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **AdCreative.ai** (platform): you need many ad variants to test. `id:adcreative-ai`
 - **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
 - **Amazon Associates operating agreement** (website): you promote Amazon products, to avoid violations that can close an account. `id:amazon-associates-operating-agreement`
+- **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **Buffer** (platform): you schedule posts across social accounts. `id:buffer`
 - **ClickBank** (platform): promoting digital products; avoid hype claims and vet refund rates. `id:clickbank`
 - **clothink** (platform): you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. `id:clothink`

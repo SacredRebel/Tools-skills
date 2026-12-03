@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): MCP servers and agent tools
 
-Full detail for 11 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 13 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,5 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **fashionINSTA Parametric Patterns MCP** (agent-tool) MCP connector for Claude and other clients that drafts made-to-measure sewing patterns, grades full size runs and exports production DXF from chat; part of a graph of agents for pattern, BOM, costing, feasibility, tech pack and renders. _Use when:_ Claude should generate real DXF sewing patterns and size runs from chat. <https://app.fashioninsta.ai/mcp> `id:fashioninsta-pattern-mcp`
 - **glbforge** (agent-tool, MIT) CLI and MCP server that makes GLB assets web-ready: analyze against versioned performance budgets, SSIM-checked optimization, LOD chains, GLB and USD inspection and diff, and USDZ export. New project with few users. _Use when:_ you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP; new project with few users. <https://github.com/glbforge/glbforge> `id:glbforge-glbforge`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool) MakeHuman plugin for Blender: create and customize human characters inside Blender, useful as a body for clothing fit and drape. _Use when:_ you want to create human bodies for clothing fit inside Blender. <https://github.com/makehumancommunity/mpfb2> `id:makehumancommunity-mpfb2`
+- **printify-mcp** (agent-tool, ISC) MCP server for Printify: product creation, cost-based pricing, Shopify sales-channel publishing, and ad creative _Use when:_ an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printify-mcp, one commit at time of checking. <https://github.com/Plaaasma/printify-mcp> `id:plaaasma-printify-mcp`
+- **shopify-mcp** (agent-tool, MIT) MCP server for Shopify api, usable on mcp hosts such as Claude and Cursor _Use when:_ an agent should read and manage Shopify products and orders through the Admin API via MCP. <https://github.com/GeLi2001/shopify-mcp> `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
 

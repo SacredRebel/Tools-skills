@@ -2,7 +2,7 @@
 
 Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API libraries and affiliate MCP servers.
 
-- Entries: 70 across 6 categories
+- Entries: 71 across 7 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,88 +31,91 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workfl
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (4)
+Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Affitor — Affiliate Skills** (agent-skill, MIT) Open-source library of 50 AI agent skills for affiliate marketing: trend and social research, content planning, data-informed posts, infographics, landing pages and deployment workflows. Supports common AI coding agents and assistants. _Use when:_ Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate marketing campaigns. Review each skill and credentials before connecting accounts. <https://github.com/Affitor/affiliate-skills> `id:github-affitor-affiliate-skills`
-- **awesome-affiliates** (collection, CC0-1.0) A curated list of awesome affiliate programs _Use when:_ you want a human-curated list of affiliate programs to shortlist from. <https://github.com/lbalceda/awesome-affiliates> `id:lbalceda-awesome-affiliates`
-- **awesome-oss-sponsorship** (collection) A field guide to getting open-source projects paid — sponsors, ad networks, affiliate deals, and the outreach that closes. 17 verified platforms · pricing anchors · copy-paste templates · 6 languages. _Use when:_ looking at ways to monetize a free project, including affiliate links. <https://github.com/Lxcardoza993/awesome-oss-sponsorship> `id:lxcardoza993-awesome-oss-sponsorship`
-- **software-engineer-affiliate-program-hub** (collection) Software Engineer's Affiliate Program Hub: Explore curated affiliate programs tailored for software engineers. Get reviews, marketing strategies, resources, and join a supportive community. Monetize your skills and passion for technology. Note: Research before engaging in partnerships. _Use when:_ your audience is developers and you need affiliate programs for dev tools, hosting and software. <https://github.com/digital-marketing-engineer/software-engineer-affiliate-program-hub> `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
+### Agent skills and collections (5) - full detail: [affiliate-programs-and-tracking/agent-skills-and-collections.md](affiliate-programs-and-tracking/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (2)
+- **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
+- **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
+- **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
+- **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`
+- **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
 
-- **affiliate-networks-mcp** (agent-tool, MIT) Open-source MCP server with 86 adapters across 72 affiliate network families (Awin and many more): earnings, transactions, tracking links and link audits using your own network credentials kept local. Maturity varies and most adapters are marked experimental. _Use when:_ Claude should read earnings and generate tracking links across several affiliate networks you already belong to. <https://github.com/bobberrisford/affiliatemcp> `id:bobberrisford-affiliatemcp`
-- **mcp-dealfinder** (agent-tool, MIT) MCP server that turns your affiliate feeds (Awin, Amazon, CJ, Impact, 2Performant) into AI shopping answers with your tracked links and a clear disclosure. _Use when:_ an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. <https://github.com/petrovicistefan/mcp-dealfinder> `id:petrovicistefan-mcp-dealfinder`
+### MCP servers and agent tools (2) - full detail: [affiliate-programs-and-tracking/mcp-servers-and-agent-tools.md](affiliate-programs-and-tracking/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (7)
+- **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
+- **mcp-dealfinder** (agent-tool): an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. `id:petrovicistefan-mcp-dealfinder`
 
-- **affiliate-link-manager** (library, MIT) A lightweight utility for centralizing and resolving affiliate links. _Use when:_ a site or script should refer to stable link keys instead of hard-coded affiliate URLs. <https://github.com/brandonhimpfen/affiliate-link-manager> `id:brandonhimpfen-affiliate-link-manager`
-- **amazon-paapi** (sdk, MIT) Node.js wrapper for Amazon's Product Advertising API 5.0 for product data and affiliate links. Check Amazon's current API status and Associates rules before relying on it. _Use when:_ you need Amazon product data for review or comparison pages. <https://github.com/jorgerosal/amazon-paapi> `id:jorgerosal-amazon-paapi`
-- **amw** (library, MIT) Modern Amazon affiliate product widgets for any website — Amazon Creators API, Express, Redis, Docker _Use when:_ you want drop-in Amazon product widgets for a website. <https://github.com/ltoinel/amw> `id:ltoinel-amw`
-- **apaapi** (library, MIT) Easily integrate with the Amazon Affiliate Program using the lightweight APAAPI library for Amazon Creators API (With OAuth 2.0 & Credential-less). _Use when:_ a PHP site must call Amazon's affiliate product API. <https://github.com/Jakiboy/apaapi> `id:jakiboy-apaapi`
-- **django-referral-system** (library, MIT) Django app for managing referral programs — promoters, referral tracking, commission payouts, Wise CSV export, and click analytics. _Use when:_ a Django app needs promoters, referral tracking and commissions. <https://github.com/soldatov-ss/django-referral-system> `id:soldatov-ss-django-referral-system`
-- **python-amazon-paapi** (library, MIT) Amazon Creators API wrapper for Python _Use when:_ a Python script needs Amazon product data and affiliate links. <https://github.com/sergioteula/python-amazon-paapi> `id:sergioteula-python-amazon-paapi`
-- **python-amazonify** (library) Python library that builds Amazon affiliate links by adding your Associates tag to product URLs. _Use when:_ a script must turn product URLs into your tagged Amazon links. <https://github.com/rdegges/python-amazonify> `id:rdegges-python-amazonify`
+### Frameworks, libraries and SDKs (7) - full detail: [affiliate-programs-and-tracking/frameworks-libraries-and-sdks.md](affiliate-programs-and-tracking/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (51)
+- **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
+- **amazon-paapi** (sdk): you need Amazon product data for review or comparison pages. `id:jorgerosal-amazon-paapi`
+- **amw** (library): you want drop-in Amazon product widgets for a website. `id:ltoinel-amw`
+- **apaapi** (library): a PHP site must call Amazon's affiliate product API. `id:jakiboy-apaapi`
+- **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
+- **python-amazon-paapi** (library): a Python script needs Amazon product data and affiliate links. `id:sergioteula-python-amazon-paapi`
+- **python-amazonify** (library): a script must turn product URLs into your tagged Amazon links. `id:rdegges-python-amazonify`
 
-- **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
-- **Amazon Associates program** (website) Amazon's affiliate program, the easiest first program for physical goods; approval needs qualifying sales soon after signup and links must follow Associates rules. _Use when:_ starting affiliate marketing with physical products and a trusted store. <https://affiliate-program.amazon.com/> `id:amazon-associates`
-- **Awin** (platform) Large global affiliate network; ShareASale publishers moved onto it. Joining needs a website or social handle plus a small refundable deposit; check current terms. _Use when:_ starting with a big multi-merchant network that accepts beginners. <https://www.awin.com/> `id:awin`
-- **CJ Affiliate** (platform) Long-running affiliate network with big brands and a developer API for link and report automation. Individual advertisers may reject new sites. _Use when:_ you want established brands and API access once your site has some content. <https://www.cj.com/> `id:cj-affiliate`
-- **Dub** (platform) Open-source link management and attribution platform with analytics, QR codes and partner and affiliate program features. _Use when:_ you want modern link tracking and partner programs in one open-source tool. <https://github.com/dubinc/dub> `id:dubinc-dub`
-- **FTC Endorsement Guides: what people are asking** (website) US FTC Q and A on endorsements including affiliate marketing: disclose clearly and conspicuously near each link, in videos and descriptions; 'affiliate link' alone or a buy-now button is not adequate. General guidance, not legal advice. _Use when:_ writing any affiliate content, before publishing a single link. <https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking> `id:ftc-endorsement-guides-faq`
-- **Google: write high-quality product reviews** (website) Google's guidance for product review content: first-hand evidence, comparisons and original research. _Use when:_ writing review and best-of pages that should rank without being thin. <https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-product-reviews> `id:google-write-high-quality-product-reviews`
-- **impact.com** (platform) Partnership platform used by many large brands, with a partner marketplace, API and MCP server. _Use when:_ you want brands such as software and retail names and API access to your own stats. <https://impact.com/> `id:impact-com`
-- **impact.com MCP quick start** (api) Official impact.com MCP server (mcp.impact.com/mcp) with OAuth: query campaigns, reports, partners, invoices and payouts and, for partner accounts, create tracking links. An account admin must enable MCP access first; it is in beta. _Use when:_ you promote brands on impact.com and want Claude to pull earnings and build tracking links. <https://integrations.impact.com/ai-solutions/mcp-quick-start> `id:impact-mcp-quick-start`
-- **Open Affiliate registry** (website) Open registry of affiliate programs with commission and cookie data, built for developers and AI agents; backs the Affitor skills. _Use when:_ an agent needs live affiliate program data to compare offers. <https://openaffiliate.dev/> `id:open-affiliate-registry`
-- **PartnerStack** (platform) Affiliate network focused on SaaS and B2B software, where many programs pay recurring commission. _Use when:_ your audience buys software and you want recurring income. <https://partnerstack.com/> `id:partnerstack`
-- **Shlink** (platform, MIT) Self-hosted URL shortener with analytics, QR codes and API, useful for branded short links and click tracking. _Use when:_ you want branded affiliate short links with your own click stats. <https://github.com/shlinkio/shlink> `id:shlinkio-shlink`
-- **wiseurl** (platform, MIT) The Privacy-First, Self-Hosted Affiliate Link Manager. Open-source, self-hosted, and analytics-ready. Built with Next.js & Supabase. _Use when:_ you want a privacy-first self-hosted link manager with source analytics for affiliate short links. <https://github.com/netwisemedia/wiseurl> `id:netwisemedia-wiseurl`
-- **8 best MCP servers for affiliate marketing (ChatAds)** (website) Comparison of eight affiliate MCP servers (ChatAds Commerce, Sovrn, Zapier for Awin, Affiliate.com, Apify actors, Hi Energy, affiliate-networks-mcp, impact.com) by setup, link ownership and cost. Written by a vendor of one of them, so check claims. _Use when:_ choosing which affiliate MCP server fits your networks. <https://www.getchatads.com/blog/eight-best-mcp-servers-for-affiliate-marketing> `id:affiliate-mcp-servers-roundup`
-- **Ahrefs: affiliate marketing guide for beginners** (website) Ahrefs' beginner guide covering choosing a niche, programs, content, traffic, email, link disclosure and rel=sponsored tagging, and scaling into other businesses. _Use when:_ you want a practical start-to-finish overview from an SEO company. <https://ahrefs.com/blog/affiliate-marketing> `id:ahrefs-affiliate-guide`
-- **Amacapy** (app) Bot that scrapes Amazon and publishes offers with affiliate links to Telegram channels. _Use when:_ running a Telegram deals channel; follow Amazon Associates and Telegram rules. <https://github.com/sulasoft/Amacapy-Bot-Telegram-Amazon-Affiliates> `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
-- **Amazon Associates operating agreement** (website) Amazon's Associates Program Operating Agreement with the rules for links, disclosure, prices and email. _Use when:_ you promote Amazon products, to avoid violations that can close an account. <https://affiliate-program.amazon.com/help/operating/agreement> `id:amazon-associates-operating-agreement`
-- **Awin help: affiliate marketing basics** (website) Awin's documentation introducing how its affiliate network works for brands and partners: commissions, reports and tracking. Awin publishes no MCP server of its own, so agents reach it through APIs or third-party connectors. _Use when:_ learning how a major affiliate network works before joining. <https://help.awin.com/docs/the-basics-awin-and-affiliate-marketing> `id:awin-basics-docs`
-- **ClickBank** (platform) Marketplace of digital products with no website requirement to join. Quality varies a lot, so vet every offer. _Use when:_ promoting digital products; avoid hype claims and vet refund rates. <https://www.clickbank.com/> `id:clickbank`
-- **Digistore24** (platform) Digital-products marketplace and payment platform popular in Europe. Vet offers carefully. _Use when:_ promoting digital products to European audiences. <https://www.digistore24.com/> `id:digistore24`
-- **eBay Partner Network** (platform) eBay's affiliate program, free to join, paying on purchases made after clicks. _Use when:_ your content covers collectibles, used goods or electronics. <https://partnernetwork.ebay.com/> `id:ebay-partner-network`
-- **FirstPromoter** (platform) Affiliate tracking software for SaaS with recurring commissions. _Use when:_ you run a SaaS affiliate program and need hosted tracking. <https://firstpromoter.com/> `id:firstpromoter`
-- **FlexOffers** (platform) Affiliate network known for relatively easy approval for small and mid-size publishers. _Use when:_ you need a beginner-friendly network with many small merchants. <https://www.flexoffers.com/> `id:flexoffers`
-- **Google: qualify your outbound links** (website) Google's documentation asking sites to mark affiliate and paid links with rel=sponsored or rel=nofollow. _Use when:_ setting up affiliate links so your site follows Google's link guidance. <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> `id:google-qualify-outbound-links`
-- **Hi Energy affiliate MCP server** (website) MCP server for affiliate advertiser discovery, deal and coupon search and reporting across several networks; no link generation in its published tool list. _Use when:_ Claude should find affiliate programs and deals to promote in a niche. <https://www.hienergy.ai/affiliate-mcp-server> `id:hienergy-affiliate-mcp`
-- **HubSpot affiliate program** (website) HubSpot's affiliate program, reported to pay recurring commission for up to a year; confirm current terms. _Use when:_ your content reaches teams choosing CRM and marketing software. <https://www.hubspot.com/partners/affiliates> `id:hubspot-affiliate-program`
-- **impact.com integrations hub and API reference** (api) impact.com developer hub with Brand, Partner and Agency REST API references, integration guides and MCP server docs for partnership automation. _Use when:_ scripting impact.com partner tracking and reporting. <https://integrations.impact.com/> `id:impact-integrations-hub`
-- **Kutt** (platform, MIT) Modern open-source URL shortener with custom domains, analytics and an API. _Use when:_ you need custom-domain short links with an API. <https://github.com/thedevs-network/kutt> `id:thedevs-network-kutt`
-- **link-cloaker** (utility, MIT) Lightweight utility that generates clean redirect paths for tracking and affiliate URLs. Check network rules on link cloaking before use. _Use when:_ you need clean redirect paths for tracking links (follow network rules on link cloaking). <https://github.com/brandonhimpfen/link-cloaker> `id:brandonhimpfen-link-cloaker`
-- **numok** (platform, MIT) Open Source tool to run you SaaS Affiliate Program on top of Stripe _Use when:_ you sell a SaaS on Stripe and want to run a self-hosted affiliate program. <https://github.com/dfg-ar/numok> `id:dfg-ar-numok`
-- **openpromoter** (platform, AGPL-3.0) Open-source affiliate and referral program software for SaaS. A self-hosted alternative to Rewardful, FirstPromoter and Tolt with Stripe, Paddle and Lemon Squeezy tracking, fraud checks, partner payouts and AI. 0% payout fees. _Use when:_ you want an open-source alternative to paid affiliate software for a SaaS. <https://github.com/openpromoter/openpromoter> `id:openpromoter-openpromoter`
-- **openshortlink** (platform, AGPL-3.0) OpenShort.link is the all-in-one, open-source, serverless URL shortener. It runs 100% on Cloudflare and offers one-click installation. _Use when:_ you want a serverless open-source URL shortener for branded links. <https://github.com/idhamsy/openshortlink> `id:idhamsy-openshortlink`
-- **Partnerize** (platform) Partnership automation platform used by brands recruiting publishers and creators. _Use when:_ a brand you target runs its program on Partnerize. <https://partnerize.com/> `id:partnerize`
-- **raider** (platform, MPL-2.0) Affiliates dashboard. Used by affiliates to generate tracking codes and review their balance. _Use when:_ you run your own affiliate program and want affiliates to generate tracking codes and see their stats. <https://github.com/valeriansaliou/raider> `id:valeriansaliou-raider`
-- **Rakuten Advertising** (platform) Established affiliate network with large retail and media brands. _Use when:_ your content suits big consumer brands and you have some traffic. <https://rakutenadvertising.com/> `id:rakuten-advertising`
-- **refearnapp** (platform, AGPL-3.0) High-scale affiliate tracking & referral management. Open-source & self-hostable alternative to Rewardful, FirstPromoter, and Tolt. Built for speed with Next.js, Cloudflare Edge, Drizzle, and Docker. _Use when:_ you need self-hostable affiliate and referral tracking at scale. <https://github.com/ZAK123DSFDF/refearnapp> `id:zak123dsfdf-refearnapp`
-- **Refersion** (platform) Commercial affiliate tracking software mainly for e-commerce brands. _Use when:_ you run your own store's affiliate program and want hosted tools. <https://www.refersion.com/> `id:refersion`
-- **Refferq** (platform, MIT) Open-source referral and affiliate marketing platform for SaaS businesses. _Use when:_ you sell a SaaS and want self-hosted affiliate and referral tracking. <https://github.com/Refferq/Refferq> `id:refferq-refferq`
-- **RefRef** (platform, AGPL-3.0) Open-source referral and affiliate marketing platform for launching referral or affiliate programs. _Use when:_ you want to run your own affiliate or referral program with your own tracking. <https://github.com/amicalhq/refref> `id:amicalhq-refref`
-- **Rewardful** (platform) Affiliate and referral software built around Stripe for SaaS companies. _Use when:_ you sell a SaaS on Stripe and want hosted affiliate tracking. <https://www.rewardful.com/> `id:rewardful`
-- **SaaS Goldmine: where to find affiliates** (website) Long list of marketplaces and places affiliates and SaaS programs meet, with standard SaaS commission terms. Written by a vendor-adjacent site. _Use when:_ hunting for SaaS affiliate programs and how they are typically structured. <https://saasgoldmine.com/blog/120-best-places-to-find-affiliates-for-your-saas> `id:saas-goldmine-where-to-find-affiliates`
-- **Shopify: affiliate marketing for beginners** (website) Beginner guide covering niche, platform, programs, content, audience and FTC disclosure. _Use when:_ you want a quick overview before starting. <https://www.shopify.com/blog/affiliate-marketing-for-beginners> `id:shopify-affiliate-marketing-for-beginners`
-- **Shopify: affiliate networks guide** (website) Shopify's comparison of affiliate networks with signup requirements, payout rules and fit. _Use when:_ choosing which networks to apply to first. <https://www.shopify.com/blog/affiliate-networks> `id:shopify-affiliate-networks-guide`
-- **Simple Kuma** (app, AGPL-3.0) Self-hosted affiliate tracker with campaign stats and ad-platform integrations. _Use when:_ you want to track clicks, conversions and campaign stats on your own server. <https://github.com/kumatrk/initialrelease> `id:kumatrk-initialrelease`
-- **Skimlinks** (platform) Tool that converts ordinary product links into affiliate links across many merchants in exchange for a share of commissions. _Use when:_ you want automatic monetization without applying merchant by merchant. <https://skimlinks.com/> `id:skimlinks`
-- **Sovrn Commerce MCP docs** (api) Sovrn's MCP documentation: 12 tools for price search, product recommendations, link conversion to affiliate links and transaction reporting; reporting tools are rate limited. _Use when:_ you monetize content with Sovrn Commerce and want Claude to build links and read earnings. <https://developer.sovrn.com/docs/mcp> `id:sovrn-commerce-mcp-docs`
-- **supaffi** (platform, AGPL-3.0) The simple, self-hostable affiliate software to grow your SaaS _Use when:_ you want the simplest self-hosted affiliate tool for a small SaaS. <https://github.com/ugolbck/supaffi> `id:ugolbck-supaffi`
-- **Tapfiliate** (platform) Commercial affiliate and referral tracking software. _Use when:_ you run your own program and prefer a hosted tracker. <https://tapfiliate.com/> `id:tapfiliate`
-- **Tolt** (platform) Affiliate program software for SaaS that connects to payment processors. _Use when:_ you want a lightweight hosted affiliate tool for a SaaS. <https://tolt.io/> `id:tolt`
-- **YellowTDS** (app) Free traffic distribution system (TDS) for affiliate marketing that routes visitors to different offers. _Use when:_ you need to split traffic between offers or landing pages. <https://github.com/dvygolov/YellowTDS> `id:dvygolov-yellowtds`
-- **YOURLS** (platform, MIT) Self-hosted, customizable URL shortener with plugins and stats. _Use when:_ you want a simple self-hosted link shortener for affiliate links. <https://github.com/YOURLS/YOURLS> `id:yourls-yourls`
+### Apps, platforms, APIs and websites (51) - full detail: [affiliate-programs-and-tracking/apps-platforms-apis-and-websites.md](affiliate-programs-and-tracking/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (6)
+- **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
+- **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
+- **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
+- **CJ Affiliate** (platform): you want established brands and API access once your site has some content. `id:cj-affiliate`
+- **Dub** (platform): you want modern link tracking and partner programs in one open-source tool. `id:dubinc-dub`
+- **FTC Endorsement Guides: what people are asking** (website): writing any affiliate content, before publishing a single link. `id:ftc-endorsement-guides-faq`
+- **Google: write high-quality product reviews** (website): writing review and best-of pages that should rank without being thin. `id:google-write-high-quality-product-reviews`
+- **impact.com** (platform): you want brands such as software and retail names and API access to your own stats. `id:impact-com`
+- **impact.com MCP quick start** (api): you promote brands on impact.com and want Claude to pull earnings and build tracking links. `id:impact-mcp-quick-start`
+- **Open Affiliate registry** (website): an agent needs live affiliate program data to compare offers. `id:open-affiliate-registry`
+- **PartnerStack** (platform): your audience buys software and you want recurring income. `id:partnerstack`
+- **Shlink** (platform): you want branded affiliate short links with your own click stats. `id:shlinkio-shlink`
+- **wiseurl** (platform): you want a privacy-first self-hosted link manager with source analytics for affiliate short links. `id:netwisemedia-wiseurl`
+- **8 best MCP servers for affiliate marketing (ChatAds)** (website): choosing which affiliate MCP server fits your networks. `id:affiliate-mcp-servers-roundup`
+- **Ahrefs: affiliate marketing guide for beginners** (website): you want a practical start-to-finish overview from an SEO company. `id:ahrefs-affiliate-guide`
+- **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
+- **Amazon Associates operating agreement** (website): you promote Amazon products, to avoid violations that can close an account. `id:amazon-associates-operating-agreement`
+- **Awin help: affiliate marketing basics** (website): learning how a major affiliate network works before joining. `id:awin-basics-docs`
+- **ClickBank** (platform): promoting digital products; avoid hype claims and vet refund rates. `id:clickbank`
+- **Digistore24** (platform): promoting digital products to European audiences. `id:digistore24`
+- **eBay Partner Network** (platform): your content covers collectibles, used goods or electronics. `id:ebay-partner-network`
+- **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`
+- **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
+- **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
+- **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
+- **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
+- **impact.com integrations hub and API reference** (api): scripting impact.com partner tracking and reporting. `id:impact-integrations-hub`
+- **Kutt** (platform): you need custom-domain short links with an API. `id:thedevs-network-kutt`
+- **link-cloaker** (utility): you need clean redirect paths for tracking links (follow network rules on link cloaking). `id:brandonhimpfen-link-cloaker`
+- **numok** (platform): you sell a SaaS on Stripe and want to run a self-hosted affiliate program. `id:dfg-ar-numok`
+- **openpromoter** (platform): you want an open-source alternative to paid affiliate software for a SaaS. `id:openpromoter-openpromoter`
+- **openshortlink** (platform): you want a serverless open-source URL shortener for branded links. `id:idhamsy-openshortlink`
+- **Partnerize** (platform): a brand you target runs its program on Partnerize. `id:partnerize`
+- **raider** (platform): you run your own affiliate program and want affiliates to generate tracking codes and see their stats. `id:valeriansaliou-raider`
+- **Rakuten Advertising** (platform): your content suits big consumer brands and you have some traffic. `id:rakuten-advertising`
+- **refearnapp** (platform): you need self-hostable affiliate and referral tracking at scale. `id:zak123dsfdf-refearnapp`
+- **Refersion** (platform): you run your own store's affiliate program and want hosted tools. `id:refersion`
+- **Refferq** (platform): you sell a SaaS and want self-hosted affiliate and referral tracking. `id:refferq-refferq`
+- **RefRef** (platform): you want to run your own affiliate or referral program with your own tracking. `id:amicalhq-refref`
+- **Rewardful** (platform): you sell a SaaS on Stripe and want hosted affiliate tracking. `id:rewardful`
+- **SaaS Goldmine: where to find affiliates** (website): hunting for SaaS affiliate programs and how they are typically structured. `id:saas-goldmine-where-to-find-affiliates`
+- **Shopify: affiliate marketing for beginners** (website): you want a quick overview before starting. `id:shopify-affiliate-marketing-for-beginners`
+- **Shopify: affiliate networks guide** (website): choosing which networks to apply to first. `id:shopify-affiliate-networks-guide`
+- **Simple Kuma** (app): you want to track clicks, conversions and campaign stats on your own server. `id:kumatrk-initialrelease`
+- **Skimlinks** (platform): you want automatic monetization without applying merchant by merchant. `id:skimlinks`
+- **Sovrn Commerce MCP docs** (api): you monetize content with Sovrn Commerce and want Claude to build links and read earnings. `id:sovrn-commerce-mcp-docs`
+- **supaffi** (platform): you want the simplest self-hosted affiliate tool for a small SaaS. `id:ugolbck-supaffi`
+- **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
+- **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
+- **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
+- **YOURLS** (platform): you want a simple self-hosted link shortener for affiliate links. `id:yourls-yourls`
 
-- **open-affiliate** (repository) The open registry of affiliate programs. Built for developers and AI agents. _Use when:_ you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. <https://github.com/Affitor/open-affiliate> `id:affitor-open-affiliate`
-- **amazon-affiliate** (example) Example pipeline that creates Amazon affiliate videos with AI voiceover and publishes them to YouTube. Disclose affiliate links and follow Amazon's rules. _Use when:_ studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. <https://github.com/profullstack/amazon-affiliate> `id:profullstack-amazon-affiliate`
-- **Rakuten affiliate blog pipeline** (example) Worked example (Japanese-language repo): Rakuten product search API to Claude-written review drafts to an automatic quality-check gate to an Astro static site on GitHub Pages, refreshed daily for prices and stock. _Use when:_ you want a worked pipeline: product API to Claude drafts to an automatic quality gate to a static Astro site updated daily. <https://github.com/aech22/rakuten-affiliate-blog> `id:aech22-rakuten-affiliate-blog`
-- **referral** (repository) The referral program code behind the Jupiter programs; a reference implementation of referral tracking. _Use when:_ studying a production referral program implementation. <https://github.com/TeamRaccoons/referral> `id:teamraccoons-referral`
-- **tara-bot** (example, MIT) Tara Bot — AI Telegram agent: search flights, compare prices, inject affiliate links _Use when:_ studying a Telegram agent that compares prices and adds affiliate links; disclose them. <https://github.com/thaolst/tara-bot> `id:thaolst-tara-bot`
-- **Threads affiliate automation** (example, MIT) Open-source Threads affiliate marketing and automation toolkit with a local dashboard. Check Threads and affiliate program rules before automating posts. _Use when:_ studying how to automate affiliate posting; follow platform and FTC rules. <https://github.com/nerin81-netizen/threads-affiliate-automation> `id:nerin81-netizen-threads-affiliate-automation`
+### Learning, examples and other (6) - full detail: [affiliate-programs-and-tracking/learning-examples-and-other.md](affiliate-programs-and-tracking/learning-examples-and-other.md)
+
+- **open-affiliate** (repository): you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. `id:affitor-open-affiliate`
+- **amazon-affiliate** (example): studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. `id:profullstack-amazon-affiliate`
+- **Rakuten affiliate blog pipeline** (example): you want a worked pipeline: product API to Claude drafts to an automatic quality gate to a static Astro site updated daily. `id:aech22-rakuten-affiliate-blog`
+- **referral** (repository): studying a production referral program implementation. `id:teamraccoons-referral`
+- **tara-bot** (example): studying a Telegram agent that compares prices and adds affiliate links; disclose them. `id:thaolst-tara-bot`
+- **Threads affiliate automation** (example): studying how to automate affiliate posting; follow platform and FTC rules. `id:nerin81-netizen-threads-affiliate-automation`
 

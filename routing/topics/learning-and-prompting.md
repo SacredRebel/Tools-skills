@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 79 across 22 categories
+- Entries: 83 across 22 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,9 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (83 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (46) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (50) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -41,6 +41,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
 - **Awesome GitHub Copilot** (collection): you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. `id:github-awesome-copilot`
+- **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-ai-engineering** (collection): you need a map of AI engineering resources. `id:dipakkr-awesome-ai-engineering`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
 - **awesome-claude-code-mods** (collection): browsing Claude Code mods with notes on what each can access. `id:karanb192-awesome-claude-code-mods`
@@ -66,12 +67,15 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Claude Code System Prompts** (collection): you want to see exactly what Claude Code is instructed to do and how that changes between versions. `id:piebald-ai-claude-code-system-prompts`
 - **claude howto** (agent-skill): you want a visual, example-driven guide to Claude Code with copy-paste templates. `id:luongnv89-claude-howto`
 - **data-engineer-handbook** (collection): you need a map of data engineering resources. `id:dataexpert-io-data-engineer-handbook`
+- **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
+- **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
 - **image2svg-awesome** (collection): you are choosing a raster-to-vector tool and want a survey of options. `id:fromtheexchange-image2svg-awesome`
 - **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
 - **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
 - **prompt-master** (agent-skill): you want a skill that writes tailored prompts for any AI tool. `id:nidhinjs-prompt-master`
 - **prompts.chat** (collection): you want a big community library of prompts. `id:f-prompts-chat`
 - **prp** (collection): you want product requirement prompts and workflows for agentic engineering. `id:wirasm-prp`
+- **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
 - **Seedance2-Storyboard-Generator** (agent-skill): you want a skill that writes scripts and storyboard prompts for Seedance 2.0. `id:liangdabiao-seedance2-storyboard-generator`
 - **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
 - **vibe coding toolkit** (agent-skill): you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. `id:soumatheusgomes-vibe-coding-toolkit`

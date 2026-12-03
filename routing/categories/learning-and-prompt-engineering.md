@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 
-- Entries: 41 | Featured: 13
+- Entries: 42 | Featured: 13
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`learning-and-prompting`](../topics/learning-and-prompting.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,11 +34,12 @@ Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (8)
+### Agent skills and collections (9)
 
 - **claude-cookbooks** (collection, MIT) A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. _Use when:_ you want official runnable examples for building with Claude. <https://github.com/anthropics/claude-cookbooks> `id:anthropics-claude-cookbooks`
 - **Agent-Skills-for-Context-Engineering** (collection, MIT) A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management. _Use when:_ you want skills that teach agents context engineering and multi-agent architecture patterns. <https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering> `id:muratcankoylan-agent-skills-for-context-engineering`
 - **awesome-ai-engineering** (collection, MIT) A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. _Use when:_ you need a map of AI engineering resources. <https://github.com/dipakkr/awesome-ai-engineering> `id:dipakkr-awesome-ai-engineering`
+- **Awesome-AI-Image-Prompts** (collection, MIT) 1,000+ curated AI image prompts, including copy-ready JSON prompts for OpenAI image tools, product photography, portraits, character design, and more. _Use when:_ you need 1,000+ copy-ready image prompts including product photography. <https://github.com/devanshug2307/Awesome-AI-Image-Prompts> `id:devanshug2307-awesome-ai-image-prompts`
 - **Awesome-Context-Engineering** (collection, MIT) Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and implementation guides for LLMs and AI agents. _Use when:_ you want a survey and curated list on context engineering. <https://github.com/Meirtz/Awesome-Context-Engineering> `id:meirtz-awesome-context-engineering`
 - **Awesome-LLMOps** (collection, CC0-1.0) An awesome & curated list of best LLMOps tools for developers _Use when:_ choosing LLMOps tools. <https://github.com/tensorchord/Awesome-LLMOps> `id:tensorchord-awesome-llmops`
 - **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`

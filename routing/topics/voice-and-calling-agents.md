@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 61 across 8 categories
+- Entries: 63 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,11 +30,12 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (3)
+### Agent skills and collections (4)
 
 - **Auto Captions Skill** (agent-skill, MIT) Free skill for Claude Code, Codex and Cursor that transcribes, proofreads, burns in creator-style captions, writes SRT and translates, with optional scheduling through WoopSocial. _Use when:_ an agent should caption a batch of videos locally. <https://github.com/social-media-skills/auto-captions-skill> `id:social-media-skills-auto-captions-skill`
 - **awesome-ai-voice** (collection, MIT) List of open-source TTS, voice cloning, and music generation models _Use when:_ surveying open-source voice and music generation models. <https://github.com/wildminder/awesome-ai-voice> `id:wildminder-awesome-ai-voice`
 - **clipper-skill** (agent-skill, MIT) Claude Code skill that turns podcasts, interviews and X broadcasts into post-ready short clips with local MLX Whisper. _Use when:_ Claude Code should clip podcasts or broadcasts into short posts. <https://github.com/RealAdii/clipper-skill> `id:realadii-clipper-skill`
+- **ecommerce-video-skills** (agent-skill, MIT) 12 agent skills for short e-commerce videos: 3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voiceover, captions, ffmpeg assembly, multi-language dubbing and cover A/B tests. Chinese-first. _Use when:_ an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpeg assembly); docs mostly Chinese. <https://github.com/xianyu110/ecommerce-video-skills> `id:xianyu110-ecommerce-video-skills`
 
 ### MCP servers and agent tools (4)
 
@@ -62,7 +63,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (27)
+### Apps, platforms, APIs and websites (28)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -70,6 +71,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **Kokoro-FastAPI** (utility, Apache-2.0) Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI _Use when:_ you want a local OpenAI-compatible text-to-speech server. <https://github.com/remsky/Kokoro-FastAPI> `id:remsky-kokoro-fastapi`
 - **Aplisay** (platform, MIT) Open infrastructure for voice AI agents: one API over LiveKit, Pipecat, jambonz and other stacks. _Use when:_ you want one API in front of several open voice-agent stacks. <https://github.com/aplisay/aplisay> `id:aplisay-aplisay`
 - **AssemblyAI** (platform) Speech-to-text API with speaker labels and audio intelligence features. _Use when:_ you need a hosted transcription API. <https://www.assemblyai.com/> `id:assemblyai`
+- **clipforge** (app, AGPL-3.0) Open-source AI e-commerce short-video generator: upload one product image and it extracts selling points, writes a script, keeps the product image unchanged and adds visuals, voice and captions. Chinese-first; AGPL-3.0. _Use when:_ you want an open-source app that takes one product image and produces a short-form sales video (selling points, script, voiceover); the interface and docs are mostly Chinese. <https://github.com/xixihhhh/clipforge> `id:xixihhhh-clipforge`
 - **Deepgram** (platform) Speech-to-text and voice AI API with real-time streaming. _Use when:_ building real-time voice agents and transcription. <https://deepgram.com/> `id:deepgram`
 - **discord-vocodes** (app) Rust Discord bot for the vo.codes voice-synthesis service, now FakeYou. _Use when:_ you want a historical example of a Discord bot calling a TTS service. <https://github.com/storytold/discord-vocodes> `id:storytold-discord-vocodes`
 - **fakeyou-recast** (app) Rust project for FakeYou that needs libtorch 1.13.0. _Use when:_ studying how FakeYou served voice models from Rust with libtorch. <https://github.com/storytold/fakeyou-recast> `id:storytold-fakeyou-recast`

@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 89 across 17 categories
+- Entries: 92 across 17 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (89 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -101,10 +101,11 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **Vibe-Trading** (app): exploring an agent-based personal trading research tool. Not financial advice. `id:hkuds-vibe-trading`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 
-### Models, research and datasets (21) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
+### Models, research and datasets (24) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
 
 - **opensanctions** (dataset): Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. `id:github-opensanctions-opensanctions`
 - **star-vector** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:joanrod-star-vector`
+- **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
 - **deepsvg** (model): you want a learned model for generating or interpolating SVG icons. `id:alexandre01-deepsvg`
 - **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
 - **Garment-Pattern-Generator** (dataset): you need garment sewing-pattern data and code for apparel research. `id:maria-korosteleva-garment-pattern-generator`
@@ -112,12 +113,14 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **HiVG** (research): studying how to tokenize SVG for generative models. `id:ximinng-hivg`
 - **ISP (Implicit Sewing Patterns)** (model): studying how to drape layered garments from learned sewing patterns. `id:liren2515-isp`
 - **Magenta** (research): exploring ML-based music generation research. `id:magenta-magenta`
+- **Magic-TryOn** (model): you need research code for video virtual try-on; check its licence before any commercial use. `id:vivocameraresearch-magic-tryon`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
 - **Multi-Agent CAD (MAC)** (research): Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. `id:multi-agent-cad-mac`
 - **NeuralClothSim** (model): exploring learned cloth models faster than physics solvers. `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
 - **OmniSVG** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:omnisvg-omnisvg`
+- **StableVITON** (model): you need research code for diffusion-based virtual try-on; check its licence before any commercial use. `id:rlawjdghek-stableviton`
 - **SVGDreamer** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:ximinng-svgdreamer`
 - **SVGDreamerV2** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:ximinng-svgdreamerv2`
 - **Text2CAD (NeurIPS Research)** (research): Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. `id:text2cad-neurips-research`

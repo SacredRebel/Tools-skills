@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 45 across 6 categories
+- Entries: 76 across 8 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,63 +26,96 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (6)
+Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
-- **eCommerce-Skills** (collection, MIT) E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. _Use when:_ agents need e-commerce skills for product research, marketing and supply chain. <https://github.com/nexscope-ai/eCommerce-Skills> `id:nexscope-ai-ecommerce-skills`
-- **awesome-headless-commerce** (collection, CC0-1.0) A community curated list of headless commerce APIs, products, and services. A heads-up for modern store builders. _Use when:_ comparing headless commerce backends and services. <https://github.com/notrab/awesome-headless-commerce> `id:notrab-awesome-headless-commerce`
-- **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill) Repository describing 15 branded-dropshipping skills. Its connection to the video screenshot is unconfirmed; inspect contents and licensing before use. _Use when:_ Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. <https://github.com/piotrnien/branded-dropshipping> `id:piotrnien-branded-dropshipping`
-- **DSers Agent Skills** (agent-skill, MIT-0) Official DSers agent skills for checking product profit, suppliers, orders, listings and pre-launch checks; pairs with DSers MCP. _Use when:_ Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. <https://github.com/dsers/dsers-agent-skills> `id:dsers-dsers-agent-skills`
-- **PrintKK Agent Skill** (agent-skill, MIT) Agent skill for using the PrintKK print-on-demand API from Claude Code, Codex, Cursor and other coding agents. _Use when:_ Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. <https://github.com/pizzzzzza/printkk-agent-skill> `id:pizzzzzza-printkk-agent-skill`
+### Agent skills and collections (18) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (3)
+- **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
+- **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
+- **awesome-headless-commerce** (collection): comparing headless commerce backends and services. `id:notrab-awesome-headless-commerce`
+- **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
+- **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
+- **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
+- **ecommerce-image-skills** (agent-skill): an agent should produce marketplace images (white-background main image, A+ content, scene and model shots) with GPT Image; docs mostly Chinese. `id:xianyu110-ecommerce-image-skills`
+- **ecommerce-skills** (agent-skill): you want composable agent skills that go from flat-lay photo to on-model shots, image sets, detail pages and main-image video. `id:dlazy-ai-ecommerce-skills`
+- **ecommerce-video-skills** (agent-skill): an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpe `id:xianyu110-ecommerce-video-skills`
+- **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
+- **gpt-image2-ecommerce** (agent-skill): you want an e-commerce product image skill with 39 scenario templates routed to GPT Image models. `id:buluslan-gpt-image2-ecommerce`
+- **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`
+- **product-shots** (agent-skill): an agent should turn one product photo into a set of e-commerce visuals (main images, A+ detail pages and more) as Claude Code skills. `id:motiful-product-shots`
+- **sealeap-ecommerce-skills** (agent-skill): you want 195 MIT-licensed agent skills for selling on Shopify, Etsy, eBay, TikTok Shop, Walmart and other marketplaces. `id:xjli360-sealeap-ecommerce-skills`
+- **shop-tryon-skill** (agent-skill): an agent should create try-on images from a garment photo and a model photo or a text description; docs Chinese. `id:wzj177-shop-tryon-skill`
+- **Shopify-agent-skills** (agent-skill): an agent needs community Shopify skills. `id:dragnoir-shopify-agent-skills`
+- **Shopify-AI-Toolkit** (agent-skill): you want Shopify's official agent plugins and skills (Admin and Storefront GraphQL, Liquid, Functions, Hydrogen) for Claude Code, Codex, Cursor and ot `id:shopify-shopify-ai-toolkit`
+- **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-- **blender-mcp** (agent-tool, Apache-2.0) Headless Blender MCP server over stdio: inspect, convert between GLB, FBX, OBJ, USD and more, optimize, render previews and run bpy scripts, with no add-on. The run-Python tool can be disabled with an environment variable. _Use when:_ you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. <https://github.com/nirholas/blender-mcp> `id:nirholas-blender-mcp`
-- **ellmos-blender-use-mcp** (agent-tool, MIT) Local-first MCP server for headless Blender asset QA: verifies that an exported FBX reimports cleanly and renders four views to catch geometry problems. No add-on, no TCP port. _Use when:_ you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. <https://github.com/ellmos-ai/ellmos-blender-use-mcp> `id:ellmos-ai-ellmos-blender-use-mcp`
-- **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
+### MCP servers and agent tools (6) - full detail: [ecommerce/mcp-servers-and-agent-tools.md](ecommerce/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (5)
+- **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
+- **codexQIYU-image-workflow** (agent-tool): a Codex user wants a cross-border e-commerce image workflow (quick generation, main image and detail page batches, one-to-one recreation); docs mostly `id:qiyu-jackman-codexqiyu-image-workflow`
+- **ellmos-blender-use-mcp** (agent-tool): you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. `id:ellmos-ai-ellmos-blender-use-mcp`
+- **printify-mcp** (agent-tool): an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printif `id:plaaasma-printify-mcp`
+- **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
+- **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
-- **hydrogen** (framework, MIT) Shopify's React framework and commerce components for building custom headless storefronts. _Use when:_ building a custom headless Shopify storefront in React. <https://github.com/Shopify/hydrogen> `id:shopify-hydrogen`
-- **model-viewer** (library, Apache-2.0) Google's web component for displaying interactive 3D models on the web and in AR; Shopify's 3D product viewer is built on it. _Use when:_ a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. <https://github.com/google/model-viewer> `id:google-model-viewer`
-- **active_merchant** (library, MIT) Active Merchant is a simple payment abstraction library extracted from Shopify. The aim of the project is to feel natural to Ruby users and to abstract as many parts as possible away from the user to offer a consistent interface across all supported gateways. _Use when:_ a Ruby app must talk to many payment gateways. <https://github.com/activemerchant/active_merchant> `id:activemerchant-active-merchant`
-- **Stripe agent toolkit** (sdk, MIT) Official Stripe toolkit that lets agents create payments, products, prices and invoices through function calling and MCP. _Use when:_ agents must handle Stripe operations; start in test mode and restrict API key permissions. <https://github.com/stripe/agent-toolkit> `id:stripe-agent-toolkit`
-- **vue-storefront** (framework) Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to deliver exceptional customer experiences quickly and easily. _Use when:_ you need a composable storefront frontend over any commerce backend. <https://github.com/vuestorefront/vue-storefront> `id:vuestorefront-vue-storefront`
+### Frameworks, libraries and SDKs (5) - full detail: [ecommerce/frameworks-libraries-and-sdks.md](ecommerce/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (18)
+- **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
+- **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
+- **active_merchant** (library): a Ruby app must talk to many payment gateways. `id:activemerchant-active-merchant`
+- **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
+- **vue-storefront** (framework): you need a composable storefront frontend over any commerce backend. `id:vuestorefront-vue-storefront`
 
-- **medusa** (platform) The world's most flexible commerce platform for agents and developers _Use when:_ you want a headless Node.js commerce backend you can customize. <https://github.com/medusajs/medusa> `id:medusajs-medusa`
-- **saleor** (platform, BSD-3-Clause) Saleor Core: the high performance, composable, headless commerce API. _Use when:_ you want a GraphQL-first headless commerce platform. <https://github.com/saleor/saleor> `id:saleor-saleor`
-- **Shopify: 3D modeling standards checklist** (website) Shopify's checklist for merchant-ready 3D models: PBR textures, about 4 MB total, one material, quad meshes, and soft products shown with realistic folds. _Use when:_ checking a draped garment model before upload. <https://help.shopify.com/en/partners/resources/creating-media/3d-models/creating-3d-models/3d-modeling-checklist> `id:shopify-3d-modeling-standards-checklist`
-- **Shopify: product media types (3D models)** (website) Shopify's official rules for product media: 3D models as GLB or USDZ up to 500 MB, files over 15 MB auto-optimized, both formats generated, theme must support 3D. _Use when:_ preparing a 3D garment for a Shopify product page and you need the exact limits. <https://help.shopify.com/en/manual/products/product-media/product-media-types> `id:shopify-product-media-types-3d-models`
-- **spree** (platform, BSD-3-Clause) Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees. _Use when:_ you need an open-source commerce platform for direct-to-consumer or B2B. <https://github.com/spree/spree> `id:spree-spree`
-- **Vendure** (platform) Extensible headless commerce framework built with TypeScript and GraphQL. _Use when:_ you want a customizable TypeScript commerce backend with a plugin system. <https://github.com/vendure-ecommerce/vendure> `id:vendure-ecommerce-vendure`
-- **compress-glb: add 3D models to Shopify and keep them fast** (website) Practical guide to Shopify 3D requirements, how the model viewer and AR button work in themes, and how to cut GLB size. Published by a GLB compression vendor. _Use when:_ your exported garment GLB is too heavy for a product page. <https://compress-glb.com/blog/shopify-3d-models/> `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
-- **erpnext** (platform, GPL-3.0) Free and Open Source Enterprise Resource Planning (ERP) _Use when:_ you need a full open-source ERP with accounting. <https://github.com/frappe/erpnext> `id:frappe-erpnext`
-- **InvenTree** (platform, MIT) Open-source inventory management system for parts, stock levels, suppliers and builds, with a REST API. _Use when:_ you track stock and parts for a physical product business. <https://github.com/inventree/InvenTree> `id:inventree-inventree`
-- **PrestaShop** (platform) PrestaShop is the universal open-source software platform to build your e-commerce solution. _Use when:_ you want a mature self-hosted PHP store with a module ecosystem. <https://github.com/PrestaShop/PrestaShop> `id:prestashop-prestashop`
-- **Refersion** (platform) Commercial affiliate tracking software mainly for e-commerce brands. _Use when:_ you run your own store's affiliate program and want hosted tools. <https://www.refersion.com/> `id:refersion`
-- **Shopify: 3D ecommerce guide** (website) Shopify's overview of 3D and AR for stores: how to add models, formats, theme support and how to measure conversion and returns. _Use when:_ deciding whether and how to add 3D and AR to a store. <https://www.shopify.com/blog/3d-ecommerce> `id:shopify-3d-ecommerce-guide`
-- **Shopify: creating 3D models for merchants** (website) Shopify's guide for 3D creators: export practices, GLB delivery, and how-tos for making GLB files with Blender and Substance Painter. _Use when:_ exporting a Blender garment to a Shopify-ready GLB. <https://help.shopify.com/en/partners/resources/creating-3d-models> `id:shopify-creating-3d-models-for-merchants`
-- **Shopify: no-code 3D viewer settings** (website) How to set lighting, environment, background and starting camera angle for a 3D model in the Shopify admin without code. _Use when:_ polishing how a 3D product looks on the product page. <https://help.shopify.com/en/manual/online-store/images/3d-images> `id:shopify-no-code-3d-viewer-settings`
-- **solidus** (platform, BSD-3-Clause) Solidus, the open-source eCommerce framework for industry trailblazers. _Use when:_ you want a flexible Rails-based commerce framework. <https://github.com/solidusio/solidus> `id:solidusio-solidus`
-- **Sylius** (platform, MIT) Headless open-source eCommerce platform on top of PHP/Symfony/API Platform _Use when:_ you want an API-first PHP e-commerce platform. <https://github.com/Sylius/Sylius> `id:sylius-sylius`
-- **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`
-- **woocommerce** (platform, GPL-2.0) A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine. _Use when:_ your site runs on WordPress and needs a store. <https://github.com/woocommerce/woocommerce> `id:woocommerce-woocommerce`
+### Apps, platforms, APIs and websites (34) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (13)
+- **medusa** (platform): you want a headless Node.js commerce backend you can customize. `id:medusajs-medusa`
+- **saleor** (platform): you want a GraphQL-first headless commerce platform. `id:saleor-saleor`
+- **Shopify: 3D modeling standards checklist** (website): checking a draped garment model before upload. `id:shopify-3d-modeling-standards-checklist`
+- **Shopify: product media types (3D models)** (website): preparing a 3D garment for a Shopify product page and you need the exact limits. `id:shopify-product-media-types-3d-models`
+- **spree** (platform): you need an open-source commerce platform for direct-to-consumer or B2B. `id:spree-spree`
+- **Vendure** (platform): you want a customizable TypeScript commerce backend with a plugin system. `id:vendure-ecommerce-vendure`
+- **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
+- **atlas-marketing-studio** (app): you want a self-hostable AI video ad studio for e-commerce: UGC product ads and reference-ad remakes. `id:atlascloudai-atlas-marketing-studio`
+- **compress-glb: add 3D models to Shopify and keep them fast** (website): your exported garment GLB is too heavy for a product page. `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
+- **Dynamic Mockups (Shopify app)** (platform): you want automatic mockup galleries for apparel, mugs and wall art in Shopify. `id:dynamic-mockups-shopify-app`
+- **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`
+- **ecommerce-image-ai-processor** (app): you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chin `id:mf-yang-ecommerce-image-ai-processor`
+- **erpnext** (platform): you need a full open-source ERP with accounting. `id:frappe-erpnext`
+- **GreenOnion AI** (platform): you want a no-prompt image set per marketplace from one photo. `id:greenonion-ai`
+- **InvenTree** (platform): you track stock and parts for a physical product business. `id:inventree-inventree`
+- **Moast: best Shopify AI product photography apps** (website): choosing a Shopify app for AI product photos. `id:moast-best-shopify-ai-product-photography-apps`
+- **MxPage** (app): you want a local, self-hostable workbench for product main images and detail pages, batch image translation and agent workflows; docs mostly Chinese. `id:ziguishian-mxpage`
+- **omnimux-client** (app): you want a local AI video studio and editor for e-commerce product videos and UGC ads, usable from agent workflows (macOS and Windows). `id:omnimux-ai-omnimux-client`
+- **Photoroom** (platform): you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. `id:photoroom`
+- **PrestaShop** (platform): you want a mature self-hosted PHP store with a module ecosystem. `id:prestashop-prestashop`
+- **Refersion** (platform): you run your own store's affiliate program and want hosted tools. `id:refersion`
+- **Shopify AI Toolkit docs** (website): giving an agent accurate Shopify API and theme knowledge. `id:shopify-ai-toolkit-docs`
+- **Shopify Help: generating content with Sidekick** (website): you want to know what Shopify's built-in AI can already do before buying another app. `id:shopify-help-generating-content-with-sidekick`
+- **Shopify Help: media generation in the file editor** (website): cleaning up product images without leaving Shopify admin. `id:shopify-help-media-generation-in-the-file-editor`
+- **Shopify Magic** (website): you want free first-party AI for product copy. `id:shopify-magic`
+- **Shopify: 3D ecommerce guide** (website): deciding whether and how to add 3D and AR to a store. `id:shopify-3d-ecommerce-guide`
+- **Shopify: creating 3D models for merchants** (website): exporting a Blender garment to a Shopify-ready GLB. `id:shopify-creating-3d-models-for-merchants`
+- **Shopify: no-code 3D viewer settings** (website): polishing how a 3D product looks on the product page. `id:shopify-no-code-3d-viewer-settings`
+- **solidus** (platform): you want a flexible Rails-based commerce framework. `id:solidusio-solidus`
+- **Sylius** (platform): you want an API-first PHP e-commerce platform. `id:sylius-sylius`
+- **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
+- **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
+- **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
+- **woocommerce** (platform): your site runs on WordPress and needs a store. `id:woocommerce-woocommerce`
 
-- **AI-Tshirts** (example) Idea: Automate an AI powered t-shirt company. Image generation and upscaling through midjourney, image hosting through smugmug & smugmug API, product generation and SEO through printify API. Finally, printify API pushes final products to a pre-made Etsy storefront. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/th3ssalus/AI-Tshirts> `id:th3ssalus-ai-tshirts`
-- **dawn** (repository) Shopify's first source available reference theme, with Online Store 2.0 features and performance built-in. _Use when:_ you need Shopify's reference theme as a base for theme work. <https://github.com/Shopify/dawn> `id:shopify-dawn`
-- **dropshipjs** (repository) Dropship eCommerce application with Remix, Printful, Stripe, Cloudinary _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/braginteractive/dropshipjs> `id:braginteractive-dropshipjs`
-- **etsy-engine** (example, MIT) Open-source Etsy digital product engine: demand-validated printables, mockups, SEO and drafts. Images by Raywake. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/oguzhankayan/etsy-engine> `id:oguzhankayan-etsy-engine`
-- **etsy-store-full-auto** (example) Multi-agent AI system for Etsy digital products. Scrape competitors Analyze gaps Generate PDFs Track performance. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/28AXE/etsy-store-full-auto> `id:28axe-etsy-store-full-auto`
-- **headless-dropshipping-starter** (repository, MIT) Sell one off drops, or run your own store with 1000's of products print on demand. _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/notrab/headless-dropshipping-starter> `id:notrab-headless-dropshipping-starter`
-- **medusa-plugin-printful** (repository) Printful Integration for Medusajs _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/fsyntax/medusa-plugin-printful> `id:fsyntax-medusa-plugin-printful`
-- **openship** (repository, AGPL-3.0) Open source order router connecting sales channels to fulfillment, built on Next.js and Keystone.js _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/openshiporg/openship> `id:openshiporg-openship`
-- **pod-automation-system** (example, MIT) AI-powered Print-on-Demand automation system with n8n, Claude 3.5 Sonnet, Printify & Etsy integration _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/kristynamarie99/pod-automation-system> `id:kristynamarie99-pod-automation-system`
-- **print_on_demand_printify_automation** (example) This is a print on demand x stable diffusion x shopify integration which automatically creates, does the SEO for, and then uploads, print on demand images on any produc you want. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/IncomeStreamSurfer/print_on_demand_printify_automation> `id:incomestreamsurfer-print-on-demand-printify-automation`
-- **printify-studio** (repository, MIT) Printify Studio is a web-based application that allows users to upload or drag and drop photos, then make a variety of adjustments to them before printing. Developed using plain CSS and JavaScript, this app is easy to use and offers a wide range of customization options. _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/Maha-Magdy/printify-studio> `id:maha-magdy-printify-studio`
-- **simple-clothing-store** (repository, MIT) Simple clothing store for on-demand printing from Printful, payments from Paypal, implemented with Node.js & React. _Use when:_ you want a starter storefront or order router for a print-on-demand clothing line. <https://github.com/kerkkoh/simple-clothing-store> `id:kerkkoh-simple-clothing-store`
-- **skyprint** (example, MIT) Printify/Shopify automation to get rich off t shirt sales. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/peppajoke/skyprint> `id:peppajoke-skyprint`
+### Learning, examples and other (13) - full detail: [ecommerce/learning-examples-and-other.md](ecommerce/learning-examples-and-other.md)
+
+- **AI-Tshirts** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:th3ssalus-ai-tshirts`
+- **dawn** (repository): you need Shopify's reference theme as a base for theme work. `id:shopify-dawn`
+- **dropshipjs** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:braginteractive-dropshipjs`
+- **etsy-engine** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:oguzhankayan-etsy-engine`
+- **etsy-store-full-auto** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:28axe-etsy-store-full-auto`
+- **headless-dropshipping-starter** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:notrab-headless-dropshipping-starter`
+- **medusa-plugin-printful** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:fsyntax-medusa-plugin-printful`
+- **openship** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:openshiporg-openship`
+- **pod-automation-system** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:kristynamarie99-pod-automation-system`
+- **print_on_demand_printify_automation** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:incomestreamsurfer-print-on-demand-printify-automation`
+- **printify-studio** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:maha-magdy-printify-studio`
+- **simple-clothing-store** (repository): you want a starter storefront or order router for a print-on-demand clothing line. `id:kerkkoh-simple-clothing-store`
+- **skyprint** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:peppajoke-skyprint`
 

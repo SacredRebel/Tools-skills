@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: Apps, platforms, APIs and websites
 
-Full detail for 84 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 86 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -37,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Digistore24** (platform) Digital-products marketplace and payment platform popular in Europe. Vet offers carefully. _Use when:_ promoting digital products to European audiences. <https://www.digistore24.com/> `id:digistore24`
 - **eBay Partner Network** (platform) eBay's affiliate program, free to join, paying on purchases made after clicks. _Use when:_ your content covers collectibles, used goods or electronics. <https://partnernetwork.ebay.com/> `id:ebay-partner-network`
 - **FirstPromoter** (platform) Affiliate tracking software for SaaS with recurring commissions. _Use when:_ you run a SaaS affiliate program and need hosted tracking. <https://firstpromoter.com/> `id:firstpromoter`
+- **Flair.ai** (platform) Product photoshoot tool with a drag-and-drop scene canvas, templates, AI fashion models, product videos and ad generation. _Use when:_ you want to stage a product scene by hand with props and then let AI render it. <https://flair.ai/> `id:flair-ai`
 - **FlexOffers** (platform) Affiliate network known for relatively easy approval for small and mid-size publishers. _Use when:_ you need a beginner-friendly network with many small merchants. <https://www.flexoffers.com/> `id:flexoffers`
 - **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
 - **Google: qualify your outbound links** (website) Google's documentation asking sites to mark affiliate and paid links with rel=sponsored or rel=nofollow. _Use when:_ setting up affiliate links so your site follows Google's link guidance. <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> `id:google-qualify-outbound-links`
@@ -83,6 +84,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Sovrn Commerce MCP docs** (api) Sovrn's MCP documentation: 12 tools for price search, product recommendations, link conversion to affiliate links and transaction reporting; reporting tools are rate limited. _Use when:_ you monetize content with Sovrn Commerce and want Claude to build links and read earnings. <https://developer.sovrn.com/docs/mcp> `id:sovrn-commerce-mcp-docs`
 - **supaffi** (platform, AGPL-3.0) The simple, self-hostable affiliate software to grow your SaaS _Use when:_ you want the simplest self-hosted affiliate tool for a small SaaS. <https://github.com/ugolbck/supaffi> `id:ugolbck-supaffi`
 - **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`
+- **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **Tapfiliate** (platform) Commercial affiliate and referral tracking software. _Use when:_ you run your own program and prefer a hosted tracker. <https://tapfiliate.com/> `id:tapfiliate`
 - **Tolt** (platform) Affiliate program software for SaaS that connects to payment processors. _Use when:_ you want a lightweight hosted affiliate tool for a SaaS. <https://tolt.io/> `id:tolt`
 - **Tweet Hunter** (platform) Tool for finding viral tweets, writing posts and scheduling on X. _Use when:_ you plan X content from proven examples. <https://tweethunter.io/> `id:tweet-hunter`

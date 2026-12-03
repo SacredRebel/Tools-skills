@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 78 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 79 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **AdCreative.ai** (platform) AI generator for ad creatives and copy. _Use when:_ you need many ad variants to test. <https://www.adcreative.ai/> `id:adcreative-ai`
 - **Amacapy** (app) Bot that scrapes Amazon and publishes offers with affiliate links to Telegram channels. _Use when:_ running a Telegram deals channel; follow Amazon Associates and Telegram rules. <https://github.com/sulasoft/Amacapy-Bot-Telegram-Amazon-Affiliates> `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
 - **Amazon Associates operating agreement** (website) Amazon's Associates Program Operating Agreement with the rules for links, disclosure, prices and email. _Use when:_ you promote Amazon products, to avoid violations that can close an account. <https://affiliate-program.amazon.com/help/operating/agreement> `id:amazon-associates-operating-agreement`
+- **Arcads: best AI video tools for ecommerce (vendor guide)** (website) Vendor-written comparison of AI e-commerce video tools (Arcads, Creatify, Pippit, Topview, HeyGen, Runway, Higgsfield) with inputs, prices and best uses, checked in 2026. Written by a competitor, so cross-check. _Use when:_ shortlisting hosted video-ad tools and checking their inputs and prices. <https://www.arcads.ai/blog/ecommerce-video-ad-generator> `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **Buffer** (platform) Social media scheduling and analytics tool with AI assistant. _Use when:_ you schedule posts across social accounts. <https://buffer.com/> `id:buffer`
 - **ClickBank** (platform) Marketplace of digital products with no website requirement to join. Quality varies a lot, so vet every offer. _Use when:_ promoting digital products; avoid hype claims and vet refund rates. <https://www.clickbank.com/> `id:clickbank`
 - **clothink** (platform) UK AI product-development workspace for apparel: sketches from words or photos, colour palettes, artwork, photoreal mockups, and AI-drafted editable tech packs (BOM, size chart, construction notes) exported as PDF or Excel. Not pattern CAD or physics 3D. _Use when:_ you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. <https://clothink.ai/> `id:clothink`
