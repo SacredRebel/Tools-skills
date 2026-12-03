@@ -25,6 +25,7 @@ Workflow: /workflows/deep-development-with-agent-orchestration.md (ultracode, go
 Workflow: /workflows/agent-team-for-devin-3d-pipeline.md (Devin agent team, headless Blender QA, task runners)
 Workflow: /workflows/iphone-usb-management-and-backup.md (iPhone over USB: libimobiledevice, pymobiledevice3, backups, depth limits)
 Workflow: /workflows/product-listing-and-ad-creative-studio.md (product image to listing, photos and ad videos; POD, Shopify, Printify MCP)
+Workflow: /workflows/website-polish-ui-ux-motion-toolkit.md (website polish: DESIGN.md, React Bits, motion, accessibility and performance checks)
 Workflow: /workflows/clipping-campaigns-and-ugc-income.md (pay-per-view clipping campaigns, UGC marketplaces, HopVisor, schedulers)
 Workflow: /workflows/motion-design-toolkit.md (motion design skills, animation libraries, render-from-code tools)
 Workflow: /workflows/brand-image-and-video-studio.md (brand images and videos: prompting, skills, motion, editing, delivery)

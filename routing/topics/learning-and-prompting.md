@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 83 across 22 categories
+- Entries: 84 across 22 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,9 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (83 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (50) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (51) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -59,6 +59,7 @@ Large list (83 entries): every entry is listed below in brief. Open the group fi
 - **awesome-nano-banana-pro-prompts** (collection): you want a very large prompt library for Nano Banana image generation. `id:youmind-openlab-awesome-nano-banana-pro-prompts`
 - **awesome-openclaw-skills** (collection): you need skills for OpenClaw or a broad filtered skills list. `id:voltagent-awesome-openclaw-skills`
 - **Awesome-Prompt-Engineering** (collection): you need curated prompt engineering resources. `id:promptslab-awesome-prompt-engineering`
+- **awesome-regression-testing** (collection): you want a curated list of visual regression testing tools. `id:mojoaxel-awesome-regression-testing`
 - **awesome-seedance-2-prompts** (collection): you want a large library of Seedance 2.0 video prompts to adapt. `id:youmind-openlab-awesome-seedance-2-prompts`
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`

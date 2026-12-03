@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 39 across 12 categories
+- Entries: 41 across 13 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -53,7 +53,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (20)
+### Apps, platforms, APIs and websites (22)
 
 - **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -70,11 +70,13 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **label-studio** (platform, Apache-2.0) Label Studio is a multi-type data labeling and annotation tool with standardized output format _Use when:_ labeling text, images, audio or video data for ML. <https://github.com/HumanSignal/label-studio> `id:humansignal-label-studio`
 - **Lightdash** (platform) Open-source agentic BI platform built on dbt: governed metrics, dashboards and AI agents defined as code, shipped through Git, CI, MCP and a CLI; an alternative to Looker. _Use when:_ you want Looker-style governed analytics that agents can query through MCP. <https://github.com/lightdash/lightdash> `id:lightdash-lightdash`
 - **openshortlink** (platform, AGPL-3.0) OpenShort.link is the all-in-one, open-source, serverless URL shortener. It runs 100% on Cloudflare and offers one-click installation. _Use when:_ you want a serverless open-source URL shortener for branded links. <https://github.com/idhamsy/openshortlink> `id:idhamsy-openshortlink`
+- **pa11y-dashboard** (app, GPL-3.0) Pa11y Dashboard is a web interface which helps you monitor the accessibility of your websites _Use when:_ you want a dashboard that monitors the accessibility of your pages over time. <https://github.com/pa11y/pa11y-dashboard> `id:pa11y-pa11y-dashboard`
 - **Plausible Analytics** (website) Privacy-friendly, lightweight web analytics; also self-hostable. _Use when:_ you want simple traffic stats without cookie banners. <https://plausible.io/> `id:plausible-analytics`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **raider** (platform, MPL-2.0) Affiliates dashboard. Used by affiliates to generate tracking codes and review their balance. _Use when:_ you run your own affiliate program and want affiliates to generate tracking codes and see their stats. <https://github.com/valeriansaliou/raider> `id:valeriansaliou-raider`
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
 - **Umami** (platform, MIT) Simple, fast, privacy-focused open-source web analytics, a self-hosted alternative to Google Analytics. _Use when:_ you want your own simple site analytics for affiliate pages without cookie banners. <https://github.com/umami-software/umami> `id:umami-software-umami`
+- **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
 
 ### Learning, examples and other (1)
 

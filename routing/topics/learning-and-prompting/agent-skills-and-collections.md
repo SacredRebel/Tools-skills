@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 50 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 51 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-nano-banana-pro-prompts** (collection) World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source. _Use when:_ you want a very large prompt library for Nano Banana image generation. <https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts> `id:youmind-openlab-awesome-nano-banana-pro-prompts`
 - **awesome-openclaw-skills** (collection, MIT) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 _Use when:_ you need skills for OpenClaw or a broad filtered skills list. <https://github.com/VoltAgent/awesome-openclaw-skills> `id:voltagent-awesome-openclaw-skills`
 - **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`
+- **awesome-regression-testing** (collection) A curated list of resources around the topic: visual regression testing _Use when:_ you want a curated list of visual regression testing tools. <https://github.com/mojoaxel/awesome-regression-testing> `id:mojoaxel-awesome-regression-testing`
 - **awesome-seedance-2-prompts** (collection) 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows. _Use when:_ you want a large library of Seedance 2.0 video prompts to adapt. <https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts> `id:youmind-openlab-awesome-seedance-2-prompts`
 - **awesome-seo** (collection, MIT) Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization. _Use when:_ you need a curated map of SEO and AI-search resources. <https://github.com/i365dev/awesome-seo> `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection) Curated list of awesome SEO tools _Use when:_ choosing SEO tools for a niche site. <https://github.com/serpapi/awesome-seo-tools> `id:serpapi-awesome-seo-tools`

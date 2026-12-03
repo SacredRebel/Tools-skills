@@ -2,7 +2,7 @@
 
 Usage and cost monitors, status lines, prompt-cache tools, repo maps and token-saving context tools, model routing discipline and guides for staying efficient on large agent runs.
 
-- Entries: 21 across 4 categories
+- Entries: 22 across 5 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -41,6 +41,10 @@ Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](.
 - **claude hud** (agent-tool, MIT) A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress _Use when:_ Display Claude Code context usage, agent progress, tools and active tasks. <https://github.com/jarrodwatts/claude-hud> `id:github-jarrodwatts-claude-hud`
 - **repo-context-mcp** (agent-tool, MIT) MCP server: repo map, code search, and token-aware context packs for AI coding agents _Use when:_ agents need token-aware context packs and code search over a repo. <https://github.com/nduc99911/repo-context-mcp> `id:nduc99911-repo-context-mcp`
 - **semble** (agent-tool, MIT) Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read _Use when:_ agents burn tokens grepping code and you want fast accurate search instead. <https://github.com/MinishLab/semble> `id:minishlab-semble`
+
+### Frameworks, libraries and SDKs (1)
+
+- **design.md** (framework, Apache-2.0) A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. _Use when:_ you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. <https://github.com/google-labs-code/design.md> `id:google-labs-code-design-md`
 
 ### Apps, platforms, APIs and websites (14)
 

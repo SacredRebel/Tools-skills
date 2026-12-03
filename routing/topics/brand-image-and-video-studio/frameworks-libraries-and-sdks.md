@@ -1,6 +1,6 @@
 # Brand image and video studio: Frameworks, libraries and SDKs
 
-Full detail for 17 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 18 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Practical-RIFE** (library, MIT) RIFE video frame interpolation tuned for practical use: smoother video and slow motion. _Use when:_ adding in-between frames for smooth motion. <https://github.com/hzwer/Practical-RIFE> `id:hzwer-practical-rife`
 - **react-video-editor** (framework) Online react video editor using remotion. Capcut and canva clone. _Use when:_ you want to build a custom online video editor with Remotion. <https://github.com/openvideodev/react-video-editor> `id:openvideodev-react-video-editor`
 - **rembg** (library, MIT) Python background remover that runs locally on ONNX models, with a command line, a library API and a server mode. _Use when:_ you need to cut subjects out of images offline, in scripts or batches, without a cloud API. <https://github.com/danielgatis/rembg> `id:danielgatis-rembg`
+- **snapcn** (component-library, MIT) A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command. _Use when:_ you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. <https://github.com/shadcn-labs/snapcn> `id:shadcn-labs-snapcn`
 - **StableSR** (library) [IJCV2024] Exploiting Diffusion Prior for Real-World Image Super-Resolution _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/IceClear/StableSR> `id:iceclear-stablesr`
 - **swin2sr** (library, Apache-2.0) [ECCV] Swin2SR: SwinV2 Transformer for Compressed Image Super-Resolution and Restoration. Advances in Image Manipulation (AIM) workshop ECCV 2022. Try it out! over 3.3M runs https://replicate.com/mv-lab/swin2sr _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/mv-lab/swin2sr> `id:mv-lab-swin2sr`
 - **SwinIR** (library, Apache-2.0) SwinIR: Image Restoration Using Swin Transformer (official repository) _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/JingyunLiang/SwinIR> `id:jingyunliang-swinir`

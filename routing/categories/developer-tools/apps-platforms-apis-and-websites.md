@@ -1,6 +1,6 @@
 # Developer Tools: Apps, platforms, APIs and websites
 
-Full detail for 52 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 54 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **jambonz feature server** (platform, MIT) Core telephony feature server of the jambonz open-source CPaaS for voice apps, with integrations for speech services and AI agents. _Use when:_ you want an open-source phone platform to connect AI agents to carriers. <https://github.com/jambonz/jambonz-feature-server> `id:jambonz-jambonz-feature-server`
 - **jq** (utility) Command-line JSON processor for slicing, filtering and transforming JSON in shell scripts. _Use when:_ agents must slice JSON on the command line. <https://github.com/jqlang/jq> `id:jqlang-jq`
 - **just** (utility, CC0-1.0) Command runner with a readable justfile syntax, cross-platform; on Windows you set the shell to use. _Use when:_ you want a readable command runner for make-style recipes that works on Windows with a configured shell. <https://github.com/casey/just> `id:casey-just`
+- **loki** (utility, MIT) Visual Regression Testing for Storybook _Use when:_ you want visual regression tests for Storybook components. <https://github.com/oblador/loki> `id:oblador-loki`
 - **magpie** (utility) Pools every AI plan you pay for so any agent can use any plan, for example Claude Code on a ChatGPT Pro plan or Codex on a Claude Max plan, with automatic fall-through when one runs out. _Use when:_ you want Claude Code or Codex to run on a different model plan than the one it was sold with. <https://github.com/yetone/magpie> `id:yetone-magpie`
 - **mitmproxy** (utility, MIT) Interactive TLS-capable intercepting HTTP proxy for inspecting and scripting traffic, widely used to capture app traffic. Use only on traffic you are authorised to inspect. _Use when:_ capturing your own app or device traffic for API analysis. <https://github.com/mitmproxy/mitmproxy> `id:mitmproxy-mitmproxy`
 - **Netlify CLI** (utility) Official command-line tool for deploying and managing Netlify sites, functions and environment settings. _Use when:_ an agent has shell access and should run deploys with a CLI. <https://github.com/netlify/cli> `id:netlify-cli`
@@ -55,5 +56,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **T3 Code** (app) Interface that runs coding agents on your machine (Claude Code, Codex, Cursor, OpenCode and any ACP agent) with desktop, web and phone clients and threads that can hand tasks between agents. _Use when:_ you want one fast front end for several coding agents instead of separate terminals. <https://github.com/pingdotgg/t3code> `id:pingdotgg-t3code`
 - **uithub** (app, MIT) Turns any GitHub repository into LLM-ready context; replace github.com with uithub.com in the URL, with an API for scripted access. _Use when:_ you need a quick, filterable text dump of a repo to give an AI assistant as context. <https://github.com/janwilmake/uithub> `id:janwilmake-uithub`
 - **uv** (utility, Apache-2.0) An extremely fast Python package and project manager, written in Rust. _Use when:_ you want fast Python environments and installs. <https://github.com/astral-sh/uv> `id:astral-sh-uv`
+- **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
 - **voicesummary** (utility, MIT) Open-source database for voice agent transcripts with call analysis and insights. _Use when:_ you want to score and analyze what your calling agents said. <https://github.com/DrDroidLab/voicesummary> `id:drdroidlab-voicesummary`
 

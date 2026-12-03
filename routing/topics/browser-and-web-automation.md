@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 58 across 15 categories
+- Entries: 59 across 16 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -48,7 +48,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool, Apache-2.0) Agent-native browser and MCP server for lightweight, Chrome-free web discovery with explicit escalation to a full browser. _Use when:_ agents need cheap page discovery without launching Chrome. <https://github.com/protostatis/unbrowser> `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (18)
+### Frameworks, libraries and SDKs (19)
 
 - **browser-use** (framework, MIT) Browser Use: open source browser agent infrastructure _Use when:_ an LLM must operate a real browser to finish web tasks. <https://github.com/browser-use/browser-use> `id:browser-use-browser-use`
 - **Crawl4AI** (framework, Apache-2.0) Open-source web crawler and scraper that outputs LLM-ready markdown and structured data, with a hosted cloud option. _Use when:_ pages can be read directly and you need clean text for an agent. <https://github.com/unclecode/crawl4ai> `id:unclecode-crawl4ai`
@@ -60,6 +60,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **crawlee-python** (framework, Apache-2.0) Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included. _Use when:_ building reliable scrapers in Python. <https://github.com/apify/crawlee-python> `id:apify-crawlee-python`
 - **cropperjs** (library, MIT) JavaScript image cropper with a simple UI and rich options. _Use when:_ a web app needs a standard image cropping widget. <https://github.com/fengyuanchen/cropperjs> `id:fengyuanchen-cropperjs`
 - **Croppie** (library, MIT) JavaScript image cropper with a fast, easy-to-use interface. _Use when:_ you want a lightweight avatar-style cropper. <https://github.com/Foliotek/Croppie> `id:foliotek-croppie`
+- **cursor-effects** (library) Old-school cursor effects for your browser built with modern JavaScript _Use when:_ you want playful cursor effects for a site; use sparingly for accessibility and performance. <https://github.com/tholman/cursor-effects> `id:tholman-cursor-effects`
 - **cypress** (framework, MIT) Fast, easy and reliable testing for anything that runs in a browser. _Use when:_ writing end-to-end browser tests. <https://github.com/cypress-io/cypress> `id:cypress-io-cypress`
 - **ffmpeg.wasm** (library, MIT) FFmpeg for browser, powered by WebAssembly _Use when:_ a website must process video in the user's browser without a server. <https://github.com/ffmpegwasm/ffmpeg.wasm> `id:ffmpegwasm-ffmpeg-wasm`
 - **llm-scraper** (library, MIT) TypeScript library that turns any webpage into typed structured data using an LLM and a schema. _Use when:_ turning a webpage into typed structured data with an LLM. <https://github.com/mishushakov/llm-scraper> `id:mishushakov-llm-scraper`

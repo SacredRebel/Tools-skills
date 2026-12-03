@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 23 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 28 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cropperjs** (library, MIT) JavaScript image cropper with a simple UI and rich options. _Use when:_ a web app needs a standard image cropping widget. <https://github.com/fengyuanchen/cropperjs> `id:fengyuanchen-cropperjs`
 - **Croppie** (library, MIT) JavaScript image cropper with a fast, easy-to-use interface. _Use when:_ you want a lightweight avatar-style cropper. <https://github.com/Foliotek/Croppie> `id:foliotek-croppie`
 - **Cult UI** (component-library, MIT) Free MIT shadcn/ui registry of 150+ animated components such as dynamic island, shader heroes and device mockups, installed as source with the shadcn CLI. _Use when:_ you want distinctive animated components you can drop into a shadcn project. <https://github.com/nolly-studio/cult-ui> `id:nolly-studio-cult-ui`
+- **daisyui** (component-library, MIT) The most popular, free and open-source Tailwind CSS component library _Use when:_ you want the most popular free Tailwind CSS component library with themes and plain class names. <https://github.com/saadeghi/daisyui> `id:saadeghi-daisyui`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
 - **Magic UI Pro** (component-library) Premium animated React/Tailwind sections, templates and components. _Use when:_ you want paid, polished animated landing-page sections and templates for a React/Tailwind site. <https://pro.magicui.design/> `id:magic-ui-pro`
@@ -25,6 +26,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **storybook** (framework, MIT) Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation _Use when:_ developing and documenting UI components in isolation. <https://github.com/storybookjs/storybook> `id:storybookjs-storybook`
 - **streamlit** (framework, Apache-2.0) Streamlit — The agent-native framework for data apps and dashboards. _Use when:_ you want a quick Python data app or dashboard. <https://github.com/streamlit/streamlit> `id:streamlit-streamlit`
 - **svelte** (framework, MIT) Compiler-based UI framework with small bundles and simple reactive syntax. _Use when:_ building UIs with a compiler-based framework. <https://github.com/sveltejs/svelte> `id:sveltejs-svelte`
+- **syntaxui** (component-library, MIT) Get free access to pre-built, Tailwind CSS-powered components, animations and effects - brought to life using Framer Motion. Just copy, paste and you're ready to go! _Use when:_ you want Tailwind components and effects with Framer Motion to copy into a project. <https://github.com/SyntaxUI/syntaxui> `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework, MIT) Utility-first CSS framework — the styling layer for standalone briefing docs; CDN build (cdn.tailwindcss.com) styles offline-capable HTML with zero build step. _Use when:_ Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. <https://tailwindcss.com/> `id:tailwindcss`
 - **tremor** (library, Apache-2.0) Copy & Paste React components to build modern web applications. _Use when:_ you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. <https://github.com/tremorlabs/tremor> `id:tremorlabs-tremor`
+- **ui-components** (component-library, MIT) Free animated components for React, Next.js and React Native. _Use when:_ you need a set of ready animated components across React, Next.js and React Native. <https://github.com/starc007/ui-components> `id:starc007-ui-components`
+- **uitripled** (component-library, MIT) Production-ready UI blocks, components, and full pages available in shadcn/ui and Base UI, powered by Framer Motion, with a Landing Page Builder, Background Builder, and Grid Generator. _Use when:_ you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. <https://github.com/moumen-soliman/uitripled> `id:moumen-soliman-uitripled`
+- **uselayouts** (component-library, MIT) Free premium animated React components and micro-interactions built with Framer Motion and Tailwind CSS _Use when:_ you want animated React components and micro-interactions with Framer Motion and Tailwind. <https://github.com/iurvish/uselayouts> `id:iurvish-uselayouts`
 

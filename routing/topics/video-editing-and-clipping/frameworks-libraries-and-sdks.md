@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Frameworks, libraries and SDKs
 
-Full detail for 13 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 14 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Manim Community** (framework, MIT) Python animation engine for explanatory math videos, used to create precise animations programmatically as in 3Blue1Brown videos. _Use when:_ you need programmatic, precise animations for math, science or algorithm explainers. <https://github.com/ManimCommunity/manim> `id:manimcommunity-manim`
 - **Practical-RIFE** (library, MIT) RIFE video frame interpolation tuned for practical use: smoother video and slow motion. _Use when:_ adding in-between frames for smooth motion. <https://github.com/hzwer/Practical-RIFE> `id:hzwer-practical-rife`
 - **Revideo** (framework, MIT) Create videos programmatically with TypeScript, a Motion Canvas fork focused on rendering and APIs. _Use when:_ you need code-driven video rendered via an API. <https://github.com/midrender/revideo> `id:midrender-revideo`
+- **snapcn** (component-library, MIT) A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command. _Use when:_ you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. <https://github.com/shadcn-labs/snapcn> `id:shadcn-labs-snapcn`
 - **youtube-transcript-api** (library, MIT) Python API to fetch YouTube transcripts and auto-captions without a browser or API key. _Use when:_ Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. <https://github.com/jdepoix/youtube-transcript-api> `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library, MIT) Python tool that extracts a YouTube video's tags without the official API. _Use when:_ Look up competitors' tags; yt-dlp's tags field does the same. <https://github.com/nuhmanpk/YoutubeTags> `id:github-nuhmanpk-youtubetags`
 

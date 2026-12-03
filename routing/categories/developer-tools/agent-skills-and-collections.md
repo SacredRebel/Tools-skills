@@ -1,10 +1,11 @@
 # Developer Tools: Agent skills and collections
 
-Full detail for 9 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 10 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **reverse api engineer** (agent-skill, MIT) Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. _Use when:_ Generate a typed client from APIs you own or are authorized to access; avoid bypassing access controls. <https://github.com/kalil0321/reverse-api-engineer> `id:github-kalil0321-reverse-api-engineer`
+- **awesome-regression-testing** (collection) A curated list of resources around the topic: visual regression testing _Use when:_ you want a curated list of visual regression testing tools. <https://github.com/mojoaxel/awesome-regression-testing> `id:mojoaxel-awesome-regression-testing`
 - **CADCraft Corpus** (collection, MIT OR Apache-2.0) Real DXF and DWG test drawings that CADCraft opens, saves in both formats, reopens and compares, reporting what each round trip changed. _Use when:_ you need sample DXF and DWG files for testing CAD import and export. <https://github.com/storytold/cadcraft-corpus> `id:storytold-cadcraft-corpus`
 - **Claude Quickstarts** (collection) Anthropic's collection of starter projects for building with the Claude API, such as a customer support agent, each meant as a foundation to customise. _Use when:_ you want a working Claude API app to start from instead of building from scratch. <https://github.com/anthropics/claude-quickstarts> `id:anthropics-claude-quickstarts`
 - **Craft Contrib** (collection) Shared rules, standards and RFCs for the Craft apps, with no application code; open to comments from users, developers and newcomers, including AI-assisted contributions. _Use when:_ you want to take part in decisions about the Craft apps or see how they are governed. <https://github.com/storytold/craft-contrib> `id:storytold-craft-contrib`

@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 38 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 39 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Motion Video Kit** (agent-skill, MIT) Claude Code skill for launch-style commercials built from AI footage plus HTML/GSAP motion and Three.js, distilled from 28 SaaS launch films, with an independent critic loop, audio rules and measurable quality checks. _Use when:_ an agent should make a polished product commercial and have its own cut critiqued before delivery. <https://github.com/echris6/motion-video-kit> `id:echris6-motion-video-kit`
 - **Motion-graphics-skill** (agent-skill) Motion graphics and video editing skill for Claude Code, Codex and Cursor: plan, animate and render. No licence is listed, so check before reuse. _Use when:_ an agent should plan and produce motion graphics end to end. <https://github.com/mattypark/Motion-graphics-skill> `id:mattypark-motion-graphics-skill`
 - **motionmaxxing** (agent-skill) Agent skill that turns generic-looking AI videos into films that look made by a motion designer, with a rating scale and numeric checks. Lives inside FinalMotion. _Use when:_ an AI-generated video looks flat and you want an agent to raise it to motion-design quality. <https://github.com/Tejashmakwana/motionmaxxing> `id:tejashmakwana-motionmaxxing`
+- **MotionVariants** (collection) A collection of handmade Framer Motion variants made for your next project. _Use when:_ you want ready-made Framer Motion variants to paste into a project. <https://github.com/ChrisAbdo/MotionVariants> `id:chrisabdo-motionvariants`
 - **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`
 - **pixel2motion** (agent-skill, MIT) AI logo animation skill that turns raster logos into smooth SVG animation and animated HTML demos. _Use when:_ you want a logo animated for web or video. <https://github.com/nolangz/pixel2motion> `id:nolangz-pixel2motion`
 - **reanimate** (agent-skill, MIT) Claude Code skill that reverse-engineers any animation from a live site, recording, gif or Lottie file frame by frame, then records the copy and compares until timing and easing match. _Use when:_ you want to rebuild an animation you like in your own code and prove it moves the same. <https://github.com/NiazMorshed2007/reanimate> `id:niazmorshed2007-reanimate`

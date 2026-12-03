@@ -2,8 +2,8 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 158 | Featured: 18
-- Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
+- Entries: 163 | Featured: 18
+- Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -39,11 +39,12 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (158 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (9) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
+### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
 - **reverse api engineer** (agent-skill): Generate a typed client from APIs you own or are authorized to access; avoid bypassing access controls. `id:github-kalil0321-reverse-api-engineer`
+- **awesome-regression-testing** (collection): you want a curated list of visual regression testing tools. `id:mojoaxel-awesome-regression-testing`
 - **CADCraft Corpus** (collection): you need sample DXF and DWG files for testing CAD import and export. `id:storytold-cadcraft-corpus`
 - **Claude Quickstarts** (collection): you want a working Claude API app to start from instead of building from scratch. `id:anthropics-claude-quickstarts`
 - **Craft Contrib** (collection): you want to take part in decisions about the Craft apps or see how they are governed. `id:storytold-craft-contrib`
@@ -67,7 +68,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (71) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (72) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **colour** (library): you must measure colour difference (CIE ΔE 2000) between a render and a reference. `id:colour-science-colour`
@@ -108,6 +109,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **hono** (framework): building small fast APIs on edge runtimes. `id:honojs-hono`
 - **html-to-image** (library): an app or agent needs to capture a rendered page element as an image. `id:bubkoo-html-to-image`
 - **indd-utils** (library): you must read or convert InDesign documents on a machine without Adobe software. `id:storytold-indd-utils`
+- **jest-image-snapshot** (library): you want image snapshot assertions in Jest for visual regression. `id:americanexpress-jest-image-snapshot`
 - **libvips** (library): you need very fast, low-memory image processing. `id:libvips-libvips`
 - **lunasvg** (library): a C++ project needs to render or edit SVG. `id:sammycage-lunasvg`
 - **Nice Vibrations** (sdk): Use only for reference: archived haptic tooling and SDK code for mobile vibration. `id:nice-vibrations`
@@ -141,7 +143,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (52) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (54) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -174,6 +176,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **jambonz feature server** (platform): you want an open-source phone platform to connect AI agents to carriers. `id:jambonz-jambonz-feature-server`
 - **jq** (utility): agents must slice JSON on the command line. `id:jqlang-jq`
 - **just** (utility): you want a readable command runner for make-style recipes that works on Windows with a configured shell. `id:casey-just`
+- **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
 - **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
 - **mitmproxy** (utility): capturing your own app or device traffic for API analysis. `id:mitmproxy-mitmproxy`
 - **Netlify CLI** (utility): an agent has shell access and should run deploys with a CLI. `id:netlify-cli`
@@ -194,9 +197,10 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **uithub** (app): you need a quick, filterable text dump of a repo to give an AI assistant as context. `id:janwilmake-uithub`
 - **uv** (utility): you want fast Python environments and installs. `id:astral-sh-uv`
+- **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`
 - **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
 
-### Learning, examples and other (15) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
+### Learning, examples and other (16) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
 
 - **astro-erudite** (example): you want an unstyled Astro blog template to restyle for your niche. `id:jktrn-astro-erudite`
 - **fuwari** (example): you want a fast static Astro blog template for an affiliate content site. `id:saicaca-fuwari`
@@ -210,6 +214,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **html_test** (example): Use only as a scratch HTML example; it has no documentation. `id:storytold-html-test`
 - **HTML5 Drag and Drop Anything** (example): learning or teaching HTML5 drag-and-drop with working code and slides. `id:html5-drag-and-drop-anything`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
+- **satus** (repository): you want an advanced Next.js starter for content-driven sites from the Lenis team. `id:darkroomengineering-satus`
 - **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
 - **winit (fork)** (repository): building native Rust apps that need windows and input on every OS; for current releases prefer the upstream repository. `id:storytold-winit`
 - **winprint.rs (fork)** (repository): a Rust app must print to Windows printers; for current releases prefer the upstream repository. `id:storytold-winprint-rs`

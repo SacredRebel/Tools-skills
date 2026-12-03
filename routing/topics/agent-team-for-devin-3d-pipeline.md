@@ -2,7 +2,7 @@
 
 Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM and colour difference, task runners with caching for Windows, and quality skill packs for a local coding agent doing 3D garment previews.
 
-- Entries: 49 across 7 categories
+- Entries: 54 across 8 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,13 +35,14 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflo
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (5)
+### Agent skills and collections (6)
 
 - **agent-skills** (collection, MIT) Production-grade engineering skills for AI coding agents. _Use when:_ a coding agent needs production-grade engineering skills such as testing, review and shipping. <https://github.com/addyosmani/agent-skills> `id:addyosmani-agent-skills`
 - **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
 - **GodMode (NoobyGains)** (agent-skill, MIT) Engineering discipline for AI coding agents: question the request, verify against current docs, plan, build test-first on the cheapest capable model, review with a second model family, prove it before saying done. One repo for Claude Code, Codex, Antigravity, Cursor, Gemini CLI and OpenCode. _Use when:_ you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, cross-review, then prove it works. <https://github.com/NoobyGains/godmode> `id:noobygains-godmode`
 - **superpowers** (agent-skill, MIT) An agentic skills framework & software development methodology that works. _Use when:_ Agentic software development methodologies and reusable coding skills. <https://github.com/obra/superpowers> `id:github-obra-superpowers`
 - **Andrej Karpathy Skills** (agent-skill) A single CLAUDE.md file, derived from Andrej Karpathy's observations on common LLM coding pitfalls, to improve Claude Code behaviour. _Use when:_ you want a short drop-in CLAUDE.md that steers an agent away from typical over-engineering and sloppy edits. <https://github.com/forrestchang/andrej-karpathy-skills> `id:forrestchang-andrej-karpathy-skills`
+- **awesome-regression-testing** (collection) A curated list of resources around the topic: visual regression testing _Use when:_ you want a curated list of visual regression testing tools. <https://github.com/mojoaxel/awesome-regression-testing> `id:mojoaxel-awesome-regression-testing`
 
 ### MCP servers and agent tools (10)
 
@@ -56,7 +57,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflo
 - **glbforge** (agent-tool, MIT) CLI and MCP server that makes GLB assets web-ready: analyze against versioned performance budgets, SSIM-checked optimization, LOD chains, GLB and USD inspection and diff, and USDZ export. New project with few users. _Use when:_ you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP; new project with few users. <https://github.com/glbforge/glbforge> `id:glbforge-glbforge`
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (17)
+### Frameworks, libraries and SDKs (18)
 
 - **BMAD-METHOD** (framework) Breakthrough Method for Agile Ai Driven Development _Use when:_ you want a full agile agent team method with analyst, PM, architect and dev roles from PRD to code. <https://github.com/bmad-code-org/BMAD-METHOD> `id:bmad-code-org-bmad-method`
 - **colour** (library, BSD-3-Clause) Colour science for Python: colour conversions and colour-difference metrics such as CIE ΔE 2000. _Use when:_ you must measure colour difference (CIE ΔE 2000) between a render and a reference. <https://github.com/colour-science/colour> `id:colour-science-colour`
@@ -66,6 +67,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflo
 - **spec-kit** (framework, MIT) Toolkit to help you get started with SDD or any other process! _Use when:_ you want a structured spec, plan and tasks flow before agents write code. <https://github.com/github/spec-kit> `id:github-spec-kit`
 - **BackstopJS** (framework, MIT) Visual regression testing tool that compares screenshots of web pages across changes; aimed at catching CSS layout regressions. _Use when:_ regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. <https://github.com/garris/BackstopJS> `id:garris-backstopjs`
 - **claude-task-master** (framework) AI task-management system with an MCP server that breaks a PRD into tracked tasks for agents. Licensed MIT with Commons Clause, so you can sell products built with it but not Task Master itself. _Use when:_ a long project needs an AI task manager that turns a PRD into tracked tasks; licence is MIT with Commons Clause (you may sell products built with it, not Task Master itself). <https://github.com/eyaltoledano/claude-task-master> `id:eyaltoledano-claude-task-master`
+- **jest-image-snapshot** (library, Apache-2.0) Jest matcher for image comparisons. Most commonly used for visual regression testing. _Use when:_ you want image snapshot assertions in Jest for visual regression. <https://github.com/americanexpress/jest-image-snapshot> `id:americanexpress-jest-image-snapshot`
 - **KTX-Software** (library) Khronos KTX texture library and tools for creating and transcoding KTX2 compressed textures. _Use when:_ GLB textures must be compressed to KTX2 to hit a size budget. <https://github.com/KhronosGroup/KTX-Software> `id:khronosgroup-ktx-software`
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`
@@ -76,7 +78,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflo
 - **scikit-image** (library) Image processing in Python, including structural similarity (SSIM) and other image metrics. _Use when:_ you need SSIM and other image-similarity metrics in Python. <https://github.com/scikit-image/scikit-image> `id:scikit-image-scikit-image`
 - **SuperClaude_Framework** (framework, MIT) Configuration framework that adds commands, cognitive personas and methodologies to Claude Code. Claude Code specific; a TypeScript plugin rewrite was in development when checked. _Use when:_ you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. <https://github.com/SuperClaude-Org/SuperClaude_Framework> `id:superclaude-org-superclaude-framework`
 
-### Apps, platforms, APIs and websites (17)
+### Apps, platforms, APIs and websites (20)
 
 - **Devin CLI configuration file reference** (website) Reference for the Devin CLI config: default model, subagent_model, pinned models, permission mode, permissions and read_config_from imports from Claude Code, Cursor, Codex and others. Windows user config lives in %APPDATA%\devin. _Use when:_ routing models and importing Claude Code skills, rules and MCP servers into Devin CLI. <https://docs.devin.ai/cli/reference/configuration/config-file> `id:devin-cli-configuration-file-reference`
 - **Devin CLI subagents** (website) How Devin CLI delegates to foreground and background subagents with their own profiles, permissions and optional model, including custom subagents as markdown files in .devin/agents. Background subagents cannot prompt for permissions, so pre-approve tools. _Use when:_ splitting work across a QA, reviewer or researcher subagent in the local Devin. <https://docs.devin.ai/cli/subagents> `id:devin-cli-subagents`
@@ -93,6 +95,9 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflo
 - **Devin playbooks and skills** (website) Explains Devin playbooks, their move to Skills (new accounts start with Skills from October 24, 2026) and how macros still work. _Use when:_ turning a repeated workflow into a reusable Devin skill. <https://docs.devin.ai/product-guides/using-playbooks> `id:devin-playbooks-and-skills`
 - **glTF-Sample-Viewer** (app, Apache-2.0) Khronos reference physically-based renderer for glTF 2.0 in WebGL, useful to cross-check how a GLB should look. _Use when:_ you want Khronos's reference PBR renderer to cross-check how a GLB should look. <https://github.com/KhronosGroup/glTF-Sample-Viewer> `id:khronosgroup-gltf-sample-viewer`
 - **just** (utility, CC0-1.0) Command runner with a readable justfile syntax, cross-platform; on Windows you set the shell to use. _Use when:_ you want a readable command runner for make-style recipes that works on Windows with a configured shell. <https://github.com/casey/just> `id:casey-just`
+- **lighthouse-ci** (utility, Apache-2.0) Automate running Lighthouse for every commit, viewing the changes, and preventing regressions _Use when:_ you want Lighthouse to run on every commit and fail on regressions. <https://github.com/GoogleChrome/lighthouse-ci> `id:googlechrome-lighthouse-ci`
+- **loki** (utility, MIT) Visual Regression Testing for Storybook _Use when:_ you want visual regression tests for Storybook components. <https://github.com/oblador/loki> `id:oblador-loki`
 - **odiff** (utility, MIT) A very fast SIMD-first image comparison library (with nodejs API) _Use when:_ you need very fast image comparison from the command line or Node. <https://github.com/dmtrKovalenko/odiff> `id:dmtrkovalenko-odiff`
 - **uv** (utility, Apache-2.0) An extremely fast Python package and project manager, written in Rust. _Use when:_ you want fast Python environments and installs. <https://github.com/astral-sh/uv> `id:astral-sh-uv`
+- **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
 

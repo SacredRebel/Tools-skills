@@ -1,6 +1,6 @@
 # Developer Tools: Frameworks, libraries and SDKs
 
-Full detail for 71 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 72 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -43,6 +43,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **hono** (framework, MIT) Small, fast web framework built on Web Standards that runs on Cloudflare, Deno, Bun and Node. _Use when:_ building small fast APIs on edge runtimes. <https://github.com/honojs/hono> `id:honojs-hono`
 - **html-to-image** (library) JavaScript library that turns a DOM node into an image (PNG, JPEG or SVG) in the browser, a maintained successor to dom-to-image. _Use when:_ an app or agent needs to capture a rendered page element as an image. <https://github.com/bubkoo/html-to-image> `id:bubkoo-html-to-image`
 - **indd-utils** (library, MIT OR Apache-2.0) Rust crate and command that read Adobe InDesign INDD files without InDesign and convert them to IDML, written clean-room. _Use when:_ you must read or convert InDesign documents on a machine without Adobe software. <https://github.com/storytold/indd-utils> `id:storytold-indd-utils`
+- **jest-image-snapshot** (library, Apache-2.0) Jest matcher for image comparisons. Most commonly used for visual regression testing. _Use when:_ you want image snapshot assertions in Jest for visual regression. <https://github.com/americanexpress/jest-image-snapshot> `id:americanexpress-jest-image-snapshot`
 - **libvips** (library) Fast image processing library with low memory needs, the engine behind sharp. _Use when:_ you need very fast, low-memory image processing. <https://github.com/libvips/libvips> `id:libvips-libvips`
 - **lunasvg** (library, MIT) Standalone SVG rendering and manipulation library in C++. _Use when:_ a C++ project needs to render or edit SVG. <https://github.com/sammycage/lunasvg> `id:sammycage-lunasvg`
 - **Nice Vibrations** (sdk) Haptic tooling and SDK code; repository is archived. _Use when:_ Use only for reference: archived haptic tooling and SDK code for mobile vibration. <https://github.com/Lofelt/NiceVibrations> `id:nice-vibrations`

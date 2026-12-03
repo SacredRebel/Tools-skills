@@ -1,0 +1,185 @@
+# Topic: Website polish: UI, UX, motion, React Bits and quality checks
+
+Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
+
+- Entries: 129 across 6 categories
+- Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## Start here (editor's picks for this topic)
+
+- **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
+- **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
+- **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
+- **Impeccable** (agent-skill, Apache-2.0) Design vocabulary for coding agents: steer with commands like polish and bolder, review with critique and audit, and catch AI slop with a design hook. Works across Claude Code, Cursor, Codex, Copilot and others. _Use when:_ your agent's UI output looks generic and you want design commands and automatic design checks. <https://github.com/pbakaus/impeccable> `id:pbakaus-impeccable`
+- **taste skill** (agent-skill, MIT) Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages _Use when:_ Provide visual design direction and browser verification to coding agents. <https://github.com/Leonxlnx/taste-skill> `id:github-leonxlnx-taste-skill`
+- **design.md** (framework, Apache-2.0) A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. _Use when:_ you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. <https://github.com/google-labs-code/design.md> `id:google-labs-code-design-md`
+- **lenis** (library, MIT) Smooth scroll as it should be _Use when:_ a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. <https://github.com/darkroomengineering/lenis> `id:darkroomengineering-lenis`
+- **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **lucide** (library) Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. _Use when:_ you need a consistent open-source icon set (2,000+ icons) for a polished UI. <https://github.com/lucide-icons/lucide> `id:lucide-icons-lucide`
+- **axe-core** (library, MPL-2.0) Accessibility engine for automated WCAG testing of web UIs, used by many audit tools. _Use when:_ automating accessibility checks. <https://github.com/dequelabs/axe-core> `id:dequelabs-axe-core`
+- **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
+- **web-quality-skills** (agent-skill, MIT) Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. _Use when:_ an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. <https://github.com/addyosmani/web-quality-skills> `id:addyosmani-web-quality-skills`
+
+Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../workflows/website-polish-ui-ux-motion-toolkit.md)
+
+**Cautions:** One taste skill, one base system and one effects library; honour prefers-reduced-motion; test on a preview before deploying; automated accessibility tools find only part of the issues.
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Everything tagged for this topic
+
+Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+
+- **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
+- **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
+- **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
+- **awesome-claude-design** (collection): you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. `id:voltagent-awesome-claude-design`
+- **awesome-claude-design** (collection): you want DESIGN.md prompts grouped by aesthetic family with remix recipes and skills. `id:rohitg00-awesome-claude-design`
+- **awesome-design-skills** (collection): you want 67 DESIGN.md and SKILL.md design skill files for Claude, Codex and similar agents. `id:bergside-awesome-design-skills`
+- **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
+- **awesome-regression-testing** (collection): you want a curated list of visual regression testing tools. `id:mojoaxel-awesome-regression-testing`
+- **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
+- **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
+- **material-3-skill** (agent-skill): an agent should build UI that follows Material Design 3 rules. `id:hamen-material-3-skill`
+- **Motion Video Kit** (agent-skill): an agent should make a polished product commercial and have its own cut critiqued before delivery. `id:echris6-motion-video-kit`
+- **MotionVariants** (collection): you want ready-made Framer Motion variants to paste into a project. `id:chrisabdo-motionvariants`
+- **oh-my-design** (agent-skill): you want one command to install hundreds of graded company DESIGN.md references and skills into an agent project. `id:kwakseongjae-oh-my-design`
+- **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
+- **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
+- **refactoring-ui-skill** (agent-skill): an agent should apply practical UI design rules to polish layouts. `id:edisonmbli-refactoring-ui-skill`
+- **scroll-world** (agent-skill): you want an immersive scroll-driven landing page generated by an agent. `id:oso95-scroll-world`
+- **Stikman Cerita** (agent-skill): you want Indonesian-language stickman stories with ready characters and camera recipes. `id:ridwantamami-stickman-animation-skill`
+- **Stitch Design Skills** (agent-skill): an agent should design or build interfaces through Google Stitch. `id:google-labs-code-stitch-skills`
+- **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
+- **unslop** (agent-skill): AI-generated UI looks generic and needs to be turned into a designed interface. `id:heydamir-unslop`
+- **unslop-anything** (agent-skill): you want an agent to find and fix AI-looking patterns across an app. `id:erkamyaman-unslop-anything`
+- **unslop-ui** (agent-skill): dashboards and UI copy read like AI boilerplate. `id:felipebasurto-unslop-ui`
+
+### MCP servers and agent tools (1) - full detail: [website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md](website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md)
+
+- **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
+
+### Frameworks, libraries and SDKs (65) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+
+- **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
+- **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
+- **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
+- **lucide** (library): you need a consistent open-source icon set (2,000+ icons) for a polished UI. `id:lucide-icons-lucide`
+- **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
+- **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
+- **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
+- **web-vitals** (library): you want to measure Core Web Vitals from real visitors in your site code. `id:googlechrome-web-vitals`
+- **AIEV** (framework): you want Claude to direct a full motion-graphics edit. `id:notivn-aiev`
+- **Animate.css** (library): you need quick CSS animation classes. `id:animate-css-animate-css`
+- **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
+- **AnimXYZ** (library): you want composable CSS animations. `id:ingram-projects-animxyz`
+- **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
+- **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
+- **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
+- **BackstopJS** (framework): regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. `id:garris-backstopjs`
+- **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
+- **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
+- **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
+- **Cult UI** (component-library): you want distinctive animated components you can drop into a shadcn project. `id:nolly-studio-cult-ui`
+- **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
+- **dotLottie web** (library): playing compact Lottie files in the browser. `id:lottiefiles-dotlottie-web`
+- **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
+- **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
+- **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
+- **jest-axe** (library): you want axe accessibility assertions inside Jest tests. `id:nickcolley-jest-axe`
+- **jest-image-snapshot** (library): you want image snapshot assertions in Jest for visual regression. `id:americanexpress-jest-image-snapshot`
+- **locomotive-scroll** (library): you want viewport detection and parallax with smooth scrolling. `id:locomotivemtl-locomotive-scroll`
+- **looseleaf** (component-library): you want a hand-drawn paper look for shadcn/ui components, with an accessible registry. `id:kevintngo-looseleaf`
+- **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
+- **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
+- **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
+- **Material Line Icons (line-md)** (library): you need ready animated icons. `id:cyberalien-line-md`
+- **mona-sans** (library): you want a free variable font with width and weight axes for headings and UI. `id:github-mona-sans`
+- **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
+- **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
+- **next-view-transitions** (library): you want the CSS View Transitions API in the Next.js App Router. `id:shuding-next-view-transitions`
+- **onborda** (component-library): you want an animated product tour or onboarding flow for Next.js. `id:uixmat-onborda`
+- **pixelmatch** (library): comparing two screenshots pixel by pixel in Node or the browser, as Playwright does internally. `id:mapbox-pixelmatch`
+- **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
+- **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
+- **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
+- **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
+- **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
+- **recursive** (library): you want a free variable font family that works for both code and UI. `id:arrowtype-recursive`
+- **reg-suit** (framework): you want CI visual regression reports with a hosted snapshot store. `id:reg-viz-reg-suit`
+- **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
+- **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
+- **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
+- **Skiper UI** (component-library): you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. `id:skiper-ui`
+- **snapcn** (component-library): you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. `id:shadcn-labs-snapcn`
+- **ssgoi** (library): you need animated page transitions that also work in Safari across SSR frameworks. `id:meursyphus-ssgoi`
+- **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
+- **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
+- **swup** (library): a server-rendered site needs animated page transitions. `id:swup-swup`
+- **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
+- **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`
+- **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
+- **theme-toggle-effect** (library): you want a smooth animated dark and light mode toggle using view transitions. `id:rudrodip-theme-toggle-effect`
+- **tremor** (library): you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. `id:tremorlabs-tremor`
+- **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
+- **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
+- **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
+- **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
+
+### Apps, platforms, APIs and websites (26) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+
+- **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
+- **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
+- **Motion** (website): animating web UI with a modern library. `id:motion-dev`
+- **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
+- **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`
+- **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
+- **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
+- **Google Stitch** (platform): you want AI-generated UI mockups with code export. `id:google-stitch`
+- **lighthouse-ci** (utility): you want Lighthouse to run on every commit and fail on regressions. `id:googlechrome-lighthouse-ci`
+- **lighthouse-ci-action** (utility): you want a GitHub Action that audits URLs with Lighthouse. `id:treosh-lighthouse-ci-action`
+- **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
+- **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
+- **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
+- **odiff** (utility): you need very fast image comparison from the command line or Node. `id:dmtrkovalenko-odiff`
+- **pa11y** (utility): you want an automated accessibility test from the command line; automated tools catch only part of WCAG issues. `id:pa11y-pa11y`
+- **pa11y-ci** (utility): you want accessibility checks to run in CI over a list of URLs. `id:pa11y-pa11y-ci`
+- **pa11y-dashboard** (app): you want a dashboard that monitors the accessibility of your pages over time. `id:pa11y-pa11y-dashboard`
+- **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`
+- **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
+- **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
+- **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
+- **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
+- **tints.dev** (utility): you need an 11-step colour scale for Tailwind from one brand colour. `id:simeongriggs-tints-dev`
+- **Uizard** (platform): non-designers need quick app mockups. `id:uizard`
+- **Visily** (platform): turning sketches into wireframes. `id:visily`
+- **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`
+
+### Learning, examples and other (12) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
+
+- **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
+- **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **animata** (repository): you want copy-paste animation and interaction snippets for a React site. `id:codse-animata`
+- **chanhdai.com** (repository): you want a pixel-perfect developer portfolio that is also a shadcn registry, as a reference for polish. `id:ncdai-chanhdai-com`
+- **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`
+- **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
+- **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
+- **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
+- **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
+- **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`
+- **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
+

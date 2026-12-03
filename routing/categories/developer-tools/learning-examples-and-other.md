@@ -1,6 +1,6 @@
 # Developer Tools: Learning, examples and other
 
-Full detail for 15 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 16 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **html_test** (example) Small HTML test repository in the storytold organization. _Use when:_ Use only as a scratch HTML example; it has no documentation. <https://github.com/storytold/html_test> `id:storytold-html-test`
 - **HTML5 Drag and Drop Anything** (example) Educational code and slides for HTML5 drag-and-drop. _Use when:_ learning or teaching HTML5 drag-and-drop with working code and slides. <https://github.com/seanhess/html5-drag-drop-anything> `id:html5-drag-and-drop-anything`
 - **Nextjs-tailwindcss-blog-template** (example, MIT) Build SEO optimized personal blog website with Next.js, Tailwind CSS and Contentlayer. If you want to learn to create this you can follow the tutorial link given in the Read me file. _Use when:_ you want an SEO-ready Next.js blog template. <https://github.com/codebucks27/Nextjs-tailwindcss-blog-template> `id:codebucks27-nextjs-tailwindcss-blog-template`
+- **satus** (repository, MIT) Advanced Next.js App Router starter for content-driven sites _Use when:_ you want an advanced Next.js starter for content-driven sites from the Lenis team. <https://github.com/darkroomengineering/satus> `id:darkroomengineering-satus`
 - **wgpu (fork)** (repository, Apache-2.0) storytold's copy of upstream gfx-rs/wgpu: wgpu, the cross-platform, safe, pure-Rust graphics API based on WebGPU. _Use when:_ you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. <https://github.com/storytold/wgpu> `id:storytold-wgpu`
 - **winit (fork)** (repository, Apache-2.0) storytold's copy of upstream rust-windowing/winit: winit, the pure-Rust window handling library. _Use when:_ building native Rust apps that need windows and input on every OS; for current releases prefer the upstream repository. <https://github.com/storytold/winit> `id:storytold-winit`
 - **winprint.rs (fork)** (repository, BSD-3-Clause) storytold's copy of upstream ArcticLampyrid/winprint.rs: winprint.rs, a Rust crate for printing to a Windows printer device through the Windows API. _Use when:_ a Rust app must print to Windows printers; for current releases prefer the upstream repository. <https://github.com/storytold/winprint.rs> `id:storytold-winprint-rs`

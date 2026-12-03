@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 92 across 14 categories
+- Entries: 104 across 14 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,10 +26,13 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (18) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
+### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
+- **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
+- **awesome-claude-design** (collection): you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. `id:voltagent-awesome-claude-design`
+- **awesome-design-skills** (collection): you want 67 DESIGN.md and SKILL.md design skill files for Claude, Codex and similar agents. `id:bergside-awesome-design-skills`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection): a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. `id:bradtraversy-design-resources-for-developers`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
@@ -58,7 +61,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (23) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (28) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
@@ -71,6 +74,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
 - **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
 - **Cult UI** (component-library): you want distinctive animated components you can drop into a shadcn project. `id:nolly-studio-cult-ui`
+- **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
@@ -81,10 +85,14 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **streamlit** (framework): you want a quick Python data app or dashboard. `id:streamlit-streamlit`
 - **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
+- **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`
 - **tremor** (library): you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. `id:tremorlabs-tremor`
+- **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
+- **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
+- **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (36) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (39) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
 
 - **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
@@ -95,6 +103,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **coltrace** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:arnehilmann-coltrace`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **Custom-Mockup-Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:raj-srikar-custom-mockup-generator`
+- **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
 - **Dzine** (platform): you want generation plus editing in one design tool. `id:dzine`
 - **Figma AI** (platform): your design work already lives in Figma. `id:figma-ai`
 - **fluxgym** (app): you want to train a FLUX LoRA on your brand style or product with a simple UI. `id:cocktailpeanut-fluxgym`
@@ -104,6 +113,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **gowall** (utility): you want to pull a limited color palette from an image, useful for screen-print color separation. `id:achno-gowall`
 - **inkdrop** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:matze-inkdrop`
 - **Kittl** (platform): you need typography-heavy graphics and merch designs. `id:kittl`
+- **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
 - **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
@@ -114,6 +124,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **RgbQuant.js** (utility): you want to pull a limited color palette from an image, useful for screen-print color separation. `id:leeoniya-rgbquant-js`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
+- **tints.dev** (utility): you need an 11-step colour scale for Tailwind from one brand colour. `id:simeongriggs-tints-dev`
 - **Uizard** (platform): non-designers need quick app mockups. `id:uizard`
 - **v0** (platform): you want quick UI components and pages in code. `id:v0`
 - **vecto** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:danielmevit-vecto`
@@ -123,7 +134,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **vue-fabric-editor** (app): you need a self-hosted Canva-like template editor. `id:ikuaitu-vue-fabric-editor`
 - **YuzuMarker.FontDetection** (utility): you need to identify the fonts used in a screenshot or concept image. `id:jeffersonqin-yuzumarker-fontdetection`
 
-### Learning, examples and other (9) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
+### Learning, examples and other (10) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
 
 - **12-factor-agents** (repository): designing LLM software that is reliable enough for production. `id:humanlayer-12-factor-agents`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
@@ -133,5 +144,6 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **draw ui** (repository): you want Claude Code or Codex to draw a UI mock-up and then rebuild it as a working page. `id:oil-oil-draw-ui`
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
+- **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`
 - **ui ux** (repository): you want a beginner-to-expert learning path for UI/UX design. `id:hendurhance-ui-ux`
 

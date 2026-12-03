@@ -1,12 +1,13 @@
 # Coding agents, harnesses and skills: Frameworks, libraries and SDKs
 
-Full detail for 13 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 14 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
 - **ccswarm** (framework, MIT) Repeatable coding workflows for Claude Code and Codex: YAML flows, Sangha quorum review, and traceable runs executed in Herdr tabs _Use when:_ you want repeatable YAML coding flows with quorum review. <https://github.com/nwiizo/ccswarm> `id:nwiizo-ccswarm`
 - **Continuous-Claude-v3** (framework) Context management for Claude Code: hooks maintain state through ledgers and handoffs so work continues across sessions. _Use when:_ long projects lose context between sessions and you want ledgers and handoffs. <https://github.com/parcadei/Continuous-Claude-v3> `id:parcadei-continuous-claude-v3`
+- **cursor-effects** (library) Old-school cursor effects for your browser built with modern JavaScript _Use when:_ you want playful cursor effects for a site; use sparingly for accessibility and performance. <https://github.com/tholman/cursor-effects> `id:tholman-cursor-effects`
 - **deepseek-harness** (framework, MIT) DeepSeek's plugin-based agent harness: everything in it is a plugin. Very popular; read its README for scope and safety model. _Use when:_ you want DeepSeek's own plugin-based agent harness; read its README for scope. <https://github.com/deepseek-ai/deepseek-harness> `id:deepseek-ai-deepseek-harness`
 - **deer-flow** (framework, MIT) An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. _Use when:_ you need a long-horizon agent that researches, codes and creates artifacts. <https://github.com/bytedance/deer-flow> `id:bytedance-deer-flow`
 - **hermes-agent** (framework, MIT) Open-source self-hosted agent from Nous Research that learns skills and keeps memory across sessions as you use it. _Use when:_ you want a self-hosted agent that keeps learning skills and memory across sessions. <https://github.com/NousResearch/hermes-agent> `id:nousresearch-hermes-agent`

@@ -2,7 +2,7 @@
 
 Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice.
 
-- Entries: 27 across 1 categories
+- Entries: 28 across 2 categories
 - Categories to also check: [`Finance & Trading`](../categories/finance-and-trading.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -69,7 +69,8 @@ Market data, backtesting, quant research, personal finance apps and accounting. 
 
 - **FinGPT** (model, MIT) FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace. _Use when:_ you need open financial language models. For research only, not financial advice. <https://github.com/AI4Finance-Foundation/FinGPT> `id:ai4finance-foundation-fingpt`
 
-### Learning, examples and other (1)
+### Learning, examples and other (2)
 
+- **chanhdai.com** (repository, MIT) A pixel-perfect dev portfolio and shadcn registry. _Use when:_ you want a pixel-perfect developer portfolio that is also a shadcn registry, as a reference for polish. <https://github.com/ncdai/chanhdai.com> `id:ncdai-chanhdai-com`
 - **machine-learning-for-trading** (repository, MIT) Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. _Use when:_ learning machine learning for trading from worked code. Education only. <https://github.com/stefan-jansen/machine-learning-for-trading> `id:stefan-jansen-machine-learning-for-trading`
 

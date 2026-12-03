@@ -2,8 +2,8 @@
 
 Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only.
 
-- Entries: 20 | Featured: 4
-- Related topics (cross-category, read these too when they match): [`evals-and-security`](../topics/evals-and-security.md)
+- Entries: 24 | Featured: 4
+- Related topics (cross-category, read these too when they match): [`evals-and-security`](../topics/evals-and-security.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -30,13 +30,20 @@ Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools 
 - **Claude Red** (agent-skill, MIT) claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. _Use when:_ Security research and authorized red-team assessment only; do not use against systems without permission. <https://github.com/SnailSploit/Claude-Red> `id:github-snailsploit-claude-red`
 - **security-audit (Cloudflare)** (agent-skill) Cloudflare's coding-agent skill that runs a six-phase security audit with isolated agents: recon, coverage-led hunting, candidate validation, structured findings, independent verification and reporting. It seeded their vulnerability-discovery harness. _Use when:_ you want an agent to audit a codebase for vulnerabilities with validated, structured findings. <https://github.com/cloudflare/security-audit-skill> `id:cloudflare-security-audit-skill`
 
-### Apps, platforms, APIs and websites (7)
+### Frameworks, libraries and SDKs (1)
+
+- **jest-axe** (library, MIT) Custom Jest matcher for aXe for testing accessibility ♿️🃏 _Use when:_ you want axe accessibility assertions inside Jest tests. <https://github.com/NickColley/jest-axe> `id:nickcolley-jest-axe`
+
+### Apps, platforms, APIs and websites (10)
 
 - **Comp AI** (platform, AGPL-3.0) Open-source compliance automation platform aimed at helping organizations prepare and manage compliance workflows, similar in category to Vanta or Drata. _Use when:_ Research compliance workflow automation and audit evidence management; verify scope and enterprise requirements. <https://github.com/trycompai/comp> `id:trycompai-comp`
 - **Infisical** (platform) Open-source-oriented secrets management platform for secrets, credentials, certificates, identity and agent access; inspect current license and edition restrictions. _Use when:_ Centralize sensitive application secrets and access policies across projects and environments. <https://github.com/Infisical/infisical> `id:infisical-infisical`
 - **Kali Linux** (website) Official site for the Kali Linux distribution for penetration testing and digital forensics, with docs, metapackages and official Docker images. _Use when:_ you need the standard toolbox image or its documentation for authorised security work. <https://www.kali.org/> `id:kali-linux`
 - **motion** (app, GPL-2.0) Motion, a software motion detector _Use when:_ you want a software motion detector for camera feeds. <https://github.com/sackmotion/motion> `id:sackmotion-motion`
 - **motioneye** (app, GPL-3.0) A web frontend for the motion daemon. _Use when:_ you want a web front end to manage and view cameras running the motion daemon. <https://github.com/motioneye-project/motioneye> `id:motioneye-project-motioneye`
+- **pa11y** (utility, LGPL-3.0) Pa11y is your automated accessibility testing pal _Use when:_ you want an automated accessibility test from the command line; automated tools catch only part of WCAG issues. <https://github.com/pa11y/pa11y> `id:pa11y-pa11y`
+- **pa11y-ci** (utility, LGPL-3.0) Pa11y CI is a CI-centric accessibility test runner, built using Pa11y _Use when:_ you want accessibility checks to run in CI over a list of URLs. <https://github.com/pa11y/pa11y-ci> `id:pa11y-pa11y-ci`
+- **pa11y-dashboard** (app, GPL-3.0) Pa11y Dashboard is a web interface which helps you monitor the accessibility of your websites _Use when:_ you want a dashboard that monitors the accessibility of your pages over time. <https://github.com/pa11y/pa11y-dashboard> `id:pa11y-pa11y-dashboard`
 - **Vaultwarden** (platform, AGPL-3.0) Unofficial Bitwarden-compatible self-hosted password-manager server, implemented in Rust. _Use when:_ Host password vault synchronization for personal or team credentials; review security, update and backup requirements. <https://github.com/dani-garcia/vaultwarden> `id:dani-garcia-vaultwarden`
 - **Wazuh** (platform) Open-source XDR and SIEM platform for threat detection, log analysis, file integrity and incident response. _Use when:_ you need self-hosted security monitoring and alerting. <https://github.com/wazuh/wazuh> `id:wazuh-wazuh`
 
