@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 33 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 34 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
 - **potrace** (library, GPL-2.0) JavaScript port of Potrace for tracing bitmaps to SVG in the browser. _Use when:_ a web page must vectorize images client-side. <https://github.com/kilobtye/potrace> `id:kilobtye-potrace`
 - **potrace** (library, GPL-2.0) Mirror of the Potrace tool for tracing a bitmap into scalable vector graphics. _Use when:_ you want the reference Potrace tracer as a dependency. <https://github.com/skyrpex/potrace> `id:skyrpex-potrace`
+- **pts** (library, Apache-2.0) A library for visualization and creative-coding _Use when:_ you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. <https://github.com/williamngan/pts> `id:williamngan-pts`
 - **pypotrace** (library) Python bindings for the Potrace library, for tracing bitmaps to vector paths from Python. _Use when:_ a Python pipeline needs Potrace vectorization. <https://github.com/flupke/pypotrace> `id:flupke-pypotrace`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **rembg** (library, MIT) Python background remover that runs locally on ONNX models, with a command line, a library API and a server mode. _Use when:_ you need to cut subjects out of images offline, in scripts or batches, without a cloud API. <https://github.com/danielgatis/rembg> `id:danielgatis-rembg`

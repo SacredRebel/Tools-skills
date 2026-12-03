@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 164 across 8 categories
+- Entries: 165 across 9 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../workflows/b
 
 ## Everything tagged for this topic
 
-Large list (164 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (165 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (48) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -96,7 +96,7 @@ Large list (164 entries): every entry is listed below in brief. Open the group f
 - **ffmpeg-mcp (reels and shorts)** (agent-tool): an agent should format and caption vertical videos through MCP. `id:yubraaj11-ffmpeg-mcp`
 - **nanobanana-mcp-server** (agent-tool): an agent should generate or edit images with Google's Gemini image models through MCP. `id:zhongweili-nanobanana-mcp-server`
 
-### Frameworks, libraries and SDKs (18) - full detail: [brand-image-and-video-studio/frameworks-libraries-and-sdks.md](brand-image-and-video-studio/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (19) - full detail: [brand-image-and-video-studio/frameworks-libraries-and-sdks.md](brand-image-and-video-studio/frameworks-libraries-and-sdks.md)
 
 - **Editly** (library): you want to assemble videos from clips and images through code or a JSON spec, for example in an automated pipeline. `id:mifi-editly`
 - **shotkit** (framework): you want on-brand video at scale with shots planned on a board and every frame checked. `id:whystrohm-shotkit`
@@ -106,6 +106,7 @@ Large list (164 entries): every entry is listed below in brief. Open the group f
 - **ESRGAN** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:xinntao-esrgan`
 - **FireRed-OpenStoryline** (framework): you want an AI agent that turns raw footage into an edited story. `id:fireredteam-firered-openstoryline`
 - **KAIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:cszn-kair`
+- **liquid-logo** (library): you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. `id:paper-design-liquid-logo`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Practical-RIFE** (library): adding in-between frames for smooth motion. `id:hzwer-practical-rife`
 - **react-video-editor** (framework): you want to build a custom online video editor with Remotion. `id:openvideodev-react-video-editor`

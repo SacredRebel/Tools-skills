@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 36 across 7 categories
+- Entries: 37 across 7 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 - **earshot** (agent-tool, MIT) Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source. _Use when:_ a coding agent should generate sound effects from plain-language requests, for video or UI sound. <https://github.com/Leonxlnx/earshot> `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (14)
+### Frameworks, libraries and SDKs (15)
 
 - **audiocraft** (library, MIT) Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. _Use when:_ generating music or sound from text with open models. <https://github.com/facebookresearch/audiocraft> `id:facebookresearch-audiocraft`
 - **librosa** (library) Python library for audio and music analysis, including beat tracking for music-synced motion. _Use when:_ animation must sync to a song's beats. <https://github.com/librosa/librosa> `id:librosa-librosa`
@@ -45,6 +45,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 - **basic-pitch** (library, Apache-2.0) A lightweight yet powerful audio-to-MIDI converter with pitch bend detection _Use when:_ converting audio into MIDI notes. <https://github.com/spotify/basic-pitch> `id:spotify-basic-pitch`
 - **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
 - **nnAudio** (library, MIT) Audio processing by using pytorch 1D convolution network _Use when:_ computing spectrograms on the GPU inside PyTorch. <https://github.com/KinWaiCheuk/nnAudio> `id:kinwaicheuk-nnaudio`
+- **openFrameworks** (framework) openFrameworks is a community-developed cross platform toolkit for creative coding in C++. _Use when:_ you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. <https://github.com/openframeworks/openFrameworks> `id:openframeworks-openframeworks`
 - **p5.js Sound** (library) Audio playback, synthesis and analysis for p5.js. _Use when:_ a p5.js sketch needs audio playback, synthesis or analysis. <https://github.com/processing/p5.js-sound> `id:p5-js-sound`
 - **PixiJS Sound** (library) WebAudio playback library with filters for browser apps. _Use when:_ a PixiJS or browser app needs WebAudio playback with filters. <https://github.com/pixijs/sound> `id:pixijs-sound`
 - **SoundJS** (library) Cross-browser JavaScript API for loading and playing sound. _Use when:_ a web app needs a cross-browser JavaScript API to load and play sound. <https://github.com/CreateJS/SoundJS> `id:soundjs`

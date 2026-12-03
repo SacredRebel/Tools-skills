@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Agent skills and collections
 
-Full detail for 175 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 176 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **iart-ai/motion-skills** (collection, MIT) About 50 open-source skills in installable packs that teach coding agents motion graphics: kinetic typography, data-viz, explainers, WebGL/Three.js, Manim math animation and Remotion video. MIT licensed. _Use when:_ you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. <https://github.com/iart-ai/motion-skills> `id:iart-ai-motion-skills`
 - **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
 - **seo-skills** (agent-skill, MIT) Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. _Use when:_ Claude should run SEO research through the SE Ranking MCP. <https://github.com/seranking/seo-skills> `id:seranking-seo-skills`
+- **shader-skills** (agent-skill, MIT) Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker. _Use when:_ you want agent skills with 197 procedural GLSL functions across 21 modules and interactive Shadertoy-style examples to generate shaders. <https://github.com/gokayfem/shader-skills> `id:gokayfem-shader-skills`
 - **skills** (agent-skill, unknown) Public repository for Agent Skills _Use when:_ Official examples and specifications for reusable agent skills. <https://github.com/anthropics/skills> `id:github-anthropics-skills`
 - **skills** (agent-skill, MIT) Official agent skills from Black Forest Labs for FLUX image and video generation — prompting guides and API integration patterns for Claude Code, Codex, and any agentskills.io-compatible agent. _Use when:_ an agent should prompt FLUX image and video models correctly, from the model's own makers. <https://github.com/black-forest-labs/skills> `id:black-forest-labs-skills`
 - **superpowers** (agent-skill, MIT) An agentic skills framework & software development methodology that works. _Use when:_ Agentic software development methodologies and reusable coding skills. <https://github.com/obra/superpowers> `id:github-obra-superpowers`

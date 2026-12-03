@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 
-- Entries: 42 | Featured: 13
+- Entries: 43 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`learning-and-prompting`](../topics/learning-and-prompting.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,12 +31,14 @@ Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 - **mcp-for-beginners** (repository, MIT) This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration. _Use when:_ learning the Model Context Protocol from scratch. <https://github.com/microsoft/mcp-for-beginners> `id:microsoft-mcp-for-beginners`
 - **Prompt-Engineering-Guide** (repository, MIT) Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. _Use when:_ learning prompt and context engineering methods. <https://github.com/dair-ai/Prompt-Engineering-Guide> `id:dair-ai-prompt-engineering-guide`
 - **prompt-optimizer** (app) An AI prompt optimizer for writing better prompts and getting better AI results. _Use when:_ you want a tool that rewrites prompts to get better results. <https://github.com/linshenkx/prompt-optimizer> `id:linshenkx-prompt-optimizer`
+- **thebookofshaders** (collection) Step-by-step guide through the abstract and complex universe of Fragment Shaders. _Use when:_ you or an agent need to learn fragment shaders step by step: shapes, patterns, random, noise and fractional Brownian motion. <https://github.com/patriciogonzalezvivo/thebookofshaders> `id:patriciogonzalezvivo-thebookofshaders`
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (9)
+### Agent skills and collections (10)
 
 - **claude-cookbooks** (collection, MIT) A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. _Use when:_ you want official runnable examples for building with Claude. <https://github.com/anthropics/claude-cookbooks> `id:anthropics-claude-cookbooks`
+- **thebookofshaders** (collection) Step-by-step guide through the abstract and complex universe of Fragment Shaders. _Use when:_ you or an agent need to learn fragment shaders step by step: shapes, patterns, random, noise and fractional Brownian motion. <https://github.com/patriciogonzalezvivo/thebookofshaders> `id:patriciogonzalezvivo-thebookofshaders`
 - **Agent-Skills-for-Context-Engineering** (collection, MIT) A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management. _Use when:_ you want skills that teach agents context engineering and multi-agent architecture patterns. <https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering> `id:muratcankoylan-agent-skills-for-context-engineering`
 - **awesome-ai-engineering** (collection, MIT) A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. _Use when:_ you need a map of AI engineering resources. <https://github.com/dipakkr/awesome-ai-engineering> `id:dipakkr-awesome-ai-engineering`
 - **Awesome-AI-Image-Prompts** (collection, MIT) 1,000+ curated AI image prompts, including copy-ready JSON prompts for OpenAI image tools, product photography, portraits, character design, and more. _Use when:_ you need 1,000+ copy-ready image prompts including product photography. <https://github.com/devanshug2307/Awesome-AI-Image-Prompts> `id:devanshug2307-awesome-ai-image-prompts`

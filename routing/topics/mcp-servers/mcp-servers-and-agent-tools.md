@@ -1,6 +1,6 @@
 # MCP servers and tooling: MCP servers and agent tools
 
-Full detail for 106 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 107 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -100,6 +100,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **terraform-mcp-server** (agent-tool, MPL-2.0) The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development. _Use when:_ an agent writes or reviews Terraform with registry data. <https://github.com/hashicorp/terraform-mcp-server> `id:hashicorp-terraform-mcp-server`
 - **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
+- **touchdesigner-mcp** (agent-tool, MIT) MCP server for TouchDesigner _Use when:_ you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. <https://github.com/8beeeaaat/touchdesigner-mcp> `id:8beeeaaat-touchdesigner-mcp`
 - **Twilio MCP** (agent-tool, MIT) Twilio Labs MCP servers that expose Twilio APIs, such as messaging and calls, to MCP clients like Claude. _Use when:_ Claude should send texts and manage calls and numbers through Twilio. <https://github.com/twilio-labs/mcp> `id:twilio-labs-mcp`
 - **unbrowser** (agent-tool, Apache-2.0) Agent-native browser and MCP server for lightweight, Chrome-free web discovery with explicit escalation to a full browser. _Use when:_ agents need cheap page discovery without launching Chrome. <https://github.com/protostatis/unbrowser> `id:protostatis-unbrowser`
 - **UnrealClaude** (agent-tool, MIT) Integrates the Claude Code CLI into the Unreal Engine 5.7 editor with a docked chat panel and built-in UE docs context, and runs an MCP server with 20+ tools so other coding agents can use the editor. _Use when:_ you want Claude working inside the Unreal editor on a UE 5.7 project. <https://github.com/Natfii/UnrealClaude> `id:natfii-unrealclaude`

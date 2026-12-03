@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 121 across 13 categories
+- Entries: 122 across 13 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (122 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (121 entries): every entry is listed below in brief. Open the group f
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 
-### Frameworks, libraries and SDKs (33) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (34) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
 
 - **d3** (library): you need full control over custom data visualization in the browser. `id:d3-d3`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -69,6 +69,7 @@ Large list (121 entries): every entry is listed below in brief. Open the group f
 - **pgvector** (library): you already run Postgres and want vector search inside it. `id:pgvector-pgvector`
 - **potrace** (library): a web page must vectorize images client-side. `id:kilobtye-potrace`
 - **potrace** (library): you want the reference Potrace tracer as a dependency. `id:skyrpex-potrace`
+- **pts** (library): you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. `id:williamngan-pts`
 - **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
 - **rembg** (library): you need to cut subjects out of images offline, in scripts or batches, without a cloud API. `id:danielgatis-rembg`

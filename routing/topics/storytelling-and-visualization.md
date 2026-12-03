@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 36 across 5 categories
+- Entries: 37 across 6 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (16)
+### Frameworks, libraries and SDKs (17)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **echarts** (library, Apache-2.0) Apache ECharts is a powerful, interactive charting and data visualization library for browser _Use when:_ you need rich interactive charts quickly. <https://github.com/apache/echarts> `id:apache-echarts`
@@ -44,6 +44,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **Infographic** (framework, MIT) An Infographic Generation and Rendering Framework, bring words to life with AI! _Use when:_ generating infographics from structured data or text. <https://github.com/antvis/Infographic> `id:antvis-infographic`
 - **Monogatari** (framework, MIT) Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web. _Use when:_ you want a simple web visual novel engine. <https://github.com/Monogatari/Monogatari> `id:monogatari-monogatari`
 - **plotly.js** (library, MIT) Open-source JavaScript charting library behind Plotly and Dash _Use when:_ you need rich interactive and 3D charts in the browser. <https://github.com/plotly/plotly.js> `id:plotly-plotly-js`
+- **pts** (library, Apache-2.0) A library for visualization and creative-coding _Use when:_ you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. <https://github.com/williamngan/pts> `id:williamngan-pts`
 - **recharts** (library, MIT) Composable chart library for React built on D3, with declarative components. _Use when:_ you need composable React charts. <https://github.com/recharts/recharts> `id:recharts-recharts`
 - **seaborn** (library, BSD-3-Clause) Statistical data visualization for Python built on matplotlib, with attractive defaults. _Use when:_ you need statistical plots in Python. <https://github.com/mwaskom/seaborn> `id:mwaskom-seaborn`
 - **TimelineJS3** (library, MPL-2.0) Open-source tool for building rich interactive timelines from a spreadsheet or JSON, from Northwestern's Knight Lab. _Use when:_ telling a story as an interactive timeline. <https://github.com/NUKnightLab/TimelineJS3> `id:nuknightlab-timelinejs3`

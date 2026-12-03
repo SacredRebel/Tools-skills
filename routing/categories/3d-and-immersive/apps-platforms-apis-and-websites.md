@@ -1,6 +1,6 @@
 # 3D & Immersive: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 33 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cloud-worker** (utility) Tooling to run the MiniMax H3 open-weights video model (stereo audio, 24 fps, 5-15 s) on RunPod GPU machines through ComfyUI. _Use when:_ you want to run an open-weights video model on rented GPUs through ComfyUI. <https://github.com/storytold/cloud-worker> `id:storytold-cloud-worker`
 - **cloudcam** (app) Work-in-progress Rust program that polls depth cameras and generates point clouds for streaming into engines such as Unreal. _Use when:_ you want a Rust pipeline from depth cameras to point-cloud streams. <https://github.com/storytold/cloudcam> `id:storytold-cloudcam`
 - **Costumy** (app, GPL-3.0) Open-source prototype that turns 2D clothing patterns into 3D garments. _Use when:_ you want a lightweight reference for going from 2D pattern pieces to a 3D preview. <https://github.com/cdrinmatane/Costumy> `id:cdrinmatane-costumy`
+- **geometry-script** (utility, GPL-3.0) A scripting API for Blender's Geometry Nodes _Use when:_ you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. <https://github.com/carson-katri/geometry-script> `id:carson-katri-geometry-script`
 - **gltf-pipeline** (utility, Apache-2.0) Command-line tools to convert, optimize and Draco-compress glTF and GLB files. _Use when:_ converting glTF to GLB and applying Draco compression from the command line. <https://github.com/CesiumGS/gltf-pipeline> `id:cesiumgs-gltf-pipeline`
 - **glTF-Sample-Viewer** (app, Apache-2.0) Khronos reference physically-based renderer for glTF 2.0 in WebGL, useful to cross-check how a GLB should look. _Use when:_ you want Khronos's reference PBR renderer to cross-check how a GLB should look. <https://github.com/KhronosGroup/glTF-Sample-Viewer> `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility, MIT) Turns GLB and glTF files into ready-to-use React Three Fiber components. _Use when:_ turning a GLB into a React Three Fiber component for a custom storefront viewer. <https://github.com/pmndrs/gltfjsx> `id:pmndrs-gltfjsx`
