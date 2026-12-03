@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 182 across 29 categories
+- Entries: 185 across 30 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (182 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (185 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (182 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (101) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (104) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
@@ -112,6 +112,9 @@ Large list (182 entries): every entry is listed below in brief. Open the group f
 - **github mcp server** (agent-tool): Work with authorized GitHub repositories and workflows through GitHub's official MCP server. `id:github-github-github-mcp-server`
 - **GitMCP** (agent-tool): an AI coding tool keeps guessing at a library's API and you want it to read the repo's own docs via MCP. `id:idosal-git-mcp`
 - **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
+- **ios-icon-mcp** (agent-tool): you want an MCP client to reorganise an iPhone's home screen layout. `id:huangzheng2016-ios-icon-mcp`
+- **iphone-mcp** (agent-tool): an agent should drive an iPhone's apps and screen through Appium via MCP for testing or personal automation. `id:lakr233-iphone-mcp`
+- **iphone-use** (agent-tool): an agent should operate a connected iPhone for tasks and tests. `id:leeguooooo-iphone-use`
 - **KiCAD-MCP-Server** (agent-tool): an agent should design PCBs with KiCad through MCP. `id:mixelpixx-kicad-mcp-server`
 - **KinoPipe MCP** (agent-tool): an agent needs cloud video editing without local ffmpeg. `id:nicolascoutureau-kinopipe-mcp`
 - **magic mcp** (agent-tool): Use only to keep old Magic MCP configs working; new setups should use the 21st MCP through the 21st CLI. `id:21st-dev-magic-mcp`

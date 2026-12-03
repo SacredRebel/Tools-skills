@@ -60,6 +60,7 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/youtube-clipping-and-video-automation.md`: bulk clipping, captioning, reframing and YouTube publishing with agent tools. Deployed at `/workflows/youtube-clipping-and-video-automation.md`.
 - `workflows/deep-development-with-agent-orchestration.md`: architecture, ultracode and dynamic workflows, worktree orchestration, token and cost control. Deployed at `/workflows/deep-development-with-agent-orchestration.md`.
 - `workflows/agent-team-for-devin-3d-pipeline.md`: Devin CLI agent team, Blender and glTF automation, QA tools, Windows pipeline helpers. Deployed at `/workflows/agent-team-for-devin-3d-pipeline.md`.
+- `workflows/iphone-usb-management-and-backup.md`: iPhone USB toolkit (libimobiledevice, pymobiledevice3), backups, forensics, sideloading, depth limits. Deployed at `/workflows/iphone-usb-management-and-backup.md`.
 - `workflows/clipping-campaigns-and-ugc-income.md`: clipping campaigns (HopVisor, Content Rewards, Vyro), UGC marketplaces, clip-making and scheduling tools. Deployed at `/workflows/clipping-campaigns-and-ugc-income.md`.
 - `workflows/motion-design-toolkit.md`: motion design skills, libraries and render tools by job. Deployed at `/workflows/motion-design-toolkit.md`.
 - `workflows/brand-image-and-video-studio.md`: brand image and video production from brief to website-ready assets. Deployed at `/workflows/brand-image-and-video-studio.md`.

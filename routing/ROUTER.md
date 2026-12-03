@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 1864 tools, skills, MCP servers, repos and sites in 34 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 1917 tools, skills, MCP servers, repos and sites in 35 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -29,7 +29,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 101 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 61 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
 | `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 157 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
-| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 182 | [topics/mcp-servers.md](topics/mcp-servers.md) |
+| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 185 | [topics/mcp-servers.md](topics/mcp-servers.md) |
 | `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 58 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
 | `llm-infrastructure` | LLM infrastructure and fine-tuning: Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits. | 37 | [topics/llm-infrastructure.md](topics/llm-infrastructure.md) |
 | `evals-and-security` | Evals, observability and security: LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning. | 42 | [topics/evals-and-security.md](topics/evals-and-security.md) |
@@ -47,6 +47,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `research-and-knowledge` | Research and knowledge tools: Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases. | 89 | [topics/research-and-knowledge.md](topics/research-and-knowledge.md) |
 | `affiliate-content-and-seo` | Affiliate content, SEO, blogs and newsletters: SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics  | 67 | [topics/affiliate-content-and-seo.md](topics/affiliate-content-and-seo.md) |
 | `token-and-cost-management` | Token, usage and cost management for coding agents: Usage and cost monitors, status lines, prompt-cache tools, repo maps and token-saving context tools, model routing discipline and guides for | 21 | [topics/token-and-cost-management.md](topics/token-and-cost-management.md) |
+| `iphone-usb-management-and-backup` | iPhone over USB: management, backups and forensics: Open-source stacks to pair, back up, restore, inspect and automate an iPhone from Windows, macOS or Linux without jailbreaking: libimobilede | 53 | [topics/iphone-usb-management-and-backup.md](topics/iphone-usb-management-and-backup.md) |
 | `agent-team-for-devin-3d-pipeline` | Agent team and tools for Devin's 3D clothing pipeline: Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM a | 49 | [topics/agent-team-for-devin-3d-pipeline.md](topics/agent-team-for-devin-3d-pipeline.md) |
 
 ## Categories
@@ -77,6 +78,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | LLM Infrastructure & Fine-tuning | 28 | Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits. | [categories/llm-infrastructure-and-fine-tuning.md](categories/llm-infrastructure-and-fine-tuning.md) |
 | Learning & Prompt Engineering | 41 | Courses, cookbooks, prompt guides and curated lists for learning AI engineering. | [categories/learning-and-prompt-engineering.md](categories/learning-and-prompt-engineering.md) |
 | Marketing & Launch | 107 | Marketing skills, launch lists, affiliate and fashion-business tools. | [categories/marketing-and-launch.md](categories/marketing-and-launch.md) |
+| Mobile & Device Management | 53 | iPhone and mobile device tools: USB protocol stacks, backups and backup decryption, firmware restore, sideloading, device automation and pho | [categories/mobile-and-device-management.md](categories/mobile-and-device-management.md) |
 | Productivity & Learning | 44 | Notes, docs, workspace MCPs and reference guides. | [categories/productivity-and-learning.md](categories/productivity-and-learning.md) |
 | RAG, Memory & Documents | 31 | Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things. | [categories/rag-memory-and-documents.md](categories/rag-memory-and-documents.md) |
 | Research & Data | 48 | Research data, OSINT-style lookups, vector-graphics and garment research code. | [categories/research-and-data.md](categories/research-and-data.md) |
