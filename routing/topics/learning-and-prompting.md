@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 87 across 22 categories
+- Entries: 90 across 23 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,9 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (87 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (54) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (57) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -42,6 +42,8 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
 - **Awesome GitHub Copilot** (collection): you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. `id:github-awesome-copilot`
+- **awesome-3D-gaussian-splatting** (collection): you want a curated list of 3D Gaussian Splatting papers and tools. `id:mrnerf-awesome-3d-gaussian-splatting`
+- **Awesome-3D-Scene-Generation** (collection): you want a curated list of 3D scene generation research. `id:hzxie-awesome-3d-scene-generation`
 - **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-ai-engineering** (collection): you need a map of AI engineering resources. `id:dipakkr-awesome-ai-engineering`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
@@ -52,6 +54,7 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **awesome-creative-coding** (collection): you want a curated map of creative-coding tools, tutorials and generative-art resources to find more options. `id:terkelg-awesome-creative-coding`
 - **awesome-data-engineering** (collection): choosing data engineering tools. `id:igorbarinov-awesome-data-engineering`
 - **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
+- **awesome-godot** (collection): you want a curated map of Godot plugins, scripts and add-ons. `id:calinou-awesome-godot`
 - **awesome-gpt-image-2** (collection): you need tested example prompts for GPT image generation to adapt for brand work. `id:freestylefly-awesome-gpt-image-2`
 - **awesome-gpt-image-2** (collection): you want a large daily-updated GPT Image prompt library. `id:youmind-openlab-awesome-gpt-image-2`
 - **awesome-gpt-image-2-API-Prompts** (collection): you want GPT Image prompts with API usage examples. `id:evolink-ai-awesome-gpt-image-2-api-prompts`

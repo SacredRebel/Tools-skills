@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 100 across 8 categories
+- Entries: 116 across 9 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../workflows/motion-d
 
 ## Everything tagged for this topic
 
-Large list (100 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (39) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
+### Agent skills and collections (43) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
@@ -39,6 +39,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **motion-design-skill (LottieFiles)** (agent-skill): an agent animates UI or video and needs good timing, easing and entry and exit sequences. `id:lottiefiles-motion-design-skill`
 - **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
 - **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
+- **animation-library** (collection): you want a ready animation library for humanoid avatars. `id:readyplayerme-animation-library`
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
 - **cinetic** (agent-skill): an agent should make polished product launch videos from code. `id:leonxlnx-cinetic`
@@ -47,12 +48,14 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **claude-remotion-skill** (agent-skill): Claude should write Remotion video code. `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill): Claude should turn long videos into short-form clips with Remotion graphics. `id:agricidaniel-claude-shorts`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
 - **Huashu Art Motion** (agent-skill): you want an agent to animate in a named art style (Monet-like, ink, pixel and others) or build a narrated explainer. `id:alchaincyf-huashu-art-motion`
 - **huashu-motion** (agent-skill): you want a launch video generated and then revised by pointing at frames. `id:alchaincyf-huashu-motion`
 - **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
 - **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
 - **Lottie generator (Diffusion Studio)** (agent-skill): an agent should produce Lottie animations for web or apps. `id:diffusionstudio-lottie`
+- **mesh-avatar-studio** (agent-skill): you want a coding agent to turn one illustration into an animated 2D mesh avatar. `id:shinshin86-mesh-avatar-studio`
 - **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
 - **Motion Video Kit** (agent-skill): an agent should make a polished product commercial and have its own cut critiqued before delivery. `id:echris6-motion-video-kit`
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
@@ -68,17 +71,19 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **scroll-world** (agent-skill): you want an immersive scroll-driven landing page generated by an agent. `id:oso95-scroll-world`
 - **seedance-skill** (agent-skill): Claude Code should prompt Seedance 2.0 for motion-graphics-style video through fal. `id:robonuggets-seedance-skill`
 - **skills** (collection): an agent should follow a respected designer-engineer's UI and animation craft rules. `id:emilkowalski-skills`
+- **spine-animation-ai** (agent-skill): you want an agent skill that auto-rigs and animates in Spine. `id:genielabsopensource-spine-animation-ai`
 - **Stikman Cerita** (agent-skill): you want Indonesian-language stickman stories with ready characters and camera recipes. `id:ridwantamami-stickman-animation-skill`
 - **video-shotcraft** (agent-skill): you want an agent to turn your real product pages into a cinematic, editable promo video. `id:vincentwei1021-video-shotcraft`
 - **video-talkcraft** (agent-skill): a script and finished voiceover should become a video whose visuals sync word by word. `id:vincentwei1021-video-talkcraft`
 - **YouTube AI Motion Graphics** (collection): making animated explainer visuals for YouTube. `id:sirioberati-youtube-ai-motion-graphics`
 
-### MCP servers and agent tools (2) - full detail: [motion/mcp-servers-and-agent-tools.md](motion/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (3) - full detail: [motion/mcp-servers-and-agent-tools.md](motion/mcp-servers-and-agent-tools.md)
 
 - **kinocut** (agent-tool): an agent should edit video with FFmpeg and HyperFrames through a guardrailed MCP server. `id:kyanitelabs-kinocut`
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
+- **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (30) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (33) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
 
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -86,6 +91,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **remotion** (framework): Programmatically render editable video compositions and motion graphics using React. `id:github-remotion-dev-remotion`
 - **shotkit** (framework): you want on-brand video at scale with shots planned on a board and every frame checked. `id:whystrohm-shotkit`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
+- **ai4animationpy** (framework): you want a Python framework for AI-driven character animation. `id:facebookresearch-ai4animationpy`
 - **AIEV** (framework): you want Claude to direct a full motion-graphics edit. `id:notivn-aiev`
 - **Animate.css** (library): you need quick CSS animation classes. `id:animate-css-animate-css`
 - **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
@@ -97,6 +103,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
+- **player** (library): you want a lightweight 2.5D animated character player for a website. `id:livliv-dev-player`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
@@ -105,30 +112,39 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
 - **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
 - **snapcn** (component-library): you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. `id:shadcn-labs-snapcn`
+- **spine-runtimes** (sdk): you want runtimes to play Spine 2D skeletal animations in engines and the web. `id:esotericsoftware-spine-runtimes`
 - **ssgoi** (library): you need animated page transitions that also work in Safari across SSR frameworks. `id:meursyphus-ssgoi`
 - **swup** (library): a server-rendered site needs animated page transitions. `id:swup-swup`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 - **theme-toggle-effect** (library): you want a smooth animated dark and light mode toggle using view transitions. `id:rudrodip-theme-toggle-effect`
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 
-### Apps, platforms, APIs and websites (13) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (20) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **Motion** (website): animating web UI with a modern library. `id:motion-dev`
 - **Runway: image to video prompting guide** (website): animating brand images into short clips. `id:runway-image-to-video-prompting-guide`
 - **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
+- **blender-animation-retargeting** (utility): you want to transfer animations and poses between rigs in Blender. `id:mwni-blender-animation-retargeting`
+- **ComfyUI-Yedp-Action-Director** (utility): you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. `id:yedp123-comfyui-yedp-action-director`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
+- **DigiHuman** (app): you want automatic Unity character animation from pose and landmark estimation. `id:danial-kord-digihuman`
 - **EffectCraft** (app): you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. `id:storytold-effectcraft`
 - **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
+- **gorest-2d-animation-spritesheet-generator** (utility): you want a local agent-assisted 2D animation spritesheet generator. `id:no6kiko-gorest-2d-animation-spritesheet-generator`
+- **inochi-creator** (app): you want an open-source 2D puppet rigging app for animated characters. `id:inochi2d-inochi-creator`
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
 - **LottieFiles** (platform): you need ready Lottie animations. `id:lottiefiles-site`
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
 - **OpenMotion** (app): you want to copy the editing style of a reel you like with your own assets. `id:nexu-io-openmotion`
+- **Pixelorama** (app): you want a free pixel-art and sprite animation editor built on Godot. `id:orama-interactive-pixelorama`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
+- **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
 
-### Models, research and datasets (1) - full detail: [motion/models-research-and-datasets.md](motion/models-research-and-datasets.md)
+### Models, research and datasets (2) - full detail: [motion/models-research-and-datasets.md](motion/models-research-and-datasets.md)
 
+- **HY-Motion-1.0** (model): you want 3D character animation generated from text; check the licence. `id:tencent-hunyuan-hy-motion-1-0`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 
 ### Learning, examples and other (15) - full detail: [motion/learning-examples-and-other.md](motion/learning-examples-and-other.md)

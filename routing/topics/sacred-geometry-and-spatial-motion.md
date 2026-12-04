@@ -2,7 +2,7 @@
 
 Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, particles, audio-reactive visuals and live-coding tools for geometric, mandala and fractal-style site visuals.
 
-- Entries: 60 across 3 categories
+- Entries: 62 across 3 categories
 - Categories to also check: [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -49,12 +49,14 @@ Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](
 
 - **touchdesigner-mcp** (agent-tool, MIT) MCP server for TouchDesigner _Use when:_ you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. <https://github.com/8beeeaaat/touchdesigner-mcp> `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (39)
+### Frameworks, libraries and SDKs (41)
 
+- **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
 - **drei** (library, MIT) useful helpers for react-three-fiber _Use when:_ building React Three Fiber scenes and you want the standard helper kit: orbit and scroll controls, text, environment, shaders, float and camera rigs. <https://github.com/pmndrs/drei> `id:pmndrs-drei`
 - **lenis** (library, MIT) Smooth scroll as it should be _Use when:_ a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. <https://github.com/darkroomengineering/lenis> `id:darkroomengineering-lenis`
 - **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
 - **lygia** (library) LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility _Use when:_ you want a granular multi-language shader function library (noise, SDF, shapes, patterns, colour) to build sacred-geometry and procedural patterns. <https://github.com/patriciogonzalezvivo/lygia> `id:patriciogonzalezvivo-lygia`
+- **maplibre-gl-js** (library) MapLibre GL JS - Interactive vector tile maps in the browser _Use when:_ you want open-source interactive vector maps in the browser, free of vendor lock-in. <https://github.com/maplibre/maplibre-gl-js> `id:maplibre-maplibre-gl-js`
 - **ogl** (library) Minimal WebGL Library _Use when:_ you want a tiny, dependency-free WebGL library for custom shader sites where three.js is too heavy. <https://github.com/oframe/ogl> `id:oframe-ogl`
 - **p5.js** (library) Free, open-source JavaScript library for accessible creative coding, in the Processing tradition. _Use when:_ you want to sketch generative visuals or learn creative coding in the browser. <https://github.com/processing/p5.js> `id:processing-p5-js`
 - **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`

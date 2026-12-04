@@ -1,10 +1,11 @@
 # Brand image and video studio: Models, research and datasets
 
-Full detail for 18 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 19 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **BiRefNet** (model, MIT) [CAAI AIR'24] Bilateral Reference for High-Resolution Dichotomous Image Segmentation _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/ZhengPeng7/BiRefNet> `id:zhengpeng7-birefnet`
+- **AnimateAnyone** (research, Apache-2.0) Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation _Use when:_ you want to study pose-driven character image animation; check availability and licence. <https://github.com/HumanAIGC/AnimateAnyone> `id:humanaigc-animateanyone`
 - **background-removal-js** (model, AGPL-3.0) Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo. _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/imgly/background-removal-js> `id:imgly-background-removal-js`
 - **bg-remove** (model, MIT) Free image background removal - private, client-side and powered by Transformers.js _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/addyosmani/bg-remove> `id:addyosmani-bg-remove`
 - **CogVideo** (model, Apache-2.0) text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023) _Use when:_ you want an open model for text and image to video you can run yourself. <https://github.com/zai-org/CogVideo> `id:zai-org-cogvideo`

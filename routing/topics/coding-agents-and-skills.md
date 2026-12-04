@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 288 across 25 categories
+- Entries: 291 across 26 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (288 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (291 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (176) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (177) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -128,6 +128,7 @@ Large list (288 entries): every entry is listed below in brief. Open the group f
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
 - **GodModeSkill** (agent-skill): you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. `id:99xagency-godmodeskill`
+- **godogen** (agent-skill): you want agent skills that build complete Godot games and 3D projects from a prompt. `id:htdt-godogen`
 - **gpt-image-2-skill** (agent-skill): Claude Code or Codex should generate and edit images with GPT Image, with a CLI, web UI and desktop workbench. `id:wangnov-gpt-image-2-skill`
 - **Graphify** (agent-skill): an agent keeps re-reading a large project and you want reusable structured context across sessions. `id:safishamsi-graphify`
 - **gstack** (agent-skill): Use opinionated role-based agent workflows for planning, design, code review and release management. `id:github-garrytan-gstack`
@@ -209,7 +210,7 @@ Large list (288 entries): every entry is listed below in brief. Open the group f
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
 - **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-### MCP servers and agent tools (31) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (32) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool): you want the agent that most of this catalog's skills, plugins and MCP servers plug into. `id:anthropics-claude-code`
@@ -241,6 +242,7 @@ Large list (288 entries): every entry is listed below in brief. Open the group f
 - **repomix** (agent-tool): Package a repository into a compact agent-friendly file for code review or project context. `id:github-yamadashy-repomix`
 - **rtk** (agent-tool): Reduce coding-agent token expenditure from common terminal commands without losing key errors. `id:github-rtk-ai-rtk`
 - **serena** (agent-tool): Enable semantic code retrieval and targeted edits through an MCP coding toolkit. `id:github-oraios-serena`
+- **unreal-mcp** (agent-tool): you want an AI client to control Unreal Engine through natural language via MCP. `id:chongdashu-unreal-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 
 ### Frameworks, libraries and SDKs (14) - full detail: [coding-agents-and-skills/frameworks-libraries-and-sdks.md](coding-agents-and-skills/frameworks-libraries-and-sdks.md)
@@ -260,7 +262,7 @@ Large list (288 entries): every entry is listed below in brief. Open the group f
 - **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (46) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (47) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -290,6 +292,7 @@ Large list (288 entries): every entry is listed below in brief. Open the group f
 - **Devin CLI rules and AGENTS.md** (website): writing the project rules Devin reads at the start of every session. `id:devin-cli-rules-and-agents-md`
 - **Devin playbooks and skills** (website): turning a repeated workflow into a reusable Devin skill. `id:devin-playbooks-and-skills`
 - **FreeLLMAPI** (platform): Experiment with a unified endpoint for multiple free-tier LLM providers; verify current limits, provider credentials and allowed use. `id:tashfeenahmed-freellmapi`
+- **gorest-2d-animation-spritesheet-generator** (utility): you want a local agent-assisted 2D animation spritesheet generator. `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
 - **multi-agents** (utility): you want agent teams in isolated worktrees with budgets and a benchmark of team versus solo. `id:bichengwang-multi-agents`
 - **Netlify MCP and agent setup docs** (website): you need current connection steps for the Netlify MCP server in a specific agent. `id:netlify-mcp-docs`

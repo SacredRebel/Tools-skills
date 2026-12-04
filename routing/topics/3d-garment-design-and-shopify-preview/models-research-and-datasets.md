@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Models, research and datasets
 
-Full detail for 23 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 24 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GarmageNet** (model) Official implementation of a multimodal generative framework for sewing pattern design and garment modeling. _Use when:_ studying generative models that output complete sewing pattern sets. <https://github.com/Style3D/garmagenet-impl> `id:style3d-garmagenet-impl`
 - **Garment-Pattern-Generator** (dataset, MIT) Official implementation of Generating Datasets of 3D Garments with Sewing Patterns _Use when:_ you need garment sewing-pattern data and code for apparel research. <https://github.com/maria-korosteleva/Garment-Pattern-Generator> `id:maria-korosteleva-garment-pattern-generator`
 - **GarmentDiffusion** (model) Official implementation of a generative diffusion model for sewing patterns, for generating garment pattern pieces. _Use when:_ you want a diffusion approach to producing sewing patterns. <https://github.com/Shenfu-Research/GarmentDiffusion> `id:shenfu-research-garmentdiffusion`
+- **Hunyuan3D-2.1** (model) From Images to High-Fidelity 3D Assets with Production-Ready PBR Material _Use when:_ you want 3D assets from images with production-ready PBR materials; check the licence. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1> `id:tencent-hunyuan-hunyuan3d-2-1`
 - **IDM-VTON** (model) [ECCV2024] IDM-VTON : Improving Diffusion Models for Authentic Virtual Try-on in the Wild _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/yisol/IDM-VTON> `id:yisol-idm-vton`
 - **IMAGDressing** (model, Apache-2.0) [AAAI 2025] IMAGDressing : Interactive Modular Apparel Generation for Virtual Dressing. It enables customizable human image generation with flexible garment, pose, and scene control, ensuring high fidelity and garment consistency for virtual dressing. _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/muzishen/IMAGDressing> `id:muzishen-imagdressing`
 - **IMAGGarment** (research, Apache-2.0) TVCG 2026 research code for fine-grained controllable garment generation from structure, color and logo conditions. _Use when:_ researching controllable garment image generation. <https://github.com/muzishen/IMAGGarment> `id:muzishen-imaggarment`

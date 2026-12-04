@@ -38,6 +38,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Product listings, photos and ad videos](workflows/product-listing-and-ad-creative-studio.md): upload-a-photo listing and image tools, POD mockups, Shopify and Printify MCP, product video ad tools, try-on cautions and a ready prompt.
 - [Website polish: UI, UX, motion and quality checks](workflows/website-polish-ui-ux-motion-toolkit.md): DESIGN.md, taste skills, React Bits and component libraries, motion, smooth scroll, accessibility and performance gates, with a ready prompt.
 - [Sacred geometry and spatial motion](workflows/sacred-geometry-and-spatial-motion-toolkit.md): shaders, WebGL, 3D, scroll and generative tools for geometric, mandala and fractal site visuals.
+- [World building, 3D assets and characters](workflows/world-building-3d-assets-and-characters.md): engines, map and world generators, text/image to 3D, splats, rigging, mocap, spatial maps and gamified interfaces.
 - [Free 3D garment preview to Shopify](workflows/free-3d-garment-preview-to-shopify.md): CLO3D alternatives, drape and export a GLB, upload to Shopify.
 - [Clipping campaigns and UGC income](workflows/clipping-campaigns-and-ugc-income.md): find pay-per-view clipping campaigns (HopVisor), make clips, post and track.
 - [Motion design toolkit](workflows/motion-design-toolkit.md): motion skills, render-from-code tools, animation libraries, 3D effects and audio sync by job.

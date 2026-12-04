@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 104 across 14 categories
+- Entries: 107 across 14 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -61,7 +61,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (28) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (29) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
@@ -75,6 +75,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
 - **Cult UI** (component-library): you want distinctive animated components you can drop into a shadcn project. `id:nolly-studio-cult-ui`
 - **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
+- **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
@@ -92,12 +93,13 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (39) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (41) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
 
 - **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
 - **Beautiful.ai** (platform): slide layout should fix itself. `id:beautiful-ai`
+- **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
 - **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
 - **Claude Design** (platform): you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. `id:claude-design`
 - **coltrace** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:arnehilmann-coltrace`
@@ -115,6 +117,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Kittl** (platform): you need typography-heavy graphics and merch designs. `id:kittl`
 - **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
 - **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
+- **maputnik** (app): you want a visual editor to design custom map styles. `id:maplibre-maputnik`
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`

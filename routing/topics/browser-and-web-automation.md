@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 60 across 16 categories
+- Entries: 64 across 17 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -70,7 +70,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **Scrapling** (framework, BSD-3-Clause) 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev _Use when:_ Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. <https://github.com/D4Vinci/Scrapling> `id:github-d4vinci-scrapling`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (27)
+### Apps, platforms, APIs and websites (30)
 
 - **Drapewright** (website) Free browser and iPad tool that opens sewing patterns (PDF, SVG, DXF), sews them on a 3D figure from your measurements and drapes them to check fit, with an open JSON project format. Built for home sewing, not catalogue rendering; source code was announced as coming. _Use when:_ you need a free way to see how a pattern drapes in 3D before cutting. <https://drapewright.com/> `id:drapewright`
 - **firecrawl** (platform, AGPL-3.0) Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. _Use when:_ Explore permitted web search, page extraction and structured crawl capabilities. <https://github.com/firecrawl/firecrawl> `id:github-firecrawl-firecrawl`
@@ -79,6 +79,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **pricebuddy** (app, GPL-3.0) A self hostable app that tracks prices and sends you notifications when prices match your preferences _Use when:_ you want a self-hosted price tracker to power deal posts and price-drop alerts. <https://github.com/jez500/pricebuddy> `id:jez500-pricebuddy`
 - **PriceGhost** (app) Self-hosted price tracking app that monitors product prices from many stores. _Use when:_ you need price history for comparison or deal content. <https://github.com/clucraft/PriceGhost> `id:clucraft-priceghost`
 - **skyvern** (platform, AGPL-3.0) Automates browser-based workflows with LLMs and computer vision, including on sites with no API. _Use when:_ automating browser workflows on sites with no API. <https://github.com/Skyvern-AI/skyvern> `id:skyvern-ai-skyvern`
+- **supersplat** (app, MIT) 3D Gaussian Splat Editor _Use when:_ you want to clean up and edit gaussian splat scenes in the browser. <https://github.com/playcanvas/supersplat> `id:playcanvas-supersplat`
 - **Auto-Editor app** (app) Desktop and in-browser editor that finds silent and still sections and cuts them, exporting to media files or Premiere, Final Cut and Resolve. Paid one-time license from about $23.99; online version runs locally in the browser. _Use when:_ you want a GUI first pass that removes dead air. <https://app.auto-editor.com/> `id:auto-editor-app`
 - **Bardeen** (platform) AI automation tool that works in the browser to automate repetitive web tasks. _Use when:_ automating browser-based sales and ops chores. <https://www.bardeen.ai/> `id:bardeen`
 - **browser** (app, AGPL-3.0) Lightpanda: the headless browser designed for AI and automation _Use when:_ agents need a very light headless browser. <https://github.com/lightpanda-io/browser> `id:lightpanda-io-browser`
@@ -87,6 +88,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **GitHub1s** (app, MIT) Browser-based, VS Code-style code explorer for GitHub repositories with search, change review and an AI chat; swap github.com for github1s.com. _Use when:_ you want to read a repo in a VS Code-like view without cloning it. <https://github.com/conwnet/github1s> `id:conwnet-github1s`
 - **Hermes skill: HAR-derived API client** (website) Full SKILL.md for recording a site's XHR into a HAR and deriving a plain HTTP client, with Playwright and CDP capture scripts. It captures and replays; it does not bypass auth or bot detection. _Use when:_ Use as a ready-made skill text to copy into your own agent. <https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/web-development/web-development-har-derived-api-client> `id:hermes-har-derived-api-client`
+- **isomiddleearth** (app) An isometric world‑builder set in Tolkien’s Middle‑earth, where you create and shape your own landscapes inspired by its iconic lands and lore. _Use when:_ you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. <https://github.com/hasanharman/isomiddleearth> `id:hasanharman-isomiddleearth`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
 - **klo3d** (app) Early open-source, free, browser-based 3D garment design project aiming to be a Photopea-style answer to CLO3D. Pre-MVP status: it tracks the build and is not ready to use. _Use when:_ following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. <https://github.com/jyee4187/klo3d> `id:jyee4187-klo3d`
 - **linkinator** (utility, MIT) Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD. _Use when:_ auditing a site for broken links, including affiliate links. <https://github.com/JustinBeckwith/linkinator> `id:justinbeckwith-linkinator`
@@ -98,10 +100,12 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
 - **smolglb** (utility, MIT) Web-based GLB optimizer for shrinking 3D models before upload. _Use when:_ you want a quick browser-based GLB optimizer for a product model. <https://github.com/sweriko/smolglb> `id:sweriko-smolglb`
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`
+- **SystemAnimatorOnline** (app) XR Animator, AI-based Full Body Motion Capture and Extended Reality (XR) solution, powered by System Animator Online _Use when:_ you want browser-based AI full-body motion capture and XR avatar animation. <https://github.com/ButzYung/SystemAnimatorOnline> `id:butzyung-systemanimatoronline`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 
-### Learning, examples and other (2)
+### Learning, examples and other (3)
 
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`
+- **gods-eye-view** (example) God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai _Use when:_ you want an example of a cinematic spatial globe interface built in the browser. <https://github.com/bilawalsidhu/gods-eye-view> `id:bilawalsidhu-gods-eye-view`
 - **Google Meet Scheduler** (repository, unknown) 😴 Attends classes for you. _Use when:_ you want to study a script that automatically joins scheduled Google Meet classes; consider your institution's rules first. <https://github.com/AmanRaj1608/Google-Meet-Scheduler> `id:amanraj1608-google-meet-scheduler`
 

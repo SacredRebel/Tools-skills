@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: MCP servers and agent tools
 
-Full detail for 31 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 32 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,5 +34,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **repomix** (agent-tool, MIT) 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more. _Use when:_ Package a repository into a compact agent-friendly file for code review or project context. <https://github.com/yamadashy/repomix> `id:github-yamadashy-repomix`
 - **rtk** (agent-tool, Apache-2.0) CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies _Use when:_ Reduce coding-agent token expenditure from common terminal commands without losing key errors. <https://github.com/rtk-ai/rtk> `id:github-rtk-ai-rtk`
 - **serena** (agent-tool) A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent _Use when:_ Enable semantic code retrieval and targeted edits through an MCP coding toolkit. <https://github.com/oraios/serena> `id:github-oraios-serena`
+- **unreal-mcp** (agent-tool) Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP). _Use when:_ you want an AI client to control Unreal Engine through natural language via MCP. <https://github.com/chongdashu/unreal-mcp> `id:chongdashu-unreal-mcp`
 - **UnrealClaude** (agent-tool, MIT) Integrates the Claude Code CLI into the Unreal Engine 5.7 editor with a docked chat panel and built-in UE docs context, and runs an MCP server with 20+ tools so other coding agents can use the editor. _Use when:_ you want Claude working inside the Unreal editor on a UE 5.7 project. <https://github.com/Natfii/UnrealClaude> `id:natfii-unrealclaude`
 

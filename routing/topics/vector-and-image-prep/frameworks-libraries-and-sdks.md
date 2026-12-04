@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 34 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 35 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Anime.js** (library, MIT) Lightweight JavaScript animation library that works with CSS properties, SVG, DOM attributes and JavaScript objects, with staggers and timelines. _Use when:_ you want a small animation library for choreographed web animation with timelines and staggers. <https://github.com/juliangarnier/anime> `id:juliangarnier-anime`
 - **BasicSR** (library, Apache-2.0) Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, Deblurring, etc. Currently, it includes EDSR, RCAN, SRResNet, SRGAN, ESRGAN, EDVR, BasicVSR, SwinIR, ECBSR, etc. Also support StyleGAN2, DFDNet. _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/XPixelGroup/BasicSR> `id:xpixelgroup-basicsr`
 - **canvg** (library, MIT) JavaScript SVG parser and renderer that draws SVG onto a canvas. _Use when:_ you must rasterize SVG on a canvas in JavaScript. <https://github.com/canvg/canvg> `id:canvg-canvg`
+- **dicebear** (library, MIT) DiceBear is an avatar library for designers and developers. 🌍 _Use when:_ you want generated avatar styles and an avatar API for user profiles and characters. <https://github.com/dicebear/dicebear> `id:dicebear-dicebear`
 - **diffvg** (library, Apache-2.0) Differentiable vector graphics rasterization, the SIGGRAPH Asia 2020 code that lets you optimize SVG paths by gradient descent. _Use when:_ you want to fit or optimize vector graphics against images or models. <https://github.com/BachiLi/diffvg> `id:bachili-diffvg`
 - **ESRGAN** (library, Apache-2.0) ECCV18 Workshops - Enhanced SRGAN. Champion PIRM Challenge on Perceptual Super-Resolution. The training codes are in BasicSR. _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/xinntao/ESRGAN> `id:xinntao-esrgan`
 - **fabric.js** (library, MIT) JavaScript canvas library with an interactive object model and an SVG-to-canvas parser. _Use when:_ building an in-browser image or design editor. <https://github.com/fabricjs/fabric.js> `id:fabricjs-fabric-js`

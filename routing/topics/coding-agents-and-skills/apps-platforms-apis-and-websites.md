@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 46 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 47 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Devin CLI rules and AGENTS.md** (website) How Devin CLI loads AGENTS.md and local rules, with the guidance to keep rules small and use skills for situational instructions. _Use when:_ writing the project rules Devin reads at the start of every session. <https://docs.devin.ai/cli/extensibility/rules> `id:devin-cli-rules-and-agents-md`
 - **Devin playbooks and skills** (website) Explains Devin playbooks, their move to Skills (new accounts start with Skills from October 24, 2026) and how macros still work. _Use when:_ turning a repeated workflow into a reusable Devin skill. <https://docs.devin.ai/product-guides/using-playbooks> `id:devin-playbooks-and-skills`
 - **FreeLLMAPI** (platform, MIT) Self-hostable API router combining supported free-tier AI providers through an OpenAI-compatible endpoint, with routing and failover options. _Use when:_ Experiment with a unified endpoint for multiple free-tier LLM providers; verify current limits, provider credentials and allowed use. <https://github.com/tashfeenahmed/freellmapi> `id:tashfeenahmed-freellmapi`
+- **gorest-2d-animation-spritesheet-generator** (utility, MIT) Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. _Use when:_ you want a local agent-assisted 2D animation spritesheet generator. <https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator> `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **magpie** (utility) Pools every AI plan you pay for so any agent can use any plan, for example Claude Code on a ChatGPT Pro plan or Codex on a Claude Max plan, with automatic fall-through when one runs out. _Use when:_ you want Claude Code or Codex to run on a different model plan than the one it was sold with. <https://github.com/yetone/magpie> `id:yetone-magpie`
 - **multi-agents** (utility, MIT) Multi-agent teams for real work: run teams of coding agents (Claude Code, Codex, any model) in isolated git worktrees, and measure whether the team beats a solo agent on cost and results. _Use when:_ you want agent teams in isolated worktrees with budgets and a benchmark of team versus solo. <https://github.com/BichengWang/multi-agents> `id:bichengwang-multi-agents`
 - **Netlify MCP and agent setup docs** (website) Netlify's documentation for connecting its remote and local MCP servers and agent skills to Claude, Claude Code and other agents. _Use when:_ you need current connection steps for the Netlify MCP server in a specific agent. <https://docs.netlify.com/build/build-with-ai/netlify-mcp-server> `id:netlify-mcp-docs`

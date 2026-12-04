@@ -1,6 +1,6 @@
 # Web 3D and creative coding: MCP servers and agent tools
 
-Full detail for 9 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 10 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
 - **blender-mcp** (agent-tool, Apache-2.0) Headless Blender MCP server over stdio: inspect, convert between GLB, FBX, OBJ, USD and more, optimize, render previews and run bpy scripts, with no add-on. The run-Python tool can be disabled with an environment variable. _Use when:_ you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. <https://github.com/nirholas/blender-mcp> `id:nirholas-blender-mcp`
 - **ellmos-blender-use-mcp** (agent-tool, MIT) Local-first MCP server for headless Blender asset QA: verifies that an exported FBX reimports cleanly and renders four views to catch geometry problems. No add-on, no TCP port. _Use when:_ you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. <https://github.com/ellmos-ai/ellmos-blender-use-mcp> `id:ellmos-ai-ellmos-blender-use-mcp`
+- **godot-mcp-pro** (agent-tool) 162 MCP tools for AI-powered Godot 4 development. Scene, animation, 3D, physics, particles, audio, shader, input simulation, runtime analysis, navigation, testing & more. $15 one-time. _Use when:_ you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. <https://github.com/youichi-uda/godot-mcp-pro> `id:youichi-uda-godot-mcp-pro`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool) MakeHuman plugin for Blender: create and customize human characters inside Blender, useful as a body for clothing fit and drape. _Use when:_ you want to create human bodies for clothing fit inside Blender. <https://github.com/makehumancommunity/mpfb2> `id:makehumancommunity-mpfb2`
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 

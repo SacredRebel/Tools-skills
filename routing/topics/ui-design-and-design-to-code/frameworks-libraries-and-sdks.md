@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 28 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 29 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Croppie** (library, MIT) JavaScript image cropper with a fast, easy-to-use interface. _Use when:_ you want a lightweight avatar-style cropper. <https://github.com/Foliotek/Croppie> `id:foliotek-croppie`
 - **Cult UI** (component-library, MIT) Free MIT shadcn/ui registry of 150+ animated components such as dynamic island, shader heroes and device mockups, installed as source with the shadcn CLI. _Use when:_ you want distinctive animated components you can drop into a shadcn project. <https://github.com/nolly-studio/cult-ui> `id:nolly-studio-cult-ui`
 - **daisyui** (component-library, MIT) The most popular, free and open-source Tailwind CSS component library _Use when:_ you want the most popular free Tailwind CSS component library with themes and plain class names. <https://github.com/saadeghi/daisyui> `id:saadeghi-daisyui`
+- **dicebear** (library, MIT) DiceBear is an avatar library for designers and developers. 🌍 _Use when:_ you want generated avatar styles and an avatar API for user profiles and characters. <https://github.com/dicebear/dicebear> `id:dicebear-dicebear`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
 - **Magic UI Pro** (component-library) Premium animated React/Tailwind sections, templates and components. _Use when:_ you want paid, polished animated landing-page sections and templates for a React/Tailwind site. <https://pro.magicui.design/> `id:magic-ui-pro`

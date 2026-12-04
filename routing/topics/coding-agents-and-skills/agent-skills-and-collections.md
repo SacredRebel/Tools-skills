@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Agent skills and collections
 
-Full detail for 176 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 177 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -100,6 +100,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Frontend Slides** (agent-skill) Claude Code plugin and SKILL.md that creates animation-rich HTML presentations from scratch or from PowerPoint files, with visual style discovery and zero dependencies. _Use when:_ you want an agent to produce a single-file web slide deck. <https://github.com/zarazhangrui/frontend-slides> `id:zarazhangrui-frontend-slides`
 - **Ghost Editor** (agent-skill, MIT) Open-source AI video editor for Claude Code that takes a raw talking-head take and produces a finished edit. _Use when:_ you want Claude to edit raw talking-head footage into a finished video. <https://github.com/kurbaitaev/ghost-editor> `id:kurbaitaev-ghost-editor`
 - **GodModeSkill** (agent-skill, MIT) Multi-LLM cross-review workflow for Claude Code. /work orchestrates plan/implement/bug-fix with 3 different model families voting on every gate. _Use when:_ you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. <https://github.com/99xAgency/GodModeSkill> `id:99xagency-godmodeskill`
+- **godogen** (agent-skill, MIT) Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well _Use when:_ you want agent skills that build complete Godot games and 3D projects from a prompt. <https://github.com/htdt/godogen> `id:htdt-godogen`
 - **gpt-image-2-skill** (agent-skill, MIT) Skill, CLI, web UI and Tauri desktop workbench for generating and editing images with GPT Image from Claude Code and Codex. README is largely in Chinese. _Use when:_ Claude Code or Codex should generate and edit images with GPT Image, with a CLI, web UI and desktop workbench. <https://github.com/Wangnov/gpt-image-2-skill> `id:wangnov-gpt-image-2-skill`
 - **Graphify** (agent-skill, Apache-2.0) Turns a codebase, docs, PDFs, images and videos into a queryable knowledge graph via a /graphify command in AI coding assistants, so agents query instead of grepping. _Use when:_ an agent keeps re-reading a large project and you want reusable structured context across sessions. <https://github.com/safishamsi/graphify> `id:safishamsi-graphify`
 - **gstack** (agent-skill, MIT) Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA _Use when:_ Use opinionated role-based agent workflows for planning, design, code review and release management. <https://github.com/garrytan/gstack> `id:github-garrytan-gstack`

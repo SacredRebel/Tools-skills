@@ -2,7 +2,7 @@
 
 Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
 
-- Entries: 145 across 11 categories
+- Entries: 150 across 11 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (145 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (150 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
 
@@ -66,18 +66,21 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
-### Frameworks, libraries and SDKs (10) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (13) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
 
 - **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
 - **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
 - **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
+- **three-vrm** (library): you want to load and animate VRM avatars on a three.js website. `id:pixiv-three-vrm`
 - **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
+- **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **DiffCloth** (library): fitting cloth parameters by gradient descent. `id:omegaiota-diffcloth`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
 - **OpenUSD** (library): you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. `id:pixaranimationstudios-openusd`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
+- **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 
 ### Apps, platforms, APIs and websites (80) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
 
@@ -162,7 +165,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 
-### Models, research and datasets (23) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
+### Models, research and datasets (24) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
 
 - **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
 - **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
@@ -174,6 +177,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
 - **Garment-Pattern-Generator** (dataset): you need garment sewing-pattern data and code for apparel research. `id:maria-korosteleva-garment-pattern-generator`
 - **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
+- **Hunyuan3D-2.1** (model): you want 3D assets from images with production-ready PBR materials; check the licence. `id:tencent-hunyuan-hunyuan3d-2-1`
 - **IDM-VTON** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:yisol-idm-vton`
 - **IMAGDressing** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:muzishen-imagdressing`
 - **IMAGGarment** (research): researching controllable garment image generation. `id:muzishen-imaggarment`
@@ -188,7 +192,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **StableVITON** (model): you need research code for diffusion-based virtual try-on; check its licence before any commercial use. `id:rlawjdghek-stableviton`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (10) - full detail: [3d-garment-design-and-shopify-preview/learning-examples-and-other.md](3d-garment-design-and-shopify-preview/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [3d-garment-design-and-shopify-preview/learning-examples-and-other.md](3d-garment-design-and-shopify-preview/learning-examples-and-other.md)
 
 - **AI-Tshirts** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:th3ssalus-ai-tshirts`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
@@ -196,6 +200,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **dawn** (repository): you need Shopify's reference theme as a base for theme work. `id:shopify-dawn`
 - **etsy-engine** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:oguzhankayan-etsy-engine`
 - **etsy-store-full-auto** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:28axe-etsy-store-full-auto`
+- **glTF** (repository): you need the glTF 3D asset format specification and extensions. `id:khronosgroup-gltf`
 - **pod-automation-system** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:kristynamarie99-pod-automation-system`
 - **print_on_demand_printify_automation** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:incomestreamsurfer-print-on-demand-printify-automation`
 - **skyprint** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:peppajoke-skyprint`

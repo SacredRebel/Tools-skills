@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 122 across 13 categories
+- Entries: 123 across 13 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (122 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (123 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 
-### Frameworks, libraries and SDKs (34) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (35) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
 
 - **d3** (library): you need full control over custom data visualization in the browser. `id:d3-d3`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -55,6 +55,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
 - **BasicSR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:xpixelgroup-basicsr`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
+- **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **diffvg** (library): you want to fit or optimize vector graphics against images or models. `id:bachili-diffvg`
 - **ESRGAN** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:xinntao-esrgan`
 - **fabric.js** (library): building an in-browser image or design editor. `id:fabricjs-fabric-js`

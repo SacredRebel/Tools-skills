@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 37 across 6 categories
+- Entries: 41 across 8 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,14 +33,16 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (17)
+### Frameworks, libraries and SDKs (19)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
+- **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
 - **echarts** (library, Apache-2.0) Apache ECharts is a powerful, interactive charting and data visualization library for browser _Use when:_ you need rich interactive charts quickly. <https://github.com/apache/echarts> `id:apache-echarts`
 - **mermaid** (library, MIT) Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown _Use when:_ LLMs should draw flowcharts and diagrams from text. <https://github.com/mermaid-js/mermaid> `id:mermaid-js-mermaid`
 - **renpy** (framework) The Ren'Py visual novel engine: write branching stories in a simple script language and ship to desktop, mobile and web. _Use when:_ making a visual novel or branching story game. <https://github.com/renpy/renpy> `id:renpy-renpy`
 - **bokeh** (library, BSD-3-Clause) Interactive Data Visualization in the browser, from Python _Use when:_ you need interactive Python visualizations in the browser. <https://github.com/bokeh/bokeh> `id:bokeh-bokeh`
 - **diagrams** (library, MIT) art: Diagram as Code for prototyping cloud system architectures _Use when:_ drawing cloud architecture diagrams from Python code. <https://github.com/mingrammer/diagrams> `id:mingrammer-diagrams`
+- **dialogic** (library, MIT) Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! _Use when:_ you want dialogue, visual-novel and character management tooling for Godot games. <https://github.com/dialogic-godot/dialogic> `id:dialogic-godot-dialogic`
 - **Infographic** (framework, MIT) An Infographic Generation and Rendering Framework, bring words to life with AI! _Use when:_ generating infographics from structured data or text. <https://github.com/antvis/Infographic> `id:antvis-infographic`
 - **Monogatari** (framework, MIT) Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web. _Use when:_ you want a simple web visual novel engine. <https://github.com/Monogatari/Monogatari> `id:monogatari-monogatari`
 - **plotly.js** (library, MIT) Open-source JavaScript charting library behind Plotly and Dash _Use when:_ you need rich interactive and 3D charts in the browser. <https://github.com/plotly/plotly.js> `id:plotly-plotly-js`
@@ -53,16 +55,18 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **vizzu-lib** (library, Apache-2.0) Library for animated data visualizations and data stories. _Use when:_ you want animated, story-style data visualizations. <https://github.com/vizzuhq/vizzu-lib> `id:vizzuhq-vizzu-lib`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
-### Apps, platforms, APIs and websites (13)
+### Apps, platforms, APIs and websites (15)
 
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
 - **excalidraw** (app, MIT) Virtual whiteboard for sketching hand-drawn like diagrams _Use when:_ you want a hand-drawn style whiteboard that agents can generate into. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
+- **Agentshire** (app, MIT) OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — with social simulation, a map editor, and a character workshop. _Use when:_ you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. <https://github.com/Agentshire/Agentshire> `id:agentshire-agentshire`
 - **betterfountain** (app, MIT) Visual Studio Code extension for writing screenplays in the Fountain format with preview and PDF export. _Use when:_ writing screenplays in Fountain inside VS Code. <https://github.com/piersdeseilligny/betterfountain> `id:piersdeseilligny-betterfountain`
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`
 - **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
 - **GitDiagram** (app, MIT) Turns any GitHub repository into an interactive architecture diagram, with an MCP server and optional narrated video; replace hub with diagram in the URL. _Use when:_ you need to understand how an unfamiliar codebase fits together before reading the files. <https://github.com/ahmedkhaleel2004/gitdiagram> `id:ahmedkhaleel2004-gitdiagram`
 - **kanka** (platform) Worldbuilding and tabletop RPG campaign manager for characters, locations, timelines and notes. _Use when:_ managing RPG campaigns and settings. <https://github.com/owlchester/kanka> `id:owlchester-kanka`
+- **kepler.gl** (app, MIT) Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets. _Use when:_ you want a no-code geospatial analysis and map visualisation tool. <https://github.com/keplergl/kepler.gl> `id:keplergl-kepler-gl`
 - **Napkin AI** (platform) Turns text into editable diagrams and infographics. _Use when:_ you need quick visuals from written notes. <https://www.napkin.ai/> `id:napkin-ai`
 - **notebook** (platform, MIT) Notebook.ai is a set of tools for writers, game designers, and roleplayers to create magnificent universes – and everything within them. _Use when:_ planning characters and worlds for stories and games. <https://github.com/indentlabs/notebook> `id:indentlabs-notebook`
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`

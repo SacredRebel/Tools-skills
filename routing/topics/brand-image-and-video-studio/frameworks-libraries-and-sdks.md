@@ -1,6 +1,6 @@
 # Brand image and video studio: Frameworks, libraries and SDKs
 
-Full detail for 19 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 21 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,7 +13,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **FireRed-OpenStoryline** (framework, Apache-2.0) FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling. _Use when:_ you want an AI agent that turns raw footage into an edited story. <https://github.com/FireRedTeam/FireRed-OpenStoryline> `id:fireredteam-firered-openstoryline`
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`
+- **live2d-py** (library, MIT) Live2D Library for Python (C++ impl): Supports model loading, lip-sync, basic face rigging, and precise click test. _Use when:_ you want Live2D models loaded and animated from Python. <https://github.com/EasyLive2D/live2d-py> `id:easylive2d-live2d-py`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
+- **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **Practical-RIFE** (library, MIT) RIFE video frame interpolation tuned for practical use: smoother video and slow motion. _Use when:_ adding in-between frames for smooth motion. <https://github.com/hzwer/Practical-RIFE> `id:hzwer-practical-rife`
 - **react-video-editor** (framework) Online react video editor using remotion. Capcut and canva clone. _Use when:_ you want to build a custom online video editor with Remotion. <https://github.com/openvideodev/react-video-editor> `id:openvideodev-react-video-editor`
 - **rembg** (library, MIT) Python background remover that runs locally on ONNX models, with a command line, a library API and a server mode. _Use when:_ you need to cut subjects out of images offline, in scripts or batches, without a cloud API. <https://github.com/danielgatis/rembg> `id:danielgatis-rembg`

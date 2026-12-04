@@ -27,6 +27,7 @@ Workflow: /workflows/iphone-usb-management-and-backup.md (iPhone over USB: libim
 Workflow: /workflows/product-listing-and-ad-creative-studio.md (product image to listing, photos and ad videos; POD, Shopify, Printify MCP)
 Workflow: /workflows/website-polish-ui-ux-motion-toolkit.md (website polish: DESIGN.md, React Bits, motion, accessibility and performance checks)
 Workflow: /workflows/sacred-geometry-and-spatial-motion-toolkit.md (sacred geometry, shaders, spatial motion)
+Workflow: /workflows/world-building-3d-assets-and-characters.md (world building, 3D assets, characters, maps)
 Workflow: /workflows/clipping-campaigns-and-ugc-income.md (pay-per-view clipping campaigns, UGC marketplaces, HopVisor, schedulers)
 Workflow: /workflows/motion-design-toolkit.md (motion design skills, animation libraries, render-from-code tools)
 Workflow: /workflows/brand-image-and-video-studio.md (brand images and videos: prompting, skills, motion, editing, delivery)

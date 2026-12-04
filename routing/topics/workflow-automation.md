@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 69 across 12 categories
+- Entries: 70 across 13 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -70,7 +70,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
 - **swarms** (framework, Apache-2.0) Enterprise-oriented multi-agent orchestration framework in Python with many swarm patterns. _Use when:_ you need multi-agent orchestration patterns in Python. <https://github.com/kyegomez/swarms> `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (29)
+### Apps, platforms, APIs and websites (30)
 
 - **activepieces** (platform) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents _Use when:_ you want Zapier-style automation with hundreds of MCP servers. <https://github.com/activepieces/activepieces> `id:activepieces-activepieces`
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
@@ -88,6 +88,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 - **AI clipping ComfyUI nodes** (utility, MIT) ComfyUI nodes for AI video clipping that turn long videos and podcasts into short clips, an Opus Clip alternative inside ComfyUI workflows. _Use when:_ your video pipeline already lives in ComfyUI. <https://github.com/Anil-matcha/ai-clipping-comfyui> `id:anil-matcha-ai-clipping-comfyui`
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
 - **AutoGPT** (platform) AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. _Use when:_ you want the original autonomous-agent platform to build or study. <https://github.com/Significant-Gravitas/AutoGPT> `id:significant-gravitas-autogpt`
+- **Blenvy** (utility) Bevy Code & Blender addon for a simple workflow to add & edit Bevy components in Blender _Use when:_ you want a Blender-to-Bevy level and component workflow. <https://github.com/kaosat-dev/Blenvy> `id:kaosat-dev-blenvy`
 - **Caimera help center: what is Caimera** (website) Overview of Caimera's tools (Sketch to Image, Image to Sketch with SVG output, Print Designer, Recolor, Tech Pack, Workflows) and note that Workflows can be chained into batch pipelines including from Claude or ChatGPT. _Use when:_ you want a map of what each Caimera tool does before choosing one. <https://help.caimera.ai/en/article/what-is-caimera-1ql1g8q> `id:caimera-what-is`
 - **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
 - **Craft Common Actions** (utility) Reusable GitHub Actions workflows and composite actions that unify CI and multi-platform release pipelines across the ArtCraft desktop and web apps. _Use when:_ you want a worked example of shared release pipelines for a family of native apps. <https://github.com/storytold/craft-common-actions> `id:storytold-craft-common-actions`

@@ -1,6 +1,6 @@
 # UI design and design-to-code: Apps, platforms, APIs and websites
 
-Full detail for 39 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 41 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ai-logo-studio** (app) Open-source AI logo generator & brand identity studio production-ready Next.js SaaS with text-to-logo and image/sketch-to-logo generation powered by Nano Banana Pro. Free Looka & Brandmark.io alternative with Stripe billing, credits, NextAuth, and Prisma. _Use when:_ you want an open-source starting point for AI logo and brand identity generation. <https://github.com/SamurAIGPT/ai-logo-studio> `id:samuraigpt-ai-logo-studio`
 - **automated_mockups** (utility, MIT) Automatically generate product mockups at scale. Overlay designs onto t-shirt, hoodie, and other templates with precise positioning. Perfect for POD, e-commerce, and marketing. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/CTDave001/automated_mockups> `id:ctdave001-automated-mockups`
 - **Beautiful.ai** (platform) Presentation software with smart templates and AI generation. _Use when:_ slide layout should fix itself. <https://www.beautiful.ai/> `id:beautiful-ai`
+- **Blenvy** (utility) Bevy Code & Blender addon for a simple workflow to add & edit Bevy components in Blender _Use when:_ you want a Blender-to-Bevy level and component workflow. <https://github.com/kaosat-dev/Blenvy> `id:kaosat-dev-blenvy`
 - **Canva** (platform) Mainstream online design platform with AI tools and templates. _Use when:_ non-designers need social, print and presentation graphics. <https://www.canva.com/> `id:canva`
 - **Claude Design** (platform) Anthropic's design product for building on-brand visuals, prototypes, one-pagers and animations with Claude, with design-system import, Claude Code handoff and export to PDF, PPTX or HTML. Now works inside any Claude conversation; paid plans. _Use when:_ you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. <https://claude.com/product/design> `id:claude-design`
 - **coltrace** (utility) convert color image to vector graphics, based heavily on potrace and Imagemagick _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/arnehilmann/coltrace> `id:arnehilmann-coltrace`
@@ -25,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Kittl** (platform) Online design tool with AI features for logos, typography and print graphics. _Use when:_ you need typography-heavy graphics and merch designs. <https://www.kittl.com/> `id:kittl`
 - **loki** (utility, MIT) Visual Regression Testing for Storybook _Use when:_ you want visual regression tests for Storybook components. <https://github.com/oblador/loki> `id:oblador-loki`
 - **Magic Patterns** (platform) AI tool that turns prompts and screenshots into UI prototypes and components. _Use when:_ you want a fast UI prototype from a prompt. <https://www.magicpatterns.com/> `id:magic-patterns`
+- **maputnik** (app, MIT) An open source visual editor for the 'MapLibre Style Specification' _Use when:_ you want a visual editor to design custom map styles. <https://github.com/maplibre/maputnik> `id:maplibre-maputnik`
 - **Merch Mockup Generator** (utility) Tool that places designs onto merch mockup templates to produce product mockup images quickly. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/sanjarbek404/Merch-Mockup-Generator> `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility) MockupGenerator is a Ruby tool that generates realistic mockups from templates, masks and graphic arts using the RMagick library. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/JohnAnon9771/mockup-generator> `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility, MIT) JS Promises-based wrapper for the Photopea API _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/yikuansun/PhotopeaAPI> `id:yikuansun-photopeaapi`
