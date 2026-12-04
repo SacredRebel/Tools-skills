@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 29 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 32 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
 - **ant design** (library, MIT) An enterprise-class UI design language and React UI library _Use when:_ you need an enterprise-grade React UI library and design language. <https://github.com/ant-design/ant-design> `id:ant-design-ant-design`
 - **ant design pro** (library, MIT) 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro! _Use when:_ you want a ready-made Ant Design admin-dashboard scaffold and layout. <https://github.com/ant-design/ant-design-pro> `id:ant-design-ant-design-pro`
+- **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
 - **Compose-Cropper** (library) Jetpack Compose image-cropping library with static and dynamic crop behavior and custom shapes, vectors or PNGs as crop masks. _Use when:_ an Android app needs a customizable image cropper. <https://github.com/SmartToolFactory/Compose-Cropper> `id:smarttoolfactory-compose-cropper`
 - **cropperjs** (library, MIT) JavaScript image cropper with a simple UI and rich options. _Use when:_ a web app needs a standard image cropping widget. <https://github.com/fengyuanchen/cropperjs> `id:fengyuanchen-cropperjs`
 - **Croppie** (library, MIT) JavaScript image cropper with a fast, easy-to-use interface. _Use when:_ you want a lightweight avatar-style cropper. <https://github.com/Foliotek/Croppie> `id:foliotek-croppie`
@@ -23,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **material ui** (library, MIT) Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. _Use when:_ you need React components that follow Google's Material Design. <https://github.com/mui/material-ui> `id:mui-material-ui`
 - **React** (library, MIT) The JavaScript library for building user interfaces with components. _Use when:_ you need the React source and docs behind most modern web UIs. <https://github.com/facebook/react> `id:facebook-react`
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
+- **react-globe.gl** (library, MIT) React component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ your app is React and you want globe.gl as a component. <https://github.com/vasturiano/react-globe.gl> `id:vasturiano-react-globe-gl`
 - **recharts** (library, MIT) Composable chart library for React built on D3, with declarative components. _Use when:_ you need composable React charts. <https://github.com/recharts/recharts> `id:recharts-recharts`
 - **storybook** (framework, MIT) Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation _Use when:_ developing and documenting UI components in isolation. <https://github.com/storybookjs/storybook> `id:storybookjs-storybook`
 - **streamlit** (framework, Apache-2.0) Streamlit — The agent-native framework for data apps and dashboards. _Use when:_ you want a quick Python data app or dashboard. <https://github.com/streamlit/streamlit> `id:streamlit-streamlit`
@@ -33,4 +35,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ui-components** (component-library, MIT) Free animated components for React, Next.js and React Native. _Use when:_ you need a set of ready animated components across React, Next.js and React Native. <https://github.com/starc007/ui-components> `id:starc007-ui-components`
 - **uitripled** (component-library, MIT) Production-ready UI blocks, components, and full pages available in shadcn/ui and Base UI, powered by Framer Motion, with a Landing Page Builder, Background Builder, and Grid Generator. _Use when:_ you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. <https://github.com/moumen-soliman/uitripled> `id:moumen-soliman-uitripled`
 - **uselayouts** (component-library, MIT) Free premium animated React components and micro-interactions built with Framer Motion and Tailwind CSS _Use when:_ you want animated React components and micro-interactions with Framer Motion and Tailwind. <https://github.com/iurvish/uselayouts> `id:iurvish-uselayouts`
+- **vue-cesium** (library, MIT) Vue 3.x components for CesiumJS. _Use when:_ your app is Vue and you want CesiumJS components. <https://github.com/zouyaoji/vue-cesium> `id:zouyaoji-vue-cesium`
 

@@ -1,0 +1,13 @@
+# Sacred geometry, shaders and spatial motion for creative websites: Apps, platforms, APIs and websites
+
+Full detail for 6 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **hydra** (utility, AGPL-3.0) Livecoding networked visuals in the browser _Use when:_ you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. <https://github.com/hydra-synth/hydra> `id:hydra-synth-hydra`
+- **Bomomo** (website) Playful browser-based drawing toy featuring expressive procedural brushes and interactive generative marks. _Use when:_ Explore playful procedural drawing behaviors and creative web interaction patterns. <https://bomomo.com/> `id:bomomo-interactive-drawing`
+- **glslViewer** (utility, BSD-3-Clause) Console-based GLSL Sandbox for 2D/3D shaders _Use when:_ you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. <https://github.com/patriciogonzalezvivo/glslViewer> `id:patriciogonzalezvivo-glslviewer`
+- **Patatap** (website) Interactive keyboard-triggered sound and animation kit combining colorful motion graphics with musical samples. _Use when:_ Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. <https://patatap.com/> `id:patatap-sound-animation`
+- **Silk — WeaveSilk** (website) Interactive generative art canvas for drawing symmetrical flowing light and silk-like patterns. _Use when:_ Experiment with symmetric light-trail art and study real-time generative visual interactions. <https://weavesilk.com/> `id:weavesilk-generative-art`
+- **Thisissand** (website) Interactive digital sand-art maker for composing layered colorful landscapes and gradients from falling grains. _Use when:_ Experiment with particle-like drawing, layered gradients and soothing interactive visuals. <https://thisissand.com/> `id:thisissand-digital-sand`
+

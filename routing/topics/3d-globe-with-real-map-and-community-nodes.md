@@ -1,0 +1,151 @@
+# Topic: 3D globe with real maps, parcel lines and community nodes
+
+Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
+
+- Entries: 87 across 11 categories
+- Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
+- Router: [ROUTER.md](../ROUTER.md)
+
+## Start here (editor's picks for this topic)
+
+- **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
+- **maplibre-gl-js** (library) MapLibre GL JS - Interactive vector tile maps in the browser _Use when:_ you want open-source interactive vector maps in the browser, free of vendor lock-in. <https://github.com/maplibre/maplibre-gl-js> `id:maplibre-maplibre-gl-js`
+- **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
+- **globe.gl** (library, MIT) UI component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ you want a ready 3D globe component with points, arcs, polygons, hex bins, labels and custom 3D objects, the fastest start for a community-node globe. <https://github.com/vasturiano/globe.gl> `id:vasturiano-globe-gl`
+- **3d-force-graph** (library, MIT) 3D force-directed graph component using ThreeJS/WebGL _Use when:_ you want a 3D force-directed network of nodes and links to show communities and connections. <https://github.com/vasturiano/3d-force-graph> `id:vasturiano-3d-force-graph`
+- **PMTiles** (utility) Pyramids of map tiles in a single file on static storage _Use when:_ you want to host map tiles as one static file with no tile server. <https://github.com/protomaps/PMTiles> `id:protomaps-pmtiles`
+- **tippecanoe** (utility, BSD-2-Clause) Build vector tilesets from large collections of GeoJSON features. _Use when:_ you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. <https://github.com/felt/tippecanoe> `id:felt-tippecanoe`
+- **3DTilesRendererJS** (library, Apache-2.0) Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f _Use when:_ you want to stream massive 3D Tiles scenes (cities, terrain) in three.js or Babylon.js. <https://github.com/NASA-AMMOS/3DTilesRendererJS> `id:nasa-ammos-3dtilesrendererjs`
+- **data** (dataset, MIT) Overture Maps Data _Use when:_ you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. <https://github.com/OvertureMaps/data> `id:overturemaps-data`
+- **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
+- **Cesium ion MCP server** (agent-tool) Cesium's hosted MCP server (OAuth sign-in): an agent can search your ion assets, upload data for tiling, label assets and check tiling status, then wire assets into a CesiumJS viewer. _Use when:_ an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. <https://cesium.com/learn/ion/mcp> `id:cesium-ion-mcp-server`
+- **Mapbox MCP Server docs** (agent-tool) Official Mapbox MCP server (hosted endpoint, npm or local): geocoding, POI search, directions, isochrones, static maps and offline Turf.js tools such as distance, buffer and area. Needs a Mapbox token. _Use when:_ an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. <https://docs.mapbox.com/api/guides/mcp-server> `id:mapbox-mcp-server-docs`
+- **h3-js** (library, Apache-2.0) h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system. _Use when:_ you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. <https://github.com/uber/h3-js> `id:uber-h3-js`
+- **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
+- **React Three Fiber** (library, MIT) React renderer for three.js: build 3D scenes as declarative React components. _Use when:_ you want three.js scenes inside a React app, structured as components. <https://github.com/pmndrs/react-three-fiber> `id:pmndrs-react-three-fiber`
+- **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
+
+Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../workflows/3d-globe-real-maps-and-community-nodes.md)
+
+**Cautions:** Stream tiles by zoom level; check parcel coverage and licences (no free nationwide parcel set); keep tokens server-side; credit data sources; test on a mid-range phone.
+
+## How to use this file (do not skip)
+
+1. Write down the task as 2-6 needs (for example: caption, animate, render, add sound).
+2. Read EVERY group heading below and the full list under each group that could touch a need. Do not stop at the first match; popular tools are not always the best fit.
+3. Shortlist 1-3 candidates per need. Prefer entries marked featured in the shortlist, then compare licence, kind, maintenance and fit.
+4. Answer with a TOOL PLAN table: need | chosen tool (url) | why it fits | how to use it in this workflow | fallback.
+5. Add a line `Considered and rejected:` naming relevant tools you did not pick and why. This proves you read the list.
+6. If a need is not covered here, say so and check the related files linked at the top before searching elsewhere.
+7. Links are not installed tools. Check licence, security and cost upstream and ask the user before installing, paying or running third-party code.
+
+## Everything tagged for this topic
+
+Large list (87 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+
+### Agent skills and collections (2) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
+
+- **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
+- **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
+
+### MCP servers and agent tools (10) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
+
+- **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
+- **Google Maps Grounding Lite MCP** (agent-tool): an agent must find local businesses and their details, for example shops with no website. `id:google-maps-grounding-lite-mcp`
+- **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
+- **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
+- **Cesium ion MCP server** (agent-tool): an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. `id:cesium-ion-mcp-server`
+- **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
+- **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
+- **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
+- **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
+- **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
+
+### Frameworks, libraries and SDKs (37) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
+
+- **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
+- **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
+- **drei** (library): building React Three Fiber scenes and you want the standard helper kit: orbit and scroll controls, text, environment, shaders, float and camera rigs. `id:pmndrs-drei`
+- **globe.gl** (library): you want a ready 3D globe component with points, arcs, polygons, hex bins, labels and custom 3D objects, the fastest start for a community-node globe. `id:vasturiano-globe-gl`
+- **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
+- **h3-js** (library): you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. `id:uber-h3-js`
+- **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
+- **litellm** (library): one OpenAI-style interface should reach 100+ LLM providers with spend tracking. `id:berriai-litellm`
+- **maplibre-gl-js** (library): you want open-source interactive vector maps in the browser, free of vendor lock-in. `id:maplibre-maplibre-gl-js`
+- **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
+- **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
+- **three-globe** (library): you want the globe as a reusable three.js object to place inside your own scene, camera and effects. `id:vasturiano-three-globe`
+- **three.js** (library): you need to put interactive 3D graphics on a web page. `id:mrdoob-three-js`
+- **3DTilesRendererJS** (library): you want to stream massive 3D Tiles scenes (cities, terrain) in three.js or Babylon.js. `id:nasa-ammos-3dtilesrendererjs`
+- **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
+- **cesium-unreal** (library): you want a streamed real-world globe inside Unreal Engine. `id:cesiumgs-cesium-unreal`
+- **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
+- **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
+- **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
+- **geojson-vt** (library): you want to slice GeoJSON into vector tiles in the browser on the fly. `id:mapbox-geojson-vt`
+- **geopandas** (library): an agent needs Python to clean, join and reproject parcel and boundary data before tiling. `id:geopandas-geopandas`
+- **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
+- **leafmap** (library): you want interactive maps and geospatial analysis in Python notebooks. `id:opengeos-leafmap`
+- **mapbox-gl-js** (library): you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. `id:mapbox-mapbox-gl-js`
+- **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
+- **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
+- **react-force-graph** (library): you want 2D, 3D, VR or AR force-directed graphs as React components. `id:vasturiano-react-force-graph`
+- **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
+- **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
+- **terriajs** (framework): you want a ready platform for 2D and 3D geospatial data catalogs, built on Cesium. `id:terriajs-terriajs`
+- **three-forcegraph** (library): you want a force-directed graph as a three.js object to combine with a globe in one scene. `id:vasturiano-three-forcegraph`
+- **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
+- **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
+- **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
+- **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
+- **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
+- **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
+
+### Apps, platforms, APIs and websites (30) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+
+- **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
+- **gateway** (platform): you need a fast AI gateway with guardrails across many models. `id:portkey-ai-gateway`
+- **tippecanoe** (utility): you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. `id:felt-tippecanoe`
+- **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
+- **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
+- **BlenderGIS** (utility): you want to bring real-world maps, terrain and OSM data into Blender. `id:domlysz-blendergis`
+- **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
+- **go-pmtiles** (utility): you want a CLI to extract a region from a planet PMTiles and upload it to static hosting. `id:protomaps-go-pmtiles`
+- **Google Map Tiles API overview** (api): you need to choose which Google tile type to stream into a custom map or globe. `id:google-map-tiles-api-overview`
+- **Google Map Tiles API: Photorealistic 3D Tiles** (api): you want realistic city detail at close zoom on a globe by streaming tiles instead of modelling buildings; check cost and terms first. `id:google-map-tiles-api-photorealistic-3d-tiles`
+- **gotiler** (utility): you want to convert point clouds and gaussian splats into 3D Tiles. `id:mfbonfigli-gotiler`
+- **kepler.gl** (app): you want a no-code geospatial analysis and map visualisation tool. `id:keplergl-kepler-gl`
+- **mago-3d-tiler** (utility): you want to convert city and building models into 3D Tiles. `id:gaia3d-mago-3d-tiler`
+- **maputnik** (app): you want a visual editor to design custom map styles. `id:maplibre-maputnik`
+- **martin** (utility): you want a fast tile server for PostGIS, MBTiles and PMTiles. `id:maplibre-martin`
+- **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
+- **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
+- **openfreemap** (platform): you want free open-source map tiles and styles for sites and apps. `id:hyperknot-openfreemap`
+- **openmaptiles** (utility): you want the standard OSM vector tile schema and build pipeline. `id:openmaptiles-openmaptiles`
+- **OpenRouter** (platform): you want one key and API for many models. `id:openrouter`
+- **openrouteservice** (utility): you want an open routing and isochrone API you can self-host. `id:giscience-openrouteservice`
+- **pg2b3dm** (utility): you want PostGIS footprints (such as parcels or buildings) extruded and served as 3D Tiles. `id:geodan-pg2b3dm`
+- **PMTiles** (utility): you want to host map tiles as one static file with no tile server. `id:protomaps-pmtiles`
+- **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
+- **Regrid Parcel API** (api): you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. `id:regrid-parcel-api`
+- **Regrid Tileserver API docs** (api): you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. `id:regrid-tileserver-api-docs`
+- **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
+- **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
+- **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
+- **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
+
+### Models, research and datasets (3) - full detail: [3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md](3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md)
+
+- **data** (dataset): you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. `id:overturemaps-data`
+- **mapterhorn** (dataset): you want public global terrain tiles for 3D relief on web maps. `id:mapterhorn-mapterhorn`
+- **openaddresses** (dataset): you want a global repository of open address, building and some parcel data; coverage and licences vary by source. `id:openaddresses-openaddresses`
+
+### Learning, examples and other (5) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
+
+- **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
+- **gods-eye-view** (example): you want an example of a cinematic spatial globe interface built in the browser. `id:bilawalsidhu-gods-eye-view`
+- **maplibre-style-spec** (repository): an agent must write or validate MapLibre style JSON, with the spec and validator. `id:maplibre-maplibre-style-spec`
+- **storytelling** (example): telling a place-based story with a scrolling map. `id:mapbox-storytelling`
+

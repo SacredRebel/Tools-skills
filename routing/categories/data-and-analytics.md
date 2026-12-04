@@ -2,8 +2,8 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 34 | Featured: 9
-- Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md)
+- Entries: 52 | Featured: 11
+- Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -20,9 +20,11 @@ Dashboards, BI, data tooling and geospatial analysis.
 
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
+- **data** (dataset, MIT) Overture Maps Data _Use when:_ you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. <https://github.com/OvertureMaps/data> `id:overturemaps-data`
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
 - **Grafana** (platform) Open-source observability platform for querying, visualising and alerting on metrics, logs and traces from many data sources; an alternative to Datadog dashboards. _Use when:_ you need dashboards and alerts over infrastructure and application metrics. <https://github.com/grafana/grafana> `id:grafana-grafana`
+- **h3-js** (library, Apache-2.0) h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system. _Use when:_ you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. <https://github.com/uber/h3-js> `id:uber-h3-js`
 - **marimo** (app, Apache-2.0) A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. _Use when:_ you want reproducible reactive Python notebooks. <https://github.com/marimo-team/marimo> `id:marimo-team-marimo`
 - **Metabase** (platform) Open-source business intelligence and embedded analytics platform for queries, charts, dashboards and reporting. _Use when:_ Give teams an accessible analytics and reporting layer on top of data sources. <https://github.com/metabase/metabase> `id:github-metabase-metabase`
 - **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
@@ -34,18 +36,26 @@ Dashboards, BI, data tooling and geospatial analysis.
 
 - **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
 
-### MCP servers and agent tools (2)
+### MCP servers and agent tools (7)
 
+- **Aleph** (agent-tool, MIT) Give satellite imagery, terrain data, buildings, streetview photos to your LLM _Use when:_ you want to give an LLM satellite imagery, terrain and building data of a location. <https://github.com/Belluxx/Aleph> `id:belluxx-aleph`
 - **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
+- **gis-mcp** (agent-tool, MIT) A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to perform geospatial operations and transformations. _Use when:_ you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. <https://github.com/mahdin75/gis-mcp> `id:mahdin75-gis-mcp`
+- **mcp** (agent-tool, MIT) Baidu Map MCP Server _Use when:_ you need maps, geocoding and routing coverage inside China through an official MCP server. <https://github.com/baidu-maps/mcp> `id:baidu-maps-mcp`
+- **open-streetmap-mcp** (agent-tool, MIT) An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data. _Use when:_ you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. <https://github.com/jagan-shanmugam/open-streetmap-mcp> `id:jagan-shanmugam-open-streetmap-mcp`
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
+- **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 
-### Frameworks, libraries and SDKs (13)
+### Frameworks, libraries and SDKs (16)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
+- **h3-js** (library, Apache-2.0) h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system. _Use when:_ you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. <https://github.com/uber/h3-js> `id:uber-h3-js`
 - **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
 - **deequ** (library, Apache-2.0) Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. _Use when:_ running unit tests for data on Spark. <https://github.com/awslabs/deequ> `id:awslabs-deequ`
+- **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
 - **fg-data-profiling** (library, MIT) 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames. _Use when:_ you want one-line exploratory data profiling. <https://github.com/Data-Centric-AI-Community/fg-data-profiling> `id:data-centric-ai-community-fg-data-profiling`
+- **geopandas** (library, BSD-3-Clause) Python tools for geographic data _Use when:_ an agent needs Python to clean, join and reproject parcel and boundary data before tiling. <https://github.com/geopandas/geopandas> `id:geopandas-geopandas`
 - **kedro** (framework) Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular. _Use when:_ structuring data science code as maintainable pipelines. <https://github.com/kedro-org/kedro> `id:kedro-org-kedro`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **NumPy** (library, BSD-3-Clause) Python array library — converts raw PCM audio (int16) into the float32 arrays faster-whisper consumes; the numeric plumbing between ffmpeg and the transcription model. _Use when:_ Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. <https://numpy.org/> `id:numpy`
@@ -55,7 +65,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (18)
+### Apps, platforms, APIs and websites (25)
 
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -72,7 +82,20 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **jupyterlab** (app, BSD-3-Clause) The standard notebook environment for Python data science, with notebooks, terminals and extensions. _Use when:_ you need the standard notebook environment. <https://github.com/jupyterlab/jupyterlab> `id:jupyterlab-jupyterlab`
 - **label-studio** (platform, Apache-2.0) Label Studio is a multi-type data labeling and annotation tool with standardized output format _Use when:_ labeling text, images, audio or video data for ML. <https://github.com/HumanSignal/label-studio> `id:humansignal-label-studio`
 - **Lightdash** (platform) Open-source agentic BI platform built on dbt: governed metrics, dashboards and AI agents defined as code, shipped through Git, CI, MCP and a CLI; an alternative to Looker. _Use when:_ you want Looker-style governed analytics that agents can query through MCP. <https://github.com/lightdash/lightdash> `id:lightdash-lightdash`
+- **mapshaper** (utility) Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files _Use when:_ you want to simplify and convert boundary files to shrink them for the web. <https://github.com/mbloch/mapshaper> `id:mbloch-mapshaper`
+- **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
+- **openrouteservice** (utility, GPL-3.0) The open source route planner api with plenty of features. _Use when:_ you want an open routing and isochrone API you can self-host. <https://github.com/GIScience/openrouteservice> `id:giscience-openrouteservice`
+- **photon** (utility, Apache-2.0) an open source geocoder for openstreetmap data _Use when:_ you want fast search-as-you-type geocoding on OpenStreetMap data. <https://github.com/komoot/photon> `id:komoot-photon`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
+- **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
+- **Regrid Tileserver API docs** (api) Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver subscription. _Use when:_ you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. <https://support.regrid.com/docs/tileserver-api> `id:regrid-tileserver-api-docs`
 - **unstract** (platform, AGPL-3.0) LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows _Use when:_ extracting structured data from documents with LLMs in pipelines. <https://github.com/Zipstack/unstract> `id:zipstack-unstract`
+- **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
+
+### Models, research and datasets (3)
+
+- **data** (dataset, MIT) Overture Maps Data _Use when:_ you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. <https://github.com/OvertureMaps/data> `id:overturemaps-data`
+- **GlobalMLBuildingFootprints** (dataset) Worldwide building footprints derived from satellite imagery _Use when:_ you want worldwide building footprints derived from imagery as a base for extruded 3D buildings. <https://github.com/microsoft/GlobalMLBuildingFootprints> `id:microsoft-globalmlbuildingfootprints`
+- **openaddresses** (dataset, BSD-3-Clause) A global repository of open address, building, and parcel data. _Use when:_ you want a global repository of open address, building and some parcel data; coverage and licences vary by source. <https://github.com/openaddresses/openaddresses> `id:openaddresses-openaddresses`
 

@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 42 across 14 categories
+- Entries: 44 across 14 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,20 +31,22 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
 - **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
 
-### MCP servers and agent tools (4)
+### MCP servers and agent tools (5)
 
 - **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
 - **GenAI Toolbox for Databases** (agent-tool, Apache-2.0) Open-source MCP server from Google for connecting agents to many databases with managed connections and auth. _Use when:_ agents need controlled MCP access to databases such as Postgres, MySQL and BigQuery. <https://github.com/googleapis/genai-toolbox> `id:googleapis-genai-toolbox`
+- **gis-mcp** (agent-tool, MIT) A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to perform geospatial operations and transformations. _Use when:_ you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. <https://github.com/mahdin75/gis-mcp> `id:mahdin75-gis-mcp`
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
 
-### Frameworks, libraries and SDKs (12)
+### Frameworks, libraries and SDKs (13)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
 - **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
 - **bloggrify** (framework, MIT) Run a blog from Markdown files. Themes, SEO, analytics, newsletter and comments preconfigured. Like Docus, but for blogging. _Use when:_ you want to run a blog from Markdown files with themes, SEO and a newsletter. <https://github.com/bloggrify/bloggrify> `id:bloggrify-bloggrify`
 - **drizzle-orm** (library, Apache-2.0) Lightweight typed SQL ORM and query builder for TypeScript supporting Postgres, MySQL and SQLite. _Use when:_ you want a typed SQL toolkit for TypeScript. <https://github.com/drizzle-team/drizzle-orm> `id:drizzle-team-drizzle-orm`
+- **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
 - **evidence** (framework, MIT) Business intelligence as code: build fast, interactive data visualizations in SQL and markdown _Use when:_ you want data reports written as Markdown and SQL. <https://github.com/evidence-dev/evidence> `id:evidence-dev-evidence`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`

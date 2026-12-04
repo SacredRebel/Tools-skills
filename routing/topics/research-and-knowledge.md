@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 102 across 17 categories
+- Entries: 104 across 18 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -71,7 +71,7 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (29) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (31) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -92,8 +92,10 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **meilisearch** (platform): you need fast typo-tolerant and hybrid search for a site or app. `id:meilisearch-meilisearch`
 - **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
 - **milvus** (platform): you need a scalable vector database. `id:milvus-io-milvus`
+- **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
 - **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
 - **Otter** (platform): you need searchable meeting transcripts. `id:otter`
+- **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
 - **QuantDinger** (platform): exploring a self-hosted agentic trading research platform. Not financial advice. `id:openbyteinc-quantdinger`
 - **repo-map** (utility): you want a Markdown tree of a repo with notes on each file. `id:cyanheads-repo-map`
 - **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`

@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 29 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 31 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,8 +23,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **meilisearch** (platform) A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. _Use when:_ you need fast typo-tolerant and hybrid search for a site or app. <https://github.com/meilisearch/meilisearch> `id:meilisearch-meilisearch`
 - **Meta Ad Library API** (api) Official Graph API endpoint (ads_archive) for querying the Ad Library: political and issue ads worldwide, plus all ad types delivered in the UK and EU. _Use when:_ an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. <https://www.facebook.com/ads/library/api> `id:meta-ad-library-api`
 - **milvus** (platform, Apache-2.0) Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search _Use when:_ you need a scalable vector database. <https://github.com/milvus-io/milvus> `id:milvus-io-milvus`
+- **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **Otter** (platform) AI meeting assistant with live transcription and summaries. _Use when:_ you need searchable meeting transcripts. <https://otter.ai/> `id:otter`
+- **photon** (utility, Apache-2.0) an open source geocoder for openstreetmap data _Use when:_ you want fast search-as-you-type geocoding on OpenStreetMap data. <https://github.com/komoot/photon> `id:komoot-photon`
 - **QuantDinger** (platform, Apache-2.0) The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. _Use when:_ exploring a self-hosted agentic trading research platform. Not financial advice. <https://github.com/OpenByteInc/QuantDinger> `id:openbyteinc-quantdinger`
 - **repo-map** (utility, Apache-2.0) Map a repository as a Markdown tree with LLM-written notes on each file. _Use when:_ you want a Markdown tree of a repo with notes on each file. <https://github.com/cyanheads/repo-map> `id:cyanheads-repo-map`
 - **ripgrep** (utility, Unlicense) ripgrep recursively searches directories for a regex pattern while respecting your gitignore _Use when:_ searching codebases fast, as coding agents do. <https://github.com/BurntSushi/ripgrep> `id:burntsushi-ripgrep`

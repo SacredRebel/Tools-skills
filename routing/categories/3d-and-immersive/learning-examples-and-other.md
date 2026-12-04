@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 21 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 22 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **image to 3d bbox** (repository, unknown) Build a CNN network to predict 3D bounding box of car from 2D image. _Use when:_ you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. <https://github.com/experiencor/image-to-3d-bbox> `id:experiencor-image-to-3d-bbox`
 - **image to 3dlab** (repository, Apache-2.0) AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0. _Use when:_ you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. <https://github.com/Bingeljell/image-to-3dlab> `id:bingeljell-image-to-3dlab`
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
+- **maplibre-style-spec** (repository) MapLibre Style Specification & Utilities _Use when:_ an agent must write or validate MapLibre style JSON, with the spec and validator. <https://github.com/maplibre/maplibre-style-spec> `id:maplibre-maplibre-style-spec`
 - **modly** (repository) Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU _Use when:_ you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. <https://github.com/lightningpixel/modly> `id:lightningpixel-modly`
 - **mvs texturing** (repository) Algorithm to texture 3D reconstructions from multi-view stereo images _Use when:_ you have a 3D reconstruction from multi-view stereo images and need an algorithm to texture it. <https://github.com/nmoehrle/mvs-texturing> `id:nmoehrle-mvs-texturing`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`

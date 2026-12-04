@@ -1,6 +1,6 @@
 # 3D & Immersive: Models, research and datasets
 
-Full detail for 21 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 22 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IMAGGarment** (research, Apache-2.0) TVCG 2026 research code for fine-grained controllable garment generation from structure, color and logo conditions. _Use when:_ researching controllable garment image generation. <https://github.com/muzishen/IMAGGarment> `id:muzishen-imaggarment`
 - **kimodo** (model, Apache-2.0) Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation. _Use when:_ you want a kinematic motion diffusion model for character animation. <https://github.com/nv-tlabs/kimodo> `id:nv-tlabs-kimodo`
 - **ll3m** (research) LL3M writes Python code that generates 3D assets in Blender. _Use when:_ you want to see how an LLM writes Blender Python to build 3D assets. <https://github.com/threedle/ll3m> `id:threedle-ll3m`
+- **mapterhorn** (dataset, BSD-3-Clause) Public terrain tiles for interactive web map visualizations _Use when:_ you want public global terrain tiles for 3D relief on web maps. <https://github.com/mapterhorn/mapterhorn> `id:mapterhorn-mapterhorn`
 - **MIDI-3D** (model, Apache-2.0) CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation _Use when:_ you want a 3D scene with several objects generated from a single image. <https://github.com/VAST-AI-Research/MIDI-3D> `id:vast-ai-research-midi-3d`
 - **motion-diffusion-model** (model, MIT) The official PyTorch implementation of the paper "Human Motion Diffusion Model" _Use when:_ you want text-to-human-motion generation, the reference MDM model. <https://github.com/GuyTevet/motion-diffusion-model> `id:guytevet-motion-diffusion-model`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`

@@ -65,6 +65,7 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/website-polish-ui-ux-motion-toolkit.md`: website polish order of work, React Bits and UI libraries, motion, quality gates. Deployed at `/workflows/website-polish-ui-ux-motion-toolkit.md`.
 - `workflows/sacred-geometry-and-spatial-motion-toolkit.md`: sacred geometry, shaders, spatial 3D and scroll-driven motion for creative sites.
 - `workflows/world-building-3d-assets-and-characters.md`: world building, 3D assets, characters, mocap, spatial maps and gamified interfaces.
+- `workflows/3d-globe-real-maps-and-community-nodes.md`: zoomable 3D globe, real maps, parcel lines, community nodes, map MCP servers.
 - `workflows/clipping-campaigns-and-ugc-income.md`: clipping campaigns (HopVisor, Content Rewards, Vyro), UGC marketplaces, clip-making and scheduling tools. Deployed at `/workflows/clipping-campaigns-and-ugc-income.md`.
 - `workflows/motion-design-toolkit.md`: motion design skills, libraries and render tools by job. Deployed at `/workflows/motion-design-toolkit.md`.
 - `workflows/brand-image-and-video-studio.md`: brand image and video production from brief to website-ready assets. Deployed at `/workflows/brand-image-and-video-studio.md`.

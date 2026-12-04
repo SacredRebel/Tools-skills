@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 41 across 8 categories
+- Entries: 43 across 8 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (19)
+### Frameworks, libraries and SDKs (21)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
@@ -44,11 +44,13 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **diagrams** (library, MIT) art: Diagram as Code for prototyping cloud system architectures _Use when:_ drawing cloud architecture diagrams from Python code. <https://github.com/mingrammer/diagrams> `id:mingrammer-diagrams`
 - **dialogic** (library, MIT) Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! _Use when:_ you want dialogue, visual-novel and character management tooling for Godot games. <https://github.com/dialogic-godot/dialogic> `id:dialogic-godot-dialogic`
 - **Infographic** (framework, MIT) An Infographic Generation and Rendering Framework, bring words to life with AI! _Use when:_ generating infographics from structured data or text. <https://github.com/antvis/Infographic> `id:antvis-infographic`
+- **L7** (library, MIT) Large-scale WebGL-powered Geospatial Data Visualization analysis engine. _Use when:_ you want large-scale WebGL geospatial layers with simple declarative config. <https://github.com/antvis/L7> `id:antvis-l7`
 - **Monogatari** (framework, MIT) Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web. _Use when:_ you want a simple web visual novel engine. <https://github.com/Monogatari/Monogatari> `id:monogatari-monogatari`
 - **plotly.js** (library, MIT) Open-source JavaScript charting library behind Plotly and Dash _Use when:_ you need rich interactive and 3D charts in the browser. <https://github.com/plotly/plotly.js> `id:plotly-plotly-js`
 - **pts** (library, Apache-2.0) A library for visualization and creative-coding _Use when:_ you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. <https://github.com/williamngan/pts> `id:williamngan-pts`
 - **recharts** (library, MIT) Composable chart library for React built on D3, with declarative components. _Use when:_ you need composable React charts. <https://github.com/recharts/recharts> `id:recharts-recharts`
 - **seaborn** (library, BSD-3-Clause) Statistical data visualization for Python built on matplotlib, with attractive defaults. _Use when:_ you need statistical plots in Python. <https://github.com/mwaskom/seaborn> `id:mwaskom-seaborn`
+- **sigma.js** (library, MIT) A JavaScript library aimed at visualizing graphs of thousands of nodes and edges _Use when:_ you need to draw very large community graphs (thousands of nodes) fast in 2D. <https://github.com/jacomyal/sigma.js> `id:jacomyal-sigma-js`
 - **TimelineJS3** (library, MPL-2.0) Open-source tool for building rich interactive timelines from a spreadsheet or JSON, from Northwestern's Knight Lab. _Use when:_ telling a story as an interactive timeline. <https://github.com/NUKnightLab/TimelineJS3> `id:nuknightlab-timelinejs3`
 - **tldraw** (library) Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. _Use when:_ embedding an infinite canvas or whiteboard in an app. <https://github.com/tldraw/tldraw> `id:tldraw-tldraw`
 - **victory** (library) A collection of composable React components for building interactive data visualizations _Use when:_ you want composable charts for React and React Native. <https://github.com/FormidableLabs/victory> `id:formidablelabs-victory`

@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 107 across 14 categories
+- Entries: 110 across 14 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -61,7 +61,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (29) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (32) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
@@ -70,6 +70,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
 - **ant design pro** (library): you want a ready-made Ant Design admin-dashboard scaffold and layout. `id:ant-design-ant-design-pro`
+- **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
 - **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
 - **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
 - **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
@@ -82,6 +83,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **material ui** (library): you need React components that follow Google's Material Design. `id:mui-material-ui`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
+- **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
 - **recharts** (library): you need composable React charts. `id:recharts-recharts`
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **streamlit** (framework): you want a quick Python data app or dashboard. `id:streamlit-streamlit`
@@ -92,6 +94,7 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
+- **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 
 ### Apps, platforms, APIs and websites (41) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
 
