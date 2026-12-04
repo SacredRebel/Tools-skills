@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 125 across 14 categories
+- Entries: 128 across 14 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (125 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (128 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 
-### Frameworks, libraries and SDKs (36) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (37) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
 
 - **d3** (library): you need full control over custom data visualization in the browser. `id:d3-d3`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -73,6 +73,7 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **pts** (library): you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. `id:williamngan-pts`
 - **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
+- **react-hexgrid** (library): you want an interactive hexagon grid in React, the base for a note-hexagon lattice. `id:hellenic-react-hexgrid`
 - **rembg** (library): you need to cut subjects out of images offline, in scripts or batches, without a cloud API. `id:danielgatis-rembg`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
@@ -86,9 +87,10 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 - **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
 
-### Apps, platforms, APIs and websites (49) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (51) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
+- **islamic-patterns** (app): you want a girih and star pattern generator (tiling plus contact angle) with SVG and PNG export, to generate many sacred-geometry patterns for backgro `id:evoluteur-islamic-patterns`
 - **Real-ESRGAN** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan`
 - **upscayl** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-upscayl`
 - **vpype** (utility): you want to prepare SVGs for a pen plotter, for example linedraw output. `id:abey79-vpype`
@@ -112,6 +114,7 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **inkdrop** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:matze-inkdrop`
 - **inkscape-applytransforms** (utility): SVG exports from Inkscape need matrix transforms flattened before cutting or printing. `id:klowner-inkscape-applytransforms`
 - **inkstitch** (app): a design must be turned into embroidery stitches for hats or apparel. `id:inkstitch-inkstitch`
+- **Islamic Patterns generator (Evoluteur)** (website): you want to explore and export many star patterns quickly for a sacred-geometry pattern library. `id:islamic-patterns-generator-evoluteur`
 - **linedraw** (utility): you want a plotter-ready line drawing from a photo. `id:lingdong-linedraw`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
 - **Photoroom** (platform): you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. `id:photoroom`

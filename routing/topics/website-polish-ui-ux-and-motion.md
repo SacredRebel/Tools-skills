@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 132 across 6 categories
+- Entries: 133 across 6 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../work
 
 ## Everything tagged for this topic
 
-Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (133 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -72,7 +72,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (67) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (68) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
 
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -130,6 +130,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **ssgoi** (library): you need animated page transitions that also work in Safari across SSR frameworks. `id:meursyphus-ssgoi`
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
+- **svelte-tweakpane-ui** (library): you want Tweakpane controls in a Svelte app. `id:kitschpatrol-svelte-tweakpane-ui`
 - **swup** (library): a server-rendered site needs animated page transitions. `id:swup-swup`
 - **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`

@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 45 across 9 categories
+- Entries: 49 across 9 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (22)
+### Frameworks, libraries and SDKs (23)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
@@ -53,16 +53,18 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **sigma.js** (library, MIT) A JavaScript library aimed at visualizing graphs of thousands of nodes and edges _Use when:_ you need to draw very large community graphs (thousands of nodes) fast in 2D. <https://github.com/jacomyal/sigma.js> `id:jacomyal-sigma-js`
 - **TimelineJS3** (library, MPL-2.0) Open-source tool for building rich interactive timelines from a spreadsheet or JSON, from Northwestern's Knight Lab. _Use when:_ telling a story as an interactive timeline. <https://github.com/NUKnightLab/TimelineJS3> `id:nuknightlab-timelinejs3`
 - **tldraw** (library) Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. _Use when:_ embedding an infinite canvas or whiteboard in an app. <https://github.com/tldraw/tldraw> `id:tldraw-tldraw`
+- **troika** (library, MIT) A JavaScript framework for interactive 3D and 2D visualizations _Use when:_ you want crisp 3D text (troika-three-text) for note labels in a spatial scene. <https://github.com/protectwise/troika> `id:protectwise-troika`
 - **victory** (library) A collection of composable React components for building interactive data visualizations _Use when:_ you want composable charts for React and React Native. <https://github.com/FormidableLabs/victory> `id:formidablelabs-victory`
 - **vizzu-lib** (library, Apache-2.0) Library for animated data visualizations and data stories. _Use when:_ you want animated, story-style data visualizations. <https://github.com/vizzuhq/vizzu-lib> `id:vizzuhq-vizzu-lib`
 - **vue-audio-visual** (library, MIT) VueJS audio visualization components _Use when:_ your app is Vue and you want audio visualisation components. <https://github.com/staskobzar/vue-audio-visual> `id:staskobzar-vue-audio-visual`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
-### Apps, platforms, APIs and websites (15)
+### Apps, platforms, APIs and websites (18)
 
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
 - **excalidraw** (app, MIT) Virtual whiteboard for sketching hand-drawn like diagrams _Use when:_ you want a hand-drawn style whiteboard that agents can generate into. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
+- **tonnetz-viz** (app, MIT) TonnetzViz, an app for visualizing music using the Tonnetz _Use when:_ you want the open-source Tonnetz visualiser that shows live MIDI as chord shapes; the model for a torus and hex-lattice harmony view of what you play. <https://github.com/cifkao/tonnetz-viz> `id:cifkao-tonnetz-viz`
 - **Agentshire** (app, MIT) OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — with social simulation, a map editor, and a character workshop. _Use when:_ you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. <https://github.com/Agentshire/Agentshire> `id:agentshire-agentshire`
 - **betterfountain** (app, MIT) Visual Studio Code extension for writing screenplays in the Fountain format with preview and PDF export. _Use when:_ writing screenplays in Fountain inside VS Code. <https://github.com/piersdeseilligny/betterfountain> `id:piersdeseilligny-betterfountain`
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`
@@ -74,7 +76,9 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **notebook** (platform, MIT) Notebook.ai is a set of tools for writers, game designers, and roleplayers to create magnificent universes – and everything within them. _Use when:_ planning characters and worlds for stories and games. <https://github.com/indentlabs/notebook> `id:indentlabs-notebook`
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
 - **starc** (app, GPL-3.0) Open-source desktop screenwriting software for scripts, outlines and story planning. _Use when:_ you want open-source screenwriting software. <https://github.com/story-apps/starc> `id:story-apps-starc`
+- **TonnetzViz** (website) Live web app that visualises incoming MIDI on a Tonnetz with selectable layouts, tunings and sound; chord triangles keep their shape under transposition. _Use when:_ you want to try a real-time Tonnetz that responds to a MIDI keyboard before building your own. <https://cifkao.github.io/tonnetz-viz> `id:tonnetzviz`
 - **Whiteboard AI Tutor** (app, MIT) Open-source AI tutor that writes, draws and erases on a whiteboard as it explains, with a benchmark of six models over 288 generation runs and 64 blind-reviewed boards. Early stage. _Use when:_ you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. <https://github.com/molly554/whiteboard-ai-tutor> `id:molly554-whiteboard-ai-tutor`
+- **Z-Tonnetz** (website) Interactive 3D harmonic space visualiser with 2D, 3D and torus views, chord detection and demo pieces. _Use when:_ you want a reference for a torus view of harmony with chord detection and decay settings. <https://ztonnetz.com/> `id:z-tonnetz`
 
 ### Learning, examples and other (4)
 

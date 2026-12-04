@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 35 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 36 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
 - **PulsoIcon-Package** (component-library) Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion. _Use when:_ you want animated React icons covering every Lucide icon plus brand logos. <https://github.com/CityPulso/PulsoIcon-Package> `id:citypulso-pulsoicon-package`
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
+- **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`
 - **react-video-editor** (framework) Online react video editor using remotion. Capcut and canva clone. _Use when:_ you want to build a custom online video editor with Remotion. <https://github.com/openvideodev/react-video-editor> `id:openvideodev-react-video-editor`
 - **Revideo** (framework, MIT) Create videos programmatically with TypeScript, a Motion Canvas fork focused on rendering and APIs. _Use when:_ you need code-driven video rendered via an API. <https://github.com/midrender/revideo> `id:midrender-revideo`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`

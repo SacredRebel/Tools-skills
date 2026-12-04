@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 112 across 18 categories
+- Entries: 114 across 19 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (114 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
-### Frameworks, libraries and SDKs (21) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (22) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
 
 - **qlib** (framework): doing AI-oriented quantitative research and backtests. `id:microsoft-qlib`
 - **tonal** (library): you need a JavaScript music theory engine for notes, intervals, scales, chords, keys and chord-scale relationships in the browser or Node, ideal for r `id:tonaljs-tonal`
@@ -63,6 +63,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **diffvg** (library): you want to fit or optimize vector graphics against images or models. `id:bachili-diffvg`
 - **ESRGAN** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:xinntao-esrgan`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **jwave** (library): you want differentiable wave and acoustic simulation, for example to compute vibration modes and Chladni-style patterns. `id:ucl-bug-jwave`
 - **KAIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:cszn-kair`
 - **music-fns** (library): you want small JavaScript helpers for music maths such as note names and frequencies. `id:madewithlove-music-fns`
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
@@ -74,7 +75,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (31) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (32) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -92,6 +93,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **Google Trends** (website): sanity-checking niche demand and seasonality. `id:google-trends`
 - **Granola** (platform): you want notes without a visible meeting bot. `id:granola`
 - **Grok** (platform): you want xAI's model for chat and live X context. `id:grok`
+- **Islamic Star Patterns (Craig S. Kaplan)** (website): you want the theory behind star pattern construction, including patterns on spheres. `id:islamic-star-patterns-craig-s-kaplan`
 - **meilisearch** (platform): you need fast typo-tolerant and hybrid search for a site or app. `id:meilisearch-meilisearch`
 - **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
 - **milvus** (platform): you need a scalable vector database. `id:milvus-io-milvus`

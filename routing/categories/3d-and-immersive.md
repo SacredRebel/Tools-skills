@@ -2,8 +2,8 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 253 | Featured: 35
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
+- Entries: 262 | Featured: 36
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -52,11 +52,12 @@
 - **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
 - **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
 - **tippecanoe** (utility, BSD-2-Clause) Build vector tilesets from large collections of GeoJSON features. _Use when:_ you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. <https://github.com/felt/tippecanoe> `id:felt-tippecanoe`
+- **uikit** (library) user interfaces for react-three-fiber _Use when:_ you want a flexbox UI toolkit that renders in 3D scenes (panels, buttons, text) for spatial and holographic interfaces. <https://github.com/pmndrs/uikit> `id:pmndrs-uikit`
 - **vitryne** (app, AGPL-3.0) Open-source browser-based alternative to CLO3D, Browzwear and Style3D: draw precise patterns, sew pieces together, drape on an avatar with GPU cloth simulation, and customize fabrics. Rust and React, AGPL-3.0, self-hostable; what you make with it is yours. _Use when:_ you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hosted. <https://github.com/H4kken/vitryne> `id:h4kken-vitryne`
 
 ## Full list by group (every entry in this category)
 
-Large list (253 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (262 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -91,7 +92,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 
-### Frameworks, libraries and SDKs (88) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (96) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -110,9 +111,12 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **three-vrm** (library): you want to load and animate VRM avatars on a three.js website. `id:pixiv-three-vrm`
 - **three.js** (library): you need to put interactive 3D graphics on a web page. `id:mrdoob-three-js`
 - **three.quarks** (library): a three.js scene needs particle trails, smoke or sparks. `id:alchemist0823-three-quarks`
+- **uikit** (library): you want a flexbox UI toolkit that renders in 3D scenes (panels, buttons, text) for spatial and holographic interfaces. `id:pmndrs-uikit`
 - **3DTilesRendererJS** (library): you want to stream massive 3D Tiles scenes (cities, terrain) in three.js or Babylon.js. `id:nasa-ammos-3dtilesrendererjs`
+- **aframe** (framework): you want an HTML-based framework for VR and spatial web experiences. `id:aframevr-aframe`
 - **ai4animationpy** (framework): you want a Python framework for AI-driven character animation. `id:facebookresearch-ai4animationpy`
 - **anymap-ts** (library): you want interactive MapLibre maps in Python and Jupyter. `id:opengeos-anymap-ts`
+- **AR.js** (library): you want augmented reality on the web with image and marker tracking. `id:ar-js-org-ar-js`
 - **assimp** (library): converting between 3D formats such as OBJ, FBX and glTF in code. `id:assimp-assimp`
 - **Audio2Face-3D** (sdk): a 3D character should lip-sync and emote from recorded or generated speech. `id:nvidia-audio2face-3d`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
@@ -135,6 +139,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **kalidokit** (library): you want to drive a rigged character from webcam face, pose and hand tracking in the browser. `id:yeemachine-kalidokit`
 - **KTX-Software** (library): GLB textures must be compressed to KTX2 to hit a size budget. `id:khronosgroup-ktx-software`
 - **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
+- **leva** (library): you want a React GUI panel to tune 3D and shader parameters live. `id:pmndrs-leva`
 - **live2d-py** (library): you want Live2D models loaded and animated from Python. `id:easylive2d-live2d-py`
 - **live2d-widget** (library): you want a Live2D mascot character widget on a web page. `id:stevenjoezhang-live2d-widget`
 - **mapbox-gl-draw** (library): you want classic draw tools; check its MapLibre-compatible forks and versions first. `id:mapbox-mapbox-gl-draw`
@@ -151,6 +156,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **maplibre-react-native** (library): your mobile app is React Native and you want MapLibre maps. `id:maplibre-maplibre-react-native`
 - **maplibre-three-plugin** (library): you want a bridge that renders three.js models inside a MapLibre GL JS map. `id:dvt3d-maplibre-three-plugin`
 - **maptiler-sdk-js** (library): you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. `id:maptiler-maptiler-sdk-js`
+- **mediapipe** (framework): you want on-device hand, pose and face tracking for gesture control of an interface in the browser or apps. `id:google-ai-edge-mediapipe`
 - **mmpose** (library): you want a pose estimation toolbox for body, hand and face keypoints. `id:open-mmlab-mmpose`
 - **nerfstudio** (framework): you want a collaborative studio to train and view NeRFs and splats from photos or video. `id:nerfstudio-project-nerfstudio`
 - **ngx-maplibre-gl** (library): your app is Angular and you want MapLibre bindings. `id:maplibre-ngx-maplibre-gl`
@@ -165,6 +171,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
 - **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
 - **react-postprocessing** (library): a React three.js scene needs a cinematic look. `id:pmndrs-react-postprocessing`
+- **react-spring** (library): you want spring-physics animation across React and react-three-fiber. `id:pmndrs-react-spring`
 - **sigma.js** (library): you need to draw very large community graphs (thousands of nodes) fast in 2D. `id:jacomyal-sigma-js`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
 - **solid-map-gl** (library): your app is SolidJS and you want MapLibre components. `id:gishub4-solid-map-gl`
@@ -177,10 +184,12 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
+- **use-gesture** (library): you want drag, pinch and wheel gestures for 3D and UI interaction. `id:pmndrs-use-gesture`
 - **v-mapbox** (library): you want declarative Vue 3 components that work with both Mapbox GL and MapLibre GL. `id:vinayakkulkarni-v-mapbox`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
+- **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
 ### Apps, platforms, APIs and websites (86) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
@@ -298,7 +307,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`
 
-### Learning, examples and other (28) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+### Learning, examples and other (29) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
 
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
 - **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
@@ -326,6 +335,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **stable dreamfusion** (repository): you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. `id:ashawkey-stable-dreamfusion`
 - **stlTexturizer** (repository): you want to add a physical surface texture to a 3D-print model. `id:cnckitchen-stltexturizer`
 - **text2room** (repository): you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). `id:lukashoel-text2room`
+- **webxr** (repository): you need the WebXR Device API specification. `id:immersive-web-webxr`
 - **Wonder3D** (repository): you want research code that builds a 3D asset from a single image using cross-domain diffusion. `id:xxlong0-wonder3d`
 - **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
 

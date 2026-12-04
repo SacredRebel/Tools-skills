@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 50 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 52 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
+- **canvas-sketch** (framework, MIT) beta] A framework for making generative artwork in JavaScript and the browser. _Use when:_ you want a framework for generative artwork with export of high-resolution images and video. <https://github.com/mattdesl/canvas-sketch> `id:mattdesl-canvas-sketch`
+- **canvas-sketch-util** (library, MIT) Utilities for sketching in Canvas, WebGL and generative art _Use when:_ you want maths and random helpers for generative pattern code. <https://github.com/mattdesl/canvas-sketch-util> `id:mattdesl-canvas-sketch-util`
 - **canvas-ui** (component-library) A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla. _Use when:_ you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. <https://github.com/DavidHDev/canvas-ui> `id:davidhdev-canvas-ui`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **Checkboxland** (library) Render visual content using HTML checkboxes. _Use when:_ you want to render graphics or animation out of HTML checkboxes. <https://github.com/bryanbraun/checkboxland> `id:checkboxland`

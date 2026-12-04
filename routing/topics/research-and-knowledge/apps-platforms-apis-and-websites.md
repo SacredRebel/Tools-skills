@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 31 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 32 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Google Trends** (website) Free tool for comparing search interest over time and by region. _Use when:_ sanity-checking niche demand and seasonality. <https://trends.google.com/trends/> `id:google-trends`
 - **Granola** (platform) AI notepad that enhances your meeting notes using the transcript. _Use when:_ you want notes without a visible meeting bot. <https://www.granola.ai/> `id:granola`
 - **Grok** (platform) xAI's AI assistant. _Use when:_ you want xAI's model for chat and live X context. <https://grok.com/> `id:grok`
+- **Islamic Star Patterns (Craig S. Kaplan)** (website) Craig Kaplan's research page on constructing star patterns from template tilings, including hyperbolic and spherical versions. _Use when:_ you want the theory behind star pattern construction, including patterns on spheres. <https://cs.uwaterloo.ca/~csk/other/starpatterns> `id:islamic-star-patterns-craig-s-kaplan`
 - **meilisearch** (platform) A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. _Use when:_ you need fast typo-tolerant and hybrid search for a site or app. <https://github.com/meilisearch/meilisearch> `id:meilisearch-meilisearch`
 - **Meta Ad Library API** (api) Official Graph API endpoint (ads_archive) for querying the Ad Library: political and issue ads worldwide, plus all ad types delivered in the UK and EU. _Use when:_ an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. <https://www.facebook.com/ads/library/api> `id:meta-ad-library-api`
 - **milvus** (platform, Apache-2.0) Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search _Use when:_ you need a scalable vector database. <https://github.com/milvus-io/milvus> `id:milvus-io-milvus`

@@ -1,6 +1,6 @@
 # Music studio app: compose, record, analyse and recommend: Frameworks, libraries and SDKs
 
-Full detail for 80 entries. Back to the index: [../sound-wave-music-studio-app.md](../sound-wave-music-studio-app.md)
+Full detail for 83 entries. Back to the index: [../sound-wave-music-studio-app.md](../sound-wave-music-studio-app.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -39,6 +39,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **faust** (framework) Functional programming language for signal processing and sound synthesis _Use when:_ you want a functional language that compiles DSP to plugins, web audio and more. <https://github.com/grame-cncm/faust> `id:grame-cncm-faust`
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
 - **iPlug2** (framework) C++ Audio Plug-in Framework for desktop, mobile, xr and web _Use when:_ you want a C++ audio plugin framework that also targets web and mobile. <https://github.com/iPlug2/iPlug2> `id:iplug2-iplug2`
+- **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
+- **JSAmbisonics** (library, BSD-3-Clause) A JS library for first-order ambisonic (FOA) and higher-order ambisonic (HOA) processing for browsers, using Web Audio. _Use when:_ you want ambisonic processing in JavaScript. <https://github.com/polarch/JSAmbisonics> `id:polarch-jsambisonics`
 - **JZZ** (library, MIT) MIDI library for Node.js and web-browsers _Use when:_ you want a MIDI library that works with Web MIDI and Node, including virtual ports. <https://github.com/jazz-soft/JZZ> `id:jazz-soft-jzz`
 - **libpd** (library) Pure Data embeddable audio synthesis library _Use when:_ you want to embed Pure Data synthesis inside an app. <https://github.com/libpd/libpd> `id:libpd-libpd`
 - **liquid-dom** (library, MIT) Liquid Glass for the Web _Use when:_ you want Liquid Glass effects applied to ordinary DOM elements. <https://github.com/AndrewPrifer/liquid-dom> `id:andrewprifer-liquid-dom`
@@ -56,6 +58,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **NAudio** (library, MIT) Audio and MIDI library for .NET _Use when:_ your app is .NET and you want audio and MIDI input, output and recording. <https://github.com/naudio/NAudio> `id:naudio-naudio`
 - **nnAudio** (library, MIT) Audio processing by using pytorch 1D convolution network _Use when:_ computing spectrograms on the GPU inside PyTorch. <https://github.com/KinWaiCheuk/nnAudio> `id:kinwaicheuk-nnaudio`
 - **notation** (library) A modern visual music notation, colorful and dynamic _Use when:_ you want a modern colourful visual music notation style as design inspiration. <https://github.com/notation-fun/notation> `id:notation-fun-notation`
+- **omnitone** (library, Apache-2.0) Spatial Audio Rendering on the web. _Use when:_ you want ambisonic and binaural spatial audio rendering on the web. <https://github.com/GoogleChrome/omnitone> `id:googlechrome-omnitone`
 - **opensheetmusicdisplay** (library, BSD-3-Clause) OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OSMD is brought to you by PhonicScore.com. _Use when:_ you want to display MusicXML sheet music in the browser. <https://github.com/opensheetmusicdisplay/opensheetmusicdisplay> `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **peaks.js** (library, LGPL-3.0) JavaScript UI component for interacting with audio waveforms _Use when:_ you want a waveform UI component for zooming, scrolling and marking segments. <https://github.com/bbc/peaks.js> `id:bbc-peaks-js`
 - **PixiJS Sound** (library) WebAudio playback library with filters for browser apps. _Use when:_ a PixiJS or browser app needs WebAudio playback with filters. <https://github.com/pixijs/sound> `id:pixijs-sound`

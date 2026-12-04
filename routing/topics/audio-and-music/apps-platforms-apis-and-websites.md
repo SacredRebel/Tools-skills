@@ -1,13 +1,15 @@
 # Audio, music and sound effects: Apps, platforms, APIs and websites
 
-Full detail for 24 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 27 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **openDAW** (app, AGPL-3.0) openDAW is a next-generation web-based Digital Audio Workstation (DAW) _Use when:_ you want a next-generation web digital audio workstation to study or build on. <https://github.com/andremichelle/openDAW> `id:andremichelle-opendaw`
 - **Openverse** (platform, MIT) Search engine for openly-licensed media, including images and audio such as sound effects. Check each item's licence. _Use when:_ sourcing free sound effects and images with clear licences. <https://github.com/WordPress/openverse> `id:wordpress-openverse`
+- **tonnetz-viz** (app, MIT) TonnetzViz, an app for visualizing music using the Tonnetz _Use when:_ you want the open-source Tonnetz visualiser that shows live MIDI as chord shapes; the model for a torus and hex-lattice harmony view of what you play. <https://github.com/cifkao/tonnetz-viz> `id:cifkao-tonnetz-viz`
 - **ace-step-ui** (app) The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno! _Use when:_ you want a friendly UI for local ACE-Step music generation. <https://github.com/fspecii/ace-step-ui> `id:fspecii-ace-step-ui`
 - **ardour** (app) Full-featured open-source digital audio workstation for recording, editing and mixing. _Use when:_ you need a full open-source digital audio workstation. <https://github.com/Ardour/ardour> `id:ardour-ardour`
+- **binary-synth** (app, MIT) Audio synthesis from binary code of any file _Use when:_ you want audio synthesised from the bytes of any file as an experimental reference. <https://github.com/MaxAlyokhin/binary-synth> `id:maxalyokhin-binary-synth`
 - **Carla** (app) Audio plugin host _Use when:_ you want a plugin host to run VST and LV2 effects. <https://github.com/falkTX/Carla> `id:falktx-carla`
 - **Clipster** (platform) Clipping platform where brands and music labels pay per verified view on TikTok, Reels and Shorts, with managed campaigns and review of posts. Withdrawal fee and minimum apply. _Use when:_ you want music-label style campaigns with moderated view checks. <https://clipster.com/> `id:clipster`
 - **daw** (app, AGPL-3.0) GridSound (2.60.0) is a work-in-progress free browser-based digital audio workstation following the Web Audio API 🎛🎹🎵✨ -- If you can, please sponsor us a little on our Patreon ❤️ _Use when:_ you want a browser DAW for ideas on a web music studio interface. <https://github.com/gridsound/daw> `id:gridsound-daw`
@@ -25,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SoundCraft** (app) Open-source Rust digital audio workstation. _Use when:_ you want an open-source digital audio workstation written in Rust. <https://github.com/storytold/soundcraft> `id:soundcraft`
 - **SoundThread** (app) Node-based GUI for the Composers Desktop Project. _Use when:_ you want a node-based graphical interface for the Composers Desktop Project sound tools. <https://github.com/j-p-higgins/SoundThread> `id:soundthread`
 - **Suno** (platform) AI music generator for songs with vocals from text prompts. Check licensing before commercial use. _Use when:_ you need generated songs. <https://suno.com/> `id:suno`
+- **TonnetzViz** (website) Live web app that visualises incoming MIDI on a Tonnetz with selectable layouts, tunings and sound; chord triangles keep their shape under transposition. _Use when:_ you want to try a real-time Tonnetz that responds to a MIDI keyboard before building your own. <https://cifkao.github.io/tonnetz-viz> `id:tonnetzviz`
 - **Udio** (platform) AI music generator for full songs from prompts. Check licensing before commercial use. _Use when:_ you need generated music tracks. <https://www.udio.com/> `id:udio`
 - **web-synth** (app) Browser-based DAW and audio synthesis platform with dozens of effects, synths, and modules _Use when:_ you want a browser DAW and modular synth with many modules as a design and engine reference. <https://github.com/Ameobea/web-synth> `id:ameobea-web-synth`
 - **zrythm** (app) a highly automated and intuitive digital audio workstation - official mirror _Use when:_ you want a highly automated open-source DAW as a UI reference. <https://github.com/zrythm/zrythm> `id:zrythm-zrythm`

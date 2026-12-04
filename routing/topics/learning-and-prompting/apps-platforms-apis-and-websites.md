@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Apps, platforms, APIs and websites
 
-Full detail for 11 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 16 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,10 +9,15 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **agenta** (platform) Agenta is a workspace where you and your team build agents and automations. _Use when:_ teams build and evaluate prompts and agents together. <https://github.com/Agenta-AI/agenta> `id:agenta-ai-agenta`
 - **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
 - **Awesome Copilot website** (website) Browsable website for the Awesome GitHub Copilot collection, with a skills listing and a learning hub. _Use when:_ you want to search Copilot skills and agents in a web UI instead of the repository. <https://awesome-copilot.github.com/> `id:awesome-copilot-site`
+- **CymaVis** (website) Set of free browser tools for cymatics: Chladni plate, 3D water surface, frequency pages that discuss the evidence, and sand table patterns. _Use when:_ you want more cymatics interface references; its frequency pages cover what the evidence says. <https://cymavis.com/> `id:cymavis`
 - **GPTZero** (platform) AI-text detector popular in education. Detectors are imperfect and can wrongly flag human writing. _Use when:_ Use as one signal only, never as sole evidence. <https://gptzero.me/> `id:gptzero`
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website) Luma's collection of example video prompts across styles, shots and scenes. _Use when:_ you want prompt examples to adapt for brand videos. <https://lumalabs.ai/news/ai-video-prompts> `id:luma-50-ai-video-prompts`
+- **Orfeo** (app, GPL-3.0) A modern piano-learning and MIDI visualization cross-platform app — falling notes, interactive chord & scale explorers, real-time chord detection. From MIDI to mastery. _Use when:_ you want a piano-learning and falling-note MIDI visualiser as a UI reference. <https://github.com/Squarebow/Orfeo> `id:squarebow-orfeo`
 - **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
+- **The Coding Train: Islamic Star Patterns** (website) Coding challenge that implements Hankin star patterns in p5.js with references to Kaplan's paper. _Use when:_ you want a step-by-step tutorial to build star patterns in code. <https://thecodingtrain.com/challenges/54-islamic-star-patterns> `id:the-coding-train-islamic-star-patterns`
+- **The Tonnetz Environment (paper)** (website) Paper describing a web platform for Tonnetz learning with circular, triangle and hexagon tilings and torus topology. _Use when:_ you want the maths behind circle-of-fifths, chromatic circle and Tonnetz torus representations. <https://www.scitepress.org/PublishedPapers/2021/105326/105326.pdf> `id:the-tonnetz-environment-paper`
+- **Tonnetz (IMAGINARY)** (website) Interactive Tonnetz exhibit from the La La Lab maths-of-music programme (GPL-3.0 source) by Moreno Andreatta and Corentin Guichaoua, adapted by Philipp Legner. _Use when:_ you want a reference for how the Tonnetz places notes by thirds and fifths, with source code you can study. <https://www.imaginary.org/program/tonnetz> `id:tonnetz-imaginary`
 - **Whiteboard AI Tutor** (app, MIT) Open-source AI tutor that writes, draws and erases on a whiteboard as it explains, with a benchmark of six models over 288 generation runs and 64 blind-reviewed boards. Early stage. _Use when:_ you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. <https://github.com/molly554/whiteboard-ai-tutor> `id:molly554-whiteboard-ai-tutor`
 - **Winston AI** (platform) AI-content detector for education and publishing. Detectors are imperfect. _Use when:_ Use as one signal when reviewing text origin. <https://gowinston.ai/> `id:winston-ai`
 

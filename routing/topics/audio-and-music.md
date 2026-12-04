@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 78 across 8 categories
+- Entries: 84 across 8 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (2) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -40,7 +40,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (40) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (43) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
@@ -54,8 +54,10 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **DawDreamer** (library): you want to script a DAW with VST instruments and effects from Python. `id:dbraun-dawdreamer`
 - **fundsp** (library): synthesizing or processing audio in Rust. `id:samiperttu-fundsp`
 - **glicol** (library): you want a graph-oriented live-coding music language and DSP library that runs in the browser. `id:chaosprint-glicol`
+- **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
 - **JZZ** (library): you want a MIDI library that works with Web MIDI and Node, including virtual ports. `id:jazz-soft-jzz`
 - **libpd** (library): you want to embed Pure Data synthesis inside an app. `id:libpd-libpd`
+- **lissajous** (library): you want programmatic audio performance and Lissajous patterns in the browser. `id:kylestetz-lissajous`
 - **madmom** (library): you want Python audio and music signal processing for beats, onsets and chords. `id:cpjku-madmom`
 - **matchering** (library): you want to master a track by matching it to a reference. `id:sergree-matchering`
 - **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
@@ -73,6 +75,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **scribbletune** (library): you want to generate MIDI clips and patterns from scales and chords in JavaScript. `id:scribbletune-scribbletune`
 - **SoundJS** (library): a web app needs a cross-browser JavaScript API to load and play sound. `id:soundjs`
 - **SoundManager 2** (library): a legacy web page needs a simple sound-playback API that works across older browsers. `id:soundmanager-2`
+- **strauss** (library): you want sonification tools that map data onto sound synthesis. `id:james-trayford-strauss`
 - **supercollider** (framework): you need a powerful audio synthesis programming environment. `id:supercollider-supercollider`
 - **TarsosDSP** (library): you need real-time audio analysis in Java. `id:jorensix-tarsosdsp`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
@@ -83,12 +86,14 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **web-audio-api** (library): you want the Web Audio API in Node for tests and offline rendering. `id:audiojs-web-audio-api`
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 
-### Apps, platforms, APIs and websites (24) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (27) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
 
 - **openDAW** (app): you want a next-generation web digital audio workstation to study or build on. `id:andremichelle-opendaw`
 - **Openverse** (platform): sourcing free sound effects and images with clear licences. `id:wordpress-openverse`
+- **tonnetz-viz** (app): you want the open-source Tonnetz visualiser that shows live MIDI as chord shapes; the model for a torus and hex-lattice harmony view of what you play. `id:cifkao-tonnetz-viz`
 - **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
 - **ardour** (app): you need a full open-source digital audio workstation. `id:ardour-ardour`
+- **binary-synth** (app): you want audio synthesised from the bytes of any file as an experimental reference. `id:maxalyokhin-binary-synth`
 - **Carla** (app): you want a plugin host to run VST and LV2 effects. `id:falktx-carla`
 - **Clipster** (platform): you want music-label style campaigns with moderated view checks. `id:clipster`
 - **daw** (app): you want a browser DAW for ideas on a web music studio interface. `id:gridsound-daw`
@@ -106,6 +111,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **SoundCraft** (app): you want an open-source digital audio workstation written in Rust. `id:soundcraft`
 - **SoundThread** (app): you want a node-based graphical interface for the Composers Desktop Project sound tools. `id:soundthread`
 - **Suno** (platform): you need generated songs. `id:suno`
+- **TonnetzViz** (website): you want to try a real-time Tonnetz that responds to a MIDI keyboard before building your own. `id:tonnetzviz`
 - **Udio** (platform): you need generated music tracks. `id:udio`
 - **web-synth** (app): you want a browser DAW and modular synth with many modules as a design and engine reference. `id:ameobea-web-synth`
 - **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`

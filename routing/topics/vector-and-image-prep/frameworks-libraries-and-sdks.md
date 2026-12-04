@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 36 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 37 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pts** (library, Apache-2.0) A library for visualization and creative-coding _Use when:_ you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. <https://github.com/williamngan/pts> `id:williamngan-pts`
 - **pypotrace** (library) Python bindings for the Potrace library, for tracing bitmaps to vector paths from Python. _Use when:_ a Python pipeline needs Potrace vectorization. <https://github.com/flupke/pypotrace> `id:flupke-pypotrace`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
+- **react-hexgrid** (library, MIT) Build interactive hexagon grids with React _Use when:_ you want an interactive hexagon grid in React, the base for a note-hexagon lattice. <https://github.com/Hellenic/react-hexgrid> `id:hellenic-react-hexgrid`
 - **rembg** (library, MIT) Python background remover that runs locally on ONNX models, with a command line, a library API and a server mode. _Use when:_ you need to cut subjects out of images offline, in scripts or batches, without a cloud API. <https://github.com/danielgatis/rembg> `id:danielgatis-rembg`
 - **resvg** (library, Apache-2.0) Rust SVG rendering library that renders SVG to raster images accurately and quickly. _Use when:_ you need reliable SVG to PNG conversion in a pipeline. <https://github.com/linebender/resvg> `id:linebender-resvg`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`

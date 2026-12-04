@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Frameworks, libraries and SDKs
 
-Full detail for 20 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 21 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cursor-effects** (library) Old-school cursor effects for your browser built with modern JavaScript _Use when:_ you want playful cursor effects for a site; use sparingly for accessibility and performance. <https://github.com/tholman/cursor-effects> `id:tholman-cursor-effects`
 - **cypress** (framework, MIT) Fast, easy and reliable testing for anything that runs in a browser. _Use when:_ writing end-to-end browser tests. <https://github.com/cypress-io/cypress> `id:cypress-io-cypress`
 - **ffmpeg.wasm** (library, MIT) FFmpeg for browser, powered by WebAssembly _Use when:_ a website must process video in the user's browser without a server. <https://github.com/ffmpegwasm/ffmpeg.wasm> `id:ffmpegwasm-ffmpeg-wasm`
+- **lissajous** (library, MIT) musical_note: A tool for programmatic audio performance in the browser using Javascript. _Use when:_ you want programmatic audio performance and Lissajous patterns in the browser. <https://github.com/kylestetz/lissajous> `id:kylestetz-lissajous`
 - **llm-scraper** (library, MIT) TypeScript library that turns any webpage into typed structured data using an LLM and a schema. _Use when:_ turning a webpage into typed structured data with an LLM. <https://github.com/mishushakov/llm-scraper> `id:mishushakov-llm-scraper`
 - **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
 - **playwright** (framework, Apache-2.0) Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. _Use when:_ you need dependable cross-browser automation and end-to-end tests. <https://github.com/microsoft/playwright> `id:microsoft-playwright`

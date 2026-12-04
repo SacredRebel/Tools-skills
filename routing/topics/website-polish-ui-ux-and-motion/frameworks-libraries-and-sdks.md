@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 67 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 68 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -60,6 +60,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ssgoi** (library, MIT) animated page transition for major ssr frameworks and browsers, including Safari _Use when:_ you need animated page transitions that also work in Safari across SSR frameworks. <https://github.com/meursyphus/ssgoi> `id:meursyphus-ssgoi`
 - **storybook** (framework, MIT) Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation _Use when:_ developing and documenting UI components in isolation. <https://github.com/storybookjs/storybook> `id:storybookjs-storybook`
 - **svelte** (framework, MIT) Compiler-based UI framework with small bundles and simple reactive syntax. _Use when:_ building UIs with a compiler-based framework. <https://github.com/sveltejs/svelte> `id:sveltejs-svelte`
+- **svelte-tweakpane-ui** (library, MIT) Svelte component library wrapping UI elements from Tweakpane, plus some additional functionality for convenience and flexibility. _Use when:_ you want Tweakpane controls in a Svelte app. <https://github.com/kitschpatrol/svelte-tweakpane-ui> `id:kitschpatrol-svelte-tweakpane-ui`
 - **swup** (library, MIT) Versatile and extensible page transition library for server-rendered websites 🎉 _Use when:_ a server-rendered site needs animated page transitions. <https://github.com/swup/swup> `id:swup-swup`
 - **syntaxui** (component-library, MIT) Get free access to pre-built, Tailwind CSS-powered components, animations and effects - brought to life using Framer Motion. Just copy, paste and you're ready to go! _Use when:_ you want Tailwind components and effects with Framer Motion to copy into a project. <https://github.com/SyntaxUI/syntaxui> `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework, MIT) Utility-first CSS framework — the styling layer for standalone briefing docs; CDN build (cdn.tailwindcss.com) styles offline-capable HTML with zero build step. _Use when:_ Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. <https://tailwindcss.com/> `id:tailwindcss`

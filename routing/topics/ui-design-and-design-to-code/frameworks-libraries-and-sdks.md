@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 41 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 42 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **streamlit** (framework, Apache-2.0) Streamlit — The agent-native framework for data apps and dashboards. _Use when:_ you want a quick Python data app or dashboard. <https://github.com/streamlit/streamlit> `id:streamlit-streamlit`
 - **svelte** (framework, MIT) Compiler-based UI framework with small bundles and simple reactive syntax. _Use when:_ building UIs with a compiler-based framework. <https://github.com/sveltejs/svelte> `id:sveltejs-svelte`
 - **svelte-maplibre** (library, MIT) Svelte bindings for the MapLibre mapping library _Use when:_ your app is Svelte and you want declarative MapLibre components. <https://github.com/dimfeld/svelte-maplibre> `id:dimfeld-svelte-maplibre`
+- **svelte-tweakpane-ui** (library, MIT) Svelte component library wrapping UI elements from Tweakpane, plus some additional functionality for convenience and flexibility. _Use when:_ you want Tweakpane controls in a Svelte app. <https://github.com/kitschpatrol/svelte-tweakpane-ui> `id:kitschpatrol-svelte-tweakpane-ui`
 - **syntaxui** (component-library, MIT) Get free access to pre-built, Tailwind CSS-powered components, animations and effects - brought to life using Framer Motion. Just copy, paste and you're ready to go! _Use when:_ you want Tailwind components and effects with Framer Motion to copy into a project. <https://github.com/SyntaxUI/syntaxui> `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework, MIT) Utility-first CSS framework — the styling layer for standalone briefing docs; CDN build (cdn.tailwindcss.com) styles offline-capable HTML with zero build step. _Use when:_ Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. <https://tailwindcss.com/> `id:tailwindcss`
 - **tremor** (library, Apache-2.0) Copy & Paste React components to build modern web applications. _Use when:_ you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. <https://github.com/tremorlabs/tremor> `id:tremorlabs-tremor`

@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 40 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 43 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,8 +16,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **DawDreamer** (library, GPL-3.0) Digital Audio Workstation with Python; VST instruments/effects, parameter automation, FAUST, JAX, Warp Markers, and JUCE processors _Use when:_ you want to script a DAW with VST instruments and effects from Python. <https://github.com/DBraun/DawDreamer> `id:dbraun-dawdreamer`
 - **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
+- **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
 - **JZZ** (library, MIT) MIDI library for Node.js and web-browsers _Use when:_ you want a MIDI library that works with Web MIDI and Node, including virtual ports. <https://github.com/jazz-soft/JZZ> `id:jazz-soft-jzz`
 - **libpd** (library) Pure Data embeddable audio synthesis library _Use when:_ you want to embed Pure Data synthesis inside an app. <https://github.com/libpd/libpd> `id:libpd-libpd`
+- **lissajous** (library, MIT) musical_note: A tool for programmatic audio performance in the browser using Javascript. _Use when:_ you want programmatic audio performance and Lissajous patterns in the browser. <https://github.com/kylestetz/lissajous> `id:kylestetz-lissajous`
 - **madmom** (library) Python audio and music signal processing library _Use when:_ you want Python audio and music signal processing for beats, onsets and chords. <https://github.com/CPJKU/madmom> `id:cpjku-madmom`
 - **matchering** (library, GPL-3.0) Open Source Audio Matching and Mastering _Use when:_ you want to master a track by matching it to a reference. <https://github.com/sergree/matchering> `id:sergree-matchering`
 - **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
@@ -35,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **scribbletune** (library, MIT) Create music with JavaScript _Use when:_ you want to generate MIDI clips and patterns from scales and chords in JavaScript. <https://github.com/scribbletune/scribbletune> `id:scribbletune-scribbletune`
 - **SoundJS** (library) Cross-browser JavaScript API for loading and playing sound. _Use when:_ a web app needs a cross-browser JavaScript API to load and play sound. <https://github.com/CreateJS/SoundJS> `id:soundjs`
 - **SoundManager 2** (library) Cross-browser JavaScript sound playback and control. _Use when:_ a legacy web page needs a simple sound-playback API that works across older browsers. <https://github.com/scottschiller/SoundManager2> `id:soundmanager-2`
+- **strauss** (library, Apache-2.0) Sonification Tools and Resources for Analysis Using Sound Synthesis _Use when:_ you want sonification tools that map data onto sound synthesis. <https://github.com/james-trayford/strauss> `id:james-trayford-strauss`
 - **supercollider** (framework, GPL-3.0) An audio server, programming language, and IDE for sound synthesis and algorithmic composition. _Use when:_ you need a powerful audio synthesis programming environment. <https://github.com/supercollider/supercollider> `id:supercollider-supercollider`
 - **TarsosDSP** (library, GPL-3.0) Java framework for real-time audio analysis such as pitch detection, onset detection and effects. _Use when:_ you need real-time audio analysis in Java. <https://github.com/JorenSix/TarsosDSP> `id:jorensix-tarsosdsp`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
