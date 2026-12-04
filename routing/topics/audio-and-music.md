@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 37 across 7 categories
+- Entries: 78 across 8 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,58 +28,101 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (1)
+Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **awesome-ai-voice** (collection, MIT) List of open-source TTS, voice cloning, and music generation models _Use when:_ surveying open-source voice and music generation models. <https://github.com/wildminder/awesome-ai-voice> `id:wildminder-awesome-ai-voice`
+### Agent skills and collections (2) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (1)
+- **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
+- **musicinformationretrieval.com** (collection): you want instructional notebooks for music information retrieval with librosa. `id:musicinformationretrieval-musicinformationretrieval-com`
 
-- **earshot** (agent-tool, MIT) Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source. _Use when:_ a coding agent should generate sound effects from plain-language requests, for video or UI sound. <https://github.com/Leonxlnx/earshot> `id:leonxlnx-earshot`
+### MCP servers and agent tools (2) - full detail: [audio-and-music/mcp-servers-and-agent-tools.md](audio-and-music/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (15)
+- **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
+- **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-- **audiocraft** (library, MIT) Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. _Use when:_ generating music or sound from text with open models. <https://github.com/facebookresearch/audiocraft> `id:facebookresearch-audiocraft`
-- **librosa** (library) Python library for audio and music analysis, including beat tracking for music-synced motion. _Use when:_ animation must sync to a song's beats. <https://github.com/librosa/librosa> `id:librosa-librosa`
-- **pedalboard** (library, GPL-3.0) Spotify's Python library for audio: apply studio effects, load VST plugins and process files fast. _Use when:_ applying studio effects and VST plugins in Python. <https://github.com/spotify/pedalboard> `id:spotify-pedalboard`
-- **audio.cpp** (library) An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. _Use when:_ running audio models in a single C++ engine. <https://github.com/0xShug0/audio.cpp> `id:0xshug0-audio-cpp`
-- **basic-pitch** (library, Apache-2.0) A lightweight yet powerful audio-to-MIDI converter with pitch bend detection _Use when:_ converting audio into MIDI notes. <https://github.com/spotify/basic-pitch> `id:spotify-basic-pitch`
-- **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
-- **nnAudio** (library, MIT) Audio processing by using pytorch 1D convolution network _Use when:_ computing spectrograms on the GPU inside PyTorch. <https://github.com/KinWaiCheuk/nnAudio> `id:kinwaicheuk-nnaudio`
-- **openFrameworks** (framework) openFrameworks is a community-developed cross platform toolkit for creative coding in C++. _Use when:_ you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. <https://github.com/openframeworks/openFrameworks> `id:openframeworks-openframeworks`
-- **p5.js Sound** (library) Audio playback, synthesis and analysis for p5.js. _Use when:_ a p5.js sketch needs audio playback, synthesis or analysis. <https://github.com/processing/p5.js-sound> `id:p5-js-sound`
-- **PixiJS Sound** (library) WebAudio playback library with filters for browser apps. _Use when:_ a PixiJS or browser app needs WebAudio playback with filters. <https://github.com/pixijs/sound> `id:pixijs-sound`
-- **SoundJS** (library) Cross-browser JavaScript API for loading and playing sound. _Use when:_ a web app needs a cross-browser JavaScript API to load and play sound. <https://github.com/CreateJS/SoundJS> `id:soundjs`
-- **SoundManager 2** (library) Cross-browser JavaScript sound playback and control. _Use when:_ a legacy web page needs a simple sound-playback API that works across older browsers. <https://github.com/scottschiller/SoundManager2> `id:soundmanager-2`
-- **supercollider** (framework, GPL-3.0) An audio server, programming language, and IDE for sound synthesis and algorithmic composition. _Use when:_ you need a powerful audio synthesis programming environment. <https://github.com/supercollider/supercollider> `id:supercollider-supercollider`
-- **TarsosDSP** (library, GPL-3.0) Java framework for real-time audio analysis such as pitch detection, onset detection and effects. _Use when:_ you need real-time audio analysis in Java. <https://github.com/JorenSix/TarsosDSP> `id:jorensix-tarsosdsp`
-- **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
+### Frameworks, libraries and SDKs (40) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (14)
+- **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
+- **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
+- **librosa** (library): animation must sync to a song's beats. `id:librosa-librosa`
+- **pedalboard** (library): applying studio effects and VST plugins in Python. `id:spotify-pedalboard`
+- **audio.cpp** (library): running audio models in a single C++ engine. `id:0xshug0-audio-cpp`
+- **audioFlux** (library): you want fast audio and music analysis and feature extraction. `id:libaudioflux-audioflux`
+- **band.js** (library): you want a music composer interface for the Web Audio API. `id:meenie-band-js`
+- **basic-pitch** (library): converting audio into MIDI notes. `id:spotify-basic-pitch`
+- **BTrack** (library): you need real-time beat tracking in C++. `id:adamstark-btrack`
+- **DawDreamer** (library): you want to script a DAW with VST instruments and effects from Python. `id:dbraun-dawdreamer`
+- **fundsp** (library): synthesizing or processing audio in Rust. `id:samiperttu-fundsp`
+- **glicol** (library): you want a graph-oriented live-coding music language and DSP library that runs in the browser. `id:chaosprint-glicol`
+- **JZZ** (library): you want a MIDI library that works with Web MIDI and Node, including virtual ports. `id:jazz-soft-jzz`
+- **libpd** (library): you want to embed Pure Data synthesis inside an app. `id:libpd-libpd`
+- **madmom** (library): you want Python audio and music signal processing for beats, onsets and chords. `id:cpjku-madmom`
+- **matchering** (library): you want to master a track by matching it to a reference. `id:sergree-matchering`
+- **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
+- **MidiWriterJS** (library): you want to write MIDI files programmatically from JavaScript. `id:grimmdude-midiwriterjs`
+- **music-fns** (library): you want small JavaScript helpers for music maths such as note names and frequencies. `id:madewithlove-music-fns`
+- **musicpy** (library): you want to write music as code in Python with chords, scales and MIDI. `id:rainbow-dreamer-musicpy`
+- **NAudio** (library): your app is .NET and you want audio and MIDI input, output and recording. `id:naudio-naudio`
+- **nnAudio** (library): computing spectrograms on the GPU inside PyTorch. `id:kinwaicheuk-nnaudio`
+- **openFrameworks** (framework): you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. `id:openframeworks-openframeworks`
+- **p5.js Sound** (library): a p5.js sketch needs audio playback, synthesis or analysis. `id:p5-js-sound`
+- **peaks.js** (library): you want a waveform UI component for zooming, scrolling and marking segments. `id:bbc-peaks-js`
+- **PixiJS Sound** (library): a PixiJS or browser app needs WebAudio playback with filters. `id:pixijs-sound`
+- **pure-data** (framework): you want a visual real-time computer music system. `id:pure-data-pure-data`
+- **reactronica** (library): you want React components for making music in the browser on top of Tone.js. `id:unkleho-reactronica`
+- **scribbletune** (library): you want to generate MIDI clips and patterns from scales and chords in JavaScript. `id:scribbletune-scribbletune`
+- **SoundJS** (library): a web app needs a cross-browser JavaScript API to load and play sound. `id:soundjs`
+- **SoundManager 2** (library): a legacy web page needs a simple sound-playback API that works across older browsers. `id:soundmanager-2`
+- **supercollider** (framework): you need a powerful audio synthesis programming environment. `id:supercollider-supercollider`
+- **TarsosDSP** (library): you need real-time audio analysis in Java. `id:jorensix-tarsosdsp`
+- **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
+- **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`
+- **videojs-record** (library): you want a browser recording plugin for audio and video. `id:collab-project-videojs-record`
+- **vue-audio-visual** (library): your app is Vue and you want audio visualisation components. `id:staskobzar-vue-audio-visual`
+- **wad** (library): you want a small Web Audio library for synthesis, effects and sample playback. `id:rserota-wad`
+- **web-audio-api** (library): you want the Web Audio API in Node for tests and offline rendering. `id:audiojs-web-audio-api`
+- **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 
-- **Openverse** (platform, MIT) Search engine for openly-licensed media, including images and audio such as sound effects. Check each item's licence. _Use when:_ sourcing free sound effects and images with clear licences. <https://github.com/WordPress/openverse> `id:wordpress-openverse`
-- **ace-step-ui** (app) The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno! _Use when:_ you want a friendly UI for local ACE-Step music generation. <https://github.com/fspecii/ace-step-ui> `id:fspecii-ace-step-ui`
-- **ardour** (app) Full-featured open-source digital audio workstation for recording, editing and mixing. _Use when:_ you need a full open-source digital audio workstation. <https://github.com/Ardour/ardour> `id:ardour-ardour`
-- **Clipster** (platform) Clipping platform where brands and music labels pay per verified view on TikTok, Reels and Shorts, with managed campaigns and review of posts. Withdrawal fee and minimum apply. _Use when:_ you want music-label style campaigns with moderated view checks. <https://clipster.com/> `id:clipster`
-- **Kling 4.0 prompt guide** (website) Kling's official prompt guide: core sentence, camera, timing, audio and constraints, with asset tagging. _Use when:_ writing structured, timed prompts for Kling. <https://kling.ai/document-api/api/usage-guide/kling-4-0-prompt-guide.md> `id:kling-4-0-prompt-guide`
-- **lmms** (app, GPL-2.0) Free cross-platform music production software for making beats, melodies and arrangements. _Use when:_ making beats with a free cross-platform DAW. <https://github.com/LMMS/lmms> `id:lmms-lmms`
-- **MuseScore** (app) MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests! _Use when:_ writing and exporting sheet music. <https://github.com/musescore/MuseScore> `id:musescore-musescore`
-- **Realtime Voice Conversion** (utility) Sidecar that streams audio from the microphone through a voice-conversion model to the speaker. _Use when:_ you want live voice conversion from mic to speaker. <https://github.com/storytold/realtime-voice-conversion> `id:storytold-realtime-voice-conversion`
-- **rhubarb-lip-sync** (utility) Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings. _Use when:_ a 2D character's mouth should follow recorded speech. <https://github.com/DanielSWolf/rhubarb-lip-sync> `id:danielswolf-rhubarb-lip-sync`
-- **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
-- **SoundCraft** (app) Open-source Rust digital audio workstation. _Use when:_ you want an open-source digital audio workstation written in Rust. <https://github.com/storytold/soundcraft> `id:soundcraft`
-- **SoundThread** (app) Node-based GUI for the Composers Desktop Project. _Use when:_ you want a node-based graphical interface for the Composers Desktop Project sound tools. <https://github.com/j-p-higgins/SoundThread> `id:soundthread`
-- **Suno** (platform) AI music generator for songs with vocals from text prompts. Check licensing before commercial use. _Use when:_ you need generated songs. <https://suno.com/> `id:suno`
-- **Udio** (platform) AI music generator for full songs from prompts. Check licensing before commercial use. _Use when:_ you need generated music tracks. <https://www.udio.com/> `id:udio`
+### Apps, platforms, APIs and websites (24) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (5)
+- **openDAW** (app): you want a next-generation web digital audio workstation to study or build on. `id:andremichelle-opendaw`
+- **Openverse** (platform): sourcing free sound effects and images with clear licences. `id:wordpress-openverse`
+- **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
+- **ardour** (app): you need a full open-source digital audio workstation. `id:ardour-ardour`
+- **Carla** (app): you want a plugin host to run VST and LV2 effects. `id:falktx-carla`
+- **Clipster** (platform): you want music-label style campaigns with moderated view checks. `id:clipster`
+- **daw** (app): you want a browser DAW for ideas on a web music studio interface. `id:gridsound-daw`
+- **helio-sequencer** (app): you want a libre music sequencer for desktop and mobile. `id:helio-fm-helio-sequencer`
+- **Kling 4.0 prompt guide** (website): writing structured, timed prompts for Kling. `id:kling-4-0-prompt-guide`
+- **lmms** (app): making beats with a free cross-platform DAW. `id:lmms-lmms`
+- **mixxx** (app): you want free DJ software with MIDI controller support. `id:mixxxdj-mixxx`
+- **MuseScore** (app): writing and exporting sheet music. `id:musescore-musescore`
+- **noisecraft** (app): you want a visual node-based synth and music platform in the browser. `id:maximecb-noisecraft`
+- **pipewire** (utility): you want to understand and route low-latency audio devices on Linux. `id:pipewire-pipewire`
+- **plugdata** (app): you want Pure Data as a plugin with a modern GUI. `id:plugdata-team-plugdata`
+- **Realtime Voice Conversion** (utility): you want live voice conversion from mic to speaker. `id:storytold-realtime-voice-conversion`
+- **rhubarb-lip-sync** (utility): a 2D character's mouth should follow recorded speech. `id:danielswolf-rhubarb-lip-sync`
+- **sonic-pi** (app): making music by writing code. `id:sonic-pi-net-sonic-pi`
+- **SoundCraft** (app): you want an open-source digital audio workstation written in Rust. `id:soundcraft`
+- **SoundThread** (app): you want a node-based graphical interface for the Composers Desktop Project sound tools. `id:soundthread`
+- **Suno** (platform): you need generated songs. `id:suno`
+- **Udio** (platform): you need generated music tracks. `id:udio`
+- **web-synth** (app): you want a browser DAW and modular synth with many modules as a design and engine reference. `id:ameobea-web-synth`
+- **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`
 
-- **ACE-Step 1.5** (model) Open music-generation foundation model for fast, controllable song and instrumental creation on consumer hardware. _Use when:_ you need to generate music tracks locally from text prompts. <https://github.com/ace-step/ACE-Step-1.5> `id:ace-step-ace-step-1-5`
-- **ACE-Step-1.5** (model, MIT) The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices. _Use when:_ you want a strong local music generation model. <https://github.com/ACE-Music/ACE-Step-1.5> `id:ace-music-ace-step-1-5`
-- **bark** (model, MIT) Transformer text-to-audio model that generates speech, music-like audio, laughter and sound effects from text prompts. _Use when:_ generating speech, music-like audio and effects with a transformer model. <https://github.com/suno-ai/bark> `id:suno-ai-bark`
-- **Magenta** (research, Apache-2.0) Google research project on machine learning for creating music and art. _Use when:_ exploring ML-based music generation research. <https://github.com/magenta/magenta> `id:magenta-magenta`
-- **YuE** (model, Apache-2.0) YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing. _Use when:_ generating full songs with vocals from lyrics locally. <https://github.com/multimodal-art-projection/YuE> `id:multimodal-art-projection-yue`
+### Models, research and datasets (9) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
 
-### Learning, examples and other (1)
+- **ACE-Step** (model): you want an open music generation foundation model; check the licence before commercial use. `id:ace-music-ace-step`
+- **ACE-Step 1.5** (model): you need to generate music tracks locally from text prompts. `id:ace-step-ace-step-1-5`
+- **ACE-Step-1.5** (model): you want a strong local music generation model. `id:ace-music-ace-step-1-5`
+- **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
+- **DiffSinger** (model): you want singing voice synthesis research code. `id:moonintheriver-diffsinger`
+- **free-midi-chords** (dataset): you want free ready MIDI chords and progressions as a starter library. `id:ldrolez-free-midi-chords`
+- **Magenta** (research): exploring ML-based music generation research. `id:magenta-magenta`
+- **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
+- **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-- **Patatap** (repository, unknown) A collection of two dimensional animations that are triggered by sound. _Use when:_ Study the open-source code of a sound-triggered visual animation playground. <https://github.com/jonobr1/Patatap> `id:github-jonobr1-patatap`
+### Learning, examples and other (1) - full detail: [audio-and-music/learning-examples-and-other.md](audio-and-music/learning-examples-and-other.md)
+
+- **Patatap** (repository): Study the open-source code of a sound-triggered visual animation playground. `id:github-jonobr1-patatap`
 

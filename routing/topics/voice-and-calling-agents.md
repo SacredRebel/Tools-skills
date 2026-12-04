@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 63 across 8 categories
+- Entries: 68 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (28)
+### Apps, platforms, APIs and websites (30)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -81,6 +81,8 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **MacWhisper** (platform) Mac app for transcribing audio and video locally with Whisper models. _Use when:_ you want private on-device transcription on a Mac. <https://goodsnooze.gumroad.com/l/macwhisper> `id:macwhisper`
 - **MoneyPrinterTurbo Extended** (app, MIT) Fork of MoneyPrinterTurbo that adds word-by-word subtitle highlighting synchronised to TTS word boundaries and improved text-to-speech for auto-generated videos. _Use when:_ you want automated short videos with karaoke-style word highlighting. <https://github.com/Asad-Ismail/MoneyPrinterTurbo-Extended> `id:asad-ismail-moneyprinterturbo-extended`
 - **Murf** (platform) AI voiceover and text-to-speech studio. _Use when:_ you want studio-style voiceovers from text. <https://murf.ai/> `id:murf`
+- **NeuralNote** (app, Apache-2.0) Audio Plugin for Audio to MIDI transcription using deep learning. _Use when:_ you want an audio-to-MIDI plugin built on Basic Pitch, to record a guitar and get notes. <https://github.com/DamRsn/NeuralNote> `id:damrsn-neuralnote`
+- **oh-sheet** (app, MIT) Turn any song into playable piano sheet music. Paste a YouTube link or upload audio — get a PDF score. Open-source pipeline: Basic Pitch transcription, two-hand arrangement, RL-trained engraving. _Use when:_ you want an example of turning audio into playable sheet music. <https://github.com/Oh-Sheet-Team/oh-sheet> `id:oh-sheet-team-oh-sheet`
 - **OpenWhispr** (app, MIT) Privacy-first cross-platform voice dictation and transcription with local Whisper/Parakeet models or user-provided cloud keys; alternative to Wispr Flow. _Use when:_ Dictate into desktop applications and transcribe audio with local models or optional cloud services. <https://github.com/OpenWhispr/openwhispr> `id:openwhispr-openwhispr`
 - **Otter** (platform) AI meeting assistant with live transcription and summaries. _Use when:_ you need searchable meeting transcripts. <https://otter.ai/> `id:otter`
 - **Phosphene** (app, MIT) Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline. Run LTX-2.5 and MiniMax H3 (Hailuo) locally on Apple Silicon: text-to-video and image-to-video with sound, lip-sync, character LoRA training. Mac app or Pinokio. No cloud, no API key, no NVIDIA GPU. Works with Claude Code, Codex and any MCP agent. _Use when:_ you want a free local Mac app for AI video, images, speech and music. <https://github.com/mrbizarro/Phosphene> `id:mrbizarro-phosphene`
@@ -94,13 +96,16 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-a
 - **voicesummary** (utility, MIT) Open-source database for voice agent transcripts with call analysis and insights. _Use when:_ you want to score and analyze what your calling agents said. <https://github.com/DrDroidLab/voicesummary> `id:drdroidlab-voicesummary`
 - **Wispr Flow** (platform) Voice dictation tool that turns speech into polished text in any app. _Use when:_ you want to write by voice everywhere. <https://wisprflow.ai/> `id:wispr-flow`
 
-### Models, research and datasets (7)
+### Models, research and datasets (10)
 
 - **CosyVoice** (model, Apache-2.0) Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. _Use when:_ generating multilingual speech with an open model. <https://github.com/QwenAudio/CosyVoice> `id:qwenaudio-cosyvoice`
 - **dia** (model, Apache-2.0) A TTS model capable of generating ultra-realistic dialogue in one pass. _Use when:_ generating realistic multi-speaker dialogue audio. <https://github.com/nari-labs/dia> `id:nari-labs-dia`
 - **Whisper (OpenAI)** (model, MIT) OpenAI's reference speech-recognition model family (tiny to large); base.en transcribes comfortably on CPU — the model faster-whisper accelerates. _Use when:_ When you need the reference Whisper model itself — research, fine-tuning, or an environment where faster-whisper isn't installed. <https://github.com/openai/whisper> `id:github-openai-whisper`
 - **bark** (model, MIT) Transformer text-to-audio model that generates speech, music-like audio, laughter and sound effects from text prompts. _Use when:_ generating speech, music-like audio and effects with a transformer model. <https://github.com/suno-ai/bark> `id:suno-ai-bark`
+- **dettato** (model, Apache-2.0) SOTA multi-instrument audio-to-MIDI transcriber _Use when:_ you want multi-instrument audio-to-MIDI transcription. <https://github.com/kobimusic/dettato> `id:kobimusic-dettato`
+- **DiffSinger** (model, MIT) DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code _Use when:_ you want singing voice synthesis research code. <https://github.com/MoonInTheRiver/DiffSinger> `id:moonintheriver-diffsinger`
 - **Kokoro-82M model** (model, Apache-2.0) Open-weight Apache-2.0 text-to-speech model with 82 million parameters, small enough to run on a laptop, hosted on Hugging Face. _Use when:_ you want the Kokoro model weights and samples, rather than the Python inference library. <https://huggingface.co/hexgrad/Kokoro-82M> `id:hexgrad-kokoro-82m`
+- **mt3** (model, Apache-2.0) MT3: Multi-Task Multitrack Music Transcription _Use when:_ you want multitrack music transcription research code. <https://github.com/magenta/mt3> `id:magenta-mt3`
 - **Orpheus TTS** (model) Open speech-synthesis research for natural-sounding TTS. _Use when:_ you want to follow or reproduce open speech-synthesis research for natural-sounding text-to-speech. <https://github.com/canopyai/Orpheus-TTS> `id:orpheus-tts`
 - **Ultravox** (model, MIT) Fast multimodal LLM for real-time voice that takes speech input directly, used for low-latency voice agents. _Use when:_ you want a speech-native model so a phone agent responds with less delay. <https://github.com/fixie-ai/ultravox> `id:fixie-ai-ultravox`
 

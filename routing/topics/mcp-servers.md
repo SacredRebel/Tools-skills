@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 201 across 33 categories
+- Entries: 203 across 33 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (201 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (203 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,8 +49,9 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (118) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (120) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
+- **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
 - **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
@@ -126,6 +127,7 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
 - **mcp** (agent-tool): an MCP client should control your local browser. `id:browsermcp-mcp`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
+- **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **mcp-gateway** (agent-tool): you want to run and secure MCP servers in containers. `id:docker-mcp-gateway`
 - **mcp-playwright** (agent-tool): you want a Playwright MCP with extra browser and API testing tools. `id:executeautomation-mcp-playwright`

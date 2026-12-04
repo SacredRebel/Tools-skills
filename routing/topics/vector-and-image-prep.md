@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 123 across 13 categories
+- Entries: 125 across 14 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (123 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (125 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (123 entries): every entry is listed below in brief. Open the group f
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 
-### Frameworks, libraries and SDKs (35) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (36) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
 
 - **d3** (library): you need full control over custom data visualization in the browser. `id:d3-d3`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -84,8 +84,9 @@ Large list (123 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **text-to-svg** (library): you need text outlined as SVG paths. `id:shrhdk-text-to-svg`
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
+- **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
 
-### Apps, platforms, APIs and websites (48) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (49) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Real-ESRGAN** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xinntao-real-esrgan`
@@ -121,6 +122,7 @@ Large list (123 entries): every entry is listed below in brief. Open the group f
 - **Recraft** (platform): you need AI-generated vectors and design assets. `id:recraft`
 - **Roidery** (app): a design must be turned into embroidery stitches for hats or apparel. `id:lork-fork-roidery`
 - **scour** (utility): you want a Python-based SVG minifier. `id:scour-project-scour`
+- **spreet** (utility): you need to build MapLibre sprite sheets from your own SVG icons. `id:flother-spreet`
 - **svg-path-editor** (app): you need to hand-tweak SVG path commands visually. `id:yqnn-svg-path-editor`
 - **svg2tikz** (utility): SVG artwork must be embedded in a LaTeX document as vector TikZ. `id:xyz2tex-svg2tikz`
 - **SVGcode** (app): you need to turn a bitmap into an SVG without installing anything. `id:tomayac-svgcode`

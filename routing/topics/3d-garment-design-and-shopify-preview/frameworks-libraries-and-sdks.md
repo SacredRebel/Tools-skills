@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Frameworks, libraries and SDKs
 
-Full detail for 13 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 14 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **dicebear** (library, MIT) DiceBear is an avatar library for designers and developers. 🌍 _Use when:_ you want generated avatar styles and an avatar API for user profiles and characters. <https://github.com/dicebear/dicebear> `id:dicebear-dicebear`
 - **DiffCloth** (library, MIT) Differentiable cloth simulation with dry frictional contact for optimizing garment parameters. _Use when:_ fitting cloth parameters by gradient descent. <https://github.com/omegaiota/DiffCloth> `id:omegaiota-diffcloth`
 - **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
+- **maplibre-three-plugin** (library, Apache-2.0) a bridge plugin that cleverly connects MapLibre GL JS with Three.js, enabling developers to implement 3D rendering and animation on maps. _Use when:_ you want a bridge that renders three.js models inside a MapLibre GL JS map. <https://github.com/dvt3d/maplibre-three-plugin> `id:dvt3d-maplibre-three-plugin`
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **NvidiaWarp-GarmentCode** (library) Extension of NVIDIA Warp with cloth-simulation improvements used to drape GarmentCode garments on GPU. _Use when:_ you need local GPU cloth simulation for generated garments. <https://github.com/maria-korosteleva/NvidiaWarp-GarmentCode> `id:maria-korosteleva-nvidiawarp-garmentcode`
 - **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`

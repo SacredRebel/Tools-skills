@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 87 across 11 categories
+- Entries: 134 across 12 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,11 +42,13 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../w
 
 ## Everything tagged for this topic
 
-Large list (87 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (134 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (2) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
+### Agent skills and collections (4) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
+- **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
+- **maplibre-agent-skills** (agent-skill): you want community agent skills that teach an AI coding assistant to write correct MapLibre GL JS code. `id:maplibre-maplibre-agent-skills`
 - **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
 
 ### MCP servers and agent tools (10) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
@@ -62,7 +64,7 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 - **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
 
-### Frameworks, libraries and SDKs (37) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (65) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -75,34 +77,62 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **maplibre-gl-js** (library): you want open-source interactive vector maps in the browser, free of vendor lock-in. `id:maplibre-maplibre-gl-js`
 - **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
 - **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
+- **react-map-gl** (library): your app is React and you want the standard declarative wrapper for MapLibre or Mapbox with deck.gl overlays. `id:visgl-react-map-gl`
+- **react-three-map** (library): you want to place react-three-fiber 3D objects (custom models, nodes) on a MapLibre or Mapbox map. `id:rodrigohamuy-react-three-map`
+- **terra-draw** (library): you want drawing and editing of points, lines and polygons on MapLibre, Mapbox, Leaflet, OpenLayers or Google Maps with one API. `id:jameslmilner-terra-draw`
 - **three-globe** (library): you want the globe as a reusable three.js object to place inside your own scene, camera and effects. `id:vasturiano-three-globe`
 - **three.js** (library): you need to put interactive 3D graphics on a web page. `id:mrdoob-three-js`
 - **3DTilesRendererJS** (library): you want to stream massive 3D Tiles scenes (cities, terrain) in three.js or Babylon.js. `id:nasa-ammos-3dtilesrendererjs`
+- **anymap-ts** (library): you want interactive MapLibre maps in Python and Jupyter. `id:opengeos-anymap-ts`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **cesium-unreal** (library): you want a streamed real-world globe inside Unreal Engine. `id:cesiumgs-cesium-unreal`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
+- **flutter-maplibre-gl** (library): your app is Flutter and you want a MapLibre plugin. `id:maplibre-flutter-maplibre-gl`
 - **geojson-vt** (library): you want to slice GeoJSON into vector tiles in the browser on the fly. `id:mapbox-geojson-vt`
 - **geopandas** (library): an agent needs Python to clean, join and reproject parcel and boundary data before tiling. `id:geopandas-geopandas`
 - **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
 - **leafmap** (library): you want interactive maps and geospatial analysis in Python notebooks. `id:opengeos-leafmap`
+- **mapbox-gl-draw** (library): you want classic draw tools; check its MapLibre-compatible forks and versions first. `id:mapbox-mapbox-gl-draw`
 - **mapbox-gl-js** (library): you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. `id:mapbox-mapbox-gl-js`
+- **maplibre-cog-protocol** (library): you want to display Cloud Optimized GeoTIFFs and elevation data directly in MapLibre. `id:geomatico-maplibre-cog-protocol`
+- **maplibre-compose** (library): your app is Kotlin Compose Multiplatform and you want MapLibre maps. `id:maplibre-maplibre-compose`
+- **maplibre-contour** (library): you want contour lines generated on the fly from raster elevation tiles in MapLibre. `id:onthegomap-maplibre-contour`
+- **maplibre-gl-directions** (library): you want to show and edit routing directions on a MapLibre map. `id:maplibre-maplibre-gl-directions`
+- **maplibre-gl-export** (library): you want an export-to-PDF or image control for a MapLibre map. `id:watergis-maplibre-gl-export`
+- **maplibre-gl-leaflet** (library): you have a Leaflet app and want MapLibre vector rendering with minimal changes. `id:maplibre-maplibre-gl-leaflet`
+- **maplibre-gl-lidar** (library): you want LiDAR point clouds visualised inside MapLibre. `id:opengeos-maplibre-gl-lidar`
+- **maplibre-gl-terradraw** (library): you want ready MapLibre draw controls built on Terra Draw. `id:watergis-maplibre-gl-terradraw`
+- **maplibre-native** (library): you want MapLibre maps in native iOS and Android apps. `id:maplibre-maplibre-native`
+- **maplibre-react-native** (library): your mobile app is React Native and you want MapLibre maps. `id:maplibre-maplibre-react-native`
+- **maplibre-three-plugin** (library): you want a bridge that renders three.js models inside a MapLibre GL JS map. `id:dvt3d-maplibre-three-plugin`
+- **maptiler-sdk-js** (library): you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. `id:maptiler-maptiler-sdk-js`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
+- **ngx-maplibre-gl** (library): your app is Angular and you want MapLibre bindings. `id:maplibre-ngx-maplibre-gl`
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
+- **pmtiles-rs** (library): you need a Rust PMTiles reader and writer. `id:stadiamaps-pmtiles-rs`
+- **py-maplibregl** (library): you want Python bindings for MapLibre GL JS. `id:eoda-dev-py-maplibregl`
 - **react-force-graph** (library): you want 2D, 3D, VR or AR force-directed graphs as React components. `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
+- **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
+- **solid-map-gl** (library): your app is SolidJS and you want MapLibre components. `id:gishub4-solid-map-gl`
+- **svelte-maplibre** (library): your app is Svelte and you want declarative MapLibre components. `id:dimfeld-svelte-maplibre`
+- **svelte-maplibre-gl** (library): you want a newer Svelte wrapper for MapLibre GL JS. `id:mierune-svelte-maplibre-gl`
+- **tellux** (library): you want an open-source Three.js Earth engine for digital globes and digital twins. `id:cyanfish-x-tellux`
 - **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
 - **terriajs** (framework): you want a ready platform for 2D and 3D geospatial data catalogs, built on Cesium. `id:terriajs-terriajs`
 - **three-forcegraph** (library): you want a force-directed graph as a three.js object to combine with a globe in one scene. `id:vasturiano-three-forcegraph`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
 - **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
 - **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
+- **v-mapbox** (library): you want declarative Vue 3 components that work with both Mapbox GL and MapLibre GL. `id:vinayakkulkarni-v-mapbox`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
+- **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (30) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (39) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
 
 - **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
 - **gateway** (platform): you need a fast AI gateway with guardrails across many models. `id:portkey-ai-gateway`
@@ -110,6 +140,7 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
 - **BlenderGIS** (utility): you want to bring real-world maps, terrain and OSM data into Blender. `id:domlysz-blendergis`
+- **font-maker** (utility): you need to convert font files into MapLibre glyph fontstacks for custom label typography. `id:maplibre-font-maker`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
 - **go-pmtiles** (utility): you want a CLI to extract a region from a planet PMTiles and upload it to static hosting. `id:protomaps-go-pmtiles`
 - **Google Map Tiles API overview** (api): you need to choose which Google tile type to stream into a custom map or globe. `id:google-map-tiles-api-overview`
@@ -125,27 +156,43 @@ Large list (87 entries): every entry is listed below in brief. Open the group fi
 - **openmaptiles** (utility): you want the standard OSM vector tile schema and build pipeline. `id:openmaptiles-openmaptiles`
 - **OpenRouter** (platform): you want one key and API for many models. `id:openrouter`
 - **openrouteservice** (utility): you want an open routing and isochrone API you can self-host. `id:giscience-openrouteservice`
+- **overture-tiles** (utility): you want to build PMTiles of Overture Maps data for a MapLibre base layer. `id:overturemaps-overture-tiles`
 - **pg2b3dm** (utility): you want PostGIS footprints (such as parcels or buildings) extruded and served as 3D Tiles. `id:geodan-pg2b3dm`
+- **pipewire** (utility): you want to understand and route low-latency audio devices on Linux. `id:pipewire-pipewire`
 - **PMTiles** (utility): you want to host map tiles as one static file with no tile server. `id:protomaps-pmtiles`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
 - **Regrid Parcel API** (api): you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api): you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. `id:regrid-tileserver-api-docs`
+- **spreet** (utility): you need to build MapLibre sprite sheets from your own SVG icons. `id:flother-spreet`
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
+- **terrastories** (app): you want a community geostorytelling app as a model for place-linked community stories. `id:terrastories-terrastories`
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
+- **tileserver-gl** (utility): you want to self-host vector tiles and render raster tiles from MapLibre styles. `id:maptiler-tileserver-gl`
+- **titiler** (utility): you want dynamic raster tile services from Cloud Optimized GeoTIFFs for satellite layers. `id:developmentseed-titiler`
+- **tylertoo** (utility): you want to convert GeoParquet straight to PMTiles. `id:geoparquet-io-tylertoo`
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
+- **versatiles-rs** (utility): you want a toolkit to convert, serve and validate map tiles. `id:versatiles-org-versatiles-rs`
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
 
-### Models, research and datasets (3) - full detail: [3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md](3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md)
+### Models, research and datasets (5) - full detail: [3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md](3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md)
 
 - **data** (dataset): you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. `id:overturemaps-data`
 - **mapterhorn** (dataset): you want public global terrain tiles for 3D relief on web maps. `id:mapterhorn-mapterhorn`
 - **openaddresses** (dataset): you want a global repository of open address, building and some parcel data; coverage and licences vary by source. `id:openaddresses-openaddresses`
+- **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
+- **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 
-### Learning, examples and other (5) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
+- **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
+- **explore-site** (example): you want a reference app showing Overture themes on a MapLibre map. `id:overturemaps-explore-site`
+- **geocoding-playground** (example): you want an example of in-browser geocoding on Overture data with DuckDB-WASM and no server. `id:walkthru-earth-geocoding-playground`
 - **gods-eye-view** (example): you want an example of a cinematic spatial globe interface built in the browser. `id:bilawalsidhu-gods-eye-view`
 - **maplibre-style-spec** (repository): an agent must write or validate MapLibre style JSON, with the spec and validator. `id:maplibre-maplibre-style-spec`
+- **maplibre-tile-spec** (repository): you want the next-generation MapLibre vector tile format specification (MLT). `id:maplibre-maplibre-tile-spec`
+- **MapStage** (example): you want an example narrative map stage built on MapLibre for animated storytelling. `id:hopechen067-mapstage`
+- **mini-macau** (example): you want an example 3D city transit visualisation with MapLibre and deck.gl. `id:asdfghj1237890-mini-macau`
 - **storytelling** (example): telling a place-based story with a scrolling map. `id:mapbox-storytelling`
 

@@ -1,12 +1,14 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 33 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 35 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **arwes** (framework, MIT) Futuristic Sci-Fi UI Web Framework. _Use when:_ you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. <https://github.com/arwes/arwes> `id:arwes-arwes`
 - **lenis** (library, MIT) Smooth scroll as it should be _Use when:_ a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. <https://github.com/darkroomengineering/lenis> `id:darkroomengineering-lenis`
 - **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
 - **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
+- **motion-primitives** (component-library, MIT) UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source. _Use when:_ you want copy-paste animated React and Tailwind components built on Motion. <https://github.com/ibelick/motion-primitives> `id:ibelick-motion-primitives`
 - **remotion** (framework) 🎥 Make videos programmatically with React _Use when:_ Programmatically render editable video compositions and motion graphics using React. <https://github.com/remotion-dev/remotion> `id:github-remotion-dev-remotion`
 - **shotkit** (framework, Apache-2.0) Ship on-brand video at scale. Plan every shot on a board, check every frame, render every size. A Claude Code plugin and Canvas for Mac. _Use when:_ you want on-brand video at scale with shots planned on a board and every frame checked. <https://github.com/whystrohm/shotkit> `id:whystrohm-shotkit`
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`

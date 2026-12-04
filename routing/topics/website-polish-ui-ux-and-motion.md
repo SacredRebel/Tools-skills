@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 129 across 6 categories
+- Entries: 132 across 6 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../work
 
 ## Everything tagged for this topic
 
-Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -67,17 +67,19 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **unslop-anything** (agent-skill): you want an agent to find and fix AI-looking patterns across an app. `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill): dashboards and UI copy read like AI boilerplate. `id:felipebasurto-unslop-ui`
 
-### MCP servers and agent tools (1) - full detail: [website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md](website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (2) - full detail: [website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md](website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md)
 
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
+- **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (65) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (67) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
 
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
 - **lucide** (library): you need a consistent open-source icon set (2,000+ icons) for a polished UI. `id:lucide-icons-lucide`
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
@@ -134,6 +136,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 - **theme-toggle-effect** (library): you want a smooth animated dark and light mode toggle using view transitions. `id:rudrodip-theme-toggle-effect`
 - **tremor** (library): you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. `id:tremorlabs-tremor`
+- **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`
 - **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`

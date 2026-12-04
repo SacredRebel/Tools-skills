@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 116 across 9 categories
+- Entries: 118 across 9 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../workflows/motion-d
 
 ## Everything tagged for this topic
 
-Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (118 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (43) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
@@ -83,11 +83,13 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (33) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (35) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
 
+- **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
 - **remotion** (framework): Programmatically render editable video compositions and motion graphics using React. `id:github-remotion-dev-remotion`
 - **shotkit** (framework): you want on-brand video at scale with shots planned on a board and every frame checked. `id:whystrohm-shotkit`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`

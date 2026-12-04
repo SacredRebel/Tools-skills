@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 44 across 14 categories
+- Entries: 46 across 15 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
 
-### Frameworks, libraries and SDKs (13)
+### Frameworks, libraries and SDKs (14)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
@@ -52,10 +52,11 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
 - **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
+- **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (23)
+### Apps, platforms, APIs and websites (24)
 
 - **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -69,6 +70,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
 - **creator-analytics** (app, MIT) Self-hosted archive for YouTube, TikTok, Instagram and LinkedIn analytics, with an MCP server for AI agents. _Use when:_ you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. <https://github.com/BenAbdou1001/creator-analytics> `id:benabdou1001-creator-analytics`
 - **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
+- **gtr-cof** (app, MIT) Interactive music theory dashboard for guitarists. _Use when:_ you want a design reference for showing keys, circle of fifths and fretboard relationships together for guitar practice. <https://github.com/mikehadlow/gtr-cof> `id:mikehadlow-gtr-cof`
 - **jupyterlab** (app, BSD-3-Clause) The standard notebook environment for Python data science, with notebooks, terminals and extensions. _Use when:_ you need the standard notebook environment. <https://github.com/jupyterlab/jupyterlab> `id:jupyterlab-jupyterlab`
 - **label-studio** (platform, Apache-2.0) Label Studio is a multi-type data labeling and annotation tool with standardized output format _Use when:_ labeling text, images, audio or video data for ML. <https://github.com/HumanSignal/label-studio> `id:humansignal-label-studio`
 - **Lightdash** (platform) Open-source agentic BI platform built on dbt: governed metrics, dashboards and AI agents defined as code, shipped through Git, CI, MCP and a CLI; an alternative to Looker. _Use when:_ you want Looker-style governed analytics that agents can query through MCP. <https://github.com/lightdash/lightdash> `id:lightdash-lightdash`

@@ -2,7 +2,7 @@
 
 Open-source stacks to pair, back up, restore, inspect and automate an iPhone from Windows, macOS or Linux without jailbreaking: libimobiledevice, pymobiledevice3, go-ios, backup decrypters, MVT and iLEAPP, sideloading tools, automation MCP servers and Apple's own backup docs.
 
-- Entries: 53 across 1 categories
+- Entries: 56 across 4 categories
 - Categories to also check: [`Mobile & Device Management`](../categories/mobile-and-device-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -43,15 +43,18 @@ Step-by-step guide: [`workflows/iphone-usb-management-and-backup.md`](../workflo
 - **iphone-mcp** (agent-tool, MIT) A Model Context Protocol (MCP) server for automating iPhone tasks with Appium. Supports app control, UI interactions, and screenshot capture via streamable HTTP. _Use when:_ an agent should drive an iPhone's apps and screen through Appium via MCP for testing or personal automation. <https://github.com/Lakr233/iphone-mcp> `id:lakr233-iphone-mcp`
 - **iphone-use** (agent-tool) iPhone automation tool for agents (MCP) to operate a connected iPhone; very little documentation was found, so test on a spare device. _Use when:_ an agent should operate a connected iPhone for tasks and tests. <https://github.com/leeguooooo/iphone-use> `id:leeguooooo-iphone-use`
 
-### Frameworks, libraries and SDKs (8)
+### Frameworks, libraries and SDKs (11)
 
 - **libimobiledevice** (library, LGPL-2.1) A cross-platform protocol library to communicate with iOS devices _Use when:_ you need the core open-source C library and command-line tools (pair, backup, crash reports, diagnostics, screenshots, mount images, syslog) to talk to an iPhone over USB or Wi-Fi sync without jailbreaking, on Linux, macOS or Windows. <https://github.com/libimobiledevice/libimobiledevice> `id:libimobiledevice-libimobiledevice`
 - **pymobiledevice3** (library, GPL-3.0) Pure python3 implementation for working with iDevices (iPhone, etc...). _Use when:_ you want a pure-Python CLI and API for iPhones (backups, apps, files, syslog, crash reports, screenshots, firmware restore, iOS 17+ developer tunnels, Safari DevTools bridge); the closest thing to adb for iOS and the easiest to script; GPL-3.0. <https://github.com/doronz88/pymobiledevice3> `id:doronz88-pymobiledevice3`
 - **appium** (framework, Apache-2.0) Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol _Use when:_ you want a standard cross-platform framework to automate iOS and Android apps for testing. <https://github.com/appium/appium> `id:appium-appium`
+- **AudioKit** (library, MIT) Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS _Use when:_ your app is Swift and you want audio synthesis, processing and analysis. <https://github.com/AudioKit/AudioKit> `id:audiokit-audiokit`
 - **iOSbackup** (library) Python 3 class that reads and extracts files from a password-encrypted iOS backup. _Use when:_ you want a Python class to read and extract files from encrypted iOS backups. <https://github.com/avibrazil/iOSbackup> `id:avibrazil-iosbackup`
 - **iphone_backup_decrypt** (library) Python library to decrypt an encrypted local iOS backup on Windows or macOS and read files out of it. _Use when:_ you have the password for your own encrypted iTunes or Finder backup and need to read files out of it in Python on Windows or macOS. <https://github.com/jsharkey13/iphone_backup_decrypt> `id:jsharkey13-iphone-backup-decrypt`
 - **libirecovery** (library, LGPL-2.1) Library and utility to talk to iBoot/iBSS via USB on Mac OS X, Windows, and Linux _Use when:_ you need to talk to a device in recovery or DFU mode over USB, for example to exit a recovery loop with irecovery. <https://github.com/libimobiledevice/libirecovery> `id:libimobiledevice-libirecovery`
 - **libplist** (library, LGPL-2.1) A library to handle Apple Property List format in binary or XML _Use when:_ reading or writing Apple binary and XML property lists, which backups and device settings use. <https://github.com/libimobiledevice/libplist> `id:libimobiledevice-libplist`
+- **maplibre-native** (library, BSD-2-Clause) MapLibre Native - Interactive vector tile maps for iOS, Android and other platforms. _Use when:_ you want MapLibre maps in native iOS and Android apps. <https://github.com/maplibre/maplibre-native> `id:maplibre-maplibre-native`
+- **Sticker** (library, MIT) Holographic sticker effects for SwiftUI views. _Use when:_ your app is SwiftUI and you want holographic sticker effects. <https://github.com/bpisano/Sticker> `id:bpisano-sticker`
 - **WebDriverAgent** (framework, BSD-3-Clause) WebDriverAgent server used by Appium to automate iOS UI over the WebDriver protocol. _Use when:_ iPhone UI automation needs the WebDriverAgent server that Appium and others talk to; it must be built and signed. <https://github.com/appium/WebDriverAgent> `id:appium-webdriveragent`
 
 ### Apps, platforms, APIs and websites (37)

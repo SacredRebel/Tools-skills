@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 31 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 33 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,9 +23,11 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **LLMUnity** (library, Apache-2.0) Create characters in Unity with LLMs! _Use when:_ you want to create LLM-driven characters inside Unity. <https://github.com/undreamai/LLMUnity> `id:undreamai-llmunity`
 - **luanti** (framework) Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation _Use when:_ you want an open-source voxel world platform scriptable in Lua. <https://github.com/luanti-org/luanti> `id:luanti-org-luanti`
 - **mapbox-gl-js** (library) Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL _Use when:_ you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. <https://github.com/mapbox/mapbox-gl-js> `id:mapbox-mapbox-gl-js`
+- **maplibre-contour** (library) Render contour lines from raster DEM tiles in maplibre-gl-js _Use when:_ you want contour lines generated on the fly from raster elevation tiles in MapLibre. <https://github.com/onthegomap/maplibre-contour> `id:onthegomap-maplibre-contour`
 - **MarkovJunior** (library, MIT) Probabilistic language based on pattern matching and constraint propagation, 153 examples _Use when:_ you want a probabilistic rewrite-rule language to generate dungeons, mazes, buildings and textures. <https://github.com/mxgmn/MarkovJunior> `id:mxgmn-markovjunior`
 - **nerfstudio** (framework, Apache-2.0) A collaboration friendly studio for NeRFs _Use when:_ you want a collaborative studio to train and view NeRFs and splats from photos or video. <https://github.com/nerfstudio-project/nerfstudio> `id:nerfstudio-project-nerfstudio`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
+- **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`
 - **pyxel** (framework) A retro game engine for Python _Use when:_ you want a tiny Python retro game engine with built-in pixel editor and sound tools. <https://github.com/kitao/pyxel> `id:kitao-pyxel`
 - **Rapier** (library, Apache-2.0) Free open-source 2D and 3D physics engines in Rust for games, animation and robotics, with f32 and f64 variants. _Use when:_ you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. <https://github.com/dimforge/rapier> `id:dimforge-rapier`
 - **Terrain3D** (library, MIT) High performance, editable terrain system for Godot 4, written in C++ as a GDExtension addon and usable from GDScript, C# and other languages. Terrains from 64m to 65.5km regions. _Use when:_ a Godot 4 game needs large, sculptable terrain without building your own terrain system. <https://github.com/TokisanGames/Terrain3D> `id:tokisangames-terrain3d`

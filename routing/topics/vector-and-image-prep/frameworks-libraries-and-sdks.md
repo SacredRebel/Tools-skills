@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 35 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 36 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -39,4 +39,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SwinIR** (library, Apache-2.0) SwinIR: Image Restoration Using Swin Transformer (official repository) _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/JingyunLiang/SwinIR> `id:jingyunliang-swinir`
 - **text-to-svg** (library) Converts text to SVG path data without native dependencies. _Use when:_ you need text outlined as SVG paths. <https://github.com/shrhdk/text-to-svg> `id:shrhdk-text-to-svg`
 - **thorvg** (library, MIT) Production-ready C++ vector graphics engine supporting SVG and Lottie formats. _Use when:_ embedding lightweight SVG and Lottie rendering in an app. <https://github.com/thorvg/thorvg> `id:thorvg-thorvg`
+- **vexflow** (library) A JavaScript library for rendering music notation and guitar tablature. _Use when:_ you want to render music notation and guitar tablature on a page. <https://github.com/0xfe/vexflow> `id:0xfe-vexflow`
 

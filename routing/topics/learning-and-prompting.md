@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 90 across 23 categories
+- Entries: 94 across 23 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,14 +25,15 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (57) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (61) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
 - **awesome-agent-orchestration** (collection): you want a map of agent orchestration tools instead of building your own. `id:anhermon-awesome-agent-orchestration`
 - **awesome-agent-skills** (collection): hunting for agent skills from official dev teams and the community. `id:voltagent-awesome-agent-skills`
+- **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
 - **claude-cookbooks** (collection): you want official runnable examples for building with Claude. `id:anthropics-claude-cookbooks`
 - **thebookofshaders** (collection): you or an agent need to learn fragment shaders step by step: shapes, patterns, random, noise and fractional Brownian motion. `id:patriciogonzalezvivo-thebookofshaders`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
@@ -47,6 +48,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-ai-engineering** (collection): you need a map of AI engineering resources. `id:dipakkr-awesome-ai-engineering`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
+- **awesome-audio-dsp** (collection): you want curated audio DSP and plugin development resources. `id:billydm-awesome-audio-dsp`
 - **awesome-audio-visualization** (collection): you want a curated list of audio-visualization libraries and demos for audio-reactive site visuals. `id:willianjusten-awesome-audio-visualization`
 - **awesome-claude-code-mods** (collection): browsing Claude Code mods with notes on what each can access. `id:karanb192-awesome-claude-code-mods`
 - **awesome-claude-video-skills** (collection): looking for more video and motion agent skills beyond this catalog. `id:zhuyansen-awesome-claude-video-skills`
@@ -59,6 +61,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **awesome-gpt-image-2** (collection): you want a large daily-updated GPT Image prompt library. `id:youmind-openlab-awesome-gpt-image-2`
 - **awesome-gpt-image-2-API-Prompts** (collection): you want GPT Image prompts with API usage examples. `id:evolink-ai-awesome-gpt-image-2-api-prompts`
 - **awesome-headless-commerce** (collection): comparing headless commerce backends and services. `id:notrab-awesome-headless-commerce`
+- **awesome-juce** (collection): you want curated JUCE modules, templates and plugins. `id:sudara-awesome-juce`
 - **Awesome-LLMOps** (collection): choosing LLMOps tools. `id:tensorchord-awesome-llmops`
 - **awesome-mcp-servers** (collection): Use as a second MCP server list to cross-check availability. `id:wong2-awesome-mcp-servers`
 - **awesome-minimax-h3-prompts** (collection): you want example prompts for MiniMax video models. `id:beatapi-awesome-minimax-h3-prompts`
@@ -84,6 +87,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **prp** (collection): you want product requirement prompts and workflows for agentic engineering. `id:wirasm-prp`
 - **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
 - **Seedance2-Storyboard-Generator** (agent-skill): you want a skill that writes scripts and storyboard prompts for Seedance 2.0. `id:liangdabiao-seedance2-storyboard-generator`
+- **study-music** (collection): you want a curated music theory wiki of books and resources for an agent or learner. `id:vpavlenko-study-music`
 - **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
 - **vibe coding toolkit** (agent-skill): you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. `id:soumatheusgomes-vibe-coding-toolkit`
 

@@ -29,6 +29,16 @@ A good hybrid: stylised `three-globe` for the home view, fly-to into MapLibre or
 - **Photorealism without modelling:** Google Photorealistic 3D Tiles streamed into CesiumJS (needs billing, attribution and Google's terms). Cheaper: extruded Overture buildings plus satellite imagery.
 - **Polish and feel:** `pmndrs/postprocessing` (bloom, vignette), `tsparticles`, three.js shaders (see `workflows/sacred-geometry-and-spatial-motion-toolkit.md`), a custom map style from `maputnik`, and the motion and polish guides.
 
+## MapLibre stack: more tools
+- **Framework bindings:** `react-map-gl` (React plus deck.gl), `svelte-maplibre` and `svelte-maplibre-gl`, `vue-maplibre-gl`, `v-mapbox`, `ngx-maplibre-gl` (Angular), `solid-map-gl`, `react-map-components-maplibre`.
+- **3D on the map:** `react-three-map` (react-three-fiber objects on MapLibre), `maplibre-three-plugin` (three.js bridge), `maplibre-gl-lidar`.
+- **Drawing and editing:** `terra-draw` and `maplibre-gl-terradraw`, `mapbox-gl-draw`.
+- **Data in the map:** `maplibre-contour` (contours from elevation tiles), `maplibre-cog-protocol` (GeoTIFF and satellite), `titiler`, `maplibre-gl-directions`, `maplibre-gl-export`.
+- **Styles and assets:** `osm-liberty`, `openfreemap-styles`, `maputnik`, `font-maker` (custom label fonts), `spreet` (SVG sprites), `maplibre-style-spec`, `maptiler-sdk-js`, `tileserver-gl`.
+- **Tiles and formats:** `maplibre-tile-spec` (next-generation tile format), `overture-tiles`, `tylertoo` (GeoParquet to PMTiles), `pmtiles-rs`, `versatiles-rs`.
+- **Native and mobile:** `maplibre-native`, `maplibre-react-native`, `maplibre-compose`, `flutter-maplibre-gl`; Python: `py-maplibregl`, `anymap-ts`.
+- **Agents and references:** `maplibre-agent-skills` (teaches an AI assistant correct MapLibre GL JS), `awesome-maplibre`, plus examples `aeris`, `mini-macau`, `Terrastories`, `MapStage`, `geocoding-playground`, `overture explore-site`.
+
 ## MCP servers and skills for the agent
 - `Cesium ion MCP server` (hosted, OAuth): find and upload 3D Tiles and terrain assets, check tiling status, wire them into a viewer.
 - `Mapbox MCP Server`: geocoding, POI search, directions, isochrones and offline Turf tools (needs a Mapbox token).

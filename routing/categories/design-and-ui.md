@@ -2,8 +2,8 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 90 | Featured: 7
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
+- Entries: 105 | Featured: 11
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -18,19 +18,23 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Shortlist: featured picks (read first)
 
+- **arwes** (framework, MIT) Futuristic Sci-Fi UI Web Framework. _Use when:_ you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. <https://github.com/arwes/arwes> `id:arwes-arwes`
+- **audio-ui** (component-library, MIT) Audio controls for React: knobs, faders, meters, waveforms, timelines, sequencers and piano rolls, as headless primitives on npm or shadcn/ui components. _Use when:_ you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. <https://github.com/ouestlabs/audio-ui> `id:ouestlabs-audio-ui`
 - **awesome-design-md** (collection, MIT) A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. _Use when:_ you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. <https://github.com/VoltAgent/awesome-design-md> `id:voltagent-awesome-design-md`
 - **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 - **design.md** (framework, Apache-2.0) A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. _Use when:_ you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. <https://github.com/google-labs-code/design.md> `id:google-labs-code-design-md`
 - **GetLayers AI** (platform) Design library and AI studio for components, backgrounds and agent-accessible assets. _Use when:_ you need design components, backgrounds or assets that an AI agent can pull in directly. <https://www.getlayers.ai/> `id:getlayers-ai`
+- **liquid-glass-react** (component-library, MIT) Apple's Liquid Glass effect for React _Use when:_ you want Apple-style Liquid Glass panels in React. <https://github.com/rdev/liquid-glass-react> `id:rdev-liquid-glass-react`
 - **lucide** (library) Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. _Use when:_ you need a consistent open-source icon set (2,000+ icons) for a polished UI. <https://github.com/lucide-icons/lucide> `id:lucide-icons-lucide`
 - **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
+- **motion-primitives** (component-library, MIT) UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source. _Use when:_ you want copy-paste animated React and Tailwind components built on Motion. <https://github.com/ibelick/motion-primitives> `id:ibelick-motion-primitives`
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`
 
 ## Full list by group (every entry in this category)
 
-Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (105 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (22) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
+### Agent skills and collections (23) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
@@ -42,6 +46,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **design resources for developers** (collection): a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. `id:bradtraversy-design-resources-for-developers`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill): an agent builds pages and you want them to look designed rather than generic. `id:nutlope-hallmark`
+- **holo-card** (agent-skill): you want an agent skill that builds layered holographic cards with parallax and contour glow. `id:lersent001-holo-card`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
 - **KY Design to HTML skill** (agent-skill): you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. `id:kyriecheungyep-ky-design-to-html-skill`
 - **logo-generator-skill** (agent-skill): an agent should design logo options and export them as files. `id:op7418-logo-generator-skill`
@@ -55,15 +60,20 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **unslop-anything** (agent-skill): you want an agent to find and fix AI-looking patterns across an app. `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill): dashboards and UI copy read like AI boilerplate. `id:felipebasurto-unslop-ui`
 
-### MCP servers and agent tools (1) - full detail: [design-and-ui/mcp-servers-and-agent-tools.md](design-and-ui/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (2) - full detail: [design-and-ui/mcp-servers-and-agent-tools.md](design-and-ui/mcp-servers-and-agent-tools.md)
 
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
+- **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (29) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (40) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
 
+- **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
+- **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
+- **liquid-glass-react** (component-library): you want Apple-style Liquid Glass panels in React. `id:rdev-liquid-glass-react`
 - **lucide** (library): you need a consistent open-source icon set (2,000+ icons) for a polished UI. `id:lucide-icons-lucide`
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
 - **ant design pro** (library): you want a ready-made Ant Design admin-dashboard scaffold and layout. `id:ant-design-ant-design-pro`
@@ -71,6 +81,10 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
 - **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
+- **liquid-dom** (library): you want Liquid Glass effects applied to ordinary DOM elements. `id:andrewprifer-liquid-dom`
+- **liquid-glass-js** (library): you want a vanilla JS Liquid Glass effect library. `id:dashersw-liquid-glass-js`
+- **liquidGL** (library): you want GPU-powered Liquid Glass for the web. `id:naughtyduk-liquidgl`
+- **liquidglass** (library): you want a library that adds realistic glass refraction to web elements. `id:ybouane-liquidglass`
 - **looseleaf** (component-library): you want a hand-drawn paper look for shadcn/ui components, with an accessible registry. `id:kevintngo-looseleaf`
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
 - **material ui** (library): you need React components that follow Google's Material Design. `id:mui-material-ui`
@@ -81,22 +95,26 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **recursive** (library): you want a free variable font family that works for both code and UI. `id:arrowtype-recursive`
 - **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
+- **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
 - **Skiper UI** (component-library): you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. `id:skiper-ui`
+- **Sticker** (library): your app is SwiftUI and you want holographic sticker effects. `id:bpisano-sticker`
 - **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`
 - **tremor** (library): you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. `id:tremorlabs-tremor`
 - **tremor npm** (library): you want the @tremor/react package of chart and dashboard components, with Tailwind CSS set up. `id:tremorlabs-tremor-npm`
+- **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`
 - **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (30) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (31) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
 
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
 - **10Web** (platform): you want AI-generated WordPress sites. `id:10web`
 - **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
 - **Claude Design** (platform): you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. `id:claude-design`
+- **css.glass** (utility): you want a quick glassmorphism CSS generator. `id:miketromba-css-glass`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
@@ -124,7 +142,7 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **vue-fabric-editor** (app): you need a self-hosted Canva-like template editor. `id:ikuaitu-vue-fabric-editor`
 - **Wix AI website builder** (platform): a non-technical user needs a site fast. `id:wix-ai-website-builder`
 
-### Learning, examples and other (8) - full detail: [design-and-ui/learning-examples-and-other.md](design-and-ui/learning-examples-and-other.md)
+### Learning, examples and other (9) - full detail: [design-and-ui/learning-examples-and-other.md](design-and-ui/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **AI Website Cloner Template** (repository): you want an agent to rebuild an existing site's layout as editable code. `id:jcodesmore-ai-website-cloner-template`
@@ -133,5 +151,6 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **Dashboard Tools Reference** (repository): you want the author's dashboard toolkit, design rulebook and agent workflow catalog as a reference. `id:dashboard-tools-reference`
 - **design inspiration** (repository): you want a list of websites to spark design ideas. `id:emmabostian-design-inspiration`
 - **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`
+- **pokemon-cards-css** (example): you want advanced CSS holographic and foil card effects as a reference for hologram-style panels. `id:simeydotme-pokemon-cards-css`
 - **Timber** (repository): Use only as a reference for the old Shopify Timber theme framework; the repository is archived. `id:shopify-timber`
 

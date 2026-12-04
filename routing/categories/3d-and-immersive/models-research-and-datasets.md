@@ -1,6 +1,6 @@
 # 3D & Immersive: Models, research and datasets
 
-Full detail for 22 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 24 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **MIDI-3D** (model, Apache-2.0) CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation _Use when:_ you want a 3D scene with several objects generated from a single image. <https://github.com/VAST-AI-Research/MIDI-3D> `id:vast-ai-research-midi-3d`
 - **motion-diffusion-model** (model, MIT) The official PyTorch implementation of the paper "Human Motion Diffusion Model" _Use when:_ you want text-to-human-motion generation, the reference MDM model. <https://github.com/GuyTevet/motion-diffusion-model> `id:guytevet-motion-diffusion-model`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`
+- **openfreemap-styles** (dataset) Styles for OpenFreeMap _Use when:_ you want the style JSON files for OpenFreeMap to copy and customise. <https://github.com/hyperknot/openfreemap-styles> `id:hyperknot-openfreemap-styles`
+- **osm-liberty** (dataset) A free Mapbox GL basemap style for everyone _Use when:_ you want a free ready-made OSM basemap style to restyle for your app. <https://github.com/maputnik/osm-liberty> `id:maputnik-osm-liberty`
 - **Polyfork catalog** (dataset) Public index of Polyfork's 3,600+ free low-poly 3D models and themed kits for three.js, games and the web, usable as GLB or ES modules, with a catalog.json for tools and agents. _Use when:_ an agent needs free 3D assets and a machine-readable list of what exists. <https://github.com/lucas-martinic/polyfork-catalog> `id:lucas-martinic-polyfork-catalog`
 - **sage** (research, Apache-2.0) Official Code Release of SAGE: Scalable Agentic 3D Scene Generation for Embodied AI _Use when:_ you want agentic 3D scene generation for simulation environments. <https://github.com/NVlabs/sage> `id:nvlabs-sage`
 - **SceneGen** (research, MIT) 3DV 2026] "SceneGen: Single-Image 3D Scene Generation in One Feedforward Pass" _Use when:_ you want to study single-image 3D scene generation. <https://github.com/Mengmouxu/SceneGen> `id:mengmouxu-scenegen`

@@ -1,6 +1,6 @@
 # Design & UI: Learning, examples and other
 
-Full detail for 8 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 9 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,5 +11,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Dashboard Tools Reference** (repository) Personal dashboard toolkit, design rulebook and agent workflow catalog. _Use when:_ you want the author's dashboard toolkit, design rulebook and agent workflow catalog as a reference. <https://github.com/SacredRebel/dashboard-tools-> `id:dashboard-tools-reference`
 - **design inspiration** (repository, unknown) A collection of websites to spark creativity _Use when:_ you want a list of websites to spark design ideas. <https://github.com/emmabostian/design-inspiration> `id:emmabostian-design-inspiration`
 - **open-react-template** (repository) A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by _Use when:_ you want a free React and Next.js landing page template for SaaS or open-source projects. <https://github.com/cruip/open-react-template> `id:cruip-open-react-template`
+- **pokemon-cards-css** (example, GPL-3.0) A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards. _Use when:_ you want advanced CSS holographic and foil card effects as a reference for hologram-style panels. <https://github.com/simeydotme/pokemon-cards-css> `id:simeydotme-pokemon-cards-css`
 - **Timber** (repository, MIT) The ultimate Shopify theme framework, built by Shopify. _Use when:_ Use only as a reference for the old Shopify Timber theme framework; the repository is archived. <https://github.com/Shopify/Timber> `id:shopify-timber`
 

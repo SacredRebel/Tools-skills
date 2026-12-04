@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 43 across 8 categories
+- Entries: 45 across 9 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (21)
+### Frameworks, libraries and SDKs (22)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
@@ -55,6 +55,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **tldraw** (library) Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. _Use when:_ embedding an infinite canvas or whiteboard in an app. <https://github.com/tldraw/tldraw> `id:tldraw-tldraw`
 - **victory** (library) A collection of composable React components for building interactive data visualizations _Use when:_ you want composable charts for React and React Native. <https://github.com/FormidableLabs/victory> `id:formidablelabs-victory`
 - **vizzu-lib** (library, Apache-2.0) Library for animated data visualizations and data stories. _Use when:_ you want animated, story-style data visualizations. <https://github.com/vizzuhq/vizzu-lib> `id:vizzuhq-vizzu-lib`
+- **vue-audio-visual** (library, MIT) VueJS audio visualization components _Use when:_ your app is Vue and you want audio visualisation components. <https://github.com/staskobzar/vue-audio-visual> `id:staskobzar-vue-audio-visual`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
 ### Apps, platforms, APIs and websites (15)
@@ -75,9 +76,10 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **starc** (app, GPL-3.0) Open-source desktop screenwriting software for scripts, outlines and story planning. _Use when:_ you want open-source screenwriting software. <https://github.com/story-apps/starc> `id:story-apps-starc`
 - **Whiteboard AI Tutor** (app, MIT) Open-source AI tutor that writes, draws and erases on a whiteboard as it explains, with a benchmark of six models over 288 generation runs and 64 blind-reviewed boards. Early stage. _Use when:_ you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. <https://github.com/molly554/whiteboard-ai-tutor> `id:molly554-whiteboard-ai-tutor`
 
-### Learning, examples and other (3)
+### Learning, examples and other (4)
 
 - **Data Visualization Storytelling** (repository, unknown) A showcase of where storytelling meets data. This portfolio features my strongest visualization work—ranging from scrollytelling experiences to storyteling graphics , predictive trend visuals, Excel dashboards, and creative chart designs. Each project demonstrates my approach to visual insight generation, data interpretation, and design thinking. _Use when:_ you want portfolio examples of scrollytelling and data-visualisation storytelling. <https://github.com/0re0re/Data_Visualization-Storytelling> `id:0re0re-data-visualization-storytelling`
+- **mini-macau** (example, MIT) Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation _Use when:_ you want an example 3D city transit visualisation with MapLibre and deck.gl. <https://github.com/asdfghj1237890/mini-macau> `id:asdfghj1237890-mini-macau`
 - **storytelling** (example, BSD-3-Clause) Template for scroll-driven map stories (scrollytelling) built on Mapbox. _Use when:_ telling a place-based story with a scrolling map. <https://github.com/mapbox/storytelling> `id:mapbox-storytelling`
 - **storytelling 2024 25** (repository, MIT) 🎭 Storyteling for Data Science and Artificial Intelligence - PUC-SP University _Use when:_ you want course material on storytelling for data science and AI (PUC-SP). <https://github.com/Mindful-AI-Research/storytelling-2024-25> `id:mindful-ai-research-storytelling-2024-25`
 

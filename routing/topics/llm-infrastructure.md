@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 40 across 14 categories
+- Entries: 41 across 14 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -77,7 +77,8 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Focal Frequency Loss** (research) Frequency-domain loss function for image reconstruction and synthesis. _Use when:_ training image-reconstruction or synthesis models and you want a frequency-domain loss function. <https://github.com/EndlessSora/focal-frequency-loss> `id:focal-frequency-loss`
 - **joycaption** (model, Apache-2.0) JoyCaption is an image captioning Visual Language Model (VLM) being built from the ground up as a free, open, and uncensored model for the community to use in training Diffusion models. _Use when:_ you need captions for images, for example to prepare LoRA training data. <https://github.com/fpgaminer/joycaption> `id:fpgaminer-joycaption`
 
-### Learning, examples and other (1)
+### Learning, examples and other (2)
 
 - **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`
+- **Music-Source-Separation-Training** (repository, MIT) Repository for training models for music source separation. _Use when:_ you want to train or run state-of-the-art source separation models. <https://github.com/ZFTurbo/Music-Source-Separation-Training> `id:zfturbo-music-source-separation-training`
 

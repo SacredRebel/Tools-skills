@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 60 across 15 categories
+- Entries: 64 across 17 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **codebase-memory-mcp** (agent-tool, MIT) Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. _Use when:_ agents need a local graph and memory of your code, docs and infrastructure. <https://github.com/DeusData/codebase-memory-mcp> `id:deusdata-codebase-memory-mcp`
 - **HTML Anything** (agent-tool) Turn documents, logs and source files into interactive, shareable HTML. _Use when:_ you need documents, logs or source files turned into interactive, shareable HTML. <https://github.com/clockless-org/html-anything> `id:html-anything`
 
-### Frameworks, libraries and SDKs (21)
+### Frameworks, libraries and SDKs (23)
 
 - **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
@@ -58,7 +58,9 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **hermes-agent** (framework, MIT) Open-source self-hosted agent from Nous Research that learns skills and keeps memory across sessions as you use it. _Use when:_ you want a self-hosted agent that keeps learning skills and memory across sessions. <https://github.com/NousResearch/hermes-agent> `id:nousresearch-hermes-agent`
 - **img2vec** (library) PyTorch library that extracts a feature vector for any image, for ranking in recommenders, clustering and similarity search. _Use when:_ an agent needs image embeddings for similarity or clustering. <https://github.com/christiansafka/img2vec> `id:christiansafka-img2vec`
 - **liteparse** (library, Apache-2.0) Fast open-source document parser from LlamaIndex for turning files into text for LLM pipelines. _Use when:_ you need a fast, lightweight document parser for LLM pipelines. <https://github.com/run-llama/liteparse> `id:run-llama-liteparse`
+- **maplibre-gl-export** (library, MIT) This module adds control which can export PDF and images. It was forked from mapbox-gl-export. _Use when:_ you want an export-to-PDF or image control for a MapLibre map. <https://github.com/watergis/maplibre-gl-export> `id:watergis-maplibre-gl-export`
 - **mastra** (framework) Mastra is the modern TypeScript framework for AI-powered applications and agents. _Use when:_ building agents and workflows in TypeScript. <https://github.com/mastra-ai/mastra> `id:mastra-ai-mastra`
+- **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
 - **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
@@ -92,6 +94,11 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
 - **Stirling-PDF** (app) Web-accessible PDF processing toolkit supporting document editing, conversion, merging, splitting and other PDF workflows. _Use when:_ Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. <https://github.com/Stirling-Tools/Stirling-PDF> `id:github-stirling-tools-stirling-pdf`
 - **weaviate** (platform) Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. _Use when:_ you want a vector database that also stores objects and does hybrid search. <https://github.com/weaviate/weaviate> `id:weaviate-weaviate`
+
+### Models, research and datasets (2)
+
+- **clamp3** (model, MIT) CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages [ACL 2025] _Use when:_ you want music embeddings for similarity and retrieval across formats. <https://github.com/sanderwood/clamp3> `id:sanderwood-clamp3`
+- **Embeat** (model) Item-to-item music recommendation system, training on Spotify 45M tracks & 1.8M playlists. (Spotify track ID / ISRC in, similar songs out) _Use when:_ you want an item-to-item music recommendation system approach. <https://github.com/gdstudio-org/Embeat> `id:gdstudio-org-embeat`
 
 ### Learning, examples and other (5)
 

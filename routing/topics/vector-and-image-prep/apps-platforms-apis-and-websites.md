@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Apps, platforms, APIs and websites
 
-Full detail for 48 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 49 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Recraft** (platform) AI image generator known for vector and brand-consistent output. _Use when:_ you need AI-generated vectors and design assets. <https://www.recraft.ai/> `id:recraft`
 - **Roidery** (app, Apache-2.0) Open source embroidery digitizing software. _Use when:_ a design must be turned into embroidery stitches for hats or apparel. <https://github.com/lork-fork/Roidery> `id:lork-fork-roidery`
 - **scour** (utility, Apache-2.0) Python SVG optimizer and cleaner that reduces the size of SVG files. _Use when:_ you want a Python-based SVG minifier. <https://github.com/scour-project/scour> `id:scour-project-scour`
+- **spreet** (utility, MIT) Create a spritesheet from a set of SVG images _Use when:_ you need to build MapLibre sprite sheets from your own SVG icons. <https://github.com/flother/spreet> `id:flother-spreet`
 - **svg-path-editor** (app, AGPL-3.0) Online editor to create and manipulate SVG path data. _Use when:_ you need to hand-tweak SVG path commands visually. <https://github.com/Yqnn/svg-path-editor> `id:yqnn-svg-path-editor`
 - **svg2tikz** (utility) Inkscape extension that exports SVG paths as TikZ/PGF paths for LaTeX. _Use when:_ SVG artwork must be embedded in a LaTeX document as vector TikZ. <https://github.com/xyz2tex/svg2tikz> `id:xyz2tex-svg2tikz`
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`

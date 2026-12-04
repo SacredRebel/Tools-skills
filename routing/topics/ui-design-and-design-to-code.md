@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 110 across 14 categories
+- Entries: 121 across 14 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -52,18 +52,20 @@ Large list (110 entries): every entry is listed below in brief. Open the group f
 - **unslop-anything** (agent-skill): you want an agent to find and fix AI-looking patterns across an app. `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill): dashboards and UI copy read like AI boilerplate. `id:felipebasurto-unslop-ui`
 
-### MCP servers and agent tools (6) - full detail: [ui-design-and-design-to-code/mcp-servers-and-agent-tools.md](ui-design-and-design-to-code/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (7) - full detail: [ui-design-and-design-to-code/mcp-servers-and-agent-tools.md](ui-design-and-design-to-code/mcp-servers-and-agent-tools.md)
 
 - **Figma-Context-MCP** (agent-tool): a coding agent should read a Figma design to implement it accurately. `id:glips-figma-context-mcp`
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **cursor-talk-to-figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:grab-cursor-talk-to-figma-mcp`
 - **figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:matthewdailey-figma-mcp`
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
+- **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (32) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (41) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
+- **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
 - **React Three Fiber** (library): you want three.js scenes inside a React app, structured as components. `id:pmndrs-react-three-fiber`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
@@ -81,22 +83,30 @@ Large list (110 entries): every entry is listed below in brief. Open the group f
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
 - **material ui** (library): you need React components that follow Google's Material Design. `id:mui-material-ui`
+- **ngx-maplibre-gl** (library): your app is Angular and you want MapLibre bindings. `id:maplibre-ngx-maplibre-gl`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
+- **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
+- **reactronica** (library): you want React components for making music in the browser on top of Tone.js. `id:unkleho-reactronica`
 - **recharts** (library): you need composable React charts. `id:recharts-recharts`
+- **solid-map-gl** (library): your app is SolidJS and you want MapLibre components. `id:gishub4-solid-map-gl`
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **streamlit** (framework): you want a quick Python data app or dashboard. `id:streamlit-streamlit`
 - **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
+- **svelte-maplibre** (library): your app is Svelte and you want declarative MapLibre components. `id:dimfeld-svelte-maplibre`
 - **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`
 - **tremor** (library): you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. `id:tremorlabs-tremor`
+- **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`
 - **ui-components** (component-library): you need a set of ready animated components across React, Next.js and React Native. `id:starc007-ui-components`
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
+- **vue-audio-visual** (library): your app is Vue and you want audio visualisation components. `id:staskobzar-vue-audio-visual`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
+- **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 
-### Apps, platforms, APIs and websites (41) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (42) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
 
 - **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
@@ -106,6 +116,7 @@ Large list (110 entries): every entry is listed below in brief. Open the group f
 - **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
 - **Claude Design** (platform): you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. `id:claude-design`
 - **coltrace** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:arnehilmann-coltrace`
+- **css.glass** (utility): you want a quick glassmorphism CSS generator. `id:miketromba-css-glass`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **Custom-Mockup-Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:raj-srikar-custom-mockup-generator`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`

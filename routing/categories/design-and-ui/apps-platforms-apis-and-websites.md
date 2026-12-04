@@ -1,6 +1,6 @@
 # Design & UI: Apps, platforms, APIs and websites
 
-Full detail for 30 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 31 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **10Web** (platform) AI website builder and WordPress hosting platform. _Use when:_ you want AI-generated WordPress sites. <https://10web.io/> `id:10web`
 - **Canva** (platform) Mainstream online design platform with AI tools and templates. _Use when:_ non-designers need social, print and presentation graphics. <https://www.canva.com/> `id:canva`
 - **Claude Design** (platform) Anthropic's design product for building on-brand visuals, prototypes, one-pagers and animations with Claude, with design-system import, Claude Code handoff and export to PDF, PPTX or HTML. Now works inside any Claude conversation; paid plans. _Use when:_ you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. <https://claude.com/product/design> `id:claude-design`
+- **css.glass** (utility) The Glassmorphism CSS Generator (css.glass) _Use when:_ you want a quick glassmorphism CSS generator. <https://github.com/miketromba/css.glass> `id:miketromba-css-glass`
 - **Cult UI MCP server docs** (website) Documentation for the Cult UI MCP server, which lets an agent browse and install Cult UI registry components. _Use when:_ an agent should pick and add Cult UI components itself. <https://www.cult-ui.com/docs/mcp-server> `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility, MIT) Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI _Use when:_ you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. <https://github.com/bergside/design-md-chrome> `id:bergside-design-md-chrome`
 - **design-tokens** (utility, MIT) Figma plugin to export design tokens to json in an amazon style dictionary compatible format. _Use when:_ you want to export Figma styles as design tokens JSON for Style Dictionary. <https://github.com/lukasoppermann/design-tokens> `id:lukasoppermann-design-tokens`

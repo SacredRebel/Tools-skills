@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 70 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 71 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -55,6 +55,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **LTX prompting guide** (website) Lightricks' prompting guide for LTX video models: one flowing present-tense paragraph per shot. _Use when:_ generating video with LTX models, which differ from Kling-style prompts. <https://docs.ltx.io/api-documentation/implementation-guides/prompting-guide> `id:ltx-prompting-guide`
 - **Luma: 50 AI video prompts** (website) Luma's collection of example video prompts across styles, shots and scenes. _Use when:_ you want prompt examples to adapt for brand videos. <https://lumalabs.ai/news/ai-video-prompts> `id:luma-50-ai-video-prompts`
 - **Luma: video generation API docs** (api) Luma API documentation for video generation including camera motion strings and start and end keyframes. _Use when:_ generating video through Luma's API with controlled camera moves. <https://docs.lumalabs.ai/docs/video-generation> `id:luma-video-generation-api-docs`
+- **oh-sheet** (app, MIT) Turn any song into playable piano sheet music. Paste a YouTube link or upload audio — get a PDF score. Open-source pipeline: Basic Pitch transcription, two-hand arrangement, RL-trained engraving. _Use when:_ you want an example of turning audio into playable sheet music. <https://github.com/Oh-Sheet-Team/oh-sheet> `id:oh-sheet-team-oh-sheet`
 - **OpenClipper** (app, MIT) Open-source local-first desktop Opus Clip alternative that turns long videos and podcasts into editable shorts. _Use when:_ you want to review and edit AI-picked clips before export. <https://github.com/GrepCut/OpenClipper> `id:grepcut-openclipper`
 - **OpenMontage** (app, AGPL-3.0) Open-source, self-hosted AI studio for short dramas, short videos and product ads: one-line idea to script, cast, storyboard, video, voice and edit. AGPL-3.0. _Use when:_ you want an open-source AI studio that turns an idea into script, cast, storyboard, video and voice for short videos and product ads. <https://github.com/charliewwdev/OpenMontage> `id:charliewwdev-openmontage`
 - **OpenTube SEO** (app, MIT) Open-source VidIQ alternative for YouTube SEO. _Use when:_ Free VidIQ-style keyword and video scoring; small project, check maturity first. <https://github.com/BizMapper/Open-Tube-SEO> `id:github-bizmapper-open-tube-seo`

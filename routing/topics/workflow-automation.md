@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 70 across 13 categories
+- Entries: 71 across 14 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,88 +26,91 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (17)
+Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **awesome-agent-orchestration** (collection, CC0-1.0) Maps: curated map of agent orchestration and software-factory tools, to adopt instead of rebuilding _Use when:_ you want a map of agent orchestration tools instead of building your own. <https://github.com/anhermon/awesome-agent-orchestration> `id:anhermon-awesome-agent-orchestration`
-- **GodMode (NoobyGains)** (agent-skill, MIT) Engineering discipline for AI coding agents: question the request, verify against current docs, plan, build test-first on the cheapest capable model, review with a second model family, prove it before saying done. One repo for Claude Code, Codex, Antigravity, Cursor, Gemini CLI and OpenCode. _Use when:_ you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, cross-review, then prove it works. <https://github.com/NoobyGains/godmode> `id:noobygains-godmode`
-- **ultracode-workflows** (collection) Plugin marketplace of shared Claude Code ultracode multi-agent workflow scripts, with a workflow-authoring skill, a live-progress statusline, an observation UI and validator and diagram tools. _Use when:_ you want ready-made, portable ultracode workflow scripts and a safe way to author new ones for large jobs. <https://github.com/hesreallyhim/ultracode-workflows> `id:hesreallyhim-ultracode-workflows`
-- **awesome-claude-code-workflows** (collection, CC0-1.0) Curated workflow recipes that combine hooks, MCP servers, skills, agents, and CLAUDE.md to automate real Claude Code tasks _Use when:_ you want curated recipes that combine hooks, MCP, skills and agents. <https://github.com/ithiria894/awesome-claude-code-workflows> `id:ithiria894-awesome-claude-code-workflows`
-- **awesome-n8n-templates** (collection) 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection. _Use when:_ you want ready n8n workflows to copy. <https://github.com/enescingoz/awesome-n8n-templates> `id:enescingoz-awesome-n8n-templates`
-- **claude-code-workflows** (collection, MIT) The best workflows and configurations I've developed, having heavily used Claude Code since the day of it's release. Workflows are based off applied learnings from our AI-native startup. _Use when:_ you want proven Claude Code workflows and configurations. <https://github.com/OneRedOak/claude-code-workflows> `id:oneredoak-claude-code-workflows`
-- **claude-code-workflows** (collection, MIT) Development workflows for Claude Code that keep broad exploration focused on the outcome you approved. _Use when:_ you want workflows that keep broad exploration focused on the outcome. <https://github.com/shinpr/claude-code-workflows> `id:shinpr-claude-code-workflows`
-- **ComfyUI_examples** (collection) Official example ComfyUI workflows you can load to learn nodes for images, upscaling, inpainting and video. _Use when:_ learning ComfyUI by loading official example workflows. <https://github.com/comfyanonymous/ComfyUI_examples> `id:comfyanonymous-comfyui-examples`
-- **comfyui-workflow-skill** (agent-skill) Natural language → ComfyUI workflow JSON. 34 built-in templates, 360+ node definitions, auto model download. Supports txt2img, img2img, txt2vid, img2vid, audio, 3D generation across SD1.5/SDXL/SD3/FLUX/Wan2.2/HunyuanVideo/LTXV/Mochi/Cosmos + LLM integration. Works as a skill for Claude Code, Cursor, and other AI coding agents. _Use when:_ an agent should turn a plain-language request into a ComfyUI workflow. <https://github.com/LingyiChen-AI/comfyui-workflow-skill> `id:lingyichen-ai-comfyui-workflow-skill`
-- **Everything Claude Code** (agent-skill, MIT) Plugin that gives a coding agent a coordinated engineering system: it plans before building, verifies with tests, reviews in fresh context and keeps memory. Installs as the ecc plugin. _Use when:_ you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. <https://github.com/affaan-m/everything-claude-code> `id:affaan-m-everything-claude-code`
-- **GodModeSkill** (agent-skill, MIT) Multi-LLM cross-review workflow for Claude Code. /work orchestrates plan/implement/bug-fix with 3 different model families voting on every gate. _Use when:_ you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. <https://github.com/99xAgency/GodModeSkill> `id:99xagency-godmodeskill`
-- **gstack** (agent-skill, MIT) Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA _Use when:_ Use opinionated role-based agent workflows for planning, design, code review and release management. <https://github.com/garrytan/gstack> `id:github-garrytan-gstack`
-- **n8n-skills** (agent-skill, MIT) n8n skillset for Claude Code to build flawless n8n workflows _Use when:_ Claude Code should build correct n8n workflows. <https://github.com/czlonkowski/n8n-skills> `id:czlonkowski-n8n-skills`
-- **opc** (agent-skill, MIT) OPC — One Person Company. A full team in a single Claude Code skill. Adaptive agent orchestrator with 21 built-in roles, 6 flow templates, and adversarial quality control. _Use when:_ you want a one-person-company style team in a single Claude Code skill. <https://github.com/iamtouchskyer/opc> `id:iamtouchskyer-opc`
-- **pro-workflow** (collection) Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills. _Use when:_ you want a workflow where Claude Code learns from your corrections. <https://github.com/rohitg00/pro-workflow> `id:rohitg00-pro-workflow`
-- **ProjectArchitect** (agent-skill) Claude Code workflow and idea->roadmap->complete project workflow _Use when:_ you want an idea-to-roadmap-to-complete-project workflow for Claude Code. <https://github.com/Druthulu/ProjectArchitect> `id:druthulu-projectarchitect`
-- **prp** (collection, MIT) Prompts, workflows and more for agentic engineering _Use when:_ you want product requirement prompts and workflows for agentic engineering. <https://github.com/Wirasm/prp> `id:wirasm-prp`
+### Agent skills and collections (18) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (4)
+- **awesome-agent-orchestration** (collection): you want a map of agent orchestration tools instead of building your own. `id:anhermon-awesome-agent-orchestration`
+- **GodMode (NoobyGains)** (agent-skill): you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, `id:noobygains-godmode`
+- **ultracode-workflows** (collection): you want ready-made, portable ultracode workflow scripts and a safe way to author new ones for large jobs. `id:hesreallyhim-ultracode-workflows`
+- **awesome-claude-code-workflows** (collection): you want curated recipes that combine hooks, MCP, skills and agents. `id:ithiria894-awesome-claude-code-workflows`
+- **awesome-n8n-templates** (collection): you want ready n8n workflows to copy. `id:enescingoz-awesome-n8n-templates`
+- **claude-ai-music-skills** (agent-skill): you want a human plus AI music production workflow with skills and templates for Suno. `id:bitwize-music-studio-claude-ai-music-skills`
+- **claude-code-workflows** (collection): you want proven Claude Code workflows and configurations. `id:oneredoak-claude-code-workflows`
+- **claude-code-workflows** (collection): you want workflows that keep broad exploration focused on the outcome. `id:shinpr-claude-code-workflows`
+- **ComfyUI_examples** (collection): learning ComfyUI by loading official example workflows. `id:comfyanonymous-comfyui-examples`
+- **comfyui-workflow-skill** (agent-skill): an agent should turn a plain-language request into a ComfyUI workflow. `id:lingyichen-ai-comfyui-workflow-skill`
+- **Everything Claude Code** (agent-skill): you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. `id:affaan-m-everything-claude-code`
+- **GodModeSkill** (agent-skill): you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. `id:99xagency-godmodeskill`
+- **gstack** (agent-skill): Use opinionated role-based agent workflows for planning, design, code review and release management. `id:github-garrytan-gstack`
+- **n8n-skills** (agent-skill): Claude Code should build correct n8n workflows. `id:czlonkowski-n8n-skills`
+- **opc** (agent-skill): you want a one-person-company style team in a single Claude Code skill. `id:iamtouchskyer-opc`
+- **pro-workflow** (collection): you want a workflow where Claude Code learns from your corrections. `id:rohitg00-pro-workflow`
+- **ProjectArchitect** (agent-skill): you want an idea-to-roadmap-to-complete-project workflow for Claude Code. `id:druthulu-projectarchitect`
+- **prp** (collection): you want product requirement prompts and workflows for agentic engineering. `id:wirasm-prp`
 
-- **n8n-mcp** (agent-tool, MIT) MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance _Use when:_ Claude should build and debug n8n workflows directly. <https://github.com/czlonkowski/n8n-mcp> `id:czlonkowski-n8n-mcp`
-- **PINE** (agent-tool, MIT) Reactive harness for agents (npm @pmndre/pine): agents react to stimuli such as watched folders, commands and websites, alongside chat, coding, tasks, memory and orchestration. _Use when:_ you want agents that react to events and file or site changes rather than only waiting for chat prompts. <https://github.com/pmndre/pine> `id:pmndre-pine`
-- **plugin-ultracode** (agent-tool) Ultracode plugin for the OpenAI Codex CLI that brings dynamic multi-agent workflows to Codex. _Use when:_ you want an ultracode-style plugin for the Codex CLI. <https://github.com/just-every/plugin-ultracode> `id:just-every-plugin-ultracode`
-- **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
+### MCP servers and agent tools (4) - full detail: [workflow-automation/mcp-servers-and-agent-tools.md](workflow-automation/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (14)
+- **n8n-mcp** (agent-tool): Claude should build and debug n8n workflows directly. `id:czlonkowski-n8n-mcp`
+- **PINE** (agent-tool): you want agents that react to events and file or site changes rather than only waiting for chat prompts. `id:pmndre-pine`
+- **plugin-ultracode** (agent-tool): you want an ultracode-style plugin for the Codex CLI. `id:just-every-plugin-ultracode`
+- **spec-workflow-mcp** (agent-tool): you want an MCP server and dashboard for structured spec, design and task approval flows. `id:pimzino-spec-workflow-mcp`
 
-- **CrewAI** (framework) Framework for orchestrating role-playing, collaborating AI agents into crews and flows for research, sales and operations workflows. _Use when:_ a task is best split among specialised agents with defined roles. <https://github.com/crewAIInc/crewAI> `id:crewaiinc-crewai`
-- **LangGraph** (framework) Library for building reliable, stateful agent workflows as graphs, with persistence, human-in-the-loop and streaming. _Use when:_ an agent workflow needs explicit control flow, state and recovery. <https://github.com/langchain-ai/langgraph> `id:langchain-ai-langgraph`
-- **Archon** (framework, MIT) The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable. _Use when:_ you want YAML-defined agent workflows with one worktree per run. <https://github.com/coleam00/Archon> `id:coleam00-archon`
-- **ccswarm** (framework, MIT) Repeatable coding workflows for Claude Code and Codex: YAML flows, Sangha quorum review, and traceable runs executed in Herdr tabs _Use when:_ you want repeatable YAML coding flows with quorum review. <https://github.com/nwiizo/ccswarm> `id:nwiizo-ccswarm`
-- **flowgram.ai** (framework, MIT) FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler. _Use when:_ embedding a visual workflow editor in your product. <https://github.com/bytedance/flowgram.ai> `id:bytedance-flowgram-ai`
-- **haystack** (framework, Apache-2.0) Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems. _Use when:_ building production RAG and agent pipelines. <https://github.com/deepset-ai/haystack> `id:deepset-ai-haystack`
-- **langchain** (framework, MIT) Widely used framework for building LLM apps and agents with a huge integration ecosystem. _Use when:_ building LLM apps with a large integration ecosystem. <https://github.com/langchain-ai/langchain> `id:langchain-ai-langchain`
-- **LoopTroop** (framework, MIT) Local AI coding orchestration for repo-scale work: LLM-council planning, Ralph-loop recovery, isolated OpenCode worktrees, and human-gated PR delivery. _Use when:_ you want repo-scale orchestration with council planning and loop recovery. <https://github.com/looptroop-ai/LoopTroop> `id:looptroop-ai-looptroop`
-- **mastra** (framework) Mastra is the modern TypeScript framework for AI-powered applications and agents. _Use when:_ building agents and workflows in TypeScript. <https://github.com/mastra-ai/mastra> `id:mastra-ai-mastra`
-- **mcp-agent** (framework, Apache-2.0) Build effective agents using Model Context Protocol and simple workflow patterns _Use when:_ composing agents from MCP servers with simple workflow patterns. <https://github.com/lastmile-ai/mcp-agent> `id:lastmile-ai-mcp-agent`
-- **oh-my-openagent** (framework) OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. _Use when:_ you want a heavy multi-agent orchestration layer for OpenCode-style agents. <https://github.com/code-yeongyu/oh-my-openagent> `id:code-yeongyu-oh-my-openagent`
-- **open-dynamic-workflows** (framework, MIT) Open-source dynamic multi-agent workflows for AI coding agents - the script-as-orchestrator engine behind Claude Code dynamic workflows & ultracode, for OpenCode, Codex, Antigravity & VS Code. Local-first, bring your own model (Anthropic/OpenAI/Ollama), MIT. _Use when:_ you want open-source script-as-orchestrator dynamic workflows for AI coding agents. <https://github.com/Suraj1235/open-dynamic-workflows> `id:suraj1235-open-dynamic-workflows`
-- **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
-- **swarms** (framework, Apache-2.0) Enterprise-oriented multi-agent orchestration framework in Python with many swarm patterns. _Use when:_ you need multi-agent orchestration patterns in Python. <https://github.com/kyegomez/swarms> `id:kyegomez-swarms`
+### Frameworks, libraries and SDKs (14) - full detail: [workflow-automation/frameworks-libraries-and-sdks.md](workflow-automation/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (30)
+- **CrewAI** (framework): a task is best split among specialised agents with defined roles. `id:crewaiinc-crewai`
+- **LangGraph** (framework): an agent workflow needs explicit control flow, state and recovery. `id:langchain-ai-langgraph`
+- **Archon** (framework): you want YAML-defined agent workflows with one worktree per run. `id:coleam00-archon`
+- **ccswarm** (framework): you want repeatable YAML coding flows with quorum review. `id:nwiizo-ccswarm`
+- **flowgram.ai** (framework): embedding a visual workflow editor in your product. `id:bytedance-flowgram-ai`
+- **haystack** (framework): building production RAG and agent pipelines. `id:deepset-ai-haystack`
+- **langchain** (framework): building LLM apps with a large integration ecosystem. `id:langchain-ai-langchain`
+- **LoopTroop** (framework): you want repo-scale orchestration with council planning and loop recovery. `id:looptroop-ai-looptroop`
+- **mastra** (framework): building agents and workflows in TypeScript. `id:mastra-ai-mastra`
+- **mcp-agent** (framework): composing agents from MCP servers with simple workflow patterns. `id:lastmile-ai-mcp-agent`
+- **oh-my-openagent** (framework): you want a heavy multi-agent orchestration layer for OpenCode-style agents. `id:code-yeongyu-oh-my-openagent`
+- **open-dynamic-workflows** (framework): you want open-source script-as-orchestrator dynamic workflows for AI coding agents. `id:suraj1235-open-dynamic-workflows`
+- **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
+- **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-- **activepieces** (platform) AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents _Use when:_ you want Zapier-style automation with hundreds of MCP servers. <https://github.com/activepieces/activepieces> `id:activepieces-activepieces`
-- **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
-- **ComfyUI** (app, GPL-3.0) The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. _Use when:_ you want a node-based pipeline for image and video diffusion models with an API. <https://github.com/Comfy-Org/ComfyUI> `id:comfy-org-comfyui`
-- **composio** (platform, MIT) Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action. _Use when:_ agents need 1000+ app integrations with managed auth. <https://github.com/ComposioHQ/composio> `id:composiohq-composio`
-- **conductor** (platform, Apache-2.0) Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents _Use when:_ you need durable event-driven workflow orchestration. <https://github.com/conductor-oss/conductor> `id:conductor-oss-conductor`
-- **dagster** (platform, Apache-2.0) An orchestration platform for the development, production, and observation of data assets. _Use when:_ orchestrating data pipelines and assets. <https://github.com/dagster-io/dagster> `id:dagster-io-dagster`
-- **Dify** (platform) Open-source platform for building production AI apps and agent workflows with a visual interface, RAG, model management and deployment. _Use when:_ you want a self-hosted visual builder for LLM apps and agents. <https://github.com/langgenius/dify> `id:langgenius-dify`
-- **n8n** (platform) Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. _Use when:_ you want visual workflow automation with native AI nodes you can self-host. <https://github.com/n8n-io/n8n> `id:n8n-io-n8n`
-- **skyvern** (platform, AGPL-3.0) Automates browser-based workflows with LLMs and computer vision, including on sites with no API. _Use when:_ automating browser workflows on sites with no API. <https://github.com/Skyvern-AI/skyvern> `id:skyvern-ai-skyvern`
-- **temporal** (platform, MIT) Durable execution platform: workflows and activities that survive crashes and retry automatically, used to run long-lived jobs and agents reliably. _Use when:_ long-running jobs and agents must survive failures. <https://github.com/temporalio/temporal> `id:temporalio-temporal`
-- **trigger.dev** (platform, Apache-2.0) Trigger.dev – build and deploy durable AI agents and workflows _Use when:_ you deploy durable background jobs and AI agents in TypeScript. <https://github.com/triggerdotdev/trigger.dev> `id:triggerdotdev-trigger-dev`
-- **Agent orchestration for software teams (Replicas)** (website) Comparison of orchestration patterns: subagents, agent teams, dynamic workflows, git worktrees with tmux, provider clouds and orchestration platforms, with when each fits. Published by an orchestration vendor. _Use when:_ choosing how to delegate work across many agents. <https://replicas.dev/resources/agent-orchestration> `id:agent-orchestration-for-software-teams-replicas`
-- **agent-orchestrator** (app, Apache-2.0) Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents. _Use when:_ you want to plan, run and supervise many agents from task to merged PR. <https://github.com/OrchestratorInc/agent-orchestrator> `id:orchestratorinc-agent-orchestrator`
-- **AI clipping ComfyUI nodes** (utility, MIT) ComfyUI nodes for AI video clipping that turn long videos and podcasts into short clips, an Opus Clip alternative inside ComfyUI workflows. _Use when:_ your video pipeline already lives in ComfyUI. <https://github.com/Anil-matcha/ai-clipping-comfyui> `id:anil-matcha-ai-clipping-comfyui`
-- **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
-- **AutoGPT** (platform) AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. _Use when:_ you want the original autonomous-agent platform to build or study. <https://github.com/Significant-Gravitas/AutoGPT> `id:significant-gravitas-autogpt`
-- **Blenvy** (utility) Bevy Code & Blender addon for a simple workflow to add & edit Bevy components in Blender _Use when:_ you want a Blender-to-Bevy level and component workflow. <https://github.com/kaosat-dev/Blenvy> `id:kaosat-dev-blenvy`
-- **Caimera help center: what is Caimera** (website) Overview of Caimera's tools (Sketch to Image, Image to Sketch with SVG output, Print Designer, Recolor, Tech Pack, Workflows) and note that Workflows can be chained into batch pipelines including from Claude or ChatGPT. _Use when:_ you want a map of what each Caimera tool does before choosing one. <https://help.caimera.ai/en/article/what-is-caimera-1ql1g8q> `id:caimera-what-is`
-- **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
-- **Craft Common Actions** (utility) Reusable GitHub Actions workflows and composite actions that unify CI and multi-platform release pipelines across the ArtCraft desktop and web apps. _Use when:_ you want a worked example of shared release pipelines for a family of native apps. <https://github.com/storytold/craft-common-actions> `id:storytold-craft-common-actions`
-- **Gumloop** (platform) No-code platform for building AI automations and agent workflows. _Use when:_ you want drag-and-drop AI workflows. <https://www.gumloop.com/> `id:gumloop`
-- **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`
-- **Make** (platform) Visual automation platform for building multi-step scenarios across apps. _Use when:_ you want visual, branching workflows across SaaS apps. <https://www.make.com/> `id:make`
-- **openorchestrator** (app, MIT) Git worktree + AI agent orchestration for parallel development workflows _Use when:_ you want a cockpit that supervises agents across worktrees and warns about file overlaps. <https://github.com/gitpcl/openorchestrator> `id:gitpcl-openorchestrator`
-- **postiz-n8n** (utility, MIT) This is the Postiz n8n custom node repository _Use when:_ n8n workflows should create Postiz posts. <https://github.com/gitroomhq/postiz-n8n> `id:gitroomhq-postiz-n8n`
-- **sim** (platform, Apache-2.0) Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders. _Use when:_ building, deploying and monitoring agent workflows together. <https://github.com/simstudioai/sim> `id:simstudioai-sim`
-- **ultracodex** (utility, Apache-2.0) Run Claude Code workflow scripts, unmodified, on the OpenAI Codex CLI — fable plans, codex executes, fable verifies. Parallel agent fleets, builder–verifier loops, token budgets, full-screen TUI. _Use when:_ you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. <https://github.com/YuanpingSong/ultracodex> `id:yuanpingsong-ultracodex`
-- **windmill** (platform) Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n. _Use when:_ turning scripts into workflows and internal tools. <https://github.com/windmill-labs/windmill> `id:windmill-labs-windmill`
-- **Zapier** (platform) No-code automation connecting thousands of apps, with AI and MCP features. _Use when:_ you want hosted app-to-app automation without coding. <https://zapier.com/> `id:zapier`
-- **zcf** (utility, MIT) Zero-Config Code Flow for Claude code & Codex _Use when:_ you want zero-config setup of Claude Code and Codex workflows. <https://github.com/UfoMiao/zcf> `id:ufomiao-zcf`
+### Apps, platforms, APIs and websites (30) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (5)
+- **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
+- **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
+- **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
+- **composio** (platform): agents need 1000+ app integrations with managed auth. `id:composiohq-composio`
+- **conductor** (platform): you need durable event-driven workflow orchestration. `id:conductor-oss-conductor`
+- **dagster** (platform): orchestrating data pipelines and assets. `id:dagster-io-dagster`
+- **Dify** (platform): you want a self-hosted visual builder for LLM apps and agents. `id:langgenius-dify`
+- **n8n** (platform): you want visual workflow automation with native AI nodes you can self-host. `id:n8n-io-n8n`
+- **skyvern** (platform): automating browser workflows on sites with no API. `id:skyvern-ai-skyvern`
+- **temporal** (platform): long-running jobs and agents must survive failures. `id:temporalio-temporal`
+- **trigger.dev** (platform): you deploy durable background jobs and AI agents in TypeScript. `id:triggerdotdev-trigger-dev`
+- **Agent orchestration for software teams (Replicas)** (website): choosing how to delegate work across many agents. `id:agent-orchestration-for-software-teams-replicas`
+- **agent-orchestrator** (app): you want to plan, run and supervise many agents from task to merged PR. `id:orchestratorinc-agent-orchestrator`
+- **AI clipping ComfyUI nodes** (utility): your video pipeline already lives in ComfyUI. `id:anil-matcha-ai-clipping-comfyui`
+- **Anthropic: building effective agents** (website): architecting multi-agent systems and deciding between workflows and autonomous agents. `id:anthropic-building-effective-agents`
+- **AutoGPT** (platform): you want the original autonomous-agent platform to build or study. `id:significant-gravitas-autogpt`
+- **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
+- **Caimera help center: what is Caimera** (website): you want a map of what each Caimera tool does before choosing one. `id:caimera-what-is`
+- **ComfyUI-to-Python-Extension** (utility): you want to turn a ComfyUI workflow into a Python script for batch runs. `id:pydn-comfyui-to-python-extension`
+- **Craft Common Actions** (utility): you want a worked example of shared release pipelines for a family of native apps. `id:storytold-craft-common-actions`
+- **Gumloop** (platform): you want drag-and-drop AI workflows. `id:gumloop`
+- **herdr** (app): you run several coding agents and want one runtime to manage them. `id:herdrdev-herdr`
+- **Make** (platform): you want visual, branching workflows across SaaS apps. `id:make`
+- **openorchestrator** (app): you want a cockpit that supervises agents across worktrees and warns about file overlaps. `id:gitpcl-openorchestrator`
+- **postiz-n8n** (utility): n8n workflows should create Postiz posts. `id:gitroomhq-postiz-n8n`
+- **sim** (platform): building, deploying and monitoring agent workflows together. `id:simstudioai-sim`
+- **ultracodex** (utility): you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. `id:yuanpingsong-ultracodex`
+- **windmill** (platform): turning scripts into workflows and internal tools. `id:windmill-labs-windmill`
+- **Zapier** (platform): you want hosted app-to-app automation without coding. `id:zapier`
+- **zcf** (utility): you want zero-config setup of Claude Code and Codex workflows. `id:ufomiao-zcf`
 
-- **claude-code-best-practice** (repository, MIT) from vibe coding to agentic engineering - practice makes claude perfect _Use when:_ you want proven Claude Code habits for moving from vibe coding to agentic engineering. <https://github.com/shanraisshan/claude-code-best-practice> `id:shanraisshan-claude-code-best-practice`
-- **context-engineering-intro** (repository, MIT) Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant! _Use when:_ you want the context-engineering approach and PRP template for AI coding. <https://github.com/coleam00/context-engineering-intro> `id:coleam00-context-engineering-intro`
-- **GoHighLevel + n8n AI calling agent** (example) Autonomous AI call agent for GoHighLevel using n8n: calls leads, qualifies them and books appointments. _Use when:_ you want a lead-calling workflow wired into a GoHighLevel CRM. <https://github.com/TuguiDragos/ghl-n8n-ai-calling-agent> `id:tuguidragos-ghl-n8n-ai-calling-agent`
-- **n8n-youtube-to-shorts-workflow** (example, MIT) Automate video repurposing: Convert long YouTube videos into multiple scheduled Shorts with this n8n workflow. _Use when:_ you want an n8n workflow that turns long YouTube videos into scheduled Shorts. <https://github.com/mismai-li/n8n-youtube-to-shorts-workflow> `id:mismai-li-n8n-youtube-to-shorts-workflow`
-- **vision-video-in-a-weekend** (example) Ship a 2-3 min product vision video in a weekend — using only AI tools. No filming, no editing suite, no design chops needed. PASTOR framework + ElevenLabs + HeyGen + Remotion template + prompt libraries + worked example. _Use when:_ making a 2-3 minute product vision video with AI tools and no filming. <https://github.com/yuxuant2025/vision-video-in-a-weekend> `id:yuxuant2025-vision-video-in-a-weekend`
+### Learning, examples and other (5) - full detail: [workflow-automation/learning-examples-and-other.md](workflow-automation/learning-examples-and-other.md)
+
+- **claude-code-best-practice** (repository): you want proven Claude Code habits for moving from vibe coding to agentic engineering. `id:shanraisshan-claude-code-best-practice`
+- **context-engineering-intro** (repository): you want the context-engineering approach and PRP template for AI coding. `id:coleam00-context-engineering-intro`
+- **GoHighLevel + n8n AI calling agent** (example): you want a lead-calling workflow wired into a GoHighLevel CRM. `id:tuguidragos-ghl-n8n-ai-calling-agent`
+- **n8n-youtube-to-shorts-workflow** (example): you want an n8n workflow that turns long YouTube videos into scheduled Shorts. `id:mismai-li-n8n-youtube-to-shorts-workflow`
+- **vision-video-in-a-weekend** (example): making a 2-3 minute product vision video with AI tools and no filming. `id:yuxuant2025-vision-video-in-a-weekend`
 

@@ -1,6 +1,6 @@
 # Design & UI: Agent skills and collections
 
-Full detail for 22 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 23 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **design resources for developers** (collection, MIT) Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more _Use when:_ a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. <https://github.com/bradtraversy/design-resources-for-developers> `id:bradtraversy-design-resources-for-developers`
 - **Frontend Slides** (agent-skill) Claude Code plugin and SKILL.md that creates animation-rich HTML presentations from scratch or from PowerPoint files, with visual style discovery and zero dependencies. _Use when:_ you want an agent to produce a single-file web slide deck. <https://github.com/zarazhangrui/frontend-slides> `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill) Design skill from Together AI for Claude Code, Codex, Cursor and OpenCode with fifty themes, redesign and audit commands and browser-based linting, built to avoid AI-looking pages. _Use when:_ an agent builds pages and you want them to look designed rather than generic. <https://github.com/Nutlope/hallmark> `id:nutlope-hallmark`
+- **holo-card** (agent-skill, MIT) A Codex skill for layered holographic cards with parallax, contour glow, and an optional API workflow _Use when:_ you want an agent skill that builds layered holographic cards with parallax and contour glow. <https://github.com/LerSent001/holo-card> `id:lersent001-holo-card`
 - **Interface skills (jakubkrehel)** (agent-skill) Collection of agent skills for UI quality: better-interface, better-ui, better-motion, better-typography and better-colors, with exact values for radius, easing, type scale and contrast. _Use when:_ an agent should review or polish an interface with concrete numeric rules. <https://github.com/jakubkrehel/skills> `id:jakubkrehel-skills`
 - **KY Design to HTML skill** (agent-skill) Codex and Claude skill that restores an existing UI screenshot or design as HTML and CSS, focused on separating assets, fitting the canvas, verifying with screenshots and correcting visual error. _Use when:_ you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. <https://github.com/KyrieCheungYep/ky-design-to-html-skill> `id:kyriecheungyep-ky-design-to-html-skill`
 - **logo-generator-skill** (agent-skill) Agent skill that designs logo concepts and exports them as files, from a popular AI-design author. _Use when:_ an agent should design logo options and export them as files. <https://github.com/op7418/logo-generator-skill> `id:op7418-logo-generator-skill`
