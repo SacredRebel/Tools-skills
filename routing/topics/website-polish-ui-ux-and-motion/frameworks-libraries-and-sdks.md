@@ -1,10 +1,11 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 68 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 69 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **design.md** (framework, Apache-2.0) A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. _Use when:_ you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. <https://github.com/google-labs-code/design.md> `id:google-labs-code-design-md`
+- **dnd-kit** (library, MIT) Modern drag-and-drop toolkit with React and framework adapters, sensors, sortable primitives, keyboard support, screen-reader announcements and customizable collision detection. _Use when:_ you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas engine. <https://github.com/clauderic/dnd-kit> `id:clauderic-dnd-kit`
 - **lenis** (library, MIT) Smooth scroll as it should be _Use when:_ a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. <https://github.com/darkroomengineering/lenis> `id:darkroomengineering-lenis`
 - **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
 - **lucide** (library) Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. _Use when:_ you need a consistent open-source icon set (2,000+ icons) for a polished UI. <https://github.com/lucide-icons/lucide> `id:lucide-icons-lucide`

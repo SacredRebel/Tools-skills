@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 37 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 38 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Material Line Icons (line-md)** (library, MIT) Animated icons in SVG and CSS animation formats. _Use when:_ you need ready animated icons. <https://github.com/cyberalien/line-md> `id:cyberalien-line-md`
 - **node-potrace** (library, GPL-2.0) Potrace port for Node.js that traces bitmaps into SVG paths. _Use when:_ a Node script or agent tool needs to vectorize bitmaps. <https://github.com/iwsfg/node-potrace> `id:iwsfg-node-potrace`
 - **paper.js** (library) The Swiss Army knife of vector graphics scripting, a vector graphics framework for the HTML canvas. _Use when:_ you want scriptable vector drawing on the web. <https://github.com/paperjs/paper.js> `id:paperjs-paper-js`
+- **perfect-freehand** (library, MIT) Small library for turning pressure-sensitive pointer input into smooth freehand stroke outlines suitable for SVG or canvas rendering. _Use when:_ implementing pen input in a custom whiteboard and you want polished pressure-sensitive strokes without designing stroke smoothing geometry yourself. <https://github.com/steveruizok/perfect-freehand> `id:steveruizok-perfect-freehand`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
 - **potrace** (library, GPL-2.0) JavaScript port of Potrace for tracing bitmaps to SVG in the browser. _Use when:_ a web page must vectorize images client-side. <https://github.com/kilobtye/potrace> `id:kilobtye-potrace`
 - **potrace** (library, GPL-2.0) Mirror of the Potrace tool for tracing a bitmap into scalable vector graphics. _Use when:_ you want the reference Potrace tracer as a dependency. <https://github.com/skyrpex/potrace> `id:skyrpex-potrace`
@@ -32,7 +33,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **rembg** (library, MIT) Python background remover that runs locally on ONNX models, with a command line, a library API and a server mode. _Use when:_ you need to cut subjects out of images offline, in scripts or batches, without a cloud API. <https://github.com/danielgatis/rembg> `id:danielgatis-rembg`
 - **resvg** (library, Apache-2.0) Rust SVG rendering library that renders SVG to raster images accurately and quickly. _Use when:_ you need reliable SVG to PNG conversion in a pipeline. <https://github.com/linebender/resvg> `id:linebender-resvg`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`
-- **rough** (library, MIT) Creates graphics with a hand-drawn, sketchy appearance for canvas and SVG. _Use when:_ diagrams or charts should look hand drawn. <https://github.com/rough-stuff/rough> `id:rough-stuff-rough`
+- **rough.js** (library, MIT) Graphics library that renders sketchy, hand-drawn-looking primitives to canvas or SVG, useful for informal diagrams and whiteboard styling. _Use when:_ custom canvas or SVG output should look hand-drawn, but you are providing your own editor, object model and interaction layer. <https://github.com/rough-stuff/rough> `id:rough-stuff-rough`
 - **satori** (library, MPL-2.0) Library that converts HTML and CSS to SVG, widely used to generate Open Graph images. _Use when:_ an agent must render a layout to SVG or an OG image without a browser. <https://github.com/vercel/satori> `id:vercel-satori`
 - **StableSR** (library) [IJCV2024] Exploiting Diffusion Prior for Real-World Image Super-Resolution _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/IceClear/StableSR> `id:iceclear-stablesr`
 - **svgpathtools** (library, MIT) A collection of tools for manipulating and analyzing SVG Path objects and Bezier curves. _Use when:_ a script must analyze, simplify or transform SVG paths programmatically. <https://github.com/mathandy/svgpathtools> `id:mathandy-svgpathtools`

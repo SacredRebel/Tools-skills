@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 46 across 15 categories
+- Entries: 49 across 16 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,15 +39,18 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
 
-### Frameworks, libraries and SDKs (14)
+### Frameworks, libraries and SDKs (17)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
+- **dnd-kit** (library, MIT) Modern drag-and-drop toolkit with React and framework adapters, sensors, sortable primitives, keyboard support, screen-reader announcements and customizable collision detection. _Use when:_ you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas engine. <https://github.com/clauderic/dnd-kit> `id:clauderic-dnd-kit`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
 - **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
+- **react-grid-layout** (library, MIT) Draggable and resizable React grid layout with responsive breakpoints, serialization, collision handling and dashboard-style tile arrangement. _Use when:_ a React app needs a dashboard mode where widgets snap to breakpoints, resize, serialize positions and rearrange without building grid physics manually. <https://github.com/react-grid-layout/react-grid-layout> `id:react-grid-layout-react-grid-layout`
 - **bloggrify** (framework, MIT) Run a blog from Markdown files. Themes, SEO, analytics, newsletter and comments preconfigured. Like Docus, but for blogging. _Use when:_ you want to run a blog from Markdown files with themes, SEO and a newsletter. <https://github.com/bloggrify/bloggrify> `id:bloggrify-bloggrify`
 - **drizzle-orm** (library, Apache-2.0) Lightweight typed SQL ORM and query builder for TypeScript supporting Postgres, MySQL and SQLite. _Use when:_ you want a typed SQL toolkit for TypeScript. <https://github.com/drizzle-team/drizzle-orm> `id:drizzle-team-drizzle-orm`
 - **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
 - **evidence** (framework, MIT) Business intelligence as code: build fast, interactive data visualizations in SQL and markdown _Use when:_ you want data reports written as Markdown and SQL. <https://github.com/evidence-dev/evidence> `id:evidence-dev-evidence`
+- **gridstack.js** (library, MIT) Framework-agnostic TypeScript dashboard grid library with drag-and-drop, resizing, responsive layouts, touch support and wrappers for major frameworks. _Use when:_ you need a framework-neutral draggable dashboard grid, mobile/touch support, or embedding outside a pure React component tree. <https://github.com/gridstack/gridstack.js> `id:gridstack-gridstack-js`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`

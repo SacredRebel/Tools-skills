@@ -2,8 +2,8 @@
 
 Notes, docs, workspace MCPs and reference guides.
 
-- Entries: 44 | Featured: 4
-- Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
+- Entries: 45 | Featured: 4
+- Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -29,11 +29,12 @@ Notes, docs, workspace MCPs and reference guides.
 
 - **Google Workspace MCP (workspace-mcp)** (agent-tool, MIT) Community MCP server and CLI covering Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts and Chat with multi-user support. _Use when:_ an agent needs to edit Sheets, Docs and Calendar as well as Gmail, not just read mail. <https://github.com/taylorwilsdon/google_workspace_mcp> `id:taylorwilsdon-google-workspace-mcp`
 
-### Apps, platforms, APIs and websites (42)
+### Apps, platforms, APIs and websites (43)
 
 - **AppFlowy** (app, AGPL-3.0) Open-source collaborative documents, knowledge bases, wikis, project boards and AI-assisted workspace; an alternative to Notion. _Use when:_ Build a team wiki, notes, or project workspace with control over deployment and data. <https://github.com/AppFlowy-IO/AppFlowy> `id:appflowy-io-appflowy`
 - **FTC Endorsement Guides: what people are asking** (website) US FTC Q and A on endorsements including affiliate marketing: disclose clearly and conspicuously near each link, in videos and descriptions; 'affiliate link' alone or a buy-now button is not adequate. General guidance, not legal advice. _Use when:_ writing any affiliate content, before publishing a single link. <https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking> `id:ftc-endorsement-guides-faq`
 - **Notion** (platform) Workspace for notes, docs, databases and project tracking, used as the content calendar in a Claude content-system stack. Free plan available; AppFlowy is the open-source alternative. _Use when:_ you want a managed workspace for content calendars and docs that Claude can connect to. <https://www.notion.com/> `id:notion`
+- **AFFiNE** (app, MIT/EE) Open-source knowledge workspace combining documents, whiteboard-like edgeless canvas, blocks, local-first storage and collaboration; useful as a product architecture reference. _Use when:_ you need a reference for integrating documents, blocks and whiteboards in one local-first workspace; inspect license boundaries before copying backend or enterprise code. <https://github.com/toeverything/AFFiNE> `id:toeverything-affine`
 - **Ahrefs: affiliate marketing guide for beginners** (website) Ahrefs' beginner guide covering choosing a niche, programs, content, traffic, email, link disclosure and rel=sponsored tagging, and scaling into other businesses. _Use when:_ you want a practical start-to-finish overview from an SEO company. <https://ahrefs.com/blog/affiliate-marketing> `id:ahrefs-affiliate-guide`
 - **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
 - **Awin help: affiliate marketing basics** (website) Awin's documentation introducing how its affiliate network works for brands and partners: commissions, reports and tracking. Awin publishes no MCP server of its own, so agents reach it through APIs or third-party connectors. _Use when:_ learning how a major affiliate network works before joining. <https://help.awin.com/docs/the-basics-awin-and-affiliate-marketing> `id:awin-basics-docs`

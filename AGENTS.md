@@ -72,3 +72,4 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - `workflows/motion-design-toolkit.md`: motion design skills, libraries and render tools by job. Deployed at `/workflows/motion-design-toolkit.md`.
 - `workflows/brand-image-and-video-studio.md`: brand image and video production from brief to website-ready assets. Deployed at `/workflows/brand-image-and-video-studio.md`.
 - `workflows/website-to-api-reverse-engineering.md`: turn captured traffic into specs, clients and MCP servers. Deployed at `/workflows/website-to-api-reverse-engineering.md`.
+- `workflows/local-whiteboard-and-dashboard-toolkit.md`: local-first whiteboards, infinite canvases, node editors, drag-and-drop, dashboard grids and local-first sync. Deployed at `/workflows/local-whiteboard-and-dashboard-toolkit.md`.

@@ -1,6 +1,6 @@
 # Creative Apps & Editors: Apps, platforms, APIs and websites
 
-Full detail for 73 entries. Back to the index: [../creative-apps-and-editors.md](../creative-apps-and-editors.md)
+Full detail for 74 entries. Back to the index: [../creative-apps-and-editors.md](../creative-apps-and-editors.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **DesignCraft** (app, MIT OR Apache-2.0) Open-source desktop publishing and page-layout app, native on macOS, Windows and Linux and in the browser via WebAssembly. Its sample magazine is laid out from code. _Use when:_ you want a free page-layout tool for magazines, brochures or print-ready documents. <https://github.com/storytold/designcraft> `id:storytold-designcraft`
 - **DPaint-js** (app, MIT) Web-based image editor modeled after the legendary Deluxe Paint with a focus on retro pixel art. _Use when:_ making pixel art or retro graphics in the browser. <https://github.com/steffest/DPaint-js> `id:steffest-dpaint-js`
 - **draw-your-font** (app, MIT) Turns a photo of your handwriting into a real font (TTF, WOFF, WOFF2), free and open source. _Use when:_ you want a personal handwriting font from a photograph. <https://github.com/danilo-znamerovszkij/draw-your-font> `id:danilo-znamerovszkij-draw-your-font`
+- **draw.io** (app, Apache-2.0) Mature client-side diagramming editor with a large shape system, XML-based documents, export formats, embedding options and offline-capable app variants. _Use when:_ you need a reference or integration target for mature diagramming behavior, draw.io compatibility, embeddable diagram editing or export conventions. <https://github.com/jgraph/drawio> `id:jgraph-drawio`
 - **FigCraft** (app, MIT OR Apache-2.0) Interface design app with frames, auto layout, components and variants, vector networks, styles, variables and prototypes, opening instantly and working offline. _Use when:_ you want a free, offline Figma-style design tool. <https://github.com/storytold/figcraft> `id:storytold-figcraft`
 - **Garment Tool for Blender documentation** (website) Documentation for Garment Tool, a Blender add-on that turns 2D sewing pattern curves into simulated clothes, with stitching, cloth presets and a garment library. _Use when:_ you want a Blender-based way to build and simulate garments from pattern curves. <https://joseconseco.github.io/GarmentToolDocs> `id:garment-tool-blender-docs`
 - **GodSVG** (app, MIT) Vector graphics application for structured SVG editing across all major desktop platforms. _Use when:_ you want an editor that works directly on SVG code structure. <https://github.com/MewPurPur/GodSVG> `id:mewpurpur-godsvg`

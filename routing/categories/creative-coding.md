@@ -2,8 +2,8 @@
 
 Animation libraries, generative art, physics and particles for the web.
 
-- Entries: 81 | Featured: 11
-- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md)
+- Entries: 84 | Featured: 12
+- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -20,6 +20,7 @@ Animation libraries, generative art, physics and particles for the web.
 
 - **hydra** (utility, AGPL-3.0) Livecoding networked visuals in the browser _Use when:_ you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. <https://github.com/hydra-synth/hydra> `id:hydra-synth-hydra`
 - **islamic-patterns** (app, MIT) Generate Islamic geometric star patterns and interlaced girih strapwork from tilings of polygons, with Hankin's polygons-in-contact method, and save them as SVG or PNG. _Use when:_ you want a girih and star pattern generator (tiling plus contact angle) with SVG and PNG export, to generate many sacred-geometry patterns for backgrounds and loaders. <https://github.com/evoluteur/islamic-patterns> `id:evoluteur-islamic-patterns`
+- **Konva** (library, MIT) HTML5 canvas 2D framework with a scene graph, events, drag behavior, transforms, animation, serialization and export for custom editors and whiteboards. _Use when:_ you need full control over high-performance 2D rendering, hit testing, shapes, layers and custom whiteboard interactions. <https://github.com/konvajs/konva> `id:konvajs-konva`
 - **lenis** (library, MIT) Smooth scroll as it should be _Use when:_ a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. <https://github.com/darkroomengineering/lenis> `id:darkroomengineering-lenis`
 - **lygia** (library) LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility _Use when:_ you want a granular multi-language shader function library (noise, SDF, shapes, patterns, colour) to build sacred-geometry and procedural patterns. <https://github.com/patriciogonzalezvivo/lygia> `id:patriciogonzalezvivo-lygia`
 - **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
@@ -32,7 +33,7 @@ Animation libraries, generative art, physics and particles for the web.
 
 ## Full list by group (every entry in this category)
 
-Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [creative-coding/agent-skills-and-collections.md](creative-coding/agent-skills-and-collections.md)
 
@@ -48,8 +49,9 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (51) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (54) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
 
+- **Konva** (library): you need full control over high-performance 2D rendering, hit testing, shapes, layers and custom whiteboard interactions. `id:konvajs-konva`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
 - **lygia** (library): you want a granular multi-language shader function library (noise, SDF, shapes, patterns, colour) to build sacred-geometry and procedural patterns. `id:patriciogonzalezvivo-lygia`
 - **ogl** (library): you want a tiny, dependency-free WebGL library for custom shader sites where three.js is too heavy. `id:oframe-ogl`
@@ -78,6 +80,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **nannou** (framework): you want a Rust creative-coding framework for generative art and native visual pieces. `id:nannou-org-nannou`
 - **next-view-transitions** (library): you want the CSS View Transitions API in the Next.js App Router. `id:shuding-next-view-transitions`
 - **openFrameworks** (framework): you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. `id:openframeworks-openframeworks`
+- **perfect-freehand** (library): implementing pen input in a custom whiteboard and you want polished pressure-sensitive strokes without designing stroke smoothing geometry yourself. `id:steveruizok-perfect-freehand`
 - **pixijs** (library): you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. `id:pixijs-pixijs`
 - **polyhedron-ops** (library): you want Conway-Hart polyhedron operations in Rust, for example to export solids to glTF. `id:virtualritz-polyhedron-ops`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
@@ -89,6 +92,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **raytk** (library): you want a raymarching shader toolkit inside TouchDesigner for fractal and geometric forms. `id:t3kt-raytk`
 - **react-hexgrid** (library): you want an interactive hexagon grid in React, the base for a note-hexagon lattice. `id:hellenic-react-hexgrid`
 - **regl** (library): you want functional, stateless WebGL for fast custom visuals such as fractals, particles and procedural patterns. `id:regl-project-regl`
+- **rough.js** (library): custom canvas or SVG output should look hand-drawn, but you are providing your own editor, object model and interaction layer. `id:rough-stuff-rough`
 - **samila** (library): you want a Python generator for seeded mathematical art images. `id:sepandhaghighi-samila`
 - **shader-doodle** (library): you want a web component that renders a Shadertoy-style GLSL shader inside any HTML page. `id:mmmerl-shader-doodle`
 - **shader-park-core** (library): you want to write real-time 2D and 3D shaders in plain JavaScript (SDF shapes, raymarching) without writing GLSL. `id:shader-park-shader-park-core`

@@ -2,8 +2,8 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 163 | Featured: 18
-- Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
+- Entries: 165 | Featured: 19
+- Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -36,10 +36,11 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 - **task** (utility, MIT) Fast cross-platform task runner configured with a Taskfile; can skip steps whose sources and outputs have not changed. _Use when:_ you want a cross-platform task runner that skips unchanged steps using source and output checksums, with no make or bash dependency. <https://github.com/go-task/task> `id:go-task-task`
 - **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
 - **vite** (utility, MIT) Fast frontend build tool and dev server with instant hot reload, the default for many modern JS projects. _Use when:_ you want a fast frontend dev server and build tool. <https://github.com/vitejs/vite> `id:vitejs-vite`
+- **Yjs** (framework, MIT) MIT-licensed CRDT shared data types for offline-capable collaborative software, with ecosystem providers for persistence, websockets, WebRTC and editor bindings. _Use when:_ a whiteboard document must sync across tabs, devices or users, remain editable offline, or merge concurrent edits without central conflict resolution. <https://github.com/yjs/yjs> `id:yjs-yjs`
 
 ## Full list by group (every entry in this category)
 
-Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (165 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -68,7 +69,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (72) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (74) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **colour** (library): you must measure colour difference (CIE ΔE 2000) between a render and a reference. `id:colour-science-colour`
@@ -77,6 +78,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **opencv** (library): you need to align a render to a mockup, detect landmarks or measure offsets in pixels. `id:opencv-opencv`
 - **tailwindcss** (framework): styling with utility classes. `id:tailwindlabs-tailwindcss`
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
+- **Yjs** (framework): a whiteboard document must sync across tabs, devices or users, remain editable offline, or merge concurrent edits without central conflict resolution. `id:yjs-yjs`
 - **amazon-paapi** (sdk): you need Amazon product data for review or comparison pages. `id:jorgerosal-amazon-paapi`
 - **amw** (library): you want drop-in Amazon product widgets for a website. `id:ltoinel-amw`
 - **Android-Image-Cropper** (library): an Android app needs cropping, as an alternative to Compose-Cropper. `id:arthurhub-android-image-cropper`
@@ -84,6 +86,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **apaapi** (library): a PHP site must call Amazon's affiliate product API. `id:jakiboy-apaapi`
 - **astro** (framework): building fast content-focused sites. `id:withastro-astro`
 - **AsyncAPI Generator** (library): you need documentation or code generated from AsyncAPI specifications for event-driven APIs. `id:asyncapi-generator`
+- **Automerge** (framework): you want repo-like document history, offline-first synchronization and automatic merging for a durable board document rather than editor-focused CRDT  `id:automerge-automerge`
 - **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
 - **BackstopJS** (framework): regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. `id:garris-backstopjs`
 - **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
@@ -128,8 +131,8 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **reg-suit** (framework): you want CI visual regression reports with a hosted snapshot store. `id:reg-viz-reg-suit`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
+- **Rete.js** (framework): the canvas is primarily a visual programming or dataflow editor with typed ports and processing semantics rather than a general whiteboard. `id:retejs-rete`
 - **ros2** (framework): building robots on the standard open robotics stack. `id:ros2-ros2`
-- **rough** (library): diagrams or charts should look hand drawn. `id:rough-stuff-rough`
 - **satori** (library): an agent must render a layout to SVG or an OG image without a browser. `id:vercel-satori`
 - **scikit-image** (library): you need SSIM and other image-similarity metrics in Python. `id:scikit-image-scikit-image`
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`

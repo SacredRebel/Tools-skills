@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "how_to_route": [
   "1. Match the user's task to a route below by intent or keywords. If one matches, open its start_with entries first.",
   "2. If no route matches, read /catalog/categories.json, pick the 1-2 closest categories, then load /catalog/by-category/<slug>.json.",
@@ -105,6 +105,7 @@
   "Creative Apps & Editors": {
    "summary": "Image, vector and design editors, including the SVG and vector toolchain.",
    "start_with": [
+    "jgraph-drawio",
     "visioncortex-vtracer",
     "photopea-photopea",
     "abey79-vpype"
@@ -113,6 +114,7 @@
   "Creative Coding": {
    "summary": "Animation libraries, generative art, physics and particles for the web.",
    "start_with": [
+    "konvajs-konva",
     "processing-p5-js",
     "greensock-gsap",
     "motion-dev",
@@ -140,6 +142,9 @@
   "Design & UI": {
    "summary": "Component libraries, design systems, design-to-code and UI skills.",
    "start_with": [
+    "xyflow-xyflow",
+    "clauderic-dnd-kit",
+    "react-grid-layout-react-grid-layout",
     "shadcn-ui-ui",
     "tailwindlabs-tailwindcss",
     "magicuidesign-magicui",
@@ -149,6 +154,7 @@
   "Developer Tools": {
    "summary": "General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.",
    "start_with": [
+    "yjs-yjs",
     "github-microsoft-playwright-mcp",
     "vercel-next-js",
     "vitejs-vite",
@@ -249,6 +255,7 @@
   "Productivity & Learning": {
    "summary": "Notes, docs, workspace MCPs and reference guides.",
    "start_with": [
+    "toeverything-affine",
     "appflowy-io-appflowy",
     "taylorwilsdon-google-workspace-mcp",
     "notion"
@@ -1898,6 +1905,37 @@
     "github-obra-superpowers",
     "github-hesreallyhim-awesome-claude-code"
    ]
+  },
+  {
+   "id": "local-whiteboard-and-dashboard-builder",
+   "intent": "Build a local-first whiteboard, infinite canvas or drag-and-drop dashboard app",
+   "keywords": [
+    "whiteboard",
+    "infinite canvas",
+    "drag and drop",
+    "dashboard",
+    "canvas",
+    "node editor",
+    "local-first",
+    "chat"
+   ],
+   "categories": [
+    "Design & UI",
+    "Creative Coding",
+    "Developer Tools",
+    "Storytelling & Visualization",
+    "Creative Apps & Editors"
+   ],
+   "start_with": [
+    "excalidraw-excalidraw",
+    "xyflow-xyflow",
+    "yjs-yjs",
+    "react-grid-layout-react-grid-layout",
+    "konvajs-konva",
+    "clauderic-dnd-kit"
+   ],
+   "workflow": "workflows/local-whiteboard-and-dashboard-toolkit.md",
+   "cautions": "Do not assume tldraw or AFFiNE are fully permissive for production copying; verify current license boundaries before embedding or copying code."
   }
  ],
  "topics": {
@@ -16576,6 +16614,52 @@
     "astral-sh-uv",
     "khronosgroup-gltf-blender-io"
    ]
+  },
+  "whiteboards-canvases-and-dashboards": {
+   "title": "Whiteboards, infinite canvases and dashboards",
+   "summary": "Whiteboard editors, infinite-canvas SDKs, node editors, freehand drawing, pan/zoom, drag-and-drop, local-first sync and draggable dashboard grids for building a chat-controlled visual workspace.",
+   "categories": [
+    "Design & UI",
+    "Creative Coding",
+    "Developer Tools",
+    "Creative Apps & Editors",
+    "Storytelling & Visualization",
+    "Productivity & Learning"
+   ],
+   "match_tags": [
+    "whiteboard",
+    "infinite-canvas",
+    "drag-drop",
+    "crdt",
+    "pan-zoom",
+    "freehand",
+    "canvas-editor",
+    "dashboard-grid",
+    "drawio"
+   ],
+   "include_ids": [
+    "excalidraw-excalidraw",
+    "tldraw-tldraw",
+    "fabricjs-fabric-js",
+    "dayuanjiang-next-ai-draw-io",
+    "crisng95-flowboard",
+    "pmndrs-use-gesture",
+    "molly554-whiteboard-ai-tutor",
+    "xyflow-xyflow",
+    "retejs-rete",
+    "nexu-io-open-design"
+   ],
+   "start_here": [
+    "excalidraw-excalidraw",
+    "xyflow-xyflow",
+    "yjs-yjs",
+    "react-grid-layout-react-grid-layout",
+    "konvajs-konva",
+    "clauderic-dnd-kit"
+   ],
+   "workflow": "workflows/local-whiteboard-and-dashboard-toolkit.md",
+   "cautions": "Links are references, not installed or audited dependencies. Verify license terms before copying code; tldraw and parts of AFFiNE are not straightforward permissive open source for production use.",
+   "featured": true
   }
  }
 }

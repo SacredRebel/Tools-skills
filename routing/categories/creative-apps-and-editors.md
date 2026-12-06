@@ -2,8 +2,8 @@
 
 Image, vector and design editors, including the SVG and vector toolchain.
 
-- Entries: 79 | Featured: 3
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
+- Entries: 80 | Featured: 3
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -24,7 +24,7 @@ Image, vector and design editors, including the SVG and vector toolchain.
 
 ## Full list by group (every entry in this category)
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [creative-apps-and-editors/agent-skills-and-collections.md](creative-apps-and-editors/agent-skills-and-collections.md)
 
@@ -37,7 +37,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 
 - **image-to-ascii** (library): you want text-art versions of images. `id:ionicabizau-image-to-ascii`
 
-### Apps, platforms, APIs and websites (73) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (74) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
 
 - **photopea** (app): you need a Photoshop-like editor without installing anything. `id:photopea-photopea`
 - **vpype** (utility): you want to prepare SVGs for a pen plotter, for example linedraw output. `id:abey79-vpype`
@@ -61,6 +61,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **DesignCraft** (app): you want a free page-layout tool for magazines, brochures or print-ready documents. `id:storytold-designcraft`
 - **DPaint-js** (app): making pixel art or retro graphics in the browser. `id:steffest-dpaint-js`
 - **draw-your-font** (app): you want a personal handwriting font from a photograph. `id:danilo-znamerovszkij-draw-your-font`
+- **draw.io** (app): you need a reference or integration target for mature diagramming behavior, draw.io compatibility, embeddable diagram editing or export conventions. `id:jgraph-drawio`
 - **FigCraft** (app): you want a free, offline Figma-style design tool. `id:storytold-figcraft`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **GodSVG** (app): you want an editor that works directly on SVG code structure. `id:mewpurpur-godsvg`

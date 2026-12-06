@@ -3,7 +3,7 @@
 Charts, diagrams, whiteboards and visual explainers.
 
 - Entries: 38 | Featured: 6
-- Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md)
+- Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -20,7 +20,7 @@ Charts, diagrams, whiteboards and visual explainers.
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **echarts** (library, Apache-2.0) Apache ECharts is a powerful, interactive charting and data visualization library for browser _Use when:_ you need rich interactive charts quickly. <https://github.com/apache/echarts> `id:apache-echarts`
-- **excalidraw** (app, MIT) Virtual whiteboard for sketching hand-drawn like diagrams _Use when:_ you want a hand-drawn style whiteboard that agents can generate into. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
+- **excalidraw** (app, MIT) Open-source virtual whiteboard with hand-drawn diagrams, an embeddable React component, scene JSON, assets, export formats, collaboration hooks and extensive drawing tools. _Use when:_ you want a complete MIT-licensed whiteboard editor to embed or study for a local app, especially sketch-style diagrams, scene export and local persistence. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **mermaid** (library, MIT) Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown _Use when:_ LLMs should draw flowcharts and diagrams from text. <https://github.com/mermaid-js/mermaid> `id:mermaid-js-mermaid`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
 - **renpy** (framework) The Ren'Py visual novel engine: write branching stories in a simple script language and ship to desktop, mobile and web. _Use when:_ making a visual novel or branching story game. <https://github.com/renpy/renpy> `id:renpy-renpy`
@@ -56,14 +56,14 @@ Charts, diagrams, whiteboards and visual explainers.
 - **StoryMap** (library, unknown) expirimenting with storyteling on webpage _Use when:_ you want a small experiment in telling a story on a web page. <https://github.com/daanvr/StoryMap> `id:daanvr-storymap`
 - **streamlit** (framework, Apache-2.0) Streamlit — The agent-native framework for data apps and dashboards. _Use when:_ you want a quick Python data app or dashboard. <https://github.com/streamlit/streamlit> `id:streamlit-streamlit`
 - **TimelineJS3** (library, MPL-2.0) Open-source tool for building rich interactive timelines from a spreadsheet or JSON, from Northwestern's Knight Lab. _Use when:_ telling a story as an interactive timeline. <https://github.com/NUKnightLab/TimelineJS3> `id:nuknightlab-timelinejs3`
-- **tldraw** (library) Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK. _Use when:_ embedding an infinite canvas or whiteboard in an app. <https://github.com/tldraw/tldraw> `id:tldraw-tldraw`
+- **tldraw** (library, tldraw license) Source-available infinite-canvas SDK for React with shapes, drawing, text, arrows, assets, undo/redo, custom shapes/tools and sync options. _Use when:_ you want a polished embeddable whiteboard SDK and can accept its production licensing or watermark terms; otherwise prefer Excalidraw or React Flow for a permissively licensed base. <https://github.com/tldraw/tldraw> `id:tldraw-tldraw`
 - **victory** (library) A collection of composable React components for building interactive data visualizations _Use when:_ you want composable charts for React and React Native. <https://github.com/FormidableLabs/victory> `id:formidablelabs-victory`
 - **vizzu-lib** (library, Apache-2.0) Library for animated data visualizations and data stories. _Use when:_ you want animated, story-style data visualizations. <https://github.com/vizzuhq/vizzu-lib> `id:vizzuhq-vizzu-lib`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
 ### Apps, platforms, APIs and websites (7)
 
-- **excalidraw** (app, MIT) Virtual whiteboard for sketching hand-drawn like diagrams _Use when:_ you want a hand-drawn style whiteboard that agents can generate into. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
+- **excalidraw** (app, MIT) Open-source virtual whiteboard with hand-drawn diagrams, an embeddable React component, scene JSON, assets, export formats, collaboration hooks and extensive drawing tools. _Use when:_ you want a complete MIT-licensed whiteboard editor to embed or study for a local app, especially sketch-style diagrams, scene export and local persistence. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
 - **betterfountain** (app, MIT) Visual Studio Code extension for writing screenplays in the Fountain format with preview and PDF export. _Use when:_ writing screenplays in Fountain inside VS Code. <https://github.com/piersdeseilligny/betterfountain> `id:piersdeseilligny-betterfountain`
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`

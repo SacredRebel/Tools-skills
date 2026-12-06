@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 128 across 14 categories
+- Entries: 129 across 14 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (128 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (128 entries): every entry is listed below in brief. Open the group f
 - **AI Creative Servers (resollo)** (agent-tool): you want an agent to edit images or SVGs in local GIMP and Inkscape without cloud APIs; vet the code first. `id:resollo-mcp-servers`
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 
-### Frameworks, libraries and SDKs (37) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (38) - full detail: [vector-and-image-prep/frameworks-libraries-and-sdks.md](vector-and-image-prep/frameworks-libraries-and-sdks.md)
 
 - **d3** (library): you need full control over custom data visualization in the browser. `id:d3-d3`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -67,6 +67,7 @@ Large list (128 entries): every entry is listed below in brief. Open the group f
 - **Material Line Icons (line-md)** (library): you need ready animated icons. `id:cyberalien-line-md`
 - **node-potrace** (library): a Node script or agent tool needs to vectorize bitmaps. `id:iwsfg-node-potrace`
 - **paper.js** (library): you want scriptable vector drawing on the web. `id:paperjs-paper-js`
+- **perfect-freehand** (library): implementing pen input in a custom whiteboard and you want polished pressure-sensitive strokes without designing stroke smoothing geometry yourself. `id:steveruizok-perfect-freehand`
 - **pgvector** (library): you already run Postgres and want vector search inside it. `id:pgvector-pgvector`
 - **potrace** (library): a web page must vectorize images client-side. `id:kilobtye-potrace`
 - **potrace** (library): you want the reference Potrace tracer as a dependency. `id:skyrpex-potrace`
@@ -77,7 +78,7 @@ Large list (128 entries): every entry is listed below in brief. Open the group f
 - **rembg** (library): you need to cut subjects out of images offline, in scripts or batches, without a cloud API. `id:danielgatis-rembg`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
-- **rough** (library): diagrams or charts should look hand drawn. `id:rough-stuff-rough`
+- **rough.js** (library): custom canvas or SVG output should look hand-drawn, but you are providing your own editor, object model and interaction layer. `id:rough-stuff-rough`
 - **satori** (library): an agent must render a layout to SVG or an OG image without a browser. `id:vercel-satori`
 - **StableSR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:iceclear-stablesr`
 - **svgpathtools** (library): a script must analyze, simplify or transform SVG paths programmatically. `id:mathandy-svgpathtools`

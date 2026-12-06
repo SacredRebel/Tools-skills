@@ -2,8 +2,8 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 105 | Featured: 11
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md)
+- Entries: 112 | Featured: 14
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -23,16 +23,19 @@ Component libraries, design systems, design-to-code and UI skills.
 - **awesome-design-md** (collection, MIT) A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. _Use when:_ you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. <https://github.com/VoltAgent/awesome-design-md> `id:voltagent-awesome-design-md`
 - **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 - **design.md** (framework, Apache-2.0) A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system. _Use when:_ you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. <https://github.com/google-labs-code/design.md> `id:google-labs-code-design-md`
+- **dnd-kit** (library, MIT) Modern drag-and-drop toolkit with React and framework adapters, sensors, sortable primitives, keyboard support, screen-reader announcements and customizable collision detection. _Use when:_ you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas engine. <https://github.com/clauderic/dnd-kit> `id:clauderic-dnd-kit`
 - **GetLayers AI** (platform) Design library and AI studio for components, backgrounds and agent-accessible assets. _Use when:_ you need design components, backgrounds or assets that an AI agent can pull in directly. <https://www.getlayers.ai/> `id:getlayers-ai`
 - **liquid-glass-react** (component-library, MIT) Apple's Liquid Glass effect for React _Use when:_ you want Apple-style Liquid Glass panels in React. <https://github.com/rdev/liquid-glass-react> `id:rdev-liquid-glass-react`
 - **lucide** (library) Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. _Use when:_ you need a consistent open-source icon set (2,000+ icons) for a polished UI. <https://github.com/lucide-icons/lucide> `id:lucide-icons-lucide`
 - **Magic UI** (component-library) Open-source UI library for design engineers: 150+ animated components and effects built with React, TypeScript, Tailwind CSS and Motion, as a shadcn/ui companion. _Use when:_ you need ready animated React components for a landing page. <https://github.com/magicuidesign/magicui> `id:magicuidesign-magicui`
 - **motion-primitives** (component-library, MIT) UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source. _Use when:_ you want copy-paste animated React and Tailwind components built on Motion. <https://github.com/ibelick/motion-primitives> `id:ibelick-motion-primitives`
+- **React Flow / xyflow** (library, MIT) MIT-licensed node-based UI libraries for React, Svelte and Vue, with draggable nodes, edges, zooming, controls and custom node types. _Use when:_ a whiteboard or agent workspace is built from structured cards, nodes, ports, edges and serializable positions rather than freehand drawing. <https://github.com/xyflow/xyflow> `id:xyflow-xyflow`
+- **react-grid-layout** (library, MIT) Draggable and resizable React grid layout with responsive breakpoints, serialization, collision handling and dashboard-style tile arrangement. _Use when:_ a React app needs a dashboard mode where widgets snap to breakpoints, resize, serialize positions and rearrange without building grid physics manually. <https://github.com/react-grid-layout/react-grid-layout> `id:react-grid-layout-react-grid-layout`
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`
 
 ## Full list by group (every entry in this category)
 
-Large list (105 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (23) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
@@ -65,22 +68,27 @@ Large list (105 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (40) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (47) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
+- **dnd-kit** (library): you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas eng `id:clauderic-dnd-kit`
 - **liquid-glass-react** (component-library): you want Apple-style Liquid Glass panels in React. `id:rdev-liquid-glass-react`
 - **lucide** (library): you need a consistent open-source icon set (2,000+ icons) for a polished UI. `id:lucide-icons-lucide`
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
+- **React Flow / xyflow** (library): a whiteboard or agent workspace is built from structured cards, nodes, ports, edges and serializable positions rather than freehand drawing. `id:xyflow-xyflow`
+- **react-grid-layout** (library): a React app needs a dashboard mode where widgets snap to breakpoints, resize, serialize positions and rearrange without building grid physics manually `id:react-grid-layout-react-grid-layout`
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
 - **ant design pro** (library): you want a ready-made Ant Design admin-dashboard scaffold and layout. `id:ant-design-ant-design-pro`
 - **Cult UI** (component-library): you want distinctive animated components you can drop into a shadcn project. `id:nolly-studio-cult-ui`
 - **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
 - **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
+- **gridstack.js** (library): you need a framework-neutral draggable dashboard grid, mobile/touch support, or embedding outside a pure React component tree. `id:gridstack-gridstack-js`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
+- **interact.js** (library): you need precise low-level pointer gestures, snapping, inertia or resize behavior and are prepared to wire application state yourself. `id:taye-interact-js`
 - **liquid-dom** (library): you want Liquid Glass effects applied to ordinary DOM elements. `id:andrewprifer-liquid-dom`
 - **liquid-glass-js** (library): you want a vanilla JS Liquid Glass effect library. `id:dashersw-liquid-glass-js`
 - **liquidGL** (library): you want GPU-powered Liquid Glass for the web. `id:naughtyduk-liquidgl`
@@ -89,10 +97,12 @@ Large list (105 entries): every entry is listed below in brief. Open the group f
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
 - **material ui** (library): you need React components that follow Google's Material Design. `id:mui-material-ui`
 - **mona-sans** (library): you want a free variable font with width and weight axes for headings and UI. `id:github-mona-sans`
+- **Moveable** (library): absolutely positioned whiteboard objects need editor-style handles for move, resize, rotate, scale, group transforms or snapping. `id:daybrush-moveable`
 - **onborda** (component-library): you want an animated product tour or onboarding flow for Next.js. `id:uixmat-onborda`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
 - **react** (library): you want a React + Vite + Redux + Ant Design admin back-office starter to study or adapt. `id:duxianwei520-react`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
+- **react-zoom-pan-pinch** (library): a DOM-based board or preview needs a focused pan/zoom/pinch viewport without adopting a complete canvas or node-editor framework. `id:bettertyped-react-zoom-pan-pinch`
 - **recursive** (library): you want a free variable font family that works for both code and UI. `id:arrowtype-recursive`
 - **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
 - **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
