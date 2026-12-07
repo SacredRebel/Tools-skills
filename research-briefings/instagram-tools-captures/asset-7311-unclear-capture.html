@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asset 7311 — Low-quality capture (partially recovered) — Tool Briefing</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{ --paper:#f5f4ed; --paper2:#efeee5; --ink:#1f1d18; --ink2:#6b665b; --accent:#1B365D; --hair:#d4d1c5; --warn:#8a2d0e; }
+  html{ background:var(--paper); }
+  body{ background:var(--paper); color:var(--ink); font-family: Charter,'Bitstream Charter','Source Serif Pro',Georgia,serif; font-weight:400; line-height:1.6; }
+  h1,h2{ font-weight:500; line-height:1.2; }
+  .sheet{ max-width:760px; margin:0 auto; padding:0 28px; }
+  .rule{ border:0; border-top:1px solid var(--hair); }
+  .kicker{ font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2); }
+  .folio{ font-size:11px; letter-spacing:.18em; color:var(--ink2); font-style:italic; }
+  .secno{ color:var(--accent); font-style:italic; }
+  code{ font-family:'Cascadia Code',Consolas,monospace; font-size:13px; background:var(--paper2); border:1px solid var(--hair); border-radius:4px; padding:1px 5px; }
+  .fact dt{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); }
+  .fact dd{ margin:0 0 14px 0; }
+  .video{ border:1px solid var(--hair); padding:10px; background:var(--paper2); }
+  .video video{ display:block; width:100%; }
+  .note{ background:var(--paper2); border:1px solid var(--hair); padding:18px 20px; }
+  .warn{ border:2px solid var(--warn); background:#fdf3ee; padding:18px 20px; }
+  .small{ font-size:13px; color:var(--ink2); }
+</style>
+</head>
+<body>
+<header class="sheet" style="padding-top:64px; padding-bottom:40px;">
+  <div class="flex justify-between items-baseline">
+    <span class="kicker">Researched assets · tools · asset briefing</span>
+    <span class="folio">asset 09</span>
+  </div>
+  <hr class="rule mt-3 mb-10">
+  <h1 style="font-size:36px;">IMG_7311 — Low-quality capture (partial recovery)</h1>
+  <p class="lede mt-5" style="color:var(--ink2);">
+    The weakest clip in the set — 94s of mostly music/ambient audio with faint speech
+    fragments. The speech track is largely unrecoverable, but two ideas surfaced:
+    sharing video links into an AI for analysis, and a terminal/dev-server glimpse
+    (<code>php artisan serve</code>, a <code>.env</code> file) suggesting a Laravel app.
+  </p>
+  <dl class="fact mt-10 grid grid-cols-2 gap-x-8">
+    <div><dt>File</dt><dd><code>asset-7311-unclear-capture/IMG_7311.MP4</code></dd></div>
+    <div><dt>Type</dt><dd>MP4 screen recording · 720 × 1280 · 94.1s · ~20 MB (with audio)</dd></div>
+    <div><dt>Captured</dt><dd>Nov 11, 2026 (file date)</dd></div>
+    <div><dt>Content source</dt><dd>Audio track transcribed locally (faster-whisper base.en) — heavy hallucination; only high-confidence fragments kept</dd></div>
+  </dl>
+  <div class="video mt-8">
+    <video controls preload="metadata" src="asset-7311-unclear-capture/IMG_7311.MP4"></video>
+    <p class="small" style="padding-top:8px;">The asset itself — plays in-browser if the codec is supported; otherwise open the MP4 directly.</p>
+  </div>
+</header>
+<main class="sheet" style="padding-bottom:80px;">
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">1 ·</span> What survived transcription</h2>
+    <hr class="rule mt-3 mb-6">
+    <div class="note">
+      <p class="small" style="color:var(--ink);">
+      Fragments recovered with confidence: <em>"share the video link"</em> (×2 — the
+      share-a-URL-to-AI pattern, same as asset 7314's closing advice),
+      <em>"php artisan serve"</em> and a <code>.env</code>-adjacent terminal screen —
+      a Laravel dev server running locally, likely shown while narrating a build.</p>
+    </div>
+    <p class="mt-4">The rest of the transcript is Whisper hallucination over music —
+    <em>do not trust <code>transcript.txt</code> here; it's kept for completeness.</em></p>
+  </section>
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">2 ·</span> Assessment</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>Documented honestly as a weak capture: probably a screen-recorded tutorial with
+    loud background music and a quiet mic. The recoverable content still places it in
+    the same genre — an AI-assisted app build shown in a dev environment — but the
+    specific claims can't be graded. <strong>Watch it directly if the content matters;
+    the transcript is not a reliable index.</strong></p>
+    <div class="warn mt-6">
+      <p class="small" style="color:var(--ink);"><strong>Caveat:</strong> near-total audio
+      loss. Any summary beyond "Laravel app + share-link-to-AI" would be fabrication.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

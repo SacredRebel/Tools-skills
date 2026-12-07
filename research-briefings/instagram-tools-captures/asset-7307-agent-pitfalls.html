@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asset 7307 — Two coding-agent failure modes — Tool Briefing</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{ --paper:#f5f4ed; --paper2:#efeee5; --ink:#1f1d18; --ink2:#6b665b; --accent:#1B365D; --hair:#d4d1c5; --warn:#8a2d0e; }
+  html{ background:var(--paper); }
+  body{ background:var(--paper); color:var(--ink); font-family: Charter,'Bitstream Charter','Source Serif Pro',Georgia,serif; font-weight:400; line-height:1.6; }
+  h1,h2{ font-weight:500; line-height:1.2; }
+  .sheet{ max-width:760px; margin:0 auto; padding:0 28px; }
+  .rule{ border:0; border-top:1px solid var(--hair); }
+  .kicker{ font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2); }
+  .folio{ font-size:11px; letter-spacing:.18em; color:var(--ink2); font-style:italic; }
+  .secno{ color:var(--accent); font-style:italic; }
+  code{ font-family:'Cascadia Code',Consolas,monospace; font-size:13px; background:var(--paper2); border:1px solid var(--hair); border-radius:4px; padding:1px 5px; }
+  .fact dt{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); }
+  .fact dd{ margin:0 0 14px 0; }
+  .video{ border:1px solid var(--hair); padding:10px; background:var(--paper2); }
+  .video video{ display:block; width:100%; }
+  .note{ background:var(--paper2); border:1px solid var(--hair); padding:18px 20px; }
+  .warn{ border:2px solid var(--warn); background:#fdf3ee; padding:18px 20px; }
+  .small{ font-size:13px; color:var(--ink2); }
+</style>
+</head>
+<body>
+<header class="sheet" style="padding-top:64px; padding-bottom:40px;">
+  <div class="flex justify-between items-baseline">
+    <span class="kicker">Researched assets · tools · asset briefing</span>
+    <span class="folio">asset 05</span>
+  </div>
+  <hr class="rule mt-3 mb-10">
+  <h1 style="font-size:36px;">IMG_7307 — Two coding-agent failure modes</h1>
+  <p class="lede mt-5" style="color:var(--ink2);">
+    "Your coding agent is probably doing these two things behind your back that are slowly killing
+    your app." Two specific anti-patterns from someone claiming <strong>15+ published AI apps</strong>:
+    agents that poll the backend forever, and agents that stack fallback versions instead of
+    replacing broken code.
+  </p>
+  <dl class="fact mt-10 grid grid-cols-2 gap-x-8">
+    <div><dt>File</dt><dd><code>asset-7307-agent-pitfalls/IMG_7307.MP4</code></dd></div>
+    <div><dt>Type</dt><dd>MP4 screen recording · 720 × 1280 · 71.0s · ~50 MB (with audio)</dd></div>
+    <div><dt>Captured</dt><dd>Nov 10, 2026 (file date)</dd></div>
+    <div><dt>Content source</dt><dd>Audio track transcribed locally (faster-whisper base.en); video not analyzed frame-by-frame</dd></div>
+  </dl>
+  <div class="video mt-8">
+    <video controls preload="metadata" src="asset-7307-agent-pitfalls/IMG_7307.MP4"></video>
+    <p class="small" style="padding-top:8px;">The asset itself — plays in-browser if the codec is supported; otherwise open the MP4 directly.</p>
+  </div>
+</header>
+<main class="sheet" style="padding-bottom:80px;">
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">1 ·</span> The two failure modes</h2>
+    <hr class="rule mt-3 mb-6">
+    <p><strong>Failure 1 — polling instead of events.</strong> Agents set the app to ask the server
+    for data every few seconds forever. "Fine during testing," but it drains batteries and tanks
+    frame rate at real-user scale. Fix: modern backends (<em>Supabase</em>, <em>Convex</em>) can
+    push data on change — "make sure your AI is not polling, but rather subscribing to events
+    as they happen."</p>
+    <p class="mt-4"><strong>Failure 2 — fallback versioning chaos.</strong> Most AIs don't change
+    code — they create <em>version 2 on top of broken version 1</em> "just in case." The app fills
+    with dead broken code, and future prompts confuse which version is live, looping and
+    breaking working things. Fix: "tell it not to use fallbacks or backwards compatibility —
+    replace the old feature and make sure the new one works."</p>
+  </section>
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">2 ·</span> Assessment</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>Both failure modes are <strong>real and recognizable</strong> to anyone who's run a coding
+    agent: default-polling architectures and defensive duplicate-code generation are genuine
+    agent tendencies. The fixes are correct and cheap (prompt-level: "no fallbacks, replace and
+    verify"; architecture-level: event subscriptions). This is the same family of advice as
+    asset 7309 (organization/context rules) — practical guardrails for keeping an AI codebase
+    healthy at scale.</p>
+    <div class="warn mt-6">
+      <p class="small" style="color:var(--ink);"><strong>Caveat:</strong> creator's own heuristic
+      from claimed experience ("15+ apps"), not measured data — but both prescriptions are sound
+      engineering regardless of the source.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

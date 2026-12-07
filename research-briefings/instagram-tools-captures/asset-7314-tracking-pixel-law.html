@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asset 7314 — Vibe-coding's legal risk: tracking pixels — Tool Briefing</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{ --paper:#f5f4ed; --paper2:#efeee5; --ink:#1f1d18; --ink2:#6b665b; --accent:#1B365D; --hair:#d4d1c5; --warn:#8a2d0e; }
+  html{ background:var(--paper); }
+  body{ background:var(--paper); color:var(--ink); font-family: Charter,'Bitstream Charter','Source Serif Pro',Georgia,serif; font-weight:400; line-height:1.6; }
+  h1,h2{ font-weight:500; line-height:1.2; }
+  .sheet{ max-width:760px; margin:0 auto; padding:0 28px; }
+  .rule{ border:0; border-top:1px solid var(--hair); }
+  .kicker{ font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2); }
+  .folio{ font-size:11px; letter-spacing:.18em; color:var(--ink2); font-style:italic; }
+  .secno{ color:var(--accent); font-style:italic; }
+  code{ font-family:'Cascadia Code',Consolas,monospace; font-size:13px; background:var(--paper2); border:1px solid var(--hair); border-radius:4px; padding:1px 5px; }
+  .fact dt{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); }
+  .fact dd{ margin:0 0 14px 0; }
+  .video{ border:1px solid var(--hair); padding:10px; background:var(--paper2); }
+  .video video{ display:block; width:100%; }
+  .note{ background:var(--paper2); border:1px solid var(--hair); padding:18px 20px; }
+  .warn{ border:2px solid var(--warn); background:#fdf3ee; padding:18px 20px; }
+  .small{ font-size:13px; color:var(--ink2); }
+</style>
+</head>
+<body>
+<header class="sheet" style="padding-top:64px; padding-bottom:40px;">
+  <div class="flex justify-between items-baseline">
+    <span class="kicker">Researched assets · tools · asset briefing</span>
+    <span class="folio">asset 12</span>
+  </div>
+  <hr class="rule mt-3 mb-10">
+  <h1 style="font-size:36px;">IMG_7314 — The legal risk nobody mentions: tracking pixels</h1>
+  <p class="lede mt-5" style="color:var(--ink2);">
+    The cautionary counterweight to the whole vibe-coding set. If your AI-built app loads
+    tracking pixels or analytics before cookie consent, you may be breaking wiretapping law —
+    claims of <strong>1,000+ lawsuits a year</strong>, up to <strong>$5,000 per violation</strong>,
+    with California exposure. Includes a ready-made prompt to paste into your AI.
+  </p>
+  <dl class="fact mt-10 grid grid-cols-2 gap-x-8">
+    <div><dt>File</dt><dd><code>asset-7314-tracking-pixel-law/IMG_7314.MP4</code></dd></div>
+    <div><dt>Type</dt><dd>MP4 screen recording · 720 × 1280 · 72.8s · ~57 MB (with audio)</dd></div>
+    <div><dt>Captured</dt><dd>Nov 11, 2026 (file date)</dd></div>
+    <div><dt>Content source</dt><dd>Audio track transcribed locally (faster-whisper base.en); video not analyzed frame-by-frame</dd></div>
+  </dl>
+  <div class="video mt-8">
+    <video controls preload="metadata" src="asset-7314-tracking-pixel-law/IMG_7314.MP4"></video>
+    <p class="small" style="padding-top:8px;">The asset itself — plays in-browser if the codec is supported; otherwise open the MP4 directly.</p>
+  </div>
+</header>
+<main class="sheet" style="padding-bottom:80px;">
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">1 ·</span> The warning</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>The argument: vibe-coding tools happily inject analytics and ad pixels into your app —
+    and if they fire before the user accepts cookies, that's a <strong>wiretapping</strong>
+    problem in California (all-party consent state) and similar regimes, not just a privacy
+    nitpick. Claims: 1,000+ such lawsuits annually, penalties up to $5,000 per violation —
+    which compounds fast across every visitor. The fix isn't legal advice, it's a prompt.</p>
+    <div class="note mt-4">
+      <p class="small" style="color:var(--ink);"><strong>The paste-ready instruction:</strong><br>
+      <em>"Make sure no tracking pixels, analytics or third-party scripts load until the user
+      clicks accept on my cookie banner."</em></p>
+    </div>
+    <p class="mt-4">Closes by recommending you send the video/your app to Claude for a
+    compliance review — the share-link-to-AI pattern seen across this set.</p>
+  </section>
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">2 ·</span> Assessment</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>The <strong>most important clip in the set</strong> — every other video teaches you to
+    ship faster; this one names the liability shipping fast creates. The underlying law is
+    real: pre-consent tracking pixels have generated a genuine wave of class-action exposure
+    (the "$5,000/violation" figure tracks California statutory damages), and AI builders
+    routinely wire in pixels with no consent gate. "1,000+ lawsuits/year" is plausible but
+    unverifiable from here — treat it as directional, not exact. The remedy given (a consent-
+    gate prompt) is correct but minimal: real compliance also needs a cookie banner that
+    actually works, a privacy policy, and jurisdiction-aware handling. Still — as a
+    "stop and check this before you publish" flag, it's exactly right.</p>
+    <div class="warn mt-6">
+      <p class="small" style="color:var(--ink);"><strong>Caveat:</strong> legal-risk content
+      from a non-lawyer; the directional warning is sound, the specific figures and the
+      sufficiency of the prompt-fix are not legal advice.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asset 7308 — Don't design screens; use screen libraries — Tool Briefing</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{ --paper:#f5f4ed; --paper2:#efeee5; --ink:#1f1d18; --ink2:#6b665b; --accent:#1B365D; --hair:#d4d1c5; --warn:#8a2d0e; }
+  html{ background:var(--paper); }
+  body{ background:var(--paper); color:var(--ink); font-family: Charter,'Bitstream Charter','Source Serif Pro',Georgia,serif; font-weight:400; line-height:1.6; }
+  h1,h2{ font-weight:500; line-height:1.2; }
+  .sheet{ max-width:760px; margin:0 auto; padding:0 28px; }
+  .rule{ border:0; border-top:1px solid var(--hair); }
+  .kicker{ font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2); }
+  .folio{ font-size:11px; letter-spacing:.18em; color:var(--ink2); font-style:italic; }
+  .secno{ color:var(--accent); font-style:italic; }
+  code{ font-family:'Cascadia Code',Consolas,monospace; font-size:13px; background:var(--paper2); border:1px solid var(--hair); border-radius:4px; padding:1px 5px; }
+  .fact dt{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); }
+  .fact dd{ margin:0 0 14px 0; }
+  .video{ border:1px solid var(--hair); padding:10px; background:var(--paper2); }
+  .video video{ display:block; width:100%; }
+  .note{ background:var(--paper2); border:1px solid var(--hair); padding:18px 20px; }
+  .warn{ border:2px solid var(--warn); background:#fdf3ee; padding:18px 20px; }
+  .small{ font-size:13px; color:var(--ink2); }
+</style>
+</head>
+<body>
+<header class="sheet" style="padding-top:64px; padding-bottom:40px;">
+  <div class="flex justify-between items-baseline">
+    <span class="kicker">Researched assets · tools · asset briefing</span>
+    <span class="folio">asset 06</span>
+  </div>
+  <hr class="rule mt-3 mb-10">
+  <h1 style="font-size:36px;">IMG_7308 — The fast-follower screen strategy</h1>
+  <p class="lede mt-5" style="color:var(--ink2);">
+    "Designers will be mad, but if you want to make money on your app, designing your own screens
+    is one of the worst things you can do." Winning paywalls and onboarding flows were A/B-tested
+    against millions of users — and those winning screens are browsable in libraries like
+    <strong>Mobbin</strong> and <strong>Screen Design</strong>. Borrow the version that already won.
+  </p>
+  <dl class="fact mt-10 grid grid-cols-2 gap-x-8">
+    <div><dt>File</dt><dd><code>asset-7308-screen-libraries/IMG_7308.MP4</code></dd></div>
+    <div><dt>Type</dt><dd>MP4 screen recording · 720 × 1280 · 48.8s · ~34 MB (with audio)</dd></div>
+    <div><dt>Captured</dt><dd>Nov 10, 2026 (file date)</dd></div>
+    <div><dt>Content source</dt><dd>Audio track transcribed locally (faster-whisper base.en); video not analyzed frame-by-frame</dd></div>
+  </dl>
+  <div class="video mt-8">
+    <video controls preload="metadata" src="asset-7308-screen-libraries/IMG_7308.MP4"></video>
+    <p class="small" style="padding-top:8px;">The asset itself — plays in-browser if the codec is supported; otherwise open the MP4 directly.</p>
+  </div>
+</header>
+<main class="sheet" style="padding-bottom:80px;">
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">1 ·</span> The argument</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>High-converting screens (paywall, onboarding) aren't designed by taste — they're the
+    survivors of version-after-version testing against millions of users. Screen libraries
+    curate hundreds of thousands of screens from live App Store apps, so you can pull the exact
+    flows from Spotify or Duolingo and have your AI tool implement them. His own practice:
+    <em>"none of my screens are actually designed — I just assemble from what works already."</em></p>
+    <p class="mt-4">Named concept: the <strong>fast-follower advantage</strong> — "the first movers
+    already paid for all the testing and failures; you take what already worked and ship it."</p>
+  </section>
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">2 ·</span> Assessment</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>Genuinely good advice for the app-builder niche — it converts "design" from a skill
+    problem into a research problem, which is exactly the kind of thing a non-designer building
+    with AI can actually do. Mobbin/Screen Design are real products. The honest caveat: copying
+    proven flows still requires taste in <em>which</em> screen fits your app and how it's wired —
+    assembly is easier than it sounds, and "none of my screens are designed" is self-serving
+    modesty from someone whose apps still need conversion judgment.</p>
+    <div class="warn mt-6">
+      <p class="small" style="color:var(--ink);"><strong>Caveat:</strong> one creator's workflow,
+      not a study — "millions of users" is the libraries' marketing scale, not his A/B data.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

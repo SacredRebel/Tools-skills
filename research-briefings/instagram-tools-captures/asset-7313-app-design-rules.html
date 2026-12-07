@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asset 7313 — Three design rules for non-flat apps — Tool Briefing</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{ --paper:#f5f4ed; --paper2:#efeee5; --ink:#1f1d18; --ink2:#6b665b; --accent:#1B365D; --hair:#d4d1c5; --warn:#8a2d0e; }
+  html{ background:var(--paper); }
+  body{ background:var(--paper); color:var(--ink); font-family: Charter,'Bitstream Charter','Source Serif Pro',Georgia,serif; font-weight:400; line-height:1.6; }
+  h1,h2{ font-weight:500; line-height:1.2; }
+  .sheet{ max-width:760px; margin:0 auto; padding:0 28px; }
+  .rule{ border:0; border-top:1px solid var(--hair); }
+  .kicker{ font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2); }
+  .folio{ font-size:11px; letter-spacing:.18em; color:var(--ink2); font-style:italic; }
+  .secno{ color:var(--accent); font-style:italic; }
+  code{ font-family:'Cascadia Code',Consolas,monospace; font-size:13px; background:var(--paper2); border:1px solid var(--hair); border-radius:4px; padding:1px 5px; }
+  .fact dt{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); }
+  .fact dd{ margin:0 0 14px 0; }
+  .video{ border:1px solid var(--hair); padding:10px; background:var(--paper2); }
+  .video video{ display:block; width:100%; }
+  .note{ background:var(--paper2); border:1px solid var(--hair); padding:18px 20px; }
+  .warn{ border:2px solid var(--warn); background:#fdf3ee; padding:18px 20px; }
+  .small{ font-size:13px; color:var(--ink2); }
+</style>
+</head>
+<body>
+<header class="sheet" style="padding-top:64px; padding-bottom:40px;">
+  <div class="flex justify-between items-baseline">
+    <span class="kicker">Researched assets · tools · asset briefing</span>
+    <span class="folio">asset 11</span>
+  </div>
+  <hr class="rule mt-3 mb-10">
+  <h1 style="font-size:36px;">IMG_7313 — Three rules for apps that don't feel flat</h1>
+  <p class="lede mt-5" style="color:var(--ink2);">
+    The shortest, punchiest design clip (27.6s): "If your app feels flat, design in three
+    planes." Big type in back, subject in middle, buttons on top; <strong>one</strong> signal
+    color meaning "tap this"; and extreme size contrast — one huge element, others tiny —
+    instead of a ladder of middling sizes. Then: hand it to your AI/developer.
+  </p>
+  <dl class="fact mt-10 grid grid-cols-2 gap-x-8">
+    <div><dt>File</dt><dd><code>asset-7313-app-design-rules/IMG_7313.MP4</code></dd></div>
+    <div><dt>Type</dt><dd>MP4 screen recording · 720 × 1280 · 27.6s · ~19 MB (with audio)</dd></div>
+    <div><dt>Captured</dt><dd>Nov 11, 2026 (file date)</dd></div>
+    <div><dt>Content source</dt><dd>Audio track transcribed locally (faster-whisper base.en); video not analyzed frame-by-frame</dd></div>
+  </dl>
+  <div class="video mt-8">
+    <video controls preload="metadata" src="asset-7313-app-design-rules/IMG_7313.MP4"></video>
+    <p class="small" style="padding-top:8px;">The asset itself — plays in-browser if the codec is supported; otherwise open the MP4 directly.</p>
+  </div>
+</header>
+<main class="sheet" style="padding-bottom:80px;">
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">1 ·</span> The three rules</h2>
+    <hr class="rule mt-3 mb-6">
+    <ol style="padding-left:20px;" class="mt-4">
+      <li><strong>Design in three planes.</strong> Layer the screen: oversized type behind,
+      the subject/image in the middle, interactive buttons on top. Flat apps fail because
+      everything sits on one plane.</li>
+      <li><strong>One signal color.</strong> Pick a single accent reserved exclusively for
+      tappable actions. If everything is colored, nothing signals "tap me."</li>
+      <li><strong>Extreme contrast, not a scale.</strong> One huge element and several tiny
+      ones — never a smooth ladder of medium sizes, which reads as visual mush.</li>
+    </ol>
+    <p class="mt-4">The close: "share it with your AI or developer to apply" — the rules are
+    written to be pasted as a prompt.</p>
+  </section>
+  <section class="mb-12">
+    <h2 style="font-size:24px;"><span class="secno">2 ·</span> Assessment</h2>
+    <hr class="rule mt-3 mb-6">
+    <p>Genuinely good, distilled design advice — all three rules are standard professional
+    practice compressed into 28 seconds, and the "designed to be a prompt" framing fits the
+    vibe-coding workflow perfectly. It pairs directly with asset 7308: 7308 says <em>don't
+    design, assemble proven screens</em>; 7313 says <em>when you do need original layout,
+    here are the three rules that make it not-flat.</em> Together they cover the two honest
+    paths for a non-designer.</p>
+    <div class="warn mt-6">
+      <p class="small" style="color:var(--ink);"><strong>Caveat:</strong> rules-of-thumb, not
+      laws — extreme contrast and one-signal-color can be over-applied; taste still decides
+      when to break them.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
