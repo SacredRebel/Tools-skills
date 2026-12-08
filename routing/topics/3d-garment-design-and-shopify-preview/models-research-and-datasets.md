@@ -1,9 +1,10 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Models, research and datasets
 
-Full detail for 24 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 25 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **Microsoft TRELLIS** (model) Microsoft's open-source 3D asset generation model turning images or text into detailed textured GLB assets via structured latent radiance fields. _Use when:_ generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. <https://github.com/microsoft/TRELLIS> `id:trellis`
 - **Any2anyTryon** (model) Research code for Any2AnyTryon (ICCV 2025): versatile virtual clothing tasks with adaptive position embeddings. Check the licence before commercial use. _Use when:_ you need research code for versatile virtual clothing tasks; check its licence before any commercial use. <https://github.com/logn-2024/Any2anyTryon> `id:logn-2024-any2anytryon`
 - **awesome-virtual-try-on** (model) A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on. _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/minar09/awesome-virtual-try-on> `id:minar09-awesome-virtual-try-on`
 - **CatVTON-Page** (model) [ICLR 2025] CatVTON is a simple and efficient virtual try-on diffusion model with 1) Lightweight Network (899.06M parameters totally), 2) Parameter-Efficient Training (49.57M parameters trainable) and 3) Simplified Inference (< 8G VRAM for 1024X768 resolution). _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/Zheng-Chong/CatVTON-Page> `id:zheng-chong-catvton-page`

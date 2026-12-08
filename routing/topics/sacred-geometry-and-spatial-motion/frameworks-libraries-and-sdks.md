@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 53 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 54 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -57,4 +57,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
+- **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 

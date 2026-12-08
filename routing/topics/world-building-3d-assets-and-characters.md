@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 84 across 6 categories
+- Entries: 91 across 7 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (91 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -86,8 +86,9 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (28) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (32) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
 
+- **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Fantasy-Map-Generator** (app): you want to generate and edit interactive fantasy world maps with states, religions, cultures and burgs, and export for lore or games. `id:azgaar-fantasy-map-generator`
 - **supersplat** (app): you want to clean up and edit gaussian splat scenes in the browser. `id:playcanvas-supersplat`
 - **tiled** (app): you want the standard flexible tilemap and level editor with export to most engines. `id:mapeditor-tiled`
@@ -101,8 +102,10 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **ldtk** (app): you want a modern 2D level editor with auto-tiling rules and clean JSON export. `id:deepnight-ldtk`
 - **LichtFeld-Studio** (app): you want to train, inspect and export 3D Gaussian Splatting scenes in one app. `id:mrnerf-lichtfeld-studio`
 - **Material Maker** (app): you need to author tileable PBR textures and materials for a game or 3D scene without Substance. `id:rodzill4-material-maker`
+- **Meshy AI** (platform): outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. `id:meshy-ai`
 - **mixamo-llm-mocap** (utility): you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. `id:squall01337-mixamo-llm-mocap`
 - **Open-LLM-VTuber** (app): you want a hands-free voice chat with an LLM through an animated Live2D character. `id:open-llm-vtuber-open-llm-vtuber`
+- **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
 - **prompt2rig** (app): you want a prompt-to-rigged-character-performance pipeline to learn from. `id:blendi-remade-prompt2rig`
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
@@ -115,22 +118,26 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **TrenchBroom** (app): you want a cross-platform 3D brush level editor for Quake-style maps. `id:trenchbroom-trenchbroom`
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`
 - **VRM-Addon-for-Blender** (utility): you want to import, export and edit VRM avatars in Blender. `id:saturday06-vrm-addon-for-blender`
+- **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (7) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
+### Models, research and datasets (9) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
+- **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **FlashWorld** (research): you want fast high-quality 3D scene generation from text or images. `id:imlixinyang-flashworld`
 - **gaussian-splatting** (research): you need the original 3D Gaussian Splatting reference code; check its non-commercial licence. `id:graphdeco-inria-gaussian-splatting`
 - **Hunyuan3D-2.1** (model): you want 3D assets from images with production-ready PBR materials; check the licence. `id:tencent-hunyuan-hunyuan3d-2-1`
 - **HY-Motion-1.0** (model): you want 3D character animation generated from text; check the licence. `id:tencent-hunyuan-hy-motion-1-0`
 - **motion-diffusion-model** (model): you want text-to-human-motion generation, the reference MDM model. `id:guytevet-motion-diffusion-model`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
+- **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 
-### Learning, examples and other (8) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)
+### Learning, examples and other (9) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)
 
 - **hanashi-graphics-demo** (example): you want to see a Fyrox scene running in the browser. `id:storytold-hanashi-graphics-demo`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
+- **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
 - **stable dreamfusion** (repository): you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. `id:ashawkey-stable-dreamfusion`
 - **storyteller-bevy** (example): you want a small Rust and Bevy experiment to read. `id:storytold-storyteller-bevy`

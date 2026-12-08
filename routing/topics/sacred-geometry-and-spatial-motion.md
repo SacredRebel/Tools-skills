@@ -2,7 +2,7 @@
 
 Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, particles, audio-reactive visuals and live-coding tools for geometric, mandala and fractal-style site visuals.
 
-- Entries: 77 across 4 categories
+- Entries: 78 across 5 categories
 - Categories to also check: [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](
 
 ## Everything tagged for this topic
 
-Large list (77 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [sacred-geometry-and-spatial-motion/agent-skills-and-collections.md](sacred-geometry-and-spatial-motion/agent-skills-and-collections.md)
 
@@ -51,7 +51,7 @@ Large list (77 entries): every entry is listed below in brief. Open the group fi
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (53) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (54) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
 
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
 - **drei** (library): building React Three Fiber scenes and you want the standard helper kit: orbit and scroll controls, text, environment, shaders, float and camera rigs. `id:pmndrs-drei`
@@ -106,6 +106,7 @@ Large list (77 entries): every entry is listed below in brief. Open the group fi
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
+- **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
 ### Apps, platforms, APIs and websites (9) - full detail: [sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md](sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md)
 

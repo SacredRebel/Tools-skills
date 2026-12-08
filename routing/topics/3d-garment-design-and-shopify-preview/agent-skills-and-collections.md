@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Agent skills and collections
 
-Full detail for 9 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 10 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
 - **creative-architect** (agent-skill, MIT) Director de arte y productor de imagen y video con IA para Claude Code. Fotos de producto, avatares, UGC, animación y anuncios en Higgsfield, Magnific, OpenAI o el proveedor que tengas. _Use when:_ you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. <https://github.com/Hainrixz/creative-architect> `id:hainrixz-creative-architect`
 - **OpenCloth** (collection) Collection of source code implementing cloth simulation algorithms in OpenGL. _Use when:_ learning how cloth simulation works. <https://github.com/mmmovania/opencloth> `id:mmmovania-opencloth`
+- **Quixel Megascans** (collection) Library of scanned real-world PBR materials, surfaces, vegetation and 3D objects, distributed through Fab; free tiers exist for many uses. _Use when:_ archviz renders need photoreal scanned materials, rocks and plants, especially inside Unreal Engine or Blender. <https://quixel.com/megascans> `id:quixel-megascans`
 - **sealeap-ecommerce-skills** (agent-skill, MIT) 195 MIT-licensed Agent Skills for Shopify, Etsy, eBay, TikTok Shop, Walmart, Mercado Libre, OZON and Wayfair. Includes MPstats-backed OZON workflows and Wayfair wholesale economics / multi-carton tools. SeaLeap · sealeap.cn _Use when:_ you want 195 MIT-licensed agent skills for selling on Shopify, Etsy, eBay, TikTok Shop, Walmart and other marketplaces. <https://github.com/xjli360/sealeap-ecommerce-skills> `id:xjli360-sealeap-ecommerce-skills`
 - **shop-tryon-skill** (agent-skill, MIT) Agent skill for AI virtual try-on: upload a garment photo and a model photo or describe them, then create try-on images, extra angles and display video. Chinese-first. _Use when:_ an agent should create try-on images from a garment photo and a model photo or a text description; docs Chinese. <https://github.com/wzj177/shop-tryon-skill> `id:wzj177-shop-tryon-skill`
 - **Shopify-agent-skills** (agent-skill, MIT) Community-made agent skills for working with Shopify stores; check against Shopify's official toolkit. _Use when:_ an agent needs community Shopify skills. <https://github.com/dragnoir/Shopify-agent-skills> `id:dragnoir-shopify-agent-skills`

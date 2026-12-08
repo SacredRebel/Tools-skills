@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 141 across 7 categories
+- Entries: 142 across 8 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../work
 
 ## Everything tagged for this topic
 
-Large list (141 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (142 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -149,11 +149,12 @@ Large list (141 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (27) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (28) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
 - **Motion** (website): animating web UI with a modern library. `id:motion-dev`
+- **Twinmotion** (app): Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. `id:twinmotion`
 - **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`

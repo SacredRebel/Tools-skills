@@ -122,3 +122,4 @@ If you only need to know whether something is already cataloged: `catalog/index.
 - `workflows/brand-image-and-video-studio.md`: brand image and video production from brief to website-ready assets. Deployed at `/workflows/brand-image-and-video-studio.md`.
 - `workflows/website-to-api-reverse-engineering.md`: turn captured traffic into specs, clients and MCP servers. Deployed at `/workflows/website-to-api-reverse-engineering.md`.
 - `workflows/local-whiteboard-and-dashboard-toolkit.md`: local-first whiteboards, infinite canvases, node editors, drag-and-drop, dashboard grids and local-first sync. Deployed at `/workflows/local-whiteboard-and-dashboard-toolkit.md`.
+- `workflows/architecture-ai-pipeline.md`: the architecture rail system — plan intake, site/GIS, feasibility, BIM/IFC, modeling, real-product catalogs, rendering/AI archviz, estimation and delivery, with per-stage verdicts. Deployed at `/workflows/architecture-ai-pipeline.md`.

@@ -2,8 +2,8 @@
 
 Code-driven and text-to-CAD tools for parts and products.
 
-- Entries: 26 | Featured: 7
-- Related topics (cross-category, read these too when they match): [`cad-and-hardware`](../topics/cad-and-hardware.md), [`architecture-and-bim`](../topics/architecture-and-bim.md)
+- Entries: 27 | Featured: 7
+- Related topics (cross-category, read these too when they match): [`cad-and-hardware`](../topics/cad-and-hardware.md), [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -47,7 +47,7 @@ Code-driven and text-to-CAD tools for parts and products.
 - **skidl** (library, MIT) SKiDL is a library that lets you design electronic circuits using Python. _Use when:_ describing circuits in Python code. <https://github.com/devbisme/skidl> `id:devbisme-skidl`
 - **tscircuit** (framework, MIT) Design real electronics, schematics and PCBs in TypeScript and React, with a live preview. _Use when:_ designing electronics with TypeScript and React. <https://github.com/tscircuit/tscircuit> `id:tscircuit-tscircuit`
 
-### Apps, platforms, APIs and websites (13)
+### Apps, platforms, APIs and websites (14)
 
 - **CADAM** (app, GPL-3.0) Open-source text-to-CAD web application that generates editable 3D CAD models from prompts. _Use when:_ you want to generate CAD models from text in a web app. <https://github.com/Adam-CAD/CADAM> `id:adam-cad-cadam`
 - **FreeCAD** (app, LGPL-2.1) Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. _Use when:_ you want a full free parametric CAD application. <https://github.com/FreeCAD/FreeCAD> `id:freecad-freecad`
@@ -60,6 +60,7 @@ Code-driven and text-to-CAD tools for parts and products.
 - **LibreCAD** (app) LibreCAD is a cross-platform 2D CAD program. It can read DXF/DWG, and write DXF/DWG/PDF/SVG files. It supports point/line/circle/ellipse/parabola/hyperbola/spline primitives. The GUI is highly customizable, and has dozens of translations. _Use when:_ you need free 2D drafting with DXF and DWG support. <https://github.com/LibreCAD/LibreCAD> `id:librecad-librecad`
 - **OrcaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) _Use when:_ you want a feature-rich slicer with calibration tools. <https://github.com/OrcaSlicer/OrcaSlicer> `id:orcaslicer-orcaslicer`
 - **PrusaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.) _Use when:_ slicing for Prusa and many other FDM printers. <https://github.com/prusa3d/PrusaSlicer> `id:prusa3d-prusaslicer`
+- **Rhino + Grasshopper** (platform) Commercial NURBS modeler with the Grasshopper visual parametric environment and a large AEC plugin ecosystem; per-seat license, Mac and Windows. _Use when:_ Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. <https://www.rhino3d.com> `id:rhino-grasshopper`
 - **solvespace** (app, GPL-3.0) Small open-source parametric 2D and 3D CAD with a constraint solver, good for mechanical parts. _Use when:_ you want a small parametric CAD with constraint solving. <https://github.com/solvespace/solvespace> `id:solvespace-solvespace`
 - **Text to CAD (AI Product Design)** (app, MIT) AI-powered text-to-CAD project focused on designing physical products from natural-language prompts. _Use when:_ Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. <https://github.com/earthtojake/text-to-cad> `id:text-to-cad-ai-product-design`
 

@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 31 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 33 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **image to 3d bbox** (repository, unknown) Build a CNN network to predict 3D bounding box of car from 2D image. _Use when:_ you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. <https://github.com/experiencor/image-to-3d-bbox> `id:experiencor-image-to-3d-bbox`
 - **image to 3dlab** (repository, Apache-2.0) AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0. _Use when:_ you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. <https://github.com/Bingeljell/image-to-3dlab> `id:bingeljell-image-to-3dlab`
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
+- **Infinigen** (repository) Princeton's procedural generator of unlimited diverse 3D environments: terrain, vegetation, weather and creatures, exporting Blender scenes. _Use when:_ a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. <https://github.com/princeton-vl/infinigen> `id:infinigen`
+- **KitBash3D** (digital-product) Premium 3D asset kits of architecture, city and environment sets in consistent quality, licensed for commercial rendering, in most DCC formats. _Use when:_ renders need high-quality surrounding city or environment buildings fast and the budget allows commercial kits. <https://kitbash3d.com> `id:kitbash3d`
 - **maplibre-style-spec** (repository) MapLibre Style Specification & Utilities _Use when:_ an agent must write or validate MapLibre style JSON, with the spec and validator. <https://github.com/maplibre/maplibre-style-spec> `id:maplibre-maplibre-style-spec`
 - **maplibre-tile-spec** (repository, Apache-2.0) Next generation map vector tiles format _Use when:_ you want the next-generation MapLibre vector tile format specification (MLT). <https://github.com/maplibre/maplibre-tile-spec> `id:maplibre-maplibre-tile-spec`
 - **MapStage** (example, MIT) MapStage: a narrative map stage for historical videos. MapLibre engine + agent skill, antique parchment look, routes, place names, seek(t) frame capture. _Use when:_ you want an example narrative map stage built on MapLibre for animated storytelling. <https://github.com/hopechen067/MapStage> `id:hopechen067-mapstage`

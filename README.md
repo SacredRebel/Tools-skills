@@ -47,6 +47,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Motion design toolkit](workflows/motion-design-toolkit.md): motion skills, render-from-code tools, animation libraries, 3D effects and audio sync by job.
 - [Brand image and video studio](workflows/brand-image-and-video-studio.md): brand kit, image prompting, image-to-video, Remotion edits and website delivery.
 - [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).
+- `workflows/architecture-ai-pipeline.md`: the architecture rail system — plan intake, site/GIS, feasibility, BIM/IFC, modeling, real-product catalogs, rendering/AI archviz, estimation and delivery.
 
 ## Start locally
 

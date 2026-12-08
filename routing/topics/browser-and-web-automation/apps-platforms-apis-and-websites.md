@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 36 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 37 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **GitHub1s** (app, MIT) Browser-based, VS Code-style code explorer for GitHub repositories with search, change review and an AI chat; swap github.com for github1s.com. _Use when:_ you want to read a repo in a VS Code-like view without cloning it. <https://github.com/conwnet/github1s> `id:conwnet-github1s`
 - **Hermes skill: HAR-derived API client** (website) Full SKILL.md for recording a site's XHR into a HAR and deriving a plain HTTP client, with Playwright and CDP capture scripts. It captures and replays; it does not bypass auth or bot detection. _Use when:_ Use as a ready-made skill text to copy into your own agent. <https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/web-development/web-development-har-derived-api-client> `id:hermes-har-derived-api-client`
+- **Hypar** (platform) Web platform for generative building design where building systems are composable code functions, producing coordinated BIM-ready geometry in the browser. _Use when:_ Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. <https://hypar.io> `id:hypar`
 - **isomiddleearth** (app) An isometric world‑builder set in Tolkien’s Middle‑earth, where you create and shape your own landscapes inspired by its iconic lands and lore. _Use when:_ you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. <https://github.com/hasanharman/isomiddleearth> `id:hasanharman-isomiddleearth`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
 - **klo3d** (app) Early open-source, free, browser-based 3D garment design project aiming to be a Photopea-style answer to CLO3D. Pre-MVP status: it tracks the build and is not ready to use. _Use when:_ following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. <https://github.com/jyee4187/klo3d> `id:jyee4187-klo3d`

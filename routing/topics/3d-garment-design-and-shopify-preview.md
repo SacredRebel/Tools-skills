@@ -2,7 +2,7 @@
 
 Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
 
-- Entries: 151 across 11 categories
+- Entries: 155 across 11 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,15 +36,16 @@ Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (151 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (155 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (9) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
+### Agent skills and collections (10) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
 
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
 - **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
+- **Quixel Megascans** (collection): archviz renders need photoreal scanned materials, rocks and plants, especially inside Unreal Engine or Blender. `id:quixel-megascans`
 - **sealeap-ecommerce-skills** (agent-skill): you want 195 MIT-licensed agent skills for selling on Shopify, Etsy, eBay, TikTok Shop, Walmart and other marketplaces. `id:xjli360-sealeap-ecommerce-skills`
 - **shop-tryon-skill** (agent-skill): an agent should create try-on images from a garment photo and a model photo or a text description; docs Chinese. `id:wzj177-shop-tryon-skill`
 - **Shopify-agent-skills** (agent-skill): an agent needs community Shopify skills. `id:dragnoir-shopify-agent-skills`
@@ -83,7 +84,7 @@ Large list (151 entries): every entry is listed below in brief. Open the group f
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 
-### Apps, platforms, APIs and websites (80) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (82) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -136,6 +137,7 @@ Large list (151 entries): every entry is listed below in brief. Open the group f
 - **Moast: best Shopify AI product photography apps** (website): choosing a Shopify app for AI product photos. `id:moast-best-shopify-ai-product-photography-apps`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`
+- **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
 - **papercraft** (utility): a 3D shape must be flattened into cut pieces. `id:osresearch-papercraft`
 - **Patternfy** (utility): you need to map a texture or design onto flat pattern pieces. `id:caretdashcaret-patternfy`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
@@ -156,6 +158,7 @@ Large list (151 entries): every entry is listed below in brief. Open the group f
 - **Shopify: creating 3D models for merchants** (website): exporting a Blender garment to a Shopify-ready GLB. `id:shopify-creating-3d-models-for-merchants`
 - **Shopify: no-code 3D viewer settings** (website): polishing how a 3D product looks on the product page. `id:shopify-no-code-3d-viewer-settings`
 - **Skema3D** (platform): you want to compare a chat-driven design to tech pack to factory flow. `id:skema3d`
+- **Sketchfab** (platform): sourcing CC0 or CC-BY assets legally, or embedding interactive 3D models in client presentations and web pages. `id:sketchfab`
 - **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
@@ -166,8 +169,9 @@ Large list (151 entries): every entry is listed below in brief. Open the group f
 - **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 
-### Models, research and datasets (24) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
+### Models, research and datasets (25) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
 
+- **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
 - **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
 - **CatVTON-Page** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:zheng-chong-catvton-page`

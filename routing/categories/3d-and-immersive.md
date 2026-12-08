@@ -2,8 +2,8 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 267 | Featured: 36
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
+- Entries: 280 | Featured: 39
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -18,6 +18,7 @@
 
 ## Shortlist: featured picks (read first)
 
+- **3D Warehouse** (collection) Huge free library of real manufacturer products, furniture and building components as SketchUp models, convertible to glTF and OBJ. _Use when:_ populating interiors with actual branded real-world products and furniture rather than generic placeholders. <https://3dwarehouse.sketchup.com> `id:sketchup-3d-warehouse`
 - **3d-force-graph** (library, MIT) 3D force-directed graph component using ThreeJS/WebGL _Use when:_ you want a 3D force-directed network of nodes and links to show communities and connections. <https://github.com/vasturiano/3d-force-graph> `id:vasturiano-3d-force-graph`
 - **awesome-maplibre** (collection, BSD-3-Clause) A collection of awesome things that use or support MapLibre! _Use when:_ you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. <https://github.com/maplibre/awesome-maplibre> `id:maplibre-awesome-maplibre`
 - **Blender glTF exporter (Khronos)** (agent-tool, Apache-2.0) Official Khronos glTF 2.0 importer and exporter for Blender, the standard way to export a garment as GLB. _Use when:_ exporting a Blender garment to GLB for Shopify and the web. <https://github.com/KhronosGroup/glTF-Blender-IO> `id:khronosgroup-gltf-blender-io`
@@ -25,6 +26,7 @@
 - **Blender MCP** (agent-tool, MIT) Third-party MCP integration for prompt-assisted 3D modelling, scene creation and manipulation in Blender. Not made by the Blender project; the PyPI package is now mcp-for-blender. _Use when:_ you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. <https://github.com/ahujasid/blender-mcp> `id:ahujasid-blender-mcp`
 - **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
 - **blender-agent-studio** (agent-tool, MIT) Free open-source Blender AI plugin: twelve specialist skills plus a local MCP server for asset inspection, multiview evidence renders, reference-image overlays and camera fitting, topology checks and a setup doctor. Tested on Blender 5.2 LTS; needs Bun; installers for Claude Code and Codex. _Use when:_ an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor check. <https://github.com/ifBars/blender-agent-studio> `id:ifbars-blender-agent-studio`
+- **Blender-OSM** (app) Blender add-on importing OpenStreetMap data as 3D: buildings with real heights, roads, water and terrain, with satellite imagery overlay. _Use when:_ a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. <https://github.com/vvoovv/blender-osm> `id:blender-osm`
 - **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
 - **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
@@ -38,6 +40,7 @@
 - **Hunyuan3D-2** (model) High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. _Use when:_ you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2> `id:tencent-hunyuan-hunyuan3d-2`
 - **maplibre-agent-skills** (agent-skill, MIT) Community-maintained agent skills for MapLibre GL JS — helping AI coding assistants write better mapping code _Use when:_ you want community agent skills that teach an AI coding assistant to write correct MapLibre GL JS code. <https://github.com/maplibre/maplibre-agent-skills> `id:maplibre-maplibre-agent-skills`
 - **maplibre-gl-js** (library) MapLibre GL JS - Interactive vector tile maps in the browser _Use when:_ you want open-source interactive vector maps in the browser, free of vendor lock-in. <https://github.com/maplibre/maplibre-gl-js> `id:maplibre-maplibre-gl-js`
+- **Microsoft TRELLIS** (model) Microsoft's open-source 3D asset generation model turning images or text into detailed textured GLB assets via structured latent radiance fields. _Use when:_ generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. <https://github.com/microsoft/TRELLIS> `id:trellis`
 - **model-viewer** (library, Apache-2.0) Google's web component for displaying interactive 3D models on the web and in AR; Shopify's 3D product viewer is built on it. _Use when:_ a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. <https://github.com/google/model-viewer> `id:google-model-viewer`
 - **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
 - **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
@@ -57,10 +60,11 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (267 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (280 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (16) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (18) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
+- **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
@@ -75,6 +79,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
 - **mesh-avatar-studio** (agent-skill): you want a coding agent to turn one illustration into an animated 2D mesh avatar. `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
+- **Quixel Megascans** (collection): archviz renders need photoreal scanned materials, rocks and plants, especially inside Unreal Engine or Blender. `id:quixel-megascans`
 - **spine-animation-ai** (agent-skill): you want an agent skill that auto-rigs and animates in Spine. `id:genielabsopensource-spine-animation-ai`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
@@ -192,8 +197,9 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
-### Apps, platforms, APIs and websites (88) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (95) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
+- **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **FashionCraft** (app): you want a free CLO-style app to try 2D pattern, sew and drape workflows without a licence. `id:opopina-fashioncraft`
 - **freemocap** (app): you want free markerless motion capture from ordinary cameras. `id:freemocap-freemocap`
@@ -218,6 +224,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
 - **cloud-worker** (utility): you want to run an open-weights video model on rented GPUs through ComfyUI. `id:storytold-cloud-worker`
 - **cloudcam** (app): you want a Rust pipeline from depth cameras to point-cloud streams. `id:storytold-cloudcam`
+- **COLMAP** (utility): turning site or building photos into 3D geometry yourself, free and offline, instead of photogrammetry SaaS. `id:colmap`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Yedp-Action-Director** (utility): you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. `id:yedp123-comfyui-yedp-action-director`
 - **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
@@ -239,6 +246,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
 - **LichtFeld-Studio** (app): you want to train, inspect and export 3D Gaussian Splatting scenes in one app. `id:mrnerf-lichtfeld-studio`
 - **LiveScan3D** (app): you want multi-sensor live 3D capture of a person or room. `id:storytold-livescan3d`
+- **LuxCoreRender** (app): unbiased photorealistic still renders are needed without license costs and render time is acceptable. `id:luxcorerender`
 - **mago-3d-tiler** (utility): you want to convert city and building models into 3D Tiles. `id:gaia3d-mago-3d-tiler`
 - **MakeHuman community** (website): you need a free avatar base for garments with no licence trouble. `id:makehuman-community`
 - **makehuman2** (app): you need a free adjustable human body base for draping garments; alpha status. `id:makehumancommunity-makehuman2`
@@ -246,6 +254,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **martin** (utility): you want a fast tile server for PostGIS, MBTiles and PMTiles. `id:maplibre-martin`
 - **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
 - **Meshroom** (app): you want open-source photogrammetry to turn photos into textured 3D models. `id:alicevision-meshroom`
+- **Meshy AI** (platform): outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. `id:meshy-ai`
 - **mixamo-llm-mocap** (utility): you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. `id:squall01337-mixamo-llm-mocap`
 - **Motion2MixamoRig** (utility): you want human motion from video retargeted onto a Mixamo-rigged character. `id:maxliu22-motion2mixamorig`
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
@@ -253,6 +262,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **openfreemap** (platform): you want free open-source map tiles and styles for sites and apps. `id:hyperknot-openfreemap`
 - **OpenGeoWorld** (app): you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. `id:opengeoworld`
 - **openmaptiles** (utility): you want the standard OSM vector tile schema and build pipeline. `id:openmaptiles-openmaptiles`
+- **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
 - **overture-tiles** (utility): you want to build PMTiles of Overture Maps data for a MapLibre base layer. `id:overturemaps-overture-tiles`
 - **pg2b3dm** (utility): you want PostGIS footprints (such as parcels or buildings) extruded and served as 3D Tiles. `id:geodan-pg2b3dm`
 - **PMTiles** (utility): you want to host map tiles as one static file with no tile server. `id:protomaps-pmtiles`
@@ -263,6 +273,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
 - **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
+- **Sketchfab** (platform): sourcing CC0 or CC-BY assets legally, or embedding interactive 3D models in client presentations and web pages. `id:sketchfab`
 - **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
 - **splat-transform** (utility): you want to convert and compress splat files for web delivery. `id:playcanvas-splat-transform`
 - **spreet** (utility): you need to build MapLibre sprite sheets from your own SVG icons. `id:flother-spreet`
@@ -276,6 +287,7 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
 - **tileserver-gl** (utility): you want to self-host vector tiles and render raster tiles from MapLibre styles. `id:maptiler-tileserver-gl`
 - **titiler** (utility): you want dynamic raster tile services from Cloud Optimized GeoTIFFs for satellite layers. `id:developmentseed-titiler`
+- **TurboSquid** (platform): free libraries lack a specific product or furniture piece and buying a model beats modeling it. `id:turbosquid`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 - **tylertoo** (utility): you want to convert GeoParquet straight to PMTiles. `id:geoparquet-io-tylertoo`
 - **versatiles-rs** (utility): you want a toolkit to convert, serve and validate map tiles. `id:versatiles-org-versatiles-rs`
@@ -283,9 +295,10 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (24) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (26) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
+- **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **AniGen** (model): you want animatable 3D assets generated rather than static meshes. `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
 - **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
@@ -308,9 +321,10 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **sage** (research): you want agentic 3D scene generation for simulation environments. `id:nvlabs-sage`
 - **SceneGen** (research): you want to study single-image 3D scene generation. `id:mengmouxu-scenegen`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
+- **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`
 
-### Learning, examples and other (31) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+### Learning, examples and other (33) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
 
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
 - **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
@@ -328,6 +342,8 @@ Large list (267 entries): every entry is listed below in brief. Open the group f
 - **image to 3d bbox** (repository): you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. `id:experiencor-image-to-3d-bbox`
 - **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
+- **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
+- **KitBash3D** (digital-product): renders need high-quality surrounding city or environment buildings fast and the budget allows commercial kits. `id:kitbash3d`
 - **maplibre-style-spec** (repository): an agent must write or validate MapLibre style JSON, with the spec and validator. `id:maplibre-maplibre-style-spec`
 - **maplibre-tile-spec** (repository): you want the next-generation MapLibre vector tile format specification (MLT). `id:maplibre-maplibre-tile-spec`
 - **MapStage** (example): you want an example narrative map stage built on MapLibre for animated storytelling. `id:hopechen067-mapstage`

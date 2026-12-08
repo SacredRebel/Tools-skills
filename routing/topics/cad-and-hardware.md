@@ -2,7 +2,7 @@
 
 Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code.
 
-- Entries: 36 across 5 categories
+- Entries: 37 across 5 categories
 - Categories to also check: [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -50,7 +50,7 @@ Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries 
 - **skidl** (library, MIT) SKiDL is a library that lets you design electronic circuits using Python. _Use when:_ describing circuits in Python code. <https://github.com/devbisme/skidl> `id:devbisme-skidl`
 - **tscircuit** (framework, MIT) Design real electronics, schematics and PCBs in TypeScript and React, with a live preview. _Use when:_ designing electronics with TypeScript and React. <https://github.com/tscircuit/tscircuit> `id:tscircuit-tscircuit`
 
-### Apps, platforms, APIs and websites (17)
+### Apps, platforms, APIs and websites (18)
 
 - **CADAM** (app, GPL-3.0) Open-source text-to-CAD web application that generates editable 3D CAD models from prompts. _Use when:_ you want to generate CAD models from text in a web app. <https://github.com/Adam-CAD/CADAM> `id:adam-cad-cadam`
 - **FreeCAD** (app, LGPL-2.1) Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. _Use when:_ you want a full free parametric CAD application. <https://github.com/FreeCAD/FreeCAD> `id:freecad-freecad`
@@ -65,6 +65,7 @@ Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries 
 - **OrcaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) _Use when:_ you want a feature-rich slicer with calibration tools. <https://github.com/OrcaSlicer/OrcaSlicer> `id:orcaslicer-orcaslicer`
 - **Polyfork** (website) Store of free, remixable low-poly 3D assets that are small programs with adjustable knobs, importable into three.js with one line or downloaded as GLB, FBX, USDZ and OBJ; includes an agent guide. _Use when:_ you need ready 3D models a coding agent can import and tweak. <https://polyfork.dev/> `id:polyfork-dev`
 - **PrusaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.) _Use when:_ slicing for Prusa and many other FDM printers. <https://github.com/prusa3d/PrusaSlicer> `id:prusa3d-prusaslicer`
+- **Rhino + Grasshopper** (platform) Commercial NURBS modeler with the Grasshopper visual parametric environment and a large AEC plugin ecosystem; per-seat license, Mac and Windows. _Use when:_ Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. <https://www.rhino3d.com> `id:rhino-grasshopper`
 - **Seamly2D** (app, GPL-3.0) Free open-source patternmaking software for Windows, macOS and Linux that reads size charts and individual measurement files, for apparel and other sewn products. _Use when:_ you need to draft parametric patterns that regrade automatically for every size. <https://github.com/FashionFreedom/Seamly2D> `id:fashionfreedom-seamly2d`
 - **SolidCraft** (app, Apache-2.0) Open-source parametric 3D CAD in pure Rust: sketch, constrain and build solids with a feature timeline on desktop or in the browser, with a built-in MCP server for AI agents. Community app in the ArtCraft launcher. _Use when:_ you want free parametric 3D CAD that an AI agent can also drive through MCP. <https://github.com/tangency-labs/solidcraft> `id:tangency-labs-solidcraft`
 - **solvespace** (app, GPL-3.0) Small open-source parametric 2D and 3D CAD with a constraint solver, good for mechanical parts. _Use when:_ you want a small parametric CAD with constraint solving. <https://github.com/solvespace/solvespace> `id:solvespace-solvespace`

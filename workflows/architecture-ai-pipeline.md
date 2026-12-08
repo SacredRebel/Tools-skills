@@ -1,0 +1,115 @@
+# Architecture AI pipeline — from client plans to real 3D concepts
+
+The rail system for architecture work: every stage of turning a client's plans, parcel or idea into 3D concepts, real-product interiors, renders and buildable documentation. Each stage lists the verdict'd best tool first, then alternatives. Tools are catalog entries — read `catalog/tools.json` by id for URLs, licenses and status. Local offline copies of some tools exist in the owner's Tools & Skills library (security-scanned 2026-12-06); prefer fresh upstream clones when online.
+
+**How new tools land:** every architecture-adjacent tool added to the catalog should be classifiable into exactly one stage below (or propose a new stage in this file). Agents adding entries should state the stage in a commit message or verification note.
+
+## Stage 0 — Intake: getting the client's input into machine form
+
+The bottleneck nobody plans for. Clients bring PDFs, scans, DWG files, photos of existing buildings, or just an address.
+
+| Need | Pick | Notes |
+|---|---|---|
+| Plan image/PDF → first-pass 3D shell | `floorplan-to-blender3d` (featured) | CV-detects walls/doors/windows, rebuilds in Blender. Rough but automatic — a starting shell, not a finished model |
+| Photos of existing building/site → 3D | `alicevision-meshroom` or `colmap` | Photogrammetry. Meshroom is the easier GUI path; COLMAP is the scriptable power path. Drone imagery: OpenDroneMap (`opendronemap-obj2tiles` and related entries) |
+| Hand sketches/rough massing → presentable visual | `mnml-ai` | Seconds per concept render; skip if input is already a clean model |
+
+**Watch out:** DWG is proprietary; conversion usually routes through LibreCAD/ODA converters or Blender CAD import add-ons. Validate real client files early — intake edge cases (rotated scans, multi-floor PDFs) decide whether automation holds.
+
+## Stage 1 — Site, maps and context
+
+Real architecture starts from a real place: parcel, terrain, zoning, surroundings.
+
+| Need | Pick | Notes |
+|---|---|---|
+| GIS analysis, parcel and zoning data | `qgis-qgis` | The open standard; scriptable with Python. `whitebox-tools` for terrain/DEM, slope, drainage |
+| Real urban context as 3D massing | `blender-osm` (featured) | Buildings with real heights + terrain + satellite overlay inside Blender in minutes. `osm2world` for non-Blender/headless conversion |
+| Web-based 3D globe and map presentation | `cesiumgs-cesium` / `maplibre-maplibre-gl-js` / `keplergl-kepler-gl` | Cesium for 3D tiles and terrain at planetary scale; MapLibre for fast 2D/2.5D vector maps; Kepler for data exploration |
+| Land acquisition and parcel intelligence | `land-acquisition-intel` | Agent-native land/parcel research tooling already in the catalog |
+| Procedural nature/surroundings | `infinigen` | Generated environments when real context isn't the point |
+
+## Stage 2 — Feasibility and generative planning
+
+Before design: how much fits, at what cost, under which rules.
+
+| Need | Pick | Notes |
+|---|---|---|
+| Instant site feasibility (units, yield, parking) | `testfit` (featured) | Commercial, but nothing open comes close for multifamily/site layout speed |
+| Code-aware schematic layouts for developers | `arkdesign-ai` | Yield studies respecting building codes |
+| AI residential plan variants from text constraints | `maket-ai` | Fast early exploration; `finch3d` when working inside Rhino/Revit |
+| Fully code-driven generative building | `hypar` | Building systems as composable functions — the most agent-compatible paradigm |
+| Self-hosted IFC-native platform | `openconstructiondesign` / `massing` | Already cataloged; validate broad claims before committing |
+
+**Honest verdict:** this stage is SaaS-dominated. Open-source feasibility engines barely exist — a real gap and an opportunity for building your own on top of Stage 3/4 tools.
+
+## Stage 3 — BIM authoring and IFC: the truthful model
+
+The core decision: IFC is the open backbone; avoid lock-in traps early.
+
+| Need | Pick | Notes |
+|---|---|---|
+| Author/edit real BIM without Revit | `bonsai-bim` (featured) | Native IFC authoring inside Blender, built on IfcOpenShell. Free, open, serious |
+| Programmatic IFC manipulation | `ifcopenshell-ifcopenshell` | The library everything open in BIM builds on; Python-scriptable — extremely agent-friendly |
+| Browser BIM viewer/app framework | `thatopen-engine` (featured) or `xeokit-sdk` | That Open = modern component kit (successor of IFC.js); xeokit = battle-tested viewer incl. point clouds |
+| BIM collaboration/exchange | `specklesystems-speckle-server` | Versioned model exchange between tools — the "git for AEC data" |
+| Agent-driven BIM/CAD control | `aec-model-bridge` (approval-gated Revit MCP), `bimcraft`, `ifc-lite` | Already cataloged; agent-native bridges are the differentiating frontier — verify security before connecting to real authoring tools |
+
+## Stage 4 — Modeling, parametrics and asset creation
+
+| Need | Pick | Notes |
+|---|---|---|
+| General 3D DCC, agent-driven | Blender + `ahujasid-blender-mcp` | Blender is the pipeline's gravitational center: intake, OSM context, BIM (Bonsai), rendering all live here. The MCP bridge makes it agent-drivable |
+| Parametric/free CAD | `freecad-freecad` / `openscad-openscad` | FreeCAD for parametric BIM-ish solid modeling; OpenSCAD for pure code-defined geometry |
+| Commercial parametric power | `rhino-grasshopper` | When facade complexity, .3dm collaboration or the Grasshopper ecosystem justifies the license |
+| AI-generated objects/furniture | `trellis` (featured) → `triposr` for speed, `meshy-ai` for hosted quality, `tencent-hunyuan-hunyuan3d-1` | TRELLIS is the quality pick locally; generates textured GLB from reference images — key for turning supplier product photos into 3D |
+| AI sculpting/design assist | `sculta-forma` | Already cataloged |
+
+## Stage 5 — Real products and asset catalogs
+
+The difference between a demo and a buildable concept: real, purchasable objects.
+
+| Need | Pick | Notes |
+|---|---|---|
+| Real manufacturer products as models | `sketchup-3d-warehouse` (featured) | The largest free source of actual branded furniture/fixtures; convert SKP → glTF |
+| CC0/CC-BY assets + embeddable viewer | `sketchfab` | Check per-model licenses; the embed viewer doubles as client-presentation tech |
+| Scanned photoreal materials/vegetation | `quixel-megascans` / `ambientcg` / polyfork of Poly Haven (`lucas-martinic-polyfork-catalog`) | ambientCG and Poly Haven are clean CC0 — safest commercially |
+| Premium environment/city kits | `kitbash3d` / `turbosquid` | Commercial; buy when it beats modeling |
+
+**Supplier-product pipeline note:** for real supplier catalogs, expect to generate models yourself — supplier photo → `trellis`/`triposr` → GLB with real dimensions → priced item in the estimate. No catalog of "real supplier products as 3D" exists off the shelf; this is build territory.
+
+## Stage 6 — Rendering, walkthroughs and client-facing visualization
+
+| Need | Pick | Notes |
+|---|---|---|
+| Fast real-time archviz + walkthrough video | `twinmotion` (featured) | One-click BIM sync, minimal setup, free for many uses |
+| Real-time ray-traced alternative | `d5-render` | Generous free tier, AI atmosphere, gentler than Unreal |
+| Maximum quality/control real-time | `unreal-engine` | The ceiling — archviz templates, sequencer for camera moves; heavier setup |
+| Free unbiased stills | `luxcorerender` or Blender Cycles | When render time is cheap and licenses aren't |
+| Instant AI concept renders | `mnml-ai` / `archivinci` | Sketch/massing screenshot → styled photoreal in seconds; ideal for early client alignment |
+| Interior restyle/staging of existing rooms | `reimaginehome` / self-hostable `roomgpt` | Photo-in, styled-room-out; virtual staging for real-estate marketing |
+| Environmental truth in design | `ladybug-tools` | Solar/daylight/energy analysis — renders that inform, not just impress |
+
+## Stage 7 — Estimation and quantities
+
+The thinnest stage in open tooling — honest warning.
+
+- Quantities extract from the IFC model itself: IfcOpenShell (`ifcopenshell-ifcopenshell`) and Bonsai both compute quantities from the truthful model — the correct open path.
+- `massing`/`openconstructiondesign` claim construction-document and portal features — validate.
+- Cost databases and full estimating suites (Buildxact, ProEst) are commercial SaaS; none cataloged yet because none have proven agent-compatible paths. Real supplier pricing comes from the supplier data itself (owner territory), multiplied by model quantities.
+
+## Stage 8 — Delivery: putting it in front of the client
+
+| Need | Pick | Notes |
+|---|---|---|
+| Interactive 3D in the browser | `thatopen-engine`/xeokit for BIM truth; three.js/React-three-fiber ecosystem entries for presentation polish | glTF/GLB is the interchange spine — everything above can export it |
+| Web globe/site context presentation | `cesiumgs-cesium` with 3D tiles | Streamed terrain + photogrammetry tiles |
+| Automated marketing visuals/tours | `getfloorplan` | Plans → branded 2D/3D sales materials |
+| Embeddable portfolio pieces | `sketchfab` viewer embeds | Zero-infrastructure interactive embeds |
+
+## Cross-cutting rules for agents
+
+1. **glTF/GLB is the interchange spine.** Every stage should export it; Blender converts nearly anything to it. IFC is the truth format for building data; glTF is the truth format for presentation.
+2. **Licenses decide real-world usability.** CC0 (ambientCG, Poly Haven) is safe; CC-BY needs attribution; marketplace licenses restrict redistribution; SaaS outputs (Meshy, mnml.ai) — read commercial-use terms before client delivery.
+3. **Security before connection.** MCP bridges into authoring tools (Revit, Blender, AutoCAD) execute commands with the host's privileges — use the approval-gated ones, review before connecting, never pipe untrusted model output straight into them.
+4. **SaaS stages leak client data.** Feasibility and AI-render SaaS means uploading client plans — check privacy posture before using real client material.
+5. **The agent-native frontier is the moat.** `blender-mcp`, `aec-model-bridge`, IfcOpenShell's Python API, Hypar's functions-as-buildings — the pipeline compounds in value the more stages become scriptable end-to-end.

@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 164 across 11 categories
+- Entries: 166 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../workflows/affiliate-
 
 ## Everything tagged for this topic
 
-Large list (164 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (166 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (39) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
@@ -95,7 +95,7 @@ Large list (164 entries): every entry is listed below in brief. Open the group f
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (86) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (88) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -133,6 +133,7 @@ Large list (164 entries): every entry is listed below in brief. Open the group f
 - **Flair.ai** (platform): you want to stage a product scene by hand with props and then let AI render it. `id:flair-ai`
 - **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
+- **Getfloorplan** (platform): finished plans must become polished sales materials quickly without manual visualization work. `id:getfloorplan`
 - **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
 - **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
 - **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
@@ -166,6 +167,7 @@ Large list (164 entries): every entry is listed below in brief. Open the group f
 - **Refersion** (platform): you run your own store's affiliate program and want hosted tools. `id:refersion`
 - **Refferq** (platform): you sell a SaaS and want self-hosted affiliate and referral tracking. `id:refferq-refferq`
 - **RefRef** (platform): you want to run your own affiliate or referral program with your own tracking. `id:amicalhq-refref`
+- **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rewardful** (platform): you sell a SaaS on Stripe and want hosted affiliate tracking. `id:rewardful`
 - **SaaS Goldmine: where to find affiliates** (website): hunting for SaaS affiliate programs and how they are typically structured. `id:saas-goldmine-where-to-find-affiliates`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`

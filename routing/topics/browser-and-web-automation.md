@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 73 across 17 categories
+- Entries: 74 across 17 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -74,7 +74,7 @@ Large list (73 entries): every entry is listed below in brief. Open the group fi
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (36) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (37) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -96,6 +96,7 @@ Large list (73 entries): every entry is listed below in brief. Open the group fi
 - **gallery-dl** (utility): you need to bulk-collect images or media from supported sites you may legally use. `id:mikf-gallery-dl`
 - **GitHub1s** (app): you want to read a repo in a VS Code-like view without cloning it. `id:conwnet-github1s`
 - **Hermes skill: HAR-derived API client** (website): Use as a ready-made skill text to copy into your own agent. `id:hermes-har-derived-api-client`
+- **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
 - **isomiddleearth** (app): you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. `id:hasanharman-isomiddleearth`
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`

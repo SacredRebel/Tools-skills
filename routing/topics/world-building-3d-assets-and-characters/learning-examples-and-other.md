@@ -1,11 +1,12 @@
 # World building, 3D assets, characters and gamified interfaces: Learning, examples and other
 
-Full detail for 8 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 9 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
+- **Infinigen** (repository) Princeton's procedural generator of unlimited diverse 3D environments: terrain, vegetation, weather and creatures, exporting Blender scenes. _Use when:_ a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. <https://github.com/princeton-vl/infinigen> `id:infinigen`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`

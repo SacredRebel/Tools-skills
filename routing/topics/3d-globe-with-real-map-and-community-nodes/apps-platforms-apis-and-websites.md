@@ -1,10 +1,11 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 41 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 43 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **bifrost** (platform, Apache-2.0) Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. _Use when:_ you want a high-performance open-source LLM gateway. <https://github.com/maximhq/bifrost> `id:maximhq-bifrost`
+- **Blender-OSM** (app) Blender add-on importing OpenStreetMap data as 3D: buildings with real heights, roads, water and terrain, with satellite imagery overlay. _Use when:_ a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. <https://github.com/vvoovv/blender-osm> `id:blender-osm`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
 - **tippecanoe** (utility, BSD-2-Clause) Build vector tilesets from large collections of GeoJSON features. _Use when:_ you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. <https://github.com/felt/tippecanoe> `id:felt-tippecanoe`
 - **3d-tiles-validator** (utility, Apache-2.0) Validator for 3D Tiles :vertical_traffic_light: _Use when:_ you need to validate tilesets you generate before serving them. <https://github.com/CesiumGS/3d-tiles-validator> `id:cesiumgs-3d-tiles-validator`
@@ -44,5 +45,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tylertoo** (utility, Apache-2.0) GeoParquet to PMTiles in Rust. _Use when:_ you want to convert GeoParquet straight to PMTiles. <https://github.com/geoparquet-io/tylertoo> `id:geoparquet-io-tylertoo`
 - **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
 - **versatiles-rs** (utility, MIT) Core Rust implementation of the VersaTiles toolkit for converting, validating, and serving map tiles in multiple formats. _Use when:_ you want a toolkit to convert, serve and validate map tiles. <https://github.com/versatiles-org/versatiles-rs> `id:versatiles-org-versatiles-rs`
+- **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`
 - **YellowTDS** (app) Free traffic distribution system (TDS) for affiliate marketing that routes visitors to different offers. _Use when:_ you need to split traffic between offers or landing pages. <https://github.com/dvygolov/YellowTDS> `id:dvygolov-yellowtds`
 

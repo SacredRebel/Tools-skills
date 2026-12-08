@@ -1,0 +1,14 @@
+# Architecture AI pipeline: plans to real 3D concepts: Agent skills and collections
+
+Full detail for 7 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **3D Warehouse** (collection) Huge free library of real manufacturer products, furniture and building components as SketchUp models, convertible to glTF and OBJ. _Use when:_ populating interiors with actual branded real-world products and furniture rather than generic placeholders. <https://3dwarehouse.sketchup.com> `id:sketchup-3d-warehouse`
+- **Blender Skills (EL4CTEO)** (agent-skill, MIT) 28 agent skills for Blender covering modeling, UVs, texturing, baking, rigging, animation, hair, environments, optimization, export, rendering, simulation and QA, for Claude Code, Codex, Gemini CLI, Copilot and Cursor. Needs Blender 5.2 LTS or newer. _Use when:_ you want an agent to follow real Blender production workflows from modeling to export. <https://github.com/EL4CTEO/blender-skills> `id:el4cteo-blender-skills`
+- **anidoodle** (agent-skill, Apache-2.0) Art and animation written as code: illustrations, doodles, loops, interactive web art and launch videos for coding agents. _Use when:_ an agent should draw illustrations and looping animations in code. <https://github.com/alexgreensh/anidoodle> `id:alexgreensh-anidoodle`
+- **Architectural Concept Design Agent Skill** (agent-skill, MIT) Agent skill for Claude Code, Codex and other assistants that turns building briefs into checked concept designs with CAD drawings, furnished 3D views and area schedules. _Use when:_ Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. <https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design> `id:architectural-concept-design-agent-skill`
+- **CADCraft Corpus** (collection, MIT OR Apache-2.0) Real DXF and DWG test drawings that CADCraft opens, saves in both formats, reopens and compares, reporting what each round trip changed. _Use when:_ you need sample DXF and DWG files for testing CAD import and export. <https://github.com/storytold/cadcraft-corpus> `id:storytold-cadcraft-corpus`
+- **opus-video-skills** (agent-skill) Video-making skills for Claude Code where every frame and note is generated in code. _Use when:_ exploring code-generated video skills. <https://github.com/tuzhechen2005/opus-video-skills> `id:tuzhechen2005-opus-video-skills`
+- **umbrella** (collection, Apache-2.0) Broadly scoped ecosystem & mono-repository of 215 TypeScript projects (and ~185 examples) for general purpose, functional, data driven development _Use when:_ you want a large set of small TypeScript packages for geometry, colour, hex grids and generative systems. <https://github.com/thi-ng/umbrella> `id:thi-ng-umbrella`
+
