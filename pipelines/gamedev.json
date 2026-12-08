@@ -1,0 +1,159 @@
+{
+  "id": "gamedev",
+  "title": "Game development pipeline: prototype to shipped game",
+  "version": 1,
+  "updated": "2026-12-06",
+  "workflow_doc": "workflows/game-development-pipeline.md",
+  "routing_topic": "game-development-pipeline",
+  "spine": {
+    "interchange_format": "gltf",
+    "note": "glTF/GLB is the asset interchange spine across engines and DCC tools. Blender is the 3D hub; engine choice decides everything downstream, so stage 1 is the load-bearing decision."
+  },
+  "how_new_tools_land": "Agents adding a game-development-adjacent catalog entry should also add its id to exactly one stage slot here (or propose a new stage) in the same commit, then run npm run build so dist/pipelines regenerates.",
+  "stages": [
+    {
+      "id": "prototype",
+      "order": 0,
+      "name": "Concept and fast prototyping",
+      "summary": "Prove the fun in days, not months. Constraints are a feature.",
+      "slots": [
+        {"need": "constrained-fast-prototyping", "primary": "tic-80", "alternatives": ["wasm-4", "kitao-pyxel"], "notes": "Fantasy consoles force scope discipline; Wasm-4 when you want Rust/C/Zig."},
+        {"need": "no-code-fast-iteration", "primary": "4ian-gdevelop", "alternatives": ["godotengine-godot"], "notes": "GDevelop for non-programmers; Godot is nearly as fast and scales further."},
+        {"need": "agent-assisted-prototyping", "primary": "donchitos-claude-code-game-studios", "alternatives": ["gamedev-skills-awesome-gamedev-agent-skills"], "notes": "Agent skill packs that scaffold whole prototype loops."}
+      ]
+    },
+    {
+      "id": "engine",
+      "order": 1,
+      "name": "Engine choice",
+      "summary": "The load-bearing decision. Everything downstream depends on it — choose by team, target platform and game shape, not fashion.",
+      "slots": [
+        {"need": "open-general-purpose-engine", "primary": "godotengine-godot", "alternatives": ["bevyengine-bevy", "luanti-org-luanti"], "notes": "Godot is the default open pick: 2D+3D, MIT, fast iteration. Bevy for Rust data-driven control; Luanti for voxel sandbox games."},
+        {"need": "commercial-ecosystem-engine", "primary": "unity", "alternatives": ["unreal-engine"], "notes": "Unity for C# breadth and asset store; Unreal for high-end 3D fidelity."},
+        {"need": "minimal-code-control", "primary": "raylib", "alternatives": ["love2d", "sdl2"], "notes": "raylib C with bindings everywhere; Love2D for Lua 2D; SDL when building custom tech."},
+        {"need": "browser-native-engine", "primary": "phaser", "alternatives": ["playcanvas-engine", "babylonjs-babylon-js", "mrdoob-three-js"], "notes": "Phaser for 2D; PlayCanvas/Babylon/three.js for 3D in the browser."},
+        {"need": "lightweight-mobile-web-builds", "primary": "defold", "alternatives": [], "notes": "Very small builds, Lua, mobile+web."},
+        {"need": "high-end-open-renderer", "primary": "confettifx-the-forge", "alternatives": [], "notes": "The Forge for custom cross-platform rendering research-level control."}
+      ]
+    },
+    {
+      "id": "art-assets",
+      "order": 2,
+      "name": "Art and asset production",
+      "summary": "Placeholder early, real art when the fun is proven. CC0 first.",
+      "slots": [
+        {"need": "free-cc0-assets-everything", "primary": "kenney-assets", "alternatives": ["itch-io"], "notes": "Kenney is the king of legal-safe placeholder-to-final art."},
+        {"need": "3d-hub-and-pipeline", "primary": "blender", "alternatives": ["zeux-meshoptimizer"], "notes": "Blender for modeling/rigging/animation; meshoptimizer for runtime-ready mesh optimization."},
+        {"need": "pixel-art-sprites", "primary": "aseprite", "alternatives": ["orama-interactive-pixelorama", "loktar00-sprite-stack-engine"], "notes": "Aseprite the standard; Pixelorama free open alternative."},
+        {"need": "voxel-art", "primary": "guillaumechereau-goxel", "alternatives": [], "notes": "Goxel free voxel editor."},
+        {"need": "rigged-characters-animation", "primary": "mixamo", "alternatives": ["maxliu22-motion2mixamorig", "guillaumeblanc-ozz-animation"], "notes": "Mixamo free auto-rig + mocap library; ozz for runtime animation playback."},
+        {"need": "procedural-materials", "primary": "rodzill4-material-maker", "alternatives": ["quixel-megascans"], "notes": "Material Maker open procedural; Megascans scanned realism."}
+      ]
+    },
+    {
+      "id": "world-level",
+      "order": 3,
+      "name": "World and level building",
+      "summary": "Editors for hand-crafted levels, procedural systems for scale.",
+      "slots": [
+        {"need": "tilemap-level-editing", "primary": "deepnight-ldtk", "alternatives": ["mapeditor-tiled"], "notes": "LDtk modern and fast; Tiled the classic standard."},
+        {"need": "3d-level-editing", "primary": "trenchbroom-trenchbroom", "alternatives": [], "notes": "TrenchBroom for Quake-style brush-based 3D levels."},
+        {"need": "terrain-at-scale", "primary": "tokisangames-terrain3d", "alternatives": ["zylann-godot-voxel"], "notes": "Terrain3D for Godot heightmap terrain; zylann voxel for destructible/voxel worlds."},
+        {"need": "procedural-world-generation", "primary": "auburn-fastnoise2", "alternatives": ["mxgmn-markovjunior", "azgaar-fantasy-map-generator", "infinigen"], "notes": "FastNoise2 for noise systems; MarkovJunior/WFC for pattern generation; Azgaar for fantasy maps."}
+      ]
+    },
+    {
+      "id": "gameplay-systems",
+      "order": 4,
+      "name": "Gameplay, physics, AI and animation systems",
+      "summary": "The systems layer: proven libraries beat hand-rolled physics.",
+      "slots": [
+        {"need": "2d-physics", "primary": "box2d", "alternatives": [], "notes": "The standard."},
+        {"need": "3d-physics", "primary": "jrouwe-joltphysics", "alternatives": ["bullet3"], "notes": "Jolt is the modern performance pick (Horizon Forbidden West physics); Bullet the established veteran."},
+        {"need": "pathfinding-ai", "primary": "recastnavigation-recastnavigation", "alternatives": [], "notes": "Recast/Detour navmesh — the industry standard open solution."},
+        {"need": "npc-dialogue-narrative", "primary": "dialogic-godot-dialogic", "alternatives": ["inworld-ai", "convai"], "notes": "Dialogic for authored branching narrative in Godot; Inworld/Convai for LLM-driven freeform NPCs."},
+        {"need": "agent-driven-engine-control", "primary": "coding-solo-godot-mcp", "alternatives": ["natfii-unrealclaude", "ahujasid-blender-mcp"], "notes": "MCP bridges for agent-driven scene building; approval-gated, review before connecting."}
+      ]
+    },
+    {
+      "id": "audio",
+      "order": 5,
+      "name": "Audio, music and sound effects",
+      "summary": "Engine audio covers basics; middleware when audio becomes a design pillar.",
+      "slots": [
+        {"need": "embedded-audio-playback", "primary": "mackron-miniaudio", "alternatives": ["openal-soft"], "notes": "miniaudio single-file playback/mixing; OpenAL for positional 3D sound."},
+        {"need": "adaptive-music-middleware", "primary": "fmod", "alternatives": [], "notes": "Free indie tier; the industry standard for adaptive scores."},
+        {"need": "sfx-assets", "primary": "kenney-assets", "alternatives": ["itch-io"], "notes": "CC0 sound packs cover prototype needs."}
+      ]
+    },
+    {
+      "id": "multiplayer",
+      "order": 6,
+      "name": "Multiplayer and netcode",
+      "summary": "Decide authoritative-server vs relay early — it shapes the entire codebase.",
+      "slots": [
+        {"need": "own-authoritative-server", "primary": "colyseus", "alternatives": ["heroiclabs-nakama"], "notes": "Colyseus for Node/web games; Nakama for full backend (auth, social, matches) in Go."},
+        {"need": "unity-multiplayer-open", "primary": "mirror-networking", "alternatives": [], "notes": "No per-CCU fees, self-hosted."},
+        {"need": "managed-multiplayer-saas", "primary": "photon-engine", "alternatives": [], "notes": "When scale must just work; watch per-CCU economics at success."}
+      ]
+    },
+    {
+      "id": "polish",
+      "order": 7,
+      "name": "Polish, juice, shaders and optimization",
+      "summary": "The last 10% that feels like 50% of perceived quality.",
+      "slots": [
+        {"need": "shader-effects-craft", "primary": "shadertoy", "alternatives": [], "notes": "Learn and prototype effects; port techniques into your engine."},
+        {"need": "particle-effects", "primary": "effekseer-effekseer", "alternatives": [], "notes": "Effekseer open particle editor with engine runtimes."},
+        {"need": "debug-tools-profiling", "primary": "dear-imgui", "alternatives": [], "notes": "Debug UI everywhere; pair with engine profilers."},
+        {"need": "asset-optimization", "primary": "zeux-meshoptimizer", "alternatives": [], "notes": "Mesh optimization, compression, LOD generation."}
+      ]
+    },
+    {
+      "id": "distribution",
+      "order": 8,
+      "name": "Distribution and community",
+      "summary": "Ship early on open platforms; Steam when the game is ready for scrutiny.",
+      "slots": [
+        {"need": "indie-first-publishing", "primary": "itch-io", "alternatives": [], "notes": "Minimal friction, instant web-playable builds, community feedback."},
+        {"need": "steam-pc-distribution", "primary": "steamworks", "alternatives": [], "notes": "The PC market; needs polish and $100 fee, but the discoverability ceiling."},
+        {"need": "mods-ugc-infrastructure", "primary": "mod-io", "alternatives": [], "notes": "Mod support as a service — extends game lifetime massively."},
+        {"need": "web-instant-play", "primary": "playcanvas-engine", "alternatives": ["wasm-4", "phaser"], "notes": "Browser play removes install friction entirely — share a link, not an installer."}
+      ]
+    }
+  ],
+  "cross_cutting_rules": [
+    "prototype-before-investing: prove the fun in fantasy consoles or engine prototypes before committing to art or engine infrastructure",
+    "cc0-first-assets: Kenney/CC0 placeholder art from day one; buy or make real art only after the fun is proven",
+    "engine-choice-is-load-bearing: switching engines mid-project is near-total rewrite; choose by team skills and target platform",
+    "multiplayer-decision-is-early: authoritative vs relay architecture shapes everything — decide before writing netcode-adjacent systems",
+    "mcp-bridges-need-review: agent-driven engine control executes with editor privileges — approval-gated, audited, never piped untrusted output",
+    "license-awareness: CC0 safe, CC-BY attribution, asset-store licenses usually forbid redistribution outside the purchased project"
+  ],
+  "recipes": [
+    {
+      "id": "web-playable-prototype-in-days",
+      "name": "Shareable web prototype in days",
+      "stages": ["prototype", "engine", "art-assets", "distribution"],
+      "curated": true,
+      "steps": [
+        {"step": 1, "action": "Prototype core loop in Phaser or PlayCanvas with Kenney CC0 placeholder art", "tools": ["phaser", "playcanvas-engine", "kenney-assets"]},
+        {"step": 2, "action": "Iterate on game feel — input response, juice, one unique mechanic", "tools": []},
+        {"step": 3, "action": "Publish free on itch.io as a browser-playable build and share the link for feedback", "tools": ["itch-io"]}
+      ]
+    },
+    {
+      "id": "open-3d-multiplayer-indie-stack",
+      "name": "Open 3D multiplayer indie stack (no SaaS lock-in)",
+      "stages": ["engine", "art-assets", "gameplay-systems", "multiplayer", "distribution"],
+      "curated": true,
+      "steps": [
+        {"step": 1, "action": "Godot engine + Blender asset pipeline, characters rigged free via Mixamo", "tools": ["godotengine-godot", "blender", "mixamo"]},
+        {"step": 2, "action": "Jolt or built-in physics, Recast navmesh for AI, Dialogic for narrative", "tools": ["jrouwe-joltphysics", "recastnavigation-recastnavigation", "dialogic-godot-dialogic"]},
+        {"step": 3, "action": "Colyseus or Nakama authoritative servers you own", "tools": ["colyseus", "heroiclabs-nakama"]},
+        {"step": 4, "action": "Polish with Effekseer particles and shader techniques from Shadertoy", "tools": ["effekseer-effekseer", "shadertoy"]},
+        {"step": 5, "action": "Early builds on itch.io; Steam via Steamworks when ready; mod.io for community longevity", "tools": ["itch-io", "steamworks", "mod-io"]}
+      ]
+    }
+  ]
+}

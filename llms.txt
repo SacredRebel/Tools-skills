@@ -2,6 +2,13 @@
 Repository: https://github.com/SacredRebel/Tools-skills
 Live site: https://tools-skills.vercel.app
 
+## MACHINE INDEXES (prefer these over scanning everything)
+- /catalog/by-topic/<topic>.json — one topic's entries as compact JSON (best single fetch)
+- /catalog/by-category/<slug>.json — one category, full detail
+- /pipelines/<niche>.json — machine-readable pipeline rail systems (architecture, gamedev): stages, slots, tool ids, recipes
+- /catalog/index.json — compact whole-catalog index (large; slice, don't read whole)
+- /llms-full.txt — routes + categories overview in one text file
+
 ## ROUTING (read ROUTER.md first)
 Entry point: https://tools-skills.vercel.app/ROUTER.md (repo: routing/ROUTER.md). It tells you to classify the task, open the matching TOPIC files (cross-category) and CATEGORY files, follow the reading protocol, and answer with a TOOL PLAN that also names the tools you rejected.
 - /routing/topics/<topic>.md: every relevant entry across categories for one kind of job (for example motion, video-editing-and-clipping, vector-and-image-prep, rag-memory-documents). Entries show what the tool does and when to use it.

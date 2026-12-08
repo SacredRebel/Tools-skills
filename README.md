@@ -48,6 +48,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Brand image and video studio](workflows/brand-image-and-video-studio.md): brand kit, image prompting, image-to-video, Remotion edits and website delivery.
 - [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).
 - `workflows/architecture-ai-pipeline.md`: the architecture rail system — plan intake, site/GIS, feasibility, BIM/IFC, modeling, real-product catalogs, rendering/AI archviz, estimation and delivery.
+- `workflows/game-development-pipeline.md`: the game-dev rail system — prototyping, engine choice, assets, world building, gameplay systems, audio, multiplayer, polish, distribution. Deployed at `/workflows/game-development-pipeline.md`.
 
 ## Start locally
 

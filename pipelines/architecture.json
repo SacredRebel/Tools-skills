@@ -19,9 +19,29 @@
       "name": "Intake: client input into machine form",
       "summary": "PDFs, scans, photos and addresses become structured geometry. The bottleneck nobody plans for.",
       "slots": [
-        {"need": "plan-image-to-3d-shell", "primary": "floorplan-to-blender3d", "alternatives": [], "notes": "CV detection of walls/doors/windows rebuilt in Blender. First-pass shell, not a finished model."},
-        {"need": "photos-to-3d-photogrammetry", "primary": "alicevision-meshroom", "alternatives": ["colmap", "opendronemap-obj2tiles"], "notes": "Meshroom easiest, COLMAP scriptable, OpenDroneMap for aerial/drone sets."},
-        {"need": "rough-input-to-presentable-visual", "primary": "mnml-ai", "alternatives": ["archivinci"], "notes": "Skip when the input is already a clean model."}
+        {
+          "need": "plan-image-to-3d-shell",
+          "primary": "floorplan-to-blender3d",
+          "alternatives": [],
+          "notes": "CV detection of walls/doors/windows rebuilt in Blender. First-pass shell, not a finished model."
+        },
+        {
+          "need": "photos-to-3d-photogrammetry",
+          "primary": "alicevision-meshroom",
+          "alternatives": [
+            "colmap",
+            "opendronemap-obj2tiles"
+          ],
+          "notes": "Meshroom easiest, COLMAP scriptable, OpenDroneMap for aerial/drone sets."
+        },
+        {
+          "need": "rough-input-to-presentable-visual",
+          "primary": "mnml-ai",
+          "alternatives": [
+            "archivinci"
+          ],
+          "notes": "Skip when the input is already a clean model."
+        }
       ]
     },
     {
@@ -30,11 +50,45 @@
       "name": "Site, maps and context",
       "summary": "Parcel, terrain, zoning and real surroundings. Architecture starts from a real place.",
       "slots": [
-        {"need": "gis-analysis-parcel-zoning", "primary": "qgis-qgis", "alternatives": ["whitebox-tools", "regrid-parcel-api", "regrid-mcp-server"], "notes": "QGIS is the open standard; WhiteboxTools for terrain/DEM; Regrid for US parcel data APIs."},
-        {"need": "real-urban-context-3d-massing", "primary": "blender-osm", "alternatives": ["osm2world"], "notes": "OSM buildings with real heights + terrain in Blender in minutes."},
-        {"need": "web-3d-globe-map-presentation", "primary": "cesiumgs-cesium", "alternatives": ["maplibre-maplibre-gl-js", "keplergl-kepler-gl"], "notes": "Cesium for 3D tiles planetary scale; MapLibre fast vector maps; Kepler data exploration."},
-        {"need": "land-acquisition-intelligence", "primary": "land-acquisition-intel", "alternatives": [], "notes": "Agent-native parcel research already cataloged."},
-        {"need": "procedural-nature-surroundings", "primary": "infinigen", "alternatives": [], "notes": "When generated context matters more than the real place."}
+        {
+          "need": "gis-analysis-parcel-zoning",
+          "primary": "qgis-qgis",
+          "alternatives": [
+            "whitebox-tools",
+            "regrid-parcel-api",
+            "regrid-mcp-server"
+          ],
+          "notes": "QGIS is the open standard; WhiteboxTools for terrain/DEM; Regrid for US parcel data APIs."
+        },
+        {
+          "need": "real-urban-context-3d-massing",
+          "primary": "blender-osm",
+          "alternatives": [
+            "osm2world"
+          ],
+          "notes": "OSM buildings with real heights + terrain in Blender in minutes."
+        },
+        {
+          "need": "web-3d-globe-map-presentation",
+          "primary": "cesiumgs-cesium",
+          "alternatives": [
+            "maplibre-maplibre-gl-js",
+            "keplergl-kepler-gl"
+          ],
+          "notes": "Cesium for 3D tiles planetary scale; MapLibre fast vector maps; Kepler data exploration."
+        },
+        {
+          "need": "land-acquisition-intelligence",
+          "primary": "land-acquisition-intel",
+          "alternatives": [],
+          "notes": "Agent-native parcel research already cataloged."
+        },
+        {
+          "need": "procedural-nature-surroundings",
+          "primary": "infinigen",
+          "alternatives": [],
+          "notes": "When generated context matters more than the real place."
+        }
       ]
     },
     {
@@ -43,11 +97,44 @@
       "name": "Feasibility and generative planning",
       "summary": "How much fits, at what cost, under which rules — before design. SaaS-dominated stage; open alternatives are a real gap.",
       "slots": [
-        {"need": "instant-site-feasibility-yield", "primary": "testfit", "alternatives": ["arkdesign-ai"], "notes": "Commercial; nothing open matches the speed. ArkDesign adds code-compliance for developers."},
-        {"need": "ai-residential-plan-variants", "primary": "maket-ai", "alternatives": ["finch3d"], "notes": "Maket for text-constraint exploration; Finch when inside Rhino/Revit."},
-        {"need": "code-driven-generative-building", "primary": "hypar", "alternatives": [], "notes": "Buildings as composable functions — the most agent-compatible paradigm."},
-        {"need": "self-hosted-ifc-native-platform", "primary": "openconstructiondesign", "alternatives": ["massing"], "notes": "Validate broad feature claims before committing."},
-        {"need": "zoning-potential-scan-no-saas", "primary": "regrid-mcp-server", "alternatives": ["qgis-qgis"], "notes": "Proven recipe: parcel data + zoning rules + LLM computes buildable potential per parcel. See recipes."}
+        {
+          "need": "instant-site-feasibility-yield",
+          "primary": "testfit",
+          "alternatives": [
+            "arkdesign-ai"
+          ],
+          "notes": "Commercial; nothing open matches the speed. ArkDesign adds code-compliance for developers."
+        },
+        {
+          "need": "ai-residential-plan-variants",
+          "primary": "maket-ai",
+          "alternatives": [
+            "finch3d"
+          ],
+          "notes": "Maket for text-constraint exploration; Finch when inside Rhino/Revit."
+        },
+        {
+          "need": "code-driven-generative-building",
+          "primary": "hypar",
+          "alternatives": [],
+          "notes": "Buildings as composable functions — the most agent-compatible paradigm."
+        },
+        {
+          "need": "self-hosted-ifc-native-platform",
+          "primary": "openconstructiondesign",
+          "alternatives": [
+            "massing"
+          ],
+          "notes": "Validate broad feature claims before committing."
+        },
+        {
+          "need": "zoning-potential-scan-no-saas",
+          "primary": "regrid-mcp-server",
+          "alternatives": [
+            "qgis-qgis"
+          ],
+          "notes": "Proven recipe: parcel data + zoning rules + LLM computes buildable potential per parcel. See recipes."
+        }
       ]
     },
     {
@@ -56,11 +143,44 @@
       "name": "BIM authoring and IFC",
       "summary": "The truthful model. IFC is the open backbone; avoid lock-in early.",
       "slots": [
-        {"need": "bim-authoring-without-revit", "primary": "bonsai-bim", "alternatives": [], "notes": "Native IFC authoring in Blender on IfcOpenShell. Free, open, serious."},
-        {"need": "programmatic-ifc-manipulation", "primary": "ifcopenshell-ifcopenshell", "alternatives": ["ifc-lite"], "notes": "Python-scriptable, extremely agent-friendly; quantities come from here."},
-        {"need": "browser-bim-viewer-framework", "primary": "thatopen-engine-components", "alternatives": ["xeokit-sdk", "thatopen-engine-web-ifc"], "notes": "That Open = modern successor of IFC.js; xeokit battle-tested incl. point clouds."},
-        {"need": "bim-collaboration-exchange", "primary": "specklesystems-speckle-server", "alternatives": [], "notes": "Versioned model exchange — git for AEC data."},
-        {"need": "agent-driven-authoring-control", "primary": "aec-model-bridge", "alternatives": ["bimcraft", "ahujasid-blender-mcp"], "notes": "Approval-gated MCP bridges; the differentiating frontier. Review security before connecting."}
+        {
+          "need": "bim-authoring-without-revit",
+          "primary": "bonsai-bim",
+          "alternatives": [],
+          "notes": "Native IFC authoring in Blender on IfcOpenShell. Free, open, serious."
+        },
+        {
+          "need": "programmatic-ifc-manipulation",
+          "primary": "ifcopenshell-ifcopenshell",
+          "alternatives": [
+            "ifc-lite"
+          ],
+          "notes": "Python-scriptable, extremely agent-friendly; quantities come from here."
+        },
+        {
+          "need": "browser-bim-viewer-framework",
+          "primary": "thatopen-engine-components",
+          "alternatives": [
+            "xeokit-sdk",
+            "thatopen-engine-web-ifc"
+          ],
+          "notes": "That Open = modern successor of IFC.js; xeokit battle-tested incl. point clouds."
+        },
+        {
+          "need": "bim-collaboration-exchange",
+          "primary": "specklesystems-speckle-server",
+          "alternatives": [],
+          "notes": "Versioned model exchange — git for AEC data."
+        },
+        {
+          "need": "agent-driven-authoring-control",
+          "primary": "aec-model-bridge",
+          "alternatives": [
+            "bimcraft",
+            "ahujasid-blender-mcp"
+          ],
+          "notes": "Approval-gated MCP bridges; the differentiating frontier. Review security before connecting."
+        }
       ]
     },
     {
@@ -69,11 +189,42 @@
       "name": "Modeling, parametrics and asset creation",
       "summary": "Blender is the gravitational center; AI generation fills object gaps.",
       "slots": [
-        {"need": "general-3d-dcc-agent-driven", "primary": "blender", "alternatives": [], "notes": "Pair with ahujasid-blender-mcp for agent control. Hosts intake, OSM context, Bonsai BIM, rendering."},
-        {"need": "free-parametric-cad", "primary": "freecad-freecad", "alternatives": ["openscad-openscad"], "notes": "FreeCAD parametric solids; OpenSCAD pure code geometry."},
-        {"need": "commercial-parametric-power", "primary": "rhino-grasshopper", "alternatives": [], "notes": "Facade complexity, .3dm collaboration, Grasshopper ecosystem."},
-        {"need": "ai-object-generation-quality", "primary": "trellis", "alternatives": ["triposr", "meshy-ai", "tencent-hunyuan-hunyuan3d-1"], "notes": "TRELLIS quality locally; TripoSR for speed; Meshy hosted; key for supplier photos to GLB."},
-        {"need": "ai-sculpting-design-assist", "primary": "sculta-forma", "alternatives": [], "notes": "Rust geometry engine with MCP; verify claims independently."}
+        {
+          "need": "general-3d-dcc-agent-driven",
+          "primary": "blender",
+          "alternatives": [],
+          "notes": "Pair with ahujasid-blender-mcp for agent control. Hosts intake, OSM context, Bonsai BIM, rendering."
+        },
+        {
+          "need": "free-parametric-cad",
+          "primary": "freecad-freecad",
+          "alternatives": [
+            "openscad-openscad"
+          ],
+          "notes": "FreeCAD parametric solids; OpenSCAD pure code geometry."
+        },
+        {
+          "need": "commercial-parametric-power",
+          "primary": "rhino-grasshopper",
+          "alternatives": [],
+          "notes": "Facade complexity, .3dm collaboration, Grasshopper ecosystem."
+        },
+        {
+          "need": "ai-object-generation-quality",
+          "primary": "trellis",
+          "alternatives": [
+            "triposr",
+            "meshy-ai",
+            "tencent-hunyuan-hunyuan3d-1"
+          ],
+          "notes": "TRELLIS quality locally; TripoSR for speed; Meshy hosted; key for supplier photos to GLB."
+        },
+        {
+          "need": "ai-sculpting-design-assist",
+          "primary": "sculta-forma",
+          "alternatives": [],
+          "notes": "Rust geometry engine with MCP; verify claims independently."
+        }
       ]
     },
     {
@@ -82,11 +233,43 @@
       "name": "Real products and asset catalogs",
       "summary": "The difference between a demo and a buildable concept: real, purchasable objects.",
       "slots": [
-        {"need": "real-manufacturer-products", "primary": "sketchup-3d-warehouse", "alternatives": [], "notes": "Largest free source of branded furniture/fixtures; convert SKP to glTF."},
-        {"need": "cc-assets-plus-embed-viewer", "primary": "sketchfab", "alternatives": [], "notes": "Per-model licenses vary; embed viewer doubles as presentation tech."},
-        {"need": "scanned-photoreal-materials", "primary": "ambientcg", "alternatives": ["quixel-megascans", "lucas-martinic-polyfork-catalog"], "notes": "ambientCG and Poly Haven are clean CC0 — safest commercially."},
-        {"need": "premium-environment-kits", "primary": "kitbash3d", "alternatives": ["turbosquid"], "notes": "Commercial; buy when it beats modeling."},
-        {"need": "supplier-photo-to-3d-custom", "primary": "trellis", "alternatives": ["triposr"], "notes": "Build territory: no off-shelf real-supplier-product catalog exists. Photo to GLB with real dimensions, then priced in estimates."}
+        {
+          "need": "real-manufacturer-products",
+          "primary": "sketchup-3d-warehouse",
+          "alternatives": [],
+          "notes": "Largest free source of branded furniture/fixtures; convert SKP to glTF."
+        },
+        {
+          "need": "cc-assets-plus-embed-viewer",
+          "primary": "sketchfab",
+          "alternatives": [],
+          "notes": "Per-model licenses vary; embed viewer doubles as presentation tech."
+        },
+        {
+          "need": "scanned-photoreal-materials",
+          "primary": "ambientcg",
+          "alternatives": [
+            "quixel-megascans",
+            "lucas-martinic-polyfork-catalog"
+          ],
+          "notes": "ambientCG and Poly Haven are clean CC0 — safest commercially."
+        },
+        {
+          "need": "premium-environment-kits",
+          "primary": "kitbash3d",
+          "alternatives": [
+            "turbosquid"
+          ],
+          "notes": "Commercial; buy when it beats modeling."
+        },
+        {
+          "need": "supplier-photo-to-3d-custom",
+          "primary": "trellis",
+          "alternatives": [
+            "triposr"
+          ],
+          "notes": "Build territory: no off-shelf real-supplier-product catalog exists. Photo to GLB with real dimensions, then priced in estimates."
+        }
       ]
     },
     {
@@ -95,23 +278,91 @@
       "name": "Rendering, walkthroughs and client visualization",
       "summary": "Real-time for speed, AI for concept alignment, analysis for truth.",
       "slots": [
-        {"need": "fast-realtime-walkthrough-video", "primary": "twinmotion", "alternatives": ["d5-render"], "notes": "Twinmotion one-click BIM sync; D5 generous free tier."},
-        {"need": "maximum-quality-realtime", "primary": "unreal-engine", "alternatives": [], "notes": "The ceiling — sequencer camera moves; heavier setup."},
-        {"need": "free-unbiased-stills", "primary": "luxcorerender", "alternatives": ["blender"], "notes": "LuxCore or Blender Cycles when time is cheap."},
-        {"need": "instant-ai-concept-renders", "primary": "mnml-ai", "alternatives": ["archivinci"], "notes": "Massing screenshot to photoreal in seconds; early client alignment."},
-        {"need": "interior-restyle-virtual-staging", "primary": "reimaginehome", "alternatives": ["roomgpt"], "notes": "Photo-in styled-room-out; roomGPT is the self-hostable reference."},
-        {"need": "video-walkthrough-via-mcp", "primary": "devassistant", "alternatives": ["higgsfield-ai"], "notes": "Driving-video recipe: Blender camera move + room stills to photoreal walkthrough. See recipes."},
-        {"need": "environmental-analysis-daylight-energy", "primary": "ladybug-tools", "alternatives": [], "notes": "Renders that inform, not just impress."}
+        {
+          "need": "fast-realtime-walkthrough-video",
+          "primary": "twinmotion",
+          "alternatives": [
+            "d5-render"
+          ],
+          "notes": "Twinmotion one-click BIM sync; D5 generous free tier."
+        },
+        {
+          "need": "maximum-quality-realtime",
+          "primary": "unreal-engine",
+          "alternatives": [],
+          "notes": "The ceiling — sequencer camera moves; heavier setup."
+        },
+        {
+          "need": "free-unbiased-stills",
+          "primary": "luxcorerender",
+          "alternatives": [
+            "blender"
+          ],
+          "notes": "LuxCore or Blender Cycles when time is cheap."
+        },
+        {
+          "need": "instant-ai-concept-renders",
+          "primary": "mnml-ai",
+          "alternatives": [
+            "archivinci"
+          ],
+          "notes": "Massing screenshot to photoreal in seconds; early client alignment."
+        },
+        {
+          "need": "interior-restyle-virtual-staging",
+          "primary": "reimaginehome",
+          "alternatives": [
+            "roomgpt"
+          ],
+          "notes": "Photo-in styled-room-out; roomGPT is the self-hostable reference."
+        },
+        {
+          "need": "video-walkthrough-via-mcp",
+          "primary": "devassistant",
+          "alternatives": [
+            "higgsfield-ai"
+          ],
+          "notes": "Driving-video recipe: Blender camera move + room stills to photoreal walkthrough. See recipes."
+        },
+        {
+          "need": "environmental-analysis-daylight-energy",
+          "primary": "ladybug-tools",
+          "alternatives": [],
+          "notes": "Renders that inform, not just impress."
+        }
       ]
     },
     {
       "id": "estimation",
       "order": 7,
       "name": "Estimation and quantities",
-      "summary": "Thinnest open stage. Quantities must come from the IFC model itself; pricing is owner/supplier territory.",
+      "summary": "Quantities come from the IFC model itself; OpenConstructionERP supplies the open pricing backbone — owner/supplier data sharpens it further.",
       "slots": [
-        {"need": "quantity-extraction-from-ifc", "primary": "ifcopenshell-ifcopenshell", "alternatives": ["bonsai-bim"], "notes": "The correct open path: truthful model to quantities, multiplied by real supplier pricing."},
-        {"need": "construction-documents-claims", "primary": "massing", "alternatives": ["openconstructiondesign"], "notes": "Validate broad claims before relying."}
+        {
+          "need": "full-cost-estimation-from-model",
+          "primary": "openconstruction-erp",
+          "alternatives": [
+            "bidwright"
+          ],
+          "notes": "The missing open backbone: BOQ, IFC/CAD/PDF takeoff, AI cost matching, cost databases for 40+ markets. AGPL self-hosted. Bidwright for takeoff-linked quoting."
+        },
+        {
+          "need": "quantity-extraction-from-ifc",
+          "primary": "ifcopenshell-ifcopenshell",
+          "alternatives": [
+            "qto-buccaneer",
+            "bonsai-bim"
+          ],
+          "notes": "QTO Buccaneer for scripted YAML-defined metrics and Excel reports."
+        },
+        {
+          "need": "construction-documents-claims",
+          "primary": "massing",
+          "alternatives": [
+            "openconstructiondesign"
+          ],
+          "notes": "Validate broad claims before relying."
+        }
       ]
     },
     {
@@ -120,10 +371,32 @@
       "name": "Delivery: in front of the client",
       "summary": "glTF is the presentation spine; everything above can export it.",
       "slots": [
-        {"need": "interactive-bim-in-browser", "primary": "thatopen-engine-components", "alternatives": ["xeokit-sdk"], "notes": "BIM truth in the browser."},
-        {"need": "web-globe-site-context", "primary": "cesiumgs-cesium", "alternatives": [], "notes": "Streamed terrain + photogrammetry tiles."},
-        {"need": "automated-marketing-visuals", "primary": "getfloorplan", "alternatives": [], "notes": "Plans to branded 2D/3D sales materials."},
-        {"need": "embeddable-portfolio", "primary": "sketchfab", "alternatives": [], "notes": "Zero-infrastructure interactive embeds."}
+        {
+          "need": "interactive-bim-in-browser",
+          "primary": "thatopen-engine-components",
+          "alternatives": [
+            "xeokit-sdk"
+          ],
+          "notes": "BIM truth in the browser."
+        },
+        {
+          "need": "web-globe-site-context",
+          "primary": "cesiumgs-cesium",
+          "alternatives": [],
+          "notes": "Streamed terrain + photogrammetry tiles."
+        },
+        {
+          "need": "automated-marketing-visuals",
+          "primary": "getfloorplan",
+          "alternatives": [],
+          "notes": "Plans to branded 2D/3D sales materials."
+        },
+        {
+          "need": "embeddable-portfolio",
+          "primary": "sketchfab",
+          "alternatives": [],
+          "notes": "Zero-infrastructure interactive embeds."
+        }
       ]
     }
   ],
@@ -139,26 +412,90 @@
       "id": "floorplan-to-walkthrough",
       "name": "Floor plan to cinematic walkthrough",
       "evidence": "research-briefings/captures-dec-2026/asset-7844-floorplan-walkthrough-higgsfield.html",
-      "stages": ["intake", "modeling", "rendering"],
+      "stages": [
+        "intake",
+        "modeling",
+        "rendering"
+      ],
       "steps": [
-        {"step": 1, "action": "Claude rebuilds the floor plan as a 3D Blender scene via Blender Python", "tools": ["blender", "ahujasid-blender-mcp"]},
-        {"step": 2, "action": "One hand-drawn line over the plan becomes the camera path", "tools": ["blender"]},
-        {"step": 3, "action": "Generate per-room stills with chosen materials/reference images", "tools": ["blender"]},
-        {"step": 4, "action": "Video-generation MCP receives the Blender camera move as driving video plus first/last room stills as start/end frames; instruction: follow path, keep layout/materials/lighting", "tools": ["devassistant", "higgsfield-ai"]},
-        {"step": 5, "action": "Output: photoreal walkthrough video", "tools": []}
+        {
+          "step": 1,
+          "action": "Claude rebuilds the floor plan as a 3D Blender scene via Blender Python",
+          "tools": [
+            "blender",
+            "ahujasid-blender-mcp"
+          ]
+        },
+        {
+          "step": 2,
+          "action": "One hand-drawn line over the plan becomes the camera path",
+          "tools": [
+            "blender"
+          ]
+        },
+        {
+          "step": 3,
+          "action": "Generate per-room stills with chosen materials/reference images",
+          "tools": [
+            "blender"
+          ]
+        },
+        {
+          "step": 4,
+          "action": "Video-generation MCP receives the Blender camera move as driving video plus first/last room stills as start/end frames; instruction: follow path, keep layout/materials/lighting",
+          "tools": [
+            "devassistant",
+            "higgsfield-ai"
+          ]
+        },
+        {
+          "step": 5,
+          "action": "Output: photoreal walkthrough video",
+          "tools": []
+        }
       ]
     },
     {
       "id": "zoning-potential-scan",
       "name": "Zoning and development-potential scanning",
       "evidence": "research-briefings/captures-dec-2026/asset-7839-claude-zoning-development.html",
-      "stages": ["site-gis", "feasibility"],
+      "stages": [
+        "site-gis",
+        "feasibility"
+      ],
       "steps": [
-        {"step": 1, "action": "Pull public parcel data, building footprints and zoning regulations for the target city", "tools": ["regrid-parcel-api", "regrid-mcp-server", "qgis-qgis"]},
-        {"step": 2, "action": "Compute max buildable square footage per parcel", "tools": []},
-        {"step": 3, "action": "Filter parcels blocked by height limits, setbacks or permitted-use conflicts", "tools": []},
-        {"step": 4, "action": "Rank survivors by untapped potential", "tools": []},
-        {"step": 5, "action": "Render interactive 3D model with conceptual massing over underutilized lots", "tools": ["cesiumgs-cesium", "blender-osm"]}
+        {
+          "step": 1,
+          "action": "Pull public parcel data, building footprints and zoning regulations for the target city",
+          "tools": [
+            "regrid-parcel-api",
+            "regrid-mcp-server",
+            "qgis-qgis"
+          ]
+        },
+        {
+          "step": 2,
+          "action": "Compute max buildable square footage per parcel",
+          "tools": []
+        },
+        {
+          "step": 3,
+          "action": "Filter parcels blocked by height limits, setbacks or permitted-use conflicts",
+          "tools": []
+        },
+        {
+          "step": 4,
+          "action": "Rank survivors by untapped potential",
+          "tools": []
+        },
+        {
+          "step": 5,
+          "action": "Render interactive 3D model with conceptual massing over underutilized lots",
+          "tools": [
+            "cesiumgs-cesium",
+            "blender-osm"
+          ]
+        }
       ]
     }
   ]

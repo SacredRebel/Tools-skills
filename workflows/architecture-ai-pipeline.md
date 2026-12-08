@@ -93,11 +93,16 @@ The difference between a demo and a buildable concept: real, purchasable objects
 
 ## Stage 7 — Estimation and quantities
 
-The thinnest stage in open tooling — honest warning.
+**Upgraded 2026-12-06: this stage now has an open backbone.**
 
-- Quantities extract from the IFC model itself: IfcOpenShell (`ifcopenshell-ifcopenshell`) and Bonsai both compute quantities from the truthful model — the correct open path.
-- `massing`/`openconstructiondesign` claim construction-document and portal features — validate.
-- Cost databases and full estimating suites (Buildxact, ProEst) are commercial SaaS; none cataloged yet because none have proven agent-compatible paths. Real supplier pricing comes from the supplier data itself (owner territory), multiplied by model quantities.
+| Need | Pick | Notes |
+|---|---|---|
+| Full cost estimation from the model | `openconstruction-erp` (featured) | The missing piece: open-source construction ERP — BOQ editor, takeoff from IFC/Revit/CAD/PDF, AI cost-item matching, cost databases for 40+ markets, 4D/5D cost tracking. AGPL, pip-installable, self-hosted |
+| Takeoff linked to quotes | `bidwright` | 2D PDF + 3D model takeoff tied to quote line items, AI-assisted |
+| Scripted quantity extraction | `ifcopenshell-ifcopenshell` / `qto-buccaneer` / `bonsai-bim` | Quantities from the truthful model; QTO Buccaneer adds YAML-defined metrics and Excel reports |
+| Construction documents | `massing` / `openconstructiondesign` | Validate broad claims before relying |
+
+Real supplier pricing multiplies model quantities — supplier data is owner territory. OpenConstructionERP's cost databases cover 40+ markets as the baseline; your real supplier relationships make it sharper than any SaaS.
 
 ## Stage 8 — Delivery: putting it in front of the client
 
