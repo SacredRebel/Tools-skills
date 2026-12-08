@@ -90,6 +90,7 @@ npm run validate && npm run routing && npm test && npm run build
 | A tool/resource/site | `catalog/tools.json` (the only truth) |
 | A cross-category intent or topic | `catalog/routing.json` `topics` + regenerate routing |
 | A how-to sequence of stages using catalog tools | `workflows/<slug>.md` + link it in the workflow lists in this file and README |
+| A pipeline slot assignment or machine-readable rail system | `pipelines/<niche>.json` — stages, slots, catalog ids, recipes; `npm run build` fails if an id does not exist |
 | Research briefings, video/HTML extractions, raw evidence | `research-briefings/<collection>/` — never edit `catalog` claims without verifying |
 | Machine-facing documentation | update `llms.txt` / this file only if behavior actually changed |
 

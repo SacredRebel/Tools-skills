@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {checkCatalog,loadSchema} from "./validate.mjs";
+import {buildPipelines} from "./build-pipelines.mjs";
 import {buildIndexes,writeRoutingDocs} from "./routing.mjs";
 const data=checkCatalog();
 fs.rmSync("dist",{recursive:true,force:true});fs.mkdirSync("dist/catalog",{recursive:true});
@@ -11,4 +12,5 @@ const routing=JSON.parse(fs.readFileSync("catalog/routing.json","utf8"));
 writeRoutingDocs(data,routing,loadSchema(),"routing");
 fs.cpSync("routing","dist/routing",{recursive:true});fs.copyFileSync("routing/ROUTER.md","dist/ROUTER.md");
 buildIndexes(data,JSON.parse(fs.readFileSync("catalog/routing.json","utf8")),loadSchema(),"dist");
+buildPipelines("dist");
 console.log("Production files generated in dist/");

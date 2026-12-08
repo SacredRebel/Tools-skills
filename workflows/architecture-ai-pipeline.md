@@ -2,6 +2,8 @@
 
 The rail system for architecture work: every stage of turning a client's plans, parcel or idea into 3D concepts, real-product interiors, renders and buildable documentation. Each stage lists the verdict'd best tool first, then alternatives. Tools are catalog entries — read `catalog/tools.json` by id for URLs, licenses and status. Local offline copies of some tools exist in the owner's Tools & Skills library (security-scanned 2026-12-06); prefer fresh upstream clones when online.
 
+**Machine-readable sibling:** `pipelines/architecture.json` carries this rail system as structured data (stages, slots, catalog ids, recipes) for agents that prefer JSON over prose; deployed at `/pipelines/architecture.json`.
+
 **How new tools land:** every architecture-adjacent tool added to the catalog should be classifiable into exactly one stage below (or propose a new stage in this file). Agents adding entries should state the stage in a commit message or verification note.
 
 ## Stage 0 — Intake: getting the client's input into machine form
