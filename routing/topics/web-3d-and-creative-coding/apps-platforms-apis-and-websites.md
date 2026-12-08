@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 52 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 53 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **CAD_Sketcher** (utility, GPL-3.0) Blender add-on for constraint-based 2D sketching in the style of CAD software. _Use when:_ you need constraint-based CAD-style sketching inside Blender. <https://github.com/hlorus/CAD_Sketcher> `id:hlorus-cad-sketcher`
 - **cc_blender_tools** (utility, GPL-3.0) Add-on for Blender, for importing and auto-setup of character creator 3 & 4 and iClone 7 & 8 character exports into Blender. _Use when:_ you want to import Character Creator characters into Blender with auto-setup. <https://github.com/soupday/cc_blender_tools> `id:soupday-cc-blender-tools`
 - **ComfyUI-3D-Pack** (utility, MIT) An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Texture, etc) using cutting edge algorithms (3DGS, NeRF, etc.) _Use when:_ you want ComfyUI nodes to process 3D meshes and generate 3D assets. <https://github.com/MrForExample/ComfyUI-3D-Pack> `id:mrforexample-comfyui-3d-pack`
+- **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **editor** (app, MIT) Browser-based visual editor for building WebGL, WebGPU, WebXR apps _Use when:_ you want a browser-based visual editor for WebGL, WebGPU and WebXR scenes. <https://github.com/playcanvas/editor> `id:playcanvas-editor`
 - **Editor** (app, Apache-2.0) Community managed visual editor for Babylon.js _Use when:_ you want a community visual editor for building Babylon.js scenes. <https://github.com/BabylonJS/Editor> `id:babylonjs-editor`
 - **Effekseer** (app, MIT) Particle effect editing tool and runtime for creating game visual effects, with plug-ins for many engines. _Use when:_ you want to author explosions, magic and other particle effects in an editor and play them in your game. <https://github.com/effekseer/Effekseer> `id:effekseer-effekseer`

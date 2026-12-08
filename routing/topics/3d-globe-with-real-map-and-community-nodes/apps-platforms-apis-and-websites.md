@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 43 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 44 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **3d-tiles-validator** (utility, Apache-2.0) Validator for 3D Tiles :vertical_traffic_light: _Use when:_ you need to validate tilesets you generate before serving them. <https://github.com/CesiumGS/3d-tiles-validator> `id:cesiumgs-3d-tiles-validator`
 - **basemaps** (utility) Basemap PMTiles generation and cartographic styles for OpenStreetMap data and more _Use when:_ you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. <https://github.com/protomaps/basemaps> `id:protomaps-basemaps`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
+- **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **font-maker** (utility, BSD-3-Clause) Web app to convert font files into fontstacks for MapLibre GL _Use when:_ you need to convert font files into MapLibre glyph fontstacks for custom label typography. <https://github.com/maplibre/font-maker> `id:maplibre-font-maker`
 - **gltf-pipeline** (utility, Apache-2.0) Command-line tools to convert, optimize and Draco-compress glTF and GLB files. _Use when:_ converting glTF to GLB and applying Draco compression from the command line. <https://github.com/CesiumGS/gltf-pipeline> `id:cesiumgs-gltf-pipeline`
 - **go-pmtiles** (utility, BSD-3-Clause) Single-file executable tool for working with PMTiles archives _Use when:_ you want a CLI to extract a region from a planet PMTiles and upload it to static hosting. <https://github.com/protomaps/go-pmtiles> `id:protomaps-go-pmtiles`

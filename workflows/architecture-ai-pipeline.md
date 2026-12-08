@@ -113,3 +113,10 @@ The thinnest stage in open tooling — honest warning.
 3. **Security before connection.** MCP bridges into authoring tools (Revit, Blender, AutoCAD) execute commands with the host's privileges — use the approval-gated ones, review before connecting, never pipe untrusted model output straight into them.
 4. **SaaS stages leak client data.** Feasibility and AI-render SaaS means uploading client plans — check privacy posture before using real client material.
 5. **The agent-native frontier is the moat.** `blender-mcp`, `aec-model-bridge`, IfcOpenShell's Python API, Hypar's functions-as-buildings — the pipeline compounds in value the more stages become scriptable end-to-end.
+
+## Proven end-to-end recipes (from owner-captured field evidence)
+
+**Floor plan → cinematic walkthrough** (captured in `research-briefings/captures-dec-2026/asset-7844-floorplan-walkthrough-higgsfield.html`): Claude rebuilds the floor plan as a 3D Blender scene (writes/runs Blender Python — see `ahujasid-blender-mcp`); one hand-drawn line over the plan becomes the camera path; per-room stills are generated with chosen materials/references; a video-generation MCP (`devassistant`, Higgsfield class, Seedance 2.5 model) receives the Blender camera move as driving video plus first/last room stills as start/end frames and returns a photoreal walkthrough that follows the path while keeping layout, materials and lighting consistent. The recipe maps exactly onto stages 0, 4 and 6 — no stage missing.
+
+**Zoning/development-potential scanning** (captured in `research-briefings/captures-dec-2026/asset-7839-claude-zoning-development.html`): an agent pulls public parcel data + building footprints + zoning regulations (Regrid entries cover parcel APIs), computes max buildable square footage per parcel, filters by height/setback/permitted-use conflicts, ranks survivors by untapped potential, renders an interactive 3D model of conceptual massing — the feasibility stage (2) executed purely with data + an LLM, no SaaS needed.
+

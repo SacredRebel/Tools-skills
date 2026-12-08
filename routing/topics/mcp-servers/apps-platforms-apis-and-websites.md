@@ -1,6 +1,6 @@
 # MCP servers and tooling: Apps, platforms, APIs and websites
 
-Full detail for 55 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 56 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cline** (app, Apache-2.0) Autonomous coding agent as an SDK, IDE extension, or CLI assistant. _Use when:_ you want an autonomous coding agent inside VS Code with human approval steps. <https://github.com/cline/cline> `id:cline-cline`
 - **creator-analytics** (app, MIT) Self-hosted archive for YouTube, TikTok, Instagram and LinkedIn analytics, with an MCP server for AI agents. _Use when:_ you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. <https://github.com/BenAbdou1001/creator-analytics> `id:benabdou1001-creator-analytics`
 - **Cult UI MCP server docs** (website) Documentation for the Cult UI MCP server, which lets an agent browse and install Cult UI registry components. _Use when:_ an agent should pick and add Cult UI components itself. <https://www.cult-ui.com/docs/mcp-server> `id:cult-ui-mcp-server`
+- **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **Devin CLI extensibility overview** (website) Overview of Devin CLI extension points: rules and AGENTS.md, skills, plugins, custom subagents, MCP servers and lifecycle hooks, and where their config lives. _Use when:_ deciding which Devin CLI extension fits a job. <https://docs.devin.ai/cli/extensibility> `id:devin-cli-extensibility-overview`
 - **Devin CLI permissions** (website) Permission rules for Devin CLI: deny beats ask beats allow, scopes for Read, Edit and Exec, MCP tool patterns, and project, user and local config levels. _Use when:_ pre-approving safe commands and denying risky ones such as editing artwork or running sudo. <https://docs.devin.ai/cli/reference/permissions> `id:devin-cli-permissions`
 - **Devin MCP marketplace and plugins** (website) How Devin connects to MCP servers (stdio, SSE, HTTP) and installs plugins from the marketplace at personal, organization or enterprise scope. _Use when:_ adding Blender, Playwright or GitHub MCP servers to Devin. <https://docs.devin.ai/work-with-devin/mcp> `id:devin-mcp-marketplace-and-plugins`

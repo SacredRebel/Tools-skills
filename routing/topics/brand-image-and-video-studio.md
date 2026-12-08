@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 173 across 10 categories
+- Entries: 174 across 10 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../workflows/b
 
 ## Everything tagged for this topic
 
-Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (174 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (48) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -120,7 +120,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **TalkingHead** (library): a web page needs a 3D avatar with real-time lip-sync. `id:met4citizen-talkinghead`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 
-### Apps, platforms, APIs and websites (75) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (76) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
 
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **ClipMint** (app): you want clip finding, captions and YouTube upload in one local tool. `id:klez799-clipmint`
@@ -151,6 +151,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **custom-models** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-custom-models`
 - **Cutawan** (app): you want a polished desktop clipper that also hands off to a pro editor. `id:jeremysnr-cutawan`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
+- **DevAssistant** (platform): an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into p `id:devassistant`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **Dynamic Mockups (Shopify app)** (platform): you want automatic mockup galleries for apparel, mugs and wall art in Shopify. `id:dynamic-mockups-shopify-app`
 - **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`

@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2547 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 2548 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -16,7 +16,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 
 | Topic | What it covers | Entries | File |
 |---|---|---|---|
-| `brand-image-and-video-studio` | Brand image and video studio: Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, ima | 173 | [topics/brand-image-and-video-studio.md](topics/brand-image-and-video-studio.md) |
+| `brand-image-and-video-studio` | Brand image and video studio: Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, ima | 174 | [topics/brand-image-and-video-studio.md](topics/brand-image-and-video-studio.md) |
 | `deep-development-and-agent-orchestration` | Deep development, architecture and agent orchestration: Spec-driven development and architecture methods, ultracode and dynamic workflows, god-mode discipline skills, subagents, git worktree orche | 63 | [topics/deep-development-and-agent-orchestration.md](topics/deep-development-and-agent-orchestration.md) |
 | `3d-garment-design-and-shopify-preview` | 3D garment design and Shopify previews (free CLO3D alternatives): Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars | 155 | [topics/3d-garment-design-and-shopify-preview.md](topics/3d-garment-design-and-shopify-preview.md) |
 | `motion` | Motion design and animation: Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-gr | 125 | [topics/motion.md](topics/motion.md) |
@@ -29,12 +29,12 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 109 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 68 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
 | `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 166 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
-| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 210 | [topics/mcp-servers.md](topics/mcp-servers.md) |
+| `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 211 | [topics/mcp-servers.md](topics/mcp-servers.md) |
 | `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 74 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
 | `llm-infrastructure` | LLM infrastructure and fine-tuning: Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits. | 43 | [topics/llm-infrastructure.md](topics/llm-infrastructure.md) |
 | `evals-and-security` | Evals, observability and security: LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning. | 42 | [topics/evals-and-security.md](topics/evals-and-security.md) |
 | `workflow-automation` | Workflow automation and orchestration: Visual and code workflow engines, app connectors, automation templates and durable job runners. | 72 | [topics/workflow-automation.md](topics/workflow-automation.md) |
-| `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 176 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
+| `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 177 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
 | `ui-design-and-design-to-code` | UI design and design-to-code: Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders. | 125 | [topics/ui-design-and-design-to-code.md](topics/ui-design-and-design-to-code.md) |
 | `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 84 | [topics/audio-and-music.md](topics/audio-and-music.md) |
 | `ecommerce` | E-commerce and online stores: Commerce platforms, storefronts, inventory, payments and e-commerce agent skills. | 76 | [topics/ecommerce.md](topics/ecommerce.md) |
@@ -52,7 +52,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `website-polish-ui-ux-and-motion` | Website polish: UI, UX, motion, React Bits and quality checks: Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fon | 142 | [topics/website-polish-ui-ux-and-motion.md](topics/website-polish-ui-ux-and-motion.md) |
 | `sacred-geometry-and-spatial-motion` | Sacred geometry, shaders and spatial motion for creative websites: Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, partic | 78 | [topics/sacred-geometry-and-spatial-motion.md](topics/sacred-geometry-and-spatial-motion.md) |
 | `world-building-3d-assets-and-characters` | World building, 3D assets, characters and gamified interfaces: Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian spla | 91 | [topics/world-building-3d-assets-and-characters.md](topics/world-building-3d-assets-and-characters.md) |
-| `3d-globe-with-real-map-and-community-nodes` | 3D globe with real maps, parcel lines and community nodes: Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTi | 145 | [topics/3d-globe-with-real-map-and-community-nodes.md](topics/3d-globe-with-real-map-and-community-nodes.md) |
+| `3d-globe-with-real-map-and-community-nodes` | 3D globe with real maps, parcel lines and community nodes: Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTi | 146 | [topics/3d-globe-with-real-map-and-community-nodes.md](topics/3d-globe-with-real-map-and-community-nodes.md) |
 | `sound-wave-music-studio-app` | Music studio app: compose, record, analyse and recommend: Web Audio and DSP libraries, pitch, chord and key detection, music theory engines, MIDI and piano-roll editors, notation and guitar tab, wav | 165 | [topics/sound-wave-music-studio-app.md](topics/sound-wave-music-studio-app.md) |
 | `sacred-geometry-music-interfaces` | Sacred geometry and music interfaces: Tonnetz, torus, cymatics, fretboard, spatial holographic UI: References and tools for rebuilding music-geometry interfaces: Tonnetz and circle-of-fifths visualisers, Islamic star pattern and polyhedra  | 94 | [topics/sacred-geometry-music-interfaces.md](topics/sacred-geometry-music-interfaces.md) |
 | `agent-team-for-devin-3d-pipeline` | Agent team and tools for Devin's 3D clothing pipeline: Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM a | 54 | [topics/agent-team-for-devin-3d-pipeline.md](topics/agent-team-for-devin-3d-pipeline.md) |
@@ -65,7 +65,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 |---|---|---|---|
 | 3D & Immersive | 280 | 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender. | [categories/3d-and-immersive.md](categories/3d-and-immersive.md) |
 | AI Agents & Skills | 235 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
-| AI Image & Video | 133 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
+| AI Image & Video | 134 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
 | Architecture & Construction | 41 | BIM, Revit MCP, architectural design agents and construction tools. | [categories/architecture-and-construction.md](categories/architecture-and-construction.md) |
 | Audio & Music | 171 | Music and audio generation, analysis and sound libraries. | [categories/audio-and-music.md](categories/audio-and-music.md) |
 | Browser & Web Automation | 21 | Browser agents, headless browsers, crawlers and scrapers for letting LLMs use and read the web. | [categories/browser-and-web-automation.md](categories/browser-and-web-automation.md) |

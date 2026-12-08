@@ -57483,5 +57483,29 @@
     "added_at": "2026-12-06",
     "last_reviewed": null,
     "featured": false
+  },
+  {
+    "id": "devassistant",
+    "name": "DevAssistant",
+    "url": "https://devassistant.io",
+    "category": "AI Image & Video",
+    "kind": "platform",
+    "description": "AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT.",
+    "tags": [
+      "mcp",
+      "video-generation",
+      "image-generation",
+      "camera-move",
+      "aggregator",
+      "ai-video",
+      "3d",
+      "walkthrough"
+    ],
+    "use_when": "Use when an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-06",
+    "last_reviewed": null,
+    "featured": false
   }
 ]

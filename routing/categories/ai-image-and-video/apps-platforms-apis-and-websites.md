@@ -1,6 +1,6 @@
 # AI Image & Video: Apps, platforms, APIs and websites
 
-Full detail for 71 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
+Full detail for 72 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
 - **Creatify** (platform) AI ad generator that turns a product URL, app or service into video ads with AI avatars, plus an Ad Agent that creates, launches and analyzes ads. Free plan is watermarked; credits are metered. _Use when:_ you want many avatar ad drafts per SKU from product pages. <https://creatify.ai/> `id:creatify`
 - **custom-models** (app) A repository for extra custom models for Upscayl. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/upscayl/custom-models> `id:upscayl-custom-models`
+- **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **Dzine** (platform) AI image creation and editing studio. _Use when:_ you want generation plus editing in one design tool. <https://www.dzine.ai/> `id:dzine`
 - **EcomGen** (app, MIT) Local-first AI e-commerce image suite generator for individual sellers. Pi Agent storyboards, 25 templates + reusable suites, product-truth pixel protection, OpenAI-compatible & Gemini image providers, AI layering (PNG/PSD), review, edit, and ZIP export. Self-hosted. _Use when:_ a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. <https://github.com/linbei0/EcomGen> `id:linbei0-ecomgen`
 - **ecommerce-image-ai-processor** (app, MIT) Desktop app for e-commerce staff that batch-processes product images with the qwen-image-edit-plus model: background removal, product compositing, custom backgrounds, borders and text. _Use when:_ you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chinese. <https://github.com/mf-yang/ecommerce-image-ai-processor> `id:mf-yang-ecommerce-image-ai-processor`
