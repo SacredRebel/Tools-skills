@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 177 across 15 categories
+- Entries: 181 across 15 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (177 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (181 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -62,7 +62,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (63) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (66) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -80,6 +80,8 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
+- **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
+- **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **canvas-sketch** (framework): you want a framework for generative artwork with export of high-resolution images and video. `id:mattdesl-canvas-sketch`
 - **canvas-ui** (component-library): you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. `id:davidhdev-canvas-ui`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
@@ -101,6 +103,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **Matter.js** (library): a web animation, game or interactive piece needs believable 2D collisions and gravity. `id:liabru-matter-js`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
+- **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **pixijs** (library): you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. `id:pixijs-pixijs`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
 - **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
@@ -128,7 +131,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (53) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (54) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -170,6 +173,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **Mohammed Alkebsi portfolio (MKebsi)** (website): collecting references for scroll-driven particle and point-cloud effects on personal sites. `id:mkebsi-site`
 - **OpenGeoWorld** (app): you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. `id:opengeoworld`
 - **Seiche** (app): you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. `id:seicheacoustics-seiche`
+- **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
 - **Shopify: 3D ecommerce guide** (website): deciding whether and how to add 3D and AR to a store. `id:shopify-3d-ecommerce-guide`
 - **Shopify: creating 3D models for merchants** (website): exporting a Blender garment to a Shopify-ready GLB. `id:shopify-creating-3d-models-for-merchants`
 - **SolidCraft** (app): you want free parametric 3D CAD that an AI agent can also drive through MCP. `id:tangency-labs-solidcraft`

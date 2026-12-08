@@ -1,10 +1,11 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Agent skills and collections
 
-Full detail for 10 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 11 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **blender-skill** (agent-skill, MIT) Agent skill that gives a coding agent a headless Blender 3D asset pipeline: inspect, convert with verify, optimize, bake, render turntables, compare images with PSNR and SSIM, check budgets for web, AR and game targets, batch with a content-hash cache, plus an MCP server. Needs Blender 4.2 or newer. _Use when:_ an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. <https://github.com/kajisho5/blender-skill> `id:kajisho5-blender-skill`
+- **Kenney Assets** (collection) Tens of thousands of CC0 game assets — sprites, 3D models, audio, UI kits, fonts — public domain, no attribution needed. _Use when:_ Use for prototypes, jams and even shipped games needing legally clean placeholder or final art fast. <https://kenney.nl> `id:kenney-assets`
 - **Awesome 3D Garments** (collection) Curated list of research papers and datasets on 3D garment digitisation. _Use when:_ you want a map of the 3D garment research landscape. <https://github.com/Shanthika/Awesome-3D-Garments> `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
 - **creative-architect** (agent-skill, MIT) Director de arte y productor de imagen y video con IA para Claude Code. Fotos de producto, avatares, UGC, animación y anuncios en Higgsfield, Magnific, OpenAI o el proveedor que tengas. _Use when:_ you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. <https://github.com/Hainrixz/creative-architect> `id:hainrixz-creative-architect`

@@ -1,11 +1,12 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 33 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Blender-OSM** (app) Blender add-on importing OpenStreetMap data as 3D: buildings with real heights, roads, water and terrain, with satellite imagery overlay. _Use when:_ a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. <https://github.com/vvoovv/blender-osm> `id:blender-osm`
 - **Fantasy-Map-Generator** (app) Web application generating interactive and highly customizable maps _Use when:_ you want to generate and edit interactive fantasy world maps with states, religions, cultures and burgs, and export for lore or games. <https://github.com/Azgaar/Fantasy-Map-Generator> `id:azgaar-fantasy-map-generator`
+- **Mixamo** (platform) Adobe's free auto-rigging and motion-capture animation library: upload a humanoid mesh, get it rigged with thousands of animations. _Use when:_ characters need rigging and quality animations fast and free — pairs with any engine. <https://www.mixamo.com> `id:mixamo`
 - **supersplat** (app, MIT) 3D Gaussian Splat Editor _Use when:_ you want to clean up and edit gaussian splat scenes in the browser. <https://github.com/playcanvas/supersplat> `id:playcanvas-supersplat`
 - **tiled** (app) Flexible level editor _Use when:_ you want the standard flexible tilemap and level editor with export to most engines. <https://github.com/mapeditor/tiled> `id:mapeditor-tiled`
 - **Agentshire** (app, MIT) OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — with social simulation, a map editor, and a character workshop. _Use when:_ you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. <https://github.com/Agentshire/Agentshire> `id:agentshire-agentshire`

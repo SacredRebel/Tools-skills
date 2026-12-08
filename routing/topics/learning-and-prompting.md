@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 102 across 23 categories
+- Entries: 103 across 23 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (103 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (61) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -101,7 +101,7 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **promptfoo** (framework): testing prompts, agents and RAG, including red-team scans, in CI. `id:promptfoo-promptfoo`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 
-### Apps, platforms, APIs and websites (16) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (17) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
 
 - **langfuse** (platform): you need tracing, prompt management and evals for LLM apps. `id:langfuse-langfuse`
 - **prompt-optimizer** (app): you want a tool that rewrites prompts to get better results. `id:linshenkx-prompt-optimizer`
@@ -113,6 +113,7 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **Learn Anything — Explore** (website): Discover structured learning material, topic maps, and references across technical and general subjects. `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website): you want prompt examples to adapt for brand videos. `id:luma-50-ai-video-prompts`
 - **Orfeo** (app): you want a piano-learning and falling-note MIDI visualiser as a UI reference. `id:squarebow-orfeo`
+- **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
 - **sonic-pi** (app): making music by writing code. `id:sonic-pi-net-sonic-pi`
 - **The Coding Train: Islamic Star Patterns** (website): you want a step-by-step tutorial to build star patterns in code. `id:the-coding-train-islamic-star-patterns`
 - **The Tonnetz Environment (paper)** (website): you want the maths behind circle-of-fifths, chromatic circle and Tonnetz torus representations. `id:the-tonnetz-environment-paper`

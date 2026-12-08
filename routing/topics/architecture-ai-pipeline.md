@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 129 across 14 categories
+- Entries: 131 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../workflows/archi
 
 ## Everything tagged for this topic
 
-Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (131 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -60,7 +60,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 
-### Frameworks, libraries and SDKs (41) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (42) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
 
 - **build123d** (library): you want a modern Python CAD API for precise solids. `id:gumyr-build123d`
 - **cadquery** (library): an agent should generate parametric CAD models from Python code. `id:cadquery-cadquery`
@@ -87,6 +87,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **opensheetmusicdisplay** (library): you want to display MusicXML sheet music in the browser. `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
 - **pythonocc-core** (library): you need Python access to the OpenCascade CAD kernel. `id:tpaviot-pythonocc-core`
+- **QTO Buccaneer** (library): Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. `id:qto-buccaneer`
 - **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
 - **Revideo** (framework): you need code-driven video rendered via an API. `id:midrender-revideo`
@@ -104,7 +105,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (53) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (54) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -118,6 +119,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **ArchiVinci** (platform): Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. `id:archivinci`
 - **Autodesk Revit** (app): a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. `id:autodesk-revit`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
+- **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
 - **BIMCraft** (app): exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. `id:bimcraft`
 - **BIMserver** (platform): you need a server to store and query BIM models. `id:opensourcebim-bimserver`
 - **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`

@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 54 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 55 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -40,6 +40,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mapbox-gl-js** (library) Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL _Use when:_ you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. <https://github.com/mapbox/mapbox-gl-js> `id:mapbox-mapbox-gl-js`
 - **nannou** (framework) A Creative Coding Framework for Rust. _Use when:_ you want a Rust creative-coding framework for generative art and native visual pieces. <https://github.com/nannou-org/nannou> `id:nannou-org-nannou`
 - **openFrameworks** (framework) openFrameworks is a community-developed cross platform toolkit for creative coding in C++. _Use when:_ you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. <https://github.com/openframeworks/openFrameworks> `id:openframeworks-openframeworks`
+- **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **pixijs** (library, MIT) The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. _Use when:_ you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. <https://github.com/pixijs/pixijs> `id:pixijs-pixijs`
 - **pts** (library, Apache-2.0) A library for visualization and creative-coding _Use when:_ you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. <https://github.com/williamngan/pts> `id:williamngan-pts`
 - **r3f-scroll-rig** (library, MIT) A react-three-fiber scroll-rig for syncing 3D meshes and DOM elements. _Use when:_ you want 3D meshes synced with DOM elements while scrolling. <https://github.com/14islands/r3f-scroll-rig> `id:14islands-r3f-scroll-rig`

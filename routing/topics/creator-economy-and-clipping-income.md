@@ -2,7 +2,7 @@
 
 Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social schedulers and clip-making tools used to earn from short-form video.
 
-- Entries: 31 across 6 categories
+- Entries: 32 across 7 categories
 - Categories to also check: [`Creator Economy & Monetization`](../categories/creator-economy-and-monetization.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/clipping-campaigns-and-ugc-income.md`](../workfl
 
 - **Instantly MCP server** (agent-tool) Hosted MCP server (mcp.instantly.ai) exposing the full Instantly V2 API: email accounts, campaigns, leads, replies and analytics. _Use when:_ Claude should load leads and run or pause email campaigns in Instantly. <https://developer.instantly.ai/mcp/introduction> `id:instantly-mcp`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (26)
 
 - **Content Rewards** (platform) Biggest clipping and UGC campaign marketplace (formerly Whop Content Rewards): brands fund CPM, per-post, retainer or pool campaigns and creators post clips on their own accounts and are paid per 1,000 verified views. Takes a fee on payouts; rates vary widely. _Use when:_ you want the most open clipping campaigns on any given day. <https://contentrewards.com/> `id:content-rewards`
 - **HopVisor** (platform) Independent Chrome extension and web tool that filters Whop Content Rewards clipping campaigns by rate per 1K views, required audience, burn rate, minimum views and days left. Free tier with limited runs; Premium is paid. Not affiliated with Whop. _Use when:_ choosing which clipping campaigns are worth your time instead of opening each listing. <https://hopvisor.com/> `id:hopvisor`
@@ -65,6 +65,7 @@ Step-by-step guide: [`workflows/clipping-campaigns-and-ugc-income.md`](../workfl
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
 - **mailtrain** (platform, GPL-3.0) Self-hosted newsletter application for managing lists and campaigns. _Use when:_ you want a long-running self-hosted newsletter app. <https://github.com/Mailtrain-org/mailtrain> `id:mailtrain-org-mailtrain`
 - **MakeUGC** (platform) AI video and image ad studio with 1,000+ AI actors, product-in-hand videos, a node canvas for running a flow on every SKU, a library of real UGC ads to remake, and API or MCP on higher plans. _Use when:_ you want an actor holding your product in a UGC-style ad; disclose AI people. <https://makeugc.ai/> `id:makeugc`
+- **mod.io** (platform) Cross-platform user-generated-content and mod hosting as a service, with SDKs for major engines. _Use when:_ a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. <https://mod.io> `id:mod-io`
 - **omnimux-client** (app, AGPL-3.0) Open-source local AI video studio and editor for e-commerce product videos, UGC ads and agent workflows, with a digital-human asset library, idea breakdown, multimodal canvas and multi-track editing (macOS and Windows). AGPL-3.0. _Use when:_ you want a local AI video studio and editor for e-commerce product videos and UGC ads, usable from agent workflows (macOS and Windows). <https://github.com/omnimux-ai/omnimux-client> `id:omnimux-ai-omnimux-client`
 - **Open-AI-UGC** (app, MIT) Open AI UGC — free, open-source alternative to Arcads and MakeUGC. Generate AI UGC video ads with realistic AI actors using Veo 3.1, Seedance 2, Grok Video, and Happy Horse 1. Self-host on Next.js + Stripe + MUAPI. Seedance 3.0 API & Spicy updates. _Use when:_ you want a self-hosted AI UGC video ad studio; disclose AI-generated people where required. <https://github.com/Anil-matcha/Open-AI-UGC> `id:anil-matcha-open-ai-ugc`
 - **Simple Kuma** (app, AGPL-3.0) Self-hosted affiliate tracker with campaign stats and ad-platform integrations. _Use when:_ you want to track clicks, conversions and campaign stats on your own server. <https://github.com/kumatrk/initialrelease> `id:kumatrk-initialrelease`

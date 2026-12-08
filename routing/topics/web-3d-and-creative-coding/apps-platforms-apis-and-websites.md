@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 53 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 54 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -44,6 +44,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mohammed Alkebsi portfolio (MKebsi)** (website) Portfolio of frontend/3D engineer Mohammed Alkebsi featuring scroll-driven particle morphing with WebGL/WebGPU, Three.js, Astro and GSAP. _Use when:_ collecting references for scroll-driven particle and point-cloud effects on personal sites. <https://mkebsi.com> `id:mkebsi-site`
 - **OpenGeoWorld** (app) Free MIT-licensed research project by Urban Geo Analytics that turns any chosen coordinate into an interactive 3D city entirely in the browser from open data, with drone and walk modes and no account, API key, server or install. _Use when:_ you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. <https://github.com/perezjoan/opengeoworld> `id:opengeoworld`
 - **Seiche** (app, MIT) An open-source application for 3D acoustic simulation _Use when:_ you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. <https://github.com/SeicheAcoustics/Seiche> `id:seicheacoustics-seiche`
+- **Shadertoy** (platform) Browser-based shader creation and sharing community: thousands of GLSL effects with source, the reference learning ground for shader craft. _Use when:_ Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. <https://www.shadertoy.com> `id:shadertoy`
 - **Shopify: 3D ecommerce guide** (website) Shopify's overview of 3D and AR for stores: how to add models, formats, theme support and how to measure conversion and returns. _Use when:_ deciding whether and how to add 3D and AR to a store. <https://www.shopify.com/blog/3d-ecommerce> `id:shopify-3d-ecommerce-guide`
 - **Shopify: creating 3D models for merchants** (website) Shopify's guide for 3D creators: export practices, GLB delivery, and how-tos for making GLB files with Blender and Substance Painter. _Use when:_ exporting a Blender garment to a Shopify-ready GLB. <https://help.shopify.com/en/partners/resources/creating-3d-models> `id:shopify-creating-3d-models-for-merchants`
 - **SolidCraft** (app, Apache-2.0) Open-source parametric 3D CAD in pure Rust: sketch, constrain and build solids with a feature timeline on desktop or in the browser, with a built-in MCP server for AI agents. Community app in the ArtCraft launcher. _Use when:_ you want free parametric 3D CAD that an AI agent can also drive through MCP. <https://github.com/tangency-labs/solidcraft> `id:tangency-labs-solidcraft`

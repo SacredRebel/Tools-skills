@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 84 across 8 categories
+- Entries: 87 across 10 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,10 +28,11 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (87 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (2) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
+### Agent skills and collections (3) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
+- **Kenney Assets** (collection): Use for prototypes, jams and even shipped games needing legally clean placeholder or final art fast. `id:kenney-assets`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
 - **musicinformationretrieval.com** (collection): you want instructional notebooks for music information retrieval with librosa. `id:musicinformationretrieval-musicinformationretrieval-com`
 
@@ -40,7 +41,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (43) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (44) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
@@ -66,6 +67,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **musicpy** (library): you want to write music as code in Python with chords, scales and MIDI. `id:rainbow-dreamer-musicpy`
 - **NAudio** (library): your app is .NET and you want audio and MIDI input, output and recording. `id:naudio-naudio`
 - **nnAudio** (library): computing spectrograms on the GPU inside PyTorch. `id:kinwaicheuk-nnaudio`
+- **OpenAL Soft** (library): Use for positional/spatial audio in custom engines or games without built-in 3D sound. `id:openal-soft`
 - **openFrameworks** (framework): you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. `id:openframeworks-openframeworks`
 - **p5.js Sound** (library): a p5.js sketch needs audio playback, synthesis or analysis. `id:p5-js-sound`
 - **peaks.js** (library): you want a waveform UI component for zooming, scrolling and marking segments. `id:bbc-peaks-js`
@@ -86,7 +88,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **web-audio-api** (library): you want the Web Audio API in Node for tests and offline rendering. `id:audiojs-web-audio-api`
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 
-### Apps, platforms, APIs and websites (27) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (28) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
 
 - **openDAW** (app): you want a next-generation web digital audio workstation to study or build on. `id:andremichelle-opendaw`
 - **Openverse** (platform): sourcing free sound effects and images with clear licences. `id:wordpress-openverse`
@@ -97,6 +99,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **Carla** (app): you want a plugin host to run VST and LV2 effects. `id:falktx-carla`
 - **Clipster** (platform): you want music-label style campaigns with moderated view checks. `id:clipster`
 - **daw** (app): you want a browser DAW for ideas on a web music studio interface. `id:gridsound-daw`
+- **FMOD** (platform): audio ambition exceeds engine basics — adaptive scores, bus mixing, audio-engineer workflows. `id:fmod`
 - **helio-sequencer** (app): you want a libre music sequencer for desktop and mobile. `id:helio-fm-helio-sequencer`
 - **Kling 4.0 prompt guide** (website): writing structured, timed prompts for Kling. `id:kling-4-0-prompt-guide`
 - **lmms** (app): making beats with a free cross-platform DAW. `id:lmms-lmms`

@@ -2,7 +2,7 @@
 
 Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, particles, audio-reactive visuals and live-coding tools for geometric, mandala and fractal-style site visuals.
 
-- Entries: 78 across 5 categories
+- Entries: 80 across 7 categories
 - Categories to also check: [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](
 
 ## Everything tagged for this topic
 
-Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [sacred-geometry-and-spatial-motion/agent-skills-and-collections.md](sacred-geometry-and-spatial-motion/agent-skills-and-collections.md)
 
@@ -51,7 +51,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (54) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (55) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
 
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
 - **drei** (library): building React Three Fiber scenes and you want the standard helper kit: orbit and scroll controls, text, environment, shaders, float and camera rigs. `id:pmndrs-drei`
@@ -89,6 +89,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **mapbox-gl-js** (library): you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. `id:mapbox-mapbox-gl-js`
 - **nannou** (framework): you want a Rust creative-coding framework for generative art and native visual pieces. `id:nannou-org-nannou`
 - **openFrameworks** (framework): you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. `id:openframeworks-openframeworks`
+- **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **pixijs** (library): you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. `id:pixijs-pixijs`
 - **pts** (library): you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. `id:williamngan-pts`
 - **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
@@ -108,13 +109,14 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (9) - full detail: [sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md](sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (10) - full detail: [sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md](sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md)
 
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
 - **Bomomo** (website): Explore playful procedural drawing behaviors and creative web interaction patterns. `id:bomomo-interactive-drawing`
 - **glslViewer** (utility): you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. `id:patriciogonzalezvivo-glslviewer`
 - **Lando Norris official site (OFF+BRAND)** (website): collecting references for high-end interactive site design, especially cursor-driven 3D reveals. `id:lando-norris-site`
 - **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`
+- **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
 - **Silk — WeaveSilk** (website): Experiment with symmetric light-trail art and study real-time generative visual interactions. `id:weavesilk-generative-art`
 - **Thisissand** (website): Experiment with particle-like drawing, layered gradients and soothing interactive visuals. `id:thisissand-digital-sand`
 - **Trevor Noah official site (OFF+BRAND)** (website): collecting references for collage-style interactive art direction rather than conventional grid layouts. `id:trevor-noah-site`

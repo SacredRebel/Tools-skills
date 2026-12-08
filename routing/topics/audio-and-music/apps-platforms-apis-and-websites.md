@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Apps, platforms, APIs and websites
 
-Full detail for 27 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 28 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Carla** (app) Audio plugin host _Use when:_ you want a plugin host to run VST and LV2 effects. <https://github.com/falkTX/Carla> `id:falktx-carla`
 - **Clipster** (platform) Clipping platform where brands and music labels pay per verified view on TikTok, Reels and Shorts, with managed campaigns and review of posts. Withdrawal fee and minimum apply. _Use when:_ you want music-label style campaigns with moderated view checks. <https://clipster.com/> `id:clipster`
 - **daw** (app, AGPL-3.0) GridSound (2.60.0) is a work-in-progress free browser-based digital audio workstation following the Web Audio API 🎛🎹🎵✨ -- If you can, please sponsor us a little on our Patreon ❤️ _Use when:_ you want a browser DAW for ideas on a web music studio interface. <https://github.com/gridsound/daw> `id:gridsound-daw`
+- **FMOD** (platform) Industry-standard audio middleware: adaptive music, complex mixing, plugin integration for Unity/Unreal/Godot; free for indie budgets. _Use when:_ audio ambition exceeds engine basics — adaptive scores, bus mixing, audio-engineer workflows. <https://www.fmod.com> `id:fmod`
 - **helio-sequencer** (app, GPL-3.0) Libre music sequencer for desktop and mobile platforms _Use when:_ you want a libre music sequencer for desktop and mobile. <https://github.com/helio-fm/helio-sequencer> `id:helio-fm-helio-sequencer`
 - **Kling 4.0 prompt guide** (website) Kling's official prompt guide: core sentence, camera, timing, audio and constraints, with asset tagging. _Use when:_ writing structured, timed prompts for Kling. <https://kling.ai/document-api/api/usage-guide/kling-4-0-prompt-guide.md> `id:kling-4-0-prompt-guide`
 - **lmms** (app, GPL-2.0) Free cross-platform music production software for making beats, melodies and arrangements. _Use when:_ making beats with a free cross-platform DAW. <https://github.com/LMMS/lmms> `id:lmms-lmms`

@@ -1,12 +1,13 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 33 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 34 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **godot** (framework, MIT) Godot Engine – Multi-platform 2D and 3D game engine _Use when:_ you want a free open-source 2D and 3D engine with a scene editor and animation tools to build worlds, games and gamified interfaces. <https://github.com/godotengine/godot> `id:godotengine-godot`
 - **Jolt Physics** (library, MIT) Multi-core friendly rigid body physics and collision detection library for games and VR. Used by Horizon Forbidden West and Death Stranding 2. _Use when:_ you need a production-proven C++ physics engine for a custom game engine or VR title. <https://github.com/jrouwe/JoltPhysics> `id:jrouwe-joltphysics`
 - **maplibre-gl-js** (library) MapLibre GL JS - Interactive vector tile maps in the browser _Use when:_ you want open-source interactive vector maps in the browser, free of vendor lock-in. <https://github.com/maplibre/maplibre-gl-js> `id:maplibre-maplibre-gl-js`
+- **raylib** (library) Simple, immediate-mode C game programming library with bindings in dozens of languages; minimal abstraction over windowing, input, rendering and audio. _Use when:_ you want full control with minimal abstraction — from prototypes to shipped small-to-mid games — or want to learn how games actually work. <https://github.com/raysan5/raylib> `id:raylib`
 - **spark** (library, MIT) sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js _Use when:_ you want to render gaussian splats inside a three.js website. <https://github.com/sparkjsdev/spark> `id:sparkjsdev-spark`
 - **three-vrm** (library, MIT) Use VRM on Three.js _Use when:_ you want to load and animate VRM avatars on a three.js website. <https://github.com/pixiv/three-vrm> `id:pixiv-three-vrm`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`

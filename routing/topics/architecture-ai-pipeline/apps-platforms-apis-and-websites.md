@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Apps, platforms, APIs and websites
 
-Full detail for 53 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 54 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ArchiVinci** (platform) AI architectural rendering service turning model screenshots, sketches or photos into styled exterior and interior visualizations. _Use when:_ Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. <https://archivinci.com> `id:archivinci`
 - **Autodesk Revit** (app) Autodesk's commercial BIM design and documentation platform for architecture, engineering and construction, subscription-licensed. _Use when:_ a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. <https://www.autodesk.com/products/revit/overview> `id:autodesk-revit`
 - **basemaps** (utility) Basemap PMTiles generation and cartographic styles for OpenStreetMap data and more _Use when:_ you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. <https://github.com/protomaps/basemaps> `id:protomaps-basemaps`
+- **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
 - **BIMCraft** (app) Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed. _Use when:_ exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. <https://github.com/IPedrax/BIMCraft> `id:bimcraft`
 - **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`

@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 43 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 44 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **musicpy** (library, LGPL-2.1) Musicpy is a music programming language in Python designed to write music in very handy syntax through music theory and algorithms. _Use when:_ you want to write music as code in Python with chords, scales and MIDI. <https://github.com/Rainbow-Dreamer/musicpy> `id:rainbow-dreamer-musicpy`
 - **NAudio** (library, MIT) Audio and MIDI library for .NET _Use when:_ your app is .NET and you want audio and MIDI input, output and recording. <https://github.com/naudio/NAudio> `id:naudio-naudio`
 - **nnAudio** (library, MIT) Audio processing by using pytorch 1D convolution network _Use when:_ computing spectrograms on the GPU inside PyTorch. <https://github.com/KinWaiCheuk/nnAudio> `id:kinwaicheuk-nnaudio`
+- **OpenAL Soft** (library) Open implementation of the OpenAL 3D positional audio API, used by many engines and games for spatial sound. _Use when:_ Use for positional/spatial audio in custom engines or games without built-in 3D sound. <https://github.com/kcat/openal-soft> `id:openal-soft`
 - **openFrameworks** (framework) openFrameworks is a community-developed cross platform toolkit for creative coding in C++. _Use when:_ you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. <https://github.com/openframeworks/openFrameworks> `id:openframeworks-openframeworks`
 - **p5.js Sound** (library) Audio playback, synthesis and analysis for p5.js. _Use when:_ a p5.js sketch needs audio playback, synthesis or analysis. <https://github.com/processing/p5.js-sound> `id:p5-js-sound`
 - **peaks.js** (library, LGPL-3.0) JavaScript UI component for interacting with audio waveforms _Use when:_ you want a waveform UI component for zooming, scrolling and marking segments. <https://github.com/bbc/peaks.js> `id:bbc-peaks-js`

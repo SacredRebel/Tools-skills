@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Apps, platforms, APIs and websites
 
-Full detail for 16 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 17 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website) Luma's collection of example video prompts across styles, shots and scenes. _Use when:_ you want prompt examples to adapt for brand videos. <https://lumalabs.ai/news/ai-video-prompts> `id:luma-50-ai-video-prompts`
 - **Orfeo** (app, GPL-3.0) A modern piano-learning and MIDI visualization cross-platform app — falling notes, interactive chord & scale explorers, real-time chord detection. From MIDI to mastery. _Use when:_ you want a piano-learning and falling-note MIDI visualiser as a UI reference. <https://github.com/Squarebow/Orfeo> `id:squarebow-orfeo`
+- **Shadertoy** (platform) Browser-based shader creation and sharing community: thousands of GLSL effects with source, the reference learning ground for shader craft. _Use when:_ Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. <https://www.shadertoy.com> `id:shadertoy`
 - **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
 - **The Coding Train: Islamic Star Patterns** (website) Coding challenge that implements Hankin star patterns in p5.js with references to Kaplan's paper. _Use when:_ you want a step-by-step tutorial to build star patterns in code. <https://thecodingtrain.com/challenges/54-islamic-star-patterns> `id:the-coding-train-islamic-star-patterns`
 - **The Tonnetz Environment (paper)** (website) Paper describing a web platform for Tonnetz learning with circular, triangle and hexagon tilings and torus topology. _Use when:_ you want the maths behind circle-of-fifths, chromatic circle and Tonnetz torus representations. <https://www.scitepress.org/PublishedPapers/2021/105326/105326.pdf> `id:the-tonnetz-environment-paper`

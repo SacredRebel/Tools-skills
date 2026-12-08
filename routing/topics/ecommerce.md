@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 76 across 8 categories
+- Entries: 77 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (77 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
@@ -58,11 +58,12 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
-### Frameworks, libraries and SDKs (5) - full detail: [ecommerce/frameworks-libraries-and-sdks.md](ecommerce/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (6) - full detail: [ecommerce/frameworks-libraries-and-sdks.md](ecommerce/frameworks-libraries-and-sdks.md)
 
 - **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
 - **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
 - **active_merchant** (library): a Ruby app must talk to many payment gateways. `id:activemerchant-active-merchant`
+- **Steamworks** (sdk): shipping on Steam — required for its platform features beyond basic upload. `id:steamworks`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **vue-storefront** (framework): you need a composable storefront frontend over any commerce backend. `id:vuestorefront-vue-storefront`
 

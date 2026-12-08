@@ -1,0 +1,21 @@
+# Game development pipeline: prototype to shipped game: Models, research and datasets
+
+Full detail for 14 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **Hunyuan3D-2** (model) High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. _Use when:_ you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2> `id:tencent-hunyuan-hunyuan3d-2`
+- **AniGen** (model) SIGGRAPH 2026] AniGen: Unified S^3 Fields for Animatable 3D Asset Generation _Use when:_ you want animatable 3D assets generated rather than static meshes. <https://github.com/VAST-AI-Research/AniGen> `id:vast-ai-research-anigen`
+- **DeepVIV** (research) Deep-learning research on vortex-induced vibrations in fluid mechanics. _Use when:_ you want deep-learning research code for vortex-induced vibrations in fluid mechanics. <https://github.com/maziarraissi/DeepVIV> `id:deepviv`
+- **FabricDiffusion** (model) SIGGRAPH Asia 2024 code for transferring a fabric texture from a clothing photo onto 3D garments with high fidelity. _Use when:_ you want to extract a print or fabric from a photo and apply it to a 3D garment. <https://github.com/humansensinglab/fabric-diffusion> `id:humansensinglab-fabric-diffusion`
+- **FlashWorld** (research, Apache-2.0) Code for "FlashWorld: High-quality 3D Scene Generation within Seconds" (ICLR 2026 Oral) _Use when:_ you want fast high-quality 3D scene generation from text or images. <https://github.com/imlixinyang/FlashWorld> `id:imlixinyang-flashworld`
+- **GarmageNet** (model) Official implementation of a multimodal generative framework for sewing pattern design and garment modeling. _Use when:_ studying generative models that output complete sewing pattern sets. <https://github.com/Style3D/garmagenet-impl> `id:style3d-garmagenet-impl`
+- **Garment-Pattern-Generator** (dataset, MIT) Official implementation of Generating Datasets of 3D Garments with Sewing Patterns _Use when:_ you need garment sewing-pattern data and code for apparel research. <https://github.com/maria-korosteleva/Garment-Pattern-Generator> `id:maria-korosteleva-garment-pattern-generator`
+- **Hunyuan3D-2.1** (model) From Images to High-Fidelity 3D Assets with Production-Ready PBR Material _Use when:_ you want 3D assets from images with production-ready PBR materials; check the licence. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1> `id:tencent-hunyuan-hunyuan3d-2-1`
+- **HY-Motion-1.0** (model) HY-Motion model for 3D human motion or 3D character animation generation. _Use when:_ you want 3D character animation generated from text; check the licence. <https://github.com/Tencent-Hunyuan/HY-Motion-1.0> `id:tencent-hunyuan-hy-motion-1-0`
+- **MIDI-3D** (model, Apache-2.0) CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation _Use when:_ you want a 3D scene with several objects generated from a single image. <https://github.com/VAST-AI-Research/MIDI-3D> `id:vast-ai-research-midi-3d`
+- **sage** (research, Apache-2.0) Official Code Release of SAGE: Scalable Agentic 3D Scene Generation for Embodied AI _Use when:_ you want agentic 3D scene generation for simulation environments. <https://github.com/NVlabs/sage> `id:nvlabs-sage`
+- **SceneGen** (research, MIT) 3DV 2026] "SceneGen: Single-Image 3D Scene Generation in One Feedforward Pass" _Use when:_ you want to study single-image 3D scene generation. <https://github.com/Mengmouxu/SceneGen> `id:mengmouxu-scenegen`
+- **Step1X-3D** (model, Apache-2.0) Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets _Use when:_ you want controllable textured 3D generation as an alternative image-to-3D model. <https://github.com/stepfun-ai/Step1X-3D> `id:stepfun-ai-step1x-3d`
+- **vto-garment-collisions** (model) Self-supervised collision handling via generative 3D garment models for virtual try-on. _Use when:_ you want garments to fit bodies without mesh intersections. <https://github.com/isantesteban/vto-garment-collisions> `id:isantesteban-vto-garment-collisions`
+

@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 38 across 6 categories
+- Entries: 40 across 6 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **BIMwright RVT MCP** (agent-tool, Apache-2.0) BIMwright AI-native MCP server for Autodesk Revit, with documented support for Revit 2022–2027. _Use when:_ Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. <https://github.com/bimwright/rvt-mcp> `id:bimwright-rvt-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool, MIT) C# fork of the Revit MCP integration for connecting AI agents with Autodesk Revit workflows. _Use when:_ Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. <https://github.com/mcp-servers-for-revit/mcp-servers-for-revit> `id:mcp-servers-for-revit-sparx-fork`
 
-### Frameworks, libraries and SDKs (12)
+### Frameworks, libraries and SDKs (13)
 
 - **BMAD-METHOD** (framework) Breakthrough Method for Agile Ai Driven Development _Use when:_ you want a full agile agent team method with analyst, PM, architect and dev roles from PRD to code. <https://github.com/bmad-code-org/BMAD-METHOD> `id:bmad-code-org-bmad-method`
 - **engine_web-ifc** (library, MPL-2.0) Reading and writing IFC files with Javascript, at native speeds. _Use when:_ reading and writing IFC files in the browser at native speed. <https://github.com/ThatOpen/engine_web-ifc> `id:thatopen-engine-web-ifc`
@@ -48,14 +48,16 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
 - **pythonocc-core** (library, LGPL-3.0) Python bindings for the OpenCascade kernel: 3D geometry, CAD and BIM operations from code. _Use when:_ you need Python access to the OpenCascade CAD kernel. <https://github.com/tpaviot/pythonocc-core> `id:tpaviot-pythonocc-core`
+- **QTO Buccaneer** (library) Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, built on IfcOpenShell. _Use when:_ Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. <https://github.com/simondilhas/qto_buccaneer> `id:qto-buccaneer`
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (15)
+### Apps, platforms, APIs and websites (16)
 
 - **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
 - **Autodesk Revit** (app) Autodesk's commercial BIM design and documentation platform for architecture, engineering and construction, subscription-licensed. _Use when:_ a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. <https://www.autodesk.com/products/revit/overview> `id:autodesk-revit`
+- **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
 - **BIMCraft** (app) Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed. _Use when:_ exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. <https://github.com/IPedrax/BIMCraft> `id:bimcraft`
 - **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
 - **Dynamo** (app, Apache-2.0) Open Source Graphical Programming for Computational Design and Automation _Use when:_ automating design tasks with visual programming in Revit. <https://github.com/DynamoDS/Dynamo> `id:dynamods-dynamo`

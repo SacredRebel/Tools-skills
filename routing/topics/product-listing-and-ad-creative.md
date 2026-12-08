@@ -2,7 +2,7 @@
 
 Upload-a-photo listing generators, AI product photography and on-model tools, POD mockups (Printful, Printify, Dynamic Mockups), Shopify and Printify AI and MCP tools, e-commerce image and video skill packs, URL-to-video ad tools and virtual try-on.
 
-- Entries: 109 across 8 categories
+- Entries: 110 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../w
 
 ## Everything tagged for this topic
 
-Large list (109 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (24) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
 
@@ -89,7 +89,7 @@ Large list (109 entries): every entry is listed below in brief. Open the group f
 - **printipy** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:lawrencemq-printipy`
 - **product_video_ads** (framework): you need to build many product video ads from a product feed at scale (a Google solution, more technical than hosted tools). `id:google-product-video-ads`
 
-### Apps, platforms, APIs and websites (48) - full detail: [product-listing-and-ad-creative/apps-platforms-apis-and-websites.md](product-listing-and-ad-creative/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (49) - full detail: [product-listing-and-ad-creative/apps-platforms-apis-and-websites.md](product-listing-and-ad-creative/apps-platforms-apis-and-websites.md)
 
 - **AI-Flow print-on-demand product photos** (platform): turning flat POD mockups into lifestyle images; check the print stays exact. `id:ai-flow-print-on-demand-product-photos`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
@@ -116,6 +116,7 @@ Large list (109 entries): every entry is listed below in brief. Open the group f
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **Moast: best Shopify AI product photography apps** (website): choosing a Shopify app for AI product photos. `id:moast-best-shopify-ai-product-photography-apps`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
+- **mod.io** (platform): a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. `id:mod-io`
 - **MxPage** (app): you want a local, self-hostable workbench for product main images and detail pages, batch image translation and agent workflows; docs mostly Chinese. `id:ziguishian-mxpage`
 - **omnimux-client** (app): you want a local AI video studio and editor for e-commerce product videos and UGC ads, usable from agent workflows (macOS and Windows). `id:omnimux-ai-omnimux-client`
 - **Open-AI-UGC** (app): you want a self-hosted AI UGC video ad studio; disclose AI-generated people where required. `id:anil-matcha-open-ai-ugc`

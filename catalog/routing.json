@@ -16706,6 +16706,50 @@
       "workflow": "workflows/architecture-ai-pipeline.md",
       "cautions": "MCP bridges into authoring tools (Revit, Blender, AutoCAD) execute with host privileges - prefer approval-gated bridges and review before connecting. SaaS feasibility/AI-render stages upload client plans - check privacy posture first. Licenses: CC0 assets are safe, CC-BY needs attribution, marketplace and SaaS outputs need commercial-use terms checked. The estimation stage is thin in open tooling; quantities should come from the IFC model itself.",
       "featured": true
+    },
+    "game-development-pipeline": {
+      "title": "Game development pipeline: prototype to shipped game",
+      "summary": "The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.",
+      "categories": [
+        "Game Development & Engines",
+        "Game & World Building",
+        "3D & Immersive"
+      ],
+      "match_tags": [
+        "game-engine",
+        "2d",
+        "3d",
+        "godot",
+        "multiplayer",
+        "physics",
+        "pixel-art",
+        "procedural",
+        "shaders",
+        "netcode",
+        "fantasy-console",
+        "voxel",
+        "tilemap",
+        "assets",
+        "animation",
+        "ai-npc"
+      ],
+      "start_here": [
+        "godotengine-godot",
+        "raylib",
+        "kenney-assets",
+        "mixamo",
+        "tic-80",
+        "colyseus",
+        "jrouwe-joltphysics",
+        "deepnight-ldtk",
+        "itch-io",
+        "dear-imgui",
+        "coding-solo-godot-mcp"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/game-development-pipeline.md",
+      "cautions": "Engine choice is nearly irreversible - prototype in the candidate engine before committing. Multiplayer architecture (authoritative vs relay) must be decided early. MCP bridges into engines execute with editor privileges. Asset licenses: CC0 safe, CC-BY attribution, asset-store licenses restrict redistribution.",
+      "featured": true
     }
   }
 }
