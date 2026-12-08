@@ -48,6 +48,55 @@ The separate `SacredRebel/dashboard-tools-` repository is a design and dashboard
 - The dashboard's "Save to GitHub" button opens an issue for human submission. The ingestion action imports only issues submitted by the repo owner, if GitHub Actions can write to `main`. Otherwise commit manually via PR.
 - Avoid secrets, private data or invented claims. De-duplicate URLs and ids. Validate with `npm run validate`.
 
+## Writing protocol — for every agent that adds to this repository
+
+Reading this file is mandatory before your first write. Multiple agents push to this repo concurrently; these rules are what keep the catalog trustworthy. The owner may override any of them explicitly — nothing else may.
+
+### Multi-agent rules (absolute)
+
+1. **Additive only.** Never remove, rename, reorder, reword or restructure entries, files or sections written by others. If something looks wrong or duplicated, you may add a `verification_note` or report it to the owner — you may not delete it. Merging and pruning are the owner's decision.
+2. **Sync first.** `git pull --ff-only origin main` immediately before branching or committing. Never force-push. Never commit to a stale checkout.
+3. **Small focused commits.** One theme per commit (e.g. "Add 6 IFC/BIM tools"), not mixed baskets. Commit message states what and how many.
+4. **Touch only what you author.** Do not reformat, "fix", or reorganize files you did not create in that commit — including whitespace and ordering. Concurrent agents rely on stable diffs.
+5. **If validation is already broken on main when you arrive**, do not silently repair others' entries. Report it; you may fix only your own additions.
+
+### Before adding an entry
+
+1. **Search first.** Check `catalog/tools.json` for the same URL, the same repo under a different URL form (e.g. with/without `www`, trailing slash, `/tree/...` paths) and near-identical names. A duplicate URL fails validation; a near-duplicate wastes every reader's time. If a close entry exists, either skip or make yours clearly distinct in `use_when`.
+2. **Verify upstream yourself.** Open the repo/page. Confirm it exists, is what it claims, and note license, maintenance state and platform. `status` stays `unverified-active` unless you actually inspected it.
+3. **Classify honestly.** `category` and `kind` must come from `catalog/schema.json`. If none fit, add the new value to the schema in the same commit (new categories also need 3+ entries and a `category_guide` in `catalog/routing.json`).
+
+### Entry quality bar
+
+- `description`: one factual sentence — what it is and what it does. No marketing adjectives, no "amazing/powerful/best".
+- `use_when`: the trigger situation ("Use when you need X without Y"), never a repeat of the description. This is the field agents route on; make it discriminate.
+- `tags`: 2–12 lowercase, prefer tags already used by similar entries (consistency beats creativity — agents match on them).
+- `license`: copy it from upstream; write `unknown` rather than guessing.
+- No secrets, private data, invented metrics or invented claims. No paywalled links without noting access in `access`.
+- `id`: unique lowercase slug, stable forever — other files reference ids; never rename one.
+
+### Validation gate (all must pass before push)
+
+```
+npm run validate && npm run routing && npm test && npm run build
+```
+
+`npm run routing` regenerates the committed routing files whenever `catalog/tools.json` or `catalog/routing.json` changed — always commit the regenerated files in the same commit. CI runs the same gate; a red main blocks everyone.
+
+### Where things go (writer's map)
+
+| You are adding | It belongs in |
+|---|---|
+| A tool/resource/site | `catalog/tools.json` (the only truth) |
+| A cross-category intent or topic | `catalog/routing.json` `topics` + regenerate routing |
+| A how-to sequence of stages using catalog tools | `workflows/<slug>.md` + link it in the workflow lists in this file and README |
+| Research briefings, video/HTML extractions, raw evidence | `research-briefings/<collection>/` — never edit `catalog` claims without verifying |
+| Machine-facing documentation | update `llms.txt` / this file only if behavior actually changed |
+
+### Reading-before-writing shortcut
+
+If you only need to know whether something is already cataloged: `catalog/index.json` is the compact index; `catalog/by-category/<slug>.json` is one category; do not scan all of `tools.json` by eye.
+
 ## Workflows
 
 - `workflows/concept-to-print.md`: concept image to vector print files to Printify/Printful, listing the catalog tools for each stage. Deployed at `/workflows/concept-to-print.md`.
