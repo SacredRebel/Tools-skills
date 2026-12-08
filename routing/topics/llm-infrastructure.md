@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 41 across 14 categories
+- Entries: 43 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **dsh-our-free-model** (agent-tool) Plugin for the DeepSeek Harness (dsh) that gives access to free models such as DeepSeek and Kimi through public upstream gateways with no sign-up or key. Prompts may be logged upstream, so avoid secrets. _Use when:_ you want to try frontier models inside dsh without paying, on non-sensitive work only. <https://github.com/Ebony-Vinyl/dsh-our-free-model> `id:ebony-vinyl-dsh-our-free-model`
 - **mcp-gateway** (agent-tool, MIT) Docker's MCP Gateway and CLI plugin for running and managing MCP servers in containers. _Use when:_ you want to run and secure MCP servers in containers. <https://github.com/docker/mcp-gateway> `id:docker-mcp-gateway`
 
-### Frameworks, libraries and SDKs (17)
+### Frameworks, libraries and SDKs (18)
 
 - **axolotl** (framework, Apache-2.0) Config-driven toolkit for fine-tuning and training open LLMs with LoRA, full fine-tunes and multi-GPU setups. _Use when:_ you want config-driven LLM fine-tuning runs. <https://github.com/axolotl-ai-cloud/axolotl> `id:axolotl-ai-cloud-axolotl`
 - **litellm** (library) The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] _Use when:_ one OpenAI-style interface should reach 100+ LLM providers with spend tracking. <https://github.com/BerriAI/litellm> `id:berriai-litellm`
@@ -49,9 +49,10 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **oumi** (framework, Apache-2.0) Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM! _Use when:_ you fine-tune, evaluate and deploy open models in one flow. <https://github.com/oumi-ai/oumi> `id:oumi-ai-oumi`
 - **ray** (framework, Apache-2.0) Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. _Use when:_ scaling training, inference or agents across many machines. <https://github.com/ray-project/ray> `id:ray-project-ray`
 - **stable-audio-tools** (framework, MIT) Stability AI's generative models and training code for conditional audio generation. _Use when:_ training or running open text-to-audio models. <https://github.com/Stability-AI/stable-audio-tools> `id:stability-ai-stable-audio-tools`
+- **Transformers.js** (library) Hugging Face library that runs transformer models directly in the browser or Node via ONNX Runtime with a Python-like pipeline API, covering NLP, vision, audio and multimodal tasks with no server required. _Use when:_ you need embeddings, classification, depth estimation or other transformer inference client-side in a browser app or game without a backend. <https://github.com/huggingface/transformers.js> `id:transformers-js`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (16)
+### Apps, platforms, APIs and websites (17)
 
 - **bifrost** (platform, Apache-2.0) Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. _Use when:_ you want a high-performance open-source LLM gateway. <https://github.com/maximhq/bifrost> `id:maximhq-bifrost`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
@@ -66,6 +67,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **LichtFeld-Studio** (app, GPL-3.0) Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application. _Use when:_ you want to train, inspect and export 3D Gaussian Splatting scenes in one app. <https://github.com/MrNeRF/LichtFeld-Studio> `id:mrnerf-lichtfeld-studio`
 - **open-connector** (platform) Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. _Use when:_ connecting agents to many SaaS apps through one auth gateway. <https://github.com/oomol-lab/open-connector> `id:oomol-lab-open-connector`
 - **OpenRouter** (platform) Unified API and marketplace to call hundreds of models from many providers. _Use when:_ you want one key and API for many models. <https://openrouter.ai/> `id:openrouter`
+- **OWASP Juice Shop** (app) Intentionally insecure Node.js/Express/Angular web application covering the OWASP Top Ten and other realistic flaws, used for security trainings, awareness demos, CTFs and as a test target for security tools. _Use when:_ you need a legal, safe target to validate pentesting tools or train developers on web vulnerabilities. <https://github.com/juice-shop/juice-shop> `id:owasp-juice-shop`
 - **skills-service** (platform, Apache-2.0) SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. _Use when:_ you want a gamification platform that adds skills, points and badges to training apps. <https://github.com/NationalSecurityAgency/skills-service> `id:nationalsecurityagency-skills-service`
 - **Synthesia** (platform) AI avatar video platform for presenter-style videos. _Use when:_ you need talking-avatar videos without filming. Follow consent rules for likenesses. <https://www.synthesia.io/> `id:synthesia`
 - **Together AI** (platform) Cloud for running and fine-tuning open models. _Use when:_ you want hosted open-model inference or fine-tuning. <https://www.together.ai/> `id:together-ai`

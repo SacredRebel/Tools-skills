@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 122 across 15 categories
+- Entries: 125 across 15 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (122 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (125 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -62,7 +62,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (42) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (44) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
@@ -72,6 +72,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **ui** (component-library): you want copy-paste accessible React components agents know well. `id:shadcn-ui-ui`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
 - **ant design pro** (library): you want a ready-made Ant Design admin-dashboard scaffold and layout. `id:ant-design-ant-design-pro`
+- **Astryx** (library): starting a React 19 project that needs a large accessible component library designed to be legible to coding agents. `id:astryx`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
 - **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
 - **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
@@ -81,6 +82,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
+- **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`
 - **Magic UI Pro** (component-library): you want paid, polished animated landing-page sections and templates for a React/Tailwind site. `id:magic-ui-pro`
 - **material ui** (library): you need React components that follow Google's Material Design. `id:mui-material-ui`
 - **ngx-maplibre-gl** (library): your app is Angular and you want MapLibre bindings. `id:maplibre-ngx-maplibre-gl`
@@ -152,7 +154,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **vue-fabric-editor** (app): you need a self-hosted Canva-like template editor. `id:ikuaitu-vue-fabric-editor`
 - **YuzuMarker.FontDetection** (utility): you need to identify the fonts used in a screenshot or concept image. `id:jeffersonqin-yuzumarker-fontdetection`
 
-### Learning, examples and other (10) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
 
 - **12-factor-agents** (repository): designing LLM software that is reliable enough for production. `id:humanlayer-12-factor-agents`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
@@ -160,6 +162,7 @@ Large list (122 entries): every entry is listed below in brief. Open the group f
 - **design inspiration** (repository): you want a list of websites to spark design ideas. `id:emmabostian-design-inspiration`
 - **design2code** (repository): you want to convert a web design screenshot into HTML and CSS. `id:mostafasadeghi97-design2code`
 - **draw ui** (repository): you want Claude Code or Codex to draw a UI mock-up and then rebuild it as a working page. `id:oil-oil-draw-ui`
+- **MengTo Skills** (repository): you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. `id:mengto-skills`
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`

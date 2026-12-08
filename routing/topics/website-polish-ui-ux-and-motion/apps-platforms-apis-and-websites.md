@@ -1,12 +1,13 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 26 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 27 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **hyperframes** (app, Apache-2.0) AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame. _Use when:_ Generate and refine code-editable videos and motion designs using the HyperFrames editor. <https://github.com/heygen-com/hyperframes> `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
 - **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
+- **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`
 - **Cult UI MCP server docs** (website) Documentation for the Cult UI MCP server, which lets an agent browse and install Cult UI registry components. _Use when:_ an agent should pick and add Cult UI components itself. <https://www.cult-ui.com/docs/mcp-server> `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility, MIT) Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI _Use when:_ you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. <https://github.com/bergside/design-md-chrome> `id:bergside-design-md-chrome`
 - **design-tokens** (utility, MIT) Figma plugin to export design tokens to json in an amazon style dictionary compatible format. _Use when:_ you want to export Figma styles as design tokens JSON for Style Dictionary. <https://github.com/lukasoppermann/design-tokens> `id:lukasoppermann-design-tokens`

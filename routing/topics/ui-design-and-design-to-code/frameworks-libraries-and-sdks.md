@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 42 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 44 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
 - **ant design** (library, MIT) An enterprise-class UI design language and React UI library _Use when:_ you need an enterprise-grade React UI library and design language. <https://github.com/ant-design/ant-design> `id:ant-design-ant-design`
 - **ant design pro** (library, MIT) 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro! _Use when:_ you want a ready-made Ant Design admin-dashboard scaffold and layout. <https://github.com/ant-design/ant-design-pro> `id:ant-design-ant-design-pro`
+- **Astryx** (library) Open-source agent-ready design system built on React 19+ and StyleX with 150+ accessible components, themes, dark mode, templates and a CLI, currently in beta. _Use when:_ starting a React 19 project that needs a large accessible component library designed to be legible to coding agents. <https://astryx.atmeta.com/> `id:astryx`
 - **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
 - **Compose-Cropper** (library) Jetpack Compose image-cropping library with static and dynamic crop behavior and custom shapes, vectors or PNGs as crop masks. _Use when:_ an Android app needs a customizable image cropper. <https://github.com/SmartToolFactory/Compose-Cropper> `id:smarttoolfactory-compose-cropper`
 - **cropperjs** (library, MIT) JavaScript image cropper with a simple UI and rich options. _Use when:_ a web app needs a standard image cropping widget. <https://github.com/fengyuanchen/cropperjs> `id:fengyuanchen-cropperjs`
@@ -21,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **dicebear** (library, MIT) DiceBear is an avatar library for designers and developers. 🌍 _Use when:_ you want generated avatar styles and an avatar API for user profiles and characters. <https://github.com/dicebear/dicebear> `id:dicebear-dicebear`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
+- **Kokonut UI** (library) Open-source React component collection focused on AI chat and agent interfaces plus the inputs, cards and buttons around them, installable through the shadcn CLI or MCP. _Use when:_ building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. <https://kokonutui.com/> `id:kokonut-ui`
 - **Magic UI Pro** (component-library) Premium animated React/Tailwind sections, templates and components. _Use when:_ you want paid, polished animated landing-page sections and templates for a React/Tailwind site. <https://pro.magicui.design/> `id:magic-ui-pro`
 - **material ui** (library, MIT) Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. _Use when:_ you need React components that follow Google's Material Design. <https://github.com/mui/material-ui> `id:mui-material-ui`
 - **ngx-maplibre-gl** (library, MIT) Angular binding of maplibre-gl _Use when:_ your app is Angular and you want MapLibre bindings. <https://github.com/maplibre/ngx-maplibre-gl> `id:maplibre-ngx-maplibre-gl`

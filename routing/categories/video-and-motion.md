@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 157 | Featured: 19
+- Entries: 162 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (157 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (162 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (49) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
@@ -104,7 +104,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **YouTube Automation Agent** (agent-tool): Faceless AI-generated channels only. Not for real gameplay channels: mass AI content risks YouTube monetization (inauthentic content) rules. `id:github-darkzogx-youtube-automation-agent`
 
-### Frameworks, libraries and SDKs (29) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (30) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
 
 - **Editly** (library): you want to assemble videos from clips and images through code or a JSON spec, for example in an automated pipeline. `id:mifi-editly`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -125,6 +125,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **motlab** (framework): you want reviewable, frame-accurate code-driven video that an agent can write and you can export at high resolution. `id:staryone-motlab`
 - **OpenTimelineIO** (library): moving cuts between editors or generating timelines in code. `id:academysoftwarefoundation-opentimelineio`
+- **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
 - **Practical-RIFE** (library): adding in-between frames for smooth motion. `id:hzwer-practical-rife`
 - **product_video_ads** (framework): you need to build many product video ads from a product feed at scale (a Google solution, more technical than hosted tools). `id:google-product-video-ads`
 - **react-video-editor** (framework): you want to build a custom online video editor with Remotion. `id:openvideodev-react-video-editor`
@@ -136,7 +137,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 
-### Apps, platforms, APIs and websites (49) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (50) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -156,6 +157,7 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **Clips Kitty (clips-studio)** (app): you want a local clipper with active development. `id:colingpt9-clips-studio`
 - **ComfyUI-Frame-Interpolation** (utility): you need smoother or slow-motion video from generated clips. `id:fannovel16-comfyui-frame-interpolation`
 - **ComfyUI-SeedVR2_VideoUpscaler** (utility): upscaling and restoring video inside ComfyUI. `id:numz-comfyui-seedvr2-videoupscaler`
+- **Creago** (platform): generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. `id:creago`
 - **Cutawan** (app): you want a polished desktop clipper that also hands off to a pro editor. `id:jeremysnr-cutawan`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **dojo-video-agent** (app): you and an AI agent should edit the same timeline locally. `id:pansalegrand-dojo-video-agent`
@@ -197,10 +199,11 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
 - **text to motion** (research): you want research code that generates diverse, natural 3D human motion from text (CVPR 2022). `id:ericguo5513-text-to-motion`
 
-### Learning, examples and other (17) - full detail: [video-and-motion/learning-examples-and-other.md](video-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (20) - full detail: [video-and-motion/learning-examples-and-other.md](video-and-motion/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **amazon-affiliate** (example): studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. `id:profullstack-amazon-affiliate`
+- **Awesome Opus 5.5 Videos** (repository): you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. `id:awesome-opus-5-5-videos`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
 - **creativly.ai-brand-video-remotion** (example): you want a full worked Remotion brand video with 17 scenes to study or adapt. `id:naveen-annam-creativly-ai-brand-video-remotion`
 - **DepthFlow** (repository): you want to turn a still image into a 3D parallax video. `id:brokensource-depthflow`
@@ -212,8 +215,10 @@ Large list (157 entries): every entry is listed below in brief. Open the group f
 - **n8n-youtube-to-shorts-workflow** (example): you want an n8n workflow that turns long YouTube videos into scheduled Shorts. `id:mismai-li-n8n-youtube-to-shorts-workflow`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **open-projects** (example): you want worked examples for agent-driven video editing in Diffusion Studio. `id:diffusionstudio-open-projects`
+- **Opus 5.5 Video Prompts** (repository): looking for compact copy-ready Claude video prompts and you can read or translate Chinese documentation. `id:opus-video-prompts`
 - **react motion** (repository): you want spring-based animation for React components. `id:chenglou-react-motion`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
+- **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 - **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
 - **vision-video-in-a-weekend** (example): making a 2-3 minute product vision video with AI tools and no filming. `id:yuxuant2025-vision-video-in-a-weekend`
 

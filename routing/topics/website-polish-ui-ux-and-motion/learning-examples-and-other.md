@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Learning, examples and other
 
-Full detail for 12 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 13 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,4 +16,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
 - **open-react-template** (repository) A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by _Use when:_ you want a free React and Next.js landing page template for SaaS or open-source projects. <https://github.com/cruip/open-react-template> `id:cruip-open-react-template`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
+- **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 

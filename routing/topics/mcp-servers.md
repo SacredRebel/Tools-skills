@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 203 across 33 categories
+- Entries: 210 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (203 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (210 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -172,17 +172,19 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 - **youtube-uploader-mcp** (agent-tool): an agent should upload and schedule videos to your YouTube channel. `id:anwerj-youtube-uploader-mcp`
 
-### Frameworks, libraries and SDKs (7) - full detail: [mcp-servers/frameworks-libraries-and-sdks.md](mcp-servers/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (9) - full detail: [mcp-servers/frameworks-libraries-and-sdks.md](mcp-servers/frameworks-libraries-and-sdks.md)
 
 - **fastmcp** (framework): you want the quickest way to write an MCP server in Python. `id:prefecthq-fastmcp`
 - **python-sdk** (sdk): building MCP servers or clients in Python with the official SDK. `id:modelcontextprotocol-python-sdk`
 - **typescript-sdk** (sdk): building MCP servers or clients in TypeScript with the official SDK. `id:modelcontextprotocol-typescript-sdk`
 - **claude-task-master** (framework): a long project needs an AI task manager that turns a PRD into tracked tasks; licence is MIT with Commons Clause (you may sell products built with it,  `id:eyaltoledano-claude-task-master`
+- **HexStrike AI MCP Agents** (framework): running authorized penetration tests and you want an MCP execution layer over standard security tooling; requires strict isolation, allowlists and aud `id:hexstrike-ai`
+- **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **mcp-agent** (framework): composing agents from MCP servers with simple workflow patterns. `id:lastmile-ai-mcp-agent`
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (54) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (55) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -223,6 +225,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **Mobbin** (website): Research proven interface patterns, onboarding and checkout flows, screen layouts and animations before designing a new app or website; review plan re `id:mobbin-design-inspiration`
 - **Netlify MCP and agent setup docs** (website): you need current connection steps for the Netlify MCP server in a specific agent. `id:netlify-mcp-docs`
 - **openapi-mcp-generator** (utility): you have an OpenAPI spec and want an MCP server for it. `id:harsha-iiiv-openapi-mcp-generator`
+- **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **PhotoCraft** (app): you want a free, offline Photoshop-style editor, or one an AI agent can drive through MCP. `id:storytold-photocraft`
 - **Pozy** (platform): you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. `id:pozy`
@@ -239,11 +242,15 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 
-### Learning, examples and other (5) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
+### Learning, examples and other (9) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
 
 - **agentshield** (security-tool): auditing agent configs, MCP servers and tool permissions for vulnerabilities before you trust them. `id:affaan-m-agentshield`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
+- **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
 - **agentic-engineering-handbook** (repository): you want a learning handbook covering Claude, MCP, harnesses, evals and production agents. `id:keyuchen21-agentic-engineering-handbook`
 - **AI-Infra-Guard** (security-tool): red-teaming AI infrastructure and MCP ecosystems you own. `id:tencent-ai-infra-guard`
+- **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
+- **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
+- **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
 - **voice-mcp-agent** (example): you want a voice agent whose tools are MCP servers. `id:den-vasyliev-voice-mcp-agent`
 

@@ -67,7 +67,8 @@
   ],
   "sources": [
     "github",
-    "website"
+    "website",
+    "screenshot-extraction-dec-2026"
   ],
   "limits": {
     "name": 90,

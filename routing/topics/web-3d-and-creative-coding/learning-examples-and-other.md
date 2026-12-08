@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Learning, examples and other
 
-Full detail for 15 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 17 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **matrix** (example, MIT) matrix (web-based green code rain, made with love) _Use when:_ you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. <https://github.com/Rezmason/matrix> `id:rezmason-matrix`
 - **mini-macau** (example, MIT) Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation _Use when:_ you want an example 3D city transit visualisation with MapLibre and deck.gl. <https://github.com/asdfghj1237890/mini-macau> `id:asdfghj1237890-mini-macau`
 - **modly** (repository) Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU _Use when:_ you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. <https://github.com/lightningpixel/modly> `id:lightningpixel-modly`
+- **Scenario for Blender** (repository) Experimental GPL Blender 5.0+ extension bringing Scenario's image, video, 3D-model, PBR-material, audio and environment generation into the Blender viewport, with a local MCP server for agent control. _Use when:_ you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. <https://github.com/scenario-labs/blender-plugin> `id:scenario-for-blender`
+- **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **Studio in a Folder — elasthic** (digital-product) Creator-published Blender and Python cinematic-animation production workflow designed for AI coding agents such as Claude Code. Includes an art-direction approach and project materials; full package contents and purchase access are not independently verified. _Use when:_ Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, file contents and required Blender/Claude versions before use. <https://www.patreon.com/elasthicmotion/posts/studio-in-folder-176031342> `id:elasthic-studio-in-a-folder`
 

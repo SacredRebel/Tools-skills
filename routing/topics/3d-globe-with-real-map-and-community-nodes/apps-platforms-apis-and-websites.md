@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 39 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 41 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,7 +22,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **martin** (utility, Apache-2.0) Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling. _Use when:_ you want a fast tile server for PostGIS, MBTiles and PMTiles. <https://github.com/maplibre/martin> `id:maplibre-martin`
 - **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
 - **Obj2Tiles** (utility, AGPL-3.0) Converts OBJ files to OGC 3D tiles by performing splitting, decimation and conversion _Use when:_ you want to turn an OBJ model of a place into 3D Tiles levels of detail. <https://github.com/OpenDroneMap/Obj2Tiles> `id:opendronemap-obj2tiles`
+- **OpenConstructionDesign** (app) Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on desktop, browser and CLI with IFC import/export and local, CLI and MCP agent control. _Use when:_ experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. <https://github.com/datadrivenconstruction/OpenConstructionDesign> `id:openconstructiondesign`
 - **openfreemap** (platform) Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data _Use when:_ you want free open-source map tiles and styles for sites and apps. <https://github.com/hyperknot/openfreemap> `id:hyperknot-openfreemap`
+- **OpenGeoWorld** (app) Free MIT-licensed research project by Urban Geo Analytics that turns any chosen coordinate into an interactive 3D city entirely in the browser from open data, with drone and walk modes and no account, API key, server or install. _Use when:_ you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. <https://github.com/perezjoan/opengeoworld> `id:opengeoworld`
 - **openmaptiles** (utility) OpenMapTiles Vector Tile Schema Implementation _Use when:_ you want the standard OSM vector tile schema and build pipeline. <https://github.com/openmaptiles/openmaptiles> `id:openmaptiles-openmaptiles`
 - **OpenRouter** (platform) Unified API and marketplace to call hundreds of models from many providers. _Use when:_ you want one key and API for many models. <https://openrouter.ai/> `id:openrouter`
 - **openrouteservice** (utility, GPL-3.0) The open source route planner api with plenty of features. _Use when:_ you want an open routing and isochrone API you can self-host. <https://github.com/GIScience/openrouteservice> `id:giscience-openrouteservice`

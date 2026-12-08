@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 36 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 38 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
 - **Motion for Vue** (library, MIT) Motion animation library for Vue. _Use when:_ animating a Vue app. <https://github.com/motiondivision/motion-vue> `id:motiondivision-motion-vue`
+- **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
 - **PulsoIcon-Package** (component-library) Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion. _Use when:_ you want animated React icons covering every Lucide icon plus brand logos. <https://github.com/CityPulso/PulsoIcon-Package> `id:citypulso-pulsoicon-package`
@@ -40,4 +41,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Theatre.js** (library) Animation library for high-fidelity motion graphics that can be used both in code and visually through a studio editor. Development is partly in a private repo ahead of 1.0. _Use when:_ you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. <https://github.com/theatre-js/theatre> `id:theatre-js-theatre`
 - **theme-toggle-effect** (library) theme toggle effect using view transitions api _Use when:_ you want a smooth animated dark and light mode toggle using view transitions. <https://github.com/rudrodip/theme-toggle-effect> `id:rudrodip-theme-toggle-effect`
 - **thorvg** (library, MIT) Production-ready C++ vector graphics engine supporting SVG and Lottie formats. _Use when:_ embedding lightweight SVG and Lottie rendering in an app. <https://github.com/thorvg/thorvg> `id:thorvg-thorvg`
+- **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 

@@ -2,7 +2,7 @@
 
 Invoicing, documents, support, internal tools and print-on-demand business operations.
 
-- Entries: 39 | Featured: 5
+- Entries: 41 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`ecommerce`](../topics/ecommerce.md), [`finance-and-trading`](../topics/finance-and-trading.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -41,7 +41,7 @@ Invoicing, documents, support, internal tools and print-on-demand business opera
 - **printify-sdk-js** (sdk, MIT) Node.js SDK for the Printify API. _Use when:_ you need a typed client for the Printful or Printify API to script product creation and uploads. <https://github.com/spencerlepine/printify-sdk-js> `id:spencerlepine-printify-sdk-js`
 - **printipy** (sdk, MIT) The Printify API in Python _Use when:_ you need a typed client for the Printful or Printify API to script product creation and uploads. <https://github.com/lawrencemq/printipy> `id:lawrencemq-printipy`
 
-### Apps, platforms, APIs and websites (18)
+### Apps, platforms, APIs and websites (20)
 
 - **Appsmith** (platform) Open-source low-code platform for building internal tools such as dashboards, admin panels and customer 360 views on top of databases and APIs; an alternative to Retool. _Use when:_ you need an internal admin app over your data without writing a full frontend. <https://github.com/appsmithorg/appsmith> `id:appsmithorg-appsmith`
 - **Chatwoot** (platform) Open-source customer support inbox combining live chat, email and other supported channels; alternative to Intercom and Zendesk. _Use when:_ Integrate customer messaging and support into a website or e-commerce workflow. <https://github.com/chatwoot/chatwoot> `id:chatwoot-chatwoot`
@@ -49,6 +49,8 @@ Invoicing, documents, support, internal tools and print-on-demand business opera
 - **AI Native Call Center (rasonyang)** (platform, Apache-2.0) Open-source call center where AI answers by default: FreeSWITCH calls reach a speech-to-speech voice model, and a flow hands callers to human agents in a real queue. One Go binary plus PostgreSQL and FreeSWITCH. _Use when:_ you want a self-hosted contact centre where an AI voice agent takes calls and escalates to people. <https://github.com/rasonyang/ai-native-callcenter> `id:rasonyang-ai-native-callcenter`
 - **AI-Native Call Center (baron2050)** (platform) Different project with the same name: an AI call center for insurance claims and customer service built on Pipecat for real-time voice orchestration, needing Python 3.12, Docker, OpenAI and Deepgram keys. _Use when:_ you want a Pipecat-based voice agent example for claims and support calls; it needs paid API keys. <https://github.com/baron2050/ai-native-callcenter> `id:baron2050-ai-native-callcenter`
 - **Atelia** (platform) Mobile app where you describe a garment, AI designs it front and back, generates a factory-ready tech pack, lets you try it on your photo and sends it to partner factories for samples and small runs. _Use when:_ you want a prompt-to-sample route through partner factories for a first product. <https://www.atelia.app/> `id:atelia-app`
+- **Cloudflare** (platform) Internet infrastructure platform providing at-cost domain registration, fast authoritative DNS, CDN, security and application services. _Use when:_ registering domains or putting DNS, CDN and edge security in front of projects at low cost. <https://www.cloudflare.com/> `id:cloudflare`
+- **Cloudflare Pages** (platform) Serverless static and full-stack application deployment on Cloudflare's global network with Git integration, preview links, automatic scaling and unlimited bandwidth on the documented free tier. _Use when:_ deploying static sites or lightweight full-stack apps with git-push previews and no bandwidth metering. <https://www.cloudflare.com/products/pages/> `id:cloudflare-pages`
 - **Dominate A.I.** (platform, GPL-3.0) Open-source sales CRM for high-ticket, long-cycle and account-based selling, with lead management and visual deal pipelines. GPL licensed. _Use when:_ you want a self-hosted CRM for a small number of high-value deals; check GPL terms before embedding. <https://github.com/DominateAi/Dominate-AI> `id:dominateai-dominate-ai`
 - **easycallcenter365** (platform) AI call center based on large language models and FreeSWITCH, with outbound tasks and IVR. _Use when:_ you want a self-hosted call center with an LLM agent on FreeSWITCH. <https://github.com/easycallcenter365/easycallcenter365> `id:easycallcenter365-easycallcenter365`
 - **fashionINSTA** (platform) AI product-development platform for fashion: retrieves or generates DXF patterns, auto-builds tech packs, estimates cost, checks manufacturing feasibility and renders spin videos, with an MCP server for Claude, ChatGPT and Gemini. _Use when:_ you want pattern, BOM, cost and tech pack automation behind one MCP. <https://fashioninsta.ai/> `id:fashioninsta`

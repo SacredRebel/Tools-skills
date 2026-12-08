@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 56 across 10 categories
+- Entries: 57 across 10 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 
-### Frameworks, libraries and SDKs (28)
+### Frameworks, libraries and SDKs (29)
 
 - **d3** (library, ISC) Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: _Use when:_ you need full control over custom data visualization in the browser. <https://github.com/d3/d3> `id:d3-d3`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
@@ -43,6 +43,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **React Flow / xyflow** (library, MIT) MIT-licensed node-based UI libraries for React, Svelte and Vue, with draggable nodes, edges, zooming, controls and custom node types. _Use when:_ a whiteboard or agent workspace is built from structured cards, nodes, ports, edges and serializable positions rather than freehand drawing. <https://github.com/xyflow/xyflow> `id:xyflow-xyflow`
 - **renpy** (framework) The Ren'Py visual novel engine: write branching stories in a simple script language and ship to desktop, mobile and web. _Use when:_ making a visual novel or branching story game. <https://github.com/renpy/renpy> `id:renpy-renpy`
 - **Yjs** (framework, MIT) MIT-licensed CRDT shared data types for offline-capable collaborative software, with ecosystem providers for persistence, websockets, WebRTC and editor bindings. _Use when:_ a whiteboard document must sync across tabs, devices or users, remain editable offline, or merge concurrent edits without central conflict resolution. <https://github.com/yjs/yjs> `id:yjs-yjs`
+- **Bklit UI** (library) Open-source library of composable React chart components for data visualization built for shadcn/ui and React Native, covering area, bar, line, pie, candlestick, radar, sankey, heatmap, Gantt and choropleth charts. _Use when:_ a React or React Native app needs composable chart components beyond the basics, in a shadcn-compatible style. <https://bklit.com/> `id:bklit-ui`
 - **bokeh** (library, BSD-3-Clause) Interactive Data Visualization in the browser, from Python _Use when:_ you need interactive Python visualizations in the browser. <https://github.com/bokeh/bokeh> `id:bokeh-bokeh`
 - **diagrams** (library, MIT) art: Diagram as Code for prototyping cloud system architectures _Use when:_ drawing cloud architecture diagrams from Python code. <https://github.com/mingrammer/diagrams> `id:mingrammer-diagrams`
 - **dialogic** (library, MIT) Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! _Use when:_ you want dialogue, visual-novel and character management tooling for Godot games. <https://github.com/dialogic-godot/dialogic> `id:dialogic-godot-dialogic`

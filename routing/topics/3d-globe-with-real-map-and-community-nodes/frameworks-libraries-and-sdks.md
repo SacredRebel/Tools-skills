@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Frameworks, libraries and SDKs
 
-Full detail for 65 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 67 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -30,6 +30,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **flutter-maplibre-gl** (library) Flutter plugin for MapLibre: vendor‑neutral vector & raster maps on Android, iOS and Web, with custom styles, offline regions, GeoJSON layers and PMTiles (fork of flutter-mapbox-gl) _Use when:_ your app is Flutter and you want a MapLibre plugin. <https://github.com/maplibre/flutter-maplibre-gl> `id:maplibre-flutter-maplibre-gl`
 - **geojson-vt** (library, ISC) Slice GeoJSON into vector tiles on the fly in the browser _Use when:_ you want to slice GeoJSON into vector tiles in the browser on the fly. <https://github.com/mapbox/geojson-vt> `id:mapbox-geojson-vt`
 - **geopandas** (library, BSD-3-Clause) Python tools for geographic data _Use when:_ an agent needs Python to clean, join and reproject parcel and boundary data before tiling. <https://github.com/geopandas/geopandas> `id:geopandas-geopandas`
+- **HexStrike AI MCP Agents** (framework) AI-powered penetration-testing MCP framework exposing 150+ security tools through 12+ autonomous agents so LLM clients like Claude or Copilot can orchestrate offensive-security workflows. _Use when:_ running authorized penetration tests and you want an MCP execution layer over standard security tooling; requires strict isolation, allowlists and audit controls. <https://github.com/0x4m4/hexstrike-ai> `id:hexstrike-ai`
+- **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
 - **L7** (library, MIT) Large-scale WebGL-powered Geospatial Data Visualization analysis engine. _Use when:_ you want large-scale WebGL geospatial layers with simple declarative config. <https://github.com/antvis/L7> `id:antvis-l7`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **mapbox-gl-draw** (library, ISC) Draw tools for mapbox-gl-js _Use when:_ you want classic draw tools; check its MapLibre-compatible forks and versions first. <https://github.com/mapbox/mapbox-gl-draw> `id:mapbox-mapbox-gl-draw`

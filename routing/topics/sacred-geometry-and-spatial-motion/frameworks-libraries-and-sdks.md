@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 52 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 53 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -54,6 +54,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SwiftUIShaders** (library, MIT) 41 hand-curated drop-in SwiftUI Metal shader effects — holographic foil, kaleidoscope, magnetic fields, glitch, neon edges and more. Typed View modifiers, agent-friendly docs. _Use when:_ you want 41 drop-in SwiftUI Metal shader effects such as kaleidoscope, holographic foil and neon for iOS motion polish. <https://github.com/krispuckett/SwiftUIShaders> `id:krispuckett-swiftuishaders`
 - **Theatre.js** (library) Animation library for high-fidelity motion graphics that can be used both in code and visually through a studio editor. Development is partly in a private repo ahead of 1.0. _Use when:_ you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. <https://github.com/theatre-js/theatre> `id:theatre-js-theatre`
 - **twgl.js** (library, MIT) A Tiny WebGL helper Library _Use when:_ you want a tiny helper layer over raw WebGL for shader experiments without a full engine. <https://github.com/greggman/twgl.js> `id:greggman-twgl-js`
+- **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
 

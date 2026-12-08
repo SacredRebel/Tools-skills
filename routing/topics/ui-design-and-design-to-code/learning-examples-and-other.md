@@ -1,6 +1,6 @@
 # UI design and design-to-code: Learning, examples and other
 
-Full detail for 10 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 11 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **design inspiration** (repository, unknown) A collection of websites to spark creativity _Use when:_ you want a list of websites to spark design ideas. <https://github.com/emmabostian/design-inspiration> `id:emmabostian-design-inspiration`
 - **design2code** (repository, MIT) Convert any web design screenshot to clean HTML/CSS code _Use when:_ you want to convert a web design screenshot into HTML and CSS. <https://github.com/mostafasadeghi97/design2code> `id:mostafasadeghi97-design2code`
 - **draw ui** (repository, unknown) UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。 _Use when:_ you want Claude Code or Codex to draw a UI mock-up and then rebuild it as a working page. <https://github.com/oil-oil/draw-ui> `id:oil-oil-draw-ui`
+- **MengTo Skills** (repository) Open-source agent skills for designers and builders using Codex, Claude Code, Cursor and similar agents. _Use when:_ you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. <https://github.com/MengTo/skills> `id:mengto-skills`
 - **Motion** (repository, MIT) A library used to create beautiful animations and transitions for iOS. _Use when:_ you want animations and transitions for an iOS app. <https://github.com/CosmicMind/Motion> `id:cosmicmind-motion`
 - **Nextjs-tailwindcss-blog-template** (example, MIT) Build SEO optimized personal blog website with Next.js, Tailwind CSS and Contentlayer. If you want to learn to create this you can follow the tutorial link given in the Read me file. _Use when:_ you want an SEO-ready Next.js blog template. <https://github.com/codebucks27/Nextjs-tailwindcss-blog-template> `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **open-react-template** (repository) A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by _Use when:_ you want a free React and Next.js landing page template for SaaS or open-source projects. <https://github.com/cruip/open-react-template> `id:cruip-open-react-template`

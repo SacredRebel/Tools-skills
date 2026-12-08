@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 27 | Featured: 4
+- Entries: 29 | Featured: 4
 - Related topics (cross-category, read these too when they match): none
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -53,12 +53,13 @@ Game engines, physics, navigation and game-dev agent skills.
 - **UnrealZeroMQ** (library) Unreal Engine 4 plugin for ZeroMQ using cppzmq bindings. _Use when:_ an Unreal project must exchange messages with external processes over ZeroMQ. <https://github.com/storytold/UnrealZeroMQ> `id:storytold-unrealzeromq`
 - **Voxel Tools for Godot** (library, MIT) C++ module and extension for creating volumetric terrains in Godot Engine 4. _Use when:_ you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. <https://github.com/Zylann/godot_voxel> `id:zylann-godot-voxel`
 
-### Apps, platforms, APIs and websites (2)
+### Apps, platforms, APIs and websites (3)
 
 - **Effekseer** (app, MIT) Particle effect editing tool and runtime for creating game visual effects, with plug-ins for many engines. _Use when:_ you want to author explosions, magic and other particle effects in an editor and play them in your game. <https://github.com/effekseer/Effekseer> `id:effekseer-effekseer`
 - **Material Maker** (app, MIT) Godot-based tool to create textures procedurally with a node graph and to paint 3D models. _Use when:_ you need to author tileable PBR textures and materials for a game or 3D scene without Substance. <https://github.com/RodZill4/material-maker> `id:rodzill4-material-maker`
+- **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`
 
-### Learning, examples and other (6)
+### Learning, examples and other (7)
 
 - **AnimationTest (HyperJail show)** (example) UE5 project for the HyperJail VTuber show. _Use when:_ you want the animation project behind the HyperJail VTuber show. <https://github.com/storytold/AnimationTest> `id:storytold-animationtest`
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
@@ -66,4 +67,5 @@ Game engines, physics, navigation and game-dev agent skills.
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`
 - **StreamTwo** (example) Unreal Engine project for the team's second Twitch stream, including several Legend of Zelda maps and small assets. _Use when:_ you want a worked UE project set up for live streaming. <https://github.com/storytold/StreamTwo> `id:storytold-streamtwo`
+- **Unreal Engine Skills for Claude Code** (repository) Official Epic Games plugin for Claude Code that exposes hundreds of Unreal Editor tools through MCP with a discover-and-dispatch flow of toolset listing, schema description and validated invocation. _Use when:_ driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. <https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin> `id:unreal-engine-skills-for-claude-code`
 

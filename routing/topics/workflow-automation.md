@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 71 across 14 categories
+- Entries: 72 across 14 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
@@ -73,7 +73,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (30) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (31) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
@@ -95,6 +95,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **Caimera help center: what is Caimera** (website): you want a map of what each Caimera tool does before choosing one. `id:caimera-what-is`
 - **ComfyUI-to-Python-Extension** (utility): you want to turn a ComfyUI workflow into a Python script for batch runs. `id:pydn-comfyui-to-python-extension`
 - **Craft Common Actions** (utility): you want a worked example of shared release pipelines for a family of native apps. `id:storytold-craft-common-actions`
+- **Creago** (platform): generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. `id:creago`
 - **Gumloop** (platform): you want drag-and-drop AI workflows. `id:gumloop`
 - **herdr** (app): you run several coding agents and want one runtime to manage them. `id:herdrdev-herdr`
 - **Make** (platform): you want visual, branching workflows across SaaS apps. `id:make`

@@ -1,6 +1,6 @@
 # Video & Motion: Frameworks, libraries and SDKs
 
-Full detail for 29 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 30 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
 - **motlab** (framework, MIT) Video as code: each scene is a canvas page with a renderAt(t) function, played in a frame-stepping web viewer and rendered with WebCodecs in headless Chrome, plus an agent skill that builds scenes from your references. _Use when:_ you want reviewable, frame-accurate code-driven video that an agent can write and you can export at high resolution. <https://github.com/staryone/motlab> `id:staryone-motlab`
 - **OpenTimelineIO** (library, Apache-2.0) Open interchange format and API for editorial timelines used between video editing tools. _Use when:_ moving cuts between editors or generating timelines in code. <https://github.com/AcademySoftwareFoundation/OpenTimelineIO> `id:academysoftwarefoundation-opentimelineio`
+- **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`
 - **Practical-RIFE** (library, MIT) RIFE video frame interpolation tuned for practical use: smoother video and slow motion. _Use when:_ adding in-between frames for smooth motion. <https://github.com/hzwer/Practical-RIFE> `id:hzwer-practical-rife`
 - **product_video_ads** (framework, Apache-2.0) Product Video Ads is a solution to build video Ads at scale. _Use when:_ you need to build many product video ads from a product feed at scale (a Google solution, more technical than hosted tools). <https://github.com/google/product_video_ads> `id:google-product-video-ads`
 - **react-video-editor** (framework) Online react video editor using remotion. Capcut and canva clone. _Use when:_ you want to build a custom online video editor with Remotion. <https://github.com/openvideodev/react-video-editor> `id:openvideodev-react-video-editor`

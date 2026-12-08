@@ -2,7 +2,7 @@
 
 Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creator analytics and monetization platforms.
 
-- Entries: 21 | Featured: 6
+- Entries: 22 | Featured: 6
 - Related topics (cross-category, read these too when they match): [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Platforms and tools for earning as a creator: pay-per-view clipping marketplaces
 
 - **ai-clipping-skill** (agent-skill, MIT) AI clipping skill for Claude Code, Codex, Cursor and OpenClaw: automated clipping for Whop and Content Rewards clipping campaigns. One disclosed clip per account, checked against the brief, posted after your yes, with a 30-minute submit sheet and proof log. _Use when:_ an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. <https://github.com/social-media-skills/ai-clipping-skill> `id:social-media-skills-ai-clipping-skill`
 
-### Apps, platforms, APIs and websites (19)
+### Apps, platforms, APIs and websites (20)
 
 - **Content Rewards** (platform) Biggest clipping and UGC campaign marketplace (formerly Whop Content Rewards): brands fund CPM, per-post, retainer or pool campaigns and creators post clips on their own accounts and are paid per 1,000 verified views. Takes a fee on payouts; rates vary widely. _Use when:_ you want the most open clipping campaigns on any given day. <https://contentrewards.com/> `id:content-rewards`
 - **HopVisor** (platform) Independent Chrome extension and web tool that filters Whop Content Rewards clipping campaigns by rate per 1K views, required audience, burn rate, minimum views and days left. Free tier with limited runs; Premium is paid. Not affiliated with Whop. _Use when:_ choosing which clipping campaigns are worth your time instead of opening each listing. <https://hopvisor.com/> `id:hopvisor`
@@ -48,6 +48,7 @@ Platforms and tools for earning as a creator: pay-per-view clipping marketplaces
 - **Crilly: best clipping platforms** (website) Detailed comparison of how each clipping platform counts views, pays and charges fees, with worked examples. _Use when:_ you need payout mechanics, minimums and fees side by side. <https://crilly.io/blog/en/best-clipping-platforms> `id:crilly-best-clipping-platforms`
 - **DareBay: best clipping platforms** (website) Comparison of clipping platforms with country restrictions and payout methods. Published by a competing platform, so check each claim. _Use when:_ your country or payout method limits which platforms you can use. <https://darebay.com/en/earnings/best-clipping-platforms> `id:darebay-best-clipping-platforms`
 - **Growthr: clipping sites like Whop** (website) Comparison of clipping marketplaces with rates, fees and who checks views. Written by a vendor of a managed clipping marketplace, so treat the ranking with care. _Use when:_ comparing clipping platforms before choosing where to post. <https://growthr.com/resources/clipping-sites-like-whop/> `id:growthr-clipping-sites-like-whop`
+- **Gumroad** (platform) Creator-commerce platform for selling digital products, subscriptions, memberships, courses and files through hosted storefronts or embedded checkout, charging fees per sale rather than a monthly subscription. _Use when:_ selling digital downloads, guides or small products with minimal setup and no upfront monthly cost. <https://gumroad.com/> `id:gumroad`
 - **Insense** (platform) Creator marketplace for DTC brands to buy UGC videos, reviews and influencer posts, with managed services and usage-rights licences. Brand plans are paid. _Use when:_ you are a brand buying UGC, or a creator looking at brand briefs. <https://insense.pro/> `id:insense`
 - **JoinBrands** (platform) UGC marketplace where creators answer brand briefs and are paid per video. _Use when:_ you want to earn from UGC briefs without a big following. <https://joinbrands.com/> `id:joinbrands`
 - **Kreatli: best clipping platforms** (website) Guide to clipping platforms including paid-editor routes and community options. _Use when:_ you want clipping options beyond per-view marketplaces, such as paid editing jobs. <https://marketplace.kreatli.com/guides/best-clipping-platforms> `id:kreatli-best-clipping-platforms`

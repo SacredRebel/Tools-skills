@@ -1,6 +1,6 @@
 # Creative Coding: Frameworks, libraries and SDKs
 
-Full detail for 54 entries. Back to the index: [../creative-coding.md](../creative-coding.md)
+Full detail for 55 entries. Back to the index: [../creative-coding.md](../creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -57,5 +57,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **troika** (library, MIT) A JavaScript framework for interactive 3D and 2D visualizations _Use when:_ you want crisp 3D text (troika-three-text) for note labels in a spatial scene. <https://github.com/protectwise/troika> `id:protectwise-troika`
 - **Tweakpane** (library, MIT) Compact GUI for tuning JavaScript parameters with live sliders and controls, handy for dialing in animations. _Use when:_ you want live sliders to tune motion and visual parameters. <https://github.com/cocopon/tweakpane> `id:cocopon-tweakpane`
 - **twgl.js** (library, MIT) A Tiny WebGL helper Library _Use when:_ you want a tiny helper layer over raw WebGL for shader experiments without a full engine. <https://github.com/greggman/twgl.js> `id:greggman-twgl-js`
+- **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 

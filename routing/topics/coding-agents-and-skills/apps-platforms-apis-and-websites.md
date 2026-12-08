@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 47 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 48 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **codex** (app, Apache-2.0) Lightweight coding agent that runs in your terminal _Use when:_ you want OpenAI's official coding agent CLI. <https://github.com/openai/codex> `id:openai-codex`
 - **codex-orchestrator** (utility, MIT) Delegate tasks to OpenAI Codex agents via tmux sessions. Designed for Claude Code orchestration. _Use when:_ Claude Code should delegate tasks to OpenAI Codex agents through tmux. <https://github.com/kingbootoshi/codex-orchestrator> `id:kingbootoshi-codex-orchestrator`
 - **continuous-claude** (utility, MIT) Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging _Use when:_ you want Claude Code looping continuously and opening PRs. <https://github.com/AnandChowdhary/continuous-claude> `id:anandchowdhary-continuous-claude`
+- **Creago** (platform) Style library and video-generation workflow with 64 styles studied from viral videos, compatible with Claude Code, Codex, Cursor and other agents, producing videos locally with script, voice and sound after user approvals. _Use when:_ generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. <https://creagoai.com/> `id:creago`
 - **crush** (app) Terminal coding agent from Charm with a polished TUI and support for many model providers. _Use when:_ you want a polished terminal coding agent with many model providers. <https://github.com/charmbracelet/crush> `id:charmbracelet-crush`
 - **Cursor** (platform) AI-first code editor with agent mode. _Use when:_ you want an AI IDE rather than a terminal agent. <https://cursor.com/> `id:cursor`
 - **Devin advanced capabilities (managed Devins)** (website) Cloud Devin can split large tasks across managed Devins, each in its own isolated VM, with a coordinator that monitors and merges results; also covers skills, knowledge and schedules. _Use when:_ a task is code-only and parallelizable; cloud VMs cannot use a local GPU or Blender install. <https://docs.devin.ai/work-with-devin/advanced-capabilities> `id:devin-advanced-capabilities-managed-devins`

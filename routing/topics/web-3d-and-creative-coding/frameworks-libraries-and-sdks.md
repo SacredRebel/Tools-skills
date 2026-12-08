@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 60 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 62 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -51,6 +51,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react-force-graph** (library, MIT) React component for 2D, 3D, VR and AR force directed graphs _Use when:_ you want 2D, 3D, VR or AR force-directed graphs as React components. <https://github.com/vasturiano/react-force-graph> `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library, MIT) React component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ your app is React and you want globe.gl as a component. <https://github.com/vasturiano/react-globe.gl> `id:vasturiano-react-globe-gl`
 - **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`
+- **react-three-rapier** (library) React Three Fiber wrapper around the Rapier WASM physics engine for adding rigid-body physics to React and Three scenes, MIT licensed. _Use when:_ a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. <https://github.com/pmndrs/react-three-rapier> `id:react-three-rapier`
 - **regl** (library, MIT) Functional WebGL _Use when:_ you want functional, stateless WebGL for fast custom visuals such as fractals, particles and procedural patterns. <https://github.com/regl-project/regl> `id:regl-project-regl`
 - **shader-doodle** (library, MIT) A friendly web-component for writing and rendering shaders. _Use when:_ you want a web component that renders a Shadertoy-style GLSL shader inside any HTML page. <https://github.com/mmmerl/shader-doodle> `id:mmmerl-shader-doodle`
 - **shader-park-core** (library, MIT) A JavaScript library for creating real-time 2D and 3D shaders. JS -> Shader. https://shaderpark.com/ https://twitter.com/shaderpark _Use when:_ you want to write real-time 2D and 3D shaders in plain JavaScript (SDF shapes, raymarching) without writing GLSL. <https://github.com/shader-park/shader-park-core> `id:shader-park-shader-park-core`
@@ -61,6 +62,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **troika** (library, MIT) A JavaScript framework for interactive 3D and 2D visualizations _Use when:_ you want crisp 3D text (troika-three-text) for note labels in a spatial scene. <https://github.com/protectwise/troika> `id:protectwise-troika`
 - **twgl.js** (library, MIT) A Tiny WebGL helper Library _Use when:_ you want a tiny helper layer over raw WebGL for shader experiments without a full engine. <https://github.com/greggman/twgl.js> `id:greggman-twgl-js`
 - **Unlumen UI** (component-library) Animated shadcn-compatible React components with canvas and WebGL effects. _Use when:_ you need shadcn-compatible React components with canvas or WebGL effects. <https://ui.unlumen.com/> `id:unlumen-ui`
+- **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 - **vue-cesium** (library, MIT) Vue 3.x components for CesiumJS. _Use when:_ your app is Vue and you want CesiumJS components. <https://github.com/zouyaoji/vue-cesium> `id:zouyaoji-vue-cesium`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`

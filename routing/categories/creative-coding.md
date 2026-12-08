@@ -2,7 +2,7 @@
 
 Animation libraries, generative art, physics and particles for the web.
 
-- Entries: 84 | Featured: 12
+- Entries: 85 | Featured: 12
 - Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Animation libraries, generative art, physics and particles for the web.
 
 ## Full list by group (every entry in this category)
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (85 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [creative-coding/agent-skills-and-collections.md](creative-coding/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (54) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (55) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
 
 - **Konva** (library): you need full control over high-performance 2D rendering, hit testing, shapes, layers and custom whiteboard interactions. `id:konvajs-konva`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -104,6 +104,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **troika** (library): you want crisp 3D text (troika-three-text) for note labels in a spatial scene. `id:protectwise-troika`
 - **Tweakpane** (library): you want live sliders to tune motion and visual parameters. `id:cocopon-tweakpane`
 - **twgl.js** (library): you want a tiny helper layer over raw WebGL for shader experiments without a full engine. `id:greggman-twgl-js`
+- **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 
 ### Apps, platforms, APIs and websites (16) - full detail: [creative-coding/apps-platforms-apis-and-websites.md](creative-coding/apps-platforms-apis-and-websites.md)

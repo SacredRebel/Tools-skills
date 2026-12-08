@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 134 across 6 categories
+- Entries: 141 across 7 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../work
 
 ## Everything tagged for this topic
 
-Large list (134 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (141 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -72,7 +72,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (69) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (74) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
 
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
 - **dnd-kit** (library): you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas eng `id:clauderic-dnd-kit`
@@ -90,9 +90,11 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
 - **AnimXYZ** (library): you want composable CSS animations. `id:ingram-projects-animxyz`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
+- **Astryx** (library): starting a React 19 project that needs a large accessible component library designed to be legible to coding agents. `id:astryx`
 - **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
 - **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
 - **BackstopJS** (framework): regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. `id:garris-backstopjs`
+- **Bklit UI** (library): a React or React Native app needs composable chart components beyond the basics, in a shadcn-compatible style. `id:bklit-ui`
 - **Compose-Cropper** (library): an Android app needs a customizable image cropper. `id:smarttoolfactory-compose-cropper`
 - **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
 - **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
@@ -104,6 +106,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
 - **jest-axe** (library): you want axe accessibility assertions inside Jest tests. `id:nickcolley-jest-axe`
 - **jest-image-snapshot** (library): you want image snapshot assertions in Jest for visual regression. `id:americanexpress-jest-image-snapshot`
+- **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`
 - **locomotive-scroll** (library): you want viewport detection and parallax with smooth scrolling. `id:locomotivemtl-locomotive-scroll`
 - **looseleaf** (component-library): you want a hand-drawn paper look for shadcn/ui components, with an accessible registry. `id:kevintngo-looseleaf`
 - **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
@@ -115,6 +118,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
 - **next-view-transitions** (library): you want the CSS View Transitions API in the Next.js App Router. `id:shuding-next-view-transitions`
 - **onborda** (component-library): you want an animated product tour or onboarding flow for Next.js. `id:uixmat-onborda`
+- **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
 - **pixelmatch** (library): comparing two screenshots pixel by pixel in Node or the browser, as Playwright does internally. `id:mapbox-pixelmatch`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
@@ -143,12 +147,14 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **uitripled** (component-library): you want animated UI blocks and full pages for shadcn/ui and Base UI built with Framer Motion. `id:moumen-soliman-uitripled`
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
+- **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (26) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (27) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
 - **Motion** (website): animating web UI with a modern library. `id:motion-dev`
+- **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
@@ -173,7 +179,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **Visily** (platform): turning sketches into wireframes. `id:visily`
 - **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`
 
-### Learning, examples and other (12) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (13) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
@@ -187,4 +193,5 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
+- **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 

@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 35 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 36 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -33,6 +33,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **noisecraft** (app, GPL-2.0) Browser-based visual programming language and platform for sound synthesis. _Use when:_ you want a visual node-based synth and music platform in the browser. <https://github.com/maximecb/noisecraft> `id:maximecb-noisecraft`
 - **Online3DViewer** (app, MIT) A solution to visualize and explore 3D models in your browser. _Use when:_ you need to preview and convert 3D files in the browser. <https://github.com/kovacsv/Online3DViewer> `id:kovacsv-online3dviewer`
 - **OpenCut** (app, MIT) The open-source CapCut alternative _Use when:_ you want a free open-source video editor for hand finishing AI-made clips. <https://github.com/OpenCut-app/OpenCut> `id:opencut-app-opencut`
+- **OpenGeoWorld** (app) Free MIT-licensed research project by Urban Geo Analytics that turns any chosen coordinate into an interactive 3D city entirely in the browser from open data, with drone and walk modes and no account, API key, server or install. _Use when:_ you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. <https://github.com/perezjoan/opengeoworld> `id:opengeoworld`
 - **openreel-video** (app, MIT) OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks. _Use when:_ you want a professional browser-based open-source editor. <https://github.com/Augani/openreel-video> `id:augani-openreel-video`
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
 - **smolglb** (utility, MIT) Web-based GLB optimizer for shrinking 3D models before upload. _Use when:_ you want a quick browser-based GLB optimizer for a product model. <https://github.com/sweriko/smolglb> `id:sweriko-smolglb`

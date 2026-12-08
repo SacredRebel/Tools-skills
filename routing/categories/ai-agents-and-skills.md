@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 231 | Featured: 42
+- Entries: 235 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (231 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (235 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (92) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
@@ -265,7 +265,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (31) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (32) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **Dify** (platform): you want a self-hosted visual builder for LLM apps and agents. `id:langgenius-dify`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -291,6 +291,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **Hermes skill: HAR-derived API client** (website): Use as a ready-made skill text to copy into your own agent. `id:hermes-har-derived-api-client`
 - **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
 - **Jev — TypeSafe AI** (platform): Evaluate typed, closed-set decision or routing workflows in an AI system; check current API access and documentation. `id:typesafe-jev`
+- **Manus** (platform): you want a fully hosted autonomous agent that operates its own virtual computer rather than wiring a local agent harness yourself. `id:manus`
 - **Marvelous Designer Python API docs** (api): you need to script Marvelous Designer or learn the API shared in spirit with CLO. `id:marvelous-designer-api-docs`
 - **mcp.run** (platform): you want to host your own MCP tools securely instead of running them on a laptop. `id:mcp-run`
 - **OpenMausBot** (app): you want several persistent agents you can talk to like contacts and approve actions for. `id:milind-soni-openmausbot`
@@ -303,9 +304,12 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 
 - **Design2GarmentCode** (model): you want to go straight from a concept image or sketch to sewing pattern pieces. `id:style3d-design2garmentcode-impl`
 
-### Learning, examples and other (8) - full detail: [ai-agents-and-skills/learning-examples-and-other.md](ai-agents-and-skills/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [ai-agents-and-skills/learning-examples-and-other.md](ai-agents-and-skills/learning-examples-and-other.md)
 
+- **Agent Skills (janestreet/agent_skills)** (repository): you want reference examples of rigorously written SKILL.md skills from a high-discipline engineering organization. `id:janestreet-agent-skills`
 - **Impecable** (repository): you want opinionated design rules that stop AI assistants (Cursor, Claude Code, Gemini, Codex) producing generic UI; the guide is in Spanish. `id:bychokeyt-impecable`
+- **land-acquisition-intel** (repository): you need Claude to screen and rank land parcels against infrastructure and zoning-style criteria without paying for a GIS data subscription. `id:land-acquisition-intel`
+- **MengTo Skills** (repository): you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. `id:mengto-skills`
 - **ponytail** (repository): you want an agent instruction set that biases it towards writing less code and reusing what exists. `id:dietrichgebert-ponytail`
 - **Sales Team AI Agents** (example): you want a worked CrewAI example of hierarchical agents qualifying sales leads, with a video walkthrough. `id:getting-automated-sales-team-ai-agents`
 - **token saver** (repository): your coding assistant spends too many tokens on CLI output from git, pytest, npm, kubectl and similar tools. `id:ppgranger-token-saver`

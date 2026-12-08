@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits.
 
-- Entries: 28 | Featured: 11
+- Entries: 29 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`rag-memory-documents`](../topics/rag-memory-documents.md), [`llm-infrastructure`](../topics/llm-infrastructure.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -32,7 +32,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 
 ## Full list by group (every entry in this category)
 
-### Frameworks, libraries and SDKs (14)
+### Frameworks, libraries and SDKs (15)
 
 - **axolotl** (framework, Apache-2.0) Config-driven toolkit for fine-tuning and training open LLMs with LoRA, full fine-tunes and multi-GPU setups. _Use when:_ you want config-driven LLM fine-tuning runs. <https://github.com/axolotl-ai-cloud/axolotl> `id:axolotl-ai-cloud-axolotl`
 - **litellm** (library) The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] _Use when:_ one OpenAI-style interface should reach 100+ LLM providers with spend tracking. <https://github.com/BerriAI/litellm> `id:berriai-litellm`
@@ -48,6 +48,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **outlines** (library, Apache-2.0) Library for structured generation: forces LLM output to follow a JSON schema, regex or grammar so results are always valid. _Use when:_ an LLM must return strictly valid JSON or a fixed schema. <https://github.com/dottxt-ai/outlines> `id:dottxt-ai-outlines`
 - **ray** (framework, Apache-2.0) Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. _Use when:_ scaling training, inference or agents across many machines. <https://github.com/ray-project/ray> `id:ray-project-ray`
 - **transformers** (framework, Apache-2.0) Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. _Use when:_ you need the standard library to load and run or train open models. <https://github.com/huggingface/transformers> `id:huggingface-transformers`
+- **Transformers.js** (library) Hugging Face library that runs transformer models directly in the browser or Node via ONNX Runtime with a Python-like pipeline API, covering NLP, vision, audio and multimodal tasks with no server required. _Use when:_ you need embeddings, classification, depth estimation or other transformer inference client-side in a browser app or game without a backend. <https://github.com/huggingface/transformers.js> `id:transformers-js`
 
 ### Apps, platforms, APIs and websites (14)
 

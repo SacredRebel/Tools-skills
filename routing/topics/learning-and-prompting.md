@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 100 across 23 categories
+- Entries: 102 across 23 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (100 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (61) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -120,7 +120,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **Whiteboard AI Tutor** (app): you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. `id:molly554-whiteboard-ai-tutor`
 - **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
 
-### Learning, examples and other (19) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+### Learning, examples and other (21) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
 
 - **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
 - **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
@@ -129,6 +129,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **LLMs-from-scratch** (repository): you want to understand LLMs by building one. `id:rasbt-llms-from-scratch`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
 - **StarPatterns** (example): you want a clear p5.js implementation of Hankin and Kaplan polygons-in-contact star patterns to port into three.js or shaders. `id:codingtrain-starpatterns`
+- **Awesome Opus 5.5 Videos** (repository): you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. `id:awesome-opus-5-5-videos`
 - **claude-code-hooks-mastery** (example): learning to control Claude Code with hooks. `id:disler-claude-code-hooks-mastery`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
 - **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
@@ -136,6 +137,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **llama-cookbook** (repository): building with Llama models using official examples. `id:meta-llama-llama-cookbook`
 - **machine-learning-for-trading** (repository): learning machine learning for trading from worked code. Education only. `id:stefan-jansen-machine-learning-for-trading`
 - **Made-With-ML** (repository): learning to ship production ML applications. `id:gokumohandas-made-with-ml`
+- **Opus 5.5 Video Prompts** (repository): looking for compact copy-ready Claude video prompts and you can read or translate Chinese documentation. `id:opus-video-prompts`
 - **ponytail** (repository): you want an agent instruction set that biases it towards writing less code and reusing what exists. `id:dietrichgebert-ponytail`
 - **Prompt Engineering Interactive Tutorial** (example): you or an agent need a structured, hands-on way to learn prompt engineering for Claude. `id:anthropics-prompt-eng-interactive-tutorial`
 - **Prompt_Engineering** (repository): you want runnable prompt engineering notebooks. `id:nirdiamant-prompt-engineering`

@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 165 | Featured: 19
+- Entries: 167 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (165 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (167 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -146,7 +146,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (54) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (56) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -168,6 +168,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **FreeSewing developer docs** (website): an agent needs to generate or customise sewing patterns in code. `id:freesewing-dev`
 - **Git** (utility): Version anything locally, or pull the stored GitHub credential (`git credential fill`) to authenticate API calls when gh isn't logged in. `id:git-scm`
 - **GitDiagram** (app): you need to understand how an unfamiliar codebase fits together before reading the files. `id:ahmedkhaleel2004-gitdiagram`
+- **GitHub** (platform): you need the default home for source control, code review, CI/CD and distribution of the collection's open-source projects. `id:github`
 - **GitHub CLI (gh)** (utility): Read or write files in a GitHub repo without a local clone — `gh api repos/.../contents/...` PUTs updated JSON straight to main. `id:github-cli`
 - **GitHub1s** (app): you want to read a repo in a VS Code-like view without cloning it. `id:conwnet-github1s`
 - **Gitingest** (utility): you want to paste a whole repository into an LLM as one text block, locally or via the URL trick. `id:coderamp-labs-gitingest`
@@ -188,6 +189,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **OmniRoute** (platform): you want Claude Code or another agent to keep working across many providers and free quotas through one endpoint. `id:cheaper-inference-omniroute`
 - **openapi-mcp-generator** (utility): you have an OpenAPI spec and want an MCP server for it. `id:harsha-iiiv-openapi-mcp-generator`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
+- **PhoneBox** (app): you want a spare Android phone to act as a local control surface for PC monitoring, AI coding session status, media keys and automation triggers. `id:phonebox`
 - **Python** (platform): Script the connective tissue of a media workflow — parse captions, split storyboard MHTML into sprite images, embed base64 frames, or drive CLI tools  `id:python`
 - **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`
 - **Routr** (platform): you need to run your own SIP routing under a voice-agent project. `id:fonoster-routr`

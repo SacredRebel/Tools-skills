@@ -2,7 +2,7 @@
 
 Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code.
 
-- Entries: 35 across 5 categories
+- Entries: 36 across 5 categories
 - Categories to also check: [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -50,7 +50,7 @@ Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries 
 - **skidl** (library, MIT) SKiDL is a library that lets you design electronic circuits using Python. _Use when:_ describing circuits in Python code. <https://github.com/devbisme/skidl> `id:devbisme-skidl`
 - **tscircuit** (framework, MIT) Design real electronics, schematics and PCBs in TypeScript and React, with a live preview. _Use when:_ designing electronics with TypeScript and React. <https://github.com/tscircuit/tscircuit> `id:tscircuit-tscircuit`
 
-### Apps, platforms, APIs and websites (16)
+### Apps, platforms, APIs and websites (17)
 
 - **CADAM** (app, GPL-3.0) Open-source text-to-CAD web application that generates editable 3D CAD models from prompts. _Use when:_ you want to generate CAD models from text in a web app. <https://github.com/Adam-CAD/CADAM> `id:adam-cad-cadam`
 - **FreeCAD** (app, LGPL-2.1) Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. _Use when:_ you want a full free parametric CAD application. <https://github.com/FreeCAD/FreeCAD> `id:freecad-freecad`
@@ -61,6 +61,7 @@ Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries 
 - **chili3d** (app, AGPL-3.0) A browser-based 3D CAD for AI-assisted, parametric and direct modeling. _Use when:_ you want a browser-based 3D CAD that can be AI-assisted. <https://github.com/xiangechen/chili3d> `id:xiangechen-chili3d`
 - **CQ-editor** (app, Apache-2.0) PyQt GUI editor with a live 3D viewer for writing CadQuery scripts. _Use when:_ you want a GUI to write and preview CadQuery models. <https://github.com/CadQuery/CQ-editor> `id:cadquery-cq-editor`
 - **Cura** (app, LGPL-3.0) 3D printer / slicing GUI built on top of the Uranium framework _Use when:_ slicing models for FDM 3D printing. <https://github.com/Ultimaker/Cura> `id:ultimaker-cura`
+- **OpenConstructionDesign** (app) Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on desktop, browser and CLI with IFC import/export and local, CLI and MCP agent control. _Use when:_ experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. <https://github.com/datadrivenconstruction/OpenConstructionDesign> `id:openconstructiondesign`
 - **OrcaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) _Use when:_ you want a feature-rich slicer with calibration tools. <https://github.com/OrcaSlicer/OrcaSlicer> `id:orcaslicer-orcaslicer`
 - **Polyfork** (website) Store of free, remixable low-poly 3D assets that are small programs with adjustable knobs, importable into three.js with one line or downloaded as GLB, FBX, USDZ and OBJ; includes an agent guide. _Use when:_ you need ready 3D models a coding agent can import and tweak. <https://polyfork.dev/> `id:polyfork-dev`
 - **PrusaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.) _Use when:_ slicing for Prusa and many other FDM printers. <https://github.com/prusa3d/PrusaSlicer> `id:prusa3d-prusaslicer`

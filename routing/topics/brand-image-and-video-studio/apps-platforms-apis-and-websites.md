@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 74 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 75 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ComfyUI-SeedVR2_VideoUpscaler** (utility, Apache-2.0) Official SeedVR2 Video Upscaler for ComfyUI _Use when:_ upscaling and restoring video inside ComfyUI. <https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler> `id:numz-comfyui-seedvr2-videoupscaler`
 - **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
 - **ComfyUI-Yedp-Action-Director** (utility, MIT) An intuitive controlnet 3D node pass generator from Mixamo FBX Animation files _Use when:_ you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. <https://github.com/yedp123/ComfyUI-Yedp-Action-Director> `id:yedp123-comfyui-yedp-action-director`
+- **Creago** (platform) Style library and video-generation workflow with 64 styles studied from viral videos, compatible with Claude Code, Codex, Cursor and other agents, producing videos locally with script, voice and sound after user approvals. _Use when:_ generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. <https://creagoai.com/> `id:creago`
 - **Custom-Mockup-Generator** (utility, MIT) Create and generate your own mockups for your designs. Allows full mockup customization. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/Raj-Srikar/Custom-Mockup-Generator> `id:raj-srikar-custom-mockup-generator`
 - **custom-models** (app) A repository for extra custom models for Upscayl. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/upscayl/custom-models> `id:upscayl-custom-models`
 - **Cutawan** (app, MIT) Free MIT desktop clipper for Windows, macOS and Linux: AI clip finding, virality scores, animated captions, speaker-aware reframing, translation and dubbing, and timeline export to Premiere, Resolve and Final Cut. _Use when:_ you want a polished desktop clipper that also hands off to a pro editor. <https://github.com/JeremySNR/cutawan> `id:jeremysnr-cutawan`

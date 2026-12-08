@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 112 | Featured: 14
+- Entries: 119 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (119 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (23) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
@@ -68,7 +68,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (47) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (50) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
@@ -83,12 +83,15 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **ant design** (library): you need an enterprise-grade React UI library and design language. `id:ant-design-ant-design`
 - **ant design pro** (library): you want a ready-made Ant Design admin-dashboard scaffold and layout. `id:ant-design-ant-design-pro`
+- **Astryx** (library): starting a React 19 project that needs a large accessible component library designed to be legible to coding agents. `id:astryx`
+- **Bklit UI** (library): a React or React Native app needs composable chart components beyond the basics, in a shadcn-compatible style. `id:bklit-ui`
 - **Cult UI** (component-library): you want distinctive animated components you can drop into a shadcn project. `id:nolly-studio-cult-ui`
 - **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
 - **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
 - **gridstack.js** (library): you need a framework-neutral draggable dashboard grid, mobile/touch support, or embedding outside a pure React component tree. `id:gridstack-gridstack-js`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
 - **interact.js** (library): you need precise low-level pointer gestures, snapping, inertia or resize behavior and are prepared to wire application state yourself. `id:taye-interact-js`
+- **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`
 - **liquid-dom** (library): you want Liquid Glass effects applied to ordinary DOM elements. `id:andrewprifer-liquid-dom`
 - **liquid-glass-js** (library): you want a vanilla JS Liquid Glass effect library. `id:dashersw-liquid-glass-js`
 - **liquidGL** (library): you want GPU-powered Liquid Glass for the web. `id:naughtyduk-liquidgl`
@@ -118,10 +121,11 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (31) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
 
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
 - **10Web** (platform): you want AI-generated WordPress sites. `id:10web`
+- **Bruno Simon portfolio** (website): collecting references for drivable, game-like 3D portfolio worlds or studying a production-grade Three.js/WebGPU codebase. `id:bruno-simon-site`
 - **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
 - **Claude Design** (platform): you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. `id:claude-design`
 - **css.glass** (utility): you want a quick glassmorphism CSS generator. `id:miketromba-css-glass`
@@ -134,16 +138,19 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **Google Stitch** (platform): you want AI-generated UI mockups with code export. `id:google-stitch`
 - **Instatic** (platform): you want a Webflow- or WordPress-style visual site builder you host and own, with plain HTML output. `id:corebunch-instatic`
 - **Kittl** (platform): you need typography-heavy graphics and merch designs. `id:kittl`
+- **Lando Norris official site (OFF+BRAND)** (website): collecting references for high-end interactive site design, especially cursor-driven 3D reveals. `id:lando-norris-site`
 - **logocreator** (app): you want a free open-source logo generator to start from. `id:nutlope-logocreator`
 - **Looka** (platform): a new brand needs a quick logo and kit. `id:looka`
 - **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
 - **Mobbin** (website): Research proven interface patterns, onboarding and checkout flows, screen layouts and animations before designing a new app or website; review plan re `id:mobbin-design-inspiration`
+- **Mohammed Alkebsi portfolio (MKebsi)** (website): collecting references for scroll-driven particle and point-cloud effects on personal sites. `id:mkebsi-site`
 - **Napkin AI** (platform): you need quick visuals from written notes. `id:napkin-ai`
 - **open-design** (app): you want a local-first AI design workspace that agents and people share. `id:nexu-io-open-design`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **React Bits — Tools** (website): Create/export animated backgrounds, product mockups, logo marks, stylized textures or UI sound effects directly from React Bits tools. `id:reactbits-tools`
 - **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
 - **tints.dev** (utility): you need an 11-step colour scale for Tailwind from one brand colour. `id:simeongriggs-tints-dev`
+- **Trevor Noah official site (OFF+BRAND)** (website): collecting references for collage-style interactive art direction rather than conventional grid layouts. `id:trevor-noah-site`
 - **TShirt-Design-Tool** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:soumya624-tshirt-design-tool`
 - **tshirt.designer** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:vnxx-tshirt-designer`
 - **TShirtDesigner** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:luciferreeves-tshirtdesigner`

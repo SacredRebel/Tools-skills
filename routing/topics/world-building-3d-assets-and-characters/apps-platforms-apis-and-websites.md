@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 27 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 28 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,6 +29,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **TerraForge3D** (app, MIT) Cross Platform Professional Procedural Terrain Generation & Texturing Tool _Use when:_ you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. <https://github.com/Jaysmito101/TerraForge3D> `id:jaysmito101-terraforge3d`
 - **terrastories** (app, MIT) Terrastories is an open-source geostorytelling application for mapping, managing and sharing place-based stories. _Use when:_ you want a community geostorytelling app as a model for place-linked community stories. <https://github.com/Terrastories/terrastories> `id:terrastories-terrastories`
 - **TrenchBroom** (app, GPL-3.0) Cross-Platform Level Editor _Use when:_ you want a cross-platform 3D brush level editor for Quake-style maps. <https://github.com/TrenchBroom/TrenchBroom> `id:trenchbroom-trenchbroom`
+- **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`
 - **VRM-Addon-for-Blender** (utility, MIT) VRM Importer, Exporter and Utilities for Blender 2.93 to 5.3 _Use when:_ you want to import, export and edit VRM avatars in Blender. <https://github.com/saturday06/VRM-Addon-for-Blender> `id:saturday06-vrm-addon-for-blender`
 - **xsens-packet-send** (utility) Rust tool that sends Xsens motion-capture packets (captured from Wireshark) to Unreal without needing Xsens hardware. _Use when:_ you want to replay recorded Xsens mocap traffic into Unreal for testing. <https://github.com/storytold/xsens-packet-send> `id:storytold-xsens-packet-send`
 

@@ -1,6 +1,6 @@
 # Workflow automation and orchestration: Apps, platforms, APIs and websites
 
-Full detail for 30 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
+Full detail for 31 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Caimera help center: what is Caimera** (website) Overview of Caimera's tools (Sketch to Image, Image to Sketch with SVG output, Print Designer, Recolor, Tech Pack, Workflows) and note that Workflows can be chained into batch pipelines including from Claude or ChatGPT. _Use when:_ you want a map of what each Caimera tool does before choosing one. <https://help.caimera.ai/en/article/what-is-caimera-1ql1g8q> `id:caimera-what-is`
 - **ComfyUI-to-Python-Extension** (utility, MIT) A powerful tool that translates ComfyUI workflows into executable Python code. _Use when:_ you want to turn a ComfyUI workflow into a Python script for batch runs. <https://github.com/pydn/ComfyUI-to-Python-Extension> `id:pydn-comfyui-to-python-extension`
 - **Craft Common Actions** (utility) Reusable GitHub Actions workflows and composite actions that unify CI and multi-platform release pipelines across the ArtCraft desktop and web apps. _Use when:_ you want a worked example of shared release pipelines for a family of native apps. <https://github.com/storytold/craft-common-actions> `id:storytold-craft-common-actions`
+- **Creago** (platform) Style library and video-generation workflow with 64 styles studied from viral videos, compatible with Claude Code, Codex, Cursor and other agents, producing videos locally with script, voice and sound after user approvals. _Use when:_ generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. <https://creagoai.com/> `id:creago`
 - **Gumloop** (platform) No-code platform for building AI automations and agent workflows. _Use when:_ you want drag-and-drop AI workflows. <https://www.gumloop.com/> `id:gumloop`
 - **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`
 - **Make** (platform) Visual automation platform for building multi-step scenarios across apps. _Use when:_ you want visual, branching workflows across SaaS apps. <https://www.make.com/> `id:make`

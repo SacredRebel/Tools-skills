@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 96 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 97 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -82,6 +82,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`
 - **react-postprocessing** (library, MIT) Postprocessing for react-three-fiber: bloom, depth of field and film looks. _Use when:_ a React three.js scene needs a cinematic look. <https://github.com/pmndrs/react-postprocessing> `id:pmndrs-react-postprocessing`
 - **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`
+- **react-three-rapier** (library) React Three Fiber wrapper around the Rapier WASM physics engine for adding rigid-body physics to React and Three scenes, MIT licensed. _Use when:_ a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. <https://github.com/pmndrs/react-three-rapier> `id:react-three-rapier`
 - **sigma.js** (library, MIT) A JavaScript library aimed at visualizing graphs of thousands of nodes and edges _Use when:_ you need to draw very large community graphs (thousands of nodes) fast in 2D. <https://github.com/jacomyal/sigma.js> `id:jacomyal-sigma-js`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
 - **solid-map-gl** (library, MIT) SolidJS Component Library for Mapbox GL JS & MapLibre GL JS 🌏 _Use when:_ your app is SolidJS and you want MapLibre components. <https://github.com/GIShub4/solid-map-gl> `id:gishub4-solid-map-gl`

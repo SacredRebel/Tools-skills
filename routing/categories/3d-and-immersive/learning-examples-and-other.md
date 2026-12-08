@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 29 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 31 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mini-macau** (example, MIT) Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation _Use when:_ you want an example 3D city transit visualisation with MapLibre and deck.gl. <https://github.com/asdfghj1237890/mini-macau> `id:asdfghj1237890-mini-macau`
 - **modly** (repository) Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU _Use when:_ you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. <https://github.com/lightningpixel/modly> `id:lightningpixel-modly`
 - **mvs texturing** (repository) Algorithm to texture 3D reconstructions from multi-view stereo images _Use when:_ you have a 3D reconstruction from multi-view stereo images and need an algorithm to texture it. <https://github.com/nmoehrle/mvs-texturing> `id:nmoehrle-mvs-texturing`
+- **Scenario for Blender** (repository) Experimental GPL Blender 5.0+ extension bringing Scenario's image, video, 3D-model, PBR-material, audio and environment generation into the Blender viewport, with a local MCP server for agent control. _Use when:_ you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. <https://github.com/scenario-labs/blender-plugin> `id:scenario-for-blender`
+- **Sculta (formerly Forma)** (repository) Roughly 1 MB pure-Rust headless 3D modeling engine for AI agents with B-rep and polyhedral modeling, CLI, WASM library (forma-3d on npm) and MCP server. _Use when:_ an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. <https://github.com/wrong-nebula/sculta> `id:sculta-forma`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
 - **stlTexturizer** (repository) Add a phyiscal texture to your 3D Print. _Use when:_ you want to add a physical surface texture to a 3D-print model. <https://github.com/CNCKitchen/stlTexturizer> `id:cnckitchen-stltexturizer`
