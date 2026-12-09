@@ -3,7 +3,7 @@
 Animation libraries, generative art, physics and particles for the web.
 
 - Entries: 98 | Featured: 12
-- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
+- Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md), [`sound-and-visual-sound-pipeline`](../topics/sound-and-visual-sound-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)

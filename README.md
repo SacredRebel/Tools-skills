@@ -49,6 +49,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Website to API](workflows/website-to-api-reverse-engineering.md): capture traffic and generate API clients or MCP servers (own or permitted sites only).
 - `workflows/architecture-ai-pipeline.md`: the architecture rail system — plan intake, site/GIS, feasibility, BIM/IFC, modeling, real-product catalogs, rendering/AI archviz, estimation and delivery.
 - `workflows/game-development-pipeline.md`: the game-dev rail system — prototyping, engine choice, assets, world building, gameplay systems, audio, multiplayer, polish, distribution. Deployed at `/workflows/game-development-pipeline.md`.
+- [Sound and visual-sound pipeline](workflows/sound-and-visual-sound-pipeline.md): microphone to tuned, visible, spatial sound in seven stages, with a first pick and a switch rule per need. Find tools for any task with `python scripts/lookup.py "what you need"`.
 
 ## Start locally
 

@@ -1,0 +1,358 @@
+{
+  "id": "sound-visual",
+  "title": "Sound and visual-sound pipeline: microphone to tuned, visible, spatial sound",
+  "version": 1,
+  "updated": "2026-12-09",
+  "workflow_doc": "workflows/sound-and-visual-sound-pipeline.md",
+  "routing_topic": "sound-and-visual-sound-pipeline",
+  "spine": {
+    "interchange_format": "frequency-ratio",
+    "note": "A detected frequency becomes a ratio against a reference; the ratio drives tuning feedback, the shape rule and the visuals. Browser-first: Web Audio in, WebGL out."
+  },
+  "how_new_tools_land": "Agents adding a sound, tuning, audio-analysis, audio-visual or cymatics entry should also add its id to exactly one stage slot here in the same commit, then run npm run build.",
+  "stages": [
+    {
+      "id": "capture",
+      "order": 1,
+      "name": "Capture: get sound in",
+      "slots": [
+        {
+          "need": "Record the microphone in the browser",
+          "primary": "recordrtc",
+          "alternatives": [
+            "opus-recorder"
+          ],
+          "notes": "First pick: recordrtc. Switch when: Small Opus files needed → opus-recorder"
+        },
+        {
+          "need": "One Web Audio API across browsers",
+          "primary": "standardized-audio-context",
+          "alternatives": [
+            "tonejs-tone-js"
+          ],
+          "notes": "First pick: standardized-audio-context. Switch when: Already on Tone.js → tonejs-tone-js wraps it"
+        },
+        {
+          "need": "Edit or clean a recording by hand",
+          "primary": "audacity-audacity",
+          "alternatives": [],
+          "notes": "First pick: audacity-audacity. Switch when: Full multitrack production → Ardour (in catalog)"
+        }
+      ]
+    },
+    {
+      "id": "listen",
+      "order": 2,
+      "name": "Listen: turn sound into numbers",
+      "slots": [
+        {
+          "need": "Live pitch for a tuner",
+          "primary": "pitchy",
+          "alternatives": [
+            "peterkhayes-pitchfinder",
+            "pitchdetect"
+          ],
+          "notes": "First pick: pitchy. Switch when: Want several algorithms to compare → peterkhayes-pitchfinder; learning example → pitchdetect"
+        },
+        {
+          "need": "Timbre, loudness, chroma for feedback or visuals",
+          "primary": "meyda",
+          "alternatives": [
+            "essentia-js"
+          ],
+          "notes": "First pick: meyda. Switch when: Need key, tempo, deep analysis → essentia-js ⚠ AGPL"
+        },
+        {
+          "need": "Most accurate pitch on saved recordings (Python)",
+          "primary": "crepe",
+          "alternatives": [
+            "pesto"
+          ],
+          "notes": "First pick: crepe. Switch when: Must run live on a CPU → pesto"
+        },
+        {
+          "need": "Audio to notes (MIDI)",
+          "primary": "spotify-basic-pitch",
+          "alternatives": [
+            "damrsn-neuralnote"
+          ],
+          "notes": "First pick: spotify-basic-pitch. Switch when: As a ready app → damrsn-neuralnote"
+        },
+        {
+          "need": "Split a song into stems",
+          "primary": "deezer-spleeter",
+          "alternatives": [
+            "stemrollerapp-stemroller"
+          ],
+          "notes": "First pick: deezer-spleeter. Switch when: Simple desktop app → stemrollerapp-stemroller"
+        },
+        {
+          "need": "Check an algorithm by eye",
+          "primary": "sonic-visualiser",
+          "alternatives": [
+            "tlecomte-friture"
+          ],
+          "notes": "First pick: sonic-visualiser ⚠ GPL (desktop use only). Switch when: Live meters → tlecomte-friture ⚠ GPL"
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "order": 3,
+      "name": "Tune: ratios, just intonation, scales",
+      "slots": [
+        {
+          "need": "Ratio, cents and scale maths in TypeScript",
+          "primary": "sonic-weave",
+          "alternatives": [
+            "xen-dev-utils"
+          ],
+          "notes": "First pick: sonic-weave. Switch when: Only low-level fractions and cents → xen-dev-utils"
+        },
+        {
+          "need": "Note names, chords, 12-tone theory",
+          "primary": "tonaljs-tonal",
+          "alternatives": [],
+          "notes": "First pick: tonaljs-tonal. Switch when: —"
+        },
+        {
+          "need": "Ready-made historical and just scales",
+          "primary": "scala-scale-archive",
+          "alternatives": [
+            "tune-js"
+          ],
+          "notes": "First pick: scala-scale-archive (the .scl files). Switch when: Want them pre-loaded in JS → tune-js (no licence file: ask first)"
+        },
+        {
+          "need": "Design and hear a scale",
+          "primary": "scale-workshop",
+          "alternatives": [
+            "leimma"
+          ],
+          "notes": "First pick: scale-workshop. Switch when: Compare world tuning systems → leimma"
+        },
+        {
+          "need": "Look up a tuning concept",
+          "primary": "xenharmonic-wiki",
+          "alternatives": [],
+          "notes": "First pick: xenharmonic-wiki. Switch when: —"
+        },
+        {
+          "need": "Native plugin tuning",
+          "primary": "surge-tuning-library",
+          "alternatives": [
+            "mts-esp"
+          ],
+          "notes": "First pick: surge-tuning-library. Switch when: Session-wide tuning in a DAW → mts-esp"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "order": 4,
+      "name": "Sound: make and shape audio",
+      "slots": [
+        {
+          "need": "Synths, scheduling, effects in the browser",
+          "primary": "tonejs-tone-js",
+          "alternatives": [
+            "elementary-audio"
+          ],
+          "notes": "First pick: tonejs-tone-js. Switch when: Custom signal processing as functions → elementary-audio"
+        },
+        {
+          "need": "Heavy custom DSP compiled to the web",
+          "primary": "grame-cncm-faust",
+          "alternatives": [
+            "supercollider-supercollider"
+          ],
+          "notes": "First pick: grame-cncm-faust. Switch when: Live-coding research → supercollider-supercollider ⚠ GPL"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "order": 5,
+      "name": "See: visual sound",
+      "slots": [
+        {
+          "need": "Waveform with regions",
+          "primary": "katspaugh-wavesurfer-js",
+          "alternatives": [
+            "naomiaro-waveform-playlist"
+          ],
+          "notes": "First pick: katspaugh-wavesurfer-js. Switch when: Multitrack → naomiaro-waveform-playlist"
+        },
+        {
+          "need": "Live spectrogram",
+          "primary": "spectro",
+          "alternatives": [
+            "borismus-spectrogram"
+          ],
+          "notes": "First pick: spectro. Switch when: Smallest example to adapt → borismus-spectrogram"
+        },
+        {
+          "need": "Spectrum bars and bands",
+          "primary": "audiomotion-analyzer",
+          "alternatives": [
+            "meyda"
+          ],
+          "notes": "First pick: audiomotion-analyzer ⚠ AGPL. Switch when: Need a permissive licence → build on the Web Audio analyser with meyda"
+        },
+        {
+          "need": "Rich ready-made reactive visuals",
+          "primary": "butterchurn",
+          "alternatives": [
+            "hydra-synth-hydra"
+          ],
+          "notes": "First pick: butterchurn. Switch when: Live-coded visuals → hydra-synth-hydra ⚠ AGPL"
+        },
+        {
+          "need": "3D reactive scenes",
+          "primary": "mrdoob-three-js",
+          "alternatives": [
+            "threejs-audio-reactive-visual",
+            "cables-gl"
+          ],
+          "notes": "First pick: mrdoob-three-js with threejs-audio-reactive-visual as the example. Switch when: Prototype by patching nodes → cables-gl"
+        },
+        {
+          "need": "Harmony as a map",
+          "primary": "cifkao-tonnetz-viz",
+          "alternatives": [],
+          "notes": "First pick: cifkao-tonnetz-viz. Switch when: —"
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "order": 6,
+      "name": "Pattern: cymatics and sacred geometry from sound",
+      "slots": [
+        {
+          "need": "Chladni pattern formula in code",
+          "primary": "addiebarron-chladni",
+          "alternatives": [
+            "chladni-figures-python"
+          ],
+          "notes": "First pick: addiebarron-chladni. Switch when: Still images offline → chladni-figures-python"
+        },
+        {
+          "need": "Shader cymatics driven by live sound",
+          "primary": "wavefield",
+          "alternatives": [
+            "cymascope",
+            "cymavis-chladni-plate-simulator"
+          ],
+          "notes": "First pick: wavefield (new, small: treat as a starting point). Switch when: Reference of the real thing → cymascope, cymavis-chladni-plate-simulator"
+        },
+        {
+          "need": "Pure intervals as shapes (Lissajous)",
+          "primary": "woscope",
+          "alternatives": [],
+          "notes": "First pick: woscope. Switch when: —"
+        },
+        {
+          "need": "Shader building blocks (shapes, noise, symmetry)",
+          "primary": "patriciogonzalezvivo-lygia",
+          "alternatives": [
+            "shadertoy"
+          ],
+          "notes": "First pick: patriciogonzalezvivo-lygia. Switch when: Test ideas fast → shadertoy"
+        },
+        {
+          "need": "Geometric pattern generators",
+          "primary": "evoluteur-islamic-patterns",
+          "alternatives": [
+            "levskaya-polyhedronisme"
+          ],
+          "notes": "First pick: evoluteur-islamic-patterns. Switch when: Polyhedra → levskaya-polyhedronisme"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "order": 7,
+      "name": "Space: spatial audio",
+      "slots": [
+        {
+          "need": "Binaural / ambisonic playback on the web",
+          "primary": "googlechrome-omnitone",
+          "alternatives": [
+            "polarch-jsambisonics"
+          ],
+          "notes": "First pick: googlechrome-omnitone. Switch when: Ambisonic processing → polarch-jsambisonics"
+        },
+        {
+          "need": "Physics-based 3D rooms",
+          "primary": "valvesoftware-steam-audio",
+          "alternatives": [],
+          "notes": "First pick: valvesoftware-steam-audio. Switch when: —"
+        },
+        {
+          "need": "Producing ambisonic audio in a DAW",
+          "primary": "sparta-spatial-audio",
+          "alternatives": [],
+          "notes": "First pick: sparta-spatial-audio ⚠ GPL (desktop use only). Switch when: —"
+        }
+      ]
+    }
+  ],
+  "cross_cutting_rules": [
+    "Picks were made from descriptions, licences and activity, not from running the tools; check upstream docs before relying on one.",
+    "GPL and AGPL tools are for desktop use or study; building them into an app puts the app under the same licence. Ask the owner.",
+    "Treat claims about healing or emotional effects of frequencies as unproven.",
+    "No ready-made library draws sacred geometry from live sound; that stage is custom work built from stages tune and pattern."
+  ],
+  "recipes": [
+    {
+      "id": "note-to-pattern",
+      "name": "A played note becomes a geometric pattern",
+      "stages": [
+        "capture",
+        "listen",
+        "tune",
+        "pattern"
+      ],
+      "curated": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Capture the microphone through one consistent Web Audio context",
+          "tools": [
+            "standardized-audio-context"
+          ]
+        },
+        {
+          "step": 2,
+          "action": "Detect the live pitch and its clarity",
+          "tools": [
+            "pitchy"
+          ]
+        },
+        {
+          "step": 3,
+          "action": "Find the nearest pure ratio to the reference and the distance in cents",
+          "tools": [
+            "sonic-weave"
+          ]
+        },
+        {
+          "step": 4,
+          "action": "Map the ratio to a figure with the Chladni formula and draw it in a shader",
+          "tools": [
+            "addiebarron-chladni",
+            "patriciogonzalezvivo-lygia"
+          ]
+        },
+        {
+          "step": 5,
+          "action": "Optionally place the sound in space",
+          "tools": [
+            "googlechrome-omnitone"
+          ]
+        }
+      ]
+    }
+  ]
+}

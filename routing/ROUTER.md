@@ -59,6 +59,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `whiteboards-canvases-and-dashboards` | Whiteboards, infinite canvases and dashboards: Whiteboard editors, infinite-canvas SDKs, node editors, freehand drawing, pan/zoom, drag-and-drop, local-first sync and draggable dashboard  | 24 | [topics/whiteboards-canvases-and-dashboards.md](topics/whiteboards-canvases-and-dashboards.md) |
 | `architecture-ai-pipeline` | Architecture AI pipeline: plans to real 3D concepts: The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibili | 133 | [topics/architecture-ai-pipeline.md](topics/architecture-ai-pipeline.md) |
 | `game-development-pipeline` | Game development pipeline: prototype to shipped game: The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art | 222 | [topics/game-development-pipeline.md](topics/game-development-pipeline.md) |
+| `sound-and-visual-sound-pipeline` | Sound and visual-sound pipeline: capture, pitch, tuning, synthesis, visuals, cymatics, spatial: The stage-by-stage rail for apps that listen to sound and show it: recording, pitch and feature analysis, just intonation and microtonal tun | 47 | [topics/sound-and-visual-sound-pipeline.md](topics/sound-and-visual-sound-pipeline.md) |
 
 ## Categories
 

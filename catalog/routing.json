@@ -16750,6 +16750,41 @@
       "workflow": "workflows/game-development-pipeline.md",
       "cautions": "Engine choice is nearly irreversible - prototype in the candidate engine before committing. Multiplayer architecture (authoritative vs relay) must be decided early. MCP bridges into engines execute with editor privileges. Asset licenses: CC0 safe, CC-BY attribution, asset-store licenses restrict redistribution.",
       "featured": true
+    },
+    "sound-and-visual-sound-pipeline": {
+      "title": "Sound and visual-sound pipeline: capture, pitch, tuning, synthesis, visuals, cymatics, spatial",
+      "summary": "The stage-by-stage rail for apps that listen to sound and show it: recording, pitch and feature analysis, just intonation and microtonal tuning maths, Web Audio synthesis, waveforms and spectrograms, audio-reactive visuals, Chladni and cymatics patterns, and spatial audio. Read workflows/sound-and-visual-sound-pipeline.md first.",
+      "categories": [
+        "Audio & Music",
+        "Creative Coding"
+      ],
+      "match_tags": [
+        "just-intonation",
+        "microtonal",
+        "tuning",
+        "pitch-detection",
+        "cymatics",
+        "chladni",
+        "spectrogram",
+        "audio-visualization",
+        "spatial-audio",
+        "ambisonics"
+      ],
+      "start_here": [
+        "pitchy",
+        "sonic-weave",
+        "meyda",
+        "tonejs-tone-js",
+        "katspaugh-wavesurfer-js",
+        "spectro",
+        "butterchurn",
+        "addiebarron-chladni",
+        "googlechrome-omnitone",
+        "scale-workshop"
+      ],
+      "workflow": "workflows/sound-and-visual-sound-pipeline.md",
+      "cautions": "Check each licence before building a tool in (GPL and AGPL are marked in the workflow); treat frequency-healing claims as unproven; run analysis in an AudioWorklet; honour prefers-reduced-motion.",
+      "featured": true
     }
   }
 }

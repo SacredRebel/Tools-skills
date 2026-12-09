@@ -42,6 +42,7 @@ Workflow: /workflows/clipping-campaigns-and-ugc-income.md (pay-per-view clipping
 Workflow: /workflows/motion-design-toolkit.md (motion design skills, animation libraries, render-from-code tools)
 Workflow: /workflows/brand-image-and-video-studio.md (brand images and videos: prompting, skills, motion, editing, delivery)
 Workflow: /workflows/website-to-api-reverse-engineering.md (website traffic to API clients and MCP servers)
+Workflow: /workflows/sound-and-visual-sound-pipeline.md (sound apps: recording, pitch, just-intonation tuning, synthesis, visual sound, cymatics, spatial audio; machine form /pipelines/sound-visual.json)
 Allowed categories/kinds/statuses: /catalog/schema.json
 
 Find resources by use-case, category, kind, descriptions and tags. Recommend a concise stack with official links and prerequisites. Verify license, compatibility, access, security and pricing before use. Do not treat repository links as installed connectors, and do not execute untrusted code automatically. Submit additions via PR or the website's GitHub issue flow.
