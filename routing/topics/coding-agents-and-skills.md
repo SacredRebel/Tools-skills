@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 299 across 26 categories
+- Entries: 301 across 26 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (299 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (301 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (180) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (181) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -76,6 +76,7 @@ Large list (299 entries): every entry is listed below in brief. Open the group f
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Archify** (agent-skill): you want an agent to explain a system or plan as an interactive page rather than plain text. `id:tt-a1i-archify`
 - **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`
+- **Architecture Grind Skills** (collection): assembling architecture-specific agent skills for documentation and design-development tasks. `id:thearchitecturegrind-ag-skills`
 - **ArtCraft Skills** (agent-skill): an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. `id:midasmatterhorn-artcraft-skills`
 - **awesome ai anatomy** (agent-skill): you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. `id:neuzhou-awesome-ai-anatomy`
 - **awesome claude skills** (collection): Browse curated Claude skills and agent integration resources. `id:github-travisvn-awesome-claude-skills`
@@ -316,7 +317,7 @@ Large list (299 entries): every entry is listed below in brief. Open the group f
 - **zcf** (utility): you want zero-config setup of Claude Code and Codex workflows. `id:ufomiao-zcf`
 - **zoetrope** (utility): you want to watch an agent session as a live flow graph. `id:furkankly-zoetrope`
 
-### Learning, examples and other (25) - full detail: [coding-agents-and-skills/learning-examples-and-other.md](coding-agents-and-skills/learning-examples-and-other.md)
+### Learning, examples and other (26) - full detail: [coding-agents-and-skills/learning-examples-and-other.md](coding-agents-and-skills/learning-examples-and-other.md)
 
 - **claude seo** (repository): you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. `id:agricidaniel-claude-seo`
 - **claude-code-best-practice** (repository): you want proven Claude Code habits for moving from vibe coding to agentic engineering. `id:shanraisshan-claude-code-best-practice`
@@ -337,6 +338,7 @@ Large list (299 entries): every entry is listed below in brief. Open the group f
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
 - **marketing os** (repository): you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. `id:yuzzyuk-marketing-os`
 - **MengTo Skills** (repository): you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. `id:mengto-skills`
+- **Mr Mak Workspace** (repository): Use as a reference structure when building an agent-driven architecture production workspace. `id:mr-mak-workspace`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **ponytail** (repository): you want an agent instruction set that biases it towards writing less code and reusing what exists. `id:dietrichgebert-ponytail`
 - **ralph-loop-quickstart** (example): you want a clean quickstart for running a Ralph loop correctly. `id:coleam00-ralph-loop-quickstart`

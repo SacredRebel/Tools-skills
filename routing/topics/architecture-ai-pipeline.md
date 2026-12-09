@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 131 across 14 categories
+- Entries: 133 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../workflows/archi
 
 ## Everything tagged for this topic
 
-Large list (131 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (133 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -105,7 +105,7 @@ Large list (131 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (54) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (56) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -133,6 +133,7 @@ Large list (131 entries): every entry is listed below in brief. Open the group f
 - **Finch** (platform): iterating floorplans with constraint optimization while staying inside professional authoring tools. `id:finch3d`
 - **Getfloorplan** (platform): finished plans must become polished sales materials quickly without manual visualization work. `id:getfloorplan`
 - **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
+- **Magnific** (platform): Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. `id:magnific`
 - **Maket** (platform): Use for early-stage residential plan exploration when requirements can be stated as text and many variants are wanted fast. `id:maket-ai`
 - **Massing** (platform): prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and `id:massing`
 - **Meshroom** (app): you want open-source photogrammetry to turn photos into textured 3D models. `id:alicevision-meshroom`
@@ -148,6 +149,7 @@ Large list (131 entries): every entry is listed below in brief. Open the group f
 - **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
 - **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
+- **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rhino + Grasshopper** (platform): Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. `id:rhino-grasshopper`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`

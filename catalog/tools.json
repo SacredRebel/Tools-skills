@@ -58076,5 +58076,110 @@
     "added_at": "2026-12-06",
     "last_reviewed": null,
     "featured": false
+  },
+  {
+    "id": "rayon",
+    "name": "Rayon",
+    "url": "https://www.rayon.so",
+    "category": "Architecture & Construction",
+    "kind": "platform",
+    "description": "Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system.",
+    "tags": [
+      "floorplan",
+      "collaborative",
+      "browser",
+      "design",
+      "massing"
+    ],
+    "use_when": "Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-08",
+    "last_reviewed": null,
+    "featured": false
+  },
+  {
+    "id": "magnific",
+    "name": "Magnific",
+    "url": "https://magnific.ai",
+    "category": "3D & Immersive",
+    "kind": "platform",
+    "description": "AI image upscaler and detail enhancer widely used in archviz pipelines to push concept renders to presentation quality, with creativity/resemblance controls.",
+    "tags": [
+      "upscale",
+      "enhancement",
+      "archviz",
+      "ai",
+      "rendering"
+    ],
+    "use_when": "Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-08",
+    "last_reviewed": null,
+    "featured": false
+  },
+  {
+    "id": "mr-mak-workspace",
+    "name": "Mr Mak Workspace",
+    "url": "https://github.com/witnesstodark/mr-mak-workspace",
+    "category": "Architecture & Construction",
+    "kind": "repository",
+    "description": "Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings.",
+    "tags": [
+      "agent",
+      "workspace",
+      "claude-code",
+      "skills",
+      "architecture"
+    ],
+    "use_when": "Use as a reference structure when building an agent-driven architecture production workspace.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-08",
+    "last_reviewed": null,
+    "featured": false
+  },
+  {
+    "id": "thearchitecturegrind-ag-skills",
+    "name": "Architecture Grind Skills",
+    "url": "https://github.com/thearchitecturegrind/ag_skills",
+    "category": "Architecture & Construction",
+    "kind": "collection",
+    "description": "Claude/agent skills for architecture practice published by The Architecture Grind: drawing, documentation and design-development workflows.",
+    "tags": [
+      "agent-skill",
+      "claude",
+      "documentation",
+      "workflows",
+      "architecture"
+    ],
+    "use_when": "Use when assembling architecture-specific agent skills for documentation and design-development tasks.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-08",
+    "last_reviewed": null,
+    "featured": false
+  },
+  {
+    "id": "toyxyz-rgbmocap",
+    "name": "toyxyz RGB MoCap",
+    "url": "https://github.com/toyxyz/toyxyz_rgbmocap",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines.",
+    "tags": [
+      "mocap",
+      "animation",
+      "webcam",
+      "blender",
+      "motion"
+    ],
+    "use_when": "Use when walkthroughs or presentations need human motion/avatars captured without mocap hardware.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-08",
+    "last_reviewed": null,
+    "featured": false
   }
 ]

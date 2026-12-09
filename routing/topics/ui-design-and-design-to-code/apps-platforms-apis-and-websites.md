@@ -1,6 +1,6 @@
 # UI design and design-to-code: Apps, platforms, APIs and websites
 
-Full detail for 42 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 43 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mockup-generator** (utility) MockupGenerator is a Ruby tool that generates realistic mockups from templates, masks and graphic arts using the RMagick library. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/JohnAnon9771/mockup-generator> `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility, MIT) JS Promises-based wrapper for the Photopea API _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/yikuansun/PhotopeaAPI> `id:yikuansun-photopeaapi`
 - **potrace** (utility, GPL-3.0) Potrace algorithm to convert bitmap image to vector in the Canvas _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/cmisenas/potrace> `id:cmisenas-potrace`
+- **Rayon** (platform) Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system. _Use when:_ Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. <https://www.rayon.so> `id:rayon`
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **Recraft** (platform) AI image generator known for vector and brand-consistent output. _Use when:_ you need AI-generated vectors and design assets. <https://www.recraft.ai/> `id:recraft`
 - **RgbQuant.js** (utility, MIT) JavaScript color quantization library that reduces an image to a small palette, handy for screen-print color separation. _Use when:_ you want to pull a limited color palette from an image, useful for screen-print color separation. <https://github.com/leeoniya/RgbQuant.js> `id:leeoniya-rgbquant-js`

@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Learning, examples and other
 
-Full detail for 9 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 10 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,4 +13,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **storytelling** (example, BSD-3-Clause) Template for scroll-driven map stories (scrollytelling) built on Mapbox. _Use when:_ telling a place-based story with a scrolling map. <https://github.com/mapbox/storytelling> `id:mapbox-storytelling`
 - **StreamTwo** (example) Unreal Engine project for the team's second Twitch stream, including several Legend of Zelda maps and small assets. _Use when:_ you want a worked UE project set up for live streaming. <https://github.com/storytold/StreamTwo> `id:storytold-streamtwo`
 - **threejs-procedural-dungeon** (example, MIT) Real-time procedural dungeon generator in Three.js - deterministic seeds, Delaunay/MST graph layouts, room semantics, five themes, and a custom bloom/tilt-shift pipeline. _Use when:_ you want a seeded real-time procedural dungeon generator in three.js to copy from. <https://github.com/majidmanzarpour/threejs-procedural-dungeon> `id:majidmanzarpour-threejs-procedural-dungeon`
+- **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
 

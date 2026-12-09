@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 125 across 15 categories
+- Entries: 126 across 15 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (125 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (126 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -109,7 +109,7 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 
-### Apps, platforms, APIs and websites (42) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (43) - full detail: [ui-design-and-design-to-code/apps-platforms-apis-and-websites.md](ui-design-and-design-to-code/apps-platforms-apis-and-websites.md)
 
 - **ace-step-ui** (app): you want a friendly UI for local ACE-Step music generation. `id:fspecii-ace-step-ui`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
@@ -139,6 +139,7 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
 - **potrace** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:cmisenas-potrace`
+- **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **Recraft** (platform): you need AI-generated vectors and design assets. `id:recraft`
 - **RgbQuant.js** (utility): you want to pull a limited color palette from an image, useful for screen-print color separation. `id:leeoniya-rgbquant-js`

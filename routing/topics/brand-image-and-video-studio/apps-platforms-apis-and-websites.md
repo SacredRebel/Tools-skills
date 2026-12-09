@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 76 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 77 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Kling AI** (platform) AI text-to-video and image-to-video generator. _Use when:_ you need generated video clips from prompts or stills. <https://klingai.com/> `id:kling-ai`
 - **logocreator** (app) A free + OSS logo generator powered by Flux on Together AI _Use when:_ you want a free open-source logo generator to start from. <https://github.com/Nutlope/logocreator> `id:nutlope-logocreator`
 - **Looka** (platform) AI logo and brand identity generator. _Use when:_ a new brand needs a quick logo and kit. <https://looka.com/> `id:looka`
+- **Magnific** (platform) AI image upscaler and detail enhancer widely used in archviz pipelines to push concept renders to presentation quality, with creativity/resemblance controls. _Use when:_ Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. <https://magnific.ai> `id:magnific`
 - **Merch Mockup Generator** (utility) Tool that places designs onto merch mockup templates to produce product mockup images quickly. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/sanjarbek404/Merch-Mockup-Generator> `id:sanjarbek404-merch-mockup-generator`
 - **mockup-generator** (utility) MockupGenerator is a Ruby tool that generates realistic mockups from templates, masks and graphic arts using the RMagick library. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/JohnAnon9771/mockup-generator> `id:johnanon9771-mockup-generator`
 - **MoneyPrinterTurbo Extended** (app, MIT) Fork of MoneyPrinterTurbo that adds word-by-word subtitle highlighting synchronised to TTS word boundaries and improved text-to-speech for auto-generated videos. _Use when:_ you want automated short videos with karaoke-style word highlighting. <https://github.com/Asad-Ismail/MoneyPrinterTurbo-Extended> `id:asad-ismail-moneyprinterturbo-extended`

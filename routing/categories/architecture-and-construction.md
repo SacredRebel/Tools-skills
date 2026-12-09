@@ -2,7 +2,7 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 43 | Featured: 10
+- Entries: 46 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,9 +31,10 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (1)
+### Agent skills and collections (2)
 
 - **Architectural Concept Design Agent Skill** (agent-skill, MIT) Agent skill for Claude Code, Codex and other assistants that turns building briefs into checked concept designs with CAD drawings, furnished 3D views and area schedules. _Use when:_ Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. <https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design> `id:architectural-concept-design-agent-skill`
+- **Architecture Grind Skills** (collection) Claude/agent skills for architecture practice published by The Architecture Grind: drawing, documentation and design-development workflows. _Use when:_ assembling architecture-specific agent skills for documentation and design-development tasks. <https://github.com/thearchitecturegrind/ag_skills> `id:thearchitecturegrind-ag-skills`
 
 ### MCP servers and agent tools (3)
 
@@ -53,7 +54,7 @@ BIM, Revit MCP, architectural design agents and construction tools.
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (26)
 
 - **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
 - **mnml.ai** (platform) AI rendering platform for architecture: converts sketches, massing screenshots or CAD exports into photorealistic renders in seconds, with style control. _Use when:_ Use for instant concept-quality renders from rough massing models or sketches before committing to a full render pipeline. <https://mnml.ai> `id:mnml-ai`
@@ -77,6 +78,7 @@ BIM, Revit MCP, architectural design agents and construction tools.
 - **OpenConstruction ERP** (platform, AGPL-3.0) Open-source construction ERP covering bill of quantities, PDF/CAD/BIM takeoff, AI-assisted cost matching and construction-management modules. _Use when:_ Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. <https://github.com/datadrivenconstruction/OpenConstructionERP> `id:openconstruction-erp`
 - **OpenConstructionDesign** (app) Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on desktop, browser and CLI with IFC import/export and local, CLI and MCP agent control. _Use when:_ experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. <https://github.com/datadrivenconstruction/OpenConstructionDesign> `id:openconstructiondesign`
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
+- **Rayon** (platform) Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system. _Use when:_ Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. <https://www.rayon.so> `id:rayon`
 - **REimagineHome** (platform) AI interior redesign and virtual staging from photos: style transfer, decluttering and furnishing variants aimed at real-estate marketing. _Use when:_ Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. <https://www.reimaginehome.ai> `id:reimaginehome`
 - **speckle-server** (platform) The Speckle Server, Frontend, 3D Viewer, & other JS utilities. _Use when:_ AEC teams need to exchange and version design data. <https://github.com/specklesystems/speckle-server> `id:specklesystems-speckle-server`
 - **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`
@@ -85,10 +87,11 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 - **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
 
-### Learning, examples and other (4)
+### Learning, examples and other (5)
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository) Open-source pipeline detecting walls, doors, windows and rooms in 2D floorplan images with computer vision and rebuilding them as 3D Blender models. _Use when:_ Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by hand. <https://github.com/grebtsew/FloorplanToBlender3d> `id:floorplan-to-blender3d`
 - **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
+- **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
 - **roomGPT** (repository) Open-source AI room restyling app: a photo of a room is repainted into styled interior variants via ControlNet; a simple self-hostable Next.js reference. _Use when:_ Use as a self-hostable quick interior restyle mockup tool or as the reference implementation for building your own redesign service. <https://github.com/Nutlope/roomGPT> `id:roomgpt`
 

@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Learning, examples and other
 
-Full detail for 25 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 26 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
 - **marketing os** (repository, MIT) An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor. _Use when:_ you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. <https://github.com/Yuzzyuk/marketing-os> `id:yuzzyuk-marketing-os`
 - **MengTo Skills** (repository) Open-source agent skills for designers and builders using Codex, Claude Code, Cursor and similar agents. _Use when:_ you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. <https://github.com/MengTo/skills> `id:mengto-skills`
+- **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
 - **ponytail** (repository, MIT) Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. _Use when:_ you want an agent instruction set that biases it towards writing less code and reusing what exists. <https://github.com/DietrichGebert/ponytail> `id:dietrichgebert-ponytail`
 - **ralph-loop-quickstart** (example) A quickstart to using the Ralph Wiggum loop the right way - NOT using the Anthropic plugin. _Use when:_ you want a clean quickstart for running a Ralph loop correctly. <https://github.com/coleam00/ralph-loop-quickstart> `id:coleam00-ralph-loop-quickstart`

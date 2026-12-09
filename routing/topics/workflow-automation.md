@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 72 across 14 categories
+- Entries: 73 across 15 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,13 +26,14 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (18) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
+### Agent skills and collections (19) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
 - **awesome-agent-orchestration** (collection): you want a map of agent orchestration tools instead of building your own. `id:anhermon-awesome-agent-orchestration`
 - **GodMode (NoobyGains)** (agent-skill): you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, `id:noobygains-godmode`
 - **ultracode-workflows** (collection): you want ready-made, portable ultracode workflow scripts and a safe way to author new ones for large jobs. `id:hesreallyhim-ultracode-workflows`
+- **Architecture Grind Skills** (collection): assembling architecture-specific agent skills for documentation and design-development tasks. `id:thearchitecturegrind-ag-skills`
 - **awesome-claude-code-workflows** (collection): you want curated recipes that combine hooks, MCP, skills and agents. `id:ithiria894-awesome-claude-code-workflows`
 - **awesome-n8n-templates** (collection): you want ready n8n workflows to copy. `id:enescingoz-awesome-n8n-templates`
 - **claude-ai-music-skills** (agent-skill): you want a human plus AI music production workflow with skills and templates for Suno. `id:bitwize-music-studio-claude-ai-music-skills`

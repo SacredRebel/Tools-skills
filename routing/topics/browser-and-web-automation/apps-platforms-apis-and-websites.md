@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 37 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 38 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -37,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenGeoWorld** (app) Free MIT-licensed research project by Urban Geo Analytics that turns any chosen coordinate into an interactive 3D city entirely in the browser from open data, with drone and walk modes and no account, API key, server or install. _Use when:_ you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. <https://github.com/perezjoan/opengeoworld> `id:opengeoworld`
 - **openreel-video** (app, MIT) OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks. _Use when:_ you want a professional browser-based open-source editor. <https://github.com/Augani/openreel-video> `id:augani-openreel-video`
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
+- **Rayon** (platform) Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system. _Use when:_ Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. <https://www.rayon.so> `id:rayon`
 - **smolglb** (utility, MIT) Web-based GLB optimizer for shrinking 3D models before upload. _Use when:_ you want a quick browser-based GLB optimizer for a product model. <https://github.com/sweriko/smolglb> `id:sweriko-smolglb`
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`
 - **SystemAnimatorOnline** (app) XR Animator, AI-based Full Body Motion Capture and Extended Reality (XR) solution, powered by System Animator Online _Use when:_ you want browser-based AI full-body motion capture and XR avatar animation. <https://github.com/ButzYung/SystemAnimatorOnline> `id:butzyung-systemanimatoronline`

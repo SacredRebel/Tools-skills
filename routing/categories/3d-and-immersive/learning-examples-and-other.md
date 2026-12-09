@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 33 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 34 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
 - **stlTexturizer** (repository) Add a phyiscal texture to your 3D Print. _Use when:_ you want to add a physical surface texture to a 3D-print model. <https://github.com/CNCKitchen/stlTexturizer> `id:cnckitchen-stltexturizer`
 - **text2room** (repository, MIT) Text2Room generates textured 3D meshes from a given text prompt using 2D text-to-image models (ICCV2023). _Use when:_ you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). <https://github.com/lukasHoel/text2room> `id:lukashoel-text2room`
+- **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
 - **webxr** (repository) Repository for the WebXR Device API Specification. _Use when:_ you need the WebXR Device API specification. <https://github.com/immersive-web/webxr> `id:immersive-web-webxr`
 - **Wonder3D** (repository, MIT) Single Image to 3D using Cross-Domain Diffusion for 3D Generation _Use when:_ you want research code that builds a 3D asset from a single image using cross-domain diffusion. <https://github.com/xxlong0/Wonder3D> `id:xxlong0-wonder3d`
 - **XPBD-Cloth** (example, MIT) Vulkan compute-shader GPU XPBD cloth simulation, a learning example of position-based cloth. _Use when:_ studying a GPU XPBD cloth solver implementation. <https://github.com/steampower33/XPBD-Cloth> `id:steampower33-xpbd-cloth`

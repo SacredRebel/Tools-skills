@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 129 across 14 categories
+- Entries: 130 across 14 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-pr
 
 ## Everything tagged for this topic
 
-Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -88,7 +88,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 - **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
 
-### Apps, platforms, APIs and websites (51) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (52) - full detail: [vector-and-image-prep/apps-platforms-apis-and-websites.md](vector-and-image-prep/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **islamic-patterns** (app): you want a girih and star pattern generator (tiling plus contact angle) with SVG and PNG export, to generate many sacred-geometry patterns for backgro `id:evoluteur-islamic-patterns`
@@ -117,6 +117,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **inkstitch** (app): a design must be turned into embroidery stitches for hats or apparel. `id:inkstitch-inkstitch`
 - **Islamic Patterns generator (Evoluteur)** (website): you want to explore and export many star patterns quickly for a sacred-geometry pattern library. `id:islamic-patterns-generator-evoluteur`
 - **linedraw** (utility): you want a plotter-ready line drawing from a photo. `id:lingdong-linedraw`
+- **Magnific** (platform): Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. `id:magnific`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
 - **Photoroom** (platform): you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. `id:photoroom`
 - **Pixelcut** (platform): you need cheap cutouts, white backgrounds and quick product shots, from a phone or the web. `id:pixelcut`

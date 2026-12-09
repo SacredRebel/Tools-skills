@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Apps, platforms, APIs and websites
 
-Full detail for 51 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 52 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **inkstitch** (app, GPL-3.0) Ink/Stitch: an Inkscape extension for machine embroidery design _Use when:_ a design must be turned into embroidery stitches for hats or apparel. <https://github.com/inkstitch/inkstitch> `id:inkstitch-inkstitch`
 - **Islamic Patterns generator (Evoluteur)** (website) Interactive girih and star pattern generator: choose a tiling and contact angle, animate it and save SVG or PNG. _Use when:_ you want to explore and export many star patterns quickly for a sacred-geometry pattern library. <https://evoluteur.github.io/islamic-patterns/> `id:islamic-patterns-generator-evoluteur`
 - **linedraw** (utility) Converts images to vectorized line drawings for pen plotters, exporting polyline-only SVG with optimized stroke order and an optional sketchy Perlin-noise style. _Use when:_ you want a plotter-ready line drawing from a photo. <https://github.com/LingDong-/linedraw> `id:lingdong-linedraw`
+- **Magnific** (platform) AI image upscaler and detail enhancer widely used in archviz pipelines to push concept renders to presentation quality, with creativity/resemblance controls. _Use when:_ Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. <https://magnific.ai> `id:magnific`
 - **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`
 - **Photoroom** (platform) AI photo editor for e-commerce: product photography and staging, background removal, shadows, recolor, batch edit, brand library, an image API, marketplace sync to Shopify and a video ad maker. Paid plans; free plan exists. _Use when:_ you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. <https://www.photoroom.com/> `id:photoroom`
 - **Pixelcut** (platform) AI photo and video editor with background removal, upscaling, magic eraser, AI product photography, batch editing, AI UGC ads and a REST API for each tool. _Use when:_ you need cheap cutouts, white backgrounds and quick product shots, from a phone or the web. <https://www.pixelcut.ai/> `id:pixelcut`

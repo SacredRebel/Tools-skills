@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 40 across 6 categories
+- Entries: 42 across 6 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,10 +25,11 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (2)
+### Agent skills and collections (3)
 
 - **Agent-Skills-for-Context-Engineering** (collection, MIT) A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management. _Use when:_ you want skills that teach agents context engineering and multi-agent architecture patterns. <https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering> `id:muratcankoylan-agent-skills-for-context-engineering`
 - **Architectural Concept Design Agent Skill** (agent-skill, MIT) Agent skill for Claude Code, Codex and other assistants that turns building briefs into checked concept designs with CAD drawings, furnished 3D views and area schedules. _Use when:_ Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. <https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design> `id:architectural-concept-design-agent-skill`
+- **Architecture Grind Skills** (collection) Claude/agent skills for architecture practice published by The Architecture Grind: drawing, documentation and design-development workflows. _Use when:_ assembling architecture-specific agent skills for documentation and design-development tasks. <https://github.com/thearchitecturegrind/ag_skills> `id:thearchitecturegrind-ag-skills`
 
 ### MCP servers and agent tools (3)
 
@@ -75,11 +76,12 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 
 - **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
 
-### Learning, examples and other (5)
+### Learning, examples and other (6)
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
 - **agentic-engineering-book** (repository) Agentic Engineering: A comprehensive, growing guide to building agentic systems _Use when:_ you want a comprehensive guide to building agentic systems. <https://github.com/jayminwest/agentic-engineering-book> `id:jayminwest-agentic-engineering-book`
 - **how-claude-code-works** (repository, MIT) Deep dive into how Claude Code works inside: architecture, agent loop and context engineering, useful for designing better workflows. _Use when:_ you want to understand how Claude Code works inside, to design better workflows. <https://github.com/Windy3f3f3f3f/how-claude-code-works> `id:windy3f3f3f3f-how-claude-code-works`
 - **intent-driven-template** (example, MIT) OpenSpec template for intent-driven development with specs, ADRs, C4 diagrams, Gherkin, TDD, multi-model adversarial spec authoring, domain glossary, and reusable engineering workflows. Works with OpenCode, Codex CLI, Copilot CLI, and Claude Code. Spec-as-source capable. _Use when:_ you want a template that combines specs, ADRs, C4 diagrams and Gherkin for architecture-led AI development. <https://github.com/intent-driven-dev/intent-driven-template> `id:intent-driven-dev-intent-driven-template`
+- **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
 

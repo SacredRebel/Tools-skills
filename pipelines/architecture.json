@@ -134,6 +134,12 @@
             "qgis-qgis"
           ],
           "notes": "Proven recipe: parcel data + zoning rules + LLM computes buildable potential per parcel. See recipes."
+        },
+        {
+          "need": "collaborative-early-design-browser",
+          "primary": "rayon",
+          "alternatives": [],
+          "notes": "Fast collaborative floor plans and massing in the browser; non-CAD stakeholders can participate."
         }
       ]
     },
@@ -304,9 +310,10 @@
           "need": "instant-ai-concept-renders",
           "primary": "mnml-ai",
           "alternatives": [
-            "archivinci"
+            "archivinci",
+            "magnific"
           ],
-          "notes": "Massing screenshot to photoreal in seconds; early client alignment."
+          "notes": "Massing screenshot to photoreal in seconds; early client alignment. Magnific as the upscale/finishing step for presentation quality."
         },
         {
           "need": "interior-restyle-virtual-staging",
@@ -494,6 +501,46 @@
           "tools": [
             "cesiumgs-cesium",
             "blender-osm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-archviz-concept-chain",
+      "name": "AI archviz concept chain (briefing-consensus workflow)",
+      "evidence": "research-briefings/architecture-video-briefings/ (24 briefings: showitbetter, landspace-architecture, melos-azemi, formas and others converge on this chain)",
+      "stages": [
+        "modeling",
+        "rendering"
+      ],
+      "curated": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Massing or screenshot of a rough model (Blender, SketchUp, Rhino, Formas-class tools)",
+          "tools": [
+            "blender",
+            "sculta-forma"
+          ]
+        },
+        {
+          "step": 2,
+          "action": "AI image generation/edit (Nano Banana-class image models) turns the massing capture into styled architectural concepts; iterate materials, lighting, context with JSON-structured prompts",
+          "tools": []
+        },
+        {
+          "step": 3,
+          "action": "Magnific upscale/enhance to presentation resolution and micro-detail",
+          "tools": [
+            "magnific"
+          ]
+        },
+        {
+          "step": 4,
+          "action": "Optional motion: image-to-video via Higgsfield/Seedance-class video models for animated flythrough-style reveals",
+          "tools": [
+            "higgsfield-ai",
+            "devassistant"
           ]
         }
       ]

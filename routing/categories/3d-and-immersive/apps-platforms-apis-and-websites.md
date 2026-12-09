@@ -1,6 +1,6 @@
 # 3D & Immersive: Apps, platforms, APIs and websites
 
-Full detail for 95 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 96 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **LichtFeld-Studio** (app, GPL-3.0) Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application. _Use when:_ you want to train, inspect and export 3D Gaussian Splatting scenes in one app. <https://github.com/MrNeRF/LichtFeld-Studio> `id:mrnerf-lichtfeld-studio`
 - **LiveScan3D** (app, MIT) System for real-time 3D reconstruction using multiple Azure Kinect or Kinect v2 depth sensors, producing a coloured point cloud in one coordinate system. Fork of the original project. _Use when:_ you want multi-sensor live 3D capture of a person or room. <https://github.com/storytold/LiveScan3D> `id:storytold-livescan3d`
 - **LuxCoreRender** (app) Free open-source physically based unbiased renderer with Blender integration, supporting complex light transport for high-end stills. _Use when:_ unbiased photorealistic still renders are needed without license costs and render time is acceptable. <https://luxcorerender.org> `id:luxcorerender`
+- **Magnific** (platform) AI image upscaler and detail enhancer widely used in archviz pipelines to push concept renders to presentation quality, with creativity/resemblance controls. _Use when:_ Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. <https://magnific.ai> `id:magnific`
 - **mago-3d-tiler** (utility, MPL-2.0) Official mago-3d-tiler repository, Java Version 3D Tiles Generator _Use when:_ you want to convert city and building models into 3D Tiles. <https://github.com/Gaia3D/mago-3d-tiler> `id:gaia3d-mago-3d-tiler`
 - **MakeHuman community** (website) Home of MakeHuman, free open-source human body generation software whose body data is CC0 and used by several open garment tools. _Use when:_ you need a free avatar base for garments with no licence trouble. <https://www.makehumancommunity.org/> `id:makehuman-community`
 - **makehuman2** (app) Alpha successor to MakeHuman for generating adjustable human bodies; its body data is open and used as an avatar base by several garment tools. _Use when:_ you need a free adjustable human body base for draping garments; alpha status. <https://github.com/makehumancommunity/makehuman2> `id:makehumancommunity-makehuman2`
