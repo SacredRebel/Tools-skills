@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 44 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 46 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **basic-pitch** (library, Apache-2.0) A lightweight yet powerful audio-to-MIDI converter with pitch bend detection _Use when:_ converting audio into MIDI notes. <https://github.com/spotify/basic-pitch> `id:spotify-basic-pitch`
 - **BTrack** (library, GPL-3.0) A Real-Time Beat Tracker _Use when:_ you need real-time beat tracking in C++. <https://github.com/adamstark/BTrack> `id:adamstark-btrack`
 - **DawDreamer** (library, GPL-3.0) Digital Audio Workstation with Python; VST instruments/effects, parameter automation, FAUST, JAX, Warp Markers, and JUCE processors _Use when:_ you want to script a DAW with VST instruments and effects from Python. <https://github.com/DBraun/DawDreamer> `id:dbraun-dawdreamer`
+- **Elementary Audio** (library, MIT) JavaScript library for writing audio signal processing as functions, running in the browser or natively. _Use when:_ you need custom synthesis or effects in JavaScript with sample-accurate control. <https://github.com/elemaudio/elementary> `id:elementary-audio`
 - **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
 - **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
@@ -24,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **matchering** (library, GPL-3.0) Open Source Audio Matching and Mastering _Use when:_ you want to master a track by matching it to a reference. <https://github.com/sergree/matchering> `id:sergree-matchering`
 - **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
 - **MidiWriterJS** (library, MIT) A JavaScript library which provides an API for programmatically generating and creating expressive multi-track MIDI files and JSON. _Use when:_ you want to write MIDI files programmatically from JavaScript. <https://github.com/grimmdude/MidiWriterJS> `id:grimmdude-midiwriterjs`
+- **MTS-ESP** (library, 0BSD) C/C++ library that lets audio plugins share one live microtuning across a whole session. _Use when:_ building a plugin or desktop instrument that must follow a master tuning in a DAW. <https://github.com/ODDSound/MTS-ESP> `id:mts-esp`
 - **music-fns** (library, MIT) a JavaScript music utility library that contains small music notation related functions. _Use when:_ you want small JavaScript helpers for music maths such as note names and frequencies. <https://github.com/madewithlove/music-fns> `id:madewithlove-music-fns`
 - **musicpy** (library, LGPL-2.1) Musicpy is a music programming language in Python designed to write music in very handy syntax through music theory and algorithms. _Use when:_ you want to write music as code in Python with chords, scales and MIDI. <https://github.com/Rainbow-Dreamer/musicpy> `id:rainbow-dreamer-musicpy`
 - **NAudio** (library, MIT) Audio and MIDI library for .NET _Use when:_ your app is .NET and you want audio and MIDI input, output and recording. <https://github.com/naudio/NAudio> `id:naudio-naudio`

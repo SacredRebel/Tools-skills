@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Apps, platforms, APIs and websites
 
-Full detail for 17 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 18 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **agenta** (platform) Agenta is a workspace where you and your team build agents and automations. _Use when:_ teams build and evaluate prompts and agents together. <https://github.com/Agenta-AI/agenta> `id:agenta-ai-agenta`
 - **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
 - **Awesome Copilot website** (website) Browsable website for the Awesome GitHub Copilot collection, with a skills listing and a learning hub. _Use when:_ you want to search Copilot skills and agents in a web UI instead of the repository. <https://awesome-copilot.github.com/> `id:awesome-copilot-site`
+- **Chrome Music Lab** (website) Google's set of small browser music experiments: spectrogram, harmonics, oscillators and more, with open-source code. _Use when:_ you want proven, simple interaction patterns for teaching sound and harmony visually. <https://musiclab.chromeexperiments.com/> `id:chrome-music-lab`
 - **CymaVis** (website) Set of free browser tools for cymatics: Chladni plate, 3D water surface, frequency pages that discuss the evidence, and sand table patterns. _Use when:_ you want more cymatics interface references; its frequency pages cover what the evidence says. <https://cymavis.com/> `id:cymavis`
 - **GPTZero** (platform) AI-text detector popular in education. Detectors are imperfect and can wrongly flag human writing. _Use when:_ Use as one signal only, never as sole evidence. <https://gptzero.me/> `id:gptzero`
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`

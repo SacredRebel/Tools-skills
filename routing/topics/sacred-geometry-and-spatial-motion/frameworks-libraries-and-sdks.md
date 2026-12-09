@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 55 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 57 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,7 +20,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
 - **three.quarks** (library, MIT) General-purpose particle system and VFX engine for three.js with trails and effects. _Use when:_ a three.js scene needs particle trails, smoke or sparks. <https://github.com/Alchemist0823/three.quarks> `id:alchemist0823-three-quarks`
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
+- **audioMotion-analyzer** (library, AGPL-3.0) High-resolution real-time spectrum analyser module with no dependencies: bars, octave bands, radial mode. _Use when:_ you need an accurate, good-looking spectrum display; AGPL licence. <https://github.com/hvianna/audioMotion-analyzer> `id:audiomotion-analyzer`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
+- **Butterchurn** (library, MIT) WebGL implementation of the MilkDrop music visualiser with thousands of community presets. _Use when:_ you want rich ready-made audio-reactive visuals in a web app with little work. <https://github.com/jberg/butterchurn> `id:butterchurn`
 - **canvas-sketch** (framework, MIT) beta] A framework for making generative artwork in JavaScript and the browser. _Use when:_ you want a framework for generative artwork with export of high-resolution images and video. <https://github.com/mattdesl/canvas-sketch> `id:mattdesl-canvas-sketch`
 - **canvas-sketch-util** (library, MIT) Utilities for sketching in Canvas, WebGL and generative art _Use when:_ you want maths and random helpers for generative pattern code. <https://github.com/mattdesl/canvas-sketch-util> `id:mattdesl-canvas-sketch-util`
 - **canvas-ui** (component-library) A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla. _Use when:_ you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. <https://github.com/DavidHDev/canvas-ui> `id:davidhdev-canvas-ui`

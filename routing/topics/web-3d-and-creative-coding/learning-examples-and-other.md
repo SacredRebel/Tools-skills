@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Learning, examples and other
 
-Full detail for 20 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 23 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,5 +23,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **Studio in a Folder — elasthic** (digital-product) Creator-published Blender and Python cinematic-animation production workflow designed for AI coding agents such as Claude Code. Includes an art-direction approach and project materials; full package contents and purchase access are not independently verified. _Use when:_ Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, file contents and required Blender/Claude versions before use. <https://www.patreon.com/elasthicmotion/posts/studio-in-folder-176031342> `id:elasthic-studio-in-a-folder`
+- **threejs-audio-reactive-visual** (example, MIT) Compact audio-reactive 3D visual made with three.js and the Web Audio analyser. _Use when:_ you want a clean example of wiring audio analysis to three.js geometry and shaders. <https://github.com/kekkorider/threejs-audio-reactive-visual> `id:threejs-audio-reactive-visual`
 - **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
+- **Wavefield** (example, MIT) WebGL visual instrument that turns sound into wave-field patterns inspired by cymatics and Chladni plates. New and small. _Use when:_ you want a shader-based starting point for cymatics-style visuals driven by live sound. <https://github.com/niko-dellic/wavefield> `id:wavefield`
+- **woscope** (example, MIT) WebGL oscilloscope that draws stereo audio as XY Lissajous figures with a beam-like glow. Not updated since 2017. _Use when:_ you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. <https://github.com/m1el/woscope> `id:woscope`
 

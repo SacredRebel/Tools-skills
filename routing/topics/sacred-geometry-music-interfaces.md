@@ -2,7 +2,7 @@
 
 References and tools for rebuilding music-geometry interfaces: Tonnetz and circle-of-fifths visualisers, Islamic star pattern and polyhedra generators, Chladni and cymatics simulators, sonification and room acoustics, fretboard and tab views, spatial UI toolkits, holographic styling and spatial audio.
 
-- Entries: 94 across 6 categories
+- Entries: 99 across 6 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Design & UI`](../categories/design-and-ui.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/soundwave-sacred-geometry-and-holographic-interf
 
 ## Everything tagged for this topic
 
-Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (99 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (5) - full detail: [sacred-geometry-music-interfaces/agent-skills-and-collections.md](sacred-geometry-music-interfaces/agent-skills-and-collections.md)
 
@@ -108,13 +108,14 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
-### Apps, platforms, APIs and websites (23) - full detail: [sacred-geometry-music-interfaces/apps-platforms-apis-and-websites.md](sacred-geometry-music-interfaces/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (25) - full detail: [sacred-geometry-music-interfaces/apps-platforms-apis-and-websites.md](sacred-geometry-music-interfaces/apps-platforms-apis-and-websites.md)
 
 - **fifths** (app): you want an interactive circle of fifths with major and minor rings, chord scales and a playable instrument, as the model for the chord-polygon ring i `id:chromatone-fifths`
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
 - **islamic-patterns** (app): you want a girih and star pattern generator (tiling plus contact angle) with SVG and PNG export, to generate many sacred-geometry patterns for backgro `id:evoluteur-islamic-patterns`
 - **tonnetz-viz** (app): you want the open-source Tonnetz visualiser that shows live MIDI as chord shapes; the model for a torus and hex-lattice harmony view of what you play. `id:cifkao-tonnetz-viz`
 - **Circle of Fifths by Chromatone** (website): you want a design reference for a playable circle-of-fifths interface. `id:circle-of-fifths-by-chromatone`
+- **CymaScope** (website): you want real cymatics imagery as a visual reference for what a simulation should resemble. `id:cymascope`
 - **CymaVis** (website): you want more cymatics interface references; its frequency pages cover what the evidence says. `id:cymavis`
 - **CymaVis Chladni Plate Simulator** (website): you want a reference for sound-driven nodal patterns before building your own shader version. `id:cymavis-chladni-plate-simulator`
 - **guitar** (app): you want an interactive fretboard viewer for scales as a reference for fretboard rendering. `id:radzionc-guitar`
@@ -127,6 +128,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **polyhedronisme** (app): you want to construct and explore polyhedra from Conway notation for sacred-geometry solids. `id:levskaya-polyhedronisme`
 - **ruxguitar** (app): you want a Guitar Pro tablature player. `id:agourlay-ruxguitar`
 - **Seiche** (app): you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. `id:seicheacoustics-seiche`
+- **SPARTA** (app): producing or monitoring ambisonic and binaural audio in a DAW. `id:sparta-spatial-audio`
 - **The Coding Train: Islamic Star Patterns** (website): you want a step-by-step tutorial to build star patterns in code. `id:the-coding-train-islamic-star-patterns`
 - **The Tonnetz Environment (paper)** (website): you want the maths behind circle-of-fifths, chromatic circle and Tonnetz torus representations. `id:the-tonnetz-environment-paper`
 - **Tonnetz (IMAGINARY)** (website): you want a reference for how the Tonnetz places notes by thirds and fifths, with source code you can study. `id:tonnetz-imaginary`
@@ -134,13 +136,16 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **Z-Tonnetz** (website): you want a reference for a torus view of harmony with chord detection and decay settings. `id:z-tonnetz`
 
-### Learning, examples and other (7) - full detail: [sacred-geometry-music-interfaces/learning-examples-and-other.md](sacred-geometry-music-interfaces/learning-examples-and-other.md)
+### Learning, examples and other (10) - full detail: [sacred-geometry-music-interfaces/learning-examples-and-other.md](sacred-geometry-music-interfaces/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **StarPatterns** (example): you want a clear p5.js implementation of Hankin and Kaplan polygons-in-contact star patterns to port into three.js or shaders. `id:codingtrain-starpatterns`
+- **chladni (p5.js)** (example): you need the actual formula for Chladni patterns in readable code. `id:addiebarron-chladni`
+- **Chladni_Figures** (example): you want to generate still Chladni pattern images offline or verify the maths. `id:chladni-figures-python`
 - **Hyperbolic-Honeycombs** (example): you want to study hyperbolic honeycombs and sphere packings for advanced sacred-geometry forms. `id:neozhaoliang-hyperbolic-honeycombs`
 - **islamic-geometry** (example): you want generative computational design code for Islamic geometric patterns. `id:thebeachlab-islamic-geometry`
 - **listen-to-wikipedia** (example): you want a famous live-data-to-sound web piece as a design reference. `id:hatnote-listen-to-wikipedia`
 - **pokemon-cards-css** (example): you want advanced CSS holographic and foil card effects as a reference for hologram-style panels. `id:simeydotme-pokemon-cards-css`
+- **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
 - **webxr** (repository): you need the WebXR Device API specification. `id:immersive-web-webxr`
 

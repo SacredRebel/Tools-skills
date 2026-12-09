@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 34 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **qdrant** (platform, Apache-2.0) High-performance vector database and search engine written in Rust, with filtering and a cloud option. _Use when:_ you need a fast vector database with filtering. <https://github.com/qdrant/qdrant> `id:qdrant-qdrant`
 - **ChatGPT** (platform) OpenAI conversational AI workspace for research, writing, coding, problem solving and supported agent workflows. _Use when:_ Use a general AI assistant to analyze, plan or execute a workflow using its available tools and connections. <https://chatgpt.com/> `id:chatgpt`
 - **Claude** (platform) Anthropic's AI assistant for writing, coding, analysis and tool-supported work; distinct from the Claude Code developer tool. _Use when:_ Use Anthropic's conversational AI for development support, long-form analysis or other assisted workflows. <https://claude.ai/> `id:claude`
+- **CymaScope** (website) Reference site for cymatics imagery made with a laboratory instrument that shows sound as patterns on water. _Use when:_ you want real cymatics imagery as a visual reference for what a simulation should resemble. <https://cymascope.com/> `id:cymascope`
 - **Fathom** (platform) AI meeting recorder with summaries and action items. _Use when:_ you want free-tier meeting notes. Get consent before recording. <https://fathom.video/> `id:fathom`
 - **Fireflies** (platform) AI meeting notetaker that records, transcribes and pushes notes to other tools. _Use when:_ meeting notes should flow into CRM and task tools. <https://fireflies.ai/> `id:fireflies`
 - **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
@@ -31,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **QuantDinger** (platform, Apache-2.0) The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. _Use when:_ exploring a self-hosted agentic trading research platform. Not financial advice. <https://github.com/OpenByteInc/QuantDinger> `id:openbyteinc-quantdinger`
 - **repo-map** (utility, Apache-2.0) Map a repository as a Markdown tree with LLM-written notes on each file. _Use when:_ you want a Markdown tree of a repo with notes on each file. <https://github.com/cyanheads/repo-map> `id:cyanheads-repo-map`
 - **ripgrep** (utility, Unlicense) ripgrep recursively searches directories for a regex pattern while respecting your gitignore _Use when:_ searching codebases fast, as coding agents do. <https://github.com/BurntSushi/ripgrep> `id:burntsushi-ripgrep`
+- **Sonic Visualiser** (app, GPL-2.0) Desktop application for viewing, analysing and annotating music recordings with spectrograms and analysis plugins. _Use when:_ you need to inspect a recording in depth by hand to check what an algorithm reports. <https://github.com/sonic-visualiser/sonic-visualiser> `id:sonic-visualiser`
 - **Tactiq** (platform) Chrome extension that transcribes video meetings and summarizes them. _Use when:_ you want meeting transcripts without a bot joining. <https://tactiq.io/> `id:tactiq`
 - **tl;dv** (platform) Meeting recorder that transcribes and summarizes video calls. _Use when:_ you want automatic meeting notes. Get consent before recording. <https://tldv.io/> `id:tl-dv`
 - **Vane (formerly Perplexica)** (platform, MIT) Open-source, self-hostable AI answer engine for web research with cited sources, configurable models and retrieval modes. _Use when:_ Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. <https://github.com/ItzCrazyKns/Vane> `id:github-itzcrazykns-vane`

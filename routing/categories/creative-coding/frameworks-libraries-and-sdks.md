@@ -1,6 +1,6 @@
 # Creative Coding: Frameworks, libraries and SDKs
 
-Full detail for 55 entries. Back to the index: [../creative-coding.md](../creative-coding.md)
+Full detail for 57 entries. Back to the index: [../creative-coding.md](../creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,8 +13,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
 - **Animate.css** (library) Ready-to-use cross-browser CSS animations library. _Use when:_ you need quick CSS animation classes. <https://github.com/animate-css/animate.css> `id:animate-css-animate-css`
 - **AnimXYZ** (library, MIT) Composable CSS animation library for Vue, React, SCSS and CSS. _Use when:_ you want composable CSS animations. <https://github.com/ingram-projects/animxyz> `id:ingram-projects-animxyz`
+- **audioMotion-analyzer** (library, AGPL-3.0) High-resolution real-time spectrum analyser module with no dependencies: bars, octave bands, radial mode. _Use when:_ you need an accurate, good-looking spectrum display; AGPL licence. <https://github.com/hvianna/audioMotion-analyzer> `id:audiomotion-analyzer`
 - **AutoAnimate** (library, MIT) One-line drop-in animations for adding and removing elements on the web. _Use when:_ you want instant smooth transitions on list changes. <https://github.com/formkit/auto-animate> `id:formkit-auto-animate`
 - **awesome-reveal** (library, MIT) Reveal-on-scroll animations for React, Vue, Astro and plain JavaScript, built on IntersectionObserver and the Web Animations API. _Use when:_ you want reveal-on-scroll animations for React, Vue, Astro or plain JavaScript. <https://github.com/awesome-reveal/awesome-reveal> `id:awesome-reveal-awesome-reveal`
+- **Butterchurn** (library, MIT) WebGL implementation of the MilkDrop music visualiser with thousands of community presets. _Use when:_ you want rich ready-made audio-reactive visuals in a web app with little work. <https://github.com/jberg/butterchurn> `id:butterchurn`
 - **canvas-sketch** (framework, MIT) beta] A framework for making generative artwork in JavaScript and the browser. _Use when:_ you want a framework for generative artwork with export of high-resolution images and video. <https://github.com/mattdesl/canvas-sketch> `id:mattdesl-canvas-sketch`
 - **canvas-sketch-util** (library, MIT) Utilities for sketching in Canvas, WebGL and generative art _Use when:_ you want maths and random helpers for generative pattern code. <https://github.com/mattdesl/canvas-sketch-util> `id:mattdesl-canvas-sketch-util`
 - **canvas-ui** (component-library) A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla. _Use when:_ you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. <https://github.com/DavidHDev/canvas-ui> `id:davidhdev-canvas-ui`

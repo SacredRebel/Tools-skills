@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 66 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 67 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
+- **Butterchurn** (library, MIT) WebGL implementation of the MilkDrop music visualiser with thousands of community presets. _Use when:_ you want rich ready-made audio-reactive visuals in a web app with little work. <https://github.com/jberg/butterchurn> `id:butterchurn`
 - **canvas-sketch** (framework, MIT) beta] A framework for making generative artwork in JavaScript and the browser. _Use when:_ you want a framework for generative artwork with export of high-resolution images and video. <https://github.com/mattdesl/canvas-sketch> `id:mattdesl-canvas-sketch`
 - **canvas-ui** (component-library) A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla. _Use when:_ you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. <https://github.com/DavidHDev/canvas-ui> `id:davidhdev-canvas-ui`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`

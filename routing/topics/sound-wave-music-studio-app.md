@@ -2,7 +2,7 @@
 
 Web Audio and DSP libraries, pitch, chord and key detection, music theory engines, MIDI and piano-roll editors, notation and guitar tab, waveform editing, recording and USB mic tools, stem separation, audio-to-MIDI, AI music models and MCP, plus React audio UI, holographic and glass design.
 
-- Entries: 165 across 7 categories
+- Entries: 192 across 7 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/sound-wave-music-studio-app.md`](../workflows/so
 
 ## Everything tagged for this topic
 
-Large list (165 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (14) - full detail: [sound-wave-music-studio-app/agent-skills-and-collections.md](sound-wave-music-studio-app/agent-skills-and-collections.md)
 
@@ -61,7 +61,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (83) - full detail: [sound-wave-music-studio-app/frameworks-libraries-and-sdks.md](sound-wave-music-studio-app/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (96) - full detail: [sound-wave-music-studio-app/frameworks-libraries-and-sdks.md](sound-wave-music-studio-app/frameworks-libraries-and-sdks.md)
 
 - **alphaTab** (library): you want to render and play notation and guitar tablature (including Guitar Pro files) in the browser. `id:coderline-alphatab`
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
@@ -86,16 +86,22 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **wavesurfer.js** (library): you want an interactive audio waveform with regions, spectrogram and recording plugins. `id:katspaugh-wavesurfer-js`
 - **abcjs** (library): you want to render and play ABC notation in a web app. `id:paulrosen-abcjs`
 - **amplitudejs** (library): you want a design-it-yourself HTML5 audio player library. `id:serversideup-amplitudejs`
+- **aubio** (library): you need onsets, beats and pitch from one mature native library; GPL licence. `id:aubio`
 - **audioFlux** (library): you want fast audio and music analysis and feature extraction. `id:libaudioflux-audioflux`
 - **AudioKit** (library): your app is Swift and you want audio synthesis, processing and analysis. `id:audiokit-audiokit`
+- **audioMotion-analyzer** (library): you need an accurate, good-looking spectrum display; AGPL licence. `id:audiomotion-analyzer`
 - **axe-core** (library): automating accessibility checks. `id:dequelabs-axe-core`
 - **band.js** (library): you want a music composer interface for the Web Audio API. `id:meenie-band-js`
 - **basic-pitch** (library): converting audio into MIDI notes. `id:spotify-basic-pitch`
 - **BTrack** (library): you need real-time beat tracking in C++. `id:adamstark-btrack`
+- **Butterchurn** (library): you want rich ready-made audio-reactive visuals in a web app with little work. `id:butterchurn`
 - **csound** (framework): you want a classic sound and music computing system. `id:csound-csound`
 - **DawDreamer** (library): you want to script a DAW with VST instruments and effects from Python. `id:dbraun-dawdreamer`
+- **Elementary Audio** (library): you need custom synthesis or effects in JavaScript with sample-accurate control. `id:elementary-audio`
 - **essentia** (library): extracting music features such as tempo, key and mood. `id:mtg-essentia`
+- **essentia.js** (library): a web app needs deep music analysis beyond pitch; AGPL licence, so check before using it in a closed product. `id:essentia-js`
 - **faust** (framework): you want a functional language that compiles DSP to plugins, web audio and more. `id:grame-cncm-faust`
+- **freqi** (library): you want quick frequency tables for an oscillator in a chosen tuning; GPL licence. `id:freqi`
 - **glicol** (library): you want a graph-oriented live-coding music language and DSP library that runs in the browser. `id:chaosprint-glicol`
 - **iPlug2** (framework): you want a C++ audio plugin framework that also targets web and mobile. `id:iplug2-iplug2`
 - **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
@@ -108,10 +114,12 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **liquidglass** (library): you want a library that adds realistic glass refraction to web elements. `id:ybouane-liquidglass`
 - **madmom** (library): you want Python audio and music signal processing for beats, onsets and chords. `id:cpjku-madmom`
 - **matchering** (library): you want to master a track by matching it to a reference. `id:sergree-matchering`
+- **Meyda** (library): visuals or feedback should follow the character of a sound, not only its pitch or volume. `id:meyda`
 - **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
 - **MidiWriterJS** (library): you want to write MIDI files programmatically from JavaScript. `id:grimmdude-midiwriterjs`
 - **miniaudio** (library): you want a single-file C library to capture and play audio from microphones and USB interfaces. `id:mackron-miniaudio`
 - **mirdata** (library): you want to load standard music information retrieval datasets. `id:mir-dataset-loaders-mirdata`
+- **MTS-ESP** (library): building a plugin or desktop instrument that must follow a master tuning in a DAW. `id:mts-esp`
 - **music-fns** (library): you want small JavaScript helpers for music maths such as note names and frequencies. `id:madewithlove-music-fns`
 - **musicpy** (library): you want to write music as code in Python with chords, scales and MIDI. `id:rainbow-dreamer-musicpy`
 - **NAudio** (library): your app is .NET and you want audio and MIDI input, output and recording. `id:naudio-naudio`
@@ -119,23 +127,28 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **notation** (library): you want a modern colourful visual music notation style as design inspiration. `id:notation-fun-notation`
 - **omnitone** (library): you want ambisonic and binaural spatial audio rendering on the web. `id:googlechrome-omnitone`
 - **opensheetmusicdisplay** (library): you want to display MusicXML sheet music in the browser. `id:opensheetmusicdisplay-opensheetmusicdisplay`
+- **opus-recorder** (library): recordings must be small, good-quality Opus files made in the browser. `id:opus-recorder`
 - **peaks.js** (library): you want a waveform UI component for zooming, scrolling and marking segments. `id:bbc-peaks-js`
+- **pitchy** (library): you need a light, accurate live pitch detector for a tuner or note listener in a web app. `id:pitchy`
 - **PixiJS Sound** (library): a PixiJS or browser app needs WebAudio playback with filters. `id:pixijs-sound`
 - **pizzicato** (library): you want a simple library to create and process sounds with the Web Audio API. `id:alemangui-pizzicato`
 - **pure-data** (framework): you want a visual real-time computer music system. `id:pure-data-pure-data`
 - **pytheory** (library): you want music theory in Python with a friendly API. `id:kennethreitz-pytheory`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **reactronica** (library): you want React components for making music in the browser on top of Tone.js. `id:unkleho-reactronica`
+- **RecordRTC** (library): you need dependable in-browser audio recording with broad browser support. `id:recordrtc`
 - **rust-music-theory** (library): you want a Rust music theory crate. `id:ozankasikci-rust-music-theory`
 - **scribbletune** (library): you want to generate MIDI clips and patterns from scales and chords in JavaScript. `id:scribbletune-scribbletune`
 - **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
 - **SoundJS** (library): a web app needs a cross-browser JavaScript API to load and play sound. `id:soundjs`
+- **standardized-audio-context** (library): a web audio app misbehaves in Safari or Firefox and you want one consistent API. `id:standardized-audio-context`
 - **Sticker** (library): your app is SwiftUI and you want holographic sticker effects. `id:bpisano-sticker`
 - **supercollider** (framework): you need a powerful audio synthesis programming environment. `id:supercollider-supercollider`
 - **TarsosDSP** (library): you need real-time audio analysis in Java. `id:jorensix-tarsosdsp`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 - **tracktion_engine** (library): you want an engine for building a DAW with recording and editing. `id:tracktion-tracktion-engine`
 - **tuna** (library): you want ready audio effects such as reverb, delay and chorus for the Web Audio API. `id:theodeus-tuna`
+- **tune.js** (library): a web synth should switch between many ready-made tunings without you entering the ratios by hand. `id:tune-js`
 - **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`
 - **verovio** (library): you want high-quality music notation engraving from MEI or MusicXML. `id:rism-digital-verovio`
 - **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
@@ -147,7 +160,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **webmidi** (library): you want an easy API to talk to MIDI devices from the browser. `id:djipco-webmidi`
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 
-### Apps, platforms, APIs and websites (48) - full detail: [sound-wave-music-studio-app/apps-platforms-apis-and-websites.md](sound-wave-music-studio-app/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (54) - full detail: [sound-wave-music-studio-app/apps-platforms-apis-and-websites.md](sound-wave-music-studio-app/apps-platforms-apis-and-websites.md)
 
 - **fifths** (app): you want an interactive circle of fifths with major and minor rings, chord scales and a playable instrument, as the model for the chord-polygon ring i `id:chromatone-fifths`
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
@@ -158,6 +171,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **audacity** (app): editing and cleaning audio recordings. `id:audacity-audacity`
 - **AudioMass** (app): you want a full-featured web audio and waveform editor as a model for editing features. `id:pkalogiros-audiomass`
 - **audiowaveform** (utility): you want to pre-compute waveform data from audio files for fast long-track display. `id:bbc-audiowaveform`
+- **cables** (platform): you want to prototype audio-reactive visuals by patching nodes before writing code. `id:cables-gl`
 - **Carla** (app): you want a plugin host to run VST and LV2 effects. `id:falktx-carla`
 - **cava** (utility): you want a cross-platform audio visualiser as an inspiration for spectrum displays. `id:karlstav-cava`
 - **chord-seq-ai-app** (app): you want an AI chord progression suggester as a reference for a recommendation engine. `id:petrivan-chord-seq-ai-app`
@@ -176,6 +190,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **helio-sequencer** (app): you want a libre music sequencer for desktop and mobile. `id:helio-fm-helio-sequencer`
 - **hydrogen** (app): you want an advanced open-source drum machine. `id:hydrogen-music-hydrogen`
 - **io-808** (app): you want a web-based TR-808 drum machine as an interface and sequencing reference. `id:vincentriemer-io-808`
+- **Leimma** (website): you want to hear and compare tuning systems in the browser as a design reference. `id:leimma`
 - **lmms** (app): making beats with a free cross-platform DAW. `id:lmms-lmms`
 - **mixxx** (app): you want free DJ software with MIDI controller support. `id:mixxxdj-mixxx`
 - **MuseScore** (app): writing and exporting sheet music. `id:musescore-musescore`
@@ -187,18 +202,22 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **pipewire** (utility): you want to understand and route low-latency audio devices on Linux. `id:pipewire-pipewire`
 - **plugdata** (app): you want Pure Data as a plugin with a modern GUI. `id:plugdata-team-plugdata`
 - **remiqora** (app): you want a local AI music studio built on ACE-Step. `id:inikolax-remiqora`
+- **Scale Workshop** (app): you need to build or study a just-intonation or microtonal scale and export it (Scala .scl/.kbm) for an instrument or app. `id:scale-workshop`
 - **signal** (app): you want an online MIDI editor and piano roll as a reference or base for a note-editing view. `id:ryohey-signal`
 - **sonic-pi** (app): making music by writing code. `id:sonic-pi-net-sonic-pi`
 - **sonobus** (app): you want real-time network audio streaming to jam or record remotely. `id:sonosaurus-sonobus`
+- **Spectro** (app): you want a fast scrolling spectrogram as a reference or starting point. `id:spectro`
 - **stemdeck** (app): you want a modern stem extraction platform for practice. `id:stemdeckapp-stemdeck`
 - **stemroller** (app): you want a simple app to isolate vocals, drums, bass and other stems. `id:stemrollerapp-stemroller`
+- **Synesthesia** (app): you want a finished tool for performing audio-reactive visuals live. `id:synesthesia-live`
 - **TonnetzViz** (website): you want to try a real-time Tonnetz that responds to a MIDI keyboard before building your own. `id:tonnetzviz`
+- **TouchDesigner** (app): building live or installation visuals from audio at a professional level on a desktop. `id:touchdesigner`
 - **tuxguitar** (app): you want an open-source guitar tablature editor. `id:helge17-tuxguitar`
 - **ultimatevocalremovergui** (app): you want a GUI to remove or isolate vocals and instruments. `id:anjok07-ultimatevocalremovergui`
 - **web-synth** (app): you want a browser DAW and modular synth with many modules as a design and engine reference. `id:ameobea-web-synth`
 - **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`
 
-### Models, research and datasets (14) - full detail: [sound-wave-music-studio-app/models-research-and-datasets.md](sound-wave-music-studio-app/models-research-and-datasets.md)
+### Models, research and datasets (17) - full detail: [sound-wave-music-studio-app/models-research-and-datasets.md](sound-wave-music-studio-app/models-research-and-datasets.md)
 
 - **spleeter** (model): you want to split a recording into vocals, drums, bass and other stems. `id:deezer-spleeter`
 - **ACE-Step** (model): you want an open music generation foundation model; check the licence before commercial use. `id:ace-music-ace-step`
@@ -206,6 +225,7 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **ACE-Step-1.5** (model): you want a strong local music generation model. `id:ace-music-ace-step-1-5`
 - **beat_this** (model): you want an accurate beat and downbeat tracker. `id:cpjku-beat-this`
 - **clamp3** (model): you want music embeddings for similarity and retrieval across formats. `id:sanderwood-clamp3`
+- **CREPE** (model): you analyse recordings offline in Python and accuracy matters more than speed. `id:crepe`
 - **dettato** (model): you want multi-instrument audio-to-MIDI transcription. `id:kobimusic-dettato`
 - **DiffSinger** (model): you want singing voice synthesis research code. `id:moonintheriver-diffsinger`
 - **Embeat** (model): you want an item-to-item music recommendation system approach. `id:gdstudio-org-embeat`
@@ -213,12 +233,19 @@ Large list (165 entries): every entry is listed below in brief. Open the group f
 - **Magenta** (research): exploring ML-based music generation research. `id:magenta-magenta`
 - **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
 - **neural-amp-modeler** (model): you want neural network guitar amp modelling for realistic guitar tone. `id:sdatkinson-neural-amp-modeler`
+- **PESTO** (model): you want neural pitch tracking that is light enough for live use on a CPU. `id:pesto`
+- **Scala and the scale archive** (dataset): you need the reference collection of historical and just-intonation scales, or the .scl file format definition. `id:scala-scale-archive`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-### Learning, examples and other (4) - full detail: [sound-wave-music-studio-app/learning-examples-and-other.md](sound-wave-music-studio-app/learning-examples-and-other.md)
+### Learning, examples and other (9) - full detail: [sound-wave-music-studio-app/learning-examples-and-other.md](sound-wave-music-studio-app/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`
 - **Music-Source-Separation-Training** (repository): you want to train or run state-of-the-art source separation models. `id:zfturbo-music-source-separation-training`
+- **PitchDetect** (example): you want the simplest readable example of a browser tuner to learn from. `id:pitchdetect`
+- **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
+- **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
+- **Web Audio Spectrogram** (example): you want a small, permissively licensed spectrogram example to adapt. `id:borismus-spectrogram`
 - **web-audio-api** (repository): you need the Web Audio API specification, including AudioWorklet details. `id:webaudio-web-audio-api`
+- **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 76 across 18 categories
+- Entries: 83 across 18 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workf
 
 ## Everything tagged for this topic
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (83 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (22) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (25) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
 
 - **browser-use** (framework): an LLM must operate a real browser to finish web tasks. `id:browser-use-browser-use`
 - **Crawl4AI** (framework): pages can be read directly and you need clean text for an agent. `id:unclecode-crawl4ai`
@@ -68,14 +68,17 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **lissajous** (library): you want programmatic audio performance and Lissajous patterns in the browser. `id:kylestetz-lissajous`
 - **llm-scraper** (library): turning a webpage into typed structured data with an LLM. `id:mishushakov-llm-scraper`
 - **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
+- **opus-recorder** (library): recordings must be small, good-quality Opus files made in the browser. `id:opus-recorder`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **playwright** (framework): you need dependable cross-browser automation and end-to-end tests. `id:microsoft-playwright`
 - **potrace** (library): a web page must vectorize images client-side. `id:kilobtye-potrace`
 - **puppeteer** (library): you drive Chrome from Node.js. `id:puppeteer-puppeteer`
+- **RecordRTC** (library): you need dependable in-browser audio recording with broad browser support. `id:recordrtc`
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
+- **standardized-audio-context** (library): a web audio app misbehaves in Safari or Firefox and you want one consistent API. `id:standardized-audio-context`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (38) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (41) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -91,6 +94,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **Bardeen** (platform): automating browser-based sales and ops chores. `id:bardeen`
 - **browser** (app): agents need a very light headless browser. `id:lightpanda-io-browser`
 - **chili3d** (app): you want a browser-based 3D CAD that can be AI-assisted. `id:xiangechen-chili3d`
+- **Chrome Music Lab** (website): you want proven, simple interaction patterns for teaching sound and harmony visually. `id:chrome-music-lab`
 - **crawlseo** (platform): you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. `id:crawlseo-crawlseo`
 - **daw** (app): you want a browser DAW for ideas on a web music studio interface. `id:gridsound-daw`
 - **efflux-tracker** (app): you want a browser tracker-style music making app. `id:igorski-efflux-tracker`
@@ -101,6 +105,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **isomiddleearth** (app): you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. `id:hasanharman-isomiddleearth`
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
+- **Leimma** (website): you want to hear and compare tuning systems in the browser as a design reference. `id:leimma`
 - **linkinator** (utility): auditing a site for broken links, including affiliate links. `id:justinbeckwith-linkinator`
 - **maxun** (platform): you want to turn a site into structured data without code. `id:getmaxun-maxun`
 - **miniPaint** (app): you want a hackable open-source browser image editor. `id:viliusle-minipaint`
@@ -111,15 +116,17 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **openreel-video** (app): you want a professional browser-based open-source editor. `id:augani-openreel-video`
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
+- **Scale Workshop** (app): you need to build or study a just-intonation or microtonal scale and export it (Scala .scl/.kbm) for an instrument or app. `id:scale-workshop`
 - **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
 - **SVGcode** (app): you need to turn a bitmap into an SVG without installing anything. `id:tomayac-svgcode`
 - **SystemAnimatorOnline** (app): you want browser-based AI full-body motion capture and XR avatar animation. `id:butzyung-systemanimatoronline`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
 
-### Learning, examples and other (4) - full detail: [browser-and-web-automation/learning-examples-and-other.md](browser-and-web-automation/learning-examples-and-other.md)
+### Learning, examples and other (5) - full detail: [browser-and-web-automation/learning-examples-and-other.md](browser-and-web-automation/learning-examples-and-other.md)
 
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
 - **geocoding-playground** (example): you want an example of in-browser geocoding on Overture data with DuckDB-WASM and no server. `id:walkthru-earth-geocoding-playground`
 - **gods-eye-view** (example): you want an example of a cinematic spatial globe interface built in the browser. `id:bilawalsidhu-gods-eye-view`
 - **Google Meet Scheduler** (repository): you want to study a script that automatically joins scheduled Google Meet classes; consider your institution's rules first. `id:amanraj1608-google-meet-scheduler`
+- **Jintone** (example): you want a reference for laying notes out on a just-intonation lattice; study it, mind the AGPL licence. `id:jintone`
 

@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 114 across 19 categories
+- Entries: 116 across 19 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (114 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -75,7 +75,7 @@ Large list (114 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (32) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -86,6 +86,7 @@ Large list (114 entries): every entry is listed below in brief. Open the group f
 - **qdrant** (platform): you need a fast vector database with filtering. `id:qdrant-qdrant`
 - **ChatGPT** (platform): Use a general AI assistant to analyze, plan or execute a workflow using its available tools and connections. `id:chatgpt`
 - **Claude** (platform): Use Anthropic's conversational AI for development support, long-form analysis or other assisted workflows. `id:claude`
+- **CymaScope** (website): you want real cymatics imagery as a visual reference for what a simulation should resemble. `id:cymascope`
 - **Fathom** (platform): you want free-tier meeting notes. Get consent before recording. `id:fathom`
 - **Fireflies** (platform): meeting notes should flow into CRM and task tools. `id:fireflies`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
@@ -104,6 +105,7 @@ Large list (114 entries): every entry is listed below in brief. Open the group f
 - **QuantDinger** (platform): exploring a self-hosted agentic trading research platform. Not financial advice. `id:openbyteinc-quantdinger`
 - **repo-map** (utility): you want a Markdown tree of a repo with notes on each file. `id:cyanheads-repo-map`
 - **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`
+- **Sonic Visualiser** (app): you need to inspect a recording in depth by hand to check what an algorithm reports. `id:sonic-visualiser`
 - **Tactiq** (platform): you want meeting transcripts without a bot joining. `id:tactiq`
 - **tl;dv** (platform): you want automatic meeting notes. Get consent before recording. `id:tl-dv`
 - **Vane (formerly Perplexica)** (platform): Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. `id:github-itzcrazykns-vane`

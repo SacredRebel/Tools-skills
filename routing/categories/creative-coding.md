@@ -2,7 +2,7 @@
 
 Animation libraries, generative art, physics and particles for the web.
 
-- Entries: 85 | Featured: 12
+- Entries: 98 | Featured: 12
 - Related topics (cross-category, read these too when they match): [`motion`](../topics/motion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,7 +33,7 @@ Animation libraries, generative art, physics and particles for the web.
 
 ## Full list by group (every entry in this category)
 
-Large list (85 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [creative-coding/agent-skills-and-collections.md](creative-coding/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (85 entries): every entry is listed below in brief. Open the group fi
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (55) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (57) - full detail: [creative-coding/frameworks-libraries-and-sdks.md](creative-coding/frameworks-libraries-and-sdks.md)
 
 - **Konva** (library): you need full control over high-performance 2D rendering, hit testing, shapes, layers and custom whiteboard interactions. `id:konvajs-konva`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -60,8 +60,10 @@ Large list (85 entries): every entry is listed below in brief. Open the group fi
 - **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
 - **Animate.css** (library): you need quick CSS animation classes. `id:animate-css-animate-css`
 - **AnimXYZ** (library): you want composable CSS animations. `id:ingram-projects-animxyz`
+- **audioMotion-analyzer** (library): you need an accurate, good-looking spectrum display; AGPL licence. `id:audiomotion-analyzer`
 - **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
 - **awesome-reveal** (library): you want reveal-on-scroll animations for React, Vue, Astro or plain JavaScript. `id:awesome-reveal-awesome-reveal`
+- **Butterchurn** (library): you want rich ready-made audio-reactive visuals in a web app with little work. `id:butterchurn`
 - **canvas-sketch** (framework): you want a framework for generative artwork with export of high-resolution images and video. `id:mattdesl-canvas-sketch`
 - **canvas-sketch-util** (library): you want maths and random helpers for generative pattern code. `id:mattdesl-canvas-sketch-util`
 - **canvas-ui** (component-library): you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. `id:davidhdev-canvas-ui`
@@ -107,12 +109,14 @@ Large list (85 entries): every entry is listed below in brief. Open the group fi
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 
-### Apps, platforms, APIs and websites (16) - full detail: [creative-coding/apps-platforms-apis-and-websites.md](creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (21) - full detail: [creative-coding/apps-platforms-apis-and-websites.md](creative-coding/apps-platforms-apis-and-websites.md)
 
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
 - **islamic-patterns** (app): you want a girih and star pattern generator (tiling plus contact angle) with SVG and PNG export, to generate many sacred-geometry patterns for backgro `id:evoluteur-islamic-patterns`
 - **Motion** (website): animating web UI with a modern library. `id:motion-dev`
 - **Bomomo** (website): Explore playful procedural drawing behaviors and creative web interaction patterns. `id:bomomo-interactive-drawing`
+- **cables** (platform): you want to prototype audio-reactive visuals by patching nodes before writing code. `id:cables-gl`
+- **CymaScope** (website): you want real cymatics imagery as a visual reference for what a simulation should resemble. `id:cymascope`
 - **CymaVis** (website): you want more cymatics interface references; its frequency pages cover what the evidence says. `id:cymavis`
 - **CymaVis Chladni Plate Simulator** (website): you want a reference for sound-driven nodal patterns before building your own shader version. `id:cymavis-chladni-plate-simulator`
 - **glslViewer** (utility): you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. `id:patriciogonzalezvivo-glslviewer`
@@ -122,16 +126,25 @@ Large list (85 entries): every entry is listed below in brief. Open the group fi
 - **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`
 - **polyhedronisme** (app): you want to construct and explore polyhedra from Conway notation for sacred-geometry solids. `id:levskaya-polyhedronisme`
 - **Silk — WeaveSilk** (website): Experiment with symmetric light-trail art and study real-time generative visual interactions. `id:weavesilk-generative-art`
+- **Spectro** (app): you want a fast scrolling spectrogram as a reference or starting point. `id:spectro`
+- **Synesthesia** (app): you want a finished tool for performing audio-reactive visuals live. `id:synesthesia-live`
 - **The Coding Train: Islamic Star Patterns** (website): you want a step-by-step tutorial to build star patterns in code. `id:the-coding-train-islamic-star-patterns`
 - **Thisissand** (website): Experiment with particle-like drawing, layered gradients and soothing interactive visuals. `id:thisissand-digital-sand`
+- **TouchDesigner** (app): building live or installation visuals from audio at a professional level on a desktop. `id:touchdesigner`
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`
 
-### Learning, examples and other (6) - full detail: [creative-coding/learning-examples-and-other.md](creative-coding/learning-examples-and-other.md)
+### Learning, examples and other (12) - full detail: [creative-coding/learning-examples-and-other.md](creative-coding/learning-examples-and-other.md)
 
 - **StarPatterns** (example): you want a clear p5.js implementation of Hankin and Kaplan polygons-in-contact star patterns to port into three.js or shaders. `id:codingtrain-starpatterns`
+- **chladni (p5.js)** (example): you need the actual formula for Chladni patterns in readable code. `id:addiebarron-chladni`
+- **Chladni_Figures** (example): you want to generate still Chladni pattern images offline or verify the maths. `id:chladni-figures-python`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
 - **Hyperbolic-Honeycombs** (example): you want to study hyperbolic honeycombs and sphere packings for advanced sacred-geometry forms. `id:neozhaoliang-hyperbolic-honeycombs`
 - **islamic-geometry** (example): you want generative computational design code for Islamic geometric patterns. `id:thebeachlab-islamic-geometry`
 - **matrix** (example): you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. `id:rezmason-matrix`
 - **Patatap** (repository): Study the open-source code of a sound-triggered visual animation playground. `id:github-jonobr1-patatap`
+- **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
+- **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
+- **Web Audio Spectrogram** (example): you want a small, permissively licensed spectrogram example to adapt. `id:borismus-spectrogram`
+- **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

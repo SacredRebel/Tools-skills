@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 103 across 23 categories
+- Entries: 104 across 23 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (103 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (61) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -101,13 +101,14 @@ Large list (103 entries): every entry is listed below in brief. Open the group f
 - **promptfoo** (framework): testing prompts, agents and RAG, including red-team scans, in CI. `id:promptfoo-promptfoo`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 
-### Apps, platforms, APIs and websites (17) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (18) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
 
 - **langfuse** (platform): you need tracing, prompt management and evals for LLM apps. `id:langfuse-langfuse`
 - **prompt-optimizer** (app): you want a tool that rewrites prompts to get better results. `id:linshenkx-prompt-optimizer`
 - **agenta** (platform): teams build and evaluate prompts and agents together. `id:agenta-ai-agenta`
 - **Anki** (app): Turn notes and research concepts into spaced-repetition study cards for durable learning. `id:anki-flashcards`
 - **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
+- **Chrome Music Lab** (website): you want proven, simple interaction patterns for teaching sound and harmony visually. `id:chrome-music-lab`
 - **CymaVis** (website): you want more cymatics interface references; its frequency pages cover what the evidence says. `id:cymavis`
 - **GPTZero** (platform): Use as one signal only, never as sole evidence. `id:gptzero`
 - **Learn Anything — Explore** (website): Discover structured learning material, topic maps, and references across technical and general subjects. `id:learn-anything-explore`
