@@ -1,6 +1,6 @@
 # AI Agents & Skills: Frameworks, libraries and SDKs
 
-Full detail for 25 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 26 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mcp-agent** (framework, Apache-2.0) Build effective agents using Model Context Protocol and simple workflow patterns _Use when:_ composing agents from MCP servers with simple workflow patterns. <https://github.com/lastmile-ai/mcp-agent> `id:lastmile-ai-mcp-agent`
 - **mcp-use** (framework, MIT) The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents. _Use when:_ building MCP servers and apps for Claude and ChatGPT. <https://github.com/mcp-use/mcp-use> `id:mcp-use-mcp-use`
 - **MetaGPT** (framework, MIT) The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming _Use when:_ you want a multi-agent framework that simulates a software team. <https://github.com/FoundationAgents/MetaGPT> `id:foundationagents-metagpt`
+- **Omega** (framework, Apache-2.0) Open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0). _Use when:_ you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. <https://github.com/future-agi/omega> `id:future-agi-omega`
 - **PraisonAI** (framework, MIT) Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. _Use when:_ building private agent teams with low code. <https://github.com/MervinPraison/PraisonAI> `id:mervinpraison-praisonai`
 - **smolagents** (framework, Apache-2.0) smolagents: a barebones library for agents that think in code. _Use when:_ you want a tiny code-first agent library. <https://github.com/huggingface/smolagents> `id:huggingface-smolagents`
 - **Stripe agent toolkit** (sdk, MIT) Official Stripe toolkit that lets agents create payments, products, prices and invoices through function calling and MCP. _Use when:_ agents must handle Stripe operations; start in test mode and restrict API key permissions. <https://github.com/stripe/agent-toolkit> `id:stripe-agent-toolkit`

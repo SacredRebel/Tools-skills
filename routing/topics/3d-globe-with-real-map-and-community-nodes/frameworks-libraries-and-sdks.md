@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Frameworks, libraries and SDKs
 
-Full detail for 67 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 68 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -50,6 +50,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **maptiler-sdk-js** (library, BSD-3-Clause) Maps SDK tailored for MapTiler Cloud powered by MapLibre GL JS _Use when:_ you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. <https://github.com/maptiler/maptiler-sdk-js> `id:maptiler-maptiler-sdk-js`
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **ngx-maplibre-gl** (library, MIT) Angular binding of maplibre-gl _Use when:_ your app is Angular and you want MapLibre bindings. <https://github.com/maplibre/ngx-maplibre-gl> `id:maplibre-ngx-maplibre-gl`
+- **Omega** (framework, Apache-2.0) Open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0). _Use when:_ you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. <https://github.com/future-agi/omega> `id:future-agi-omega`
 - **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
 - **pmtiles-rs** (library, Apache-2.0) Rust implementation of PMTiles _Use when:_ you need a Rust PMTiles reader and writer. <https://github.com/stadiamaps/pmtiles-rs> `id:stadiamaps-pmtiles-rs`
 - **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`

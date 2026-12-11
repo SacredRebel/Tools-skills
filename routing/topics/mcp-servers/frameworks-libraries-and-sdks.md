@@ -1,6 +1,6 @@
 # MCP servers and tooling: Frameworks, libraries and SDKs
 
-Full detail for 9 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 10 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,5 +12,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
 - **mcp-agent** (framework, Apache-2.0) Build effective agents using Model Context Protocol and simple workflow patterns _Use when:_ composing agents from MCP servers with simple workflow patterns. <https://github.com/lastmile-ai/mcp-agent> `id:lastmile-ai-mcp-agent`
 - **mcp-use** (framework, MIT) The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents. _Use when:_ building MCP servers and apps for Claude and ChatGPT. <https://github.com/mcp-use/mcp-use> `id:mcp-use-mcp-use`
+- **Omega** (framework, Apache-2.0) Open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0). _Use when:_ you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. <https://github.com/future-agi/omega> `id:future-agi-omega`
 - **Stripe agent toolkit** (sdk, MIT) Official Stripe toolkit that lets agents create payments, products, prices and invoices through function calling and MCP. _Use when:_ agents must handle Stripe operations; start in test mode and restrict API key permissions. <https://github.com/stripe/agent-toolkit> `id:stripe-agent-toolkit`
 

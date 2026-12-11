@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 211 across 34 categories
+- Entries: 212 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (211 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (212 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -172,7 +172,7 @@ Large list (211 entries): every entry is listed below in brief. Open the group f
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 - **youtube-uploader-mcp** (agent-tool): an agent should upload and schedule videos to your YouTube channel. `id:anwerj-youtube-uploader-mcp`
 
-### Frameworks, libraries and SDKs (9) - full detail: [mcp-servers/frameworks-libraries-and-sdks.md](mcp-servers/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (10) - full detail: [mcp-servers/frameworks-libraries-and-sdks.md](mcp-servers/frameworks-libraries-and-sdks.md)
 
 - **fastmcp** (framework): you want the quickest way to write an MCP server in Python. `id:prefecthq-fastmcp`
 - **python-sdk** (sdk): building MCP servers or clients in Python with the official SDK. `id:modelcontextprotocol-python-sdk`
@@ -182,6 +182,7 @@ Large list (211 entries): every entry is listed below in brief. Open the group f
 - **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **mcp-agent** (framework): composing agents from MCP servers with simple workflow patterns. `id:lastmile-ai-mcp-agent`
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
+- **Omega** (framework): you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. `id:future-agi-omega`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
 ### Apps, platforms, APIs and websites (56) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)

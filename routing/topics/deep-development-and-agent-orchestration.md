@@ -2,7 +2,7 @@
 
 Spec-driven development and architecture methods, ultracode and dynamic workflows, god-mode discipline skills, subagents, git worktree orchestrators, Ralph loops, context engineering, repo maps and observability for large structured software projects.
 
-- Entries: 63 across 3 categories
+- Entries: 64 across 3 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Evals, Observability & Safety`](../categories/evals-observability-and-safety.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@ Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](.
 - **plugin-ultracode** (agent-tool) Ultracode plugin for the OpenAI Codex CLI that brings dynamic multi-agent workflows to Codex. _Use when:_ you want an ultracode-style plugin for the Codex CLI. <https://github.com/just-every/plugin-ultracode> `id:just-every-plugin-ultracode`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
 
-### Frameworks, libraries and SDKs (12)
+### Frameworks, libraries and SDKs (13)
 
 - **BMAD-METHOD** (framework) Breakthrough Method for Agile Ai Driven Development _Use when:_ you want a full agile agent team method with analyst, PM, architect and dev roles from PRD to code. <https://github.com/bmad-code-org/BMAD-METHOD> `id:bmad-code-org-bmad-method`
 - **OpenSpec** (framework, MIT) Spec-driven development (SDD) for AI coding assistants. _Use when:_ you want lightweight spec-driven development that works across many coding assistants. <https://github.com/Fission-AI/OpenSpec> `id:fission-ai-openspec`
@@ -69,6 +69,7 @@ Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](.
 - **Continuous-Claude-v3** (framework) Context management for Claude Code: hooks maintain state through ledgers and handoffs so work continues across sessions. _Use when:_ long projects lose context between sessions and you want ledgers and handoffs. <https://github.com/parcadei/Continuous-Claude-v3> `id:parcadei-continuous-claude-v3`
 - **deepagents** (framework, MIT) Batteries-included agent harness on LangChain with planning, subagents and a file system for long tasks. _Use when:_ you want a batteries-included agent harness with planning and subagents in LangChain. <https://github.com/langchain-ai/deepagents> `id:langchain-ai-deepagents`
 - **LoopTroop** (framework, MIT) Local AI coding orchestration for repo-scale work: LLM-council planning, Ralph-loop recovery, isolated OpenCode worktrees, and human-gated PR delivery. _Use when:_ you want repo-scale orchestration with council planning and loop recovery. <https://github.com/looptroop-ai/LoopTroop> `id:looptroop-ai-looptroop`
+- **Omega** (framework, Apache-2.0) Open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0). _Use when:_ you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. <https://github.com/future-agi/omega> `id:future-agi-omega`
 - **open-dynamic-workflows** (framework, MIT) Open-source dynamic multi-agent workflows for AI coding agents - the script-as-orchestrator engine behind Claude Code dynamic workflows & ultracode, for OpenCode, Codex, Antigravity & VS Code. Local-first, bring your own model (Anthropic/OpenAI/Ollama), MIT. _Use when:_ you want open-source script-as-orchestrator dynamic workflows for AI coding agents. <https://github.com/Suraj1235/open-dynamic-workflows> `id:suraj1235-open-dynamic-workflows`
 - **pi-dynamic-workflows** (framework, MIT) Claude Code–style dynamic workflows for Pi: code-mode subagents with real model routing, journaled resume, git-worktree isolation, cost accounting, an interactive /workflows TUI, an /ultracode standing opt-in, and deep research. _Use when:_ you want Claude Code style dynamic workflows with real model routing on the Pi agent. <https://github.com/QuintinShaw/pi-dynamic-workflows> `id:quintinshaw-pi-dynamic-workflows`
 - **ralph-loop-agent** (library, Apache-2.0) Continuous Autonomy for the AI SDK _Use when:_ you want continuous autonomy built on the AI SDK. <https://github.com/vercel-labs/ralph-loop-agent> `id:vercel-labs-ralph-loop-agent`

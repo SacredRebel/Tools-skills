@@ -59012,5 +59012,31 @@
     "added_at": "2026-12-09",
     "last_reviewed": "2026-12-09",
     "featured": false
+  },
+  {
+    "id": "future-agi-omega",
+    "name": "Omega",
+    "url": "https://github.com/future-agi/omega",
+    "category": "AI Agents & Skills",
+    "kind": "framework",
+    "description": "Open-source TypeScript framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0).",
+    "tags": [
+      "agent-framework",
+      "autonomous-agents",
+      "multi-agent",
+      "self-improving",
+      "long-running",
+      "mcp",
+      "typescript"
+    ],
+    "use_when": "Use when you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-11",
+    "last_reviewed": null,
+    "featured": false,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "verification_note": "Checked GitHub metadata only (Apache-2.0, not archived, last pushed 2026-12-11, 37 stars); source code not inspected."
   }
 ]

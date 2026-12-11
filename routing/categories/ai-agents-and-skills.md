@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 235 | Featured: 42
+- Entries: 236 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (235 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (236 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (92) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
@@ -237,7 +237,7 @@ Large list (235 entries): every entry is listed below in brief. Open the group f
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 - **youtube-uploader-mcp** (agent-tool): an agent should upload and schedule videos to your YouTube channel. `id:anwerj-youtube-uploader-mcp`
 
-### Frameworks, libraries and SDKs (25) - full detail: [ai-agents-and-skills/frameworks-libraries-and-sdks.md](ai-agents-and-skills/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (26) - full detail: [ai-agents-and-skills/frameworks-libraries-and-sdks.md](ai-agents-and-skills/frameworks-libraries-and-sdks.md)
 
 - **adk-python** (framework): building and deploying agents with Google's ADK in Python. `id:google-adk-python`
 - **AutoGen** (framework): you need a conversation-based multi-agent framework with Microsoft backing. `id:microsoft-autogen`
@@ -260,6 +260,7 @@ Large list (235 entries): every entry is listed below in brief. Open the group f
 - **mcp-agent** (framework): composing agents from MCP servers with simple workflow patterns. `id:lastmile-ai-mcp-agent`
 - **mcp-use** (framework): building MCP servers and apps for Claude and ChatGPT. `id:mcp-use-mcp-use`
 - **MetaGPT** (framework): you want a multi-agent framework that simulates a software team. `id:foundationagents-metagpt`
+- **Omega** (framework): you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. `id:future-agi-omega`
 - **PraisonAI** (framework): building private agent teams with low code. `id:mervinpraison-praisonai`
 - **smolagents** (framework): you want a tiny code-first agent library. `id:huggingface-smolagents`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
