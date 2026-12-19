@@ -19,7 +19,7 @@ Everything for professional brand images and videos: official prompt guides, ima
 - **ComfyUI** (app, GPL-3.0) The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. _Use when:_ you want a node-based pipeline for image and video diffusion models with an API. <https://github.com/Comfy-Org/ComfyUI> `id:comfy-org-comfyui`
 - **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 
-Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../workflows/brand-image-and-video-studio.md)
+Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflows/brand-image-and-video-studio.md)
 
 **Cautions:** Check each model's commercial-use terms; disclose AI-generated people where required; get consent for likenesses and cloned voices; use only licensed or owned footage, stock and music.
 

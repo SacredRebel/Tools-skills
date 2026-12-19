@@ -20,7 +20,7 @@ References and tools for rebuilding music-geometry interfaces: Tonnetz and circl
 - **pyroomacoustics** (library, MIT) Pyroomacoustics is a package for audio signal processing for indoor applications. It was developed as a fast prototyping platform for beamforming algorithms in indoor scenarios. _Use when:_ you want to simulate room and space acoustics (image sources, ray tracing, impulse responses) to model how a place sounds. <https://github.com/LCAV/pyroomacoustics> `id:lcav-pyroomacoustics`
 - **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
 
-Step-by-step guide: [`workflows/soundwave-sacred-geometry-and-holographic-interfaces.md`](../workflows/soundwave-sacred-geometry-and-holographic-interfaces.md)
+Step-by-step guide: [`workflows/soundwave-sacred-geometry-and-holographic-interfaces.md`](../../workflows/soundwave-sacred-geometry-and-holographic-interfaces.md)
 
 **Cautions:** Build from open maths and credit sources; label frequency and emotion claims as perception; honour prefers-reduced-motion; cap GPU load.
 

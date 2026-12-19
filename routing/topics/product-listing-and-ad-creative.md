@@ -24,7 +24,7 @@ Upload-a-photo listing generators, AI product photography and on-model tools, PO
 - **Shopify-AI-Toolkit** (agent-skill, MIT) Shopify's official agent plugins and skills for CLIs and IDEs: Admin and Storefront GraphQL, Liquid, Functions, Hydrogen, Polaris extensions and more. _Use when:_ you want Shopify's official agent plugins and skills (Admin and Storefront GraphQL, Liquid, Functions, Hydrogen) for Claude Code, Codex, Cursor and other agents. <https://github.com/Shopify/Shopify-AI-Toolkit> `id:shopify-shopify-ai-toolkit`
 - **Shopify Help: generating content with Sidekick** (website) How Sidekick writes product descriptions, blog posts and emails, generates images, and (in early access) creates print-on-demand products through Printful from your design. _Use when:_ you want to know what Shopify's built-in AI can already do before buying another app. <https://help.shopify.com/en/manual/ai-powered-tools/sidekick/generate-content> `id:shopify-help-generating-content-with-sidekick`
 
-Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../workflows/product-listing-and-ad-creative-studio.md)
+Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../../workflows/product-listing-and-ad-creative-studio.md)
 
 **Cautions:** Keep the real print exact; AI actors need disclosure; check licences (many try-on models are non-commercial); create drafts only; owner approves publishing, spend and credits.
 

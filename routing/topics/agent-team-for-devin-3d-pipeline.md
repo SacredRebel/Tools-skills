@@ -19,7 +19,7 @@ Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Ble
 - **glTF-Validator** (utility, Apache-2.0) Official Khronos validator that checks glTF and GLB files for errors before use. _Use when:_ checking that a GLB is valid before uploading to a store. <https://github.com/KhronosGroup/glTF-Validator> `id:khronosgroup-gltf-validator`
 - **Devin CLI configuration file reference** (website) Reference for the Devin CLI config: default model, subagent_model, pinned models, permission mode, permissions and read_config_from imports from Claude Code, Cursor, Codex and others. Windows user config lives in %APPDATA%\devin. _Use when:_ routing models and importing Claude Code skills, rules and MCP servers into Devin CLI. <https://docs.devin.ai/cli/reference/configuration/config-file> `id:devin-cli-configuration-file-reference`
 
-Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../workflows/agent-team-for-devin-3d-pipeline.md)
+Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../../workflows/agent-team-for-devin-3d-pipeline.md)
 
 **Cautions:** Tools run with Devin's permissions; ask the owner before installing anything; install nothing paid; keep tokens in gitignored local config.
 

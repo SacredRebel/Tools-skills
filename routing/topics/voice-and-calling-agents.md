@@ -14,7 +14,7 @@ Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks 
 - **whisper.cpp** (library, MIT) C/C++ port of OpenAI Whisper for fast local speech-to-text on CPU and many devices without Python. _Use when:_ you want fast local speech-to-text without Python. <https://github.com/ggml-org/whisper.cpp> `id:ggml-org-whisper-cpp`
 - **ElevenLabs** (platform) Leading AI voice platform for text-to-speech, voice agents and dubbing with an API. Clone voices only with consent. _Use when:_ you need high-quality synthetic voices or voice agents. <https://elevenlabs.io/> `id:elevenlabs`
 
-Step-by-step guide: [`workflows/ai-calling-agents.md`](../workflows/ai-calling-agents.md)
+Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-calling-agents.md)
 
 **Cautions:** Never cold-call, record or text without consent; check TCPA and local law; clone voices only with consent.
 

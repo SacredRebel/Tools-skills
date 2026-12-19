@@ -15,7 +15,7 @@ Affiliate networks and programs, program registries, link managers and trackers,
 - **wiseurl** (platform, MIT) The Privacy-First, Self-Hosted Affiliate Link Manager. Open-source, self-hosted, and analytics-ready. Built with Next.js & Supabase. _Use when:_ you want a privacy-first self-hosted link manager with source analytics for affiliate short links. <https://github.com/netwisemedia/wiseurl> `id:netwisemedia-wiseurl`
 - **PartnerStack** (platform) Affiliate network focused on SaaS and B2B software, where many programs pay recurring commission. _Use when:_ your audience buys software and you want recurring income. <https://partnerstack.com/> `id:partnerstack`
 
-Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workflows/affiliate-zero-to-revenue-30-days.md)
+Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../workflows/affiliate-zero-to-revenue-30-days.md)
 
 **Cautions:** Disclose affiliate links (FTC); tag rel=sponsored; follow each program's terms; no income claims.
 

@@ -19,7 +19,7 @@ The stage-by-stage rail for apps that listen to sound and show it: recording, pi
 - **omnitone** (library, Apache-2.0) Spatial Audio Rendering on the web. _Use when:_ you want ambisonic and binaural spatial audio rendering on the web. <https://github.com/GoogleChrome/omnitone> `id:googlechrome-omnitone`
 - **Scale Workshop** (app, MIT) Browser app to design, hear and visualise microtonal and just-intonation scales, and export them as tuning files for synths. _Use when:_ you need to build or study a just-intonation or microtonal scale and export it (Scala .scl/.kbm) for an instrument or app. <https://github.com/xenharmonic-devs/scale-workshop> `id:scale-workshop`
 
-Step-by-step guide: [`workflows/sound-and-visual-sound-pipeline.md`](../workflows/sound-and-visual-sound-pipeline.md)
+Step-by-step guide: [`workflows/sound-and-visual-sound-pipeline.md`](../../workflows/sound-and-visual-sound-pipeline.md)
 
 **Cautions:** Check each licence before building a tool in (GPL and AGPL are marked in the workflow); treat frequency-healing claims as unproven; run analysis in an AudioWorklet; honour prefers-reduced-motion.
 

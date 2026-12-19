@@ -13,7 +13,7 @@ Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, market
 - **marketingskills** (agent-skill, MIT) Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. _Use when:_ you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. <https://github.com/coreyhaines31/marketingskills> `id:coreyhaines31-marketingskills`
 - **claude seo** (repository, MIT) Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data. _Use when:_ you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. <https://github.com/AgriciDaniel/claude-seo> `id:agricidaniel-claude-seo`
 
-Step-by-step guide: [`workflows/affiliate-marketing.md`](../workflows/affiliate-marketing.md)
+Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affiliate-marketing.md)
 
 **Cautions:** Disclose affiliate links (FTC); tag rel=sponsored; get consent for email and calls.
 

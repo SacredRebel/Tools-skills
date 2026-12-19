@@ -20,7 +20,7 @@ The full rail system for game development: fast prototyping and fantasy consoles
 - **Dear ImGui** (library) The de-facto standard immediate-mode debug UI for game and tools development: fast, dependency-free, renderer-agnostic. _Use when:_ Use for debug interfaces, level/entity tools, profilers and engine editors during development. <https://github.com/ocornut/imgui> `id:dear-imgui`
 - **godot-mcp** (agent-tool) MCP server that lets Claude and other assistants launch the Godot editor, run projects, capture debug output and manage scenes. _Use when:_ you want an agent to drive Godot directly while building a game. <https://github.com/Coding-Solo/godot-mcp> `id:coding-solo-godot-mcp`
 
-Step-by-step guide: [`workflows/game-development-pipeline.md`](../workflows/game-development-pipeline.md)
+Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/game-development-pipeline.md)
 
 **Cautions:** Engine choice is nearly irreversible - prototype in the candidate engine before committing. Multiplayer architecture (authoritative vs relay) must be decided early. MCP bridges into engines execute with editor privileges. Asset licenses: CC0 safe, CC-BY attribution, asset-store licenses restrict redistribution.
 

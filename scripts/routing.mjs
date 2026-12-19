@@ -104,7 +104,7 @@ export function buildRoutingDocs(data,routing,schema){
   const t=routing.topics[k],list=topicMembers(data,t),L=[];
   L.push("# Topic: "+t.title,"",t.summary,"","- Entries: "+list.length+" across "+new Set(list.map(e=>e.category)).size+" categories","- Categories to also check: "+((t.categories||[]).map(c=>"[`"+c+"`](../categories/"+slug(c)+".md)").join(", ")||"none"),"- Router: [ROUTER.md](../ROUTER.md)","");
   if(t.start_here&&t.start_here.length){L.push("## Start here (editor's picks for this topic)","");for(const i of t.start_here)L.push(line(name[i]));L.push("")}
-  if(t.workflow)L.push("Step-by-step guide: [`"+t.workflow+"`](../"+t.workflow+")","");
+  if(t.workflow)L.push("Step-by-step guide: [`"+t.workflow+"`](../"+"../"+t.workflow+")","");
   if(t.cautions)L.push("**Cautions:** "+t.cautions,"");
   L.push(...PROTOCOL);
   L.push("## Everything tagged for this topic","");

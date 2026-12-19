@@ -21,7 +21,7 @@ Web Audio and DSP libraries, pitch, chord and key detection, music theory engine
 - **ableton-mcp** (agent-tool, MIT) Control Ableton Live with any LLM: create tracks, arrange clips & compose music via MCP _Use when:_ you want an LLM to control Ableton Live: create tracks, clips and arrangements. <https://github.com/ahujasid/ableton-mcp> `id:ahujasid-ableton-mcp`
 - **music21** (library, BSD-3-Clause) music21: a Toolkit for Computer-Aided Musical Analysis and Computational Musicology _Use when:_ you want computer-aided musical analysis and composition in Python: keys, chords, harmony, scores. <https://github.com/cuthbertLab/music21> `id:cuthbertlab-music21`
 
-Step-by-step guide: [`workflows/sound-wave-music-studio-app.md`](../workflows/sound-wave-music-studio-app.md)
+Step-by-step guide: [`workflows/sound-wave-music-studio-app.md`](../../workflows/sound-wave-music-studio-app.md)
 
 **Cautions:** Run audio analysis in an AudioWorklet; request mic permission and show levels; check licences of AI music models; treat claims about emotional or healing effects of frequencies as unproven; honour prefers-reduced-motion.
 

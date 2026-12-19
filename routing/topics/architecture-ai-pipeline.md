@@ -22,7 +22,7 @@ The full rail system for architecture work: plan intake and floorplan parsing, p
 - **engine_web-ifc** (library, MPL-2.0) Reading and writing IFC files with Javascript, at native speeds. _Use when:_ reading and writing IFC files in the browser at native speed. <https://github.com/ThatOpen/engine_web-ifc> `id:thatopen-engine-web-ifc`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 
-Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../workflows/architecture-ai-pipeline.md)
+Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/architecture-ai-pipeline.md)
 
 **Cautions:** MCP bridges into authoring tools (Revit, Blender, AutoCAD) execute with host privileges - prefer approval-gated bridges and review before connecting. SaaS feasibility/AI-render stages upload client plans - check privacy posture first. Licenses: CC0 assets are safe, CC-BY needs attribution, marketplace and SaaS outputs need commercial-use terms checked. The estimation stage is thin in open tooling; quantities should come from the IFC model itself.
 

@@ -15,7 +15,7 @@ SEO audits and keyword tools, Google's review guidelines, blog and CMS templates
 - **seo-skills** (agent-skill, MIT) Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. _Use when:_ Claude should run SEO research through the SE Ranking MCP. <https://github.com/seranking/seo-skills> `id:seranking-seo-skills`
 - **Google Search Console** (website) Free Google tool showing search queries, clicks, indexing status and page issues for your site. _Use when:_ you need to see which pages and queries earn search traffic. <https://search.google.com/search-console/about> `id:google-search-console`
 
-Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../workflows/affiliate-zero-to-revenue-30-days.md)
+Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../workflows/affiliate-zero-to-revenue-30-days.md)
 
 **Cautions:** Thin or mass-produced AI content can hurt rankings; add first-hand experience and sources.
 

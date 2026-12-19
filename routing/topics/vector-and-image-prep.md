@@ -14,7 +14,7 @@ Turning images into clean print or web assets: segmentation and background remov
 - **Segment Anything (SAM)** (model, Apache-2.0) Meta AI's Segment Anything Model: produces object masks from point or box prompts, or for every object in an image. A newer SAM 2 release covers video. _Use when:_ you need prompt-driven object masks, for example for cutouts, editing or dataset labelling. <https://github.com/facebookresearch/segment-anything> `id:facebookresearch-segment-anything`
 - **upscayl** (app, AGPL-3.0) Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/upscayl/upscayl> `id:upscayl-upscayl`
 
-Step-by-step guide: [`workflows/concept-to-print.md`](../workflows/concept-to-print.md)
+Step-by-step guide: [`workflows/concept-to-print.md`](../../workflows/concept-to-print.md)
 
 ## How to use this file (do not skip)
 

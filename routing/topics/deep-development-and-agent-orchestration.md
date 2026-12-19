@@ -19,7 +19,7 @@ Spec-driven development and architecture methods, ultracode and dynamic workflow
 - **superpowers** (agent-skill, MIT) An agentic skills framework & software development methodology that works. _Use when:_ Agentic software development methodologies and reusable coding skills. <https://github.com/obra/superpowers> `id:github-obra-superpowers`
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
 
-Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](../workflows/deep-development-with-agent-orchestration.md)
+Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](../../workflows/deep-development-with-agent-orchestration.md)
 
 **Cautions:** Plugins, hooks and workflow scripts run with your permissions; autonomous runs can burn budget; start on a scoped slice with a cap; commit often.
 

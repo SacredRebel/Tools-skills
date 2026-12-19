@@ -19,7 +19,7 @@ Shader and WebGL libraries, procedural pattern and noise libraries, three.js and
 - **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
 - **hydra** (utility, AGPL-3.0) Livecoding networked visuals in the browser _Use when:_ you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. <https://github.com/hydra-synth/hydra> `id:hydra-synth-hydra`
 
-Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](../workflows/sacred-geometry-and-spatial-motion-toolkit.md)
+Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](../../workflows/sacred-geometry-and-spatial-motion-toolkit.md)
 
 **Cautions:** Honour prefers-reduced-motion; cap GPU load and test on a mid-range phone; avoid flashing and strong parallax; there are no ready sacred-geometry presets, so build from maths (golden ratio, polar symmetry, tilings) with shader and noise libraries.
 

@@ -26,7 +26,7 @@ Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and p
 - **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
 - **cloudai-x/threejs-skills** (agent-skill) Agent skills for Three.js covering scene setup, materials, lighting, camera work and keyframe, skeletal and morph-target animation in Claude Code or Cursor. _Use when:_ an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. <https://github.com/cloudai-x/threejs-skills> `id:cloudai-x-threejs-skills`
 
-Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../workflows/3d-globe-real-maps-and-community-nodes.md)
+Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../../workflows/3d-globe-real-maps-and-community-nodes.md)
 
 **Cautions:** Stream tiles by zoom level; check parcel coverage and licences (no free nationwide parcel set); keep tokens server-side; credit data sources; test on a mid-range phone.
 

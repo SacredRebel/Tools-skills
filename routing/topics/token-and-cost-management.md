@@ -15,7 +15,7 @@ Usage and cost monitors, status lines, prompt-cache tools, repo maps and token-s
 - **RepoMapper** (utility, MIT) A tool to produce a map of a codebase within a git repository. Based entirely on the "Repo Map" functionality in Aider.chat _Use when:_ you want a compact map of a repository so agents read less. <https://github.com/pdavis68/RepoMapper> `id:pdavis68-repomapper`
 - **context-mode** (agent-tool) Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. _Use when:_ long tool output is flooding your coding agent's context window. <https://github.com/mksglu/context-mode> `id:mksglu-context-mode`
 
-Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](../workflows/deep-development-with-agent-orchestration.md)
+Step-by-step guide: [`workflows/deep-development-with-agent-orchestration.md`](../../workflows/deep-development-with-agent-orchestration.md)
 
 **Cautions:** Measure before scaling; cap every autonomous run; dynamic workflows and agent teams use far more tokens than a normal session.
 

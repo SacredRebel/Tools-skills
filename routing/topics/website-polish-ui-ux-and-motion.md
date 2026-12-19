@@ -21,7 +21,7 @@ Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magi
 - **lighthouse** (utility, Apache-2.0) Automated auditing, performance metrics, and best practices for the web. _Use when:_ auditing page speed, SEO and accessibility. <https://github.com/GoogleChrome/lighthouse> `id:googlechrome-lighthouse`
 - **web-quality-skills** (agent-skill, MIT) Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. _Use when:_ an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. <https://github.com/addyosmani/web-quality-skills> `id:addyosmani-web-quality-skills`
 
-Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../workflows/website-polish-ui-ux-motion-toolkit.md)
+Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../workflows/website-polish-ui-ux-motion-toolkit.md)
 
 **Cautions:** One taste skill, one base system and one effects library; honour prefers-reduced-motion; test on a preview before deploying; automated accessibility tools find only part of the issues.
 

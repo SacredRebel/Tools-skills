@@ -14,7 +14,7 @@ Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, 
 - **Caimera** (platform) AI visual production platform for fashion teams: sketch to image, image to editable vector sketch (SVG), print designer with seamless repeats, recolor, AI models, catalog and editorial images, video, and tech packs from one product image. Exports PNG, SVG, TIFF, layered PSD, PDF and AI. _Use when:_ you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. <https://www.caimera.ai/> `id:caimera-ai`
 - **Raspberry AI** (platform) Agentic product creation platform for retail and fashion: sketch to render, prints and seamless patterns, graphics and placement prints, colorways, design editor, on-model photography, video, trends and tech packs. SOC 2 Type II; integrates with Browzwear, Pantone, Adobe, Shopify and DAM tools. _Use when:_ you need placement graphics and prints seen on garments plus a tech pack draft, for a team workflow. <https://www.raspberry.ai/> `id:raspberry-ai`
 
-Step-by-step guide: [`workflows/garment-design-and-print-placement.md`](../workflows/garment-design-and-print-placement.md)
+Step-by-step guide: [`workflows/garment-design-and-print-placement.md`](../../workflows/garment-design-and-print-placement.md)
 
 **Cautions:** AI platform claims are vendor claims; test before relying.
 

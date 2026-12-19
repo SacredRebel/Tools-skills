@@ -15,7 +15,7 @@ Everything for making motion: skills that teach timing and easing, render-from-c
 - **iart-ai/motion-skills** (collection, MIT) About 50 open-source skills in installable packs that teach coding agents motion graphics: kinetic typography, data-viz, explainers, WebGL/Three.js, Manim math animation and Remotion video. MIT licensed. _Use when:_ you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. <https://github.com/iart-ai/motion-skills> `id:iart-ai-motion-skills`
 - **Lottie Web** (library, MIT) Renders Adobe After Effects animations exported as JSON with Bodymovin natively on the web, so designers can ship animations without recreating them in code. _Use when:_ you need lightweight vector animations from After Effects playing in a web page instead of video files. <https://github.com/airbnb/lottie-web> `id:airbnb-lottie-web`
 
-Step-by-step guide: [`workflows/motion-design-toolkit.md`](../workflows/motion-design-toolkit.md)
+Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motion-design-toolkit.md)
 
 ## How to use this file (do not skip)
 

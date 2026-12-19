@@ -20,7 +20,7 @@ Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, Fashi
 - **pattern-making-skill** (agent-skill, MIT) Agent skill for garment pattern making: blocks from measurements, darts, flare, grading, 1:1 printable SVG, DXF and CLO3D-ready JSON with exact curves and named edges. Works with clo3d-mcp-extended. _Use when:_ an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. <https://github.com/adriendelmas/pattern-making-skill> `id:adriendelmas-pattern-making-skill`
 - **FreeSewing** (library, MIT) JavaScript library and monorepo for parametric sewing patterns: designs are code, driven by measurements and options, with sampling, SVG output and a developer API. Development moved to Codeberg; GitHub holds the original repo. _Use when:_ an agent should generate custom-fit garment patterns programmatically. <https://github.com/freesewing/freesewing> `id:freesewing-freesewing`
 
-Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../workflows/free-3d-garment-preview-to-shopify.md)
+Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../../workflows/free-3d-garment-preview-to-shopify.md)
 
 **Cautions:** Check each tool's licence for commercial use of exports; do not use cracked software; Style3D free tier is non-commercial; label 3D as a preview; owner approves store changes.
 

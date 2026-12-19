@@ -15,7 +15,7 @@ Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewar
 - **ai-clipping-skill** (agent-skill, MIT) AI clipping skill for Claude Code, Codex, Cursor and OpenClaw: automated clipping for Whop and Content Rewards clipping campaigns. One disclosed clip per account, checked against the brief, posted after your yes, with a 30-minute submit sheet and proof log. _Use when:_ an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. <https://github.com/social-media-skills/ai-clipping-skill> `id:social-media-skills-ai-clipping-skill`
 - **postiz-app** (platform, AGPL-3.0) Social media management platform for scheduling, automating and analyzing posts across dozens of networks, with calendar, public API, AI features and agent tooling. Self-host (AGPL-3.0) or use the cloud. _Use when:_ you want a self-hostable scheduler for dozens of social platforms with a public API and agent support. <https://github.com/gitroomhq/postiz-app> `id:gitroomhq-postiz-app`
 
-Step-by-step guide: [`workflows/clipping-campaigns-and-ugc-income.md`](../workflows/clipping-campaigns-and-ugc-income.md)
+Step-by-step guide: [`workflows/clipping-campaigns-and-ugc-income.md`](../../workflows/clipping-campaigns-and-ugc-income.md)
 
 **Cautions:** Income varies; never buy views; follow platform, brief and country rules; use only provided footage.
 

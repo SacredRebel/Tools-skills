@@ -15,7 +15,7 @@ Whiteboard editors, infinite-canvas SDKs, node editors, freehand drawing, pan/zo
 - **Konva** (library, MIT) HTML5 canvas 2D framework with a scene graph, events, drag behavior, transforms, animation, serialization and export for custom editors and whiteboards. _Use when:_ you need full control over high-performance 2D rendering, hit testing, shapes, layers and custom whiteboard interactions. <https://github.com/konvajs/konva> `id:konvajs-konva`
 - **dnd-kit** (library, MIT) Modern drag-and-drop toolkit with React and framework adapters, sensors, sortable primitives, keyboard support, screen-reader announcements and customizable collision detection. _Use when:_ you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas engine. <https://github.com/clauderic/dnd-kit> `id:clauderic-dnd-kit`
 
-Step-by-step guide: [`workflows/local-whiteboard-and-dashboard-toolkit.md`](../workflows/local-whiteboard-and-dashboard-toolkit.md)
+Step-by-step guide: [`workflows/local-whiteboard-and-dashboard-toolkit.md`](../../workflows/local-whiteboard-and-dashboard-toolkit.md)
 
 **Cautions:** Links are references, not installed or audited dependencies. Verify license terms before copying code; tldraw and parts of AFFiNE are not straightforward permissive open source for production use.
 

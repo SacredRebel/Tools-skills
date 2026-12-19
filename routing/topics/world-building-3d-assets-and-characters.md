@@ -18,7 +18,7 @@ Game engines and engine MCP servers, map and level editors, procedural world and
 - **godogen** (agent-skill, MIT) Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well _Use when:_ you want agent skills that build complete Godot games and 3D projects from a prompt. <https://github.com/htdt/godogen> `id:htdt-godogen`
 - **deck.gl** (library, MIT) WebGL2 powered visualization framework _Use when:_ you want WebGL layers for large geospatial and 3D map visualisations. <https://github.com/visgl/deck.gl> `id:visgl-deck-gl`
 
-Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../workflows/world-building-3d-assets-and-characters.md)
+Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../../workflows/world-building-3d-assets-and-characters.md)
 
 **Cautions:** Check licences of models, assets and tilesets (many research models are non-commercial); disclose AI characters; use only assets you own or may license; verify generated 3D and rigs in a viewer before shipping.
 

@@ -15,7 +15,7 @@ Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippe
 - **Video Studio Editor** (agent-tool) MCP server plus skill pack that lets Claude Code or Codex watch videos as contact sheets and transcripts, then cut, remove silences, reframe to 9:16, caption, grade and export with FFmpeg, locally and with no cloud keys. _Use when:_ Claude should cut, caption and reformat videos by itself and check its own output. <https://github.com/maowiz/video-studio-editor> `id:maowiz-video-studio-editor`
 - **yt-dlp** (utility, Unlicense) Command-line downloader and metadata extractor for YouTube and many sites; also fetches captions, chapters, tags, playlist listings and storyboard preview sprites (-f sb0) without downloading media (--skip-download). _Use when:_ Read a video's captions, chapters, tags, storyboard sprites or a playlist's view counts as text/images without pulling the media; download media only with permission. <https://github.com/yt-dlp/yt-dlp> `id:github-yt-dlp-yt-dlp`
 
-Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../workflows/youtube-clipping-and-video-automation.md)
+Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../../workflows/youtube-clipping-and-video-automation.md)
 
 **Cautions:** Clip only content you own or have rights to; follow platform automation rules.
 

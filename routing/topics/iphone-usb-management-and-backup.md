@@ -17,7 +17,7 @@ Open-source stacks to pair, back up, restore, inspect and automate an iPhone fro
 - **Apple Support: back up iPhone with Windows** (website) Official steps to back up an iPhone on a Windows PC with the Apple Devices app or iTunes, including the Encrypt local backup option and the warning that encrypted backups cannot be recovered without the password. _Use when:_ the owner is on Windows and wants the supported backup route. <https://support.apple.com/en-us/108967> `id:apple-support-back-up-iphone-with-windows`
 - **pymobiledevice3 documentation** (website) Docs for pymobiledevice3: install with uv or pipx, platform prerequisites (iTunes on Windows, usbmuxd on Linux), CLI recipes, Python API and protocol internals for iPhone logs, files, apps, backups and developer services. _Use when:_ scripting an iPhone from Python or the command line and you need the exact commands. <https://doronz88.github.io/pymobiledevice3/latest/> `id:pymobiledevice3-documentation`
 
-Step-by-step guide: [`workflows/iphone-usb-management-and-backup.md`](../workflows/iphone-usb-management-and-backup.md)
+Step-by-step guide: [`workflows/iphone-usb-management-and-backup.md`](../../workflows/iphone-usb-management-and-backup.md)
 
 **Cautions:** Own devices only; backups contain very sensitive data; restore and erase wipe the device; no activation, MDM or passcode bypass tools.
 

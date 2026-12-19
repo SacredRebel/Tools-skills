@@ -14,7 +14,7 @@ Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 - **Crawl4AI** (framework, Apache-2.0) Open-source web crawler and scraper that outputs LLM-ready markdown and structured data, with a hosted cloud option. _Use when:_ pages can be read directly and you need clean text for an agent. <https://github.com/unclecode/crawl4ai> `id:unclecode-crawl4ai`
 - **crawlee** (framework, Apache-2.0) Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation. _Use when:_ building reliable scrapers and browser automation in Node.js. <https://github.com/apify/crawlee> `id:apify-crawlee`
 
-Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../workflows/website-to-api-reverse-engineering.md)
+Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../workflows/website-to-api-reverse-engineering.md)
 
 **Cautions:** Respect site terms; do not bypass logins, CAPTCHAs or bot protection; do not scrape personal data.
 
