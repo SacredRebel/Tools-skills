@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {spawnSync} from "node:child_process";
 import fs from "node:fs";
 import {lintCatalog,loadSchema} from "./validate.mjs";
 const schema=loadSchema();
@@ -54,4 +55,13 @@ test("every catalog entry appears in its category routing file",()=>{
 });
 test("every topic has members and a start_here list",()=>{
  for(const [k,t] of Object.entries(routing.topics)){assert.ok(t.start_here.length>=2,k);assert.ok(buildRoutingDocs(real,routing,schema)["topics/"+k+".md"])}
+});
+
+test("repo links resolve (ICM links.py audit)",()=>{
+ const r=spawnSync("node",["scripts/run-links.mjs"],{encoding:"utf8"});
+ assert.equal(r.status,0,(r.stdout||"")+(r.stderr||""));
+});
+test("mechanical walk test passes",()=>{
+ const r=spawnSync("node",["scripts/walktest.mjs"],{encoding:"utf8"});
+ assert.equal(r.status,0,(r.stdout||"")+(r.stderr||""));
 });

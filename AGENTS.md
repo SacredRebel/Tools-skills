@@ -81,6 +81,8 @@ Reading this file is mandatory before your first write. Multiple agents push to 
 npm run validate && npm run routing && npm test && npm run build
 ```
 
+`npm test` includes the ICM link audit (`scripts/links.py` — every relative markdown link must resolve from its own file's location) and the mechanical walk test (`scripts/walktest.mjs` — entry files, folder `CONTEXT.md` contracts, briefings index freshness). Both need python 3 on PATH (`python` or `python3`), as does `scripts/lookup.py`. The ICM scripts are upstream copies — sync fixes deliberately, see `scripts/ICM-TOOLKIT-NOTICE.md`.
+
 `npm run routing` regenerates the committed routing files whenever `catalog/tools.json` or `catalog/routing.json` changed — always commit the regenerated files in the same commit. CI runs the same gate; a red main blocks everyone.
 
 ### Where things go (writer's map)

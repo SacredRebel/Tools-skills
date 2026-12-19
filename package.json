@@ -9,6 +9,8 @@
     "build": "node scripts/build.mjs",
     "linkcheck": "node scripts/linkcheck.mjs",
     "dev": "npm run build && npx serve dist",
-    "routing": "node scripts/build-routing.mjs"
+    "routing": "node scripts/build-routing.mjs",
+    "links": "node scripts/run-links.mjs",
+    "walktest": "node scripts/walktest.mjs"
   }
 }
