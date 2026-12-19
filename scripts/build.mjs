@@ -5,7 +5,7 @@ import {buildPipelines} from "./build-pipelines.mjs";
 import {buildTopicsJson} from "./build-topics-json.mjs";
 import {buildIndexes,writeRoutingDocs} from "./routing.mjs";
 const data=checkCatalog();
-fs.rmSync("dist",{recursive:true,force:true});fs.mkdirSync("dist/catalog",{recursive:true});
+fs.rmSync("dist",{recursive:true,force:true,maxRetries:10,retryDelay:250});fs.mkdirSync("dist/catalog",{recursive:true});
 for(const f of ["index.html","app.js","styles.css","favicon.svg","robots.txt","llms.txt","AGENTS.md"])fs.copyFileSync(f,path.join("dist",f));
 fs.cpSync("workflows","dist/workflows",{recursive:true});
 for(const f of ["tools.json","schema.json"])fs.copyFileSync("catalog/"+f,"dist/catalog/"+f);
@@ -15,4 +15,5 @@ fs.cpSync("routing","dist/routing",{recursive:true});fs.copyFileSync("routing/RO
 buildIndexes(data,JSON.parse(fs.readFileSync("catalog/routing.json","utf8")),loadSchema(),"dist");
 buildPipelines("dist");
 buildTopicsJson(data,routing,"dist");
+await import("./build-graph.mjs");
 console.log("Production files generated in dist/");
