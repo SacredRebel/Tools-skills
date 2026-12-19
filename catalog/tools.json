@@ -59038,5 +59038,35 @@
     "license": "Apache-2.0",
     "language": "TypeScript",
     "verification_note": "Checked GitHub metadata only (Apache-2.0, not archived, last pushed 2026-12-11, 37 stars); source code not inspected."
+  },
+  {
+    "id": "icm-architect",
+    "name": "ICM Architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Agent skill (open agentskills.io format) that designs a process or body of knowledge into an ICM workspace - folder structure as agent architecture, markdown as state - or restructures an existing repo or vault into one; ships link-check, index, graph-viz and quote-verify scripts.",
+    "tags": [
+      "agent-skill",
+      "folder-structure",
+      "icm",
+      "context-organization",
+      "knowledge-management",
+      "workspace-design",
+      "methodology",
+      "agentskills",
+      "markdown",
+      "vendor-neutral",
+      "documentation",
+      "structure"
+    ],
+    "use_when": "Use when a repo, vault or knowledge base must be navigable by an agent with zero prior context - small routing entry files, per-folder contracts, walk-test validation - or when restructuring an existing messy tree into that form.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-19",
+    "last_reviewed": null,
+    "featured": false,
+    "verification_note": "Upstream inspected 2026-12-19: SKILL.md method, MIT license, 4 stdlib-only Python scripts (links/index/viz/quotes). Companion to the agent-architecture-as-folders-jake-van-clief research briefing; paper arXiv:2603.16021."
   }
 ]

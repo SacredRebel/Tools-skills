@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2620 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 2621 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -24,7 +24,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `vector-and-image-prep` | Vectorizing, upscaling and cutting out images: Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SV | 130 | [topics/vector-and-image-prep.md](topics/vector-and-image-prep.md) |
 | `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 32 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
 | `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 71 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
-| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 301 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
+| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 302 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
 | `rag-memory-documents` | RAG, memory and document parsing: Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory. | 65 | [topics/rag-memory-documents.md](topics/rag-memory-documents.md) |
 | `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 109 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 68 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
@@ -66,7 +66,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Category | Entries | What it covers | File |
 |---|---|---|---|
 | 3D & Immersive | 282 | 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender. | [categories/3d-and-immersive.md](categories/3d-and-immersive.md) |
-| AI Agents & Skills | 236 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
+| AI Agents & Skills | 237 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
 | AI Image & Video | 134 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
 | Architecture & Construction | 46 | BIM, Revit MCP, architectural design agents and construction tools. | [categories/architecture-and-construction.md](categories/architecture-and-construction.md) |
 | Audio & Music | 197 | Music and audio generation, analysis and sound libraries. | [categories/audio-and-music.md](categories/audio-and-music.md) |
