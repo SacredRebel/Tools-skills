@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 35 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **Otter** (platform) AI meeting assistant with live transcription and summaries. _Use when:_ you need searchable meeting transcripts. <https://otter.ai/> `id:otter`
+- **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
 - **photon** (utility, Apache-2.0) an open source geocoder for openstreetmap data _Use when:_ you want fast search-as-you-type geocoding on OpenStreetMap data. <https://github.com/komoot/photon> `id:komoot-photon`
 - **QuantDinger** (platform, Apache-2.0) The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. _Use when:_ exploring a self-hosted agentic trading research platform. Not financial advice. <https://github.com/OpenByteInc/QuantDinger> `id:openbyteinc-quantdinger`
 - **repo-map** (utility, Apache-2.0) Map a repository as a Markdown tree with LLM-written notes on each file. _Use when:_ you want a Markdown tree of a repo with notes on each file. <https://github.com/cyanheads/repo-map> `id:cyanheads-repo-map`

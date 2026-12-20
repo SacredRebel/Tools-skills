@@ -1,6 +1,6 @@
 # Product listings, product photos and ad videos (print on demand and Shopify): Apps, platforms, APIs and websites
 
-Full detail for 49 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
+Full detail for 50 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -50,6 +50,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`
 - **threadforge** (utility, MIT) Open-source mockup platform for clothing brands t-shirt mockup generator, brand kit, collections & exports. Built with Next.js 14, Fabric.js, Prisma, Stripe. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/zyadhajaji/threadforge> `id:zyadhajaji-threadforge`
+- **Tidio (Lyro)** (platform) Live-chat and helpdesk platform with the Lyro AI agent layer that handles conversations when no human is available, plus automation flows and a real agent inbox. Free tier available; AI add-on from about EUR 39/month. _Use when:_ a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. <https://www.tidio.com/> `id:tidio`
 - **Topview** (platform) AI video agent that plans scenes from a product URL, images or reference video and generates marketing videos on an editable canvas; offers MCP, skills and an API. _Use when:_ you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). <https://www.topview.ai/> `id:topview`
 - **Topview AI product video** (platform) Topview page for turning a product image or link into product videos, with templates for ads, demos, reviews and tutorials. _Use when:_ you only need product videos, not films. <https://www.topview.ai/ai-product-video> `id:topview-ai-product-video`
 - **Zemith for ecommerce sellers** (platform) One app for product studio scenes that keep product pixels and labels untouched, listing copy, batch edits of up to 20 photos, export presets for Amazon, Shopify and Etsy, and UGC video ads. _Use when:_ you want photos, listing text and a video ad from one subscription. <https://www.zemith.com/en/for/ecommerce-sellers> `id:zemith-for-ecommerce-sellers`

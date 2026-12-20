@@ -2,8 +2,8 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 110 | Featured: 25
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
+- Entries: 111 | Featured: 25
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -46,7 +46,7 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (111 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
@@ -77,7 +77,7 @@ Large list (110 entries): every entry is listed below in brief. Open the group f
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (79) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (80) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -109,6 +109,7 @@ Large list (110 entries): every entry is listed below in brief. Open the group f
 - **eBay Partner Network** (platform): your content covers collectibles, used goods or electronics. `id:ebay-partner-network`
 - **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`
 - **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
+- **GenZform** (platform): a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. `id:genzform`
 - **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
 - **HubSpot AI** (platform): your CRM and marketing already run on HubSpot. `id:hubspot-ai`
 - **Jasper** (platform): a marketing team needs on-brand content at volume. `id:jasper`

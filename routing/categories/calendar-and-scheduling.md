@@ -2,7 +2,7 @@
 
 Calendar APIs, scheduling and Google Calendar MCP tools.
 
-- Entries: 18 | Featured: 3
+- Entries: 19 | Featured: 3
 - Related topics (cross-category, read these too when they match): none
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -41,10 +41,11 @@ Calendar APIs, scheduling and Google Calendar MCP tools.
 - **OutlookGoogleCalendarSync** (library, MPL-2.0) Sync your Outlook and Google calendars _Use when:_ you need to keep Outlook and Google calendars in sync. <https://github.com/phw198/OutlookGoogleCalendarSync> `id:phw198-outlookgooglecalendarsync`
 - **react native calendars** (library, MIT) React Native Calendar Components 🗓️ 📆 _Use when:_ a React Native app needs calendar and agenda components. <https://github.com/wix/react-native-calendars> `id:wix-react-native-calendars`
 
-### Apps, platforms, APIs and websites (2)
+### Apps, platforms, APIs and websites (3)
 
 - **Cal.com** (platform, MIT) Community-driven, open-source scheduling platform and Calendly alternative that syncs with Google Calendar and Outlook. _Use when:_ you want to self-host or customise booking pages instead of paying for Calendly. <https://github.com/calcom/cal.com> `id:calcom-cal-com`
 - **Cal.diy** (platform, MIT) MIT-licensed community scheduling platform for booking pages and calendar integrations; repository is separate from commercial Cal.com offerings. _Use when:_ Set up self-hosted appointment booking and availability pages; check deployment and production-readiness guidance. <https://github.com/calcom/cal.diy> `id:calcom-cal-diy`
+- **Calendly** (platform) Scheduling platform for booking calls without back-and-forth email: availability rules, routing forms, reminders, payments and integrations. Free tier; standard funnels use it for done-for-you sales calls. _Use when:_ a service funnel needs prospects to book discovery or sales calls directly from a page or outreach sequence. <https://calendly.com/> `id:calendly`
 
 ### Learning, examples and other (5)
 

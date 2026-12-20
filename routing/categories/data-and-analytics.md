@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 52 | Featured: 11
+- Entries: 53 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -65,7 +65,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (26)
 
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -77,6 +77,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **anylabeling** (app, GPL-3.0) Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!! _Use when:_ labeling images with AI assistance. <https://github.com/vietanhdev/anylabeling> `id:vietanhdev-anylabeling`
 - **Apify** (platform) Marketplace and platform of ready-to-run web scraping and automation tools called Actors, with storage, proxies, schedules and integrations for agents. _Use when:_ an agent needs web data such as transcripts, leads or competitor info without writing a scraper; pricing is usage-based. <https://apify.com/> `id:apify`
 - **changedetection.io** (app, Apache-2.0) Self-hostable website change monitoring with alerts for page edits, restocks, prices and other tracked content; offers an MCP interface. _Use when:_ Track changes to permitted public web pages and receive alerts without manually checking sites. <https://github.com/dgtlmoon/changedetection.io> `id:github-dgtlmoon-changedetection-io`
+- **Clay** (platform) Go-to-market data platform whose waterfall enrichment queries 200+ providers in sequence to maximize coverage of emails, phone numbers and company data, with AI research agents on top. Credit-based pricing. _Use when:_ outbound lists need verified contact data at high coverage and one provider alone leaves too many gaps. <https://www.clay.com/> `id:clay`
 - **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
 - **Grist** (platform, Apache-2.0) Open-source relational spreadsheet and database workspace with forms, Python formulas and collaborative data views. _Use when:_ Build database-backed spreadsheets and lightweight internal data applications as an Airtable-style alternative. <https://github.com/gristlabs/grist-core> `id:github-gristlabs-grist-core`
 - **jupyterlab** (app, BSD-3-Clause) The standard notebook environment for Python data science, with notebooks, terminals and extensions. _Use when:_ you need the standard notebook environment. <https://github.com/jupyterlab/jupyterlab> `id:jupyterlab-jupyterlab`

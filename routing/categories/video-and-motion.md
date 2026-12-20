@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 162 | Featured: 19
+- Entries: 163 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (162 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (49) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
@@ -137,7 +137,7 @@ Large list (162 entries): every entry is listed below in brief. Open the group f
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 
-### Apps, platforms, APIs and websites (50) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (51) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -159,6 +159,7 @@ Large list (162 entries): every entry is listed below in brief. Open the group f
 - **ComfyUI-SeedVR2_VideoUpscaler** (utility): upscaling and restoring video inside ComfyUI. `id:numz-comfyui-seedvr2-videoupscaler`
 - **Creago** (platform): generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. `id:creago`
 - **Cutawan** (app): you want a polished desktop clipper that also hands off to a pro editor. `id:jeremysnr-cutawan`
+- **Descript** (app): editing talking-head or podcast content where text-based editing is faster than a timeline, especially repurposing long-form into clips. `id:descript`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **dojo-video-agent** (app): you and an AI agent should edit the same timeline locally. `id:pansalegrand-dojo-video-agent`
 - **Edits by Instagram** (app): you want a free creator editing app with captions and direct Instagram publishing. `id:instagram-edits`

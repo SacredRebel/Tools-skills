@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 79 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 80 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **eBay Partner Network** (platform) eBay's affiliate program, free to join, paying on purchases made after clicks. _Use when:_ your content covers collectibles, used goods or electronics. <https://partnernetwork.ebay.com/> `id:ebay-partner-network`
 - **FirstPromoter** (platform) Affiliate tracking software for SaaS with recurring commissions. _Use when:_ you run a SaaS affiliate program and need hosted tracking. <https://firstpromoter.com/> `id:firstpromoter`
 - **FlexOffers** (platform) Affiliate network known for relatively easy approval for small and mid-size publishers. _Use when:_ you need a beginner-friendly network with many small merchants. <https://www.flexoffers.com/> `id:flexoffers`
+- **GenZform** (platform) AI builder for lead-qualifying quizzes, interactive calculators and multi-step dynamic forms: describe the logic in plain words and it generates branching, scoring and result pages, with email-gated outcomes. Free tier (500 leads/month), Pro from $29/month. _Use when:_ a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. <https://genzform.com/> `id:genzform`
 - **HubSpot affiliate program** (website) HubSpot's affiliate program, reported to pay recurring commission for up to a year; confirm current terms. _Use when:_ your content reaches teams choosing CRM and marketing software. <https://www.hubspot.com/partners/affiliates> `id:hubspot-affiliate-program`
 - **HubSpot AI** (platform) HubSpot's AI features across its CRM, marketing and sales tools. _Use when:_ your CRM and marketing already run on HubSpot. <https://www.hubspot.com/artificial-intelligence> `id:hubspot-ai`
 - **Jasper** (platform) Commercial AI platform for marketing content with brand voice controls. _Use when:_ a marketing team needs on-brand content at volume. <https://www.jasper.ai/> `id:jasper`

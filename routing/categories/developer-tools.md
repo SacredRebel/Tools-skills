@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 167 | Featured: 19
+- Entries: 168 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (167 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -55,7 +55,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **PhotoCraft Corpus** (collection): you need ground-truth PSD files to test a PSD reader or renderer. `id:storytold-photocraft-corpus`
 - **system design primer** (collection): you are learning large-scale system design or preparing for a system design interview. `id:donnemartin-system-design-primer`
 
-### MCP servers and agent tools (11) - full detail: [developer-tools/mcp-servers-and-agent-tools.md](developer-tools/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (12) - full detail: [developer-tools/mcp-servers-and-agent-tools.md](developer-tools/mcp-servers-and-agent-tools.md)
 
 - **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
 - **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
@@ -63,6 +63,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **fast-anything** (agent-tool): an app is slow in a few hot functions and a full rewrite is too risky or expensive. `id:el4cteo-fast-anything`
 - **firecrawl mcp server** (agent-tool): Connect agents to web search, page extraction and crawl workflows through Firecrawl MCP; verify API quota. `id:github-firecrawl-firecrawl-mcp-server`
 - **GitMCP** (agent-tool): an AI coding tool keeps guessing at a library's API and you want it to read the repo's own docs via MCP. `id:idosal-git-mcp`
+- **Hostinger MCP server** (agent-tool): an agent should deploy or administer Hostinger websites, DNS or VPS infrastructure through conversation rather than the hPanel dashboard. `id:hostinger-mcp`
 - **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
 - **mcp chrome** (agent-tool): Let a trusted agent interact with the user's browser tabs using a Chrome extension and MCP; review browser permissions. `id:github-hangwin-mcp-chrome`
 - **Netlify MCP server** (agent-tool): Claude should deploy a finished static site straight to Netlify. `id:netlify-mcp-server`

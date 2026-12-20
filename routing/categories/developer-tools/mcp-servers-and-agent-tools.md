@@ -1,6 +1,6 @@
 # Developer Tools: MCP servers and agent tools
 
-Full detail for 11 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 12 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **fast-anything** (agent-tool, MIT) Profiles a Python, Node, Ruby, Java, Go or similar app, has your coding agent port only the slowest functions to Rust, proves the port matches recorded real calls, then swaps it in reversibly. _Use when:_ an app is slow in a few hot functions and a full rewrite is too risky or expensive. <https://github.com/EL4CTEO/fast-anything> `id:el4cteo-fast-anything`
 - **firecrawl mcp server** (agent-tool, MIT) Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client. _Use when:_ Connect agents to web search, page extraction and crawl workflows through Firecrawl MCP; verify API quota. <https://github.com/firecrawl/firecrawl-mcp-server> `id:github-firecrawl-firecrawl-mcp-server`
 - **GitMCP** (agent-tool, Apache-2.0) Creates a remote MCP server for any GitHub repository or GitHub Pages site from its README and llms.txt; change github.com to gitmcp.io in the URL. _Use when:_ an AI coding tool keeps guessing at a library's API and you want it to read the repo's own docs via MCP. <https://github.com/idosal/git-mcp> `id:idosal-git-mcp`
+- **Hostinger MCP server** (agent-tool) Official MCP server for the Hostinger API: an agent can manage websites, domains, DNS, email, VPS and online stores, including creating AI Builder websites. Hosted remote endpoint (OAuth) or local npx server; about 372 tools across product areas. _Use when:_ an agent should deploy or administer Hostinger websites, DNS or VPS infrastructure through conversation rather than the hPanel dashboard. <https://github.com/hostinger/mcp> `id:hostinger-mcp`
 - **HTML Anything** (agent-tool) Turn documents, logs and source files into interactive, shareable HTML. _Use when:_ you need documents, logs or source files turned into interactive, shareable HTML. <https://github.com/clockless-org/html-anything> `id:html-anything`
 - **mcp chrome** (agent-tool, MIT) Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search. _Use when:_ Let a trusted agent interact with the user's browser tabs using a Chrome extension and MCP; review browser permissions. <https://github.com/hangwin/mcp-chrome> `id:github-hangwin-mcp-chrome`
 - **Netlify MCP server** (agent-tool) Netlify's official MCP server that lets agents create, build, deploy and manage Netlify projects, env vars, forms and access controls. _Use when:_ Claude should deploy a finished static site straight to Netlify. <https://github.com/netlify/netlify-mcp> `id:netlify-mcp-server`

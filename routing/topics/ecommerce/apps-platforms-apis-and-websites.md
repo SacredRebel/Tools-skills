@@ -1,6 +1,6 @@
 # E-commerce and online stores: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
+Full detail for 35 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Sylius** (platform, MIT) Headless open-source eCommerce platform on top of PHP/Symfony/API Platform _Use when:_ you want an API-first PHP e-commerce platform. <https://github.com/Sylius/Sylius> `id:sylius-sylius`
 - **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`
+- **Tidio (Lyro)** (platform) Live-chat and helpdesk platform with the Lyro AI agent layer that handles conversations when no human is available, plus automation flows and a real agent inbox. Free tier available; AI add-on from about EUR 39/month. _Use when:_ a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. <https://www.tidio.com/> `id:tidio`
 - **Topview AI product video** (platform) Topview page for turning a product image or link into product videos, with templates for ads, demos, reviews and tutorials. _Use when:_ you only need product videos, not films. <https://www.topview.ai/ai-product-video> `id:topview-ai-product-video`
 - **woocommerce** (platform, GPL-2.0) A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine. _Use when:_ your site runs on WordPress and needs a store. <https://github.com/woocommerce/woocommerce> `id:woocommerce-woocommerce`
 

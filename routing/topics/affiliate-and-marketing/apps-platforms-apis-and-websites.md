@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: Apps, platforms, APIs and websites
 
-Full detail for 88 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 89 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -40,6 +40,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Flair.ai** (platform) Product photoshoot tool with a drag-and-drop scene canvas, templates, AI fashion models, product videos and ad generation. _Use when:_ you want to stage a product scene by hand with props and then let AI render it. <https://flair.ai/> `id:flair-ai`
 - **FlexOffers** (platform) Affiliate network known for relatively easy approval for small and mid-size publishers. _Use when:_ you need a beginner-friendly network with many small merchants. <https://www.flexoffers.com/> `id:flexoffers`
 - **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
+- **GenZform** (platform) AI builder for lead-qualifying quizzes, interactive calculators and multi-step dynamic forms: describe the logic in plain words and it generates branching, scoring and result pages, with email-gated outcomes. Free tier (500 leads/month), Pro from $29/month. _Use when:_ a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. <https://genzform.com/> `id:genzform`
 - **Getfloorplan** (platform) Automated conversion of floorplans into branded 2D and 3D marketing visuals plus virtual tours, aimed at real-estate sales materials. _Use when:_ finished plans must become polished sales materials quickly without manual visualization work. <https://getfloorplan.com> `id:getfloorplan`
 - **Google: qualify your outbound links** (website) Google's documentation asking sites to mark affiliate and paid links with rel=sponsored or rel=nofollow. _Use when:_ setting up affiliate links so your site follows Google's link guidance. <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> `id:google-qualify-outbound-links`
 - **Hi Energy affiliate MCP server** (website) MCP server for affiliate advertiser discovery, deal and coupon search and reporting across several networks; no link generation in its published tool list. _Use when:_ Claude should find affiliate programs and deals to promote in a niche. <https://www.hienergy.ai/affiliate-mcp-server> `id:hienergy-affiliate-mcp`

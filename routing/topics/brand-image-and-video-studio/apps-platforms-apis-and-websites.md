@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 77 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 78 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Custom-Mockup-Generator** (utility, MIT) Create and generate your own mockups for your designs. Allows full mockup customization. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/Raj-Srikar/Custom-Mockup-Generator> `id:raj-srikar-custom-mockup-generator`
 - **custom-models** (app) A repository for extra custom models for Upscayl. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/upscayl/custom-models> `id:upscayl-custom-models`
 - **Cutawan** (app, MIT) Free MIT desktop clipper for Windows, macOS and Linux: AI clip finding, virality scores, animated captions, speaker-aware reframing, translation and dubbing, and timeline export to Premiere, Resolve and Final Cut. _Use when:_ you want a polished desktop clipper that also hands off to a pro editor. <https://github.com/JeremySNR/cutawan> `id:jeremysnr-cutawan`
+- **Descript** (app) Video and audio editor built around transcript editing: cut the text to cut the footage, with filler-word removal, studio sound, overdub voice cloning and screen recording. Free tier available. _Use when:_ editing talking-head or podcast content where text-based editing is faster than a timeline, especially repurposing long-form into clips. <https://www.descript.com/> `id:descript`
 - **design-tokens** (utility, MIT) Figma plugin to export design tokens to json in an amazon style dictionary compatible format. _Use when:_ you want to export Figma styles as design tokens JSON for Style Dictionary. <https://github.com/lukasoppermann/design-tokens> `id:lukasoppermann-design-tokens`
 - **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **Diffusion Studio editor** (app, MPL-2.0) Desktop video editor built for agents: Claude Code, Codex and others cut clips, remove filler words, add subtitles, motion graphics and render, registering an MCP server and skills. _Use when:_ you want an agent-driven editor you can also hand-edit. <https://github.com/diffusionstudio/editor> `id:diffusionstudio-editor`

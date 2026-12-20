@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 68 across 8 categories
+- Entries: 69 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (30)
+### Apps, platforms, APIs and websites (31)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -73,6 +73,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 - **AssemblyAI** (platform) Speech-to-text API with speaker labels and audio intelligence features. _Use when:_ you need a hosted transcription API. <https://www.assemblyai.com/> `id:assemblyai`
 - **clipforge** (app, AGPL-3.0) Open-source AI e-commerce short-video generator: upload one product image and it extracts selling points, writes a script, keeps the product image unchanged and adds visuals, voice and captions. Chinese-first; AGPL-3.0. _Use when:_ you want an open-source app that takes one product image and produces a short-form sales video (selling points, script, voiceover); the interface and docs are mostly Chinese. <https://github.com/xixihhhh/clipforge> `id:xixihhhh-clipforge`
 - **Deepgram** (platform) Speech-to-text and voice AI API with real-time streaming. _Use when:_ building real-time voice agents and transcription. <https://deepgram.com/> `id:deepgram`
+- **Descript** (app) Video and audio editor built around transcript editing: cut the text to cut the footage, with filler-word removal, studio sound, overdub voice cloning and screen recording. Free tier available. _Use when:_ editing talking-head or podcast content where text-based editing is faster than a timeline, especially repurposing long-form into clips. <https://www.descript.com/> `id:descript`
 - **discord-vocodes** (app) Rust Discord bot for the vo.codes voice-synthesis service, now FakeYou. _Use when:_ you want a historical example of a Discord bot calling a TTS service. <https://github.com/storytold/discord-vocodes> `id:storytold-discord-vocodes`
 - **fakeyou-recast** (app) Rust project for FakeYou that needs libtorch 1.13.0. _Use when:_ studying how FakeYou served voice models from Rust with libtorch. <https://github.com/storytold/fakeyou-recast> `id:storytold-fakeyou-recast`
 - **Fireflies** (platform) AI meeting notetaker that records, transcribes and pushes notes to other tools. _Use when:_ meeting notes should flow into CRM and task tools. <https://fireflies.ai/> `id:fireflies`

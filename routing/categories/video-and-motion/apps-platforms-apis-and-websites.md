@@ -1,6 +1,6 @@
 # Video & Motion: Apps, platforms, APIs and websites
 
-Full detail for 50 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 51 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ComfyUI-SeedVR2_VideoUpscaler** (utility, Apache-2.0) Official SeedVR2 Video Upscaler for ComfyUI _Use when:_ upscaling and restoring video inside ComfyUI. <https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler> `id:numz-comfyui-seedvr2-videoupscaler`
 - **Creago** (platform) Style library and video-generation workflow with 64 styles studied from viral videos, compatible with Claude Code, Codex, Cursor and other agents, producing videos locally with script, voice and sound after user approvals. _Use when:_ generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. <https://creagoai.com/> `id:creago`
 - **Cutawan** (app, MIT) Free MIT desktop clipper for Windows, macOS and Linux: AI clip finding, virality scores, animated captions, speaker-aware reframing, translation and dubbing, and timeline export to Premiere, Resolve and Final Cut. _Use when:_ you want a polished desktop clipper that also hands off to a pro editor. <https://github.com/JeremySNR/cutawan> `id:jeremysnr-cutawan`
+- **Descript** (app) Video and audio editor built around transcript editing: cut the text to cut the footage, with filler-word removal, studio sound, overdub voice cloning and screen recording. Free tier available. _Use when:_ editing talking-head or podcast content where text-based editing is faster than a timeline, especially repurposing long-form into clips. <https://www.descript.com/> `id:descript`
 - **Diffusion Studio editor** (app, MPL-2.0) Desktop video editor built for agents: Claude Code, Codex and others cut clips, remove filler words, add subtitles, motion graphics and render, registering an MCP server and skills. _Use when:_ you want an agent-driven editor you can also hand-edit. <https://github.com/diffusionstudio/editor> `id:diffusionstudio-editor`
 - **dojo-video-agent** (app, MIT) Open-source video editor where you and an AI agent work on the same timeline. Run locally, bring your own model keys. Powered by Dojo Video Engine. _Use when:_ you and an AI agent should edit the same timeline locally. <https://github.com/PansaLegrand/dojo-video-agent> `id:pansalegrand-dojo-video-agent`
 - **Edits by Instagram** (app) Instagram's free video editing app for creators on iOS, Android and Mac, with a clip-level timeline, captions, green screen and performance insights. _Use when:_ you want a free creator editing app with captions and direct Instagram publishing. <https://edits.instagram.com/> `id:instagram-edits`

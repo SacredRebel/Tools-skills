@@ -1,6 +1,6 @@
 # AI Agents & Skills: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 33 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Blender Lab MCP Server** (website) Blender's own lightweight MCP server page: a natural-language interface to Blender's Python API; it runs generated code without guards, so use a VM or isolated machine. _Use when:_ Claude should drive Blender for cloth, UV and mockup work. <https://www.blender.org/lab/mcp-server> `id:blender-lab-mcp-server`
 - **Browzwear VStitcher API** (api) Documentation for the VStitcher API for building plugins that read and write garments, materials, colorways, tech-pack data such as artwork placement, and renders. _Use when:_ automating a Browzwear workflow or learning how artwork placement data is exported. <https://help.browzwear.com/en/articles/13066093-vstitcher-api> `id:browzwear-vstitcher-api`
 - **cc switch** (app, MIT) A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io _Use when:_ Manage and switch supported coding-agent configurations in one desktop interface. <https://github.com/farion1231/cc-switch> `id:github-farion1231-cc-switch`
+- **Chatbase** (platform) AI chatbot builder trained on your own content: websites, files, Q&A pairs, Notion pages and helpdesk tickets, embedded as a site widget. No live-chat layer; paid plans only after trial, from about $32/month. _Use when:_ a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. <https://www.chatbase.co/> `id:chatbase`
 - **ChatGPT** (platform) OpenAI conversational AI workspace for research, writing, coding, problem solving and supported agent workflows. _Use when:_ Use a general AI assistant to analyze, plan or execute a workflow using its available tools and connections. <https://chatgpt.com/> `id:chatgpt`
 - **Claude** (platform) Anthropic's AI assistant for writing, coding, analysis and tool-supported work; distinct from the Claude Code developer tool. _Use when:_ Use Anthropic's conversational AI for development support, long-form analysis or other assisted workflows. <https://claude.ai/> `id:claude`
 - **CLO API and SDK documentation** (api) Official documentation for the CLO API and SDK: how to build plug-ins (C++ DLL or Python scripts) that run inside CLO3D on Windows and macOS. _Use when:_ an agent or developer needs the official way to automate or extend CLO3D. <https://developer.clo3d.com/> `id:clo3d-api-docs`

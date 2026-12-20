@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 65 across 17 categories
+- Entries: 67 across 18 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -65,7 +65,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (28)
+### Apps, platforms, APIs and websites (30)
 
 - **Anthropic: effective context engineering for AI agents** (website) Anthropic's engineering post on managing context for agents: keeping it small and high-signal, compaction, notes outside the context window and subagent isolation. _Use when:_ long agent sessions waste tokens or lose track of the goal. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
@@ -81,6 +81,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
 - **AnythingLLM** (platform, MIT) Open-source local-first AI workspace for chatting with documents, retrieval-augmented knowledge bases and configurable AI agents. _Use when:_ Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. <https://github.com/Mintplex-Labs/anything-llm> `id:github-mintplex-labs-anything-llm`
 - **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
+- **Chatbase** (platform) AI chatbot builder trained on your own content: websites, files, Q&A pairs, Notion pages and helpdesk tickets, embedded as a site widget. No live-chat layer; paid plans only after trial, from about $32/month. _Use when:_ a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. <https://www.chatbase.co/> `id:chatbase`
 - **Gamma** (platform) AI tool that generates presentations, documents and simple sites. _Use when:_ you need a polished deck from an outline. <https://gamma.app/> `id:gamma`
 - **khoj** (app, AGPL-3.0) Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. _Use when:_ you want a self-hostable AI assistant over your notes and the web. <https://github.com/khoj-ai/khoj> `id:khoj-ai-khoj`
 - **Kiln** (app) Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more. _Use when:_ you want a desktop tool to build, evaluate and optimize AI systems. <https://github.com/Kiln-AI/Kiln> `id:kiln-ai-kiln`
@@ -88,6 +89,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **MR Office** (platform, AGPL-3.0) AI office suite for real Word, Excel, PowerPoint and PDF files with live co-editing, on the web and desktop, plus embeddable editors. Free tier; paid hosted plans for heavier use. AGPL-3.0. _Use when:_ you need an AI-assisted office suite or embeddable document editors; check AGPL terms before embedding. <https://github.com/XinaTian/mroffice> `id:xinatian-mroffice`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **OCRmyPDF** (utility, MPL-2.0) OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched _Use when:_ scanned PDFs must become searchable. <https://github.com/ocrmypdf/OCRmyPDF> `id:ocrmypdf-ocrmypdf`
+- **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
 - **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`
 - **PdfCraft** (app, MIT OR Apache-2.0) Open-source PDF app in Rust to read, organise, combine, split and secure PDFs, native on macOS, Windows, Linux and FreeBSD and on the web. _Use when:_ you need an offline, native tool to merge, split, protect or read PDF files. <https://github.com/storytold/pdfcraft> `id:storytold-printcraft`
 - **PDFStitcher** (utility, MPL-2.0) Utility to stitch together and modify print-at-home sewing pattern PDFs that are tiled across pages. _Use when:_ you need to rejoin or edit tiled pattern PDFs. <https://github.com/cfcurtis/pdfstitcher> `id:cfcurtis-pdfstitcher`
