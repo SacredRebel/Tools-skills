@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: MCP servers and agent tools
 
-Full detail for 7 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 10 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,5 +10,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Google Search Console MCP** (agent-tool, MIT) MCP server that lets Claude query Google Search Console data for rankings, queries and pages. _Use when:_ Claude should find which affiliate pages gain or lose search traffic. <https://github.com/surendranb/google-search-console-mcp> `id:surendranb-google-search-console-mcp`
 - **mcp-dealfinder** (agent-tool, MIT) MCP server that turns your affiliate feeds (Awin, Amazon, CJ, Impact, 2Performant) into AI shopping answers with your tracked links and a clear disclosure. _Use when:_ an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. <https://github.com/petrovicistefan/mcp-dealfinder> `id:petrovicistefan-mcp-dealfinder`
 - **ads-mcp** (agent-tool, MIT) MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works with ChatGPT, Claude, Gemini CLI, Cursor, Codex, and Windsurf. _Use when:_ an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. <https://github.com/amekala/ads-mcp> `id:amekala-ads-mcp`
+- **DataForSEO MCP Server** (agent-tool, Apache-2.0) Official Model Context Protocol server exposing DataForSEO API endpoints for keyword, SERP and backlink data. _Use when:_ an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. <https://github.com/dataforseo/mcp-server-typescript> `id:dataforseo-mcp-server-typescript`
+- **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`
+- **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool, MIT) MCP server exposing Semrush SEO APIs such as keyword and domain data to MCP clients; needs a Semrush API key. _Use when:_ Claude should research keywords and competitor affiliate sites. <https://github.com/mrkooblu/semrush-mcp> `id:mrkooblu-semrush-mcp`
 

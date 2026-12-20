@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Agent skills and collections
 
-Full detail for 32 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 33 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Claude Animated Shorts** (agent-skill, MIT) Free Claude skill for 55-70 second vertical animated story shorts with 2D characters in a 3D world, rendered with three.js and Remotion, including a style bible measured from 20 reference shorts. _Use when:_ you want an agent to produce a stylised animated short end to end on your own PC. <https://github.com/mromidev/claude-animated-shorts> `id:mromidev-claude-animated-shorts`
 - **Claude Design Skillstack** (collection) Claude Code plugin marketplace of 22 3D, animation and web-design skills, including React Three Fiber, Rive, Lottie, Spline, PixiJS, PlayCanvas, Framer Motion and scroll-reveal libraries. _Use when:_ you want a broad pre-built set of 3D and animation skills installed into an agent in one go. <https://github.com/freshtechbro/claudedesignskills> `id:freshtechbro-claudedesignskills`
 - **Craft Launcher Assets** (collection) Screenshots for each Craft app's details page that ArtCraft Launcher downloads at run time instead of bundling. _Use when:_ you want previews of the Craft apps at their current state. <https://github.com/storytold/craft-launcher-assets> `id:storytold-craft-launcher-assets`
+- **Fluent UI Emoji** (collection, MIT) Microsoft's emoji set in 3D, color, flat and high-contrast styles, distributed as SVG and PNG assets. _Use when:_ a design needs a consistent emoji or icon asset set in several styles. <https://github.com/microsoft/fluentui-emoji> `id:microsoft-fluentui-emoji`
 - **github-media** (collection) Temporary repository holding videos and images for the ArtCraft READMEs. _Use when:_ you want the intro videos and screenshots used in ArtCraft READMEs. <https://github.com/storytold/github-media> `id:storytold-github-media`
 - **godogen** (agent-skill, MIT) Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well _Use when:_ you want agent skills that build complete Godot games and 3D projects from a prompt. <https://github.com/htdt/godogen> `id:htdt-godogen`
 - **Godot4-OpenAnimationLibraries** (collection) Ready-to-use Animation libraries to retarget to bones in Godot4 _Use when:_ you want ready animation libraries to retarget to Godot 4 skeletons. <https://github.com/catprisbrey/Godot4-OpenAnimationLibraries> `id:catprisbrey-godot4-openanimationlibraries`

@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 38 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 40 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **AutoAnimate** (library, MIT) One-line drop-in animations for adding and removing elements on the web. _Use when:_ you want instant smooth transitions on list changes. <https://github.com/formkit/auto-animate> `id:formkit-auto-animate`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **dotLottie web** (library, MIT) Web player for dotLottie animations from LottieFiles. _Use when:_ playing compact Lottie files in the browser. <https://github.com/LottieFiles/dotlottie-web> `id:lottiefiles-dotlottie-web`
+- **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
@@ -27,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
+- **pqoqubbw icons** (component-library, MIT) Animated icon set for React projects, copy-paste components. _Use when:_ a React UI needs animated icons without adding an icon font. <https://github.com/pqoqubbw/icons> `id:pqoqubbw-icons`
 - **PulsoIcon-Package** (component-library) Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion. _Use when:_ you want animated React icons covering every Lucide icon plus brand logos. <https://github.com/CityPulso/PulsoIcon-Package> `id:citypulso-pulsoicon-package`
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
 - **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`

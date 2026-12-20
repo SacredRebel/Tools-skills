@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 167 across 12 categories
+- Entries: 172 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (167 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (172 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (39) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+### Agent skills and collections (41) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -41,6 +41,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
 - **amazon-skills** (agent-skill): an agent should help an Amazon seller with product research, feature validation, listing audits and ads search-term analysis. `id:zach22-1999-amazon-skills`
 - **awesome email marketing** (collection): you want a curated list of email-marketing tools, templates, platforms and deliverability resources. `id:marketinguys-awesome-email-marketing`
 - **awesome email marketing** (collection): you want another curated list of email-marketing resources. `id:llazyemail-awesome-email-marketing`
@@ -50,6 +51,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
 - **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
+- **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
 - **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`
@@ -73,7 +75,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 
-### MCP servers and agent tools (7) - full detail: [affiliate-and-marketing/mcp-servers-and-agent-tools.md](affiliate-and-marketing/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (10) - full detail: [affiliate-and-marketing/mcp-servers-and-agent-tools.md](affiliate-and-marketing/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **apify-mcp-server** (agent-tool): an agent should call thousands of ready scrapers through MCP. `id:apify-apify-mcp-server`
@@ -81,6 +83,9 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **Google Search Console MCP** (agent-tool): Claude should find which affiliate pages gain or lose search traffic. `id:surendranb-google-search-console-mcp`
 - **mcp-dealfinder** (agent-tool): an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. `id:petrovicistefan-mcp-dealfinder`
 - **ads-mcp** (agent-tool): an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. `id:amekala-ads-mcp`
+- **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
+- **Resend MCP** (agent-tool): an agent has to send transactional or outreach email through a Resend account. `id:resend-resend-mcp`
+- **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 
 ### Frameworks, libraries and SDKs (9) - full detail: [affiliate-and-marketing/frameworks-libraries-and-sdks.md](affiliate-and-marketing/frameworks-libraries-and-sdks.md)

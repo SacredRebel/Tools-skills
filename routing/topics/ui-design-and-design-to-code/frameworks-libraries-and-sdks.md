@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 44 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 46 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,10 +22,12 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **dicebear** (library, MIT) DiceBear is an avatar library for designers and developers. 🌍 _Use when:_ you want generated avatar styles and an avatar API for user profiles and characters. <https://github.com/dicebear/dicebear> `id:dicebear-dicebear`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
+- **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **Kokonut UI** (library) Open-source React component collection focused on AI chat and agent interfaces plus the inputs, cards and buttons around them, installable through the shadcn CLI or MCP. _Use when:_ building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. <https://kokonutui.com/> `id:kokonut-ui`
 - **Magic UI Pro** (component-library) Premium animated React/Tailwind sections, templates and components. _Use when:_ you want paid, polished animated landing-page sections and templates for a React/Tailwind site. <https://pro.magicui.design/> `id:magic-ui-pro`
 - **material ui** (library, MIT) Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. _Use when:_ you need React components that follow Google's Material Design. <https://github.com/mui/material-ui> `id:mui-material-ui`
 - **ngx-maplibre-gl** (library, MIT) Angular binding of maplibre-gl _Use when:_ your app is Angular and you want MapLibre bindings. <https://github.com/maplibre/ngx-maplibre-gl> `id:maplibre-ngx-maplibre-gl`
+- **pqoqubbw icons** (component-library, MIT) Animated icon set for React projects, copy-paste components. _Use when:_ a React UI needs animated icons without adding an icon font. <https://github.com/pqoqubbw/icons> `id:pqoqubbw-icons`
 - **React** (library, MIT) The JavaScript library for building user interfaces with components. _Use when:_ you need the React source and docs behind most modern web UIs. <https://github.com/facebook/react> `id:facebook-react`
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
 - **react-globe.gl** (library, MIT) React component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ your app is React and you want globe.gl as a component. <https://github.com/vasturiano/react-globe.gl> `id:vasturiano-react-globe-gl`

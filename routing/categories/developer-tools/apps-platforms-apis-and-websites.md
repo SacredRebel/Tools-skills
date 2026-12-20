@@ -1,6 +1,6 @@
 # Developer Tools: Apps, platforms, APIs and websites
 
-Full detail for 56 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 57 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Ollama** (app) Runs and manages open models such as Llama, Qwen and Mistral locally with a simple CLI and local API. _Use when:_ an agent or app needs a local model endpoint with no cloud dependency. <https://github.com/ollama/ollama> `id:ollama-ollama`
 - **task** (utility, MIT) Fast cross-platform task runner configured with a Taskfile; can skip steps whose sources and outputs have not changed. _Use when:_ you want a cross-platform task runner that skips unchanged steps using source and output checksums, with no make or bash dependency. <https://github.com/go-task/task> `id:go-task-task`
 - **vite** (utility, MIT) Fast frontend build tool and dev server with instant hot reload, the default for many modern JS projects. _Use when:_ you want a fast frontend dev server and build tool. <https://github.com/vitejs/vite> `id:vitejs-vite`
+- **Bloatynosy** (utility, MIT) Windows debloater app with a list of system tweaks for removing preinstalled apps and telemetry. _Use when:_ documenting or reviewing Windows tweak tools; changes system settings, so run only with the owner's approval. <https://github.com/builtbybel/Bloatynosy> `id:builtbybel-bloatynosy`
 - **bun** (utility) Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one _Use when:_ you want a fast JavaScript runtime and package manager. <https://github.com/oven-sh/bun> `id:oven-sh-bun`
 - **cli** (utility, MIT) GitHub's official command-line tool for pull requests, issues, releases and API calls. _Use when:_ scripting GitHub from the terminal. <https://github.com/cli/cli> `id:cli-cli`
 - **codehygiene** (utility) Offline linter that flags hard-to-read code by its shape: it reads source as a grid of bytes with a tiny 8 KB ternary-weight model, so names and spelling are ignored. Installable as an agent skill. _Use when:_ you want a fast offline readability check on code, locally or as a skill inside a coding agent. <https://github.com/brianbell-x/codehygiene> `id:brianbell-x-codehygiene`

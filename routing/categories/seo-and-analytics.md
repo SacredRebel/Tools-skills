@@ -2,7 +2,7 @@
 
 SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 
-- Entries: 54 | Featured: 10
+- Entries: 56 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -44,11 +44,13 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 - **seo-landing** (agent-skill, MIT) SEO Landing: Give your AI coding agent the capabilities of a senior Technical SEO engineer. An agent skill for building high-performance, technically optimized SEO landing pages. Turn an AI coding agent into a technical SEO specialist. Build and improve landing pages with: • 🚀 100/100 Google PageSpeed target • ⚡ Core Web Vitals optimization _Use when:_ an AI coding agent should apply technical SEO to landing pages. <https://github.com/aleksandr-alhoff/seo-landing> `id:aleksandr-alhoff-seo-landing`
 - **seobuild-onpage** (agent-skill, MIT) SEOBuild Onpage - The first AI agent that writes pages Google ranks AND LLMs cite. One command in, ranking page out. Built on DeerFlow, powered by 2026 SEO + GEO strategies tested / working. Forensic competitive analysis, 500-token chunk architecture, entity consensus, verification tags. BYOK GSC, DataforSEO. Works w/ OpenClaw, Claude Code, Codex _Use when:_ an agent writes pages meant to rank in Google and be cited by LLMs. <https://github.com/gbessoni/seobuild-onpage> `id:gbessoni-seobuild-onpage`
 
-### MCP servers and agent tools (5)
+### MCP servers and agent tools (7)
 
 - **DataForSEO MCP server** (agent-tool, MIT) Comprehensive stdio MCP server for the DataForSEO API: SERP, keyword and backlink data, paid by usage. _Use when:_ you want pay-as-you-go keyword and SERP research for affiliate niches. <https://github.com/Skobyn/dataforseo-mcp-server> `id:skobyn-dataforseo-mcp-server`
 - **Google Search Console MCP** (agent-tool, MIT) MCP server that lets Claude query Google Search Console data for rankings, queries and pages. _Use when:_ Claude should find which affiliate pages gain or lose search traffic. <https://github.com/surendranb/google-search-console-mcp> `id:surendranb-google-search-console-mcp`
 - **ads-mcp** (agent-tool, MIT) MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works with ChatGPT, Claude, Gemini CLI, Cursor, Codex, and Windsurf. _Use when:_ an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. <https://github.com/amekala/ads-mcp> `id:amekala-ads-mcp`
+- **DataForSEO MCP Server** (agent-tool, Apache-2.0) Official Model Context Protocol server exposing DataForSEO API endpoints for keyword, SERP and backlink data. _Use when:_ an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. <https://github.com/dataforseo/mcp-server-typescript> `id:dataforseo-mcp-server-typescript`
+- **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool, MIT) MCP server exposing Semrush SEO APIs such as keyword and domain data to MCP clients; needs a Semrush API key. _Use when:_ Claude should research keywords and competitor affiliate sites. <https://github.com/mrkooblu/semrush-mcp> `id:mrkooblu-semrush-mcp`
 - **YouTube MCP Server (pauling-ai)** (agent-tool, MIT) MCP server with 40 tools over the YouTube Data, Analytics and Reporting APIs: retention curves, traffic sources, revenue, uploads, playlists, comments, transcripts, autocomplete and quota tracking. _Use when:_ Give an agent full YouTube Analytics (retention curves, reporting) when a hosted connector such as Composio is not enough; requires your own Google Cloud OAuth app. <https://github.com/pauling-ai/youtube-mcp-server> `id:github-pauling-ai-youtube-mcp-server`
 

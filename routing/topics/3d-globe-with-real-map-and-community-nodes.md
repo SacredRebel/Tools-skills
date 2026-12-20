@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 149 across 17 categories
+- Entries: 153 across 18 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (149 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (153 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
@@ -51,7 +51,7 @@ Large list (149 entries): every entry is listed below in brief. Open the group f
 - **maplibre-agent-skills** (agent-skill): you want community agent skills that teach an AI coding assistant to write correct MapLibre GL JS code. `id:maplibre-maplibre-agent-skills`
 - **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
 
-### MCP servers and agent tools (12) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (16) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
 
 - **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
 - **Google Maps Grounding Lite MCP** (agent-tool): an agent must find local businesses and their details, for example shops with no website. `id:google-maps-grounding-lite-mcp`
@@ -59,12 +59,16 @@ Large list (149 entries): every entry is listed below in brief. Open the group f
 - **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
 - **beehiiv MCP server** (agent-tool): an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what `id:beehiiv-mcp`
 - **Cesium ion MCP server** (agent-tool): an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. `id:cesium-ion-mcp-server`
+- **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
 - **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
 - **Hostinger MCP server** (agent-tool): an agent should deploy or administer Hostinger websites, DNS or VPS infrastructure through conversation rather than the hPanel dashboard. `id:hostinger-mcp`
 - **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
+- **PostHog MCP** (agent-tool): an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
+- **Resend MCP** (agent-tool): an agent has to send transactional or outreach email through a Resend account. `id:resend-resend-mcp`
+- **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
 
 ### Frameworks, libraries and SDKs (68) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
 

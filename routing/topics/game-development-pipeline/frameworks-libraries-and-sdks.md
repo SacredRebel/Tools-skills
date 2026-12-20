@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 81 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 83 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **flame** (framework, MIT) A Flutter based game engine. _Use when:_ you want a Flutter-based 2D game engine for app-embedded game interfaces. <https://github.com/flame-engine/flame> `id:flame-engine-flame`
 - **Fyrox** (framework, MIT) 3D and 2D game engine written in Rust _Use when:_ you want a Rust 3D and 2D engine that ships with a scene editor. <https://github.com/FyroxEngine/Fyrox> `id:fyroxengine-fyrox`
 - **GDevelop** (framework) Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. _Use when:_ you want a no-code game and interactive-experience builder with events instead of scripts. <https://github.com/4ian/GDevelop> `id:4ian-gdevelop`
+- **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
@@ -53,6 +54,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pixijs** (library, MIT) The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. _Use when:_ you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. <https://github.com/pixijs/pixijs> `id:pixijs-pixijs`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
+- **pqoqubbw icons** (component-library, MIT) Animated icon set for React projects, copy-paste components. _Use when:_ a React UI needs animated icons without adding an icon font. <https://github.com/pqoqubbw/icons> `id:pqoqubbw-icons`
 - **pyxel** (framework) A retro game engine for Python _Use when:_ you want a tiny Python retro game engine with built-in pixel editor and sound tools. <https://github.com/kitao/pyxel> `id:kitao-pyxel`
 - **r3f-scroll-rig** (library, MIT) A react-three-fiber scroll-rig for syncing 3D meshes and DOM elements. _Use when:_ you want 3D meshes synced with DOM elements while scrolling. <https://github.com/14islands/r3f-scroll-rig> `id:14islands-r3f-scroll-rig`
 - **Rapier** (library, Apache-2.0) Free open-source 2D and 3D physics engines in Rust for games, animation and robotics, with f32 and f64 variants. _Use when:_ you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. <https://github.com/dimforge/rapier> `id:dimforge-rapier`

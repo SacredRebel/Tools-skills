@@ -2,7 +2,7 @@
 
 Invoicing, documents, support, internal tools and print-on-demand business operations.
 
-- Entries: 42 | Featured: 5
+- Entries: 43 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`ecommerce`](../topics/ecommerce.md), [`finance-and-trading`](../topics/finance-and-trading.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -41,7 +41,7 @@ Invoicing, documents, support, internal tools and print-on-demand business opera
 - **printify-sdk-js** (sdk, MIT) Node.js SDK for the Printify API. _Use when:_ you need a typed client for the Printful or Printify API to script product creation and uploads. <https://github.com/spencerlepine/printify-sdk-js> `id:spencerlepine-printify-sdk-js`
 - **printipy** (sdk, MIT) The Printify API in Python _Use when:_ you need a typed client for the Printful or Printify API to script product creation and uploads. <https://github.com/lawrencemq/printipy> `id:lawrencemq-printipy`
 
-### Apps, platforms, APIs and websites (21)
+### Apps, platforms, APIs and websites (22)
 
 - **Appsmith** (platform) Open-source low-code platform for building internal tools such as dashboards, admin panels and customer 360 views on top of databases and APIs; an alternative to Retool. _Use when:_ you need an internal admin app over your data without writing a full frontend. <https://github.com/appsmithorg/appsmith> `id:appsmithorg-appsmith`
 - **Chatwoot** (platform) Open-source customer support inbox combining live chat, email and other supported channels; alternative to Intercom and Zendesk. _Use when:_ Integrate customer messaging and support into a website or e-commerce workflow. <https://github.com/chatwoot/chatwoot> `id:chatwoot-chatwoot`
@@ -64,6 +64,7 @@ Invoicing, documents, support, internal tools and print-on-demand business opera
 - **Stirling-PDF** (app) Web-accessible PDF processing toolkit supporting document editing, conversion, merging, splitting and other PDF workflows. _Use when:_ Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. <https://github.com/Stirling-Tools/Stirling-PDF> `id:github-stirling-tools-stirling-pdf`
 - **Tidio (Lyro)** (platform) Live-chat and helpdesk platform with the Lyro AI agent layer that handles conversations when no human is available, plus automation flows and a real agent inbox. Free tier available; AI add-on from about EUR 39/month. _Use when:_ a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. <https://www.tidio.com/> `id:tidio`
 - **Unpod** (platform, MIT) Open-source CPaaS for contact center teams, with AI agents for voice and messaging. _Use when:_ you want an open-source contact-center layer to run AI callers beside humans. <https://github.com/unpod-ai/unpod> `id:unpod-ai-unpod`
+- **ZenBusiness** (platform, unknown) Service for forming a company and handling filings, registered agent and compliance reminders. _Use when:_ registering a new US business entity and its filings. <https://www.zenbusiness.com/> `id:zenbusiness`
 
 ### Learning, examples and other (12)
 

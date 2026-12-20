@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 222 across 16 categories
+- Entries: 225 across 16 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,9 +36,9 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (222 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (225 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (32) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
+### Agent skills and collections (33) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
@@ -56,6 +56,7 @@ Large list (222 entries): every entry is listed below in brief. Open the group f
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
 - **Craft Launcher Assets** (collection): you want previews of the Craft apps at their current state. `id:storytold-craft-launcher-assets`
+- **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **github-media** (collection): you want the intro videos and screenshots used in ArtCraft READMEs. `id:storytold-github-media`
 - **godogen** (agent-skill): you want agent skills that build complete Godot games and 3D projects from a prompt. `id:htdt-godogen`
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
@@ -83,7 +84,7 @@ Large list (222 entries): every entry is listed below in brief. Open the group f
 - **Godot-MCP** (agent-tool): you want an MCP that lets an assistant create and edit Godot game projects. `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (81) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (83) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
@@ -115,6 +116,7 @@ Large list (222 entries): every entry is listed below in brief. Open the group f
 - **flame** (framework): you want a Flutter-based 2D game engine for app-embedded game interfaces. `id:flame-engine-flame`
 - **Fyrox** (framework): you want a Rust 3D and 2D engine that ships with a scene editor. `id:fyroxengine-fyrox`
 - **GDevelop** (framework): you want a no-code game and interactive-experience builder with events instead of scripts. `id:4ian-gdevelop`
+- **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
 - **liquid-logo** (library): you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. `id:paper-design-liquid-logo`
 - **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
@@ -134,6 +136,7 @@ Large list (222 entries): every entry is listed below in brief. Open the group f
 - **pixijs** (library): you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. `id:pixijs-pixijs`
 - **player** (library): you want a lightweight 2.5D animated character player for a website. `id:livliv-dev-player`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
+- **pqoqubbw icons** (component-library): a React UI needs animated icons without adding an icon font. `id:pqoqubbw-icons`
 - **pyxel** (framework): you want a tiny Python retro game engine with built-in pixel editor and sound tools. `id:kitao-pyxel`
 - **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
 - **Rapier** (library): you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. `id:dimforge-rapier`

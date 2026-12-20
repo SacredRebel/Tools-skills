@@ -2,7 +2,7 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 134 | Featured: 8
+- Entries: 136 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (134 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (136 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (15) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **unsplash-js** (library): a site or agent should fetch licensed stock photos via the official Unsplash API. `id:unsplash-unsplash-js`
 
-### Apps, platforms, APIs and websites (72) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (74) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
 - **OpenAI image prompting guide** (website): working with ChatGPT or the API for images and you want the official prompt structure. `id:openai-image-prompting-guide`
@@ -99,6 +99,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **Google video generation prompt guide (Veo)** (website): writing prompts for Veo or Gemini video generation. `id:google-video-generation-prompt-guide-veo`
 - **Google: best practices for generating videos** (website): you need reliable video outputs from Veo and want the vendor's tips. `id:google-best-practices-for-generating-videos`
 - **GreenOnion AI** (platform): you want a no-prompt image set per marketplace from one photo. `id:greenonion-ai`
+- **Hedra** (platform): you need a talking avatar video from a script or voice, as an alternative to HeyGen. `id:hedra`
 - **HeyGen** (platform): you need avatar videos or dubbed translations. `id:heygen`
 - **Higgsfield AI** (platform): you want hosted top-tier video and image models inside Claude via MCP and accept a subscription. `id:higgsfield-ai`
 - **HiPixel** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:okooo5km-hipixel`
@@ -111,6 +112,7 @@ Large list (134 entries): every entry is listed below in brief. Open the group f
 - **Luma: video generation API docs** (api): generating video through Luma's API with controlled camera moves. `id:luma-video-generation-api-docs`
 - **MakeUGC** (platform): you want an actor holding your product in a UGC-style ad; disclose AI people. `id:makeugc`
 - **Midjourney** (platform): you need stylized concept art and imagery. `id:midjourney`
+- **MiniMax** (platform): you need speech or video generation through one API, as an alternative to ElevenLabs for voice. `id:minimax`
 - **MuMuAINovel** (app): Open-source AI-assisted novel writing environment for outlines, characters, worldbuilding and chapters; likely the 'MooMoo AI Novel' shown in the scre `id:github-xiamuceer-j-mumuainovel`
 - **MxPage** (app): you want a local, self-hostable workbench for product main images and detail pages, batch image translation and agent workflows; docs mostly Chinese. `id:ziguishian-mxpage`
 - **Open Generative AI** (app): you want an open-source AI image and video studio you can modify; check API costs before relying on it. `id:anil-matcha-open-generative-ai`

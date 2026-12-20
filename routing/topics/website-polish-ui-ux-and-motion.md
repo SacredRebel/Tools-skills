@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 145 across 9 categories
+- Entries: 149 across 9 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,9 +37,9 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (145 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (149 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (25) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (26) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
@@ -51,6 +51,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **awesome-regression-testing** (collection): you want a curated list of visual regression testing tools. `id:mojoaxel-awesome-regression-testing`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
 - **material-3-skill** (agent-skill): an agent should build UI that follows Material Design 3 rules. `id:hamen-material-3-skill`
 - **Motion Video Kit** (agent-skill): an agent should make a polished product commercial and have its own cut critiqued before delivery. `id:echris6-motion-video-kit`
@@ -72,7 +73,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (74) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (76) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
 
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
 - **dnd-kit** (library): you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas eng `id:clauderic-dnd-kit`
@@ -104,6 +105,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
+- **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
 - **jest-axe** (library): you want axe accessibility assertions inside Jest tests. `id:nickcolley-jest-axe`
 - **jest-image-snapshot** (library): you want image snapshot assertions in Jest for visual regression. `id:americanexpress-jest-image-snapshot`
 - **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`
@@ -121,6 +123,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
 - **pixelmatch** (library): comparing two screenshots pixel by pixel in Node or the browser, as Playwright does internally. `id:mapbox-pixelmatch`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
+- **pqoqubbw icons** (component-library): a React UI needs animated icons without adding an icon font. `id:pqoqubbw-icons`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
 - **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
@@ -149,7 +152,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (30) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (31) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -176,6 +179,7 @@ Large list (145 entries): every entry is listed below in brief. Open the group f
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
 - **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
+- **SuperDesign** (app): you want an agent to produce and iterate UI design options before coding the front end. `id:superdesigndev-superdesign`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **tints.dev** (utility): you need an 11-step colour scale for Tailwind from one brand colour. `id:simeongriggs-tints-dev`
 - **Uizard** (platform): non-designers need quick app mockups. `id:uizard`

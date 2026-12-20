@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 74 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 76 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
 - **goey-toast** (component-library, MIT) A gooey, morphing toast component built on Sonner with Framer Motion animations _Use when:_ you want a gooey morphing toast component built on Sonner. <https://github.com/anl331/goey-toast> `id:anl331-goey-toast`
 - **iconoir** (library, MIT) Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, Figma and Framer. _Use when:_ you want a free MIT icon set with solid variants as an alternative to Lucide. <https://github.com/iconoir-icons/iconoir> `id:iconoir-icons-iconoir`
+- **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **jest-axe** (library, MIT) Custom Jest matcher for aXe for testing accessibility ♿️🃏 _Use when:_ you want axe accessibility assertions inside Jest tests. <https://github.com/NickColley/jest-axe> `id:nickcolley-jest-axe`
 - **jest-image-snapshot** (library, Apache-2.0) Jest matcher for image comparisons. Most commonly used for visual regression testing. _Use when:_ you want image snapshot assertions in Jest for visual regression. <https://github.com/americanexpress/jest-image-snapshot> `id:americanexpress-jest-image-snapshot`
 - **Kokonut UI** (library) Open-source React component collection focused on AI chat and agent interfaces plus the inputs, cards and buttons around them, installable through the shadcn CLI or MCP. _Use when:_ building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. <https://kokonutui.com/> `id:kokonut-ui`
@@ -51,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`
 - **pixelmatch** (library, ISC) Smallest, simplest and fastest JavaScript pixel-level image comparison library, used by Playwright for screenshot diffs. _Use when:_ comparing two screenshots pixel by pixel in Node or the browser, as Playwright does internally. <https://github.com/mapbox/pixelmatch> `id:mapbox-pixelmatch`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
+- **pqoqubbw icons** (component-library, MIT) Animated icon set for React projects, copy-paste components. _Use when:_ a React UI needs animated icons without adding an icon font. <https://github.com/pqoqubbw/icons> `id:pqoqubbw-icons`
 - **PulsoIcon-Package** (component-library) Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion. _Use when:_ you want animated React icons covering every Lucide icon plus brand logos. <https://github.com/CityPulso/PulsoIcon-Package> `id:citypulso-pulsoicon-package`
 - **r3f-scroll-rig** (library, MIT) A react-three-fiber scroll-rig for syncing 3D meshes and DOM elements. _Use when:_ you want 3D meshes synced with DOM elements while scrolling. <https://github.com/14islands/r3f-scroll-rig> `id:14islands-r3f-scroll-rig`
 - **React** (library, MIT) The JavaScript library for building user interfaces with components. _Use when:_ you need the React source and docs behind most modern web UIs. <https://github.com/facebook/react> `id:facebook-react`

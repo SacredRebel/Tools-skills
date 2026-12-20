@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 130 across 14 categories
+- Entries: 131 across 14 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,14 +28,15 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../../workflows/concept-to
 
 ## Everything tagged for this topic
 
-Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (131 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (9) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
+### Agent skills and collections (10) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
 - **pattern-making-skill** (agent-skill): an agent must draft real sewing pattern pieces from measurements and export them as SVG or DXF. `id:adriendelmas-pattern-making-skill`
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
 - **awesome-vector-tools** (collection): you want a curated map of SVG and vector tools to choose from. `id:vectosolve-awesome-vector-tools`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
+- **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
 - **image2svg-awesome** (collection): you are choosing a raster-to-vector tool and want a survey of options. `id:fromtheexchange-image2svg-awesome`
 - **logo-generator-skill** (agent-skill): an agent should design logo options and export them as files. `id:op7418-logo-generator-skill`

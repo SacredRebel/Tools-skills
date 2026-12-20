@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 119 | Featured: 14
+- Entries: 129 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,9 +35,9 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (119 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (23) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
+### Agent skills and collections (24) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
@@ -47,6 +47,7 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection): a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. `id:bradtraversy-design-resources-for-developers`
+- **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill): an agent builds pages and you want them to look designed rather than generic. `id:nutlope-hallmark`
 - **holo-card** (agent-skill): you want an agent skill that builds layered holographic cards with parallax and contour glow. `id:lersent001-holo-card`
@@ -68,7 +69,7 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (50) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (54) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
@@ -91,6 +92,7 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **gridstack.js** (library): you need a framework-neutral draggable dashboard grid, mobile/touch support, or embedding outside a pure React component tree. `id:gridstack-gridstack-js`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
 - **interact.js** (library): you need precise low-level pointer gestures, snapping, inertia or resize behavior and are prepared to wire application state yourself. `id:taye-interact-js`
+- **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
 - **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`
 - **liquid-dom** (library): you want Liquid Glass effects applied to ordinary DOM elements. `id:andrewprifer-liquid-dom`
 - **liquid-glass-js** (library): you want a vanilla JS Liquid Glass effect library. `id:dashersw-liquid-glass-js`
@@ -102,6 +104,8 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **mona-sans** (library): you want a free variable font with width and weight axes for headings and UI. `id:github-mona-sans`
 - **Moveable** (library): absolutely positioned whiteboard objects need editor-style handles for move, resize, rotate, scale, group transforms or snapping. `id:daybrush-moveable`
 - **onborda** (component-library): you want an animated product tour or onboarding flow for Next.js. `id:uixmat-onborda`
+- **Pattern Craft** (component-library): a page needs a ready CSS background pattern or gradient. `id:megh-bari-pattern-craft`
+- **pqoqubbw icons** (component-library): a React UI needs animated icons without adding an icon font. `id:pqoqubbw-icons`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
 - **react** (library): you want a React + Vite + Redux + Ant Design admin back-office starter to study or adapt. `id:duxianwei520-react`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
@@ -110,6 +114,7 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
 - **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
 - **Skiper UI** (component-library): you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. `id:skiper-ui`
+- **SnapDOM** (library): a web page element must be exported as an image or SVG from code. `id:zumerlab-snapdom`
 - **Sticker** (library): your app is SwiftUI and you want holographic sticker effects. `id:bpisano-sticker`
 - **syntaxui** (component-library): you want Tailwind components and effects with Framer Motion to copy into a project. `id:syntaxui-syntaxui`
 - **Tailwind CSS** (framework): Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. `id:tailwindcss`
@@ -121,9 +126,10 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (35) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (40) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
 
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
+- **0xProto** (utility): you need a legible code font for UI mockups, docs or editors. `id:0xtype-0xproto`
 - **10Web** (platform): you want AI-generated WordPress sites. `id:10web`
 - **Bruno Simon portfolio** (website): collecting references for drivable, game-like 3D portfolio worlds or studying a production-grade Three.js/WebGPU codebase. `id:bruno-simon-site`
 - **Canva** (platform): non-designers need social, print and presentation graphics. `id:canva`
@@ -142,13 +148,16 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **logocreator** (app): you want a free open-source logo generator to start from. `id:nutlope-logocreator`
 - **Looka** (platform): a new brand needs a quick logo and kit. `id:looka`
 - **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
+- **Maple Mono** (utility): you need a programming font with ligatures for editors, terminals or code screenshots. `id:subframe7536-maple-font`
 - **Mobbin** (website): Research proven interface patterns, onboarding and checkout flows, screen layouts and animations before designing a new app or website; review plan re `id:mobbin-design-inspiration`
 - **Mohammed Alkebsi portfolio (MKebsi)** (website): collecting references for scroll-driven particle and point-cloud effects on personal sites. `id:mkebsi-site`
 - **Napkin AI** (platform): you need quick visuals from written notes. `id:napkin-ai`
 - **open-design** (app): you want a local-first AI design workspace that agents and people share. `id:nexu-io-open-design`
+- **pastel** (utility): an agent has to convert, mix or check contrast of colors from the terminal. `id:sharkdp-pastel`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **React Bits — Tools** (website): Create/export animated backgrounds, product mockups, logo marks, stylized textures or UI sound effects directly from React Bits tools. `id:reactbits-tools`
 - **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
+- **SuperDesign** (app): you want an agent to produce and iterate UI design options before coding the front end. `id:superdesigndev-superdesign`
 - **tints.dev** (utility): you need an 11-step colour scale for Tailwind from one brand colour. `id:simeongriggs-tints-dev`
 - **Trevor Noah official site (OFF+BRAND)** (website): collecting references for collage-style interactive art direction rather than conventional grid layouts. `id:trevor-noah-site`
 - **TShirt-Design-Tool** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:soumya624-tshirt-design-tool`
@@ -156,6 +165,7 @@ Large list (119 entries): every entry is listed below in brief. Open the group f
 - **TShirtDesigner** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:luciferreeves-tshirtdesigner`
 - **Uizard** (platform): non-designers need quick app mockups. `id:uizard`
 - **Visily** (platform): turning sketches into wireframes. `id:visily`
+- **Vista Create** (platform): a quick template-based graphic is needed, as an alternative to Canva. `id:vista-create`
 - **vue-fabric-editor** (app): you need a self-hosted Canva-like template editor. `id:ikuaitu-vue-fabric-editor`
 - **Wix AI website builder** (platform): a non-technical user needs a site fast. `id:wix-ai-website-builder`
 

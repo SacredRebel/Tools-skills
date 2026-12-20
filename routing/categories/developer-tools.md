@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 168 | Featured: 19
+- Entries: 169 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (169 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -147,7 +147,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (56) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -155,6 +155,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **Ollama** (app): an agent or app needs a local model endpoint with no cloud dependency. `id:ollama-ollama`
 - **task** (utility): you want a cross-platform task runner that skips unchanged steps using source and output checksums, with no make or bash dependency. `id:go-task-task`
 - **vite** (utility): you want a fast frontend dev server and build tool. `id:vitejs-vite`
+- **Bloatynosy** (utility): documenting or reviewing Windows tweak tools; changes system settings, so run only with the owner's approval. `id:builtbybel-bloatynosy`
 - **bun** (utility): you want a fast JavaScript runtime and package manager. `id:oven-sh-bun`
 - **cli** (utility): scripting GitHub from the terminal. `id:cli-cli`
 - **codehygiene** (utility): you want a fast offline readability check on code, locally or as a skill inside a coding agent. `id:brianbell-x-codehygiene`

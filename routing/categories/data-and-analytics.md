@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 53 | Featured: 11
+- Entries: 54 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 
 - **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
 
-### MCP servers and agent tools (7)
+### MCP servers and agent tools (8)
 
 - **Aleph** (agent-tool, MIT) Give satellite imagery, terrain data, buildings, streetview photos to your LLM _Use when:_ you want to give an LLM satellite imagery, terrain and building data of a location. <https://github.com/Belluxx/Aleph> `id:belluxx-aleph`
 - **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
@@ -44,6 +44,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **mcp** (agent-tool, MIT) Baidu Map MCP Server _Use when:_ you need maps, geocoding and routing coverage inside China through an official MCP server. <https://github.com/baidu-maps/mcp> `id:baidu-maps-mcp`
 - **open-streetmap-mcp** (agent-tool, MIT) An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data. _Use when:_ you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. <https://github.com/jagan-shanmugam/open-streetmap-mcp> `id:jagan-shanmugam-open-streetmap-mcp`
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
+- **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 
 ### Frameworks, libraries and SDKs (16)

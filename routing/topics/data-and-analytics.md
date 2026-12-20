@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 53 across 18 categories
+- Entries: 56 across 18 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,13 +31,15 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
 - **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
 
-### MCP servers and agent tools (6)
+### MCP servers and agent tools (8)
 
 - **beehiiv MCP server** (agent-tool) Official beehiiv tools for AI agents built on the hosted beehiiv MCP server (mcp.beehiiv.com): draft and edit posts, analyze stats and per-subscriber engagement, build automations and A/B variants, manage audience segments. Read-only on free plans; write actions need Lite+. _Use when:_ an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what subject lines win. <https://github.com/beehiiv/agents> `id:beehiiv-mcp`
 - **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
 - **GenAI Toolbox for Databases** (agent-tool, Apache-2.0) Open-source MCP server from Google for connecting agents to many databases with managed connections and auth. _Use when:_ agents need controlled MCP access to databases such as Postgres, MySQL and BigQuery. <https://github.com/googleapis/genai-toolbox> `id:googleapis-genai-toolbox`
 - **gis-mcp** (agent-tool, MIT) A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to perform geospatial operations and transformations. _Use when:_ you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. <https://github.com/mahdin75/gis-mcp> `id:mahdin75-gis-mcp`
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
+- **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
+- **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
 
 ### Frameworks, libraries and SDKs (17)
@@ -60,7 +62,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (26)
+### Apps, platforms, APIs and websites (27)
 
 - **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -85,6 +87,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **raider** (platform, MPL-2.0) Affiliates dashboard. Used by affiliates to generate tracking codes and review their balance. _Use when:_ you run your own affiliate program and want affiliates to generate tracking codes and see their stats. <https://github.com/valeriansaliou/raider> `id:valeriansaliou-raider`
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
+- **TradeNote** (app, unknown) Open-source trading journal for storing, reviewing and analysing trades. _Use when:_ you want a self-hosted journal to review past trades; educational use only. <https://github.com/Eleven-Trading/TradeNote> `id:eleven-trading-tradenote`
 - **Umami** (platform, MIT) Simple, fast, privacy-focused open-source web analytics, a self-hosted alternative to Google Analytics. _Use when:_ you want your own simple site analytics for affiliate pages without cookie banners. <https://github.com/umami-software/umami> `id:umami-software-umami`
 - **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
 - **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`

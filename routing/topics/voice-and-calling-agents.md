@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 69 across 8 categories
+- Entries: 70 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (31)
+### Apps, platforms, APIs and websites (32)
 
 - **AI YouTube Shorts Generator** (app, MIT) Open-source Opus Clip alternative: YouTube URL in, ranked 9:16 shorts out via LLM highlight scoring, Whisper and auto-crop. Local mode uses yt-dlp, faster-whisper and ffmpeg; API mode uses MuAPI. Includes a Claude skill and batch URL lists. _Use when:_ an agent should turn many long YouTube videos into ranked vertical shorts in bulk. <https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator> `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
@@ -80,6 +80,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 - **Fonoster** (platform, MIT) Open-source programmable telecom and AI voice agents platform described as the AI that answers the phone, built on its Routr SIP server. _Use when:_ you want an open-source stack that handles real phone numbers and SIP for AI agents. <https://github.com/fonoster/fonoster> `id:fonoster-fonoster`
 - **LobbyStack** (app, MIT) Open-source AI receptionist for phone calls, texts and appointments. _Use when:_ you want a ready receptionist agent for calls and texts. <https://github.com/lobbystack/lobbystack> `id:lobbystack-lobbystack`
 - **MacWhisper** (platform) Mac app for transcribing audio and video locally with Whisper models. _Use when:_ you want private on-device transcription on a Mac. <https://goodsnooze.gumroad.com/l/macwhisper> `id:macwhisper`
+- **MiniMax** (platform, unknown) AI model provider with text, speech, image and video generation through a web app and API. _Use when:_ you need speech or video generation through one API, as an alternative to ElevenLabs for voice. <https://www.minimax.io/> `id:minimax`
 - **MoneyPrinterTurbo Extended** (app, MIT) Fork of MoneyPrinterTurbo that adds word-by-word subtitle highlighting synchronised to TTS word boundaries and improved text-to-speech for auto-generated videos. _Use when:_ you want automated short videos with karaoke-style word highlighting. <https://github.com/Asad-Ismail/MoneyPrinterTurbo-Extended> `id:asad-ismail-moneyprinterturbo-extended`
 - **Murf** (platform) AI voiceover and text-to-speech studio. _Use when:_ you want studio-style voiceovers from text. <https://murf.ai/> `id:murf`
 - **NeuralNote** (app, Apache-2.0) Audio Plugin for Audio to MIDI transcription using deep learning. _Use when:_ you want an audio-to-MIDI plugin built on Basic Pitch, to record a guitar and get notes. <https://github.com/DamRsn/NeuralNote> `id:damrsn-neuralnote`

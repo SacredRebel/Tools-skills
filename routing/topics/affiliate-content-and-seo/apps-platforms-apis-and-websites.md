@@ -1,6 +1,6 @@
 # Affiliate content, SEO, blogs and newsletters: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
+Full detail for 35 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Koala AI** (platform) Commercial AI writer for long-form SEO articles. _Use when:_ you want long-form SEO drafts with built-in research. <https://koala.sh/> `id:koala-ai`
 - **linkinator** (utility, MIT) Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD. _Use when:_ auditing a site for broken links, including affiliate links. <https://github.com/JustinBeckwith/linkinator> `id:justinbeckwith-linkinator`
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
+- **MailerLite** (platform, unknown) Email marketing platform with newsletters, automations, landing pages and a free plan. _Use when:_ you need a low-cost newsletter and email automation setup. <https://www.mailerlite.com/> `id:mailerlite`
 - **mailtrain** (platform, GPL-3.0) Self-hosted newsletter application for managing lists and campaigns. _Use when:_ you want a long-running self-hosted newsletter app. <https://github.com/Mailtrain-org/mailtrain> `id:mailtrain-org-mailtrain`
 - **notifuse** (platform) Open-source, self-hosted newsletter, email marketing and transactional email platform. Visual MJML editor, Liquid templating, 7 sending providers. _Use when:_ you want self-hosted email marketing plus transactional email. <https://github.com/Notifuse/notifuse> `id:notifuse-notifuse`
 - **Open SEO** (app) Open-source SEO research platform positioned as an alternative to commercial suites. _Use when:_ you want an open-source SEO research platform as an alternative to commercial suites. <https://github.com/every-app/open-seo> `id:open-seo`

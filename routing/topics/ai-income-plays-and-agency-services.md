@@ -2,7 +2,7 @@
 
 The tool stack for service- and product-based AI income: automation-agency infrastructure, lead generation and enrichment, creator storefronts, digital-product demand research, newsletter platforms with MCP analytics, support chatbots and scheduling.
 
-- Entries: 24 across 7 categories
+- Entries: 26 across 7 categories
 - Categories to also check: [`Creator Economy & Monetization`](../categories/creator-economy-and-monetization.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,8 +37,9 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (3)
+### Agent skills and collections (4)
 
+- **AI Marketing Skills (ericosiu)** (agent-skill, MIT) Open-source skill collection covering growth experiments, sales pipeline, content operations, outbound, SEO and finance automation. _Use when:_ an agent needs ready-made marketing and sales-ops skills for growth and outbound work. <https://github.com/ericosiu/ai-marketing-skills> `id:ericosiu-ai-marketing-skills`
 - **awesome-oss-sponsorship** (collection) A field guide to getting open-source projects paid — sponsors, ad networks, affiliate deals, and the outreach that closes. 17 verified platforms · pricing anchors · copy-paste templates · 6 languages. _Use when:_ looking at ways to monetize a free project, including affiliate links. <https://github.com/Lxcardoza993/awesome-oss-sponsorship> `id:lxcardoza993-awesome-oss-sponsorship`
 - **claude-youtube** (agent-skill, MIT) Claude Code skill for YouTube creators: channel audits, video SEO packages, retention scripts, hooks, thumbnail briefs, Shorts, competitor analysis and monetization, with algorithm and benchmark reference guides. _Use when:_ Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. <https://github.com/AgriciDaniel/claude-youtube> `id:github-agricidaniel-claude-youtube`
 - **GojiberryAI Sales OS** (agent-skill, MIT) Open-sourced outbound sales team as cooperating agents that find signals, check ICP fit, research accounts, contact and qualify prospects. Agents use the GojiberryAI MCP. _Use when:_ you want a ready team of agents for prospecting and outreach and already use or accept GojiberryAI. <https://github.com/romangojiberryAI/gojiberryai-sales-os> `id:romangojiberryai-gojiberryai-sales-os`
@@ -51,7 +52,7 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 
 - **bloggrify** (framework, MIT) Run a blog from Markdown files. Themes, SEO, analytics, newsletter and comments preconfigured. Like Docus, but for blogging. _Use when:_ you want to run a blog from Markdown files with themes, SEO and a newsletter. <https://github.com/bloggrify/bloggrify> `id:bloggrify-bloggrify`
 
-### Apps, platforms, APIs and websites (19)
+### Apps, platforms, APIs and websites (20)
 
 - **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **Apollo.io** (platform) Sales intelligence platform with a 240M+ person and 30M+ company database, sequencing, credits-based export and engagement tools. Free tier; Basic from $49/seat/month billed annually. _Use when:_ you need a large filtered B2B contact database with built-in sequencing rather than assembling list-building from scrapers. <https://www.apollo.io/> `id:apollo-io`
@@ -66,6 +67,7 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 - **Inkome** (platform) AI creator studio that scans a YouTube channel's videos and comments, suggests digital products the audience already wants, writes them in the creator's voice and publishes them to a sales page with checkout via Whop, Gumroad or Shopify. From $39/month. _Use when:_ a creator with an existing audience wants product ideas sourced from their own comments rather than guessing what to sell. <https://inkome.ai/> `id:inkome`
 - **keila** (platform, AGPL-3.0) Open Source Newsletter Tool. _Use when:_ you want an open-source newsletter tool for your audience list. <https://github.com/pentacent/keila> `id:pentacent-keila`
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
+- **MailerLite** (platform, unknown) Email marketing platform with newsletters, automations, landing pages and a free plan. _Use when:_ you need a low-cost newsletter and email automation setup. <https://www.mailerlite.com/> `id:mailerlite`
 - **mailtrain** (platform, GPL-3.0) Self-hosted newsletter application for managing lists and campaigns. _Use when:_ you want a long-running self-hosted newsletter app. <https://github.com/Mailtrain-org/mailtrain> `id:mailtrain-org-mailtrain`
 - **notifuse** (platform) Open-source, self-hosted newsletter, email marketing and transactional email platform. Visual MJML editor, Liquid templating, 7 sending providers. _Use when:_ you want self-hosted email marketing plus transactional email. <https://github.com/Notifuse/notifuse> `id:notifuse-notifuse`
 - **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`

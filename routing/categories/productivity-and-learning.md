@@ -2,7 +2,7 @@
 
 Notes, docs, workspace MCPs and reference guides.
 
-- Entries: 46 | Featured: 4
+- Entries: 47 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Notes, docs, workspace MCPs and reference guides.
 
 - **Google Workspace MCP (workspace-mcp)** (agent-tool, MIT) Community MCP server and CLI covering Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts and Chat with multi-user support. _Use when:_ an agent needs to edit Sheets, Docs and Calendar as well as Gmail, not just read mail. <https://github.com/taylorwilsdon/google_workspace_mcp> `id:taylorwilsdon-google-workspace-mcp`
 
-### Apps, platforms, APIs and websites (44)
+### Apps, platforms, APIs and websites (45)
 
 - **AppFlowy** (app, AGPL-3.0) Open-source collaborative documents, knowledge bases, wikis, project boards and AI-assisted workspace; an alternative to Notion. _Use when:_ Build a team wiki, notes, or project workspace with control over deployment and data. <https://github.com/AppFlowy-IO/AppFlowy> `id:appflowy-io-appflowy`
 - **FTC Endorsement Guides: what people are asking** (website) US FTC Q and A on endorsements including affiliate marketing: disclose clearly and conspicuously near each link, in videos and descriptions; 'affiliate link' alone or a buy-now button is not adequate. General guidance, not legal advice. _Use when:_ writing any affiliate content, before publishing a single link. <https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking> `id:ftc-endorsement-guides-faq`
@@ -54,6 +54,7 @@ Notes, docs, workspace MCPs and reference guides.
 - **Grammarly** (platform) Commercial writing assistant for grammar, tone and clarity in browsers and apps. _Use when:_ you want automatic proofreading across apps. <https://www.grammarly.com/> `id:grammarly`
 - **Granola** (platform) AI notepad that enhances your meeting notes using the transcript. _Use when:_ you want notes without a visible meeting bot. <https://www.granola.ai/> `id:granola`
 - **Grok** (platform) xAI's AI assistant. _Use when:_ you want xAI's model for chat and live X context. <https://grok.com/> `id:grok`
+- **LanguageTool** (platform, unknown) Grammar, spelling and style checker for many languages, with a free tier, browser add-ons and an API. _Use when:_ text must be proofread in several languages, as an alternative to Grammarly. <https://languagetool.org/> `id:languagetool`
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
 - **Microsoft Copilot** (platform) Microsoft's AI assistant. _Use when:_ you work mainly in Microsoft 365 and Windows. <https://copilot.microsoft.com/> `id:microsoft-copilot`
 - **Microsoft Outlook** (app) Microsoft's email, calendar, contacts and tasks client with cross-account access, security scanning, Microsoft 365 integration and Copilot drafting and summarization. _Use when:_ a business workflow needs a mainstream Microsoft 365 mailbox and calendar rather than a dedicated sequencing platform. <https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook> `id:microsoft-outlook`

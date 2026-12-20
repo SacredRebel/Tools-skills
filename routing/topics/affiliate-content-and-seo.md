@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 71 across 8 categories
+- Entries: 76 across 8 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,16 +31,18 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (18) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
+### Agent skills and collections (20) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
 - **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
+- **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
 - **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
+- **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
@@ -54,11 +56,13 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 
-### MCP servers and agent tools (4) - full detail: [affiliate-content-and-seo/mcp-servers-and-agent-tools.md](affiliate-content-and-seo/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (6) - full detail: [affiliate-content-and-seo/mcp-servers-and-agent-tools.md](affiliate-content-and-seo/mcp-servers-and-agent-tools.md)
 
 - **DataForSEO MCP server** (agent-tool): you want pay-as-you-go keyword and SERP research for affiliate niches. `id:skobyn-dataforseo-mcp-server`
 - **Google Search Console MCP** (agent-tool): Claude should find which affiliate pages gain or lose search traffic. `id:surendranb-google-search-console-mcp`
 - **beehiiv MCP server** (agent-tool): an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what `id:beehiiv-mcp`
+- **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
+- **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 
 ### Frameworks, libraries and SDKs (5) - full detail: [affiliate-content-and-seo/frameworks-libraries-and-sdks.md](affiliate-content-and-seo/frameworks-libraries-and-sdks.md)
@@ -69,7 +73,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (34) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **Google Search Console** (website): you need to see which pages and queries earn search traffic. `id:google-search-console`
@@ -94,6 +98,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **Koala AI** (platform): you want long-form SEO drafts with built-in research. `id:koala-ai`
 - **linkinator** (utility): auditing a site for broken links, including affiliate links. `id:justinbeckwith-linkinator`
 - **listmonk** (platform): you want a self-hosted newsletter and mailing list manager; get consent first. `id:knadh-listmonk`
+- **MailerLite** (platform): you need a low-cost newsletter and email automation setup. `id:mailerlite`
 - **mailtrain** (platform): you want a long-running self-hosted newsletter app. `id:mailtrain-org-mailtrain`
 - **notifuse** (platform): you want self-hosted email marketing plus transactional email. `id:notifuse-notifuse`
 - **Open SEO** (app): you want an open-source SEO research platform as an alternative to commercial suites. `id:open-seo`

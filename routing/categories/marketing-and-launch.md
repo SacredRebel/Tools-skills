@@ -2,7 +2,7 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 111 | Featured: 25
+- Entries: 117 | Featured: 25
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -46,17 +46,19 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (111 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (17) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
+### Agent skills and collections (19) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
 - **marketingskills** (agent-skill): you want marketing skills for Claude Code covering CRO, copywriting, SEO, analytics and growth engineering. `id:coreyhaines31-marketingskills`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
+- **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
 - **awesome-ai-copyrighting** (collection): you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-oss-sponsorship** (collection): looking at ways to monetize a free project, including affiliate links. `id:lxcardoza993-awesome-oss-sponsorship`
+- **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **copywrite skill** (agent-skill): you write B2B SaaS marketing copy and want a skill built on Schwartz's awareness model. `id:yabasha-copywrite-skill`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **growth-tools** (collection): you need a curated list of growth tools for SEO, social and outreach. `id:gingiris-growth-tools`
@@ -77,7 +79,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (80) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (84) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -112,6 +114,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **GenZform** (platform): a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. `id:genzform`
 - **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
 - **HubSpot AI** (platform): your CRM and marketing already run on HubSpot. `id:hubspot-ai`
+- **Hypefury** (platform): posts and threads must be scheduled and recycled across social accounts. `id:hypefury`
 - **Jasper** (platform): a marketing team needs on-brand content at volume. `id:jasper`
 - **juzpost-cli** (utility): you want to schedule short-form videos from the terminal through the JuzPost service. `id:juzpost-juzpost-cli`
 - **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
@@ -122,6 +125,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
 - **Metricool** (platform): you need cross-network analytics and scheduling. `id:metricool`
 - **MoneyPrinter V2** (app): you want to study or run scheduled short-video and social automation; check platform rules and AGPL terms. `id:fujiwarachoki-moneyprinterv2`
+- **Namelix** (platform): starting a business and you need name ideas with a logo preview. `id:namelix`
 - **numok** (platform): you sell a SaaS on Stripe and want to run a self-hosted affiliate program. `id:dfg-ar-numok`
 - **Ocoya** (platform): you plan and schedule social posts with AI help. `id:ocoya`
 - **openpromoter** (platform): you want an open-source alternative to paid affiliate software for a SaaS. `id:openpromoter-openpromoter`
@@ -137,6 +141,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **raider** (platform): you run your own affiliate program and want affiliates to generate tracking codes and see their stats. `id:valeriansaliou-raider`
 - **Rakuten Advertising** (platform): your content suits big consumer brands and you have some traffic. `id:rakuten-advertising`
 - **Raspberry AI: Graphics & Placement Prints** (website): you want to see how a graphic or logo placement looks on a garment before production. `id:raspberry-ai-graphics-placement`
+- **Rebrandly** (platform): campaign links need a branded short domain and click stats. `id:rebrandly`
 - **RedInk** (app): Generate social media copy and visuals for Xiaohongshu campaigns; screenshot match to Red Ink is plausible but unconfirmed. `id:github-hismax-redink`
 - **Refabric** (platform): a brand or manufacturer needs design, tech packs and product imagery in one tool. `id:refabric`
 - **refearnapp** (platform): you need self-hostable affiliate and referral tracking at scale. `id:zak123dsfdf-refearnapp`
@@ -155,6 +160,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
 - **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
+- **Typedream** (platform): a simple site or landing page is needed without code. `id:typedream`
 - **Typefully** (platform): drafting and scheduling threads. `id:typefully`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
