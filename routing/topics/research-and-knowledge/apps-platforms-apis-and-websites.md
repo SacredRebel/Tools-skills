@@ -1,6 +1,6 @@
 # Research and knowledge tools: Apps, platforms, APIs and websites
 
-Full detail for 39 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 40 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Google Trends** (website) Free tool for comparing search interest over time and by region. _Use when:_ sanity-checking niche demand and seasonality. <https://trends.google.com/trends/> `id:google-trends`
 - **Granola** (platform) AI notepad that enhances your meeting notes using the transcript. _Use when:_ you want notes without a visible meeting bot. <https://www.granola.ai/> `id:granola`
 - **Grok** (platform) xAI's AI assistant. _Use when:_ you want xAI's model for chat and live X context. <https://grok.com/> `id:grok`
+- **Hugging Face Daily Papers** (website) Daily curated feed of trending AI research papers on Hugging Face with discussion and linked models. _Use when:_ you want a fast daily scan of notable new AI papers with linked code and models. <https://huggingface.co/papers> `id:huggingface-papers`
 - **Islamic Star Patterns (Craig S. Kaplan)** (website) Craig Kaplan's research page on constructing star patterns from template tilings, including hyperbolic and spherical versions. _Use when:_ you want the theory behind star pattern construction, including patterns on spheres. <https://cs.uwaterloo.ca/~csk/other/starpatterns> `id:islamic-star-patterns-craig-s-kaplan`
 - **Kaito Pro** (platform) AI search and tracking platform for Web3 tickers, topics and narratives across thousands of crypto information sources. _Use when:_ you need to research crypto narratives or tokens across many Web3 sources at once; treat as research, not advice. <https://www.pro.kaito.ai/> `id:kaito-pro`
 - **MediaFinder** (app, GPL-3.0) Windows desktop media indexer (Python/PySide6) that catalogs local video/audio/image libraries into SQLite FTS5 search with a TV-style continuous playback mode. _Use when:_ you need fast full-text search and continuous playback across a large local media library on Windows without a server or cloud indexing. <https://github.com/xToshiro/MediaFinder> `id:xtoshiro-mediafinder`

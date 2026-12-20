@@ -1,6 +1,6 @@
 # Coding Agents & Harnesses: Apps, platforms, APIs and websites
 
-Full detail for 56 entries. Back to the index: [../coding-agents-and-harnesses.md](../coding-agents-and-harnesses.md)
+Full detail for 57 entries. Back to the index: [../coding-agents-and-harnesses.md](../coding-agents-and-harnesses.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -37,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Devin MCP server** (website) Official Devin MCP server to create and inspect Devin sessions, gather parallel sessions, and manage playbooks, knowledge and schedules from any MCP client. _Use when:_ an agent should start or monitor cloud Devin sessions. <https://docs.devin.ai/work-with-devin/devin-mcp> `id:devin-mcp-server`
 - **Devin playbooks and skills** (website) Explains Devin playbooks, their move to Skills (new accounts start with Skills from October 24, 2026) and how macros still work. _Use when:_ turning a repeated workflow into a reusable Devin skill. <https://docs.devin.ai/product-guides/using-playbooks> `id:devin-playbooks-and-skills`
 - **GitHub Copilot** (platform) Documentation for GitHub Copilot, GitHub's AI coding assistant and agent. _Use when:_ your team already works in GitHub and VS Code. <https://docs.github.com/copilot> `id:github-copilot`
+- **Google Antigravity** (platform) Google's Gemini-powered agent platform for coding and work, available free as a desktop app, IDE and CLI on macOS, Windows and Linux. _Use when:_ you want a free Gemini-based agentic IDE or CLI as an alternative or complement to Claude Code. <https://antigravity.google/> `id:google-antigravity`
 - **goose** (app, Apache-2.0) an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM _Use when:_ you want an extensible local agent that installs, runs and tests code and uses MCP. <https://github.com/aaif-goose/goose> `id:aaif-goose-goose`
 - **helmor** (app, Apache-2.0) Open-source local workbench for multi-agent software development. _Use when:_ you want a local workbench for multi-agent software development. <https://github.com/dohooo/helmor> `id:dohooo-helmor`
 - **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`

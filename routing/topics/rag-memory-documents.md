@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 68 across 18 categories
+- Entries: 70 across 18 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **codebase-memory-mcp** (agent-tool, MIT) Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. _Use when:_ agents need a local graph and memory of your code, docs and infrastructure. <https://github.com/DeusData/codebase-memory-mcp> `id:deusdata-codebase-memory-mcp`
 - **HTML Anything** (agent-tool) Turn documents, logs and source files into interactive, shareable HTML. _Use when:_ you need documents, logs or source files turned into interactive, shareable HTML. <https://github.com/clockless-org/html-anything> `id:html-anything`
 
-### Frameworks, libraries and SDKs (23)
+### Frameworks, libraries and SDKs (24)
 
 - **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
@@ -64,8 +64,9 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
+- **WeKnora** (framework, MIT (third-party components excepted)) Tencent's open-source LLM knowledge platform that turns raw documents into a queryable RAG store, a reasoning agent and a self-maintaining wiki. _Use when:_ you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. <https://github.com/Tencent/WeKnora> `id:tencent-weknora`
 
-### Apps, platforms, APIs and websites (31)
+### Apps, platforms, APIs and websites (32)
 
 - **Anthropic: effective context engineering for AI agents** (website) Anthropic's engineering post on managing context for agents: keeping it small and high-signal, compaction, notes outside the context window and subagent isolation. _Use when:_ long agent sessions waste tokens or lose track of the goal. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
@@ -94,6 +95,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 - **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`
 - **PdfCraft** (app, MIT OR Apache-2.0) Open-source PDF app in Rust to read, organise, combine, split and secure PDFs, native on macOS, Windows, Linux and FreeBSD and on the web. _Use when:_ you need an offline, native tool to merge, split, protect or read PDF files. <https://github.com/storytold/pdfcraft> `id:storytold-printcraft`
 - **PDFStitcher** (utility, MPL-2.0) Utility to stitch together and modify print-at-home sewing pattern PDFs that are tiled across pages. _Use when:_ you need to rejoin or edit tiled pattern PDFs. <https://github.com/cfcurtis/pdfstitcher> `id:cfcurtis-pdfstitcher`
+- **SignWell** (platform) Electronic-signature service for sending documents for legally binding e-signature. _Use when:_ you need hosted e-signatures fast; docusealco-docuseal is the self-hosted alternative. <https://www.signwell.com/> `id:signwell`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
 - **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
 - **Stirling-PDF** (app) Web-accessible PDF processing toolkit supporting document editing, conversion, merging, splitting and other PDF workflows. _Use when:_ Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. <https://github.com/Stirling-Tools/Stirling-PDF> `id:github-stirling-tools-stirling-pdf`

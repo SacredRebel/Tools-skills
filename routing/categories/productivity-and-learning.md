@@ -2,7 +2,7 @@
 
 Notes, docs, workspace MCPs and reference guides.
 
-- Entries: 48 | Featured: 4
+- Entries: 51 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Notes, docs, workspace MCPs and reference guides.
 
 - **Google Workspace MCP (workspace-mcp)** (agent-tool, MIT) Community MCP server and CLI covering Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts and Chat with multi-user support. _Use when:_ an agent needs to edit Sheets, Docs and Calendar as well as Gmail, not just read mail. <https://github.com/taylorwilsdon/google_workspace_mcp> `id:taylorwilsdon-google-workspace-mcp`
 
-### Apps, platforms, APIs and websites (45)
+### Apps, platforms, APIs and websites (48)
 
 - **AppFlowy** (app, AGPL-3.0) Open-source collaborative documents, knowledge bases, wikis, project boards and AI-assisted workspace; an alternative to Notion. _Use when:_ Build a team wiki, notes, or project workspace with control over deployment and data. <https://github.com/AppFlowy-IO/AppFlowy> `id:appflowy-io-appflowy`
 - **FTC Endorsement Guides: what people are asking** (website) US FTC Q and A on endorsements including affiliate marketing: disclose clearly and conspicuously near each link, in videos and descriptions; 'affiliate link' alone or a buy-now button is not adequate. General guidance, not legal advice. _Use when:_ writing any affiliate content, before publishing a single link. <https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking> `id:ftc-endorsement-guides-faq`
@@ -37,6 +37,7 @@ Notes, docs, workspace MCPs and reference guides.
 - **AFFiNE** (app, MIT/EE) Open-source knowledge workspace combining documents, whiteboard-like edgeless canvas, blocks, local-first storage and collaboration; useful as a product architecture reference. _Use when:_ you need a reference for integrating documents, blocks and whiteboards in one local-first workspace; inspect license boundaries before copying backend or enterprise code. <https://github.com/toeverything/AFFiNE> `id:toeverything-affine`
 - **Ahrefs: affiliate marketing guide for beginners** (website) Ahrefs' beginner guide covering choosing a niche, programs, content, traffic, email, link disclosure and rel=sponsored tagging, and scaling into other businesses. _Use when:_ you want a practical start-to-finish overview from an SEO company. <https://ahrefs.com/blog/affiliate-marketing> `id:ahrefs-affiliate-guide`
 - **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
+- **Asana** (platform) Work and project-management platform for planning projects, tracking tasks and automating workflows, including AI agents working alongside people. _Use when:_ a team needs hosted project and task management; consider opf-openproject or appflowy-io-appflowy as self-hosted alternatives. <https://asana.com/> `id:asana`
 - **Awin help: affiliate marketing basics** (website) Awin's documentation introducing how its affiliate network works for brands and partners: commissions, reports and tracking. Awin publishes no MCP server of its own, so agents reach it through APIs or third-party connectors. _Use when:_ learning how a major affiliate network works before joining. <https://help.awin.com/docs/the-basics-awin-and-affiliate-marketing> `id:awin-basics-docs`
 - **Beautiful.ai** (platform) Presentation software with smart templates and AI generation. _Use when:_ slide layout should fix itself. <https://www.beautiful.ai/> `id:beautiful-ai`
 - **Caimera guide: tech pack from one product image** (website) Caimera's how-to: set up your materials library and measurements (POM) sheets, upload one product image, pick a template, and get an editable tech pack with construction details, sample measurements and full grading, downloadable as PDF or AI. _Use when:_ you want step-by-step instructions for generating a tech pack from an image with Caimera. <https://help.caimera.ai/en/article/how-to-create-a-complete-tech-pack-from-a-single-product-image-1q1hy2o> `id:caimera-tech-pack-guide`
@@ -54,6 +55,7 @@ Notes, docs, workspace MCPs and reference guides.
 - **Grammarly** (platform) Commercial writing assistant for grammar, tone and clarity in browsers and apps. _Use when:_ you want automatic proofreading across apps. <https://www.grammarly.com/> `id:grammarly`
 - **Granola** (platform) AI notepad that enhances your meeting notes using the transcript. _Use when:_ you want notes without a visible meeting bot. <https://www.granola.ai/> `id:granola`
 - **Grok** (platform) xAI's AI assistant. _Use when:_ you want xAI's model for chat and live X context. <https://grok.com/> `id:grok`
+- **Habits Garden** (app) Gamified habit tracker where completing daily habits grows a garden, with social play among friends. _Use when:_ you want a gamified, social habit tracker rather than a plain checklist app. <https://habitsgarden.com/> `id:habits-garden`
 - **LanguageTool** (platform, unknown) Grammar, spelling and style checker for many languages, with a free tier, browser add-ons and an API. _Use when:_ text must be proofread in several languages, as an alternative to Grammarly. <https://languagetool.org/> `id:languagetool`
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
 - **Microsoft Copilot** (platform) Microsoft's AI assistant. _Use when:_ you work mainly in Microsoft 365 and Windows. <https://copilot.microsoft.com/> `id:microsoft-copilot`
@@ -71,6 +73,7 @@ Notes, docs, workspace MCPs and reference guides.
 - **ShareX** (app) Free open-source Windows tool for screen capture, GIF and video recording, annotation, OCR, QR scanning, color picking and automated upload and sharing workflows. _Use when:_ you need fast screenshots or recordings to hand to an AI, with OCR and sharing built in. <https://github.com/ShareX/ShareX> `id:sharex-sharex`
 - **Shopify: affiliate marketing for beginners** (website) Beginner guide covering niche, platform, programs, content, audience and FTC disclosure. _Use when:_ you want a quick overview before starting. <https://www.shopify.com/blog/affiliate-marketing-for-beginners> `id:shopify-affiliate-marketing-for-beginners`
 - **Slides AI** (platform) Tool that turns text into slides for Google Slides and PowerPoint. _Use when:_ you have text and need slides quickly. <https://www.slidesai.io/> `id:slides-ai`
+- **SuperShrimp** (app) Webcam-based posture coach that detects slouching while you work and reports posture scores and alerts. _Use when:_ long desk sessions need automatic posture reminders. <https://www.supershrimp.io/> `id:supershrimp`
 - **Tactiq** (platform) Chrome extension that transcribes video meetings and summarizes them. _Use when:_ you want meeting transcripts without a bot joining. <https://tactiq.io/> `id:tactiq`
 - **tl;dv** (platform) Meeting recorder that transcribes and summarizes video calls. _Use when:_ you want automatic meeting notes. Get consent before recording. <https://tldv.io/> `id:tl-dv`
 - **Whiteboard AI Tutor** (app, MIT) Open-source AI tutor that writes, draws and erases on a whiteboard as it explains, with a benchmark of six models over 288 generation runs and 64 blind-reviewed boards. Early stage. _Use when:_ you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. <https://github.com/molly554/whiteboard-ai-tutor> `id:molly554-whiteboard-ai-tutor`

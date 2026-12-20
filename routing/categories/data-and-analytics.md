@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 54 | Featured: 11
+- Entries: 55 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -66,7 +66,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (26)
+### Apps, platforms, APIs and websites (27)
 
 - **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -92,6 +92,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
 - **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api) Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver subscription. _Use when:_ you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. <https://support.regrid.com/docs/tileserver-api> `id:regrid-tileserver-api-docs`
+- **Tableau** (platform) Salesforce's business-intelligence and data-visualization platform. _Use when:_ an organization standardizes on enterprise BI; github-metabase-metabase is the open-source alternative. <https://www.tableau.com/> `id:tableau`
 - **unstract** (platform, AGPL-3.0) LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows _Use when:_ extracting structured data from documents with LLMs in pipelines. <https://github.com/Zipstack/unstract> `id:zipstack-unstract`
 - **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
 

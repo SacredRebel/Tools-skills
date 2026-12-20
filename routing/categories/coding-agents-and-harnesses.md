@@ -2,7 +2,7 @@
 
 Terminal and IDE coding agents, agent harnesses, orchestration and context tools. Start here to pick or upgrade the agent that writes code.
 
-- Entries: 115 | Featured: 16
+- Entries: 116 | Featured: 16
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`token-and-cost-management`](../topics/token-and-cost-management.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Terminal and IDE coding agents, agent harnesses, orchestration and context tools
 
 ## Full list by group (every entry in this category)
 
-Large list (115 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (23) - full detail: [coding-agents-and-harnesses/agent-skills-and-collections.md](coding-agents-and-harnesses/agent-skills-and-collections.md)
 
@@ -101,7 +101,7 @@ Large list (115 entries): every entry is listed below in brief. Open the group f
 - **SWE-agent** (framework): you want an agent that fixes GitHub issues and a research baseline. `id:swe-agent-swe-agent`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (56) - full detail: [coding-agents-and-harnesses/apps-platforms-apis-and-websites.md](coding-agents-and-harnesses/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [coding-agents-and-harnesses/apps-platforms-apis-and-websites.md](coding-agents-and-harnesses/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -136,6 +136,7 @@ Large list (115 entries): every entry is listed below in brief. Open the group f
 - **Devin MCP server** (website): an agent should start or monitor cloud Devin sessions. `id:devin-mcp-server`
 - **Devin playbooks and skills** (website): turning a repeated workflow into a reusable Devin skill. `id:devin-playbooks-and-skills`
 - **GitHub Copilot** (platform): your team already works in GitHub and VS Code. `id:github-copilot`
+- **Google Antigravity** (platform): you want a free Gemini-based agentic IDE or CLI as an alternative or complement to Claude Code. `id:google-antigravity`
 - **goose** (app): you want an extensible local agent that installs, runs and tests code and uses MCP. `id:aaif-goose-goose`
 - **helmor** (app): you want a local workbench for multi-agent software development. `id:dohooo-helmor`
 - **herdr** (app): you run several coding agents and want one runtime to manage them. `id:herdrdev-herdr`

@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Apps, platforms, APIs and websites
 
-Full detail for 30 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 31 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mixxx** (app) Mixxx is Free DJ software that gives you everything you need to perform live mixes. _Use when:_ you want free DJ software with MIDI controller support. <https://github.com/mixxxdj/mixxx> `id:mixxxdj-mixxx`
 - **MuseScore** (app) MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests! _Use when:_ writing and exporting sheet music. <https://github.com/musescore/MuseScore> `id:musescore-musescore`
 - **noisecraft** (app, GPL-2.0) Browser-based visual programming language and platform for sound synthesis. _Use when:_ you want a visual node-based synth and music platform in the browser. <https://github.com/maximecb/noisecraft> `id:maximecb-noisecraft`
+- **Parrot AI** (app) Celebrity voice-generator app for making novelty audio clips in famous voices. _Use when:_ Use only for clearly labelled personal novelty clips; using a real person's voice commercially or deceptively carries likeness-rights and deepfake risk. <https://www.tryparrotai.com/> `id:parrot-ai`
 - **pipewire** (utility) Mirror of the PipeWire repository (see https://gitlab.freedesktop.org/pipewire/pipewire/) _Use when:_ you want to understand and route low-latency audio devices on Linux. <https://github.com/PipeWire/pipewire> `id:pipewire-pipewire`
 - **plugdata** (app, GPL-3.0) Pure Data as a plugin, with a new GUI _Use when:_ you want Pure Data as a plugin with a modern GUI. <https://github.com/plugdata-team/plugdata> `id:plugdata-team-plugdata`
 - **Realtime Voice Conversion** (utility) Sidecar that streams audio from the microphone through a voice-conversion model to the speaker. _Use when:_ you want live voice conversion from mic to speaker. <https://github.com/storytold/realtime-voice-conversion> `id:storytold-realtime-voice-conversion`

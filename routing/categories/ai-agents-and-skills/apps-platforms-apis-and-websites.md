@@ -1,6 +1,6 @@
 # AI Agents & Skills: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 35 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mcp.run** (platform) Platform for deploying isolated, resource-controlled code modules as MCP-compatible tools, with webhook-triggered tasks, OAuth and SSO. It hosts tools; it is not a design-server directory. _Use when:_ you want to host your own MCP tools securely instead of running them on a laptop. <https://mcp.run/> `id:mcp-run`
 - **OpenMausBot** (app) Open-source chat app that gives you a team of AI bots, each a Claude or Codex agent running locally with its own personality, model, cloud computer and connected apps. _Use when:_ you want several persistent agents you can talk to like contacts and approve actions for. <https://github.com/milind-soni/OpenMausBot> `id:milind-soni-openmausbot`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
+- **skills.sh** (website) Directory for discovering and installing agent skills, with a skills CLI used by several skill packs for installation. _Use when:_ you want to find or install published agent skills from a public directory instead of copying folders by hand. <https://skills.sh/> `id:skills-sh`
 - **Sovrn Commerce MCP docs** (api) Sovrn's MCP documentation: 12 tools for price search, product recommendations, link conversion to affiliate links and transaction reporting; reporting tools are rate limited. _Use when:_ you monetize content with Sovrn Commerce and want Claude to build links and read earnings. <https://developer.sovrn.com/docs/mcp> `id:sovrn-commerce-mcp-docs`
 - **Vapi MCP server docs** (api) Docs for the hosted Vapi MCP server: connect Claude, Codex, Cursor and others, sign in, and manage assistants, calls, tools and simulations; create_call places a real phone call. _Use when:_ connecting Claude to Vapi. <https://docs.vapi.ai/sdk/mcp-server> `id:vapi-mcp-docs`
 - **vibe kanban** (app, Apache-2.0) Get 10X more out of Claude Code, Codex or any coding agent _Use when:_ Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. <https://github.com/BloopAI/vibe-kanban> `id:github-bloopai-vibe-kanban`

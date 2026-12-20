@@ -2,7 +2,7 @@
 
 Research data, OSINT-style lookups, vector-graphics and garment research code.
 
-- Entries: 48 | Featured: 10
+- Entries: 52 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,7 +52,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **Soup — LLM Fine-tuning** (framework, Apache-2.0) Fine-tune LLMs from YAML configurations with layer-streaming techniques intended to reduce GPU memory needs; upstream claims 8B-model training with a 4 GB GPU. _Use when:_ Experiment with low-memory LLM fine-tuning; independently verify hardware, performance and model compatibility. <https://github.com/MakazhanAlpamys/Soup> `id:makazhanalpamys-soup`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (10)
+### Apps, platforms, APIs and websites (13)
 
 - **AmazonMonitor** (app, GPL-3.0) Amazon price checker, item monitor and stock monitor, all shoved into a Discord bot _Use when:_ you want Amazon price and stock alerts in a Discord community. <https://github.com/SpikeHD/AmazonMonitor> `id:spikehd-amazonmonitor`
 - **Consensus** (platform) AI search engine over scientific papers that summarizes evidence. _Use when:_ you need evidence from peer-reviewed research. <https://consensus.app/> `id:consensus`
@@ -62,10 +62,13 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **pricebuddy** (app, GPL-3.0) A self hostable app that tracks prices and sends you notifications when prices match your preferences _Use when:_ you want a self-hosted price tracker to power deal posts and price-drop alerts. <https://github.com/jez500/pricebuddy> `id:jez500-pricebuddy`
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **Gemini Notebook (formerly NotebookLM)** (platform) Google's source-grounded AI research and study notebook, formerly called NotebookLM, for working with uploaded documents and other supported source materials. _Use when:_ Summarize, explore and study a curated set of documents or research sources using Google's notebook assistant. <https://notebook.google/> `id:gemini-notebook`
+- **Google Maps** (platform) Google's mapping and local-business directory, a main source for local lead lists and location research. _Use when:_ you need local-business discovery or location research; for agent access use google-maps-grounding-lite-mcp. <https://www.google.com/maps/about/> `id:google-maps`
+- **Hugging Face Daily Papers** (website) Daily curated feed of trending AI research papers on Hugging Face with discussion and linked models. _Use when:_ you want a fast daily scan of notable new AI papers with linked code and models. <https://huggingface.co/papers> `id:huggingface-papers`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **Vane (formerly Perplexica)** (platform, MIT) Open-source, self-hostable AI answer engine for web research with cited sources, configurable models and retrieval modes. _Use when:_ Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. <https://github.com/ItzCrazyKns/Vane> `id:github-itzcrazykns-vane`
+- **Visualping** (platform) Website change-detection service that alerts by email, SMS, Slack or API when a page changes. _Use when:_ you need hosted page-change alerts without running a server; github-dgtlmoon-changedetection-io is the self-hosted alternative. <https://visualping.io/> `id:visualping`
 
-### Models, research and datasets (22)
+### Models, research and datasets (23)
 
 - **opensanctions** (dataset, MIT) An open database of international sanctions data, persons of interest and politically exposed persons _Use when:_ Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. <https://github.com/opensanctions/opensanctions> `id:github-opensanctions-opensanctions`
 - **star-vector** (model, Apache-2.0) StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and textual inputs to produce high-quality SVG code with remarkable precision. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/joanrod/star-vector> `id:joanrod-star-vector`
@@ -84,6 +87,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **LLM4SVG** (research, MIT) CVPR 2025 official implementation for empowering LLMs to understand and generate complex vector graphics. _Use when:_ you want research code for having an LLM write SVG. <https://github.com/ximinng/LLM4SVG> `id:ximinng-llm4svg`
 - **NeuralClothSim** (model) Neural cloth simulation research code for fast learned garment drape. _Use when:_ exploring learned cloth models faster than physics solvers. <https://github.com/hbertiche/NeuralClothSim> `id:hbertiche-neuralclothsim`
 - **OmniSVG** (model, Apache-2.0) [NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/OmniSVG/OmniSVG> `id:omnisvg-omnisvg`
+- **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
 - **sketch-rnn** (model) Multilayer LSTM and mixture density network that models path-level SVG vector graphics, the sketch-rnn drawing model. _Use when:_ you want a classic model that draws strokes as vector paths. <https://github.com/hardmaru/sketch-rnn> `id:hardmaru-sketch-rnn`
 - **SVGDreamer** (model, MIT) [CVPR 2024] Official implementation for "SVGDreamer: Text Guided SVG Generation with Diffusion Model" https://arxiv.org/abs/2312.16476 _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/ximinng/SVGDreamer> `id:ximinng-svgdreamer`
 - **SVGDreamerV2** (model, MIT) [T-PAMI 2025] Official implementation for "SVGDreamer++: Advancing Editability and Diversity in Text-Guided SVG Generation" https://arxiv.org/abs/2411.17832 _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/ximinng/SVGDreamerV2> `id:ximinng-svgdreamerv2`

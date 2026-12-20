@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers and scrapers for letting LLMs use and read the web.
 
-- Entries: 21 | Featured: 8
+- Entries: 22 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -51,11 +51,12 @@ Browser agents, headless browsers, crawlers and scrapers for letting LLMs use an
 - **SeleniumBase** (framework, MIT) Python APIs for web automation, testing, and bypassing bot-detection. _Use when:_ you need Python browser automation and tests with batteries included. <https://github.com/seleniumbase/SeleniumBase> `id:seleniumbase-seleniumbase`
 - **trafilatura** (library, Apache-2.0) Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML _Use when:_ you need clean article text from web pages. <https://github.com/adbar/trafilatura> `id:adbar-trafilatura`
 
-### Apps, platforms, APIs and websites (5)
+### Apps, platforms, APIs and websites (6)
 
 - **nanobrowser** (app, Apache-2.0) Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks. _Use when:_ an agent should automate tasks in your own logged-in Chrome. <https://github.com/nanobrowser/nanobrowser> `id:nanobrowser-nanobrowser`
 - **skyvern** (platform, AGPL-3.0) Automates browser-based workflows with LLMs and computer vision, including on sites with no API. _Use when:_ automating browser workflows on sites with no API. <https://github.com/Skyvern-AI/skyvern> `id:skyvern-ai-skyvern`
 - **browser** (app, AGPL-3.0) Lightpanda: the headless browser designed for AI and automation _Use when:_ agents need a very light headless browser. <https://github.com/lightpanda-io/browser> `id:lightpanda-io-browser`
+- **BrowserAct** (platform) No-code AI web-scraping and browser-automation service shown in the reel as scraping any site without code. _Use when:_ you want no-code scraping or browser automation and accept a hosted service; respect site terms and robots rules. <https://www.browseract.com/> `id:browseract`
 - **maxun** (platform, AGPL-3.0) Turn any website into a structured API. Extract, automate, search and monitor the web. _Use when:_ you want to turn a site into structured data without code. <https://github.com/getmaxun/maxun> `id:getmaxun-maxun`
 - **steel-browser** (platform, Apache-2.0) Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure. _Use when:_ you want a self-hosted browser API for agents. <https://github.com/steel-dev/steel-browser> `id:steel-dev-steel-browser`
 

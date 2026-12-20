@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 78 across 8 categories
+- Entries: 79 across 8 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (20) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
@@ -74,7 +74,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (35) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (36) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **Google Search Console** (website): you need to see which pages and queries earn search traffic. `id:google-search-console`
@@ -106,6 +106,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
 - **Originality.ai** (platform): checking content, never as sole proof of authorship. `id:originality-ai`
 - **rankme.fast** (platform): you want a self-hosted SEO platform instead of paid suites. `id:selmiabderrahim-rankme-fast`
+- **Semrush** (platform): you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. `id:semrush`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
 - **Surfer AI** (platform): optimizing articles against search competitors. `id:surfer-ai`

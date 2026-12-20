@@ -2,7 +2,7 @@
 
 LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning.
 
-- Entries: 42 across 10 categories
+- Entries: 43 across 10 categories
 - Categories to also check: [`Evals, Observability & Safety`](../categories/evals-observability-and-safety.md), [`Security & Compliance`](../categories/security-and-compliance.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -47,7 +47,7 @@ LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerabili
 - **potrace** (library, GPL-2.0) Mirror of the Potrace tool for tracing a bitmap into scalable vector graphics. _Use when:_ you want the reference Potrace tracer as a dependency. <https://github.com/skyrpex/potrace> `id:skyrpex-potrace`
 - **pypotrace** (library) Python bindings for the Potrace library, for tracing bitmaps to vector paths from Python. _Use when:_ a Python pipeline needs Potrace vectorization. <https://github.com/flupke/pypotrace> `id:flupke-pypotrace`
 
-### Apps, platforms, APIs and websites (21)
+### Apps, platforms, APIs and websites (22)
 
 - **dagster** (platform, Apache-2.0) An orchestration platform for the development, production, and observation of data assets. _Use when:_ orchestrating data pipelines and assets. <https://github.com/dagster-io/dagster> `id:dagster-io-dagster`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
@@ -59,6 +59,7 @@ LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerabili
 - **autotrace** (utility, GPL-2.0) Long-standing command-line bitmap-to-vector converter that traces images into SVG, EPS and other vector formats. _Use when:_ you want a classic scriptable bitmap tracer in a pipeline. <https://github.com/autotrace/autotrace> `id:autotrace-autotrace`
 - **claude-code-hooks-multi-agent-observability** (utility) Real-time monitoring for Claude Code agents through simple hook event tracking. _Use when:_ you want real-time monitoring of many Claude Code agents through hook events. <https://github.com/disler/claude-code-hooks-multi-agent-observability> `id:disler-claude-code-hooks-multi-agent-observability`
 - **coltrace** (utility) convert color image to vector graphics, based heavily on potrace and Imagemagick _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/arnehilmann/coltrace> `id:arnehilmann-coltrace`
+- **Doppler** (platform) Secrets-management platform that syncs and secures environment secrets across cloud, on-prem and AI-agent workloads. _Use when:_ you need hosted secrets sync across environments; infisical-infisical is the open-source alternative. <https://www.doppler.com/> `id:doppler`
 - **goku-image-to-svg-tool** (utility, MIT) A Streamlit image-to-vector tool powered by the Vecto engine upload PNG/JPG and get clean, editable SVG with live side-by-side preview. Vecto SVG : , , SVG/PNG _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/goku-open/goku-image-to-svg-tool> `id:goku-open-goku-image-to-svg-tool`
 - **helicone** (platform, Apache-2.0) Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓 _Use when:_ you want one-line LLM request monitoring. <https://github.com/Helicone/helicone> `id:helicone-helicone`
 - **inkdrop** (utility, MIT) Artsy pixel image to vector graphics converter _Use when:_ you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. <https://github.com/matze/inkdrop> `id:matze-inkdrop`

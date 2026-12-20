@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 77 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 78 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -46,6 +46,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **HotClip** (app, AGPL-3.0) Free open-source AI clipping tool for long videos, live replays and podcasts: finds highlights, uses danmaku heat, adds subtitles, reframes to vertical, and can publish to Chinese platforms. Chinese-language README. _Use when:_ clipping live-stream replays or posting to Douyin, Bilibili or Xiaohongshu. <https://github.com/xixihhhh/hotclip> `id:xixihhhh-hotclip`
 - **igedits** (platform, AGPL-3.0) Self-hosted OpusClip alternative with Docker: ingests a YouTube URL or upload, transcribes, has an AI agent pick 3-7 viral segments, and renders 9:16 clips with captions and face-centered crop. AGPL-licensed. _Use when:_ you want a self-hosted clipping service your agents can call. <https://github.com/tass055/igedits> `id:tass055-igedits`
 - **Inkome** (platform) AI creator studio that scans a YouTube channel's videos and comments, suggests digital products the audience already wants, writes them in the creator's voice and publishes them to a sales page with checkout via Whop, Gumroad or Shopify. From $39/month. _Use when:_ a creator with an existing audience wants product ideas sourced from their own comments rather than guessing what to sell. <https://inkome.ai/> `id:inkome`
+- **Instagram** (platform) Meta's photo, Reels and Stories social network, used as a distribution and lead-generation channel. _Use when:_ planning short-form distribution or DM-based lead funnels; pair with scheduling and clipping tools from the video-editing topic. <https://www.instagram.com/> `id:instagram`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
 - **JoinBrands** (platform) UGC marketplace where creators answer brand briefs and are paid per video. _Use when:_ you want to earn from UGC briefs without a big following. <https://joinbrands.com/> `id:joinbrands`
 - **juzpost-cli** (utility, MIT) Social media scheduling from the terminal — schedule & auto-post short-form videos to TikTok, YouTube Shorts & Instagram. A fast, scriptable CLI social media scheduler. _Use when:_ you want to schedule short-form videos from the terminal through the JuzPost service. <https://github.com/juzpost/juzpost-cli> `id:juzpost-juzpost-cli`

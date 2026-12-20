@@ -1,6 +1,6 @@
 # Affiliate content, SEO, blogs and newsletters: Apps, platforms, APIs and websites
 
-Full detail for 35 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
+Full detail for 36 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenTube SEO** (app, MIT) Open-source VidIQ alternative for YouTube SEO. _Use when:_ Free VidIQ-style keyword and video scoring; small project, check maturity first. <https://github.com/BizMapper/Open-Tube-SEO> `id:github-bizmapper-open-tube-seo`
 - **Originality.ai** (platform) AI-content and plagiarism detector for publishers. Detectors are imperfect and give false positives. _Use when:_ checking content, never as sole proof of authorship. <https://originality.ai/> `id:originality-ai`
 - **rankme.fast** (platform, AGPL-3.0) Self-hosted SEO platform for rank tracking and site monitoring without paid suite subscriptions. _Use when:_ you want a self-hosted SEO platform instead of paid suites. <https://github.com/SelmiAbderrahim/rankme.fast> `id:selmiabderrahim-rankme-fast`
+- **Semrush** (platform) Commercial platform for SEO, keyword research, competitor analysis, PPC and AI-search visibility tracking. _Use when:_ you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. <https://www.semrush.com/> `id:semrush`
 - **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
 - **Seonaut** (app) Open-source technical SEO auditing and website-crawling tool. _Use when:_ you want to self-host a technical SEO audit that crawls a site and reports issues. <https://github.com/StJudeWasHere/seonaut> `id:seonaut`
 - **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`

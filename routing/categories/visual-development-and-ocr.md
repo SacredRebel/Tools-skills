@@ -2,7 +2,7 @@
 
 OCR, screenshot-to-code and design-to-code tools.
 
-- Entries: 18 | Featured: 5
+- Entries: 19 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`rag-memory-documents`](../topics/rag-memory-documents.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,12 +26,13 @@ OCR, screenshot-to-code and design-to-code tools.
 
 ## Full list by group (every entry in this category)
 
-### Frameworks, libraries and SDKs (4)
+### Frameworks, libraries and SDKs (5)
 
 - **EasyOCR** (library, Apache-2.0) Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc. _Use when:_ you need simple multilingual OCR in Python. <https://github.com/JaidedAI/EasyOCR> `id:jaidedai-easyocr`
 - **PaddleOCR** (framework, Apache-2.0) Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. _Use when:_ turning PDFs and images into structured text for AI. <https://github.com/PaddlePaddle/PaddleOCR> `id:paddlepaddle-paddleocr`
 - **surya** (library, Apache-2.0) OCR, layout analysis, reading order, table recognition in 90+ languages _Use when:_ you need OCR plus layout and table detection. <https://github.com/datalab-to/surya> `id:datalab-to-surya`
 - **tesseract** (library, Apache-2.0) Tesseract Open Source OCR Engine (main repository) _Use when:_ you need the classic offline OCR engine. <https://github.com/tesseract-ocr/tesseract> `id:tesseract-ocr-tesseract`
+- **Pillow** (library, MIT-CMU) The maintained fork of the Python Imaging Library for opening, transforming and saving images. _Use when:_ a Python script needs to resize, crop, convert or composite images, e.g. compressing frames for embedded briefings. <https://github.com/python-pillow/Pillow> `id:python-pillow`
 
 ### Apps, platforms, APIs and websites (3)
 

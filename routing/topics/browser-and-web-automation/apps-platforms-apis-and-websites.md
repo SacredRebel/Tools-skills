@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 41 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 42 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Auto-Editor app** (app) Desktop and in-browser editor that finds silent and still sections and cuts them, exporting to media files or Premiere, Final Cut and Resolve. Paid one-time license from about $23.99; online version runs locally in the browser. _Use when:_ you want a GUI first pass that removes dead air. <https://app.auto-editor.com/> `id:auto-editor-app`
 - **Bardeen** (platform) AI automation tool that works in the browser to automate repetitive web tasks. _Use when:_ automating browser-based sales and ops chores. <https://www.bardeen.ai/> `id:bardeen`
 - **browser** (app, AGPL-3.0) Lightpanda: the headless browser designed for AI and automation _Use when:_ agents need a very light headless browser. <https://github.com/lightpanda-io/browser> `id:lightpanda-io-browser`
+- **BrowserAct** (platform) No-code AI web-scraping and browser-automation service shown in the reel as scraping any site without code. _Use when:_ you want no-code scraping or browser automation and accept a hosted service; respect site terms and robots rules. <https://www.browseract.com/> `id:browseract`
 - **chili3d** (app, AGPL-3.0) A browser-based 3D CAD for AI-assisted, parametric and direct modeling. _Use when:_ you want a browser-based 3D CAD that can be AI-assisted. <https://github.com/xiangechen/chili3d> `id:xiangechen-chili3d`
 - **Chrome Music Lab** (website) Google's set of small browser music experiments: spectrogram, harmonics, oscillators and more, with open-source code. _Use when:_ you want proven, simple interaction patterns for teaching sound and harmony visually. <https://musiclab.chromeexperiments.com/> `id:chrome-music-lab`
 - **crawlseo** (platform, MIT) Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard. _Use when:_ you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. <https://github.com/crawlseo/crawlseo> `id:crawlseo-crawlseo`

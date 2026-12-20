@@ -2,7 +2,7 @@
 
 Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only.
 
-- Entries: 40 | Featured: 4
+- Entries: 47 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`evals-and-security`](../topics/evals-and-security.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,14 +35,18 @@ Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools 
 - **HexStrike AI MCP Agents** (framework) AI-powered penetration-testing MCP framework exposing 150+ security tools through 12+ autonomous agents so LLM clients like Claude or Copilot can orchestrate offensive-security workflows. _Use when:_ running authorized penetration tests and you want an MCP execution layer over standard security tooling; requires strict isolation, allowlists and audit controls. <https://github.com/0x4m4/hexstrike-ai> `id:hexstrike-ai`
 - **jest-axe** (library, MIT) Custom Jest matcher for aXe for testing accessibility ♿️🃏 _Use when:_ you want axe accessibility assertions inside Jest tests. <https://github.com/NickColley/jest-axe> `id:nickcolley-jest-axe`
 
-### Apps, platforms, APIs and websites (18)
+### Apps, platforms, APIs and websites (24)
 
+- **Bitwarden** (app) Open-source password manager for individuals, teams and enterprises, storing passwords, passkeys and secrets. _Use when:_ you need a trusted hosted password manager; dani-garcia-vaultwarden is a lightweight self-hosted server compatible with Bitwarden clients. <https://bitwarden.com/> `id:bitwarden`
 - **Comp AI** (platform, AGPL-3.0) Open-source compliance automation platform aimed at helping organizations prepare and manage compliance workflows, similar in category to Vanta or Drata. _Use when:_ Research compliance workflow automation and audit evidence management; verify scope and enterprise requirements. <https://github.com/trycompai/comp> `id:trycompai-comp`
+- **Doppler** (platform) Secrets-management platform that syncs and secures environment secrets across cloud, on-prem and AI-agent workloads. _Use when:_ you need hosted secrets sync across environments; infisical-infisical is the open-source alternative. <https://www.doppler.com/> `id:doppler`
 - **FotoForensics** (website) Digital image-analysis service offering error level analysis, metadata inspection and training for detecting edits. _Use when:_ you need a quick first-pass check of whether a photo has been edited; ELA results need interpretation and are not proof. <https://fotoforensics.com/> `id:fotoforensics`
 - **Holehe** (utility) Python CLI and library that checks whether an email address appears registered on more than 120 sites using registration, login and password-recovery flows as account-existence oracles. _Use when:_ conducting authorized email OSINT checks; treat as sensitive and require explicit authorization because it probes account existence. <https://github.com/megadose/holehe> `id:holehe`
 - **Infisical** (platform) Open-source-oriented secrets management platform for secrets, credentials, certificates, identity and agent access; inspect current license and edition restrictions. _Use when:_ Centralize sensitive application secrets and access policies across projects and environments. <https://github.com/Infisical/infisical> `id:infisical-infisical`
 - **Kali Linux** (website) Official site for the Kali Linux distribution for penetration testing and digital forensics, with docs, metapackages and official Docker images. _Use when:_ you need the standard toolbox image or its documentation for authorised security work. <https://www.kali.org/> `id:kali-linux`
 - **Maigret** (utility) Open-source username OSINT CLI that collects a dossier by checking accounts across thousands of sites, extracting public profile data and recursively following discovered names and links, with optional AI analysis mode. _Use when:_ conducting authorized OSINT research that starts from a username and needs account discovery across many sites; handle with privacy care. <https://github.com/soxoj/maigret> `id:maigret`
+- **Malware Unicorn RE101** (website) Free reverse-engineering workshop covering malware analysis fundamentals and lab setup. _Use when:_ you want a free hands-on intro to reverse engineering before a paid course. <https://malwareunicorn.org/workshops/re101.html> `id:malware-unicorn-re101`
+- **Max Kersten Binary Analysis Course** (website) Free online binary analysis and malware reverse-engineering course by Max Kersten. _Use when:_ you want a free written course on binary analysis to work through at your own pace. <https://maxkersten.nl/binary-analysis-course/> `id:max-kersten-binary-analysis`
 - **motion** (app, GPL-2.0) Motion, a software motion detector _Use when:_ you want a software motion detector for camera feeds. <https://github.com/sackmotion/motion> `id:sackmotion-motion`
 - **motioneye** (app, GPL-3.0) A web frontend for the motion daemon. _Use when:_ you want a web front end to manage and view cameras running the motion daemon. <https://github.com/motioneye-project/motioneye> `id:motioneye-project-motioneye`
 - **OpenSecurityTraining2** (website) Free, self-paced university-style security courses covering assembly, debuggers, reverse engineering and malware analysis. _Use when:_ you want free, in-depth reverse-engineering courses rather than short tutorials. <https://ost2.fyi/> `id:opensecuritytraining2`
@@ -50,15 +54,18 @@ Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools 
 - **pa11y** (utility, LGPL-3.0) Pa11y is your automated accessibility testing pal _Use when:_ you want an automated accessibility test from the command line; automated tools catch only part of WCAG issues. <https://github.com/pa11y/pa11y> `id:pa11y-pa11y`
 - **pa11y-ci** (utility, LGPL-3.0) Pa11y CI is a CI-centric accessibility test runner, built using Pa11y _Use when:_ you want accessibility checks to run in CI over a list of URLs. <https://github.com/pa11y/pa11y-ci> `id:pa11y-pa11y-ci`
 - **pa11y-dashboard** (app, GPL-3.0) Pa11y Dashboard is a web interface which helps you monitor the accessibility of your websites _Use when:_ you want a dashboard that monitors the accessibility of your pages over time. <https://github.com/pa11y/pa11y-dashboard> `id:pa11y-pa11y-dashboard`
+- **Practical Malware Analysis & Triage (TCM Security)** (website) HuskyHacks' hands-on malware analysis and reverse-engineering course on TCM Security Academy, paired with the PMAT Labs repo. _Use when:_ you want a guided video course for malware triage; the labs are free on GitHub as huskyhacks-pmat-labs. <https://academy.tcm-sec.com/p/practical-malware-analysis-triage> `id:tcm-pmat-course`
 - **Shannon** (utility) Autonomous white-box AI pentester for web applications and APIs that combines source-code analysis with live reconnaissance and actively exploits targets, distributed as the npm package @keygraph/shannon under AGPL-3.0. _Use when:_ security-testing web apps or APIs you own or are authorized to test and want an agent that finds and validates exploits end to end. <https://github.com/KeygraphHQ/shannon> `id:shannon`
 - **Shodan** (platform) Search engine and intelligence platform indexing Internet-connected devices and services from public banners and probe responses, with search, monitoring, APIs, CLI, InternetDB and CVEDB. _Use when:_ auditing your own or authorized infrastructure exposure, monitoring network surfaces, or researching device intelligence defensively. <https://www.shodan.io/> `id:shodan`
+- **Vanta (compliance automation)** (platform) Compliance-automation platform for SOC 2, HIPAA, ISO 27001, PCI and GDPR audits. Not the same as the vanta three.js background library. _Use when:_ a company needs audit-ready compliance automation; trycompai-comp is the open-source alternative. <https://www.vanta.com/> `id:vanta-compliance`
 - **Vaultwarden** (platform, AGPL-3.0) Unofficial Bitwarden-compatible self-hosted password-manager server, implemented in Rust. _Use when:_ Host password vault synchronization for personal or team credentials; review security, update and backup requirements. <https://github.com/dani-garcia/vaultwarden> `id:dani-garcia-vaultwarden`
 - **Wazuh** (platform) Open-source XDR and SIEM platform for threat detection, log analysis, file integrity and incident response. _Use when:_ you need self-hosted security monitoring and alerting. <https://github.com/wazuh/wazuh> `id:wazuh-wazuh`
 - **Zeltser: Start Learning Malware Analysis** (website) Lenny Zeltser's roadmap for learning malware analysis, linking free resources for each stage from setting up a lab to reading code. _Use when:_ you are starting malware analysis and want the order to learn things in before choosing courses. <https://zeltser.com/start-learning-malware-analysis> `id:zeltser-malware-analysis-roadmap`
 
-### Models, research and datasets (1)
+### Models, research and datasets (2)
 
 - **MalwareBazaar** (dataset) abuse.ch project sharing community-submitted malware samples with hashes, tags and an API. _Use when:_ you need real, tagged malware samples or hash lookups for defensive research; open only inside an isolated VM. <https://bazaar.abuse.ch/> `id:malwarebazaar`
+- **Practical Malware Analysis (book)** (research) No Starch Press textbook on static and dynamic malware analysis, debugging and hands-on labs. _Use when:_ you want the classic structured textbook for learning defensive malware analysis; some tools in it are dated but the method holds. <https://nostarch.com/malware> `id:practical-malware-analysis-book`
 
 ### Learning, examples and other (17)
 

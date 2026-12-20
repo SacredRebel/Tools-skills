@@ -2,7 +2,7 @@
 
 Market data, quant research and trading research agents. Research only, not financial advice.
 
-- Entries: 33 | Featured: 8
+- Entries: 38 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`finance-and-trading`](../topics/finance-and-trading.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,23 +52,28 @@ Market data, quant research and trading research agents. Research only, not fina
 - **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
 - **StockSharp** (framework) Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). _Use when:_ building algorithmic trading systems in C#. Trading carries risk. <https://github.com/StockSharp/StockSharp> `id:stocksharp-stocksharp`
 
-### Apps, platforms, APIs and websites (16)
+### Apps, platforms, APIs and websites (21)
 
 - **actual** (app, MIT) Local-first personal finance and budgeting app with optional sync and bank import. _Use when:_ you want a local-first personal budgeting app. <https://github.com/actualbudget/actual> `id:actualbudget-actual`
 - **OpenBB** (platform) AI-ready financial research platform giving market data and analysis through a Python SDK, CLI and agent integrations. _Use when:_ an agent needs structured market data and analysis tools. <https://github.com/OpenBB-finance/OpenBB> `id:openbb-finance-openbb`
 - **akaunting** (platform) Free open-source online accounting software for invoices, expenses and reports aimed at small businesses. _Use when:_ a small business needs free online accounting. <https://github.com/akaunting/akaunting> `id:akaunting-akaunting`
 - **Alva** (platform) AI investing agent that researches theses, monitors narratives, backtests ideas and turns them into automated strategy playbooks. _Use when:_ you want an AI agent for investment-thesis research and backtesting; treat outputs as research, not advice. <https://www.alva.xyz/> `id:alva-ai`
+- **Bloomberg Terminal** (platform) Bloomberg's professional financial data, news, analytics and trading terminal. _Use when:_ institutional-grade market data is required; openbb-finance-openbb is the open-source research alternative without equivalent data coverage. <https://www.bloomberg.com/professional/products/bloomberg-terminal/> `id:bloomberg-terminal`
+- **ChainGPT** (platform) Blockchain-focused AI platform offering crypto chat, analytics, smart-contract tooling and NFT generation. _Use when:_ you need crypto- and blockchain-specific AI tooling; verify any contract or trading output independently. <https://www.chaingpt.org/> `id:chaingpt`
+- **Cookie.fun** (website) Index of crypto AI agents ranked by mindshare, smart following, engagement and on-chain data. _Use when:_ you need a quick ranking of crypto AI agents by social and on-chain signals; rankings are not investment advice. <https://agents.cookie.fun/> `id:cookie-fun`
 - **erpnext** (platform, GPL-3.0) Free and Open Source Enterprise Resource Planning (ERP) _Use when:_ you need a full open-source ERP with accounting. <https://github.com/frappe/erpnext> `id:frappe-erpnext`
 - **firefly-iii** (app, AGPL-3.0) Self-hosted personal finance manager with budgets, rules, reports and an API. _Use when:_ you want a self-hosted personal finance manager with an API. <https://github.com/firefly-iii/firefly-iii> `id:firefly-iii-firefly-iii`
 - **Ghostfolio** (app, AGPL-3.0) Open-source wealth and portfolio management application for tracking investments, net worth and asset performance. _Use when:_ Track personal investment holdings and portfolio performance with a self-hosted wealth dashboard. <https://github.com/ghostfolio/ghostfolio> `id:github-ghostfolio-ghostfolio`
 - **Hummingbot** (platform) Open-source infrastructure for algorithmic crypto trading bots. _Use when:_ you want open-source infrastructure to build and run algorithmic crypto trading bots. <https://github.com/hummingbot/hummingbot> `id:hummingbot`
 - **Kaito Pro** (platform) AI search and tracking platform for Web3 tickers, topics and narratives across thousands of crypto information sources. _Use when:_ you need to research crypto narratives or tokens across many Web3 sources at once; treat as research, not advice. <https://www.pro.kaito.ai/> `id:kaito-pro`
+- **Kubera** (platform) Net-worth tracker that aggregates everything you own and owe across banks, brokerages, crypto and other assets. _Use when:_ you want a hosted all-asset net-worth dashboard; github-ghostfolio-ghostfolio is the self-hosted alternative. <https://www.kubera.com/> `id:kubera`
 - **OctoBot** (app, GPL-3.0) Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface. _Use when:_ automating crypto strategies. High risk; not financial advice. <https://github.com/Drakkar-Software/OctoBot> `id:drakkar-software-octobot`
 - **OpenBB** (platform) Open financial data and analytical tooling platform for researchers, analysts and AI agents, with integrations across financial data sources. _Use when:_ Collect and analyze supported financial market data for research workflows; coverage and licensed feeds are not equivalent to a Bloomberg Terminal. <https://github.com/openbq-org/OpenBB> `id:github-openbq-org-openbb`
 - **QuantDinger** (platform, Apache-2.0) The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. _Use when:_ exploring a self-hosted agentic trading research platform. Not financial advice. <https://github.com/OpenByteInc/QuantDinger> `id:openbyteinc-quantdinger`
 - **sure** (app, AGPL-3.0) Community-maintained open-source personal finance app for tracking accounts, budgets and net worth. _Use when:_ you want a community-run personal finance app. <https://github.com/we-promise/sure> `id:we-promise-sure`
 - **TradeNote** (app, unknown) Open-source trading journal for storing, reviewing and analysing trades. _Use when:_ you want a self-hosted journal to review past trades; educational use only. <https://github.com/Eleven-Trading/TradeNote> `id:eleven-trading-tradenote`
 - **Vibe-Trading** (app, MIT) Personal trading-research agent project. Research only, not financial advice; check the README before use. _Use when:_ exploring an agent-based personal trading research tool. Not financial advice. <https://github.com/HKUDS/Vibe-Trading> `id:hkuds-vibe-trading`
+- **Virtuals Protocol** (platform) Platform for tokenized AI agents that produce services and transact on-chain with humans or other agents. _Use when:_ researching on-chain agent economies; treat tokenized agents as speculative assets. <https://www.virtuals.io/> `id:virtuals-protocol`
 - **wealthfolio** (app, AGPL-3.0) A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. _Use when:_ you want a private investment and net worth tracker. <https://github.com/wealthfolio/wealthfolio> `id:wealthfolio-wealthfolio`
 
 ### Models, research and datasets (2)

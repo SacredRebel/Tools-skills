@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 307 across 26 categories
+- Entries: 310 across 27 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (307 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (310 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (186) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
@@ -271,7 +271,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (49) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (52) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -284,6 +284,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **agent-monitor** (utility): you want traces and token breakdowns for subagents. `id:donvito-agent-monitor`
 - **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
 - **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
+- **Blackbox AI** (platform): evaluating Blackbox's current offering; confirm on the live site which product you are getting, since its positioning has changed. `id:blackbox-ai`
 - **cc switch** (app): Manage and switch supported coding-agent configurations in one desktop interface. `id:github-farion1231-cc-switch`
 - **Claude Code multi-agent tools compared (SuperDevSpace)** (website): deciding whether you need a third-party orchestrator or Claude Code's own features. `id:claude-code-multi-agent-tools-compared-superdevspace`
 - **Claude Design** (platform): you want Claude to produce landing pages, mockups or decks and hand them to Claude Code or Canva. `id:claude-design`
@@ -303,6 +304,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **Devin CLI rules and AGENTS.md** (website): writing the project rules Devin reads at the start of every session. `id:devin-cli-rules-and-agents-md`
 - **Devin playbooks and skills** (website): turning a repeated workflow into a reusable Devin skill. `id:devin-playbooks-and-skills`
 - **FreeLLMAPI** (platform): Experiment with a unified endpoint for multiple free-tier LLM providers; verify current limits, provider credentials and allowed use. `id:tashfeenahmed-freellmapi`
+- **Google Antigravity** (platform): you want a free Gemini-based agentic IDE or CLI as an alternative or complement to Claude Code. `id:google-antigravity`
 - **gorest-2d-animation-spritesheet-generator** (utility): you want a local agent-assisted 2D animation spritesheet generator. `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
 - **multi-agents** (utility): you want agent teams in isolated worktrees with budgets and a benchmark of team versus solo. `id:bichengwang-multi-agents`
@@ -317,6 +319,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Shopify AI Toolkit docs** (website): giving an agent accurate Shopify API and theme knowledge. `id:shopify-ai-toolkit-docs`
 - **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
+- **skills.sh** (website): you want to find or install published agent skills from a public directory instead of copying folders by hand. `id:skills-sh`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
 - **ultracodex** (utility): you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. `id:yuanpingsong-ultracodex`
 - **vibe kanban** (app): Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. `id:github-bloopai-vibe-kanban`

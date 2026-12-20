@@ -1,6 +1,6 @@
 # Developer Tools: Frameworks, libraries and SDKs
 
-Full detail for 74 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 76 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -61,6 +61,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pypotrace** (library) Python bindings for the Potrace library, for tracing bitmaps to vector paths from Python. _Use when:_ a Python pipeline needs Potrace vectorization. <https://github.com/flupke/pypotrace> `id:flupke-pypotrace`
 - **python-amazon-paapi** (library, MIT) Amazon Creators API wrapper for Python _Use when:_ a Python script needs Amazon product data and affiliate links. <https://github.com/sergioteula/python-amazon-paapi> `id:sergioteula-python-amazon-paapi`
 - **python-amazonify** (library) Python library that builds Amazon affiliate links by adding your Associates tag to product URLs. _Use when:_ a script must turn product URLs into your tagged Amazon links. <https://github.com/rdegges/python-amazonify> `id:rdegges-python-amazonify`
+- **Qt for Python (PySide6)** (library, LGPL-3.0 or commercial) Official Python bindings for Qt 6, used to build cross-platform desktop GUIs. _Use when:_ building a native-feeling Python desktop app for Windows, macOS or Linux. <https://doc.qt.io/qtforpython-6/> `id:qt-for-python-pyside6`
 - **React** (library, MIT) The JavaScript library for building user interfaces with components. _Use when:_ you need the React source and docs behind most modern web UIs. <https://github.com/facebook/react> `id:facebook-react`
 - **reg-suit** (framework, MIT) Visual regression testing tool that compares screenshots in CI and publishes diff reports using a snapshot store plugin. _Use when:_ you want CI visual regression reports with a hosted snapshot store. <https://github.com/reg-viz/reg-suit> `id:reg-viz-reg-suit`
 - **resvg** (library, Apache-2.0) Rust SVG rendering library that renders SVG to raster images accurately and quickly. _Use when:_ you need reliable SVG to PNG conversion in a pipeline. <https://github.com/linebender/resvg> `id:linebender-resvg`
@@ -70,6 +71,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **scikit-image** (library) Image processing in Python, including structural similarity (SSIM) and other image metrics. _Use when:_ you need SSIM and other image-similarity metrics in Python. <https://github.com/scikit-image/scikit-image> `id:scikit-image-scikit-image`
 - **Scrapling** (framework, BSD-3-Clause) 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev _Use when:_ Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. <https://github.com/D4Vinci/Scrapling> `id:github-d4vinci-scrapling`
 - **sharp** (library, Apache-2.0) High-performance Node.js image processing module for resizing, converting and optimizing JPEG, PNG, WebP, AVIF and SVG. _Use when:_ an agent or app needs fast image conversion and resizing in Node. <https://github.com/lovell/sharp> `id:lovell-sharp`
+- **SQLite** (library, Public domain) Embedded, serverless SQL database engine in a single file, with FTS5 full-text search built in. _Use when:_ an app or agent needs a zero-server local database or fast full-text search over local data. <https://www.sqlite.org/> `id:sqlite`
 - **storybook** (framework, MIT) Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation _Use when:_ developing and documenting UI components in isolation. <https://github.com/storybookjs/storybook> `id:storybookjs-storybook`
 - **svelte** (framework, MIT) Compiler-based UI framework with small bundles and simple reactive syntax. _Use when:_ building UIs with a compiler-based framework. <https://github.com/sveltejs/svelte> `id:sveltejs-svelte`
 - **svgpathtools** (library, MIT) A collection of tools for manipulating and analyzing SVG Path objects and Bezier curves. _Use when:_ a script must analyze, simplify or transform SVG paths programmatically. <https://github.com/mathandy/svgpathtools> `id:mathandy-svgpathtools`

@@ -2,7 +2,7 @@
 
 Charts, diagrams, whiteboards and visual explainers.
 
-- Entries: 38 | Featured: 6
+- Entries: 39 | Featured: 6
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -61,12 +61,13 @@ Charts, diagrams, whiteboards and visual explainers.
 - **vizzu-lib** (library, Apache-2.0) Library for animated data visualizations and data stories. _Use when:_ you want animated, story-style data visualizations. <https://github.com/vizzuhq/vizzu-lib> `id:vizzuhq-vizzu-lib`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
-### Apps, platforms, APIs and websites (7)
+### Apps, platforms, APIs and websites (8)
 
 - **excalidraw** (app, MIT) Open-source virtual whiteboard with hand-drawn diagrams, an embeddable React component, scene JSON, assets, export formats, collaboration hooks and extensive drawing tools. _Use when:_ you want a complete MIT-licensed whiteboard editor to embed or study for a local app, especially sketch-style diagrams, scene export and local persistence. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
 - **betterfountain** (app, MIT) Visual Studio Code extension for writing screenplays in the Fountain format with preview and PDF export. _Use when:_ writing screenplays in Fountain inside VS Code. <https://github.com/piersdeseilligny/betterfountain> `id:piersdeseilligny-betterfountain`
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`
+- **Himalayan Academy Jyotisa - Our Inner Sky** (website) Himalayan Academy's interactive Vedic astrology (Jyotisa) sky and birth-chart tool. _Use when:_ you need a reference interactive Vedic chart and sky visualization for astrology-interface design work. <https://www.himalayanacademy.com/planets/> `id:himalayan-academy-jyotisa`
 - **kanka** (platform) Worldbuilding and tabletop RPG campaign manager for characters, locations, timelines and notes. _Use when:_ managing RPG campaigns and settings. <https://github.com/owlchester/kanka> `id:owlchester-kanka`
 - **notebook** (platform, MIT) Notebook.ai is a set of tools for writers, game designers, and roleplayers to create magnificent universes – and everything within them. _Use when:_ planning characters and worlds for stories and games. <https://github.com/indentlabs/notebook> `id:indentlabs-notebook`
 - **starc** (app, GPL-3.0) Open-source desktop screenwriting software for scripts, outlines and story planning. _Use when:_ you want open-source screenwriting software. <https://github.com/story-apps/starc> `id:story-apps-starc`

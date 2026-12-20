@@ -2,7 +2,7 @@
 
 Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.
 
-- Entries: 33 | Featured: 4
+- Entries: 35 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -44,10 +44,12 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 
 - **EmailValidator** (library, MIT) PHP Email address validator _Use when:_ a PHP app needs to validate email addresses. <https://github.com/egulias/EmailValidator> `id:egulias-emailvalidator`
 
-### Apps, platforms, APIs and websites (10)
+### Apps, platforms, APIs and websites (12)
 
 - **Apollo.io** (platform) Sales intelligence platform with a 240M+ person and 30M+ company database, sequencing, credits-based export and engagement tools. Free tier; Basic from $49/seat/month billed annually. _Use when:_ you need a large filtered B2B contact database with built-in sequencing rather than assembling list-building from scrapers. <https://www.apollo.io/> `id:apollo-io`
 - **BillionMail** (platform, AGPL-3.0) BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr _Use when:_ you want a self-hosted mail server and newsletter tool; follow consent and anti-spam rules. <https://github.com/Billionmail/BillionMail> `id:billionmail-billionmail`
+- **Gmail** (app) Google's email service with Gemini AI features, also the account layer behind Google Workspace. _Use when:_ an agent workflow needs a mailbox for sending, receiving or parsing email via Gmail integrations. <https://workspace.google.com/gmail/> `id:gmail`
+- **Instantly** (platform) Cold-email sales-engagement platform with sending-account warmup, sequences and a lead database. _Use when:_ running cold-email outreach at volume with inbox warmup; instantly-mcp and instantly-api-v2-docs cover agent automation. Follow anti-spam law and honor opt-outs. <https://instantly.ai/> `id:instantly`
 - **Instantly developer docs (API v2)** (api) Instantly's API v2 reference with TypeScript SDK, CLI, OAuth account connection and webhook events. _Use when:_ you are building an integration or automation on top of Instantly. <https://developer.instantly.ai/> `id:instantly-api-v2-docs`
 - **keila** (platform, AGPL-3.0) Open Source Newsletter Tool. _Use when:_ you want an open-source newsletter tool for your audience list. <https://github.com/pentacent/keila> `id:pentacent-keila`
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`

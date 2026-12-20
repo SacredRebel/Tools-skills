@@ -2,7 +2,7 @@
 
 SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 
-- Entries: 57 | Featured: 10
+- Entries: 58 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -62,7 +62,7 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 - **SEOstats** (library) PHP library for collecting SEO-related metrics; original repository is archived. _Use when:_ Use only for reference: a PHP SEO-metrics collector whose original repository is archived. <https://github.com/eyecatchup/SEOstats> `id:seostats`
 - **YoutubeTags** (library, MIT) Python tool that extracts a YouTube video's tags without the official API. _Use when:_ Look up competitors' tags; yt-dlp's tags field does the same. <https://github.com/nuhmanpk/YoutubeTags> `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (29)
+### Apps, platforms, APIs and websites (30)
 
 - **Google Search Console** (website) Free Google tool showing search queries, clicks, indexing status and page issues for your site. _Use when:_ you need to see which pages and queries earn search traffic. <https://search.google.com/search-console/about> `id:google-search-console`
 - **Google: helpful, people-first content** (website) Google's guidance on creating helpful, reliable, people-first content. _Use when:_ Use before scaling AI-assisted affiliate content, to avoid thin or spammy pages. <https://developers.google.com/search/docs/fundamentals/creating-helpful-content> `id:google-helpful-people-first-content`
@@ -88,6 +88,7 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 - **OpenTube SEO** (app, MIT) Open-source VidIQ alternative for YouTube SEO. _Use when:_ Free VidIQ-style keyword and video scoring; small project, check maturity first. <https://github.com/BizMapper/Open-Tube-SEO> `id:github-bizmapper-open-tube-seo`
 - **Plausible Analytics** (website) Privacy-friendly, lightweight web analytics; also self-hostable. _Use when:_ you want simple traffic stats without cookie banners. <https://plausible.io/> `id:plausible-analytics`
 - **rankme.fast** (platform, AGPL-3.0) Self-hosted SEO platform for rank tracking and site monitoring without paid suite subscriptions. _Use when:_ you want a self-hosted SEO platform instead of paid suites. <https://github.com/SelmiAbderrahim/rankme.fast> `id:selmiabderrahim-rankme-fast`
+- **Semrush** (platform) Commercial platform for SEO, keyword research, competitor analysis, PPC and AI-search visibility tracking. _Use when:_ you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. <https://www.semrush.com/> `id:semrush`
 - **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
 - **Seonaut** (app) Open-source technical SEO auditing and website-crawling tool. _Use when:_ you want to self-host a technical SEO audit that crawls a site and reports issues. <https://github.com/StJudeWasHere/seonaut> `id:seonaut`
 - **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`

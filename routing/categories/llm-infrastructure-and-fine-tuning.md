@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits.
 
-- Entries: 29 | Featured: 11
+- Entries: 32 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`rag-memory-documents`](../topics/rag-memory-documents.md), [`llm-infrastructure`](../topics/llm-infrastructure.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -50,13 +50,14 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **transformers** (framework, Apache-2.0) Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. _Use when:_ you need the standard library to load and run or train open models. <https://github.com/huggingface/transformers> `id:huggingface-transformers`
 - **Transformers.js** (library) Hugging Face library that runs transformer models directly in the browser or Node via ONNX Runtime with a Python-like pipeline API, covering NLP, vision, audio and multimodal tasks with no server required. _Use when:_ you need embeddings, classification, depth estimation or other transformer inference client-side in a browser app or game without a backend. <https://github.com/huggingface/transformers.js> `id:transformers-js`
 
-### Apps, platforms, APIs and websites (14)
+### Apps, platforms, APIs and websites (15)
 
 - **bifrost** (platform, Apache-2.0) Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. _Use when:_ you want a high-performance open-source LLM gateway. <https://github.com/maximhq/bifrost> `id:maximhq-bifrost`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
 - **gpt4all** (app, MIT) GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. _Use when:_ you want local LLMs on a normal computer with a simple app. <https://github.com/nomic-ai/gpt4all> `id:nomic-ai-gpt4all`
 - **open-webui** (app) User-friendly AI Interface (Supports Ollama, OpenAI API, ...) _Use when:_ you want a self-hosted chat interface for Ollama and OpenAI-compatible models. <https://github.com/open-webui/open-webui> `id:open-webui-open-webui`
 - **unsloth** (app, Apache-2.0) Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. _Use when:_ you want to fine-tune and run models locally with less memory. <https://github.com/unslothai/unsloth> `id:unslothai-unsloth`
+- **Blackbox AI** (platform) AI company whose site now presents secure AI infrastructure from training to inference with encrypted prompts; the reel presented it as an AI agent for builders. _Use when:_ evaluating Blackbox's current offering; confirm on the live site which product you are getting, since its positioning has changed. <https://www.blackbox.ai/> `id:blackbox-ai`
 - **cherry-studio** (app, AGPL-3.0) Your AI workspace for models, agents, and productivity. _Use when:_ you want a desktop AI workspace that talks to many models and agents. <https://github.com/CherryHQ/cherry-studio> `id:cherryhq-cherry-studio`
 - **gpustack** (platform, Apache-2.0) A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances. _Use when:_ you manage a GPU cluster that serves models. <https://github.com/gpustack/gpustack> `id:gpustack-gpustack`
 - **Groq** (platform) Very fast hosted LLM inference on custom hardware. _Use when:_ latency matters, such as voice agents. <https://groq.com/> `id:groq`
@@ -66,4 +67,9 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **OpenRouter** (platform) Unified API and marketplace to call hundreds of models from many providers. _Use when:_ you want one key and API for many models. <https://openrouter.ai/> `id:openrouter`
 - **Replicate** (platform) Platform to run open models through a simple API. _Use when:_ you want to call image, video or audio models without hosting them. <https://replicate.com/> `id:replicate`
 - **Together AI** (platform) Cloud for running and fine-tuning open models. _Use when:_ you want hosted open-model inference or fine-tuning. <https://www.together.ai/> `id:together-ai`
+
+### Models, research and datasets (2)
+
+- **DeepSeek** (model) Chinese AI lab offering open-weight models (the DeepSeek-V and R series), a chat app and a low-cost API. _Use when:_ you want low-cost API inference or open-weight models to self-host; check data-residency requirements before sending sensitive data. <https://www.deepseek.com/> `id:deepseek`
+- **Kimi** (model) Moonshot AI's Kimi models and chat app, positioned for coding, agentic tasks and long-context work. _Use when:_ evaluating alternative frontier models for coding or agent tasks; check data-residency requirements before sending sensitive data. <https://www.kimi.com/> `id:kimi`
 

@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 240 | Featured: 42
+- Entries: 241 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,7 +63,7 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (240 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (241 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (94) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
@@ -268,7 +268,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (34) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **Dify** (platform): you want a self-hosted visual builder for LLM apps and agents. `id:langgenius-dify`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -301,6 +301,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **mcp.run** (platform): you want to host your own MCP tools securely instead of running them on a laptop. `id:mcp-run`
 - **OpenMausBot** (app): you want several persistent agents you can talk to like contacts and approve actions for. `id:milind-soni-openmausbot`
 - **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
+- **skills.sh** (website): you want to find or install published agent skills from a public directory instead of copying folders by hand. `id:skills-sh`
 - **Sovrn Commerce MCP docs** (api): you monetize content with Sovrn Commerce and want Claude to build links and read earnings. `id:sovrn-commerce-mcp-docs`
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **vibe kanban** (app): Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. `id:github-bloopai-vibe-kanban`

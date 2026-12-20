@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech and voice agent frameworks.
 
-- Entries: 66 | Featured: 15
+- Entries: 67 | Featured: 15
 - Related topics (cross-category, read these too when they match): [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`audio-and-music`](../topics/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -54,7 +54,7 @@ Speech-to-text, text-to-speech and voice agent frameworks.
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 - **vosk-api** (library, Apache-2.0) Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node _Use when:_ speech recognition must run offline on small devices. <https://github.com/alphacep/vosk-api> `id:alphacep-vosk-api`
 
-### Apps, platforms, APIs and websites (31)
+### Apps, platforms, APIs and websites (32)
 
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
 - **ElevenLabs** (platform) Leading AI voice platform for text-to-speech, voice agents and dubbing with an API. Clone voices only with consent. _Use when:_ you need high-quality synthetic voices or voice agents. <https://elevenlabs.io/> `id:elevenlabs`
@@ -76,6 +76,7 @@ Speech-to-text, text-to-speech and voice agent frameworks.
 - **MacWhisper** (platform) Mac app for transcribing audio and video locally with Whisper models. _Use when:_ you want private on-device transcription on a Mac. <https://goodsnooze.gumroad.com/l/macwhisper> `id:macwhisper`
 - **Murf** (platform) AI voiceover and text-to-speech studio. _Use when:_ you want studio-style voiceovers from text. <https://murf.ai/> `id:murf`
 - **OpenWhispr** (app, MIT) Privacy-first cross-platform voice dictation and transcription with local Whisper/Parakeet models or user-provided cloud keys; alternative to Wispr Flow. _Use when:_ Dictate into desktop applications and transcribe audio with local models or optional cloud services. <https://github.com/OpenWhispr/openwhispr> `id:openwhispr-openwhispr`
+- **Parrot AI** (app) Celebrity voice-generator app for making novelty audio clips in famous voices. _Use when:_ Use only for clearly labelled personal novelty clips; using a real person's voice commercially or deceptively carries likeness-rights and deepfake risk. <https://www.tryparrotai.com/> `id:parrot-ai`
 - **Realtime Voice Conversion** (utility) Sidecar that streams audio from the microphone through a voice-conversion model to the speaker. _Use when:_ you want live voice conversion from mic to speaker. <https://github.com/storytold/realtime-voice-conversion> `id:storytold-realtime-voice-conversion`
 - **redirect-vocodes** (utility) Netlify redirect from vo.codes to fakeyou.com. _Use when:_ Use only as an example of a minimal Netlify domain redirect. <https://github.com/storytold/redirect-vocodes> `id:storytold-redirect-vocodes`
 - **Retell outbound calls docs** (api) Retell docs for binding an outbound agent to a number and placing calls with the create phone call API, with dynamic variables, per-call agent overrides and custom SIP headers. _Use when:_ you want to run outbound campaigns on Retell agents. <https://docs.retellai.com/deploy/outbound-call> `id:retell-outbound-docs`

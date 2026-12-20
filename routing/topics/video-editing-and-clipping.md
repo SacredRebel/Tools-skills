@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 168 across 11 categories
+- Entries: 169 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../..
 
 ## Everything tagged for this topic
 
-Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (169 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (46) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
@@ -121,7 +121,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (77) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (78) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -165,6 +165,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **HotClip** (app): clipping live-stream replays or posting to Douyin, Bilibili or Xiaohongshu. `id:xixihhhh-hotclip`
 - **igedits** (platform): you want a self-hosted clipping service your agents can call. `id:tass055-igedits`
 - **Inkome** (platform): a creator with an existing audience wants product ideas sourced from their own comments rather than guessing what to sell. `id:inkome`
+- **Instagram** (platform): planning short-form distribution or DM-based lead funnels; pair with scheduling and clipping tools from the video-editing topic. `id:instagram`
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
 - **JoinBrands** (platform): you want to earn from UGC briefs without a big following. `id:joinbrands`
 - **juzpost-cli** (utility): you want to schedule short-form videos from the terminal through the JuzPost service. `id:juzpost-juzpost-cli`

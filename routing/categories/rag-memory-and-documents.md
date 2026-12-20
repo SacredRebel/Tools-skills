@@ -2,7 +2,7 @@
 
 Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.
 
-- Entries: 32 | Featured: 14
+- Entries: 33 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **repo-context-mcp** (agent-tool, MIT) MCP server: repo map, code search, and token-aware context packs for AI coding agents _Use when:_ agents need token-aware context packs and code search over a repo. <https://github.com/nduc99911/repo-context-mcp> `id:nduc99911-repo-context-mcp`
 - **semble** (agent-tool, MIT) Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read _Use when:_ agents burn tokens grepping code and you want fast accurate search instead. <https://github.com/MinishLab/semble> `id:minishlab-semble`
 
-### Frameworks, libraries and SDKs (12)
+### Frameworks, libraries and SDKs (13)
 
 - **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
 - **graphiti** (framework, Apache-2.0) Framework for building real-time, temporally aware knowledge graphs that give AI agents memory. _Use when:_ agents need a real-time knowledge graph memory. <https://github.com/getzep/graphiti> `id:getzep-graphiti`
@@ -56,6 +56,7 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **liteparse** (library, Apache-2.0) Fast open-source document parser from LlamaIndex for turning files into text for LLM pipelines. _Use when:_ you need a fast, lightweight document parser for LLM pipelines. <https://github.com/run-llama/liteparse> `id:run-llama-liteparse`
 - **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
+- **WeKnora** (framework, MIT (third-party components excepted)) Tencent's open-source LLM knowledge platform that turns raw documents into a queryable RAG store, a reasoning agent and a self-maintaining wiki. _Use when:_ you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. <https://github.com/Tencent/WeKnora> `id:tencent-weknora`
 
 ### Apps, platforms, APIs and websites (16)
 

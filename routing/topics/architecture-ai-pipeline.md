@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 133 across 14 categories
+- Entries: 134 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (133 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (134 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -164,7 +164,7 @@ Large list (133 entries): every entry is listed below in brief. Open the group f
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 
-### Models, research and datasets (10) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
+### Models, research and datasets (11) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
 
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
@@ -172,6 +172,7 @@ Large list (133 entries): every entry is listed below in brief. Open the group f
 - **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
 - **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
 - **Multi-Agent CAD (MAC)** (research): Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. `id:multi-agent-cad-mac`
+- **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`
 - **Text2CAD (NeurIPS Research)** (research): Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. `id:text2cad-neurips-research`

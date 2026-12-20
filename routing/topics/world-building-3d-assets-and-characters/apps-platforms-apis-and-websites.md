@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 35 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,7 +13,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **BlendArMocap** (utility, GPL-3.0) realtime motion tracking in blender using mediapipe and rigify _Use when:_ you want webcam motion tracking driving a Rigify rig in Blender. <https://github.com/cgtinker/BlendArMocap> `id:cgtinker-blendarmocap`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
 - **geometry-script** (utility, GPL-3.0) A scripting API for Blender's Geometry Nodes _Use when:_ you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. <https://github.com/carson-katri/geometry-script> `id:carson-katri-geometry-script`
+- **Google Maps** (platform) Google's mapping and local-business directory, a main source for local lead lists and location research. _Use when:_ you need local-business discovery or location research; for agent access use google-maps-grounding-lite-mcp. <https://www.google.com/maps/about/> `id:google-maps`
 - **goxel** (app, GPL-3.0) Goxel: Free and Open Source 3D Voxel Editor _Use when:_ you want a free 3D voxel editor for blocky characters and world assets. <https://github.com/guillaumechereau/goxel> `id:guillaumechereau-goxel`
+- **Habits Garden** (app) Gamified habit tracker where completing daily habits grows a garden, with social play among friends. _Use when:_ you want a gamified, social habit tracker rather than a plain checklist app. <https://habitsgarden.com/> `id:habits-garden`
 - **Interactive-LLM-Powered-NPCs** (app, MIT) Interactive LLM Powered NPCs, is an open-source project that completely transforms your interaction with non-player characters (NPCs) in any game! 🎮🤖🚀 _Use when:_ you want LLM-powered NPCs that talk and act in existing games. <https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs> `id:akshitireddy-interactive-llm-powered-npcs`
 - **kepler.gl** (app, MIT) Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets. _Use when:_ you want a no-code geospatial analysis and map visualisation tool. <https://github.com/keplergl/kepler.gl> `id:keplergl-kepler-gl`
 - **ldtk** (app, MIT) Modern, lightweight and efficient 2D level editor _Use when:_ you want a modern 2D level editor with auto-tiling rules and clean JSON export. <https://github.com/deepnight/ldtk> `id:deepnight-ldtk`

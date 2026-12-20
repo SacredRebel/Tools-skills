@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 121 across 21 categories
+- Entries: 122 across 21 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (122 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -75,7 +75,7 @@ Large list (121 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (39) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (40) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -95,6 +95,7 @@ Large list (121 entries): every entry is listed below in brief. Open the group f
 - **Google Trends** (website): sanity-checking niche demand and seasonality. `id:google-trends`
 - **Granola** (platform): you want notes without a visible meeting bot. `id:granola`
 - **Grok** (platform): you want xAI's model for chat and live X context. `id:grok`
+- **Hugging Face Daily Papers** (website): you want a fast daily scan of notable new AI papers with linked code and models. `id:huggingface-papers`
 - **Islamic Star Patterns (Craig S. Kaplan)** (website): you want the theory behind star pattern construction, including patterns on spheres. `id:islamic-star-patterns-craig-s-kaplan`
 - **Kaito Pro** (platform): you need to research crypto narratives or tokens across many Web3 sources at once; treat as research, not advice. `id:kaito-pro`
 - **MediaFinder** (app): you need fast full-text search and continuous playback across a large local media library on Windows without a server or cloud indexing. `id:xtoshiro-mediafinder`

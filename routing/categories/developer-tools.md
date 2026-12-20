@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 170 | Featured: 19
+- Entries: 174 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (170 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (174 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -70,7 +70,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (74) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (76) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **colour** (library): you must measure colour difference (CIE ΔE 2000) between a render and a reference. `id:colour-science-colour`
@@ -129,6 +129,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
 - **python-amazon-paapi** (library): a Python script needs Amazon product data and affiliate links. `id:sergioteula-python-amazon-paapi`
 - **python-amazonify** (library): a script must turn product URLs into your tagged Amazon links. `id:rdegges-python-amazonify`
+- **Qt for Python (PySide6)** (library): building a native-feeling Python desktop app for Windows, macOS or Linux. `id:qt-for-python-pyside6`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **reg-suit** (framework): you want CI visual regression reports with a hosted snapshot store. `id:reg-viz-reg-suit`
 - **resvg** (library): you need reliable SVG to PNG conversion in a pipeline. `id:linebender-resvg`
@@ -138,6 +139,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **scikit-image** (library): you need SSIM and other image-similarity metrics in Python. `id:scikit-image-scikit-image`
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
 - **sharp** (library): an agent or app needs fast image conversion and resizing in Node. `id:lovell-sharp`
+- **SQLite** (library): an app or agent needs a zero-server local database or fast full-text search over local data. `id:sqlite`
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
 - **svgpathtools** (library): a script must analyze, simplify or transform SVG paths programmatically. `id:mathandy-svgpathtools`
@@ -147,7 +149,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (57) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (59) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -185,6 +187,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
 - **magpie** (utility): you want Claude Code or Codex to run on a different model plan than the one it was sold with. `id:yetone-magpie`
 - **mitmproxy** (utility): capturing your own app or device traffic for API analysis. `id:mitmproxy-mitmproxy`
+- **Netlify** (platform): you need a hosted deploy target for a static or Jamstack site with Git-based builds; Netlify CLI and MCP entries cover automation. `id:netlify`
 - **Netlify CLI** (utility): an agent has shell access and should run deploys with a CLI. `id:netlify-cli`
 - **Netlify MCP and agent setup docs** (website): you need current connection steps for the Netlify MCP server in a specific agent. `id:netlify-mcp-docs`
 - **odiff** (utility): you need very fast image comparison from the command line or Node. `id:dmtrkovalenko-odiff`
@@ -192,6 +195,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **openapi-mcp-generator** (utility): you have an OpenAPI spec and want an MCP server for it. `id:harsha-iiiv-openapi-mcp-generator`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
 - **PhoneBox** (app): you want a spare Android phone to act as a local control surface for PC monitoring, AI coding session status, media keys and automation triggers. `id:phonebox`
+- **PyInstaller** (utility): you need to ship a Python tool to users who do not have Python installed. `id:pyinstaller`
 - **Python** (platform): Script the connective tissue of a media workflow — parse captions, split storyboard MHTML into sprite images, embed base64 frames, or drive CLI tools  `id:python`
 - **ripgrep** (utility): searching codebases fast, as coding agents do. `id:burntsushi-ripgrep`
 - **Routr** (platform): you need to run your own SIP routing under a voice-agent project. `id:fonoster-routr`

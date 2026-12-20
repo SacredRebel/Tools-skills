@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 91 across 10 categories
+- Entries: 92 across 10 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (91 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -90,7 +90,7 @@ Large list (91 entries): every entry is listed below in brief. Open the group fi
 - **web-audio-api** (library): you want the Web Audio API in Node for tests and offline rendering. `id:audiojs-web-audio-api`
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 
-### Apps, platforms, APIs and websites (30) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (31) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
 
 - **openDAW** (app): you want a next-generation web digital audio workstation to study or build on. `id:andremichelle-opendaw`
 - **Openverse** (platform): sourcing free sound effects and images with clear licences. `id:wordpress-openverse`
@@ -110,6 +110,7 @@ Large list (91 entries): every entry is listed below in brief. Open the group fi
 - **mixxx** (app): you want free DJ software with MIDI controller support. `id:mixxxdj-mixxx`
 - **MuseScore** (app): writing and exporting sheet music. `id:musescore-musescore`
 - **noisecraft** (app): you want a visual node-based synth and music platform in the browser. `id:maximecb-noisecraft`
+- **Parrot AI** (app): Use only for clearly labelled personal novelty clips; using a real person's voice commercially or deceptively carries likeness-rights and deepfake ris `id:parrot-ai`
 - **pipewire** (utility): you want to understand and route low-latency audio devices on Linux. `id:pipewire-pipewire`
 - **plugdata** (app): you want Pure Data as a plugin with a modern GUI. `id:plugdata-team-plugdata`
 - **Realtime Voice Conversion** (utility): you want live voice conversion from mic to speaker. `id:storytold-realtime-voice-conversion`

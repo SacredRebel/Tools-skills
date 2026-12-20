@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Apps, platforms, APIs and websites
 
-Full detail for 21 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 22 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Learn Anything — Explore** (website) Explore a visual, topic-oriented learning and knowledge discovery directory. _Use when:_ Discover structured learning material, topic maps, and references across technical and general subjects. <https://learn-anything.xyz/explore> `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website) Luma's collection of example video prompts across styles, shots and scenes. _Use when:_ you want prompt examples to adapt for brand videos. <https://lumalabs.ai/news/ai-video-prompts> `id:luma-50-ai-video-prompts`
 - **Orfeo** (app, GPL-3.0) A modern piano-learning and MIDI visualization cross-platform app — falling notes, interactive chord & scale explorers, real-time chord detection. From MIDI to mastery. _Use when:_ you want a piano-learning and falling-note MIDI visualiser as a UI reference. <https://github.com/Squarebow/Orfeo> `id:squarebow-orfeo`
+- **Practical Malware Analysis & Triage (TCM Security)** (website) HuskyHacks' hands-on malware analysis and reverse-engineering course on TCM Security Academy, paired with the PMAT Labs repo. _Use when:_ you want a guided video course for malware triage; the labs are free on GitHub as huskyhacks-pmat-labs. <https://academy.tcm-sec.com/p/practical-malware-analysis-triage> `id:tcm-pmat-course`
 - **Shadertoy** (platform) Browser-based shader creation and sharing community: thousands of GLSL effects with source, the reference learning ground for shader craft. _Use when:_ Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. <https://www.shadertoy.com> `id:shadertoy`
 - **sonic-pi** (app) Live-coding music environment: write Ruby-like code to make music, popular for teaching. _Use when:_ making music by writing code. <https://github.com/sonic-pi-net/sonic-pi> `id:sonic-pi-net-sonic-pi`
 - **The Coding Train: Islamic Star Patterns** (website) Coding challenge that implements Hankin star patterns in p5.js with references to Kaplan's paper. _Use when:_ you want a step-by-step tutorial to build star patterns in code. <https://thecodingtrain.com/challenges/54-islamic-star-patterns> `id:the-coding-train-islamic-star-patterns`

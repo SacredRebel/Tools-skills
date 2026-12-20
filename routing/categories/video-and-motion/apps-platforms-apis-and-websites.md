@@ -1,6 +1,6 @@
 # Video & Motion: Apps, platforms, APIs and websites
 
-Full detail for 51 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 52 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **igedits** (platform, AGPL-3.0) Self-hosted OpusClip alternative with Docker: ingests a YouTube URL or upload, transcribes, has an AI agent pick 3-7 viral segments, and renders 9:16 clips with captions and face-centered crop. AGPL-licensed. _Use when:_ you want a self-hosted clipping service your agents can call. <https://github.com/tass055/igedits> `id:tass055-igedits`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
 - **Klap** (platform) Commercial AI tool that converts long videos into vertical shorts with captions and reframing. Verify pricing and API availability before relying on it. _Use when:_ you want a hosted clipper to benchmark against open-source ones. <https://klap.app/> `id:klap-app`
+- **Loom** (app) Screen and camera recorder for Mac and PC that produces shareable async video messages. _Use when:_ you need quick shareable screen walkthroughs for clients or teammates; the open-source alternative is cap. <https://www.loom.com/> `id:loom`
 - **LottieFiles** (platform) Marketplace, editor and tools for Lottie animations, with a large free library. Check each file's licence. _Use when:_ you need ready Lottie animations. <https://lottiefiles.com/> `id:lottiefiles-site`
 - **ManimGX documentation** (website) Docs, gallery and API reference for ManimGX, including an llms-full.txt with step-by-step instructions written for an AI agent making a video. _Use when:_ an agent needs ManimGX's install steps and API before writing a scene. <https://manimgx.academa.ai/> `id:manimgx-docs`
 - **MoneyPrinterTurbo Extended** (app, MIT) Fork of MoneyPrinterTurbo that adds word-by-word subtitle highlighting synchronised to TTS word boundaries and improved text-to-speech for auto-generated videos. _Use when:_ you want automated short videos with karaoke-style word highlighting. <https://github.com/Asad-Ismail/MoneyPrinterTurbo-Extended> `id:asad-ismail-moneyprinterturbo-extended`

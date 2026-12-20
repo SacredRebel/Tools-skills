@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 46 across 15 categories
+- Entries: 48 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,13 +52,14 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Transformers.js** (library) Hugging Face library that runs transformer models directly in the browser or Node via ONNX Runtime with a Python-like pipeline API, covering NLP, vision, audio and multimodal tasks with no server required. _Use when:_ you need embeddings, classification, depth estimation or other transformer inference client-side in a browser app or game without a backend. <https://github.com/huggingface/transformers.js> `id:transformers-js`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (19)
+### Apps, platforms, APIs and websites (20)
 
 - **bifrost** (platform, Apache-2.0) Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. _Use when:_ you want a high-performance open-source LLM gateway. <https://github.com/maximhq/bifrost> `id:maximhq-bifrost`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
 - **langfuse** (platform) Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. _Use when:_ you need tracing, prompt management and evals for LLM apps. <https://github.com/langfuse/langfuse> `id:langfuse-langfuse`
 - **Ollama** (app) Runs and manages open models such as Llama, Qwen and Mistral locally with a simple CLI and local API. _Use when:_ an agent or app needs a local model endpoint with no cloud dependency. <https://github.com/ollama/ollama> `id:ollama-ollama`
 - **unsloth** (app, Apache-2.0) Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. _Use when:_ you want to fine-tune and run models locally with less memory. <https://github.com/unslothai/unsloth> `id:unslothai-unsloth`
+- **Blackbox AI** (platform) AI company whose site now presents secure AI infrastructure from training to inference with encrypted prompts; the reel presented it as an AI agent for builders. _Use when:_ evaluating Blackbox's current offering; confirm on the live site which product you are getting, since its positioning has changed. <https://www.blackbox.ai/> `id:blackbox-ai`
 - **fluxgym** (app, MIT) Dead simple FLUX LoRA training UI with LOW VRAM support _Use when:_ you want to train a FLUX LoRA on your brand style or product with a simple UI. <https://github.com/cocktailpeanut/fluxgym> `id:cocktailpeanut-fluxgym`
 - **gpustack** (platform, Apache-2.0) A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances. _Use when:_ you manage a GPU cluster that serves models. <https://github.com/gpustack/gpustack> `id:gpustack-gpustack`
 - **Groq** (platform) Very fast hosted LLM inference on custom hardware. _Use when:_ latency matters, such as voice agents. <https://groq.com/> `id:groq`
@@ -74,12 +75,13 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Together AI** (platform) Cloud for running and fine-tuning open models. _Use when:_ you want hosted open-model inference or fine-tuning. <https://www.together.ai/> `id:together-ai`
 - **Zeltser: Start Learning Malware Analysis** (website) Lenny Zeltser's roadmap for learning malware analysis, linking free resources for each stage from setting up a lab to reading code. _Use when:_ you are starting malware analysis and want the order to learn things in before choosing courses. <https://zeltser.com/start-learning-malware-analysis> `id:zeltser-malware-analysis-roadmap`
 
-### Models, research and datasets (4)
+### Models, research and datasets (5)
 
 - **CosyVoice** (model, Apache-2.0) Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. _Use when:_ generating multilingual speech with an open model. <https://github.com/QwenAudio/CosyVoice> `id:qwenaudio-cosyvoice`
 - **FinGPT** (model, MIT) FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace. _Use when:_ you need open financial language models. For research only, not financial advice. <https://github.com/AI4Finance-Foundation/FinGPT> `id:ai4finance-foundation-fingpt`
 - **Focal Frequency Loss** (research) Frequency-domain loss function for image reconstruction and synthesis. _Use when:_ training image-reconstruction or synthesis models and you want a frequency-domain loss function. <https://github.com/EndlessSora/focal-frequency-loss> `id:focal-frequency-loss`
 - **joycaption** (model, Apache-2.0) JoyCaption is an image captioning Visual Language Model (VLM) being built from the ground up as a free, open, and uncensored model for the community to use in training Diffusion models. _Use when:_ you need captions for images, for example to prepare LoRA training data. <https://github.com/fpgaminer/joycaption> `id:fpgaminer-joycaption`
+- **Practical Malware Analysis (book)** (research) No Starch Press textbook on static and dynamic malware analysis, debugging and hands-on labs. _Use when:_ you want the classic structured textbook for learning defensive malware analysis; some tools in it are dated but the method holds. <https://nostarch.com/malware> `id:practical-malware-analysis-book`
 
 ### Learning, examples and other (3)
 

@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 173 across 12 categories
+- Entries: 175 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (175 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (41) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
@@ -100,7 +100,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (90) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (92) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -138,6 +138,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`
 - **Flair.ai** (platform): you want to stage a product scene by hand with props and then let AI render it. `id:flair-ai`
 - **FlexOffers** (platform): you need a beginner-friendly network with many small merchants. `id:flexoffers`
+- **Foreplay** (platform): researching competitor ads for product validation or creative briefs; used by the branded-dropshipping-skills winning-product step. `id:foreplay`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
 - **GenZform** (platform): a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. `id:genzform`
 - **Getfloorplan** (platform): finished plans must become polished sales materials quickly without manual visualization work. `id:getfloorplan`
@@ -177,6 +178,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rewardful** (platform): you sell a SaaS on Stripe and want hosted affiliate tracking. `id:rewardful`
 - **SaaS Goldmine: where to find affiliates** (website): hunting for SaaS affiliate programs and how they are typically structured. `id:saas-goldmine-where-to-find-affiliates`
+- **Semrush** (platform): you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. `id:semrush`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
 - **Shopify: affiliate marketing for beginners** (website): you want a quick overview before starting. `id:shopify-affiliate-marketing-for-beginners`

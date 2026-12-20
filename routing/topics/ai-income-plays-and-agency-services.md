@@ -2,7 +2,7 @@
 
 The tool stack for service- and product-based AI income: automation-agency infrastructure, lead generation and enrichment, creator storefronts, digital-product demand research, newsletter platforms with MCP analytics, support chatbots and scheduling.
 
-- Entries: 27 across 7 categories
+- Entries: 28 across 7 categories
 - Categories to also check: [`Creator Economy & Monetization`](../categories/creator-economy-and-monetization.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,7 +52,7 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 
 - **bloggrify** (framework, MIT) Run a blog from Markdown files. Themes, SEO, analytics, newsletter and comments preconfigured. Like Docus, but for blogging. _Use when:_ you want to run a blog from Markdown files with themes, SEO and a newsletter. <https://github.com/bloggrify/bloggrify> `id:bloggrify-bloggrify`
 
-### Apps, platforms, APIs and websites (20)
+### Apps, platforms, APIs and websites (21)
 
 - **Ghost** (platform, MIT) Mature open-source publishing platform for blogs, memberships, paid subscriptions and newsletters. _Use when:_ you want a mature publishing platform with newsletters and memberships. <https://github.com/TryGhost/Ghost> `id:tryghost-ghost`
 - **Apollo.io** (platform) Sales intelligence platform with a 240M+ person and 30M+ company database, sequencing, credits-based export and engagement tools. Free tier; Basic from $49/seat/month billed annually. _Use when:_ you need a large filtered B2B contact database with built-in sequencing rather than assembling list-building from scrapers. <https://www.apollo.io/> `id:apollo-io`
@@ -65,6 +65,7 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 - **GenZform** (platform) AI builder for lead-qualifying quizzes, interactive calculators and multi-step dynamic forms: describe the logic in plain words and it generates branching, scoring and result pages, with email-gated outcomes. Free tier (500 leads/month), Pro from $29/month. _Use when:_ a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. <https://genzform.com/> `id:genzform`
 - **Gumroad** (platform) Creator-commerce platform for selling digital products, subscriptions, memberships, courses and files through hosted storefronts or embedded checkout, charging fees per sale rather than a monthly subscription. _Use when:_ selling digital downloads, guides or small products with minimal setup and no upfront monthly cost. <https://gumroad.com/> `id:gumroad`
 - **Inkome** (platform) AI creator studio that scans a YouTube channel's videos and comments, suggests digital products the audience already wants, writes them in the creator's voice and publishes them to a sales page with checkout via Whop, Gumroad or Shopify. From $39/month. _Use when:_ a creator with an existing audience wants product ideas sourced from their own comments rather than guessing what to sell. <https://inkome.ai/> `id:inkome`
+- **Instantly** (platform) Cold-email sales-engagement platform with sending-account warmup, sequences and a lead database. _Use when:_ running cold-email outreach at volume with inbox warmup; instantly-mcp and instantly-api-v2-docs cover agent automation. Follow anti-spam law and honor opt-outs. <https://instantly.ai/> `id:instantly`
 - **keila** (platform, AGPL-3.0) Open Source Newsletter Tool. _Use when:_ you want an open-source newsletter tool for your audience list. <https://github.com/pentacent/keila> `id:pentacent-keila`
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
 - **MailerLite** (platform, unknown) Email marketing platform with newsletters, automations, landing pages and a free plan. _Use when:_ you need a low-cost newsletter and email automation setup. <https://www.mailerlite.com/> `id:mailerlite`
