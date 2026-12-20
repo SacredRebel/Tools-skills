@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 57 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 58 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **hydra** (utility, AGPL-3.0) Livecoding networked visuals in the browser _Use when:_ you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. <https://github.com/hydra-synth/hydra> `id:hydra-synth-hydra`
 - **TestFit** (platform) Real-time generative site feasibility: instant multifamily, industrial and parking layouts with unit counts, yield and cost feedback while editing constraints. _Use when:_ Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. <https://testfit.io> `id:testfit`
 - **ac9_cloth_retopo** (utility, GPL-3.0) Blender add-on for retopologizing CLO and Marvelous Designer garment meshes in the viewport. _Use when:_ CLO garments exported as meshes need clean topology for rendering or games. <https://github.com/openfashion-labs/ac9_cloth_retopo> `id:openfashion-labs-ac9-cloth-retopo`
+- **Agents Office** (app, PolyForm Noncommercial (plus Sahni.ai terms; non-permissive)) Isometric 3D office visualization that drives headless Claude Code and Codex agents: six departments with 35 agent roles, markdown-brain memory, and a three.js office floor where agents visibly work at desks. _Use when:_ you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. <https://github.com/ajsahni/agents-office> `id:ajsahni-agents-office`
 - **ArtCraft-X** (app) Tauri 2 app aimed at images, video, audio, 3D meshes and worlds, built with Rust and Node. Builds are listed as forthcoming. _Use when:_ following ArtCraft's next-generation app; there are no releases yet. <https://github.com/storytold/artcraftx> `id:storytold-artcraftx`
 - **Beforewear** (platform) Generative AI grounded in garment physics: turns an idea into a sewn, draped 3D garment, then artwork on the flat pieces, mockups on its own models, tech packs and print files. Studio is free to start; build-your-own-garment is announced as coming. _Use when:_ you want AI-generated garments whose prints stay locked to the cloth across seams and folds. <https://beforewear.com/> `id:beforewear-platform`
 - **BlendArMocap** (utility, GPL-3.0) realtime motion tracking in blender using mediapipe and rigify _Use when:_ you want webcam motion tracking driving a Rigify rig in Blender. <https://github.com/cgtinker/BlendArMocap> `id:cgtinker-blendarmocap`

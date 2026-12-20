@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Learning, examples and other
 
-Full detail for 21 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 22 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome Opus 5.5 Videos** (repository) Community collection of viral videos made with Claude Opus 5.5 and the prompts behind them: 703 prompts, 418 with live remakes on Skillry, grouped across motion graphics, explainers, 3D scenes and interactive work. _Use when:_ you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. <https://github.com/yihui-dev/awesome-opus5-5-videos> `id:awesome-opus-5-5-videos`
 - **claude-code-hooks-mastery** (example) Tutorial repository for mastering Claude Code hooks: examples of intercepting prompts and tool calls to add safety, logging and automation. _Use when:_ learning to control Claude Code with hooks. <https://github.com/disler/claude-code-hooks-mastery> `id:disler-claude-code-hooks-mastery`
 - **Cloth-Simulation-WebGPU** (example) Cloth simulation using WebGPU compute shaders, a small example of how browser cloth solvers run on the GPU. _Use when:_ learning how browser cloth solvers work on the GPU. <https://github.com/nakjun/Cloth-Simulation-WebGPU> `id:nakjun-cloth-simulation-webgpu`
+- **CodeFast** (digital-product) Paid coding course focused on building and shipping an online business product quickly. _Use when:_ a non-developer wants a structured course aimed at shipping a first web product rather than general computer science. <https://codefa.st/> `id:codefast`
 - **data-engineering-zoomcamp** (repository) Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼 _Use when:_ learning data engineering from a free course. <https://github.com/DataTalksClub/data-engineering-zoomcamp> `id:datatalksclub-data-engineering-zoomcamp`
 - **generative-ai-for-beginners** (repository, MIT) 21 Lessons, Get Started Building with Generative AI _Use when:_ onboarding someone to building with generative AI. <https://github.com/microsoft/generative-ai-for-beginners> `id:microsoft-generative-ai-for-beginners`
 - **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`

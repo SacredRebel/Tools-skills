@@ -2,7 +2,7 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 136 | Featured: 8
+- Entries: 138 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (136 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (15) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **unsplash-js** (library): a site or agent should fetch licensed stock photos via the official Unsplash API. `id:unsplash-unsplash-js`
 
-### Apps, platforms, APIs and websites (74) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (75) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
 - **OpenAI image prompting guide** (website): working with ChatGPT or the API for images and you want the official prompt structure. `id:openai-image-prompting-guide`
@@ -86,6 +86,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **Creatify** (platform): you want many avatar ad drafts per SKU from product pages. `id:creatify`
 - **custom-models** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:upscayl-custom-models`
 - **DevAssistant** (platform): an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into p `id:devassistant`
+- **DiffusionBee** (app): you want local, offline Stable Diffusion on a Mac without installing Python environments. `id:diffusionbee`
 - **Dzine** (platform): you want generation plus editing in one design tool. `id:dzine`
 - **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`
 - **ecommerce-image-ai-processor** (app): you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chin `id:mf-yang-ecommerce-image-ai-processor`
@@ -142,7 +143,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
 - **Zemith for ecommerce sellers** (platform): you want photos, listing text and a video ad from one subscription. `id:zemith-for-ecommerce-sellers`
 
-### Models, research and datasets (36) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
+### Models, research and datasets (37) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **Segment Anything (SAM)** (model): you need prompt-driven object masks, for example for cutouts, editing or dataset labelling. `id:facebookresearch-segment-anything`
@@ -178,6 +179,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **stable diffusion** (research): you want the original latent text-to-image diffusion model code and weights reference. `id:compvis-stable-diffusion`
 - **stable-diffusion-webui-rembg** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:automatic1111-stable-diffusion-webui-rembg`
 - **StableVITON** (model): you need research code for diffusion-based virtual try-on; check its licence before any commercial use. `id:rlawjdghek-stableviton`
+- **Wan2.2** (model): you need open-weights video generation you can run locally or in your own pipeline instead of a hosted video API; the 5B variant fits a single high-en `id:wan-video-wan22`
 - **withoutbg-python** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:withoutbg-withoutbg-python`
 - **ZIM** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:naver-ai-zim`
 

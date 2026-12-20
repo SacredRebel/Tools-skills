@@ -1,6 +1,6 @@
 # AI Agents & Skills: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 34 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenHands** (platform, MIT) 🙌 OpenHands: AI-Driven Development _Use when:_ Explore an open-source AI software engineering agent to implement and maintain code with human review. <https://github.com/OpenHands/OpenHands> `id:github-openhands-openhands`
 - **registry** (platform) A community driven registry service for Model Context Protocol (MCP) servers. _Use when:_ you want the official registry for discovering MCP servers. <https://github.com/modelcontextprotocol/registry> `id:modelcontextprotocol-registry`
 - **8 best MCP servers for affiliate marketing (ChatAds)** (website) Comparison of eight affiliate MCP servers (ChatAds Commerce, Sovrn, Zapier for Awin, Affiliate.com, Apify actors, Hi Energy, affiliate-networks-mcp, impact.com) by setup, link ownership and cost. Written by a vendor of one of them, so check claims. _Use when:_ choosing which affiliate MCP server fits your networks. <https://www.getchatads.com/blog/eight-best-mcp-servers-for-affiliate-marketing> `id:affiliate-mcp-servers-roundup`
+- **Agents Office** (app, PolyForm Noncommercial (plus Sahni.ai terms; non-permissive)) Isometric 3D office visualization that drives headless Claude Code and Codex agents: six departments with 35 agent roles, markdown-brain memory, and a three.js office floor where agents visibly work at desks. _Use when:_ you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. <https://github.com/ajsahni/agents-office> `id:ajsahni-agents-office`
 - **AnythingLLM** (platform, MIT) Open-source local-first AI workspace for chatting with documents, retrieval-augmented knowledge bases and configurable AI agents. _Use when:_ Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. <https://github.com/Mintplex-Labs/anything-llm> `id:github-mintplex-labs-anything-llm`
 - **Apify: Website to OpenAPI Spec actor** (api) Community Apify actor that browses a site, captures XHR, fetch and GraphQL calls and returns an OpenAPI 3.1 spec, also from HAR files, with an MCP endpoint. Paid per run; community-made with few users. _Use when:_ you want a hosted one-shot website-to-OpenAPI run. <https://apify.com/jixiaohao/network-to-openapi> `id:apify-network-to-openapi`
 - **AutoGPT** (platform) AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. _Use when:_ you want the original autonomous-agent platform to build or study. <https://github.com/Significant-Gravitas/AutoGPT> `id:significant-gravitas-autogpt`

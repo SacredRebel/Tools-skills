@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: MCP servers and agent tools
 
-Full detail for 16 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 18 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,4 +20,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 - **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`
 - **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
+- **TubeLab YouTube MCP** (agent-tool) MCP server that gives Claude live YouTube channel data and outlier/viral-video detection for content strategy. _Use when:_ Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. <https://tubelab.net/youtube-mcp/claude> `id:tubelab-youtube-mcp`
+- **vidIQ for Claude** (agent-tool) Official vidIQ connector for Claude providing YouTube analytics, keyword research and competitor data, listed in Claude's connector directory. _Use when:_ you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. <https://vidiq.com/claude/> `id:vidiq-claude-connector`
 

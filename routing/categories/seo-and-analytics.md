@@ -2,7 +2,7 @@
 
 SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 
-- Entries: 56 | Featured: 10
+- Entries: 57 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -62,7 +62,7 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 - **SEOstats** (library) PHP library for collecting SEO-related metrics; original repository is archived. _Use when:_ Use only for reference: a PHP SEO-metrics collector whose original repository is archived. <https://github.com/eyecatchup/SEOstats> `id:seostats`
 - **YoutubeTags** (library, MIT) Python tool that extracts a YouTube video's tags without the official API. _Use when:_ Look up competitors' tags; yt-dlp's tags field does the same. <https://github.com/nuhmanpk/YoutubeTags> `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (28)
+### Apps, platforms, APIs and websites (29)
 
 - **Google Search Console** (website) Free Google tool showing search queries, clicks, indexing status and page issues for your site. _Use when:_ you need to see which pages and queries earn search traffic. <https://search.google.com/search-console/about> `id:google-search-console`
 - **Google: helpful, people-first content** (website) Google's guidance on creating helpful, reliable, people-first content. _Use when:_ Use before scaling AI-assisted affiliate content, to avoid thin or spammy pages. <https://developers.google.com/search/docs/fundamentals/creating-helpful-content> `id:google-helpful-people-first-content`
@@ -73,6 +73,7 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 - **Arvow** (platform) Commercial AI blog and SEO article writer. _Use when:_ you want automated SEO blog drafts; review for quality and originality. <https://arvow.com/> `id:arvow`
 - **bisibility** (platform, AGPL-3.0) Open-source SEO platform. Track Google rankings. Research keywords. Inspect backlinks. _Use when:_ you need open-source rank tracking, keyword research and backlink inspection. <https://github.com/CorgiCorner/bisibility> `id:corgicorner-bisibility`
 - **crawlseo** (platform, MIT) Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard. _Use when:_ you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. <https://github.com/crawlseo/crawlseo> `id:crawlseo-crawlseo`
+- **DataFast** (platform) Revenue-attribution web analytics that ties visitors and marketing channels to the payments they generate, from first click to customer. _Use when:_ you need to know which marketing channel actually produces paying customers, not just traffic. <https://datafa.st/> `id:datafast`
 - **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
 - **Google Trends** (website) Free tool for comparing search interest over time and by region. _Use when:_ sanity-checking niche demand and seasonality. <https://trends.google.com/trends/> `id:google-trends`
 - **Google: qualify your outbound links** (website) Google's documentation asking sites to mark affiliate and paid links with rel=sponsored or rel=nofollow. _Use when:_ setting up affiliate links so your site follows Google's link guidance. <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> `id:google-qualify-outbound-links`

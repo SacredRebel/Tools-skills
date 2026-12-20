@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 189 across 16 categories
+- Entries: 191 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (191 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -132,7 +132,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (57) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (58) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -140,6 +140,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
 - **TestFit** (platform): Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. `id:testfit`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
+- **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
 - **ArtCraft-X** (app): following ArtCraft's next-generation app; there are no releases yet. `id:storytold-artcraftx`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
@@ -209,7 +210,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (23) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
+### Learning, examples and other (24) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
@@ -230,6 +231,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
 - **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
+- **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
 - **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
 - **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`

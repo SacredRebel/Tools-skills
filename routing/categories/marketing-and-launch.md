@@ -2,7 +2,7 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 118 | Featured: 25
+- Entries: 121 | Featured: 25
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -46,7 +46,7 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (118 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
@@ -70,16 +70,18 @@ Large list (118 entries): every entry is listed below in brief. Open the group f
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
 - **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
 
-### MCP servers and agent tools (1) - full detail: [marketing-and-launch/mcp-servers-and-agent-tools.md](marketing-and-launch/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (3) - full detail: [marketing-and-launch/mcp-servers-and-agent-tools.md](marketing-and-launch/mcp-servers-and-agent-tools.md)
 
 - **postiz-agent** (agent-tool): Claude or another agent should schedule social posts through Postiz from the command line. `id:gitroomhq-postiz-agent`
+- **TubeLab YouTube MCP** (agent-tool): Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. `id:tubelab-youtube-mcp`
+- **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
 ### Frameworks, libraries and SDKs (2) - full detail: [marketing-and-launch/frameworks-libraries-and-sdks.md](marketing-and-launch/frameworks-libraries-and-sdks.md)
 
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (85) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (86) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -154,6 +156,7 @@ Large list (118 entries): every entry is listed below in brief. Open the group f
 - **Simple Kuma** (app): you want to track clicks, conversions and campaign stats on your own server. `id:kumatrk-initialrelease`
 - **Skimlinks** (platform): you want automatic monetization without applying merchant by merchant. `id:skimlinks`
 - **social-media-kit** (app): you want a tool to create, format and post content across social platforms. `id:terrytangyuan-social-media-kit`
+- **Stalkr** (platform): you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. `id:stalkr`
 - **supaffi** (platform): you want the simplest self-hosted affiliate tool for a small SaaS. `id:ugolbck-supaffi`
 - **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
 - **telegram-bot-amazon** (utility): a community shares Amazon links and you want your tag applied where policy allows. `id:lucatnt-telegram-bot-amazon`

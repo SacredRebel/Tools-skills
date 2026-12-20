@@ -1,6 +1,6 @@
 # MCP servers and tooling: Apps, platforms, APIs and websites
 
-Full detail for 56 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 57 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -55,6 +55,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SolidCraft** (app, Apache-2.0) Open-source parametric 3D CAD in pure Rust: sketch, constrain and build solids with a feature timeline on desktop or in the browser, with a built-in MCP server for AI agents. Community app in the ArtCraft launcher. _Use when:_ you want free parametric 3D CAD that an AI agent can also drive through MCP. <https://github.com/tangency-labs/solidcraft> `id:tangency-labs-solidcraft`
 - **Sovrn Commerce MCP docs** (api) Sovrn's MCP documentation: 12 tools for price search, product recommendations, link conversion to affiliate links and transaction reporting; reporting tools are rate limited. _Use when:_ you monetize content with Sovrn Commerce and want Claude to build links and read earnings. <https://developer.sovrn.com/docs/mcp> `id:sovrn-commerce-mcp-docs`
 - **Sparkit** (platform) Commercial agentic platform for building a fashion brand: 17 AI agents (creative director, pattern maker, sourcing, production) take a prompt to a tech pack, then production through partner factories, with a Marketplace MCP. Vendor claims, so verify factories and pricing. _Use when:_ you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. <https://www.spaarkd.com/> `id:sparkit-fashion-agents`
+- **Stalkr** (platform) Social-listening service that monitors X, Reddit, YouTube and LinkedIn mentions of a brand, product or competitor and alerts via email, webhooks, MCP or API. _Use when:_ you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. <https://www.stalkr.ai/> `id:stalkr`
 - **Style3D** (platform) AI plus 3D fashion ecosystem covering garment design, digital sampling, fabric digitisation and manufacturing collaboration, with AI-to-3D from sketch or image and an agent MCP in Studio. _Use when:_ you want an AI-forward 3D garment pipeline from sketch to production files. <https://www.style3d.com/> `id:style3d-fashion-ai`
 - **Style3D Studio** (website) Style3D's AI plus 3D fashion design software with pattern editing, sewing, simulation, graphic placement grading and an MCP so AI agents can automate 3D garment modeling; free tier is non-commercial. _Use when:_ you want a CLO alternative whose agent MCP is built in. <https://studio.style3d.com/> `id:style3d-studio`
 - **Topview** (platform) AI video agent that plans scenes from a product URL, images or reference video and generates marketing videos on an editable canvas; offers MCP, skills and an API. _Use when:_ you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). <https://www.topview.ai/> `id:topview`

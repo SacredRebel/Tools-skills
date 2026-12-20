@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 226 across 17 categories
+- Entries: 228 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (226 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (228 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (33) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -170,7 +170,7 @@ Large list (226 entries): every entry is listed below in brief. Open the group f
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 
-### Apps, platforms, APIs and websites (63) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (64) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
 
 - **dagster** (platform): orchestrating data pipelines and assets. `id:dagster-io-dagster`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -181,6 +181,7 @@ Large list (226 entries): every entry is listed below in brief. Open the group f
 - **Motion** (website): animating web UI with a modern library. `id:motion-dev`
 - **tiled** (app): you want the standard flexible tilemap and level editor with export to most engines. `id:mapeditor-tiled`
 - **Twinmotion** (app): Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. `id:twinmotion`
+- **10 Claude Animation Styles (prompts)** (website): you need named animation style vocabularies to steer Claude-generated motion pieces. `id:hammad-claude-animation-styles`
 - **ArtCraft-X** (app): following ArtCraft's next-generation app; there are no releases yet. `id:storytold-artcraftx`
 - **Aseprite** (app): Use for serious pixel-art and sprite animation work. `id:aseprite`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
@@ -253,7 +254,7 @@ Large list (226 entries): every entry is listed below in brief. Open the group f
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (26) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (27) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
@@ -279,6 +280,7 @@ Large list (226 entries): every entry is listed below in brief. Open the group f
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 - **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example): you want a small Rust and Bevy experiment to read. `id:storytold-storyteller-bevy`
+- **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
 - **threejs-procedural-dungeon** (example): you want a seeded real-time procedural dungeon generator in three.js to copy from. `id:majidmanzarpour-threejs-procedural-dungeon`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
 

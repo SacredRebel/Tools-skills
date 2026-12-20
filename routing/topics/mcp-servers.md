@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 218 across 34 categories
+- Entries: 222 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (218 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (222 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (218 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (126) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (128) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
@@ -165,6 +165,7 @@ Large list (218 entries): every entry is listed below in brief. Open the group f
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
+- **TubeLab YouTube MCP** (agent-tool): Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. `id:tubelab-youtube-mcp`
 - **Twilio MCP** (agent-tool): Claude should send texts and manage calls and numbers through Twilio. `id:twilio-labs-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 - **Unreal_mcp** (agent-tool): you want a broad MCP server for automating the Unreal Editor. `id:chir24-unreal-mcp`
@@ -172,6 +173,7 @@ Large list (218 entries): every entry is listed below in brief. Open the group f
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **Vapi MCP server** (agent-tool): Claude should create assistants and place or schedule real outbound calls through Vapi. `id:vapiai-mcp-server`
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
+- **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 - **yahoo-finance-mcp** (agent-tool): an agent should look up stock data through MCP. `id:alex2yang97-yahoo-finance-mcp`
 - **YouTube MCP Server (pauling-ai)** (agent-tool): Give an agent full YouTube Analytics (retention curves, reporting) when a hosted connector such as Composio is not enough; requires your own Google Cl `id:github-pauling-ai-youtube-mcp-server`
 - **youtube-mcp-server** (agent-tool): an agent should read and manage YouTube channel data. `id:zubeidhendricks-youtube-mcp-server`
@@ -191,7 +193,7 @@ Large list (218 entries): every entry is listed below in brief. Open the group f
 - **Omega** (framework): you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. `id:future-agi-omega`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (56) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -244,19 +246,21 @@ Large list (218 entries): every entry is listed below in brief. Open the group f
 - **SolidCraft** (app): you want free parametric 3D CAD that an AI agent can also drive through MCP. `id:tangency-labs-solidcraft`
 - **Sovrn Commerce MCP docs** (api): you monetize content with Sovrn Commerce and want Claude to build links and read earnings. `id:sovrn-commerce-mcp-docs`
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
+- **Stalkr** (platform): you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. `id:stalkr`
 - **Style3D** (platform): you want an AI-forward 3D garment pipeline from sketch to production files. `id:style3d-fashion-ai`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
 - **Topview** (platform): you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). `id:topview`
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 
-### Learning, examples and other (9) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
+### Learning, examples and other (10) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
 
 - **agentshield** (security-tool): auditing agent configs, MCP servers and tool permissions for vulnerabilities before you trust them. `id:affaan-m-agentshield`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
 - **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
 - **agentic-engineering-handbook** (repository): you want a learning handbook covering Claude, MCP, harnesses, evals and production agents. `id:keyuchen21-agentic-engineering-handbook`
 - **AI-Infra-Guard** (security-tool): red-teaming AI infrastructure and MCP ecosystems you own. `id:tencent-ai-infra-guard`
+- **OpenShorts** (repository): you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. `id:mutonby-openshorts`
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`

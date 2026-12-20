@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 31 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 32 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mixamo** (platform) Adobe's free auto-rigging and motion-capture animation library: upload a humanoid mesh, get it rigged with thousands of animations. _Use when:_ characters need rigging and quality animations fast and free — pairs with any engine. <https://www.mixamo.com> `id:mixamo`
 - **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
 - **Twinmotion** (app) Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases. _Use when:_ Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. <https://www.twinmotion.com> `id:twinmotion`
+- **10 Claude Animation Styles (prompts)** (website) Copy-paste prompt guide: one base prompt plus ten style lines (Hologram through Claymation) for generating animations with Claude, with notes on exporting MP4. _Use when:_ you need named animation style vocabularies to steer Claude-generated motion pieces. <https://withhammad.com/resources/claude-animation-styles-prompts> `id:hammad-claude-animation-styles`
 - **Aseprite** (app) The standard pixel-art and sprite-animation editor; source-available, inexpensive prebuilt binaries, deep palette/animation tooling. _Use when:_ Use for serious pixel-art and sprite animation work. <https://github.com/aseprite/aseprite> `id:aseprite`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`
 - **Cult UI MCP server docs** (website) Documentation for the Cult UI MCP server, which lets an agent browse and install Cult UI registry components. _Use when:_ an agent should pick and add Cult UI components itself. <https://www.cult-ui.com/docs/mcp-server> `id:cult-ui-mcp-server`

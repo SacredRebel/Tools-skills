@@ -2,7 +2,7 @@
 
 Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.
 
-- Entries: 32 | Featured: 4
+- Entries: 33 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -57,7 +57,7 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 - **Resend** (platform) Email API for developers covering transactional and marketing email, inbound mail, an MCP server, skills and SDKs. Free plan of 3,000 emails a month. _Use when:_ an app or agent needs to send or receive email through an API, with a free tier to start. <https://resend.com/> `id:resend`
 - **Sellbird** (app) Self-hosted open-source outreach platform, formerly Harvey, that finds companies and decision makers, verifies emails, writes personalized cold email and handles replies, running inside Claude Code, Claude desktop or Codex on your own subscription with approval-gated sending. _Use when:_ you want AI-agent-driven cold outreach that runs on your own Claude or ChatGPT plan with human approval before anything is sent. <https://github.com/ethanplusai/sellbird> `id:sellbird`
 
-### Learning, examples and other (12)
+### Learning, examples and other (13)
 
 - **OpenOutreach** (repository, Apache-2.0) Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install. _Use when:_ you want a self-hosted AI agent that finds B2B leads from a product description and emails them from your own mailbox. <https://github.com/eracle/OpenOutreach> `id:eracle-openoutreach`
 - **react email** (repository, MIT) 💌 Build and send emails using React _Use when:_ you want to build and send emails with React components. <https://github.com/resend/react-email> `id:resend-react-email`
@@ -69,6 +69,7 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 - **email landing page** (repository, unknown) Bootstrap-based, Heroku-ready, easily customizable marketing landing page that integrates with MailChimp. Simple Sinatra server app. _Use when:_ you want a Bootstrap email-capture landing page that connects to MailChimp and deploys to Heroku. <https://github.com/quartzmo/email-landing-page> `id:quartzmo-email-landing-page`
 - **Email Marketing** (repository) 📪 Super customizable Emailing - Personalized Email & Mass emailing & Email CRM & CRM in your Inbox _Use when:_ you want customisable mass-emailing with personalised email and a built-in CRM. <https://github.com/Email-Dashboard/Email-Marketing> `id:email-dashboard-email-marketing`
 - **GoHighLevel + n8n AI calling agent** (example) Autonomous AI call agent for GoHighLevel using n8n: calls leads, qualifies them and books appointments. _Use when:_ you want a lead-calling workflow wired into a GoHighLevel CRM. <https://github.com/TuguiDragos/ghl-n8n-ai-calling-agent> `id:tuguidragos-ghl-n8n-ai-calling-agent`
+- **MailCheap** (repository, AGPL-3.0) Open-source newsletter platform billed per email sent rather than per subscriber; self-hostable, with a hosted version at mailcheap.ai. _Use when:_ newsletter costs are driven by large dormant lists and you want pay-per-send pricing or a self-hosted alternative to beehiiv or Mailchimp. <https://github.com/marclou/mailcheap> `id:marclou-mailcheap`
 - **marketing** (repository, AGPL-3.0) A new kind of email client _Use when:_ you want to explore Caley's new kind of email client. <https://github.com/caley-io/marketing> `id:caley-io-marketing`
 - **responsive html email template** (repository, MIT) A free simple responsive HTML email template _Use when:_ you want a free starting template for a transactional or marketing email that renders well on phones. <https://github.com/leemunroe/responsive-html-email-template> `id:leemunroe-responsive-html-email-template`
 

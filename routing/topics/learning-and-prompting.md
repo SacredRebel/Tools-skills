@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 104 across 23 categories
+- Entries: 108 across 24 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (104 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (108 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (61) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -101,15 +101,17 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **promptfoo** (framework): testing prompts, agents and RAG, including red-team scans, in CI. `id:promptfoo-promptfoo`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 
-### Apps, platforms, APIs and websites (18) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (21) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
 
 - **langfuse** (platform): you need tracing, prompt management and evals for LLM apps. `id:langfuse-langfuse`
 - **prompt-optimizer** (app): you want a tool that rewrites prompts to get better results. `id:linshenkx-prompt-optimizer`
+- **10 Claude Animation Styles (prompts)** (website): you need named animation style vocabularies to steer Claude-generated motion pieces. `id:hammad-claude-animation-styles`
 - **agenta** (platform): teams build and evaluate prompts and agents together. `id:agenta-ai-agenta`
 - **Anki** (app): Turn notes and research concepts into spaced-repetition study cards for durable learning. `id:anki-flashcards`
 - **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
 - **Chrome Music Lab** (website): you want proven, simple interaction patterns for teaching sound and harmony visually. `id:chrome-music-lab`
 - **CymaVis** (website): you want more cymatics interface references; its frequency pages cover what the evidence says. `id:cymavis`
+- **FlowGPT** (platform): you want to browse community-shared prompts or AI characters; quality varies and content is user-generated. `id:flowgpt`
 - **GPTZero** (platform): Use as one signal only, never as sole evidence. `id:gptzero`
 - **Learn Anything — Explore** (website): Discover structured learning material, topic maps, and references across technical and general subjects. `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website): you want prompt examples to adapt for brand videos. `id:luma-50-ai-video-prompts`
@@ -121,8 +123,9 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Tonnetz (IMAGINARY)** (website): you want a reference for how the Tonnetz places notes by thirds and fifths, with source code you can study. `id:tonnetz-imaginary`
 - **Whiteboard AI Tutor** (app): you want an interactive whiteboard-style AI tutor, or evidence on which LLM teaches best on a whiteboard. `id:molly554-whiteboard-ai-tutor`
 - **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
+- **Zeltser: Start Learning Malware Analysis** (website): you are starting malware analysis and want the order to learn things in before choosing courses. `id:zeltser-malware-analysis-roadmap`
 
-### Learning, examples and other (21) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+### Learning, examples and other (22) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
 
 - **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
 - **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
@@ -134,6 +137,7 @@ Large list (104 entries): every entry is listed below in brief. Open the group f
 - **Awesome Opus 5.5 Videos** (repository): you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. `id:awesome-opus-5-5-videos`
 - **claude-code-hooks-mastery** (example): learning to control Claude Code with hooks. `id:disler-claude-code-hooks-mastery`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
+- **CodeFast** (digital-product): a non-developer wants a structured course aimed at shipping a first web product rather than general computer science. `id:codefast`
 - **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
 - **generative-ai-for-beginners** (repository): onboarding someone to building with generative AI. `id:microsoft-generative-ai-for-beginners`
 - **llama-cookbook** (repository): building with Llama models using official examples. `id:meta-llama-llama-cookbook`

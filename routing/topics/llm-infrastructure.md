@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 43 across 15 categories
+- Entries: 46 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,7 +52,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Transformers.js** (library) Hugging Face library that runs transformer models directly in the browser or Node via ONNX Runtime with a Python-like pipeline API, covering NLP, vision, audio and multimodal tasks with no server required. _Use when:_ you need embeddings, classification, depth estimation or other transformer inference client-side in a browser app or game without a backend. <https://github.com/huggingface/transformers.js> `id:transformers-js`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (17)
+### Apps, platforms, APIs and websites (19)
 
 - **bifrost** (platform, Apache-2.0) Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. _Use when:_ you want a high-performance open-source LLM gateway. <https://github.com/maximhq/bifrost> `id:maximhq-bifrost`
 - **gateway** (platform, MIT) A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. _Use when:_ you need a fast AI gateway with guardrails across many models. <https://github.com/Portkey-AI/gateway> `id:portkey-ai-gateway`
@@ -67,10 +67,12 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **LichtFeld-Studio** (app, GPL-3.0) Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application. _Use when:_ you want to train, inspect and export 3D Gaussian Splatting scenes in one app. <https://github.com/MrNeRF/LichtFeld-Studio> `id:mrnerf-lichtfeld-studio`
 - **open-connector** (platform) Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. _Use when:_ connecting agents to many SaaS apps through one auth gateway. <https://github.com/oomol-lab/open-connector> `id:oomol-lab-open-connector`
 - **OpenRouter** (platform) Unified API and marketplace to call hundreds of models from many providers. _Use when:_ you want one key and API for many models. <https://openrouter.ai/> `id:openrouter`
+- **OpenSecurityTraining2** (website) Free, self-paced university-style security courses covering assembly, debuggers, reverse engineering and malware analysis. _Use when:_ you want free, in-depth reverse-engineering courses rather than short tutorials. <https://ost2.fyi/> `id:opensecuritytraining2`
 - **OWASP Juice Shop** (app) Intentionally insecure Node.js/Express/Angular web application covering the OWASP Top Ten and other realistic flaws, used for security trainings, awareness demos, CTFs and as a test target for security tools. _Use when:_ you need a legal, safe target to validate pentesting tools or train developers on web vulnerabilities. <https://github.com/juice-shop/juice-shop> `id:owasp-juice-shop`
 - **skills-service** (platform, Apache-2.0) SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. _Use when:_ you want a gamification platform that adds skills, points and badges to training apps. <https://github.com/NationalSecurityAgency/skills-service> `id:nationalsecurityagency-skills-service`
 - **Synthesia** (platform) AI avatar video platform for presenter-style videos. _Use when:_ you need talking-avatar videos without filming. Follow consent rules for likenesses. <https://www.synthesia.io/> `id:synthesia`
 - **Together AI** (platform) Cloud for running and fine-tuning open models. _Use when:_ you want hosted open-model inference or fine-tuning. <https://www.together.ai/> `id:together-ai`
+- **Zeltser: Start Learning Malware Analysis** (website) Lenny Zeltser's roadmap for learning malware analysis, linking free resources for each stage from setting up a lab to reading code. _Use when:_ you are starting malware analysis and want the order to learn things in before choosing courses. <https://zeltser.com/start-learning-malware-analysis> `id:zeltser-malware-analysis-roadmap`
 
 ### Models, research and datasets (4)
 
@@ -79,8 +81,9 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Focal Frequency Loss** (research) Frequency-domain loss function for image reconstruction and synthesis. _Use when:_ training image-reconstruction or synthesis models and you want a frequency-domain loss function. <https://github.com/EndlessSora/focal-frequency-loss> `id:focal-frequency-loss`
 - **joycaption** (model, Apache-2.0) JoyCaption is an image captioning Visual Language Model (VLM) being built from the ground up as a free, open, and uncensored model for the community to use in training Diffusion models. _Use when:_ you need captions for images, for example to prepare LoRA training data. <https://github.com/fpgaminer/joycaption> `id:fpgaminer-joycaption`
 
-### Learning, examples and other (2)
+### Learning, examples and other (3)
 
 - **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`
 - **Music-Source-Separation-Training** (repository, MIT) Repository for training models for music source separation. _Use when:_ you want to train or run state-of-the-art source separation models. <https://github.com/ZFTurbo/Music-Source-Separation-Training> `id:zfturbo-music-source-separation-training`
+- **PMAT Labs** (repository, unknown) Lab files for the Practical Malware Analysis & Triage course by HuskyHacks (TCM Security). _Use when:_ you want hands-on malware-triage practice labs to pair with the PMAT course. <https://github.com/HuskyHacks/PMAT-labs> `id:huskyhacks-pmat-labs`
 

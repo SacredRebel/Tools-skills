@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 76 across 8 categories
+- Entries: 78 across 8 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (20) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
@@ -56,7 +56,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 
-### MCP servers and agent tools (6) - full detail: [affiliate-content-and-seo/mcp-servers-and-agent-tools.md](affiliate-content-and-seo/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (7) - full detail: [affiliate-content-and-seo/mcp-servers-and-agent-tools.md](affiliate-content-and-seo/mcp-servers-and-agent-tools.md)
 
 - **DataForSEO MCP server** (agent-tool): you want pay-as-you-go keyword and SERP research for affiliate niches. `id:skobyn-dataforseo-mcp-server`
 - **Google Search Console MCP** (agent-tool): Claude should find which affiliate pages gain or lose search traffic. `id:surendranb-google-search-console-mcp`
@@ -64,6 +64,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
 - **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
+- **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
 ### Frameworks, libraries and SDKs (5) - full detail: [affiliate-content-and-seo/frameworks-libraries-and-sdks.md](affiliate-content-and-seo/frameworks-libraries-and-sdks.md)
 
@@ -111,13 +112,14 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
 - **trends-checker** (utility): checking search demand trends before picking a niche. `id:akvise-trends-checker`
 
-### Learning, examples and other (10) - full detail: [affiliate-content-and-seo/learning-examples-and-other.md](affiliate-content-and-seo/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [affiliate-content-and-seo/learning-examples-and-other.md](affiliate-content-and-seo/learning-examples-and-other.md)
 
 - **astro-erudite** (example): you want an unstyled Astro blog template to restyle for your niche. `id:jktrn-astro-erudite`
 - **claude seo** (repository): you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. `id:agricidaniel-claude-seo`
 - **fuwari** (example): you want a fast static Astro blog template for an affiliate content site. `id:saicaca-fuwari`
 - **geo seo claude** (repository): you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. `id:zubair-trabzada-geo-seo-claude`
 - **HEAD** (repository): you need a quick guide to which HTML head elements to include and why. `id:joshbuchea-head`
+- **MailCheap** (repository): newsletter costs are driven by large dormant lists and you want pay-per-send pricing or a self-hosted alternative to beehiiv or Mailchimp. `id:marclou-mailcheap`
 - **marketing os** (repository): you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. `id:yuzzyuk-marketing-os`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **pseo-next** (example): you plan many comparison or best-of pages from a dataset; keep content genuinely useful. `id:agamm-pseo-next`

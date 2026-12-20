@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 24 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 25 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Motion** (website) Documentation for the Motion animation library for JavaScript, React and Vue, including springs and scroll animation. _Use when:_ animating web UI with a modern library. <https://motion.dev/> `id:motion-dev`
 - **Runway: image to video prompting guide** (website) Runway's guide to animating a still image: prompts should focus almost entirely on motion. _Use when:_ animating brand images into short clips. <https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide> `id:runway-image-to-video-prompting-guide`
 - **Twinmotion** (app) Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases. _Use when:_ Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. <https://www.twinmotion.com> `id:twinmotion`
+- **10 Claude Animation Styles (prompts)** (website) Copy-paste prompt guide: one base prompt plus ten style lines (Hologram through Claymation) for generating animations with Claude, with notes on exporting MP4. _Use when:_ you need named animation style vocabularies to steer Claude-generated motion pieces. <https://withhammad.com/resources/claude-animation-styles-prompts> `id:hammad-claude-animation-styles`
 - **Aseprite** (app) The standard pixel-art and sprite-animation editor; source-available, inexpensive prebuilt binaries, deep palette/animation tooling. _Use when:_ Use for serious pixel-art and sprite animation work. <https://github.com/aseprite/aseprite> `id:aseprite`
 - **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`

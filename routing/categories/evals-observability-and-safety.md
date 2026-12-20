@@ -2,7 +2,7 @@
 
 LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production.
 
-- Entries: 18 | Featured: 8
+- Entries: 19 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`evals-and-security`](../topics/evals-and-security.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ LLM evals, tracing, red-teaming and agent security scanners. Start here before t
 - **lmms-eval** (framework) One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks _Use when:_ benchmarking multimodal models across tasks. <https://github.com/EvolvingLMMs-Lab/lmms-eval> `id:evolvinglmms-lab-lmms-eval`
 - **openllmetry** (library, Apache-2.0) Open-source observability for your GenAI or LLM application, based on OpenTelemetry _Use when:_ you want OpenTelemetry-based tracing for LLM apps. <https://github.com/traceloop/openllmetry> `id:traceloop-openllmetry`
 
-### Apps, platforms, APIs and websites (8)
+### Apps, platforms, APIs and websites (9)
 
 - **langfuse** (platform) Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. _Use when:_ you need tracing, prompt management and evals for LLM apps. <https://github.com/langfuse/langfuse> `id:langfuse-langfuse`
 - **opik** (platform, Apache-2.0) Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards. _Use when:_ you debug, evaluate and monitor LLM applications. <https://github.com/comet-ml/opik> `id:comet-ml-opik`
@@ -47,6 +47,7 @@ LLM evals, tracing, red-teaming and agent security scanners. Start here before t
 - **agenta** (platform) Agenta is a workspace where you and your team build agents and automations. _Use when:_ teams build and evaluate prompts and agents together. <https://github.com/Agenta-AI/agenta> `id:agenta-ai-agenta`
 - **helicone** (platform, Apache-2.0) Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓 _Use when:_ you want one-line LLM request monitoring. <https://github.com/Helicone/helicone> `id:helicone-helicone`
 - **langwatch** (platform, Apache-2.0) Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company. _Use when:_ platform teams need agent traces and evals. <https://github.com/langwatch/langwatch> `id:langwatch-langwatch`
+- **LMArena** (website) Crowd-sourced arena that compares LLMs head-to-head on user prompts and publishes leaderboard rankings. _Use when:_ you want to compare frontier models side by side on your own prompts or check current crowd-sourced rankings. <https://lmarena.ai/> `id:lmarena`
 - **mlflow** (platform, Apache-2.0) The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. _Use when:_ tracking experiments, models and agents in one platform. <https://github.com/mlflow/mlflow> `id:mlflow-mlflow`
 - **open-code-review** (utility, Apache-2.0) Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. _Use when:_ you want automated code review at scale. <https://github.com/alibaba/open-code-review> `id:alibaba-open-code-review`
 

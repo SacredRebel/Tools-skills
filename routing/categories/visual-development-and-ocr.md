@@ -2,7 +2,7 @@
 
 OCR, screenshot-to-code and design-to-code tools.
 
-- Entries: 17 | Featured: 5
+- Entries: 18 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`rag-memory-documents`](../topics/rag-memory-documents.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -33,8 +33,9 @@ OCR, screenshot-to-code and design-to-code tools.
 - **surya** (library, Apache-2.0) OCR, layout analysis, reading order, table recognition in 90+ languages _Use when:_ you need OCR plus layout and table detection. <https://github.com/datalab-to/surya> `id:datalab-to-surya`
 - **tesseract** (library, Apache-2.0) Tesseract Open Source OCR Engine (main repository) _Use when:_ you need the classic offline OCR engine. <https://github.com/tesseract-ocr/tesseract> `id:tesseract-ocr-tesseract`
 
-### Apps, platforms, APIs and websites (2)
+### Apps, platforms, APIs and websites (3)
 
+- **MediaFinder** (app, GPL-3.0) Windows desktop media indexer (Python/PySide6) that catalogs local video/audio/image libraries into SQLite FTS5 search with a TV-style continuous playback mode. _Use when:_ you need fast full-text search and continuous playback across a large local media library on Windows without a server or cloud indexing. <https://github.com/xToshiro/MediaFinder> `id:xtoshiro-mediafinder`
 - **OCRmyPDF** (utility, MPL-2.0) OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched _Use when:_ scanned PDFs must become searchable. <https://github.com/ocrmypdf/OCRmyPDF> `id:ocrmypdf-ocrmypdf`
 - **Windows.Media.Ocr** (api) Built-in Windows OCR API (WinRT) — extract text from screenshots, app UIs and saved images offline from PowerShell or C#; nothing to install, no cloud call. _Use when:_ Read text out of screenshots or UI captures on a Windows machine without installing anything or sending images to a service. <https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr> `id:windows-media-ocr`
 

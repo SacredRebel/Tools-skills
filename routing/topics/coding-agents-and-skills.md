@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 304 across 26 categories
+- Entries: 307 across 26 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (304 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (307 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (184) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (186) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -90,6 +90,7 @@ Large list (304 entries): every entry is listed below in brief. Open the group f
 - **awesome-claude-video-skills** (collection): looking for more video and motion agent skills beyond this catalog. `id:zhuyansen-awesome-claude-video-skills`
 - **awesome-openclaw-skills** (collection): you need skills for OpenClaw or a broad filtered skills list. `id:voltagent-awesome-openclaw-skills`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
+- **Branded Dropshipping Skills** (agent-skill): building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
 - **charles-video-maker** (agent-skill): you want a script turned into a complete, publish-ready video by a repeatable agent pipeline. `id:anneheartrecord-charles-video-maker`
 - **claude anatomy** (agent-skill): you are deciding whether to build a skill, subagent, hook, MCP server, plugin or nothing in Claude Code (guide is in Spanish). `id:hainrixz-claude-anatomy`
@@ -214,6 +215,7 @@ Large list (304 entries): every entry is listed below in brief. Open the group f
 - **Vox Director** (agent-skill): you need a collage-style explainer or ad video produced end to end from a topic, and you can use the Atlas Cloud API. `id:alisa0808-vox-director`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
+- **youtube-agent-skill** (agent-skill): Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. `id:jakeschincariol-youtube-agent-skill`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
 - **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
@@ -269,7 +271,7 @@ Large list (304 entries): every entry is listed below in brief. Open the group f
 - **SuperClaude_Framework** (framework): you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. `id:superclaude-org-superclaude-framework`
 - **zenith** (framework): you need a harness that turns agent tasks into continuous improvement loops. `id:intelligent-internet-zenith`
 
-### Apps, platforms, APIs and websites (48) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (49) - full detail: [coding-agents-and-skills/apps-platforms-apis-and-websites.md](coding-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **cache-tax** (utility): you want to keep Claude Code's prompt cache warm and see the cost before a break. `id:karanb192-cache-tax`
 - **ccusage** (utility): you want to see exactly what your coding-agent sessions cost and how many tokens they use. `id:ccusage-ccusage`
@@ -280,6 +282,7 @@ Large list (304 entries): every entry is listed below in brief. Open the group f
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **OpenHands** (platform): Explore an open-source AI software engineering agent to implement and maintain code with human review. `id:github-openhands-openhands`
 - **agent-monitor** (utility): you want traces and token breakdowns for subagents. `id:donvito-agent-monitor`
+- **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
 - **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
 - **cc switch** (app): Manage and switch supported coding-agent configurations in one desktop interface. `id:github-farion1231-cc-switch`
 - **Claude Code multi-agent tools compared (SuperDevSpace)** (website): deciding whether you need a third-party orchestrator or Claude Code's own features. `id:claude-code-multi-agent-tools-compared-superdevspace`

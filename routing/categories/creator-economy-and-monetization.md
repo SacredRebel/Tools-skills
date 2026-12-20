@@ -2,7 +2,7 @@
 
 Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creator analytics and monetization platforms.
 
-- Entries: 27 | Featured: 6
+- Entries: 29 | Featured: 6
 - Related topics (cross-category, read these too when they match): [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Platforms and tools for earning as a creator: pay-per-view clipping marketplaces
 
 - **ai-clipping-skill** (agent-skill, MIT) AI clipping skill for Claude Code, Codex, Cursor and OpenClaw: automated clipping for Whop and Content Rewards clipping campaigns. One disclosed clip per account, checked against the brief, posted after your yes, with a 30-minute submit sheet and proof log. _Use when:_ an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. <https://github.com/social-media-skills/ai-clipping-skill> `id:social-media-skills-ai-clipping-skill`
 
-### Apps, platforms, APIs and websites (25)
+### Apps, platforms, APIs and websites (27)
 
 - **Content Rewards** (platform) Biggest clipping and UGC campaign marketplace (formerly Whop Content Rewards): brands fund CPM, per-post, retainer or pool campaigns and creators post clips on their own accounts and are paid per 1,000 verified views. Takes a fee on payouts; rates vary widely. _Use when:_ you want the most open clipping campaigns on any given day. <https://contentrewards.com/> `id:content-rewards`
 - **HopVisor** (platform) Independent Chrome extension and web tool that filters Whop Content Rewards clipping campaigns by rate per 1K views, required audience, burn rate, minimum views and days left. Free tier with limited runs; Premium is paid. Not affiliated with Whop. _Use when:_ choosing which clipping campaigns are worth your time instead of opening each listing. <https://hopvisor.com/> `id:hopvisor`
@@ -50,6 +50,7 @@ Platforms and tools for earning as a creator: pay-per-view clipping marketplaces
 - **DareBay: best clipping platforms** (website) Comparison of clipping platforms with country restrictions and payout methods. Published by a competing platform, so check each claim. _Use when:_ your country or payout method limits which platforms you can use. <https://darebay.com/en/earnings/best-clipping-platforms> `id:darebay-best-clipping-platforms`
 - **Growthr: clipping sites like Whop** (website) Comparison of clipping marketplaces with rates, fees and who checks views. Written by a vendor of a managed clipping marketplace, so treat the ranking with care. _Use when:_ comparing clipping platforms before choosing where to post. <https://growthr.com/resources/clipping-sites-like-whop/> `id:growthr-clipping-sites-like-whop`
 - **Gumroad** (platform) Creator-commerce platform for selling digital products, subscriptions, memberships, courses and files through hosted storefronts or embedded checkout, charging fees per sale rather than a monthly subscription. _Use when:_ selling digital downloads, guides or small products with minimal setup and no upfront monthly cost. <https://gumroad.com/> `id:gumroad`
+- **Indie Page** (website) Link-in-bio page for founders that showcases all their products and their revenue on one page. _Use when:_ you run several small products and want one public page listing them with revenue, instead of a generic Linktree. <https://indiepa.ge/> `id:indie-page`
 - **Inkome** (platform) AI creator studio that scans a YouTube channel's videos and comments, suggests digital products the audience already wants, writes them in the creator's voice and publishes them to a sales page with checkout via Whop, Gumroad or Shopify. From $39/month. _Use when:_ a creator with an existing audience wants product ideas sourced from their own comments rather than guessing what to sell. <https://inkome.ai/> `id:inkome`
 - **Insense** (platform) Creator marketplace for DTC brands to buy UGC videos, reviews and influencer posts, with managed services and usage-rights licences. Brand plans are paid. _Use when:_ you are a brand buying UGC, or a creator looking at brand briefs. <https://insense.pro/> `id:insense`
 - **JoinBrands** (platform) UGC marketplace where creators answer brand briefs and are paid per video. _Use when:_ you want to earn from UGC briefs without a big following. <https://joinbrands.com/> `id:joinbrands`
@@ -57,6 +58,7 @@ Platforms and tools for earning as a creator: pay-per-view clipping marketplaces
 - **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
 - **Skool** (platform) Community platform combining courses, events and gamified member leaderboards, with free or paid membership monetization. Founded by Sam Ovens; hobby tier from $9/month with transaction fees. _Use when:_ the business model is a paid community or course hub rather than one-off product sales; the AI-automation agency niche converges on it. <https://www.skool.com/> `id:skool`
 - **Stan Store** (platform) All-in-one creator storefront in a link-in-bio: digital downloads, courses, coaching calls, webinars, memberships and email flows with one-tap checkout. From $29/month, no transaction fees. _Use when:_ a social-audience creator wants the simplest possible store for digital products and bookings without assembling a website stack. <https://www.stan.store/> `id:stan-store`
+- **TrustMRR** (platform) Marketplace for buying and selling SaaS businesses, AI startups and mobile apps whose revenue is verified through Stripe and other payment-provider connections. _Use when:_ you want to sell or buy a small software business and need revenue figures verified from the payment provider rather than self-reported. <https://trustmrr.com/> `id:trustmrr`
 - **Whop** (platform) Marketplace and payments platform for digital products, communities and creator tools; handles withdrawals for Content Rewards. _Use when:_ selling digital products or communities, or withdrawing clipping earnings. <https://whop.com/> `id:whop`
 
 ### Learning, examples and other (1)

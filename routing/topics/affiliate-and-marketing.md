@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 172 across 12 categories
+- Entries: 173 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (172 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (41) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
@@ -100,7 +100,7 @@ Large list (172 entries): every entry is listed below in brief. Open the group f
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (89) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (90) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -132,6 +132,7 @@ Large list (172 entries): every entry is listed below in brief. Open the group f
 - **ClickBank** (platform): promoting digital products; avoid hype claims and vet refund rates. `id:clickbank`
 - **Copy.ai** (platform): you want hosted AI copywriting and sales content workflows. `id:copy-ai`
 - **crawlseo** (platform): you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. `id:crawlseo-crawlseo`
+- **DataFast** (platform): you need to know which marketing channel actually produces paying customers, not just traffic. `id:datafast`
 - **Digistore24** (platform): promoting digital products to European audiences. `id:digistore24`
 - **eBay Partner Network** (platform): your content covers collectibles, used goods or electronics. `id:ebay-partner-network`
 - **FirstPromoter** (platform): you run a SaaS affiliate program and need hosted tracking. `id:firstpromoter`

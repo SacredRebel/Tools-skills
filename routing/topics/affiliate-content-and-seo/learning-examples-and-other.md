@@ -1,6 +1,6 @@
 # Affiliate content, SEO, blogs and newsletters: Learning, examples and other
 
-Full detail for 10 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
+Full detail for 11 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **fuwari** (example, MIT) Static blog template built with Astro, fast and easy to restyle for a content site. _Use when:_ you want a fast static Astro blog template for an affiliate content site. <https://github.com/saicaca/fuwari> `id:saicaca-fuwari`
 - **geo seo claude** (repository, MIT) GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community _Use when:_ you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. <https://github.com/zubair-trabzada/geo-seo-claude> `id:zubair-trabzada-geo-seo-claude`
 - **HEAD** (repository, unknown) A simple guide to HTML <head> elements _Use when:_ you need a quick guide to which HTML head elements to include and why. <https://github.com/joshbuchea/HEAD> `id:joshbuchea-head`
+- **MailCheap** (repository, AGPL-3.0) Open-source newsletter platform billed per email sent rather than per subscriber; self-hostable, with a hosted version at mailcheap.ai. _Use when:_ newsletter costs are driven by large dormant lists and you want pay-per-send pricing or a self-hosted alternative to beehiiv or Mailchimp. <https://github.com/marclou/mailcheap> `id:marclou-mailcheap`
 - **marketing os** (repository, MIT) An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor. _Use when:_ you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. <https://github.com/Yuzzyuk/marketing-os> `id:yuzzyuk-marketing-os`
 - **Nextjs-tailwindcss-blog-template** (example, MIT) Build SEO optimized personal blog website with Next.js, Tailwind CSS and Contentlayer. If you want to learn to create this you can follow the tutorial link given in the Read me file. _Use when:_ you want an SEO-ready Next.js blog template. <https://github.com/codebucks27/Nextjs-tailwindcss-blog-template> `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **pseo-next** (example) Next.js programmatic SEO template for generating many search-targeted pages from data. _Use when:_ you plan many comparison or best-of pages from a dataset; keep content genuinely useful. <https://github.com/agamm/pseo-next> `id:agamm-pseo-next`

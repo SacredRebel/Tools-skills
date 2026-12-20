@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Learning, examples and other
 
-Full detail for 26 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 27 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`
+- **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`
 - **threejs-procedural-dungeon** (example, MIT) Real-time procedural dungeon generator in Three.js - deterministic seeds, Delaunay/MST graph layouts, room semantics, five themes, and a custom bloom/tilt-shift pipeline. _Use when:_ you want a seeded real-time procedural dungeon generator in three.js to copy from. <https://github.com/majidmanzarpour/threejs-procedural-dungeon> `id:majidmanzarpour-threejs-procedural-dungeon`
 - **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
 

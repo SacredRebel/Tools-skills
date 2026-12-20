@@ -2,7 +2,7 @@
 
 Open-source stacks to pair, back up, restore, inspect and automate an iPhone from Windows, macOS or Linux without jailbreaking: libimobiledevice, pymobiledevice3, go-ios, backup decrypters, MVT and iLEAPP, sideloading tools, automation MCP servers and Apple's own backup docs.
 
-- Entries: 56 across 4 categories
+- Entries: 57 across 5 categories
 - Categories to also check: [`Mobile & Device Management`](../categories/mobile-and-device-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -97,10 +97,11 @@ Step-by-step guide: [`workflows/iphone-usb-management-and-backup.md`](../../work
 - **usbmuxd2** (utility, LGPL-3.0) usbmuxd rewrite in C++ that multiplexes USB and Wi-Fi connections to iOS devices. _Use when:_ you want a newer usbmuxd rewrite with Wi-Fi sync support for headless backup hosts. <https://github.com/tihmstar/usbmuxd2> `id:tihmstar-usbmuxd2`
 - **xtool** (utility, MIT) Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. _Use when:_ you build and deploy iOS apps with SwiftPM from Linux or Windows instead of Xcode (you still need an Apple Developer account to sign for devices). <https://github.com/xtool-org/xtool> `id:xtool-org-xtool`
 
-### Learning, examples and other (4)
+### Learning, examples and other (5)
 
 - **mvt** (security-tool) Mobile Verification Toolkit: forensics for iPhone and Android to find signs of compromise, from backups and logs, using indicators of compromise. _Use when:_ you suspect spyware on an iPhone or Android phone: it decrypts iTunes-style backups and checks them against known indicators of compromise; made by Amnesty International's Security Lab; read its licence terms before commercial use. <https://github.com/mvt-project/mvt> `id:mvt-project-mvt`
 - **iLEAPP** (security-tool, MIT) iOS Logs, Events, And Plist Parser _Use when:_ you want to parse iOS backups and filesystem extractions into readable reports (messages, locations, app usage, logs) for your own device or authorised investigations. <https://github.com/abrignoni/iLEAPP> `id:abrignoni-ileapp`
 - **iOS-NOIR** (security-tool, MIT) No-jailbreak iOS privacy, entitlement, sandbox & telemetry forensic auditor (inspired by Verlintas/NOIR) _Use when:_ you want a no-jailbreak privacy and telemetry audit of installed iOS apps (entitlements, sandbox, trackers); very young project, check results by hand. <https://github.com/arnold117/iOS-NOIR> `id:arnold117-ios-noir`
+- **REMnux** (security-tool) Free Linux toolkit for malware analysis, distributed as a virtual appliance, an Ubuntu install or Docker containers. _Use when:_ you need a ready-made isolated analysis environment with the standard malware-triage tools preinstalled. <https://remnux.org/> `id:remnux`
 - **sysdiagnose** (security-tool) Sysdiagnose Analysis Framework: converts and analyses iOS sysdiagnose archives for troubleshooting and incident response. _Use when:_ you need to analyse iOS sysdiagnose archives (logs and diagnostics from a device) for troubleshooting or incident response. <https://github.com/EC-DIGIT-CSIRC/sysdiagnose> `id:ec-digit-csirc-sysdiagnose`
 

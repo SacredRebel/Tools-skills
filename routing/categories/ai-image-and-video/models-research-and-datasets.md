@@ -1,6 +1,6 @@
 # AI Image & Video: Models, research and datasets
 
-Full detail for 36 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
+Full detail for 37 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **stable diffusion** (research) A latent text-to-image diffusion model _Use when:_ you want the original latent text-to-image diffusion model code and weights reference. <https://github.com/CompVis/stable-diffusion> `id:compvis-stable-diffusion`
 - **stable-diffusion-webui-rembg** (model, MIT) Removes backgrounds from pictures. Extension for webui. _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/AUTOMATIC1111/stable-diffusion-webui-rembg> `id:automatic1111-stable-diffusion-webui-rembg`
 - **StableVITON** (model) CVPR2024] StableVITON: Learning Semantic Correspondence with Latent Diffusion Model for Virtual Try-On _Use when:_ you need research code for diffusion-based virtual try-on; check its licence before any commercial use. <https://github.com/rlawjdghek/StableVITON> `id:rlawjdghek-stableviton`
+- **Wan2.2** (model, Apache-2.0) Open large-scale video generative model family with mixture-of-experts architecture; the 5B TI2V variant generates 720p24 video on a single consumer RTX 4090, text-to-video and image-to-video. _Use when:_ you need open-weights video generation you can run locally or in your own pipeline instead of a hosted video API; the 5B variant fits a single high-end consumer GPU. <https://github.com/Wan-Video/Wan2.2> `id:wan-video-wan22`
 - **withoutbg-python** (model) Python SDK for local and cloud background removal (pip install withoutbg) _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/withoutbg/withoutbg-python> `id:withoutbg-withoutbg-python`
 - **ZIM** (model) [ICCV 2025, Highlight] ZIM: Zero-Shot Image Matting for Anything _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/naver-ai/ZIM> `id:naver-ai-zim`
 

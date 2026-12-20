@@ -2,7 +2,7 @@
 
 Open-source commerce platforms and storefront backends.
 
-- Entries: 48 | Featured: 8
+- Entries: 49 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`ecommerce`](../topics/ecommerce.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,12 +29,13 @@ Open-source commerce platforms and storefront backends.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (13)
+### Agent skills and collections (14)
 
 - **eCommerce-Skills** (collection, MIT) E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. _Use when:_ agents need e-commerce skills for product research, marketing and supply chain. <https://github.com/nexscope-ai/eCommerce-Skills> `id:nexscope-ai-ecommerce-skills`
 - **amazon-listing-doctor** (agent-skill, MIT) Skill that health-checks and scores an Amazon listing against Amazon's CDQ, A9, COSMO and Alexa criteria. Chinese and English. _Use when:_ you want an agent skill that health-checks and scores an Amazon listing; docs partly Chinese. <https://github.com/buluslan/amazon-listing-doctor> `id:buluslan-amazon-listing-doctor`
 - **amazon-skills** (agent-skill, MIT) Open-source agent skills for Amazon sellers: product research, feature validation, listing audits, ads search-term analysis and conversion-rate diagnostics. _Use when:_ an agent should help an Amazon seller with product research, feature validation, listing audits and ads search-term analysis. <https://github.com/zach22-1999/amazon-skills> `id:zach22-1999-amazon-skills`
 - **awesome-headless-commerce** (collection, CC0-1.0) A community curated list of headless commerce APIs, products, and services. A heads-up for modern store builders. _Use when:_ comparing headless commerce backends and services. <https://github.com/notrab/awesome-headless-commerce> `id:notrab-awesome-headless-commerce`
+- **Branded Dropshipping Skills** (agent-skill, unknown) Canonical upstream pack of 15 branded-dropshipping agent skills covering brand strategy, product selection, supplier vetting and store positioning. _Use when:_ building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. <https://github.com/branded-dropshipping/skills> `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill) Repository describing 15 branded-dropshipping skills. Its connection to the video screenshot is unconfirmed; inspect contents and licensing before use. _Use when:_ Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. <https://github.com/piotrnien/branded-dropshipping> `id:piotrnien-branded-dropshipping`
 - **cross-border-ecommerce-skills** (collection) 58 skills for cross-border e-commerce and DTC (Amazon operations, SEO and GEO, ad attribution, finance, affiliate, influencers, VOC, crowdfunding) with sourced, dated facts and evidence gates. English and Chinese. _Use when:_ you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. <https://github.com/noique/cross-border-ecommerce-skills> `id:noique-cross-border-ecommerce-skills`
 - **DSers Agent Skills** (agent-skill, MIT-0) Official DSers agent skills for checking product profit, suppliers, orders, listings and pre-launch checks; pairs with DSers MCP. _Use when:_ Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. <https://github.com/dsers/dsers-agent-skills> `id:dsers-dsers-agent-skills`

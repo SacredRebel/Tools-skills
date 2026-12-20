@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: Apps, platforms, APIs and websites
 
-Full detail for 89 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 90 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ClickBank** (platform) Marketplace of digital products with no website requirement to join. Quality varies a lot, so vet every offer. _Use when:_ promoting digital products; avoid hype claims and vet refund rates. <https://www.clickbank.com/> `id:clickbank`
 - **Copy.ai** (platform) Commercial AI writing and go-to-market workflow platform for marketing copy. _Use when:_ you want hosted AI copywriting and sales content workflows. <https://www.copy.ai/> `id:copy-ai`
 - **crawlseo** (platform, MIT) Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard. _Use when:_ you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. <https://github.com/crawlseo/crawlseo> `id:crawlseo-crawlseo`
+- **DataFast** (platform) Revenue-attribution web analytics that ties visitors and marketing channels to the payments they generate, from first click to customer. _Use when:_ you need to know which marketing channel actually produces paying customers, not just traffic. <https://datafa.st/> `id:datafast`
 - **Digistore24** (platform) Digital-products marketplace and payment platform popular in Europe. Vet offers carefully. _Use when:_ promoting digital products to European audiences. <https://www.digistore24.com/> `id:digistore24`
 - **eBay Partner Network** (platform) eBay's affiliate program, free to join, paying on purchases made after clicks. _Use when:_ your content covers collectibles, used goods or electronics. <https://partnernetwork.ebay.com/> `id:ebay-partner-network`
 - **FirstPromoter** (platform) Affiliate tracking software for SaaS with recurring commissions. _Use when:_ you run a SaaS affiliate program and need hosted tracking. <https://firstpromoter.com/> `id:firstpromoter`

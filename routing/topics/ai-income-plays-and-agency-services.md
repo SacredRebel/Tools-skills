@@ -2,7 +2,7 @@
 
 The tool stack for service- and product-based AI income: automation-agency infrastructure, lead generation and enrichment, creator storefronts, digital-product demand research, newsletter platforms with MCP analytics, support chatbots and scheduling.
 
-- Entries: 26 across 7 categories
+- Entries: 27 across 7 categories
 - Categories to also check: [`Creator Economy & Monetization`](../categories/creator-economy-and-monetization.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -74,4 +74,8 @@ Step-by-step guide: [`workflows/ai-income-plays.md`](../../workflows/ai-income-p
 - **Skool** (platform) Community platform combining courses, events and gamified member leaderboards, with free or paid membership monetization. Founded by Sam Ovens; hobby tier from $9/month with transaction fees. _Use when:_ the business model is a paid community or course hub rather than one-off product sales; the AI-automation agency niche converges on it. <https://www.skool.com/> `id:skool`
 - **Stan Store** (platform) All-in-one creator storefront in a link-in-bio: digital downloads, courses, coaching calls, webinars, memberships and email flows with one-tap checkout. From $29/month, no transaction fees. _Use when:_ a social-audience creator wants the simplest possible store for digital products and bookings without assembling a website stack. <https://www.stan.store/> `id:stan-store`
 - **Whop** (platform) Marketplace and payments platform for digital products, communities and creator tools; handles withdrawals for Content Rewards. _Use when:_ selling digital products or communities, or withdrawing clipping earnings. <https://whop.com/> `id:whop`
+
+### Learning, examples and other (1)
+
+- **MailCheap** (repository, AGPL-3.0) Open-source newsletter platform billed per email sent rather than per subscriber; self-hostable, with a hosted version at mailcheap.ai. _Use when:_ newsletter costs are driven by large dormant lists and you want pay-per-send pricing or a self-hosted alternative to beehiiv or Mailchimp. <https://github.com/marclou/mailcheap> `id:marclou-mailcheap`
 

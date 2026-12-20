@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 238 | Featured: 42
+- Entries: 240 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,9 +63,9 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (238 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (240 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (93) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (94) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
 - **agentic-awesome-skills** (collection): you want a very large library of reusable skills across coding agents. `id:sickn33-agentic-awesome-skills`
@@ -159,6 +159,7 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
+- **youtube-agent-skill** (agent-skill): Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. `id:jakeschincariol-youtube-agent-skill`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
 
 ### MCP servers and agent tools (74) - full detail: [ai-agents-and-skills/mcp-servers-and-agent-tools.md](ai-agents-and-skills/mcp-servers-and-agent-tools.md)
@@ -267,7 +268,7 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (33) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [ai-agents-and-skills/apps-platforms-apis-and-websites.md](ai-agents-and-skills/apps-platforms-apis-and-websites.md)
 
 - **Dify** (platform): you want a self-hosted visual builder for LLM apps and agents. `id:langgenius-dify`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -275,6 +276,7 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **OpenHands** (platform): Explore an open-source AI software engineering agent to implement and maintain code with human review. `id:github-openhands-openhands`
 - **registry** (platform): you want the official registry for discovering MCP servers. `id:modelcontextprotocol-registry`
 - **8 best MCP servers for affiliate marketing (ChatAds)** (website): choosing which affiliate MCP server fits your networks. `id:affiliate-mcp-servers-roundup`
+- **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
 - **AnythingLLM** (platform): Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. `id:github-mintplex-labs-anything-llm`
 - **Apify: Website to OpenAPI Spec actor** (api): you want a hosted one-shot website-to-OpenAPI run. `id:apify-network-to-openapi`
 - **AutoGPT** (platform): you want the original autonomous-agent platform to build or study. `id:significant-gravitas-autogpt`

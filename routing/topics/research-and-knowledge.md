@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 117 across 20 categories
+- Entries: 121 across 21 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (121 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -75,7 +75,7 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (35) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (39) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)
 
 - **Consensus** (platform): you need evidence from peer-reviewed research. `id:consensus`
 - **Elicit** (platform): doing systematic literature reviews. `id:elicit`
@@ -84,6 +84,7 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **OpenBB** (platform): an agent needs structured market data and analysis tools. `id:openbb-finance-openbb`
 - **Perplexity** (platform): you want quick cited research answers. `id:perplexity`
 - **qdrant** (platform): you need a fast vector database with filtering. `id:qdrant-qdrant`
+- **Alva** (platform): you want an AI agent for investment-thesis research and backtesting; treat outputs as research, not advice. `id:alva-ai`
 - **ChatGPT** (platform): Use a general AI assistant to analyze, plan or execute a workflow using its available tools and connections. `id:chatgpt`
 - **Claude** (platform): Use Anthropic's conversational AI for development support, long-form analysis or other assisted workflows. `id:claude`
 - **CymaScope** (website): you want real cymatics imagery as a visual reference for what a simulation should resemble. `id:cymascope`
@@ -95,9 +96,12 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **Granola** (platform): you want notes without a visible meeting bot. `id:granola`
 - **Grok** (platform): you want xAI's model for chat and live X context. `id:grok`
 - **Islamic Star Patterns (Craig S. Kaplan)** (website): you want the theory behind star pattern construction, including patterns on spheres. `id:islamic-star-patterns-craig-s-kaplan`
+- **Kaito Pro** (platform): you need to research crypto narratives or tokens across many Web3 sources at once; treat as research, not advice. `id:kaito-pro`
+- **MediaFinder** (app): you need fast full-text search and continuous playback across a large local media library on Windows without a server or cloud indexing. `id:xtoshiro-mediafinder`
 - **meilisearch** (platform): you need fast typo-tolerant and hybrid search for a site or app. `id:meilisearch-meilisearch`
 - **Meta Ad Library API** (api): an agent needs to pull ad data programmatically instead of browsing the Ad Library by hand. `id:meta-ad-library-api`
 - **milvus** (platform): you need a scalable vector database. `id:milvus-io-milvus`
+- **Neomas** (app): you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. `id:neomas`
 - **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
 - **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
 - **Otter** (platform): you need searchable meeting transcripts. `id:otter`

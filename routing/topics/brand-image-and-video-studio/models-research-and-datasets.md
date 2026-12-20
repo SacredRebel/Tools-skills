@@ -1,6 +1,6 @@
 # Brand image and video studio: Models, research and datasets
 
-Full detail for 19 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 20 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **PersonaLive** (research, Apache-2.0) [CVPR 2026] PersonaLive! : Expressive Portrait Image Animation for Live Streaming _Use when:_ Study expressive portrait animation for live streaming, with consent from people whose images are processed. <https://github.com/GVCLab/PersonaLive> `id:github-gvclab-personalive`
 - **RMBG-3.0** (model) Bria RMBG 2.0 - image background removee _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/Bria-AI/RMBG-3.0> `id:bria-ai-rmbg-3-0`
 - **stable-diffusion-webui-rembg** (model, MIT) Removes backgrounds from pictures. Extension for webui. _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/AUTOMATIC1111/stable-diffusion-webui-rembg> `id:automatic1111-stable-diffusion-webui-rembg`
+- **Wan2.2** (model, Apache-2.0) Open large-scale video generative model family with mixture-of-experts architecture; the 5B TI2V variant generates 720p24 video on a single consumer RTX 4090, text-to-video and image-to-video. _Use when:_ you need open-weights video generation you can run locally or in your own pipeline instead of a hosted video API; the 5B variant fits a single high-end consumer GPU. <https://github.com/Wan-Video/Wan2.2> `id:wan-video-wan22`
 - **withoutbg-python** (model) Python SDK for local and cloud background removal (pip install withoutbg) _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/withoutbg/withoutbg-python> `id:withoutbg-withoutbg-python`
 - **ZIM** (model) [ICCV 2025, Highlight] ZIM: Zero-Shot Image Matting for Anything _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/naver-ai/ZIM> `id:naver-ai-zim`
 

@@ -2,7 +2,7 @@
 
 Upload-a-photo listing generators, AI product photography and on-model tools, POD mockups (Printful, Printify, Dynamic Mockups), Shopify and Printify AI and MCP tools, e-commerce image and video skill packs, URL-to-video ad tools and virtual try-on.
 
-- Entries: 112 across 9 categories
+- Entries: 113 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,14 +40,15 @@ Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (24) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
+### Agent skills and collections (25) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
 
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
 - **amazon-listing-doctor** (agent-skill): you want an agent skill that health-checks and scores an Amazon listing; docs partly Chinese. `id:buluslan-amazon-listing-doctor`
 - **amazon-skills** (agent-skill): an agent should help an Amazon seller with product research, feature validation, listing audits and ads search-term analysis. `id:zach22-1999-amazon-skills`
 - **awesome-seedance-2-prompts** (collection): you want a large library of Seedance 2.0 video prompts to adapt. `id:youmind-openlab-awesome-seedance-2-prompts`
+- **Branded Dropshipping Skills** (agent-skill): building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
 - **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`

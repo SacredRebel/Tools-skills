@@ -2,7 +2,7 @@
 
 Notes, docs, workspace MCPs and reference guides.
 
-- Entries: 47 | Featured: 4
+- Entries: 48 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`learning-and-prompting`](../topics/learning-and-prompting.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -77,7 +77,8 @@ Notes, docs, workspace MCPs and reference guides.
 - **Winston AI** (platform) AI-content detector for education and publishing. Detectors are imperfect. _Use when:_ Use as one signal when reviewing text origin. <https://gowinston.ai/> `id:winston-ai`
 - **Wordtune** (platform) Commercial AI writing companion that rewrites sentences for clarity and tone. _Use when:_ you want sentence-level rewrites while drafting. <https://www.wordtune.com/> `id:wordtune`
 
-### Learning, examples and other (1)
+### Learning, examples and other (2)
 
+- **CodeFast** (digital-product) Paid coding course focused on building and shipping an online business product quickly. _Use when:_ a non-developer wants a structured course aimed at shipping a first web product rather than general computer science. <https://codefa.st/> `id:codefast`
 - **Prompt Engineering Interactive Tutorial** (example) Anthropic's step-by-step interactive course on engineering effective prompts for Claude: prompt structure, common failure modes and the 80/20 techniques. _Use when:_ you or an agent need a structured, hands-on way to learn prompt engineering for Claude. <https://github.com/anthropics/prompt-eng-interactive-tutorial> `id:anthropics-prompt-eng-interactive-tutorial`
 

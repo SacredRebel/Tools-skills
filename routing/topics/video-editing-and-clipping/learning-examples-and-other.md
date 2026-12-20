@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Learning, examples and other
 
-Full detail for 7 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 9 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,5 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **MapStage** (example, MIT) MapStage: a narrative map stage for historical videos. MapLibre engine + agent skill, antique parchment look, routes, place names, seek(t) frame capture. _Use when:_ you want an example narrative map stage built on MapLibre for animated storytelling. <https://github.com/hopechen067/MapStage> `id:hopechen067-mapstage`
 - **n8n-youtube-to-shorts-workflow** (example, MIT) Automate video repurposing: Convert long YouTube videos into multiple scheduled Shorts with this n8n workflow. _Use when:_ you want an n8n workflow that turns long YouTube videos into scheduled Shorts. <https://github.com/mismai-li/n8n-youtube-to-shorts-workflow> `id:mismai-li-n8n-youtube-to-shorts-workflow`
 - **open-projects** (example, MIT) Worked examples for Diffusion Studio, a video editor built for your agent. _Use when:_ you want worked examples for agent-driven video editing in Diffusion Studio. <https://github.com/diffusionstudio/open-projects> `id:diffusionstudio-open-projects`
+- **OpenShorts** (repository, MIT) Open-source AI clip generator that turns long videos into 9:16 shorts with moment detection, face tracking, subtitles and dubbing; self-hostable via Docker, with an MCP server and API for agents. _Use when:_ you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. <https://github.com/mutonby/openshorts> `id:mutonby-openshorts`
 - **Opus 5.5 Video Prompts** (repository) Chinese-language collection of copy-ready prompts and public cases for Claude Opus 5.5 code-rendered videos with 18 full prompts, 54 public cases and 9 technical routes. _Use when:_ looking for compact copy-ready Claude video prompts and you can read or translate Chinese documentation. <https://github.com/joeseesun/opus-video-prompts> `id:opus-video-prompts`
+- **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`
 

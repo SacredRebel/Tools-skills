@@ -1,6 +1,6 @@
 # E-commerce and online stores: Apps, platforms, APIs and websites
 
-Full detail for 36 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
+Full detail for 37 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Vendure** (platform) Extensible headless commerce framework built with TypeScript and GraphQL. _Use when:_ you want a customizable TypeScript commerce backend with a plugin system. <https://github.com/vendure-ecommerce/vendure> `id:vendure-ecommerce-vendure`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website) Vendor-written comparison of AI e-commerce video tools (Arcads, Creatify, Pippit, Topview, HeyGen, Runway, Higgsfield) with inputs, prices and best uses, checked in 2026. Written by a competitor, so cross-check. _Use when:_ shortlisting hosted video-ad tools and checking their inputs and prices. <https://www.arcads.ai/blog/ecommerce-video-ad-generator> `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **atlas-marketing-studio** (app) Marketing Studio is a self-hostable AI video ad studio for e-commerce: UGC product ads, reference-ad remakes, AI drama ads, and ad skits, powered by Atlas Cloud. _Use when:_ you want a self-hostable AI video ad studio for e-commerce: UGC product ads and reference-ad remakes. <https://github.com/AtlasCloudAI/atlas-marketing-studio> `id:atlascloudai-atlas-marketing-studio`
+- **ByeDispute** (platform) Stripe chargeback-prevention service that monitors for fraud signals and acts before disputes are filed. _Use when:_ Stripe dispute rates or chargeback fees are threatening your payment account. <https://byedispute.com/> `id:byedispute`
 - **compress-glb: add 3D models to Shopify and keep them fast** (website) Practical guide to Shopify 3D requirements, how the model viewer and AR button work in themes, and how to cut GLB size. Published by a GLB compression vendor. _Use when:_ your exported garment GLB is too heavy for a product page. <https://compress-glb.com/blog/shopify-3d-models/> `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
 - **Dynamic Mockups (Shopify app)** (platform) Shopify app with 1,000+ mockup templates, bulk generation synced to product media, POD print files and live customer personalization; a free tier has watermarked exports. _Use when:_ you want automatic mockup galleries for apparel, mugs and wall art in Shopify. <https://apps.shopify.com/dynamic-mockups> `id:dynamic-mockups-shopify-app`
 - **EcomGen** (app, MIT) Local-first AI e-commerce image suite generator for individual sellers. Pi Agent storyboards, 25 templates + reusable suites, product-truth pixel protection, OpenAI-compatible & Gemini image providers, AI layering (PNG/PSD), review, edit, and ZIP export. Self-hosted. _Use when:_ a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. <https://github.com/linbei0/EcomGen> `id:linbei0-ecomgen`

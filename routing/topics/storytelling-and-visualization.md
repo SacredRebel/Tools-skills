@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 57 across 10 categories
+- Entries: 58 across 11 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -65,13 +65,14 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **vue-audio-visual** (library, MIT) VueJS audio visualization components _Use when:_ your app is Vue and you want audio visualisation components. <https://github.com/staskobzar/vue-audio-visual> `id:staskobzar-vue-audio-visual`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
-### Apps, platforms, APIs and websites (20)
+### Apps, platforms, APIs and websites (21)
 
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
 - **excalidraw** (app, MIT) Open-source virtual whiteboard with hand-drawn diagrams, an embeddable React component, scene JSON, assets, export formats, collaboration hooks and extensive drawing tools. _Use when:_ you want a complete MIT-licensed whiteboard editor to embed or study for a local app, especially sketch-style diagrams, scene export and local persistence. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
 - **next-ai-draw-io** (app, Apache-2.0) Draw and edit draw.io diagrams by chatting with an AI, available as a web app, desktop app and MCP server. _Use when:_ an agent should generate and edit editable draw.io diagrams from text. <https://github.com/DayuanJiang/next-ai-draw-io> `id:dayuanjiang-next-ai-draw-io`
 - **tonnetz-viz** (app, MIT) TonnetzViz, an app for visualizing music using the Tonnetz _Use when:_ you want the open-source Tonnetz visualiser that shows live MIDI as chord shapes; the model for a torus and hex-lattice harmony view of what you play. <https://github.com/cifkao/tonnetz-viz> `id:cifkao-tonnetz-viz`
 - **AFFiNE** (app, MIT/EE) Open-source knowledge workspace combining documents, whiteboard-like edgeless canvas, blocks, local-first storage and collaboration; useful as a product architecture reference. _Use when:_ you need a reference for integrating documents, blocks and whiteboards in one local-first workspace; inspect license boundaries before copying backend or enterprise code. <https://github.com/toeverything/AFFiNE> `id:toeverything-affine`
+- **Agents Office** (app, PolyForm Noncommercial (plus Sahni.ai terms; non-permissive)) Isometric 3D office visualization that drives headless Claude Code and Codex agents: six departments with 35 agent roles, markdown-brain memory, and a three.js office floor where agents visibly work at desks. _Use when:_ you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. <https://github.com/ajsahni/agents-office> `id:ajsahni-agents-office`
 - **Agentshire** (app, MIT) OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — with social simulation, a map editor, and a character workshop. _Use when:_ you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. <https://github.com/Agentshire/Agentshire> `id:agentshire-agentshire`
 - **betterfountain** (app, MIT) Visual Studio Code extension for writing screenplays in the Fountain format with preview and PDF export. _Use when:_ writing screenplays in Fountain inside VS Code. <https://github.com/piersdeseilligny/betterfountain> `id:piersdeseilligny-betterfountain`
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`

@@ -2,7 +2,7 @@
 
 Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice.
 
-- Entries: 33 across 2 categories
+- Entries: 36 across 3 categories
 - Categories to also check: [`Finance & Trading`](../categories/finance-and-trading.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -51,16 +51,19 @@ Market data, backtesting, quant research, personal finance apps and accounting. 
 - **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
 - **StockSharp** (framework) Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). _Use when:_ building algorithmic trading systems in C#. Trading carries risk. <https://github.com/StockSharp/StockSharp> `id:stocksharp-stocksharp`
 
-### Apps, platforms, APIs and websites (16)
+### Apps, platforms, APIs and websites (19)
 
 - **actual** (app, MIT) Local-first personal finance and budgeting app with optional sync and bank import. _Use when:_ you want a local-first personal budgeting app. <https://github.com/actualbudget/actual> `id:actualbudget-actual`
 - **OpenBB** (platform) AI-ready financial research platform giving market data and analysis through a Python SDK, CLI and agent integrations. _Use when:_ an agent needs structured market data and analysis tools. <https://github.com/OpenBB-finance/OpenBB> `id:openbb-finance-openbb`
 - **akaunting** (platform) Free open-source online accounting software for invoices, expenses and reports aimed at small businesses. _Use when:_ a small business needs free online accounting. <https://github.com/akaunting/akaunting> `id:akaunting-akaunting`
+- **Alva** (platform) AI investing agent that researches theses, monitors narratives, backtests ideas and turns them into automated strategy playbooks. _Use when:_ you want an AI agent for investment-thesis research and backtesting; treat outputs as research, not advice. <https://www.alva.xyz/> `id:alva-ai`
 - **Bruno Simon portfolio** (website) Open-world portfolio visitors drive through in a car, built with Three.js, WebGPU and Rapier with public source at brunosimon/folio-2025. _Use when:_ collecting references for drivable, game-like 3D portfolio worlds or studying a production-grade Three.js/WebGPU codebase. <https://bruno-simon.com> `id:bruno-simon-site`
 - **erpnext** (platform, GPL-3.0) Free and Open Source Enterprise Resource Planning (ERP) _Use when:_ you need a full open-source ERP with accounting. <https://github.com/frappe/erpnext> `id:frappe-erpnext`
 - **firefly-iii** (app, AGPL-3.0) Self-hosted personal finance manager with budgets, rules, reports and an API. _Use when:_ you want a self-hosted personal finance manager with an API. <https://github.com/firefly-iii/firefly-iii> `id:firefly-iii-firefly-iii`
 - **Ghostfolio** (app, AGPL-3.0) Open-source wealth and portfolio management application for tracking investments, net worth and asset performance. _Use when:_ Track personal investment holdings and portfolio performance with a self-hosted wealth dashboard. <https://github.com/ghostfolio/ghostfolio> `id:github-ghostfolio-ghostfolio`
 - **Hummingbot** (platform) Open-source infrastructure for algorithmic crypto trading bots. _Use when:_ you want open-source infrastructure to build and run algorithmic crypto trading bots. <https://github.com/hummingbot/hummingbot> `id:hummingbot`
+- **Indie Page** (website) Link-in-bio page for founders that showcases all their products and their revenue on one page. _Use when:_ you run several small products and want one public page listing them with revenue, instead of a generic Linktree. <https://indiepa.ge/> `id:indie-page`
+- **Kaito Pro** (platform) AI search and tracking platform for Web3 tickers, topics and narratives across thousands of crypto information sources. _Use when:_ you need to research crypto narratives or tokens across many Web3 sources at once; treat as research, not advice. <https://www.pro.kaito.ai/> `id:kaito-pro`
 - **Lando Norris official site (OFF+BRAND)** (website) Official Lando Norris website by OFF+BRAND combining WebGL, Webflow, 3D and Rive work, notable for a cursor-driven helmet reveal over the opening portrait. _Use when:_ collecting references for high-end interactive site design, especially cursor-driven 3D reveals. <https://landonorris.com> `id:lando-norris-site`
 - **Mohammed Alkebsi portfolio (MKebsi)** (website) Portfolio of frontend/3D engineer Mohammed Alkebsi featuring scroll-driven particle morphing with WebGL/WebGPU, Three.js, Astro and GSAP. _Use when:_ collecting references for scroll-driven particle and point-cloud effects on personal sites. <https://mkebsi.com> `id:mkebsi-site`
 - **OctoBot** (app, GPL-3.0) Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface. _Use when:_ automating crypto strategies. High risk; not financial advice. <https://github.com/Drakkar-Software/OctoBot> `id:drakkar-software-octobot`

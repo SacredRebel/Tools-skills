@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 85 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 86 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -77,6 +77,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Simple Kuma** (app, AGPL-3.0) Self-hosted affiliate tracker with campaign stats and ad-platform integrations. _Use when:_ you want to track clicks, conversions and campaign stats on your own server. <https://github.com/kumatrk/initialrelease> `id:kumatrk-initialrelease`
 - **Skimlinks** (platform) Tool that converts ordinary product links into affiliate links across many merchants in exchange for a share of commissions. _Use when:_ you want automatic monetization without applying merchant by merchant. <https://skimlinks.com/> `id:skimlinks`
 - **social-media-kit** (app, MIT) A comprehensive social media management tool designed to help you create, format, and post content across multiple platforms including LinkedIn, Twitter/X, Bluesky, and Mastodon. Features advanced styling, tagging, reminder, OAuth authentication, and cross-platform posting capabilities. Free and open source. _Use when:_ you want a tool to create, format and post content across social platforms. <https://github.com/terrytangyuan/social-media-kit> `id:terrytangyuan-social-media-kit`
+- **Stalkr** (platform) Social-listening service that monitors X, Reddit, YouTube and LinkedIn mentions of a brand, product or competitor and alerts via email, webhooks, MCP or API. _Use when:_ you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. <https://www.stalkr.ai/> `id:stalkr`
 - **supaffi** (platform, AGPL-3.0) The simple, self-hostable affiliate software to grow your SaaS _Use when:_ you want the simplest self-hosted affiliate tool for a small SaaS. <https://github.com/ugolbck/supaffi> `id:ugolbck-supaffi`
 - **Tapfiliate** (platform) Commercial affiliate and referral tracking software. _Use when:_ you run your own program and prefer a hosted tracker. <https://tapfiliate.com/> `id:tapfiliate`
 - **telegram-bot-amazon** (utility) Telegram bot that replaces Amazon affiliate tags in shared links. _Use when:_ a community shares Amazon links and you want your tag applied where policy allows. <https://github.com/LucaTNT/telegram-bot-amazon> `id:lucatnt-telegram-bot-amazon`

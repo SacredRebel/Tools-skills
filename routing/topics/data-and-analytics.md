@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 56 across 18 categories
+- Entries: 59 across 18 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
 - **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
 
-### MCP servers and agent tools (8)
+### MCP servers and agent tools (10)
 
 - **beehiiv MCP server** (agent-tool) Official beehiiv tools for AI agents built on the hosted beehiiv MCP server (mcp.beehiiv.com): draft and edit posts, analyze stats and per-subscriber engagement, build automations and A/B variants, manage audience segments. Read-only on free plans; write actions need Lite+. _Use when:_ an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what subject lines win. <https://github.com/beehiiv/agents> `id:beehiiv-mcp`
 - **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
@@ -41,6 +41,8 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **spec-workflow-mcp** (agent-tool, GPL-3.0) A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment. _Use when:_ you want an MCP server and dashboard for structured spec, design and task approval flows. <https://github.com/Pimzino/spec-workflow-mcp> `id:pimzino-spec-workflow-mcp`
+- **TubeLab YouTube MCP** (agent-tool) MCP server that gives Claude live YouTube channel data and outlier/viral-video detection for content strategy. _Use when:_ Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. <https://tubelab.net/youtube-mcp/claude> `id:tubelab-youtube-mcp`
+- **vidIQ for Claude** (agent-tool) Official vidIQ connector for Claude providing YouTube analytics, keyword research and competitor data, listed in Claude's connector directory. _Use when:_ you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. <https://vidiq.com/claude/> `id:vidiq-claude-connector`
 
 ### Frameworks, libraries and SDKs (17)
 
@@ -62,7 +64,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (27)
+### Apps, platforms, APIs and websites (28)
 
 - **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -76,6 +78,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
 - **creator-analytics** (app, MIT) Self-hosted archive for YouTube, TikTok, Instagram and LinkedIn analytics, with an MCP server for AI agents. _Use when:_ you want your own database of creator analytics exports with an MCP server for agents; single-user, no auth. <https://github.com/BenAbdou1001/creator-analytics> `id:benabdou1001-creator-analytics`
 - **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
+- **DataFast** (platform) Revenue-attribution web analytics that ties visitors and marketing channels to the payments they generate, from first click to customer. _Use when:_ you need to know which marketing channel actually produces paying customers, not just traffic. <https://datafa.st/> `id:datafast`
 - **gtr-cof** (app, MIT) Interactive music theory dashboard for guitarists. _Use when:_ you want a design reference for showing keys, circle of fifths and fretboard relationships together for guitar practice. <https://github.com/mikehadlow/gtr-cof> `id:mikehadlow-gtr-cof`
 - **jupyterlab** (app, BSD-3-Clause) The standard notebook environment for Python data science, with notebooks, terminals and extensions. _Use when:_ you need the standard notebook environment. <https://github.com/jupyterlab/jupyterlab> `id:jupyterlab-jupyterlab`
 - **label-studio** (platform, Apache-2.0) Label Studio is a multi-type data labeling and annotation tool with standardized output format _Use when:_ labeling text, images, audio or video data for ML. <https://github.com/HumanSignal/label-studio> `id:humansignal-label-studio`

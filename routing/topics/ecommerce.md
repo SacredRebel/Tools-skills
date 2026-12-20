@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 79 across 9 categories
+- Entries: 81 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,13 +26,14 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (18) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
+### Agent skills and collections (19) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
 - **awesome-headless-commerce** (collection): comparing headless commerce backends and services. `id:notrab-awesome-headless-commerce`
+- **Branded Dropshipping Skills** (agent-skill): building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
 - **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
 - **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
@@ -67,7 +68,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **vue-storefront** (framework): you need a composable storefront frontend over any commerce backend. `id:vuestorefront-vue-storefront`
 
-### Apps, platforms, APIs and websites (36) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (37) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
 
 - **medusa** (platform): you want a headless Node.js commerce backend you can customize. `id:medusajs-medusa`
 - **saleor** (platform): you want a GraphQL-first headless commerce platform. `id:saleor-saleor`
@@ -77,6 +78,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Vendure** (platform): you want a customizable TypeScript commerce backend with a plugin system. `id:vendure-ecommerce-vendure`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **atlas-marketing-studio** (app): you want a self-hostable AI video ad studio for e-commerce: UGC product ads and reference-ad remakes. `id:atlascloudai-atlas-marketing-studio`
+- **ByeDispute** (platform): Stripe dispute rates or chargeback fees are threatening your payment account. `id:byedispute`
 - **compress-glb: add 3D models to Shopify and keep them fast** (website): your exported garment GLB is too heavy for a product page. `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
 - **Dynamic Mockups (Shopify app)** (platform): you want automatic mockup galleries for apparel, mugs and wall art in Shopify. `id:dynamic-mockups-shopify-app`
 - **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`

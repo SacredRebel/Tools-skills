@@ -1,6 +1,6 @@
 # AI Agents & Skills: Agent skills and collections
 
-Full detail for 93 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 94 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -96,5 +96,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **YouTube Marketing Skills** (agent-skill, MIT) Agent-agnostic YouTube growth toolkit: 21 commands plus a live-channel MCP server (OAuth analytics, write-back of titles/descriptions/tags) and companion WordPress posts. _Use when:_ Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. <https://github.com/adityaarsharma/youtube-marketing-skills> `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill, MIT) Claude Code skill suite (8 skills + helper scripts) for YouTube SEO audits, optimization, keywords, thumbnails and competitor intelligence. _Use when:_ Alternative YouTube SEO skill set; overlaps with claude-youtube. <https://github.com/deeployCO/youtube-seo-skills> `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill, MIT) Claude Code / Codex skills for YouTube and Shorts packaging: high-CTR titles, SEO descriptions, retention hooks, thumbnail briefs and comment replies, with an approve-before-publish flow. _Use when:_ Second opinion on titles and hooks; overlaps with claude-youtube. <https://github.com/sergebulaev/youtube-skills> `id:github-sergebulaev-youtube-skills`
+- **youtube-agent-skill** (agent-skill, MIT) Eleven Claude skills for running a YouTube channel: scripts from 21 hook formulas with scored hooks, linted title and thumbnail pairings, edit decision lists and more. _Use when:_ Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. <https://github.com/Jakeschincariol/youtube-agent-skill> `id:jakeschincariol-youtube-agent-skill`
 - **youtube-growth** (agent-skill, MIT) Portuguese-language Claude Code plugin acting as an AI YouTube growth agency that learns your channel. _Use when:_ Portuguese-speaking creators wanting a channel-aware growth assistant. <https://github.com/melgarafael/youtube-growth> `id:github-melgarafael-youtube-growth`
 

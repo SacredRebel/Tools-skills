@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 169 | Featured: 19
+- Entries: 170 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (169 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (170 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -207,7 +207,7 @@ Large list (169 entries): every entry is listed below in brief. Open the group f
 - **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`
 - **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
 
-### Learning, examples and other (16) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
+### Learning, examples and other (17) - full detail: [developer-tools/learning-examples-and-other.md](developer-tools/learning-examples-and-other.md)
 
 - **astro-erudite** (example): you want an unstyled Astro blog template to restyle for your niche. `id:jktrn-astro-erudite`
 - **fuwari** (example): you want a fast static Astro blog template for an affiliate content site. `id:saicaca-fuwari`
@@ -222,6 +222,7 @@ Large list (169 entries): every entry is listed below in brief. Open the group f
 - **HTML5 Drag and Drop Anything** (example): learning or teaching HTML5 drag-and-drop with working code and slides. `id:html5-drag-and-drop-anything`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **satus** (repository): you want an advanced Next.js starter for content-driven sites from the Lenis team. `id:darkroomengineering-satus`
+- **ShipFast** (digital-product): you want a pre-wired Next.js SaaS starter (auth, Stripe, email) instead of assembling the plumbing yourself. `id:shipfast`
 - **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
 - **winit (fork)** (repository): building native Rust apps that need windows and input on every OS; for current releases prefer the upstream repository. `id:storytold-winit`
 - **winprint.rs (fork)** (repository): a Rust app must print to Windows printers; for current releases prefer the upstream repository. `id:storytold-winprint-rs`

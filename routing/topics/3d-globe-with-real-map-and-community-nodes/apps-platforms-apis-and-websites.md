@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 44 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 45 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api) Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver subscription. _Use when:_ you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. <https://support.regrid.com/docs/tileserver-api> `id:regrid-tileserver-api-docs`
 - **spreet** (utility, MIT) Create a spritesheet from a set of SVG images _Use when:_ you need to build MapLibre sprite sheets from your own SVG icons. <https://github.com/flother/spreet> `id:flother-spreet`
+- **Stalkr** (platform) Social-listening service that monitors X, Reddit, YouTube and LinkedIn mentions of a brand, product or competitor and alerts via email, webhooks, MCP or API. _Use when:_ you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. <https://www.stalkr.ai/> `id:stalkr`
 - **TerraForge3D** (app, MIT) Cross Platform Professional Procedural Terrain Generation & Texturing Tool _Use when:_ you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. <https://github.com/Jaysmito101/TerraForge3D> `id:jaysmito101-terraforge3d`
 - **terrastories** (app, MIT) Terrastories is an open-source geostorytelling application for mapping, managing and sharing place-based stories. _Use when:_ you want a community geostorytelling app as a model for place-linked community stories. <https://github.com/Terrastories/terrastories> `id:terrastories-terrastories`
 - **tilemaker** (utility) Make OpenStreetMap vector tiles without the stack _Use when:_ you want OpenStreetMap vector tiles built without a database stack. <https://github.com/systemed/tilemaker> `id:systemed-tilemaker`

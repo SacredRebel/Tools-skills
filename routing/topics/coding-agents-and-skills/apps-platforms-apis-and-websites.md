@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 48 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 49 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **hyperframes** (app, Apache-2.0) AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame. _Use when:_ Generate and refine code-editable videos and motion designs using the HyperFrames editor. <https://github.com/heygen-com/hyperframes> `id:github-heygen-com-hyperframes`
 - **OpenHands** (platform, MIT) 🙌 OpenHands: AI-Driven Development _Use when:_ Explore an open-source AI software engineering agent to implement and maintain code with human review. <https://github.com/OpenHands/OpenHands> `id:github-openhands-openhands`
 - **agent-monitor** (utility) Visualize your Codex and Claude Code subagents. Advanced traces view, tokens breakdown, and cost usage is also supported. _Use when:_ you want traces and token breakdowns for subagents. <https://github.com/donvito/agent-monitor> `id:donvito-agent-monitor`
+- **Agents Office** (app, PolyForm Noncommercial (plus Sahni.ai terms; non-permissive)) Isometric 3D office visualization that drives headless Claude Code and Codex agents: six departments with 35 agent roles, markdown-brain memory, and a three.js office floor where agents visibly work at desks. _Use when:_ you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. <https://github.com/ajsahni/agents-office> `id:ajsahni-agents-office`
 - **Awesome Copilot website** (website) Browsable website for the Awesome GitHub Copilot collection, with a skills listing and a learning hub. _Use when:_ you want to search Copilot skills and agents in a web UI instead of the repository. <https://awesome-copilot.github.com/> `id:awesome-copilot-site`
 - **cc switch** (app, MIT) A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io _Use when:_ Manage and switch supported coding-agent configurations in one desktop interface. <https://github.com/farion1231/cc-switch> `id:github-farion1231-cc-switch`
 - **Claude Code multi-agent tools compared (SuperDevSpace)** (website) Comparison of multi-agent tooling for Claude Code and what is already built in (worktrees, subagents, agent teams). Published by a vendor in the category. _Use when:_ deciding whether you need a third-party orchestrator or Claude Code's own features. <https://superdevspace.com/blog/claude-code-multi-agent-tools-compared> `id:claude-code-multi-agent-tools-compared-superdevspace`
