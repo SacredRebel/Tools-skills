@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 188 across 15 categories
+- Entries: 189 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (188 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -132,7 +132,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (56) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -188,6 +188,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **Trevor Noah official site (OFF+BRAND)** (website): collecting references for collage-style interactive art direction rather than conventional grid layouts. `id:trevor-noah-site`
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **VRM-Addon-for-Blender** (utility): you want to import, export and edit VRM avatars in Blender. `id:saturday06-vrm-addon-for-blender`
 - **Z-Tonnetz** (website): you want a reference for a torus view of harmony with chord detection and decay settings. `id:z-tonnetz`
 

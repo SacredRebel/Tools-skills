@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 76 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 77 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -78,6 +78,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`
 - **Vinc: camera language for AI video prompts** (website) Maps common camera terms (pan, dolly, orbit, close-up) to the vendor guides that support them. _Use when:_ you need correct camera terms that AI video models understand. <https://vinc.ai/blog/camera-language-for-ai-video-prompts> `id:vinc-camera-language-for-ai-video-prompts`
 - **Vinc: what official AI video prompt guides say** (website) Side-by-side comparison of official prompt guides from Google, Runway, Kling, Luma, LTX and MiniMax, with one shot rewritten for each. Written by an AI film studio vendor; rewrites are untested illustrations. Notes that OpenAI's Sora 2 API was shut down in September 2026. _Use when:_ adapting one shot across several video models and you want to see where the vendors disagree. <https://vinc.ai/blog/how-to-prompt-ai-video-models> `id:vinc-what-official-ai-video-prompt-guides-say`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 - **Vizard** (platform) Commercial AI video clipping and editing SaaS for turning long videos into short clips. Check current plans and whether API access fits your workflow. _Use when:_ you want a hosted clipper with editing tools. <https://vizard.ai/> `id:vizard-ai`
 - **WoopSocial MCP for agents** (api) MCP for AI agents that posts and schedules to TikTok, Instagram, YouTube, Facebook, LinkedIn, X, Threads and Bluesky via each platform's own API; free plan covers 2 accounts. _Use when:_ an agent should schedule finished clips across several platforms after your approval. <https://woopsocial.com/agents> `id:woopsocial-agents`
 

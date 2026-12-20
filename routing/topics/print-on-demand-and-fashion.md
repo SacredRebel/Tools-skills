@@ -2,7 +2,7 @@
 
 Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement.
 
-- Entries: 109 across 10 categories
+- Entries: 110 across 10 categories
 - Categories to also check: [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Research & Data`](../categories/research-and-data.md), [`AI Image & Video`](../categories/ai-image-and-video.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/garment-design-and-print-placement.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (109 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (110 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [print-on-demand-and-fashion/agent-skills-and-collections.md](print-on-demand-and-fashion/agent-skills-and-collections.md)
 
@@ -63,7 +63,7 @@ Large list (109 entries): every entry is listed below in brief. Open the group f
 - **printify-sdk-js** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:spencerlepine-printify-sdk-js`
 - **printipy** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:lawrencemq-printipy`
 
-### Apps, platforms, APIs and websites (57) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (58) - full detail: [print-on-demand-and-fashion/apps-platforms-apis-and-websites.md](print-on-demand-and-fashion/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -122,6 +122,7 @@ Large list (109 entries): every entry is listed below in brief. Open the group f
 - **tshirt.designer** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:vnxx-tshirt-designer`
 - **TShirtDesigner** (app): you want an open-source t-shirt design editor to start from or to learn how customizers are built. `id:luciferreeves-tshirtdesigner`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 
 ### Models, research and datasets (18) - full detail: [print-on-demand-and-fashion/models-research-and-datasets.md](print-on-demand-and-fashion/models-research-and-datasets.md)
 

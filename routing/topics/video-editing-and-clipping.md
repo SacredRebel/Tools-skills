@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 162 across 11 categories
+- Entries: 163 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../..
 
 ## Everything tagged for this topic
 
-Large list (162 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (45) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
@@ -118,7 +118,7 @@ Large list (162 entries): every entry is listed below in brief. Open the group f
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (76) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (77) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -194,6 +194,7 @@ Large list (162 entries): every entry is listed below in brief. Open the group f
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 - **Vinc: camera language for AI video prompts** (website): you need correct camera terms that AI video models understand. `id:vinc-camera-language-for-ai-video-prompts`
 - **Vinc: what official AI video prompt guides say** (website): adapting one shot across several video models and you want to see where the vendors disagree. `id:vinc-what-official-ai-video-prompt-guides-say`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **Vizard** (platform): you want a hosted clipper with editing tools. `id:vizard-ai`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 

@@ -60006,5 +60006,32 @@
     "added_at": "2026-12-20",
     "last_reviewed": null,
     "featured": false
+  },
+  {
+    "id": "virtualthreads",
+    "name": "VirtualThreads",
+    "url": "https://virtualthreads.io",
+    "category": "Marketing & Launch",
+    "kind": "platform",
+    "description": "Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles.",
+    "tags": [
+      "mockups",
+      "garments",
+      "print-on-demand",
+      "3d",
+      "clothing",
+      "product-photos",
+      "video",
+      "ecommerce",
+      "fashion"
+    ],
+    "use_when": "Use when you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files.",
+    "source": "website",
+    "status": "verified",
+    "added_at": "2026-12-20",
+    "last_reviewed": "2026-12-20",
+    "featured": false,
+    "access": "Freemium - free to start without sign-up; studio-quality export is part of Pro.",
+    "verification_note": "Inspected 2026-12-20: live product, claims 34k+ creators signed up, deep-linked garment routes (/mens-hoodie), garment bases include walking/hanging animated variants; lighting and fabric controls verified on homepage. Evidence: research-briefings/social-reels-dec-2026/illyadesigns-virtualthreads-deep-tour-img_8180.html"
   }
 ]

@@ -1,6 +1,6 @@
 # Product listings, product photos and ad videos (print on demand and Shopify): Apps, platforms, APIs and websites
 
-Full detail for 50 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
+Full detail for 51 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -53,5 +53,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Tidio (Lyro)** (platform) Live-chat and helpdesk platform with the Lyro AI agent layer that handles conversations when no human is available, plus automation flows and a real agent inbox. Free tier available; AI add-on from about EUR 39/month. _Use when:_ a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. <https://www.tidio.com/> `id:tidio`
 - **Topview** (platform) AI video agent that plans scenes from a product URL, images or reference video and generates marketing videos on an editable canvas; offers MCP, skills and an API. _Use when:_ you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). <https://www.topview.ai/> `id:topview`
 - **Topview AI product video** (platform) Topview page for turning a product image or link into product videos, with templates for ads, demos, reviews and tutorials. _Use when:_ you only need product videos, not films. <https://www.topview.ai/ai-product-video> `id:topview-ai-product-video`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 - **Zemith for ecommerce sellers** (platform) One app for product studio scenes that keep product pixels and labels untouched, listing copy, batch edits of up to 20 photos, export presets for Amazon, Shopify and Etsy, and UGC video ads. _Use when:_ you want photos, listing text and a video ad from one subscription. <https://www.zemith.com/en/for/ecommerce-sellers> `id:zemith-for-ecommerce-sellers`
 

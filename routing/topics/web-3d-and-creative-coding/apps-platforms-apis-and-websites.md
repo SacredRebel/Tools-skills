@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 56 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 57 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -58,6 +58,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Trevor Noah official site (OFF+BRAND)** (website) Official Trevor Noah website by OFF+BRAND built as a living paper collage with 2D cut-out assets and WebGL interactivity. _Use when:_ collecting references for collage-style interactive art direction rather than conventional grid layouts. <https://www.trevornoah.com> `id:trevor-noah-site`
 - **tsl-Uniform-UI-Vite-Plugin** (utility, MIT) Vite plugin that auto-generates Tweakpane GUI controls for Three.js shader uniforms _Use when:_ you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. <https://github.com/bhushan6/tsl-Uniform-UI-Vite-Plugin> `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **TURNA: 3D clothing in Blender** (website) Step-by-step guide to sewing and simulating a garment in Blender with the Cloth modifier and sewing springs, with Seamly2D for flat patterns. Published by a render-farm vendor. _Use when:_ making drape previews for free in Blender. <https://geturna.com/en/guides/3d-clothing-blender> `id:turna-3d-clothing-in-blender`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 - **VRM-Addon-for-Blender** (utility, MIT) VRM Importer, Exporter and Utilities for Blender 2.93 to 5.3 _Use when:_ you want to import, export and edit VRM avatars in Blender. <https://github.com/saturday06/VRM-Addon-for-Blender> `id:saturday06-vrm-addon-for-blender`
 - **Z-Tonnetz** (website) Interactive 3D harmonic space visualiser with 2D, 3D and torus views, chord detection and demo pieces. _Use when:_ you want a reference for a torus view of harmony with chord detection and decay settings. <https://ztonnetz.com/> `id:z-tonnetz`
 

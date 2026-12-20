@@ -2,7 +2,7 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 117 | Featured: 25
+- Entries: 118 | Featured: 25
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -46,7 +46,7 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (118 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
@@ -79,7 +79,7 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (84) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (85) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -162,6 +162,7 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
 - **Typedream** (platform): a simple site or landing page is needed without code. `id:typedream`
 - **Typefully** (platform): drafting and scheduling threads. `id:typefully`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
 - **YOURLS** (platform): you want a simple self-hosted link shortener for affiliate links. `id:yourls-yourls`

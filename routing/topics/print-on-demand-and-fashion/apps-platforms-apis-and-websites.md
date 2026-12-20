@@ -1,6 +1,6 @@
 # Print on demand, garments and fashion: Apps, platforms, APIs and websites
 
-Full detail for 57 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
+Full detail for 58 entries. Back to the index: [../print-on-demand-and-fashion.md](../print-on-demand-and-fashion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -61,4 +61,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tshirt.designer** (app) Small browser app for creating your own t-shirt designs, useful as a reference for building a design customizer. _Use when:_ you want an open-source t-shirt design editor to start from or to learn how customizers are built. <https://github.com/vnxx/tshirt.designer> `id:vnxx-tshirt-designer`
 - **TShirtDesigner** (app, MIT) Custom TShirt Designer Tool using Fabric.js [Under Re-write] _Use when:_ you want an open-source t-shirt design editor to start from or to learn how customizers are built. <https://github.com/luciferreeves/TShirtDesigner> `id:luciferreeves-tshirtdesigner`
 - **TURNA: 3D clothing in Blender** (website) Step-by-step guide to sewing and simulating a garment in Blender with the Cloth modifier and sewing springs, with Seamly2D for flat patterns. Published by a render-farm vendor. _Use when:_ making drape previews for free in Blender. <https://geturna.com/en/guides/3d-clothing-blender> `id:turna-3d-clothing-in-blender`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 

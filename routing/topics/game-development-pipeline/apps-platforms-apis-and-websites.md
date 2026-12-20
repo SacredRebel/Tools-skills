@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 62 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 63 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -64,6 +64,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tsl-Uniform-UI-Vite-Plugin** (utility, MIT) Vite plugin that auto-generates Tweakpane GUI controls for Three.js shader uniforms _Use when:_ you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. <https://github.com/bhushan6/tsl-Uniform-UI-Vite-Plugin> `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **TurboSquid** (platform) Large commercial 3D model marketplace with deep furniture, fixture and architecture catalogs and quality-tiered licensing. _Use when:_ free libraries lack a specific product or furniture piece and buying a model beats modeling it. <https://www.turbosquid.com> `id:turbosquid`
 - **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 - **workadventure** (platform) A collaborative web application (virtual office) presented as a 16-bit RPG video game _Use when:_ you want a 16-bit-style web world with spatial proximity video chat as a gamified interface base. <https://github.com/workadventure/workadventure> `id:workadventure-workadventure`
 - **Z-Tonnetz** (website) Interactive 3D harmonic space visualiser with 2D, 3D and torus views, chord detection and demo pieces. _Use when:_ you want a reference for a torus view of harmony with chord detection and decay settings. <https://ztonnetz.com/> `id:z-tonnetz`
 

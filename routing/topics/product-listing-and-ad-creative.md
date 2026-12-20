@@ -2,7 +2,7 @@
 
 Upload-a-photo listing generators, AI product photography and on-model tools, POD mockups (Printful, Printify, Dynamic Mockups), Shopify and Printify AI and MCP tools, e-commerce image and video skill packs, URL-to-video ad tools and virtual try-on.
 
-- Entries: 111 across 9 categories
+- Entries: 112 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (111 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (24) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
 
@@ -89,7 +89,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **printipy** (sdk): you need a typed client for the Printful or Printify API to script product creation and uploads. `id:lawrencemq-printipy`
 - **product_video_ads** (framework): you need to build many product video ads from a product feed at scale (a Google solution, more technical than hosted tools). `id:google-product-video-ads`
 
-### Apps, platforms, APIs and websites (50) - full detail: [product-listing-and-ad-creative/apps-platforms-apis-and-websites.md](product-listing-and-ad-creative/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (51) - full detail: [product-listing-and-ad-creative/apps-platforms-apis-and-websites.md](product-listing-and-ad-creative/apps-platforms-apis-and-websites.md)
 
 - **AI-Flow print-on-demand product photos** (platform): turning flat POD mockups into lifestyle images; check the print stays exact. `id:ai-flow-print-on-demand-product-photos`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
@@ -140,6 +140,7 @@ Large list (111 entries): every entry is listed below in brief. Open the group f
 - **Tidio (Lyro)** (platform): a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. `id:tidio`
 - **Topview** (platform): you want product ads or UGC-style videos from a link, or to adapt a winning ad's structure (only with rights). `id:topview`
 - **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **Zemith for ecommerce sellers** (platform): you want photos, listing text and a video ad from one subscription. `id:zemith-for-ecommerce-sellers`
 
 ### Models, research and datasets (11) - full detail: [product-listing-and-ad-creative/models-research-and-datasets.md](product-listing-and-ad-creative/models-research-and-datasets.md)

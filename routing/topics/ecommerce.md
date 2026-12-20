@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 78 across 9 categories
+- Entries: 79 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
@@ -67,7 +67,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **vue-storefront** (framework): you need a composable storefront frontend over any commerce backend. `id:vuestorefront-vue-storefront`
 
-### Apps, platforms, APIs and websites (35) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (36) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
 
 - **medusa** (platform): you want a headless Node.js commerce backend you can customize. `id:medusajs-medusa`
 - **saleor** (platform): you want a GraphQL-first headless commerce platform. `id:saleor-saleor`
@@ -103,6 +103,7 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
 - **Tidio (Lyro)** (platform): a small team wants AI to cover off-hours support overflow but humans still need a shared inbox for live conversations. `id:tidio`
 - **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
+- **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **woocommerce** (platform): your site runs on WordPress and needs a store. `id:woocommerce-woocommerce`
 
 ### Learning, examples and other (13) - full detail: [ecommerce/learning-examples-and-other.md](ecommerce/learning-examples-and-other.md)

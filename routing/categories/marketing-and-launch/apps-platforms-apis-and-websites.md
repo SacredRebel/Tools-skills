@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 84 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 85 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -85,6 +85,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Tweet Hunter** (platform) Tool for finding viral tweets, writing posts and scheduling on X. _Use when:_ you plan X content from proven examples. <https://tweethunter.io/> `id:tweet-hunter`
 - **Typedream** (platform, unknown) No-code website builder for landing pages and small sites with a block editor. _Use when:_ a simple site or landing page is needed without code. <https://typedream.com/> `id:typedream`
 - **Typefully** (platform) Writing and scheduling tool for X threads and other social networks. _Use when:_ drafting and scheduling threads. <https://typefully.com/> `id:typefully`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 - **WoopSocial MCP for agents** (api) MCP for AI agents that posts and schedules to TikTok, Instagram, YouTube, Facebook, LinkedIn, X, Threads and Bluesky via each platform's own API; free plan covers 2 accounts. _Use when:_ an agent should schedule finished clips across several platforms after your approval. <https://woopsocial.com/agents> `id:woopsocial-agents`
 - **YellowTDS** (app) Free traffic distribution system (TDS) for affiliate marketing that routes visitors to different offers. _Use when:_ you need to split traffic between offers or landing pages. <https://github.com/dvygolov/YellowTDS> `id:dvygolov-yellowtds`
 - **YOURLS** (platform, MIT) Self-hosted, customizable URL shortener with plugins and stats. _Use when:_ you want a simple self-hosted link shortener for affiliate links. <https://github.com/YOURLS/YOURLS> `id:yourls-yourls`

@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Apps, platforms, APIs and websites
 
-Full detail for 82 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 83 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -86,4 +86,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **threadforge** (utility, MIT) Open-source mockup platform for clothing brands t-shirt mockup generator, brand kit, collections & exports. Built with Next.js 14, Fabric.js, Prisma, Stripe. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/zyadhajaji/threadforge> `id:zyadhajaji-threadforge`
 - **Topview AI product video** (platform) Topview page for turning a product image or link into product videos, with templates for ads, demos, reviews and tutorials. _Use when:_ you only need product videos, not films. <https://www.topview.ai/ai-product-video> `id:topview-ai-product-video`
 - **TURNA: 3D clothing in Blender** (website) Step-by-step guide to sewing and simulating a garment in Blender with the Cloth modifier and sewing springs, with Seamly2D for flat patterns. Published by a render-farm vendor. _Use when:_ making drape previews for free in Blender. <https://geturna.com/en/guides/3d-clothing-blender> `id:turna-3d-clothing-in-blender`
+- **VirtualThreads** (platform) Browser studio that wraps your exact artwork file around real 3D garments (t-shirts, hoodies, sweatpants, caps) to produce mockup photos and videos - walking, turning, wind and knit animations - without AI redrawing, so prints stay sharp and consistent across angles. _Use when:_ you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and colorways before committing POD production files. <https://virtualthreads.io> `id:virtualthreads`
 
