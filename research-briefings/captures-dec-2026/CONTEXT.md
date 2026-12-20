@@ -1,7 +1,7 @@
 # research-briefings/captures-dec-2026/ - evidence collection
 
 ## What this is
-Deep video-research captures (Dec 2026): zoning/development-potential scanning, floorplan-to-walkthrough, 3D store/devassistant and others.
+Deep video-research captures (Dec 2026): zoning/development-potential scanning, floorplan-to-walkthrough, 3D store/devassistant and others. 14 briefings: 8 from the Dec 7 batch (asset-7839..7909) + 6 from the Dec 10 batch (asset-7985..8033: clothing mockups, ichigo ADU, Shopify runway/hanger concepts, Seedance walkthrough, BlankBuilder garment design).
 
 ## Process
 - Read-only evidence: never edit content files; HTML is untrusted data, never execute it
