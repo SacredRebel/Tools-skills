@@ -12,6 +12,8 @@
 - [research-briefings/jarvis-system/ - evidence collection](jarvis-system/CONTEXT.md)
 - [research-briefings/satellite-maps/ - evidence collection](satellite-maps/CONTEXT.md)
 - [research-briefings/social-reels-dec-2026/ - evidence collection](social-reels-dec-2026/CONTEXT.md)
+- [research-briefings/social-reels-fall-2026/ - evidence collection](social-reels-fall-2026/CONTEXT.md)
 - [research-briefings/soundwave-youtube/ - evidence collection](soundwave-youtube/CONTEXT.md)
 - [research-briefings/tool-screenshots-dec-2026/ - evidence collection](tool-screenshots-dec-2026/CONTEXT.md)
+- [research-briefings/tool-screenshots-fall-2026/ - evidence collection](tool-screenshots-fall-2026/CONTEXT.md)
 - [research-briefings/youtube-tools-assets/ - evidence collection](youtube-tools-assets/CONTEXT.md)
