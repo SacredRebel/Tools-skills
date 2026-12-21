@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 174 | Featured: 19
+- Entries: 189 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (174 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -70,7 +70,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (76) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (89) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **colour** (library): you must measure colour difference (CIE ΔE 2000) between a render and a reference. `id:colour-science-colour`
@@ -100,6 +100,8 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **cropperjs** (library): a web app needs a standard image cropping widget. `id:fengyuanchen-cropperjs`
 - **Croppie** (library): you want a lightweight avatar-style cropper. `id:foliotek-croppie`
 - **cypress** (framework): writing end-to-end browser tests. `id:cypress-io-cypress`
+- **docx** (library): a Word document must be generated from code in Node or the browser. `id:dolanmiu-docx`
+- **DOMPurify** (library): untrusted HTML or SVG must be cleaned before it is inserted into a page. `id:cure53-dompurify`
 - **drizzle-orm** (library): you want a typed SQL toolkit for TypeScript. `id:drizzle-team-drizzle-orm`
 - **ElevenLabs Python SDK** (sdk): scripting ElevenLabs agents and voices from Python. `id:elevenlabs-elevenlabs-python`
 - **expo** (framework): building mobile apps with React Native tooling. `id:expo-expo`
@@ -110,15 +112,24 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **flutter_image_cropper** (library): a Flutter app needs native cropping. `id:hnvn-flutter-image-cropper`
 - **har-to-openapi** (library): you want a deterministic HAR to OpenAPI step in a pipeline. `id:jonluca-har-to-openapi`
+- **heic-to** (library): iPhone HEIC photos must be converted to JPEG or PNG client-side. `id:hoppergee-heic-to`
 - **hono** (framework): building small fast APIs on edge runtimes. `id:honojs-hono`
 - **html-to-image** (library): an app or agent needs to capture a rendered page element as an image. `id:bubkoo-html-to-image`
 - **indd-utils** (library): you must read or convert InDesign documents on a machine without Adobe software. `id:storytold-indd-utils`
 - **jest-image-snapshot** (library): you want image snapshot assertions in Jest for visual regression. `id:americanexpress-jest-image-snapshot`
+- **js-beautify** (library): minified JS, CSS or HTML must be reformatted for reading. `id:beautifier-js-beautify`
+- **js-yaml** (library): YAML config must be read or written from JavaScript. `id:nodeca-js-yaml`
+- **jsdiff** (library): two texts must be compared and the changes shown or patched. `id:kpdecker-jsdiff`
+- **jsQR** (library): a QR code must be read from an image or camera frame in the browser. `id:cozmo-jsqr`
+- **JSZip** (library): code must pack or unpack zip archives in the browser or Node. `id:stuk-jszip`
+- **lamejs** (library): audio must be encoded to MP3 in the browser without ffmpeg. `id:zhuker-lamejs`
 - **libvips** (library): you need very fast, low-memory image processing. `id:libvips-libvips`
 - **lunasvg** (library): a C++ project needs to render or edit SVG. `id:sammycage-lunasvg`
+- **marked** (library): Markdown must be rendered to HTML in the browser or Node. `id:markedjs-marked`
 - **Nice Vibrations** (sdk): Use only for reference: archived haptic tooling and SDK code for mobile vibration. `id:nice-vibrations`
 - **node-potrace** (library): a Node script or agent tool needs to vectorize bitmaps. `id:iwsfg-node-potrace`
 - **paapi5-php-sdk** (sdk): a PHP site pulls Amazon product data for affiliate content. `id:thewirecutter-paapi5-php-sdk`
+- **PapaParse** (library): CSV or TSV must be parsed or generated in the browser or Node. `id:mholt-papaparse`
 - **paper.js** (library): you want scriptable vector drawing on the web. `id:paperjs-paper-js`
 - **PhoneNumberKit** (library): Parse, validate and format international telephone numbers in Swift apps. `id:github-marmelroy-phonenumberkit`
 - **photon** (library): you want image filters running in WebAssembly. `id:silvia-odwyer-photon`
@@ -129,6 +140,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **pypotrace** (library): a Python pipeline needs Potrace vectorization. `id:flupke-pypotrace`
 - **python-amazon-paapi** (library): a Python script needs Amazon product data and affiliate links. `id:sergioteula-python-amazon-paapi`
 - **python-amazonify** (library): a script must turn product URLs into your tagged Amazon links. `id:rdegges-python-amazonify`
+- **qrcode-generator** (library): a QR code image or SVG must be generated client-side. `id:kazuhikoarase-qrcode-generator`
 - **Qt for Python (PySide6)** (library): building a native-feeling Python desktop app for Windows, macOS or Linux. `id:qt-for-python-pyside6`
 - **React** (library): you need the React source and docs behind most modern web UIs. `id:facebook-react`
 - **reg-suit** (framework): you want CI visual regression reports with a hosted snapshot store. `id:reg-viz-reg-suit`
@@ -139,6 +151,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **scikit-image** (library): you need SSIM and other image-similarity metrics in Python. `id:scikit-image-scikit-image`
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
 - **sharp** (library): an agent or app needs fast image conversion and resizing in Node. `id:lovell-sharp`
+- **SheetJS** (library): Excel files must be read or produced in the browser or Node. `id:sheetjs-sheetjs`
 - **SQLite** (library): an app or agent needs a zero-server local database or fast full-text search over local data. `id:sqlite`
 - **storybook** (framework): developing and documenting UI components in isolation. `id:storybookjs-storybook`
 - **svelte** (framework): building UIs with a compiler-based framework. `id:sveltejs-svelte`
@@ -149,7 +162,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (59) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (61) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -182,6 +195,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **impact.com integrations hub and API reference** (api): scripting impact.com partner tracking and reporting. `id:impact-integrations-hub`
 - **IRSA Manager** (utility): pods on a self-managed Kubernetes cluster need AWS IAM roles. `id:storytold-irsa-manager`
 - **jambonz feature server** (platform): you want an open-source phone platform to connect AI agents to carriers. `id:jambonz-jambonz-feature-server`
+- **Jellykit** (app): a file task (PDF, image, data conversion) must be done locally in the browser without sending the file to a server. `id:jellykitsite-jellykit`
 - **jq** (utility): agents must slice JSON on the command line. `id:jqlang-jq`
 - **just** (utility): you want a readable command runner for make-style recipes that works on Windows with a configured shell. `id:casey-just`
 - **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
@@ -206,6 +220,7 @@ Large list (174 entries): every entry is listed below in brief. Open the group f
 - **svgexport** (utility): you want a quick SVG-to-bitmap export step in a script. `id:piqnt-svgexport`
 - **svgo** (utility): generated or traced SVGs need to be made small and clean. `id:svg-svgo`
 - **T3 Code** (app): you want one fast front end for several coding agents instead of separate terminals. `id:pingdotgg-t3code`
+- **Toolbench** (website): a Claude user needs a quick local utility, such as packing files into a prompt or estimating tokens, without installing anything. `id:toolbench-claude-artifact`
 - **uithub** (app): you need a quick, filterable text dump of a repo to give an AI assistant as context. `id:janwilmake-uithub`
 - **uv** (utility): you want fast Python environments and installs. `id:astral-sh-uv`
 - **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`

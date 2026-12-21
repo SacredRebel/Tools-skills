@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 70 across 18 categories
+- Entries: 78 across 18 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,91 +26,101 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (4)
+Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Awesome LLM Apps** (collection, Apache-2.0) 100+ open-source AI agents, agent skills and RAG apps that work with Claude, Gemini, GPT, DeepSeek, Llama and Qwen, with step-by-step tutorials. _Use when:_ you want runnable example agents and RAG apps to copy from. <https://github.com/Shubhamsaboo/awesome-llm-apps> `id:shubhamsaboo-awesome-llm-apps`
-- **Graphify** (agent-skill, Apache-2.0) Turns a codebase, docs, PDFs, images and videos into a queryable knowledge graph via a /graphify command in AI coding assistants, so agents query instead of grepping. _Use when:_ an agent keeps re-reading a large project and you want reusable structured context across sessions. <https://github.com/safishamsi/graphify> `id:safishamsi-graphify`
-- **Paper2Anything** (agent-skill) Turn academic papers into slides, posters, webpages and social content. _Use when:_ you need an academic paper turned into slides, a poster, a web page or social posts. <https://github.com/QuZhan51496/paper2anything> `id:paper2anything`
-- **pro-workflow** (collection) Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills. _Use when:_ you want a workflow where Claude Code learns from your corrections. <https://github.com/rohitg00/pro-workflow> `id:rohitg00-pro-workflow`
+### Agent skills and collections (4) - full detail: [rag-memory-documents/agent-skills-and-collections.md](rag-memory-documents/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (3)
+- **Awesome LLM Apps** (collection): you want runnable example agents and RAG apps to copy from. `id:shubhamsaboo-awesome-llm-apps`
+- **Graphify** (agent-skill): an agent keeps re-reading a large project and you want reusable structured context across sessions. `id:safishamsi-graphify`
+- **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
+- **pro-workflow** (collection): you want a workflow where Claude Code learns from your corrections. `id:rohitg00-pro-workflow`
 
-- **claude-context** (agent-tool, MIT) Code search MCP for Claude Code. Make entire codebase the context for any coding agent. _Use when:_ Claude Code should search an entire codebase semantically through MCP. <https://github.com/zilliztech/claude-context> `id:zilliztech-claude-context`
-- **codebase-memory-mcp** (agent-tool, MIT) Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. _Use when:_ agents need a local graph and memory of your code, docs and infrastructure. <https://github.com/DeusData/codebase-memory-mcp> `id:deusdata-codebase-memory-mcp`
-- **HTML Anything** (agent-tool) Turn documents, logs and source files into interactive, shareable HTML. _Use when:_ you need documents, logs or source files turned into interactive, shareable HTML. <https://github.com/clockless-org/html-anything> `id:html-anything`
+### MCP servers and agent tools (3) - full detail: [rag-memory-documents/mcp-servers-and-agent-tools.md](rag-memory-documents/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (24)
+- **claude-context** (agent-tool): Claude Code should search an entire codebase semantically through MCP. `id:zilliztech-claude-context`
+- **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
+- **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
 
-- **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
-- **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
-- **graphiti** (framework, Apache-2.0) Framework for building real-time, temporally aware knowledge graphs that give AI agents memory. _Use when:_ agents need a real-time knowledge graph memory. <https://github.com/getzep/graphiti> `id:getzep-graphiti`
-- **LightRAG** (framework, MIT) EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation _Use when:_ you want a simple, fast graph-based RAG. <https://github.com/HKUDS/LightRAG> `id:hkuds-lightrag`
-- **llama_index** (framework, MIT) LlamaIndex is the document processing platform for AI _Use when:_ building RAG and agents over your documents. <https://github.com/run-llama/llama_index> `id:run-llama-llama-index`
-- **mem0** (library, Apache-2.0) The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. _Use when:_ an agent needs persistent memory across sessions. <https://github.com/mem0ai/mem0> `id:mem0ai-mem0`
-- **memvid** (library, Apache-2.0) Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. _Use when:_ you want agent memory without running a RAG stack. <https://github.com/memvid/memvid> `id:memvid-memvid`
-- **PaddleOCR** (framework, Apache-2.0) Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. _Use when:_ turning PDFs and images into structured text for AI. <https://github.com/PaddlePaddle/PaddleOCR> `id:paddlepaddle-paddleocr`
-- **ragas** (framework, Apache-2.0) Evaluation framework for LLM and RAG applications with metrics like faithfulness and context recall. _Use when:_ measuring the quality of RAG pipelines. <https://github.com/vibrantlabsai/ragas> `id:vibrantlabsai-ragas`
-- **unstructured** (library, Apache-2.0) Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding. _Use when:_ ingesting many document types into structured data. <https://github.com/Unstructured-IO/unstructured> `id:unstructured-io-unstructured`
-- **canvg** (library, MIT) JavaScript SVG parser and renderer that draws SVG onto a canvas. _Use when:_ you must rasterize SVG on a canvas in JavaScript. <https://github.com/canvg/canvg> `id:canvg-canvg`
-- **Creator Studio Document Format** (library, Apache-2.0) Apple's Python library for reading, creating and editing Apple Creator Studio documents, starting with Keynote .keyx presentations, with validation. Needs no Keynote or Apple device. _Use when:_ a script or agent must generate or edit Keynote decks programmatically on any platform. <https://github.com/apple/creator-studio-doc-format> `id:apple-creator-studio-doc-format`
-- **graphrag** (framework, MIT) A modular graph-based Retrieval-Augmented Generation (RAG) system _Use when:_ questions need relationships across a large document set. <https://github.com/microsoft/graphrag> `id:microsoft-graphrag`
-- **haystack** (framework, Apache-2.0) Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems. _Use when:_ building production RAG and agent pipelines. <https://github.com/deepset-ai/haystack> `id:deepset-ai-haystack`
-- **hermes-agent** (framework, MIT) Open-source self-hosted agent from Nous Research that learns skills and keeps memory across sessions as you use it. _Use when:_ you want a self-hosted agent that keeps learning skills and memory across sessions. <https://github.com/NousResearch/hermes-agent> `id:nousresearch-hermes-agent`
-- **img2vec** (library) PyTorch library that extracts a feature vector for any image, for ranking in recommenders, clustering and similarity search. _Use when:_ an agent needs image embeddings for similarity or clustering. <https://github.com/christiansafka/img2vec> `id:christiansafka-img2vec`
-- **liteparse** (library, Apache-2.0) Fast open-source document parser from LlamaIndex for turning files into text for LLM pipelines. _Use when:_ you need a fast, lightweight document parser for LLM pipelines. <https://github.com/run-llama/liteparse> `id:run-llama-liteparse`
-- **maplibre-gl-export** (library, MIT) This module adds control which can export PDF and images. It was forked from mapbox-gl-export. _Use when:_ you want an export-to-PDF or image control for a MapLibre map. <https://github.com/watergis/maplibre-gl-export> `id:watergis-maplibre-gl-export`
-- **mastra** (framework) Mastra is the modern TypeScript framework for AI-powered applications and agents. _Use when:_ building agents and workflows in TypeScript. <https://github.com/mastra-ai/mastra> `id:mastra-ai-mastra`
-- **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
-- **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
-- **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
-- **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
-- **WeKnora** (framework, MIT (third-party components excepted)) Tencent's open-source LLM knowledge platform that turns raw documents into a queryable RAG store, a reasoning agent and a self-maintaining wiki. _Use when:_ you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. <https://github.com/Tencent/WeKnora> `id:tencent-weknora`
+### Frameworks, libraries and SDKs (30) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (32)
+- **docling** (library): you need to parse PDFs, tables and layouts for AI. `id:docling-project-docling`
+- **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
+- **graphiti** (framework): agents need a real-time knowledge graph memory. `id:getzep-graphiti`
+- **LightRAG** (framework): you want a simple, fast graph-based RAG. `id:hkuds-lightrag`
+- **llama_index** (framework): building RAG and agents over your documents. `id:run-llama-llama-index`
+- **mem0** (library): an agent needs persistent memory across sessions. `id:mem0ai-mem0`
+- **memvid** (library): you want agent memory without running a RAG stack. `id:memvid-memvid`
+- **PaddleOCR** (framework): turning PDFs and images into structured text for AI. `id:paddlepaddle-paddleocr`
+- **ragas** (framework): measuring the quality of RAG pipelines. `id:vibrantlabsai-ragas`
+- **unstructured** (library): ingesting many document types into structured data. `id:unstructured-io-unstructured`
+- **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
+- **Creator Studio Document Format** (library): a script or agent must generate or edit Keynote decks programmatically on any platform. `id:apple-creator-studio-doc-format`
+- **graphrag** (framework): questions need relationships across a large document set. `id:microsoft-graphrag`
+- **haystack** (framework): building production RAG and agent pipelines. `id:deepset-ai-haystack`
+- **hermes-agent** (framework): you want a self-hosted agent that keeps learning skills and memory across sessions. `id:nousresearch-hermes-agent`
+- **img2vec** (library): an agent needs image embeddings for similarity or clustering. `id:christiansafka-img2vec`
+- **js-yaml** (library): YAML config must be read or written from JavaScript. `id:nodeca-js-yaml`
+- **liteparse** (library): you need a fast, lightweight document parser for LLM pipelines. `id:run-llama-liteparse`
+- **maplibre-gl-export** (library): you want an export-to-PDF or image control for a MapLibre map. `id:watergis-maplibre-gl-export`
+- **marked** (library): Markdown must be rendered to HTML in the browser or Node. `id:markedjs-marked`
+- **mastra** (framework): building agents and workflows in TypeScript. `id:mastra-ai-mastra`
+- **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
+- **PageIndex** (framework): you want reasoning-based retrieval without vector databases. `id:vectifyai-pageindex`
+- **PapaParse** (library): CSV or TSV must be parsed or generated in the browser or Node. `id:mholt-papaparse`
+- **pdf-lib** (library): code must merge, split, fill forms in or draw on PDF files in the browser or Node. `id:hopding-pdf-lib`
+- **pdf-lib (Cantoo fork)** (library): you need pdf-lib with fixes the original has not released, for example encrypted-PDF handling. `id:cantoo-scribe-pdf-lib`
+- **PDF.js** (library): PDF text or page images must be extracted or rendered in the browser. `id:mozilla-pdf-js`
+- **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
+- **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
+- **WeKnora** (framework): you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. `id:tencent-weknora`
 
-- **Anthropic: effective context engineering for AI agents** (website) Anthropic's engineering post on managing context for agents: keeping it small and high-signal, compaction, notes outside the context window and subagent isolation. _Use when:_ long agent sessions waste tokens or lose track of the goal. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> `id:anthropic-effective-context-engineering-for-ai-agents`
-- **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
-- **cognee** (platform, Apache-2.0) Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free _Use when:_ you want an open-source memory layer for agents. <https://github.com/topoteretes/cognee> `id:topoteretes-cognee`
-- **Dify** (platform) Open-source platform for building production AI apps and agent workflows with a visual interface, RAG, model management and deployment. _Use when:_ you want a self-hosted visual builder for LLM apps and agents. <https://github.com/langgenius/dify> `id:langgenius-dify`
-- **DocuSeal** (platform, AGPL-3.0) Open-source electronic signature and document-form workflow software, a self-hostable alternative to DocuSign or SignWell. _Use when:_ Collect digital signatures, create reusable document templates and manage signing requests. <https://github.com/docusealco/docuseal> `id:docusealco-docuseal`
-- **marker** (utility, Apache-2.0) Convert PDF to markdown + JSON quickly with high accuracy _Use when:_ you need fast accurate PDF to Markdown. <https://github.com/datalab-to/marker> `id:datalab-to-marker`
-- **markitdown** (utility, MIT) Python tool for converting files and office documents to Markdown. _Use when:_ files such as PDF, Word and Excel must become clean Markdown for an LLM. <https://github.com/microsoft/markitdown> `id:microsoft-markitdown`
-- **MinerU** (utility) Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. _Use when:_ complex PDFs and Office files must become LLM-ready Markdown or JSON. <https://github.com/opendatalab/MinerU> `id:opendatalab-mineru`
-- **opik** (platform, Apache-2.0) Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards. _Use when:_ you debug, evaluate and monitor LLM applications. <https://github.com/comet-ml/opik> `id:comet-ml-opik`
-- **qdrant** (platform, Apache-2.0) High-performance vector database and search engine written in Rust, with filtering and a cloud option. _Use when:_ you need a fast vector database with filtering. <https://github.com/qdrant/qdrant> `id:qdrant-qdrant`
-- **ragflow** (platform, Apache-2.0) RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. _Use when:_ you want a full RAG engine with document understanding. <https://github.com/infiniflow/ragflow> `id:infiniflow-ragflow`
-- **Anki** (app) Spaced-repetition flashcard application for long-term knowledge retention and active recall. _Use when:_ Turn notes and research concepts into spaced-repetition study cards for durable learning. <https://apps.ankiweb.net/> `id:anki-flashcards`
-- **AnythingLLM** (platform, MIT) Open-source local-first AI workspace for chatting with documents, retrieval-augmented knowledge bases and configurable AI agents. _Use when:_ Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. <https://github.com/Mintplex-Labs/anything-llm> `id:github-mintplex-labs-anything-llm`
-- **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
-- **Chatbase** (platform) AI chatbot builder trained on your own content: websites, files, Q&A pairs, Notion pages and helpdesk tickets, embedded as a site widget. No live-chat layer; paid plans only after trial, from about $32/month. _Use when:_ a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. <https://www.chatbase.co/> `id:chatbase`
-- **Gamma** (platform) AI tool that generates presentations, documents and simple sites. _Use when:_ you need a polished deck from an outline. <https://gamma.app/> `id:gamma`
-- **khoj** (app, AGPL-3.0) Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. _Use when:_ you want a self-hostable AI assistant over your notes and the web. <https://github.com/khoj-ai/khoj> `id:khoj-ai-khoj`
-- **Kiln** (app) Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more. _Use when:_ you want a desktop tool to build, evaluate and optimize AI systems. <https://github.com/Kiln-AI/Kiln> `id:kiln-ai-kiln`
-- **milvus** (platform, Apache-2.0) Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search _Use when:_ you need a scalable vector database. <https://github.com/milvus-io/milvus> `id:milvus-io-milvus`
-- **MR Office** (platform, AGPL-3.0) AI office suite for real Word, Excel, PowerPoint and PDF files with live co-editing, on the web and desktop, plus embeddable editors. Free tier; paid hosted plans for heavier use. AGPL-3.0. _Use when:_ you need an AI-assisted office suite or embeddable document editors; check AGPL terms before embedding. <https://github.com/XinaTian/mroffice> `id:xinatian-mroffice`
-- **Neomas** (app) Local-first AI knowledge-management app for macOS that connects notes and documents into a personal memory you own as files. _Use when:_ you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. <https://neomas.app/> `id:neomas`
-- **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
-- **OCRmyPDF** (utility, MPL-2.0) OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched _Use when:_ scanned PDFs must become searchable. <https://github.com/ocrmypdf/OCRmyPDF> `id:ocrmypdf-ocrmypdf`
-- **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
-- **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`
-- **PdfCraft** (app, MIT OR Apache-2.0) Open-source PDF app in Rust to read, organise, combine, split and secure PDFs, native on macOS, Windows, Linux and FreeBSD and on the web. _Use when:_ you need an offline, native tool to merge, split, protect or read PDF files. <https://github.com/storytold/pdfcraft> `id:storytold-printcraft`
-- **PDFStitcher** (utility, MPL-2.0) Utility to stitch together and modify print-at-home sewing pattern PDFs that are tiled across pages. _Use when:_ you need to rejoin or edit tiled pattern PDFs. <https://github.com/cfcurtis/pdfstitcher> `id:cfcurtis-pdfstitcher`
-- **SignWell** (platform) Electronic-signature service for sending documents for legally binding e-signature. _Use when:_ you need hosted e-signatures fast; docusealco-docuseal is the self-hosted alternative. <https://www.signwell.com/> `id:signwell`
-- **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
-- **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
-- **Stirling-PDF** (app) Web-accessible PDF processing toolkit supporting document editing, conversion, merging, splitting and other PDF workflows. _Use when:_ Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. <https://github.com/Stirling-Tools/Stirling-PDF> `id:github-stirling-tools-stirling-pdf`
-- **weaviate** (platform) Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. _Use when:_ you want a vector database that also stores objects and does hybrid search. <https://github.com/weaviate/weaviate> `id:weaviate-weaviate`
+### Apps, platforms, APIs and websites (34) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (2)
+- **Anthropic: effective context engineering for AI agents** (website): long agent sessions waste tokens or lose track of the goal. `id:anthropic-effective-context-engineering-for-ai-agents`
+- **chroma** (platform): you want the simplest vector store to prototype RAG. `id:chroma-core-chroma`
+- **cognee** (platform): you want an open-source memory layer for agents. `id:topoteretes-cognee`
+- **Dify** (platform): you want a self-hosted visual builder for LLM apps and agents. `id:langgenius-dify`
+- **DocuSeal** (platform): Collect digital signatures, create reusable document templates and manage signing requests. `id:docusealco-docuseal`
+- **marker** (utility): you need fast accurate PDF to Markdown. `id:datalab-to-marker`
+- **markitdown** (utility): files such as PDF, Word and Excel must become clean Markdown for an LLM. `id:microsoft-markitdown`
+- **MinerU** (utility): complex PDFs and Office files must become LLM-ready Markdown or JSON. `id:opendatalab-mineru`
+- **opik** (platform): you debug, evaluate and monitor LLM applications. `id:comet-ml-opik`
+- **qdrant** (platform): you need a fast vector database with filtering. `id:qdrant-qdrant`
+- **ragflow** (platform): you want a full RAG engine with document understanding. `id:infiniflow-ragflow`
+- **Anki** (app): Turn notes and research concepts into spaced-repetition study cards for durable learning. `id:anki-flashcards`
+- **AnythingLLM** (platform): Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. `id:github-mintplex-labs-anything-llm`
+- **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
+- **Chatbase** (platform): a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. `id:chatbase`
+- **Gamma** (platform): you need a polished deck from an outline. `id:gamma`
+- **Jellykit** (app): a file task (PDF, image, data conversion) must be done locally in the browser without sending the file to a server. `id:jellykitsite-jellykit`
+- **khoj** (app): you want a self-hostable AI assistant over your notes and the web. `id:khoj-ai-khoj`
+- **Kiln** (app): you want a desktop tool to build, evaluate and optimize AI systems. `id:kiln-ai-kiln`
+- **milvus** (platform): you need a scalable vector database. `id:milvus-io-milvus`
+- **MR Office** (platform): you need an AI-assisted office suite or embeddable document editors; check AGPL terms before embedding. `id:xinatian-mroffice`
+- **Neomas** (app): you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. `id:neomas`
+- **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
+- **OCRmyPDF** (utility): scanned PDFs must become searchable. `id:ocrmypdf-ocrmypdf`
+- **PDF Trend Lab** (app): you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. `id:pdf-trend-lab`
+- **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
+- **PdfCraft** (app): you need an offline, native tool to merge, split, protect or read PDF files. `id:storytold-printcraft`
+- **PDFStitcher** (utility): you need to rejoin or edit tiled pattern PDFs. `id:cfcurtis-pdfstitcher`
+- **SignWell** (platform): you need hosted e-signatures fast; docusealco-docuseal is the self-hosted alternative. `id:signwell`
+- **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
+- **SolidKG** (utility): you want an advanced knowledge graph of a codebase for agents. `id:valid-systems-solidkg`
+- **Stirling-PDF** (app): Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. `id:github-stirling-tools-stirling-pdf`
+- **Toolbench** (website): a Claude user needs a quick local utility, such as packing files into a prompt or estimating tokens, without installing anything. `id:toolbench-claude-artifact`
+- **weaviate** (platform): you want a vector database that also stores objects and does hybrid search. `id:weaviate-weaviate`
 
-- **clamp3** (model, MIT) CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages [ACL 2025] _Use when:_ you want music embeddings for similarity and retrieval across formats. <https://github.com/sanderwood/clamp3> `id:sanderwood-clamp3`
-- **Embeat** (model) Item-to-item music recommendation system, training on Spotify 45M tracks & 1.8M playlists. (Spotify track ID / ISRC in, similar songs out) _Use when:_ you want an item-to-item music recommendation system approach. <https://github.com/gdstudio-org/Embeat> `id:gdstudio-org-embeat`
+### Models, research and datasets (2) - full detail: [rag-memory-documents/models-research-and-datasets.md](rag-memory-documents/models-research-and-datasets.md)
 
-### Learning, examples and other (5)
+- **clamp3** (model): you want music embeddings for similarity and retrieval across formats. `id:sanderwood-clamp3`
+- **Embeat** (model): you want an item-to-item music recommendation system approach. `id:gdstudio-org-embeat`
 
-- **ai-engineering-hub** (repository, MIT) In-depth tutorials on LLMs, RAGs and real-world AI agent applications. _Use when:_ you want deep tutorials on LLMs, RAG and agent apps. <https://github.com/patchy631/ai-engineering-hub> `id:patchy631-ai-engineering-hub`
-- **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
-- **ai-calling-agent (Twilio, OpenAI, Pinecone)** (example) AI calling agent built with Twilio, OpenAI, Pinecone and MongoDB, with a knowledge base the agent can look up during calls. _Use when:_ your caller needs to answer from a knowledge base. <https://github.com/revolutionarybukhari/ai-calling-agent> `id:revolutionarybukhari-ai-calling-agent`
-- **claude-code-memory-setup** (example, MIT) Up to 71.5x fewer tokens per session on Claude Code with Obsidian + Graphify. Persistent memory, codebase knowledge graphs, and chat import pipeline. 🇧🇷 PT-BR included. _Use when:_ you want persistent project memory that cuts tokens per session. <https://github.com/lucasrosati/claude-code-memory-setup> `id:lucasrosati-claude-code-memory-setup`
-- **RAG_Techniques** (repository) This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial. _Use when:_ you want worked examples of advanced RAG methods. <https://github.com/NirDiamant/RAG_Techniques> `id:nirdiamant-rag-techniques`
+### Learning, examples and other (5) - full detail: [rag-memory-documents/learning-examples-and-other.md](rag-memory-documents/learning-examples-and-other.md)
+
+- **ai-engineering-hub** (repository): you want deep tutorials on LLMs, RAG and agent apps. `id:patchy631-ai-engineering-hub`
+- **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
+- **ai-calling-agent (Twilio, OpenAI, Pinecone)** (example): your caller needs to answer from a knowledge base. `id:revolutionarybukhari-ai-calling-agent`
+- **claude-code-memory-setup** (example): you want persistent project memory that cuts tokens per session. `id:lucasrosati-claude-code-memory-setup`
+- **RAG_Techniques** (repository): you want worked examples of advanced RAG methods. `id:nirdiamant-rag-techniques`
 

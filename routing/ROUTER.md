@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2746 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 2765 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -25,7 +25,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 36 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
 | `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 71 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
 | `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 310 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
-| `rag-memory-documents` | RAG, memory and document parsing: Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory. | 70 | [topics/rag-memory-documents.md](topics/rag-memory-documents.md) |
+| `rag-memory-documents` | RAG, memory and document parsing: Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory. | 78 | [topics/rag-memory-documents.md](topics/rag-memory-documents.md) |
 | `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 110 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 71 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
 | `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 175 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
@@ -36,7 +36,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `workflow-automation` | Workflow automation and orchestration: Visual and code workflow engines, app connectors, automation templates and durable job runners. | 76 | [topics/workflow-automation.md](topics/workflow-automation.md) |
 | `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 191 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
 | `ui-design-and-design-to-code` | UI design and design-to-code: Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders. | 132 | [topics/ui-design-and-design-to-code.md](topics/ui-design-and-design-to-code.md) |
-| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 92 | [topics/audio-and-music.md](topics/audio-and-music.md) |
+| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 93 | [topics/audio-and-music.md](topics/audio-and-music.md) |
 | `ecommerce` | E-commerce and online stores: Commerce platforms, storefronts, inventory, payments and e-commerce agent skills. | 81 | [topics/ecommerce.md](topics/ecommerce.md) |
 | `cad-and-hardware` | CAD, 3D printing and electronics: Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code. | 37 | [topics/cad-and-hardware.md](topics/cad-and-hardware.md) |
 | `finance-and-trading` | Finance, trading and accounting: Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice. | 42 | [topics/finance-and-trading.md](topics/finance-and-trading.md) |
@@ -81,7 +81,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Creator Economy & Monetization | 30 | Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creat | [categories/creator-economy-and-monetization.md](categories/creator-economy-and-monetization.md) |
 | Data & Analytics | 55 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
 | Design & UI | 129 | Component libraries, design systems, design-to-code and UI skills. | [categories/design-and-ui.md](categories/design-and-ui.md) |
-| Developer Tools | 174 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
+| Developer Tools | 189 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
 | E-commerce & Dropshipping | 49 | Open-source commerce platforms and storefront backends. | [categories/e-commerce-and-dropshipping.md](categories/e-commerce-and-dropshipping.md) |
 | Email & Outreach | 35 | Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first. | [categories/email-and-outreach.md](categories/email-and-outreach.md) |
 | Evals, Observability & Safety | 19 | LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production. | [categories/evals-observability-and-safety.md](categories/evals-observability-and-safety.md) |
@@ -93,7 +93,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Marketing & Launch | 125 | Marketing skills, launch lists, affiliate and fashion-business tools. | [categories/marketing-and-launch.md](categories/marketing-and-launch.md) |
 | Mobile & Device Management | 53 | iPhone and mobile device tools: USB protocol stacks, backups and backup decryption, firmware restore, sideloading, device automation and pho | [categories/mobile-and-device-management.md](categories/mobile-and-device-management.md) |
 | Productivity & Learning | 51 | Notes, docs, workspace MCPs and reference guides. | [categories/productivity-and-learning.md](categories/productivity-and-learning.md) |
-| RAG, Memory & Documents | 33 | Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things. | [categories/rag-memory-and-documents.md](categories/rag-memory-and-documents.md) |
+| RAG, Memory & Documents | 37 | Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things. | [categories/rag-memory-and-documents.md](categories/rag-memory-and-documents.md) |
 | Research & Data | 52 | Research data, OSINT-style lookups, vector-graphics and garment research code. | [categories/research-and-data.md](categories/research-and-data.md) |
 | SEO & Analytics | 58 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 47 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |

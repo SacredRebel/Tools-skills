@@ -1,6 +1,6 @@
 # Developer Tools: Apps, platforms, APIs and websites
 
-Full detail for 59 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 61 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **impact.com integrations hub and API reference** (api) impact.com developer hub with Brand, Partner and Agency REST API references, integration guides and MCP server docs for partnership automation. _Use when:_ scripting impact.com partner tracking and reporting. <https://integrations.impact.com/> `id:impact-integrations-hub`
 - **IRSA Manager** (utility, MIT) Copy of kkb0318/irsa-manager: sets up IAM Roles for Service Accounts on EKS and non-EKS Kubernetes clusters so service accounts can assume AWS roles. _Use when:_ pods on a self-managed Kubernetes cluster need AWS IAM roles. <https://github.com/storytold/irsa-manager> `id:storytold-irsa-manager`
 - **jambonz feature server** (platform, MIT) Core telephony feature server of the jambonz open-source CPaaS for voice apps, with integrations for speech services and AI agents. _Use when:_ you want an open-source phone platform to connect AI agents to carriers. <https://github.com/jambonz/jambonz-feature-server> `id:jambonz-jambonz-feature-server`
+- **Jellykit** (app, MIT) Collection of 548+ browser tools for PDFs, images, data, code and LaTeX that run locally without uploading files. _Use when:_ a file task (PDF, image, data conversion) must be done locally in the browser without sending the file to a server. <https://github.com/jellykitsite/jellykitsite.github.io> `id:jellykitsite-jellykit`
 - **jq** (utility) Command-line JSON processor for slicing, filtering and transforming JSON in shell scripts. _Use when:_ agents must slice JSON on the command line. <https://github.com/jqlang/jq> `id:jqlang-jq`
 - **just** (utility, CC0-1.0) Command runner with a readable justfile syntax, cross-platform; on Windows you set the shell to use. _Use when:_ you want a readable command runner for make-style recipes that works on Windows with a configured shell. <https://github.com/casey/just> `id:casey-just`
 - **loki** (utility, MIT) Visual Regression Testing for Storybook _Use when:_ you want visual regression tests for Storybook components. <https://github.com/oblador/loki> `id:oblador-loki`
@@ -59,6 +60,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **svgexport** (utility) Command-line tool and Node module that exports SVG to PNG or JPEG. _Use when:_ you want a quick SVG-to-bitmap export step in a script. <https://github.com/piqnt/svgexport> `id:piqnt-svgexport`
 - **svgo** (utility, MIT) SVG optimizer for Node.js and the command line that minifies and cleans SVG files. _Use when:_ generated or traced SVGs need to be made small and clean. <https://github.com/svg/svgo> `id:svg-svgo`
 - **T3 Code** (app) Interface that runs coding agents on your machine (Claude Code, Codex, Cursor, OpenCode and any ACP agent) with desktop, web and phone clients and threads that can hand tasks between agents. _Use when:_ you want one fast front end for several coding agents instead of separate terminals. <https://github.com/pingdotgg/t3code> `id:pingdotgg-t3code`
+- **Toolbench** (website, unknown) Claude artifact with about 225 browser-local utilities for PDFs, images, text, data, code and Claude workflows (token estimates, prompt packing, JSON repair, skill and CLAUDE.md writers). _Use when:_ a Claude user needs a quick local utility, such as packing files into a prompt or estimating tokens, without installing anything. <https://claude.ai/artifact/EiAytWUTxGesvDn2jMP4JL> `id:toolbench-claude-artifact`
 - **uithub** (app, MIT) Turns any GitHub repository into LLM-ready context; replace github.com with uithub.com in the URL, with an API for scripted access. _Use when:_ you need a quick, filterable text dump of a repo to give an AI assistant as context. <https://github.com/janwilmake/uithub> `id:janwilmake-uithub`
 - **uv** (utility, Apache-2.0) An extremely fast Python package and project manager, written in Rust. _Use when:_ you want fast Python environments and installs. <https://github.com/astral-sh/uv> `id:astral-sh-uv`
 - **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`

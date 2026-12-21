@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 46 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 47 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
 - **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
 - **JZZ** (library, MIT) MIDI library for Node.js and web-browsers _Use when:_ you want a MIDI library that works with Web MIDI and Node, including virtual ports. <https://github.com/jazz-soft/JZZ> `id:jazz-soft-jzz`
+- **lamejs** (library, unknown) MP3 encoder in JavaScript. _Use when:_ audio must be encoded to MP3 in the browser without ffmpeg. <https://github.com/zhuker/lamejs> `id:zhuker-lamejs`
 - **libpd** (library) Pure Data embeddable audio synthesis library _Use when:_ you want to embed Pure Data synthesis inside an app. <https://github.com/libpd/libpd> `id:libpd-libpd`
 - **lissajous** (library, MIT) musical_note: A tool for programmatic audio performance in the browser using Javascript. _Use when:_ you want programmatic audio performance and Lissajous patterns in the browser. <https://github.com/kylestetz/lissajous> `id:kylestetz-lissajous`
 - **madmom** (library) Python audio and music signal processing library _Use when:_ you want Python audio and music signal processing for beats, onsets and chords. <https://github.com/CPJKU/madmom> `id:cpjku-madmom`
