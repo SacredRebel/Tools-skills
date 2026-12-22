@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 33 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pa11y** (utility, LGPL-3.0) Pa11y is your automated accessibility testing pal _Use when:_ you want an automated accessibility test from the command line; automated tools catch only part of WCAG issues. <https://github.com/pa11y/pa11y> `id:pa11y-pa11y`
 - **pa11y-ci** (utility, LGPL-3.0) Pa11y CI is a CI-centric accessibility test runner, built using Pa11y _Use when:_ you want accessibility checks to run in CI over a list of URLs. <https://github.com/pa11y/pa11y-ci> `id:pa11y-pa11y-ci`
 - **pa11y-dashboard** (app, GPL-3.0) Pa11y Dashboard is a web interface which helps you monitor the accessibility of your websites _Use when:_ you want a dashboard that monitors the accessibility of your pages over time. <https://github.com/pa11y/pa11y-dashboard> `id:pa11y-pa11y-dashboard`
+- **PageSpeed Insights** (utility) Google performance analysis tool reporting Core Web Vitals and Lighthouse diagnostics for a URL, with field and lab data. _Use when:_ checking whether a page passes Core Web Vitals and what specifically to fix first. <https://pagespeed.web.dev/> `id:pagespeed-insights`
 - **Patatap** (website) Interactive keyboard-triggered sound and animation kit combining colorful motion graphics with musical samples. _Use when:_ Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. <https://patatap.com/> `id:patatap-sound-animation`
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`

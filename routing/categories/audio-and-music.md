@@ -2,7 +2,7 @@
 
 Music and audio generation, analysis and sound libraries.
 
-- Entries: 197 | Featured: 18
+- Entries: 198 | Featured: 18
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`audio-and-music`](../topics/audio-and-music.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`sound-and-visual-sound-pipeline`](../topics/sound-and-visual-sound-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Music and audio generation, analysis and sound libraries.
 
 ## Full list by group (every entry in this category)
 
-Large list (197 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (198 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -51,10 +51,11 @@ Large list (197 entries): every entry is listed below in brief. Open the group f
 - **study-music** (collection): you want a curated music theory wiki of books and resources for an agent or learner. `id:vpavlenko-study-music`
 - **webaudio-examples** (collection): you want runnable examples of Web Audio API features. `id:mdn-webaudio-examples`
 
-### MCP servers and agent tools (3) - full detail: [audio-and-music/mcp-servers-and-agent-tools.md](audio-and-music/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (4) - full detail: [audio-and-music/mcp-servers-and-agent-tools.md](audio-and-music/mcp-servers-and-agent-tools.md)
 
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
+- **Audacity MCP** (agent-tool): an agent should drive Audacity directly - cleaning voiceovers, cutting audio, applying effects - instead of manual editing. `id:github-xdarkzx-audacity-mcp`
 - **Vibe Motion Sound** (agent-tool): an agent needs to search sound effects across several audio libraries. `id:vibe-motion-sound`
 
 ### Frameworks, libraries and SDKs (92) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)

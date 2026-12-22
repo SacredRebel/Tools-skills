@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 79 across 8 categories
+- Entries: 86 across 8 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (86 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (20) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
@@ -74,7 +74,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (36) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (43) - full detail: [affiliate-content-and-seo/apps-platforms-apis-and-websites.md](affiliate-content-and-seo/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **Google Search Console** (website): you need to see which pages and queries earn search traffic. `id:google-search-console`
@@ -85,12 +85,14 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Ahrefs Webmaster Tools** (website): you want free site audits and backlink data for your own domain. `id:ahrefs-webmaster-tools`
 - **Ahrefs: affiliate marketing guide for beginners** (website): you want a practical start-to-finish overview from an SEO company. `id:ahrefs-affiliate-guide`
 - **All-In-One-Free-SEO-Tool** (platform): you want a free self-hosted bundle of many SEO tools. `id:iamramgarhia-all-in-one-free-seo-tool`
+- **AnswerThePublic** (platform): you need the actual questions people type around a topic for content and FAQ planning. `id:answerthepublic`
 - **Arvow** (platform): you want automated SEO blog drafts; review for quality and originality. `id:arvow`
 - **beehiiv** (platform): you want a newsletter-first platform with built-in monetization (paid subs, ads, referrals) rather than a plain email sender. `id:beehiiv`
 - **BillionMail** (platform): you want a self-hosted mail server and newsletter tool; follow consent and anti-spam rules. `id:billionmail-billionmail`
 - **bisibility** (platform): you need open-source rank tracking, keyword research and backlink inspection. `id:corgicorner-bisibility`
 - **crawlseo** (platform): you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. `id:crawlseo-crawlseo`
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
+- **Google Keyword Planner** (platform): you need first-party search-volume ranges and keyword ideas without paying for a third-party SEO suite. `id:google-keyword-planner`
 - **Google Trends** (website): sanity-checking niche demand and seasonality. `id:google-trends`
 - **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
 - **Junia AI** (platform): you want SEO blog drafts to edit and publish. `id:junia-ai`
@@ -105,13 +107,18 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Open SEO** (app): you want an open-source SEO research platform as an alternative to commercial suites. `id:open-seo`
 - **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
 - **Originality.ai** (platform): checking content, never as sole proof of authorship. `id:originality-ai`
+- **PageSpeed Insights** (utility): checking whether a page passes Core Web Vitals and what specifically to fix first. `id:pagespeed-insights`
 - **rankme.fast** (platform): you want a self-hosted SEO platform instead of paid suites. `id:selmiabderrahim-rankme-fast`
+- **Rich Results Test** (utility): verifying that schema markup on a page is valid and eligible for rich results before shipping it. `id:rich-results-test`
+- **Screaming Frog SEO Spider** (app): you need a full technical crawl of a site you control; the free tier crawls up to 500 URLs. `id:screaming-frog-seo-spider`
 - **Semrush** (platform): you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. `id:semrush`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
 - **Surfer AI** (platform): optimizing articles against search competitors. `id:surfer-ai`
 - **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
 - **trends-checker** (utility): checking search demand trends before picking a niche. `id:akvise-trends-checker`
+- **Ubersuggest** (platform): you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. `id:ubersuggest`
+- **Yoast SEO** (app): a WordPress site needs baseline on-page SEO machinery without custom development. `id:yoast-seo`
 
 ### Learning, examples and other (11) - full detail: [affiliate-content-and-seo/learning-examples-and-other.md](affiliate-content-and-seo/learning-examples-and-other.md)
 

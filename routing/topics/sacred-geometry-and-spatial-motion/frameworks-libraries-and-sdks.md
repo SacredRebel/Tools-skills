@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Frameworks, libraries and SDKs
 
-Full detail for 57 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 58 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **encom-globe** (library) WebGL globe based on the boardroom scene from Tron: Legacy _Use when:_ you want a sci-fi hologram-style globe look to borrow from. <https://github.com/arscan/encom-globe> `id:arscan-encom-globe`
 - **engine** (library, MIT) Open-source web graphics engine built on WebGPU and WebGL2 _Use when:_ you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. <https://github.com/playcanvas/engine> `id:playcanvas-engine`
 - **FastNoiseLite** (library, MIT) Fast Portable Noise Library - C# C++ C Java HLSL GLSL JavaScript Rust Go _Use when:_ you want a fast portable noise library (Perlin, simplex, cellular) in JS, GLSL and other languages for organic motion fields. <https://github.com/Auburn/FastNoiseLite> `id:auburn-fastnoiselite`
+- **GL Transitions** (library, MIT) Open collection of GLSL transition effects (2,300+ stars) for video and real-time rendering, with a gallery site at gl-transitions.com. _Use when:_ you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. <https://github.com/gl-transitions/gl-transitions> `id:github-gl-transitions-gl-transitions`
 - **immersive-web-sdk** (framework, MIT) WebXR made simple. Full-featured framework with interactions, locomotion, and spatial UI. Powered by Three.js. _Use when:_ you want WebXR experiences with spatial UI, hand interactions and locomotion on top of three.js. <https://github.com/meta/immersive-web-sdk> `id:meta-immersive-web-sdk`
 - **L7** (library, MIT) Large-scale WebGL-powered Geospatial Data Visualization analysis engine. _Use when:_ you want large-scale WebGL geospatial layers with simple declarative config. <https://github.com/antvis/L7> `id:antvis-l7`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`

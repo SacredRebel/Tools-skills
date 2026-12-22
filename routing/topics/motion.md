@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 132 across 11 categories
+- Entries: 133 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motio
 
 ## Everything tagged for this topic
 
-Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (133 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (43) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
+### Agent skills and collections (44) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
@@ -65,6 +65,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **REM (Reverse Engineer Motion)** (agent-skill): you need measured timing and ease numbers from a video animation before rebuilding it. `id:sidart10-rem`
+- **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **Remotion templates** (collection): starting a Remotion project from ready effects. `id:reactvideoeditor-remotion-templates`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`

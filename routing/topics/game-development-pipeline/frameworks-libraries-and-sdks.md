@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 83 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 84 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **flame** (framework, MIT) A Flutter based game engine. _Use when:_ you want a Flutter-based 2D game engine for app-embedded game interfaces. <https://github.com/flame-engine/flame> `id:flame-engine-flame`
 - **Fyrox** (framework, MIT) 3D and 2D game engine written in Rust _Use when:_ you want a Rust 3D and 2D engine that ships with a scene editor. <https://github.com/FyroxEngine/Fyrox> `id:fyroxengine-fyrox`
 - **GDevelop** (framework) Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. _Use when:_ you want a no-code game and interactive-experience builder with events instead of scripts. <https://github.com/4ian/GDevelop> `id:4ian-gdevelop`
+- **GL Transitions** (library, MIT) Open collection of GLSL transition effects (2,300+ stars) for video and real-time rendering, with a gallery site at gl-transitions.com. _Use when:_ you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. <https://github.com/gl-transitions/gl-transitions> `id:github-gl-transitions-gl-transitions`
 - **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`

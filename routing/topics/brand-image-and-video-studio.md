@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 180 across 11 categories
+- Entries: 186 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,15 +35,16 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (180 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (186 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (48) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
+### Agent skills and collections (54) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
 - **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
 - **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
 - **skills** (agent-skill): an agent should prompt FLUX image and video models correctly, from the model's own makers. `id:black-forest-labs-skills`
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
+- **add-zooms** (agent-skill): a flat talking-head clip needs automatic punch-ins timed to the transcript. `id:github-louisedesadeleer-add-zooms`
 - **agent-opus** (agent-skill): an agent should clip locally on a GPU without a subscription. `id:atherion005-byte-agent-opus`
 - **ai-video-editing-skill** (agent-skill): an agent should turn raw footage into a finished edit. `id:znyupup-ai-video-editing-skill`
 - **ai-video-storyboard-skill** (agent-skill): an agent should turn a brief into a multi-shot video storyboard. `id:aicontentskills-ai-video-storyboard-skill`
@@ -57,10 +58,13 @@ Large list (180 entries): every entry is listed below in brief. Open the group f
 - **awesome-gpt-image-2-API-Prompts** (collection): you want GPT Image prompts with API usage examples. `id:evolink-ai-awesome-gpt-image-2-api-prompts`
 - **awesome-nano-banana-pro-prompts** (collection): you want a very large prompt library for Nano Banana image generation. `id:youmind-openlab-awesome-nano-banana-pro-prompts`
 - **awesome-seedance-2-prompts** (collection): you want a large library of Seedance 2.0 video prompts to adapt. `id:youmind-openlab-awesome-seedance-2-prompts`
+- **b-roll-finder** (agent-skill): an edit needs contextually matching b-roll selected from the transcript rather than manual stock searching. `id:github-louisedesadeleer-b-roll-finder`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
 - **claude-remotion-skill** (agent-skill): Claude should write Remotion video code. `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill): Claude should turn long videos into short-form clips with Remotion graphics. `id:agricidaniel-claude-shorts`
+- **claude-youtube-editor** (agent-skill): you record talking-head footage and want Claude Code to perform the edit rather than cutting manually. `id:github-hassancs91-claude-youtube-editor`
+- **color-grade-ai** (agent-skill): you want a generated LUT file for a look instead of hand-grading in Resolve or Premiere. `id:github-isaacrowntree-color-grade-ai`
 - **ComfyUI_examples** (collection): learning ComfyUI by loading official example workflows. `id:comfyanonymous-comfyui-examples`
 - **comfyui-workflow-skill** (agent-skill): an agent should turn a plain-language request into a ComfyUI workflow. `id:lingyichen-ai-comfyui-workflow-skill`
 - **ecommerce-video-skills** (agent-skill): an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpe `id:xianyu110-ecommerce-video-skills`
@@ -76,7 +80,9 @@ Large list (180 entries): every entry is listed below in brief. Open the group f
 - **logo-generator-skill** (agent-skill): an agent should design logo options and export them as files. `id:op7418-logo-generator-skill`
 - **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
+- **open-edits** (agent-skill): you want a Claude-driven editing pipeline or want to reverse-engineer the structure of an existing video edit. `id:github-kevinbadi-open-edits`
 - **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
+- **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **Remotion templates** (collection): starting a Remotion project from ready effects. `id:reactvideoeditor-remotion-templates`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`

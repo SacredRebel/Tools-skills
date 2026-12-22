@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 175 across 12 categories
+- Entries: 182 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (175 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (182 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (41) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
@@ -100,7 +100,7 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (92) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (99) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -123,6 +123,7 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **All-In-One-Free-SEO-Tool** (platform): you want a free self-hosted bundle of many SEO tools. `id:iamramgarhia-all-in-one-free-seo-tool`
 - **Amacapy** (app): running a Telegram deals channel; follow Amazon Associates and Telegram rules. `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
 - **Amazon Associates operating agreement** (website): you promote Amazon products, to avoid violations that can close an account. `id:amazon-associates-operating-agreement`
+- **AnswerThePublic** (platform): you need the actual questions people type around a topic for content and FAQ planning. `id:answerthepublic`
 - **Arvow** (platform): you want automated SEO blog drafts; review for quality and originality. `id:arvow`
 - **Awin help: affiliate marketing basics** (website): learning how a major affiliate network works before joining. `id:awin-basics-docs`
 - **BillionMail** (platform): you want a self-hosted mail server and newsletter tool; follow consent and anti-spam rules. `id:billionmail-billionmail`
@@ -142,6 +143,7 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **Frase** (platform): planning and writing SEO content briefs. `id:frase`
 - **GenZform** (platform): a landing page needs an intent-filtering quiz or ROI calculator rather than a static contact form. `id:genzform`
 - **Getfloorplan** (platform): finished plans must become polished sales materials quickly without manual visualization work. `id:getfloorplan`
+- **Google Keyword Planner** (platform): you need first-party search-volume ranges and keyword ideas without paying for a third-party SEO suite. `id:google-keyword-planner`
 - **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
 - **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
 - **HubSpot affiliate program** (website): your content reaches teams choosing CRM and marketing software. `id:hubspot-affiliate-program`
@@ -164,6 +166,7 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **openpromoter** (platform): you want an open-source alternative to paid affiliate software for a SaaS. `id:openpromoter-openpromoter`
 - **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
 - **Originality.ai** (platform): checking content, never as sole proof of authorship. `id:originality-ai`
+- **PageSpeed Insights** (utility): checking whether a page passes Core Web Vitals and what specifically to fix first. `id:pagespeed-insights`
 - **Partnerize** (platform): a brand you target runs its program on Partnerize. `id:partnerize`
 - **Postwise** (platform): you grow a personal brand on X with AI drafts. `id:postwise`
 - **Predis AI** (platform): you need social content at volume. `id:predis-ai`
@@ -177,7 +180,9 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **RefRef** (platform): you want to run your own affiliate or referral program with your own tracking. `id:amicalhq-refref`
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rewardful** (platform): you sell a SaaS on Stripe and want hosted affiliate tracking. `id:rewardful`
+- **Rich Results Test** (utility): verifying that schema markup on a page is valid and eligible for rich results before shipping it. `id:rich-results-test`
 - **SaaS Goldmine: where to find affiliates** (website): hunting for SaaS affiliate programs and how they are typically structured. `id:saas-goldmine-where-to-find-affiliates`
+- **Screaming Frog SEO Spider** (app): you need a full technical crawl of a site you control; the free tier crawls up to 500 URLs. `id:screaming-frog-seo-spider`
 - **Semrush** (platform): you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. `id:semrush`
 - **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
 - **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
@@ -192,8 +197,10 @@ Large list (175 entries): every entry is listed below in brief. Open the group f
 - **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
 - **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
+- **Ubersuggest** (platform): you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. `id:ubersuggest`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
+- **Yoast SEO** (app): a WordPress site needs baseline on-page SEO machinery without custom development. `id:yoast-seo`
 
 ### Learning, examples and other (23) - full detail: [affiliate-and-marketing/learning-examples-and-other.md](affiliate-and-marketing/learning-examples-and-other.md)
 

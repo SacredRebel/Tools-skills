@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 97 across 9 categories
+- Entries: 98 across 9 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (97 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -125,7 +125,7 @@ Large list (97 entries): every entry is listed below in brief. Open the group fi
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (10) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
+### Models, research and datasets (11) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
@@ -137,6 +137,7 @@ Large list (97 entries): every entry is listed below in brief. Open the group fi
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
+- **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
 ### Learning, examples and other (10) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)
 

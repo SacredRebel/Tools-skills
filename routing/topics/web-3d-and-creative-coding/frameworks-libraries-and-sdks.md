@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 67 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 68 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -33,6 +33,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **fdtd** (library, MIT) A 3D electromagnetic FDTD simulator written in Python with optional GPU support _Use when:_ you want a 3D wave simulation to visualise wave propagation and interference. <https://github.com/flaport/fdtd> `id:flaport-fdtd`
 - **Fyrox** (framework, MIT) 3D and 2D game engine written in Rust _Use when:_ you want a Rust 3D and 2D engine that ships with a scene editor. <https://github.com/FyroxEngine/Fyrox> `id:fyroxengine-fyrox`
 - **GDevelop** (framework) Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. _Use when:_ you want a no-code game and interactive-experience builder with events instead of scripts. <https://github.com/4ian/GDevelop> `id:4ian-gdevelop`
+- **GL Transitions** (library, MIT) Open collection of GLSL transition effects (2,300+ stars) for video and real-time rendering, with a gallery site at gl-transitions.com. _Use when:_ you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. <https://github.com/gl-transitions/gl-transitions> `id:github-gl-transitions-gl-transitions`
 - **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
 - **L7** (library, MIT) Large-scale WebGL-powered Geospatial Data Visualization analysis engine. _Use when:_ you want large-scale WebGL geospatial layers with simple declarative config. <https://github.com/antvis/L7> `id:antvis-l7`
 - **leva** (library, MIT) React-first components GUI _Use when:_ you want a React GUI panel to tune 3D and shader parameters live. <https://github.com/pmndrs/leva> `id:pmndrs-leva`

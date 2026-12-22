@@ -1,12 +1,13 @@
 # Web 3D and creative coding: Learning, examples and other
 
-Full detail for 24 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 25 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository) Open-source pipeline detecting walls, doors, windows and rooms in 2D floorplan images with computer vision and rebuilding them as 3D Blender models. _Use when:_ Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by hand. <https://github.com/grebtsew/FloorplanToBlender3d> `id:floorplan-to-blender3d`
 - **aeris** (example, AGPL-3.0) Aeris is a real-time 3D flight radar for the web _Use when:_ you want a reference for a polished real-time 3D map experience in the browser. <https://github.com/kewonit/aeris> `id:kewonit-aeris`
+- **AI Atelier Playbook** (digital-product) Paid build guide by Nitish Jain for a multi-agent architecture drafting pipeline: Claude agents write structured design data, Python deterministically draws the sheets, Blender builds 3D from the same source. _Use when:_ implementing the surveyor/jury/detailing/QC agent decomposition for architectural drawing production; the evidence briefing grades its claims. <https://topmate.io/nitish_jainai/2409226> `id:ai-atelier-playbook`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
 - **cup-demo** (example) Demo of a 3D product configurator built with Nuxt, Three.js and Fabric.js where customers place artwork on a product in real time. _Use when:_ studying a 3D product configurator where users place artwork on a product in real time. <https://github.com/iosorin/cup-demo> `id:iosorin-cup-demo`
 - **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`

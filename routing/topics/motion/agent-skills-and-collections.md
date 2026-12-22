@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 43 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 44 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pixel2motion** (agent-skill, MIT) AI logo animation skill that turns raster logos into smooth SVG animation and animated HTML demos. _Use when:_ you want a logo animated for web or video. <https://github.com/nolangz/pixel2motion> `id:nolangz-pixel2motion`
 - **reanimate** (agent-skill, MIT) Claude Code skill that reverse-engineers any animation from a live site, recording, gif or Lottie file frame by frame, then records the copy and compares until timing and easing match. _Use when:_ you want to rebuild an animation you like in your own code and prove it moves the same. <https://github.com/NiazMorshed2007/reanimate> `id:niazmorshed2007-reanimate`
 - **REM (Reverse Engineer Motion)** (agent-skill, MIT) Agent skill and Python CLI that measure how animation in any video moves, fit easing curves, rebuild it and fail the rebuild claim by claim where timing is off. _Use when:_ you need measured timing and ease numbers from a video animation before rebuilding it. <https://github.com/sidart10/rem> `id:sidart10-rem`
+- **Remotion Agent Skills for Claude Code** (agent-skill, unknown) Official Remotion agent skills for Claude Code - the one actual Claude Code plugin in the video-editing set, for writing programmatic React video. _Use when:_ generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. <https://github.com/remotion-dev/claude-code-plugin> `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill) Official Agent Skills from Remotion that teach coding agents best practices for Remotion projects, installable with the skills CLI. _Use when:_ an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. <https://github.com/remotion-dev/skills> `id:remotion-dev-skills`
 - **Remotion templates** (collection) Free Remotion effects and animations from React Video Editor. _Use when:_ starting a Remotion project from ready effects. <https://github.com/reactvideoeditor/remotion-templates> `id:reactvideoeditor-remotion-templates`
 - **remotion-templates** (collection) Curated Remotion video templates for Claude Code and AI coding agents - captions, visualizers, effects, transitions _Use when:_ an AI coding agent needs curated Remotion templates for captions and visuals. <https://github.com/ali-abassi/remotion-templates> `id:ali-abassi-remotion-templates`

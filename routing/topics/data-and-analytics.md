@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 65 across 19 categories
+- Entries: 66 across 19 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -100,9 +100,10 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
 - **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`
 
-### Models, research and datasets (1)
+### Models, research and datasets (2)
 
 - **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
+- **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 
 ### Learning, examples and other (2)
 

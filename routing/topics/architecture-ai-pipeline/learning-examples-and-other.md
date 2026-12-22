@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Learning, examples and other
 
-Full detail for 11 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 12 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **islamic-geometry** (example, MIT) Generative Computational Design of Islamic Geometric Patterns _Use when:_ you want generative computational design code for Islamic geometric patterns. <https://github.com/TheBeachLab/islamic-geometry> `id:thebeachlab-islamic-geometry`
 - **land-acquisition-intel** (repository) Claude skill that scores land parcels for datacenters, warehouses, solar farms and industrial sites using free ArcGIS and OpenStreetMap data, outputting ranked CSVs with Google Maps links. _Use when:_ you need Claude to screen and rank land parcels against infrastructure and zoning-style criteria without paying for a GIS data subscription. <https://github.com/Gonzih/land-acquisition-intel> `id:land-acquisition-intel`
 - **roomGPT** (repository) Open-source AI room restyling app: a photo of a room is repainted into styled interior variants via ControlNet; a simple self-hostable Next.js reference. _Use when:_ Use as a self-hostable quick interior restyle mockup tool or as the reference implementation for building your own redesign service. <https://github.com/Nutlope/roomGPT> `id:roomgpt`
+- **Scene Inlay** (digital-product) Unreal Engine archviz template for interactive real-estate sales applications: orbit exploration, walkability overlays, unit filtering and time-of-day lighting. _Use when:_ building a custom interactive property-sales application on Unreal Engine rather than starting from an empty project. <https://sceneinlay.com> `id:scene-inlay`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **wgpu (fork)** (repository, Apache-2.0) storytold's copy of upstream gfx-rs/wgpu: wgpu, the cross-platform, safe, pure-Rust graphics API based on WebGPU. _Use when:_ you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. <https://github.com/storytold/wgpu> `id:storytold-wgpu`
 

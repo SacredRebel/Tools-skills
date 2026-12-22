@@ -2,7 +2,7 @@
 
 Research data, OSINT-style lookups, vector-graphics and garment research code.
 
-- Entries: 52 | Featured: 10
+- Entries: 54 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -68,7 +68,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **Vane (formerly Perplexica)** (platform, MIT) Open-source, self-hostable AI answer engine for web research with cited sources, configurable models and retrieval modes. _Use when:_ Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. <https://github.com/ItzCrazyKns/Vane> `id:github-itzcrazykns-vane`
 - **Visualping** (platform) Website change-detection service that alerts by email, SMS, Slack or API when a page changes. _Use when:_ you need hosted page-change alerts without running a server; github-dgtlmoon-changedetection-io is the self-hosted alternative. <https://visualping.io/> `id:visualping`
 
-### Models, research and datasets (23)
+### Models, research and datasets (25)
 
 - **opensanctions** (dataset, MIT) An open database of international sanctions data, persons of interest and politically exposed persons _Use when:_ Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. <https://github.com/opensanctions/opensanctions> `id:github-opensanctions-opensanctions`
 - **star-vector** (model, Apache-2.0) StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and textual inputs to produce high-quality SVG code with remarkable precision. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/joanrod/star-vector> `id:joanrod-star-vector`
@@ -84,6 +84,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **GarmentDiffusion** (model) Official implementation of a generative diffusion model for sewing patterns, for generating garment pattern pieces. _Use when:_ you want a diffusion approach to producing sewing patterns. <https://github.com/Shenfu-Research/GarmentDiffusion> `id:shenfu-research-garmentdiffusion`
 - **HiVG** (research, MIT) Hierarchical SVG tokenization that learns compact visual programs for scalable vector graphics modeling. _Use when:_ studying how to tokenize SVG for generative models. <https://github.com/ximinng/HiVG> `id:ximinng-hivg`
 - **ISP (Implicit Sewing Patterns)** (model) Code for multi-layered garment draping with implicit sewing patterns. _Use when:_ studying how to drape layered garments from learned sewing patterns. <https://github.com/liren2515/ISP> `id:liren2515-isp`
+- **LADBS Building Permits Issued 2020-present** (dataset) City of Los Angeles open dataset of issued building permits since 2020 on the Socrata platform: addresses, permit types, valuations, contractors - queryable and exportable. _Use when:_ prospecting construction or real-estate services in LA - filter new permits by type and value to find active projects and their contractors, as demonstrated in the source reel. <https://data.lacity.org/City-Infrastructure-Service-Requests/Building-Permits-Issued-2020-present/pi9x-tg5x/about> `id:ladbs-building-permits`
 - **LLM4SVG** (research, MIT) CVPR 2025 official implementation for empowering LLMs to understand and generate complex vector graphics. _Use when:_ you want research code for having an LLM write SVG. <https://github.com/ximinng/LLM4SVG> `id:ximinng-llm4svg`
 - **NeuralClothSim** (model) Neural cloth simulation research code for fast learned garment drape. _Use when:_ exploring learned cloth models faster than physics solvers. <https://github.com/hbertiche/NeuralClothSim> `id:hbertiche-neuralclothsim`
 - **OmniSVG** (model, Apache-2.0) [NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/OmniSVG/OmniSVG> `id:omnisvg-omnisvg`
@@ -91,6 +92,7 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **sketch-rnn** (model) Multilayer LSTM and mixture density network that models path-level SVG vector graphics, the sketch-rnn drawing model. _Use when:_ you want a classic model that draws strokes as vector paths. <https://github.com/hardmaru/sketch-rnn> `id:hardmaru-sketch-rnn`
 - **SVGDreamer** (model, MIT) [CVPR 2024] Official implementation for "SVGDreamer: Text Guided SVG Generation with Diffusion Model" https://arxiv.org/abs/2312.16476 _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/ximinng/SVGDreamer> `id:ximinng-svgdreamer`
 - **SVGDreamerV2** (model, MIT) [T-PAMI 2025] Official implementation for "SVGDreamer++: Advancing Editability and Diversity in Text-Guided SVG Generation" https://arxiv.org/abs/2411.17832 _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/ximinng/SVGDreamerV2> `id:ximinng-svgdreamerv2`
+- **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 - **VectorFusion-pytorch** (model, MIT) [CVPR 2023] Unofficial implementation for "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models" _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/ximinng/VectorFusion-pytorch> `id:ximinng-vectorfusion-pytorch`
 - **vto-garment-collisions** (model) Self-supervised collision handling via generative 3D garment models for virtual try-on. _Use when:_ you want garments to fit bodies without mesh intersections. <https://github.com/isantesteban/vto-garment-collisions> `id:isantesteban-vto-garment-collisions`
 

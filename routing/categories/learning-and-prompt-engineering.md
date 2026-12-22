@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 
-- Entries: 45 | Featured: 14
+- Entries: 46 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`learning-and-prompting`](../topics/learning-and-prompting.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -52,7 +52,7 @@ Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 
 - **gepa** (framework, MIT) Optimize prompts, code, and more with AI-powered Reflective Optimization _Use when:_ you want to optimize prompts and code automatically with feedback loops. <https://github.com/gepa-ai/gepa> `id:gepa-ai-gepa`
 
-### Apps, platforms, APIs and websites (7)
+### Apps, platforms, APIs and websites (8)
 
 - **Anthropic: effective context engineering for AI agents** (website) Anthropic's engineering post on managing context for agents: keeping it small and high-signal, compaction, notes outside the context window and subagent isolation. _Use when:_ long agent sessions waste tokens or lose track of the goal. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> `id:anthropic-effective-context-engineering-for-ai-agents`
 - **prompt-optimizer** (app) An AI prompt optimizer for writing better prompts and getting better AI results. _Use when:_ you want a tool that rewrites prompts to get better results. <https://github.com/linshenkx/prompt-optimizer> `id:linshenkx-prompt-optimizer`
@@ -61,6 +61,7 @@ Courses, cookbooks, prompt guides and curated lists for learning AI engineering.
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
 - **Claude Code multi-agent tools compared (SuperDevSpace)** (website) Comparison of multi-agent tooling for Claude Code and what is already built in (worktrees, subagents, agent teams). Published by a vendor in the category. _Use when:_ deciding whether you need a third-party orchestrator or Claude Code's own features. <https://superdevspace.com/blog/claude-code-multi-agent-tools-compared> `id:claude-code-multi-agent-tools-compared-superdevspace`
 - **FlowGPT** (platform) Community platform for sharing and running prompts and custom AI characters. _Use when:_ you want to browse community-shared prompts or AI characters; quality varies and content is user-generated. <https://flowgpt.com/> `id:flowgpt`
+- **Prompting Atlas** (website) Visual dictionary of photography, cinematography and rendering terms for image and video prompting, each term illustrated with example output (sheen shader, displacement, and similar). _Use when:_ image prompts produce generic results - replace make-it-realistic phrasing with the precise technical terms this dictionary illustrates. <https://promptingatlas.com/> `id:prompting-atlas`
 
 ### Learning, examples and other (27)
 

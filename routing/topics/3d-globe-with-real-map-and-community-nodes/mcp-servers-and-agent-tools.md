@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: MCP servers and agent tools
 
-Full detail for 18 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 19 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Google Maps Grounding Lite MCP** (agent-tool) Google's hosted MCP server (mapstools.googleapis.com/mcp) giving LLMs place search, weather and route data from Google Maps. _Use when:_ an agent must find local businesses and their details, for example shops with no website. <https://developers.google.com/maps/ai/grounding-lite> `id:google-maps-grounding-lite-mcp`
 - **playwright mcp** (agent-tool, Apache-2.0) Playwright MCP server _Use when:_ Give coding agents controlled browser interaction and UI testing through Playwright MCP. <https://github.com/microsoft/playwright-mcp> `id:github-microsoft-playwright-mcp`
 - **Aleph** (agent-tool, MIT) Give satellite imagery, terrain data, buildings, streetview photos to your LLM _Use when:_ you want to give an LLM satellite imagery, terrain and building data of a location. <https://github.com/Belluxx/Aleph> `id:belluxx-aleph`
+- **Audacity MCP** (agent-tool, Apache-2.0) MCP server connecting any MCP-compatible AI assistant to Audacity for programmatic audio editing (Apache-2.0). _Use when:_ an agent should drive Audacity directly - cleaning voiceovers, cutting audio, applying effects - instead of manual editing. <https://github.com/xDarkzx/Audacity-MCP> `id:github-xdarkzx-audacity-mcp`
 - **beehiiv MCP server** (agent-tool) Official beehiiv tools for AI agents built on the hosted beehiiv MCP server (mcp.beehiiv.com): draft and edit posts, analyze stats and per-subscriber engagement, build automations and A/B variants, manage audience segments. Read-only on free plans; write actions need Lite+. _Use when:_ an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what subject lines win. <https://github.com/beehiiv/agents> `id:beehiiv-mcp`
 - **Cesium ion MCP server** (agent-tool) Cesium's hosted MCP server (OAuth sign-in): an agent can search your ion assets, upload data for tiling, label assets and check tiling status, then wire assets into a CesiumJS viewer. _Use when:_ an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. <https://cesium.com/learn/ion/mcp> `id:cesium-ion-mcp-server`
 - **DataForSEO MCP Server** (agent-tool, Apache-2.0) Official Model Context Protocol server exposing DataForSEO API endpoints for keyword, SERP and backlink data. _Use when:_ an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. <https://github.com/dataforseo/mcp-server-typescript> `id:dataforseo-mcp-server-typescript`

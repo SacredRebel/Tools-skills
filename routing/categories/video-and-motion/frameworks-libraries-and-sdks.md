@@ -1,6 +1,6 @@
 # Video & Motion: Frameworks, libraries and SDKs
 
-Full detail for 30 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 31 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Faceless Video Pipeline** (framework, MIT) Open-source toolkit for producing faceless YouTube videos at scale: script to TTS patches, HTML slides, video assembly, intros, thumbnails, subtitles and metadata, all by command line. _Use when:_ an agent should produce repeatable faceless videos from scripts. <https://github.com/Deady456/faceless-video-pipeline> `id:deady456-faceless-video-pipeline`
 - **ffmpeg.wasm** (library, MIT) FFmpeg for browser, powered by WebAssembly _Use when:_ a website must process video in the user's browser without a server. <https://github.com/ffmpegwasm/ffmpeg.wasm> `id:ffmpegwasm-ffmpeg-wasm`
 - **FireRed-OpenStoryline** (framework, Apache-2.0) FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling. _Use when:_ you want an AI agent that turns raw footage into an edited story. <https://github.com/FireRedTeam/FireRed-OpenStoryline> `id:fireredteam-firered-openstoryline`
+- **GL Transitions** (library, MIT) Open collection of GLSL transition effects (2,300+ stars) for video and real-time rendering, with a gallery site at gl-transitions.com. _Use when:_ you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. <https://github.com/gl-transitions/gl-transitions> `id:github-gl-transitions-gl-transitions`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **Manim Community** (framework, MIT) Python animation engine for explanatory math videos, used to create precise animations programmatically as in 3Blue1Brown videos. _Use when:_ you need programmatic, precise animations for math, science or algorithm explainers. <https://github.com/ManimCommunity/manim> `id:manimcommunity-manim`

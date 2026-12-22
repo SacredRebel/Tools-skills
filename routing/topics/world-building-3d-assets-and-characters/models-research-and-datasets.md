@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Models, research and datasets
 
-Full detail for 10 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 11 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,4 +14,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
 - **Step1X-3D** (model, Apache-2.0) Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets _Use when:_ you want controllable textured 3D generation as an alternative image-to-3D model. <https://github.com/stepfun-ai/Step1X-3D> `id:stepfun-ai-step1x-3d`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
+- **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 

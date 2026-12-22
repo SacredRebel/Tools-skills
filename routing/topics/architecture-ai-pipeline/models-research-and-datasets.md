@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Models, research and datasets
 
-Full detail for 11 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 12 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,4 +15,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **sketch-rnn** (model) Multilayer LSTM and mixture density network that models path-level SVG vector graphics, the sketch-rnn drawing model. _Use when:_ you want a classic model that draws strokes as vector paths. <https://github.com/hardmaru/sketch-rnn> `id:hardmaru-sketch-rnn`
 - **Text2CAD (NeurIPS Research)** (research) NeurIPS 2024 Spotlight research on generating sequential CAD designs from natural-language prompts. _Use when:_ Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. <https://github.com/SadilKhan/Text2CAD> `id:text2cad-neurips-research`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
+- **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 
