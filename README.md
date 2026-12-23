@@ -51,6 +51,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - `workflows/architecture-ai-pipeline.md`: the architecture rail system — plan intake, site/GIS, feasibility, BIM/IFC, modeling, real-product catalogs, rendering/AI archviz, estimation and delivery.
 - `workflows/game-development-pipeline.md`: the game-dev rail system — prototyping, engine choice, assets, world building, gameplay systems, audio, multiplayer, polish, distribution. Deployed at `/workflows/game-development-pipeline.md`.
 - [Sound and visual-sound pipeline](workflows/sound-and-visual-sound-pipeline.md): microphone to tuned, visible, spatial sound in seven stages, with a first pick and a switch rule per need. Find tools for any task with `python scripts/lookup.py "what you need"`.
+- [Sound-built temples and 3D assets](workflows/sound-built-temples-and-3d-assets.md): how a recording becomes a pillar, tiered temple or star fort (time = height, loudness = width), with plate patterns, interval geometry, acoustics checks and the tools per step.
 - [AI income plays](workflows/ai-income-plays.md): what the 25-briefing ai-monetization evidence actually supports — six plays, anti-plays, funnel anatomy and the converged tool stack.
 - [AI movie studio reel lists](workflows/ai-movie-studio-reel-lists.md): the 20 repos plus a four-tool video engine by job, marked for machines without an NVIDIA card.
 

@@ -25,6 +25,7 @@
 - [Sacred geometry and spatial motion: a toolkit for creative website UI and UX](sacred-geometry-and-spatial-motion-toolkit.md)
 - [Sound and visual-sound pipeline: capture, listen, tune, sound, see, pattern, space](sound-and-visual-sound-pipeline.md)
 - [Sound Wave: enhance a music studio app (compose, record, analyse, recommend, look great)](sound-wave-music-studio-app.md)
+- [Sound-built temples and 3D assets: from a real sound to a building on the map](sound-built-temples-and-3d-assets.md)
 - [Soundwave reference interfaces: sacred geometry, torus, fretboard, cymatics and holographic UI](soundwave-sacred-geometry-and-holographic-interfaces.md)
 - [Website polish toolkit: UI, UX, motion, React Bits and quality checks](website-polish-ui-ux-motion-toolkit.md)
 - [Turn a website or app into an API client or MCP server](website-to-api-reverse-engineering.md)
