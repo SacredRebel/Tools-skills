@@ -19,6 +19,7 @@
 - [iPhone over USB: manage, back up and inspect (an "iTunes-like" toolkit)](iphone-usb-management-and-backup.md)
 - [Local whiteboard, infinite canvas and drag-and-drop dashboard toolkit](local-whiteboard-and-dashboard-toolkit.md)
 - [Motion design toolkit: tools and skills by job](motion-design-toolkit.md)
+- [Photorealistic worlds and environments: vocabulary, pipelines and evidence](photorealistic-worlds-and-environments.md)
 - [Product listing and ad creative studio: from one product image to listing, photos and videos](product-listing-and-ad-creative-studio.md)
 - [Sacred geometry and spatial motion: a toolkit for creative website UI and UX](sacred-geometry-and-spatial-motion-toolkit.md)
 - [Sound and visual-sound pipeline: capture, listen, tune, sound, see, pattern, space](sound-and-visual-sound-pipeline.md)
