@@ -1,10 +1,10 @@
 # Sound-built temples and 3D assets: from a real sound to a building on the map
 
-Written 2026-12-23. For the owner's 3D team and their agents (any model). Read this whole page before temple or resonance-building work. Nothing here was run end to end; build one small temple first.
+Written 2026-12-23. For anyone designing temples, buildings and 3D assets, and their agents (any model). This is added knowledge and tools for an existing design workflow, not a replacement for it. Read this whole page before temple or resonance-building work. Nothing here was run end to end; build one small temple first.
 
 ## The goal
 
-3D temples, resonance temples and other buildings whose shapes come from **real sound**: frequencies, intervals, vibration patterns and sacred geometry. They will stand as buildings on the game map. The shape must be traceable to a sound ("this tier is this phrase", "this floor pattern is this note on a plate"), not just decorated with geometry.
+3D temples, resonance temples and other buildings whose shapes come from **real sound**: frequencies, intervals, vibration patterns and sacred geometry. They are concept designs for real construction on a real property, shown as buildings on a map and used to raise money for building them. The shape must be traceable to a sound ("this tier is this phrase", "this floor pattern is this note on a plate"), not just decorated with geometry.
 
 ## Where everything is
 
@@ -136,7 +136,7 @@ Suggested order for one temple:
 6. Add detail and materials, then export a GLB and shrink it.
 7. Deliver with a card: the source sound, the note in Hz, which rule made which part.
 
-## What the owner's own app already has
+## Working code for this method
 
 Soundwave (the owner's private app, not public) contains working code for all of sections 1 to 4, and it exports GLB and STL:
 
@@ -155,6 +155,6 @@ You do not need this code to follow the method above. If you want it, ask the ow
 - **Nothing floats:** a building sits flat on the ground with the terrain flattened under it.
 - **Adding tools to the catalog:** follow the writing protocol in `AGENTS.md` (additive only, validate before pushing). A new sound or cymatics tool also gets its id added to one stage in `pipelines/sound-visual.json`.
 
-## What to send back
+## What to keep with each design
 
-For each temple: the GLB, three renders (front, top, eye level on the ground), the measurement JSON, and the card text. State what was measured, what was simulated and what was styled by hand.
+For each temple: the GLB, three renders (front, top, eye level on the ground), the measurement JSON, and the card text. State what was measured, what was simulated and what was styled by hand. These are concepts for real buildings: a simulation here is never an engineering result.
