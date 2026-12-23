@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 186 across 11 categories
+- Entries: 191 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (186 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (191 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (54) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -210,10 +210,11 @@ Large list (186 entries): every entry is listed below in brief. Open the group f
 - **waifu2x-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
 
-### Models, research and datasets (20) - full detail: [brand-image-and-video-studio/models-research-and-datasets.md](brand-image-and-video-studio/models-research-and-datasets.md)
+### Models, research and datasets (25) - full detail: [brand-image-and-video-studio/models-research-and-datasets.md](brand-image-and-video-studio/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
+- **AnimateDiff** (model): you want to animate an existing Stable Diffusion style or character checkpoint. `id:guoyww-animatediff`
 - **background-removal-js** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:imgly-background-removal-js`
 - **bg-remove** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:addyosmani-bg-remove`
 - **CogVideo** (model): you want an open model for text and image to video you can run yourself. `id:zai-org-cogvideo`
@@ -221,8 +222,12 @@ Large list (186 entries): every entry is listed below in brief. Open the group f
 - **ComfyUI-Inspyrenet-Rembg** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:john-mnz-comfyui-inspyrenet-rembg`
 - **ComfyUI-RMBG** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:1038lab-comfyui-rmbg`
 - **ControlNet** (model): you want to regenerate a design while holding its composition, pose or line work from a reference image. `id:lllyasviel-controlnet`
+- **FramePack** (model): you need clips up to a minute long on your own NVIDIA card with limited video memory. `id:lllyasviel-framepack`
+- **HunyuanVideo** (model): you have datacentre-class NVIDIA memory and want open-weight text-to-video; see the I2V entry for image-to-video. `id:tencent-hunyuan-hunyuanvideo`
 - **HunyuanVideo-I2V** (model): animating a brand image into video with an open model. `id:tencent-hunyuan-hunyuanvideo-i2v`
 - **InfiniteTalk** (model): you need unlimited-length talking video from an image and audio; get consent for real likenesses. `id:meigen-ai-infinitetalk`
+- **LatentSync** (model): a character's mouth must match new or translated dialogue and you have an NVIDIA GPU. `id:bytedance-latentsync`
+- **LTX-Video** (model): you need fast local video drafts to try many prompt ideas on a capable GPU. `id:lightricks-ltx-video`
 - **Matte-Anything** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:hustvl-matte-anything`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`

@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 173 | Featured: 19
+- Entries: 178 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (178 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (55) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
@@ -199,11 +199,16 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 - **Vizard** (platform): you want a hosted clipper with editing tools. `id:vizard-ai`
 
-### Models, research and datasets (6) - full detail: [video-and-motion/models-research-and-datasets.md](video-and-motion/models-research-and-datasets.md)
+### Models, research and datasets (11) - full detail: [video-and-motion/models-research-and-datasets.md](video-and-motion/models-research-and-datasets.md)
 
+- **AnimateDiff** (model): you want to animate an existing Stable Diffusion style or character checkpoint. `id:guoyww-animatediff`
 - **CogVideo** (model): you want an open model for text and image to video you can run yourself. `id:zai-org-cogvideo`
+- **FramePack** (model): you need clips up to a minute long on your own NVIDIA card with limited video memory. `id:lllyasviel-framepack`
+- **HunyuanVideo** (model): you have datacentre-class NVIDIA memory and want open-weight text-to-video; see the I2V entry for image-to-video. `id:tencent-hunyuan-hunyuanvideo`
 - **HunyuanVideo-I2V** (model): animating a brand image into video with an open model. `id:tencent-hunyuan-hunyuanvideo-i2v`
 - **InfiniteTalk** (model): you need unlimited-length talking video from an image and audio; get consent for real likenesses. `id:meigen-ai-infinitetalk`
+- **LatentSync** (model): a character's mouth must match new or translated dialogue and you have an NVIDIA GPU. `id:bytedance-latentsync`
+- **LTX-Video** (model): you need fast local video drafts to try many prompt ideas on a capable GPU. `id:lightricks-ltx-video`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
 - **text to motion** (research): you want research code that generates diverse, natural 3D human motion from text (CVPR 2022). `id:ericguo5513-text-to-motion`

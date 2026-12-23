@@ -2,7 +2,7 @@
 
 Music and audio generation, analysis and sound libraries.
 
-- Entries: 198 | Featured: 18
+- Entries: 199 | Featured: 18
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`audio-and-music`](../topics/audio-and-music.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`sound-and-visual-sound-pipeline`](../topics/sound-and-visual-sound-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Music and audio generation, analysis and sound libraries.
 
 ## Full list by group (every entry in this category)
 
-Large list (198 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (199 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -227,7 +227,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **Z-Tonnetz** (website): you want a reference for a torus view of harmony with chord detection and decay settings. `id:z-tonnetz`
 - **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`
 
-### Models, research and datasets (18) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
+### Models, research and datasets (19) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
 
 - **spleeter** (model): you want to split a recording into vocals, drums, bass and other stems. `id:deezer-spleeter`
 - **ACE-Step** (model): you want an open music generation foundation model; check the licence before commercial use. `id:ace-music-ace-step`
@@ -242,6 +242,7 @@ Large list (198 entries): every entry is listed below in brief. Open the group f
 - **Embeat** (model): you want an item-to-item music recommendation system approach. `id:gdstudio-org-embeat`
 - **free-midi-chords** (dataset): you want free ready MIDI chords and progressions as a starter library. `id:ldrolez-free-midi-chords`
 - **Magenta** (research): exploring ML-based music generation research. `id:magenta-magenta`
+- **MMAudio** (model): a silent generated or animated clip needs matching rain, footsteps or impacts. `id:hkchengrex-mmaudio`
 - **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
 - **neural-amp-modeler** (model): you want neural network guitar amp modelling for realistic guitar tone. `id:sdatkinson-neural-amp-modeler`
 - **PESTO** (model): you want neural pitch tracking that is light enough for live use on a CPU. `id:pesto`

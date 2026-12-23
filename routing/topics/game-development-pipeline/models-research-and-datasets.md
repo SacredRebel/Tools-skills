@@ -1,11 +1,12 @@
 # Game development pipeline: prototype to shipped game: Models, research and datasets
 
-Full detail for 14 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 15 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Hunyuan3D-2** (model) High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. _Use when:_ you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2> `id:tencent-hunyuan-hunyuan3d-2`
 - **AniGen** (model) SIGGRAPH 2026] AniGen: Unified S^3 Fields for Animatable 3D Asset Generation _Use when:_ you want animatable 3D assets generated rather than static meshes. <https://github.com/VAST-AI-Research/AniGen> `id:vast-ai-research-anigen`
+- **AnimateDiff** (model, Apache-2.0) Motion modules that animate Stable Diffusion image checkpoints into short video clips. _Use when:_ you want to animate an existing Stable Diffusion style or character checkpoint. <https://github.com/guoyww/AnimateDiff> `id:guoyww-animatediff`
 - **DeepVIV** (research) Deep-learning research on vortex-induced vibrations in fluid mechanics. _Use when:_ you want deep-learning research code for vortex-induced vibrations in fluid mechanics. <https://github.com/maziarraissi/DeepVIV> `id:deepviv`
 - **FabricDiffusion** (model) SIGGRAPH Asia 2024 code for transferring a fabric texture from a clothing photo onto 3D garments with high fidelity. _Use when:_ you want to extract a print or fabric from a photo and apply it to a 3D garment. <https://github.com/humansensinglab/fabric-diffusion> `id:humansensinglab-fabric-diffusion`
 - **FlashWorld** (research, Apache-2.0) Code for "FlashWorld: High-quality 3D Scene Generation within Seconds" (ICLR 2026 Oral) _Use when:_ you want fast high-quality 3D scene generation from text or images. <https://github.com/imlixinyang/FlashWorld> `id:imlixinyang-flashworld`

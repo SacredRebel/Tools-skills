@@ -8,6 +8,7 @@
 - [Guide: AI calling agents (phone agents, outbound and inbound)](ai-calling-agents.md)
 - [Guide: using AI fashion platforms (Caimera, Raspberry AI, Genpire, Beforewear, The New Black AI, fashionINSTA)](ai-fashion-platform-guides.md)
 - [AI income plays: what the 25-briefing evidence actually supports](ai-income-plays.md)
+- [AI movie studio: the reel lists, and what runs without an NVIDIA card](ai-movie-studio-reel-lists.md)
 - [Architecture AI pipeline — from client plans to real 3D concepts](architecture-ai-pipeline.md)
 - [Brand image and video studio: from brief to website-ready assets](brand-image-and-video-studio.md)
 - [Clipping campaigns and UGC income: find the right campaigns, make clips, post, track](clipping-campaigns-and-ugc-income.md)

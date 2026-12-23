@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Models, research and datasets
 
-Full detail for 9 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 10 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **DiffSinger** (model, MIT) DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code _Use when:_ you want singing voice synthesis research code. <https://github.com/MoonInTheRiver/DiffSinger> `id:moonintheriver-diffsinger`
 - **free-midi-chords** (dataset, MIT) A collection of free MIDI chords and progressions ready to be used in your DAW, Akai MPC, or Roland MC-707/101 _Use when:_ you want free ready MIDI chords and progressions as a starter library. <https://github.com/ldrolez/free-midi-chords> `id:ldrolez-free-midi-chords`
 - **Magenta** (research, Apache-2.0) Google research project on machine learning for creating music and art. _Use when:_ exploring ML-based music generation research. <https://github.com/magenta/magenta> `id:magenta-magenta`
+- **MMAudio** (model, MIT) Video-to-audio model that generates sound effects synchronized to a silent video; upstream cites about 6 GB of GPU memory. _Use when:_ a silent generated or animated clip needs matching rain, footsteps or impacts. <https://github.com/hkchengrex/MMAudio> `id:hkchengrex-mmaudio`
 - **mt3** (model, Apache-2.0) MT3: Multi-Task Multitrack Music Transcription _Use when:_ you want multitrack music transcription research code. <https://github.com/magenta/mt3> `id:magenta-mt3`
 - **YuE** (model, Apache-2.0) YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing. _Use when:_ generating full songs with vocals from lyrics locally. <https://github.com/multimodal-art-projection/YuE> `id:multimodal-art-projection-yue`
 

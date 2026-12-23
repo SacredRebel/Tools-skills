@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 71 across 8 categories
+- Entries: 72 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 
 ## Everything tagged for this topic
 
-Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
 
@@ -101,7 +101,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
 - **Wispr Flow** (platform): you want to write by voice everywhere. `id:wispr-flow`
 
-### Models, research and datasets (10) - full detail: [voice-and-calling-agents/models-research-and-datasets.md](voice-and-calling-agents/models-research-and-datasets.md)
+### Models, research and datasets (11) - full detail: [voice-and-calling-agents/models-research-and-datasets.md](voice-and-calling-agents/models-research-and-datasets.md)
 
 - **CosyVoice** (model): generating multilingual speech with an open model. `id:qwenaudio-cosyvoice`
 - **dia** (model): generating realistic multi-speaker dialogue audio. `id:nari-labs-dia`
@@ -109,6 +109,7 @@ Large list (71 entries): every entry is listed below in brief. Open the group fi
 - **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
 - **dettato** (model): you want multi-instrument audio-to-MIDI transcription. `id:kobimusic-dettato`
 - **DiffSinger** (model): you want singing voice synthesis research code. `id:moonintheriver-diffsinger`
+- **F5-TTS** (model): you need local narration or dubbing in a specific voice from a few seconds of reference audio. `id:swivid-f5-tts`
 - **Kokoro-82M model** (model): you want the Kokoro model weights and samples, rather than the Python inference library. `id:hexgrad-kokoro-82m`
 - **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
 - **Orpheus TTS** (model): you want to follow or reproduce open speech-synthesis research for natural-sounding text-to-speech. `id:orpheus-tts`

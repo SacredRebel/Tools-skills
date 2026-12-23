@@ -1,6 +1,6 @@
 # Audio & Music: Models, research and datasets
 
-Full detail for 18 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 19 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Embeat** (model) Item-to-item music recommendation system, training on Spotify 45M tracks & 1.8M playlists. (Spotify track ID / ISRC in, similar songs out) _Use when:_ you want an item-to-item music recommendation system approach. <https://github.com/gdstudio-org/Embeat> `id:gdstudio-org-embeat`
 - **free-midi-chords** (dataset, MIT) A collection of free MIDI chords and progressions ready to be used in your DAW, Akai MPC, or Roland MC-707/101 _Use when:_ you want free ready MIDI chords and progressions as a starter library. <https://github.com/ldrolez/free-midi-chords> `id:ldrolez-free-midi-chords`
 - **Magenta** (research, Apache-2.0) Google research project on machine learning for creating music and art. _Use when:_ exploring ML-based music generation research. <https://github.com/magenta/magenta> `id:magenta-magenta`
+- **MMAudio** (model, MIT) Video-to-audio model that generates sound effects synchronized to a silent video; upstream cites about 6 GB of GPU memory. _Use when:_ a silent generated or animated clip needs matching rain, footsteps or impacts. <https://github.com/hkchengrex/MMAudio> `id:hkchengrex-mmaudio`
 - **mt3** (model, Apache-2.0) MT3: Multi-Task Multitrack Music Transcription _Use when:_ you want multitrack music transcription research code. <https://github.com/magenta/mt3> `id:magenta-mt3`
 - **neural-amp-modeler** (model, MIT) Neural network emulator for guitar amplifiers. _Use when:_ you want neural network guitar amp modelling for realistic guitar tone. <https://github.com/sdatkinson/neural-amp-modeler> `id:sdatkinson-neural-amp-modeler`
 - **PESTO** (model, LGPL-3.0) Very small self-supervised pitch estimation model from Sony CSL that runs in real time. _Use when:_ you want neural pitch tracking that is light enough for live use on a CPU. <https://github.com/SonyCSLParis/pesto> `id:pesto`

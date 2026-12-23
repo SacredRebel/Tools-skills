@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech and voice agent frameworks.
 
-- Entries: 67 | Featured: 15
+- Entries: 69 | Featured: 15
 - Related topics (cross-category, read these too when they match): [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`audio-and-music`](../topics/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -54,7 +54,7 @@ Speech-to-text, text-to-speech and voice agent frameworks.
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`
 - **vosk-api** (library, Apache-2.0) Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node _Use when:_ speech recognition must run offline on small devices. <https://github.com/alphacep/vosk-api> `id:alphacep-vosk-api`
 
-### Apps, platforms, APIs and websites (32)
+### Apps, platforms, APIs and websites (33)
 
 - **Dograh** (platform, BSD-2-Clause) Open-source voice AI platform: self-hosted alternative to Vapi and Retell for building and running phone agents. _Use when:_ you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. <https://github.com/dograh-hq/dograh> `id:dograh-hq-dograh`
 - **ElevenLabs** (platform) Leading AI voice platform for text-to-speech, voice agents and dubbing with an API. Clone voices only with consent. _Use when:_ you need high-quality synthetic voices or voice agents. <https://elevenlabs.io/> `id:elevenlabs`
@@ -81,6 +81,7 @@ Speech-to-text, text-to-speech and voice agent frameworks.
 - **redirect-vocodes** (utility) Netlify redirect from vo.codes to fakeyou.com. _Use when:_ Use only as an example of a minimal Netlify domain redirect. <https://github.com/storytold/redirect-vocodes> `id:storytold-redirect-vocodes`
 - **Retell outbound calls docs** (api) Retell docs for binding an outbound agent to a number and placing calls with the create phone call API, with dynamic variables, per-call agent overrides and custom SIP headers. _Use when:_ you want to run outbound campaigns on Retell agents. <https://docs.retellai.com/deploy/outbound-call> `id:retell-outbound-docs`
 - **Retell Voice AI API** (platform) Retell's developer overview: create agents, place outbound and inbound calls, web calls, webhooks for call started, ended and analyzed, and bring your own LLM over WebSocket; has a hosted MCP server. _Use when:_ evaluating Retell for programmatic calling agents. <https://www.retellai.com/features/voice-ai-api> `id:retell-voice-api`
+- **RVC WebUI** (app, MIT) Web interface to train a voice conversion model from about ten minutes of audio and convert speech into that voice. _Use when:_ you need to change one recorded performance into another voice, keeping its timing and emotion. <https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI> `id:rvc-project-webui`
 - **Speechify** (platform) Text-to-speech reader app with natural voices. _Use when:_ you want documents read aloud. <https://speechify.com/> `id:speechify`
 - **torchscript-models** (utility) Creates JIT libtorch models from PyTorch models (jit-models). _Use when:_ you need to export a PyTorch model for libtorch inference. <https://github.com/storytold/torchscript-models> `id:storytold-torchscript-models`
 - **Vapi outbound calling docs** (api) Vapi docs for placing single, batch and scheduled outbound calls through the /call endpoint with a saved assistant, an imported Twilio, Vonage or Telnyx number, and a customer number; warns about TCPA consent and caller reputation. _Use when:_ you want the exact steps to launch AI outbound calls on Vapi. <https://docs.vapi.ai/calls/outbound-calling> `id:vapi-outbound-docs`
@@ -89,11 +90,12 @@ Speech-to-text, text-to-speech and voice agent frameworks.
 - **VoiceStudio** (app, AGPL-3.0) Locally run open-source voice studio for speech synthesis, voice design or cloning, transcription, dubbing and audiobooks; a proposed ElevenLabs alternative. _Use when:_ Create synthetic voiceovers, transcribe speech or dub videos on local hardware; check model requirements and consent. <https://github.com/debpalash/VoiceStudio> `id:debpalash-voicestudio`
 - **Wispr Flow** (platform) Voice dictation tool that turns speech into polished text in any app. _Use when:_ you want to write by voice everywhere. <https://wisprflow.ai/> `id:wispr-flow`
 
-### Models, research and datasets (6)
+### Models, research and datasets (7)
 
 - **CosyVoice** (model, Apache-2.0) Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. _Use when:_ generating multilingual speech with an open model. <https://github.com/QwenAudio/CosyVoice> `id:qwenaudio-cosyvoice`
 - **dia** (model, Apache-2.0) A TTS model capable of generating ultra-realistic dialogue in one pass. _Use when:_ generating realistic multi-speaker dialogue audio. <https://github.com/nari-labs/dia> `id:nari-labs-dia`
 - **Whisper (OpenAI)** (model, MIT) OpenAI's reference speech-recognition model family (tiny to large); base.en transcribes comfortably on CPU — the model faster-whisper accelerates. _Use when:_ When you need the reference Whisper model itself — research, fine-tuning, or an environment where faster-whisper isn't installed. <https://github.com/openai/whisper> `id:github-openai-whisper`
+- **F5-TTS** (model, MIT) Flow-matching text-to-speech that clones a voice from a short reference clip. _Use when:_ you need local narration or dubbing in a specific voice from a few seconds of reference audio. <https://github.com/SWivid/F5-TTS> `id:swivid-f5-tts`
 - **Kokoro-82M model** (model, Apache-2.0) Open-weight Apache-2.0 text-to-speech model with 82 million parameters, small enough to run on a laptop, hosted on Hugging Face. _Use when:_ you want the Kokoro model weights and samples, rather than the Python inference library. <https://huggingface.co/hexgrad/Kokoro-82M> `id:hexgrad-kokoro-82m`
 - **Orpheus TTS** (model) Open speech-synthesis research for natural-sounding TTS. _Use when:_ you want to follow or reproduce open speech-synthesis research for natural-sounding text-to-speech. <https://github.com/canopyai/Orpheus-TTS> `id:orpheus-tts`
 - **Ultravox** (model, MIT) Fast multimodal LLM for real-time voice that takes speech input directly, used for low-latency voice agents. _Use when:_ you want a speech-native model so a phone agent responds with less delay. <https://github.com/fixie-ai/ultravox> `id:fixie-ai-ultravox`

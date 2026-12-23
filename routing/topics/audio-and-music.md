@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 93 across 11 categories
+- Entries: 94 across 11 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (93 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -125,7 +125,7 @@ Large list (93 entries): every entry is listed below in brief. Open the group fi
 - **web-synth** (app): you want a browser DAW and modular synth with many modules as a design and engine reference. `id:ameobea-web-synth`
 - **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`
 
-### Models, research and datasets (9) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
+### Models, research and datasets (10) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
 
 - **ACE-Step** (model): you want an open music generation foundation model; check the licence before commercial use. `id:ace-music-ace-step`
 - **ACE-Step 1.5** (model): you need to generate music tracks locally from text prompts. `id:ace-step-ace-step-1-5`
@@ -134,6 +134,7 @@ Large list (93 entries): every entry is listed below in brief. Open the group fi
 - **DiffSinger** (model): you want singing voice synthesis research code. `id:moonintheriver-diffsinger`
 - **free-midi-chords** (dataset): you want free ready MIDI chords and progressions as a starter library. `id:ldrolez-free-midi-chords`
 - **Magenta** (research): exploring ML-based music generation research. `id:magenta-magenta`
+- **MMAudio** (model): a silent generated or animated clip needs matching rain, footsteps or impacts. `id:hkchengrex-mmaudio`
 - **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 

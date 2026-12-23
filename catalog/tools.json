@@ -62956,5 +62956,181 @@
       "last_reviewed": "2026-12-22",
       "featured": false,
       "verification_note": "Site and example term page fetched 2026-12-22. Evidence: research-briefings/social-reels-dec-2026/promptingatlas-photoreal-ai-interior-prompt-keywords-img_8225.html"
-    }
+    },
+  {
+    "id": "lllyasviel-framepack",
+    "name": "FramePack",
+    "url": "https://github.com/lllyasviel/FramePack",
+    "category": "Video & Motion",
+    "kind": "model",
+    "description": "Image-to-video diffusion that generates long clips frame pack by frame pack; upstream requires an NVIDIA RTX 30-series or newer GPU with 6 GB.",
+    "tags": [
+      "video-generation",
+      "image-to-video",
+      "local",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you need clips up to a minute long on your own NVIDIA card with limited video memory.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "tencent-hunyuan-hunyuanvideo",
+    "name": "HunyuanVideo",
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "category": "Video & Motion",
+    "kind": "model",
+    "description": "Tencent's open-weight text-to-video foundation model; upstream requires an NVIDIA GPU with CUDA.",
+    "tags": [
+      "video-generation",
+      "text-to-video",
+      "open-weights",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you have datacentre-class NVIDIA memory and want open-weight text-to-video; see the I2V entry for image-to-video.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "guoyww-animatediff",
+    "name": "AnimateDiff",
+    "url": "https://github.com/guoyww/AnimateDiff",
+    "category": "Video & Motion",
+    "kind": "model",
+    "description": "Motion modules that animate Stable Diffusion image checkpoints into short video clips.",
+    "tags": [
+      "video-generation",
+      "stable-diffusion",
+      "animation",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you want to animate an existing Stable Diffusion style or character checkpoint.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "lightricks-ltx-video",
+    "name": "LTX-Video",
+    "url": "https://github.com/Lightricks/LTX-Video",
+    "category": "Video & Motion",
+    "kind": "model",
+    "description": "Lightricks' open video diffusion transformer for text-to-video and image-to-video, with distilled variants for speed.",
+    "tags": [
+      "video-generation",
+      "text-to-video",
+      "image-to-video",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you need fast local video drafts to try many prompt ideas on a capable GPU.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "bytedance-latentsync",
+    "name": "LatentSync",
+    "url": "https://github.com/bytedance/LatentSync",
+    "category": "Video & Motion",
+    "kind": "model",
+    "description": "Diffusion-based lip sync that drives a face in a video from an audio track.",
+    "tags": [
+      "lip-sync",
+      "dubbing",
+      "video",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when a character's mouth must match new or translated dialogue and you have an NVIDIA GPU.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "rvc-project-webui",
+    "name": "RVC WebUI",
+    "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "category": "Voice & Speech",
+    "kind": "app",
+    "description": "Web interface to train a voice conversion model from about ten minutes of audio and convert speech into that voice.",
+    "tags": [
+      "voice-conversion",
+      "voice-cloning",
+      "local",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you need to change one recorded performance into another voice, keeping its timing and emotion.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "swivid-f5-tts",
+    "name": "F5-TTS",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "category": "Voice & Speech",
+    "kind": "model",
+    "description": "Flow-matching text-to-speech that clones a voice from a short reference clip.",
+    "tags": [
+      "tts",
+      "voice-cloning",
+      "local",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when you need local narration or dubbing in a specific voice from a few seconds of reference audio.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  },
+  {
+    "id": "hkchengrex-mmaudio",
+    "name": "MMAudio",
+    "url": "https://github.com/hkchengrex/MMAudio",
+    "category": "Audio & Music",
+    "kind": "model",
+    "description": "Video-to-audio model that generates sound effects synchronized to a silent video; upstream cites about 6 GB of GPU memory.",
+    "tags": [
+      "video-to-audio",
+      "sound-effects",
+      "sync",
+      "ai-movie-studio"
+    ],
+    "use_when": "Use when a silent generated or animated clip needs matching rain, footsteps or impacts.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-23",
+    "last_reviewed": "2026-12-23",
+    "featured": false
+  }
 ]

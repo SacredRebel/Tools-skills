@@ -1,6 +1,6 @@
 # Voice, speech and AI calling agents: Models, research and datasets
 
-Full detail for 10 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
+Full detail for 11 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **bark** (model, MIT) Transformer text-to-audio model that generates speech, music-like audio, laughter and sound effects from text prompts. _Use when:_ generating speech, music-like audio and effects with a transformer model. <https://github.com/suno-ai/bark> `id:suno-ai-bark`
 - **dettato** (model, Apache-2.0) SOTA multi-instrument audio-to-MIDI transcriber _Use when:_ you want multi-instrument audio-to-MIDI transcription. <https://github.com/kobimusic/dettato> `id:kobimusic-dettato`
 - **DiffSinger** (model, MIT) DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code _Use when:_ you want singing voice synthesis research code. <https://github.com/MoonInTheRiver/DiffSinger> `id:moonintheriver-diffsinger`
+- **F5-TTS** (model, MIT) Flow-matching text-to-speech that clones a voice from a short reference clip. _Use when:_ you need local narration or dubbing in a specific voice from a few seconds of reference audio. <https://github.com/SWivid/F5-TTS> `id:swivid-f5-tts`
 - **Kokoro-82M model** (model, Apache-2.0) Open-weight Apache-2.0 text-to-speech model with 82 million parameters, small enough to run on a laptop, hosted on Hugging Face. _Use when:_ you want the Kokoro model weights and samples, rather than the Python inference library. <https://huggingface.co/hexgrad/Kokoro-82M> `id:hexgrad-kokoro-82m`
 - **mt3** (model, Apache-2.0) MT3: Multi-Task Multitrack Music Transcription _Use when:_ you want multitrack music transcription research code. <https://github.com/magenta/mt3> `id:magenta-mt3`
 - **Orpheus TTS** (model) Open speech-synthesis research for natural-sounding TTS. _Use when:_ you want to follow or reproduce open speech-synthesis research for natural-sounding text-to-speech. <https://github.com/canopyai/Orpheus-TTS> `id:orpheus-tts`
