@@ -1,6 +1,6 @@
 # Developer Tools: Apps, platforms, APIs and websites
 
-Full detail for 61 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 62 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -55,6 +55,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Routr** (platform, MIT) Programmable SIP server for building telecom and voice applications. _Use when:_ you need to run your own SIP routing under a voice-agent project. <https://github.com/fonoster/routr> `id:fonoster-routr`
 - **ruff** (utility, MIT) An extremely fast Python linter and code formatter, written in Rust. _Use when:_ linting and formatting Python quickly. <https://github.com/astral-sh/ruff> `id:astral-sh-ruff`
 - **scour** (utility, Apache-2.0) Python SVG optimizer and cleaner that reduces the size of SVG files. _Use when:_ you want a Python-based SVG minifier. <https://github.com/scour-project/scour> `id:scour-project-scour`
+- **Stack Picker** (app, MIT) React app for picking one tool per layer, then copying an architecture prompt or exporting a diagram. _Use when:_ you want a clickable stack chooser for your own site or a lead magnet. <https://github.com/JensHeitmann/stack-picker> `id:jensheitmann-stack-picker`
 - **Supabase** (platform) Open-source Postgres backend with auth, database, storage, edge functions and realtime, widely used as the backend for agent-built apps. _Use when:_ an agent-built app needs a ready backend with auth and a database. <https://github.com/supabase/supabase> `id:supabase-supabase`
 - **svg2tikz** (utility) Inkscape extension that exports SVG paths as TikZ/PGF paths for LaTeX. _Use when:_ SVG artwork must be embedded in a LaTeX document as vector TikZ. <https://github.com/xyz2tex/svg2tikz> `id:xyz2tex-svg2tikz`
 - **svgexport** (utility) Command-line tool and Node module that exports SVG to PNG or JPEG. _Use when:_ you want a quick SVG-to-bitmap export step in a script. <https://github.com/piqnt/svgexport> `id:piqnt-svgexport`

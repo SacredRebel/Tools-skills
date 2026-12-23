@@ -1,6 +1,6 @@
 # Marketing & Launch: Learning, examples and other
 
-Full detail for 11 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 13 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,4 +15,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **referral** (repository) The referral program code behind the Jupiter programs; a reference implementation of referral tracking. _Use when:_ studying a production referral program implementation. <https://github.com/TeamRaccoons/referral> `id:teamraccoons-referral`
 - **tara-bot** (example, MIT) Tara Bot — AI Telegram agent: search flights, compare prices, inject affiliate links _Use when:_ studying a Telegram agent that compares prices and adds affiliate links; disclose them. <https://github.com/thaolst/tara-bot> `id:thaolst-tara-bot`
 - **Threads affiliate automation** (example, MIT) Open-source Threads affiliate marketing and automation toolkit with a local dashboard. Check Threads and affiliate program rules before automating posts. _Use when:_ studying how to automate affiliate posting; follow platform and FTC rules. <https://github.com/nerin81-netizen/threads-affiliate-automation> `id:nerin81-netizen-threads-affiliate-automation`
+- **Twitter recommendation algorithm (2023 source)** (repository, AGPL-3.0) Twitter's 2023 open-sourced services for the For You timeline and recommended notifications. _Use when:_ you want to study how a large feed system is assembled; for current X behavior use xai-org/x-algorithm. <https://github.com/twitter/the-algorithm> `id:twitter-the-algorithm`
+- **X For You feed algorithm (xai-org)** (repository, Apache-2.0) X's current source for the For You feed: candidate retrieval, filtering and a transformer model that ranks posts by predicted actions. _Use when:_ you need to know what the X For You feed rewards or penalizes today before planning posts; it says nothing about YouTube or TikTok. <https://github.com/xai-org/x-algorithm> `id:xai-org-x-algorithm`
 

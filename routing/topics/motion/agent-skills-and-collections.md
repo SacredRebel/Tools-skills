@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 44 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 45 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **huashu-motion** (agent-skill) Agent skill that makes a product launch film from one line, composes its own music, and opens a browser editor where you click a frame and say what to change. _Use when:_ you want a launch video generated and then revised by pointing at frames. <https://github.com/alchaincyf/huashu-motion> `id:alchaincyf-huashu-motion`
 - **iart-ai/web-animation-skills** (collection) Claude Code plugin marketplace from iart.ai bundling web-animation skills (SVG, Lottie, GSAP-style web motion), installable with /plugin marketplace add. _Use when:_ you want web-motion skills installed as a Claude Code plugin rather than copied by hand. <https://github.com/iart-ai/web-animation-skills> `id:iart-ai-web-animation-skills`
 - **Interface skills (jakubkrehel)** (agent-skill) Collection of agent skills for UI quality: better-interface, better-ui, better-motion, better-typography and better-colors, with exact values for radius, easing, type scale and contrast. _Use when:_ an agent should review or polish an interface with concrete numeric rules. <https://github.com/jakubkrehel/skills> `id:jakubkrehel-skills`
+- **jstack (JensAI skills collection)** (collection, MIT) Claude Code skills for design extraction, brand kits, brand voice, naming scores, UI workflow, Remotion video, video watching and course writing. _Use when:_ you need one ready skill for a brand, UI or video chore; install only the folder you need. <https://github.com/JensHeitmann/jstack> `id:jensheitmann-jstack`
 - **Lemo Opuscar** (agent-skill, MIT) 99 film styles for a coding agent: pick a style, bring a story, and the agent makes the short film entirely in code. Includes a gallery; built and tuned for Claude models. _Use when:_ you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. <https://github.com/lemomo-ai/lemo-opuscar> `id:lemomo-lemo-opuscar`
 - **Lottie generator (Diffusion Studio)** (agent-skill, MIT) Generate production-ready Lottie animations with Claude Code or Codex. _Use when:_ an agent should produce Lottie animations for web or apps. <https://github.com/diffusionstudio/lottie> `id:diffusionstudio-lottie`
 - **mesh-avatar-studio** (agent-skill, MIT) Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor _Use when:_ you want a coding agent to turn one illustration into an animated 2D mesh avatar. <https://github.com/shinshin86/mesh-avatar-studio> `id:shinshin86-mesh-avatar-studio`

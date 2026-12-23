@@ -2,7 +2,7 @@
 
 Invoicing, documents, support, internal tools and print-on-demand business operations.
 
-- Entries: 50 | Featured: 5
+- Entries: 51 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`ecommerce`](../topics/ecommerce.md), [`finance-and-trading`](../topics/finance-and-trading.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,6 +25,10 @@ Invoicing, documents, support, internal tools and print-on-demand business opera
 - **printify-mcp** (agent-tool, ISC) A Model Context Protocol (MCP) server for integrating AI assistants with Printify's print-on-demand platform _Use when:_ Claude should create, publish and manage print-on-demand products and orders through MCP instead of the dashboard. <https://github.com/TSavo/printify-mcp> `id:tsavo-printify-mcp`
 
 ## Full list by group (every entry in this category)
+
+### Agent skills and collections (1)
+
+- **the-algorithm skill (five-step method)** (agent-skill, MIT) Claude Code skill that runs the question, delete, simplify, accelerate, automate method on a business; unrelated to social media ranking. _Use when:_ you want to cut and simplify a workflow before deciding which parts deserve an agent. <https://github.com/JensHeitmann/the-algorithm> `id:jensheitmann-the-algorithm`
 
 ### MCP servers and agent tools (2)
 

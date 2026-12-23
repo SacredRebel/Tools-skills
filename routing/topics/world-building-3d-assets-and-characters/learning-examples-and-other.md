@@ -1,9 +1,10 @@
 # World building, 3D assets, characters and gamified interfaces: Learning, examples and other
 
-Full detail for 10 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 11 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **ArcheAge PlayerBots (master)** (repository, unknown) Entry repository for playerbot companions on an AAEmu ArcheAge server, with navigation, route recording and client autopilot variants; some variants are private. _Use when:_ studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. <https://github.com/JensHeitmann/ArcheAge-PlayerBots-Master> `id:jensheitmann-archeage-playerbots`
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
 - **Infinigen** (repository) Princeton's procedural generator of unlimited diverse 3D environments: terrain, vegetation, weather and creatures, exporting Blender scenes. _Use when:_ a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. <https://github.com/princeton-vl/infinigen> `id:infinigen`

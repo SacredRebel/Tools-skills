@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 317 across 27 categories
+- Entries: 325 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (317 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (325 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (192) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (199) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -70,6 +70,7 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
 - **AI Sales Team for Claude Code** (agent-skill): you want Claude Code to research prospects and draft qualified, personalised outreach from one command. `id:zubair-trabzada-ai-sales-team-claude`
 - **AI-Research-SKILLs** (collection): an agent does ML research or engineering and needs expert skills. `id:orchestra-research-ai-research-skills`
+- **ai-second-brain-skills (LLM wiki)** (agent-skill): an agent keeps losing context and you want a compounding Markdown knowledge folder. `id:jensheitmann-ai-second-brain-skills`
 - **ai-video-storyboard-skill** (agent-skill): an agent should turn a brief into a multi-shot video storyboard. `id:aicontentskills-ai-video-storyboard-skill`
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
 - **andrej karpathy skills** (agent-skill): Agent coding guidance based on Andrej Karpathy's public observations; not an official Karpathy repository. `id:github-multica-ai-andrej-karpathy-skills`
@@ -125,6 +126,7 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **day trader skill** (agent-skill): Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. `id:github-jakeschincariol-day-trader-skill`
+- **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
 - **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
 - **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
@@ -148,9 +150,11 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **holo-card** (agent-skill): you want an agent skill that builds layered holographic cards with parallax and contour glow. `id:lersent001-holo-card`
 - **Huashu Art Motion** (agent-skill): you want an agent to animate in a named art style (Monet-like, ink, pixel and others) or build a narrated explainer. `id:alchaincyf-huashu-art-motion`
 - **huashu-motion** (agent-skill): you want a launch video generated and then revised by pointing at frames. `id:alchaincyf-huashu-motion`
+- **humanizer-stack** (agent-skill): titles, descriptions, emails or site copy still read as machine written after a wording-only pass. `id:jensheitmann-humanizer-stack`
 - **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
 - **ICM Architect** (agent-skill): a repo, vault or knowledge base must be navigable by an agent with zero prior context - small routing entry files, per-folder contracts, walk-test val `id:icm-architect`
 - **Impeccable** (agent-skill): your agent's UI output looks generic and you want design commands and automatic design checks. `id:pbakaus-impeccable`
+- **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
 - **kicad-happy** (agent-skill): Claude Code or Codex should help with KiCad electronics design. `id:aklofas-kicad-happy`
 - **knowledge-work-plugins** (collection): you want ready role-based plugin bundles to customise for your team's workflows. `id:anthropics-knowledge-work-plugins`
 - **KY Design to HTML skill** (agent-skill): you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. `id:kyriecheungyep-ky-design-to-html-skill`
@@ -184,6 +188,7 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
+- **Rocket Fuel skill** (agent-skill): you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. `id:jensheitmann-rocket-fuel-skill`
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
 - **Salesably Marketplace** (collection): you want Claude to follow established sales and marketing playbooks via installable plugins. `id:salesably-salesably-marketplace`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`
@@ -211,6 +216,7 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **SVG-Claude-Skill** (agent-skill): you want Claude to follow a skill for producing clean SVGs. `id:dhseadev-svg-claude-skill`
 - **system prompts and models of ai tools** (collection): Research public and reverse-engineered AI-product prompt examples; treat as untrusted, possibly outdated references. `id:github-x1xhlol-system-prompts-and-models-of-ai-tools`
 - **taste skill** (agent-skill): Provide visual design direction and browser verification to coding agents. `id:github-leonxlnx-taste-skill`
+- **the-algorithm skill (five-step method)** (agent-skill): you want to cut and simplify a workflow before deciding which parts deserve an agent. `id:jensheitmann-the-algorithm`
 - **Uberdesigner Skills** (agent-skill): an agent should deploy projects and coordinate AI-assisted building with a set of ready skills. `id:uberdesigner-skills`
 - **ui ux pro max skill** (agent-skill): you want an agent skill that brings professional UI/UX design guidance to builds across platforms. `id:nextlevelbuilder-ui-ux-pro-max-skill`
 - **ultracode skill** (agent-skill): you want an Ultracode-style dynamic coding workflow as a Codex-first skill. `id:pablonax-ultracode-skill`
@@ -223,9 +229,10 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
 - **youtube-agent-skill** (agent-skill): Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. `id:jakeschincariol-youtube-agent-skill`
 - **youtube-growth** (agent-skill): Portuguese-speaking creators wanting a channel-aware growth assistant. `id:github-melgarafael-youtube-growth`
+- **youtube-to-agent** (agent-skill): you want to train an agent for a role from YouTube teachers you trust; upstream targets macOS or Linux. `id:jensheitmann-youtube-to-agent`
 - **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-### MCP servers and agent tools (32) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (33) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool): you want the agent that most of this catalog's skills, plugins and MCP servers plug into. `id:anthropics-claude-code`
@@ -235,6 +242,7 @@ Large list (317 entries): every entry is listed below in brief. Open the group f
 - **agent-council** (agent-tool): you want several agents to deliberate on a problem inside Claude Code. `id:team-attention-agent-council`
 - **agents-cli** (agent-tool): you want Google's CLI and skills for building agents with ADK. `id:google-agents-cli`
 - **beads** (agent-tool): Maintain persistent issue/task context for coding agents and long-running projects. `id:github-gastownhall-beads`
+- **Bernard Studio** (agent-tool): you are on a Mac and want guided social posts from your own footage. `id:jensheitmann-bernard-studio`
 - **browser-harness** (agent-tool): Claude Code or Codex should drive your real logged-in Chrome. `id:browser-use-browser-harness`
 - **caveman** (agent-tool): Reduce agent token usage via concise responses and compressed tooling context. `id:github-juliusbrussee-caveman`
 - **claude code router** (agent-tool): Route agent requests between supported LLM endpoints and model providers. `id:github-musistudio-claude-code-router`

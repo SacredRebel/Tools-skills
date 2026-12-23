@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: MCP servers and agent tools
 
-Full detail for 32 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 33 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **agent-council** (agent-tool, MIT) Multi-agent collaboration plugin for Claude Code - orchestrate multiple AI agents (Codex CLI, Gemini CLI, etc.) for diverse perspectives _Use when:_ you want several agents to deliberate on a problem inside Claude Code. <https://github.com/team-attention/agent-council> `id:team-attention-agent-council`
 - **agents-cli** (agent-tool, Apache-2.0) The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud. _Use when:_ you want Google's CLI and skills for building agents with ADK. <https://github.com/google/agents-cli> `id:google-agents-cli`
 - **beads** (agent-tool, MIT) Beads - A memory upgrade for your coding agent _Use when:_ Maintain persistent issue/task context for coding agents and long-running projects. <https://github.com/gastownhall/beads> `id:github-gastownhall-beads`
+- **Bernard Studio** (agent-tool, unknown) Claude Code plugin that walks through making reels, carousels and animated pieces in preset styles from your own footage. _Use when:_ you are on a Mac and want guided social posts from your own footage. <https://github.com/JensHeitmann/bernard-studio> `id:jensheitmann-bernard-studio`
 - **browser-harness** (agent-tool, MIT) Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT. _Use when:_ Claude Code or Codex should drive your real logged-in Chrome. <https://github.com/browser-use/browser-harness> `id:browser-use-browser-harness`
 - **caveman** (agent-tool, Apache-2.0) why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. _Use when:_ Reduce agent token usage via concise responses and compressed tooling context. <https://github.com/JuliusBrussee/caveman> `id:github-juliusbrussee-caveman`
 - **claude code router** (agent-tool, MIT) One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control. _Use when:_ Route agent requests between supported LLM endpoints and model providers. <https://github.com/musistudio/claude-code-router> `id:github-musistudio-claude-code-router`

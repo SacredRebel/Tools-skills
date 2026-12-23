@@ -2,7 +2,7 @@
 
 Terminal and IDE coding agents, agent harnesses, orchestration and context tools. Start here to pick or upgrade the agent that writes code.
 
-- Entries: 116 | Featured: 16
+- Entries: 117 | Featured: 16
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`token-and-cost-management`](../topics/token-and-cost-management.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,9 +37,9 @@ Terminal and IDE coding agents, agent harnesses, orchestration and context tools
 
 ## Full list by group (every entry in this category)
 
-Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (23) - full detail: [coding-agents-and-harnesses/agent-skills-and-collections.md](coding-agents-and-harnesses/agent-skills-and-collections.md)
+### Agent skills and collections (24) - full detail: [coding-agents-and-harnesses/agent-skills-and-collections.md](coding-agents-and-harnesses/agent-skills-and-collections.md)
 
 - **awesome-agent-orchestration** (collection): you want a map of agent orchestration tools instead of building your own. `id:anhermon-awesome-agent-orchestration`
 - **GodMode (NoobyGains)** (agent-skill): you want an engineering-discipline skill set: question the request, verify against current docs, plan, build test-first on the cheapest capable model, `id:noobygains-godmode`
@@ -62,6 +62,7 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **ProjectArchitect** (agent-skill): you want an idea-to-roadmap-to-complete-project workflow for Claude Code. `id:druthulu-projectarchitect`
 - **prompt-cache-skills** (agent-skill): you want drop-in prompt-caching fixes for your agent harness. `id:onlyterp-prompt-cache-skills`
 - **prp** (collection): you want product requirement prompts and workflows for agentic engineering. `id:wirasm-prp`
+- **Rocket Fuel skill** (agent-skill): you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. `id:jensheitmann-rocket-fuel-skill`
 - **skills-curated** (collection): you want community-vetted Claude Code skills from a security firm. `id:trailofbits-skills-curated`
 - **spec_driven_develop** (agent-skill): you want architecture-first planning and task decomposition before coding. `id:zhu1090093659-spec-driven-develop`
 

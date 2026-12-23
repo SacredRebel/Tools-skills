@@ -1,6 +1,6 @@
 # Brand image and video studio: Agent skills and collections
 
-Full detail for 54 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 55 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -41,6 +41,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **gpt-image2-ecommerce** (agent-skill, MIT) E-commerce product image skill with 39 scenario templates, GPT Image model routing, a campaign consistency lock and platform compliance checks. Chinese and English. _Use when:_ you want an e-commerce product image skill with 39 scenario templates routed to GPT Image models. <https://github.com/buluslan/gpt-image2-ecommerce> `id:buluslan-gpt-image2-ecommerce`
 - **Herk Edit Kit** (agent-skill) Kit for editing videos, reels and YouTube Shorts with Codex or Claude. Non-standard licence; read it before reuse. _Use when:_ an agent edits short-form videos from a ready kit. <https://github.com/nateherkai/herk-edit-kit> `id:nateherkai-herk-edit-kit`
 - **Hermes video editing skill** (agent-skill, MIT) Free Hermes Agent skill for captioning, silence removal, scene detection, stabilisation, face-tracking reframing and platform export using ffmpeg, MoviePy, Whisper and PySceneDetect. _Use when:_ you want a ready toolkit of video operations an agent can call. <https://github.com/argus-metis/hermes-video-editing> `id:argus-metis-hermes-video-editing`
+- **jstack (JensAI skills collection)** (collection, MIT) Claude Code skills for design extraction, brand kits, brand voice, naming scores, UI workflow, Remotion video, video watching and course writing. _Use when:_ you need one ready skill for a brand, UI or video chore; install only the folder you need. <https://github.com/JensHeitmann/jstack> `id:jensheitmann-jstack`
 - **Lemo Opuscar** (agent-skill, MIT) 99 film styles for a coding agent: pick a style, bring a story, and the agent makes the short film entirely in code. Includes a gallery; built and tuned for Claude models. _Use when:_ you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. <https://github.com/lemomo-ai/lemo-opuscar> `id:lemomo-lemo-opuscar`
 - **logo-generator-skill** (agent-skill) Agent skill that designs logo concepts and exports them as files, from a popular AI-design author. _Use when:_ an agent should design logo options and export them as files. <https://github.com/op7418/logo-generator-skill> `id:op7418-logo-generator-skill`
 - **mg-styles-15** (collection, MIT) 15 motion design styles, each made by an AI model writing code from one prompt; a reference for style prompts. _Use when:_ you want proven style prompts for motion graphics. <https://github.com/Vincentwei1021/mg-styles-15> `id:vincentwei1021-mg-styles-15`

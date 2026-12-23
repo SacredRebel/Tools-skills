@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 81 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 82 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -85,4 +85,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **waifu2x** (app, MIT) Image Super-Resolution for Anime-Style Art _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/nagadomi/waifu2x> `id:nagadomi-waifu2x`
 - **waifu2x-ncnn-vulkan** (app, MIT) waifu2x converter ncnn version, runs fast on intel / amd / nvidia / apple-silicon GPU with vulkan _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/nihui/waifu2x-ncnn-vulkan> `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app, GPL-2.0) Run Real-ESRGAN/Real-CUGAN in Your Local Browser on Any Device. Powered by TensorFlow.js. Support computing with WebGL and WebGPU. _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/xororz/web-realesrgan> `id:xororz-web-realesrgan`
+- **yap-editor** (app, MIT) Pipeline that transcribes talking-head takes, plans cuts, renders a 9:16 reel with Remotion and verifies the words at each join. _Use when:_ you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. <https://github.com/JensHeitmann/yap-editor> `id:jensheitmann-yap-editor`
 

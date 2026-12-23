@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 49 across 7 categories
+- Entries: 51 across 9 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -53,7 +53,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (21)
+### Apps, platforms, APIs and websites (22)
 
 - **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
@@ -75,6 +75,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
 - **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
 - **speckle-server** (platform) The Speckle Server, Frontend, 3D Viewer, & other JS utilities. _Use when:_ AEC teams need to exchange and version design data. <https://github.com/specklesystems/speckle-server> `id:specklesystems-speckle-server`
+- **Stack Picker** (app, MIT) React app for picking one tool per layer, then copying an architecture prompt or exporting a diagram. _Use when:_ you want a clickable stack chooser for your own site or a lead magnet. <https://github.com/JensHeitmann/stack-picker> `id:jensheitmann-stack-picker`
 - **Vibe3D** (platform) AI architectural-visualization platform: converts a 2D floor-plan image into a furnished editable 3D home model with walkthrough, chat edits, rendering and flythrough videos; floor-plan-to-3D is a paid-plan feature. _Use when:_ you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documented in research-briefings. <https://vibe3d.ai/> `id:vibe3d`
 
 ### Models, research and datasets (2)
@@ -82,7 +83,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **LADBS Building Permits Issued 2020-present** (dataset) City of Los Angeles open dataset of issued building permits since 2020 on the Socrata platform: addresses, permit types, valuations, contractors - queryable and exportable. _Use when:_ prospecting construction or real-estate services in LA - filter new permits by type and value to find active projects and their contractors, as demonstrated in the source reel. <https://data.lacity.org/City-Infrastructure-Service-Requests/Building-Permits-Issued-2020-present/pi9x-tg5x/about> `id:ladbs-building-permits`
 - **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
 
-### Learning, examples and other (7)
+### Learning, examples and other (8)
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
@@ -91,4 +92,5 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **how-claude-code-works** (repository, MIT) Deep dive into how Claude Code works inside: architecture, agent loop and context engineering, useful for designing better workflows. _Use when:_ you want to understand how Claude Code works inside, to design better workflows. <https://github.com/Windy3f3f3f3f/how-claude-code-works> `id:windy3f3f3f3f-how-claude-code-works`
 - **intent-driven-template** (example, MIT) OpenSpec template for intent-driven development with specs, ADRs, C4 diagrams, Gherkin, TDD, multi-model adversarial spec authoring, domain glossary, and reusable engineering workflows. Works with OpenCode, Codex CLI, Copilot CLI, and Claude Code. Spec-as-source capable. _Use when:_ you want a template that combines specs, ADRs, C4 diagrams and Gherkin for architecture-led AI development. <https://github.com/intent-driven-dev/intent-driven-template> `id:intent-driven-dev-intent-driven-template`
 - **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
+- **Twitter recommendation algorithm (2023 source)** (repository, AGPL-3.0) Twitter's 2023 open-sourced services for the For You timeline and recommended notifications. _Use when:_ you want to study how a large feed system is assembled; for current X behavior use xai-org/x-algorithm. <https://github.com/twitter/the-algorithm> `id:twitter-the-algorithm`
 

@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Agent skills and collections
 
-Full detail for 52 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 53 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -56,4 +56,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **YouTube Skills (Bulaev)** (agent-skill, MIT) Claude Code / Codex skills for YouTube and Shorts packaging: high-CTR titles, SEO descriptions, retention hooks, thumbnail briefs and comment replies, with an approve-before-publish flow. _Use when:_ Second opinion on titles and hooks; overlaps with claude-youtube. <https://github.com/sergebulaev/youtube-skills> `id:github-sergebulaev-youtube-skills`
 - **youtube-agent-skill** (agent-skill, MIT) Eleven Claude skills for running a YouTube channel: scripts from 21 hook formulas with scored hooks, linted title and thumbnail pairings, edit decision lists and more. _Use when:_ Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. <https://github.com/Jakeschincariol/youtube-agent-skill> `id:jakeschincariol-youtube-agent-skill`
 - **youtube-growth** (agent-skill, MIT) Portuguese-language Claude Code plugin acting as an AI YouTube growth agency that learns your channel. _Use when:_ Portuguese-speaking creators wanting a channel-aware growth assistant. <https://github.com/melgarafael/youtube-growth> `id:github-melgarafael-youtube-growth`
+- **youtube-to-agent** (agent-skill, MIT) Claude Code skill that turns videos, playlists or channels into a skill or agent whose rules cite the video and minute. _Use when:_ you want to train an agent for a role from YouTube teachers you trust; upstream targets macOS or Linux. <https://github.com/JensHeitmann/youtube-to-agent> `id:jensheitmann-youtube-to-agent`
 

@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 129 | Featured: 14
+- Entries: 130 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,9 +35,9 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (129 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (24) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
+### Agent skills and collections (25) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **anatomy** (agent-skill): you want an agent to make detailed isometric SVG illustrations of machines or complex systems, optionally with WebGL shaders. `id:wheresryan22-anatomy`
@@ -47,6 +47,7 @@ Large list (129 entries): every entry is listed below in brief. Open the group f
 - **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection): a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. `id:bradtraversy-design-resources-for-developers`
+- **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill): an agent builds pages and you want them to look designed rather than generic. `id:nutlope-hallmark`

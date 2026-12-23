@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 48 | Featured: 7
+- Entries: 49 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -81,9 +81,10 @@ Game engines, physics, navigation and game-dev agent skills.
 - **Unity** (platform) Leading commercial game engine: C# scripting, enormous asset store and ecosystem, deployment to virtually every platform; free personal tier. _Use when:_ the team knows C#, needs the asset-store ecosystem, or targets many platforms with one codebase. <https://unity.com> `id:unity`
 - **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`
 
-### Learning, examples and other (7)
+### Learning, examples and other (8)
 
 - **AnimationTest (HyperJail show)** (example) UE5 project for the HyperJail VTuber show. _Use when:_ you want the animation project behind the HyperJail VTuber show. <https://github.com/storytold/AnimationTest> `id:storytold-animationtest`
+- **ArcheAge PlayerBots (master)** (repository, unknown) Entry repository for playerbot companions on an AAEmu ArcheAge server, with navigation, route recording and client autopilot variants; some variants are private. _Use when:_ studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. <https://github.com/JensHeitmann/ArcheAge-PlayerBots-Master> `id:jensheitmann-archeage-playerbots`
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
 - **HyperJail** (example) UE5-powered VTubing experiment from the Storyteller team. _Use when:_ you want an example of a UE5 VTuber show driven by motion capture. <https://github.com/storytold/HyperJail> `id:storytold-hyperjail`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`

@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 132 across 15 categories
+- Entries: 134 across 15 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,20 +26,22 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (134 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (22) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
+### Agent skills and collections (24) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **awesome-claude-design** (collection): you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. `id:voltagent-awesome-claude-design`
 - **awesome-design-skills** (collection): you want 67 DESIGN.md and SKILL.md design skill files for Claude, Codex and similar agents. `id:bergside-awesome-design-skills`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection): a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. `id:bradtraversy-design-resources-for-developers`
+- **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
 - **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Hallmark** (agent-skill): an agent builds pages and you want them to look designed rather than generic. `id:nutlope-hallmark`
 - **Impeccable** (agent-skill): your agent's UI output looks generic and you want design commands and automatic design checks. `id:pbakaus-impeccable`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
+- **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
 - **KY Design to HTML skill** (agent-skill): you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. `id:kyriecheungyep-ky-design-to-html-skill`
 - **material-3-skill** (agent-skill): an agent should build UI that follows Material Design 3 rules. `id:hamen-material-3-skill`
 - **refactoring-ui-skill** (agent-skill): an agent should apply practical UI design rules to polish layouts. `id:edisonmbli-refactoring-ui-skill`

@@ -1,12 +1,13 @@
 # Video editing, clipping and YouTube automation: MCP servers and agent tools
 
-Full detail for 18 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 19 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **kinocut** (agent-tool, Apache-2.0) Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free. _Use when:_ an agent should edit video with FFmpeg and HyperFrames through a guardrailed MCP server. <https://github.com/KyaniteLabs/kinocut> `id:kyanitelabs-kinocut`
 - **Video Studio Editor** (agent-tool) MCP server plus skill pack that lets Claude Code or Codex watch videos as contact sheets and transcripts, then cut, remove silences, reframe to 9:16, caption, grade and export with FFmpeg, locally and with no cloud keys. _Use when:_ Claude should cut, caption and reformat videos by itself and check its own output. <https://github.com/maowiz/video-studio-editor> `id:maowiz-video-studio-editor`
 - **Adobe Premiere Pro MCP** (agent-tool, MIT) MCP server for controlling Adobe Premiere Pro from an agent. Needs a Premiere install. _Use when:_ an agent should edit in Premiere Pro. <https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP> `id:hetpatel-11-adobe-premiere-pro-mcp`
+- **Bernard Studio** (agent-tool, unknown) Claude Code plugin that walks through making reels, carousels and animated pieces in preset styles from your own footage. _Use when:_ you are on a Mac and want guided social posts from your own footage. <https://github.com/JensHeitmann/bernard-studio> `id:jensheitmann-bernard-studio`
 - **DaVinci Resolve MCP** (agent-tool, MIT) MCP server that lets agents control DaVinci Resolve. Needs Resolve installed. _Use when:_ an agent should drive Resolve for cuts and color. <https://github.com/samuelgursky/davinci-resolve-mcp> `id:samuelgursky-davinci-resolve-mcp`
 - **ffmpeg-mcp (reels and shorts)** (agent-tool, MIT) FFmpeg MCP server for AI video editing with auto captions and formatting for Instagram Reels, YouTube Shorts and TikTok. _Use when:_ an agent should format and caption vertical videos through MCP. <https://github.com/yubraaj11/ffmpeg-mcp> `id:yubraaj11-ffmpeg-mcp`
 - **ffmpeg-mcp (video-creator)** (agent-tool, MIT) MCP server that runs ffmpeg so you can edit and process video through conversation. _Use when:_ you want a general ffmpeg MCP for cutting, joining and converting. <https://github.com/video-creator/ffmpeg-mcp> `id:video-creator-ffmpeg-mcp`

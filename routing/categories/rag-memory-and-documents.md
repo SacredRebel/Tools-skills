@@ -2,7 +2,7 @@
 
 Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.
 
-- Entries: 37 | Featured: 14
+- Entries: 38 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`token-and-cost-management`](../topics/token-and-cost-management.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,6 +34,10 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **unstructured** (library, Apache-2.0) Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding. _Use when:_ ingesting many document types into structured data. <https://github.com/Unstructured-IO/unstructured> `id:unstructured-io-unstructured`
 
 ## Full list by group (every entry in this category)
+
+### Agent skills and collections (1)
+
+- **ai-second-brain-skills (LLM wiki)** (agent-skill, MIT) Two Claude Code skills that set up and self-heal a Markdown LLM wiki from raw sources, without a database or embeddings. _Use when:_ an agent keeps losing context and you want a compounding Markdown knowledge folder. <https://github.com/JensHeitmann/ai-second-brain-skills> `id:jensheitmann-ai-second-brain-skills`
 
 ### MCP servers and agent tools (4)
 

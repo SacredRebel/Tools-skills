@@ -1,6 +1,6 @@
 # Design & UI: Agent skills and collections
 
-Full detail for 24 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 25 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome-Design-Tokens** (collection, Unlicense) A list of resources on all things to do with Design Tokens _Use when:_ learning or choosing tools for design tokens. <https://github.com/sturobson/Awesome-Design-Tokens> `id:sturobson-awesome-design-tokens`
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
 - **design resources for developers** (collection, MIT) Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more _Use when:_ a developer needs curated links to stock photos, templates, CSS frameworks and UI libraries. <https://github.com/bradtraversy/design-resources-for-developers> `id:bradtraversy-design-resources-for-developers`
+- **Design Skills for Solo Founders** (agent-skill, MIT) Agent skills with UI baseline values, anti-pattern gates and design review checklists for AI-built interfaces. _Use when:_ an AI-built page looks generic or before shipping a screen. <https://github.com/JensHeitmann/skills> `id:jensheitmann-design-skills`
 - **Fluent UI Emoji** (collection, MIT) Microsoft's emoji set in 3D, color, flat and high-contrast styles, distributed as SVG and PNG assets. _Use when:_ a design needs a consistent emoji or icon asset set in several styles. <https://github.com/microsoft/fluentui-emoji> `id:microsoft-fluentui-emoji`
 - **Frontend Slides** (agent-skill) Claude Code plugin and SKILL.md that creates animation-rich HTML presentations from scratch or from PowerPoint files, with visual style discovery and zero dependencies. _Use when:_ you want an agent to produce a single-file web slide deck. <https://github.com/zarazhangrui/frontend-slides> `id:zarazhangrui-frontend-slides`
 - **Hallmark** (agent-skill) Design skill from Together AI for Claude Code, Codex, Cursor and OpenCode with fifty themes, redesign and audit commands and browser-based linting, built to avoid AI-looking pages. _Use when:_ an agent builds pages and you want them to look designed rather than generic. <https://github.com/Nutlope/hallmark> `id:nutlope-hallmark`

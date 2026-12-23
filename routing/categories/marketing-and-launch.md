@@ -2,8 +2,8 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 125 | Featured: 25
-- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
+- Entries: 128 | Featured: 25
+- Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -46,7 +46,7 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (125 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (128 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
@@ -174,7 +174,11 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
 - **YOURLS** (platform): you want a simple self-hosted link shortener for affiliate links. `id:yourls-yourls`
 
-### Learning, examples and other (11) - full detail: [marketing-and-launch/learning-examples-and-other.md](marketing-and-launch/learning-examples-and-other.md)
+### Models, research and datasets (1) - full detail: [marketing-and-launch/models-research-and-datasets.md](marketing-and-launch/models-research-and-datasets.md)
+
+- **Twitter the-algorithm-ml (heavy ranker)** (model): you want the concrete 2023 engagement weighting or a multi-task ranking model to learn from; training expects Linux and an Nvidia GPU. `id:twitter-the-algorithm-ml`
+
+### Learning, examples and other (13) - full detail: [marketing-and-launch/learning-examples-and-other.md](marketing-and-launch/learning-examples-and-other.md)
 
 - **open-affiliate** (repository): you need structured data on affiliate programs (commission, cookie length, network) that an agent can query instead of scraping directories. `id:affitor-open-affiliate`
 - **Where to Submit Your Startup** (repository): planning a launch and you need a list of startup directories and submission sites. `id:where-to-submit-your-startup`
@@ -187,4 +191,6 @@ Large list (125 entries): every entry is listed below in brief. Open the group f
 - **referral** (repository): studying a production referral program implementation. `id:teamraccoons-referral`
 - **tara-bot** (example): studying a Telegram agent that compares prices and adds affiliate links; disclose them. `id:thaolst-tara-bot`
 - **Threads affiliate automation** (example): studying how to automate affiliate posting; follow platform and FTC rules. `id:nerin81-netizen-threads-affiliate-automation`
+- **Twitter recommendation algorithm (2023 source)** (repository): you want to study how a large feed system is assembled; for current X behavior use xai-org/x-algorithm. `id:twitter-the-algorithm`
+- **X For You feed algorithm (xai-org)** (repository): you need to know what the X For You feed rewards or penalizes today before planning posts; it says nothing about YouTube or TikTok. `id:xai-org-x-algorithm`
 

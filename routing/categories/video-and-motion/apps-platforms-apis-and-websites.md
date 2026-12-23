@@ -1,6 +1,6 @@
 # Video & Motion: Apps, platforms, APIs and websites
 
-Full detail for 52 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 53 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -56,4 +56,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`
 - **Vizard** (platform) Commercial AI video clipping and editing SaaS for turning long videos into short clips. Check current plans and whether API access fits your workflow. _Use when:_ you want a hosted clipper with editing tools. <https://vizard.ai/> `id:vizard-ai`
+- **yap-editor** (app, MIT) Pipeline that transcribes talking-head takes, plans cuts, renders a 9:16 reel with Remotion and verifies the words at each join. _Use when:_ you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. <https://github.com/JensHeitmann/yap-editor> `id:jensheitmann-yap-editor`
 

@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 25 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 26 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,4 +29,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **rigby2d** (app, Apache-2.0) Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs _Use when:_ you want an open-source 2D skeletal animation editor with auto-rig. <https://github.com/jaisurya-dev-art/rigby2d> `id:jaisurya-dev-art-rigby2d`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
+- **yap-editor** (app, MIT) Pipeline that transcribes talking-head takes, plans cuts, renders a 9:16 reel with Remotion and verifies the words at each join. _Use when:_ you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. <https://github.com/JensHeitmann/yap-editor> `id:jensheitmann-yap-editor`
 

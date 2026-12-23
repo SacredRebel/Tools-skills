@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 189 | Featured: 19
+- Entries: 190 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (190 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -162,7 +162,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`
 
-### Apps, platforms, APIs and websites (61) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (62) - full detail: [developer-tools/apps-platforms-apis-and-websites.md](developer-tools/apps-platforms-apis-and-websites.md)
 
 - **Ghost** (platform): you want a mature publishing platform with newsletters and memberships. `id:tryghost-ghost`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -215,6 +215,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **Routr** (platform): you need to run your own SIP routing under a voice-agent project. `id:fonoster-routr`
 - **ruff** (utility): linting and formatting Python quickly. `id:astral-sh-ruff`
 - **scour** (utility): you want a Python-based SVG minifier. `id:scour-project-scour`
+- **Stack Picker** (app): you want a clickable stack chooser for your own site or a lead magnet. `id:jensheitmann-stack-picker`
 - **Supabase** (platform): an agent-built app needs a ready backend with auth and a database. `id:supabase-supabase`
 - **svg2tikz** (utility): SVG artwork must be embedded in a LaTeX document as vector TikZ. `id:xyz2tex-svg2tikz`
 - **svgexport** (utility): you want a quick SVG-to-bitmap export step in a script. `id:piqnt-svgexport`

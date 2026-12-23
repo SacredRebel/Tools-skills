@@ -1,6 +1,6 @@
 # Coding Agents & Harnesses: Agent skills and collections
 
-Full detail for 23 entries. Back to the index: [../coding-agents-and-harnesses.md](../coding-agents-and-harnesses.md)
+Full detail for 24 entries. Back to the index: [../coding-agents-and-harnesses.md](../coding-agents-and-harnesses.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ProjectArchitect** (agent-skill) Claude Code workflow and idea->roadmap->complete project workflow _Use when:_ you want an idea-to-roadmap-to-complete-project workflow for Claude Code. <https://github.com/Druthulu/ProjectArchitect> `id:druthulu-projectarchitect`
 - **prompt-cache-skills** (agent-skill) Drop-in prompt-caching fixes for the LLM agent harness you use. Point your AI coding agent at this repo and it ships the patches. _Use when:_ you want drop-in prompt-caching fixes for your agent harness. <https://github.com/OnlyTerp/prompt-cache-skills> `id:onlyterp-prompt-cache-skills`
 - **prp** (collection, MIT) Prompts, workflows and more for agentic engineering _Use when:_ you want product requirement prompts and workflows for agentic engineering. <https://github.com/Wirasm/prp> `id:wirasm-prp`
+- **Rocket Fuel skill** (agent-skill, MIT) Claude Code skill where Claude plans and reviews while OpenAI Codex challenges the plan and writes the code. _Use when:_ you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. <https://github.com/JensHeitmann/rocket-fuel-skill> `id:jensheitmann-rocket-fuel-skill`
 - **skills-curated** (collection) Curated, community-vetted Claude Code plugin marketplace _Use when:_ you want community-vetted Claude Code skills from a security firm. <https://github.com/trailofbits/skills-curated> `id:trailofbits-skills-curated`
 - **spec_driven_develop** (agent-skill, MIT) Spec-driven development workflow for AI coding agents: architecture-first planning, task decomposition, GitHub Issue/PR tracking, Deep Discuss, and adaptive control for Claude Code, Codex, Cursor, and other Markdown-capable agents. _Use when:_ you want architecture-first planning and task decomposition before coding. <https://github.com/zhu1090093659/spec_driven_develop> `id:zhu1090093659-spec-driven-develop`
 

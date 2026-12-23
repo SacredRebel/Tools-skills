@@ -16820,6 +16820,32 @@
       "workflow": "workflows/ai-income-plays.md",
       "cautions": "Income claims in monetization content are self-reported and most such videos are funnels; validate demand with the smallest test before spending. Respect consent, outreach and platform rules.",
       "featured": false
+    },
+    "social-algorithms-and-growth": {
+      "title": "Social feed algorithms, growth and creator agent skills",
+      "summary": "What the X feed ranks, how to train agents from YouTube teachers, humanize copy and run Jens Heitmann's creator and founder skills.",
+      "categories": [
+        "Marketing & Launch",
+        "AI Agents & Skills",
+        "Video & Motion"
+      ],
+      "match_tags": [
+        "recommendation-algorithm",
+        "feed-ranking",
+        "jens-heitmann",
+        "social-growth",
+        "x-twitter"
+      ],
+      "start_here": [
+        "xai-org-x-algorithm",
+        "jensheitmann-youtube-to-agent",
+        "jensheitmann-humanizer-stack",
+        "jensheitmann-jstack"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/social-algorithms-and-jens-heitmann-skills.md",
+      "cautions": "The algorithm repositories describe X only, not YouTube or TikTok. Several skills run install scripts: read them first and install only with the owner's yes.",
+      "featured": false
     }
   }
 }
