@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 138 across 14 categories
+- Entries: 140 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (140 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -105,7 +105,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (58) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (60) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -121,6 +121,8 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
 - **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
 - **BIMCraft** (app): exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. `id:bimcraft`
+- **BimCraft (CadCraft)** (app): you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. `id:getcadcraft-bimcraft`
+- **BimCraft older builds (Vibeclones mirror)** (app): Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft. `id:vibeclones-bimcraft`
 - **BIMserver** (platform): you need a server to store and query BIM models. `id:opensourcebim-bimserver`
 - **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`
 - **BlenderGIS** (utility): you want to bring real-world maps, terrain and OSM data into Blender. `id:domlysz-blendergis`

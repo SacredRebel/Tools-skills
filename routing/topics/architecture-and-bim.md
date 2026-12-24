@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 51 across 9 categories
+- Entries: 53 across 9 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -53,13 +53,15 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (22)
+### Apps, platforms, APIs and websites (24)
 
 - **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`
 - **Autodesk Revit** (app) Autodesk's commercial BIM design and documentation platform for architecture, engineering and construction, subscription-licensed. _Use when:_ a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. <https://www.autodesk.com/products/revit/overview> `id:autodesk-revit`
 - **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
 - **BIMCraft** (app) Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed. _Use when:_ exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. <https://github.com/IPedrax/BIMCraft> `id:bimcraft`
+- **BimCraft (CadCraft)** (app, Apache-2.0) BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio. _Use when:_ you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. <https://github.com/getcadcraft/bimcraft> `id:getcadcraft-bimcraft`
+- **BimCraft older builds (Vibeclones mirror)** (app, Apache-2.0) Third-party mirror that keeps older browser builds of CadCraft's BimCraft openable by version. _Use when:_ Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft. <https://github.com/vibeclones/bimcraft> `id:vibeclones-bimcraft`
 - **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
 - **Bolster** (platform) Construction estimating and proposal software for residential builders with selections, pricing and client-facing presentations. _Use when:_ a building company needs estimating plus client-facing proposal presentation in one system; compare Handoff and Buildxact. <https://bolsterbuilt.com/> `id:bolster`
 - **Buildxact** (platform) Construction estimating and job-management software for residential builders and remodelers, including AI-assisted takeoff features. _Use when:_ a builder needs estimating tied to scheduling and job management rather than estimating alone. <https://www.buildxact.com/> `id:buildxact`

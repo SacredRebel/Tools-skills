@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Apps, platforms, APIs and websites
 
-Full detail for 58 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 60 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **basemaps** (utility) Basemap PMTiles generation and cartographic styles for OpenStreetMap data and more _Use when:_ you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. <https://github.com/protomaps/basemaps> `id:protomaps-basemaps`
 - **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
 - **BIMCraft** (app) Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed. _Use when:_ exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. <https://github.com/IPedrax/BIMCraft> `id:bimcraft`
+- **BimCraft (CadCraft)** (app, Apache-2.0) BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio. _Use when:_ you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. <https://github.com/getcadcraft/bimcraft> `id:getcadcraft-bimcraft`
+- **BimCraft older builds (Vibeclones mirror)** (app, Apache-2.0) Third-party mirror that keeps older browser builds of CadCraft's BimCraft openable by version. _Use when:_ Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft. <https://github.com/vibeclones/bimcraft> `id:vibeclones-bimcraft`
 - **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`

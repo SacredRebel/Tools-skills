@@ -63461,5 +63461,51 @@
     "added_at": "2026-12-23",
     "last_reviewed": "2026-12-23",
     "featured": false
+  },
+  {
+    "id": "getcadcraft-bimcraft",
+    "name": "BimCraft (CadCraft)",
+    "url": "https://github.com/getcadcraft/bimcraft",
+    "category": "Architecture & Construction",
+    "kind": "app",
+    "description": "BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio.",
+    "tags": [
+      "bim",
+      "revit-alternative",
+      "clash-detection",
+      "schedules",
+      "browser",
+      "open-source"
+    ],
+    "use_when": "Use when you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "vibeclones-bimcraft",
+    "name": "BimCraft older builds (Vibeclones mirror)",
+    "url": "https://github.com/vibeclones/bimcraft",
+    "category": "Architecture & Construction",
+    "kind": "app",
+    "description": "Third-party mirror that keeps older browser builds of CadCraft's BimCraft openable by version.",
+    "tags": [
+      "bim",
+      "mirror",
+      "version-archive",
+      "browser"
+    ],
+    "use_when": "Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
   }
 ]
