@@ -1,0 +1,20 @@
+# Architecture & Construction: Frameworks, libraries and SDKs
+
+Full detail for 13 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **engine_web-ifc** (library, MPL-2.0) Reading and writing IFC files with Javascript, at native speeds. _Use when:_ reading and writing IFC files in the browser at native speed. <https://github.com/ThatOpen/engine_web-ifc> `id:thatopen-engine-web-ifc`
+- **IfcOpenShell** (library, LGPL-3.0) Open-source IFC library and geometry engine for reading, writing and analyzing BIM models in Python and C++. _Use when:_ reading, writing or checking BIM models in code. <https://github.com/IfcOpenShell/IfcOpenShell> `id:ifcopenshell-ifcopenshell`
+- **pyRevit** (framework, GPL-3.0) Rapid Application Development (RAD) Environment for Autodesk Revit® _Use when:_ automating Autodesk Revit with Python. <https://github.com/pyrevitlabs/pyRevit> `id:pyrevitlabs-pyrevit`
+- **ArchLang** (library, MIT) Floor plan language that compiles text source to SVG, DXF and PDF with linting and geometric checks. _Use when:_ an agent should write and correct a floor plan as cheap, diffable text. <https://github.com/ChanMeng666/archlang> `id:chanmeng666-archlang`
+- **ComfyUI Pascal Editor** (library, unknown) ComfyUI extension that integrates Pascal Editor, a browser-first architectural 3D editor, into ComfyUI workflows. _Use when:_ Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. <https://github.com/jtydhr88/ComfyUI-PascalEditor> `id:comfyui-pascal-editor`
+- **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
+- **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
+- **Pynite** (library, MIT) Python 3D elastic finite element library for structures. _Use when:_ Use for early structural checks; a licensed engineer still signs off. <https://github.com/JWock82/Pynite> `id:jwock82-pynite`
+- **QTO Buccaneer** (library) Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, built on IfcOpenShell. _Use when:_ Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. <https://github.com/simondilhas/qto_buccaneer> `id:qto-buccaneer`
+- **sectionproperties** (library, MIT) Python finite element analysis of arbitrary cross-sections. _Use when:_ a custom beam or profile needs its section properties. <https://github.com/robbievanleeuwen/section-properties> `id:robbievanleeuwen-section-properties`
+- **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
+- **TopologicPy** (library, LGPL-3.0) Python library for spatial modelling, topology and graph analysis of buildings. _Use when:_ Use to analyse how rooms and spaces connect. <https://github.com/wassimj/topologicpy> `id:wassimj-topologicpy`
+- **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
+

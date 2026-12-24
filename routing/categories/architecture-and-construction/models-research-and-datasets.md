@@ -1,0 +1,9 @@
+# Architecture & Construction: Models, research and datasets
+
+Full detail for 2 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **floorplan-to-3d** (model, MIT) Neural network that finds walls, doors, windows and floors in a plan drawing and extrudes them in a browser viewer. _Use when:_ an existing plan image should become rough 3D walls. <https://github.com/Yytsi/floorplan-to-3d> `id:yytsi-floorplan-to-3d`
+- **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
+

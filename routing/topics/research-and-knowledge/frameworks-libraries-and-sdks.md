@@ -1,6 +1,6 @@
 # Research and knowledge tools: Frameworks, libraries and SDKs
 
-Full detail for 22 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 23 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
 - **jwave** (library, LGPL-3.0) A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs _Use when:_ you want differentiable wave and acoustic simulation, for example to compute vibration modes and Chladni-style patterns. <https://github.com/ucl-bug/jwave> `id:ucl-bug-jwave`
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`
+- **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`
 - **music-fns** (library, MIT) a JavaScript music utility library that contains small music notation related functions. _Use when:_ you want small JavaScript helpers for music maths such as note names and frequencies. <https://github.com/madewithlove/music-fns> `id:madewithlove-music-fns`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **rust-music-theory** (library, MIT) A music theory guide written in Rust. _Use when:_ you want a Rust music theory crate. <https://github.com/ozankasikci/rust-music-theory> `id:ozankasikci-rust-music-theory`

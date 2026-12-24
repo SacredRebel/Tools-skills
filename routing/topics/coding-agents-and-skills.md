@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 325 across 28 categories
+- Entries: 328 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (325 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (328 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (199) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (201) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -107,6 +107,7 @@ Large list (325 entries): every entry is listed below in brief. Open the group f
 - **Claude Red** (agent-skill): Security research and authorized red-team assessment only; do not use against systems without permission. `id:github-snailsploit-claude-red`
 - **Claude Video** (agent-skill): you want a coding agent to direct a styled short film, or to wrap a presenter's video in an animated explainer. `id:zhgarylu-claude-video`
 - **claude-ai-music-skills** (agent-skill): you want a human plus AI music production workflow with skills and templates for Suno. `id:bitwize-music-studio-claude-ai-music-skills`
+- **claude-code-construction** (agent-skill): working through real drawing sets and specifications. `id:dleerdefi-claude-code-construction`
 - **claude-code-orchestrator-kit** (collection): you want a kit of agents for bug fixing and security workflows. `id:maslennikov-ig-claude-code-orchestrator-kit`
 - **claude-code-playground** (collection): you want to see how Anthropic's DevRel team sets up Claude Code, treating it as inspiration rather than best practice. `id:anthropics-claude-code-playground`
 - **claude-code-subagents** (collection): you want another large set of production-style subagents. `id:0xfurai-claude-code-subagents`
@@ -126,6 +127,7 @@ Large list (325 entries): every entry is listed below in brief. Open the group f
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **day trader skill** (agent-skill): Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. `id:github-jakeschincariol-day-trader-skill`
+- **DDC construction skills** (collection): an agent needs a ready procedure for a construction office task. `id:datadrivenconstruction-ddc-skills-for-ai-agents-in-construction`
 - **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **diagram-design** (agent-skill): you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. `id:cathrynlavery-diagram-design`
 - **DSers Agent Skills** (agent-skill): Connect agent workflows to an existing DSers-supported dropshipping operation with appropriate access. `id:dsers-dsers-agent-skills`
@@ -268,9 +270,10 @@ Large list (325 entries): every entry is listed below in brief. Open the group f
 - **unreal-mcp** (agent-tool): you want an AI client to control Unreal Engine through natural language via MCP. `id:chongdashu-unreal-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 
-### Frameworks, libraries and SDKs (14) - full detail: [coding-agents-and-skills/frameworks-libraries-and-sdks.md](coding-agents-and-skills/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (15) - full detail: [coding-agents-and-skills/frameworks-libraries-and-sdks.md](coding-agents-and-skills/frameworks-libraries-and-sdks.md)
 
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
+- **ArchLang** (library): an agent should write and correct a floor plan as cheap, diffable text. `id:chanmeng666-archlang`
 - **ccswarm** (framework): you want repeatable YAML coding flows with quorum review. `id:nwiizo-ccswarm`
 - **Continuous-Claude-v3** (framework): long projects lose context between sessions and you want ledgers and handoffs. `id:parcadei-continuous-claude-v3`
 - **cursor-effects** (library): you want playful cursor effects for a site; use sparingly for accessibility and performance. `id:tholman-cursor-effects`

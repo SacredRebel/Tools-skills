@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 230 across 18 categories
+- Entries: 231 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (230 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (231 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (33) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -84,7 +84,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **Godot-MCP** (agent-tool): you want an MCP that lets an assistant create and edit Godot game projects. `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (84) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (85) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
@@ -105,6 +105,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
+- **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`

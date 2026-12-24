@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 61 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 62 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome GitHub Copilot** (collection, MIT) Community-created collection of custom agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot, with a learning hub. _Use when:_ you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. <https://github.com/github/awesome-copilot> `id:github-awesome-copilot`
 - **awesome-3D-gaussian-splatting** (collection, MIT) Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. _Use when:_ you want a curated list of 3D Gaussian Splatting papers and tools. <https://github.com/MrNeRF/awesome-3D-gaussian-splatting> `id:mrnerf-awesome-3d-gaussian-splatting`
 - **Awesome-3D-Scene-Generation** (collection) A curated list of awesome 3D scene generation papers. (IJCV 2026) _Use when:_ you want a curated list of 3D scene generation research. <https://github.com/hzxie/Awesome-3D-Scene-Generation> `id:hzxie-awesome-3d-scene-generation`
+- **awesome-ai-archviz** (collection, CC0-1.0) Curated list of AI tools for turning photos, plans and models into renders and walkthroughs. _Use when:_ Use to look for more architectural visualization tools. <https://github.com/QuantGeekDev/awesome-ai-archviz> `id:quantgeekdev-awesome-ai-archviz`
 - **awesome-ai-copyrighting** (collection, MIT) A curated list of AI tools, libraries, prompts, and resources for high-quality, automated copywriting. Covers blog posts, ad copy, product descriptions, email marketing, and more. _Use when:_ you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. <https://github.com/best-of-ai/awesome-ai-copyrighting> `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-ai-engineering** (collection, MIT) A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. _Use when:_ you need a map of AI engineering resources. <https://github.com/dipakkr/awesome-ai-engineering> `id:dipakkr-awesome-ai-engineering`
 - **awesome-ai-voice** (collection, MIT) List of open-source TTS, voice cloning, and music generation models _Use when:_ surveying open-source voice and music generation models. <https://github.com/wildminder/awesome-ai-voice> `id:wildminder-awesome-ai-voice`

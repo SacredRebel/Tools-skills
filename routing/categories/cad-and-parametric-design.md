@@ -2,8 +2,8 @@
 
 Code-driven and text-to-CAD tools for parts and products.
 
-- Entries: 27 | Featured: 7
-- Related topics (cross-category, read these too when they match): [`cad-and-hardware`](../topics/cad-and-hardware.md), [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md)
+- Entries: 33 | Featured: 7
+- Related topics (cross-category, read these too when they match): [`cad-and-hardware`](../topics/cad-and-hardware.md), [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -32,22 +32,26 @@ Code-driven and text-to-CAD tools for parts and products.
 
 - **kicad-happy** (agent-skill, MIT) AI coding agent skills for KiCad electronics design. Works with Claude Code and OpenAI Codex. Analyze schematics, review PCB layouts, EMC pre-compliance, SPICE simulation, download datasheets, source components, and prep boards for fabrication. _Use when:_ Claude Code or Codex should help with KiCad electronics design. <https://github.com/aklofas/kicad-happy> `id:aklofas-kicad-happy`
 
-### MCP servers and agent tools (2)
+### MCP servers and agent tools (4)
 
 - **freecad-mcp** (agent-tool, MIT) MCP server that lets an agent create and edit FreeCAD documents and objects through the Model Context Protocol. _Use when:_ an agent should drive FreeCAD through MCP. <https://github.com/neka-nat/freecad-mcp> `id:neka-nat-freecad-mcp`
+- **AutoCAD MCP** (agent-tool, MIT) MCP server for drafting that runs live in AutoCAD on Windows or headless on DXF files. _Use when:_ an agent must produce or edit real DXF or DWG drawings; headless mode needs no AutoCAD. <https://github.com/U-C4N/Autocad-MCP> `id:u-c4n-autocad-mcp`
 - **KiCAD-MCP-Server** (agent-tool, MIT) KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. _Use when:_ an agent should design PCBs with KiCad through MCP. <https://github.com/mixelpixx/KiCAD-MCP-Server> `id:mixelpixx-kicad-mcp-server`
+- **SketchUp MCP** (agent-tool, unknown) MCP server that lets Claude create and change models inside SketchUp. _Use when:_ Use only if you have SketchUp and want an agent to drive it. <https://github.com/mhyrr/sketchup-mcp> `id:mhyrr-sketchup-mcp`
 
-### Frameworks, libraries and SDKs (7)
+### Frameworks, libraries and SDKs (9)
 
 - **build123d** (library, Apache-2.0) Python library for parametric CAD modeling of precise solids with a clean API. _Use when:_ you want a modern Python CAD API for precise solids. <https://github.com/gumyr/build123d> `id:gumyr-build123d`
 - **cadquery** (library) A python parametric CAD scripting framework based on OCCT _Use when:_ an agent should generate parametric CAD models from Python code. <https://github.com/CadQuery/cadquery> `id:cadquery-cadquery`
 - **atopile** (framework, MIT) Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ _Use when:_ designing circuit boards as code with reusable modules. <https://github.com/atopile/atopile> `id:atopile-atopile`
 - **BOSL2** (library, BSD-2-Clause) The Belfry OpenScad Library, v2.0. An OpenSCAD library of shapes, masks, and manipulators to make working with OpenSCAD easier. BETA _Use when:_ writing OpenSCAD and you need a rich shape and helper library. <https://github.com/BelfrySCAD/BOSL2> `id:belfryscad-bosl2`
+- **brepjs** (library, Apache-2.0) TypeScript CAD library producing exact solids that agents can write and check. _Use when:_ parts or building elements must be exact solids generated from code. <https://github.com/andymai/brepjs> `id:andymai-brepjs`
+- **COMPAS** (framework, MIT) Python framework for computational design and digital fabrication in architecture. _Use when:_ Use for custom geometry and fabrication research, such as domes and shells. <https://github.com/compas-dev/compas> `id:compas-dev-compas`
 - **pythonocc-core** (library, LGPL-3.0) Python bindings for the OpenCascade kernel: 3D geometry, CAD and BIM operations from code. _Use when:_ you need Python access to the OpenCascade CAD kernel. <https://github.com/tpaviot/pythonocc-core> `id:tpaviot-pythonocc-core`
 - **skidl** (library, MIT) SKiDL is a library that lets you design electronic circuits using Python. _Use when:_ describing circuits in Python code. <https://github.com/devbisme/skidl> `id:devbisme-skidl`
 - **tscircuit** (framework, MIT) Design real electronics, schematics and PCBs in TypeScript and React, with a live preview. _Use when:_ designing electronics with TypeScript and React. <https://github.com/tscircuit/tscircuit> `id:tscircuit-tscircuit`
 
-### Apps, platforms, APIs and websites (14)
+### Apps, platforms, APIs and websites (16)
 
 - **CADAM** (app, GPL-3.0) Open-source text-to-CAD web application that generates editable 3D CAD models from prompts. _Use when:_ you want to generate CAD models from text in a web app. <https://github.com/Adam-CAD/CADAM> `id:adam-cad-cadam`
 - **FreeCAD** (app, LGPL-2.1) Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. _Use when:_ you want a full free parametric CAD application. <https://github.com/FreeCAD/FreeCAD> `id:freecad-freecad`
@@ -61,7 +65,9 @@ Code-driven and text-to-CAD tools for parts and products.
 - **OrcaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) _Use when:_ you want a feature-rich slicer with calibration tools. <https://github.com/OrcaSlicer/OrcaSlicer> `id:orcaslicer-orcaslicer`
 - **PrusaSlicer** (app, AGPL-3.0) G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.) _Use when:_ slicing for Prusa and many other FDM printers. <https://github.com/prusa3d/PrusaSlicer> `id:prusa3d-prusaslicer`
 - **Rhino + Grasshopper** (platform) Commercial NURBS modeler with the Grasshopper visual parametric environment and a large AEC plugin ecosystem; per-seat license, Mac and Windows. _Use when:_ Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. <https://www.rhino3d.com> `id:rhino-grasshopper`
+- **SketchCraft** (app, MIT) Free offline draw and push-pull 3D modeler that opens SketchUp files and exports glTF, OBJ, STL, DXF and IFC. _Use when:_ you want SketchUp-style modeling without SketchUp. <https://github.com/jasonsutter87/sketchcraft> `id:jasonsutter87-sketchcraft`
 - **solvespace** (app, GPL-3.0) Small open-source parametric 2D and 3D CAD with a constraint solver, good for mechanical parts. _Use when:_ you want a small parametric CAD with constraint solving. <https://github.com/solvespace/solvespace> `id:solvespace-solvespace`
+- **Sverchok** (utility, GPL-3.0) Node-based parametric geometry add-on for Blender. _Use when:_ shapes such as domes, lattices or sacred geometry should be driven by rules. <https://github.com/nortikin/sverchok> `id:nortikin-sverchok`
 - **Text to CAD (AI Product Design)** (app, MIT) AI-powered text-to-CAD project focused on designing physical products from natural-language prompts. _Use when:_ Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. <https://github.com/earthtojake/text-to-cad> `id:text-to-cad-ai-product-design`
 
 ### Models, research and datasets (2)

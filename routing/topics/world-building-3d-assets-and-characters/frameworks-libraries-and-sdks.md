@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 34 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 35 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **spark** (library, MIT) sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js _Use when:_ you want to render gaussian splats inside a three.js website. <https://github.com/sparkjsdev/spark> `id:sparkjsdev-spark`
 - **three-vrm** (library, MIT) Use VRM on Three.js _Use when:_ you want to load and animate VRM avatars on a three.js website. <https://github.com/pixiv/three-vrm> `id:pixiv-three-vrm`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
+- **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **FastNoise2** (library, MIT) Modular, node-based noise generation library using SIMD, with a visual Node Editor, for fast procedural terrain and textures. _Use when:_ you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. <https://github.com/Auburn/FastNoise2> `id:auburn-fastnoise2`
 - **FastNoiseLite** (library, MIT) Fast Portable Noise Library - C# C++ C Java HLSL GLSL JavaScript Rust Go _Use when:_ you want a fast portable noise library (Perlin, simplex, cellular) in JS, GLSL and other languages for organic motion fields. <https://github.com/Auburn/FastNoiseLite> `id:auburn-fastnoiselite`

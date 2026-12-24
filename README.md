@@ -32,6 +32,7 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [Affiliate marketing](workflows/affiliate-marketing.md): how to start, rules (FTC and Google), program and tool choices, and agent workflow.
 - [Affiliate: zero to revenue in 30 days](workflows/affiliate-zero-to-revenue-30-days.md): lanes, day-by-day plan, tools, and the 1-to-2-to-3 path.
 - [Video clipping and YouTube automation](workflows/youtube-clipping-and-video-automation.md): clip long videos into shorts in bulk, caption, reframe and publish with agents.
+- [Construction, modeling and rendering by stage](workflows/construction-modeling-and-rendering.md): plans, agent modeling, site survey, engineering checks, estimating and rendering.
 - [Three repositories named BIMCraft](workflows/bimcraft-three-repos.md): which is which and when to use each.
 - [Social feed algorithms and Jens Heitmann skills](workflows/social-algorithms-and-jens-heitmann-skills.md): the current and 2023 X ranking code, and 11 creator and founder skills with how to use them.
 - [Deep development with agent orchestration](workflows/deep-development-with-agent-orchestration.md): ultracode, god-mode skills, spec-driven development, worktrees, token discipline.

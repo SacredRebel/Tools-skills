@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 79 across 18 categories
+- Entries: 80 across 18 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (5) - full detail: [rag-memory-documents/agent-skills-and-collections.md](rag-memory-documents/agent-skills-and-collections.md)
 
@@ -75,7 +75,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
 - **WeKnora** (framework): you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. `id:tencent-weknora`
 
-### Apps, platforms, APIs and websites (34) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
 
 - **Anthropic: effective context engineering for AI agents** (website): long agent sessions waste tokens or lose track of the goal. `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform): you want the simplest vector store to prototype RAG. `id:chroma-core-chroma`
@@ -101,6 +101,7 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Neomas** (app): you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. `id:neomas`
 - **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
 - **OCRmyPDF** (utility): scanned PDFs must become searchable. `id:ocrmypdf-ocrmypdf`
+- **OpenTakeoff** (app): a plan set has to become quantities and a price. `id:kentucky-ai-opentakeoff`
 - **PDF Trend Lab** (app): you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. `id:pdf-trend-lab`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
 - **PdfCraft** (app): you need an offline, native tool to merge, split, protect or read PDF files. `id:storytold-printcraft`

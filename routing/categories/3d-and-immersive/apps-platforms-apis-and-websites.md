@@ -1,6 +1,6 @@
 # 3D & Immersive: Apps, platforms, APIs and websites
 
-Full detail for 96 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 97 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,6 +29,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Clothink: CLO 3D alternatives** (website) Comparison of CLO 3D alternatives with pricing. Notes that Style3D Studio's free version is non-commercial and that Blender and Seamly2D are free for parts of the job. Published by an AI fashion vendor. _Use when:_ comparing free and paid CLO 3D replacements and their licence limits. <https://clothink.ai/blog/clo-3d-alternatives> `id:clothink-clo-3d-alternatives`
 - **cloud-worker** (utility) Tooling to run the MiniMax H3 open-weights video model (stereo audio, 24 fps, 5-15 s) on RunPod GPU machines through ComfyUI. _Use when:_ you want to run an open-weights video model on rented GPUs through ComfyUI. <https://github.com/storytold/cloud-worker> `id:storytold-cloud-worker`
 - **cloudcam** (app) Work-in-progress Rust program that polls depth cameras and generates point clouds for streaming into engines such as Unreal. _Use when:_ you want a Rust pipeline from depth cameras to point-cloud streams. <https://github.com/storytold/cloudcam> `id:storytold-cloudcam`
+- **CloudCompare** (app, unknown) Desktop software for processing and comparing 3D point clouds and meshes. _Use when:_ Use to clean, measure or compare scans before modeling. <https://github.com/CloudCompare/CloudCompare> `id:cloudcompare-cloudcompare`
 - **COLMAP** (utility) Academic-grade structure-from-motion and multi-view stereo pipeline that reconstructs posed cameras and dense 3D geometry from unordered photo sets. _Use when:_ turning site or building photos into 3D geometry yourself, free and offline, instead of photogrammetry SaaS. <https://github.com/colmap/colmap> `id:colmap`
 - **ComfyUI-3D-Pack** (utility, MIT) An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Texture, etc) using cutting edge algorithms (3DGS, NeRF, etc.) _Use when:_ you want ComfyUI nodes to process 3D meshes and generate 3D assets. <https://github.com/MrForExample/ComfyUI-3D-Pack> `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Yedp-Action-Director** (utility, MIT) An intuitive controlnet 3D node pass generator from Mixamo FBX Animation files _Use when:_ you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. <https://github.com/yedp123/ComfyUI-Yedp-Action-Director> `id:yedp123-comfyui-yedp-action-director`

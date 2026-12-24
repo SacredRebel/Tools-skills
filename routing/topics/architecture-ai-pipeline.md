@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 140 across 14 categories
+- Entries: 157 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,29 +38,32 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (140 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (157 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (7) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
+### Agent skills and collections (9) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
 - **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
 - **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`
+- **awesome-ai-archviz** (collection): Use to look for more architectural visualization tools. `id:quantgeekdev-awesome-ai-archviz`
 - **CADCraft Corpus** (collection): you need sample DXF and DWG files for testing CAD import and export. `id:storytold-cadcraft-corpus`
+- **DDC construction skills** (collection): an agent needs a ready procedure for a construction office task. `id:datadrivenconstruction-ddc-skills-for-ai-agents-in-construction`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **umbrella** (collection): you want a large set of small TypeScript packages for geometry, colour, hex grids and generative systems. `id:thi-ng-umbrella`
 
-### MCP servers and agent tools (7) - full detail: [architecture-ai-pipeline/mcp-servers-and-agent-tools.md](architecture-ai-pipeline/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (8) - full detail: [architecture-ai-pipeline/mcp-servers-and-agent-tools.md](architecture-ai-pipeline/mcp-servers-and-agent-tools.md)
 
 - **freecad-mcp** (agent-tool): an agent should drive FreeCAD through MCP. `id:neka-nat-freecad-mcp`
 - **Revit MCP (Original)** (agent-tool): Connecting an AI assistant to Revit modeling workflows; inspect archived upstream before considering it for a new integration. `id:revit-mcp-original`
 - **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
 - **BIMwright RVT MCP** (agent-tool): Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. `id:bimwright-rvt-mcp`
 - **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
+- **Horizun Revit MCP** (agent-tool): Use only if you have Revit on Windows. `id:horizungroup-horizun-revit-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 
-### Frameworks, libraries and SDKs (42) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (48) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
 
 - **build123d** (library): you want a modern Python CAD API for precise solids. `id:gumyr-build123d`
 - **cadquery** (library): an agent should generate parametric CAD models from Python code. `id:cadquery-cadquery`
@@ -69,7 +72,9 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **IfcOpenShell** (library): reading, writing or checking BIM models in code. `id:ifcopenshell-ifcopenshell`
 - **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
 - **abcjs** (library): you want to render and play ABC notation in a web app. `id:paulrosen-abcjs`
+- **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **BOSL2** (library): writing OpenSCAD and you need a rich shape and helper library. `id:belfryscad-bosl2`
+- **brepjs** (library): parts or building elements must be exact solids generated from code. `id:andymai-brepjs`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
 - **ComfyUI Pascal Editor** (library): Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. `id:comfyui-pascal-editor`
 - **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
@@ -79,11 +84,14 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **Infographic** (framework): generating infographics from structured data or text. `id:antvis-infographic`
 - **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
+- **iTwin.js** (library): building a large digital twin product on the web. `id:itwin-itwinjs-core`
 - **leafmap** (library): you want interactive maps and geospatial analysis in Python notebooks. `id:opengeos-leafmap`
 - **libspatialaudio** (library): you want ambisonic encoding, decoding and binaural rendering in C++. `id:videolan-libspatialaudio`
 - **lunasvg** (library): a C++ project needs to render or edit SVG. `id:sammycage-lunasvg`
+- **LuxCoreRender** (library): Use for realistic light in final stills; slow without a graphics card. `id:luxcorerender-luxcore`
 - **maplibre-contour** (library): you want contour lines generated on the fly from raster elevation tiles in MapLibre. `id:onthegomap-maplibre-contour`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
+- **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **opensheetmusicdisplay** (library): you want to display MusicXML sheet music in the browser. `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
 - **pythonocc-core** (library): you need Python access to the OpenCascade CAD kernel. `id:tpaviot-pythonocc-core`
@@ -97,6 +105,7 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
 - **The Forge** (framework): you are building a custom AAA-style engine and want a low-level cross-platform renderer to start from. `id:confettifx-the-forge`
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
+- **three-gpu-pathtracer** (library): Use for photo-like stills inside a web 3D scene. `id:gkjohnson-three-gpu-pathtracer`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
 - **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
 - **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
@@ -105,7 +114,7 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (60) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (68) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -116,6 +125,7 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **TestFit** (platform): Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. `id:testfit`
 - **Twinmotion** (app): Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. `id:twinmotion`
 - **Zoo Text-to-CAD UI** (app): Reviewing a minimal text-to-CAD frontend or earlier Zoo API interface patterns; avoid assuming active maintenance. `id:zoo-text-to-cad-ui`
+- **3D New Era** (app): you want to describe a room or house and get an editable 3D design. `id:3dneweraai-3d-new-era-ai`
 - **ArchiVinci** (platform): Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. `id:archivinci`
 - **Autodesk Revit** (app): a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. `id:autodesk-revit`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
@@ -129,6 +139,7 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **CAD_Sketcher** (utility): you need constraint-based CAD-style sketching inside Blender. `id:hlorus-cad-sketcher`
 - **CADCraft** (app): you need free 2D drafting with familiar AutoCAD-style commands. `id:storytold-cadcraft`
 - **chili3d** (app): you want a browser-based 3D CAD that can be AI-assisted. `id:xiangechen-chili3d`
+- **Cloud2BIM** (utility): a scan of an existing building should become a model draft. `id:vaclavnezerka-cloud2bim`
 - **COLMAP** (utility): turning site or building photos into 3D geometry yourself, free and offline, instead of photogrammetry SaaS. `id:colmap`
 - **CQ-editor** (app): you want a GUI to write and preview CadQuery models. `id:cadquery-cq-editor`
 - **D5 Render** (app): Use for high-quality real-time renders and walkthroughs with less setup than Unreal Engine and a gentler learning curve. `id:d5-render`
@@ -140,6 +151,7 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **Massing** (platform): prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and `id:massing`
 - **Meshroom** (app): you want open-source photogrammetry to turn photos into textured 3D models. `id:alicevision-meshroom`
 - **Meshy AI** (platform): outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. `id:meshy-ai`
+- **MutinyBIM** (app): you want collaborative BIM in the browser with agent help. `id:permitzip-mutinybim`
 - **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
 - **OpenConstruction ERP** (platform): Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. `id:openconstruction-erp`
@@ -151,14 +163,17 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
 - **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
+- **Radiance** (app): daylight or glare must be calculated rather than guessed. `id:lbnl-eta-radiance`
 - **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rhino + Grasshopper** (platform): Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. `id:rhino-grasshopper`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
 - **Seamly2D** (app): you need to draft parametric patterns that regrade automatically for every size. `id:fashionfreedom-seamly2d`
+- **SketchCraft** (app): you want SketchUp-style modeling without SketchUp. `id:jasonsutter87-sketchcraft`
 - **SolidCraft** (app): you want free parametric 3D CAD that an AI agent can also drive through MCP. `id:tangency-labs-solidcraft`
 - **solvespace** (app): you want a small parametric CAD with constraint solving. `id:solvespace-solvespace`
 - **speckle-server** (platform): AEC teams need to exchange and version design data. `id:specklesystems-speckle-server`
+- **Sverchok** (utility): shapes such as domes, lattices or sacred geometry should be driven by rules. `id:nortikin-sverchok`
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
 - **Text to CAD (AI Product Design)** (app): Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. `id:text-to-cad-ai-product-design`
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
@@ -166,7 +181,9 @@ Large list (140 entries): every entry is listed below in brief. Open the group f
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
 - **VEXOS by The Render Pros** (platform): Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. `id:the-render-pros-vexos`
 - **Vibe3D** (platform): you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documente `id:vibe3d`
+- **WebODM** (app): drone photos of a plot should become a map and terrain. `id:webodm-webodm`
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
+- **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
 ### Models, research and datasets (12) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
 

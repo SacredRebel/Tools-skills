@@ -1,6 +1,6 @@
 # RAG, memory and document parsing: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
+Full detail for 35 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Neomas** (app) Local-first AI knowledge-management app for macOS that connects notes and documents into a personal memory you own as files. _Use when:_ you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. <https://neomas.app/> `id:neomas`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **OCRmyPDF** (utility, MPL-2.0) OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched _Use when:_ scanned PDFs must become searchable. <https://github.com/ocrmypdf/OCRmyPDF> `id:ocrmypdf-ocrmypdf`
+- **OpenTakeoff** (app, AGPL-3.0) Takeoff and estimating app that measures walls, floors, doors and fixtures on PDF plans and builds bids. _Use when:_ a plan set has to become quantities and a price. <https://github.com/Kentucky-ai/opentakeoff> `id:kentucky-ai-opentakeoff`
 - **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
 - **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`
 - **PdfCraft** (app, MIT OR Apache-2.0) Open-source PDF app in Rust to read, organise, combine, split and secure PDFs, native on macOS, Windows, Linux and FreeBSD and on the web. _Use when:_ you need an offline, native tool to merge, split, protect or read PDF files. <https://github.com/storytold/pdfcraft> `id:storytold-printcraft`

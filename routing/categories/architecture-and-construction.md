@@ -2,8 +2,8 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 56 | Featured: 10
-- Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md)
+- Entries: 76 | Featured: 10
+- Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -31,77 +31,99 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (2)
+Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Architectural Concept Design Agent Skill** (agent-skill, MIT) Agent skill for Claude Code, Codex and other assistants that turns building briefs into checked concept designs with CAD drawings, furnished 3D views and area schedules. _Use when:_ Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. <https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design> `id:architectural-concept-design-agent-skill`
-- **Architecture Grind Skills** (collection) Claude/agent skills for architecture practice published by The Architecture Grind: drawing, documentation and design-development workflows. _Use when:_ assembling architecture-specific agent skills for documentation and design-development tasks. <https://github.com/thearchitecturegrind/ag_skills> `id:thearchitecturegrind-ag-skills`
+### Agent skills and collections (3) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (3)
+- **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`
+- **Architecture Grind Skills** (collection): assembling architecture-specific agent skills for documentation and design-development tasks. `id:thearchitecturegrind-ag-skills`
+- **awesome-ai-archviz** (collection): Use to look for more architectural visualization tools. `id:quantgeekdev-awesome-ai-archviz`
 
-- **Revit MCP (Original)** (agent-tool, MIT) Original AI-powered Autodesk Revit modeling MCP integration. The upstream repository is archived. _Use when:_ Connecting an AI assistant to Revit modeling workflows; inspect archived upstream before considering it for a new integration. <https://github.com/mcp-servers-for-revit/revit-mcp> `id:revit-mcp-original`
-- **BIMwright RVT MCP** (agent-tool, Apache-2.0) BIMwright AI-native MCP server for Autodesk Revit, with documented support for Revit 2022–2027. _Use when:_ Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. <https://github.com/bimwright/rvt-mcp> `id:bimwright-rvt-mcp`
-- **MCP Servers for Revit (Sparx Fork)** (agent-tool, MIT) C# fork of the Revit MCP integration for connecting AI agents with Autodesk Revit workflows. _Use when:_ Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. <https://github.com/mcp-servers-for-revit/mcp-servers-for-revit> `id:mcp-servers-for-revit-sparx-fork`
+### MCP servers and agent tools (5) - full detail: [architecture-and-construction/mcp-servers-and-agent-tools.md](architecture-and-construction/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (9)
+- **Revit MCP (Original)** (agent-tool): Connecting an AI assistant to Revit modeling workflows; inspect archived upstream before considering it for a new integration. `id:revit-mcp-original`
+- **BIMwright RVT MCP** (agent-tool): Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. `id:bimwright-rvt-mcp`
+- **Horizun Revit MCP** (agent-tool): Use only if you have Revit on Windows. `id:horizungroup-horizun-revit-mcp`
+- **idfkit-mcp** (agent-tool): an agent should run energy studies; simulation needs EnergyPlus installed. `id:idfkit-idfkit-mcp`
+- **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 
-- **engine_web-ifc** (library, MPL-2.0) Reading and writing IFC files with Javascript, at native speeds. _Use when:_ reading and writing IFC files in the browser at native speed. <https://github.com/ThatOpen/engine_web-ifc> `id:thatopen-engine-web-ifc`
-- **IfcOpenShell** (library, LGPL-3.0) Open-source IFC library and geometry engine for reading, writing and analyzing BIM models in Python and C++. _Use when:_ reading, writing or checking BIM models in code. <https://github.com/IfcOpenShell/IfcOpenShell> `id:ifcopenshell-ifcopenshell`
-- **pyRevit** (framework, GPL-3.0) Rapid Application Development (RAD) Environment for Autodesk Revit® _Use when:_ automating Autodesk Revit with Python. <https://github.com/pyrevitlabs/pyRevit> `id:pyrevitlabs-pyrevit`
-- **ComfyUI Pascal Editor** (library, unknown) ComfyUI extension that integrates Pascal Editor, a browser-first architectural 3D editor, into ComfyUI workflows. _Use when:_ Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. <https://github.com/jtydhr88/ComfyUI-PascalEditor> `id:comfyui-pascal-editor`
-- **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
-- **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
-- **QTO Buccaneer** (library) Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, built on IfcOpenShell. _Use when:_ Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. <https://github.com/simondilhas/qto_buccaneer> `id:qto-buccaneer`
-- **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
-- **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
+### Frameworks, libraries and SDKs (13) - full detail: [architecture-and-construction/frameworks-libraries-and-sdks.md](architecture-and-construction/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (34)
+- **engine_web-ifc** (library): reading and writing IFC files in the browser at native speed. `id:thatopen-engine-web-ifc`
+- **IfcOpenShell** (library): reading, writing or checking BIM models in code. `id:ifcopenshell-ifcopenshell`
+- **pyRevit** (framework): automating Autodesk Revit with Python. `id:pyrevitlabs-pyrevit`
+- **ArchLang** (library): an agent should write and correct a floor plan as cheap, diffable text. `id:chanmeng666-archlang`
+- **ComfyUI Pascal Editor** (library): Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. `id:comfyui-pascal-editor`
+- **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
+- **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
+- **Pynite** (library): Use for early structural checks; a licensed engineer still signs off. `id:jwock82-pynite`
+- **QTO Buccaneer** (library): Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. `id:qto-buccaneer`
+- **sectionproperties** (library): a custom beam or profile needs its section properties. `id:robbievanleeuwen-section-properties`
+- **Speckle connectors (speckle-sharp)** (framework): moving design data between AEC applications. `id:specklesystems-speckle-sharp`
+- **TopologicPy** (library): Use to analyse how rooms and spaces connect. `id:wassimj-topologicpy`
+- **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-- **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
-- **mnml.ai** (platform) AI rendering platform for architecture: converts sketches, massing screenshots or CAD exports into photorealistic renders in seconds, with style control. _Use when:_ Use for instant concept-quality renders from rough massing models or sketches before committing to a full render pipeline. <https://mnml.ai> `id:mnml-ai`
-- **TestFit** (platform) Real-time generative site feasibility: instant multifamily, industrial and parking layouts with unit counts, yield and cost feedback while editing constraints. _Use when:_ Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. <https://testfit.io> `id:testfit`
-- **Twinmotion** (app) Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases. _Use when:_ Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. <https://www.twinmotion.com> `id:twinmotion`
-- **ArchiVinci** (platform) AI architectural rendering service turning model screenshots, sketches or photos into styled exterior and interior visualizations. _Use when:_ Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. <https://archivinci.com> `id:archivinci`
-- **ArkDesign** (platform) AI schematic design for multifamily and commercial projects generating code-compliant, cost-optimized building layouts with unit mixes. _Use when:_ Use for developer-grade feasibility-to-schematic work where yield studies must respect building codes. <https://arkdesign.ai> `id:arkdesign-ai`
-- **Autodesk Revit** (app) Autodesk's commercial BIM design and documentation platform for architecture, engineering and construction, subscription-licensed. _Use when:_ a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. <https://www.autodesk.com/products/revit/overview> `id:autodesk-revit`
-- **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
-- **BIMCraft** (app) Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed. _Use when:_ exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. <https://github.com/IPedrax/BIMCraft> `id:bimcraft`
-- **BimCraft (CadCraft)** (app, Apache-2.0) BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio. _Use when:_ you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. <https://github.com/getcadcraft/bimcraft> `id:getcadcraft-bimcraft`
-- **BimCraft older builds (Vibeclones mirror)** (app, Apache-2.0) Third-party mirror that keeps older browser builds of CadCraft's BimCraft openable by version. _Use when:_ Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft. <https://github.com/vibeclones/bimcraft> `id:vibeclones-bimcraft`
-- **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
-- **Bolster** (platform) Construction estimating and proposal software for residential builders with selections, pricing and client-facing presentations. _Use when:_ a building company needs estimating plus client-facing proposal presentation in one system; compare Handoff and Buildxact. <https://bolsterbuilt.com/> `id:bolster`
-- **Buildxact** (platform) Construction estimating and job-management software for residential builders and remodelers, including AI-assisted takeoff features. _Use when:_ a builder needs estimating tied to scheduling and job management rather than estimating alone. <https://www.buildxact.com/> `id:buildxact`
-- **D5 Render** (app) Real-time ray-traced archviz renderer with live sync to SketchUp, Revit, Rhino and Blender, AI-assisted atmosphere, generous free tier. _Use when:_ Use for high-quality real-time renders and walkthroughs with less setup than Unreal Engine and a gentler learning curve. <https://www.d5render.com> `id:d5-render`
-- **Dynamo** (app, Apache-2.0) Open Source Graphical Programming for Computational Design and Automation _Use when:_ automating design tasks with visual programming in Revit. <https://github.com/DynamoDS/Dynamo> `id:dynamods-dynamo`
-- **Finch** (platform) AI floorplan generation and continuous optimization that works alongside Rhino and Revit, adapting plans live as constraints change. _Use when:_ iterating floorplans with constraint optimization while staying inside professional authoring tools. <https://www.finch3d.com> `id:finch3d`
-- **Getfloorplan** (platform) Automated conversion of floorplans into branded 2D and 3D marketing visuals plus virtual tours, aimed at real-estate sales materials. _Use when:_ finished plans must become polished sales materials quickly without manual visualization work. <https://getfloorplan.com> `id:getfloorplan`
-- **Handoff** (platform) AI construction-estimating platform: generates detailed estimates and proposals for residential contractors from project descriptions. _Use when:_ you want AI-generated construction estimates without manual takeoff spreadsheets; compare Bolster and Buildxact. <https://handoff.ai/> `id:handoff-ai`
-- **Higharc** (platform) Homebuilding design and sales platform that generates lot-specific plans, interactive 3D model homes and buyer-facing customization for production homebuilders. _Use when:_ scoping buyer-facing interactive home configurators for production builders rather than one-off custom homes. <https://higharc.com/> `id:higharc`
-- **Hypar** (platform) Web platform for generative building design where building systems are composable code functions, producing coordinated BIM-ready geometry in the browser. _Use when:_ Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. <https://hypar.io> `id:hypar`
-- **Ladybug Tools** (platform) Open environmental design analysis suite: Ladybug solar and radiation studies, Honeybee daylight and energy simulation, as Grasshopper plugins and web tools. _Use when:_ sun studies, daylight autonomy or energy performance should inform real design decisions instead of guesses. <https://www.ladybug.tools> `id:ladybug-tools`
-- **Maket** (platform) AI residential planning platform generating floorplan variants from written constraints, with zoning-parameter awareness and export. _Use when:_ Use for early-stage residential plan exploration when requirements can be stated as text and many variants are wanted fast. <https://www.maket.ai> `id:maket-ai`
-- **Massing** (platform) MIT self-hosted IFC-native AEC platform built around one IFC model from acquisition through operations, with in-browser BIM authoring, construction-document generation, code pre-checks and GC-portal features. _Use when:_ prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and QA tests first. <https://github.com/ibuilder/massing> `id:massing`
-- **Open Construction Simulator** (app, Apache-2.0) Open-source construction simulation project from Field Robotics Japan. _Use when:_ Exploring construction-site simulation and robotics-oriented construction modeling workflows. <https://github.com/Field-Robotics-Japan/OpenConstructionSimulator> `id:open-construction-simulator`
-- **OpenConstruction ERP** (platform, AGPL-3.0) Open-source construction ERP covering bill of quantities, PDF/CAD/BIM takeoff, AI-assisted cost matching and construction-management modules. _Use when:_ Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. <https://github.com/datadrivenconstruction/OpenConstructionERP> `id:openconstruction-erp`
-- **OpenConstructionDesign** (app) Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on desktop, browser and CLI with IFC import/export and local, CLI and MCP agent control. _Use when:_ experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. <https://github.com/datadrivenconstruction/OpenConstructionDesign> `id:openconstructiondesign`
-- **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
-- **Rayon** (platform) Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system. _Use when:_ Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. <https://www.rayon.so> `id:rayon`
-- **REimagineHome** (platform) AI interior redesign and virtual staging from photos: style transfer, decluttering and furnishing variants aimed at real-estate marketing. _Use when:_ Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. <https://www.reimaginehome.ai> `id:reimaginehome`
-- **speckle-server** (platform) The Speckle Server, Frontend, 3D Viewer, & other JS utilities. _Use when:_ AEC teams need to exchange and version design data. <https://github.com/specklesystems/speckle-server> `id:specklesystems-speckle-server`
-- **VEXOS by The Render Pros** (platform) Interactive touchscreen sales experience for real-estate developments (interactive floor plans, unit exploration) built by The Render Pros studio in Miami; delivered as a service, not self-serve. _Use when:_ Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. <https://therenderpros.com/vexos> `id:the-render-pros-vexos`
-- **Vibe3D** (platform) AI architectural-visualization platform: converts a 2D floor-plan image into a furnished editable 3D home model with walkthrough, chat edits, rendering and flythrough videos; floor-plan-to-3D is a paid-plan feature. _Use when:_ you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documented in research-briefings. <https://vibe3d.ai/> `id:vibe3d`
-- **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`
+### Apps, platforms, APIs and websites (46) - full detail: [architecture-and-construction/apps-platforms-apis-and-websites.md](architecture-and-construction/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (1)
+- **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
+- **mnml.ai** (platform): Use for instant concept-quality renders from rough massing models or sketches before committing to a full render pipeline. `id:mnml-ai`
+- **TestFit** (platform): Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. `id:testfit`
+- **Twinmotion** (app): Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. `id:twinmotion`
+- **3D New Era** (app): you want to describe a room or house and get an editable 3D design. `id:3dneweraai-3d-new-era-ai`
+- **Arcada** (app): you need a simple 2D planner or code to build one from. `id:mehanix-arcada`
+- **ArchiVinci** (platform): Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. `id:archivinci`
+- **ArkDesign** (platform): Use for developer-grade feasibility-to-schematic work where yield studies must respect building codes. `id:arkdesign-ai`
+- **Autodesk Revit** (app): a project requires the industry-standard BIM authoring environment that Revit MCP servers and add-ins in this collection attach to. `id:autodesk-revit`
+- **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
+- **BIMCraft** (app): exploring fully agent-driveable BIM authoring outside the Autodesk ecosystem; early-stage project, so evaluate model compatibility first. `id:bimcraft`
+- **BimCraft (CadCraft)** (app): you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. `id:getcadcraft-bimcraft`
+- **BimCraft older builds (Vibeclones mirror)** (app): Use only to open or compare an older CadCraft BimCraft release; take current builds from getcadcraft/bimcraft. `id:vibeclones-bimcraft`
+- **BIMserver** (platform): you need a server to store and query BIM models. `id:opensourcebim-bimserver`
+- **Bolster** (platform): a building company needs estimating plus client-facing proposal presentation in one system; compare Handoff and Buildxact. `id:bolster`
+- **Buildxact** (platform): a builder needs estimating tied to scheduling and job management rather than estimating alone. `id:buildxact`
+- **City Energy Analyst** (app): planning energy for a village or cluster of buildings. `id:architecture-building-systems-cityenergyanalyst`
+- **Cloud2BIM** (utility): a scan of an existing building should become a model draft. `id:vaclavnezerka-cloud2bim`
+- **D5 Render** (app): Use for high-quality real-time renders and walkthroughs with less setup than Unreal Engine and a gentler learning curve. `id:d5-render`
+- **Dynamo** (app): automating design tasks with visual programming in Revit. `id:dynamods-dynamo`
+- **EnergyPlus** (app): Use to estimate heating, cooling and water use of a design. `id:natlabrockies-energyplus`
+- **Finch** (platform): iterating floorplans with constraint optimization while staying inside professional authoring tools. `id:finch3d`
+- **Getfloorplan** (platform): finished plans must become polished sales materials quickly without manual visualization work. `id:getfloorplan`
+- **Handoff** (platform): you want AI-generated construction estimates without manual takeoff spreadsheets; compare Bolster and Buildxact. `id:handoff-ai`
+- **Higharc** (platform): scoping buyer-facing interactive home configurators for production builders rather than one-off custom homes. `id:higharc`
+- **house-planner** (app): a house must be planned on its real plot with utilities and costs. `id:egmalt-house-planner`
+- **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
+- **Ladybug Tools** (platform): sun studies, daylight autonomy or energy performance should inform real design decisions instead of guesses. `id:ladybug-tools`
+- **Maket** (platform): Use for early-stage residential plan exploration when requirements can be stated as text and many variants are wanted fast. `id:maket-ai`
+- **Massing** (platform): prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and `id:massing`
+- **MutinyBIM** (app): you want collaborative BIM in the browser with agent help. `id:permitzip-mutinybim`
+- **NeonPlan 3D** (app): a finished house plan should double as its smart home dashboard. `id:mastershort-neonplan3d`
+- **Open Construction Simulator** (app): Exploring construction-site simulation and robotics-oriented construction modeling workflows. `id:open-construction-simulator`
+- **OpenConstruction ERP** (platform): Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. `id:openconstruction-erp`
+- **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
+- **OpenTakeoff** (app): a plan set has to become quantities and a price. `id:kentucky-ai-opentakeoff`
+- **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
+- **Radiance** (app): daylight or glare must be calculated rather than guessed. `id:lbnl-eta-radiance`
+- **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
+- **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
+- **speckle-server** (platform): AEC teams need to exchange and version design data. `id:specklesystems-speckle-server`
+- **VEXOS by The Render Pros** (platform): Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. `id:the-render-pros-vexos`
+- **Vibe3D** (platform): you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documente `id:vibe3d`
+- **WebODM** (app): drone photos of a plot should become a map and terrain. `id:webodm-webodm`
+- **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
+- **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-- **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
+### Models, research and datasets (2) - full detail: [architecture-and-construction/models-research-and-datasets.md](architecture-and-construction/models-research-and-datasets.md)
 
-### Learning, examples and other (7)
+- **floorplan-to-3d** (model): an existing plan image should become rough 3D walls. `id:yytsi-floorplan-to-3d`
+- **OpenConstruction Estimate (DDC CWICR)** (dataset): Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. `id:openconstruction-estimate-ddc-cwicr`
 
-- **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
-- **FloorplanToBlender3d** (repository) Open-source pipeline detecting walls, doors, windows and rooms in 2D floorplan images with computer vision and rebuilding them as 3D Blender models. _Use when:_ Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by hand. <https://github.com/grebtsew/FloorplanToBlender3d> `id:floorplan-to-blender3d`
-- **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
-- **AI Atelier Playbook** (digital-product) Paid build guide by Nitish Jain for a multi-agent architecture drafting pipeline: Claude agents write structured design data, Python deterministically draws the sheets, Blender builds 3D from the same source. _Use when:_ implementing the surveyor/jury/detailing/QC agent decomposition for architectural drawing production; the evidence briefing grades its claims. <https://topmate.io/nitish_jainai/2409226> `id:ai-atelier-playbook`
-- **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
-- **roomGPT** (repository) Open-source AI room restyling app: a photo of a room is repainted into styled interior variants via ControlNet; a simple self-hostable Next.js reference. _Use when:_ Use as a self-hostable quick interior restyle mockup tool or as the reference implementation for building your own redesign service. <https://github.com/Nutlope/roomGPT> `id:roomgpt`
-- **Scene Inlay** (digital-product) Unreal Engine archviz template for interactive real-estate sales applications: orbit exploration, walkability overlays, unit filtering and time-of-day lighting. _Use when:_ building a custom interactive property-sales application on Unreal Engine rather than starting from an empty project. <https://sceneinlay.com> `id:scene-inlay`
+### Learning, examples and other (7) - full detail: [architecture-and-construction/learning-examples-and-other.md](architecture-and-construction/learning-examples-and-other.md)
+
+- **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
+- **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
+- **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
+- **AI Atelier Playbook** (digital-product): implementing the surveyor/jury/detailing/QC agent decomposition for architectural drawing production; the evidence briefing grades its claims. `id:ai-atelier-playbook`
+- **Mr Mak Workspace** (repository): Use as a reference structure when building an agent-driven architecture production workspace. `id:mr-mak-workspace`
+- **roomGPT** (repository): Use as a self-hostable quick interior restyle mockup tool or as the reference implementation for building your own redesign service. `id:roomgpt`
+- **Scene Inlay** (digital-product): building a custom interactive property-sales application on Unreal Engine rather than starting from an empty project. `id:scene-inlay`
 

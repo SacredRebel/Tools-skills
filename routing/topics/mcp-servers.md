@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 223 across 34 categories
+- Entries: 227 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (223 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (227 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (223 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (129) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (133) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
@@ -89,6 +89,7 @@ Large list (223 entries): every entry is listed below in brief. Open the group f
 - **alpaca-mcp-server** (agent-tool): an agent should read market data or place orders via Alpaca. Use paper trading first. `id:alpacahq-alpaca-mcp-server`
 - **ArtCraft Command Bridge** (agent-tool): an agent must drive many ArtCraft apps without loading hundreds of tool schemas. `id:xiewg1987-artcraft-command-bridge`
 - **Audacity MCP** (agent-tool): an agent should drive Audacity directly - cleaning voiceovers, cutting audio, applying effects - instead of manual editing. `id:github-xdarkzx-audacity-mcp`
+- **AutoCAD MCP** (agent-tool): an agent must produce or edit real DXF or DWG drawings; headless mode needs no AutoCAD. `id:u-c4n-autocad-mcp`
 - **beehiiv MCP server** (agent-tool): an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what `id:beehiiv-mcp`
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **BIMwright RVT MCP** (agent-tool): Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. `id:bimwright-rvt-mcp`
@@ -121,7 +122,9 @@ Large list (223 entries): every entry is listed below in brief. Open the group f
 - **godot-mcp** (agent-tool): you want an MCP server plus Godot plugin for AI-assisted game development. `id:tomyud1-godot-mcp`
 - **Godot-MCP** (agent-tool): you want an MCP that lets an assistant create and edit Godot game projects. `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
+- **Horizun Revit MCP** (agent-tool): Use only if you have Revit on Windows. `id:horizungroup-horizun-revit-mcp`
 - **Hostinger MCP server** (agent-tool): an agent should deploy or administer Hostinger websites, DNS or VPS infrastructure through conversation rather than the hPanel dashboard. `id:hostinger-mcp`
+- **idfkit-mcp** (agent-tool): an agent should run energy studies; simulation needs EnergyPlus installed. `id:idfkit-idfkit-mcp`
 - **ios-icon-mcp** (agent-tool): you want an MCP client to reorganise an iPhone's home screen layout. `id:huangzheng2016-ios-icon-mcp`
 - **iphone-mcp** (agent-tool): an agent should drive an iPhone's apps and screen through Appium via MCP for testing or personal automation. `id:lakr233-iphone-mcp`
 - **iphone-use** (agent-tool): an agent should operate a connected iPhone for tasks and tests. `id:leeguooooo-iphone-use`
@@ -158,6 +161,7 @@ Large list (223 entries): every entry is listed below in brief. Open the group f
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 - **Sentry MCP** (agent-tool): an agent should triage production errors from Sentry while debugging. `id:getsentry-sentry-mcp`
 - **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
+- **SketchUp MCP** (agent-tool): Use only if you have SketchUp and want an agent to drive it. `id:mhyrr-sketchup-mcp`
 - **Slack MCP server** (agent-tool): an agent should search or summarize Slack conversations you have access to. `id:korotovsky-slack-mcp-server`
 - **spec-workflow-mcp** (agent-tool): you want an MCP server and dashboard for structured spec, design and task approval flows. `id:pimzino-spec-workflow-mcp`
 - **Supabase MCP** (agent-tool): an agent should manage a Supabase backend; use a dev project and read-only mode first. `id:supabase-community-supabase-mcp`

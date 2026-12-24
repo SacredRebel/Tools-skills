@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 84 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 85 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **AutoAnimate** (library, MIT) One-line drop-in animations for adding and removing elements on the web. _Use when:_ you want instant smooth transitions on list changes. <https://github.com/formkit/auto-animate> `id:formkit-auto-animate`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
+- **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`

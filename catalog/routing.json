@@ -16846,6 +16846,31 @@
       "workflow": "workflows/social-algorithms-and-jens-heitmann-skills.md",
       "cautions": "The algorithm repositories describe X only, not YouTube or TikTok. Several skills run install scripts: read them first and install only with the owner's yes.",
       "featured": false
+    },
+    "construction-modeling-and-rendering": {
+      "title": "Construction, modeling and rendering by stage",
+      "summary": "Floor plans, agent-driven modeling, site survey, structure and energy checks, takeoff and estimating, rendering and viewers.",
+      "categories": [
+        "Architecture & Construction",
+        "CAD & Parametric Design",
+        "3D & Immersive",
+        "AI Agents & Skills"
+      ],
+      "match_tags": [
+        "construction-pack",
+        "takeoff",
+        "floor-plan"
+      ],
+      "start_here": [
+        "chanmeng666-archlang",
+        "kentucky-ai-opentakeoff",
+        "dleerdefi-claude-code-construction",
+        "3dneweraai-3d-new-era-ai"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/construction-modeling-and-rendering.md",
+      "cautions": "Nothing was run. Install only with the owner's yes. Engineering results are drafts until a licensed professional signs off.",
+      "featured": false
     }
   }
 }

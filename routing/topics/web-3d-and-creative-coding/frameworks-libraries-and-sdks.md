@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 68 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 71 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
+- **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
 - **Butterchurn** (library, MIT) WebGL implementation of the MilkDrop music visualiser with thousands of community presets. _Use when:_ you want rich ready-made audio-reactive visuals in a web app with little work. <https://github.com/jberg/butterchurn> `id:butterchurn`
@@ -39,6 +40,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **leva** (library, MIT) React-first components GUI _Use when:_ you want a React GUI panel to tune 3D and shader parameters live. <https://github.com/pmndrs/leva> `id:pmndrs-leva`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`
 - **liquidGL** (library) liquidGL – Liquid Glass For The Web - WebGPU/WebGL _Use when:_ you want GPU-powered Liquid Glass for the web. <https://github.com/naughtyduk/liquidGL> `id:naughtyduk-liquidgl`
+- **LuxCoreRender** (library, Apache-2.0) Physically based unbiased rendering engine. _Use when:_ Use for realistic light in final stills; slow without a graphics card. <https://github.com/LuxCoreRender/LuxCore> `id:luxcorerender-luxcore`
 - **ManimGX** (library, MIT) Animation engine for agents: math and 3D videos from Manim CE's Python API on a Rust and wgpu core, with an inspect command for layout checks, in-browser rendering and speech sync. _Use when:_ an agent must make mathematical or 3D explainer animations quickly. <https://github.com/academa-labs/manimgx> `id:academa-labs-manimgx`
 - **mapbox-gl-js** (library) Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL _Use when:_ you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. <https://github.com/mapbox/mapbox-gl-js> `id:mapbox-mapbox-gl-js`
 - **maplibre-gl-lidar** (library, MIT) A MapLibre plugin for visualizing LiDAR Point Cloud _Use when:_ you want LiDAR point clouds visualised inside MapLibre. <https://github.com/opengeos/maplibre-gl-lidar> `id:opengeos-maplibre-gl-lidar`
@@ -63,6 +65,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ShaderKit** (library, MIT) A Swift package for composable Metal shaders and holographic UI effects in SwiftUI. _Use when:_ your app is SwiftUI and you want composable Metal shaders and holographic UI effects. <https://github.com/jamesrochabrun/ShaderKit> `id:jamesrochabrun-shaderkit`
 - **sigma.js** (library, MIT) A JavaScript library aimed at visualizing graphs of thousands of nodes and edges _Use when:_ you need to draw very large community graphs (thousands of nodes) fast in 2D. <https://github.com/jacomyal/sigma.js> `id:jacomyal-sigma-js`
 - **SwiftUIShaders** (library, MIT) 41 hand-curated drop-in SwiftUI Metal shader effects — holographic foil, kaleidoscope, magnetic fields, glitch, neon edges and more. Typed View modifiers, agent-friendly docs. _Use when:_ you want 41 drop-in SwiftUI Metal shader effects such as kaleidoscope, holographic foil and neon for iOS motion polish. <https://github.com/krispuckett/SwiftUIShaders> `id:krispuckett-swiftuishaders`
+- **three-gpu-pathtracer** (library, MIT) Path tracer for three.js scenes using WebGL or WebGPU; the WebGPU version is not yet stable. _Use when:_ Use for photo-like stills inside a web 3D scene. <https://github.com/gkjohnson/three-gpu-pathtracer> `id:gkjohnson-three-gpu-pathtracer`
 - **trimesh** (library, MIT) Python library for loading and using triangular meshes. _Use when:_ scripting mesh cleanup and conversion in Python. <https://github.com/mikedh/trimesh> `id:mikedh-trimesh`
 - **troika** (library, MIT) A JavaScript framework for interactive 3D and 2D visualizations _Use when:_ you want crisp 3D text (troika-three-text) for note labels in a spatial scene. <https://github.com/protectwise/troika> `id:protectwise-troika`
 - **twgl.js** (library, MIT) A Tiny WebGL helper Library _Use when:_ you want a tiny helper layer over raw WebGL for shader experiments without a full engine. <https://github.com/greggman/twgl.js> `id:greggman-twgl-js`

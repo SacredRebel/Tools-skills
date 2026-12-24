@@ -2,7 +2,7 @@
 
 Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SVG models and SVG cleanup.
 
-- Entries: 131 across 14 categories
+- Entries: 132 across 15 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`Research & Data`](../categories/research-and-data.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/concept-to-print.md`](../../workflows/concept-to
 
 ## Everything tagged for this topic
 
-Large list (131 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [vector-and-image-prep/agent-skills-and-collections.md](vector-and-image-prep/agent-skills-and-collections.md)
 
@@ -144,7 +144,7 @@ Large list (131 entries): every entry is listed below in brief. Open the group f
 - **waifu2x-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
 
-### Models, research and datasets (29) - full detail: [vector-and-image-prep/models-research-and-datasets.md](vector-and-image-prep/models-research-and-datasets.md)
+### Models, research and datasets (30) - full detail: [vector-and-image-prep/models-research-and-datasets.md](vector-and-image-prep/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **Segment Anything (SAM)** (model): you need prompt-driven object masks, for example for cutouts, editing or dataset labelling. `id:facebookresearch-segment-anything`
@@ -156,6 +156,7 @@ Large list (131 entries): every entry is listed below in brief. Open the group f
 - **ComfyUI-RMBG** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:1038lab-comfyui-rmbg`
 - **deepsvg** (model): you want a learned model for generating or interpolating SVG icons. `id:alexandre01-deepsvg`
 - **FastSAM** (model): an agent must find and separate every individual design element in a concept image. `id:casia-lmc-lab-fastsam`
+- **floorplan-to-3d** (model): an existing plan image should become rough 3D walls. `id:yytsi-floorplan-to-3d`
 - **Grounded-Segment-Anything** (model): an agent must find and separate every individual design element in a concept image. `id:idea-research-grounded-segment-anything`
 - **HiVG** (research): studying how to tokenize SVG for generative models. `id:ximinng-hivg`
 - **Inpaint-Anything** (model): an agent must find and separate every individual design element in a concept image. `id:geekyutao-inpaint-anything`

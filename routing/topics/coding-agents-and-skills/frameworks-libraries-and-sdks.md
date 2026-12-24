@@ -1,10 +1,11 @@
 # Coding agents, harnesses and skills: Frameworks, libraries and SDKs
 
-Full detail for 14 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 15 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **ECC (Everything Claude Code)** (framework, MIT) The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. _Use when:_ setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of building one yourself. <https://github.com/affaan-m/ECC> `id:affaan-m-ecc`
+- **ArchLang** (library, MIT) Floor plan language that compiles text source to SVG, DXF and PDF with linting and geometric checks. _Use when:_ an agent should write and correct a floor plan as cheap, diffable text. <https://github.com/ChanMeng666/archlang> `id:chanmeng666-archlang`
 - **ccswarm** (framework, MIT) Repeatable coding workflows for Claude Code and Codex: YAML flows, Sangha quorum review, and traceable runs executed in Herdr tabs _Use when:_ you want repeatable YAML coding flows with quorum review. <https://github.com/nwiizo/ccswarm> `id:nwiizo-ccswarm`
 - **Continuous-Claude-v3** (framework) Context management for Claude Code: hooks maintain state through ledgers and handoffs so work continues across sessions. _Use when:_ long projects lose context between sessions and you want ledgers and handoffs. <https://github.com/parcadei/Continuous-Claude-v3> `id:parcadei-continuous-claude-v3`
 - **cursor-effects** (library) Old-school cursor effects for your browser built with modern JavaScript _Use when:_ you want playful cursor effects for a site; use sparingly for accessibility and performance. <https://github.com/tholman/cursor-effects> `id:tholman-cursor-effects`

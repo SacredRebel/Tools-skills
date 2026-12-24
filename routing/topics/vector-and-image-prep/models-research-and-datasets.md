@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Models, research and datasets
 
-Full detail for 29 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 30 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ComfyUI-RMBG** (model, GPL-3.0) A ComfyUI custom node designed for advanced image background removal and object, face, clothes, and fashion segmentation, utilizing multiple models including RMBG-2.0, VRMBG-3.0, FeyNoBg, Finegrain Box Segmenter, INSPYRENET, BEN, BEN2, BiRefNet, Lucida, SDMatte, SAM, SAM2, SAM3, Florence-2, YOLOv8/YOLO11, Big-Lama, and GroundingDINO. _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/1038lab/ComfyUI-RMBG> `id:1038lab-comfyui-rmbg`
 - **deepsvg** (model, MIT) Official NeurIPS 2020 code for DeepSVG, a hierarchical generative network for vector graphics animation. _Use when:_ you want a learned model for generating or interpolating SVG icons. <https://github.com/alexandre01/deepsvg> `id:alexandre01-deepsvg`
 - **FastSAM** (model, AGPL-3.0) Fast Segment Anything: a much faster alternative to SAM that segments every object in an image in real time. _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/CASIA-LMC-Lab/FastSAM> `id:casia-lmc-lab-fastsam`
+- **floorplan-to-3d** (model, MIT) Neural network that finds walls, doors, windows and floors in a plan drawing and extrudes them in a browser viewer. _Use when:_ an existing plan image should become rough 3D walls. <https://github.com/Yytsi/floorplan-to-3d> `id:yytsi-floorplan-to-3d`
 - **Grounded-Segment-Anything** (model, Apache-2.0) Grounded SAM: Marrying Grounding DINO with Segment Anything & Stable Diffusion & Recognize Anything - Automatically Detect , Segment and Generate Anything _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/IDEA-Research/Grounded-Segment-Anything> `id:idea-research-grounded-segment-anything`
 - **HiVG** (research, MIT) Hierarchical SVG tokenization that learns compact visual programs for scalable vector graphics modeling. _Use when:_ studying how to tokenize SVG for generative models. <https://github.com/ximinng/HiVG> `id:ximinng-hivg`
 - **Inpaint-Anything** (model, Apache-2.0) Inpaint anything using Segment Anything and inpainting models. _Use when:_ an agent must find and separate every individual design element in a concept image. <https://github.com/geekyutao/Inpaint-Anything> `id:geekyutao-inpaint-anything`
