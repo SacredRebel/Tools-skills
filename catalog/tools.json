@@ -66595,5 +66595,391 @@
     "added_at": "2026-12-25",
     "last_reviewed": "2026-12-25",
     "featured": false
+  },
+  {
+    "id": "xmarva-floorplan-detection",
+    "name": "floorplan-detection",
+    "url": "https://github.com/xmarva/floorplan-detection",
+    "category": "Research & Data",
+    "kind": "utility",
+    "description": "Wall and room detection in floor plan images, returning geometry.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to read walls and rooms from a scanned or exported plan.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mlstruct-mlstructfp",
+    "name": "MLStructFP",
+    "url": "https://github.com/MLSTRUCT/MLStructFP",
+    "category": "Research & Data",
+    "kind": "dataset",
+    "description": "Multi-unit floor plan dataset for wall and room recognition.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to train or test floor plan recognition.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cubicasa-cubicasa5k",
+    "name": "CubiCasa5k",
+    "url": "https://github.com/CubiCasa/CubiCasa5k",
+    "category": "Research & Data",
+    "kind": "dataset",
+    "description": "Floor plan image dataset with labelled rooms and walls.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to train or evaluate floor plan parsing; check its licence.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pymupdf-pymupdf",
+    "name": "PyMuPDF",
+    "url": "https://github.com/pymupdf/PyMuPDF",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Reads text, vector lines and images from PDFs.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to pull dimensions and vector geometry out of plan PDFs; AGPL or commercial.",
+    "source": "github",
+    "license": "AGPL-3.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "camelot-dev-camelot",
+    "name": "Camelot",
+    "url": "https://github.com/camelot-dev/camelot",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Extracts tables from text based PDFs.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for area schedules and rent rolls in PDFs.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cvdlab-react-planner",
+    "name": "react-planner",
+    "url": "https://github.com/cvdlab/react-planner",
+    "category": "3D & Immersive",
+    "kind": "library",
+    "description": "React component to draw a floor plan and view it in 3D.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for a browser plan editor.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "furnishup-blueprint3d",
+    "name": "blueprint3d",
+    "url": "https://github.com/furnishup/blueprint3d",
+    "category": "3D & Immersive",
+    "kind": "library",
+    "description": "Draw and furnish interior spaces in 3D in the browser.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use as a base for a room planner; older code.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hypar-io-elements",
+    "name": "Hypar Elements",
+    "url": "https://github.com/hypar-io/Elements",
+    "category": "3D & Immersive",
+    "kind": "library",
+    "description": "Small C# library for building information models.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to generate building elements from code.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "daniel-fink-rangekeeper",
+    "name": "Rangekeeper",
+    "url": "https://github.com/daniel-fink/rangekeeper",
+    "category": "Finance & Trading",
+    "kind": "library",
+    "description": "Cash flow and scenario modelling for real estate development.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for phased development pro formas and uncertainty.",
+    "source": "github",
+    "license": "MPL-2.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "udst-developer",
+    "name": "UrbanSim developer",
+    "url": "https://github.com/UDST/developer",
+    "category": "Finance & Trading",
+    "kind": "library",
+    "description": "Parcel level pro forma and development models.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to test what is financially feasible on many parcels.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "udst-urbansim",
+    "name": "UrbanSim",
+    "url": "https://github.com/UDST/urbansim",
+    "category": "Data & Analytics",
+    "kind": "framework",
+    "description": "Statistical models of cities and regions.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for land use and household growth simulation.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "dmilo75-ai-zoning",
+    "name": "ai-zoning",
+    "url": "https://github.com/dmilo75/ai-zoning",
+    "category": "Data & Analytics",
+    "kind": "research",
+    "description": "Code from research that reads zoning rules with language models.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use as a method for extracting zoning terms at scale.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "national-zoning-atlas-zoning-gpt",
+    "name": "zoning-gpt",
+    "url": "https://github.com/National-Zoning-Atlas/zoning-gpt",
+    "category": "Data & Analytics",
+    "kind": "research",
+    "description": "Experimental extraction of zoning terms with GPT models.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use as a reference for zoning extraction and its evaluation.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mtmleczko-nzlud",
+    "name": "National Zoning and Land Use Database",
+    "url": "https://github.com/mtmleczko/nzlud",
+    "category": "Data & Analytics",
+    "kind": "dataset",
+    "description": "Data and code on US municipal land use regulation.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for comparing US zoning strictness.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "shapely-shapely",
+    "name": "Shapely",
+    "url": "https://github.com/shapely/shapely",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Geometry operations on points, lines and polygons.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for setbacks, coverage and buildable envelopes.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "afeld-sodapy",
+    "name": "sodapy",
+    "url": "https://github.com/afeld/sodapy",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Python client for Socrata open data portals.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to pull city permit and parcel data.",
+    "source": "github",
+    "license": "MIT",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "elapouya-python-docx-template",
+    "name": "python-docx-template",
+    "url": "https://github.com/elapouya/python-docx-template",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Fill Word templates with data.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to fill application and report documents.",
+    "source": "github",
+    "license": "LGPL-2.1",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "py-pdf-pypdf",
+    "name": "pypdf",
+    "url": "https://github.com/py-pdf/pypdf",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Split, merge and fill PDFs in pure Python.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to fill official PDF forms.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kozea-weasyprint",
+    "name": "WeasyPrint",
+    "url": "https://github.com/Kozea/WeasyPrint",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Turns HTML and CSS into PDF documents.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to print reports and letters.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "geopandas-contextily",
+    "name": "contextily",
+    "url": "https://github.com/geopandas/contextily",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Background map tiles for geographic plots.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for background maps in reports and plots.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
   }
 ]

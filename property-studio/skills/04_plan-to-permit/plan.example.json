@@ -1,0 +1,6 @@
+{
+  "plot": {"area_m2": 672},
+  "building": {"footprint_m2": 99, "height_m": 8.5, "storeys": 2, "setbacks_m": {"north": 3.0, "south": 9.0, "east": 4.0, "west": 3.0}},
+  "rooms": [{"name": "Living and dining", "storey": 0, "area_m2": 32}, {"name": "Kitchen", "storey": 0, "area_m2": 15}],
+  "rules": {"source": "EXAMPLE, replace with the authority's rules", "date": "2026-01-01", "max_coverage": 0.4, "max_height_m": 9.5, "max_storeys": 2, "min_setback_m": 3.0}
+}

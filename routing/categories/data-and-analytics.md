@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 62 | Featured: 11
+- Entries: 69 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -47,7 +47,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 
-### Frameworks, libraries and SDKs (22)
+### Frameworks, libraries and SDKs (26)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
@@ -55,6 +55,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
 - **access** (library, BSD-3-Clause) Measures of spatial accessibility to services. _Use when:_ Use to score how underserved an area is. <https://github.com/pysal/access> `id:pysal-access`
 - **censusdis** (library, unknown) Python package to find, load and analyse US Census data. _Use when:_ Use for US population and household data by area. <https://github.com/censusdis/censusdis> `id:censusdis-censusdis`
+- **contextily** (library, BSD-3-Clause) Background map tiles for geographic plots. _Use when:_ Use for background maps in reports and plots. <https://github.com/geopandas/contextily> `id:geopandas-contextily`
 - **deequ** (library, Apache-2.0) Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. _Use when:_ running unit tests for data on Spark. <https://github.com/awslabs/deequ> `id:awslabs-deequ`
 - **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
 - **fg-data-profiling** (library, MIT) 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames. _Use when:_ you want one-line exploratory data profiling. <https://github.com/Data-Centric-AI-Community/fg-data-profiling> `id:data-centric-ai-community-fg-data-profiling`
@@ -68,8 +69,11 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
 - **pandas-ai** (library) Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. _Use when:_ you want to ask questions of dataframes in plain language. <https://github.com/sinaptik-ai/pandas-ai> `id:sinaptik-ai-pandas-ai`
 - **SALib** (library, MIT) Python sensitivity analysis methods. _Use when:_ Use to find which assumption drives a property model's result. <https://github.com/SALib/SALib> `id:salib-salib`
+- **Shapely** (library, BSD-3-Clause) Geometry operations on points, lines and polygons. _Use when:_ Use for setbacks, coverage and buildable envelopes. <https://github.com/shapely/shapely> `id:shapely-shapely`
+- **sodapy** (library, MIT) Python client for Socrata open data portals. _Use when:_ Use to pull city permit and parcel data. <https://github.com/afeld/sodapy> `id:afeld-sodapy`
 - **spopt** (library, BSD-3-Clause) Spatial optimization, including facility location models. _Use when:_ Use to choose the best sites among candidates. <https://github.com/pysal/spopt> `id:pysal-spopt`
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
+- **UrbanSim** (framework, BSD-3-Clause) Statistical models of cities and regions. _Use when:_ Use for land use and household growth simulation. <https://github.com/UDST/urbansim> `id:udst-urbansim`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
 ### Apps, platforms, APIs and websites (28)
@@ -103,9 +107,12 @@ Dashboards, BI, data tooling and geospatial analysis.
 - **unstract** (platform, AGPL-3.0) LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows _Use when:_ extracting structured data from documents with LLMs in pipelines. <https://github.com/Zipstack/unstract> `id:zipstack-unstract`
 - **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
 
-### Models, research and datasets (3)
+### Models, research and datasets (6)
 
 - **data** (dataset, MIT) Overture Maps Data _Use when:_ you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. <https://github.com/OvertureMaps/data> `id:overturemaps-data`
+- **ai-zoning** (research, MIT) Code from research that reads zoning rules with language models. _Use when:_ Use as a method for extracting zoning terms at scale. <https://github.com/dmilo75/ai-zoning> `id:dmilo75-ai-zoning`
 - **GlobalMLBuildingFootprints** (dataset) Worldwide building footprints derived from satellite imagery _Use when:_ you want worldwide building footprints derived from imagery as a base for extruded 3D buildings. <https://github.com/microsoft/GlobalMLBuildingFootprints> `id:microsoft-globalmlbuildingfootprints`
+- **National Zoning and Land Use Database** (dataset, MIT) Data and code on US municipal land use regulation. _Use when:_ Use for comparing US zoning strictness. <https://github.com/mtmleczko/nzlud> `id:mtmleczko-nzlud`
 - **openaddresses** (dataset, BSD-3-Clause) A global repository of open address, building, and parcel data. _Use when:_ you want a global repository of open address, building and some parcel data; coverage and licences vary by source. <https://github.com/openaddresses/openaddresses> `id:openaddresses-openaddresses`
+- **zoning-gpt** (research, unknown) Experimental extraction of zoning terms with GPT models. _Use when:_ Use as a reference for zoning extraction and its evaluation. <https://github.com/National-Zoning-Atlas/zoning-gpt> `id:national-zoning-atlas-zoning-gpt`
 

@@ -3,9 +3,10 @@ import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-for d in ["skills/01_showcase-tour", "skills/02_stress-test", "skills/03_missing-business-map", "_tools"]:
+for d in ["skills/01_showcase-tour", "skills/02_stress-test", "skills/03_missing-business-map", "skills/04_plan-to-permit",
+          "skills/05_feasibility", "skills/06_growth-hotspots", "_tools"]:
     sys.path.insert(0, str(ROOT / d))
-import gap, render, stress, tour
+import check, feasibility, gap, hotspots, render, stress, tour
 
 cfg = json.loads((ROOT / "skills/01_showcase-tour/tour.example.json").read_text(encoding="utf-8"))
 assert "House A" in tour.build(cfg)
@@ -36,3 +37,25 @@ print("gap ok")
 page = render.render((ROOT / "skills/02_stress-test/SKILL.md").read_text(encoding="utf-8"))
 assert "<h2>Inputs</h2>" in page and "<ol>" in page
 print("render ok")
+
+plan = json.loads((ROOT / "skills/04_plan-to-permit/plan.example.json").read_text(encoding="utf-8"))
+assert all(ok for _, ok in check.check(plan))
+plan["building"]["setbacks_m"]["north"] = 2.0
+assert ("setback north", False) in check.check(plan)
+print("check ok")
+
+site = json.loads((ROOT / "skills/05_feasibility/site.example.json").read_text(encoding="utf-8"))
+# the reel's own figures: value 8.2M - costs 5.0M - land 1.4M = 1.8M; with a 1.5M target, at most 1.7M for land
+one = {"name": "x", "spaces": [{"use": "u", "area": 1, "rent": 492000, "cost": 5000000, "occupancy": 1, "expense_share": 0}]}
+got = feasibility.evaluate(one, dict(site, soft_share=0, financing_share=0, contingency_share=0))
+assert round(got["value"]) == 8200000 and round(got["profit"]) == 1800000 and round(got["max_land_price"]) == 1700000
+assert len(list(feasibility.floor_mixes([100, 100], {"a": {}, "b": {}}))) == 4
+assert feasibility.screen([{"id": "full", "lot_sqft": 100, "allowed_far": 1, "built_sqft": 90, "ask": 5},
+                           {"id": "empty", "lot_sqft": 100, "allowed_far": 2, "built_sqft": 10, "ask": 5}])[0]["id"] == "empty"
+print("feasibility ok")
+
+areas = [{"name": n, "new_residents": "1000", "household_size": "2.5", "new_jobs": "500", "jobs_living_here_share": "0.4",
+          "homes_permitted": h} for n, h in (("tight", "100"), ("built", "900"))]
+assert hotspots.rank(areas)[0]["name"] == "tight" and hotspots.rank(areas)[0]["gap"] == 500
+assert round(hotspots.rate_needed(2, 5), 4) == 0.1487
+print("hotspots ok")

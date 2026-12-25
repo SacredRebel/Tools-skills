@@ -2,7 +2,7 @@
 
 Market data, quant research and trading research agents. Research only, not financial advice.
 
-- Entries: 39 | Featured: 8
+- Entries: 41 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`finance-and-trading`](../topics/finance-and-trading.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Market data, quant research and trading research agents. Research only, not fina
 - **alpaca-mcp-server** (agent-tool, MIT) Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs _Use when:_ an agent should read market data or place orders via Alpaca. Use paper trading first. <https://github.com/alpacahq/alpaca-mcp-server> `id:alpacahq-alpaca-mcp-server`
 - **yahoo-finance-mcp** (agent-tool, MIT) This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news. _Use when:_ an agent should look up stock data through MCP. <https://github.com/Alex2Yang97/yahoo-finance-mcp> `id:alex2yang97-yahoo-finance-mcp`
 
-### Frameworks, libraries and SDKs (12)
+### Frameworks, libraries and SDKs (14)
 
 - **freqtrade** (framework, GPL-3.0) Free open-source crypto trading bot with backtesting and strategy optimization. Trading carries risk; not financial advice. _Use when:_ backtesting crypto strategies. Trading carries risk; not financial advice. <https://github.com/freqtrade/freqtrade> `id:freqtrade-freqtrade`
 - **qlib** (framework, MIT) Microsoft's AI-oriented quantitative investment platform for research, supporting supervised learning, market dynamics modeling and reinforcement learning. _Use when:_ doing AI-oriented quantitative research and backtests. <https://github.com/microsoft/qlib> `id:microsoft-qlib`
@@ -51,7 +51,9 @@ Market data, quant research and trading research agents. Research only, not fina
 - **NautilusTrader** (framework, LGPL-3.0) Rust-native trading engine with event-driven architecture for backtesting and live trading; Python API. _Use when:_ you need to backtest or run an algorithmic strategy in one event-driven engine; educational research only. <https://github.com/nautechsystems/nautilus_trader> `id:nautechsystems-nautilus-trader`
 - **numpy-financial** (library, BSD-3-Clause) Financial functions such as payment, net present value and internal rate of return. _Use when:_ Use for loan and return arithmetic in property models. <https://github.com/numpy/numpy-financial> `id:numpy-numpy-financial`
 - **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
+- **Rangekeeper** (library, MPL-2.0) Cash flow and scenario modelling for real estate development. _Use when:_ Use for phased development pro formas and uncertainty. <https://github.com/daniel-fink/rangekeeper> `id:daniel-fink-rangekeeper`
 - **StockSharp** (framework) Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). _Use when:_ building algorithmic trading systems in C#. Trading carries risk. <https://github.com/StockSharp/StockSharp> `id:stocksharp-stocksharp`
+- **UrbanSim developer** (library, BSD-3-Clause) Parcel level pro forma and development models. _Use when:_ Use to test what is financially feasible on many parcels. <https://github.com/UDST/developer> `id:udst-developer`
 
 ### Apps, platforms, APIs and websites (21)
 

@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 108 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 111 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy-mocap** (library) Rust crate for Bevy that imports ARKit face-tracking data and uses it to drive shape keys; built for storyteller.ai. _Use when:_ a Bevy character should be driven by ARKit facial capture. <https://github.com/storytold/bevy-mocap> `id:storytold-bevy-mocap`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
+- **blueprint3d** (library, MIT) Draw and furnish interior spaces in 3D in the browser. _Use when:_ Use as a base for a room planner; older code. <https://github.com/furnishup/blueprint3d> `id:furnishup-blueprint3d`
 - **camera-controls** (library, MIT) Camera control for three.js with smooth transitions. _Use when:_ camera moves must glide between views instead of snapping. <https://github.com/yomotsu/camera-controls> `id:yomotsu-camera-controls`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cesium-unreal** (library, Apache-2.0) Bringing the 3D geospatial ecosystem to Unreal Engine _Use when:_ you want a streamed real-world globe inside Unreal Engine. <https://github.com/CesiumGS/cesium-unreal> `id:cesiumgs-cesium-unreal`
@@ -46,6 +47,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
 - **geojson-vt** (library, ISC) Slice GeoJSON into vector tiles on the fly in the browser _Use when:_ you want to slice GeoJSON into vector tiles in the browser on the fly. <https://github.com/mapbox/geojson-vt> `id:mapbox-geojson-vt`
 - **gsplat** (library, Apache-2.0) CUDA accelerated rasterization of gaussian splatting _Use when:_ you want a fast CUDA gaussian splatting library for training and rendering. <https://github.com/nerfstudio-project/gsplat> `id:nerfstudio-project-gsplat`
+- **Hypar Elements** (library, MIT) Small C# library for building information models. _Use when:_ Use to generate building elements from code. <https://github.com/hypar-io/Elements> `id:hypar-io-elements`
 - **immersive-web-sdk** (framework, MIT) WebXR made simple. Full-featured framework with interactions, locomotion, and spatial UI. Powered by Three.js. _Use when:_ you want WebXR experiences with spatial UI, hand interactions and locomotion on top of three.js. <https://github.com/meta/immersive-web-sdk> `id:meta-immersive-web-sdk`
 - **iTwin.js** (library, MIT) Libraries for creating, querying and displaying infrastructure digital twins. _Use when:_ building a large digital twin product on the web. <https://github.com/iTwin/itwinjs-core> `id:itwin-itwinjs-core`
 - **k4a-sys (Linux patch)** (library, MIT) Fork of the k4a-sys Rust bindings for Azure Kinect, patched so they build on Linux. _Use when:_ you need Azure Kinect Rust bindings that compile on Linux. <https://github.com/storytold/k4a-sys-temp> `id:storytold-k4a-sys-temp`
@@ -88,6 +90,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react-force-graph** (library, MIT) React component for 2D, 3D, VR and AR force directed graphs _Use when:_ you want 2D, 3D, VR or AR force-directed graphs as React components. <https://github.com/vasturiano/react-force-graph> `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library, MIT) React component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ your app is React and you want globe.gl as a component. <https://github.com/vasturiano/react-globe.gl> `id:vasturiano-react-globe-gl`
 - **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`
+- **react-planner** (library, MIT) React component to draw a floor plan and view it in 3D. _Use when:_ Use for a browser plan editor. <https://github.com/cvdlab/react-planner> `id:cvdlab-react-planner`
 - **react-postprocessing** (library, MIT) Postprocessing for react-three-fiber: bloom, depth of field and film looks. _Use when:_ a React three.js scene needs a cinematic look. <https://github.com/pmndrs/react-postprocessing> `id:pmndrs-react-postprocessing`
 - **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`
 - **react-three-rapier** (library) React Three Fiber wrapper around the Rapier WASM physics engine for adding rigid-body physics to React and Three scenes, MIT licensed. _Use when:_ a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. <https://github.com/pmndrs/react-three-rapier> `id:react-three-rapier`

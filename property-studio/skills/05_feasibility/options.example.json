@@ -1,0 +1,6 @@
+[
+  {"name": "Shops only", "spaces": [{"use": "retail", "area": 12000, "rent": 28, "cost": 190, "occupancy": 0.92, "expense_share": 0.25}]},
+  {"name": "Shops and apartments", "spaces": [
+    {"use": "retail", "area": 12000, "rent": 28, "cost": 190, "occupancy": 0.92, "expense_share": 0.25},
+    {"use": "apartments", "area": 30000, "rent": 30, "cost": 230, "occupancy": 0.94, "expense_share": 0.35}]}
+]
