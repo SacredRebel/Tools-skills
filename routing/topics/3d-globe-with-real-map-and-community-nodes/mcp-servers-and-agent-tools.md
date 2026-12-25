@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: MCP servers and agent tools
 
-Full detail for 23 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 24 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mapbox MCP Server docs** (agent-tool) Official Mapbox MCP server (hosted endpoint, npm or local): geocoding, POI search, directions, isochrones, static maps and offline Turf.js tools such as distance, buffer and area. Needs a Mapbox token. _Use when:_ an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. <https://docs.mapbox.com/api/guides/mcp-server> `id:mapbox-mcp-server-docs`
 - **mcp** (agent-tool, MIT) Baidu Map MCP Server _Use when:_ you need maps, geocoding and routing coverage inside China through an official MCP server. <https://github.com/baidu-maps/mcp> `id:baidu-maps-mcp`
 - **open-streetmap-mcp** (agent-tool, MIT) An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data. _Use when:_ you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. <https://github.com/jagan-shanmugam/open-streetmap-mcp> `id:jagan-shanmugam-open-streetmap-mcp`
+- **Orkas VideoStudio** (agent-tool, MIT) Video editor for coding agents: edits footage, motion graphics, narration and music; editing and captions need no API keys. _Use when:_ an agent should cut episodes from files on this machine. <https://github.com/Orkas-AI/Orkas-VideoStudio> `id:orkas-ai-orkas-videostudio`
 - **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 - **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`

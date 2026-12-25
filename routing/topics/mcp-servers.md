@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 227 across 34 categories
+- Entries: 230 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (227 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (230 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -49,7 +49,7 @@ Large list (227 entries): every entry is listed below in brief. Open the group f
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (133) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (134) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
@@ -147,6 +147,7 @@ Large list (227 entries): every entry is listed below in brief. Open the group f
 - **notion-mcp-server** (agent-tool): an agent should read and write your Notion workspace. `id:makenotion-notion-mcp-server`
 - **NVIDIA SkillSpector** (agent-tool): Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. `id:nvidia-skillspector`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
+- **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
 - **postgres-mcp** (agent-tool): an agent should query and tune Postgres safely. `id:crystaldba-postgres-mcp`
 - **PostHog MCP** (agent-tool): an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. `id:posthog-mcp`
 - **premiere-pro-mcp** (agent-tool): Use as an alternative Premiere MCP to compare. `id:leancoderkavy-premiere-pro-mcp`
@@ -198,7 +199,7 @@ Large list (227 entries): every entry is listed below in brief. Open the group f
 - **Omega** (framework): you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. `id:future-agi-omega`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (57) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (59) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -213,6 +214,7 @@ Large list (227 entries): every entry is listed below in brief. Open the group f
 - **Agent-friendly voice AI platform comparison (Bland)** (website): choosing a voice platform and checking which ones an agent can set up by itself. `id:bland-agent-friendly-voice-ai`
 - **Apify: Website to OpenAPI Spec actor** (api): you want a hosted one-shot website-to-OpenAPI run. `id:apify-network-to-openapi`
 - **Awesome MCP Servers directory** (website): you need an MCP server for a specific app or service and want to browse options before installing. `id:mcpservers-org`
+- **BeatDesign** (app): you want a Higgsfield-style board you control. `id:beatapi-beatdesign`
 - **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
 - **Blender Lab MCP Server** (website): Claude should drive Blender for cloth, UV and mockup work. `id:blender-lab-mcp-server`
 - **changedetection.io** (app): Track changes to permitted public web pages and receive alerts without manually checking sites. `id:github-dgtlmoon-changedetection-io`
@@ -243,6 +245,7 @@ Large list (227 entries): every entry is listed below in brief. Open the group f
 - **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **PhotoCraft** (app): you want a free, offline Photoshop-style editor, or one an AI agent can drive through MCP. `id:storytold-photocraft`
+- **PostSider** (app): an agent should draft posts and a person approves them. `id:lumizone-postsider`
 - **Pozy** (platform): you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. `id:pozy`
 - **Printify MCP (official help article)** (website): you want Claude to create Printify products without any API key or code. `id:printify-mcp-official-help-article`
 - **Resend** (platform): an app or agent needs to send or receive email through an API, with a free tier to start. `id:resend`

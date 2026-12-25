@@ -1,10 +1,11 @@
 # Motion design and animation: Learning, examples and other
 
-Full detail for 20 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 21 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **AI animation pipeline (lyrics to video)** (example, MIT) Low-cost recipe: storyboard from lyrics, locked first frames, image-to-video on free GPU tiers, frame review and FFmpeg assembly. _Use when:_ Use as a worked example of making animation without paid tools. <https://github.com/xliuliu66x-maker/ai-animation-pipeline> `id:xliuliu66x-maker-ai-animation-pipeline`
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **Awesome Opus 5.5 Videos** (repository) Community collection of viral videos made with Claude Opus 5.5 and the prompts behind them: 703 prompts, 418 with live remakes on Skillry, grouped across motion graphics, explainers, 3D scenes and interactive work. _Use when:_ you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. <https://github.com/yihui-dev/awesome-opus5-5-videos> `id:awesome-opus-5-5-videos`
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`

@@ -1,9 +1,10 @@
 # Video editing, clipping and YouTube automation: Learning, examples and other
 
-Full detail for 9 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 10 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **AI animation pipeline (lyrics to video)** (example, MIT) Low-cost recipe: storyboard from lyrics, locked first frames, image-to-video on free GPU tiers, frame review and FFmpeg assembly. _Use when:_ Use as a worked example of making animation without paid tools. <https://github.com/xliuliu66x-maker/ai-animation-pipeline> `id:xliuliu66x-maker-ai-animation-pipeline`
 - **amazon-affiliate** (example) Example pipeline that creates Amazon affiliate videos with AI voiceover and publishes them to YouTube. Disclose affiliate links and follow Amazon's rules. _Use when:_ studying an automated pipeline from Amazon products to AI voiceover videos on YouTube; disclose affiliate links. <https://github.com/profullstack/amazon-affiliate> `id:profullstack-amazon-affiliate`
 - **Awesome Opus 5.5 Videos** (repository) Community collection of viral videos made with Claude Opus 5.5 and the prompts behind them: 703 prompts, 418 with live remakes on Skillry, grouped across motion graphics, explainers, 3D scenes and interactive work. _Use when:_ you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. <https://github.com/yihui-dev/awesome-opus5-5-videos> `id:awesome-opus-5-5-videos`
 - **claude motion design** (repository, MIT) A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. _Use when:_ you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. <https://github.com/howseen-ai/claude-motion-design> `id:howseen-ai-claude-motion-design`

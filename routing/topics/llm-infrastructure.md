@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 48 across 15 categories
+- Entries: 49 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -75,12 +75,13 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **Together AI** (platform) Cloud for running and fine-tuning open models. _Use when:_ you want hosted open-model inference or fine-tuning. <https://www.together.ai/> `id:together-ai`
 - **Zeltser: Start Learning Malware Analysis** (website) Lenny Zeltser's roadmap for learning malware analysis, linking free resources for each stage from setting up a lab to reading code. _Use when:_ you are starting malware analysis and want the order to learn things in before choosing courses. <https://zeltser.com/start-learning-malware-analysis> `id:zeltser-malware-analysis-roadmap`
 
-### Models, research and datasets (5)
+### Models, research and datasets (6)
 
 - **CosyVoice** (model, Apache-2.0) Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. _Use when:_ generating multilingual speech with an open model. <https://github.com/QwenAudio/CosyVoice> `id:qwenaudio-cosyvoice`
 - **FinGPT** (model, MIT) FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace. _Use when:_ you need open financial language models. For research only, not financial advice. <https://github.com/AI4Finance-Foundation/FinGPT> `id:ai4finance-foundation-fingpt`
 - **Focal Frequency Loss** (research) Frequency-domain loss function for image reconstruction and synthesis. _Use when:_ training image-reconstruction or synthesis models and you want a frequency-domain loss function. <https://github.com/EndlessSora/focal-frequency-loss> `id:focal-frequency-loss`
 - **joycaption** (model, Apache-2.0) JoyCaption is an image captioning Visual Language Model (VLM) being built from the ground up as a free, open, and uncensored model for the community to use in training Diffusion models. _Use when:_ you need captions for images, for example to prepare LoRA training data. <https://github.com/fpgaminer/joycaption> `id:fpgaminer-joycaption`
+- **LTX-2** (model, Apache-2.0) Audio and video generation model with inference and LoRA trainer code. _Use when:_ a strong graphics card or rented GPU is available for consistent video shots. <https://github.com/Lightricks/LTX-2> `id:lightricks-ltx-2`
 - **Practical Malware Analysis (book)** (research) No Starch Press textbook on static and dynamic malware analysis, debugging and hands-on labs. _Use when:_ you want the classic structured textbook for learning defensive malware analysis; some tools in it are dated but the method holds. <https://nostarch.com/malware> `id:practical-malware-analysis-book`
 
 ### Learning, examples and other (3)

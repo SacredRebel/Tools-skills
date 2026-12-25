@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 46 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 48 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **skyvern** (platform, AGPL-3.0) Automates browser-based workflows with LLMs and computer vision, including on sites with no API. _Use when:_ automating browser workflows on sites with no API. <https://github.com/Skyvern-AI/skyvern> `id:skyvern-ai-skyvern`
 - **supersplat** (app, MIT) 3D Gaussian Splat Editor _Use when:_ you want to clean up and edit gaussian splat scenes in the browser. <https://github.com/playcanvas/supersplat> `id:playcanvas-supersplat`
 - **allkaraoke** (app) Online Karaoke game with pitch detection in your browser _Use when:_ you want an example of in-browser pitch detection driving a game UI. <https://github.com/Asvarox/allkaraoke> `id:asvarox-allkaraoke`
+- **Anime2.5DRig** (app, MIT) Browser tool that auto-rigs a layered PSD into a moving 2.5D character. _Use when:_ a drawn character should move without manual rigging. <https://github.com/852wa/Anime2.5DRig> `id:852wa-anime2-5drig`
 - **Auto-Editor app** (app) Desktop and in-browser editor that finds silent and still sections and cuts them, exporting to media files or Premiere, Final Cut and Resolve. Paid one-time license from about $23.99; online version runs locally in the browser. _Use when:_ you want a GUI first pass that removes dead air. <https://app.auto-editor.com/> `id:auto-editor-app`
 - **Bardeen** (platform) AI automation tool that works in the browser to automate repetitive web tasks. _Use when:_ automating browser-based sales and ops chores. <https://www.bardeen.ai/> `id:bardeen`
 - **BimCraft (CadCraft)** (app, Apache-2.0) BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio. _Use when:_ you want to model a building in the browser with nothing to install; a different project from IPedrax/BIMCraft. <https://github.com/getcadcraft/bimcraft> `id:getcadcraft-bimcraft`
@@ -49,5 +50,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **smolglb** (utility, MIT) Web-based GLB optimizer for shrinking 3D models before upload. _Use when:_ you want a quick browser-based GLB optimizer for a product model. <https://github.com/sweriko/smolglb> `id:sweriko-smolglb`
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`
 - **SystemAnimatorOnline** (app) XR Animator, AI-based Full Body Motion Capture and Extended Reality (XR) solution, powered by System Animator Online _Use when:_ you want browser-based AI full-body motion capture and XR avatar animation. <https://github.com/ButzYung/SystemAnimatorOnline> `id:butzyung-systemanimatoronline`
+- **Timeline Studio** (app, MIT) Browser multi-track editor shared by creators and AI agents. _Use when:_ Use for light editing in the browser; some AI features use WebGPU. <https://github.com/MartinDelophy/ai-video-editor> `id:martindelophy-ai-video-editor`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 

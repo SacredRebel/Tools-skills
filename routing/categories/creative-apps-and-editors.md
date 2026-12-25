@@ -2,8 +2,8 @@
 
 Image, vector and design editors, including the SVG and vector toolchain.
 
-- Entries: 80 | Featured: 3
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
+- Entries: 84 | Featured: 3
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -24,7 +24,7 @@ Image, vector and design editors, including the SVG and vector toolchain.
 
 ## Full list by group (every entry in this category)
 
-Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [creative-apps-and-editors/agent-skills-and-collections.md](creative-apps-and-editors/agent-skills-and-collections.md)
 
@@ -37,13 +37,14 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 
 - **image-to-ascii** (library): you want text-art versions of images. `id:ionicabizau-image-to-ascii`
 
-### Apps, platforms, APIs and websites (74) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (78) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
 
 - **photopea** (app): you need a Photoshop-like editor without installing anything. `id:photopea-photopea`
 - **vpype** (utility): you want to prepare SVGs for a pen plotter, for example linedraw output. `id:abey79-vpype`
 - **vtracer** (app): you need the best open-source color image-to-SVG tracer. `id:visioncortex-vtracer`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
 - **AniCraft** (app): you want a free Flash-style 2D animation studio with a timeline. `id:storytold-anicraft`
+- **Anime2.5DRig** (app): a drawn character should move without manual rigging. `id:852wa-anime2-5drig`
 - **ArtCraft** (app): you want controllable, repeatable AI image and video workflows in a desktop app. `id:storytold-artcraft`
 - **ArtCraft Crafting Apps** (website): you want downloads, status labels and screenshots for each Craft app and the launcher. `id:getartcraft-apps`
 - **ArtCraft Launcher** (utility): you want all ArtCraft apps installed and updated from one place. `id:storytold-craft-launcher`
@@ -63,6 +64,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **draw-your-font** (app): you want a personal handwriting font from a photograph. `id:danilo-znamerovszkij-draw-your-font`
 - **draw.io** (app): you need a reference or integration target for mature diagramming behavior, draw.io compatibility, embeddable diagram editing or export conventions. `id:jgraph-drawio`
 - **FigCraft** (app): you want a free, offline Figma-style design tool. `id:storytold-figcraft`
+- **Fountain Writer Tool** (app): a person wants to edit episode scripts comfortably. `id:ricolandia-fountain-writer-tool`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **GodSVG** (app): you want an editor that works directly on SVG code structure. `id:mewpurpur-godsvg`
 - **goku-image-to-svg-tool** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:goku-open-goku-image-to-svg-tool`
@@ -85,6 +87,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **OpenCraftTools** (website): you want to try a Craft app in the browser or compare browser and desktop limits; get installers from the upstream repos. `id:opencrafttools-directory`
 - **OpenShot** (app): you want a simple free editor with a scripting library. `id:openshot-openshot-qt`
+- **OpenToonz** (app): Use for hand-drawn or traditional 2D animation. `id:opentoonz-opentoonz`
 - **papercraft** (utility): a 3D shape must be flattened into cut pieces. `id:osresearch-papercraft`
 - **Patternfy** (utility): you need to map a texture or design onto flat pattern pieces. `id:caretdashcaret-patternfy`
 - **PDFStitcher** (utility): you need to rejoin or edit tiled pattern PDFs. `id:cfcurtis-pdfstitcher`
@@ -104,6 +107,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
 - **svg-path-editor** (app): you need to hand-tweak SVG path commands visually. `id:yqnn-svg-path-editor`
 - **SVGcode** (app): you need to turn a bitmap into an SVG without installing anything. `id:tomayac-svgcode`
+- **Tahoma2D** (app): Use for 2D or stop motion when OpenToonz feels heavy. `id:tahoma2d-tahoma2d`
 - **TextureCraft** (app): you need a free alternative to Substance Painter for texturing models. `id:storytold-texturecraft`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
 - **vecto** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:danielmevit-vecto`

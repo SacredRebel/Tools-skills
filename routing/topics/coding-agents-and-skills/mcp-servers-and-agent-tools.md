@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: MCP servers and agent tools
 
-Full detail for 33 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 34 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **NVIDIA SkillSpector** (agent-tool, Apache-2.0) Open-source security scanner that evaluates AI agent skills for prompt injection, malicious patterns, data exfiltration and other supply-chain risks. _Use when:_ Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. <https://github.com/NVIDIA/SkillSpector> `id:nvidia-skillspector`
 - **PINE** (agent-tool, MIT) Reactive harness for agents (npm @pmndre/pine): agents react to stimuli such as watched folders, commands and websites, alongside chat, coding, tasks, memory and orchestration. _Use when:_ you want agents that react to events and file or site changes rather than only waiting for chat prompts. <https://github.com/pmndre/pine> `id:pmndre-pine`
 - **plugin-ultracode** (agent-tool) Ultracode plugin for the OpenAI Codex CLI that brings dynamic multi-agent workflows to Codex. _Use when:_ you want an ultracode-style plugin for the Codex CLI. <https://github.com/just-every/plugin-ultracode> `id:just-every-plugin-ultracode`
+- **ReelMimic** (agent-tool, MIT) Agent workflow that makes a new 2D or motion graphics video in the style of a reference video. _Use when:_ a series look should be derived from a reference you are allowed to learn from. <https://github.com/edenfunf/reelmimic> `id:edenfunf-reelmimic`
 - **repomix** (agent-tool, MIT) 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more. _Use when:_ Package a repository into a compact agent-friendly file for code review or project context. <https://github.com/yamadashy/repomix> `id:github-yamadashy-repomix`
 - **rtk** (agent-tool, Apache-2.0) CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies _Use when:_ Reduce coding-agent token expenditure from common terminal commands without losing key errors. <https://github.com/rtk-ai/rtk> `id:github-rtk-ai-rtk`
 - **serena** (agent-tool) A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent _Use when:_ Enable semantic code retrieval and targeted edits through an MCP coding toolkit. <https://github.com/oraios/serena> `id:github-oraios-serena`

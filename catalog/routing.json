@@ -16894,6 +16894,32 @@
       "workflow": "workflows/game-movement-controls-and-animation.md",
       "cautions": "Nothing was run. Check frame rate on a machine without a graphics card; install only with the owner's yes.",
       "featured": false
+    },
+    "episodic-content-studio": {
+      "title": "Episodic content studio: series, consistency and every social format",
+      "summary": "Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series.",
+      "categories": [
+        "Video & Motion",
+        "AI Agents & Skills",
+        "AI Image & Video",
+        "Marketing & Launch",
+        "Creative Apps & Editors"
+      ],
+      "match_tags": [
+        "content-studio",
+        "consistency",
+        "storyboard"
+      ],
+      "start_here": [
+        "machina-exm-film-studio-skills",
+        "orkas-ai-orkas-videostudio",
+        "arcreel-arcreel",
+        "msujoy149-consistency-frame"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/episodic-content-studio.md",
+      "cautions": "Run the setup interview first. Paid generators last, with cost quoted. Publish and install only with the owner's yes.",
+      "featured": false
     }
   }
 }

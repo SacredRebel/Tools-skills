@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 194 across 11 categories
+- Entries: 212 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,9 +35,9 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (194 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (212 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (55) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
+### Agent skills and collections (61) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
 - **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
@@ -46,12 +46,15 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
 - **add-zooms** (agent-skill): a flat talking-head clip needs automatic punch-ins timed to the transcript. `id:github-louisedesadeleer-add-zooms`
 - **agent-opus** (agent-skill): an agent should clip locally on a GPU without a subscription. `id:atherion005-byte-agent-opus`
+- **agent-video-editor** (agent-skill): raw takes need a clean cut. `id:rahadexe-agent-video-editor`
+- **agent-video-kit** (agent-skill): Use for narrated 9:16 explainers from a brief or script. `id:runesleo-agent-video-kit`
 - **ai-video-editing-skill** (agent-skill): an agent should turn raw footage into a finished edit. `id:znyupup-ai-video-editing-skill`
 - **ai-video-storyboard-skill** (agent-skill): an agent should turn a brief into a multi-shot video storyboard. `id:aicontentskills-ai-video-storyboard-skill`
 - **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Auto Captions Skill** (agent-skill): an agent should caption a batch of videos locally. `id:social-media-skills-auto-captions-skill`
 - **Awesome-AI-Image-Prompts** (collection): you need 1,000+ copy-ready image prompts including product photography. `id:devanshug2307-awesome-ai-image-prompts`
+- **awesome-ai-video-editing** (collection): Use to find further editing tools. `id:supersynergy-awesome-ai-video-editing`
 - **Awesome-Design-Tokens** (collection): learning or choosing tools for design tokens. `id:sturobson-awesome-design-tokens`
 - **awesome-gpt-image-2** (collection): you need tested example prompts for GPT image generation to adapt for brand work. `id:freestylefly-awesome-gpt-image-2`
 - **awesome-gpt-image-2** (collection): you want a large daily-updated GPT Image prompt library. `id:youmind-openlab-awesome-gpt-image-2`
@@ -70,6 +73,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **ecommerce-video-skills** (agent-skill): an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpe `id:xianyu110-ecommerce-video-skills`
 - **eva-video-style** (agent-skill): editing talking-head videos with ready templates through an agent. `id:rovereva-eva-video-style`
 - **favstash-ai-video-editing-skills** (agent-skill): an agent should create Reels, TikToks and Shorts with captions and adaptive editing. `id:alisadiq-ai-favstash-ai-video-editing-skills`
+- **Film Studio Skills** (agent-skill): characters and places must stay identical across many generated shots. `id:machina-exm-film-studio-skills`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
 - **gpt-image-2-skill** (agent-skill): Claude Code or Codex should generate and edit images with GPT Image, with a CLI, web UI and desktop workbench. `id:wangnov-gpt-image-2-skill`
 - **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
@@ -79,12 +83,14 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
 - **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
 - **logo-generator-skill** (agent-skill): an agent should design logo options and export them as files. `id:op7418-logo-generator-skill`
+- **Marketing videos with a coding agent** (agent-skill): Use for product and campaign videos around a series. `id:sub-level-marketing-videos`
 - **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
 - **open-edits** (agent-skill): you want a Claude-driven editing pipeline or want to reverse-engineer the structure of an existing video edit. `id:github-kevinbadi-open-edits`
 - **pixel2motion** (agent-skill): you want a logo animated for web or video. `id:nolangz-pixel2motion`
 - **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
+- **Remotion Superpowers** (agent-skill): episodes or promos are built as code with Remotion. `id:dojocodinglabs-remotion-superpowers`
 - **Remotion templates** (collection): starting a Remotion project from ready effects. `id:reactvideoeditor-remotion-templates`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
 - **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
@@ -95,7 +101,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **video-use** (agent-skill): you want Claude Code to cut raw footage into a finished video without presets or an editing app. `id:browser-use-video-use`
 - **YouTube AI Motion Graphics** (collection): making animated explainer visuals for YouTube. `id:sirioberati-youtube-ai-motion-graphics`
 
-### MCP servers and agent tools (6) - full detail: [brand-image-and-video-studio/mcp-servers-and-agent-tools.md](brand-image-and-video-studio/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (8) - full detail: [brand-image-and-video-studio/mcp-servers-and-agent-tools.md](brand-image-and-video-studio/mcp-servers-and-agent-tools.md)
 
 - **kinocut** (agent-tool): an agent should edit video with FFmpeg and HyperFrames through a guardrailed MCP server. `id:kyanitelabs-kinocut`
 - **Video Studio Editor** (agent-tool): Claude should cut, caption and reformat videos by itself and check its own output. `id:maowiz-video-studio-editor`
@@ -103,6 +109,8 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **Bernard Studio** (agent-tool): you are on a Mac and want guided social posts from your own footage. `id:jensheitmann-bernard-studio`
 - **ffmpeg-mcp (reels and shorts)** (agent-tool): an agent should format and caption vertical videos through MCP. `id:yubraaj11-ffmpeg-mcp`
 - **nanobanana-mcp-server** (agent-tool): an agent should generate or edit images with Google's Gemini image models through MCP. `id:zhongweili-nanobanana-mcp-server`
+- **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
+- **ReelMimic** (agent-tool): a series look should be derived from a reference you are allowed to learn from. `id:edenfunf-reelmimic`
 
 ### Frameworks, libraries and SDKs (21) - full detail: [brand-image-and-video-studio/frameworks-libraries-and-sdks.md](brand-image-and-video-studio/frameworks-libraries-and-sdks.md)
 
@@ -128,7 +136,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **TalkingHead** (library): a web page needs a 3D avatar with real-time lip-sync. `id:met4citizen-talkinghead`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 
-### Apps, platforms, APIs and websites (82) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (88) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
 
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **ClipMint** (app): you want clip finding, captions and YouTube upload in one local tool. `id:klez799-clipmint`
@@ -143,8 +151,10 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **AI video prompt framework (8 layers)** (website): you want a reusable checklist for structuring video prompts. `id:ai-video-prompt-framework-8-layers`
 - **AI-Flow print-on-demand product photos** (platform): turning flat POD mockups into lifestyle images; check the print stays exact. `id:ai-flow-print-on-demand-product-photos`
 - **ai-logo-studio** (app): you want an open-source starting point for AI logo and brand identity generation. `id:samuraigpt-ai-logo-studio`
+- **ArcReel** (app): you want a ready studio from text to video; generation calls hosted models. `id:arcreel-arcreel`
 - **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
+- **cartcut** (app): edits need motion effects and agent control. `id:cartesiancs-cartcut`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Background-Replacement** (utility): a ComfyUI pipeline must swap a product photo's background. `id:meap158-comfyui-background-replacement`
@@ -176,6 +186,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **Google: best practices for generating videos** (website): you need reliable video outputs from Veo and want the vendor's tips. `id:google-best-practices-for-generating-videos`
 - **HiPixel** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:okooo5km-hipixel`
 - **igedits** (platform): you want a self-hosted clipping service your agents can call. `id:tass055-igedits`
+- **Jellyfish** (app): a chapter has to become a storyboard with consistent references. `id:forget-c-jellyfish`
 - **Kling 4.0 prompt guide** (website): writing structured, timed prompts for Kling. `id:kling-4-0-prompt-guide`
 - **Kling AI** (platform): you need generated video clips from prompts or stills. `id:kling-ai`
 - **logocreator** (app): you want a free open-source logo generator to start from. `id:nutlope-logocreator`
@@ -187,10 +198,12 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **Namelix** (platform): starting a business and you need name ideas with a logo preview. `id:namelix`
 - **Open Generative AI** (app): you want an open-source AI image and video studio you can modify; check API costs before relying on it. `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield AI** (app): you want a self-hostable image-generation studio that supports multiple models. `id:open-higgsfield-ai`
+- **OpenChatCut** (app): chatting an edit into an editable multi-track project. `id:0xsline-openchatcut`
 - **OpenMontage** (app): you want an open-source AI studio that turns an idea into script, cast, storyboard, video and voice for short videos and product ads. `id:charliewwdev-openmontage`
 - **OpenMotion** (app): you want to copy the editing style of a reel you like with your own assets. `id:nexu-io-openmotion`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
 - **Photoroom** (platform): you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. `id:photoroom`
+- **pireel** (app): you want to review and adjust an agent's edit on a timeline. `id:pireel-pireel`
 - **Pixelcut** (platform): you need cheap cutouts, white backgrounds and quick product shots, from a phone or the web. `id:pixelcut`
 - **Pixelle-Video** (app): you want a fully automated short-video pipeline; review output and check rights. `id:ath-maas-pixelle-video`
 - **Printful API** (platform): an agent or script should create Printful products and mockups programmatically. `id:printful-api`
@@ -206,6 +219,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
 - **Submagic** (platform): you want polished animated captions without running your own pipeline. `id:submagic`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
+- **Timeline Studio** (app): Use for light editing in the browser; some AI features use WebGPU. `id:martindelophy-ai-video-editor`
 - **video2x** (utility): upscaling or smoothing video with machine learning. `id:k4yt3x-video2x`
 - **Vinc: what official AI video prompt guides say** (website): adapting one shot across several video models and you want to see where the vendors disagree. `id:vinc-what-official-ai-video-prompt-guides-say`
 - **waifu2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nagadomi-waifu2x`
@@ -213,7 +227,7 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
 - **yap-editor** (app): you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. `id:jensheitmann-yap-editor`
 
-### Models, research and datasets (25) - full detail: [brand-image-and-video-studio/models-research-and-datasets.md](brand-image-and-video-studio/models-research-and-datasets.md)
+### Models, research and datasets (28) - full detail: [brand-image-and-video-studio/models-research-and-datasets.md](brand-image-and-video-studio/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
@@ -230,20 +244,24 @@ Large list (194 entries): every entry is listed below in brief. Open the group f
 - **HunyuanVideo-I2V** (model): animating a brand image into video with an open model. `id:tencent-hunyuan-hunyuanvideo-i2v`
 - **InfiniteTalk** (model): you need unlimited-length talking video from an image and audio; get consent for real likenesses. `id:meigen-ai-infinitetalk`
 - **LatentSync** (model): a character's mouth must match new or translated dialogue and you have an NVIDIA GPU. `id:bytedance-latentsync`
+- **LTX-2** (model): a strong graphics card or rented GPU is available for consistent video shots. `id:lightricks-ltx-2`
 - **LTX-Video** (model): you need fast local video drafts to try many prompt ideas on a capable GPU. `id:lightricks-ltx-video`
 - **Matte-Anything** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:hustvl-matte-anything`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
+- **MuseTalk** (model): a speaking face must match narration or dubbing. `id:tmelyralab-musetalk`
 - **PersonaLive** (research): Study expressive portrait animation for live streaming, with consent from people whose images are processed. `id:github-gvclab-personalive`
+- **Phantom** (model): a character from reference images must appear in generated video on a GPU. `id:phantom-video-phantom`
 - **RMBG-3.0** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:bria-ai-rmbg-3-0`
 - **stable-diffusion-webui-rembg** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:automatic1111-stable-diffusion-webui-rembg`
 - **Wan2.2** (model): you need open-weights video generation you can run locally or in your own pipeline instead of a hosted video API; the 5B variant fits a single high-en `id:wan-video-wan22`
 - **withoutbg-python** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:withoutbg-withoutbg-python`
 - **ZIM** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:naver-ai-zim`
 
-### Learning, examples and other (5) - full detail: [brand-image-and-video-studio/learning-examples-and-other.md](brand-image-and-video-studio/learning-examples-and-other.md)
+### Learning, examples and other (6) - full detail: [brand-image-and-video-studio/learning-examples-and-other.md](brand-image-and-video-studio/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
+- **AI animation pipeline (lyrics to video)** (example): Use as a worked example of making animation without paid tools. `id:xliuliu66x-maker-ai-animation-pipeline`
 - **Awesome Opus 5.5 Videos** (repository): you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. `id:awesome-opus-5-5-videos`
 - **creativly.ai-brand-video-remotion** (example): you want a full worked Remotion brand video with 17 scenes to study or adapt. `id:naveen-annam-creativly-ai-brand-video-remotion`
 - **DepthFlow** (repository): you want to turn a still image into a 3D parallax video. `id:brokensource-depthflow`

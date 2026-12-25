@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 328 across 28 categories
+- Entries: 334 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (328 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (334 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (201) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (206) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -65,6 +65,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
 - **add-zooms** (agent-skill): a flat talking-head clip needs automatic punch-ins timed to the transcript. `id:github-louisedesadeleer-add-zooms`
 - **Agent-Skills-for-Context-Engineering** (collection): you want skills that teach agents context engineering and multi-agent architecture patterns. `id:muratcankoylan-agent-skills-for-context-engineering`
+- **agent-video-editor** (agent-skill): raw takes need a clean cut. `id:rahadexe-agent-video-editor`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
 - **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
@@ -122,6 +123,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **claude-youtube-editor** (agent-skill): you record talking-head footage and want Claude Code to perform the edit rather than cutting manually. `id:github-hassancs91-claude-youtube-editor`
 - **color-grade-ai** (agent-skill): you want a generated LUT file for a look instead of hand-grading in Resolve or Premiere. `id:github-isaacrowntree-color-grade-ai`
+- **Consistency Frame** (agent-skill): a series needs written rules for identity, voice and performance on any agent. `id:msujoy149-consistency-frame`
 - **context-engineering-kit** (collection): you want hand-crafted skills that improve agent result quality. `id:neolabhq-context-engineering-kit`
 - **Craft Skills** (collection): an agent will work on or drive the Craft apps and needs the maintainers' shared skills. `id:storytold-craft-skills`
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
@@ -138,6 +140,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **Everything Claude Code** (agent-skill): you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. `id:affaan-m-everything-claude-code`
 - **favstash-ai-video-editing-skills** (agent-skill): an agent should create Reels, TikToks and Shorts with captions and adaptive editing. `id:alisadiq-ai-favstash-ai-video-editing-skills`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
+- **Film Studio Skills** (agent-skill): characters and places must stay identical across many generated shots. `id:machina-exm-film-studio-skills`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
@@ -165,6 +168,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
 - **Lottie generator (Diffusion Studio)** (agent-skill): an agent should produce Lottie animations for web or apps. `id:diffusionstudio-lottie`
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
+- **Marketing videos with a coding agent** (agent-skill): Use for product and campaign videos around a series. `id:sub-level-marketing-videos`
 - **material-3-skill** (agent-skill): an agent should build UI that follows Material Design 3 rules. `id:hamen-material-3-skill`
 - **mblode/agent-skills** (collection): you want an agent to polish interface micro-interactions and UI motion beyond basic opacity and transform tweaks. `id:mblode-agent-skills`
 - **mono-color-skill** (agent-skill): you want an agent skill that renders images as one-ink halftone prints suited to screen printing. `id:yanliudesign-mono-color-skill`
@@ -189,6 +193,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
+- **Remotion Superpowers** (agent-skill): episodes or promos are built as code with Remotion. `id:dojocodinglabs-remotion-superpowers`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
 - **Rocket Fuel skill** (agent-skill): you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. `id:jensheitmann-rocket-fuel-skill`
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
@@ -234,7 +239,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **youtube-to-agent** (agent-skill): you want to train an agent for a role from YouTube teachers you trust; upstream targets macOS or Linux. `id:jensheitmann-youtube-to-agent`
 - **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-### MCP servers and agent tools (33) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (34) - full detail: [coding-agents-and-skills/mcp-servers-and-agent-tools.md](coding-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **Claude Code** (agent-tool): you want the agent that most of this catalog's skills, plugins and MCP servers plug into. `id:anthropics-claude-code`
@@ -264,6 +269,7 @@ Large list (328 entries): every entry is listed below in brief. Open the group f
 - **NVIDIA SkillSpector** (agent-tool): Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. `id:nvidia-skillspector`
 - **PINE** (agent-tool): you want agents that react to events and file or site changes rather than only waiting for chat prompts. `id:pmndre-pine`
 - **plugin-ultracode** (agent-tool): you want an ultracode-style plugin for the Codex CLI. `id:just-every-plugin-ultracode`
+- **ReelMimic** (agent-tool): a series look should be derived from a reference you are allowed to learn from. `id:edenfunf-reelmimic`
 - **repomix** (agent-tool): Package a repository into a compact agent-friendly file for code review or project context. `id:github-yamadashy-repomix`
 - **rtk** (agent-tool): Reduce coding-agent token expenditure from common terminal commands without losing key errors. `id:github-rtk-ai-rtk`
 - **serena** (agent-tool): Enable semantic code retrieval and targeted edits through an MCP coding toolkit. `id:github-oraios-serena`

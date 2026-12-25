@@ -2,8 +2,8 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 138 | Featured: 8
-- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
+- Entries: 147 | Featured: 8
+- Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
 ## How to use this file (do not skip)
@@ -29,7 +29,7 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (147 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (15) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **unsplash-js** (library): a site or agent should fetch licensed stock photos via the official Unsplash API. `id:unsplash-unsplash-js`
 
-### Apps, platforms, APIs and websites (75) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (80) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
 - **OpenAI image prompting guide** (website): working with ChatGPT or the API for images and you want the official prompt structure. `id:openai-image-prompting-guide`
@@ -75,6 +75,8 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **Adobe Firefly** (platform): you need commercially safer generative images in the Adobe ecosystem. `id:adobe-firefly`
 - **AI video prompt framework (8 layers)** (website): you want a reusable checklist for structuring video prompts. `id:ai-video-prompt-framework-8-layers`
 - **AI-Flow print-on-demand product photos** (platform): turning flat POD mockups into lifestyle images; check the print stays exact. `id:ai-flow-print-on-demand-product-photos`
+- **ArcReel** (app): you want a ready studio from text to video; generation calls hosted models. `id:arcreel-arcreel`
+- **BeatDesign** (app): you want a Higgsfield-style board you control. `id:beatapi-beatdesign`
 - **Botika** (platform): apparel or merch needs model photos without booking models; check that prints and text stay accurate. `id:botika`
 - **Claid.ai** (platform): you sell clothing and want on-model shots from flat or hanger photos, or an API to automate catalog images. `id:claid-ai`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
@@ -105,6 +107,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **Higgsfield AI** (platform): you want hosted top-tier video and image models inside Claude via MCP and accept a subscription. `id:higgsfield-ai`
 - **HiPixel** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:okooo5km-hipixel`
 - **Ideogram** (platform): images need legible typography such as posters and logos. `id:ideogram`
+- **Jellyfish** (app): a chapter has to become a storyboard with consistent references. `id:forget-c-jellyfish`
 - **Kling 4.0 prompt guide** (website): writing structured, timed prompts for Kling. `id:kling-4-0-prompt-guide`
 - **Kling AI** (platform): you need generated video clips from prompts or stills. `id:kling-ai`
 - **Krea** (platform): you want fast iterative visual exploration and upscaling. `id:krea`
@@ -116,6 +119,7 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **MiniMax** (platform): you need speech or video generation through one API, as an alternative to ElevenLabs for voice. `id:minimax`
 - **MuMuAINovel** (app): Open-source AI-assisted novel writing environment for outlines, characters, worldbuilding and chapters; likely the 'MooMoo AI Novel' shown in the scre `id:github-xiamuceer-j-mumuainovel`
 - **MxPage** (app): you want a local, self-hostable workbench for product main images and detail pages, batch image translation and agent workflows; docs mostly Chinese. `id:ziguishian-mxpage`
+- **Open AI Micro-Drama Generator** (app): you accept paid hosted models for vertical drama clips. `id:anil-matcha-open-ai-micro-drama-generator`
 - **Open Generative AI** (app): you want an open-source AI image and video studio you can modify; check API costs before relying on it. `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield** (app): you want one studio to generate images and video with unified controls across several models. `id:open-higgsfield`
 - **Open Higgsfield AI** (app): you want a self-hostable image-generation studio that supports multiple models. `id:open-higgsfield-ai`
@@ -141,9 +145,10 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **waifu2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nagadomi-waifu2x`
 - **waifu2x-ncnn-vulkan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:nihui-waifu2x-ncnn-vulkan`
 - **web-realesrgan** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:xororz-web-realesrgan`
+- **Wind Comic** (app): studying or trying a one-idea-to-episode pipeline. `id:chrischen667788-wind-comic`
 - **Zemith for ecommerce sellers** (platform): you want photos, listing text and a video ad from one subscription. `id:zemith-for-ecommerce-sellers`
 
-### Models, research and datasets (37) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
+### Models, research and datasets (40) - full detail: [ai-image-and-video/models-research-and-datasets.md](ai-image-and-video/models-research-and-datasets.md)
 
 - **BiRefNet** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:zhengpeng7-birefnet`
 - **Segment Anything (SAM)** (model): you need prompt-driven object masks, for example for cutouts, editing or dataset labelling. `id:facebookresearch-segment-anything`
@@ -165,13 +170,16 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **Inpaint-Anything** (model): an agent must find and separate every individual design element in a concept image. `id:geekyutao-inpaint-anything`
 - **joycaption** (model): you need captions for images, for example to prepare LoRA training data. `id:fpgaminer-joycaption`
 - **lang-segment-anything** (model): an agent must find and separate every individual design element in a concept image. `id:luca-medeiros-lang-segment-anything`
+- **LTX-2** (model): a strong graphics card or rented GPU is available for consistent video shots. `id:lightricks-ltx-2`
 - **magic-copy** (model): an agent must find and separate every individual design element in a concept image. `id:kevmo314-magic-copy`
 - **Magic-TryOn** (model): you need research code for video virtual try-on; check its licence before any commercial use. `id:vivocameraresearch-magic-tryon`
 - **Matte-Anything** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:hustvl-matte-anything`
+- **MuseTalk** (model): a speaking face must match narration or dubbing. `id:tmelyralab-musetalk`
 - **OOTDiffusion** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:levihsu-ootdiffusion`
 - **opentryon** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:tryonlabs-opentryon`
 - **OutfitAnyone** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:humanaigc-outfitanyone`
 - **PersonaLive** (research): Study expressive portrait animation for live streaming, with consent from people whose images are processed. `id:github-gvclab-personalive`
+- **Phantom** (model): a character from reference images must appear in generated video on a GPU. `id:phantom-video-phantom`
 - **RMBG-3.0** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:bria-ai-rmbg-3-0`
 - **sam-hq** (model): an agent must find and separate every individual design element in a concept image. `id:syscv-sam-hq`
 - **sam2** (model): an agent must find and separate every individual design element in a concept image. `id:facebookresearch-sam2`
@@ -183,7 +191,8 @@ Large list (138 entries): every entry is listed below in brief. Open the group f
 - **withoutbg-python** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:withoutbg-withoutbg-python`
 - **ZIM** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:naver-ai-zim`
 
-### Learning, examples and other (1) - full detail: [ai-image-and-video/learning-examples-and-other.md](ai-image-and-video/learning-examples-and-other.md)
+### Learning, examples and other (2) - full detail: [ai-image-and-video/learning-examples-and-other.md](ai-image-and-video/learning-examples-and-other.md)
 
+- **AI animation pipeline (lyrics to video)** (example): Use as a worked example of making animation without paid tools. `id:xliuliu66x-maker-ai-animation-pipeline`
 - **text to image** (repository): Use only as a historical reference for early text-to-image synthesis with thought vectors. `id:paarthneekhara-text-to-image`
 

@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 59 across 11 categories
+- Entries: 60 across 11 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -65,7 +65,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **vue-audio-visual** (library, MIT) VueJS audio visualization components _Use when:_ your app is Vue and you want audio visualisation components. <https://github.com/staskobzar/vue-audio-visual> `id:staskobzar-vue-audio-visual`
 - **WebGAL** (framework, MPL-2.0) Web-based visual novel engine with a simple scripting language and an editor, so stories run in the browser. _Use when:_ building a visual novel that runs in the browser. <https://github.com/OpenWebGAL/WebGAL> `id:openwebgal-webgal`
 
-### Apps, platforms, APIs and websites (22)
+### Apps, platforms, APIs and websites (23)
 
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
 - **excalidraw** (app, MIT) Open-source virtual whiteboard with hand-drawn diagrams, an embeddable React component, scene JSON, assets, export formats, collaboration hooks and extensive drawing tools. _Use when:_ you want a complete MIT-licensed whiteboard editor to embed or study for a local app, especially sketch-style diagrams, scene export and local persistence. <https://github.com/excalidraw/excalidraw> `id:excalidraw-excalidraw`
@@ -78,6 +78,7 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 - **chronicler** (app) Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device. _Use when:_ you build fictional worlds in a local wiki. <https://github.com/mak-kirkland/chronicler> `id:mak-kirkland-chronicler`
 - **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
 - **draw.io** (app, Apache-2.0) Mature client-side diagramming editor with a large shape system, XML-based documents, export formats, embedding options and offline-capable app variants. _Use when:_ you need a reference or integration target for mature diagramming behavior, draw.io compatibility, embeddable diagram editing or export conventions. <https://github.com/jgraph/drawio> `id:jgraph-drawio`
+- **Fountain Writer Tool** (app, MIT) Free offline screenplay editor for the Fountain format, in the browser or desktop. _Use when:_ a person wants to edit episode scripts comfortably. <https://github.com/ricolandia/Fountain-Writer-Tool> `id:ricolandia-fountain-writer-tool`
 - **GitDiagram** (app, MIT) Turns any GitHub repository into an interactive architecture diagram, with an MCP server and optional narrated video; replace hub with diagram in the URL. _Use when:_ you need to understand how an unfamiliar codebase fits together before reading the files. <https://github.com/ahmedkhaleel2004/gitdiagram> `id:ahmedkhaleel2004-gitdiagram`
 - **Himalayan Academy Jyotisa - Our Inner Sky** (website) Himalayan Academy's interactive Vedic astrology (Jyotisa) sky and birth-chart tool. _Use when:_ you need a reference interactive Vedic chart and sky visualization for astrology-interface design work. <https://www.himalayanacademy.com/planets/> `id:himalayan-academy-jyotisa`
 - **kanka** (platform) Worldbuilding and tabletop RPG campaign manager for characters, locations, timelines and notes. _Use when:_ managing RPG campaigns and settings. <https://github.com/owlchester/kanka> `id:owlchester-kanka`

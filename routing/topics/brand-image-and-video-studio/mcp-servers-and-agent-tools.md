@@ -1,6 +1,6 @@
 # Brand image and video studio: MCP servers and agent tools
 
-Full detail for 6 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 8 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,4 +10,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Bernard Studio** (agent-tool, unknown) Claude Code plugin that walks through making reels, carousels and animated pieces in preset styles from your own footage. _Use when:_ you are on a Mac and want guided social posts from your own footage. <https://github.com/JensHeitmann/bernard-studio> `id:jensheitmann-bernard-studio`
 - **ffmpeg-mcp (reels and shorts)** (agent-tool, MIT) FFmpeg MCP server for AI video editing with auto captions and formatting for Instagram Reels, YouTube Shorts and TikTok. _Use when:_ an agent should format and caption vertical videos through MCP. <https://github.com/yubraaj11/ffmpeg-mcp> `id:yubraaj11-ffmpeg-mcp`
 - **nanobanana-mcp-server** (agent-tool, MIT) AI image generation MCP server powered by Google Gemini, with smart model selection and 4K output _Use when:_ an agent should generate or edit images with Google's Gemini image models through MCP. <https://github.com/zhongweili/nanobanana-mcp-server> `id:zhongweili-nanobanana-mcp-server`
+- **Orkas VideoStudio** (agent-tool, MIT) Video editor for coding agents: edits footage, motion graphics, narration and music; editing and captions need no API keys. _Use when:_ an agent should cut episodes from files on this machine. <https://github.com/Orkas-AI/Orkas-VideoStudio> `id:orkas-ai-orkas-videostudio`
+- **ReelMimic** (agent-tool, MIT) Agent workflow that makes a new 2D or motion graphics video in the style of a reference video. _Use when:_ a series look should be derived from a reference you are allowed to learn from. <https://github.com/edenfunf/reelmimic> `id:edenfunf-reelmimic`
 

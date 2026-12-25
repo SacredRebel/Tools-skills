@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: MCP servers and agent tools
 
-Full detail for 19 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 20 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ffmpeg-mcp-lite** (agent-tool, MIT) Lightweight MCP server for video and audio via FFmpeg: convert, compress, trim, extract audio and add subtitles. _Use when:_ you need a small, simple ffmpeg MCP. <https://github.com/kevinwatt/ffmpeg-mcp-lite> `id:kevinwatt-ffmpeg-mcp-lite`
 - **KinoPipe MCP** (agent-tool) Remote MCP server for hosted FFmpeg editing with 40+ typed tools: trim, split by scenes, find highlights, transcribe, subtitles, reframe for Reels, TikTok and Shorts. Free plan then paid credits. _Use when:_ an agent needs cloud video editing without local ffmpeg. <https://github.com/nicolascoutureau/kinopipe-mcp> `id:nicolascoutureau-kinopipe-mcp`
 - **mcp-youtube** (agent-tool, MIT) Token-efficient YouTube Data API MCP server returning structured data for LLMs. _Use when:_ an agent researches YouTube channels and videos cheaply. <https://github.com/kirbah/mcp-youtube> `id:kirbah-mcp-youtube`
+- **Orkas VideoStudio** (agent-tool, MIT) Video editor for coding agents: edits footage, motion graphics, narration and music; editing and captions need no API keys. _Use when:_ an agent should cut episodes from files on this machine. <https://github.com/Orkas-AI/Orkas-VideoStudio> `id:orkas-ai-orkas-videostudio`
 - **premiere-pro-mcp** (agent-tool, MIT) Another MCP server for Adobe Premiere Pro automation. _Use when:_ Use as an alternative Premiere MCP to compare. <https://github.com/leancoderkavy/premiere-pro-mcp> `id:leancoderkavy-premiere-pro-mcp`
 - **TubeLab YouTube MCP** (agent-tool) MCP server that gives Claude live YouTube channel data and outlier/viral-video detection for content strategy. _Use when:_ Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. <https://tubelab.net/youtube-mcp/claude> `id:tubelab-youtube-mcp`
 - **video-editing-mcp** (agent-tool) MCP server for the Video Jungle service: let an agent search, analyze and edit video collections. _Use when:_ an agent should search and edit videos through the Video Jungle MCP. <https://github.com/burningion/video-editing-mcp> `id:burningion-video-editing-mcp`

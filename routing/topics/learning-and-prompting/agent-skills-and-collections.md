@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 62 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 63 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-ai-archviz** (collection, CC0-1.0) Curated list of AI tools for turning photos, plans and models into renders and walkthroughs. _Use when:_ Use to look for more architectural visualization tools. <https://github.com/QuantGeekDev/awesome-ai-archviz> `id:quantgeekdev-awesome-ai-archviz`
 - **awesome-ai-copyrighting** (collection, MIT) A curated list of AI tools, libraries, prompts, and resources for high-quality, automated copywriting. Covers blog posts, ad copy, product descriptions, email marketing, and more. _Use when:_ you need a curated list of AI tools, prompts and resources for copywriting such as product descriptions and ad copy. <https://github.com/best-of-ai/awesome-ai-copyrighting> `id:best-of-ai-awesome-ai-copyrighting`
 - **awesome-ai-engineering** (collection, MIT) A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems. _Use when:_ you need a map of AI engineering resources. <https://github.com/dipakkr/awesome-ai-engineering> `id:dipakkr-awesome-ai-engineering`
+- **awesome-ai-video-editing** (collection, CC0-1.0) Curated list of agent-friendly video editing and production tools. _Use when:_ Use to find further editing tools. <https://github.com/Supersynergy/awesome-ai-video-editing> `id:supersynergy-awesome-ai-video-editing`
 - **awesome-ai-voice** (collection, MIT) List of open-source TTS, voice cloning, and music generation models _Use when:_ surveying open-source voice and music generation models. <https://github.com/wildminder/awesome-ai-voice> `id:wildminder-awesome-ai-voice`
 - **awesome-audio-dsp** (collection, CC0-1.0) My curated list of audio DSP and plugin development resources (Github fork) _Use when:_ you want curated audio DSP and plugin development resources. <https://github.com/BillyDM/awesome-audio-dsp> `id:billydm-awesome-audio-dsp`
 - **awesome-audio-visualization** (collection) A curated list about Audio Visualization. _Use when:_ you want a curated list of audio-visualization libraries and demos for audio-reactive site visuals. <https://github.com/willianjusten/awesome-audio-visualization> `id:willianjusten-awesome-audio-visualization`

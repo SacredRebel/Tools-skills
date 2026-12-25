@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 73 across 8 categories
+- Entries: 74 across 8 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,10 +30,11 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 
 ## Everything tagged for this topic
 
-Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (5) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
+### Agent skills and collections (6) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
 
+- **agent-video-kit** (agent-skill): Use for narrated 9:16 explainers from a brief or script. `id:runesleo-agent-video-kit`
 - **Auto Captions Skill** (agent-skill): an agent should caption a batch of videos locally. `id:social-media-skills-auto-captions-skill`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
 - **clipper-skill** (agent-skill): Claude Code should clip podcasts or broadcasts into short posts. `id:realadii-clipper-skill`

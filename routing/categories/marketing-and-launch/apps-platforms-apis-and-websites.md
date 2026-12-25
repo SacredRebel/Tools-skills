@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 90 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 92 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Amacapy** (app) Bot that scrapes Amazon and publishes offers with affiliate links to Telegram channels. _Use when:_ running a Telegram deals channel; follow Amazon Associates and Telegram rules. <https://github.com/sulasoft/Amacapy-Bot-Telegram-Amazon-Affiliates> `id:sulasoft-amacapy-bot-telegram-amazon-affiliates`
 - **Amazon Associates operating agreement** (website) Amazon's Associates Program Operating Agreement with the rules for links, disclosure, prices and email. _Use when:_ you promote Amazon products, to avoid violations that can close an account. <https://affiliate-program.amazon.com/help/operating/agreement> `id:amazon-associates-operating-agreement`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website) Vendor-written comparison of AI e-commerce video tools (Arcads, Creatify, Pippit, Topview, HeyGen, Runway, Higgsfield) with inputs, prices and best uses, checked in 2026. Written by a competitor, so cross-check. _Use when:_ shortlisting hosted video-ad tools and checking their inputs and prices. <https://www.arcads.ai/blog/ecommerce-video-ad-generator> `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
+- **BrightBean Studio** (app, AGPL-3.0) Self-hosted social media management for scheduling and publishing. _Use when:_ Use to schedule episodes across accounts without a monthly tool. <https://github.com/brightbeanxyz/brightbean-studio> `id:brightbeanxyz-brightbean-studio`
 - **Buffer** (platform) Social media scheduling and analytics tool with AI assistant. _Use when:_ you schedule posts across social accounts. <https://buffer.com/> `id:buffer`
 - **ClickBank** (platform) Marketplace of digital products with no website requirement to join. Quality varies a lot, so vet every offer. _Use when:_ promoting digital products; avoid hype claims and vet refund rates. <https://www.clickbank.com/> `id:clickbank`
 - **clothink** (platform) UK AI product-development workspace for apparel: sketches from words or photos, colour palettes, artwork, photoreal mockups, and AI-drafted editable tech packs (BOM, size chart, construction notes) exported as PDF or Excel. Not pattern CAD or physics 3D. _Use when:_ you need sketches, mockups and a supplier-ready tech pack for a single product without 3D skills. <https://clothink.ai/> `id:clothink`
@@ -61,6 +62,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **PoopUp** (platform) Website pop-up notification widget that shows attention-grabbing messages to visitors to drive conversions. _Use when:_ you want quick on-site pop-up notifications to test conversion nudges on a landing page. <https://poopup.co/> `id:poopup`
 - **postiz-cheap** (platform, MIT) Free, open-source Postiz alternative: self-host a social media scheduler with an AI post writer, content calendar, and publishing across 8 platforms. MIT licensed; external provider charges may apply. _Use when:_ you want a free self-hosted scheduler with an AI post writer; publishing runs through a third-party service. <https://github.com/SamurAIGPT/postiz-cheap> `id:samuraigpt-postiz-cheap`
 - **postiz-n8n** (utility, MIT) This is the Postiz n8n custom node repository _Use when:_ n8n workflows should create Postiz posts. <https://github.com/gitroomhq/postiz-n8n> `id:gitroomhq-postiz-n8n`
+- **PostSider** (app, AGPL-3.0) Self-hosted scheduler with many connectors, approval stages and an MCP server. _Use when:_ an agent should draft posts and a person approves them. <https://github.com/lumizone/postsider> `id:lumizone-postsider`
 - **Postwise** (platform) AI tool for writing and scheduling posts for X and LinkedIn. _Use when:_ you grow a personal brand on X with AI drafts. <https://postwise.ai/> `id:postwise`
 - **Pozy** (platform) Marketing connector for AI agents: a hosted MCP server and API to post, reply, run ads and read analytics across 28+ platforms from Claude or ChatGPT. Paid plans from $29 a month after a 7-day trial. _Use when:_ you want Claude to publish one clip across social accounts and pull the results; the Clip Drop skills are built on it. <https://pozy.ai/> `id:pozy`
 - **Predis AI** (platform) AI tool that generates social posts, carousels and short videos. _Use when:_ you need social content at volume. <https://predis.ai/> `id:predis-ai`

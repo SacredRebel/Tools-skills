@@ -1,6 +1,6 @@
 # MCP servers and tooling: MCP servers and agent tools
 
-Full detail for 133 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 134 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -100,6 +100,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **notion-mcp-server** (agent-tool, MIT) Official MCP server from Notion that lets agents read and write pages and databases in a workspace. _Use when:_ an agent should read and write your Notion workspace. <https://github.com/makenotion/notion-mcp-server> `id:makenotion-notion-mcp-server`
 - **NVIDIA SkillSpector** (agent-tool, Apache-2.0) Open-source security scanner that evaluates AI agent skills for prompt injection, malicious patterns, data exfiltration and other supply-chain risks. _Use when:_ Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. <https://github.com/NVIDIA/SkillSpector> `id:nvidia-skillspector`
 - **open-streetmap-mcp** (agent-tool, MIT) An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data. _Use when:_ you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. <https://github.com/jagan-shanmugam/open-streetmap-mcp> `id:jagan-shanmugam-open-streetmap-mcp`
+- **Orkas VideoStudio** (agent-tool, MIT) Video editor for coding agents: edits footage, motion graphics, narration and music; editing and captions need no API keys. _Use when:_ an agent should cut episodes from files on this machine. <https://github.com/Orkas-AI/Orkas-VideoStudio> `id:orkas-ai-orkas-videostudio`
 - **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
 - **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **premiere-pro-mcp** (agent-tool, MIT) Another MCP server for Adobe Premiere Pro automation. _Use when:_ Use as an alternative Premiere MCP to compare. <https://github.com/leancoderkavy/premiere-pro-mcp> `id:leancoderkavy-premiere-pro-mcp`

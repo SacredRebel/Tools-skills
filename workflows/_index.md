@@ -16,6 +16,7 @@
 - [Workflow: concept image → vector print files → Printify / Printful](concept-to-print.md)
 - [Construction, modeling and rendering: tools by stage](construction-modeling-and-rendering.md)
 - [Deep development: architecture, orchestration and token discipline](deep-development-with-agent-orchestration.md)
+- [Episodic content studio: start here](episodic-content-studio.md)
 - [Free 3D garment previews for a Shopify store (CLO3D alternatives)](free-3d-garment-preview-to-shopify.md)
 - [Game development pipeline — prototype to shipped game](game-development-pipeline.md)
 - [Game movement, controls and animation](game-movement-controls-and-animation.md)

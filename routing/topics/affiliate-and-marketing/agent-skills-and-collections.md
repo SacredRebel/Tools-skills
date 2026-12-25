@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: Agent skills and collections
 
-Full detail for 42 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 43 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -37,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **humanizer-stack** (agent-skill, MIT) Two-pass Claude Code pipeline that removes signs of AI writing, first in wording and then in structure, with scanner scripts. _Use when:_ titles, descriptions, emails or site copy still read as machine written after a wording-only pass. <https://github.com/JensHeitmann/humanizer-stack> `id:jensheitmann-humanizer-stack`
 - **Marketing for Engineers** (collection) Archived curated collection of marketing articles, guides and tools for developers, indie makers and technical product founders. _Use when:_ Discover practical marketing references for technical products or indie startups; check that linked resources are still current. <https://github.com/goabstract/Marketing-for-Engineers> `id:goabstract-marketing-for-engineers`
 - **Marketing Skills for Claude** (agent-skill, unknown) Collection of Claude marketing skills for Google Ads, Meta Ads, SEO and AI-search visibility, plus optional Ryze advertising MCP integrations. _Use when:_ Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP permissions before connecting. <https://github.com/irinabuht12-oss/marketing-skills> `id:irinabuht12-oss-marketing-skills`
+- **Marketing videos with a coding agent** (agent-skill, MIT) Remotion and Claude Code skills for marketing videos, including an AI footage pipeline. _Use when:_ Use for product and campaign videos around a series. <https://github.com/sub-level/marketing-videos> `id:sub-level-marketing-videos`
 - **postiz-content-skills** (agent-skill, MIT) Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz _Use when:_ Claude Code should turn one article into an SEO post and a short video script. <https://github.com/gitroomhq/postiz-content-skills> `id:gitroomhq-postiz-content-skills`
 - **Salesably Marketplace** (collection, MIT) Claude Code plugin marketplace of sales and marketing frameworks and methodologies from Salesably.ai, added with /plugin marketplace add. _Use when:_ you want Claude to follow established sales and marketing playbooks via installable plugins. <https://github.com/Salesably/salesably-marketplace> `id:salesably-salesably-marketplace`
 - **seo skills** (agent-skill, unknown) 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO. _Use when:_ you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. <https://github.com/Illyism/seo-skills> `id:illyism-seo-skills`

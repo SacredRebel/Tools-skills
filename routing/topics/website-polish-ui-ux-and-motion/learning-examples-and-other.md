@@ -1,11 +1,12 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Learning, examples and other
 
-Full detail for 16 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 17 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **community-group** (repository) Official Design Tokens Community Group specification and site for a portable design-token file format. _Use when:_ you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. <https://github.com/design-tokens/community-group> `id:design-tokens-community-group`
 - **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **AI animation pipeline (lyrics to video)** (example, MIT) Low-cost recipe: storyboard from lyrics, locked first frames, image-to-video on free GPU tiers, frame review and FFmpeg assembly. _Use when:_ Use as a worked example of making animation without paid tools. <https://github.com/xliuliu66x-maker/ai-animation-pipeline> `id:xliuliu66x-maker-ai-animation-pipeline`
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **chanhdai.com** (repository, MIT) A pixel-perfect dev portfolio and shadcn registry. _Use when:_ you want a pixel-perfect developer portfolio that is also a shadcn registry, as a reference for polish. <https://github.com/ncdai/chanhdai.com> `id:ncdai-chanhdai-com`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
