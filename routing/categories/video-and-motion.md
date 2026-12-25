@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 192 | Featured: 19
+- Entries: 200 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (200 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (60) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
@@ -118,7 +118,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **YouTube Automation Agent** (agent-tool): Faceless AI-generated channels only. Not for real gameplay channels: mass AI content risks YouTube monetization (inauthentic content) rules. `id:github-darkzogx-youtube-automation-agent`
 
-### Frameworks, libraries and SDKs (31) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (33) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
 
 - **Editly** (library): you want to assemble videos from clips and images through code or a JSON spec, for example in an automated pipeline. `id:mifi-editly`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -137,12 +137,14 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 - **ManimGX** (library): an agent must make mathematical or 3D explainer animations quickly. `id:academa-labs-manimgx`
+- **MLT Multimedia Framework** (framework): an agent should build a long timeline as a file and render it without a window. `id:mltframework-mlt`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **motlab** (framework): you want reviewable, frame-accurate code-driven video that an agent can write and you can export at high resolution. `id:staryone-motlab`
 - **OpenTimelineIO** (library): moving cuts between editors or generating timelines in code. `id:academysoftwarefoundation-opentimelineio`
 - **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
 - **Practical-RIFE** (library): adding in-between frames for smooth motion. `id:hzwer-practical-rife`
 - **product_video_ads** (framework): you need to build many product video ads from a product feed at scale (a Google solution, more technical than hosted tools). `id:google-product-video-ads`
+- **pyJianYingDraft** (library): an agent should prepare a draft for finishing by hand; check it works with your edition first. `id:guanyixuan-pyjianyingdraft`
 - **react-video-editor** (framework): you want to build a custom online video editor with Remotion. `id:openvideodev-react-video-editor`
 - **Revideo** (framework): you need code-driven video rendered via an API. `id:midrender-revideo`
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
@@ -152,7 +154,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 
-### Apps, platforms, APIs and websites (58) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (64) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -170,12 +172,14 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **AutoClip MVP** (app): Windows-based open-source AI video clipping project for captioned short-form clips; separate implementation from the AutoClip highlight generator and  `id:github-farkoal2128-autoclip-mvp`
 - **AutoClipper** (app): you want a local desktop app that cuts long videos into captioned shorts and schedules them to YouTube, TikTok and Facebook. `id:revanapriyandi-autoclipper`
 - **Cap** (app): you need an open-source screen recorder to make shareable demos and walkthroughs. `id:cap`
+- **CapCut** (app): Use to finish shorts and captions by hand. `id:capcut-editor`
 - **cartcut** (app): edits need motion effects and agent control. `id:cartesiancs-cartcut`
 - **Clips Kitty (clips-studio)** (app): you want a local clipper with active development. `id:colingpt9-clips-studio`
 - **ComfyUI-Frame-Interpolation** (utility): you need smoother or slow-motion video from generated clips. `id:fannovel16-comfyui-frame-interpolation`
 - **ComfyUI-SeedVR2_VideoUpscaler** (utility): upscaling and restoring video inside ComfyUI. `id:numz-comfyui-seedvr2-videoupscaler`
 - **Creago** (platform): generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. `id:creago`
 - **Cutawan** (app): you want a polished desktop clipper that also hands off to a pro editor. `id:jeremysnr-cutawan`
+- **DaVinci Resolve** (app): Use for finishing long episodes on a machine with a good graphics card. `id:blackmagic-davinci-resolve`
 - **Descript** (app): editing talking-head or podcast content where text-based editing is faster than a timeline, especially repurposing long-form into clips. `id:descript`
 - **Diffusion Studio editor** (app): you want an agent-driven editor you can also hand-edit. `id:diffusionstudio-editor`
 - **dojo-video-agent** (app): you and an AI agent should edit the same timeline locally. `id:pansalegrand-dojo-video-agent`
@@ -188,9 +192,12 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **Jitter** (platform): a designer wants quick motion work without code. `id:jitter-video`
 - **Klap** (platform): you want a hosted clipper to benchmark against open-source ones. `id:klap-app`
 - **Loom** (app): you need quick shareable screen walkthroughs for clients or teammates; the open-source alternative is cap. `id:loom`
+- **LosslessCut** (app): Use to trim or split long recordings quickly on a weak machine. `id:mifi-lossless-cut`
 - **LottieFiles** (platform): you need ready Lottie animations. `id:lottiefiles-site`
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
 - **MoneyPrinterTurbo Extended** (app): you want automated short videos with karaoke-style word highlighting. `id:asad-ismail-moneyprinterturbo-extended`
+- **Natron** (app): Use to combine layers, keys and effects that a timeline editor cannot. `id:natrongithub-natron`
+- **Olive** (app): Use only to evaluate; prefer Kdenlive or Shotcut for real work. `id:olive-editor-olive`
 - **omnimux-client** (app): you want a local AI video studio and editor for e-commerce product videos and UGC ads, usable from agent workflows (macOS and Windows). `id:omnimux-ai-omnimux-client`
 - **OpenChatCut** (app): chatting an edit into an editable multi-track project. `id:0xsline-openchatcut`
 - **OpenClipper** (app): you want to review and edit AI-picked clips before export. `id:grepcut-openclipper`
@@ -207,6 +214,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **Shorty** (app): you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. `id:shorty`
 - **Submagic** (platform): you want polished animated captions without running your own pipeline. `id:submagic`
 - **Timeline Studio** (app): Use for light editing in the browser; some AI features use WebGPU. `id:martindelophy-ai-video-editor`
+- **VectCutAPI** (api): trying agent-built CapCut drafts; unofficial and may break with updates. `id:sun-guannan-vectcutapi`
 - **video2x** (utility): upscaling or smoothing video with machine learning. `id:k4yt3x-video2x`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`

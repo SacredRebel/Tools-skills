@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 212 across 11 categories
+- Entries: 213 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (212 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (213 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (61) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -136,7 +136,7 @@ Large list (212 entries): every entry is listed below in brief. Open the group f
 - **TalkingHead** (library): a web page needs a 3D avatar with real-time lip-sync. `id:met4citizen-talkinghead`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 
-### Apps, platforms, APIs and websites (88) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (89) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
 
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **ClipMint** (app): you want clip finding, captions and YouTube upload in one local tool. `id:klez799-clipmint`
@@ -154,6 +154,7 @@ Large list (212 entries): every entry is listed below in brief. Open the group f
 - **ArcReel** (app): you want a ready studio from text to video; generation calls hosted models. `id:arcreel-arcreel`
 - **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
+- **CapCut** (app): Use to finish shorts and captions by hand. `id:capcut-editor`
 - **cartcut** (app): edits need motion effects and agent control. `id:cartesiancs-cartcut`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`

@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 188 across 11 categories
+- Entries: 189 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../..
 
 ## Everything tagged for this topic
 
-Large list (188 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (56) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
@@ -133,7 +133,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (83) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (84) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -154,6 +154,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **Auto-Editor app** (app): you want a GUI first pass that removes dead air. `id:auto-editor-app`
 - **autoclip mvp** (app): Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. `id:github-zhouxiaoka-autoclip-mvp`
 - **Botika** (platform): apparel or merch needs model photos without booking models; check that prints and text stay accurate. `id:botika`
+- **CapCut** (app): Use to finish shorts and captions by hand. `id:capcut-editor`
 - **cartcut** (app): edits need motion effects and agent control. `id:cartesiancs-cartcut`
 - **ClipPay** (website): you want a quick public view of available clipping campaigns and basic guides. `id:clippay`
 - **Clips Kitty (clips-studio)** (app): you want a local clipper with active development. `id:colingpt9-clips-studio`

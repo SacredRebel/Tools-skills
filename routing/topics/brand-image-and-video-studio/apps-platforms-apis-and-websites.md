@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 88 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 89 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ArcReel** (app, AGPL-3.0) Agent-driven workspace that turns a novel, script or idea into character-consistent short videos with editable drafts. _Use when:_ you want a ready studio from text to video; generation calls hosted models. <https://github.com/ArcReel/ArcReel> `id:arcreel-arcreel`
 - **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
 - **automated_mockups** (utility, MIT) Automatically generate product mockups at scale. Overlay designs onto t-shirt, hoodie, and other templates with precise positioning. Perfect for POD, e-commerce, and marketing. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/CTDave001/automated_mockups> `id:ctdave001-automated-mockups`
+- **CapCut** (app, unknown) ByteDance video editor for desktop, mobile and web with captions and templates; some features are paid. _Use when:_ Use to finish shorts and captions by hand. <https://www.capcut.com> `id:capcut-editor`
 - **cartcut** (app, MIT) Layer-based video editor with motion effects, built for AI agents. _Use when:_ edits need motion effects and agent control. <https://github.com/cartesiancs/cartcut> `id:cartesiancs-cartcut`
 - **clarity-upscaler** (app, AGPL-3.0) Clarity AI | AI Image Upscaler & Enhancer - free and open-source Magnific Alternative _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/philz1337x/clarity-upscaler> `id:philz1337x-clarity-upscaler`
 - **ComfyUI-3D-Pack** (utility, MIT) An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Texture, etc) using cutting edge algorithms (3DGS, NeRF, etc.) _Use when:_ you want ComfyUI nodes to process 3D meshes and generate 3D assets. <https://github.com/MrForExample/ComfyUI-3D-Pack> `id:mrforexample-comfyui-3d-pack`

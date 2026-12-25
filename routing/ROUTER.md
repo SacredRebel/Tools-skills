@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2902 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 2910 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -16,11 +16,11 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 
 | Topic | What it covers | Entries | File |
 |---|---|---|---|
-| `brand-image-and-video-studio` | Brand image and video studio: Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, ima | 212 | [topics/brand-image-and-video-studio.md](topics/brand-image-and-video-studio.md) |
+| `brand-image-and-video-studio` | Brand image and video studio: Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, ima | 213 | [topics/brand-image-and-video-studio.md](topics/brand-image-and-video-studio.md) |
 | `deep-development-and-agent-orchestration` | Deep development, architecture and agent orchestration: Spec-driven development and architecture methods, ultracode and dynamic workflows, god-mode discipline skills, subagents, git worktree orche | 64 | [topics/deep-development-and-agent-orchestration.md](topics/deep-development-and-agent-orchestration.md) |
 | `3d-garment-design-and-shopify-preview` | 3D garment design and Shopify previews (free CLO3D alternatives): Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars | 157 | [topics/3d-garment-design-and-shopify-preview.md](topics/3d-garment-design-and-shopify-preview.md) |
 | `motion` | Motion design and animation: Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-gr | 149 | [topics/motion.md](topics/motion.md) |
-| `video-editing-and-clipping` | Video editing, clipping and YouTube automation: Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube | 188 | [topics/video-editing-and-clipping.md](topics/video-editing-and-clipping.md) |
+| `video-editing-and-clipping` | Video editing, clipping and YouTube automation: Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube | 189 | [topics/video-editing-and-clipping.md](topics/video-editing-and-clipping.md) |
 | `vector-and-image-prep` | Vectorizing, upscaling and cutting out images: Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SV | 132 | [topics/vector-and-image-prep.md](topics/vector-and-image-prep.md) |
 | `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 36 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
 | `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 71 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
@@ -57,14 +57,14 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `sacred-geometry-music-interfaces` | Sacred geometry and music interfaces: Tonnetz, torus, cymatics, fretboard, spatial holographic UI: References and tools for rebuilding music-geometry interfaces: Tonnetz and circle-of-fifths visualisers, Islamic star pattern and polyhedra  | 99 | [topics/sacred-geometry-music-interfaces.md](topics/sacred-geometry-music-interfaces.md) |
 | `agent-team-for-devin-3d-pipeline` | Agent team and tools for Devin's 3D clothing pipeline: Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM a | 54 | [topics/agent-team-for-devin-3d-pipeline.md](topics/agent-team-for-devin-3d-pipeline.md) |
 | `whiteboards-canvases-and-dashboards` | Whiteboards, infinite canvases and dashboards: Whiteboard editors, infinite-canvas SDKs, node editors, freehand drawing, pan/zoom, drag-and-drop, local-first sync and draggable dashboard  | 24 | [topics/whiteboards-canvases-and-dashboards.md](topics/whiteboards-canvases-and-dashboards.md) |
-| `architecture-ai-pipeline` | Architecture AI pipeline: plans to real 3D concepts: The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibili | 157 | [topics/architecture-ai-pipeline.md](topics/architecture-ai-pipeline.md) |
+| `architecture-ai-pipeline` | Architecture AI pipeline: plans to real 3D concepts: The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibili | 158 | [topics/architecture-ai-pipeline.md](topics/architecture-ai-pipeline.md) |
 | `game-development-pipeline` | Game development pipeline: prototype to shipped game: The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art | 239 | [topics/game-development-pipeline.md](topics/game-development-pipeline.md) |
 | `sound-and-visual-sound-pipeline` | Sound and visual-sound pipeline: capture, pitch, tuning, synthesis, visuals, cymatics, spatial: The stage-by-stage rail for apps that listen to sound and show it: recording, pitch and feature analysis, just intonation and microtonal tun | 47 | [topics/sound-and-visual-sound-pipeline.md](topics/sound-and-visual-sound-pipeline.md) |
 | `ai-income-plays-and-agency-services` | AI income plays, agency services and monetization infrastructure: The tool stack for service- and product-based AI income: automation-agency infrastructure, lead generation and enrichment, creator storefron | 29 | [topics/ai-income-plays-and-agency-services.md](topics/ai-income-plays-and-agency-services.md) |
 | `social-algorithms-and-growth` | Social feed algorithms, growth and creator agent skills: What the X feed ranks, how to train agents from YouTube teachers, humanize copy and run Jens Heitmann's creator and founder skills. | 14 | [topics/social-algorithms-and-growth.md](topics/social-algorithms-and-growth.md) |
 | `construction-modeling-and-rendering` | Construction, modeling and rendering by stage: Floor plans, agent-driven modeling, site survey, structure and energy checks, takeoff and estimating, rendering and viewers. | 37 | [topics/construction-modeling-and-rendering.md](topics/construction-modeling-and-rendering.md) |
 | `game-movement-and-animation` | Game movement, controls and animation: Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games. | 22 | [topics/game-movement-and-animation.md](topics/game-movement-and-animation.md) |
-| `episodic-content-studio` | Episodic content studio: series, consistency and every social format: Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series. | 36 | [topics/episodic-content-studio.md](topics/episodic-content-studio.md) |
+| `episodic-content-studio` | Episodic content studio: series, consistency and every social format: Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series. | 44 | [topics/episodic-content-studio.md](topics/episodic-content-studio.md) |
 
 ## Categories
 
@@ -102,7 +102,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | SEO & Analytics | 66 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 47 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |
 | Storytelling & Visualization | 39 | Charts, diagrams, whiteboards and visual explainers. | [categories/storytelling-and-visualization.md](categories/storytelling-and-visualization.md) |
-| Video & Motion | 192 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
+| Video & Motion | 200 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
 | Visual Development & OCR | 19 | OCR, screenshot-to-code and design-to-code tools. | [categories/visual-development-and-ocr.md](categories/visual-development-and-ocr.md) |
 | Voice & Speech | 69 | Speech-to-text, text-to-speech and voice agent frameworks. | [categories/voice-and-speech.md](categories/voice-and-speech.md) |
 | Workflow Automation | 19 | Visual and code workflow engines, app connectors and automation templates. | [categories/workflow-automation.md](categories/workflow-automation.md) |

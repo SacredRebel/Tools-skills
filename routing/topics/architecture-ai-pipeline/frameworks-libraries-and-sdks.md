@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Frameworks, libraries and SDKs
 
-Full detail for 48 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 49 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **maplibre-contour** (library) Render contour lines from raster DEM tiles in maplibre-gl-js _Use when:_ you want contour lines generated on the fly from raster elevation tiles in MapLibre. <https://github.com/onthegomap/maplibre-contour> `id:onthegomap-maplibre-contour`
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`
+- **MLT Multimedia Framework** (framework, LGPL-2.1) The editing engine under Kdenlive and Shotcut, able to render a timeline described in a file. _Use when:_ an agent should build a long timeline as a file and render it without a window. <https://github.com/mltframework/mlt> `id:mltframework-mlt`
 - **opensheetmusicdisplay** (library, BSD-3-Clause) OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OSMD is brought to you by PhonicScore.com. _Use when:_ you want to display MusicXML sheet music in the browser. <https://github.com/opensheetmusicdisplay/opensheetmusicdisplay> `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
 - **pythonocc-core** (library, LGPL-3.0) Python bindings for the OpenCascade kernel: 3D geometry, CAD and BIM operations from code. _Use when:_ you need Python access to the OpenCascade CAD kernel. <https://github.com/tpaviot/pythonocc-core> `id:tpaviot-pythonocc-core`

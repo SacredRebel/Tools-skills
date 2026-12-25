@@ -8,6 +8,7 @@ A pipeline for episodic video series: one story world, many episodes, every soci
 | First time here (no `_shared/mission.md` filled in) | `setup/questionnaire.md` |
 | How the pipeline runs | `CONTEXT.md` |
 | Make or continue an episode | `stages/<current stage>/CONTEXT.md` |
+| Episode longer than 5 minutes | `_shared/long-form.md` |
 | Which tool for a job | `_shared/toolbox.md` |
 
 ## Rules

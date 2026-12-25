@@ -65485,5 +65485,178 @@
     "added_at": "2026-12-24",
     "last_reviewed": "2026-12-24",
     "featured": false
+  },
+  {
+    "id": "mifi-lossless-cut",
+    "name": "LosslessCut",
+    "url": "https://github.com/mifi/lossless-cut",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "Desktop tool that cuts and merges video and audio without re-encoding.",
+    "tags": [
+      "content-studio",
+      "trim",
+      "merge",
+      "lossless",
+      "long-form"
+    ],
+    "use_when": "Use to trim or split long recordings quickly on a weak machine.",
+    "source": "github",
+    "license": "GPL-2.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "olive-editor-olive",
+    "name": "Olive",
+    "url": "https://github.com/olive-editor/olive",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "Free node-capable non-linear video editor; its repository has had no push since December 2024.",
+    "tags": [
+      "content-studio",
+      "non-linear-editor",
+      "timeline",
+      "long-form"
+    ],
+    "use_when": "Use only to evaluate; prefer Kdenlive or Shotcut for real work.",
+    "source": "github",
+    "license": "GPL-3.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "mltframework-mlt",
+    "name": "MLT Multimedia Framework",
+    "url": "https://github.com/mltframework/mlt",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "The editing engine under Kdenlive and Shotcut, able to render a timeline described in a file.",
+    "tags": [
+      "content-studio",
+      "timeline",
+      "rendering",
+      "xml",
+      "long-form"
+    ],
+    "use_when": "Use when an agent should build a long timeline as a file and render it without a window.",
+    "source": "github",
+    "license": "LGPL-2.1",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "natrongithub-natron",
+    "name": "Natron",
+    "url": "https://github.com/NatronGitHub/Natron",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "Node-based video compositing software.",
+    "tags": [
+      "content-studio",
+      "compositing",
+      "vfx",
+      "nodes"
+    ],
+    "use_when": "Use to combine layers, keys and effects that a timeline editor cannot.",
+    "source": "github",
+    "license": "GPL-2.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "guanyixuan-pyjianyingdraft",
+    "name": "pyJianYingDraft",
+    "url": "https://github.com/GuanYixuan/pyJianYingDraft",
+    "category": "Video & Motion",
+    "kind": "library",
+    "description": "Unofficial Python library that writes editing drafts for Jianying, the Chinese edition of CapCut.",
+    "tags": [
+      "content-studio",
+      "capcut",
+      "draft",
+      "automation",
+      "unofficial"
+    ],
+    "use_when": "Use when an agent should prepare a draft for finishing by hand; check it works with your edition first.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "sun-guannan-vectcutapi",
+    "name": "VectCutAPI",
+    "url": "https://github.com/sun-guannan/VectCutAPI",
+    "category": "Video & Motion",
+    "kind": "api",
+    "description": "Unofficial API for building CapCut and Jianying drafts from code.",
+    "tags": [
+      "content-studio",
+      "capcut",
+      "draft",
+      "api",
+      "unofficial"
+    ],
+    "use_when": "Use when trying agent-built CapCut drafts; unofficial and may break with updates.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "capcut-editor",
+    "name": "CapCut",
+    "url": "https://www.capcut.com",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "ByteDance video editor for desktop, mobile and web with captions and templates; some features are paid.",
+    "tags": [
+      "content-studio",
+      "capcut",
+      "editor",
+      "captions",
+      "shorts"
+    ],
+    "use_when": "Use to finish shorts and captions by hand.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "blackmagic-davinci-resolve",
+    "name": "DaVinci Resolve",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "Professional editing, colour, effects and audio application with a free edition.",
+    "tags": [
+      "content-studio",
+      "color-grading",
+      "non-linear-editor",
+      "long-form"
+    ],
+    "use_when": "Use for finishing long episodes on a machine with a good graphics card.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
   }
 ]

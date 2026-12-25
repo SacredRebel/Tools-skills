@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 83 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 84 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Auto-Editor app** (app) Desktop and in-browser editor that finds silent and still sections and cuts them, exporting to media files or Premiere, Final Cut and Resolve. Paid one-time license from about $23.99; online version runs locally in the browser. _Use when:_ you want a GUI first pass that removes dead air. <https://app.auto-editor.com/> `id:auto-editor-app`
 - **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
 - **Botika** (platform) AI on-model photography for fashion brands: turns one garment photo into on-model images with AI models and backgrounds, with expert retouch on annual plans. _Use when:_ apparel or merch needs model photos without booking models; check that prints and text stay accurate. <https://botika.com/products/on-model> `id:botika`
+- **CapCut** (app, unknown) ByteDance video editor for desktop, mobile and web with captions and templates; some features are paid. _Use when:_ Use to finish shorts and captions by hand. <https://www.capcut.com> `id:capcut-editor`
 - **cartcut** (app, MIT) Layer-based video editor with motion effects, built for AI agents. _Use when:_ edits need motion effects and agent control. <https://github.com/cartesiancs/cartcut> `id:cartesiancs-cartcut`
 - **ClipPay** (website) Directory with live lists of Content Rewards clipping campaigns (rates, budget left, platforms) plus guides on getting paid to clip and clipping with AI. _Use when:_ you want a quick public view of available clipping campaigns and basic guides. <https://getclippay.com/> `id:clippay`
 - **Clips Kitty (clips-studio)** (app, AGPL-3.0) Free open-source local AI video clipper, an Opus Clip, Klap and Vizard alternative for turning long videos and streams into short clips. AGPL-licensed. _Use when:_ you want a local clipper with active development. <https://github.com/ColinGPT9/clips-studio> `id:colingpt9-clips-studio`
