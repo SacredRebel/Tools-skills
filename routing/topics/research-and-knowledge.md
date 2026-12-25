@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 123 across 21 categories
+- Entries: 124 across 22 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (123 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (124 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -158,13 +158,14 @@ Large list (123 entries): every entry is listed below in brief. Open the group f
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-### Learning, examples and other (7) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
+### Learning, examples and other (8) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
 
 - **Prompt-Engineering-Guide** (repository): learning prompt and context engineering methods. `id:dair-ai-prompt-engineering-guide`
 - **advanced-context-engineering-for-coding-agents** (repository): you want the advanced research-plan-implement approach for coding agents on large codebases. `id:humanlayer-advanced-context-engineering-for-coding-agents`
 - **Context-Engineering** (repository): you want a deep first-principles guide to context engineering. `id:jasontang-ai-context-engineering`
 - **GhostTrack** (security-tool): For consent-based education or authorized security research; do not use to track individuals without their permission. `id:github-hunxbyts-ghosttrack`
 - **ignorant** (security-tool): Analyze potential phone-account exposure only for your own numbers or with explicit authorization. `id:github-megadose-ignorant`
+- **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **Music-Source-Separation-Training** (repository): you want to train or run state-of-the-art source separation models. `id:zfturbo-music-source-separation-training`
 - **phoneinfoga** (security-tool): Investigate phone-number metadata in an authorized privacy or fraud review; respect individual privacy. `id:github-sundowndev-phoneinfoga`
 

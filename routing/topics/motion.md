@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 136 across 11 categories
+- Entries: 142 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motio
 
 ## Everything tagged for this topic
 
-Large list (136 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (142 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (45) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
@@ -85,7 +85,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (40) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (44) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -103,19 +103,23 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **AutoAnimate** (library): you want instant smooth transitions on list changes. `id:formkit-auto-animate`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **dotLottie web** (library): playing compact Lottie files in the browser. `id:lottiefiles-dotlottie-web`
+- **godot-motion-matching** (library): Use only in Godot when blend trees feel stiff. `id:guilhermegsousa-godot-motion-matching`
 - **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
 - **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
+- **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
 - **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
 - **player** (library): you want a lightweight 2.5D animated character player for a website. `id:livliv-dev-player`
+- **pmndrs math** (library): Use for vector and quaternion math in per-frame code without garbage. `id:pmndrs-math`
 - **Popmotion** (library): you need low-level spring and inertia animation. `id:popmotion-popmotion`
 - **pqoqubbw icons** (component-library): a React UI needs animated icons without adding an icon font. `id:pqoqubbw-icons`
 - **PulsoIcon-Package** (component-library): you want animated React icons covering every Lucide icon plus brand logos. `id:citypulso-pulsoicon-package`
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **react-spring** (library): you want spring-physics animation across React and react-three-fiber. `id:pmndrs-react-spring`
 - **react-video-editor** (framework): you want to build a custom online video editor with Remotion. `id:openvideodev-react-video-editor`
+- **retargeting-threejs** (library): one walk or riding animation must play on a different character. `id:upf-gti-retargeting-threejs`
 - **Revideo** (framework): you need code-driven video rendered via an API. `id:midrender-revideo`
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
 - **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
@@ -128,7 +132,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (26) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (27) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **Mixamo** (platform): characters need rigging and quality animations fast and free — pairs with any engine. `id:mixamo`
@@ -152,6 +156,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
 - **OpenMotion** (app): you want to copy the editing style of a reel you like with your own assets. `id:nexu-io-openmotion`
 - **Pixelorama** (app): you want a free pixel-art and sprite animation editor built on Godot. `id:orama-interactive-pixelorama`
+- **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
@@ -163,7 +168,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **HY-Motion-1.0** (model): you want 3D character animation generated from text; check the licence. `id:tencent-hunyuan-hy-motion-1-0`
 - **MotionClone (Bujiazi)** (research): exploring motion-cloning research implementations. `id:bujiazi-motionclone`
 
-### Learning, examples and other (19) - full detail: [motion/learning-examples-and-other.md](motion/learning-examples-and-other.md)
+### Learning, examples and other (20) - full detail: [motion/learning-examples-and-other.md](motion/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **animata** (repository): you want copy-paste animation and interaction snippets for a React site. `id:codse-animata`
@@ -176,6 +181,7 @@ Large list (136 entries): every entry is listed below in brief. Open the group f
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
 - **motion graphics** (repository): you want your coding agent to produce motion-graphics work, with skills for both Claude Code and Codex. `id:barty-bart-motion-graphics`
+- **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **react motion** (repository): you want spring-based animation for React components. `id:chenglou-react-motion`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`

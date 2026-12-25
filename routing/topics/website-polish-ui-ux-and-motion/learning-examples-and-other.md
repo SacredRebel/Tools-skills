@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Learning, examples and other
 
-Full detail for 15 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 16 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion** (repository, MIT) A modern animation library for React and JavaScript _Use when:_ you want a modern animation library for React or plain JavaScript (formerly Framer Motion). <https://github.com/motiondivision/motion> `id:motiondivision-motion`
 - **Motion** (repository, MIT) A library used to create beautiful animations and transitions for iOS. _Use when:_ you want animations and transitions for an iOS app. <https://github.com/CosmicMind/Motion> `id:cosmicmind-motion`
 - **motion canvas** (repository, MIT) Visualize Your Ideas With Code _Use when:_ you want to build animated explainer visuals as code and preview them in an editor. <https://github.com/motion-canvas/motion-canvas> `id:motion-canvas-motion-canvas`
+- **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
 - **Nextjs-tailwindcss-blog-template** (example, MIT) Build SEO optimized personal blog website with Next.js, Tailwind CSS and Contentlayer. If you want to learn to create this you can follow the tutorial link given in the Read me file. _Use when:_ you want an SEO-ready Next.js blog template. <https://github.com/codebucks27/Nextjs-tailwindcss-blog-template> `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
 - **open-react-template** (repository) A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by _Use when:_ you want a free React and Next.js landing page template for SaaS or open-source projects. <https://github.com/cruip/open-react-template> `id:cruip-open-react-template`

@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 35 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 36 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -39,4 +39,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **UniVRM** (library, MIT) VRM avatar format implementation for Unity: import, export and runtime loading of glTF-based VRM humanoid avatars. _Use when:_ you want VRM avatar import and export in Unity. <https://github.com/vrm-c/UniVRM> `id:vrm-c-univrm`
 - **Voxel Tools for Godot** (library, MIT) C++ module and extension for creating volumetric terrains in Godot Engine 4. _Use when:_ you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. <https://github.com/Zylann/godot_voxel> `id:zylann-godot-voxel`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
+- **Yuka** (library, MIT) JavaScript game AI library with agents, steering behaviors and state and goal driven logic. _Use when:_ animals or NPCs should wander, flock, follow or flee. <https://github.com/Mugen87/yuka> `id:mugen87-yuka`
 

@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Learning, examples and other
 
-Full detail for 27 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 30 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **AnimationTest (HyperJail show)** (example) UE5 project for the HyperJail VTuber show. _Use when:_ you want the animation project behind the HyperJail VTuber show. <https://github.com/storytold/AnimationTest> `id:storytold-animationtest`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
+- **GDQuest third-person controller** (example, unknown) Godot 4 demo with a third-person character controller. _Use when:_ Use only if the game is built in Godot. <https://github.com/gdquest-demos/godot-4-3d-third-person-controller> `id:gdquest-demos-godot-4-3d-third-person-controller`
 - **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
 - **Hunyuan3D 1** (repository) Tencent Hunyuan3D-1.0: A Unified Framework for Text-to-3D and Image-to-3D Generation _Use when:_ you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. <https://github.com/Tencent-Hunyuan/Hunyuan3D-1> `id:tencent-hunyuan-hunyuan3d-1`
@@ -23,7 +24,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion** (repository, MIT) A modern animation library for React and JavaScript _Use when:_ you want a modern animation library for React or plain JavaScript (formerly Framer Motion). <https://github.com/motiondivision/motion> `id:motiondivision-motion`
 - **Motion** (repository, MIT) A library used to create beautiful animations and transitions for iOS. _Use when:_ you want animations and transitions for an iOS app. <https://github.com/CosmicMind/Motion> `id:cosmicmind-motion`
 - **motion canvas** (repository, MIT) Visualize Your Ideas With Code _Use when:_ you want to build animated explainer visuals as code and preview them in an editor. <https://github.com/motion-canvas/motion-canvas> `id:motion-canvas-motion-canvas`
+- **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
+- **procedural-animation-godot** (example, MIT) Procedural animation system for four-legged creatures in Godot 4.4. _Use when:_ Use to study how legs of a horse or fox can adapt to ground. <https://github.com/TheBogdichHD/procedural-animation-godot> `id:thebogdichhd-procedural-animation-godot`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`

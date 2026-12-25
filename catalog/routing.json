@@ -16871,6 +16871,29 @@
       "workflow": "workflows/construction-modeling-and-rendering.md",
       "cautions": "Nothing was run. Install only with the owner's yes. Engineering results are drafts until a licensed professional signs off.",
       "featured": false
+    },
+    "game-movement-and-animation": {
+      "title": "Game movement, controls and animation",
+      "summary": "Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games.",
+      "categories": [
+        "Game Development & Engines",
+        "3D & Immersive"
+      ],
+      "match_tags": [
+        "game-movement-pack",
+        "character-controller",
+        "motion-matching"
+      ],
+      "start_here": [
+        "pmndrs-ecctrl",
+        "2600th-kinema",
+        "mugen87-yuka",
+        "quaternius-asset-packs"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/game-movement-controls-and-animation.md",
+      "cautions": "Nothing was run. Check frame rate on a machine without a graphics card; install only with the owner's yes.",
+      "featured": false
     }
   }
 }

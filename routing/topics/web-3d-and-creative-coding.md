@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 199 across 16 categories
+- Entries: 208 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (199 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (208 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (18) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -62,7 +62,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (71) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (79) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -84,6 +84,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **Butterchurn** (library): you want rich ready-made audio-reactive visuals in a web app with little work. `id:butterchurn`
+- **camera-controls** (library): camera moves must glide between views instead of snapping. `id:yomotsu-camera-controls`
 - **canvas-sketch** (framework): you want a framework for generative artwork with export of high-resolution images and video. `id:mattdesl-canvas-sketch`
 - **canvas-ui** (component-library): you want creative canvas components where WebGL effects run over real HTML in React, Vue, Svelte or vanilla. `id:davidhdev-canvas-ui`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
@@ -96,6 +97,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **GDevelop** (framework): you want a no-code game and interactive-experience builder with events instead of scripts. `id:4ian-gdevelop`
 - **GL Transitions** (library): you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. `id:github-gl-transitions-gl-transitions`
 - **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
+- **Kinema** (framework): Use as a working reference for good movement feel, or as a starting point. `id:2600th-kinema`
 - **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
 - **leva** (library): you want a React GUI panel to tune 3D and shader parameters live. `id:pmndrs-leva`
 - **liquid-logo** (library): you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. `id:paper-design-liquid-logo`
@@ -119,13 +121,19 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
 - **react-spring** (library): you want spring-physics animation across React and react-three-fiber. `id:pmndrs-react-spring`
 - **react-three-rapier** (library): a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. `id:react-three-rapier`
+- **recast-navigation-js** (library): many creatures must path around terrain and each other. `id:isaac-mason-recast-navigation-js`
 - **regl** (library): you want functional, stateless WebGL for fast custom visuals such as fractals, particles and procedural patterns. `id:regl-project-regl`
+- **retargeting-threejs** (library): one walk or riding animation must play on a different character. `id:upf-gti-retargeting-threejs`
 - **shader-doodle** (library): you want a web component that renders a Shadertoy-style GLSL shader inside any HTML page. `id:mmmerl-shader-doodle`
 - **shader-park-core** (library): you want to write real-time 2D and 3D shaders in plain JavaScript (SDF shapes, raymarching) without writing GLSL. `id:shader-park-shader-park-core`
 - **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
 - **sigma.js** (library): you need to draw very large community graphs (thousands of nodes) fast in 2D. `id:jacomyal-sigma-js`
 - **SwiftUIShaders** (library): you want 41 drop-in SwiftUI Metal shader effects such as kaleidoscope, holographic foil and neon for iOS motion polish. `id:krispuckett-swiftuishaders`
+- **three-gamepad-controls** (library): Use to add controller support to a three.js game. `id:luckasnix-three-gamepad-controls`
 - **three-gpu-pathtracer** (library): Use for photo-like stills inside a web 3D scene. `id:gkjohnson-three-gpu-pathtracer`
+- **three-mesh-bvh** (library): ground checks or collisions against detailed meshes are slow. `id:gkjohnson-three-mesh-bvh`
+- **three-pathfinding** (library): Use for simple pathfinding over a prepared navmesh. `id:donmccurdy-three-pathfinding`
+- **three-player-controller** (library): a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. `id:hh-hang-three-player-controller`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 - **troika** (library): you want crisp 3D text (troika-three-text) for note labels in a spatial scene. `id:protectwise-troika`
 - **twgl.js** (library): you want a tiny helper layer over raw WebGL for shader experiments without a full engine. `id:greggman-twgl-js`
@@ -217,7 +225,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (25) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
+### Learning, examples and other (26) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
@@ -242,6 +250,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
 - **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
+- **wasm-boids** (example): Use as a reference for bird flocks or fish schools. `id:tokachi269-wasm-boids`
 - **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
 - **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

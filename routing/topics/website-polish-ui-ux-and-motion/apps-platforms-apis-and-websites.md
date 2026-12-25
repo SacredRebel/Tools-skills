@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 34 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pa11y-dashboard** (app, GPL-3.0) Pa11y Dashboard is a web interface which helps you monitor the accessibility of your websites _Use when:_ you want a dashboard that monitors the accessibility of your pages over time. <https://github.com/pa11y/pa11y-dashboard> `id:pa11y-pa11y-dashboard`
 - **PageSpeed Insights** (utility) Google performance analysis tool reporting Core Web Vitals and Lighthouse diagnostics for a URL, with field and lab data. _Use when:_ checking whether a page passes Core Web Vitals and what specifically to fix first. <https://pagespeed.web.dev/> `id:pagespeed-insights`
 - **Patatap** (website) Interactive keyboard-triggered sound and animation kit combining colorful motion graphics with musical samples. _Use when:_ Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. <https://patatap.com/> `id:patatap-sound-animation`
+- **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
 - **storybook-design-token** (utility, MIT) Display design token documentation generated from your stylesheets and icon files. Preview design token changes in the browser. Add your design tokens to your Storybook Docs pages using the custom Doc Blocks. _Use when:_ you want design tokens from your stylesheets documented inside Storybook. <https://github.com/UX-and-I/storybook-design-token> `id:ux-and-i-storybook-design-token`

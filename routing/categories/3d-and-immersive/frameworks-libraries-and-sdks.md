@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 102 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 106 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy-mocap** (library) Rust crate for Bevy that imports ARKit face-tracking data and uses it to drive shape keys; built for storyteller.ai. _Use when:_ a Bevy character should be driven by ARKit facial capture. <https://github.com/storytold/bevy-mocap> `id:storytold-bevy-mocap`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
+- **camera-controls** (library, MIT) Camera control for three.js with smooth transitions. _Use when:_ camera moves must glide between views instead of snapping. <https://github.com/yomotsu/camera-controls> `id:yomotsu-camera-controls`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cesium-unreal** (library, Apache-2.0) Bringing the 3D geospatial ecosystem to Unreal Engine _Use when:_ you want a streamed real-world globe inside Unreal Engine. <https://github.com/CesiumGS/cesium-unreal> `id:cesiumgs-cesium-unreal`
 - **CloudCamPlugin** (library) Unreal Engine plugin that renders point clouds streamed from the cloudcam program. _Use when:_ you want live depth-camera point clouds rendered in Unreal. <https://github.com/storytold/CloudCamPlugin> `id:storytold-cloudcamplugin`
@@ -78,6 +79,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`
 - **ossos** (library, MIT) Webbased Character Animation System _Use when:_ you want a web-based character animation and IK system. <https://github.com/sketchpunklabs/ossos> `id:sketchpunklabs-ossos`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
+- **pmndrs math** (library, MIT) Small allocation-free math library for web graphics. _Use when:_ Use for vector and quaternion math in per-frame code without garbage. <https://github.com/pmndrs/math> `id:pmndrs-math`
 - **pmtiles-rs** (library, Apache-2.0) Rust implementation of PMTiles _Use when:_ you need a Rust PMTiles reader and writer. <https://github.com/stadiamaps/pmtiles-rs> `id:stadiamaps-pmtiles-rs`
 - **pose2sim** (library, BSD-3-Clause) Markerless kinematics with any cameras — From 2D Pose estimation to 3D OpenSim motion _Use when:_ you want 3D kinematics from multiple camera views. <https://github.com/perfanalytics/pose2sim> `id:perfanalytics-pose2sim`
 - **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`
@@ -87,6 +89,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react-postprocessing** (library, MIT) Postprocessing for react-three-fiber: bloom, depth of field and film looks. _Use when:_ a React three.js scene needs a cinematic look. <https://github.com/pmndrs/react-postprocessing> `id:pmndrs-react-postprocessing`
 - **react-spring** (library, MIT) A spring physics based React animation library _Use when:_ you want spring-physics animation across React and react-three-fiber. <https://github.com/pmndrs/react-spring> `id:pmndrs-react-spring`
 - **react-three-rapier** (library) React Three Fiber wrapper around the Rapier WASM physics engine for adding rigid-body physics to React and Three scenes, MIT licensed. _Use when:_ a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. <https://github.com/pmndrs/react-three-rapier> `id:react-three-rapier`
+- **retargeting-threejs** (library, Apache-2.0) Animation and pose retargeting between 3D humanoid characters in three.js. _Use when:_ one walk or riding animation must play on a different character. <https://github.com/upf-gti/retargeting-threejs> `id:upf-gti-retargeting-threejs`
 - **sigma.js** (library, MIT) A JavaScript library aimed at visualizing graphs of thousands of nodes and edges _Use when:_ you need to draw very large community graphs (thousands of nodes) fast in 2D. <https://github.com/jacomyal/sigma.js> `id:jacomyal-sigma-js`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
 - **solid-map-gl** (library, MIT) SolidJS Component Library for Mapbox GL JS & MapLibre GL JS 🌏 _Use when:_ your app is SolidJS and you want MapLibre components. <https://github.com/GIShub4/solid-map-gl> `id:gishub4-solid-map-gl`
@@ -97,6 +100,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **terriajs** (framework, Apache-2.0) A library for building rich, web-based geospatial 2D & 3D data platforms. _Use when:_ you want a ready platform for 2D and 3D geospatial data catalogs, built on Cesium. <https://github.com/TerriaJS/terriajs> `id:terriajs-terriajs`
 - **three-forcegraph** (library, MIT) Force-directed graph as a ThreeJS 3d object _Use when:_ you want a force-directed graph as a three.js object to combine with a globe in one scene. <https://github.com/vasturiano/three-forcegraph> `id:vasturiano-three-forcegraph`
 - **three-gpu-pathtracer** (library, MIT) Path tracer for three.js scenes using WebGL or WebGPU; the WebGPU version is not yet stable. _Use when:_ Use for photo-like stills inside a web 3D scene. <https://github.com/gkjohnson/three-gpu-pathtracer> `id:gkjohnson-three-gpu-pathtracer`
+- **three-mesh-bvh** (library, MIT) Bounding volume hierarchy that speeds up raycasting and spatial queries on three.js meshes. _Use when:_ ground checks or collisions against detailed meshes are slow. <https://github.com/gkjohnson/three-mesh-bvh> `id:gkjohnson-three-mesh-bvh`
 - **three-tile** (library) Lightweight 3D tile map framework on three.js: loads map tiles and terrain onto a flat or globe surface. _Use when:_ you want a lightweight 3D tile map and terrain framework on three.js. <https://github.com/sxguojf/three-tile> `id:sxguojf-three-tile`
 - **trimesh** (library, MIT) Python library for loading and using triangular meshes. _Use when:_ scripting mesh cleanup and conversion in Python. <https://github.com/mikedh/trimesh> `id:mikedh-trimesh`
 - **UniVRM** (library, MIT) VRM avatar format implementation for Unity: import, export and runtime loading of glTF-based VRM humanoid avatars. _Use when:_ you want VRM avatar import and export in Unity. <https://github.com/vrm-c/UniVRM> `id:vrm-c-univrm`

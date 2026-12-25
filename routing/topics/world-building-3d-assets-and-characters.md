@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 102 across 9 categories
+- Entries: 103 across 9 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (103 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 
-### Frameworks, libraries and SDKs (35) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (36) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
 
 - **godot** (framework): you want a free open-source 2D and 3D engine with a scene editor and animation tools to build worlds, games and gamified interfaces. `id:godotengine-godot`
 - **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
@@ -87,6 +87,7 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
+- **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 
 ### Apps, platforms, APIs and websites (36) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
 

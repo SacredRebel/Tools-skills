@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 47 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 48 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Elementary Audio** (library, MIT) JavaScript library for writing audio signal processing as functions, running in the browser or natively. _Use when:_ you need custom synthesis or effects in JavaScript with sample-accurate control. <https://github.com/elemaudio/elementary> `id:elementary-audio`
 - **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
+- **howler.js** (library, MIT) Web audio library with sprites and spatial sound. _Use when:_ Use for hoofbeats, wind, footsteps and music. <https://github.com/goldfire/howler.js> `id:goldfire-howler-js`
 - **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
 - **JZZ** (library, MIT) MIDI library for Node.js and web-browsers _Use when:_ you want a MIDI library that works with Web MIDI and Node, including virtual ports. <https://github.com/jazz-soft/JZZ> `id:jazz-soft-jzz`
 - **lamejs** (library, unknown) MP3 encoder in JavaScript. _Use when:_ audio must be encoded to MP3 in the browser without ffmpeg. <https://github.com/zhuker/lamejs> `id:zhuker-lamejs`

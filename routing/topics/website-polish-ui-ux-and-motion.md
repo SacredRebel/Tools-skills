@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 155 across 11 categories
+- Entries: 160 across 12 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (155 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (160 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (28) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -75,7 +75,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (76) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (79) - full detail: [website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md](website-polish-ui-ux-and-motion/frameworks-libraries-and-sdks.md)
 
 - **design.md** (framework): you want the format specification for DESIGN.md, a persistent description of colours, type and rules that coding agents read. `id:google-labs-code-design-md`
 - **dnd-kit** (library): you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas eng `id:clauderic-dnd-kit`
@@ -105,6 +105,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **daisyui** (component-library): you want the most popular free Tailwind CSS component library with themes and plain class names. `id:saadeghi-daisyui`
 - **dotLottie web** (library): playing compact Lottie files in the browser. `id:lottiefiles-dotlottie-web`
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
+- **godot-motion-matching** (library): Use only in Godot when blend trees feel stiff. `id:guilhermegsousa-godot-motion-matching`
 - **goey-toast** (component-library): you want a gooey morphing toast component built on Sonner. `id:anl331-goey-toast`
 - **iconoir** (library): you want a free MIT icon set with solid variants as an alternative to Lucide. `id:iconoir-icons-iconoir`
 - **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
@@ -120,6 +121,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **mona-sans** (library): you want a free variable font with width and weight axes for headings and UI. `id:github-mona-sans`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
+- **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
 - **next-view-transitions** (library): you want the CSS View Transitions API in the Next.js App Router. `id:shuding-next-view-transitions`
 - **onborda** (component-library): you want an animated product tour or onboarding flow for Next.js. `id:uixmat-onborda`
 - **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
@@ -132,6 +134,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **recursive** (library): you want a free variable font family that works for both code and UI. `id:arrowtype-recursive`
 - **reg-suit** (framework): you want CI visual regression reports with a hosted snapshot store. `id:reg-viz-reg-suit`
+- **retargeting-threejs** (library): one walk or riding animation must play on a different character. `id:upf-gti-retargeting-threejs`
 - **Rive runtime** (library): embedding interactive Rive animations. `id:rive-app-rive-runtime`
 - **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
 - **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
@@ -154,7 +157,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (33) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -180,6 +183,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **pa11y-dashboard** (app): you want a dashboard that monitors the accessibility of your pages over time. `id:pa11y-pa11y-dashboard`
 - **PageSpeed Insights** (utility): checking whether a page passes Core Web Vitals and what specifically to fix first. `id:pagespeed-insights`
 - **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`
+- **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
 - **storybook-design-token** (utility): you want design tokens from your stylesheets documented inside Storybook. `id:ux-and-i-storybook-design-token`
@@ -194,7 +198,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 
 - **AnimateDiff** (model): you want to animate an existing Stable Diffusion style or character checkpoint. `id:guoyww-animatediff`
 
-### Learning, examples and other (15) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (16) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
@@ -204,6 +208,7 @@ Large list (155 entries): every entry is listed below in brief. Open the group f
 - **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
+- **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`

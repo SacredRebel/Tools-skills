@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 64 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 65 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -49,6 +49,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Photon** (platform) Commercial multiplayer SaaS: PUN, Fusion and Realtime with relay/matchmaking infrastructure and generous free tiers. _Use when:_ multiplayer must work at scale quickly and managed infrastructure beats running your own servers. <https://www.photonengine.com> `id:photon-engine`
 - **Pixelorama** (app, MIT) Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web! _Use when:_ you want a free pixel-art and sprite animation editor built on Godot. <https://github.com/Orama-Interactive/Pixelorama> `id:orama-interactive-pixelorama`
 - **Polyfork** (website) Store of free, remixable low-poly 3D assets that are small programs with adjustable knobs, importable into three.js with one line or downloaded as GLB, FBX, USDZ and OBJ; includes an agent guide. _Use when:_ you need ready 3D models a coding agent can import and tweak. <https://polyfork.dev/> `id:polyfork-dev`
+- **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **rigby2d** (app, Apache-2.0) Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs _Use when:_ you want an open-source 2D skeletal animation editor with auto-rig. <https://github.com/jaisurya-dev-art/rigby2d> `id:jaisurya-dev-art-rigby2d`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
 - **Seiche** (app, MIT) An open-source application for 3D acoustic simulation _Use when:_ you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. <https://github.com/SeicheAcoustics/Seiche> `id:seicheacoustics-seiche`
