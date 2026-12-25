@@ -10,6 +10,7 @@
 - [research-briefings/geometric-astrology/ - evidence collection](geometric-astrology/CONTEXT.md)
 - [research-briefings/instagram-tools-captures/ - evidence collection](instagram-tools-captures/CONTEXT.md)
 - [research-briefings/jarvis-system/ - evidence collection](jarvis-system/CONTEXT.md)
+- [research-briefings/property-reels-dec-2026/ - evidence collection](property-reels-dec-2026/CONTEXT.md)
 - [research-briefings/satellite-maps/ - evidence collection](satellite-maps/CONTEXT.md)
 - [research-briefings/social-reels-dec-2026/ - evidence collection](social-reels-dec-2026/CONTEXT.md)
 - [research-briefings/social-reels-fall-2026/ - evidence collection](social-reels-fall-2026/CONTEXT.md)

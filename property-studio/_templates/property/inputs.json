@@ -1,0 +1,23 @@
+{
+  "area_sqft": 40000,
+  "rent_per_sqft_year": 24,
+  "occupancy": 0.90,
+  "fixed_costs_year": 250000,
+  "loan_amount": 3000000,
+  "loan_rate": 0.065,
+  "amortization_years": 0,
+  "refi_year": 5,
+  "rent_growth": 0.02,
+  "cost_growth": 0.03,
+  "occupancy_sd": 0.05,
+  "rent_growth_sd": 0.02,
+  "cost_growth_sd": 0.02,
+  "refi_rate_mean": 0.07,
+  "refi_rate_sd": 0.01,
+  "recession_chance_year": 0.12,
+  "recession_occupancy_drop": 0.15,
+  "tenant_loss_chance_year": 0.10,
+  "tenant_loss_share": 0.20,
+  "surprise_cost_chance_year": 0.15,
+  "surprise_cost": 25000
+}

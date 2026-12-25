@@ -66375,5 +66375,225 @@
     "added_at": "2026-12-24",
     "last_reviewed": "2026-12-24",
     "featured": false
+  },
+  {
+    "id": "mpetroff-pannellum",
+    "name": "Pannellum",
+    "url": "https://github.com/mpetroff/pannellum",
+    "category": "3D & Immersive",
+    "kind": "library",
+    "description": "Lightweight open-source 360 panorama viewer for the web.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for walk-around 360 rooms in a property tour.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mistic100-photo-sphere-viewer",
+    "name": "Photo Sphere Viewer",
+    "url": "https://github.com/mistic100/Photo-Sphere-Viewer",
+    "category": "3D & Immersive",
+    "kind": "library",
+    "description": "JavaScript library for 360 sphere panoramas with plugins such as markers and virtual tours.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use when a tour needs hotspots and linked 360 scenes.",
+    "source": "github",
+    "license": "MIT",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mesa-mesa",
+    "name": "Mesa",
+    "url": "https://github.com/mesa/mesa",
+    "category": "Data & Analytics",
+    "kind": "framework",
+    "description": "Python library for agent-based modeling and simulation.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to simulate how residents or customers move and spend.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "salib-salib",
+    "name": "SALib",
+    "url": "https://github.com/SALib/SALib",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Python sensitivity analysis methods.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to find which assumption drives a property model's result.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "numpy-numpy-financial",
+    "name": "numpy-financial",
+    "url": "https://github.com/numpy/numpy-financial",
+    "category": "Finance & Trading",
+    "kind": "library",
+    "description": "Financial functions such as payment, net present value and internal rate of return.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for loan and return arithmetic in property models.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jsvine-pdfplumber",
+    "name": "pdfplumber",
+    "url": "https://github.com/jsvine/pdfplumber",
+    "category": "RAG, Memory & Documents",
+    "kind": "library",
+    "description": "Extracts text and tables from PDFs.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to read rent rolls, loan terms and listings out of PDFs.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "leaflet-leaflet",
+    "name": "Leaflet",
+    "url": "https://github.com/Leaflet/Leaflet",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "JavaScript library for interactive maps.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to put parcels, businesses and results on a web map.",
+    "source": "github",
+    "license": "BSD-2-Clause",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "censusdis-censusdis",
+    "name": "censusdis",
+    "url": "https://github.com/censusdis/censusdis",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Python package to find, load and analyse US Census data.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for US population and household data by area.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pysal-spopt",
+    "name": "spopt",
+    "url": "https://github.com/pysal/spopt",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Spatial optimization, including facility location models.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to choose the best sites among candidates.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pysal-access",
+    "name": "access",
+    "url": "https://github.com/pysal/access",
+    "category": "Data & Analytics",
+    "kind": "library",
+    "description": "Measures of spatial accessibility to services.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use to score how underserved an area is.",
+    "source": "github",
+    "license": "BSD-3-Clause",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "overturemaps-overturemaps-py",
+    "name": "Overture Maps CLI",
+    "url": "https://github.com/OvertureMaps/overturemaps-py",
+    "category": "Data & Analytics",
+    "kind": "utility",
+    "description": "Command line tool to download Overture open map data including places and buildings.",
+    "tags": [
+      "property-studio",
+      "real-estate"
+    ],
+    "use_when": "Use for businesses and building footprints in an area.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
   }
 ]

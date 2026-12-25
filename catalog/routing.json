@@ -16920,6 +16920,29 @@
       "workflow": "workflows/episodic-content-studio.md",
       "cautions": "Run the setup interview first. Paid generators last, with cost quoted. Publish and install only with the owner's yes.",
       "featured": false
+    },
+    "property-studio": {
+      "title": "Property studio: showcase, stress test and site analysis",
+      "summary": "Interactive property tours, investment stress testing, missing-business mapping and the open data behind them.",
+      "categories": [
+        "3D & Immersive",
+        "Data & Analytics",
+        "Finance & Trading",
+        "RAG, Memory & Documents"
+      ],
+      "match_tags": [
+        "property-studio",
+        "real-estate"
+      ],
+      "start_here": [
+        "mpetroff-pannellum",
+        "salib-salib",
+        "leaflet-leaflet"
+      ],
+      "exclude_ids": [],
+      "workflow": "workflows/property-studio.md",
+      "cautions": "Simulations are not forecasts or advice. Verify vacancy, zoning and data licences. No targeting by protected traits.",
+      "featured": false
     }
   }
 }

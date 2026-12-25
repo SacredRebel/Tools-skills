@@ -1,0 +1,13 @@
+{
+  "title": "Example development",
+  "note": "Illustration. Prices and finishes to be confirmed.",
+  "overview": "overview.jpg",
+  "houses": [
+    {"name": "House A", "type": "Detached", "beds": 4, "price": "from 625,000", "x": 30, "y": 45, "start": "living"}
+  ],
+  "rooms": {
+    "living": {"label": "Living room", "image": "living-oak.jpg", "x": 30, "y": 60,
+               "floors": {"Oak": "living-oak.jpg", "Dark": "living-dark.jpg"}, "doors": ["kitchen"]},
+    "kitchen": {"label": "Kitchen", "image": "kitchen.jpg", "x": 70, "y": 60, "doors": ["living"]}
+  }
+}

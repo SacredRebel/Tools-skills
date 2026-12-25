@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 106 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 108 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -78,6 +78,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **NvidiaWarp-GarmentCode** (library) Extension of NVIDIA Warp with cloth-simulation improvements used to drape GarmentCode garments on GPU. _Use when:_ you need local GPU cloth simulation for generated garments. <https://github.com/maria-korosteleva/NvidiaWarp-GarmentCode> `id:maria-korosteleva-nvidiawarp-garmentcode`
 - **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`
 - **ossos** (library, MIT) Webbased Character Animation System _Use when:_ you want a web-based character animation and IK system. <https://github.com/sketchpunklabs/ossos> `id:sketchpunklabs-ossos`
+- **Pannellum** (library, MIT) Lightweight open-source 360 panorama viewer for the web. _Use when:_ Use for walk-around 360 rooms in a property tour. <https://github.com/mpetroff/pannellum> `id:mpetroff-pannellum`
+- **Photo Sphere Viewer** (library, MIT) JavaScript library for 360 sphere panoramas with plugins such as markers and virtual tours. _Use when:_ a tour needs hotspots and linked 360 scenes. <https://github.com/mistic100/Photo-Sphere-Viewer> `id:mistic100-photo-sphere-viewer`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **pmndrs math** (library, MIT) Small allocation-free math library for web graphics. _Use when:_ Use for vector and quaternion math in per-frame code without garbage. <https://github.com/pmndrs/math> `id:pmndrs-math`
 - **pmtiles-rs** (library, Apache-2.0) Rust implementation of PMTiles _Use when:_ you need a Rust PMTiles reader and writer. <https://github.com/stadiamaps/pmtiles-rs> `id:stadiamaps-pmtiles-rs`
