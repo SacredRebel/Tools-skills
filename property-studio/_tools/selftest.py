@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 for d in ["skills/01_showcase-tour", "skills/02_stress-test", "skills/03_missing-business-map", "skills/04_plan-to-permit",
-          "skills/05_feasibility", "skills/06_growth-hotspots", "_tools"]:
+          "skills/05_feasibility", "skills/06_growth-hotspots", "skills/07_zoning-envelope", "_tools"]:
     sys.path.insert(0, str(ROOT / d))
 import check, feasibility, gap, hotspots, render, stress, tour
 
@@ -64,3 +64,12 @@ import routes
 files, total = routes.build([{"name": "x", "url": "u", "description": "Zoning code reader", "tags": []}])
 assert total == 1 and "Zoning code reader" in files["routes/01-zoning.md"]
 print("routes ok")
+
+import envelope
+z = json.loads((ROOT / "skills/07_zoning-envelope/zone.example.json").read_text(encoding="utf-8"))
+e = envelope.envelope(z)
+# 20x40: inside setbacks 16x26=416, coverage 320; 3 storeys=960; FAR 1.2*800=960
+assert (e["footprint_m2"], e["storeys"], e["floor_area_m2"], e["max_units_by_density"]) == (320, 3, 960, 5)
+z["rules"]["max_far"] = 0.5
+assert envelope.envelope(z)["floor_area_m2"] == 400 and envelope.envelope(z)["binding"] == "floor area ratio"
+print("envelope ok")

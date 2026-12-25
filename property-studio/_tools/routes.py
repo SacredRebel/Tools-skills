@@ -7,7 +7,7 @@ BASE = "https://github.com/SacredRebel/Tools-skills"
 
 # key: (title, skill to run, words that pull older catalog entries into the stage)
 STAGES = {
-    "zoning": ("Zoning and building codes", None, r"\bzoning\b|land.use|building code|setback"),
+    "zoning": ("Zoning and building codes", "07_zoning-envelope", r"\bzoning\b|land.use|building code|setback"),
     "parcels": ("Parcels, listings and ownership", None, r"\bparcel|cadast|geocod|land registr|\bMLS\b|property (data|records|listing)"),
     "market": ("Market, demand and location", "06_growth-hotspots", r"census|isochrone|site selection|demograph|building permit|openstreetmap"),
     "finance": ("Money and feasibility", "05_feasibility", r"pro.?forma|underwrit|real.estate (invest|financ|development)|mortgage|residual land|numpy-financial"),

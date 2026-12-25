@@ -9,6 +9,7 @@ Skills for working on properties: show them, stress test them, find what a locat
 | Interactive website where buyers pick a house and walk its rooms | `skills/01_showcase-tour/SKILL.md` |
 | Could this investment lose money, and when | `skills/02_stress-test/SKILL.md` |
 | Which business belongs in which vacant space | `skills/03_missing-business-map/SKILL.md` |
+| What the zoning allows on this lot | `skills/07_zoning-envelope/SKILL.md` |
 | Read a building plan, check it, prepare permit drafts | `skills/04_plan-to-permit/SKILL.md` |
 | Which design or floor mix pays best, and what the land is worth | `skills/05_feasibility/SKILL.md` |
 | Which neighbourhoods are short of homes | `skills/06_growth-hotspots/SKILL.md` |

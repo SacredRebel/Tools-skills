@@ -8,7 +8,7 @@
 - `_tools/render.py`: rebuilds every `skill.html` from its `SKILL.md`.
 
 ## Order for a property
-growth hotspots (where), feasibility (what to build and what to pay), plan to permit (can it be built), stress test (what can go wrong), missing-business map (which tenant), showcase tour (sell or lease it). Each can run alone.
+growth hotspots (where), zoning envelope (what is allowed), feasibility (what to build and what to pay), plan to permit (can it be built), stress test (what can go wrong), missing-business map (which tenant), showcase tour (sell or lease it). Each can run alone.
 
 ## Check
 `python _tools/selftest.py` passes before a script's result is trusted.

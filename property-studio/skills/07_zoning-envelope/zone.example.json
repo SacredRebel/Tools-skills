@@ -1,0 +1,7 @@
+{
+  "lot": {"width_m": 20, "depth_m": 40},
+  "zone": "EXAMPLE, not a real code",
+  "uses": ["residential"],
+  "rules": {"front_m": 6, "rear_m": 8, "side_m": 2, "max_coverage": 0.4, "max_far": 1.2, "max_height_m": 11, "storey_height_m": 3.2, "lot_area_per_unit_m2": 150},
+  "citations": {"front_m": "section, quoted sentence, date"}
+}

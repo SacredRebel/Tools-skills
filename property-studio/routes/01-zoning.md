@@ -4,7 +4,7 @@
 The property's folder: `brief.md`, `sources.md`, country and city.
 
 ## Process
-No script yet: research with these, cite source and date. Pick by the property's country; keep the alternatives. Tools tagged for property work are listed first.
+Run `../skills/07_zoning-envelope/SKILL.md`. Pick by the property's country; keep the alternatives. Tools tagged for property work are listed first.
 
 ## Outputs
 Findings in the property folder, with sources.
