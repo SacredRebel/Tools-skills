@@ -9,6 +9,7 @@ A pipeline for episodic video series: one story world, many episodes, every soci
 | How the pipeline runs | `CONTEXT.md` |
 | Make or continue an episode | `stages/<current stage>/CONTEXT.md` |
 | Episode longer than 5 minutes | `_shared/long-form.md` |
+| How to make a shot without paid video models | `_shared/methods.md` |
 | Which tool for a job | `_shared/toolbox.md` |
 
 ## Rules

@@ -1,6 +1,6 @@
 # Video & Motion: Apps, platforms, APIs and websites
 
-Full detail for 64 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 66 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -62,7 +62,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Shorty** (app) AI short-form video editor using raw footage, references and creative briefs. _Use when:_ you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. <https://shortyedit.com/> `id:shorty`
 - **Submagic** (platform) Commercial captioning and short-form editing SaaS with animated captions, B-roll and zooms. Verify pricing and API terms. _Use when:_ you want polished animated captions without running your own pipeline. <https://www.submagic.co/> `id:submagic`
 - **Timeline Studio** (app, MIT) Browser multi-track editor shared by creators and AI agents. _Use when:_ Use for light editing in the browser; some AI features use WebGPU. <https://github.com/MartinDelophy/ai-video-editor> `id:martindelophy-ai-video-editor`
+- **Toonflow-app** (app, MIT) Short drama and animated comic studio with scripts, storyboards, character and scene assets on an infinite canvas. _Use when:_ Use to try a full animated-drama workflow; generation needs models. <https://github.com/HBAI-Ltd/Toonflow-app> `id:hbai-ltd-toonflow-app`
 - **VectCutAPI** (api, Apache-2.0) Unofficial API for building CapCut and Jianying drafts from code. _Use when:_ trying agent-built CapCut drafts; unofficial and may break with updates. <https://github.com/sun-guannan/VectCutAPI> `id:sun-guannan-vectcutapi`
+- **VHS** (utility, MIT) Records terminal sessions to video from a script. _Use when:_ Use for code and terminal demo clips. <https://github.com/charmbracelet/vhs> `id:charmbracelet-vhs`
 - **video2x** (utility, AGPL-3.0) A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018. _Use when:_ upscaling or smoothing video with machine learning. <https://github.com/k4yt3x/video2x> `id:k4yt3x-video2x`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`

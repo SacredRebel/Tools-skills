@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2910 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 2944 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -64,7 +64,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `social-algorithms-and-growth` | Social feed algorithms, growth and creator agent skills: What the X feed ranks, how to train agents from YouTube teachers, humanize copy and run Jens Heitmann's creator and founder skills. | 14 | [topics/social-algorithms-and-growth.md](topics/social-algorithms-and-growth.md) |
 | `construction-modeling-and-rendering` | Construction, modeling and rendering by stage: Floor plans, agent-driven modeling, site survey, structure and energy checks, takeoff and estimating, rendering and viewers. | 37 | [topics/construction-modeling-and-rendering.md](topics/construction-modeling-and-rendering.md) |
 | `game-movement-and-animation` | Game movement, controls and animation: Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games. | 22 | [topics/game-movement-and-animation.md](topics/game-movement-and-animation.md) |
-| `episodic-content-studio` | Episodic content studio: series, consistency and every social format: Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series. | 44 | [topics/episodic-content-studio.md](topics/episodic-content-studio.md) |
+| `episodic-content-studio` | Episodic content studio: series, consistency and every social format: Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series. | 78 | [topics/episodic-content-studio.md](topics/episodic-content-studio.md) |
 
 ## Categories
 
@@ -80,7 +80,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | CAD & Parametric Design | 33 | Code-driven and text-to-CAD tools for parts and products. | [categories/cad-and-parametric-design.md](categories/cad-and-parametric-design.md) |
 | Calendar & Scheduling | 19 | Calendar APIs, scheduling and Google Calendar MCP tools. | [categories/calendar-and-scheduling.md](categories/calendar-and-scheduling.md) |
 | Coding Agents & Harnesses | 117 | Terminal and IDE coding agents, agent harnesses, orchestration and context tools. Start here to pick or upgrade the agent that writes code. | [categories/coding-agents-and-harnesses.md](categories/coding-agents-and-harnesses.md) |
-| Creative Apps & Editors | 84 | Image, vector and design editors, including the SVG and vector toolchain. | [categories/creative-apps-and-editors.md](categories/creative-apps-and-editors.md) |
+| Creative Apps & Editors | 89 | Image, vector and design editors, including the SVG and vector toolchain. | [categories/creative-apps-and-editors.md](categories/creative-apps-and-editors.md) |
 | Creative Coding | 98 | Animation libraries, generative art, physics and particles for the web. | [categories/creative-coding.md](categories/creative-coding.md) |
 | Creator Economy & Monetization | 30 | Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creat | [categories/creator-economy-and-monetization.md](categories/creator-economy-and-monetization.md) |
 | Data & Analytics | 55 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
@@ -102,7 +102,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | SEO & Analytics | 66 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 47 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |
 | Storytelling & Visualization | 39 | Charts, diagrams, whiteboards and visual explainers. | [categories/storytelling-and-visualization.md](categories/storytelling-and-visualization.md) |
-| Video & Motion | 200 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
+| Video & Motion | 229 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
 | Visual Development & OCR | 19 | OCR, screenshot-to-code and design-to-code tools. | [categories/visual-development-and-ocr.md](categories/visual-development-and-ocr.md) |
 | Voice & Speech | 69 | Speech-to-text, text-to-speech and voice agent frameworks. | [categories/voice-and-speech.md](categories/voice-and-speech.md) |
 | Workflow Automation | 19 | Visual and code workflow engines, app connectors and automation templates. | [categories/workflow-automation.md](categories/workflow-automation.md) |

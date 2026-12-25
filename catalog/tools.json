@@ -65658,5 +65658,684 @@
     "added_at": "2026-12-24",
     "last_reviewed": "2026-12-24",
     "featured": false
+  },
+  {
+    "id": "vawe-hq-vawe",
+    "name": "vawe",
+    "url": "https://github.com/vawe-hq/vawe",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "Framework where a coding agent writes one HTML page and renders it to MP4.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for short clips when Remotion or HyperFrames feel heavy.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "nexu-io-html-video",
+    "name": "html-video",
+    "url": "https://github.com/nexu-io/html-video",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "Turns HTML, CSS and data into MP4 on your own machine for coding agents.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for data-driven or templated episodes rendered locally.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "bintzgavin-helios",
+    "name": "helios",
+    "url": "https://github.com/BintzGavin/helios",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "Programmatic video engine where ordinary CSS animations render to video.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when web animation should become video without rewriting it.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "givemotion-givemotion",
+    "name": "givemotion",
+    "url": "https://github.com/givemotion/givemotion",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "Open-source video engine for coding agents.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use as another HTML-to-video engine to compare.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "0xs4n4tg-kinetograph",
+    "name": "kinetograph",
+    "url": "https://github.com/0xS4N4TG/kinetograph",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "Programmatic video engine built for agents.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when render speed matters and you can test a young project.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "voyager-so-vork",
+    "name": "vork",
+    "url": "https://github.com/voyager-so/vork",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "3D, effects and motion graphics engine for agents, rendering through Vulkan and Metal.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for 3D motion shots on a machine with a capable graphics card.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Rust",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "digitalsamba-agent-video-toolkit",
+    "name": "agent-video-toolkit",
+    "url": "https://github.com/digitalsamba/agent-video-toolkit",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Toolkit for agents covering script, voiceover, music, clips and rendering.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when one set of skills should carry a video from script to file.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "doorlessai-explainer-video",
+    "name": "explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skill that recreates the visual styles of popular YouTube 3D and animation explainer channels.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for explainer episodes; borrow a style, never another channel's content or branding.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "alchaincyf-huashu-design",
+    "name": "huashu-design",
+    "url": "https://github.com/alchaincyf/huashu-design",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Agent design skill producing prototypes, social graphics, slides and animations from one request.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for brand graphics and animated cards around episodes.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "feitangyuan-onetake",
+    "name": "onetake",
+    "url": "https://github.com/feitangyuan/onetake",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Motion film skill where each beat grows out of the previous one instead of cutting.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for continuous cinematic title or promo sequences.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "charlie947-motion-graphics-skills",
+    "name": "motion-graphics-skills",
+    "url": "https://github.com/charlie947/motion-graphics-skills",
+    "category": "Video & Motion",
+    "kind": "collection",
+    "description": "Set of Claude Code motion graphics skills where every frame is code.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for titles, lower thirds, intros and launch clips.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Shell",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "itsssssjack-claude-video-2",
+    "name": "claude-video-2",
+    "url": "https://github.com/ItsssssJack/claude-video-2",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Claude Code motion graphics skill with a gallery of examples.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for motion graphics with a look picked from examples.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "kiselas-every-frame-is-code",
+    "name": "every-frame-is-code",
+    "url": "https://github.com/kiselas/every-frame-is-code",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Agent skill making motion graphics videos purely from code.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use as a light skill for animated sequences.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "qualixar-brief2mp4",
+    "name": "brief2mp4",
+    "url": "https://github.com/qualixar/brief2mp4",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Turns a written brief into a finished, checked MP4 of motion graphics.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when a short brief should come back as a verified file.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "kianzzz-xilo-opus-video",
+    "name": "xilo-opus-video",
+    "url": "https://github.com/Kianzzz/xilo-opus-video",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skill that proposes three directions with previews, then renders frames using Canvas, WebGL, Three.js or Remotion.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when you want to choose a direction before rendering.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "unclejobs-ai-motion-video-skill",
+    "name": "motion-video-skill",
+    "url": "https://github.com/unclejobs-ai/motion-video-skill",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skill for 15 to 90 second motion, promo and character videos with reference analysis.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for short character or promo pieces.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "lovisdotio-motion2code",
+    "name": "motion2code",
+    "url": "https://github.com/lovisdotio/motion2code",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skills that rebuild a motion design video as looping SVG and GSAP code.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to learn how a motion you are allowed to copy is built.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "abubakrchan-product-launch-motion",
+    "name": "product-launch-motion",
+    "url": "https://github.com/AbubakrChan/product-launch-motion",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Claude Code skill for product launch videos made from code.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for trailers and launch films of a product or season.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "iart-ai-kinetic-typography-skills",
+    "name": "kinetic-typography-skills",
+    "url": "https://github.com/iart-ai/kinetic-typography-skills",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skills that animate text in time with a beat.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for lyric, quote and title sequences.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "yusuke710-manim-skill",
+    "name": "manim-skill",
+    "url": "https://github.com/Yusuke710/manim-skill",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "SKILL.md for creating Manim animations.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for diagrams, maths and concept explanations.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "zeative-motion-educator",
+    "name": "motion-educator",
+    "url": "https://github.com/zeative/motion-educator",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skill and film engine for teardown-style educational videos with 3D replicas.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to explain how something is built.",
+    "source": "github",
+    "license": "MIT",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "muffoai-history-video-studio",
+    "name": "history-video-studio",
+    "url": "https://github.com/muffoai/history-video-studio",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Claude skill turning a history topic into an animated narrated documentary.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for documentary episodes; check every fact.",
+    "source": "github",
+    "license": "MIT",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "riponcm-charai",
+    "name": "CharAI",
+    "url": "https://github.com/riponcm/CharAI",
+    "category": "Video & Motion",
+    "kind": "framework",
+    "description": "2D character animation engine and skill that builds characters and animals from a description.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for simple animated characters in code.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "hbai-ltd-toonflow-app",
+    "name": "Toonflow-app",
+    "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+    "category": "Video & Motion",
+    "kind": "app",
+    "description": "Short drama and animated comic studio with scripts, storyboards, character and scene assets on an infinite canvas.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to try a full animated-drama workflow; generation needs models.",
+    "source": "github",
+    "license": "MIT",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "ar9av-framesmith",
+    "name": "framesmith",
+    "url": "https://github.com/Ar9av/framesmith",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Motion graphics and video skills that take a brief to an MP4.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use as an alternative brief-to-video skill set.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "cawcut-vn-design",
+    "name": "vn-design",
+    "url": "https://github.com/cawcut/vn-design",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Agent builds a video that stays editable in the VN mobile editor.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use when the last edits happen by hand on a phone.",
+    "source": "github",
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "appariciojunior-video-editor-skills",
+    "name": "video-editor-skills",
+    "url": "https://github.com/appariciojunior/video-editor-skills",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Skills that make Claude Code a first-pass editor in DaVinci Resolve from transcripts.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for long talking or documentary cuts if you use Resolve.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "frankxai-awesome-motion-design-agent-skills",
+    "name": "awesome-motion-design-agent-skills",
+    "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+    "category": "Video & Motion",
+    "kind": "collection",
+    "description": "Curated list of motion design agent skills.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to find further motion skills.",
+    "source": "github",
+    "license": "CC0-1.0",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "synfig-synfig",
+    "name": "Synfig Studio",
+    "url": "https://github.com/synfig/synfig",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Open-source vector 2D animation software.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for tweened vector animation without redrawing frames.",
+    "source": "github",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "kde-glaxnimate",
+    "name": "Glaxnimate",
+    "url": "https://github.com/KDE/glaxnimate",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Vector animation editor for Lottie and SVG.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to draw and animate vector pieces for code videos.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "kde-krita",
+    "name": "Krita",
+    "url": "https://github.com/KDE/krita",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Digital painting application with frame-by-frame animation.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for hand-painted frames, backgrounds and storyboards.",
+    "source": "github",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "pencil2d-pencil",
+    "name": "Pencil2D",
+    "url": "https://github.com/pencil2d/pencil",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Simple open-source 2D drawing animation program.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for rough hand-drawn animation and animatics.",
+    "source": "github",
+    "license": "GPL-2.0",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "obsproject-obs-studio",
+    "name": "OBS Studio",
+    "url": "https://github.com/obsproject/obs-studio",
+    "category": "Creative Apps & Editors",
+    "kind": "app",
+    "description": "Screen recording and live streaming software.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use to capture a 3D world, game or web scene as footage.",
+    "source": "github",
+    "license": "GPL-2.0",
+    "language": "C",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
+  },
+  {
+    "id": "charmbracelet-vhs",
+    "name": "VHS",
+    "url": "https://github.com/charmbracelet/vhs",
+    "category": "Video & Motion",
+    "kind": "utility",
+    "description": "Records terminal sessions to video from a script.",
+    "tags": [
+      "content-studio",
+      "code-video"
+    ],
+    "use_when": "Use for code and terminal demo clips.",
+    "source": "github",
+    "license": "MIT",
+    "language": "Go",
+    "status": "unverified-active",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
   }
 ]

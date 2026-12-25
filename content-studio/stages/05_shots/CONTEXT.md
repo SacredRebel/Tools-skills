@@ -1,7 +1,7 @@
 # 05_shots: generate or animate the clips
 
 ## Inputs
-- Reference: `../../_shared/style.md`, locked assets, `../../_shared/toolbox.md`
+- Reference: `../../_shared/style.md`, locked assets, `../../_shared/toolbox.md`, `../../_shared/methods.md`
 - Working: `episodes/<series>/<episode>/shots/`, `animatic.mp4`
 
 ## Process

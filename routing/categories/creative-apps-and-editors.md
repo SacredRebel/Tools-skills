@@ -2,7 +2,7 @@
 
 Image, vector and design editors, including the SVG and vector toolchain.
 
-- Entries: 84 | Featured: 3
+- Entries: 89 | Featured: 3
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -24,7 +24,7 @@ Image, vector and design editors, including the SVG and vector toolchain.
 
 ## Full list by group (every entry in this category)
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (89 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [creative-apps-and-editors/agent-skills-and-collections.md](creative-apps-and-editors/agent-skills-and-collections.md)
 
@@ -37,7 +37,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 
 - **image-to-ascii** (library): you want text-art versions of images. `id:ionicabizau-image-to-ascii`
 
-### Apps, platforms, APIs and websites (78) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (83) - full detail: [creative-apps-and-editors/apps-platforms-apis-and-websites.md](creative-apps-and-editors/apps-platforms-apis-and-websites.md)
 
 - **photopea** (app): you need a Photoshop-like editor without installing anything. `id:photopea-photopea`
 - **vpype** (utility): you want to prepare SVGs for a pen plotter, for example linedraw output. `id:abey79-vpype`
@@ -66,6 +66,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **FigCraft** (app): you want a free, offline Figma-style design tool. `id:storytold-figcraft`
 - **Fountain Writer Tool** (app): a person wants to edit episode scripts comfortably. `id:ricolandia-fountain-writer-tool`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
+- **Glaxnimate** (app): Use to draw and animate vector pieces for code videos. `id:kde-glaxnimate`
 - **GodSVG** (app): you want an editor that works directly on SVG code structure. `id:mewpurpur-godsvg`
 - **goku-image-to-svg-tool** (utility): you want another image-to-SVG tracer to compare against vtracer and Potrace for logo and artwork quality. `id:goku-open-goku-image-to-svg-tool`
 - **google-font-to-svg-path** (utility): you need Google Font text converted to SVG for cutting or plotting. `id:danmarshall-google-font-to-svg-path`
@@ -77,6 +78,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **inkscape-applytransforms** (utility): SVG exports from Inkscape need matrix transforms flattened before cutting or printing. `id:klowner-inkscape-applytransforms`
 - **inkstitch** (app): a design must be turned into embroidery stitches for hats or apparel. `id:inkstitch-inkstitch`
 - **Kdenlive** (app): you want a free full video editor for hand finishing. `id:kde-kdenlive`
+- **Krita** (app): Use for hand-painted frames, backgrounds and storyboards. `id:kde-krita`
 - **LazPaint** (app): you want a lightweight free image editor with layers and filters. `id:bgrabitmap-lazpaint`
 - **LightCraft** (app): you want a free RAW developer for non-destructive photo edits, with optional agent control over MCP. `id:storytold-lightcraft`
 - **linedraw** (utility): you want a plotter-ready line drawing from a photo. `id:lingdong-linedraw`
@@ -85,12 +87,14 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **miniPaint** (app): you want a hackable open-source browser image editor. `id:viliusle-minipaint`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
+- **OBS Studio** (app): Use to capture a 3D world, game or web scene as footage. `id:obsproject-obs-studio`
 - **OpenCraftTools** (website): you want to try a Craft app in the browser or compare browser and desktop limits; get installers from the upstream repos. `id:opencrafttools-directory`
 - **OpenShot** (app): you want a simple free editor with a scripting library. `id:openshot-openshot-qt`
 - **OpenToonz** (app): Use for hand-drawn or traditional 2D animation. `id:opentoonz-opentoonz`
 - **papercraft** (utility): a 3D shape must be flattened into cut pieces. `id:osresearch-papercraft`
 - **Patternfy** (utility): you need to map a texture or design onto flat pattern pieces. `id:caretdashcaret-patternfy`
 - **PDFStitcher** (utility): you need to rejoin or edit tiled pattern PDFs. `id:cfcurtis-pdfstitcher`
+- **Pencil2D** (app): Use for rough hand-drawn animation and animatics. `id:pencil2d-pencil`
 - **PhotoCraft** (app): you want a free, offline Photoshop-style editor, or one an AI agent can drive through MCP. `id:storytold-photocraft`
 - **PhotopeaAPI** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:yikuansun-photopeaapi`
 - **Pinta** (app): you want a Paint.NET-like editor on Linux, Mac or Windows. `id:pintaproject-pinta`
@@ -107,6 +111,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
 - **svg-path-editor** (app): you need to hand-tweak SVG path commands visually. `id:yqnn-svg-path-editor`
 - **SVGcode** (app): you need to turn a bitmap into an SVG without installing anything. `id:tomayac-svgcode`
+- **Synfig Studio** (app): Use for tweened vector animation without redrawing frames. `id:synfig-synfig`
 - **Tahoma2D** (app): Use for 2D or stop motion when OpenToonz feels heavy. `id:tahoma2d-tahoma2d`
 - **TextureCraft** (app): you need a free alternative to Substance Painter for texturing models. `id:storytold-texturecraft`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
