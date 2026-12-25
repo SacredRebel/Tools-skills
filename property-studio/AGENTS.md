@@ -12,6 +12,8 @@ Skills for working on properties: show them, stress test them, find what a locat
 | Read a building plan, check it, prepare permit drafts | `skills/04_plan-to-permit/SKILL.md` |
 | Which design or floor mix pays best, and what the land is worth | `skills/05_feasibility/SKILL.md` |
 | Which neighbourhoods are short of homes | `skills/06_growth-hotspots/SKILL.md` |
+| All tools and skills for one stage (zoning, finance, design, ...) | `routes/README.md` |
+| One prompt with everything | `PROMPT.md` |
 | Which tool to use for a job | `_shared/toolbox.md` |
 | Where the data comes from | `_shared/data-sources.md` |
 | What may and may not be claimed | `_shared/honesty.md` |

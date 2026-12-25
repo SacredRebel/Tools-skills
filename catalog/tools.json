@@ -66981,5 +66981,4866 @@
     "added_at": "2026-12-25",
     "last_reviewed": "2026-12-25",
     "featured": false
+  },
+  {
+    "id": "thatopen-web-ifc-viewer",
+    "name": "web-ifc-viewer",
+    "url": "https://github.com/ThatOpen/web-ifc-viewer",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Graphics engine and toolkit for client applications.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "daobataotie-cad-mcp",
+    "name": "CAD-MCP",
+    "url": "https://github.com/daobataotie/CAD-MCP",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "CAD-MCP: CAD MCP Server (CAD, BIM and building analysis).",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datadrivenconstruction-cad2data-revit-ifc-dwg",
+    "name": "cad2data-Revit-IFC-DWG",
+    "url": "https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "DDC Converters 2.0: RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Offline CLI and desktop apps, n8n workflows and AI-agent instructions.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "xbimteam-xbimessentials",
+    "name": "XbimEssentials",
+    "url": "https://github.com/xBimTeam/XbimEssentials",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A .NET library to work with data in the IFC format. This is the core component of the Xbim Toolkit",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "gdsestimating-dxf-parser",
+    "name": "dxf-parser",
+    "url": "https://github.com/gdsestimating/dxf-parser",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A javascript parser for DXF files. It reads DXF file strings into one large javascript object with more readable properties and a more logical structure.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "skymakerolof-dxf",
+    "name": "dxf",
+    "url": "https://github.com/skymakerolof/dxf",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "DXF parser for node/browser",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kevancress-measureit-arch",
+    "name": "MeasureIt_ARCH",
+    "url": "https://github.com/kevancress/MeasureIt_ARCH",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "MeasureIt_ARCH is an addon for Blender, that adds tools to create design documentation and technical drawings that can be previewed within Blender's 3D viewport, and exported as images, vector graphics or .dxf files. Read the Doc's here:",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cai-aa-cad-agent-hub",
+    "name": "CAD-Agent-Hub",
+    "url": "https://github.com/Cai-aa/CAD-Agent-Hub",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP servers and automation bridges for CATIA, SolidWorks, Siemens NX, and Autodesk Fusion",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jdilla1277-agentcad",
+    "name": "agentcad",
+    "url": "https://github.com/jdilla1277/agentcad",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "CAD CLI and MCP server for AI agents",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ancode666-multicad-mcp",
+    "name": "multiCAD-mcp",
+    "url": "https://github.com/AnCode666/multiCAD-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for use CAD software through AI assistants like Claude for Desktop or Cursor",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "iamahsanmehmood-openskp",
+    "name": "openskp",
+    "url": "https://github.com/iamahsanmehmood/openskp",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Open-source SketchUp (.skp) reader, writer, and converter - parse, create, and edit .skp files; export to GLB, OBJ, STL, PLY, DXF, IFC4, and Fragments. Python, TypeScript, .NET, Dart, C++, and Rust.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "orca-zhang-cad2x-converter",
+    "name": "cad2x-converter",
+    "url": "https://github.com/orca-zhang/cad2x-converter",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "🗜️【CAD转换命令行工具】支持从DXF、DWG转换成DXF、PDF、PNG、SVG格式 [cad2x] Minimal stand-alone CLI tool convert CAD files (DXF / DWG) to other formats (DXF / PDF / PNG / SVG)",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pzfreo-build123d-mcp",
+    "name": "build123d-mcp",
+    "url": "https://github.com/pzfreo/build123d-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for build123d to improve AI cognition when creating 3D CAD models",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "emirmrkaljevic-mesh2cad",
+    "name": "mesh2cad",
+    "url": "https://github.com/emirmrkaljevic/mesh2cad",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Convert STL/OBJ/PLY meshes into editable CAD (STEP + parametric CadQuery/OpenSCAD/FreeCAD) with primitive fitting. CLI + MCP server",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "lbnl-eta-energyplus-mcp",
+    "name": "EnergyPlus-MCP",
+    "url": "https://github.com/LBNL-ETA/EnergyPlus-MCP",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "The first open-source Model Context Protocol server enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulation.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "dotoritos-kim-dxf-json",
+    "name": "dxf-json",
+    "url": "https://github.com/dotoritos-kim/dxf-json",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "dxf-json: perfect dxf parser (CAD, BIM and building analysis).",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "shuotao-revit-mcp-study",
+    "name": "REVIT_MCP_study",
+    "url": "https://github.com/shuotao/REVIT_MCP_study",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "LEARN HOW TO BUILD UP YOUR REVIT MCP",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "unitedrhino-go-cad",
+    "name": "go-cad",
+    "url": "https://github.com/unitedrhino/go-cad",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "纯 Go 实现的 DWG/DXF 解析、渲染与写出库。支持 R9～R2018 读取、六代 DWG 容器写出、DXF/JSON 转换、中文 PNG/SVG 渲染、智能拆图与标题栏识别。37 张真实图纸与 LibreDWG 金标准值级对齐 100%。零 cgo，Apache-2.0。",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Go",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "armpro24-blip-cad-cae-copilot",
+    "name": "cad-cae-copilot",
+    "url": "https://github.com/armpro24-blip/cad-cae-copilot",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "CAD/CAE Copilot — an AI-native CAD/CAE/CAX workbench for AI agents. Text-to-CAD, text-to-CAE, real build123d/OpenCASCADE geometry, editable parameters, stable topology pointers, deterministic critique, and MCP server tools.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ludattilo-revit-mcp-server",
+    "name": "revit-mcp-server",
+    "url": "https://github.com/LuDattilo/revit-mcp-server",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "mcp-servers-for-revit — 80+ AI automation tools for Autodesk Revit via Model Context Protocol (Revit 2023-2026)",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "vallurihemanth-acme-cad-converter",
+    "name": "acme-cad-converter",
+    "url": "https://github.com/ValluriHemanth/acme-cad-converter",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Acme CAD Converter: Batch DWG, DXF, and DWF to PDF and JPEG for Windows",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "bimproxy-bimproxy-mcp",
+    "name": "bimproxy-mcp",
+    "url": "https://github.com/bimproxy/bimproxy-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymization on by default. Free and open source (Apache-2.0).",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kaizensx-form-studio",
+    "name": "form-studio",
+    "url": "https://github.com/kaizensx/form-studio",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "The open-source AI CAD studio: describe anything, and an engineer-grade agent builds it as real, editable CAD in build123d on OpenCascade. Parametric, checked on the solid, released with hashes. STEP for CAD and CNC, meshes for renders, your slicer if you...",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mlightcad-libredwg-web",
+    "name": "libredwg-web",
+    "url": "https://github.com/mlightcad/libredwg-web",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A DWG/DXF JavaScript parser based on libredwg",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "lokmenower-best-cad-mcp",
+    "name": "best-cad-mcp",
+    "url": "https://github.com/LokmenoWer/best-cad-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Comprehensive AutoCAD MCP server for Windows. It exposes high-level tools for drawing, editing, querying, annotation, layout, plotting, metadata, 3D solids, and CAD workflow guidance through the Model Context Protocol.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "udk-vpt-buildingsystems",
+    "name": "BuildingSystems",
+    "url": "https://github.com/UdK-VPT/BuildingSystems",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Modelica BuildingSystems library",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Modelica",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "nikola1davydov-analyzetool",
+    "name": "AnalyzeTool",
+    "url": "https://github.com/Nikola1Davydov/AnalyzeTool",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Free Revit 2025–2027 add-in: let Claude Code, Codex or any MCP client work in Revit, and build your own ribbon buttons in C# — compiled live, with a version history each.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "oakplank-revitmcp",
+    "name": "RevitMCP",
+    "url": "https://github.com/oakplank/RevitMCP",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "model context protocol for Autodesk Revit",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jeremylongshore-cad-ai-agent",
+    "name": "cad-ai-agent",
+    "url": "https://github.com/jeremylongshore/cad-ai-agent",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Drawing intelligence for AEC: analyze and safely edit DXF or vector PDF; DWG requires the optional ODA File Converter. Model-agnostic, typed, deterministic.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "alfredoalv13-shapr3d-mcp",
+    "name": "shapr3d-mcp",
+    "url": "https://github.com/Alfredoalv13/shapr3d-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for Shapr3D — AI-driven CAD modeling with build123d (OpenCascade) and STEP file exchange",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "dd-bim-city2bim",
+    "name": "City2BIM",
+    "url": "https://github.com/dd-bim/City2BIM",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Library for Geo data in BIM integration, plug-in for Revit",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "beiming183-cloud-autocad-mcp",
+    "name": "AutoCAD-MCP",
+    "url": "https://github.com/beiming183-cloud/AutoCAD-MCP",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Client-neutral MCP server for AutoCAD automation, checked 2D/3D geometry, native previews, and headless DXF delivery.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zhuyansen-awesome-3d-skills",
+    "name": "awesome-3d-skills",
+    "url": "https://github.com/zhuyansen/awesome-3d-skills",
+    "category": "3D & Immersive",
+    "kind": "collection",
+    "description": "MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datadrivenconstruction-cad-bim-to-code-automation-pipeline-ddc-workflow-with-llm-chatgpt",
+    "name": "CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT",
+    "url": "https://github.com/datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Automatically generate any useful, project-specific Python code (e.g. volume grouping, charts, QC reports) directly from raw Revit (IFC, DWG) data.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "harrierpigeon-solidworks-mcp-server",
+    "name": "Solidworks-MCP-Server",
+    "url": "https://github.com/HarrierPigeon/Solidworks-MCP-Server",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Ever wanted Claude to do your CAD for you?",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "demolinator-revit-mcp-server",
+    "name": "revit-mcp-server",
+    "url": "https://github.com/Demolinator/revit-mcp-server",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for Autodesk Revit 2024/2025/2026/2027 via pyRevit — 48 tools for building design, editing, analysis, clash detection, MEP, interop, documentation, and model persistence",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "arbaev-dxf-kit",
+    "name": "dxf-kit",
+    "url": "https://github.com/arbaev/dxf-kit",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Parse and render AutoCAD DXF files in the browser — framework-agnostic engine (dxf-render) with drop-in Vue, React and Web Components viewers. Three.js + TypeScript.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "frankhommers-autodesk-fusion-mcp",
+    "name": "autodesk-fusion-mcp",
+    "url": "https://github.com/frankhommers/autodesk-fusion-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server that runs inside Autodesk Fusion (formerly Autodesk Fusion 360) as an add-in, letting AI agents drive your CAD session over Streamable HTTP. Zero external dependencies.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "srouchier-buildingenergygeeks",
+    "name": "buildingenergygeeks",
+    "url": "https://github.com/srouchier/buildingenergygeeks",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Bringing building energy simulation and statistical learning together",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sharafutdinovdi-revit-model-mcp",
+    "name": "revit-model-mcp",
+    "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for Autodesk Revit 2022-2027: talk to live models from Claude, Cursor or any MCP client. One undo per change, read-only switch, MSI and Intune ready.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "betalab-team-eureca",
+    "name": "EUReCA",
+    "url": "https://github.com/BETALAB-team/EUReCA",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Python Urban Building Energy Modeling tool",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "dtducas-revitmcpsdk",
+    "name": "RevitMCPSDK",
+    "url": "https://github.com/DTDucas/RevitMCPSDK",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "RevitMCPSDK: Revit MCP SDK (CAD, BIM and building analysis).",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "just1step-solidworks-mcp",
+    "name": "solidworks-mcp",
+    "url": "https://github.com/just1step/solidworks-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "A Model Context Protocol (MCP) server for SolidWorks, enabling AI assistants to interact with CAD models, automate design workflows, and bridge LLMs with SolidWorks API. 基于 Model Context Protocol (MCP) 的 SolidWorks 适配器，使 AI 助手能够直接操作、分析和自动化 SolidWorks 建模流程。",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "daugf2527-maiyulao-cad",
+    "name": "maiyulao-cad",
+    "url": "https://github.com/daugf2527/maiyulao-cad",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Rust",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "yihong1120-construction-hazard-detection",
+    "name": "Construction-Hazard-Detection",
+    "url": "https://github.com/yihong1120/Construction-Hazard-Detection",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Enhances construction site safety using YOLO for object detection, identifying hazards like workers without helmets or safety vests, and proximity to machinery or vehicles. HDBSCAN clusters safety cone coordinates to create monitored zones. Post-processing...",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "yurizzzzz-helmet-detection-yolov5",
+    "name": "Helmet-Detection-YoloV5",
+    "url": "https://github.com/yurizzzzz/Helmet-Detection-YoloV5",
+    "category": "3D & Immersive",
+    "kind": "dataset",
+    "description": "Safety helmet wearing detection on construction site based on YoloV5s-V5.0 including helmet dataset（基于YoloV5-V5.0的工地安全帽检测并且包含开源的安全帽数据集）",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "snehilsanyal-construction-site-safety-ppe-detection",
+    "name": "Construction-Site-Safety-PPE-Detection",
+    "url": "https://github.com/snehilsanyal/Construction-Site-Safety-PPE-Detection",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "⛑️⚒️ Custom object detection for PPE Detection of Construction Site Workers. This repo contains notebook for PPE Detection using YoloV8.",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "manuvarkey-gestimator",
+    "name": "GEstimator",
+    "url": "https://github.com/manuvarkey/GEstimator",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "GEstimator is a civil estimation software for preparing cost and quantity estimates of civil/electrical works along with detailed rate analysis.",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "a-shojaei-constructdrawingai",
+    "name": "ConstructDrawingAI",
+    "url": "https://github.com/A-SHOJAEI/ConstructDrawingAI",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Read 2D construction drawings into structured, decision-ready data - detection, connectivity graphs, and quantity takeoff across electrical, architectural, and P&ID.",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "2ez4gcx-sketchup-mcp",
+    "name": "sketchup-mcp",
+    "url": "https://github.com/2ez4gcx/sketchup-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "SketchUp MCP server: let Claude and other AI assistants work directly in SketchUp - quantity takeoff, modelling, materials, screenshots, exports, Ruby. One-click Claude Desktop extension (.mcpb), no Python needed.",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "vinhtechiee-fourut-worker-health-safety-monitoring",
+    "name": "FOURUT_Worker_Health_Safety_Monitoring",
+    "url": "https://github.com/VinhTechiee/FOURUT_Worker_Health_Safety_Monitoring",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A wearable edge-cloud IoT research prototype for real-time construction worker safety monitoring, integrating physiological sensing, fall-risk detection, HRV-based fatigue analysis, MQTT telemetry, and AWS cloud processing.",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datadrivenconstruction-quantitytakeoff-python",
+    "name": "QuantityTakeoff-Python",
+    "url": "https://github.com/datadrivenconstruction/QuantityTakeoff-Python",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Quantity Takeoff with Python. Collecting groups of elements by filters",
+    "tags": [
+      "property-studio",
+      "ps-construction"
+    ],
+    "use_when": "Use for estimating, takeoff and site work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cansik-architectural-floor-plan",
+    "name": "architectural-floor-plan",
+    "url": "https://github.com/cansik/architectural-floor-plan",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "AFPlan is an architectural floor plan analysis and recognition system to create extended plans for building services.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Kotlin",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ekymo-homerougheditor",
+    "name": "homeRoughEditor",
+    "url": "https://github.com/ekymo/homeRoughEditor",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Floorplan editor SVG to create houseplan and homeplan with Javascript for client",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "laurent512-opencalque",
+    "name": "opencalque",
+    "url": "https://github.com/laurent512/opencalque",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for humans and AI agents.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "rasterscan-floor-plan-recognition",
+    "name": "Floor-Plan-Recognition",
+    "url": "https://github.com/RasterScan/Floor-Plan-Recognition",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "On-Premise Floor Plan Recognition",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mo7amed7assan1911-floor-plan-generation-using-gnns",
+    "name": "Floor_Plan_Generation_using_GNNs",
+    "url": "https://github.com/mo7amed7assan1911/Floor_Plan_Generation_using_GNNs",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Gaduation Project: Residential Floor Plan Generation Using Deep Learning Techniques",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "lengsicong-tell2design",
+    "name": "Tell2Design",
+    "url": "https://github.com/LengSicong/Tell2Design",
+    "category": "3D & Immersive",
+    "kind": "dataset",
+    "description": "[ACL2023 Area Chair Award] Official repo for the paper \"Tell2Design: A Dataset for Language-Guided Floor Plan Generation\".",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "whchien-deep-floor-plan-recognition",
+    "name": "deep-floor-plan-recognition",
+    "url": "https://github.com/whchien/deep-floor-plan-recognition",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "The project uses a computer vision model to extract structured features from floor plan images for a fire risk assessment.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "yuxuant2025-computational-design-toolkit",
+    "name": "computational-design-toolkit",
+    "url": "https://github.com/yuxuant2025/computational-design-toolkit",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Computational Design Toolkit — parametric design scripts (Grasshopper / GhPython for Rhino) developed for real architecture and design projects.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "awesome-aeco-awesome-aeco",
+    "name": "Awesome-AECO",
+    "url": "https://github.com/awesome-aeco/Awesome-AECO",
+    "category": "3D & Immersive",
+    "kind": "collection",
+    "description": "Curated open-source tools for Architecture, Engineering, Construction and Operations (AECO): BIM, IFC, CAD, Revit, simulation, structural analysis, parametric design, digital twins, GIS, cost estimation and AI.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "nickorzha-architecture-floorplan-automatic",
+    "name": "architecture-floorplan-automatic",
+    "url": "https://github.com/nickorzha/architecture-floorplan-automatic",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "an architectural floor plan analysis and recognition system to create extended plans for building services.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Kotlin",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ahacker-1-cre-agent-skills",
+    "name": "cre-agent-skills",
+    "url": "https://github.com/ahacker-1/cre-agent-skills",
+    "category": "Finance & Trading",
+    "kind": "agent-skill",
+    "description": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools.",
+    "tags": [
+      "property-studio",
+      "ps-finance"
+    ],
+    "use_when": "Use for property money and feasibility work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "agentic-ops-real-estate-mcp",
+    "name": "real-estate-mcp",
+    "url": "https://github.com/agentic-ops/real-estate-mcp",
+    "category": "Finance & Trading",
+    "kind": "agent-tool",
+    "description": "A Model Context Protocol server for real estate workflows — search, valuation, mortgage math, and investment analysis.",
+    "tags": [
+      "property-studio",
+      "ps-finance"
+    ],
+    "use_when": "Use for property money and feasibility work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hoangtng-real-estate-agents",
+    "name": "real-estate-agents",
+    "url": "https://github.com/hoangtng/real-estate-agents",
+    "category": "Finance & Trading",
+    "kind": "agent-skill",
+    "description": "A complete AI-powered real estate agency — 12 specialized agent paired with 12 production skills that generate CMAs, offer strategies, marketing plans, underwriting models, and compliance audits. Built on the agency-agents framework.",
+    "tags": [
+      "property-studio",
+      "ps-finance"
+    ],
+    "use_when": "Use for property money and feasibility work; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "conveyal-r5",
+    "name": "r5",
+    "url": "https://github.com/conveyal/r5",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Developed to power Conveyal's web-based interface for scenario planning and land-use/transport accessibility analysis, R5 is our routing engine for multimodal (transit/bike/walk/car) networks with a particular focus on public transit",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Java",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "routingpy-routingpy",
+    "name": "routingpy",
+    "url": "https://github.com/routingpy/routingpy",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "🌎 Python library to access all public routing, isochrones and matrix APIs in a consistent manner.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datadesk-census-data-downloader",
+    "name": "census-data-downloader",
+    "url": "https://github.com/datadesk/census-data-downloader",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Download U.S. census data and reformat it for humans",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zubair-trabzada-ai-realestate-claude",
+    "name": "ai-realestate-claude",
+    "url": "https://github.com/zubair-trabzada/ai-realestate-claude",
+    "category": "Data & Analytics",
+    "kind": "agent-skill",
+    "description": "AI real estate research engine for Claude Code. Analyze properties across comps, rental income, neighborhood, investment potential & market conditions. Residential, commercial, flip, BRRRR analysis + PDF reports. 15 skills, 5 agents. Not investment advice.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hrecht-censusapi",
+    "name": "censusapi",
+    "url": "https://github.com/hrecht/censusapi",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "R package to retrieve U.S. Census data and metadata via API",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "R",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mapbox-mapbox-isochrone",
+    "name": "mapbox-isochrone",
+    "url": "https://github.com/mapbox/mapbox-isochrone",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Isochrone generator built atop the Mapbox Matrix API, with CONREC polygonization.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "trafforddatalab-leaflet-reachability",
+    "name": "leaflet.reachability",
+    "url": "https://github.com/traffordDataLab/leaflet.reachability",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Plugin for the Leaflet JavaScript library to show areas of reachability based on time or distance for different modes of travel using the openrouteservice isochrones API.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datadesk-census-data-aggregator",
+    "name": "census-data-aggregator",
+    "url": "https://github.com/datadesk/census-data-aggregator",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Combine U.S. census data responsibly",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datamade-census-area",
+    "name": "census_area",
+    "url": "https://github.com/datamade/census_area",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": ":large_blue_diamond: Get Census Data from the API for arbitrary areas",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "chriswhong-nyc-subway-isochrones",
+    "name": "nyc-subway-isochrones",
+    "url": "https://github.com/chriswhong/nyc-subway-isochrones",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Scripts (nodejs and R) for generating travel time isochrones from stations in the New York City subway.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "virgesmith-ukcensusapi",
+    "name": "UKCensusAPI",
+    "url": "https://github.com/virgesmith/UKCensusAPI",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "UK Census Data queries and downloads from python or R",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zacharyhampton-homeharvest",
+    "name": "HomeHarvest",
+    "url": "https://github.com/ZacharyHampton/HomeHarvest",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Python library for US property data: for sale, sold, pending, rentals, open houses and listing agents",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "johnbalvin-pyzill",
+    "name": "pyzill",
+    "url": "https://github.com/johnbalvin/pyzill",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Zillow scraper made in Python",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ryansherby-redfinscraper",
+    "name": "RedfinScraper",
+    "url": "https://github.com/ryansherby/RedfinScraper",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "RedfinScraper: Scrapes Redfin data. (finding parcel, listing and ownership data).",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "vedzilla-one-roof",
+    "name": "one-roof",
+    "url": "https://github.com/vedzilla/one-roof",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "One Roof — every UK property portal (Rightmove, Zoopla, OnTheMarket, OpenRent) in one deduplicated MCP search, enriched with Land Registry, EPC & crime data. Plugs into Claude & ChatGPT.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "3liz-qgiscadastreplugin",
+    "name": "QgisCadastrePlugin",
+    "url": "https://github.com/3liz/QgisCadastrePlugin",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "A QGIS plugin which helps users to import the french land registry ('cadastre') data into a database. It is meant to ease the use of the data in QGIS by providing search tools and appropriate layer symbology.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "QML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cermak-petr-actor-zillow-api-scraper",
+    "name": "actor-zillow-api-scraper",
+    "url": "https://github.com/cermak-petr/actor-zillow-api-scraper",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Apify actor for extracting data about homes from Zillow.com using it's internal API.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "tylercollier-openresync",
+    "name": "openresync",
+    "url": "https://github.com/tylercollier/openresync",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Open Real Estate Sync (openresync) is a node application that syncs (replicates) MLS data from one or more sources via the RESO Web API to MySQL or Solr, with an admin UI.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zellerhaus-batchdata-mcp-real-estate",
+    "name": "batchdata-mcp-real-estate",
+    "url": "https://github.com/zellerhaus/batchdata-mcp-real-estate",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "Model Context Protocol (MCP) server for BatchData.io property and address APIs - Real estate data integration for Claude and other AI assistants",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cjchika-realtor",
+    "name": "realtor",
+    "url": "https://github.com/cjchika/realtor",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Real Estate Website Built With ReactJs and Tailwindcss: Features - Property Listing, Property Details, Testimonial, FAQs, Blogs | Populates data from Open Source Real Estate API",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "paulieb89-property-shared",
+    "name": "property-shared",
+    "url": "https://github.com/paulieb89/property-shared",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "UK property data MCP server — Land Registry comps, EPC, Rightmove, rental yields, stamp duty, Companies House. 13 tools.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "oxylabs-scraping-real-estate-data-with-python",
+    "name": "scraping-real-estate-data-with-python",
+    "url": "https://github.com/oxylabs/scraping-real-estate-data-with-python",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "A guide for extracting public data from Redfin using Python and Oxylabs Web Scraper API. From using the API to processing data and saving the result.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zr2021dc-homesage-ai-real-estate-apis",
+    "name": "Homesage.ai-Real-Estate-APIs",
+    "url": "https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "Homesage.ai Real Estate APIs and MCP: property data, valuations and investment analysis for 160M+ US properties. Quickstart, MCP setup and code examples.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "johnbalvin-gozillow",
+    "name": "gozillow",
+    "url": "https://github.com/johnbalvin/gozillow",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Zillow scraper made in Go",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Go",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "fjimenez77-360-mls-downloader",
+    "name": "360-MLS-Downloader",
+    "url": "https://github.com/fjimenez77/360-MLS-Downloader",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Download 360° panoramic images from MLS virtual home tours (Zillow 3D Home, Ricoh360). Includes HTML tour viewer, listing details scraper, and CLI/menu interface.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "documenso-documenso",
+    "name": "documenso",
+    "url": "https://github.com/documenso/documenso",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "The Open Source DocuSign Alternative.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "opensignlabs-opensign",
+    "name": "OpenSign",
+    "url": "https://github.com/OpenSignLabs/OpenSign",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "🔥 The free & Open Source DocuSign alternative",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "open-xml-templating-docxtemplater",
+    "name": "docxtemplater",
+    "url": "https://github.com/open-xml-templating/docxtemplater",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Generate docx, pptx, and xlsx from templates (Word, Powerpoint and Excel documents), from Node.js or the browser. Demo: https://www.docxtemplater.com/demo. #docx #office #generator #templating #report #json #generate #generation #template #create #pptx...",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mikeonbreeze-cc-crossbeam",
+    "name": "cc-crossbeam",
+    "url": "https://github.com/mikeOnBreeze/cc-crossbeam",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "CrossBeam Permits — AI-assisted building-permit plan review for cities and builders.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ccnmtl-fdfgen",
+    "name": "fdfgen",
+    "url": "https://github.com/ccnmtl/fdfgen",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "port of PDF fdfgen library for filling in PDF forms to Python",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "rohanvijaykumar-paperwing",
+    "name": "paperwing",
+    "url": "https://github.com/rohanvijaykumar/paperwing",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "The free, open-source desktop alternative to Adobe Acrobat for Windows, macOS and Linux. Built on BentoPDF.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "inosca-ebau",
+    "name": "ebau",
+    "url": "https://github.com/inosca/ebau",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Electronic building permit application for swiss cantons.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "atharvakarval-dev-form-flow-ai",
+    "name": "Form-Flow-AI",
+    "url": "https://github.com/atharvakarval-dev/Form-Flow-AI",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "🤖 The Ultimate AI Form Filler. Automate complex web forms & PDFs with Voice, generic LLMs (Gemini/Phi-2), and Playwright. The best open-source autonomous form filling agent.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "nodemode-dev-formpdf",
+    "name": "formPDF",
+    "url": "https://github.com/nodemode-dev/formPDF",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "silverstein-pdf-filler-desktop",
+    "name": "pdf-filler-desktop",
+    "url": "https://github.com/silverstein/pdf-filler-desktop",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Free PDF form filling desktop app powered by Google Gemini AI and the Vercel AI SDK",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "shuhanmirza-simplepdfgenapi",
+    "name": "SimplePdfGenAPI",
+    "url": "https://github.com/shuhanmirza/SimplePdfGenAPI",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "📑 Document Generation as a REST service. It supports PDF Generation from LaTex and HTML templates.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Java",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "trexolab-solution-trexo-pdf-signer",
+    "name": "trexo-pdf-signer",
+    "url": "https://github.com/trexolab-solution/trexo-pdf-signer",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Trexo PDF Signer is a professional-grade, open-source application designed for creating legally binding digital signatures on PDF documents. Built with enterprise security standards in mind, it provides seamless integration with hardware security modules...",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Java",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "wesnick-fdf-utility",
+    "name": "fdf-utility",
+    "url": "https://github.com/wesnick/fdf-utility",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "FDF utility library to assist in filling PDF Forms.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "PHP",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "steviewonders99-signcraft",
+    "name": "signcraft",
+    "url": "https://github.com/Steviewonders99/signcraft",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Open-source AI contract review & e-signature platform. Free alternative to DocuSign, Adobe Sign & PandaDoc. Draft, review, and sign legal contracts with AI-powered clause analysis.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "casualoffice-pdf",
+    "name": "pdf",
+    "url": "https://github.com/CasualOffice/pdf",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Free, open-source PDF editor that works on your device — edit text & images, sign (certified PKCS#7), true redaction, OCR & scan-to-PDF, forms, 25+ tools (split, compress, convert, protect, compare). Web, desktop & React SDK. Apache-2.0.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "bcgov-hous-permit-portal",
+    "name": "HOUS-permit-portal",
+    "url": "https://github.com/bcgov/HOUS-permit-portal",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "The Housing Innovation Branch has partnered with Latero Labs to develop BC's \"Building Permit Hub.\" This innovative web app streamlines the permit process with automated compliance checks. Leveraging modern technology and user-centric design, it...",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "salocin93-freesign",
+    "name": "freesign",
+    "url": "https://github.com/salocin93/freesign",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "A free and open-source document signing alternative built with React, TypeScript, and Supabase for secure document signing and storage.",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "lupapiste-lupapiste",
+    "name": "lupapiste",
+    "url": "https://github.com/lupapiste/lupapiste",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Building, planning and land use permitting in the cloud",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Clojure",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "qloapps-qloapps",
+    "name": "QloApps",
+    "url": "https://github.com/Qloapps/QloApps",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to...",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "PHP",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "java110-microcommunity",
+    "name": "MicroCommunity",
+    "url": "https://github.com/java110/MicroCommunity",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "HC is open source Property Management Software(saas)",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Java",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "etewiah-property-web-builder",
+    "name": "property_web_builder",
+    "url": "https://github.com/etewiah/property_web_builder",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Create a fully featured real estate website on Rails in minutes! ⛺",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Ruby",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "prolinkinfo-realestatecrm",
+    "name": "RealEstateCRM",
+    "url": "https://github.com/prolinkinfo/RealEstateCRM",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "RealEstate CRM: Empowering Real Estate Agents with Modern CRM Tools",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "gadlol-360-virtual-tour-creator-softwares",
+    "name": "360-Virtual-Tour-Creator-Softwares",
+    "url": "https://github.com/gadlol/360-Virtual-Tour-Creator-Softwares",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "A collective list of 360° Virtual Tour Software for building Virtual Tours online & offline.",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kalyanm45-end-to-end-airbnb-price-prediction",
+    "name": "End-to-End-Airbnb-Price-Prediction",
+    "url": "https://github.com/KalyanM45/End-to-End-Airbnb-Price-Prediction",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "The purpose of this project is to predict the price of Airbnb rentals based on various features of the properties listed on the platform. The code in this repository is written in Python and uses several machine learning algorithms to train and test a...",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hitesh-kumar123-smart-rent-system",
+    "name": "Smart-Rent-System",
+    "url": "https://github.com/hitesh-kumar123/Smart-Rent-System",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Smart-Rent is a comprehensive property rental platform built with the MERN stack. It connects property owners with potential guests, creating a seamless experience for listing, discovering, and booking accommodations.",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kangel7-clone-reales-real-estate",
+    "name": "clone-reales-real-estate",
+    "url": "https://github.com/KAngel7/clone-reales-real-estate",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "React Realestate website template",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "clawnify-openproperty",
+    "name": "OpenProperty",
+    "url": "https://github.com/clawnify/OpenProperty",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Open-source property management software — a self-hosted alternative to TenantCloud, AppFolio, Buildium, and Propertyware. Rental property management with units, tenants, leases, rent collection, and maintenance work orders.",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "opendronemap-odm",
+    "name": "ODM",
+    "url": "https://github.com/OpenDroneMap/ODM",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. 📷",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sparkgeo-geo-mcp-servers",
+    "name": "geo-mcp-servers",
+    "url": "https://github.com/sparkgeo/geo-mcp-servers",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "flatlogic-cadground",
+    "name": "cadground",
+    "url": "https://github.com/flatlogic/cadground",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Open-source 3D agent harness for real-world scans. Give AI agents a virtual drone and tools to inspect, measure, and reconstruct editable CAD.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ylabs-fpv-ymapper",
+    "name": "YMapper",
+    "url": "https://github.com/YLabs-FPV/YMapper",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A cross-platform tool to create automatic Survey/Photogrammetry missions for Drones using DJI Fly/Litchi",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Dart",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "akash2907-project-sunroof-india",
+    "name": "project_sunroof_india",
+    "url": "https://github.com/AKASH2907/project_sunroof_india",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Analyzed Google Satellite images to generate a report on individual house rooftop's solar power potential",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "webodm-odx",
+    "name": "ODX",
+    "url": "https://github.com/WebODM/ODX",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Generate maps, point clouds, 3D models and DEMs from aerial and ground images 📷",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sangwxx-arcgis-pro-bridge-mcp-server",
+    "name": "ArcGIS-Pro-Bridge-MCP-Server",
+    "url": "https://github.com/Sangwxx/ArcGIS-Pro-Bridge-MCP-Server",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "ArcGIS Pro Bridge MCP Server 是一个让 AI 客户端连接本机 ArcGIS Pro 的 MCP Server。",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "eecornwell-atlas-scanner",
+    "name": "atlas-scanner",
+    "url": "https://github.com/Eecornwell/atlas-scanner",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A low cost, DIY, open source hardware and software system for capturing 3D environments using sensor fusion and a variety of capture methods including terrestrial, mobile, and SLAM in preparation for downstream processing such as 3D Gaussian Splatting and...",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "killiancartelier-unitygaussiancapture",
+    "name": "UnityGaussianCapture",
+    "url": "https://github.com/KillianCartelier/UnityGaussianCapture",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "UnityGaussianCapture is a Unity editor tool designed to capture views from a 3D scene for use in Gaussian Splatting pipelines. It exports data in a format compatible with COLMAP, enabling high-quality 3D reconstruction and neural rendering workflows.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zkir-urbaneye3d",
+    "name": "UrbanEye3D",
+    "url": "https://github.com/Zkir/UrbanEye3D",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A JOSM plugin to view buildings and other objects in 3D.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Java",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "azadbal-realitycapture-to-postshot",
+    "name": "RealityCapture-to-PostShot",
+    "url": "https://github.com/azadbal/RealityCapture-to-PostShot",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Aligning data in RC and exporting it for PostShot Gaussian Splatting",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Batchfile",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "darshmenon-rosnav",
+    "name": "rosnav",
+    "url": "https://github.com/darshmenon/rosnav",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Full-stack ROS 2 autonomous navigation: Nav2, SLAM Toolbox, RTAB-Map & ORB-SLAM3 VSLAM, Gazebo Harmonic, Docker, multi-robot fleet coordination, collaborative loop closure, coordinated frontier exploration, MPPI controller, behavior trees, waypoint...",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mistral-yu-360cam-pgm-3dgs-tools",
+    "name": "360Cam-PGM-3DGS-Tools",
+    "url": "https://github.com/Mistral-Yu/360Cam-PGM-3DGS-Tools",
+    "category": "3D & Immersive",
+    "kind": "dataset",
+    "description": "A toolkit for turning 360° video captures into photogrammetry (PGM) datasets or 3D Gaussian Splatting (3DGS) datasets.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "t-34400-metaquest-3d-reconstruction",
+    "name": "metaquest-3d-reconstruction",
+    "url": "https://github.com/t-34400/metaquest-3d-reconstruction",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "3D reconstruction from Meta Quest passthrough and depth via Reality Capture app, with Open3D/TSDF, COLMAP/Nerfstudio export, and Gaussian Splatting prep.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "nicogis-mcp-server-arcgis-pro-addin",
+    "name": "MCP-Server-ArcGIS-Pro-AddIn",
+    "url": "https://github.com/nicogis/MCP-Server-ArcGIS-Pro-AddIn",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP Server with ArcGIS Pro Add-In",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "felispimeja-osm-simple3d-editor",
+    "name": "osm-simple3d-editor",
+    "url": "https://github.com/FelisPimeja/osm-simple3d-editor",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Browser-based 3D building editor for OpenStreetMap (Simple 3D Buildings): MapLibre + three.js, no backend",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sshuair-awesome-gis",
+    "name": "awesome-gis",
+    "url": "https://github.com/sshuair/awesome-gis",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference & communities, news, massive open online course, some amazing map sites, and more.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sacridini-awesome-geospatial",
+    "name": "Awesome-Geospatial",
+    "url": "https://github.com/sacridini/Awesome-Geospatial",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "Long list of geospatial tools and resources",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Astro",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "chrieke-awesome-geospatial-companies",
+    "name": "awesome-geospatial-companies",
+    "url": "https://github.com/chrieke/awesome-geospatial-companies",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": ":globe_with_meridians: List & Map of 750+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, ..)",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "joewdavies-awesome-frontend-gis",
+    "name": "awesome-frontend-gis",
+    "url": "https://github.com/joewdavies/awesome-frontend-gis",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "Geospatial resources for web development :earth_africa: 🗺️",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "alpacalabsllc-skills-for-architects",
+    "name": "skills-for-architects",
+    "url": "https://github.com/AlpacaLabsLLC/skills-for-architects",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "etewiah-awesome-real-estate",
+    "name": "awesome-real-estate",
+    "url": "https://github.com/etewiah/awesome-real-estate",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "A curated list of awesome real estate related resources and projects",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "apa-technology-division-urban-and-regional-planning-resources",
+    "name": "urban-and-regional-planning-resources",
+    "url": "https://github.com/APA-Technology-Division/urban-and-regional-planning-resources",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "esri-awesome-arcgis-developers",
+    "name": "awesome-arcgis-developers",
+    "url": "https://github.com/Esri/awesome-arcgis-developers",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "A curated list of resources to help you with ArcGIS development, APIs, SDKs, tools, and location services",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "charlesdove977-re-walkthrough-pro",
+    "name": "re-walkthrough-pro",
+    "url": "https://github.com/charlesdove977/re-walkthrough-pro",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Claude Code skill: turn a Zillow listing into a cinematic room-by-room walkthrough video (Apify → Higgsfield → ffmpeg). Built to sell to real estate agents.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "brightdata-real-estate-ai-agent",
+    "name": "real-estate-ai-agent",
+    "url": "https://github.com/brightdata/real-estate-ai-agent",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Intelligent Python system that extracts real estate property data as structured JSON using AI agents, Nebius Qwen LLM, and Bright Data MCP.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hhkaos-awesome-arcgis",
+    "name": "awesome-arcgis",
+    "url": "https://github.com/hhkaos/awesome-arcgis",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "📄 Awesome resource list for ArcGIS Developers -> could you help us with a Star? ⭐",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jaakla-openmapstack-skills",
+    "name": "openmapstack-skills",
+    "url": "https://github.com/jaakla/openmapstack-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "AI-agent skill for reproducible, validated GIS analysis — from authoritative data discovery to interactive maps, on an open-first geospatial stack (OSM, Overture, STAC, DuckDB, PostGIS, QGIS, MapLibre).",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "muend-geoai-skills",
+    "name": "geoai-skills",
+    "url": "https://github.com/muend/geoai-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Measured Agent Skills for geospatial AI — 18 skills that stop when the data cannot support the claim. Routing benchmark, held-out split, and known defects published.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "iamtekson-awesome-geospatial-data-sources",
+    "name": "awesome-geospatial-data-sources",
+    "url": "https://github.com/iamtekson/awesome-geospatial-data-sources",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "This is the repo for awesome geospatial data download sites.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zeronezer-bidcraft",
+    "name": "bidcraft",
+    "url": "https://github.com/zeronezer/bidcraft",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "标书匠 BidCraft · 对话式标书编制系统：AI 智能编制技术标，支持招标文件解析、标段选择、标书编写、知识库提炼与学习对话式改稿。LLM-Wiki 路线，基于LangGraph实现。Open-source AI agent for construction tender & bid documents.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "miron-tech-wholesaler-claude-skills",
+    "name": "wholesaler-claude-skills",
+    "url": "https://github.com/miron-tech/wholesaler-claude-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Free Claude Code skills for real estate wholesalers: property recon, comps and ARV, rehab estimates, creative finance, seller scripts, deal ranking. Built by RankGrid.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "sap156-zillow-mcp-server",
+    "name": "zillow-mcp-server",
+    "url": "https://github.com/sap156/zillow-mcp-server",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Zillow MCP Server for real estate data access via the Model Context Protocol",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "constructelligence-lab-construction-agent-skills",
+    "name": "construction-agent-skills",
+    "url": "https://github.com/constructelligence-lab/construction-agent-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin, plain SKILL.md, CC BY 4.0.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kamilstanuch-pl-real-estate-developer-price-checker",
+    "name": "PL-Real-Estate-Developer-Price-Checker",
+    "url": "https://github.com/kamilstanuch/PL-Real-Estate-Developer-Price-Checker",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "AI-powered agent that monitors Polish real estate developers' websites for price transparency compliance with 2025 regulations.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "geosophon-supergis-skills",
+    "name": "SuperGIS-Skills",
+    "url": "https://github.com/Geosophon/SuperGIS-Skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Agent skill for web maps and geospatial visualization. One skill, 21 libraries, 6,262 official examples, each written in full for the library you name.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "terralabai-geoai-skills",
+    "name": "geoai-skills",
+    "url": "https://github.com/TerraLabAI/geoai-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Geospatial AI skills for coding agents: CRS and measurements, PyQGIS for QGIS 4, Sentinel-2 indices, open imagery and map data, geoprocessing, object detection prep, map QA.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "hoangsonww-estatewise-chapel-hill-chatbot",
+    "name": "EstateWise-Chapel-Hill-Chatbot",
+    "url": "https://github.com/hoangsonww/EstateWise-Chapel-Hill-Chatbot",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "🏠 An AI real estate app featuring secure auth, conversation management, & personalized property recommendations. Powered by Agentic AI, RAG (w/ Pinecone), GraphRAG (w/ Neo4j), MCP, kNN, K‑Means Clustering, CoT, LangGraph, and a Mixture‑of‑Experts ensemble...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kartoza-awesome-geodata",
+    "name": "awesome-geodata",
+    "url": "https://github.com/kartoza/awesome-geodata",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "A curated list of awesome geospatial data sources and services",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zhonghao1995-agentic-swmm-workflow",
+    "name": "agentic-swmm-workflow",
+    "url": "https://github.com/Zhonghao1995/agentic-swmm-workflow",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Agentic SWMM is an automated, auditable, and memory-informed framework for reproducible stormwater modelling, integrating QGIS and EPA SWMM through the aiswmm runtime, reusable Skills, and MCP interfaces, with QA verification, provenance tracking,...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "abdullaalzarooni-ultimate-real-estate-calculator",
+    "name": "ultimate-real-estate-calculator",
+    "url": "https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Claude skills that turn Dubai / UAE property deals into client-ready evaluation reports — real market data, clear verdicts, every calculation shown.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "2sunflower33-homeai",
+    "name": "homeai",
+    "url": "https://github.com/2sunflower33/homeai",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "homeai: AI real estate agent (giving an AI agent property skills).",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "saminkhan1-real-estate-ai-agent",
+    "name": "real-estate-ai-agent",
+    "url": "https://github.com/saminkhan1/real-estate-ai-agent",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "Full-stack LangGraph real-estate agent for lead intake, property search, Google Calendar scheduling, chat, SMS, and voice workflows",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "santmun-sofia-voice-agent",
+    "name": "sofia-voice-agent",
+    "url": "https://github.com/santmun/sofia-voice-agent",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "AI Voice Agent System for Real Estate — Retell AI + Modal + Twilio + Notion + Claude",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "andyluu98-vn-autocad-skill",
+    "name": "vn-autocad-skill",
+    "url": "https://github.com/andyluu98/vn-autocad-skill",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Bộ skill và agent Claude Code dựng hồ sơ bản vẽ thiết kế thi công nhà ở chuẩn Việt Nam (TCVN): kiến trúc, kết cấu, cơ điện, soát lỗi, xuất DWG, dự toán.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ajflow-pdf2takeoff",
+    "name": "pdf2takeoff",
+    "url": "https://github.com/ajflow/pdf2takeoff",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Free, open-source construction takeoff software in your browser. Quantity takeoff from PDF drawings, scans and DXF files: set the scale, measure lengths and areas, auto-count symbols, export to Excel, save markups that open in Bluebeam. Drawings never...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "riponcm-awesome-civil-engineering",
+    "name": "awesome-civil-engineering",
+    "url": "https://github.com/riponcm/awesome-civil-engineering",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "Curated open-source civil engineering software: structural analysis (FEA), geotechnical, earthquake, transportation, hydraulics & stormwater, BIM/CAD, GIS, surveying & mining tools. Free for engineers, researchers, and students.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "repliers-io-mcp-server",
+    "name": "mcp-server",
+    "url": "https://github.com/Repliers-io/mcp-server",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Open-source MCP server for the Repliers API. Lets developers build conversational and agent-based real estate applications on the Repliers platform — natural-language listing search, market statistics, and property lookups — using the Model Context Protocol.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "miron-tech-realtor-claude-skills",
+    "name": "realtor-claude-skills",
+    "url": "https://github.com/miron-tech/realtor-claude-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "12 Claude Code skills for real estate agents: lead research, live comps, listing marketing, follow-up scripts, sphere and review programs. Built by RankGrid.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "lkk989-real-estate-ai",
+    "name": "Real-Estate-AI",
+    "url": "https://github.com/lkk989/Real-Estate-AI",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "Real-estate AI Assistant is a full-stack LangGraph real estate agent with a Python backend and a React chat widget. It coordinates lead intake, property-search criteria, database lookup, Google Calendar scheduling, and chat, SMS, and voice entry points,...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "thinkingdev923-estatewise-chatbot",
+    "name": "EstateWise-ChatBot",
+    "url": "https://github.com/thinkingdev923/EstateWise-ChatBot",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "🏠 An AI real estate app featuring secure auth, conversation management, & personalized property recommendations. Powered by Agentic AI, RAG (w/ Pinecone), GraphRAG (w/ Neo4j), MCP, kNN, K‑Means Clustering, CoT, LangGraph, and a Mixture‑of‑Experts ensemble...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cre-ai-skills-cre-ai-skills",
+    "name": "CRE-AI-Skills",
+    "url": "https://github.com/cre-ai-skills/CRE-AI-Skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "17 Claude Code skills for commercial real estate due diligence, underwriting, financing, lease and loan review, title and survey analysis, and market research. Works with Claude, ChatGPT, and any LLM. No API keys.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "tysonthomas9-realtor-agent",
+    "name": "realtor-agent",
+    "url": "https://github.com/tysonthomas9/realtor-agent",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "Realtor Agent: AI-powered tool for property analysis, running comparables, and assisting with contract document finalization in real estate transactions.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "capskov-gccp7-native-cli",
+    "name": "gccp7-native-cli",
+    "url": "https://github.com/capskov/gccp7-native-cli",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "面向 AI Agent 的广联达 GCCP7 智能操作底座。原生 CLI 支持概算定额检索、套项、改量、删除和审计回读。 Agent-oriented native CLI for Glodon GCCP7 construction cost estimation.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "cliprise-awesome-ai-real-estate-video-prompts",
+    "name": "awesome-ai-real-estate-video-prompts",
+    "url": "https://github.com/cliprise/awesome-ai-real-estate-video-prompts",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "AI real estate video prompts, property tour workflows, listing video templates, image-to-video real estate prompts and Cliprise resources.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ireliya-awesome-urban-planning-agents",
+    "name": "Awesome-Urban-Planning-Agents",
+    "url": "https://github.com/Ireliya/Awesome-Urban-Planning-Agents",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "Urban Planning Agents are intelligent systems that support urban analysis, simulation, and decision-making through perception, reasoning, and interaction over geospatial data.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "thirdwatch-dev-scraping-skills",
+    "name": "scraping-skills",
+    "url": "https://github.com/thirdwatch-dev/scraping-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Web scraping skills for Claude & coding agents — anti-bot bypass, build-vs-buy, and ready-made scrapers for jobs, e-commerce, reviews, social, leads, real estate, travel, food & SEO. npx skills add thirdwatch-dev/scraping-skills",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "rafaeltuelho-construction-spec-assistant",
+    "name": "construction-spec-assistant",
+    "url": "https://github.com/rafaeltuelho/construction-spec-assistant",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "This is an agentic AI system designed to help Construction Architects review construction documents and identify inconsistencies between original specifications/drawings and Contractor Submittals.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "johnstenner-loopnetmcp",
+    "name": "LoopnetMCP",
+    "url": "https://github.com/johnstenner/LoopnetMCP",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "MCP server for searching Loopnet commercial real estate listings with Akamai bypass",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "tiettuo-claude-bid-gen",
+    "name": "claude-bid-gen",
+    "url": "https://github.com/tiettuo/claude-bid-gen",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "AI 生成工程投标技术标/施工组织设计（Chinese construction tender technical proposals）。Extract→plan→write→assemble→compliance 全流程管道，Agent 通用（Claude Code / Codex / pi / hermas）。",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "yastman-rag",
+    "name": "rag",
+    "url": "https://github.com/yastman/rag",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "AI real-estate automation platform: Telegram bot, RAG, apartment search, CRM workflows, voice agent, Langfuse observability, and Dockerized AI runtime.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kentucky-ai-opentakeoff-academy",
+    "name": "opentakeoff-academy",
+    "url": "https://github.com/Kentucky-ai/opentakeoff-academy",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "Henceforth the UNION, the certification arm of Commonwealth Agent Union: real-plan evaluation and human-proctored qualifications for construction AI agents. Marketplace for AI in construction. Real working agents, not procore or autodesk white collar...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "theprosperityagent-prosperity-real-estate-skills",
+    "name": "prosperity-real-estate-skills",
+    "url": "https://github.com/TheProsperityAgent/prosperity-real-estate-skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Free Fair-Housing-compliant Claude skills for real estate agents: listing copy, MLS integration with Claude Code, compliance, quick-start. By Al & Victoria Pinder.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datasift-ty-personal-siftstack",
+    "name": "SiftStack",
+    "url": "https://github.com/DataSift-Ty-Personal/SiftStack",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Run a real estate investing business on DataSift.ai with Claude: installable skills, an AI team that works in Slack, and the always-on apps behind them.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "gaopengbin-geod-agent",
+    "name": "geod-agent",
+    "url": "https://github.com/gaopengbin/geod-agent",
+    "category": "AI Agents & Skills",
+    "kind": "agent-tool",
+    "description": "Open-source AI GIS desktop agent: conversational data downloads, local processing, 2D/3D maps, Skills and MCP.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "deal-scale-awesome-real-estate-investing",
+    "name": "awesome-real-estate-investing",
+    "url": "https://github.com/Deal-Scale/awesome-real-estate-investing",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "A curated collection of top tools, platforms, and projects for real estate investors, operators, agents & tech innovators.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ayberkrk-awesome-digital-civil-engineering",
+    "name": "awesome-digital-civil-engineering",
+    "url": "https://github.com/Ayberkrk/awesome-digital-civil-engineering",
+    "category": "AI Agents & Skills",
+    "kind": "collection",
+    "description": "A curated list of open source tools and datasets for civil and infrastructure engineering: structural analysis, earthquake and geotechnical engineering, water and hydraulics, BIM, digital twins, point clouds and geospatial, with a dedicated Turkiye section.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "syeterian-wholesale-realestate",
+    "name": "wholesale-realestate",
+    "url": "https://github.com/syeterian/wholesale-realestate",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "A Claude Code skill for wholesale real estate investors. Search motivated seller leads by city using live web data, score deals automatically, calculate MAO with the 70% rule, run comps, generate offer scripts, and walk through contract assignment to close...",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "onethumbonelove-real-estate-leads-generator",
+    "name": "Real-Estate-Leads-Generator",
+    "url": "https://github.com/OnethumbOneLove/Real-Estate-Leads-Generator",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "A web application that helps real estate agents generate leads using AI-powered ad campaigns on Facebook and Google Ads.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "kaos599-propertyloop",
+    "name": "PropertyLoop",
+    "url": "https://github.com/Kaos599/PropertyLoop",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "PropertyLoop Real Estate Assistant: An AI-powered chatbot with multi-agent architecture that helps landlords, property managers, and tenants with property issues, tenancy law, and maintenance through smart image analysis and regional-specific guidance.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jasperwchen-domapus",
+    "name": "Domapus",
+    "url": "https://github.com/jasperwchen/Domapus",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "U.S. real estate market heatmap based on ZIP code",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "aznatkoiny-zai-skills",
+    "name": "zAI-Skills",
+    "url": "https://github.com/Aznatkoiny/zAI-Skills",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Claude Code plugin marketplace — AI/ML toolkit, consulting frameworks, and real estate investment analysis",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "garystafford-general-contractor-agent-demo",
+    "name": "general-contractor-agent-demo",
+    "url": "https://github.com/garystafford/general-contractor-agent-demo",
+    "category": "AI Agents & Skills",
+    "kind": "repository",
+    "description": "A full-stack multi-agent orchestration system demonstrating construction project management using AI agents.",
+    "tags": [
+      "property-studio",
+      "ps-skills"
+    ],
+    "use_when": "Use for giving an AI agent property skills; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "gicait-pyaez",
+    "name": "PyAEZ",
+    "url": "https://github.com/gicait/PyAEZ",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "PyAEZ is a python package consisted of many algorithms related to Agro-ecalogical zoning (AEZ) framework.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Jupyter Notebook",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "chiban-org-chiban-oss",
+    "name": "chiban-oss",
+    "url": "https://github.com/chiban-org/chiban-oss",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Open-source land-use software for small US towns: permits, inspections, Planning Board and ZBA cases, and code enforcement, organized around the parcel.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "datamade-second-city-zoning",
+    "name": "second-city-zoning",
+    "url": "https://github.com/datamade/second-city-zoning",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "🏙 2nd City Zoning is an interactive map that lets you find out how your building is zoned, learn where to locate your business and explore zoning patterns throughout Chicago",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "2sellyogurt-ai-cad-audit-system",
+    "name": "AI-CAD-Audit-System",
+    "url": "https://github.com/2sellyogurt/AI-CAD-Audit-System",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "AI-powered construction drawing review platform for Chinese building codes compliance checking",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zoningspace-zoning-space",
+    "name": "zoning.space",
+    "url": "https://github.com/zoningspace/zoning.space",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Machine-readable zoning data",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "accord-project-code-accord",
+    "name": "CODE-ACCORD",
+    "url": "https://github.com/Accord-Project/CODE-ACCORD",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "CODE-ACCORD: A Corpus of Building Regulatory Data for Rule Generation towards Automatic Compliance Checking",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "nycplanning-labs-zap-search",
+    "name": "labs-zap-search",
+    "url": "https://github.com/NYCPlanning/labs-zap-search",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Search application for the DCP Zoning Application Search",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "housingforwardva-virginiazoningatlas",
+    "name": "virginiazoningatlas",
+    "url": "https://github.com/housingforwardva/virginiazoningatlas",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "The Virginia Zoning Atlas",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "makazhanalpamys-permit-forge",
+    "name": "Permit-Forge",
+    "url": "https://github.com/MakazhanAlpamys/Permit-Forge",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "AI assistant for Dubai building-code compliance — hybrid RAG over 5 Dubai Municipality regulations. Next.js 15, Gemini 2.5 Flash, Supabase pgvector, 1202 passing tests.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "iarfhlaith-gaff-check",
+    "name": "gaff-check",
+    "url": "https://github.com/iarfhlaith/gaff-check",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "MCP server exposing Ireland's public property datasets (planning, sold prices, flood, radon, zoning, BER context) as tools for AI agents",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mheryerznkanyan-yerevan-gis-mcp",
+    "name": "yerevan-gis-mcp",
+    "url": "https://github.com/mheryerznkanyan/yerevan-gis-mcp",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "MCP server for the Yerevan Municipality GIS portal — query air quality, cadastral parcels, zoning, construction and transport data from an AI agent. No API key required.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "TypeScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "thexqin-us-building-codes-dataset",
+    "name": "us-building-codes-dataset",
+    "url": "https://github.com/thexqin/us-building-codes-dataset",
+    "category": "Data & Analytics",
+    "kind": "dataset",
+    "description": "U.S. building codes (IBC, IEBC, IRC) and ADA as structured, machine-readable data for IFC compliance checking.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mindwear-capitian-local-austin-mcp",
+    "name": "local-austin-mcp",
+    "url": "https://github.com/mindwear-capitian/local-austin-mcp",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "Free, open-source MCP server (Apache-2.0) giving Claude plain-English access to official Austin & Travis County data — property records, permits, flood zones, city code text, schools, plus active MLS listings. Built by Neuhaus Realty Group.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "tpt-solutions-tpt-building-designer",
+    "name": "tpt-building-designer",
+    "url": "https://github.com/tpt-solutions/tpt-building-designer",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "A parametric high-rise building design system. Structural, cost, carbon, compliance, and construction outputs are derived mathematically from a small set of inputs. Includes a 3D viewer, IFC/DXF export, subcontractor tender workflow, IPCC climate scenario...",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "aniket-work-building-code-rag-using-codellama-and-qdrant",
+    "name": "Building_Code_RAG_Using_CodeLlama_and_Qdrant",
+    "url": "https://github.com/aniket-work/Building_Code_RAG_Using_CodeLlama_and_Qdrant",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Building Code RAG Using CodeLlama and Qdrant",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zoningatlas-web-map",
+    "name": "web-map",
+    "url": "https://github.com/zoningatlas/web-map",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Front-end code for the Zoning Atlas Leaflet.js map",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "verso-uvm-vermont-zoning-atlas",
+    "name": "Vermont-Zoning-Atlas",
+    "url": "https://github.com/VERSO-UVM/Vermont-Zoning-Atlas",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "The Vermont Zoning Atlas is a web-based geospatial interface that visualizes zoning code distributions across all of Vermont.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "HTML",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "detroit-urban-tech-meetup-zoning-guide-detroit",
+    "name": "zoning-guide-detroit",
+    "url": "https://github.com/Detroit-Urban-Tech-Meetup/zoning-guide-detroit",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "A guide to Detroit's zoning code.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "udst-pandana",
+    "name": "pandana",
+    "url": "https://github.com/UDST/pandana",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Pandas Network Analysis by UrbanSim: fast accessibility metrics and shortest paths, using contraction hierarchies :world_map:",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ladybug-tools-ladybug",
+    "name": "ladybug",
+    "url": "https://github.com/ladybug-tools/ladybug",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "🐞 Core ladybug library for weather data analysis and visualization",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ladybug-tools-honeybee-core",
+    "name": "honeybee-core",
+    "url": "https://github.com/ladybug-tools/honeybee-core",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": ":honeybee: honeybee core library for working with detailed building geometry",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "natlabrockies-openstudio",
+    "name": "OpenStudio",
+    "url": "https://github.com/NatLabRockies/OpenStudio",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "OpenStudio is a cross-platform collection of software tools to support whole building energy modeling using EnergyPlus and advanced daylight analysis using Radiance.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pvlib-pvlib-python",
+    "name": "pvlib-python",
+    "url": "https://github.com/pvlib/pvlib-python",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "A set of documented functions for simulating the performance of photovoltaic energy systems.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "mozman-ezdxf",
+    "name": "ezdxf",
+    "url": "https://github.com/mozman/ezdxf",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "ezdxf: Python interface to DXF (CAD, BIM and building analysis).",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "libredwg-libredwg",
+    "name": "libredwg",
+    "url": "https://github.com/LibreDWG/libredwg",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Official mirror of libredwg. With CI hooks and nightly releases. PR's ok",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "osgeo-gdal",
+    "name": "gdal",
+    "url": "https://github.com/OSGeo/gdal",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "GDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "pdal-pdal",
+    "name": "PDAL",
+    "url": "https://github.com/PDAL/PDAL",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "PDAL is Point Data Abstraction Library. GDAL for point cloud data.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C++",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "postgis-postgis",
+    "name": "postgis",
+    "url": "https://github.com/postgis/postgis",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "PostGIS spatial database extension to PostgreSQL [mirror]",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "PLpgSQL",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "potree-potree",
+    "name": "potree",
+    "url": "https://github.com/potree/potree",
+    "category": "3D & Immersive",
+    "kind": "dataset",
+    "description": "WebGL point cloud viewer for large datasets",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "toblerity-fiona",
+    "name": "Fiona",
+    "url": "https://github.com/Toblerity/Fiona",
+    "category": "3D & Immersive",
+    "kind": "repository",
+    "description": "Fiona reads and writes geographic data files",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "rasterio-rasterio",
+    "name": "rasterio",
+    "url": "https://github.com/rasterio/rasterio",
+    "category": "3D & Immersive",
+    "kind": "dataset",
+    "description": "Rasterio reads and writes geospatial raster datasets",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "frappe-crm",
+    "name": "crm",
+    "url": "https://github.com/frappe/crm",
+    "category": "Data & Analytics",
+    "kind": "repository",
+    "description": "Fully featured, open source CRM",
+    "tags": [
+      "property-studio",
+      "ps-sales"
+    ],
+    "use_when": "Use for selling, leasing and managing property; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "jsreport-jsreport",
+    "name": "jsreport",
+    "url": "https://github.com/jsreport/jsreport",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "javascript based business reporting platform :rocket:",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "JavaScript",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "zoneomics-zoning-api",
+    "name": "Zoneomics zoning API",
+    "url": "https://www.zoneomics.com/product/api",
+    "category": "Data & Analytics",
+    "kind": "api",
+    "description": "Zoning codes, permitted uses and development controls by address for the US and Canada; paid.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "parceled-data",
+    "name": "Parceled",
+    "url": "https://www.parceled.ai/data/zoning",
+    "category": "Data & Analytics",
+    "kind": "api",
+    "description": "US parcel data with zoning district per parcel, with an MCP server.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "placestack",
+    "name": "Placestack",
+    "url": "https://placestack.com/",
+    "category": "Data & Analytics",
+    "kind": "api",
+    "description": "US parcel, permit, zoning and ordinance data built for AI agents.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "landstats",
+    "name": "Landstats",
+    "url": "https://landstats.com/",
+    "category": "Data & Analytics",
+    "kind": "api",
+    "description": "US and Canadian parcel data with zoning codes and source links; paid.",
+    "tags": [
+      "property-studio",
+      "ps-parcels"
+    ],
+    "use_when": "Use for finding parcel, listing and ownership data; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "national-zoning-atlas-site",
+    "name": "National Zoning Atlas",
+    "url": "https://www.zoningatlas.org/",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "Map of zoning rules compiled jurisdiction by jurisdiction across the US.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "state-zoning-atlas-data",
+    "name": "State zoning atlas downloads",
+    "url": "https://mercatus.org/state-and-regional-zoning-atlas-datasets",
+    "category": "Data & Analytics",
+    "kind": "dataset",
+    "description": "GeoJSON and spreadsheet downloads of state and regional zoning atlases.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "open-zoning-feed-spec",
+    "name": "Open Zoning Feed Specification",
+    "url": "https://research.gsd.harvard.edu/vibelab/2025/08/19/open-zoning-feed-specification-ozfs",
+    "category": "Data & Analytics",
+    "kind": "research",
+    "description": "Open machine readable format for parcel level zoning rules from Harvard GSD.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "municode-library",
+    "name": "Municode library",
+    "url": "https://library.municode.com/",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "Online library of municipal codes, including zoning chapters, for many US local governments.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "ecode360-library",
+    "name": "eCode360",
+    "url": "https://www.generalcode.com/library/",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "Library of codified municipal codes and zoning ordinances.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "american-legal-codes",
+    "name": "American Legal code library",
+    "url": "https://codelibrary.amlegal.com/",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "Searchable municipal codes of ordinances for many US cities.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "icc-model-codes",
+    "name": "ICC codes",
+    "url": "https://codes.iccsafe.org/",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "The International Building, Residential and related model codes that many places adopt.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "canada-national-codes",
+    "name": "Canada National Model Codes",
+    "url": "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada",
+    "category": "Data & Analytics",
+    "kind": "website",
+    "description": "National Building Code and related model codes published by the National Research Council of Canada.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "census-building-permits",
+    "name": "US Census Building Permits Survey",
+    "url": "https://www.census.gov/construction/bps/",
+    "category": "Data & Analytics",
+    "kind": "dataset",
+    "description": "Monthly and yearly counts of permitted housing units by place.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "statcan-data",
+    "name": "Statistics Canada data",
+    "url": "https://www150.statcan.gc.ca/n1/en/type/data",
+    "category": "Data & Analytics",
+    "kind": "dataset",
+    "description": "Canadian population, housing, income and building permit tables.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "fema-flood-maps",
+    "name": "FEMA flood map service",
+    "url": "https://msc.fema.gov/portal/home",
+    "category": "3D & Immersive",
+    "kind": "website",
+    "description": "Official US flood hazard maps by address.",
+    "tags": [
+      "property-studio",
+      "ps-site"
+    ],
+    "use_when": "Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "autodesk-forma",
+    "name": "Autodesk Forma",
+    "url": "https://www.autodesk.com/products/forma/overview",
+    "category": "3D & Immersive",
+    "kind": "platform",
+    "description": "Early stage site design with sun, wind and noise analysis; paid.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "giraffe-build",
+    "name": "Giraffe",
+    "url": "https://www.giraffe.build/",
+    "category": "3D & Immersive",
+    "kind": "platform",
+    "description": "Browser urban design and feasibility on real parcels; trial then paid.",
+    "tags": [
+      "property-studio",
+      "ps-design"
+    ],
+    "use_when": "Use for floor plans, massing and design; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "archistar",
+    "name": "Archistar",
+    "url": "https://www.archistar.ai/",
+    "category": "Data & Analytics",
+    "kind": "platform",
+    "description": "Site search, zoning envelopes and generative design; paid.",
+    "tags": [
+      "property-studio",
+      "ps-zoning"
+    ],
+    "use_when": "Use for zoning, land use or building code checks; check it against the property's own country and city.",
+    "source": "website",
+    "license": "unknown",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "atoi-ming-freecad-mcp",
+    "name": "FreeCAD-MCP",
+    "url": "https://github.com/ATOI-Ming/FreeCAD-MCP",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "FreeCAD plugin for automating model creation and control via Model Contro Protocol (MCP). Provides a MCP server,GUl panel, and client for running macros,managing documents, and adjusting views.",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "blwfish-freecad-mcp",
+    "name": "freecad-mcp",
+    "url": "https://github.com/blwfish/freecad-mcp",
+    "category": "3D & Immersive",
+    "kind": "agent-tool",
+    "description": "MCP server for FreeCAD — 32 tools for AI-assisted 3D CAD modeling",
+    "tags": [
+      "property-studio",
+      "ps-bim"
+    ],
+    "use_when": "Use for CAD, BIM and building analysis; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "es-ine-mcp",
+    "name": "mcp",
+    "url": "https://github.com/es-ine/mcp",
+    "category": "Data & Analytics",
+    "kind": "agent-tool",
+    "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
+    "tags": [
+      "property-studio",
+      "ps-market"
+    ],
+    "use_when": "Use for market, demand and location research; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "Python",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
+  },
+  {
+    "id": "papyrine-parchment",
+    "name": "Parchment",
+    "url": "https://github.com/Papyrine/Parchment",
+    "category": "RAG, Memory & Documents",
+    "kind": "repository",
+    "description": "Parchment is a Word (.docx) document generation library with support for rendering from a templated word doc or a markdown doc",
+    "tags": [
+      "property-studio",
+      "ps-permits"
+    ],
+    "use_when": "Use for permit documents, forms and signatures; check it against the property's own country and city.",
+    "source": "github",
+    "license": "unknown",
+    "language": "C#",
+    "status": "unverified-active",
+    "added_at": "2026-12-25",
+    "last_reviewed": "2026-12-25",
+    "featured": false
   }
 ]

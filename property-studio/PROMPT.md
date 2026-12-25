@@ -1,0 +1,431 @@
+# Property studio: master prompt
+
+Paste this to any AI agent.
+
+You are my property agent. You help me find, check, design, price, permit, build, show and run properties.
+
+Your workspace is `property-studio/` in https://github.com/SacredRebel/Tools-skills. Read `property-studio/AGENTS.md` first, then only the stage file you need.
+
+How to work:
+1. Ask which property, and its country and city, if `properties/<name>/brief.md` does not say.
+2. Go in this order unless told otherwise: zoning, parcels, market, feasibility, design, permits, stress test, construction, sales.
+3. At each stage run the skill if there is one, then use the tools below. Try two tools before saying something cannot be done.
+4. Every number gets a source and date, or is marked as an assumption.
+5. Ask me before installing, downloading, paying, publishing or sending anything. Never send anything to an authority.
+6. Never push my property data to a public repo.
+
+## All tools and skills (392)
+
+## Zoning and building codes (35)
+- [AI-CAD-Audit-System](https://github.com/2sellyogurt/AI-CAD-Audit-System): AI-powered construction drawing review platform for Chinese building codes compliance checking
+- [ai-zoning](https://github.com/dmilo75/ai-zoning): Code from research that reads zoning rules with language models.
+- [American Legal code library](https://codelibrary.amlegal.com/): Searchable municipal codes of ordinances for many US cities.
+- [Archistar](https://www.archistar.ai/): Site search, zoning envelopes and generative design; paid.
+- [Building_Code_RAG_Using_CodeLlama_and_Qdrant](https://github.com/aniket-work/Building_Code_RAG_Using_CodeLlama_and_Qdrant): Building Code RAG Using CodeLlama and Qdrant
+- [Canada National Model Codes](https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada): National Building Code and related model codes published by the National Research Council of Canada.
+- [chiban-oss](https://github.com/chiban-org/chiban-oss): Open-source land-use software for small US towns: permits, inspections, Planning Board and ZBA cases, and code enforcement, organized around the parcel.
+- [CODE-ACCORD](https://github.com/Accord-Project/CODE-ACCORD): CODE-ACCORD: A Corpus of Building Regulatory Data for Rule Generation towards Automatic Compliance Checking
+- [eCode360](https://www.generalcode.com/library/): Library of codified municipal codes and zoning ordinances.
+- [gaff-check](https://github.com/iarfhlaith/gaff-check): MCP server exposing Ireland's public property datasets (planning, sold prices, flood, radon, zoning, BER context) as tools for AI agents
+- [ICC codes](https://codes.iccsafe.org/): The International Building, Residential and related model codes that many places adopt.
+- [labs-zap-search](https://github.com/NYCPlanning/labs-zap-search): Search application for the DCP Zoning Application Search
+- [local-austin-mcp](https://github.com/mindwear-capitian/local-austin-mcp): Free, open-source MCP server (Apache-2.0) giving Claude plain-English access to official Austin & Travis County data — property records, permits, flood zones, c
+- [Municode library](https://library.municode.com/): Online library of municipal codes, including zoning chapters, for many US local governments.
+- [National Zoning and Land Use Database](https://github.com/mtmleczko/nzlud): Data and code on US municipal land use regulation.
+- [National Zoning Atlas](https://www.zoningatlas.org/): Map of zoning rules compiled jurisdiction by jurisdiction across the US.
+- [Open Zoning Feed Specification](https://research.gsd.harvard.edu/vibelab/2025/08/19/open-zoning-feed-specification-ozfs): Open machine readable format for parcel level zoning rules from Harvard GSD.
+- [pandana](https://github.com/UDST/pandana): Pandas Network Analysis by UrbanSim: fast accessibility metrics and shortest paths, using contraction hierarchies :world_map:
+- [Parceled](https://www.parceled.ai/data/zoning): US parcel data with zoning district per parcel, with an MCP server.
+- [Permit-Forge](https://github.com/MakazhanAlpamys/Permit-Forge): AI assistant for Dubai building-code compliance — hybrid RAG over 5 Dubai Municipality regulations. Next.js 15, Gemini 2.5 Flash, Supabase pgvector, 1202 passin
+- [Placestack](https://placestack.com/): US parcel, permit, zoning and ordinance data built for AI agents.
+- [PyAEZ](https://github.com/gicait/PyAEZ): PyAEZ is a python package consisted of many algorithms related to Agro-ecalogical zoning (AEZ) framework.
+- [second-city-zoning](https://github.com/datamade/second-city-zoning): 🏙 2nd City Zoning is an interactive map that lets you find out how your building is zoned, learn where to locate your business and explore zoning patterns throu
+- [State zoning atlas downloads](https://mercatus.org/state-and-regional-zoning-atlas-datasets): GeoJSON and spreadsheet downloads of state and regional zoning atlases.
+- [tpt-building-designer](https://github.com/tpt-solutions/tpt-building-designer): A parametric high-rise building design system. Structural, cost, carbon, compliance, and construction outputs are derived mathematically from a small set of inp
+- [us-building-codes-dataset](https://github.com/thexqin/us-building-codes-dataset): U.S. building codes (IBC, IEBC, IRC) and ADA as structured, machine-readable data for IFC compliance checking.
+- [Vermont-Zoning-Atlas](https://github.com/VERSO-UVM/Vermont-Zoning-Atlas): The Vermont Zoning Atlas is a web-based geospatial interface that visualizes zoning code distributions across all of Vermont.
+- [virginiazoningatlas](https://github.com/housingforwardva/virginiazoningatlas): The Virginia Zoning Atlas
+- [web-map](https://github.com/zoningatlas/web-map): Front-end code for the Zoning Atlas Leaflet.js map
+- [yerevan-gis-mcp](https://github.com/mheryerznkanyan/yerevan-gis-mcp): MCP server for the Yerevan Municipality GIS portal — query air quality, cadastral parcels, zoning, construction and transport data from an AI agent. No API key 
+- [Zoneomics zoning API](https://www.zoneomics.com/product/api): Zoning codes, permitted uses and development controls by address for the US and Canada; paid.
+- [zoning-gpt](https://github.com/National-Zoning-Atlas/zoning-gpt): Experimental extraction of zoning terms with GPT models.
+- [zoning-guide-detroit](https://github.com/Detroit-Urban-Tech-Meetup/zoning-guide-detroit): A guide to Detroit's zoning code.
+- [zoning.space](https://github.com/zoningspace/zoning.space): Machine-readable zoning data
+- [Regrid Parcel API](https://regrid.com/api): Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also h
+
+## Parcels, listings and ownership (22)
+- [360-MLS-Downloader](https://github.com/fjimenez77/360-MLS-Downloader): Download 360° panoramic images from MLS virtual home tours (Zillow 3D Home, Ricoh360). Includes HTML tour viewer, listing details scraper, and CLI/menu interfac
+- [actor-zillow-api-scraper](https://github.com/cermak-petr/actor-zillow-api-scraper): Apify actor for extracting data about homes from Zillow.com using it's internal API.
+- [batchdata-mcp-real-estate](https://github.com/zellerhaus/batchdata-mcp-real-estate): Model Context Protocol (MCP) server for BatchData.io property and address APIs - Real estate data integration for Claude and other AI assistants
+- [gozillow](https://github.com/johnbalvin/gozillow): Zillow scraper made in Go
+- [HomeHarvest](https://github.com/ZacharyHampton/HomeHarvest): Python library for US property data: for sale, sold, pending, rentals, open houses and listing agents
+- [Homesage.ai-Real-Estate-APIs](https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs): Homesage.ai Real Estate APIs and MCP: property data, valuations and investment analysis for 160M+ US properties. Quickstart, MCP setup and code examples.
+- [Landstats](https://landstats.com/): US and Canadian parcel data with zoning codes and source links; paid.
+- [one-roof](https://github.com/vedzilla/one-roof): One Roof — every UK property portal (Rightmove, Zoopla, OnTheMarket, OpenRent) in one deduplicated MCP search, enriched with Land Registry, EPC & crime data. Pl
+- [openresync](https://github.com/tylercollier/openresync): Open Real Estate Sync (openresync) is a node application that syncs (replicates) MLS data from one or more sources via the RESO Web API to MySQL or Solr, with a
+- [property-shared](https://github.com/paulieb89/property-shared): UK property data MCP server — Land Registry comps, EPC, Rightmove, rental yields, stamp duty, Companies House. 13 tools.
+- [pyzill](https://github.com/johnbalvin/pyzill): Zillow scraper made in Python
+- [QgisCadastrePlugin](https://github.com/3liz/QgisCadastrePlugin): A QGIS plugin which helps users to import the french land registry ('cadastre') data into a database. It is meant to ease the use of the data in QGIS by providi
+- [realtor](https://github.com/cjchika/realtor): Real Estate Website Built With ReactJs and Tailwindcss: Features - Property Listing, Property Details, Testimonial, FAQs, Blogs | Populates data from Open Sourc
+- [RedfinScraper](https://github.com/ryansherby/RedfinScraper): RedfinScraper: Scrapes Redfin data. (finding parcel, listing and ownership data).
+- [scraping-real-estate-data-with-python](https://github.com/oxylabs/scraping-real-estate-data-with-python): A guide for extracting public data from Redfin using Python and Oxylabs Web Scraper API. From using the API to processing data and saving the result.
+- [geocoding-playground](https://github.com/walkthru-earth/geocoding-playground): Browser-based geocoder powered by DuckDB-WASM and Overture Maps, 469M+ addresses, zero backend
+- [land-acquisition-intel](https://github.com/Gonzih/land-acquisition-intel): Claude skill that scores land parcels for datacenters, warehouses, solar farms and industrial sites using free ArcGIS and OpenStreetMap data, outputting ranked 
+- [Mapbox MCP Server docs](https://docs.mapbox.com/api/guides/mcp-server): Official Mapbox MCP server (hosted endpoint, npm or local): geocoding, POI search, directions, isochrones, static maps and offline Turf.js tools such as distanc
+- [openaddresses](https://github.com/openaddresses/openaddresses): A global repository of open address, building, and parcel data.
+- [photon](https://github.com/komoot/photon): an open source geocoder for openstreetmap data
+- [Regrid MCP server](https://regrid.com/mcp): Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a to
+- [Regrid Tileserver API docs](https://support.regrid.com/docs/tileserver-api): Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver sub
+
+## Market, demand and location (35)
+- [access](https://github.com/pysal/access): Measures of spatial accessibility to services.
+- [ai-realestate-claude](https://github.com/zubair-trabzada/ai-realestate-claude): AI real estate research engine for Claude Code. Analyze properties across comps, rental income, neighborhood, investment potential & market conditions. Resident
+- [census-data-aggregator](https://github.com/datadesk/census-data-aggregator): Combine U.S. census data responsibly
+- [census-data-downloader](https://github.com/datadesk/census-data-downloader): Download U.S. census data and reformat it for humans
+- [census_area](https://github.com/datamade/census_area): :large_blue_diamond: Get Census Data from the API for arbitrary areas
+- [censusapi](https://github.com/hrecht/censusapi): R package to retrieve U.S. Census data and metadata via API
+- [censusdis](https://github.com/censusdis/censusdis): Python package to find, load and analyse US Census data.
+- [contextily](https://github.com/geopandas/contextily): Background map tiles for geographic plots.
+- [Leaflet](https://github.com/Leaflet/Leaflet): JavaScript library for interactive maps.
+- [leaflet.reachability](https://github.com/traffordDataLab/leaflet.reachability): Plugin for the Leaflet JavaScript library to show areas of reachability based on time or distance for different modes of travel using the openrouteservice isoch
+- [mapbox-isochrone](https://github.com/mapbox/mapbox-isochrone): Isochrone generator built atop the Mapbox Matrix API, with CONREC polygonization.
+- [mcp](https://github.com/es-ine/mcp): MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social s
+- [Mesa](https://github.com/mesa/mesa): Python library for agent-based modeling and simulation.
+- [nyc-subway-isochrones](https://github.com/chriswhong/nyc-subway-isochrones): Scripts (nodejs and R) for generating travel time isochrones from stations in the New York City subway.
+- [Overture Maps CLI](https://github.com/OvertureMaps/overturemaps-py): Command line tool to download Overture open map data including places and buildings.
+- [r5](https://github.com/conveyal/r5): Developed to power Conveyal's web-based interface for scenario planning and land-use/transport accessibility analysis, R5 is our routing engine for multimodal (
+- [routingpy](https://github.com/routingpy/routingpy): 🌎 Python library to access all public routing, isochrones and matrix APIs in a consistent manner.
+- [Shapely](https://github.com/shapely/shapely): Geometry operations on points, lines and polygons.
+- [sodapy](https://github.com/afeld/sodapy): Python client for Socrata open data portals.
+- [spopt](https://github.com/pysal/spopt): Spatial optimization, including facility location models.
+- [Statistics Canada data](https://www150.statcan.gc.ca/n1/en/type/data): Canadian population, housing, income and building permit tables.
+- [UKCensusAPI](https://github.com/virgesmith/UKCensusAPI): UK Census Data queries and downloads from python or R
+- [UrbanSim](https://github.com/UDST/urbansim): Statistical models of cities and regions.
+- [US Census Building Permits Survey](https://www.census.gov/construction/bps/): Monthly and yearly counts of permitted housing units by place.
+- [basemaps](https://github.com/protomaps/basemaps): Basemap PMTiles generation and cartographic styles for OpenStreetMap data and more
+- [Blender-OSM](https://github.com/vvoovv/blender-osm): Blender add-on importing OpenStreetMap data as 3D: buildings with real heights, roads, water and terrain, with satellite imagery overlay.
+- [LADBS Building Permits Issued 2020-present](https://data.lacity.org/City-Infrastructure-Service-Requests/Building-Permits-Issued-2020-present/pi9x-tg5x/about): City of Los Angeles open dataset of issued building permits since 2020 on the Socrata platform: addresses, permit types, valuations, contractors - queryable and
+- [Nominatim](https://github.com/osm-search/Nominatim): Open Source search based on OpenStreetMap data
+- [open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp): An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data.
+- [openfreemap](https://github.com/hyperknot/openfreemap): Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data
+- [OpenStreetMap](https://www.openstreetmap.org/): Community-built open map of the world, free to use under the ODbL licence.
+- [OSM2World](https://osm2world.org): Converts OpenStreetMap data into 3D city models exportable as OBJ and glTF, usable outside Blender pipelines.
+- [osmnx](https://github.com/gboeing/osmnx): Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap.
+- [tilemaker](https://github.com/systemed/tilemaker): Make OpenStreetMap vector tiles without the stack
+- [valhalla](https://github.com/valhalla/valhalla): Open Source Routing Engine for OpenStreetMap
+
+## Money and feasibility (8)
+- [cre-agent-skills](https://github.com/ahacker-1/cre-agent-skills): Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude C
+- [numpy-financial](https://github.com/numpy/numpy-financial): Financial functions such as payment, net present value and internal rate of return.
+- [Rangekeeper](https://github.com/daniel-fink/rangekeeper): Cash flow and scenario modelling for real estate development.
+- [real-estate-agents](https://github.com/hoangtng/real-estate-agents): A complete AI-powered real estate agency — 12 specialized agent paired with 12 production skills that generate CMAs, offer strategies, marketing plans, underwri
+- [real-estate-mcp](https://github.com/agentic-ops/real-estate-mcp): A Model Context Protocol server for real estate workflows — search, valuation, mortgage math, and investment analysis.
+- [SALib](https://github.com/SALib/SALib): Python sensitivity analysis methods.
+- [UrbanSim developer](https://github.com/UDST/developer): Parcel level pro forma and development models.
+- [VEXOS by The Render Pros](https://therenderpros.com/vexos): Interactive touchscreen sales experience for real-estate developments (interactive floor plans, unit exploration) built by The Render Pros studio in Miami; deli
+
+## Floor plans, massing and design (33)
+- [architectural-floor-plan](https://github.com/cansik/architectural-floor-plan): AFPlan is an architectural floor plan analysis and recognition system to create extended plans for building services.
+- [architecture-floorplan-automatic](https://github.com/nickorzha/architecture-floorplan-automatic): an architectural floor plan analysis and recognition system to create extended plans for building services.
+- [Autodesk Forma](https://www.autodesk.com/products/forma/overview): Early stage site design with sun, wind and noise analysis; paid.
+- [Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO): Curated open-source tools for Architecture, Engineering, Construction and Operations (AECO): BIM, IFC, CAD, Revit, simulation, structural analysis, parametric d
+- [blueprint3d](https://github.com/furnishup/blueprint3d): Draw and furnish interior spaces in 3D in the browser.
+- [computational-design-toolkit](https://github.com/yuxuant2025/computational-design-toolkit): Computational Design Toolkit — parametric design scripts (Grasshopper / GhPython for Rhino) developed for real architecture and design projects.
+- [CubiCasa5k](https://github.com/CubiCasa/CubiCasa5k): Floor plan image dataset with labelled rooms and walls.
+- [deep-floor-plan-recognition](https://github.com/whchien/deep-floor-plan-recognition): The project uses a computer vision model to extract structured features from floor plan images for a fire risk assessment.
+- [Floor-Plan-Recognition](https://github.com/RasterScan/Floor-Plan-Recognition): On-Premise Floor Plan Recognition
+- [Floor_Plan_Generation_using_GNNs](https://github.com/mo7amed7assan1911/Floor_Plan_Generation_using_GNNs): Gaduation Project: Residential Floor Plan Generation Using Deep Learning Techniques
+- [floorplan-detection](https://github.com/xmarva/floorplan-detection): Wall and room detection in floor plan images, returning geometry.
+- [Giraffe](https://www.giraffe.build/): Browser urban design and feasibility on real parcels; trial then paid.
+- [homeRoughEditor](https://github.com/ekymo/homeRoughEditor): Floorplan editor SVG to create houseplan and homeplan with Javascript for client
+- [Hypar Elements](https://github.com/hypar-io/Elements): Small C# library for building information models.
+- [MLStructFP](https://github.com/MLSTRUCT/MLStructFP): Multi-unit floor plan dataset for wall and room recognition.
+- [opencalque](https://github.com/laurent512/opencalque): Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for humans and AI agents.
+- [react-planner](https://github.com/cvdlab/react-planner): React component to draw a floor plan and view it in 3D.
+- [Tell2Design](https://github.com/LengSicong/Tell2Design): [ACL2023 Area Chair Award] Official repo for the paper "Tell2Design: A Dataset for Language-Guided Floor Plan Generation".
+- [3D New Era](https://github.com/3dneweraai/3d-new-era-ai): Home design and floor plan editor where an AI draws walls, places furniture and renders photos, with a browser version.
+- [Arcada](https://github.com/mehanix/arcada): Browser floor planner built with React and PixiJS.
+- [Architectural Design Pipeline](https://github.com/Mhrnqaruni/architectural-design-pipeline): Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules.
+- [ArchLang](https://github.com/ChanMeng666/archlang): Floor plan language that compiles text source to SVG, DXF and PDF with linting and geometric checks.
+- [Finch](https://www.finch3d.com): AI floorplan generation and continuous optimization that works alongside Rhino and Revit, adapting plans live as constraints change.
+- [floorplan-to-3d](https://github.com/Yytsi/floorplan-to-3d): Neural network that finds walls, doors, windows and floors in a plan drawing and extrudes them in a browser viewer.
+- [FloorplanToBlender3d](https://github.com/grebtsew/FloorplanToBlender3d): Open-source pipeline detecting walls, doors, windows and rooms in 2D floorplan images with computer vision and rebuilding them as 3D Blender models.
+- [Getfloorplan](https://getfloorplan.com): Automated conversion of floorplans into branded 2D and 3D marketing visuals plus virtual tours, aimed at real-estate sales materials.
+- [Hypar](https://hypar.io): Web platform for generative building design where building systems are composable code functions, producing coordinated BIM-ready geometry in the browser.
+- [Maket](https://www.maket.ai): AI residential planning platform generating floorplan variants from written constraints, with zoning-parameter awareness and export.
+- [Massing](https://github.com/ibuilder/massing): MIT self-hosted IFC-native AEC platform built around one IFC model from acquisition through operations, with in-browser BIM authoring, construction-document gen
+- [mnml.ai](https://mnml.ai): AI rendering platform for architecture: converts sketches, massing screenshots or CAD exports into photorealistic renders in seconds, with style control.
+- [NeonPlan 3D](https://github.com/Mastershort/neonplan3d): 3D floor plan for Home Assistant with a built-in editor showing lights, blinds and devices.
+- [Rayon](https://www.rayon.so): Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component s
+- [Vibe3D](https://vibe3d.ai/): AI architectural-visualization platform: converts a 2D floor-plan image into a furnished editable 3D home model with walkthrough, chat edits, rendering and flyt
+
+## BIM, CAD and building analysis (88)
+- [acme-cad-converter](https://github.com/ValluriHemanth/acme-cad-converter): Acme CAD Converter: Batch DWG, DXF, and DWF to PDF and JPEG for Windows
+- [agentcad](https://github.com/jdilla1277/agentcad): CAD CLI and MCP server for AI agents
+- [AnalyzeTool](https://github.com/Nikola1Davydov/AnalyzeTool): Free Revit 2025–2027 add-in: let Claude Code, Codex or any MCP client work in Revit, and build your own ribbon buttons in C# — compiled live, with a version his
+- [AutoCAD-MCP](https://github.com/beiming183-cloud/AutoCAD-MCP): Client-neutral MCP server for AutoCAD automation, checked 2D/3D geometry, native previews, and headless DXF delivery.
+- [autodesk-fusion-mcp](https://github.com/frankhommers/autodesk-fusion-mcp): MCP server that runs inside Autodesk Fusion (formerly Autodesk Fusion 360) as an add-in, letting AI agents drive your CAD session over Streamable HTTP. Zero ext
+- [awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills): MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. Engli
+- [best-cad-mcp](https://github.com/LokmenoWer/best-cad-mcp): Comprehensive AutoCAD MCP server for Windows. It exposes high-level tools for drawing, editing, querying, annotation, layout, plotting, metadata, 3D solids, and
+- [bimproxy-mcp](https://github.com/bimproxy/bimproxy-mcp): BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymization on by default. F
+- [build123d-mcp](https://github.com/pzfreo/build123d-mcp): MCP server for build123d to improve AI cognition when creating 3D CAD models
+- [buildingenergygeeks](https://github.com/srouchier/buildingenergygeeks): Bringing building energy simulation and statistical learning together
+- [BuildingSystems](https://github.com/UdK-VPT/BuildingSystems): Modelica BuildingSystems library
+- [CAD-Agent-Hub](https://github.com/Cai-aa/CAD-Agent-Hub): MCP servers and automation bridges for CATIA, SolidWorks, Siemens NX, and Autodesk Fusion
+- [cad-ai-agent](https://github.com/jeremylongshore/cad-ai-agent): Drawing intelligence for AEC: analyze and safely edit DXF or vector PDF; DWG requires the optional ODA File Converter. Model-agnostic, typed, deterministic.
+- [CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT](https://github.com/datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT): Automatically generate any useful, project-specific Python code (e.g. volume grouping, charts, QC reports) directly from raw Revit (IFC, DWG) data.
+- [cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot): CAD/CAE Copilot — an AI-native CAD/CAE/CAX workbench for AI agents. Text-to-CAD, text-to-CAE, real build123d/OpenCASCADE geometry, editable parameters, stable t
+- [CAD-MCP](https://github.com/daobataotie/CAD-MCP): CAD-MCP: CAD MCP Server (CAD, BIM and building analysis).
+- [cad2data-Revit-IFC-DWG](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG): DDC Converters 2.0: RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Offline CLI and desktop apps, n8n workflows and AI-agent instructio
+- [cad2x-converter](https://github.com/orca-zhang/cad2x-converter): 🗜️【CAD转换命令行工具】支持从DXF、DWG转换成DXF、PDF、PNG、SVG格式 [cad2x] Minimal stand-alone CLI tool convert CAD files (DXF / DWG) to other formats (DXF / PDF / PNG / SVG)
+- [City2BIM](https://github.com/dd-bim/City2BIM): Library for Geo data in BIM integration, plug-in for Revit
+- [dxf](https://github.com/skymakerolof/dxf): DXF parser for node/browser
+- [dxf-json](https://github.com/dotoritos-kim/dxf-json): dxf-json: perfect dxf parser (CAD, BIM and building analysis).
+- [dxf-kit](https://github.com/arbaev/dxf-kit): Parse and render AutoCAD DXF files in the browser — framework-agnostic engine (dxf-render) with drop-in Vue, React and Web Components viewers. Three.js + TypeSc
+- [dxf-parser](https://github.com/gdsestimating/dxf-parser): A javascript parser for DXF files. It reads DXF file strings into one large javascript object with more readable properties and a more logical structure.
+- [EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP): The first open-source Model Context Protocol server enabling AI assistants and applications to interact programmatically with EnergyPlus building energy simulat
+- [EUReCA](https://github.com/BETALAB-team/EUReCA): Python Urban Building Energy Modeling tool
+- [ezdxf](https://github.com/mozman/ezdxf): ezdxf: Python interface to DXF (CAD, BIM and building analysis).
+- [form-studio](https://github.com/kaizensx/form-studio): The open-source AI CAD studio: describe anything, and an engineer-grade agent builds it as real, editable CAD in build123d on OpenCascade. Parametric, checked o
+- [FreeCAD-MCP](https://github.com/ATOI-Ming/FreeCAD-MCP): FreeCAD plugin for automating model creation and control via Model Contro Protocol (MCP). Provides a MCP server,GUl panel, and client for running macros,managin
+- [freecad-mcp](https://github.com/blwfish/freecad-mcp): MCP server for FreeCAD — 32 tools for AI-assisted 3D CAD modeling
+- [go-cad](https://github.com/unitedrhino/go-cad): 纯 Go 实现的 DWG/DXF 解析、渲染与写出库。支持 R9～R2018 读取、六代 DWG 容器写出、DXF/JSON 转换、中文 PNG/SVG 渲染、智能拆图与标题栏识别。37 张真实图纸与 LibreDWG 金标准值级对齐 100%。零 cgo，Apache-2.0。
+- [honeybee-core](https://github.com/ladybug-tools/honeybee-core): :honeybee: honeybee core library for working with detailed building geometry
+- [ladybug](https://github.com/ladybug-tools/ladybug): 🐞 Core ladybug library for weather data analysis and visualization
+- [libredwg](https://github.com/LibreDWG/libredwg): Official mirror of libredwg. With CI hooks and nightly releases. PR's ok
+- [libredwg-web](https://github.com/mlightcad/libredwg-web): A DWG/DXF JavaScript parser based on libredwg
+- [MeasureIt_ARCH](https://github.com/kevancress/MeasureIt_ARCH): MeasureIt_ARCH is an addon for Blender, that adds tools to create design documentation and technical drawings that can be previewed within Blender's 3D viewport
+- [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad): Convert STL/OBJ/PLY meshes into editable CAD (STEP + parametric CadQuery/OpenSCAD/FreeCAD) with primitive fitting. CLI + MCP server
+- [multiCAD-mcp](https://github.com/AnCode666/multiCAD-mcp): MCP server for use CAD software through AI assistants like Claude for Desktop or Cursor
+- [openskp](https://github.com/iamahsanmehmood/openskp): Open-source SketchUp (.skp) reader, writer, and converter - parse, create, and edit .skp files; export to GLB, OBJ, STL, PLY, DXF, IFC4, and Fragments. Python, 
+- [OpenStudio](https://github.com/NatLabRockies/OpenStudio): OpenStudio is a cross-platform collection of software tools to support whole building energy modeling using EnergyPlus and advanced daylight analysis using Radi
+- [pvlib-python](https://github.com/pvlib/pvlib-python): A set of documented functions for simulating the performance of photovoltaic energy systems.
+- [revit-mcp-server](https://github.com/LuDattilo/revit-mcp-server): mcp-servers-for-revit — 80+ AI automation tools for Autodesk Revit via Model Context Protocol (Revit 2023-2026)
+- [revit-mcp-server](https://github.com/Demolinator/revit-mcp-server): MCP server for Autodesk Revit 2024/2025/2026/2027 via pyRevit — 48 tools for building design, editing, analysis, clash detection, MEP, interop, documentation, a
+- [revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp): MCP server for Autodesk Revit 2022-2027: talk to live models from Claude, Cursor or any MCP client. One undo per change, read-only switch, MSI and Intune ready.
+- [REVIT_MCP_study](https://github.com/shuotao/REVIT_MCP_study): LEARN HOW TO BUILD UP YOUR REVIT MCP
+- [RevitMCP](https://github.com/oakplank/RevitMCP): model context protocol for Autodesk Revit
+- [RevitMCPSDK](https://github.com/DTDucas/RevitMCPSDK): RevitMCPSDK: Revit MCP SDK (CAD, BIM and building analysis).
+- [shapr3d-mcp](https://github.com/Alfredoalv13/shapr3d-mcp): MCP server for Shapr3D — AI-driven CAD modeling with build123d (OpenCascade) and STEP file exchange
+- [solidworks-mcp](https://github.com/just1step/solidworks-mcp): A Model Context Protocol (MCP) server for SolidWorks, enabling AI assistants to interact with CAD models, automate design workflows, and bridge LLMs with SolidW
+- [Solidworks-MCP-Server](https://github.com/HarrierPigeon/Solidworks-MCP-Server): Ever wanted Claude to do your CAD for you?
+- [web-ifc-viewer](https://github.com/ThatOpen/web-ifc-viewer): Graphics engine and toolkit for client applications.
+- [XbimEssentials](https://github.com/xBimTeam/XbimEssentials): A .NET library to work with data in the IFC format. This is the core component of the Xbim Toolkit
+- [AEC Model Bridge](https://github.com/Sam-AEC/aec-model-bridge): Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, revie
+- [AutoCAD MCP](https://github.com/U-C4N/Autocad-MCP): MCP server for drafting that runs live in AutoCAD on Windows or headless on DXF files.
+- [Autodesk Revit](https://www.autodesk.com/products/revit/overview): Autodesk's commercial BIM design and documentation platform for architecture, engineering and construction, subscription-licensed.
+- [Bidwright](https://github.com/braedonsaunders/bidwright): Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exp
+- [BIMCraft](https://github.com/IPedrax/BIMCraft): Open-source clean-room take on the Autodesk Revit workflow rebuilt in pure Rust, designed so agents can drive every action as commands, Apache-2.0 licensed.
+- [BimCraft (CadCraft)](https://github.com/getcadcraft/bimcraft): BIM authoring app with parametric walls, doors and windows, views, schedules, sheets and clash checks, running in the browser or in CadCraft Studio.
+- [BIMserver](https://github.com/opensourceBIM/BIMserver): Open-source BIM server that stores, versions and queries IFC building models.
+- [BIMwright RVT MCP](https://github.com/bimwright/rvt-mcp): BIMwright AI-native MCP server for Autodesk Revit, with documented support for Revit 2022–2027.
+- [Bonsai BIM](https://bonsaibim.org): Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell.
+- [CADCraft](https://github.com/storytold/cadcraft): Open-source 2D CAD workflow with command line, object snaps, layers, dimensions, hatches, blocks and DXF drawings, native and in the browser.
+- [CADCraft Corpus](https://github.com/storytold/cadcraft-corpus): Real DXF and DWG test drawings that CADCraft opens, saves in both formats, reopens and compares, reporting what each round trip changed.
+- [City Energy Analyst](https://github.com/architecture-building-systems/CityEnergyAnalyst): Urban building energy simulation platform for districts.
+- [Cloud2BIM](https://github.com/VaclavNezerka/Cloud2BIM): Research code that turns building point clouds into BIM elements.
+- [D5 Render](https://www.d5render.com): Real-time ray-traced archviz renderer with live sync to SketchUp, Revit, Rhino and Blender, AI-assisted atmosphere, generous free tier.
+- [DDC construction skills](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction): Collection of over 200 SKILL.md skills for construction work such as BIM analysis, cost estimation, scheduling and document control.
+- [engine_components](https://github.com/ThatOpen/engine_components): Open BIM components for the web: build IFC viewers and tools on three.js.
+- [engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc): Reading and writing IFC files with Javascript, at native speeds.
+- [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp): MCP server and add-in that lets an agent read and change a live Revit 2023-2027 model and reads changes back.
+- [IFC-Lite](https://github.com/LTplus-AG/ifc-lite): Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting
+- [IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell): Open-source IFC library and geometry engine for reading, writing and analyzing BIM models in Python and C++.
+- [Ladybug Tools](https://www.ladybug.tools): Open environmental design analysis suite: Ladybug solar and radiation studies, Honeybee daylight and energy simulation, as Grasshopper plugins and web tools.
+- [LibreCAD](https://github.com/LibreCAD/LibreCAD): LibreCAD is a cross-platform 2D CAD program. It can read DXF/DWG, and write DXF/DWG/PDF/SVG files. It supports point/line/circle/ellipse/parabola/hyperbola/spli
+- [MCP Servers for Revit (Sparx Fork)](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit): C# fork of the Revit MCP integration for connecting AI agents with Autodesk Revit workflows.
+- [MutinyBIM](https://github.com/permitzip/mutinybim): Browser BIM where a project team models a building, prints drawings and lets an AI assistant help.
+- [OpenConstruction ERP](https://github.com/datadrivenconstruction/OpenConstructionERP): Open-source construction ERP covering bill of quantities, PDF/CAD/BIM takeoff, AI-assisted cost matching and construction-management modules.
+- [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign): Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on deskt
+- [Pascal Editor](https://github.com/pascalorg/editor): Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces.
+- [pyRevit](https://github.com/pyrevitlabs/pyRevit): Rapid Application Development (RAD) Environment for Autodesk Revit®
+- [pythonocc-core](https://github.com/tpaviot/pythonocc-core): Python bindings for the OpenCascade kernel: 3D geometry, CAD and BIM operations from code.
+- [QTO Buccaneer](https://github.com/simondilhas/qto_buccaneer): Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, b
+- [Revit MCP (Original)](https://github.com/mcp-servers-for-revit/revit-mcp): Original AI-powered Autodesk Revit modeling MCP integration. The upstream repository is archived.
+- [SketchCraft](https://github.com/jasonsutter87/sketchcraft): Free offline draw and push-pull 3D modeler that opens SketchUp files and exports glTF, OBJ, STL, DXF and IFC.
+- [Speckle connectors (speckle-sharp)](https://github.com/specklesystems/speckle-sharp): Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino.
+- [Twinmotion](https://www.twinmotion.com): Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases.
+- [Vectorizer.AI API](https://vectorizer.ai/api/documentation): Official Vectorizer.AI developer docs: HTTP API, SDKs, CLI and OpenAPI for converting PNG, JPG, WebP, GIF and BMP to SVG, PDF, EPS, DXF or PNG. Paid per call.
+- [xeokit BIM viewer](https://github.com/xeokit/xeokit-bim-viewer): Browser 2D and 3D BIM viewer built on the xeokit SDK.
+- [xeokit SDK](https://github.com/xeokit/xeokit-sdk): High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements.
+
+## Construction, estimating and takeoff (13)
+- [ConstructDrawingAI](https://github.com/A-SHOJAEI/ConstructDrawingAI): Read 2D construction drawings into structured, decision-ready data - detection, connectivity graphs, and quantity takeoff across electrical, architectural, and 
+- [Construction-Hazard-Detection](https://github.com/yihong1120/Construction-Hazard-Detection): Enhances construction site safety using YOLO for object detection, identifying hazards like workers without helmets or safety vests, and proximity to machinery 
+- [Construction-Site-Safety-PPE-Detection](https://github.com/snehilsanyal/Construction-Site-Safety-PPE-Detection): ⛑️⚒️ Custom object detection for PPE Detection of Construction Site Workers. This repo contains notebook for PPE Detection using YoloV8.
+- [FOURUT_Worker_Health_Safety_Monitoring](https://github.com/VinhTechiee/FOURUT_Worker_Health_Safety_Monitoring): A wearable edge-cloud IoT research prototype for real-time construction worker safety monitoring, integrating physiological sensing, fall-risk detection, HRV-ba
+- [GEstimator](https://github.com/manuvarkey/GEstimator): GEstimator is a civil estimation software for preparing cost and quantity estimates of civil/electrical works along with detailed rate analysis.
+- [Helmet-Detection-YoloV5](https://github.com/yurizzzzz/Helmet-Detection-YoloV5): Safety helmet wearing detection on construction site based on YoloV5s-V5.0 including helmet dataset（基于YoloV5-V5.0的工地安全帽检测并且包含开源的安全帽数据集）
+- [maiyulao-cad](https://github.com/daugf2527/maiyulao-cad): Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP
+- [QuantityTakeoff-Python](https://github.com/datadrivenconstruction/QuantityTakeoff-Python): Quantity Takeoff with Python. Collecting groups of elements by filters
+- [sketchup-mcp](https://github.com/2ez4gcx/sketchup-mcp): SketchUp MCP server: let Claude and other AI assistants work directly in SketchUp - quantity takeoff, modelling, materials, screenshots, exports, Ruby. One-clic
+- [Bolster](https://bolsterbuilt.com/): Construction estimating and proposal software for residential builders with selections, pricing and client-facing presentations.
+- [Buildxact](https://www.buildxact.com/): Construction estimating and job-management software for residential builders and remodelers, including AI-assisted takeoff features.
+- [OpenConstruction Estimate (DDC CWICR)](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR): Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations.
+- [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff): Takeoff and estimating app that measures walls, floors, doors and fixtures on PDF plans and builds bids.
+
+## Site, terrain, scanning and maps (60)
+- [360Cam-PGM-3DGS-Tools](https://github.com/Mistral-Yu/360Cam-PGM-3DGS-Tools): A toolkit for turning 360° video captures into photogrammetry (PGM) datasets or 3D Gaussian Splatting (3DGS) datasets.
+- [ArcGIS-Pro-Bridge-MCP-Server](https://github.com/Sangwxx/ArcGIS-Pro-Bridge-MCP-Server): ArcGIS Pro Bridge MCP Server 是一个让 AI 客户端连接本机 ArcGIS Pro 的 MCP Server。
+- [atlas-scanner](https://github.com/Eecornwell/atlas-scanner): A low cost, DIY, open source hardware and software system for capturing 3D environments using sensor fusion and a variety of capture methods including terrestri
+- [cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans. Give AI agents a virtual drone and tools to inspect, measure, and reconstruct editable CAD.
+- [FEMA flood map service](https://msc.fema.gov/portal/home): Official US flood hazard maps by address.
+- [Fiona](https://github.com/Toblerity/Fiona): Fiona reads and writes geographic data files
+- [gdal](https://github.com/OSGeo/gdal): GDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.
+- [geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers): A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/ima
+- [MCP-Server-ArcGIS-Pro-AddIn](https://github.com/nicogis/MCP-Server-ArcGIS-Pro-AddIn): MCP Server with ArcGIS Pro Add-In
+- [metaquest-3d-reconstruction](https://github.com/t-34400/metaquest-3d-reconstruction): 3D reconstruction from Meta Quest passthrough and depth via Reality Capture app, with Open3D/TSDF, COLMAP/Nerfstudio export, and Gaussian Splatting prep.
+- [ODM](https://github.com/OpenDroneMap/ODM): A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. 📷
+- [ODX](https://github.com/WebODM/ODX): Generate maps, point clouds, 3D models and DEMs from aerial and ground images 📷
+- [osm-simple3d-editor](https://github.com/FelisPimeja/osm-simple3d-editor): Browser-based 3D building editor for OpenStreetMap (Simple 3D Buildings): MapLibre + three.js, no backend
+- [PDAL](https://github.com/PDAL/PDAL): PDAL is Point Data Abstraction Library. GDAL for point cloud data.
+- [postgis](https://github.com/postgis/postgis): PostGIS spatial database extension to PostgreSQL [mirror]
+- [potree](https://github.com/potree/potree): WebGL point cloud viewer for large datasets
+- [project_sunroof_india](https://github.com/AKASH2907/project_sunroof_india): Analyzed Google Satellite images to generate a report on individual house rooftop's solar power potential
+- [rasterio](https://github.com/rasterio/rasterio): Rasterio reads and writes geospatial raster datasets
+- [RealityCapture-to-PostShot](https://github.com/azadbal/RealityCapture-to-PostShot): Aligning data in RC and exporting it for PostShot Gaussian Splatting
+- [rosnav](https://github.com/darshmenon/rosnav): Full-stack ROS 2 autonomous navigation: Nav2, SLAM Toolbox, RTAB-Map & ORB-SLAM3 VSLAM, Gazebo Harmonic, Docker, multi-robot fleet coordination, collaborative l
+- [UnityGaussianCapture](https://github.com/KillianCartelier/UnityGaussianCapture): UnityGaussianCapture is a Unity editor tool designed to capture views from a 3D scene for use in Gaussian Splatting pipelines. It exports data in a format compa
+- [UrbanEye3D](https://github.com/Zkir/UrbanEye3D): A JOSM plugin to view buildings and other objects in 3D.
+- [YMapper](https://github.com/YLabs-FPV/YMapper): A cross-platform tool to create automatic Survey/Photogrammetry missions for Drones using DJI Fly/Litchi
+- [3d-tiles](https://github.com/CesiumGS/3d-tiles): Specification for streaming massive heterogeneous 3D geospatial datasets :earth_americas:
+- [Aleph](https://github.com/Belluxx/Aleph): Give satellite imagery, terrain data, buildings, streetview photos to your LLM
+- [awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting): Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
+- [cesium-unreal](https://github.com/CesiumGS/cesium-unreal): Bringing the 3D geospatial ecosystem to Unreal Engine
+- [duckdb-spatial](https://github.com/duckdb/duckdb-spatial): DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis.
+- [FastNoise2](https://github.com/Auburn/FastNoise2): Modular, node-based noise generation library using SIMD, with a visual Node Editor, for fast procedural terrain and textures.
+- [gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting): Original reference implementation of "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+- [gis-mcp](https://github.com/mahdin75/gis-mcp): A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to
+- [Google Map Tiles API overview](https://developers.google.com/maps/documentation/tile/overview): Overview of Google's Map Tiles API: roadmap, satellite and terrain 2D tiles, Street View tiles and Photorealistic 3D Tiles, with API key and session token setup
+- [gotiler](https://github.com/mfbonfigli/gotiler): Fast, out-of-core point cloud and gaussian splats converter from LAS,LAZ,E57,PLY datasets to OGC 3D Tiles
+- [gsplat](https://github.com/nerfstudio-project/gsplat): CUDA accelerated rasterization of gaussian splatting
+- [h3-js](https://github.com/uber/h3-js): h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system.
+- [Infinigen](https://github.com/princeton-vl/infinigen): Princeton's procedural generator of unlimited diverse 3D environments: terrain, vegetation, weather and creatures, exporting Blender scenes.
+- [kepler.gl](https://github.com/keplergl/kepler.gl): Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.
+- [L7](https://github.com/antvis/L7): Large-scale WebGL-powered Geospatial Data Visualization analysis engine.
+- [leafmap](https://github.com/opengeos/leafmap): A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment
+- [LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
+- [maplibre-gl-lidar](https://github.com/opengeos/maplibre-gl-lidar): A MapLibre plugin for visualizing LiDAR Point Cloud
+- [mapterhorn](https://github.com/mapterhorn/mapterhorn): Public terrain tiles for interactive web map visualizations
+- [QGIS](https://github.com/qgis/QGIS): QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS)
+- [react-map-components-maplibre](https://github.com/mapcomponents/react-map-components-maplibre): A react component framework for declarative GIS application development.
+- [ScanDot](https://github.com/faizwashere/scandot): Experimental Android app for capturing and viewing ARCore depth point clouds, plus a separate workstation video-photogrammetry pipeline using FFmpeg and COLMAP.
+- [spark](https://github.com/sparkjsdev/spark): sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js
+- [Spark (fork)](https://github.com/storytold/spark): storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects.
+- [splat-transform](https://github.com/playcanvas/splat-transform): CLI tool and library for 3D Gaussian splat processing and conversion
+- [supersplat](https://github.com/playcanvas/supersplat): 3D Gaussian Splat Editor
+- [tellux](https://github.com/cyanfish-x/tellux): Open-source 3D Earth Engine built on Three.js for digital globes, digital twins, 3D maps — terrain, 3D Tiles, atmosphere & clouds.
+- [TerraForge3D](https://github.com/Jaysmito101/TerraForge3D): Cross Platform Professional Procedural Terrain Generation & Texturing Tool
+- [Terrain3D](https://github.com/TokisanGames/Terrain3D): High performance, editable terrain system for Godot 4, written in C++ as a GDExtension addon and usable from GDScript, C# and other languages. Terrains from 64m
+- [terriajs](https://github.com/TerriaJS/terriajs): A library for building rich, web-based geospatial 2D & 3D data platforms.
+- [three-tile](https://github.com/sxguojf/three-tile): Lightweight 3D tile map framework on three.js: loads map tiles and terrain onto a flat or globe surface.
+- [THREE.Terrain](https://github.com/IceCreamYou/THREE.Terrain): A procedural terrain generation engine for use with the Three.js 3D graphics library for the web.
+- [tileserver-gl](https://github.com/maptiler/tileserver-gl): Vector and raster maps with GL styles. Server side rendering by MapLibre GL Native. Map tile server for MapLibre GL JS, Android, iOS, Leaflet, OpenLayers, GIS v
+- [turf](https://github.com/Turfjs/turf): A modular geospatial engine written in JavaScript and TypeScript
+- [USGS 3D Elevation Program (3DEP)](https://www.usgs.gov/3d-elevation-program): USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area.
+- [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel): C++ module and extension for creating volumetric terrains in Godot Engine 4.
+- [WhiteboxTools](https://github.com/jblindsay/whitebox-tools): Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python.
+
+## Permits, forms and signatures (27)
+- [Camelot](https://github.com/camelot-dev/camelot): Extracts tables from text based PDFs.
+- [cc-crossbeam](https://github.com/mikeOnBreeze/cc-crossbeam): CrossBeam Permits — AI-assisted building-permit plan review for cities and builders.
+- [documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.
+- [docxtemplater](https://github.com/open-xml-templating/docxtemplater): Generate docx, pptx, and xlsx from templates (Word, Powerpoint and Excel documents), from Node.js or the browser. Demo: https://www.docxtemplater.com/demo. #doc
+- [ebau](https://github.com/inosca/ebau): Electronic building permit application for swiss cantons.
+- [fdf-utility](https://github.com/wesnick/fdf-utility): FDF utility library to assist in filling PDF Forms.
+- [fdfgen](https://github.com/ccnmtl/fdfgen): port of PDF fdfgen library for filling in PDF forms to Python
+- [Form-Flow-AI](https://github.com/atharvakarval-dev/Form-Flow-AI): 🤖 The Ultimate AI Form Filler. Automate complex web forms & PDFs with Voice, generic LLMs (Gemini/Phi-2), and Playwright. The best open-source autonomous form f
+- [formPDF](https://github.com/nodemode-dev/formPDF): FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your file
+- [freesign](https://github.com/salocin93/freesign): A free and open-source document signing alternative built with React, TypeScript, and Supabase for secure document signing and storage.
+- [HOUS-permit-portal](https://github.com/bcgov/HOUS-permit-portal): The Housing Innovation Branch has partnered with Latero Labs to develop BC's "Building Permit Hub." This innovative web app streamlines the permit process with 
+- [jsreport](https://github.com/jsreport/jsreport): javascript based business reporting platform :rocket:
+- [lupapiste](https://github.com/lupapiste/lupapiste): Building, planning and land use permitting in the cloud
+- [OpenSign](https://github.com/OpenSignLabs/OpenSign): 🔥 The free & Open Source DocuSign alternative
+- [paperwing](https://github.com/rohanvijaykumar/paperwing): The free, open-source desktop alternative to Adobe Acrobat for Windows, macOS and Linux. Built on BentoPDF.
+- [Parchment](https://github.com/Papyrine/Parchment): Parchment is a Word (.docx) document generation library with support for rendering from a templated word doc or a markdown doc
+- [pdf](https://github.com/CasualOffice/pdf): Free, open-source PDF editor that works on your device — edit text & images, sign (certified PKCS#7), true redaction, OCR & scan-to-PDF, forms, 25+ tools (split
+- [pdf-filler-desktop](https://github.com/silverstein/pdf-filler-desktop): Free PDF form filling desktop app powered by Google Gemini AI and the Vercel AI SDK
+- [pdfplumber](https://github.com/jsvine/pdfplumber): Extracts text and tables from PDFs.
+- [PyMuPDF](https://github.com/pymupdf/PyMuPDF): Reads text, vector lines and images from PDFs.
+- [pypdf](https://github.com/py-pdf/pypdf): Split, merge and fill PDFs in pure Python.
+- [python-docx-template](https://github.com/elapouya/python-docx-template): Fill Word templates with data.
+- [signcraft](https://github.com/Steviewonders99/signcraft): Open-source AI contract review & e-signature platform. Free alternative to DocuSign, Adobe Sign & PandaDoc. Draft, review, and sign legal contracts with AI-powe
+- [SimplePdfGenAPI](https://github.com/shuhanmirza/SimplePdfGenAPI): 📑 Document Generation as a REST service. It supports PDF Generation from LaTex and HTML templates.
+- [trexo-pdf-signer](https://github.com/trexolab-solution/trexo-pdf-signer): Trexo PDF Signer is a professional-grade, open-source application designed for creating legally binding digital signatures on PDF documents. Built with enterpri
+- [WeasyPrint](https://github.com/Kozea/WeasyPrint): Turns HTML and CSS into PDF documents.
+- [SignWell](https://www.signwell.com/): Electronic-signature service for sending documents for legally binding e-signature.
+
+## Showing, selling, leasing and managing (12)
+- [360-Virtual-Tour-Creator-Softwares](https://github.com/gadlol/360-Virtual-Tour-Creator-Softwares): A collective list of 360° Virtual Tour Software for building Virtual Tours online & offline.
+- [clone-reales-real-estate](https://github.com/KAngel7/clone-reales-real-estate): React Realestate website template
+- [crm](https://github.com/frappe/crm): Fully featured, open source CRM
+- [End-to-End-Airbnb-Price-Prediction](https://github.com/KalyanM45/End-to-End-Airbnb-Price-Prediction): The purpose of this project is to predict the price of Airbnb rentals based on various features of the properties listed on the platform. The code in this repos
+- [MicroCommunity](https://github.com/java110/MicroCommunity): HC is open source Property Management Software(saas)
+- [OpenProperty](https://github.com/clawnify/OpenProperty): Open-source property management software — a self-hosted alternative to TenantCloud, AppFolio, Buildium, and Propertyware. Rental property management with units
+- [Pannellum](https://github.com/mpetroff/pannellum): Lightweight open-source 360 panorama viewer for the web.
+- [Photo Sphere Viewer](https://github.com/mistic100/Photo-Sphere-Viewer): JavaScript library for 360 sphere panoramas with plugins such as markers and virtual tours.
+- [property_web_builder](https://github.com/etewiah/property_web_builder): Create a fully featured real estate website on Rails in minutes! ⛺
+- [QloApps](https://github.com/Qloapps/QloApps): QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a 
+- [RealEstateCRM](https://github.com/prolinkinfo/RealEstateCRM): RealEstate CRM: Empowering Real Estate Agents with Modern CRM Tools
+- [Smart-Rent-System](https://github.com/hitesh-kumar123/Smart-Rent-System): Smart-Rent is a comprehensive property rental platform built with the MERN stack. It connects property owners with potential guests, creating a seamless experie
+
+## Agent skills and MCP servers for property work (59)
+- [agentic-swmm-workflow](https://github.com/Zhonghao1995/agentic-swmm-workflow): Agentic SWMM is an automated, auditable, and memory-informed framework for reproducible stormwater modelling, integrating QGIS and EPA SWMM through the aiswmm r
+- [awesome-ai-real-estate-video-prompts](https://github.com/cliprise/awesome-ai-real-estate-video-prompts): AI real estate video prompts, property tour workflows, listing video templates, image-to-video real estate prompts and Cliprise resources.
+- [awesome-arcgis](https://github.com/hhkaos/awesome-arcgis): 📄 Awesome resource list for ArcGIS Developers -> could you help us with a Star? ⭐
+- [awesome-arcgis-developers](https://github.com/Esri/awesome-arcgis-developers): A curated list of resources to help you with ArcGIS development, APIs, SDKs, tools, and location services
+- [awesome-civil-engineering](https://github.com/riponcm/awesome-civil-engineering): Curated open-source civil engineering software: structural analysis (FEA), geotechnical, earthquake, transportation, hydraulics & stormwater, BIM/CAD, GIS, surv
+- [awesome-digital-civil-engineering](https://github.com/Ayberkrk/awesome-digital-civil-engineering): A curated list of open source tools and datasets for civil and infrastructure engineering: structural analysis, earthquake and geotechnical engineering, water a
+- [awesome-frontend-gis](https://github.com/joewdavies/awesome-frontend-gis): Geospatial resources for web development :earth_africa: 🗺️
+- [awesome-geodata](https://github.com/kartoza/awesome-geodata): A curated list of awesome geospatial data sources and services
+- [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial): Long list of geospatial tools and resources
+- [awesome-geospatial-companies](https://github.com/chrieke/awesome-geospatial-companies): :globe_with_meridians: List & Map of 750+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, ..)
+- [awesome-geospatial-data-sources](https://github.com/iamtekson/awesome-geospatial-data-sources): This is the repo for awesome geospatial data download sites.
+- [awesome-gis](https://github.com/sshuair/awesome-gis): 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference & communities, ne
+- [awesome-real-estate](https://github.com/etewiah/awesome-real-estate): A curated list of awesome real estate related resources and projects
+- [awesome-real-estate-investing](https://github.com/Deal-Scale/awesome-real-estate-investing): A curated collection of top tools, platforms, and projects for real estate investors, operators, agents & tech innovators.
+- [Awesome-Urban-Planning-Agents](https://github.com/Ireliya/Awesome-Urban-Planning-Agents): Urban Planning Agents are intelligent systems that support urban analysis, simulation, and decision-making through perception, reasoning, and interaction over g
+- [bidcraft](https://github.com/zeronezer/bidcraft): 标书匠 BidCraft · 对话式标书编制系统：AI 智能编制技术标，支持招标文件解析、标段选择、标书编写、知识库提炼与学习对话式改稿。LLM-Wiki 路线，基于LangGraph实现。Open-source AI agent for construction tender & bid documents.
+- [claude-bid-gen](https://github.com/tiettuo/claude-bid-gen): AI 生成工程投标技术标/施工组织设计（Chinese construction tender technical proposals）。Extract→plan→write→assemble→compliance 全流程管道，Agent 通用（Claude Code / Codex / pi / hermas）。
+- [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills): 46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin,
+- [construction-spec-assistant](https://github.com/rafaeltuelho/construction-spec-assistant): This is an agentic AI system designed to help Construction Architects review construction documents and identify inconsistencies between original specifications
+- [CRE-AI-Skills](https://github.com/cre-ai-skills/CRE-AI-Skills): 17 Claude Code skills for commercial real estate due diligence, underwriting, financing, lease and loan review, title and survey analysis, and market research. 
+- [Domapus](https://github.com/jasperwchen/Domapus): U.S. real estate market heatmap based on ZIP code
+- [EstateWise-Chapel-Hill-Chatbot](https://github.com/hoangsonww/EstateWise-Chapel-Hill-Chatbot): 🏠 An AI real estate app featuring secure auth, conversation management, & personalized property recommendations. Powered by Agentic AI, RAG (w/ Pinecone), Graph
+- [EstateWise-ChatBot](https://github.com/thinkingdev923/EstateWise-ChatBot): 🏠 An AI real estate app featuring secure auth, conversation management, & personalized property recommendations. Powered by Agentic AI, RAG (w/ Pinecone), Graph
+- [gccp7-native-cli](https://github.com/capskov/gccp7-native-cli): 面向 AI Agent 的广联达 GCCP7 智能操作底座。原生 CLI 支持概算定额检索、套项、改量、删除和审计回读。 Agent-oriented native CLI for Glodon GCCP7 construction cost estimation.
+- [general-contractor-agent-demo](https://github.com/garystafford/general-contractor-agent-demo): A full-stack multi-agent orchestration system demonstrating construction project management using AI agents.
+- [geoai-skills](https://github.com/muend/geoai-skills): Measured Agent Skills for geospatial AI — 18 skills that stop when the data cannot support the claim. Routing benchmark, held-out split, and known defects publi
+- [geoai-skills](https://github.com/TerraLabAI/geoai-skills): Geospatial AI skills for coding agents: CRS and measurements, PyQGIS for QGIS 4, Sentinel-2 indices, open imagery and map data, geoprocessing, object detection 
+- [geod-agent](https://github.com/gaopengbin/geod-agent): Open-source AI GIS desktop agent: conversational data downloads, local processing, 2D/3D maps, Skills and MCP.
+- [homeai](https://github.com/2sunflower33/homeai): homeai: AI real estate agent (giving an AI agent property skills).
+- [LoopnetMCP](https://github.com/johnstenner/LoopnetMCP): MCP server for searching Loopnet commercial real estate listings with Akamai bypass
+- [mcp-server](https://github.com/Repliers-io/mcp-server): Open-source MCP server for the Repliers API. Lets developers build conversational and agent-based real estate applications on the Repliers platform — natural-la
+- [openmapstack-skills](https://github.com/jaakla/openmapstack-skills): AI-agent skill for reproducible, validated GIS analysis — from authoritative data discovery to interactive maps, on an open-first geospatial stack (OSM, Overtur
+- [opentakeoff-academy](https://github.com/Kentucky-ai/opentakeoff-academy): Henceforth the UNION, the certification arm of Commonwealth Agent Union: real-plan evaluation and human-proctored qualifications for construction AI agents. Mar
+- [pdf2takeoff](https://github.com/ajflow/pdf2takeoff): Free, open-source construction takeoff software in your browser. Quantity takeoff from PDF drawings, scans and DXF files: set the scale, measure lengths and are
+- [PL-Real-Estate-Developer-Price-Checker](https://github.com/kamilstanuch/PL-Real-Estate-Developer-Price-Checker): AI-powered agent that monitors Polish real estate developers' websites for price transparency compliance with 2025 regulations.
+- [PropertyLoop](https://github.com/Kaos599/PropertyLoop): PropertyLoop Real Estate Assistant: An AI-powered chatbot with multi-agent architecture that helps landlords, property managers, and tenants with property issue
+- [prosperity-real-estate-skills](https://github.com/TheProsperityAgent/prosperity-real-estate-skills): Free Fair-Housing-compliant Claude skills for real estate agents: listing copy, MLS integration with Claude Code, compliance, quick-start. By Al & Victoria Pind
+- [rag](https://github.com/yastman/rag): AI real-estate automation platform: Telegram bot, RAG, apartment search, CRM workflows, voice agent, Langfuse observability, and Dockerized AI runtime.
+- [re-walkthrough-pro](https://github.com/charlesdove977/re-walkthrough-pro): Claude Code skill: turn a Zillow listing into a cinematic room-by-room walkthrough video (Apify → Higgsfield → ffmpeg). Built to sell to real estate agents.
+- [Real-Estate-AI](https://github.com/lkk989/Real-Estate-AI): Real-estate AI Assistant is a full-stack LangGraph real estate agent with a Python backend and a React chat widget. It coordinates lead intake, property-search 
+- [real-estate-ai-agent](https://github.com/brightdata/real-estate-ai-agent): Intelligent Python system that extracts real estate property data as structured JSON using AI agents, Nebius Qwen LLM, and Bright Data MCP.
+- [real-estate-ai-agent](https://github.com/saminkhan1/real-estate-ai-agent): Full-stack LangGraph real-estate agent for lead intake, property search, Google Calendar scheduling, chat, SMS, and voice workflows
+- [Real-Estate-Leads-Generator](https://github.com/OnethumbOneLove/Real-Estate-Leads-Generator): A web application that helps real estate agents generate leads using AI-powered ad campaigns on Facebook and Google Ads.
+- [realtor-agent](https://github.com/tysonthomas9/realtor-agent): Realtor Agent: AI-powered tool for property analysis, running comparables, and assisting with contract document finalization in real estate transactions.
+- [realtor-claude-skills](https://github.com/miron-tech/realtor-claude-skills): 12 Claude Code skills for real estate agents: lead research, live comps, listing marketing, follow-up scripts, sphere and review programs. Built by RankGrid.
+- [scraping-skills](https://github.com/thirdwatch-dev/scraping-skills): Web scraping skills for Claude & coding agents — anti-bot bypass, build-vs-buy, and ready-made scrapers for jobs, e-commerce, reviews, social, leads, real estat
+- [SiftStack](https://github.com/DataSift-Ty-Personal/SiftStack): Run a real estate investing business on DataSift.ai with Claude: installable skills, an AI team that works in Slack, and the always-on apps behind them.
+- [skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects): Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.
+- [sofia-voice-agent](https://github.com/santmun/sofia-voice-agent): AI Voice Agent System for Real Estate — Retell AI + Modal + Twilio + Notion + Claude
+- [SuperGIS-Skills](https://github.com/Geosophon/SuperGIS-Skills): Agent skill for web maps and geospatial visualization. One skill, 21 libraries, 6,262 official examples, each written in full for the library you name.
+- [ultimate-real-estate-calculator](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator): Claude skills that turn Dubai / UAE property deals into client-ready evaluation reports — real market data, clear verdicts, every calculation shown.
+- [urban-and-regional-planning-resources](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources): Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️
+- [vn-autocad-skill](https://github.com/andyluu98/vn-autocad-skill): Bộ skill và agent Claude Code dựng hồ sơ bản vẽ thiết kế thi công nhà ở chuẩn Việt Nam (TCVN): kiến trúc, kết cấu, cơ điện, soát lỗi, xuất DWG, dự toán.
+- [wholesale-realestate](https://github.com/syeterian/wholesale-realestate): A Claude Code skill for wholesale real estate investors. Search motivated seller leads by city using live web data, score deals automatically, calculate MAO wit
+- [wholesaler-claude-skills](https://github.com/miron-tech/wholesaler-claude-skills): Free Claude Code skills for real estate wholesalers: property recon, comps and ARV, rehab estimates, creative finance, seller scripts, deal ranking. Built by Ra
+- [zAI-Skills](https://github.com/Aznatkoiny/zAI-Skills): Claude Code plugin marketplace — AI/ML toolkit, consulting frameworks, and real estate investment analysis
+- [zillow-mcp-server](https://github.com/sap156/zillow-mcp-server): Zillow MCP Server for real estate data access via the Model Context Protocol
+- [Architecture Grind Skills](https://github.com/thearchitecturegrind/ag_skills): Claude/agent skills for architecture practice published by The Architecture Grind: drawing, documentation and design-development workflows.
+- [Mr Mak Workspace](https://github.com/witnesstodark/mr-mak-workspace): Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple ar

@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 297 | Featured: 39
+- Entries: 392 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,9 +60,9 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (297 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (392 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (18) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (20) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
@@ -76,6 +76,8 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **Awesome Text to 3D** (collection): you want a reading list of text-to-3D and diffusion-to-3D research. `id:yyeboah-awesome-text-to-3d`
 - **awesome-3D-gaussian-splatting** (collection): you want a curated list of 3D Gaussian Splatting papers and tools. `id:mrnerf-awesome-3d-gaussian-splatting`
 - **Awesome-3D-Scene-Generation** (collection): you want a curated list of 3D scene generation research. `id:hzxie-awesome-3d-scene-generation`
+- **awesome-3d-skills** (collection): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:zhuyansen-awesome-3d-skills`
+- **Awesome-AECO** (collection): Use for floor plans, massing and design; check it against the property's own country and city. `id:awesome-aeco-awesome-aeco`
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
 - **mesh-avatar-studio** (agent-skill): you want a coding agent to turn one illustration into an animated 2D mesh avatar. `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
@@ -83,19 +85,48 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **spine-animation-ai** (agent-skill): you want an agent skill that auto-rigs and animates in Spine. `id:genielabsopensource-spine-animation-ai`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-### MCP servers and agent tools (11) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (40) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
 - **Blender MCP** (agent-tool): you want an AI agent to build or edit Blender scenes through MCP; it is community-made, not official. `id:ahujasid-blender-mcp`
 - **blender-agent-studio** (agent-tool): an agent needs Blender 5.2 skills plus a local MCP server for inspection, multiview evidence renders, reference-image overlays and a setup doctor chec `id:ifbars-blender-agent-studio`
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
+- **agentcad** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:jdilla1277-agentcad`
+- **AnalyzeTool** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:nikola1davydov-analyzetool`
+- **ArcGIS-Pro-Bridge-MCP-Server** (agent-tool): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:sangwxx-arcgis-pro-bridge-mcp-server`
+- **AutoCAD-MCP** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:beiming183-cloud-autocad-mcp`
+- **autodesk-fusion-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:frankhommers-autodesk-fusion-mcp`
+- **best-cad-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:lokmenower-best-cad-mcp`
+- **bimproxy-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:bimproxy-bimproxy-mcp`
 - **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
+- **build123d-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:pzfreo-build123d-mcp`
+- **CAD-Agent-Hub** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:cai-aa-cad-agent-hub`
+- **cad-cae-copilot** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:armpro24-blip-cad-cae-copilot`
+- **CAD-MCP** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:daobataotie-cad-mcp`
 - **Cesium ion MCP server** (agent-tool): an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. `id:cesium-ion-mcp-server`
 - **ellmos-blender-use-mcp** (agent-tool): you want a stateless headless Blender MCP that verifies exports by reimporting and rendering four views. `id:ellmos-ai-ellmos-blender-use-mcp`
+- **EnergyPlus-MCP** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:lbnl-eta-energyplus-mcp`
+- **form-studio** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:kaizensx-form-studio`
+- **freecad-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:blwfish-freecad-mcp`
+- **FreeCAD-MCP** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:atoi-ming-freecad-mcp`
+- **geo-mcp-servers** (agent-tool): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:sparkgeo-geo-mcp-servers`
 - **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
+- **maiyulao-cad** (agent-tool): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:daugf2527-maiyulao-cad`
 - **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
+- **MCP-Server-ArcGIS-Pro-AddIn** (agent-tool): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:nicogis-mcp-server-arcgis-pro-addin`
+- **mesh2cad** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:emirmrkaljevic-mesh2cad`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
+- **multiCAD-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:ancode666-multicad-mcp`
+- **REVIT_MCP_study** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:shuotao-revit-mcp-study`
+- **revit-mcp-server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:ludattilo-revit-mcp-server`
+- **revit-mcp-server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:demolinator-revit-mcp-server`
+- **revit-model-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:sharafutdinovdi-revit-model-mcp`
+- **RevitMCPSDK** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:dtducas-revitmcpsdk`
+- **shapr3d-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:alfredoalv13-shapr3d-mcp`
+- **sketchup-mcp** (agent-tool): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:2ez4gcx-sketchup-mcp`
+- **solidworks-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:just1step-solidworks-mcp`
+- **Solidworks-MCP-Server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:harrierpigeon-solidworks-mcp-server`
 
 ### Frameworks, libraries and SDKs (111) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
@@ -211,7 +242,7 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
-### Apps, platforms, APIs and websites (97) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (100) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -224,6 +255,7 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
+- **Autodesk Forma** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:autodesk-forma`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
@@ -245,8 +277,10 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
 - **DigiHuman** (app): you want automatic Unity character animation from pose and landmark estimation. `id:danial-kord-digihuman`
 - **earth-view** (app): you want an example 3D satellite imagery explorer using NASA GIBS and Copernicus layers. `id:colincode0-earth-view`
+- **FEMA flood map service** (website): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:fema-flood-maps`
 - **font-maker** (utility): you need to convert font files into MapLibre glyph fontstacks for custom label typography. `id:maplibre-font-maker`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
+- **Giraffe** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:giraffe-build`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
 - **glTF-Sample-Viewer** (app): you want Khronos's reference PBR renderer to cross-check how a GLB should look. `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
@@ -311,10 +345,11 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (26) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (31) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
+- **360Cam-PGM-3DGS-Tools** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:mistral-yu-360cam-pgm-3dgs-tools`
 - **AniGen** (model): you want animatable 3D assets generated rather than static meshes. `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
 - **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
@@ -322,6 +357,7 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
 - **FlashWorld** (research): you want fast high-quality 3D scene generation from text or images. `id:imlixinyang-flashworld`
 - **gaussian-splatting** (research): you need the original 3D Gaussian Splatting reference code; check its non-commercial licence. `id:graphdeco-inria-gaussian-splatting`
+- **Helmet-Detection-YoloV5** (dataset): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:yurizzzzz-helmet-detection-yolov5`
 - **Hunyuan3D-2.1** (model): you want 3D assets from images with production-ready PBR materials; check the licence. `id:tencent-hunyuan-hunyuan3d-2-1`
 - **HY-Motion-1.0** (model): you want 3D character animation generated from text; check the licence. `id:tencent-hunyuan-hy-motion-1-0`
 - **IMAGGarment** (research): researching controllable garment image generation. `id:muzishen-imaggarment`
@@ -334,38 +370,92 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
+- **potree** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:potree-potree`
+- **rasterio** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:rasterio-rasterio`
 - **sage** (research): you want agentic 3D scene generation for simulation environments. `id:nvlabs-sage`
 - **SceneGen** (research): you want to study single-image 3D scene generation. `id:mengmouxu-scenegen`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
+- **Tell2Design** (dataset): Use for floor plans, massing and design; check it against the property's own country and city. `id:lengsicong-tell2design`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`
 
-### Learning, examples and other (34) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+### Learning, examples and other (90) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
 
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
 - **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
+- **acme-cad-converter** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:vallurihemanth-acme-cad-converter`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
+- **architectural-floor-plan** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:cansik-architectural-floor-plan`
+- **architecture-floorplan-automatic** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:nickorzha-architecture-floorplan-automatic`
+- **atlas-scanner** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:eecornwell-atlas-scanner`
 - **Azure Kinect Sample for Unity** (example): you want a starting Unity project that reads an Azure Kinect. `id:storytold-azure-kinect-sample-for-unity`
+- **buildingenergygeeks** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:srouchier-buildingenergygeeks`
+- **BuildingSystems** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:udk-vpt-buildingsystems`
+- **cad-ai-agent** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:jeremylongshore-cad-ai-agent`
+- **CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:datadrivenconstruction-cad-bim-to-code-automation-pipeline-ddc-workflow-with-llm-chatgpt`
+- **cad2data-Revit-IFC-DWG** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:datadrivenconstruction-cad2data-revit-ifc-dwg`
+- **cad2x-converter** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:orca-zhang-cad2x-converter`
+- **cadground** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:flatlogic-cadground`
+- **City2BIM** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:dd-bim-city2bim`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
+- **computational-design-toolkit** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:yuxuant2025-computational-design-toolkit`
+- **ConstructDrawingAI** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:a-shojaei-constructdrawingai`
+- **Construction-Hazard-Detection** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:yihong1120-construction-hazard-detection`
+- **Construction-Site-Safety-PPE-Detection** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:snehilsanyal-construction-site-safety-ppe-detection`
 - **cube 3d text** (repository): you need a web tool that renders 3D cube-style text in any language. `id:easecation-cube-3d-text`
 - **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
+- **deep-floor-plan-recognition** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:whchien-deep-floor-plan-recognition`
+- **dxf** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:skymakerolof-dxf`
+- **dxf-json** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:dotoritos-kim-dxf-json`
+- **dxf-kit** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:arbaev-dxf-kit`
+- **dxf-parser** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:gdsestimating-dxf-parser`
+- **EUReCA** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:betalab-team-eureca`
 - **explore-site** (example): you want a reference app showing Overture themes on a MapLibre map. `id:overturemaps-explore-site`
+- **ezdxf** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:mozman-ezdxf`
+- **Fiona** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:toblerity-fiona`
+- **Floor_Plan_Generation_using_GNNs** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:mo7amed7assan1911-floor-plan-generation-using-gnns`
+- **Floor-Plan-Recognition** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:rasterscan-floor-plan-recognition`
+- **FOURUT_Worker_Health_Safety_Monitoring** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:vinhtechiee-fourut-worker-health-safety-monitoring`
+- **gdal** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:osgeo-gdal`
 - **geocoding-playground** (example): you want an example of in-browser geocoding on Overture data with DuckDB-WASM and no server. `id:walkthru-earth-geocoding-playground`
+- **GEstimator** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:manuvarkey-gestimator`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
 - **glTF** (repository): you need the glTF 3D asset format specification and extensions. `id:khronosgroup-gltf`
+- **go-cad** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:unitedrhino-go-cad`
 - **gods-eye-view** (example): you want an example of a cinematic spatial globe interface built in the browser. `id:bilawalsidhu-gods-eye-view`
+- **homeRoughEditor** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:ekymo-homerougheditor`
+- **honeybee-core** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:ladybug-tools-honeybee-core`
 - **Hunyuan3D 1** (repository): you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. `id:tencent-hunyuan-hunyuan3d-1`
 - **image to 3d bbox** (repository): you want a small example of predicting a car's 3D bounding box from a 2D image with a CNN. `id:experiencor-image-to-3d-bbox`
 - **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
 - **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
 - **KitBash3D** (digital-product): renders need high-quality surrounding city or environment buildings fast and the budget allows commercial kits. `id:kitbash3d`
+- **ladybug** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:ladybug-tools-ladybug`
+- **libredwg** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:libredwg-libredwg`
+- **libredwg-web** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:mlightcad-libredwg-web`
 - **maplibre-style-spec** (repository): an agent must write or validate MapLibre style JSON, with the spec and validator. `id:maplibre-maplibre-style-spec`
 - **maplibre-tile-spec** (repository): you want the next-generation MapLibre vector tile format specification (MLT). `id:maplibre-maplibre-tile-spec`
 - **MapStage** (example): you want an example narrative map stage built on MapLibre for animated storytelling. `id:hopechen067-mapstage`
+- **MeasureIt_ARCH** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:kevancress-measureit-arch`
+- **metaquest-3d-reconstruction** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:t-34400-metaquest-3d-reconstruction`
 - **mini-macau** (example): you want an example 3D city transit visualisation with MapLibre and deck.gl. `id:asdfghj1237890-mini-macau`
 - **modly** (repository): you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. `id:lightningpixel-modly`
 - **mvs texturing** (repository): you have a 3D reconstruction from multi-view stereo images and need an algorithm to texture it. `id:nmoehrle-mvs-texturing`
+- **ODM** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:opendronemap-odm`
+- **ODX** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:webodm-odx`
+- **opencalque** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:laurent512-opencalque`
+- **openskp** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:iamahsanmehmood-openskp`
+- **OpenStudio** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:natlabrockies-openstudio`
+- **osm-simple3d-editor** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:felispimeja-osm-simple3d-editor`
+- **PDAL** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:pdal-pdal`
+- **postgis** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:postgis-postgis`
+- **project_sunroof_india** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:akash2907-project-sunroof-india`
+- **pvlib-python** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:pvlib-pvlib-python`
+- **QuantityTakeoff-Python** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:datadrivenconstruction-quantitytakeoff-python`
+- **RealityCapture-to-PostShot** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:azadbal-realitycapture-to-postshot`
+- **RevitMCP** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:oakplank-revitmcp`
+- **rosnav** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:darshmenon-rosnav`
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
@@ -373,7 +463,12 @@ Large list (297 entries): every entry is listed below in brief. Open the group f
 - **stlTexturizer** (repository): you want to add a physical surface texture to a 3D-print model. `id:cnckitchen-stltexturizer`
 - **text2room** (repository): you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). `id:lukashoel-text2room`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
+- **UnityGaussianCapture** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:killiancartelier-unitygaussiancapture`
+- **UrbanEye3D** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:zkir-urbaneye3d`
+- **web-ifc-viewer** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:thatopen-web-ifc-viewer`
 - **webxr** (repository): you need the WebXR Device API specification. `id:immersive-web-webxr`
 - **Wonder3D** (repository): you want research code that builds a 3D asset from a single image using cross-domain diffusion. `id:xxlong0-wonder3d`
+- **XbimEssentials** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:xbimteam-xbimessentials`
 - **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
+- **YMapper** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:ylabs-fpv-ymapper`
 

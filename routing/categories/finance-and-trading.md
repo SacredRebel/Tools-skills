@@ -2,7 +2,7 @@
 
 Market data, quant research and trading research agents. Research only, not financial advice.
 
-- Entries: 41 | Featured: 8
+- Entries: 44 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`finance-and-trading`](../topics/finance-and-trading.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,13 +29,16 @@ Market data, quant research and trading research agents. Research only, not fina
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (1)
+### Agent skills and collections (3)
 
+- **cre-agent-skills** (agent-skill, unknown) Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools. _Use when:_ Use for property money and feasibility work; check it against the property's own country and city. <https://github.com/ahacker-1/cre-agent-skills> `id:ahacker-1-cre-agent-skills`
 - **day trader skill** (agent-skill, MIT) 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. _Use when:_ Research and test day-trading analysis workflows; do not treat strategy outputs as assured returns or execute trades automatically. <https://github.com/Jakeschincariol/day-trader-skill> `id:github-jakeschincariol-day-trader-skill`
+- **real-estate-agents** (agent-skill, unknown) A complete AI-powered real estate agency — 12 specialized agent paired with 12 production skills that generate CMAs, offer strategies, marketing plans, underwriting models, and compliance audits. Built on the agency-agents framework. _Use when:_ Use for property money and feasibility work; check it against the property's own country and city. <https://github.com/hoangtng/real-estate-agents> `id:hoangtng-real-estate-agents`
 
-### MCP servers and agent tools (2)
+### MCP servers and agent tools (3)
 
 - **alpaca-mcp-server** (agent-tool, MIT) Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs _Use when:_ an agent should read market data or place orders via Alpaca. Use paper trading first. <https://github.com/alpacahq/alpaca-mcp-server> `id:alpacahq-alpaca-mcp-server`
+- **real-estate-mcp** (agent-tool, unknown) A Model Context Protocol server for real estate workflows — search, valuation, mortgage math, and investment analysis. _Use when:_ Use for property money and feasibility work; check it against the property's own country and city. <https://github.com/agentic-ops/real-estate-mcp> `id:agentic-ops-real-estate-mcp`
 - **yahoo-finance-mcp** (agent-tool, MIT) This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news. _Use when:_ an agent should look up stock data through MCP. <https://github.com/Alex2Yang97/yahoo-finance-mcp> `id:alex2yang97-yahoo-finance-mcp`
 
 ### Frameworks, libraries and SDKs (14)

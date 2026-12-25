@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 2976 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 3221 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -65,14 +65,14 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `construction-modeling-and-rendering` | Construction, modeling and rendering by stage: Floor plans, agent-driven modeling, site survey, structure and energy checks, takeoff and estimating, rendering and viewers. | 37 | [topics/construction-modeling-and-rendering.md](topics/construction-modeling-and-rendering.md) |
 | `game-movement-and-animation` | Game movement, controls and animation: Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games. | 22 | [topics/game-movement-and-animation.md](topics/game-movement-and-animation.md) |
 | `episodic-content-studio` | Episodic content studio: series, consistency and every social format: Story bible, scripts, storyboards, consistent characters, animation, editing, sound, exports and publishing for episodic series. | 78 | [topics/episodic-content-studio.md](topics/episodic-content-studio.md) |
-| `property-studio` | Property studio: showcase, stress test and site analysis: Interactive property tours, investment stress testing, missing-business mapping and the open data behind them. | 34 | [topics/property-studio.md](topics/property-studio.md) |
+| `property-studio` | Property studio: showcase, stress test and site analysis: Zoning, parcels, market, feasibility, design, BIM, construction, site, permits and sales tools for property work, routed by stage in propert | 279 | [topics/property-studio.md](topics/property-studio.md) |
 
 ## Categories
 
 | Category | Entries | What it covers | File |
 |---|---|---|---|
-| 3D & Immersive | 297 | 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender. | [categories/3d-and-immersive.md](categories/3d-and-immersive.md) |
-| AI Agents & Skills | 250 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
+| 3D & Immersive | 392 | 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender. | [categories/3d-and-immersive.md](categories/3d-and-immersive.md) |
+| AI Agents & Skills | 307 | Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one. | [categories/ai-agents-and-skills.md](categories/ai-agents-and-skills.md) |
 | AI Image & Video | 147 | Image and video generation, upscaling, background removal and segmentation models and tools. | [categories/ai-image-and-video.md](categories/ai-image-and-video.md) |
 | Architecture & Construction | 76 | BIM, Revit MCP, architectural design agents and construction tools. | [categories/architecture-and-construction.md](categories/architecture-and-construction.md) |
 | Audio & Music | 199 | Music and audio generation, analysis and sound libraries. | [categories/audio-and-music.md](categories/audio-and-music.md) |
@@ -84,13 +84,13 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Creative Apps & Editors | 89 | Image, vector and design editors, including the SVG and vector toolchain. | [categories/creative-apps-and-editors.md](categories/creative-apps-and-editors.md) |
 | Creative Coding | 98 | Animation libraries, generative art, physics and particles for the web. | [categories/creative-coding.md](categories/creative-coding.md) |
 | Creator Economy & Monetization | 30 | Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creat | [categories/creator-economy-and-monetization.md](categories/creator-economy-and-monetization.md) |
-| Data & Analytics | 69 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
+| Data & Analytics | 139 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
 | Design & UI | 130 | Component libraries, design systems, design-to-code and UI skills. | [categories/design-and-ui.md](categories/design-and-ui.md) |
 | Developer Tools | 190 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
 | E-commerce & Dropshipping | 49 | Open-source commerce platforms and storefront backends. | [categories/e-commerce-and-dropshipping.md](categories/e-commerce-and-dropshipping.md) |
 | Email & Outreach | 35 | Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first. | [categories/email-and-outreach.md](categories/email-and-outreach.md) |
 | Evals, Observability & Safety | 19 | LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production. | [categories/evals-observability-and-safety.md](categories/evals-observability-and-safety.md) |
-| Finance & Trading | 41 | Market data, quant research and trading research agents. Research only, not financial advice. | [categories/finance-and-trading.md](categories/finance-and-trading.md) |
+| Finance & Trading | 44 | Market data, quant research and trading research agents. Research only, not financial advice. | [categories/finance-and-trading.md](categories/finance-and-trading.md) |
 | Game & World Building | 47 | Game engines, level and map editors, procedural world and terrain generators, fantasy map makers, voxel tools, engine MCP servers and agent  | [categories/game-and-world-building.md](categories/game-and-world-building.md) |
 | Game Development & Engines | 67 | Game engines, physics, navigation and game-dev agent skills. | [categories/game-development-and-engines.md](categories/game-development-and-engines.md) |
 | LLM Infrastructure & Fine-tuning | 32 | Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits. | [categories/llm-infrastructure-and-fine-tuning.md](categories/llm-infrastructure-and-fine-tuning.md) |
@@ -98,7 +98,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Marketing & Launch | 130 | Marketing skills, launch lists, affiliate and fashion-business tools. | [categories/marketing-and-launch.md](categories/marketing-and-launch.md) |
 | Mobile & Device Management | 53 | iPhone and mobile device tools: USB protocol stacks, backups and backup decryption, firmware restore, sideloading, device automation and pho | [categories/mobile-and-device-management.md](categories/mobile-and-device-management.md) |
 | Productivity & Learning | 51 | Notes, docs, workspace MCPs and reference guides. | [categories/productivity-and-learning.md](categories/productivity-and-learning.md) |
-| RAG, Memory & Documents | 44 | Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things. | [categories/rag-memory-and-documents.md](categories/rag-memory-and-documents.md) |
+| RAG, Memory & Documents | 64 | Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things. | [categories/rag-memory-and-documents.md](categories/rag-memory-and-documents.md) |
 | Research & Data | 57 | Research data, OSINT-style lookups, vector-graphics and garment research code. | [categories/research-and-data.md](categories/research-and-data.md) |
 | SEO & Analytics | 66 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 47 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |

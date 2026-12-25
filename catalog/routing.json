@@ -16923,7 +16923,7 @@
     },
     "property-studio": {
       "title": "Property studio: showcase, stress test and site analysis",
-      "summary": "Interactive property tours, investment stress testing, missing-business mapping and the open data behind them.",
+      "summary": "Zoning, parcels, market, feasibility, design, BIM, construction, site, permits and sales tools for property work, routed by stage in property-studio/routes/.",
       "categories": [
         "3D & Immersive",
         "Data & Analytics",
@@ -16932,7 +16932,8 @@
       ],
       "match_tags": [
         "property-studio",
-        "real-estate"
+        "real-estate",
+        "ps-zoning"
       ],
       "start_here": [
         "mpetroff-pannellum",

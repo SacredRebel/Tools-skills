@@ -1,6 +1,6 @@
 # 3D & Immersive: Agent skills and collections
 
-Full detail for 18 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 20 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome Text to 3D** (collection, unknown) A growing curation of Text-to-3D, Diffusion-to-3D works. _Use when:_ you want a reading list of text-to-3D and diffusion-to-3D research. <https://github.com/yyeboah/Awesome-Text-to-3D> `id:yyeboah-awesome-text-to-3d`
 - **awesome-3D-gaussian-splatting** (collection, MIT) Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. _Use when:_ you want a curated list of 3D Gaussian Splatting papers and tools. <https://github.com/MrNeRF/awesome-3D-gaussian-splatting> `id:mrnerf-awesome-3d-gaussian-splatting`
 - **Awesome-3D-Scene-Generation** (collection) A curated list of awesome 3D scene generation papers. (IJCV 2026) _Use when:_ you want a curated list of 3D scene generation research. <https://github.com/hzxie/Awesome-3D-Scene-Generation> `id:hzxie-awesome-3d-scene-generation`
+- **awesome-3d-skills** (collection, unknown) MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/zhuyansen/awesome-3d-skills> `id:zhuyansen-awesome-3d-skills`
+- **Awesome-AECO** (collection, unknown) Curated open-source tools for Architecture, Engineering, Construction and Operations (AECO): BIM, IFC, CAD, Revit, simulation, structural analysis, parametric design, digital twins, GIS, cost estimation and AI. _Use when:_ Use for floor plans, massing and design; check it against the property's own country and city. <https://github.com/awesome-aeco/Awesome-AECO> `id:awesome-aeco-awesome-aeco`
 - **Godot4-OpenAnimationLibraries** (collection) Ready-to-use Animation libraries to retarget to bones in Godot4 _Use when:_ you want ready animation libraries to retarget to Godot 4 skeletons. <https://github.com/catprisbrey/Godot4-OpenAnimationLibraries> `id:catprisbrey-godot4-openanimationlibraries`
 - **mesh-avatar-studio** (agent-skill, MIT) Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor _Use when:_ you want a coding agent to turn one illustration into an animated 2D mesh avatar. <https://github.com/shinshin86/mesh-avatar-studio> `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection) Data recorded in the team's motion-capture sessions. _Use when:_ you want raw mocap session data to experiment with. <https://github.com/storytold/motion-capture-data> `id:storytold-motion-capture-data`

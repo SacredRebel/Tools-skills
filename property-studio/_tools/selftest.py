@@ -59,3 +59,8 @@ areas = [{"name": n, "new_residents": "1000", "household_size": "2.5", "new_jobs
 assert hotspots.rank(areas)[0]["name"] == "tight" and hotspots.rank(areas)[0]["gap"] == 500
 assert round(hotspots.rate_needed(2, 5), 4) == 0.1487
 print("hotspots ok")
+
+import routes
+files, total = routes.build([{"name": "x", "url": "u", "description": "Zoning code reader", "tags": []}])
+assert total == 1 and "Zoning code reader" in files["routes/01-zoning.md"]
+print("routes ok")

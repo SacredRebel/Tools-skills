@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 69 | Featured: 11
+- Entries: 139 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -32,87 +32,162 @@ Dashboards, BI, data tooling and geospatial analysis.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (1)
+Large list (139 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **awesome-data-engineering** (collection) Curated list of data engineering tools and frameworks for developers. _Use when:_ choosing data engineering tools. <https://github.com/igorbarinov/awesome-data-engineering> `id:igorbarinov-awesome-data-engineering`
+### Agent skills and collections (2) - full detail: [data-and-analytics/agent-skills-and-collections.md](data-and-analytics/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (8)
+- **ai-realestate-claude** (agent-skill): Use for market, demand and location research; check it against the property's own country and city. `id:zubair-trabzada-ai-realestate-claude`
+- **awesome-data-engineering** (collection): choosing data engineering tools. `id:igorbarinov-awesome-data-engineering`
 
-- **Aleph** (agent-tool, MIT) Give satellite imagery, terrain data, buildings, streetview photos to your LLM _Use when:_ you want to give an LLM satellite imagery, terrain and building data of a location. <https://github.com/Belluxx/Aleph> `id:belluxx-aleph`
-- **dbt-mcp** (agent-tool, Apache-2.0) A MCP (Model Context Protocol) server for interacting with dbt. _Use when:_ an agent should explore dbt models and metrics. <https://github.com/dbt-labs/dbt-mcp> `id:dbt-labs-dbt-mcp`
-- **gis-mcp** (agent-tool, MIT) A Model Context Protocol (MCP) server implementation that connects Large Language Models (LLMs) to GIS operations using GIS libraries, enabling AI assistants to perform geospatial operations and transformations. _Use when:_ you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. <https://github.com/mahdin75/gis-mcp> `id:mahdin75-gis-mcp`
-- **mcp** (agent-tool, MIT) Baidu Map MCP Server _Use when:_ you need maps, geocoding and routing coverage inside China through an official MCP server. <https://github.com/baidu-maps/mcp> `id:baidu-maps-mcp`
-- **open-streetmap-mcp** (agent-tool, MIT) An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data. _Use when:_ you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. <https://github.com/jagan-shanmugam/open-streetmap-mcp> `id:jagan-shanmugam-open-streetmap-mcp`
-- **postgres-mcp** (agent-tool, MIT) Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents. _Use when:_ an agent should query and tune Postgres safely. <https://github.com/crystaldba/postgres-mcp> `id:crystaldba-postgres-mcp`
-- **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
-- **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
+### MCP servers and agent tools (16) - full detail: [data-and-analytics/mcp-servers-and-agent-tools.md](data-and-analytics/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (26)
+- **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
+- **batchdata-mcp-real-estate** (agent-tool): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:zellerhaus-batchdata-mcp-real-estate`
+- **dbt-mcp** (agent-tool): an agent should explore dbt models and metrics. `id:dbt-labs-dbt-mcp`
+- **gaff-check** (agent-tool): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:iarfhlaith-gaff-check`
+- **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
+- **Homesage.ai-Real-Estate-APIs** (agent-tool): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:zr2021dc-homesage-ai-real-estate-apis`
+- **local-austin-mcp** (agent-tool): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:mindwear-capitian-local-austin-mcp`
+- **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
+- **mcp** (agent-tool): Use for market, demand and location research; check it against the property's own country and city. `id:es-ine-mcp`
+- **one-roof** (agent-tool): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:vedzilla-one-roof`
+- **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
+- **postgres-mcp** (agent-tool): an agent should query and tune Postgres safely. `id:crystaldba-postgres-mcp`
+- **PostHog MCP** (agent-tool): an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. `id:posthog-mcp`
+- **property-shared** (agent-tool): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:paulieb89-property-shared`
+- **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
+- **yerevan-gis-mcp** (agent-tool): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:mheryerznkanyan-yerevan-gis-mcp`
 
-- **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
-- **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
-- **h3-js** (library, Apache-2.0) h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system. _Use when:_ you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. <https://github.com/uber/h3-js> `id:uber-h3-js`
-- **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
-- **access** (library, BSD-3-Clause) Measures of spatial accessibility to services. _Use when:_ Use to score how underserved an area is. <https://github.com/pysal/access> `id:pysal-access`
-- **censusdis** (library, unknown) Python package to find, load and analyse US Census data. _Use when:_ Use for US population and household data by area. <https://github.com/censusdis/censusdis> `id:censusdis-censusdis`
-- **contextily** (library, BSD-3-Clause) Background map tiles for geographic plots. _Use when:_ Use for background maps in reports and plots. <https://github.com/geopandas/contextily> `id:geopandas-contextily`
-- **deequ** (library, Apache-2.0) Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. _Use when:_ running unit tests for data on Spark. <https://github.com/awslabs/deequ> `id:awslabs-deequ`
-- **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
-- **fg-data-profiling** (library, MIT) 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames. _Use when:_ you want one-line exploratory data profiling. <https://github.com/Data-Centric-AI-Community/fg-data-profiling> `id:data-centric-ai-community-fg-data-profiling`
-- **geopandas** (library, BSD-3-Clause) Python tools for geographic data _Use when:_ an agent needs Python to clean, join and reproject parcel and boundary data before tiling. <https://github.com/geopandas/geopandas> `id:geopandas-geopandas`
-- **kedro** (framework) Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular. _Use when:_ structuring data science code as maintainable pipelines. <https://github.com/kedro-org/kedro> `id:kedro-org-kedro`
-- **Leaflet** (library, BSD-2-Clause) JavaScript library for interactive maps. _Use when:_ Use to put parcels, businesses and results on a web map. <https://github.com/Leaflet/Leaflet> `id:leaflet-leaflet`
-- **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
-- **Mesa** (framework, Apache-2.0) Python library for agent-based modeling and simulation. _Use when:_ Use to simulate how residents or customers move and spend. <https://github.com/mesa/mesa> `id:mesa-mesa`
-- **NumPy** (library, BSD-3-Clause) Python array library — converts raw PCM audio (int16) into the float32 arrays faster-whisper consumes; the numeric plumbing between ffmpeg and the transcription model. _Use when:_ Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. <https://numpy.org/> `id:numpy`
-- **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
-- **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
-- **pandas-ai** (library) Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. _Use when:_ you want to ask questions of dataframes in plain language. <https://github.com/sinaptik-ai/pandas-ai> `id:sinaptik-ai-pandas-ai`
-- **SALib** (library, MIT) Python sensitivity analysis methods. _Use when:_ Use to find which assumption drives a property model's result. <https://github.com/SALib/SALib> `id:salib-salib`
-- **Shapely** (library, BSD-3-Clause) Geometry operations on points, lines and polygons. _Use when:_ Use for setbacks, coverage and buildable envelopes. <https://github.com/shapely/shapely> `id:shapely-shapely`
-- **sodapy** (library, MIT) Python client for Socrata open data portals. _Use when:_ Use to pull city permit and parcel data. <https://github.com/afeld/sodapy> `id:afeld-sodapy`
-- **spopt** (library, BSD-3-Clause) Spatial optimization, including facility location models. _Use when:_ Use to choose the best sites among candidates. <https://github.com/pysal/spopt> `id:pysal-spopt`
-- **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
-- **UrbanSim** (framework, BSD-3-Clause) Statistical models of cities and regions. _Use when:_ Use for land use and household growth simulation. <https://github.com/UDST/urbansim> `id:udst-urbansim`
-- **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
+### Frameworks, libraries and SDKs (26) - full detail: [data-and-analytics/frameworks-libraries-and-sdks.md](data-and-analytics/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (28)
+- **dbt Core** (framework): you manage analytics transformations as tested code in a warehouse. `id:dbt-labs-dbt-core`
+- **duckdb** (library): you analyze files with fast in-process SQL. `id:duckdb-duckdb`
+- **h3-js** (library): you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. `id:uber-h3-js`
+- **polars** (library): pandas is too slow for your data. `id:pola-rs-polars`
+- **access** (library): Use to score how underserved an area is. `id:pysal-access`
+- **censusdis** (library): Use for US population and household data by area. `id:censusdis-censusdis`
+- **contextily** (library): Use for background maps in reports and plots. `id:geopandas-contextily`
+- **deequ** (library): running unit tests for data on Spark. `id:awslabs-deequ`
+- **duckdb-spatial** (library): you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. `id:duckdb-duckdb-spatial`
+- **fg-data-profiling** (library): you want one-line exploratory data profiling. `id:data-centric-ai-community-fg-data-profiling`
+- **geopandas** (library): an agent needs Python to clean, join and reproject parcel and boundary data before tiling. `id:geopandas-geopandas`
+- **kedro** (framework): structuring data science code as maintainable pipelines. `id:kedro-org-kedro`
+- **Leaflet** (library): Use to put parcels, businesses and results on a web map. `id:leaflet-leaflet`
+- **leafmap** (library): you want interactive maps and geospatial analysis in Python notebooks. `id:opengeos-leafmap`
+- **Mesa** (framework): Use to simulate how residents or customers move and spend. `id:mesa-mesa`
+- **NumPy** (library): Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. `id:numpy`
+- **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
+- **pandas** (library): you need the standard Python data analysis library. `id:pandas-dev-pandas`
+- **pandas-ai** (library): you want to ask questions of dataframes in plain language. `id:sinaptik-ai-pandas-ai`
+- **SALib** (library): Use to find which assumption drives a property model's result. `id:salib-salib`
+- **Shapely** (library): Use for setbacks, coverage and buildable envelopes. `id:shapely-shapely`
+- **sodapy** (library): Use to pull city permit and parcel data. `id:afeld-sodapy`
+- **spopt** (library): Use to choose the best sites among candidates. `id:pysal-spopt`
+- **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
+- **UrbanSim** (framework): Use for land use and household growth simulation. `id:udst-urbansim`
+- **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
 
-- **airflow** (platform, Apache-2.0) Apache Airflow - A platform to programmatically author, schedule, and monitor workflows _Use when:_ scheduling and monitoring batch data pipelines. <https://github.com/apache/airflow> `id:apache-airflow`
-- **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
-- **Grafana** (platform) Open-source observability platform for querying, visualising and alerting on metrics, logs and traces from many data sources; an alternative to Datadog dashboards. _Use when:_ you need dashboards and alerts over infrastructure and application metrics. <https://github.com/grafana/grafana> `id:grafana-grafana`
-- **marimo** (app, Apache-2.0) A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. _Use when:_ you want reproducible reactive Python notebooks. <https://github.com/marimo-team/marimo> `id:marimo-team-marimo`
-- **Metabase** (platform) Open-source business intelligence and embedded analytics platform for queries, charts, dashboards and reporting. _Use when:_ Give teams an accessible analytics and reporting layer on top of data sources. <https://github.com/metabase/metabase> `id:github-metabase-metabase`
-- **WrenAI** (platform) GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. _Use when:_ business users should ask data questions in plain language over a governed model. <https://github.com/Canner/WrenAI> `id:canner-wrenai`
-- **Airbyte** (platform) Open-source data-movement platform with hundreds of connectors to sync data from any source into warehouses and databases; an alternative to Hevo and Fivetran. _Use when:_ you need to move data between apps and a warehouse without paying per row. <https://github.com/airbytehq/airbyte> `id:airbytehq-airbyte`
-- **anylabeling** (app, GPL-3.0) Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!! _Use when:_ labeling images with AI assistance. <https://github.com/vietanhdev/anylabeling> `id:vietanhdev-anylabeling`
-- **Apify** (platform) Marketplace and platform of ready-to-run web scraping and automation tools called Actors, with storage, proxies, schedules and integrations for agents. _Use when:_ an agent needs web data such as transcripts, leads or competitor info without writing a scraper; pricing is usage-based. <https://apify.com/> `id:apify`
-- **changedetection.io** (app, Apache-2.0) Self-hostable website change monitoring with alerts for page edits, restocks, prices and other tracked content; offers an MCP interface. _Use when:_ Track changes to permitted public web pages and receive alerts without manually checking sites. <https://github.com/dgtlmoon/changedetection.io> `id:github-dgtlmoon-changedetection-io`
-- **Clay** (platform) Go-to-market data platform whose waterfall enrichment queries 200+ providers in sequence to maximize coverage of emails, phone numbers and company data, with AI research agents on top. Credit-based pricing. _Use when:_ outbound lists need verified contact data at high coverage and one provider alone leaves too many gaps. <https://www.clay.com/> `id:clay`
-- **dataease** (platform) Open-source BI and data visualization tool positioned as a Tableau alternative, with dashboards and a chat-style data interface. _Use when:_ you want an open-source Tableau-style BI tool. <https://github.com/dataease/dataease> `id:dataease-dataease`
-- **Grist** (platform, Apache-2.0) Open-source relational spreadsheet and database workspace with forms, Python formulas and collaborative data views. _Use when:_ Build database-backed spreadsheets and lightweight internal data applications as an Airtable-style alternative. <https://github.com/gristlabs/grist-core> `id:github-gristlabs-grist-core`
-- **jupyterlab** (app, BSD-3-Clause) The standard notebook environment for Python data science, with notebooks, terminals and extensions. _Use when:_ you need the standard notebook environment. <https://github.com/jupyterlab/jupyterlab> `id:jupyterlab-jupyterlab`
-- **label-studio** (platform, Apache-2.0) Label Studio is a multi-type data labeling and annotation tool with standardized output format _Use when:_ labeling text, images, audio or video data for ML. <https://github.com/HumanSignal/label-studio> `id:humansignal-label-studio`
-- **Lightdash** (platform) Open-source agentic BI platform built on dbt: governed metrics, dashboards and AI agents defined as code, shipped through Git, CI, MCP and a CLI; an alternative to Looker. _Use when:_ you want Looker-style governed analytics that agents can query through MCP. <https://github.com/lightdash/lightdash> `id:lightdash-lightdash`
-- **mapshaper** (utility) Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files _Use when:_ you want to simplify and convert boundary files to shrink them for the web. <https://github.com/mbloch/mapshaper> `id:mbloch-mapshaper`
-- **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
-- **openrouteservice** (utility, GPL-3.0) The open source route planner api with plenty of features. _Use when:_ you want an open routing and isochrone API you can self-host. <https://github.com/GIScience/openrouteservice> `id:giscience-openrouteservice`
-- **Overture Maps CLI** (utility, MIT) Command line tool to download Overture open map data including places and buildings. _Use when:_ Use for businesses and building footprints in an area. <https://github.com/OvertureMaps/overturemaps-py> `id:overturemaps-overturemaps-py`
-- **photon** (utility, Apache-2.0) an open source geocoder for openstreetmap data _Use when:_ you want fast search-as-you-type geocoding on OpenStreetMap data. <https://github.com/komoot/photon> `id:komoot-photon`
-- **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
-- **redash** (platform, BSD-2-Clause) Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. _Use when:_ teams share SQL queries and dashboards. <https://github.com/getredash/redash> `id:getredash-redash`
-- **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
-- **Regrid Tileserver API docs** (api) Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver subscription. _Use when:_ you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. <https://support.regrid.com/docs/tileserver-api> `id:regrid-tileserver-api-docs`
-- **Tableau** (platform) Salesforce's business-intelligence and data-visualization platform. _Use when:_ an organization standardizes on enterprise BI; github-metabase-metabase is the open-source alternative. <https://www.tableau.com/> `id:tableau`
-- **unstract** (platform, AGPL-3.0) LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows _Use when:_ extracting structured data from documents with LLMs in pipelines. <https://github.com/Zipstack/unstract> `id:zipstack-unstract`
-- **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
+### Apps, platforms, APIs and websites (39) - full detail: [data-and-analytics/apps-platforms-apis-and-websites.md](data-and-analytics/apps-platforms-apis-and-websites.md)
 
-### Models, research and datasets (6)
+- **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
+- **Apache Superset** (platform): you want self-hosted dashboards and charts over your databases. `id:apache-superset`
+- **Grafana** (platform): you need dashboards and alerts over infrastructure and application metrics. `id:grafana-grafana`
+- **marimo** (app): you want reproducible reactive Python notebooks. `id:marimo-team-marimo`
+- **Metabase** (platform): Give teams an accessible analytics and reporting layer on top of data sources. `id:github-metabase-metabase`
+- **WrenAI** (platform): business users should ask data questions in plain language over a governed model. `id:canner-wrenai`
+- **Airbyte** (platform): you need to move data between apps and a warehouse without paying per row. `id:airbytehq-airbyte`
+- **American Legal code library** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:american-legal-codes`
+- **anylabeling** (app): labeling images with AI assistance. `id:vietanhdev-anylabeling`
+- **Apify** (platform): an agent needs web data such as transcripts, leads or competitor info without writing a scraper; pricing is usage-based. `id:apify`
+- **Archistar** (platform): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:archistar`
+- **Canada National Model Codes** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:canada-national-codes`
+- **changedetection.io** (app): Track changes to permitted public web pages and receive alerts without manually checking sites. `id:github-dgtlmoon-changedetection-io`
+- **Clay** (platform): outbound lists need verified contact data at high coverage and one provider alone leaves too many gaps. `id:clay`
+- **dataease** (platform): you want an open-source Tableau-style BI tool. `id:dataease-dataease`
+- **eCode360** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:ecode360-library`
+- **Grist** (platform): Build database-backed spreadsheets and lightweight internal data applications as an Airtable-style alternative. `id:github-gristlabs-grist-core`
+- **ICC codes** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:icc-model-codes`
+- **jupyterlab** (app): you need the standard notebook environment. `id:jupyterlab-jupyterlab`
+- **label-studio** (platform): labeling text, images, audio or video data for ML. `id:humansignal-label-studio`
+- **Landstats** (api): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:landstats`
+- **Lightdash** (platform): you want Looker-style governed analytics that agents can query through MCP. `id:lightdash-lightdash`
+- **mapshaper** (utility): you want to simplify and convert boundary files to shrink them for the web. `id:mbloch-mapshaper`
+- **Municode library** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:municode-library`
+- **National Zoning Atlas** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:national-zoning-atlas-site`
+- **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
+- **openrouteservice** (utility): you want an open routing and isochrone API you can self-host. `id:giscience-openrouteservice`
+- **Overture Maps CLI** (utility): Use for businesses and building footprints in an area. `id:overturemaps-overturemaps-py`
+- **Parceled** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:parceled-data`
+- **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
+- **Placestack** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:placestack`
+- **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
+- **redash** (platform): teams share SQL queries and dashboards. `id:getredash-redash`
+- **Regrid Parcel API** (api): you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. `id:regrid-parcel-api`
+- **Regrid Tileserver API docs** (api): you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. `id:regrid-tileserver-api-docs`
+- **Tableau** (platform): an organization standardizes on enterprise BI; github-metabase-metabase is the open-source alternative. `id:tableau`
+- **unstract** (platform): extracting structured data from documents with LLMs in pipelines. `id:zipstack-unstract`
+- **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
+- **Zoneomics zoning API** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:zoneomics-zoning-api`
 
-- **data** (dataset, MIT) Overture Maps Data _Use when:_ you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. <https://github.com/OvertureMaps/data> `id:overturemaps-data`
-- **ai-zoning** (research, MIT) Code from research that reads zoning rules with language models. _Use when:_ Use as a method for extracting zoning terms at scale. <https://github.com/dmilo75/ai-zoning> `id:dmilo75-ai-zoning`
-- **GlobalMLBuildingFootprints** (dataset) Worldwide building footprints derived from satellite imagery _Use when:_ you want worldwide building footprints derived from imagery as a base for extruded 3D buildings. <https://github.com/microsoft/GlobalMLBuildingFootprints> `id:microsoft-globalmlbuildingfootprints`
-- **National Zoning and Land Use Database** (dataset, MIT) Data and code on US municipal land use regulation. _Use when:_ Use for comparing US zoning strictness. <https://github.com/mtmleczko/nzlud> `id:mtmleczko-nzlud`
-- **openaddresses** (dataset, BSD-3-Clause) A global repository of open address, building, and parcel data. _Use when:_ you want a global repository of open address, building and some parcel data; coverage and licences vary by source. <https://github.com/openaddresses/openaddresses> `id:openaddresses-openaddresses`
-- **zoning-gpt** (research, unknown) Experimental extraction of zoning terms with GPT models. _Use when:_ Use as a reference for zoning extraction and its evaluation. <https://github.com/National-Zoning-Atlas/zoning-gpt> `id:national-zoning-atlas-zoning-gpt`
+### Models, research and datasets (11) - full detail: [data-and-analytics/models-research-and-datasets.md](data-and-analytics/models-research-and-datasets.md)
+
+- **data** (dataset): you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. `id:overturemaps-data`
+- **ai-zoning** (research): Use as a method for extracting zoning terms at scale. `id:dmilo75-ai-zoning`
+- **GlobalMLBuildingFootprints** (dataset): you want worldwide building footprints derived from imagery as a base for extruded 3D buildings. `id:microsoft-globalmlbuildingfootprints`
+- **National Zoning and Land Use Database** (dataset): Use for comparing US zoning strictness. `id:mtmleczko-nzlud`
+- **Open Zoning Feed Specification** (research): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:open-zoning-feed-spec`
+- **openaddresses** (dataset): you want a global repository of open address, building and some parcel data; coverage and licences vary by source. `id:openaddresses-openaddresses`
+- **State zoning atlas downloads** (dataset): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:state-zoning-atlas-data`
+- **Statistics Canada data** (dataset): Use for market, demand and location research; check it against the property's own country and city. `id:statcan-data`
+- **US Census Building Permits Survey** (dataset): Use for market, demand and location research; check it against the property's own country and city. `id:census-building-permits`
+- **us-building-codes-dataset** (dataset): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:thexqin-us-building-codes-dataset`
+- **zoning-gpt** (research): Use as a reference for zoning extraction and its evaluation. `id:national-zoning-atlas-zoning-gpt`
+
+### Learning, examples and other (45) - full detail: [data-and-analytics/learning-examples-and-other.md](data-and-analytics/learning-examples-and-other.md)
+
+- **360-MLS-Downloader** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:fjimenez77-360-mls-downloader`
+- **360-Virtual-Tour-Creator-Softwares** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:gadlol-360-virtual-tour-creator-softwares`
+- **actor-zillow-api-scraper** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:cermak-petr-actor-zillow-api-scraper`
+- **AI-CAD-Audit-System** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:2sellyogurt-ai-cad-audit-system`
+- **Building_Code_RAG_Using_CodeLlama_and_Qdrant** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:aniket-work-building-code-rag-using-codellama-and-qdrant`
+- **census_area** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:datamade-census-area`
+- **census-data-aggregator** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:datadesk-census-data-aggregator`
+- **census-data-downloader** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:datadesk-census-data-downloader`
+- **censusapi** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:hrecht-censusapi`
+- **chiban-oss** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:chiban-org-chiban-oss`
+- **clone-reales-real-estate** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:kangel7-clone-reales-real-estate`
+- **CODE-ACCORD** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:accord-project-code-accord`
+- **crm** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:frappe-crm`
+- **End-to-End-Airbnb-Price-Prediction** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:kalyanm45-end-to-end-airbnb-price-prediction`
+- **gozillow** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:johnbalvin-gozillow`
+- **HomeHarvest** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:zacharyhampton-homeharvest`
+- **labs-zap-search** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:nycplanning-labs-zap-search`
+- **leaflet.reachability** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:trafforddatalab-leaflet-reachability`
+- **mapbox-isochrone** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:mapbox-mapbox-isochrone`
+- **MicroCommunity** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:java110-microcommunity`
+- **nyc-subway-isochrones** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:chriswhong-nyc-subway-isochrones`
+- **OpenProperty** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:clawnify-openproperty`
+- **openresync** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:tylercollier-openresync`
+- **pandana** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:udst-pandana`
+- **Permit-Forge** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:makazhanalpamys-permit-forge`
+- **property_web_builder** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:etewiah-property-web-builder`
+- **PyAEZ** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:gicait-pyaez`
+- **pyzill** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:johnbalvin-pyzill`
+- **QgisCadastrePlugin** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:3liz-qgiscadastreplugin`
+- **QloApps** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:qloapps-qloapps`
+- **r5** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:conveyal-r5`
+- **RealEstateCRM** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:prolinkinfo-realestatecrm`
+- **realtor** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:cjchika-realtor`
+- **RedfinScraper** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:ryansherby-redfinscraper`
+- **routingpy** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:routingpy-routingpy`
+- **scraping-real-estate-data-with-python** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:oxylabs-scraping-real-estate-data-with-python`
+- **second-city-zoning** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:datamade-second-city-zoning`
+- **Smart-Rent-System** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:hitesh-kumar123-smart-rent-system`
+- **tpt-building-designer** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:tpt-solutions-tpt-building-designer`
+- **UKCensusAPI** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:virgesmith-ukcensusapi`
+- **Vermont-Zoning-Atlas** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:verso-uvm-vermont-zoning-atlas`
+- **virginiazoningatlas** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:housingforwardva-virginiazoningatlas`
+- **web-map** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:zoningatlas-web-map`
+- **zoning-guide-detroit** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:detroit-urban-tech-meetup-zoning-guide-detroit`
+- **zoning.space** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:zoningspace-zoning-space`
 

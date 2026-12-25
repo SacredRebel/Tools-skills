@@ -1,0 +1,33 @@
+# Data & Analytics: Frameworks, libraries and SDKs
+
+Full detail for 26 entries. Back to the index: [../data-and-analytics.md](../data-and-analytics.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
+- **duckdb** (library, MIT) DuckDB is a high-performance analytical database system _Use when:_ you analyze files with fast in-process SQL. <https://github.com/duckdb/duckdb> `id:duckdb-duckdb`
+- **h3-js** (library, Apache-2.0) h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system. _Use when:_ you want to bin communities and nodes into hexagonal cells so a globe can aggregate by zoom level. <https://github.com/uber/h3-js> `id:uber-h3-js`
+- **polars** (library, MIT) Extremely fast Query Engine for DataFrames, written in Rust _Use when:_ pandas is too slow for your data. <https://github.com/pola-rs/polars> `id:pola-rs-polars`
+- **access** (library, BSD-3-Clause) Measures of spatial accessibility to services. _Use when:_ Use to score how underserved an area is. <https://github.com/pysal/access> `id:pysal-access`
+- **censusdis** (library, unknown) Python package to find, load and analyse US Census data. _Use when:_ Use for US population and household data by area. <https://github.com/censusdis/censusdis> `id:censusdis-censusdis`
+- **contextily** (library, BSD-3-Clause) Background map tiles for geographic plots. _Use when:_ Use for background maps in reports and plots. <https://github.com/geopandas/contextily> `id:geopandas-contextily`
+- **deequ** (library, Apache-2.0) Deequ is a library built on top of Apache Spark for defining "unit tests for data", which measure data quality in large datasets. _Use when:_ running unit tests for data on Spark. <https://github.com/awslabs/deequ> `id:awslabs-deequ`
+- **duckdb-spatial** (library, MIT) DuckDB spatial extension: geometry types, spatial functions and GeoParquet and GeoJSON readers for SQL geospatial analysis. _Use when:_ you want SQL spatial analysis on large GeoParquet and GeoJSON files with no server. <https://github.com/duckdb/duckdb-spatial> `id:duckdb-duckdb-spatial`
+- **fg-data-profiling** (library, MIT) 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames. _Use when:_ you want one-line exploratory data profiling. <https://github.com/Data-Centric-AI-Community/fg-data-profiling> `id:data-centric-ai-community-fg-data-profiling`
+- **geopandas** (library, BSD-3-Clause) Python tools for geographic data _Use when:_ an agent needs Python to clean, join and reproject parcel and boundary data before tiling. <https://github.com/geopandas/geopandas> `id:geopandas-geopandas`
+- **kedro** (framework) Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular. _Use when:_ structuring data science code as maintainable pipelines. <https://github.com/kedro-org/kedro> `id:kedro-org-kedro`
+- **Leaflet** (library, BSD-2-Clause) JavaScript library for interactive maps. _Use when:_ Use to put parcels, businesses and results on a web map. <https://github.com/Leaflet/Leaflet> `id:leaflet-leaflet`
+- **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
+- **Mesa** (framework, Apache-2.0) Python library for agent-based modeling and simulation. _Use when:_ Use to simulate how residents or customers move and spend. <https://github.com/mesa/mesa> `id:mesa-mesa`
+- **NumPy** (library, BSD-3-Clause) Python array library — converts raw PCM audio (int16) into the float32 arrays faster-whisper consumes; the numeric plumbing between ffmpeg and the transcription model. _Use when:_ Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. <https://numpy.org/> `id:numpy`
+- **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
+- **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
+- **pandas-ai** (library) Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. _Use when:_ you want to ask questions of dataframes in plain language. <https://github.com/sinaptik-ai/pandas-ai> `id:sinaptik-ai-pandas-ai`
+- **SALib** (library, MIT) Python sensitivity analysis methods. _Use when:_ Use to find which assumption drives a property model's result. <https://github.com/SALib/SALib> `id:salib-salib`
+- **Shapely** (library, BSD-3-Clause) Geometry operations on points, lines and polygons. _Use when:_ Use for setbacks, coverage and buildable envelopes. <https://github.com/shapely/shapely> `id:shapely-shapely`
+- **sodapy** (library, MIT) Python client for Socrata open data portals. _Use when:_ Use to pull city permit and parcel data. <https://github.com/afeld/sodapy> `id:afeld-sodapy`
+- **spopt** (library, BSD-3-Clause) Spatial optimization, including facility location models. _Use when:_ Use to choose the best sites among candidates. <https://github.com/pysal/spopt> `id:pysal-spopt`
+- **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
+- **UrbanSim** (framework, BSD-3-Clause) Statistical models of cities and regions. _Use when:_ Use for land use and household growth simulation. <https://github.com/UDST/urbansim> `id:udst-urbansim`
+- **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
+
