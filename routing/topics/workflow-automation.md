@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 76 across 16 categories
+- Entries: 77 across 16 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (77 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
@@ -74,7 +74,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (34) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
@@ -102,6 +102,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **Creago** (platform): generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. `id:creago`
 - **Gumloop** (platform): you want drag-and-drop AI workflows. `id:gumloop`
 - **herdr** (app): you run several coding agents and want one runtime to manage them. `id:herdrdev-herdr`
+- **InfiniBot** (platform): you want a self-hosted always-on agent team that runs on the AI subscriptions you already pay for (or free local models) with spatial visualization of `id:mryungceo-infinibot-os`
 - **Make** (platform): you want visual, branching workflows across SaaS apps. `id:make`
 - **openorchestrator** (app): you want a cockpit that supervises agents across worktrees and warns about file overlaps. `id:gitpcl-openorchestrator`
 - **postiz-n8n** (utility): n8n workflows should create Postiz posts. `id:gitroomhq-postiz-n8n`

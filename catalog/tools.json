@@ -66337,5 +66337,43 @@
     "added_at": "2026-12-24",
     "last_reviewed": "2026-12-24",
     "featured": false
+  },
+  {
+    "id": "mryungceo-infinibot-os",
+    "name": "InfiniBot",
+    "url": "https://github.com/MrYungCEO/infinibot-os",
+    "category": "AI Agents & Skills",
+    "kind": "platform",
+    "description": "Source-available personal AI operating system: a team of role agents (lead, builder, researcher, reviewer) that orchestrates Claude Code, Codex, Gemini CLI, OpenCode and Ollama local models, with a voice terminal, isometric 3D agent-office visualization, 3D memory graph, kanban, skills library and phone/Telegram control.",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "self-hosted",
+      "claude-code",
+      "ollama",
+      "local-models",
+      "voice",
+      "agent-visualization",
+      "personal-ai",
+      "typescript"
+    ],
+    "use_when": "Use when you want a self-hosted always-on agent team that runs on the AI subscriptions you already pay for (or free local models) with spatial visualization of agent work, instead of assembling orchestration, memory and dashboards yourself.",
+    "source": "github",
+    "license": "FSL-1.1-ALv2",
+    "language": "TypeScript",
+    "status": "verified",
+    "access": "freemium: self-hosted desktop app and npm package free; InfiniBot Cloud paid via Whop",
+    "comparison": {
+      "compared_to": [
+        "nousresearch-hermes-agent",
+        "ajsahni-agents-office"
+      ],
+      "positioning": "Feature-parity with nousresearch-hermes-agent plus a visualization layer (3D brain, live office map) by its own comparison table; hermes-agent is MIT while InfiniBot is source-available FSL. ajsahni-agents-office visualizes a similar isometric office for headless coding agents but is a dashboard, not a full product with voice, cloud and mobile.",
+      "feature_parity_guaranteed": false
+    },
+    "verification_note": "Verified 2026-12-24: inspected repo tree, LICENSE (FSL-1.1-ALv2), package.json (npm bin 'infinibot', v2026.12.19), active pushes; infinibotos.com live. Evidence briefing: iamyungceo-infinibot-ai-operating-system-img_8388.html (video extraction, local). Young repo (19 stars at review) - evaluate maturity before production use.",
+    "added_at": "2026-12-24",
+    "last_reviewed": "2026-12-24",
+    "featured": false
   }
 ]

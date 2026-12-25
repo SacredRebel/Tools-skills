@@ -1,6 +1,6 @@
 # Workflow automation and orchestration: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
+Full detail for 35 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -30,6 +30,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Creago** (platform) Style library and video-generation workflow with 64 styles studied from viral videos, compatible with Claude Code, Codex, Cursor and other agents, producing videos locally with script, voice and sound after user approvals. _Use when:_ generating short styled videos with coding agents and you want a proven library of viral-video-derived style prompts. <https://creagoai.com/> `id:creago`
 - **Gumloop** (platform) No-code platform for building AI automations and agent workflows. _Use when:_ you want drag-and-drop AI workflows. <https://www.gumloop.com/> `id:gumloop`
 - **herdr** (app, Apache-2.0) Runtime for running and managing several coding agents side by side. _Use when:_ you run several coding agents and want one runtime to manage them. <https://github.com/herdrdev/herdr> `id:herdrdev-herdr`
+- **InfiniBot** (platform, FSL-1.1-ALv2) Source-available personal AI operating system: a team of role agents (lead, builder, researcher, reviewer) that orchestrates Claude Code, Codex, Gemini CLI, OpenCode and Ollama local models, with a voice terminal, isometric 3D agent-office visualization, 3D memory graph, kanban, skills library and phone/Telegram control. _Use when:_ you want a self-hosted always-on agent team that runs on the AI subscriptions you already pay for (or free local models) with spatial visualization of agent work, instead of assembling orchestration, memory and dashboards yourself. <https://github.com/MrYungCEO/infinibot-os> `id:mryungceo-infinibot-os`
 - **Make** (platform) Visual automation platform for building multi-step scenarios across apps. _Use when:_ you want visual, branching workflows across SaaS apps. <https://www.make.com/> `id:make`
 - **openorchestrator** (app, MIT) Git worktree + AI agent orchestration for parallel development workflows _Use when:_ you want a cockpit that supervises agents across worktrees and warns about file overlaps. <https://github.com/gitpcl/openorchestrator> `id:gitpcl-openorchestrator`
 - **postiz-n8n** (utility, MIT) This is the Postiz n8n custom node repository _Use when:_ n8n workflows should create Postiz posts. <https://github.com/gitroomhq/postiz-n8n> `id:gitroomhq-postiz-n8n`
