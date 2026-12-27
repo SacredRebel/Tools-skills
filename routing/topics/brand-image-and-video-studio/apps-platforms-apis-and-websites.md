@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 89 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 90 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **CapCut** (app, unknown) ByteDance video editor for desktop, mobile and web with captions and templates; some features are paid. _Use when:_ Use to finish shorts and captions by hand. <https://www.capcut.com> `id:capcut-editor`
 - **cartcut** (app, MIT) Layer-based video editor with motion effects, built for AI agents. _Use when:_ edits need motion effects and agent control. <https://github.com/cartesiancs/cartcut> `id:cartesiancs-cartcut`
 - **clarity-upscaler** (app, AGPL-3.0) Clarity AI | AI Image Upscaler & Enhancer - free and open-source Magnific Alternative _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/philz1337x/clarity-upscaler> `id:philz1337x-clarity-upscaler`
+- **ComfyUI HY-Motion1** (app, unknown) ComfyUI nodes that run HY-Motion text-to-motion and export the result. _Use when:_ a missing clip should be generated from text and a strong GPU is available. <https://github.com/jtydhr88/ComfyUI-HY-Motion1> `id:jtydhr88-comfyui-hy-motion1`
 - **ComfyUI-3D-Pack** (utility, MIT) An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Texture, etc) using cutting edge algorithms (3DGS, NeRF, etc.) _Use when:_ you want ComfyUI nodes to process 3D meshes and generate 3D assets. <https://github.com/MrForExample/ComfyUI-3D-Pack> `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Background-Replacement** (utility, MIT) Instantly replace your image's background _Use when:_ a ComfyUI pipeline must swap a product photo's background. <https://github.com/meap158/ComfyUI-Background-Replacement> `id:meap158-comfyui-background-replacement`
 - **ComfyUI-fal-API** (utility, Apache-2.0) Production-ready ComfyUI custom nodes for 1,400+ fal.ai models, auto-updated image, video, audio, LLM and VLM APIs with native media, caching and cost controls. _Use when:_ you want hosted fal.ai image and video models inside ComfyUI. <https://github.com/gokayfem/ComfyUI-fal-API> `id:gokayfem-comfyui-fal-api`

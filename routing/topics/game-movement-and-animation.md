@@ -2,7 +2,7 @@
 
 Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games.
 
-- Entries: 23 across 2 categories
+- Entries: 25 across 2 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -49,10 +49,12 @@ Step-by-step guide: [`workflows/game-movement-controls-and-animation.md`](../../
 - **three-player-controller** (library, MIT) First and third person controller for three.js with camera obstacle avoidance, vehicles, flying animations and foot IK. _Use when:_ a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. <https://github.com/hh-hang/three-player-controller> `id:hh-hang-three-player-controller`
 - **Yuka** (library, MIT) JavaScript game AI library with agents, steering behaviors and state and goal driven logic. _Use when:_ animals or NPCs should wander, flock, follow or flee. <https://github.com/Mugen87/yuka> `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (2)
+### Apps, platforms, APIs and websites (4)
 
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
+- **Rapier kinematic character controller example** (app, unknown) Small example of a kinematic character controller with Rapier and three.js. _Use when:_ movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. <https://github.com/doppl3r/kinematic-character-controller-example> `id:doppl3r-kinematic-character-controller-example`
 - **Sketchbook** (app, MIT) Archived three.js playground with third-person character states, vehicles and follow camera. _Use when:_ Use as a reading reference for character state design and vehicle enter and exit; it is archived. <https://github.com/swift502/Sketchbook> `id:swift502-sketchbook`
+- **Third-person controller in a Gaussian splat scene** (app, unknown) Third-person character controller walking a Gaussian splat scene with Rapier and three.js. _Use when:_ a character must walk inside a splat capture of a real place. <https://github.com/icurtis1/third-person-controller-splat> `id:icurtis1-third-person-controller-splat`
 
 ### Learning, examples and other (4)
 

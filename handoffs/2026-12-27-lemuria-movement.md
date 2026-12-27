@@ -11,7 +11,7 @@ I want one standard that is smooth, realistic and identical in every world, on t
 
 Phase 1 is research only. Change no game code, install nothing, publish nothing.
 1. Audit how the character moves in every world and on the map. Record short clips and list what is wrong.
-2. Check the candidates and clip sources in the standard page. Read their code, try their live demos, and look for anything better.
+2. Start from "Try these first" in the standard page, look up each id in catalog/tools.json, load the listed agent skills that help, then check the other candidates and clip sources. Read their code, try their live demos, and look for anything better.
 3. Give me a plain plan: the base you recommend, the clips to add, the order of worlds, the risks (React upgrade, saves, multiplayer), and how I will test it.
 Then stop and wait for my yes.
 

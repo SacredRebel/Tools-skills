@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 253 across 18 categories
+- Entries: 255 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (253 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (255 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (37) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -181,7 +181,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 
-### Apps, platforms, APIs and websites (72) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (74) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
 
 - **dagster** (platform): orchestrating data pipelines and assets. `id:dagster-io-dagster`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -236,6 +236,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
+- **rigcheck** (app): many clips or characters were retargeted and broken ones must be caught before players see them. `id:gourav2609-rigcheck`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
 - **Seiche** (app): you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. `id:seicheacoustics-seiche`
 - **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
@@ -247,6 +248,7 @@ Large list (253 entries): every entry is listed below in brief. Open the group f
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
 - **TextureCraft** (app): you need a free alternative to Substance Painter for texturing models. `id:storytold-texturecraft`
 - **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
+- **three.js animation examples** (app): you need the reference way to blend, layer or retarget clips before adding a library. `id:threejs-official-animation-examples`
 - **TIC-80** (app): Use for ultra-fast prototyping, game jams and teaching; constraints force scope discipline. `id:tic-80`
 - **TrenchBroom** (app): you want a cross-platform 3D brush level editor for Quake-style maps. `id:trenchbroom-trenchbroom`
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`

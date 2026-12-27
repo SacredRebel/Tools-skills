@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 72 | Featured: 7
+- Entries: 75 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (75 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (2) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -85,7 +85,7 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (14) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (17) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
 - **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
 - **Effekseer** (app): you want to author explosions, magic and other particle effects in an editor and play them in your game. `id:effekseer-effekseer`
@@ -96,8 +96,11 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **mod.io** (platform): a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. `id:mod-io`
 - **Photon** (platform): multiplayer must work at scale quickly and managed infrastructure beats running your own servers. `id:photon-engine`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
+- **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
 - **Sketchbook** (app): Use as a reading reference for character state design and vehicle enter and exit; it is archived. `id:swift502-sketchbook`
+- **Third-person controller in a Gaussian splat scene** (app): a character must walk inside a splat capture of a real place. `id:icurtis1-third-person-controller-splat`
 - **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
+- **three.js animation examples** (app): you need the reference way to blend, layer or retarget clips before adding a library. `id:threejs-official-animation-examples`
 - **TIC-80** (app): Use for ultra-fast prototyping, game jams and teaching; constraints force scope discipline. `id:tic-80`
 - **Unity** (platform): the team knows C#, needs the asset-store ecosystem, or targets many platforms with one codebase. `id:unity`
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`

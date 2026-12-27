@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 225 across 11 categories
+- Entries: 226 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (225 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (226 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (72) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -147,7 +147,7 @@ Large list (225 entries): every entry is listed below in brief. Open the group f
 - **TalkingHead** (library): a web page needs a 3D avatar with real-time lip-sync. `id:met4citizen-talkinghead`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
 
-### Apps, platforms, APIs and websites (89) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (90) - full detail: [brand-image-and-video-studio/apps-platforms-apis-and-websites.md](brand-image-and-video-studio/apps-platforms-apis-and-websites.md)
 
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
 - **ClipMint** (app): you want clip finding, captions and YouTube upload in one local tool. `id:klez799-clipmint`
@@ -168,6 +168,7 @@ Large list (225 entries): every entry is listed below in brief. Open the group f
 - **CapCut** (app): Use to finish shorts and captions by hand. `id:capcut-editor`
 - **cartcut** (app): edits need motion effects and agent control. `id:cartesiancs-cartcut`
 - **clarity-upscaler** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:philz1337x-clarity-upscaler`
+- **ComfyUI HY-Motion1** (app): a missing clip should be generated from text and a strong GPU is available. `id:jtydhr88-comfyui-hy-motion1`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Background-Replacement** (utility): a ComfyUI pipeline must swap a product photo's background. `id:meap158-comfyui-background-replacement`
 - **ComfyUI-fal-API** (utility): you want hosted fal.ai image and video models inside ComfyUI. `id:gokayfem-comfyui-fal-api`

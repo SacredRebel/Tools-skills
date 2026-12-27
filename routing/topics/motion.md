@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 161 across 11 categories
+- Entries: 163 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motio
 
 ## Everything tagged for this topic
 
-Large list (161 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (51) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
@@ -141,7 +141,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (34) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (36) - full detail: [motion/apps-platforms-apis-and-websites.md](motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **Mixamo** (platform): characters need rigging and quality animations fast and free — pairs with any engine. `id:mixamo`
@@ -174,8 +174,10 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **React Bits — Animated Components** (website): Find ready-to-adapt animated React components and interactive frontend effects. `id:reactbits-website`
 - **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
+- **rigcheck** (app): many clips or characters were retargeted and broken ones must be caught before players see them. `id:gourav2609-rigcheck`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
 - **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
+- **three.js animation examples** (app): you need the reference way to blend, layer or retarget clips before adding a library. `id:threejs-official-animation-examples`
 - **yap-editor** (app): you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. `id:jensheitmann-yap-editor`
 
 ### Models, research and datasets (3) - full detail: [motion/models-research-and-datasets.md](motion/models-research-and-datasets.md)

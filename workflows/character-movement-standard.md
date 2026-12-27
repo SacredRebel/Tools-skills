@@ -26,6 +26,23 @@ One shared **character kit** that every world and the map load:
 
 A new world plugs in by giving ground and walls. It never writes its own walker.
 
+## Try these first
+The short list after a second search on 2026-12-27. Popularity is low for several movement tools, so judge them by the demo, not the name.
+
+| Job | First pick | Second |
+|---|---|---|
+| Mover | `hh-hang-three-player-controller` | `doppl3r-kinematic-character-controller-example` |
+| Clips | `microsoft-rocketbox` | `quaternius-universal-animation-library-2` |
+| Blending | `threejs-official-animation-examples` | `jango-git-animouse` |
+| Foot planting | `mulualem-tekle-ik-test` | `threejs-official-animation-examples` |
+| Retargeting | `upf-gti-retargeting-threejs` | `eyrid-animviewer` |
+| Catching broken animation | `gourav2609-rigcheck` | `kajisho5-blender-skill` |
+| Camera | `yomotsu-camera-controls` | `2600th-kinema` (feel reference) |
+| New characters | `makehumancommunity-mpfb2` | `directed-games-charbaby` |
+
+Extras for later: `josephmorris7-charm` (webcam motion), `kirakun0328-text-to-vrma`, `jtydhr88-comfyui-hy-motion1` (needs a strong GPU), `icurtis1-third-person-controller-splat`.
+The `readyplayerme/animation-library` repository still answered on 2026-12-27, although the Ready Player Me service is closed.
+
 ## Candidates to test against each other
 | Base | Why | Catch |
 |---|---|---|

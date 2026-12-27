@@ -1,6 +1,6 @@
 # Game Development & Engines: Apps, platforms, APIs and websites
 
-Full detail for 14 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 17 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,8 +13,11 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mod.io** (platform) Cross-platform user-generated-content and mod hosting as a service, with SDKs for major engines. _Use when:_ a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. <https://mod.io> `id:mod-io`
 - **Photon** (platform) Commercial multiplayer SaaS: PUN, Fusion and Realtime with relay/matchmaking infrastructure and generous free tiers. _Use when:_ multiplayer must work at scale quickly and managed infrastructure beats running your own servers. <https://www.photonengine.com> `id:photon-engine`
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
+- **Rapier kinematic character controller example** (app, unknown) Small example of a kinematic character controller with Rapier and three.js. _Use when:_ movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. <https://github.com/doppl3r/kinematic-character-controller-example> `id:doppl3r-kinematic-character-controller-example`
 - **Sketchbook** (app, MIT) Archived three.js playground with third-person character states, vehicles and follow camera. _Use when:_ Use as a reading reference for character state design and vehicle enter and exit; it is archived. <https://github.com/swift502/Sketchbook> `id:swift502-sketchbook`
+- **Third-person controller in a Gaussian splat scene** (app, unknown) Third-person character controller walking a Gaussian splat scene with Rapier and three.js. _Use when:_ a character must walk inside a splat capture of a real place. <https://github.com/icurtis1/third-person-controller-splat> `id:icurtis1-third-person-controller-splat`
 - **three-blendtree** (app, MIT) Small one-dimensional blend tree for three.js animation actions. _Use when:_ only speed-based blending is needed and a full state machine is too much. <https://github.com/jmschrack/three-blendtree> `id:jmschrack-three-blendtree`
+- **three.js animation examples** (app, MIT) Official three.js demos of clip blending, additive layers, IK and retargeting. _Use when:_ you need the reference way to blend, layer or retarget clips before adding a library. <https://threejs.org/examples/?q=animation> `id:threejs-official-animation-examples`
 - **TIC-80** (app) Fantasy console with deliberate constraints and built-in sprite/map/sound/code editors — a complete tiny game-making computer. _Use when:_ Use for ultra-fast prototyping, game jams and teaching; constraints force scope discipline. <https://github.com/nesbox/TIC-80> `id:tic-80`
 - **Unity** (platform) Leading commercial game engine: C# scripting, enormous asset store and ecosystem, deployment to virtually every platform; free personal tier. _Use when:_ the team knows C#, needs the asset-store ecosystem, or targets many platforms with one codebase. <https://unity.com> `id:unity`
 - **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`

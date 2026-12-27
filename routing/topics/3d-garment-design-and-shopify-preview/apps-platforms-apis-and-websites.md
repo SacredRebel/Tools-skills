@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Apps, platforms, APIs and websites
 
-Full detail for 87 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 88 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **vitryne** (app, AGPL-3.0) Open-source browser-based alternative to CLO3D, Browzwear and Style3D: draw precise patterns, sew pieces together, drape on an avatar with GPU cloth simulation, and customize fabrics. Rust and React, AGPL-3.0, self-hostable; what you make with it is yours. _Use when:_ you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hosted. <https://github.com/H4kken/vitryne> `id:h4kken-vitryne`
 - **ac9_cloth_retopo** (utility, GPL-3.0) Blender add-on for retopologizing CLO and Marvelous Designer garment meshes in the viewport. _Use when:_ CLO garments exported as meshes need clean topology for rendering or games. <https://github.com/openfashion-labs/ac9_cloth_retopo> `id:openfashion-labs-ac9-cloth-retopo`
 - **ambientCG** (website) Library of free CC0 PBR textures including many fabrics, usable commercially. _Use when:_ you need free fabric and material textures for garment previews. <https://ambientcg.com/> `id:ambientcg`
+- **AnimViewer** (app, unknown) Browser studio for animation retargeting, two-bone IK, skin weight inspection and GLB optimisation. _Use when:_ a clip must be retargeted, checked and shrunk without opening Blender. <https://github.com/Eyrid/AnimViewer> `id:eyrid-animviewer`
 - **Atelia** (platform) Mobile app where you describe a garment, AI designs it front and back, generates a factory-ready tech pack, lets you try it on your photo and sends it to partner factories for samples and small runs. _Use when:_ you want a prompt-to-sample route through partner factories for a first product. <https://www.atelia.app/> `id:atelia-app`
 - **automated_mockups** (utility, MIT) Automatically generate product mockups at scale. Overlay designs onto t-shirt, hoodie, and other templates with precise positioning. Perfect for POD, e-commerce, and marketing. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/CTDave001/automated_mockups> `id:ctdave001-automated-mockups`
 - **Avaturn** (app, proprietary) Hosted avatar creator that makes a 3D person from photos with GLB export. _Use when:_ players should make their own avatar now that Ready Player Me is closed; check current terms. <https://avaturn.me> `id:avaturn`
