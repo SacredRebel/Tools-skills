@@ -23,6 +23,7 @@ The catalog was later re-read without changes (read-only audit, 2026-12-26).
 Today: 21 new catalog entries. All 28 from both sessions are `unverified-active`.
 
 ## Where things are
+- [All 28 tools, with links, use and license](2026-12-27-tool-list.md)
 - [Playbooks](../playbooks/CONTEXT.md) and their [index](../playbooks/notes/_index.md)
 - [Skill for logging a new idea](../playbooks/skills/01_log-an-idea/SKILL.md)
 - [No-show demo](../playbooks/demos/CONTEXT.md)
