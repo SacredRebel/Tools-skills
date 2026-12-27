@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 216 across 16 categories
+- Entries: 220 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (216 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (220 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -147,7 +147,7 @@ Large list (216 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (65) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (69) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -156,6 +156,7 @@ Large list (216 entries): every entry is listed below in brief. Open the group f
 - **TestFit** (platform): Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. `id:testfit`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
+- **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
 - **ArtCraft-X** (app): following ArtCraft's next-generation app; there are no releases yet. `id:storytold-artcraftx`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
@@ -170,6 +171,7 @@ Large list (216 entries): every entry is listed below in brief. Open the group f
 - **Bruno Simon portfolio** (website): collecting references for drivable, game-like 3D portfolio worlds or studying a production-grade Three.js/WebGPU codebase. `id:bruno-simon-site`
 - **cables** (platform): you want to prototype audio-reactive visuals by patching nodes before writing code. `id:cables-gl`
 - **CAD_Sketcher** (utility): you need constraint-based CAD-style sketching inside Blender. `id:hlorus-cad-sketcher`
+- **Cascadeur** (app): one missing move must be made or cleaned by hand; check that the plan allows export and commercial use. `id:cascadeur`
 - **cc_blender_tools** (utility): you want to import Character Creator characters into Blender with auto-setup. `id:soupday-cc-blender-tools`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **CloudRig** (utility): a production character or unusual creature needs a more configurable control rig than a one-click auto-rigger gives. `id:cloudrig`
@@ -178,6 +180,7 @@ Large list (216 entries): every entry is listed below in brief. Open the group f
 - **editor** (app): you want a browser-based visual editor for WebGL, WebGPU and WebXR scenes. `id:playcanvas-editor`
 - **Editor** (app): you want a community visual editor for building Babylon.js scenes. `id:babylonjs-editor`
 - **Effekseer** (app): you want to author explosions, magic and other particle effects in an editor and play them in your game. `id:effekseer-effekseer`
+- **Foot locking and two-bone IK reference** (app): planted feet slide or legs pop between clips and you want readable code to adapt. `id:mulualem-tekle-ik-test`
 - **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
@@ -206,6 +209,7 @@ Large list (216 entries): every entry is listed below in brief. Open the group f
 - **Sverchok** (utility): shapes such as domes, lattices or sacred geometry should be driven by rules. `id:nortikin-sverchok`
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
 - **TextureCraft** (app): you need a free alternative to Substance Painter for texturing models. `id:storytold-texturecraft`
+- **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
 - **TrenchBroom** (app): you want a cross-platform 3D brush level editor for Quake-style maps. `id:trenchbroom-trenchbroom`
 - **Trevor Noah official site (OFF+BRAND)** (website): collecting references for collage-style interactive art direction rather than conventional grid layouts. `id:trevor-noah-site`
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`

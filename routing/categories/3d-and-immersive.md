@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 398 | Featured: 39
+- Entries: 409 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (398 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (409 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -243,7 +243,7 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
-### Apps, platforms, APIs and websites (104) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (115) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -255,8 +255,12 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
 - **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
+- **AccuRIG** (app): a custom humanoid mesh needs a clean skeleton before receiving shared clips. `id:reallusion-accurig`
+- **ai4anim-webgpu** (app): you want to see how far AI-driven locomotion goes in the browser; needs WebGPU and is experimental. `id:sweriko-ai4anim-webgpu`
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
+- **Anderson Rohr free mocap packs** (app): you want extra captured moves in FBX to retarget onto a game rig. `id:anderson-rohr-free-mocap`
 - **Autodesk Forma** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:autodesk-forma`
+- **Avaturn** (app): players should make their own avatar now that Ready Player Me is closed; check current terms. `id:avaturn`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
@@ -267,6 +271,7 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **BlenderTools** (utility): you want Blender add-ons for a smoother Unreal Engine asset pipeline. `id:epicgames-blendertools`
 - **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
 - **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
+- **Cascadeur** (app): one missing move must be made or cleaned by hand; check that the plan allows export and commercial use. `id:cascadeur`
 - **cc_blender_tools** (utility): you want to import Character Creator characters into Blender with auto-setup. `id:soupday-cc-blender-tools`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
@@ -274,6 +279,7 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **cloudcam** (app): you want a Rust pipeline from depth cameras to point-cloud streams. `id:storytold-cloudcam`
 - **CloudCompare** (app): Use to clean, measure or compare scans before modeling. `id:cloudcompare-cloudcompare`
 - **CloudRig** (utility): a production character or unusual creature needs a more configurable control rig than a one-click auto-rigger gives. `id:cloudrig`
+- **CMU Motion Capture Library** (app): you need an unusual human action and can clean and retarget raw captures yourself. `id:cmu-motion-capture-library`
 - **COLMAP** (utility): turning site or building photos into 3D geometry yourself, free and offline, instead of photogrammetry SaaS. `id:colmap`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Yedp-Action-Director** (utility): you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. `id:yedp123-comfyui-yedp-action-director`
@@ -309,6 +315,8 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
 - **Meshroom** (app): you want open-source photogrammetry to turn photos into textured 3D models. `id:alicevision-meshroom`
 - **Meshy AI** (platform): outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. `id:meshy-ai`
+- **MetaPerson Creator** (app): you want realistic player likenesses and accept a hosted paid service. `id:metaperson-creator`
+- **Microsoft Rocketbox** (app): humanoid characters need real captured starts, stops, turns and idles that already share one skeleton. `id:microsoft-rocketbox`
 - **mixamo-llm-mocap** (utility): you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. `id:squall01337-mixamo-llm-mocap`
 - **Motion2MixamoRig** (utility): you want human motion from video retargeted onto a Mixamo-rigged character. `id:maxliu22-motion2mixamorig`
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
@@ -345,8 +353,11 @@ Large list (398 entries): every entry is listed below in brief. Open the group f
 - **TurboSquid** (platform): free libraries lack a specific product or furniture piece and buying a model beats modeling it. `id:turbosquid`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 - **tylertoo** (utility): you want to convert GeoParquet straight to PMTiles. `id:geoparquet-io-tylertoo`
+- **Universal Animation Library 2** (app): a character needs parkour, combat or activity clips beyond walking and running. `id:quaternius-universal-animation-library-2`
+- **Universal Base Characters** (app): you need stylised characters that accept the Quaternius clips without retargeting work. `id:quaternius-universal-base-characters`
 - **versatiles-rs** (utility): you want a toolkit to convert, serve and validate map tiles. `id:versatiles-org-versatiles-rs`
 - **VRM-Addon-for-Blender** (utility): you want to import, export and edit VRM avatars in Blender. `id:saturday06-vrm-addon-for-blender`
+- **VRoid Studio** (app): you want stylised characters that load in three.js through three-vrm. `id:vroid-studio`
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 

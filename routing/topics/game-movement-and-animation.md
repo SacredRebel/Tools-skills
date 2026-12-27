@@ -2,7 +2,7 @@
 
 Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games.
 
-- Entries: 22 across 2 categories
+- Entries: 23 across 2 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -49,9 +49,10 @@ Step-by-step guide: [`workflows/game-movement-controls-and-animation.md`](../../
 - **three-player-controller** (library, MIT) First and third person controller for three.js with camera obstacle avoidance, vehicles, flying animations and foot IK. _Use when:_ a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. <https://github.com/hh-hang/three-player-controller> `id:hh-hang-three-player-controller`
 - **Yuka** (library, MIT) JavaScript game AI library with agents, steering behaviors and state and goal driven logic. _Use when:_ animals or NPCs should wander, flock, follow or flee. <https://github.com/Mugen87/yuka> `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (1)
+### Apps, platforms, APIs and websites (2)
 
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
+- **Sketchbook** (app, MIT) Archived three.js playground with third-person character states, vehicles and follow camera. _Use when:_ Use as a reading reference for character state design and vehicle enter and exit; it is archived. <https://github.com/swift502/Sketchbook> `id:swift502-sketchbook`
 
 ### Learning, examples and other (4)
 

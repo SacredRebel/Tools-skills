@@ -2,7 +2,7 @@
 
 Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
 
-- Entries: 160 across 12 categories
+- Entries: 162 across 12 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (160 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (162 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (11) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
 
@@ -85,7 +85,7 @@ Large list (160 entries): every entry is listed below in brief. Open the group f
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 
-### Apps, platforms, APIs and websites (85) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (87) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -99,6 +99,7 @@ Large list (160 entries): every entry is listed below in brief. Open the group f
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
 - **Atelia** (platform): you want a prompt-to-sample route through partner factories for a first product. `id:atelia-app`
 - **automated_mockups** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:ctdave001-automated-mockups`
+- **Avaturn** (app): players should make their own avatar now that Ready Player Me is closed; check current terms. `id:avaturn`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **Beforewear MCP server and Python SDK** (api): Claude should put your artwork on a built garment and export per-piece print files through MCP or code. `id:beforewear-mcp-sdk`
 - **Blender Seams to Sewing Pattern** (utility): you want to flatten a 3D garment model into printable pattern pieces in Blender. `id:artyredd-blender-seams-to-sewing-pattern`
@@ -137,6 +138,7 @@ Large list (160 entries): every entry is listed below in brief. Open the group f
 - **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
+- **Microsoft Rocketbox** (app): humanoid characters need real captured starts, stops, turns and idles that already share one skeleton. `id:microsoft-rocketbox`
 - **Moast: best Shopify AI product photography apps** (website): choosing a Shopify app for AI product photos. `id:moast-best-shopify-ai-product-photography-apps`
 - **mockup-generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:johnanon9771-mockup-generator`
 - **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`

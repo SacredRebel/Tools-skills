@@ -65,3 +65,4 @@ See also `game-development-pipeline.md`.
 
 ## Log
 - 2026-12-24: added 22 catalog entries, topic `game-movement-and-animation` and this page. Nothing existing was removed or reworded.
+- 2026-12-27: the movement standard and research order are in `character-movement-standard.md`; it comes first.

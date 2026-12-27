@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 34 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Runway: image to video prompting guide** (website) Runway's guide to animating a still image: prompts should focus almost entirely on motion. _Use when:_ animating brand images into short clips. <https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide> `id:runway-image-to-video-prompting-guide`
 - **Twinmotion** (app) Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases. _Use when:_ Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. <https://www.twinmotion.com> `id:twinmotion`
 - **10 Claude Animation Styles (prompts)** (website) Copy-paste prompt guide: one base prompt plus ten style lines (Hologram through Claymation) for generating animations with Claude, with notes on exporting MP4. _Use when:_ you need named animation style vocabularies to steer Claude-generated motion pieces. <https://withhammad.com/resources/claude-animation-styles-prompts> `id:hammad-claude-animation-styles`
+- **Animouse** (app, MIT) Animation state machine and blend trees for three.js, including 2D directional blending. _Use when:_ walk, run and strafe clips must blend by speed and direction in plain three.js. <https://github.com/jango-git/animouse> `id:jango-git-animouse`
 - **Aseprite** (app) The standard pixel-art and sprite-animation editor; source-available, inexpensive prebuilt binaries, deep palette/animation tooling. _Use when:_ Use for serious pixel-art and sprite animation work. <https://github.com/aseprite/aseprite> `id:aseprite`
 - **autoclip mvp** (app, MIT) AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具 _Use when:_ Explore automated video highlights and clips; screenshot match to AutoClip MVP is plausible but unconfirmed. <https://github.com/zhouxiaoka/autoclip_mvp> `id:github-zhouxiaoka-autoclip-mvp`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`
@@ -35,5 +36,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **rigby2d** (app, Apache-2.0) Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs _Use when:_ you want an open-source 2D skeletal animation editor with auto-rig. <https://github.com/jaisurya-dev-art/rigby2d> `id:jaisurya-dev-art-rigby2d`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
+- **three-blendtree** (app, MIT) Small one-dimensional blend tree for three.js animation actions. _Use when:_ only speed-based blending is needed and a full state machine is too much. <https://github.com/jmschrack/three-blendtree> `id:jmschrack-three-blendtree`
 - **yap-editor** (app, MIT) Pipeline that transcribes talking-head takes, plans cuts, renders a 9:16 reel with Remotion and verifies the words at each join. _Use when:_ you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. <https://github.com/JensHeitmann/yap-editor> `id:jensheitmann-yap-editor`
 

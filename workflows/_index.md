@@ -15,6 +15,7 @@
 - [Brand and content skills, by job](brand-content-skills.md)
 - [Brand image and video studio: from brief to website-ready assets](brand-image-and-video-studio.md)
 - [Brand, design, marketing and SEO toolbox](brand-marketing-toolbox.md)
+- [Character movement standard (Lemuria)](character-movement-standard.md)
 - [Clipping campaigns and UGC income: find the right campaigns, make clips, post, track](clipping-campaigns-and-ugc-income.md)
 - [Workflow: concept image → vector print files → Printify / Printful](concept-to-print.md)
 - [Construction, modeling and rendering: tools by stage](construction-modeling-and-rendering.md)
