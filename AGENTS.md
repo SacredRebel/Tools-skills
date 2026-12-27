@@ -92,6 +92,7 @@ npm run validate && npm run routing && npm test && npm run build
 | A tool/resource/site | `catalog/tools.json` (the only truth) |
 | A cross-category intent or topic | `catalog/routing.json` `topics` + regenerate routing |
 | A how-to sequence of stages using catalog tools | `workflows/<slug>.md` + link it in the workflow lists in this file and README |
+| An idea or method that is not a single tool | `playbooks/notes/<slug>.md`, rendered to HTML; follow `playbooks/skills/01_log-an-idea/SKILL.md` |
 | A pipeline slot assignment or machine-readable rail system | `pipelines/<niche>.json` — stages, slots, catalog ids, recipes; `npm run build` fails if an id does not exist |
 | Research briefings, video/HTML extractions, raw evidence | `research-briefings/<collection>/` — never edit `catalog` claims without verifying |
 | Machine-facing documentation | update `llms.txt` / this file only if behavior actually changed |
@@ -131,3 +132,5 @@ If you only need to know whether something is already cataloged: `catalog/index.
 - `workflows/sound-and-visual-sound-pipeline.md`: the sound rail system — capture, pitch and analysis, just-intonation tuning, synthesis, visual sound, cymatics patterns, spatial audio; machine form `pipelines/sound-visual.json`; task lookup `scripts/lookup.py`.
 - `workflows/ai-income-plays.md`: the six AI-income plays the 25-briefing ai-monetization evidence supports (first automation client, paid AI audit, PDF guides, audience-first products, newsletter+MCP, lead-gen infrastructure), with anti-plays and funnel anatomy. Deployed at `/workflows/ai-income-plays.md`.
 - [AI movie studio reel lists](workflows/ai-movie-studio-reel-lists.md): the 20 repos plus a four-tool video engine by job, marked for machines without an NVIDIA card.
+- `workflows/3d-scene-realism-keywords.md`: pointer to the 3D realism keyword ladder playbook.
+- [Playbooks](playbooks/CONTEXT.md): ideas and methods as markdown notes and self-contained HTML pages; start at `playbooks/notes/_index.md`.

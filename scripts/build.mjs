@@ -8,6 +8,7 @@ const data=checkCatalog();
 fs.rmSync("dist",{recursive:true,force:true,maxRetries:10,retryDelay:250});fs.mkdirSync("dist/catalog",{recursive:true});
 for(const f of ["index.html","app.js","styles.css","favicon.svg","robots.txt","llms.txt","AGENTS.md"])fs.copyFileSync(f,path.join("dist",f));
 fs.cpSync("workflows","dist/workflows",{recursive:true});
+fs.cpSync("playbooks","dist/playbooks",{recursive:true});
 for(const f of ["tools.json","schema.json"])fs.copyFileSync("catalog/"+f,"dist/catalog/"+f);
 const routing=JSON.parse(fs.readFileSync("catalog/routing.json","utf8"));
 writeRoutingDocs(data,routing,loadSchema(),"routing");

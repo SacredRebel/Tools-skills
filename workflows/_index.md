@@ -2,6 +2,7 @@
 # Workflows
 
 - [A zoomable 3D globe with real maps, parcel lines and community nodes](3d-globe-real-maps-and-community-nodes.md)
+- [Words that make a generated 3D scene look real](3d-scene-realism-keywords.md)
 - [Guide: starting affiliate marketing, with tools and AI agents](affiliate-marketing.md)
 - [Affiliate from zero to first revenue: a 30-day plan, then 1 to 2 to 3](affiliate-zero-to-revenue-30-days.md)
 - [Agent team and tools for Devin's 3D clothing pipeline (M0b onward)](agent-team-for-devin-3d-pipeline.md)
