@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 245 across 18 categories
+- Entries: 247 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (245 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (247 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (36) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -179,7 +179,7 @@ Large list (245 entries): every entry is listed below in brief. Open the group f
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 
-### Apps, platforms, APIs and websites (66) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (68) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
 
 - **dagster** (platform): orchestrating data pipelines and assets. `id:dagster-io-dagster`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -197,6 +197,7 @@ Large list (245 entries): every entry is listed below in brief. Open the group f
 - **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`
 - **Blender Lab MCP Server** (website): Claude should drive Blender for cloth, UV and mockup work. `id:blender-lab-mcp-server`
 - **blender-animation-retargeting** (utility): you want to transfer animations and poses between rigs in Blender. `id:mwni-blender-animation-retargeting`
+- **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Yedp-Action-Director** (utility): you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. `id:yedp123-comfyui-yedp-action-director`
 - **Convai** (platform): Use as an alternative AI-NPC path, especially with Unreal/Unity integration needs. `id:convai`
@@ -221,6 +222,7 @@ Large list (245 entries): every entry is listed below in brief. Open the group f
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
 - **Material Maker** (app): you need to author tileable PBR textures and materials for a game or 3D scene without Substance. `id:rodzill4-material-maker`
 - **MaterialCraft** (app): you want a free node-based material authoring tool for games or 3D scenes. `id:storytold-materialcraft`
+- **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
 - **nakama** (platform): you want a game backend with accounts, leaderboards, chat and matchmaking for gamified apps. `id:heroiclabs-nakama`
 - **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
 - **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`

@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 171 across 13 categories
+- Entries: 173 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (171 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (36) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -165,7 +165,7 @@ Large list (171 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (35) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (37) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -175,6 +175,7 @@ Large list (171 entries): every entry is listed below in brief. Open the group f
 - **10 Claude Animation Styles (prompts)** (website): you need named animation style vocabularies to steer Claude-generated motion pieces. `id:hammad-claude-animation-styles`
 - **Aseprite** (app): Use for serious pixel-art and sprite animation work. `id:aseprite`
 - **Blender** (app): a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. `id:blender`
+- **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **Cult UI MCP server docs** (website): an agent should pick and add Cult UI components itself. `id:cult-ui-mcp-server`
 - **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
@@ -186,6 +187,7 @@ Large list (171 entries): every entry is listed below in brief. Open the group f
 - **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`
 - **Magic Patterns** (platform): you want a fast UI prototype from a prompt. `id:magic-patterns`
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
+- **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
 - **odiff** (utility): you need very fast image comparison from the command line or Node. `id:dmtrkovalenko-odiff`
 - **pa11y** (utility): you want an automated accessibility test from the command line; automated tools catch only part of WCAG issues. `id:pa11y-pa11y`
 - **pa11y-ci** (utility): you want accessibility checks to run in CI over a list of URLs. `id:pa11y-pa11y-ci`

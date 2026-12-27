@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 106 across 10 categories
+- Entries: 108 across 10 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (106 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (108 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -90,7 +90,7 @@ Large list (106 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (37) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (39) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Fantasy-Map-Generator** (app): you want to generate and edit interactive fantasy world maps with states, religions, cultures and burgs, and export for lore or games. `id:azgaar-fantasy-map-generator`
@@ -100,6 +100,7 @@ Large list (106 entries): every entry is listed below in brief. Open the group f
 - **Agentshire** (app): you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. `id:agentshire-agentshire`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
 - **BlenderGIS** (utility): you want to bring real-world maps, terrain and OSM data into Blender. `id:domlysz-blendergis`
+- **CloudRig** (utility): a production character or unusual creature needs a more configurable control rig than a one-click auto-rigger gives. `id:cloudrig`
 - **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
 - **Google Maps** (platform): you need local-business discovery or location research; for agent access use google-maps-grounding-lite-mcp. `id:google-maps`
@@ -117,6 +118,7 @@ Large list (106 entries): every entry is listed below in brief. Open the group f
 - **prompt2rig** (app): you want a prompt-to-rigged-character-performance pipeline to learn from. `id:blendi-remade-prompt2rig`
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
+- **Rigi-All** (utility): an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. `id:rigi-all`
 - **skills-service** (platform): you want a gamification platform that adds skills, points and badges to training apps. `id:nationalsecurityagency-skills-service`
 - **splat-transform** (utility): you want to convert and compress splat files for web delivery. `id:playcanvas-splat-transform`
 - **springbones** (utility): you want bouncy secondary motion on hair, tails and cloth bones in Blender. `id:artellblender-springbones`

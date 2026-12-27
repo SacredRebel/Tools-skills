@@ -72664,5 +72664,103 @@
     "featured": false,
     "verification_note": "Logged from the GitHub repo description; README not read, not installed or run.",
     "language": "JavaScript"
+  },
+  {
+    "id": "cinevva-auto-rigger",
+    "name": "Cinevva Auto Rigger",
+    "url": "https://app.cinevva.com/tools/rigger",
+    "category": "3D & Immersive",
+    "kind": "website",
+    "description": "Browser auto-rigger that takes GLB, FBX or OBJ models, fits a biped or quadruped skeleton and exports an animated GLB.",
+    "tags": [
+      "auto-rigging",
+      "glb",
+      "browser",
+      "quadruped",
+      "3d",
+      "animation"
+    ],
+    "use_when": "Use when a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "unknown",
+    "verification_note": "Product page read through search, not tried.",
+    "access": "Freemium: guided rigging is free; automatic rigging uses credits."
+  },
+  {
+    "id": "mesh2motion",
+    "name": "Mesh2Motion",
+    "url": "https://github.com/mesh2motion/mesh2motion-app",
+    "category": "3D & Immersive",
+    "kind": "app",
+    "description": "Open-source web app that rigs and animates imported 3D models with skeletons for humans, animals and creatures, then exports them.",
+    "tags": [
+      "auto-rigging",
+      "animation",
+      "mixamo-alternative",
+      "open-source",
+      "glb",
+      "creatures"
+    ],
+    "use_when": "Use when you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "MIT (code), CC0 (models, rigs and animations)",
+    "language": "TypeScript",
+    "verification_note": "README and license files read, not run. Web app at mesh2motion.org."
+  },
+  {
+    "id": "rigi-all",
+    "name": "Rigi-All",
+    "url": "https://extensions.blender.org/add-ons/rigi-all/",
+    "category": "3D & Immersive",
+    "kind": "utility",
+    "description": "Blender add-on with macros that convert an existing model and skeleton into a Rigify control rig with fewer manual steps.",
+    "tags": [
+      "blender",
+      "rigify",
+      "rigging",
+      "add-on",
+      "game-assets"
+    ],
+    "use_when": "Use when an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "GPL-3.0-or-later",
+    "language": "Python",
+    "verification_note": "Extension page read through search, not installed. Requires Rigify and Blender 4.2 LTS or newer."
+  },
+  {
+    "id": "cloudrig",
+    "name": "CloudRig",
+    "url": "https://extensions.blender.org/add-ons/cloudrig",
+    "category": "3D & Immersive",
+    "kind": "utility",
+    "description": "Blender Studio's rig generation add-on that builds full control rigs from a parameterised metarig, as used on its open movies.",
+    "tags": [
+      "blender",
+      "rigging",
+      "rig-generator",
+      "add-on",
+      "blender-studio"
+    ],
+    "use_when": "Use when a production character or unusual creature needs a more configurable control rig than a one-click auto-rigger gives.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "GPL-3.0-or-later",
+    "language": "Python",
+    "verification_note": "Extension page read, not installed. Listed for Blender 5.0; 6.0 and above marked unsupported."
   }
 ]

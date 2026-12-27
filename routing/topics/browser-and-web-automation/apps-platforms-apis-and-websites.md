@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 48 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 49 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **BrowserAct** (platform) No-code AI web-scraping and browser-automation service shown in the reel as scraping any site without code. _Use when:_ you want no-code scraping or browser automation and accept a hosted service; respect site terms and robots rules. <https://www.browseract.com/> `id:browseract`
 - **chili3d** (app, AGPL-3.0) A browser-based 3D CAD for AI-assisted, parametric and direct modeling. _Use when:_ you want a browser-based 3D CAD that can be AI-assisted. <https://github.com/xiangechen/chili3d> `id:xiangechen-chili3d`
 - **Chrome Music Lab** (website) Google's set of small browser music experiments: spectrogram, harmonics, oscillators and more, with open-source code. _Use when:_ you want proven, simple interaction patterns for teaching sound and harmony visually. <https://musiclab.chromeexperiments.com/> `id:chrome-music-lab`
+- **Cinevva Auto Rigger** (website, unknown) Browser auto-rigger that takes GLB, FBX or OBJ models, fits a biped or quadruped skeleton and exports an animated GLB. _Use when:_ a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. <https://app.cinevva.com/tools/rigger> `id:cinevva-auto-rigger`
 - **crawlseo** (platform, MIT) Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard. _Use when:_ you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. <https://github.com/crawlseo/crawlseo> `id:crawlseo-crawlseo`
 - **daw** (app, AGPL-3.0) GridSound (2.60.0) is a work-in-progress free browser-based digital audio workstation following the Web Audio API 🎛🎹🎵✨ -- If you can, please sponsor us a little on our Patreon ❤️ _Use when:_ you want a browser DAW for ideas on a web music studio interface. <https://github.com/gridsound/daw> `id:gridsound-daw`
 - **efflux-tracker** (app, MIT) Browser based music making application driving synthesizers, samplers and effects using both a tracker and piano roll/loop based interface. Supports MIDI control and provides both local and cloud based project storage. _Use when:_ you want a browser tracker-style music making app. <https://github.com/igorski/efflux-tracker> `id:igorski-efflux-tracker`
