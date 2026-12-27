@@ -62,6 +62,8 @@ Send any LLM to [`routing/ROUTER.md`](routing/ROUTER.md). It classifies the task
 - [AI movie studio reel lists](workflows/ai-movie-studio-reel-lists.md): the 20 repos plus a four-tool video engine by job, marked for machines without an NVIDIA card.
 - [Words that make a 3D scene look real](workflows/3d-scene-realism-keywords.md): name the rendering technique instead of asking for "realistic".
 - [Playbooks](playbooks/CONTEXT.md): ideas and methods (brand world building, no-show automation, explainer reels, store ads, 3D realism, system showcases) as notes and self-contained HTML pages, plus the skill for logging new ones.
+- [No-show system demo](playbooks/demos/CONTEXT.md): a booking runs through a breaker panel, with a recorded loop.
+- [Session handoffs](handoffs/CONTEXT.md): what each working session landed.
 
 ## Start locally
 

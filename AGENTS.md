@@ -134,3 +134,4 @@ If you only need to know whether something is already cataloged: `catalog/index.
 - [AI movie studio reel lists](workflows/ai-movie-studio-reel-lists.md): the 20 repos plus a four-tool video engine by job, marked for machines without an NVIDIA card.
 - `workflows/3d-scene-realism-keywords.md`: pointer to the 3D realism keyword ladder playbook.
 - [Playbooks](playbooks/CONTEXT.md): ideas and methods as markdown notes and self-contained HTML pages; start at `playbooks/notes/_index.md`.
+- [Session handoffs](handoffs/CONTEXT.md): what each working session landed.

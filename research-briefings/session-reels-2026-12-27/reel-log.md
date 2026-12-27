@@ -1,0 +1,19 @@
+# Reel log, 2026-12-27
+
+Read by an AI agent from post text, on-screen text and sampled frames. Audio was not transcribed. Claims are graded in the playbooks, not here.
+
+| Reel | Creator | What it shows | Where it landed | Not collected |
+|---|---|---|---|---|
+| [Dhc-uSxyG4q](https://www.instagram.com/reel/Dhc-uSxyG4q/) | contentlab.cc | Five Claude skills for content | All five were already in the catalog (added by another agent the same day); which of several "Shorts Studio" repos is meant is uncertain | - |
+| [DhbimHoNLiw](https://www.instagram.com/reel/DhbimHoNLiw/) | _vee_fx | Character rigging tools | `cinevva-auto-rigger`, `mesh2motion`, `rigi-all`, `cloudrig`; `mixamo` already listed | - |
+| [Dhc9ZJYBtUy](https://www.instagram.com/reel/Dhc9ZJYBtUy/) | speedy_explainer | One typed line to an explainer reel | `keyframes-video-packs`; [playbook](../../playbooks/notes/one-line-to-a-reel.md) | Seventh step is blurred |
+| [Df5N1ZpiF0x](https://www.instagram.com/reel/Df5N1ZpiF0x/) | thecodewurd | Five repositories | `pithings-unkernel`, `sakuga-vfx`, `stick-scene`, `rust-anything`; antialgorithm already listed | - |
+| [Dhad1W5yDem](https://www.instagram.com/reel/Dhad1W5yDem/) | marketingwizardandrew | Personal brand world building | [playbook](../../playbooks/notes/personal-brand-world-building.md) | - |
+| [DhcADdhgt-P](https://www.instagram.com/reel/DhcADdhgt-P/) | xv.council | Space game, named render techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | Twelve prompts (comment-gated) |
+| [DhaoKvaIyyd](https://www.instagram.com/reel/DhaoKvaIyyd/) | agenticmarketer | No-show system for electricians | [playbook](../../playbooks/notes/no-show-system-for-trades.md); [demo](../../playbooks/demos/no-show-board.html) | 29 automations (comment-gated) |
+| [DggHbXstoxT](https://www.instagram.com/reel/DggHbXstoxT/) | nathandoesecom (paid partnership) | Store and ads agent | `amboras`; [playbook](../../playbooks/notes/ai-store-and-ads-loop.md) | - |
+| [DhbFapateJF](https://www.instagram.com/reel/DhbFapateJF/) | holcdenis | Snow rally, twelve techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | - |
+| [DhW7PdXTx3u](https://www.instagram.com/reel/DhW7PdXTx3u/) | ali.builds.things | Pirate chase, twelve techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | Prompts (comment-gated) |
+| [DhPKVtHNrFF](https://www.instagram.com/reel/DhPKVtHNrFF/) | twentyai.xyz | Jungle cabin, eleven keywords | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | - |
+
+The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR materials, cloth simulation, GPU instancing, depth absorption, raymarched clouds, GPU particles, fractal lightning, Voronoi fracture, inverse kinematics.
