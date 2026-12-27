@@ -23,6 +23,8 @@ A booked visit triggers a short chain of messages that confirms the time, asks t
 6. **Cannot make it**: the customer replies; an AI reads it and offers new times.
 7. **Fill the slot**: the team is told the slot is open so someone else can take it.
 
+Try it: [the breaker-panel demo](../demos/no-show-board.html).
+
 ## Tools
 - `n8n-io-n8n` to run the triggers, waits and branches.
 - `calcom-cal-diy` for booking and reschedule links.
@@ -38,7 +40,7 @@ A booked visit triggers a short chain of messages that confirms the time, asks t
 ## Not seen
 - The list of 29 automations is behind a comment prompt and was not collected.
 - Consent handling is not in the reel. We added it below.
-- No message was built or sent by us.
+- We built a demo with made-up data; no real message was sent.
 
 ## Agent instructions
 1. Ask which calendar or CRM and which messaging provider the business already uses.

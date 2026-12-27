@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No-show board: a booking, wired</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#e4e7e4;--ink:#16252d;--soft:#4c5d66;--case:#c9cfcc;--plate:#f4f5f2;--live:#8a4b24;--blue:#1d6aa8;--amber:#f2a900;--green:#1f8f5f;--red:#c4372c;
+--head:'Barlow Semi Condensed','Arial Narrow',system-ui,sans-serif;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 var(--body)}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
+h1{font:700 clamp(30px,5vw,48px)/1.05 var(--head);margin:8px 0 6px}
+h2{font:600 20px var(--head);margin:0 0 8px}
+p{margin:0 0 10px;max-width:68ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+button,.choice span{font:600 15px var(--body);min-height:44px;padding:9px 16px;border:2px solid var(--ink);border-radius:6px;background:var(--plate);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center}
+button.go{background:var(--ink);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.choice{position:relative}.choice input{position:absolute;opacity:0}
+.choice input:checked+span{background:var(--amber)}
+:focus-visible,.choice input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}legend{position:absolute;left:-9999px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+svg{width:100%;height:auto;display:block}
+.mod{cursor:pointer}.mod:focus{outline:none}.mod:focus-visible .body,.mod.sel .body{stroke:var(--blue);stroke-width:4}
+.lamp{fill:#8b9499;transition:fill .15s}.mod.on .lamp{fill:var(--amber)}.mod.done .lamp{fill:var(--green)}.mod.wait .lamp{fill:var(--red)}
+.lever{transition:transform .2s}.mod.on .lever,.mod.done .lever{transform:translateY(-16px)}
+.wire{fill:none;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.flow{fill:none;stroke:var(--amber);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.phone{background:var(--ink);border-radius:30px;padding:12px}
+.screen{background:#fff;border-radius:20px;height:400px;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.who{font:600 15px var(--head);text-align:center;border-bottom:1px solid #dde1e3;padding-bottom:6px}
+.msg{font-size:14px;line-height:1.4;padding:8px 11px;border-radius:14px;background:#e9edee;align-self:flex-start;max-width:90%}
+.msg.me{background:var(--blue);color:#fff;align-self:flex-end}
+.note{font-size:13px;color:var(--soft);text-align:center}
+.readout{background:var(--ink);color:#fff;border-radius:6px;padding:12px 16px;margin:12px 0;min-height:72px}
+.readout strong{font:600 19px var(--head);display:block}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+table{border-collapse:collapse;width:100%}td{border-bottom:1px solid #b9c0bd;padding:8px 6px}
+td.s{font-weight:600;text-align:right}
+label.num{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:6px 0}
+input[type=number]{width:110px;min-height:44px;font:600 16px var(--body);padding:6px 8px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink)}
+output{font:700 30px var(--head);display:block}
+.fine{font-size:13px;color:var(--soft)}
+a{color:var(--blue)}
+@media (max-width:860px){.stage,.cols{grid-template-columns:minmax(0,1fr)}.phone{max-width:340px;width:100%;margin:0 auto}.screen{height:320px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>A booking, wired so it can't quietly go missing</h1>
+<p>A demo for a made-up electrician, Northgate Electric. Send a booking through the panel, choose what the customer does, then switch the system off and watch the same visit.</p>
+
+<div class="bar">
+  <button class="go" id="run">Send a booking</button>
+  <button id="pause" disabled>Pause</button>
+  <button id="step">Next step</button>
+  <fieldset><legend>What the customer does</legend>
+    <label class="choice"><input type="radio" name="path" value="yes" checked><span>Confirms</span></label>
+    <label class="choice"><input type="radio" name="path" value="no"><span>Can't make it</span></label>
+    <label class="choice"><input type="radio" name="path" value="quiet"><span>Says nothing</span></label>
+  </fieldset>
+  <button id="power" aria-pressed="true">System is on</button>
+</div>
+
+<div class="stage">
+  <div>
+    <svg id="board" role="group" aria-label="Breaker panel with seven steps of the no-show system"></svg>
+    <div class="readout" aria-live="polite"><strong id="rTitle">Panel is idle</strong><span id="rText">Press "Send a booking", or tap any module to see what it does.</span></div>
+  </div>
+  <div class="phone"><div class="screen" id="screen" aria-live="polite"></div></div>
+</div>
+
+<div class="cols">
+  <section>
+    <h2>Thursday's visits</h2>
+    <table><tbody>
+      <tr><td>10:00</td><td>Ana Cole</td><td class="s">Confirmed</td></tr>
+      <tr><td>2:00</td><td id="name">Dana Reed</td><td class="s" id="slot">Not booked yet</td></tr>
+      <tr><td>4:00</td><td>Paul Kerr</td><td class="s">Waiting</td></tr>
+    </tbody></table>
+    <p class="fine">All names, times and messages are demo data.</p>
+  </section>
+  <section>
+    <h2>What empty visits cost you</h2>
+    <label class="num">Value of one visit <input type="number" id="val" min="0" value="200"></label>
+    <label class="num">Visits lost in a typical week <input type="number" id="lost" min="0" value="2"></label>
+    <output id="cost"></output>
+    <p class="fine">Your numbers, multiplied over 48 working weeks. This is what is at stake, not a promise of what the system recovers. Measure your no-show rate before and after.</p>
+  </section>
+</div>
+<p class="fine">Method: <a href="../notes/no-show-system-for-trades.html">no-show system playbook</a>. Before texting real customers, get consent, honour STOP and register your sending number.</p>
+</main>
+
+<script>
+const NS='http://www.w3.org/2000/svg';
+const MODS=[
+ {id:'book',name:'Booking',does:'A visit is entered, by phone or online.'},
+ {id:'conf',name:'Confirm',does:'A text and email send the date, time, address, who is coming and how to prepare.'},
+ {id:'rem',name:'Remind',does:'24 hours before, the customer is asked to reply C.'},
+ {id:'crm',name:'CRM update',does:'The reply marks the visit confirmed. No reply leaves it waiting.'},
+ {id:'way',name:'On the way',does:'One to two hours before, the customer learns who is coming.'},
+ {id:'cant',name:"Can't make it",does:'An AI reads the reply and offers new times. Unclear replies go to a person.'},
+ {id:'fill',name:'Fill the slot',does:'The team is told the time is open so someone else can have it.'}];
+const LAYOUT={
+ wide:{w:840,h:470,book:[0,0],conf:[1,0],rem:[2,0],crm:[3,0],way:[3,1],cant:[2,1],fill:[1,1],main:[0,1],cw:200,ch:220,mw:150},
+ narrow:{w:400,h:900,book:[0,0],conf:[1,0],rem:[1,1],crm:[0,1],way:[0,2],cant:[1,2],fill:[1,3],main:[0,3],cw:194,ch:220,mw:160}};
+const WIRES=[['book','conf','live'],['conf','rem','live'],['rem','crm','live'],['crm','way','live'],['rem','cant','blue'],['cant','fill','blue']];
+const svg=document.getElementById('board');
+let L,pos={},on=true,sel=null;
+
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+function screw(g,x,y){el('circle',{cx:x,cy:y,r:6,fill:'#aab2b0',stroke:'#59666c','stroke-width':1.5},g);el('path',{d:`M${x-4} ${y+2}L${x+4} ${y-2}`,stroke:'#59666c','stroke-width':1.8},g)}
+function route(a,b){const p=pos[a],q=pos[b];
+ if(Math.abs(p.y-q.y)<1){const d=q.x>p.x?1:-1;return `M${p.x+d*L.mw/2} ${p.y+28}L${q.x-d*L.mw/2} ${q.y+28}`}
+ return `M${p.x} ${p.y+92}L${q.x} ${q.y-92}`}
+
+function draw(){
+ const narrow=matchMedia('(max-width:860px)').matches;L=LAYOUT[narrow?'narrow':'wide'];
+ svg.setAttribute('viewBox',`0 0 ${L.w} ${L.h}`);svg.textContent='';
+ const pad=narrow?6:20;
+ [...MODS,{id:'main'}].forEach(m=>{const [c,r]=L[m.id];pos[m.id]={x:pad+c*L.cw+L.cw/2,y:r*L.ch+L.ch/2+(narrow?10:15)}});
+ el('rect',{x:2,y:2,width:L.w-4,height:L.h-4,rx:14,fill:'#c9cfcc',stroke:'#59666c','stroke-width':3},svg);
+ [[18,18],[L.w-18,18],[18,L.h-18],[L.w-18,L.h-18]].forEach(([x,y])=>screw(svg,x,y));
+ const rows=narrow?4:2;
+ for(let r=0;r<rows;r++){const y=pos.book.y+r*L.ch;
+  el('rect',{x:10,y:y-17,width:L.w-20,height:34,fill:'#9da6a5',stroke:'#59666c'},svg);
+  for(let x=30;x<L.w-30;x+=34)el('rect',{x,y:y-4,width:18,height:8,rx:4,fill:'#6f7b7d'},svg)}
+ WIRES.forEach(([a,b,col])=>{const d=route(a,b);
+  el('path',{d,class:'wire',stroke:col==='live'?'#8a4b24':'#1d6aa8'},svg);
+  el('path',{d,class:'flow',id:`f-${a}-${b}`,opacity:0},svg)});
+ MODS.forEach((m,i)=>{const {x,y}=pos[m.id],w=L.mw;
+  const g=el('g',{class:'mod',tabindex:0,role:'button','aria-label':`Step ${i+1}, ${m.name}. ${m.does}`,'data-id':m.id},svg);
+  el('rect',{class:'body',x:x-w/2,y:y-92,width:w,height:184,rx:8,fill:'#f4f5f2',stroke:'#59666c','stroke-width':2},g);
+  el('rect',{x:x-w/2+8,y:y-84,width:w-16,height:22,rx:3,fill:'#b9c0bd'},g);
+  el('rect',{x:x-w/2+8,y:y+62,width:w-16,height:22,rx:3,fill:'#b9c0bd'},g);
+  [-1,0,1].forEach(k=>{screw(g,x+k*36,y-73);screw(g,x+k*36,y+73)});
+  const t=el('text',{x,y:y-35,'text-anchor':'middle','font-size':narrow?19:20,'font-weight':700,fill:'#16252d','font-family':'var(--head)'},g);t.textContent=`${i+1}  ${m.name}`;
+  el('rect',{x:x-18,y:y-20,width:36,height:56,rx:5,fill:'#3a4a52'},g);
+  const lv=el('g',{class:'lever'},g);el('rect',{x:x-14,y:y+10,width:28,height:22,rx:4,fill:'#16252d'},lv);el('path',{d:`M${x-8} ${y+17}h16M${x-8} ${y+24}h16`,stroke:'#8b9499','stroke-width':2},lv);
+  el('circle',{class:'lamp',cx:x+w/2-24,cy:y+10,r:11,stroke:'#16252d','stroke-width':2},g);
+  const pick=()=>{sel=m.id;svg.querySelectorAll('.mod').forEach(n=>n.classList.toggle('sel',n.dataset.id===sel));say(`${i+1}. ${m.name}`,m.does)};
+  g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}})});
+ const {x,y}=pos.main,g=el('g',{class:'mod',role:'button',tabindex:0,'aria-label':'Main switch'},svg);
+ el('rect',{class:'body',x:x-L.mw/2,y:y-92,width:L.mw,height:184,rx:8,fill:'#f4f5f2',stroke:'#59666c','stroke-width':2},g);
+ const t=el('text',{x,y:y-55,'text-anchor':'middle','font-size':20,'font-weight':700,fill:'#16252d','font-family':'var(--head)'},g);t.textContent='Main switch';
+ el('rect',{x:x-30,y:y-35,width:60,height:100,rx:8,fill:'#3a4a52'},g);
+ el('rect',{x:x-24,y:on?y-29:y+19,width:48,height:40,rx:6,fill:on?'#1f8f5f':'#c4372c'},g);
+ const s=el('text',{x,y:on?y-4:y+44,'text-anchor':'middle','font-size':17,'font-weight':700,fill:'#fff','font-family':'var(--head)'},g);s.textContent=on?'On':'Off';
+ g.addEventListener('click',togglePower);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();togglePower();svg.querySelector('[aria-label="Main switch"]').focus()}});
+ paint();
+}
+
+const START=[['book',null,'Booked','Booking comes in','Dana books a visit for Thursday at 2:00.',[]],
+ ['conf','book','Booked','Confirmation sent','Text and email go out at once.',[['','Northgate Electric: you are booked Thu 2:00 at 14 Alder Lane. Sam Ortega is coming. Please clear the way to your panel. Reply STOP to opt out.']]],
+ ['rem','conf','Waiting','Reminder, 24 hours before','The system asks for a one-letter answer.',[['','Sam visits tomorrow at 2:00. Reply C to confirm.']]]];
+const PATHS={
+ yes:[...START,['crm','rem','Confirmed','CRM updated','One letter, and the sheet is current.',[['me','C'],['','You are confirmed. See you tomorrow.']]],
+  ['way','crm','Confirmed','On the way','The part customers notice.',[['','Your electrician is on the way. Sam Ortega, about 1 hour. (Photo attached.)']]]],
+ no:[...START,['cant','rem','Moving','Customer cannot make it','The reply is read and new times are offered.',[['me',"Sorry, can't make it."],['','No problem. Would Friday 9:00 or Monday 1:00 work?'],['me','Friday 9:00']]],
+  ['fill','cant','Open for others','Slot offered to the team','Thursday 2:00 is free a day early, so it can be filled.',[['','Done, you are moved to Friday 9:00.']]]],
+ quiet:[...START,['crm','rem','Call them','No reply','The visit stays marked waiting, and a person is asked to phone. This fallback is our addition.',[['','(No reply from Dana.)']]]]};
+const OFF=[['book',null,'Booked','Booking comes in','Dana books a visit for Thursday at 2:00.',[]],
+ [null,null,'Booked','Nothing happens','No confirmation and no reminder. The visit sits in the calendar.',[]],
+ [null,null,'Nobody home','Thursday 2:00','Sam drives out and nobody answers. The slot is gone.',[]]];
+
+let seq=null,i=-1,timer=null,paused=false,anim=0;
+const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+const $=id=>document.getElementById(id);
+function say(a,b){$('rTitle').textContent=a;$('rText').textContent=b}
+function paint(){
+ const lit={};let wait=null;
+ if(seq&&on)for(let k=0;k<=i;k++){const n=seq[k][0];if(n){lit[n]=k===i&&i<seq.length-1?'on':'done';if(seq[k][2]==='Call them')lit[n]='wait'}}
+ if(seq&&!on&&i>=0)lit.book='done';
+ svg.querySelectorAll('.mod[data-id]').forEach(g=>{g.classList.remove('on','done','wait');if(lit[g.dataset.id])g.classList.add(lit[g.dataset.id]);g.classList.toggle('sel',g.dataset.id===sel)});
+ svg.querySelectorAll('.flow').forEach(f=>f.setAttribute('opacity',0));
+ if(seq&&on)for(let k=1;k<=i;k++){const f=$(`f-${seq[k][1]}-${seq[k][0]}`);if(f){f.setAttribute('opacity',1);f.style.strokeDasharray='';f.style.strokeDashoffset=''}}
+}
+function thread(){
+ const s=$('screen');s.textContent='';
+ const add=(c,t)=>{const d=document.createElement('div');d.className=c;d.textContent=t;s.appendChild(d)};
+ add('who',"Dana's phone");
+ if(seq)for(let k=0;k<=i;k++)seq[k][5].forEach(([c,t])=>add('msg '+c,t));
+ if(!s.querySelector('.msg'))add('note',on?'No messages yet.':'The system is off. Nothing will arrive.');
+ s.scrollTop=s.scrollHeight;
+}
+function current(){ /* travelling current on the newest wire */
+ const step=seq[i],f=on&&step[1]&&$(`f-${step[1]}-${step[0]}`);if(!f||reduced.matches)return;
+ const len=f.getTotalLength(),t0=performance.now(),id=++anim;f.style.strokeDasharray=len;
+ (function tick(t){if(id!==anim)return;const k=Math.min(1,(t-t0)/600);f.style.strokeDashoffset=len*(1-k);if(k<1)requestAnimationFrame(tick)})(t0);
+}
+function show(){const step=seq[i];paint();current();thread();$('slot').textContent=step[2];say(step[3],step[4]);
+ const end=i>=seq.length-1;$('pause').disabled=end;if(end)$('pause').textContent='Pause';$('step').disabled=false;$('step').textContent=end?'Start again':'Next step'}
+function load(){clearInterval(timer);timer=null;anim++;
+ seq=on?PATHS[document.querySelector('[name=path]:checked').value]:OFF;i=-1;paused=false;sel=null;$('pause').textContent='Pause'}
+function next(){if(i<seq.length-1){i++;show()}if(i>=seq.length-1){clearInterval(timer);timer=null;$('pause').disabled=true}}
+function play(){clearInterval(timer);timer=setInterval(next,2200);$('pause').disabled=false;$('pause').textContent='Pause';paused=false}
+function reset(){clearInterval(timer);timer=null;anim++;seq=null;i=-1;sel=null;paint();thread();$('slot').textContent='Not booked yet';$('pause').disabled=true;$('step').textContent='Next step';say('Panel is idle','Press "Send a booking", or tap any module to see what it does.')}
+function togglePower(){on=!on;$('power').textContent=on?'System is on':'System is off';$('power').setAttribute('aria-pressed',on);reset();draw();
+ say(on?'System on':'System off',on?'Send a booking to watch it travel.':'Send the same booking and watch what is missing.')}
+$('run').onclick=()=>{load();next();play()};
+$('pause').onclick=()=>{if(timer){clearInterval(timer);timer=null;paused=true;$('pause').textContent='Resume'}else play()};
+$('step').onclick=()=>{if(!seq||i>=seq.length-1)load();clearInterval(timer);timer=null;next();if(i<seq.length-1){paused=true;$('pause').disabled=false;$('pause').textContent='Resume'}};
+$('power').onclick=togglePower;
+document.querySelectorAll('[name=path]').forEach(r=>r.onchange=reset);
+function cost(){const v=Math.max(0,+$('val').value||0),n=Math.max(0,+$('lost').value||0);$('cost').textContent=(v*n*48).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})+' a year'}
+$('val').oninput=$('lost').oninput=cost;
+matchMedia('(max-width:860px)').addEventListener('change',draw);
+draw();thread();cost();
+</script>
+</body>
+</html>

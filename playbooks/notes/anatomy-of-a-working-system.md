@@ -23,6 +23,8 @@ The owner's goal for this library: portfolio pages where a business service is s
 6. **Export loops**: render short clips from the same design for social posts and case studies.
 7. **Test honestly**: phone, keyboard, reduced motion, and no invented numbers.
 
+First built example: [the no-show breaker panel](../demos/no-show-board.html).
+
 ## Tools
 - `wheresryan22-anatomy` for the machine-style interactive figure.
 - `greensock-gsap-skills` and `cloudai-x-threejs-skills` for hand-built motion and 3D.
@@ -37,7 +39,7 @@ The owner's goal for this library: portfolio pages where a business service is s
 | A service is easiest to grasp as a physical machine | partly | A useful design rule for processes; some services are clearer as a plain timeline. |
 
 ## Not seen
-- None of these tools was installed or run for this note.
+- None of the listed tools was installed or run; the demo is hand-written SVG and JavaScript.
 - The method is our synthesis of the owner's goal and tool research, not a published recipe.
 
 ## Agent instructions

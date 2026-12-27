@@ -124,7 +124,8 @@ def steps_of(body):
 
 
 def machine(body):
-    return flow(steps_of(body))
+    after = "\n".join(l for l in body.split("\n") if l.strip() and not re.match(r"^(\d+\.\s|\s\s)", l))
+    return flow(steps_of(body)) + blocks(after)
 
 
 def flow(steps):
