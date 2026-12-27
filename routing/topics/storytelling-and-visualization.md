@@ -2,7 +2,7 @@
 
 Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding.
 
-- Entries: 60 across 11 categories
+- Entries: 61 across 11 categories
 - Categories to also check: [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,12 +26,13 @@ Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel a
 
 ## Everything tagged for this topic
 
-### Agent skills and collections (4)
+### Agent skills and collections (5)
 
 - **Archify** (agent-skill, Apache-2.0) Agent skill that turns anything you want to understand, plan or share into an interactive visual; works with Claude Code, Codex, Cursor, OpenCode and Copilot. _Use when:_ you want an agent to explain a system or plan as an interactive page rather than plain text. <https://github.com/tt-a1i/archify> `id:tt-a1i-archify`
 - **diagram-design** (agent-skill) Agent skill that draws diagrams as one self-contained HTML and SVG file in your brand: 52 diagram types, imports from draw.io, Mermaid, Excalidraw and PlantUML. _Use when:_ you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. <https://github.com/cathrynlavery/diagram-design> `id:cathrynlavery-diagram-design`
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
+- **Visual Explainer** (agent-skill, MIT) Agent skill that generates self-contained HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables and project recaps. _Use when:_ an agent's answer about a system or plan would be unreadable as terminal text. <https://github.com/nicobailon/visual-explainer> `id:nicobailon-visual-explainer`
 
 ### Frameworks, libraries and SDKs (29)
 

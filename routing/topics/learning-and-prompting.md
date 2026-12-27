@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 112 across 25 categories
+- Entries: 113 across 25 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,9 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (112 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (64) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (65) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -78,6 +78,7 @@ Large list (112 entries): every entry is listed below in brief. Open the group f
 - **awesome-vector-tools** (collection): you want a curated map of SVG and vector tools to choose from. `id:vectosolve-awesome-vector-tools`
 - **Claude Code System Prompts** (collection): you want to see exactly what Claude Code is instructed to do and how that changes between versions. `id:piebald-ai-claude-code-system-prompts`
 - **claude howto** (agent-skill): you want a visual, example-driven guide to Claude Code with copy-paste templates. `id:luongnv89-claude-howto`
+- **Codebase to Course** (agent-skill): someone needs to learn how a repository works through a guided page. `id:zarazhangrui-codebase-to-course`
 - **data-engineer-handbook** (collection): you need a map of data engineering resources. `id:dataexpert-io-data-engineer-handbook`
 - **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
 - **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`

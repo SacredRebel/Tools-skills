@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 3317 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 3325 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -24,7 +24,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `vector-and-image-prep` | Vectorizing, upscaling and cutting out images: Turning images into clean print or web assets: segmentation and background removal, upscaling, color reduction, raster-to-SVG tracing, AI SV | 132 | [topics/vector-and-image-prep.md](topics/vector-and-image-prep.md) |
 | `creator-economy-and-clipping-income` | Creator economy, clipping campaigns and UGC income: Pay-per-view clipping marketplaces and campaign finders (HopVisor, Content Rewards, Vyro, Vues), UGC marketplaces, creator analytics, social | 36 | [topics/creator-economy-and-clipping-income.md](topics/creator-economy-and-clipping-income.md) |
 | `affiliate-programs-and-tracking` | Affiliate programs, networks, links and tracking: Affiliate networks and programs, program registries, link managers and trackers, referral software for your own program, Amazon product API  | 71 | [topics/affiliate-programs-and-tracking.md](topics/affiliate-programs-and-tracking.md) |
-| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 383 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
+| `coding-agents-and-skills` | Coding agents, harnesses and skills: Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and simila | 388 | [topics/coding-agents-and-skills.md](topics/coding-agents-and-skills.md) |
 | `rag-memory-documents` | RAG, memory and document parsing: Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory. | 81 | [topics/rag-memory-documents.md](topics/rag-memory-documents.md) |
 | `print-on-demand-and-fashion` | Print on demand, garments and fashion: Printful and Printify APIs and MCPs, CLO3D and pattern tools, garment research, AI fashion platforms and print placement. | 110 | [topics/print-on-demand-and-fashion.md](topics/print-on-demand-and-fashion.md) |
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 74 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
@@ -41,9 +41,9 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `cad-and-hardware` | CAD, 3D printing and electronics: Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code. | 39 | [topics/cad-and-hardware.md](topics/cad-and-hardware.md) |
 | `finance-and-trading` | Finance, trading and accounting: Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice. | 42 | [topics/finance-and-trading.md](topics/finance-and-trading.md) |
 | `data-and-analytics` | Data, BI and analytics: Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis. | 68 | [topics/data-and-analytics.md](topics/data-and-analytics.md) |
-| `storytelling-and-visualization` | Storytelling, visualization and diagrams: Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding. | 60 | [topics/storytelling-and-visualization.md](topics/storytelling-and-visualization.md) |
+| `storytelling-and-visualization` | Storytelling, visualization and diagrams: Charts, diagrams, infographics, whiteboards, screenwriting tools, visual novel and interactive fiction engines, and worldbuilding. | 61 | [topics/storytelling-and-visualization.md](topics/storytelling-and-visualization.md) |
 | `architecture-and-bim` | Architecture, BIM and construction: IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools. | 66 | [topics/architecture-and-bim.md](topics/architecture-and-bim.md) |
-| `learning-and-prompting` | Learning AI, prompts and cookbooks: Courses, cookbooks, prompt guides, curated lists and best-practice repos. | 112 | [topics/learning-and-prompting.md](topics/learning-and-prompting.md) |
+| `learning-and-prompting` | Learning AI, prompts and cookbooks: Courses, cookbooks, prompt guides, curated lists and best-practice repos. | 113 | [topics/learning-and-prompting.md](topics/learning-and-prompting.md) |
 | `research-and-knowledge` | Research and knowledge tools: Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases. | 124 | [topics/research-and-knowledge.md](topics/research-and-knowledge.md) |
 | `affiliate-content-and-seo` | Affiliate content, SEO, blogs and newsletters: SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics  | 92 | [topics/affiliate-content-and-seo.md](topics/affiliate-content-and-seo.md) |
 | `token-and-cost-management` | Token, usage and cost management for coding agents: Usage and cost monitors, status lines, prompt-cache tools, repo maps and token-saving context tools, model routing discipline and guides for | 22 | [topics/token-and-cost-management.md](topics/token-and-cost-management.md) |
@@ -86,7 +86,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Creator Economy & Monetization | 30 | Platforms and tools for earning as a creator: pay-per-view clipping marketplaces, campaign finders such as HopVisor, UGC marketplaces, creat | [categories/creator-economy-and-monetization.md](categories/creator-economy-and-monetization.md) |
 | Data & Analytics | 145 | Dashboards, BI, data tooling and geospatial analysis. | [categories/data-and-analytics.md](categories/data-and-analytics.md) |
 | Design & UI | 147 | Component libraries, design systems, design-to-code and UI skills. | [categories/design-and-ui.md](categories/design-and-ui.md) |
-| Developer Tools | 192 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
+| Developer Tools | 193 | General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks. | [categories/developer-tools.md](categories/developer-tools.md) |
 | E-commerce & Dropshipping | 50 | Open-source commerce platforms and storefront backends. | [categories/e-commerce-and-dropshipping.md](categories/e-commerce-and-dropshipping.md) |
 | Email & Outreach | 37 | Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first. | [categories/email-and-outreach.md](categories/email-and-outreach.md) |
 | Evals, Observability & Safety | 19 | LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production. | [categories/evals-observability-and-safety.md](categories/evals-observability-and-safety.md) |
@@ -102,7 +102,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Research & Data | 57 | Research data, OSINT-style lookups, vector-graphics and garment research code. | [categories/research-and-data.md](categories/research-and-data.md) |
 | SEO & Analytics | 66 | SEO audits, Search Console and keyword MCPs, YouTube SEO helpers. | [categories/seo-and-analytics.md](categories/seo-and-analytics.md) |
 | Security & Compliance | 47 | Secrets scanning, vulnerability scanning and defensive tooling. Offensive tools are for authorised testing only. | [categories/security-and-compliance.md](categories/security-and-compliance.md) |
-| Storytelling & Visualization | 39 | Charts, diagrams, whiteboards and visual explainers. | [categories/storytelling-and-visualization.md](categories/storytelling-and-visualization.md) |
+| Storytelling & Visualization | 46 | Charts, diagrams, whiteboards and visual explainers. | [categories/storytelling-and-visualization.md](categories/storytelling-and-visualization.md) |
 | Video & Motion | 240 | Video editing and clipping, programmatic video, motion design and animation skills. | [categories/video-and-motion.md](categories/video-and-motion.md) |
 | Visual Development & OCR | 19 | OCR, screenshot-to-code and design-to-code tools. | [categories/visual-development-and-ocr.md](categories/visual-development-and-ocr.md) |
 | Voice & Speech | 69 | Speech-to-text, text-to-speech and voice agent frameworks. | [categories/voice-and-speech.md](categories/voice-and-speech.md) |

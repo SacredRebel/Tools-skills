@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 64 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 65 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -53,6 +53,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-vector-tools** (collection, MIT) A curated list of tools, libraries, and resources for working with SVG, vector graphics, and image-to-vector conversion _Use when:_ you want a curated map of SVG and vector tools to choose from. <https://github.com/Vectosolve/awesome-vector-tools> `id:vectosolve-awesome-vector-tools`
 - **Claude Code System Prompts** (collection, MIT) All parts of Claude Code's system prompt, built-in tool descriptions and subagent prompts, extracted from each release with token counts and a changelog. _Use when:_ you want to see exactly what Claude Code is instructed to do and how that changes between versions. <https://github.com/Piebald-AI/claude-code-system-prompts> `id:piebald-ai-claude-code-system-prompts`
 - **claude howto** (agent-skill, MIT) A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value. _Use when:_ you want a visual, example-driven guide to Claude Code with copy-paste templates. <https://github.com/luongnv89/claude-howto> `id:luongnv89-claude-howto`
+- **Codebase to Course** (agent-skill, unknown) Claude Code skill that turns a codebase into a single-page interactive HTML course with animations, quizzes and plain-English code translations. _Use when:_ someone needs to learn how a repository works through a guided page. <https://github.com/zarazhangrui/codebase-to-course> `id:zarazhangrui-codebase-to-course`
 - **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
 - **ecommerce-ai-skills** (collection, CC0-1.0) Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-constraint ontology, and 9 skills as a Claude Code plugin or over MCP. Factual claims are dated and CI-verified. CC0. _Use when:_ you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. <https://github.com/kangise/ecommerce-ai-skills> `id:kangise-ecommerce-ai-skills`
 - **gpt-image-2.5-for-e-commerce** (collection) GPT Image 2.5 for e-commerce: prompt cookbook for listing photos, model try-on, product showcases, interaction scenes, and social commerce creatives. _Use when:_ you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. <https://github.com/Evolink-AI/gpt-image-2.5-for-e-commerce> `id:evolink-ai-gpt-image-2-5-for-e-commerce`

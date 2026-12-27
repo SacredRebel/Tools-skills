@@ -2,7 +2,7 @@
 
 Charts, diagrams, whiteboards and visual explainers.
 
-- Entries: 39 | Featured: 6
+- Entries: 46 | Featured: 6
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,14 +27,23 @@ Charts, diagrams, whiteboards and visual explainers.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (6)
+### Agent skills and collections (11)
 
 - **Archify** (agent-skill, Apache-2.0) Agent skill that turns anything you want to understand, plan or share into an interactive visual; works with Claude Code, Codex, Cursor, OpenCode and Copilot. _Use when:_ you want an agent to explain a system or plan as an interactive page rather than plain text. <https://github.com/tt-a1i/archify> `id:tt-a1i-archify`
 - **Awesome-Story-Generation** (collection) This repository collects an extensive list of awesome papers about Story Generation / Storytelling, exclusively focusing on the era of Large Language Models (LLMs). _Use when:_ researching LLM story generation methods. <https://github.com/yingpengma/Awesome-Story-Generation> `id:yingpengma-awesome-story-generation`
+- **Codebase to Course** (agent-skill, unknown) Claude Code skill that turns a codebase into a single-page interactive HTML course with animations, quizzes and plain-English code translations. _Use when:_ someone needs to learn how a repository works through a guided page. <https://github.com/zarazhangrui/codebase-to-course> `id:zarazhangrui-codebase-to-course`
 - **diagram-design** (agent-skill) Agent skill that draws diagrams as one self-contained HTML and SVG file in your brand: 52 diagram types, imports from draw.io, Mermaid, Excalidraw and PlantUML. _Use when:_ you need clean architecture or flow diagrams that match a brand instead of default Mermaid output. <https://github.com/cathrynlavery/diagram-design> `id:cathrynlavery-diagram-design`
+- **HTML plan** (agent-skill, unknown) Agent skill that writes a self-contained HTML plan with a working prototype of the proposed solution. _Use when:_ an idea needs a plan that can be tried in the browser before it is built. <https://github.com/StivenKN/html-plan> `id:stivenkn-html-plan`
 - **lieflat-charts** (agent-skill) Data visualization skill for AI agents that turns data into polished interactive charts. _Use when:_ an agent should turn data into polished interactive charts. <https://github.com/larashero3-dotcom/lieflat-charts> `id:larashero3-dotcom-lieflat-charts`
+- **make-html** (agent-skill, unknown) Runtime-neutral agent skill for producing single-file HTML artifacts with diagrams, interactivity and browser validation. _Use when:_ any agent that reads local skills should answer with a shareable HTML file. <https://github.com/fuller-stack-dev/make-html> `id:fuller-stack-dev-make-html`
+- **Onepage** (agent-skill, MIT) Agent skill that turns roadmaps, architecture notes, plans and research summaries into single-page or chaptered presentation HTML. _Use when:_ structured project material has to be presented as a polished report page. <https://github.com/wjhuang88/onepage-skill> `id:wjhuang88-onepage-skill`
 - **screenwriting-skills** (agent-skill, MIT) Professional agent skills for screenwriting, television writing and dramaturgy _Use when:_ an agent should write or critique screenplays and TV scripts. <https://github.com/jtydhr88/screenwriting-skills> `id:jtydhr88-screenwriting-skills`
 - **story-skills** (agent-skill, MIT) Agent Skills for end-to-end story writing in markdown, packaged as Codex and Claude Code plugins. _Use when:_ an agent should help plan and write stories end to end. <https://github.com/danjdewhurst/story-skills> `id:danjdewhurst-story-skills`
+- **Visual Explainer** (agent-skill, MIT) Agent skill that generates self-contained HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables and project recaps. _Use when:_ an agent's answer about a system or plan would be unreadable as terminal text. <https://github.com/nicobailon/visual-explainer> `id:nicobailon-visual-explainer`
+
+### MCP servers and agent tools (1)
+
+- **Plannotator** (agent-tool, Apache-2.0 OR MIT) Browser surface for annotating plans, specs, markdown, HTML artifacts and diffs and sending the feedback back to a coding agent. _Use when:_ you want to mark up an agent's plan or HTML page instead of describing changes in chat. <https://github.com/backnotprop/plannotator> `id:backnotprop-plannotator`
 
 ### Frameworks, libraries and SDKs (22)
 
@@ -72,9 +81,10 @@ Charts, diagrams, whiteboards and visual explainers.
 - **notebook** (platform, MIT) Notebook.ai is a set of tools for writers, game designers, and roleplayers to create magnificent universes – and everything within them. _Use when:_ planning characters and worlds for stories and games. <https://github.com/indentlabs/notebook> `id:indentlabs-notebook`
 - **starc** (app, GPL-3.0) Open-source desktop screenwriting software for scripts, outlines and story planning. _Use when:_ you want open-source screenwriting software. <https://github.com/story-apps/starc> `id:story-apps-starc`
 
-### Learning, examples and other (3)
+### Learning, examples and other (4)
 
 - **Data Visualization Storytelling** (repository, unknown) A showcase of where storytelling meets data. This portfolio features my strongest visualization work—ranging from scrollytelling experiences to storyteling graphics , predictive trend visuals, Excel dashboards, and creative chart designs. Each project demonstrates my approach to visual insight generation, data interpretation, and design thinking. _Use when:_ you want portfolio examples of scrollytelling and data-visualisation storytelling. <https://github.com/0re0re/Data_Visualization-Storytelling> `id:0re0re-data-visualization-storytelling`
+- **HTML effectiveness examples** (gallery, Apache-2.0) Gallery of standalone HTML examples showing agent output as code reviews, design systems, slide decks, reports and small editors. _Use when:_ you want a model page to copy before asking an agent for an HTML deliverable. <https://github.com/ThariqS/html-effectiveness> `id:thariqs-html-effectiveness`
 - **storytelling** (example, BSD-3-Clause) Template for scroll-driven map stories (scrollytelling) built on Mapbox. _Use when:_ telling a place-based story with a scrolling map. <https://github.com/mapbox/storytelling> `id:mapbox-storytelling`
 - **storytelling 2024 25** (repository, MIT) 🎭 Storyteling for Data Science and Artificial Intelligence - PUC-SP University _Use when:_ you want course material on storytelling for data science and AI (PUC-SP). <https://github.com/Mindful-AI-Research/storytelling-2024-25> `id:mindful-ai-research-storytelling-2024-25`
 
