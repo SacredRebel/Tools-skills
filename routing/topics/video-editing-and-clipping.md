@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 189 across 11 categories
+- Entries: 190 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,9 +31,9 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../..
 
 ## Everything tagged for this topic
 
-Large list (189 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (190 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (56) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
+### Agent skills and collections (57) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
 - **ai-clipping-skill** (agent-skill): an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. `id:social-media-skills-ai-clipping-skill`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
@@ -78,6 +78,7 @@ Large list (189 entries): every entry is listed below in brief. Open the group f
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **Remotion Superpowers** (agent-skill): episodes or promos are built as code with Remotion. `id:dojocodinglabs-remotion-superpowers`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
+- **Shorts Studio Skills** (agent-skill): you want vertical animated shorts with captions rendered on your own PC without an AI video generator. `id:fahniazz-shorts-studio-skills`
 - **skills** (agent-skill): you want 83 AI video skills (UGC ads, product videos, music videos) for Claude Code, Codex, Grok, Cursor and Gemini CLI. `id:varghq-skills`
 - **Stickman Shorts** (agent-skill): you want an agent to produce interactive-style stick-figure story shorts end to end. `id:syedbahjat-claude-stickman-shorts`
 - **Stickman Video Director** (agent-skill): you want an agent to produce a finished narrated stickman video from one message. `id:kaomei-stickman-video-director`

@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 63 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 64 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -67,4 +67,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **study-music** (collection) An "awesome music theory" kinda wiki with books, resources and courses for studying everything about music and sound _Use when:_ you want a curated music theory wiki of books and resources for an agent or learner. <https://github.com/vpavlenko/study-music> `id:vpavlenko-study-music`
 - **stylekit** (collection, MIT) 149 curated web and UI design styles with copy-ready AI prompts, design tokens and examples. _Use when:_ you need a named visual style and a copy-ready AI prompt for web and UI design. <https://github.com/AnxForever/stylekit> `id:anxforever-stylekit`
 - **vibe coding toolkit** (agent-skill, MIT) A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. _Use when:_ you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. <https://github.com/soumatheusgomes/vibe-coding-toolkit> `id:soumatheusgomes-vibe-coding-toolkit`
+- **Visualize** (agent-skill) Agent skill that turns a one-line request into a step-through explanation with an interactive 3D or 2D figure and local Kokoro voice narration. _Use when:_ a product or building system needs a turnable 3D explainer with narration. <https://github.com/Aaryan1524/Visualize> `id:aaryan1524-visualize`
 

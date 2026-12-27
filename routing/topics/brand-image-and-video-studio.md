@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 213 across 11 categories
+- Entries: 215 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,9 +35,9 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (213 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (215 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (61) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
+### Agent skills and collections (63) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
 - **dream-loop** (agent-skill): an agent should iterate on 3D visuals with self-critique. `id:achimala-dream-loop`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
@@ -51,6 +51,7 @@ Large list (213 entries): every entry is listed below in brief. Open the group f
 - **ai-video-editing-skill** (agent-skill): an agent should turn raw footage into a finished edit. `id:znyupup-ai-video-editing-skill`
 - **ai-video-storyboard-skill** (agent-skill): an agent should turn a brief into a multi-shot video storyboard. `id:aicontentskills-ai-video-storyboard-skill`
 - **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
+- **antialgorithm** (agent-skill): a logo, poster, name or campaign idea comes out generic and you want less average directions. `id:mankidev-antialgorithm`
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Auto Captions Skill** (agent-skill): an agent should caption a batch of videos locally. `id:social-media-skills-auto-captions-skill`
 - **Awesome-AI-Image-Prompts** (collection): you need 1,000+ copy-ready image prompts including product photography. `id:devanshug2307-awesome-ai-image-prompts`
@@ -96,6 +97,7 @@ Large list (213 entries): every entry is listed below in brief. Open the group f
 - **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
 - **seedance-skill** (agent-skill): Claude Code should prompt Seedance 2.0 for motion-graphics-style video through fal. `id:robonuggets-seedance-skill`
 - **Seedance2-Storyboard-Generator** (agent-skill): you want a skill that writes scripts and storyboard prompts for Seedance 2.0. `id:liangdabiao-seedance2-storyboard-generator`
+- **Shorts Studio Skills** (agent-skill): you want vertical animated shorts with captions rendered on your own PC without an AI video generator. `id:fahniazz-shorts-studio-skills`
 - **video-shotcraft** (agent-skill): you want an agent to turn your real product pages into a cinematic, editable promo video. `id:vincentwei1021-video-shotcraft`
 - **video-talkcraft** (agent-skill): a script and finished voiceover should become a video whose visuals sync word by word. `id:vincentwei1021-video-talkcraft`
 - **video-use** (agent-skill): you want Claude Code to cut raw footage into a finished video without presets or an editing app. `id:browser-use-video-use`

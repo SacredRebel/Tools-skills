@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Agent skills and collections
 
-Full detail for 19 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 21 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
 - **opus-video-skills** (agent-skill) Video-making skills for Claude Code where every frame and note is generated in code. _Use when:_ exploring code-generated video skills. <https://github.com/tuzhechen2005/opus-video-skills> `id:tuzhechen2005-opus-video-skills`
 - **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`
+- **Shorts Studio Skills** (agent-skill) Four agent skills that render vertical shorts locally: three.js 3D story animation, word-synced captions and Minecraft-style stories. _Use when:_ you want vertical animated shorts with captions rendered on your own PC without an AI video generator. <https://github.com/fahniazz/shorts-studio-skills> `id:fahniazz-shorts-studio-skills`
 - **Spline Agent Skill (MCP)** (agent-skill) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
 - **umbrella** (collection, Apache-2.0) Broadly scoped ecosystem & mono-repository of 215 TypeScript projects (and ~185 examples) for general purpose, functional, data driven development _Use when:_ you want a large set of small TypeScript packages for geometry, colour, hex grids and generative systems. <https://github.com/thi-ng/umbrella> `id:thi-ng-umbrella`
+- **Visualize** (agent-skill) Agent skill that turns a one-line request into a step-through explanation with an interactive 3D or 2D figure and local Kokoro voice narration. _Use when:_ a product or building system needs a turnable 3D explainer with narration. <https://github.com/Aaryan1524/Visualize> `id:aaryan1524-visualize`
 

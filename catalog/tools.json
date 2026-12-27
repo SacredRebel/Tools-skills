@@ -71916,5 +71916,117 @@
     "license": "MIT",
     "language": "Python",
     "verification_note": "README is in Japanese. Skeleton only, no mesh; not for medical gait analysis. Code not run."
+  },
+  {
+    "id": "mankidev-antialgorithm",
+    "name": "antialgorithm",
+    "url": "https://github.com/mankidev/antialgorithm",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Agent skill that steers the model away from its first, most average pick in creative work such as names, ideas and logos.",
+    "tags": [
+      "logo",
+      "branding",
+      "creative",
+      "claude-skill",
+      "naming"
+    ],
+    "use_when": "Use when a logo, poster, name or campaign idea comes out generic and you want less average directions.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "verification_note": "From a reel of 2026-12-27. README opening read; not installed or run."
+  },
+  {
+    "id": "scrolltide-ai-studio-skill",
+    "name": "Scrolltide AI Studio skill",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Claude skill for websites that move when you scroll: scroll films, layered parallax and self-drawing paths.",
+    "tags": [
+      "scroll",
+      "website",
+      "animation",
+      "landing-page",
+      "claude-skill"
+    ],
+    "use_when": "Use when a website or landing page should play like a film as the visitor scrolls.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "verification_note": "From a reel of 2026-12-27. Read from the repo description; not installed or run."
+  },
+  {
+    "id": "aaryan1524-visualize",
+    "name": "Visualize",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "category": "AI Agents & Skills",
+    "kind": "agent-skill",
+    "description": "Agent skill that turns a one-line request into a step-through explanation with an interactive 3D or 2D figure and local Kokoro voice narration.",
+    "tags": [
+      "explainer",
+      "3d",
+      "narration",
+      "education",
+      "claude-skill",
+      "threejs"
+    ],
+    "use_when": "Use when a product or building system needs a turnable 3D explainer with narration.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "verification_note": "From a reel of 2026-12-27. README header and search summary read; downloads a voice model on first use; not installed or run."
+  },
+  {
+    "id": "fahniazz-shorts-studio-skills",
+    "name": "Shorts Studio Skills",
+    "url": "https://github.com/fahniazz/shorts-studio-skills",
+    "category": "Video & Motion",
+    "kind": "agent-skill",
+    "description": "Four agent skills that render vertical shorts locally: three.js 3D story animation, word-synced captions and Minecraft-style stories.",
+    "tags": [
+      "shorts",
+      "reels",
+      "captions",
+      "threejs",
+      "claude-skill",
+      "video"
+    ],
+    "use_when": "Use when you want vertical animated shorts with captions rendered on your own PC without an AI video generator.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "verification_note": "From a reel of 2026-12-27. README opening read; not installed or run."
+  },
+  {
+    "id": "danielwh2-ply2d",
+    "name": "ply2d",
+    "url": "https://github.com/danielwh2/ply2d",
+    "category": "Game Development & Engines",
+    "kind": "library",
+    "description": "Small 2.5D pixel-art engine with sprite stacking, model importers, React components and a coding-agent skill.",
+    "tags": [
+      "sprite-stacking",
+      "pixel-art",
+      "pseudo-3d",
+      "game-dev",
+      "claude-skill"
+    ],
+    "use_when": "Use when pixel art should become a turnable pseudo-3D object in a page or game.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "verification_note": "Closest match found for the reel's Sprite Stacking; not confirmed as the same project. Not installed or run."
   }
 ]

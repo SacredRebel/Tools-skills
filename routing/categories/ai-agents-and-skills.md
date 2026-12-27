@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 307 | Featured: 42
+- Entries: 310 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,9 +63,9 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (307 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (310 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (133) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (136) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
 - **agentic-awesome-skills** (collection): you want a very large library of reusable skills across coding agents. `id:sickn33-agentic-awesome-skills`
@@ -88,6 +88,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **AI-Research-SKILLs** (collection): an agent does ML research or engineering and needs expert skills. `id:orchestra-research-ai-research-skills`
 - **andrej karpathy skills** (agent-skill): Agent coding guidance based on Andrej Karpathy's public observations; not an official Karpathy repository. `id:github-multica-ai-andrej-karpathy-skills`
 - **Andrej Karpathy Skills** (agent-skill): you want a short drop-in CLAUDE.md that steers an agent away from typical over-engineering and sloppy edits. `id:forrestchang-andrej-karpathy-skills`
+- **antialgorithm** (agent-skill): a logo, poster, name or campaign idea comes out generic and you want less average directions. `id:mankidev-antialgorithm`
 - **ARIS Movie Director** (agent-skill): generated frames need an independent consistency review. `id:wanshuiyin-aris-movie-director`
 - **ArtCraft Skills** (agent-skill): an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. `id:midasmatterhorn-artcraft-skills`
 - **Auto Captions Skill** (agent-skill): an agent should caption a batch of videos locally. `id:social-media-skills-auto-captions-skill`
@@ -175,6 +176,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **Salesably Marketplace** (collection): you want Claude to follow established sales and marketing playbooks via installable plugins. `id:salesably-salesably-marketplace`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`
 - **scraping-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:thirdwatch-dev-scraping-skills`
+- **Scrolltide AI Studio skill** (agent-skill): a website or landing page should play like a film as the visitor scrolls. `id:scrolltide-ai-studio-skill`
 - **SiftStack** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:datasift-ty-personal-siftstack`
 - **skill** (agent-skill): you want an agent to find, install and publish React/shadcn components, themes and templates from the 21st.dev registry. `id:21st-dev-skill`
 - **skills** (agent-skill): Draw on a developer-authored collection of engineering agent skills. `id:github-mattpocock-skills`
@@ -189,6 +191,7 @@ Large list (307 entries): every entry is listed below in brief. Open the group f
 - **ultimate-real-estate-calculator** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:abdullaalzarooni-ultimate-real-estate-calculator`
 - **ultracode skill** (agent-skill): you want an Ultracode-style dynamic coding workflow as a Codex-first skill. `id:pablonax-ultracode-skill`
 - **vibe coding toolkit** (agent-skill): you want proven Claude Code plugins, subagent orchestration, quality gates and prompts to copy into your workflow. `id:soumatheusgomes-vibe-coding-toolkit`
+- **Visualize** (agent-skill): a product or building system needs a turnable 3D explainer with narration. `id:aaryan1524-visualize`
 - **vn-autocad-skill** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:andyluu98-vn-autocad-skill`
 - **website-to-api** (agent-skill): you want a Claude Code plugin workflow for finding a site's underlying API. `id:hamelsmu-website-to-api`
 - **wholesale-realestate** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:syeterian-wholesale-realestate`

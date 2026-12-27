@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 67 | Featured: 7
+- Entries: 68 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Game engines, physics, navigation and game-dev agent skills.
 - **godot-mcp** (agent-tool) MCP server that lets Claude and other assistants launch the Godot editor, run projects, capture debug output and manage scenes. _Use when:_ you want an agent to drive Godot directly while building a game. <https://github.com/Coding-Solo/godot-mcp> `id:coding-solo-godot-mcp`
 - **UnrealClaude** (agent-tool, MIT) Integrates the Claude Code CLI into the Unreal Engine 5.7 editor with a docked chat panel and built-in UE docs context, and runs an MCP server with 20+ tools so other coding agents can use the editor. _Use when:_ you want Claude working inside the Unreal editor on a UE 5.7 project. <https://github.com/Natfii/UnrealClaude> `id:natfii-unrealclaude`
 
-### Frameworks, libraries and SDKs (41)
+### Frameworks, libraries and SDKs (42)
 
 - **Colyseus** (framework) Authoritative multiplayer game server framework for Node.js: state synchronization, rooms, matchmaking, official client SDKs for major engines and the web. _Use when:_ Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. <https://github.com/colyseus/colyseus> `id:colyseus`
 - **Dear ImGui** (library) The de-facto standard immediate-mode debug UI for game and tools development: fast, dependency-free, renderer-agnostic. _Use when:_ Use for debug interfaces, level/entity tools, profilers and engine editors during development. <https://github.com/ocornut/imgui> `id:dear-imgui`
@@ -64,6 +64,7 @@ Game engines, physics, navigation and game-dev agent skills.
 - **OpenAL Soft** (library) Open implementation of the OpenAL 3D positional audio API, used by many engines and games for spatial sound. _Use when:_ Use for positional/spatial audio in custom engines or games without built-in 3D sound. <https://github.com/kcat/openal-soft> `id:openal-soft`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
+- **ply2d** (library) Small 2.5D pixel-art engine with sprite stacking, model importers, React components and a coding-agent skill. _Use when:_ pixel art should become a turnable pseudo-3D object in a page or game. <https://github.com/danielwh2/ply2d> `id:danielwh2-ply2d`
 - **Recast Navigation** (library) Navigation-mesh generation and pathfinding for games: builds navmeshes from level geometry, calculates paths and simulates crowds with collision avoidance (Recast, Detour and DetourCrowd). _Use when:_ enemies and NPCs must find their way around arbitrary level geometry. <https://github.com/recastnavigation/recastnavigation> `id:recastnavigation-recastnavigation`
 - **recast-navigation-js** (library, MIT) Recast and Detour navigation meshes and crowd simulation for web and Node, with three.js integration. _Use when:_ many creatures must path around terrain and each other. <https://github.com/isaac-mason/recast-navigation-js> `id:isaac-mason-recast-navigation-js`
 - **Runtime Audio Importer** (library, MIT) Open-source Unreal Engine plugin that imports MP3, WAV and FLAC audio at runtime, usable from C++ and Blueprints with no external libraries. Fork of the original plugin. _Use when:_ an Unreal game must load audio files that were not packaged with the build. <https://github.com/storytold/RuntimeAudioImporter> `id:storytold-runtimeaudioimporter`
