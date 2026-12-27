@@ -11,6 +11,7 @@
 - [AI movie studio: the reel lists, and what runs without an NVIDIA card](ai-movie-studio-reel-lists.md)
 - [Architecture AI pipeline — from client plans to real 3D concepts](architecture-ai-pipeline.md)
 - [Three repositories named BIMCraft: which is which](bimcraft-three-repos.md)
+- [Brand and content skills, by job](brand-content-skills.md)
 - [Brand image and video studio: from brief to website-ready assets](brand-image-and-video-studio.md)
 - [Clipping campaigns and UGC income: find the right campaigns, make clips, post, track](clipping-campaigns-and-ugc-income.md)
 - [Workflow: concept image → vector print files → Printify / Printful](concept-to-print.md)

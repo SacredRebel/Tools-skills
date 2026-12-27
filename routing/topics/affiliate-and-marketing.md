@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 184 across 12 categories
+- Entries: 188 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (184 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (188 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (43) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+### Agent skills and collections (47) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -62,6 +62,7 @@ Large list (184 entries): every entry is listed below in brief. Open the group f
 - **emailoctopus templates** (collection): you need responsive HTML email templates for marketing campaigns. `id:threeheartsdigital-emailoctopus-templates`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **growth-tools** (collection): you need a curated list of growth tools for SEO, social and outreach. `id:gingiris-growth-tools`
+- **head-of-content** (agent-skill): researching what performs before writing content. `id:bradautomates-head-of-content`
 - **Humanizer** (agent-skill): drafts for product pages, captions or emails sound machine-written and need a natural rewrite. `id:blader-humanizer`
 - **humanizer-stack** (agent-skill): titles, descriptions, emails or site copy still read as machine written after a wording-only pass. `id:jensheitmann-humanizer-stack`
 - **Marketing for Engineers** (collection): Discover practical marketing references for technical products or indie startups; check that linked resources are still current. `id:goabstract-marketing-for-engineers`
@@ -72,8 +73,11 @@ Large list (184 entries): every entry is listed below in brief. Open the group f
 - **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
 - **seo-landing** (agent-skill): an AI coding agent should apply technical SEO to landing pages. `id:aleksandr-alhoff-seo-landing`
 - **seobuild-onpage** (agent-skill): an agent writes pages meant to rank in Google and be cited by LLMs. `id:gbessoni-seobuild-onpage`
+- **social-ai-team** (agent-skill): a small business needs a calendar, captions and creative from one setup. `id:stevenflanagan1-social-ai-team`
+- **social-media-skills** (agent-skill): planning and analysing posts for LinkedIn, X or Threads. `id:blacktwist-social-media-skills`
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
 - **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
+- **viraloop** (agent-skill): turning website content into carousels; review before anything is posted. `id:upload-post-viraloop`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 

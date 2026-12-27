@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 231 | Featured: 19
+- Entries: 238 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,9 +40,9 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (231 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (238 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (81) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (88) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
 - **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
@@ -54,6 +54,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **agent-video-editor** (agent-skill): raw takes need a clean cut. `id:rahadexe-agent-video-editor`
 - **agent-video-kit** (agent-skill): Use for narrated 9:16 explainers from a brief or script. `id:runesleo-agent-video-kit`
 - **agent-video-toolkit** (agent-skill): one set of skills should carry a video from script to file. `id:digitalsamba-agent-video-toolkit`
+- **ai-promo-video-maker** (agent-skill): you want a promo video built from your own website. `id:liyupi-ai-promo-video-maker`
 - **ai-video-editing-skill** (agent-skill): an agent should turn raw footage into a finished edit. `id:znyupup-ai-video-editing-skill`
 - **ai-video-storyboard-skill** (agent-skill): an agent should turn a brief into a multi-shot video storyboard. `id:aicontentskills-ai-video-storyboard-skill`
 - **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
@@ -65,6 +66,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **awesome-seedance-2-prompts** (collection): you want a large library of Seedance 2.0 video prompts to adapt. `id:youmind-openlab-awesome-seedance-2-prompts`
 - **b-roll-finder** (agent-skill): an edit needs contextually matching b-roll selected from the transcript rather than manual stock searching. `id:github-louisedesadeleer-b-roll-finder`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
+- **BB-Video** (agent-skill): you want explainer videos rendered from code without filming. `id:bubblebrainbb-bb-video`
 - **brief2mp4** (agent-skill): a short brief should come back as a verified file. `id:qualixar-brief2mp4`
 - **charles-video-maker** (agent-skill): you want a script turned into a complete, publish-ready video by a repeatable agent pipeline. `id:anneheartrecord-charles-video-maker`
 - **cinetic** (agent-skill): an agent should make polished product launch videos from code. `id:leonxlnx-cinetic`
@@ -86,6 +88,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **huashu-design** (agent-skill): Use for brand graphics and animated cards around episodes. `id:alchaincyf-huashu-design`
 - **huashu-motion** (agent-skill): you want a launch video generated and then revised by pointing at frames. `id:alchaincyf-huashu-motion`
 - **iart-ai/web-animation-skills** (collection): you want web-motion skills installed as a Claude Code plugin rather than copied by hand. `id:iart-ai-web-animation-skills`
+- **kinetic-skill** (agent-skill): producing narrated motion graphics for YouTube or shorts. `id:kineticvideo-kinetic-skill`
 - **kinetic-typography-skills** (agent-skill): Use for lyric, quote and title sequences. `id:iart-ai-kinetic-typography-skills`
 - **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
 - **manim-skill** (agent-skill): Use for diagrams, maths and concept explanations. `id:yusuke710-manim-skill`
@@ -99,6 +102,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **motionmaxxing** (agent-skill): an AI-generated video looks flat and you want an agent to raise it to motion-design quality. `id:tejashmakwana-motionmaxxing`
 - **onetake** (agent-skill): Use for continuous cinematic title or promo sequences. `id:feitangyuan-onetake`
 - **open-edits** (agent-skill): you want a Claude-driven editing pipeline or want to reverse-engineer the structure of an existing video edit. `id:github-kevinbadi-open-edits`
+- **OpenVideo** (agent-skill): one skill should direct a video across code rendering and generators; some need paid keys. `id:bomx-openvideo`
 - **product-launch-motion** (agent-skill): Use for trailers and launch films of a product or season. `id:abubakrchan-product-launch-motion`
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **REM (Reverse Engineer Motion)** (agent-skill): you need measured timing and ease numbers from a video animation before rebuilding it. `id:sidart10-rem`
@@ -106,6 +110,7 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **Remotion Skills** (agent-skill): an agent keeps writing outdated or wrong Remotion code and you want the maintainers' guidance loaded. `id:remotion-dev-skills`
 - **Remotion Superpowers** (agent-skill): episodes or promos are built as code with Remotion. `id:dojocodinglabs-remotion-superpowers`
 - **Remotion templates** (collection): starting a Remotion project from ready effects. `id:reactvideoeditor-remotion-templates`
+- **remotion-cuongit-template** (agent-skill): making vertical explainer or comparison videos in Remotion. `id:cuongyd196-remotion-cuongit-template`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
 - **Seedance-Product-Video** (agent-skill): an agent should make product videos with Seedance, using ready skills and prompts. `id:op7418-seedance-product-video`
 - **seedance-skill** (agent-skill): Claude Code should prompt Seedance 2.0 for motion-graphics-style video through fal. `id:robonuggets-seedance-skill`
@@ -118,9 +123,11 @@ Large list (231 entries): every entry is listed below in brief. Open the group f
 - **Stikman Cerita** (agent-skill): you want Indonesian-language stickman stories with ready characters and camera recipes. `id:ridwantamami-stickman-animation-skill`
 - **video-editor-skills** (agent-skill): Use for long talking or documentary cuts if you use Resolve. `id:appariciojunior-video-editor-skills`
 - **video-factory** (agent-skill): your coding agent should run an AI video studio for UGC ads, launch films and other short videos. `id:lordvayron-video-factory`
+- **video-podcast-maker** (agent-skill): a product or process topic should become a narrated video. `id:agents365-ai-video-podcast-maker`
 - **video-shotcraft** (agent-skill): you want an agent to turn your real product pages into a cinematic, editable promo video. `id:vincentwei1021-video-shotcraft`
 - **video-talkcraft** (agent-skill): a script and finished voiceover should become a video whose visuals sync word by word. `id:vincentwei1021-video-talkcraft`
 - **video-use** (agent-skill): you want Claude Code to cut raw footage into a finished video without presets or an editing app. `id:browser-use-video-use`
+- **viral-hook-launch** (agent-skill): a short opening or launch clip should match your site's brand. `id:atharvamhaske-viral-hook-launch`
 - **vn-design** (agent-skill): the last edits happen by hand on a phone. `id:cawcut-vn-design`
 - **Vox Director** (agent-skill): you need a collage-style explainer or ad video produced end to end from a topic, and you can use the Atlas Cloud API. `id:alisa0808-vox-director`
 - **xilo-opus-video** (agent-skill): you want to choose a direction before rendering. `id:kianzzz-xilo-opus-video`
