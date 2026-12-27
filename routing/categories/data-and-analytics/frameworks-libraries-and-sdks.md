@@ -1,6 +1,6 @@
 # Data & Analytics: Frameworks, libraries and SDKs
 
-Full detail for 26 entries. Back to the index: [../data-and-analytics.md](../data-and-analytics.md)
+Full detail for 28 entries. Back to the index: [../data-and-analytics.md](../data-and-analytics.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,11 +19,13 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Leaflet** (library, BSD-2-Clause) JavaScript library for interactive maps. _Use when:_ Use to put parcels, businesses and results on a web map. <https://github.com/Leaflet/Leaflet> `id:leaflet-leaflet`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **Mesa** (framework, Apache-2.0) Python library for agent-based modeling and simulation. _Use when:_ Use to simulate how residents or customers move and spend. <https://github.com/mesa/mesa> `id:mesa-mesa`
+- **next-sitemap** (library, MIT) Sitemaps and robots files for Next.js sites. _Use when:_ a brand kit, website or campaign needs next-sitemap for measuring results. <https://github.com/iamvishnusankar/next-sitemap> `id:iamvishnusankar-next-sitemap`
 - **NumPy** (library, BSD-3-Clause) Python array library — converts raw PCM audio (int16) into the float32 arrays faster-whisper consumes; the numeric plumbing between ffmpeg and the transcription model. _Use when:_ Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. <https://numpy.org/> `id:numpy`
 - **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
 - **pandas-ai** (library) Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. _Use when:_ you want to ask questions of dataframes in plain language. <https://github.com/sinaptik-ai/pandas-ai> `id:sinaptik-ai-pandas-ai`
 - **SALib** (library, MIT) Python sensitivity analysis methods. _Use when:_ Use to find which assumption drives a property model's result. <https://github.com/SALib/SALib> `id:salib-salib`
+- **schema-dts** (library, Apache-2.0) Structured data types for schema.org. _Use when:_ you need structured data types for schema.org. <https://github.com/google/schema-dts> `id:google-schema-dts`
 - **Shapely** (library, BSD-3-Clause) Geometry operations on points, lines and polygons. _Use when:_ Use for setbacks, coverage and buildable envelopes. <https://github.com/shapely/shapely> `id:shapely-shapely`
 - **sodapy** (library, MIT) Python client for Socrata open data portals. _Use when:_ Use to pull city permit and parcel data. <https://github.com/afeld/sodapy> `id:afeld-sodapy`
 - **spopt** (library, BSD-3-Clause) Spatial optimization, including facility location models. _Use when:_ Use to choose the best sites among candidates. <https://github.com/pysal/spopt> `id:pysal-spopt`

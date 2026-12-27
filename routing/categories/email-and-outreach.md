@@ -2,7 +2,7 @@
 
 Email marketing, cold outreach tooling and email templates. Check consent and anti-spam law first.
 
-- Entries: 35 | Featured: 4
+- Entries: 37 | Featured: 4
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,11 +40,12 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 - **beehiiv MCP server** (agent-tool) Official beehiiv tools for AI agents built on the hosted beehiiv MCP server (mcp.beehiiv.com): draft and edit posts, analyze stats and per-subscriber engagement, build automations and A/B variants, manage audience segments. Read-only on free plans; write actions need Lite+. _Use when:_ an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what subject lines win. <https://github.com/beehiiv/agents> `id:beehiiv-mcp`
 - **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`
 
-### Frameworks, libraries and SDKs (1)
+### Frameworks, libraries and SDKs (2)
 
 - **EmailValidator** (library, MIT) PHP Email address validator _Use when:_ a PHP app needs to validate email addresses. <https://github.com/egulias/EmailValidator> `id:egulias-emailvalidator`
+- **mjml** (framework, MIT) Responsive email templates. _Use when:_ you need responsive email templates. <https://github.com/mjmlio/mjml> `id:mjmlio-mjml`
 
-### Apps, platforms, APIs and websites (12)
+### Apps, platforms, APIs and websites (13)
 
 - **Apollo.io** (platform) Sales intelligence platform with a 240M+ person and 30M+ company database, sequencing, credits-based export and engagement tools. Free tier; Basic from $49/seat/month billed annually. _Use when:_ you need a large filtered B2B contact database with built-in sequencing rather than assembling list-building from scrapers. <https://www.apollo.io/> `id:apollo-io`
 - **BillionMail** (platform, AGPL-3.0) BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr _Use when:_ you want a self-hosted mail server and newsletter tool; follow consent and anti-spam rules. <https://github.com/Billionmail/BillionMail> `id:billionmail-billionmail`
@@ -55,6 +56,7 @@ Email marketing, cold outreach tooling and email templates. Check consent and an
 - **listmonk** (platform, AGPL-3.0) High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. _Use when:_ you want a self-hosted newsletter and mailing list manager; get consent first. <https://github.com/knadh/listmonk> `id:knadh-listmonk`
 - **MailerLite** (platform, unknown) Email marketing platform with newsletters, automations, landing pages and a free plan. _Use when:_ you need a low-cost newsletter and email automation setup. <https://www.mailerlite.com/> `id:mailerlite`
 - **mailtrain** (platform, GPL-3.0) Self-hosted newsletter application for managing lists and campaigns. _Use when:_ you want a long-running self-hosted newsletter app. <https://github.com/Mailtrain-org/mailtrain> `id:mailtrain-org-mailtrain`
+- **mautic** (platform) Self-hosted marketing automation. _Use when:_ you need self-hosted marketing automation. <https://github.com/mautic/mautic> `id:mautic-mautic`
 - **notifuse** (platform) Open-source, self-hosted newsletter, email marketing and transactional email platform. Visual MJML editor, Liquid templating, 7 sending providers. _Use when:_ you want self-hosted email marketing plus transactional email. <https://github.com/Notifuse/notifuse> `id:notifuse-notifuse`
 - **Resend** (platform) Email API for developers covering transactional and marketing email, inbound mail, an MCP server, skills and SDKs. Free plan of 3,000 emails a month. _Use when:_ an app or agent needs to send or receive email through an API, with a free tier to start. <https://resend.com/> `id:resend`
 - **Sellbird** (app) Self-hosted open-source outreach platform, formerly Harvey, that finds companies and decision makers, verifies emails, writes personalized cold email and handles replies, running inside Claude Code, Claude desktop or Codex on your own subscription with approval-gated sending. _Use when:_ you want AI-agent-driven cold outreach that runs on your own Claude or ChatGPT plan with human approval before anything is sent. <https://github.com/ethanplusai/sellbird> `id:sellbird`

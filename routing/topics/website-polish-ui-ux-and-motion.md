@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 173 across 13 categories
+- Entries: 177 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,9 +37,9 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (177 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (36) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (39) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
@@ -54,6 +54,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **claude-skill** (agent-skill): you want ready cinematic page designs to adapt. `id:motionsites-ai-claude-skill`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
+- **dembrandt-skills** (agent-skill): working on typography and design systems with an agent skill. `id:dembrandt-dembrandt-skills`
 - **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
@@ -74,9 +75,11 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **Stikman Cerita** (agent-skill): you want Indonesian-language stickman stories with ready characters and camera recipes. `id:ridwantamami-stickman-animation-skill`
 - **Stitch Design Skills** (agent-skill): an agent should design or build interfaces through Google Stitch. `id:google-labs-code-stitch-skills`
 - **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
+- **tabler-icons** (collection): you need several thousand SVG icons. `id:tabler-tabler-icons`
 - **unslop** (agent-skill): AI-generated UI looks generic and needs to be turned into a designed interface. `id:heydamir-unslop`
 - **unslop-anything** (agent-skill): you want an agent to find and fix AI-looking patterns across an app. `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill): dashboards and UI copy read like AI boilerplate. `id:felipebasurto-unslop-ui`
+- **ux-ui-agent-skills** (agent-skill): working on design work with an agent skill. `id:plugin87-ux-ui-agent-skills`
 
 ### MCP servers and agent tools (2) - full detail: [website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md](website-polish-ui-ux-and-motion/mcp-servers-and-agent-tools.md)
 
@@ -165,7 +168,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (37) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (38) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -182,6 +185,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
 - **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **Google Stitch** (platform): you want AI-generated UI mockups with code export. `id:google-stitch`
+- **Graphite** (app): you need free vector and raster graphics editor. `id:graphiteeditor-graphite`
 - **lighthouse-ci** (utility): you want Lighthouse to run on every commit and fail on regressions. `id:googlechrome-lighthouse-ci`
 - **lighthouse-ci-action** (utility): you want a GitHub Action that audits URLs with Lighthouse. `id:treosh-lighthouse-ci-action`
 - **loki** (utility): you want visual regression tests for Storybook components. `id:oblador-loki`

@@ -2,7 +2,7 @@
 
 Dashboards, BI, data tooling and geospatial analysis.
 
-- Entries: 139 | Featured: 11
+- Entries: 145 | Featured: 11
 - Related topics (cross-category, read these too when they match): [`data-and-analytics`](../topics/data-and-analytics.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -32,7 +32,7 @@ Dashboards, BI, data tooling and geospatial analysis.
 
 ## Full list by group (every entry in this category)
 
-Large list (139 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (145 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (2) - full detail: [data-and-analytics/agent-skills-and-collections.md](data-and-analytics/agent-skills-and-collections.md)
 
@@ -58,7 +58,7 @@ Large list (139 entries): every entry is listed below in brief. Open the group f
 - **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
 - **yerevan-gis-mcp** (agent-tool): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:mheryerznkanyan-yerevan-gis-mcp`
 
-### Frameworks, libraries and SDKs (26) - full detail: [data-and-analytics/frameworks-libraries-and-sdks.md](data-and-analytics/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (28) - full detail: [data-and-analytics/frameworks-libraries-and-sdks.md](data-and-analytics/frameworks-libraries-and-sdks.md)
 
 - **dbt Core** (framework): you manage analytics transformations as tested code in a warehouse. `id:dbt-labs-dbt-core`
 - **duckdb** (library): you analyze files with fast in-process SQL. `id:duckdb-duckdb`
@@ -75,11 +75,13 @@ Large list (139 entries): every entry is listed below in brief. Open the group f
 - **Leaflet** (library): Use to put parcels, businesses and results on a web map. `id:leaflet-leaflet`
 - **leafmap** (library): you want interactive maps and geospatial analysis in Python notebooks. `id:opengeos-leafmap`
 - **Mesa** (framework): Use to simulate how residents or customers move and spend. `id:mesa-mesa`
+- **next-sitemap** (library): a brand kit, website or campaign needs next-sitemap for measuring results. `id:iamvishnusankar-next-sitemap`
 - **NumPy** (library): Feed raw PCM audio into faster-whisper as float32 arrays, or do any numeric reshaping inside a media pipeline. `id:numpy`
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
 - **pandas** (library): you need the standard Python data analysis library. `id:pandas-dev-pandas`
 - **pandas-ai** (library): you want to ask questions of dataframes in plain language. `id:sinaptik-ai-pandas-ai`
 - **SALib** (library): Use to find which assumption drives a property model's result. `id:salib-salib`
+- **schema-dts** (library): you need structured data types for schema.org. `id:google-schema-dts`
 - **Shapely** (library): Use for setbacks, coverage and buildable envelopes. `id:shapely-shapely`
 - **sodapy** (library): Use to pull city permit and parcel data. `id:afeld-sodapy`
 - **spopt** (library): Use to choose the best sites among candidates. `id:pysal-spopt`
@@ -87,7 +89,7 @@ Large list (139 entries): every entry is listed below in brief. Open the group f
 - **UrbanSim** (framework): Use for land use and household growth simulation. `id:udst-urbansim`
 - **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (39) - full detail: [data-and-analytics/apps-platforms-apis-and-websites.md](data-and-analytics/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (43) - full detail: [data-and-analytics/apps-platforms-apis-and-websites.md](data-and-analytics/apps-platforms-apis-and-websites.md)
 
 - **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
 - **Apache Superset** (platform): you want self-hosted dashboards and charts over your databases. `id:apache-superset`
@@ -112,6 +114,7 @@ Large list (139 entries): every entry is listed below in brief. Open the group f
 - **Landstats** (api): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:landstats`
 - **Lightdash** (platform): you want Looker-style governed analytics that agents can query through MCP. `id:lightdash-lightdash`
 - **mapshaper** (utility): you want to simplify and convert boundary files to shrink them for the web. `id:mbloch-mapshaper`
+- **matomo** (platform): you need self-hosted website analytics. `id:matomo-org-matomo`
 - **Municode library** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:municode-library`
 - **National Zoning Atlas** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:national-zoning-atlas-site`
 - **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
@@ -120,11 +123,14 @@ Large list (139 entries): every entry is listed below in brief. Open the group f
 - **Parceled** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:parceled-data`
 - **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
 - **Placestack** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:placestack`
+- **posthog** (platform): a brand kit, website or campaign needs posthog for measuring results. `id:posthog-posthog`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
 - **redash** (platform): teams share SQL queries and dashboards. `id:getredash-redash`
 - **Regrid Parcel API** (api): you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api): you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. `id:regrid-tileserver-api-docs`
+- **serpbear** (app): you need to track search rankings. `id:towfiqi-serpbear`
 - **Tableau** (platform): an organization standardizes on enterprise BI; github-metabase-metabase is the open-source alternative. `id:tableau`
+- **unlighthouse** (utility): a brand kit, website or campaign needs unlighthouse for measuring results. `id:harlan-zw-unlighthouse`
 - **unstract** (platform): extracting structured data from documents with LLMs in pipelines. `id:zipstack-unstract`
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
 - **Zoneomics zoning API** (api): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:zoneomics-zoning-api`

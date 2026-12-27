@@ -1,6 +1,6 @@
 # AI Image & Video: Apps, platforms, APIs and websites
 
-Full detail for 80 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
+Full detail for 82 entries. Back to the index: [../ai-image-and-video.md](../ai-image-and-video.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,6 +29,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Dzine** (platform) AI image creation and editing studio. _Use when:_ you want generation plus editing in one design tool. <https://www.dzine.ai/> `id:dzine`
 - **EcomGen** (app, MIT) Local-first AI e-commerce image suite generator for individual sellers. Pi Agent storyboards, 25 templates + reusable suites, product-truth pixel protection, OpenAI-compatible & Gemini image providers, AI layering (PNG/PSD), review, edit, and ZIP export. Self-hosted. _Use when:_ a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. <https://github.com/linbei0/EcomGen> `id:linbei0-ecomgen`
 - **ecommerce-image-ai-processor** (app, MIT) Desktop app for e-commerce staff that batch-processes product images with the qwen-image-edit-plus model: background removal, product compositing, custom backgrounds, borders and text. _Use when:_ you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chinese. <https://github.com/mf-yang/ecommerce-image-ai-processor> `id:mf-yang-ecommerce-image-ai-processor`
+- **exiftool** (utility, GPL-3.0) Read and strip photo metadata such as location before publishing. _Use when:_ a brand kit, website or campaign needs exiftool for design and content work. <https://github.com/exiftool/exiftool> `id:exiftool-exiftool`
 - **Final2x** (app, BSD-3-Clause) a cross-platform image super-resolution tool _Use when:_ a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. <https://github.com/EutropicAI/Final2x> `id:eutropicai-final2x`
 - **Flair.ai** (platform) Product photoshoot tool with a drag-and-drop scene canvas, templates, AI fashion models, product videos and ad generation. _Use when:_ you want to stage a product scene by hand with props and then let AI render it. <https://flair.ai/> `id:flair-ai`
 - **fluxgym** (app, MIT) Dead simple FLUX LoRA training UI with LOW VRAM support _Use when:_ you want to train a FLUX LoRA on your brand style or product with a simple UI. <https://github.com/cocktailpeanut/fluxgym> `id:cocktailpeanut-fluxgym`
@@ -38,6 +39,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Google Flow** (platform) Google's AI filmmaking tool built on its video models. _Use when:_ you want scene-based AI video creation with Google's models. <https://labs.google/flow/about> `id:google-flow`
 - **Google video generation prompt guide (Veo)** (website) Google's official prompt guide for Veo and Gemini video models: subject, action, scene, camera, lens, style and audio, with camera and lens vocabulary. _Use when:_ writing prompts for Veo or Gemini video generation. <https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide> `id:google-video-generation-prompt-guide-veo`
 - **Google: best practices for generating videos** (website) Google Cloud best practices for generating videos with Veo, including image-to-video and negative prompts. _Use when:_ you need reliable video outputs from Veo and want the vendor's tips. <https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/best-practice> `id:google-best-practices-for-generating-videos`
+- **Graphite** (app, Apache-2.0) Free vector and raster graphics editor. _Use when:_ you need free vector and raster graphics editor. <https://github.com/GraphiteEditor/Graphite> `id:graphiteeditor-graphite`
 - **GreenOnion AI** (platform) Turns one product photo into a complete listing image set for Amazon, Etsy and Shopify, including Amazon A+ content, and creates product videos from photos. _Use when:_ you want a no-prompt image set per marketplace from one photo. <https://greenonion.ai/> `id:greenonion-ai`
 - **Hedra** (platform, unknown) Web platform that generates talking-character and avatar videos from text, audio and images. _Use when:_ you need a talking avatar video from a script or voice, as an alternative to HeyGen. <https://www.hedra.com/> `id:hedra`
 - **HeyGen** (platform) AI avatar and video translation platform. _Use when:_ you need avatar videos or dubbed translations. <https://www.heygen.com/> `id:heygen`

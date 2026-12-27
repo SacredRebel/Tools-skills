@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 86 across 8 categories
+- Entries: 92 across 8 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,9 +31,9 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (86 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (20) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
+### Agent skills and collections (26) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
@@ -42,13 +42,19 @@ Large list (86 entries): every entry is listed below in brief. Open the group fi
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
 - **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
+- **boring-marketing-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:boringmarketer-boring-marketing-skills`
 - **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **cross-border-ecommerce-skills** (collection): you want 58 AI skills for DTC and cross-border selling (Amazon operations, SEO and GEO, ads attribution, influencer outreach); docs Chinese. `id:noique-cross-border-ecommerce-skills`
 - **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
+- **GEO-Content-Optimizer-Skill** (agent-skill): working on SEO and AI search with an agent skill. `id:liangdabiao-geo-content-optimizer-skill`
+- **goose-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:gooseworks-ai-goose-skills`
 - **growth-tools** (collection): you need a curated list of growth tools for SEO, social and outreach. `id:gingiris-growth-tools`
+- **gtm-engineer-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:onvoyage-ai-gtm-engineer-skills`
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
+- **marketing-engineering-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:ryze-ai-adgent-marketing-engineering-skills`
+- **mcp-google-map** (agent-skill): working on SEO and AI search with an agent skill. `id:cablate-mcp-google-map`
 - **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
 - **seo-landing** (agent-skill): an AI coding agent should apply technical SEO to landing pages. `id:aleksandr-alhoff-seo-landing`

@@ -2,7 +2,7 @@
 
 Image and video generation, upscaling, background removal and segmentation models and tools.
 
-- Entries: 147 | Featured: 8
+- Entries: 149 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Image and video generation, upscaling, background removal and segmentation model
 
 ## Full list by group (every entry in this category)
 
-Large list (147 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (149 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (15) - full detail: [ai-image-and-video/agent-skills-and-collections.md](ai-image-and-video/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (147 entries): every entry is listed below in brief. Open the group f
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
 - **unsplash-js** (library): a site or agent should fetch licensed stock photos via the official Unsplash API. `id:unsplash-unsplash-js`
 
-### Apps, platforms, APIs and websites (80) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (82) - full detail: [ai-image-and-video/apps-platforms-apis-and-websites.md](ai-image-and-video/apps-platforms-apis-and-websites.md)
 
 - **ComfyUI** (app): you want a node-based pipeline for image and video diffusion models with an API. `id:comfy-org-comfyui`
 - **OpenAI image prompting guide** (website): working with ChatGPT or the API for images and you want the official prompt structure. `id:openai-image-prompting-guide`
@@ -92,6 +92,7 @@ Large list (147 entries): every entry is listed below in brief. Open the group f
 - **Dzine** (platform): you want generation plus editing in one design tool. `id:dzine`
 - **EcomGen** (app): a seller wants a local-first AI image suite that storyboards and generates sets of e-commerce images from templates. `id:linbei0-ecomgen`
 - **ecommerce-image-ai-processor** (app): you want a desktop tool that batch-processes product images (background removal, product compositing) with the qwen-image-edit model; docs mostly Chin `id:mf-yang-ecommerce-image-ai-processor`
+- **exiftool** (utility): a brand kit, website or campaign needs exiftool for design and content work. `id:exiftool-exiftool`
 - **Final2x** (app): a low-resolution concept image must be enlarged to print resolution before vectorizing or printing. `id:eutropicai-final2x`
 - **Flair.ai** (platform): you want to stage a product scene by hand with props and then let AI render it. `id:flair-ai`
 - **fluxgym** (app): you want to train a FLUX LoRA on your brand style or product with a simple UI. `id:cocktailpeanut-fluxgym`
@@ -101,6 +102,7 @@ Large list (147 entries): every entry is listed below in brief. Open the group f
 - **Google Flow** (platform): you want scene-based AI video creation with Google's models. `id:google-flow`
 - **Google video generation prompt guide (Veo)** (website): writing prompts for Veo or Gemini video generation. `id:google-video-generation-prompt-guide-veo`
 - **Google: best practices for generating videos** (website): you need reliable video outputs from Veo and want the vendor's tips. `id:google-best-practices-for-generating-videos`
+- **Graphite** (app): you need free vector and raster graphics editor. `id:graphiteeditor-graphite`
 - **GreenOnion AI** (platform): you want a no-prompt image set per marketplace from one photo. `id:greenonion-ai`
 - **Hedra** (platform): you need a talking avatar video from a script or voice, as an alternative to HeyGen. `id:hedra`
 - **HeyGen** (platform): you need avatar videos or dubbed translations. `id:heygen`

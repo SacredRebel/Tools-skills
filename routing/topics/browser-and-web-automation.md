@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 91 across 18 categories
+- Entries: 92 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (91 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -78,7 +78,7 @@ Large list (91 entries): every entry is listed below in brief. Open the group fi
 - **standardized-audio-context** (library): a web audio app misbehaves in Safari or Firefox and you want one consistent API. `id:standardized-audio-context`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 
-### Apps, platforms, APIs and websites (49) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (50) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -128,6 +128,7 @@ Large list (91 entries): every entry is listed below in brief. Open the group fi
 - **SVGcode** (app): you need to turn a bitmap into an SVG without installing anything. `id:tomayac-svgcode`
 - **SystemAnimatorOnline** (app): you want browser-based AI full-body motion capture and XR avatar animation. `id:butzyung-systemanimatoronline`
 - **Timeline Studio** (app): Use for light editing in the browser; some AI features use WebGPU. `id:martindelophy-ai-video-editor`
+- **unlighthouse** (utility): a brand kit, website or campaign needs unlighthouse for measuring results. `id:harlan-zw-unlighthouse`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
 
 ### Learning, examples and other (5) - full detail: [browser-and-web-automation/learning-examples-and-other.md](browser-and-web-automation/learning-examples-and-other.md)

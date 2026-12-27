@@ -1,6 +1,6 @@
 # RAG, memory and document parsing: Frameworks, libraries and SDKs
 
-Full detail for 30 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
+Full detail for 31 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pdf-lib** (library, MIT) Library to create and modify PDF documents in any JavaScript environment. _Use when:_ code must merge, split, fill forms in or draw on PDF files in the browser or Node. <https://github.com/Hopding/pdf-lib> `id:hopding-pdf-lib`
 - **pdf-lib (Cantoo fork)** (library, MIT) Maintained fork of pdf-lib for creating and modifying PDF documents in JavaScript. _Use when:_ you need pdf-lib with fixes the original has not released, for example encrypted-PDF handling. <https://github.com/cantoo-scribe/pdf-lib> `id:cantoo-scribe-pdf-lib`
 - **PDF.js** (library, Apache-2.0) PDF reader and renderer written in JavaScript, maintained by Mozilla. _Use when:_ PDF text or page images must be extracted or rendered in the browser. <https://github.com/mozilla/pdf.js> `id:mozilla-pdf-js`
+- **schema-dts** (library, Apache-2.0) Structured data types for schema.org. _Use when:_ you need structured data types for schema.org. <https://github.com/google/schema-dts> `id:google-schema-dts`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 - **WeKnora** (framework, MIT (third-party components excepted)) Tencent's open-source LLM knowledge platform that turns raw documents into a queryable RAG store, a reasoning agent and a self-maintaining wiki. _Use when:_ you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. <https://github.com/Tencent/WeKnora> `id:tencent-weknora`

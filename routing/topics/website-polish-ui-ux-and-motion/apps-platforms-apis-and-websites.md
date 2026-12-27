@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 37 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 38 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
 - **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`
+- **Graphite** (app, Apache-2.0) Free vector and raster graphics editor. _Use when:_ you need free vector and raster graphics editor. <https://github.com/GraphiteEditor/Graphite> `id:graphiteeditor-graphite`
 - **lighthouse-ci** (utility, Apache-2.0) Automate running Lighthouse for every commit, viewing the changes, and preventing regressions _Use when:_ you want Lighthouse to run on every commit and fail on regressions. <https://github.com/GoogleChrome/lighthouse-ci> `id:googlechrome-lighthouse-ci`
 - **lighthouse-ci-action** (utility, MIT) Audit URLs using Lighthouse and test performance with Lighthouse CI. _Use when:_ you want a GitHub Action that audits URLs with Lighthouse. <https://github.com/treosh/lighthouse-ci-action> `id:treosh-lighthouse-ci-action`
 - **loki** (utility, MIT) Visual Regression Testing for Storybook _Use when:_ you want visual regression tests for Storybook components. <https://github.com/oblador/loki> `id:oblador-loki`

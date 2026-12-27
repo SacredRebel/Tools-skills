@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 68 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 69 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GodSVG** (app, MIT) Vector graphics application for structured SVG editing across all major desktop platforms. _Use when:_ you want an editor that works directly on SVG code structure. <https://github.com/MewPurPur/GodSVG> `id:mewpurpur-godsvg`
 - **gorest-2d-animation-spritesheet-generator** (utility, MIT) Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. _Use when:_ you want a local agent-assisted 2D animation spritesheet generator. <https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator> `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **goxel** (app, GPL-3.0) Goxel: Free and Open Source 3D Voxel Editor _Use when:_ you want a free 3D voxel editor for blocky characters and world assets. <https://github.com/guillaumechereau/goxel> `id:guillaumechereau-goxel`
+- **Graphite** (app, Apache-2.0) Free vector and raster graphics editor. _Use when:_ you need free vector and raster graphics editor. <https://github.com/GraphiteEditor/Graphite> `id:graphiteeditor-graphite`
 - **hyperfy** (platform, GPL-3.0) World building for everyone _Use when:_ you want to host editable 3D virtual worlds on the web. <https://github.com/hyperfy-xyz/hyperfy> `id:hyperfy-xyz-hyperfy`
 - **I-Simpa** (app, GPL-3.0) An Open Source software for 3D sound propagation modelling _Use when:_ you want open-source 3D sound propagation modelling software. <https://github.com/Universite-Gustave-Eiffel/I-Simpa> `id:universite-gustave-eiffel-i-simpa`
 - **inochi-creator** (app, BSD-2-Clause) Inochi2D Rigging Application _Use when:_ you want an open-source 2D puppet rigging app for animated characters. <https://github.com/Inochi2D/inochi-creator> `id:inochi2d-inochi-creator`

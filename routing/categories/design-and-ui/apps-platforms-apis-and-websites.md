@@ -1,6 +1,6 @@
 # Design & UI: Apps, platforms, APIs and websites
 
-Full detail for 40 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 42 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **design-tokens** (utility, MIT) Figma plugin to export design tokens to json in an amazon style dictionary compatible format. _Use when:_ you want to export Figma styles as design tokens JSON for Style Dictionary. <https://github.com/lukasoppermann/design-tokens> `id:lukasoppermann-design-tokens`
 - **Durable** (platform) AI website builder for small businesses. _Use when:_ a small business needs a simple site in minutes. <https://durable.co/> `id:durable`
 - **Figma AI** (platform) Figma's AI features for generating and editing designs. _Use when:_ your design work already lives in Figma. <https://www.figma.com/ai/> `id:figma-ai`
+- **fontforge** (app) Font editor, for a custom wordmark font. _Use when:_ you need font editor, for a custom wordmark font. <https://github.com/fontforge/fontforge> `id:fontforge-fontforge`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`
 - **Instatic** (platform, MIT) Self-hosted, MIT-licensed visual CMS and site builder: canvas editor, content engine, forms, plugins and publisher in one Bun server that outputs clean static HTML. Pre-1.0. _Use when:_ you want a Webflow- or WordPress-style visual site builder you host and own, with plain HTML output. <https://github.com/CoreBunch/Instatic> `id:corebunch-instatic`
@@ -30,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Napkin AI** (platform) Turns text into editable diagrams and infographics. _Use when:_ you need quick visuals from written notes. <https://www.napkin.ai/> `id:napkin-ai`
 - **open-design** (app, Apache-2.0) The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. _Use when:_ you want a local-first AI design workspace that agents and people share. <https://github.com/nexu-io/open-design> `id:nexu-io-open-design`
 - **pastel** (utility, Apache-2.0) Command-line tool to generate, analyze, convert and manipulate colors. _Use when:_ an agent has to convert, mix or check contrast of colors from the terminal. <https://github.com/sharkdp/pastel> `id:sharkdp-pastel`
+- **penpot** (app, MPL-2.0) Open-source design platform, a Figma alternative. _Use when:_ a brand kit, website or campaign needs penpot for design and content work. <https://github.com/penpot/penpot> `id:penpot-penpot`
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **React Bits — Tools** (website) React Bits browser tools for animated backgrounds, product screenshot/video mockups, logo and 3D-shape design, photo/video texture effects, and customizable UI sound effects. _Use when:_ Create/export animated backgrounds, product mockups, logo marks, stylized textures or UI sound effects directly from React Bits tools. <https://reactbits.dev/tools> `id:reactbits-tools`
 - **storybook-design-token** (utility, MIT) Display design token documentation generated from your stylesheets and icon files. Preview design token changes in the browser. Add your design tokens to your Storybook Docs pages using the custom Doc Blocks. _Use when:_ you want design tokens from your stylesheets documented inside Storybook. <https://github.com/UX-and-I/storybook-design-token> `id:ux-and-i-storybook-design-token`

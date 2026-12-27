@@ -2,7 +2,7 @@
 
 Upload-a-photo listing generators, AI product photography and on-model tools, POD mockups (Printful, Printify, Dynamic Mockups), Shopify and Printify AI and MCP tools, e-commerce image and video skill packs, URL-to-video ad tools and virtual try-on.
 
-- Entries: 113 across 9 categories
+- Entries: 114 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Marketing & Launch`](../categories/marketing-and-launch.md), [`Business Operations`](../categories/business-operations.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,9 +40,9 @@ Step-by-step guide: [`workflows/product-listing-and-ad-creative-studio.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (114 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (25) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
+### Agent skills and collections (26) - full detail: [product-listing-and-ad-creative/agent-skills-and-collections.md](product-listing-and-ad-creative/agent-skills-and-collections.md)
 
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
 - **amazon-listing-doctor** (agent-skill): you want an agent skill that health-checks and scores an Amazon listing; docs partly Chinese. `id:buluslan-amazon-listing-doctor`
@@ -56,6 +56,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **ecommerce-image-skills** (agent-skill): an agent should produce marketplace images (white-background main image, A+ content, scene and model shots) with GPT Image; docs mostly Chinese. `id:xianyu110-ecommerce-image-skills`
 - **ecommerce-skills** (agent-skill): you want composable agent skills that go from flat-lay photo to on-model shots, image sets, detail pages and main-image video. `id:dlazy-ai-ecommerce-skills`
 - **ecommerce-video-skills** (agent-skill): an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpe `id:xianyu110-ecommerce-video-skills`
+- **ecommerce-visual-copywriting-skill** (agent-skill): working on marketing and copy with an agent skill. `id:feichanggege-ecommerce-visual-copywriting-skill`
 - **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
 - **gpt-image2-ecommerce** (agent-skill): you want an e-commerce product image skill with 39 scenario templates routed to GPT Image models. `id:buluslan-gpt-image2-ecommerce`
 - **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`

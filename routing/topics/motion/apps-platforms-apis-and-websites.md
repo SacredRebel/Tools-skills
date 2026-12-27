@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 31 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 32 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
 - **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **gorest-2d-animation-spritesheet-generator** (utility, MIT) Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. _Use when:_ you want a local agent-assisted 2D animation spritesheet generator. <https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator> `id:no6kiko-gorest-2d-animation-spritesheet-generator`
+- **Graphite** (app, Apache-2.0) Free vector and raster graphics editor. _Use when:_ you need free vector and raster graphics editor. <https://github.com/GraphiteEditor/Graphite> `id:graphiteeditor-graphite`
 - **inochi-creator** (app, BSD-2-Clause) Inochi2D Rigging Application _Use when:_ you want an open-source 2D puppet rigging app for animated characters. <https://github.com/Inochi2D/inochi-creator> `id:inochi2d-inochi-creator`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`
 - **LottieFiles** (platform) Marketplace, editor and tools for Lottie animations, with a large free library. Check each file's licence. _Use when:_ you need ready Lottie animations. <https://lottiefiles.com/> `id:lottiefiles-site`

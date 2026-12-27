@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 49 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 50 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,5 +52,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SVGcode** (app) Progressive Web App that converts raster images (JPG, PNG, GIF, WebP, AVIF) to SVG vector graphics, using modern browser APIs for file access and clipboard. _Use when:_ you need to turn a bitmap into an SVG without installing anything. <https://github.com/tomayac/SVGcode> `id:tomayac-svgcode`
 - **SystemAnimatorOnline** (app) XR Animator, AI-based Full Body Motion Capture and Extended Reality (XR) solution, powered by System Animator Online _Use when:_ you want browser-based AI full-body motion capture and XR avatar animation. <https://github.com/ButzYung/SystemAnimatorOnline> `id:butzyung-systemanimatoronline`
 - **Timeline Studio** (app, MIT) Browser multi-track editor shared by creators and AI agents. _Use when:_ Use for light editing in the browser; some AI features use WebGPU. <https://github.com/MartinDelophy/ai-video-editor> `id:martindelophy-ai-video-editor`
+- **unlighthouse** (utility, MIT) Audit every page of a site for speed and SEO. _Use when:_ a brand kit, website or campaign needs unlighthouse for measuring results. <https://github.com/harlan-zw/unlighthouse> `id:harlan-zw-unlighthouse`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 
