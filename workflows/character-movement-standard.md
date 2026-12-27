@@ -45,6 +45,20 @@ Blending: [Animouse](https://github.com/jango-git/animouse) (2D blend trees). Fo
 ## Characters
 Ready Player Me closed on 31 January 2026; only already exported files still work. Options: Rocketbox avatars, Quaternius base characters, MPFB2 in Blender, VRoid with `pixiv-three-vrm`, Avaturn, MetaPerson. Auto-rig a custom body with `cinevva-auto-rigger`, `mesh2motion` or AccuRIG.
 
+## Agent skills to load
+Catalog ids; look each up for its link. Read before installing, and ask the owner first.
+
+| Skill id | For |
+|---|---|
+| `cloudai-x-threejs-skills` | Three.js scenes and animation code |
+| `impertio-studio-threejs-claude-skill-package` | correct Three.js animation APIs |
+| `gamedev-skills-awesome-gamedev-agent-skills` | camera, input and game-feel guidance |
+| `donchitos-claude-code-game-studios` | review passes and roles for a game |
+| `gokayfem-conceptual-smooth-rigging` | fixing pinching, volume loss and sliding feet in Blender |
+| `ifbars-blender-agent-studio` | Blender work with render evidence |
+| `kajisho5-blender-skill` | checking and optimising GLB character files |
+| `niazmorshed2007-reanimate` | proving a rebuilt motion matches a reference |
+
 ## Order of work
 1. **Audit:** walk every world and the map, record idle, start, walk, run, stop, turn, jump, stairs, slope; list what is wrong in each.
 2. **Test course:** extend `MovementCourse.tsx` with slopes, stairs, a narrow door, water and a horse.
