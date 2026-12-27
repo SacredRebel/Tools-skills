@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Frameworks, libraries and SDKs
 
-Full detail for 25 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 26 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,4 +29,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Scrapling** (framework, BSD-3-Clause) 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev _Use when:_ Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. <https://github.com/D4Vinci/Scrapling> `id:github-d4vinci-scrapling`
 - **standardized-audio-context** (library, MIT) Cross-browser wrapper that makes the Web Audio API behave as the standard says in every browser. _Use when:_ a web audio app misbehaves in Safari or Firefox and you want one consistent API. <https://github.com/chrisguttandin/standardized-audio-context> `id:standardized-audio-context`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
+- **unkernel** (library, GPL-2.0-or-later (kernel); MIT (JavaScript SDK and page)) Real Linux kernel compiled to WebAssembly that boots to a shell in the browser or Node.js, with a JavaScript SDK. _Use when:_ a web page or Node app needs a disposable Linux environment without a server or container. <https://github.com/pithings/unkernel> `id:pithings-unkernel`
 

@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Agent skills and collections
 
-Full detail for 36 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 37 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **skills** (collection, MIT) Agent skills for designers and engineers from Emil Kowalski, focused on polished UI and animation craft. _Use when:_ an agent should follow a respected designer-engineer's UI and animation craft rules. <https://github.com/emilkowalski/skills> `id:emilkowalski-skills`
 - **spine-animation-ai** (agent-skill) AI-powered Claude skill for Spine 2D skeletal animation — auto-rig, animate, and preview characters _Use when:_ you want an agent skill that auto-rigs and animates in Spine. <https://github.com/GenielabsOpenSource/spine-animation-ai> `id:genielabsopensource-spine-animation-ai`
 - **Spline Agent Skill (MCP)** (agent-skill) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
+- **stick-scene** (agent-skill, MIT) Agent skill that draws small animated stick-figure scenes on a canvas showing what a product does, played on scroll, click or hover. _Use when:_ a landing page or portfolio needs a light, hand-drawn animation that explains one feature. <https://github.com/nilbuild/stick-scene> `id:stick-scene`
 - **Stikman Cerita** (agent-skill) Indonesian Claude skill that makes 2D stickman story animations with cinematic camera moves: attach a voiceover and script and it plans scenes, camera, music and effects into an MP4, using 12 built-in characters. _Use when:_ you want Indonesian-language stickman stories with ready characters and camera recipes. <https://github.com/ridwantamami/Stickman-animation-skill> `id:ridwantamami-stickman-animation-skill`
 - **Visualize** (agent-skill) Agent skill that turns a one-line request into a step-through explanation with an interactive 3D or 2D figure and local Kokoro voice narration. _Use when:_ a product or building system needs a turnable 3D explainer with narration. <https://github.com/Aaryan1524/Visualize> `id:aaryan1524-visualize`
 

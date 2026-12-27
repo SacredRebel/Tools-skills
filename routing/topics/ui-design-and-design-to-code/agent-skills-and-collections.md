@@ -1,6 +1,6 @@
 # UI design and design-to-code: Agent skills and collections
 
-Full detail for 37 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 38 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **simple-icons** (collection, CC0-1.0) SVG icons of social and company brands. _Use when:_ you need SVG icons of social and company brands. <https://github.com/simple-icons/simple-icons> `id:simple-icons-simple-icons`
 - **skills** (collection, MIT) Agent skills for designers and engineers from Emil Kowalski, focused on polished UI and animation craft. _Use when:_ an agent should follow a respected designer-engineer's UI and animation craft rules. <https://github.com/emilkowalski/skills> `id:emilkowalski-skills`
 - **skills** (agent-skill) Agent skill to extract color palettes from images — screenshots, Figma exports, design mockups. Installable via npx skills add pascalorg/image-analysis _Use when:_ working on design work with an agent skill. <https://github.com/pascalorg/skills> `id:pascalorg-skills`
+- **stick-scene** (agent-skill, MIT) Agent skill that draws small animated stick-figure scenes on a canvas showing what a product does, played on scroll, click or hover. _Use when:_ a landing page or portfolio needs a light, hand-drawn animation that explains one feature. <https://github.com/nilbuild/stick-scene> `id:stick-scene`
 - **Stitch Design Skills** (agent-skill) Google Labs collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard, installable in Codex, Antigravity and other coding agents. _Use when:_ an agent should design or build interfaces through Google Stitch. <https://github.com/google-labs-code/stitch-skills> `id:google-labs-code-stitch-skills`
 - **stylekit** (collection, MIT) 149 curated web and UI design styles with copy-ready AI prompts, design tokens and examples. _Use when:_ you need a named visual style and a copy-ready AI prompt for web and UI design. <https://github.com/AnxForever/stylekit> `id:anxforever-stylekit`
 - **system design primer** (collection) Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. _Use when:_ you are learning large-scale system design or preparing for a system design interview. <https://github.com/donnemartin/system-design-primer> `id:donnemartin-system-design-primer`

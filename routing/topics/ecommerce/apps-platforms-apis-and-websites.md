@@ -1,6 +1,6 @@
 # E-commerce and online stores: Apps, platforms, APIs and websites
 
-Full detail for 37 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
+Full detail for 38 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Shopify: product media types (3D models)** (website) Shopify's official rules for product media: 3D models as GLB or USDZ up to 500 MB, files over 15 MB auto-optimized, both formats generated, theme must support 3D. _Use when:_ preparing a 3D garment for a Shopify product page and you need the exact limits. <https://help.shopify.com/en/manual/products/product-media/product-media-types> `id:shopify-product-media-types-3d-models`
 - **spree** (platform, BSD-3-Clause) Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees. _Use when:_ you need an open-source commerce platform for direct-to-consumer or B2B. <https://github.com/spree/spree> `id:spree-spree`
 - **Vendure** (platform) Extensible headless commerce framework built with TypeScript and GraphQL. _Use when:_ you want a customizable TypeScript commerce backend with a plugin system. <https://github.com/vendure-ecommerce/vendure> `id:vendure-ecommerce-vendure`
+- **Amboras** (platform, unknown) Hosted commerce platform whose AI agents build online stores, test page and ad variants and run Meta ads. _Use when:_ evaluating an all-in-one AI store and ads platform as an alternative to a Shopify app stack. <https://www.amboras.com/> `id:amboras`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website) Vendor-written comparison of AI e-commerce video tools (Arcads, Creatify, Pippit, Topview, HeyGen, Runway, Higgsfield) with inputs, prices and best uses, checked in 2026. Written by a competitor, so cross-check. _Use when:_ shortlisting hosted video-ad tools and checking their inputs and prices. <https://www.arcads.ai/blog/ecommerce-video-ad-generator> `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **atlas-marketing-studio** (app) Marketing Studio is a self-hostable AI video ad studio for e-commerce: UGC product ads, reference-ad remakes, AI drama ads, and ad skits, powered by Atlas Cloud. _Use when:_ you want a self-hostable AI video ad studio for e-commerce: UGC product ads and reference-ad remakes. <https://github.com/AtlasCloudAI/atlas-marketing-studio> `id:atlascloudai-atlas-marketing-studio`
 - **ByeDispute** (platform) Stripe chargeback-prevention service that monitors for fraud signals and acts before disputes are filed. _Use when:_ Stripe dispute rates or chargeback fees are threatening your payment account. <https://byedispute.com/> `id:byedispute`

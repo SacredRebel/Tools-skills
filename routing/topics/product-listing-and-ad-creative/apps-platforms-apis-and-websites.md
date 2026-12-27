@@ -1,10 +1,11 @@
 # Product listings, product photos and ad videos (print on demand and Shopify): Apps, platforms, APIs and websites
 
-Full detail for 51 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
+Full detail for 52 entries. Back to the index: [../product-listing-and-ad-creative.md](../product-listing-and-ad-creative.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **AI-Flow print-on-demand product photos** (platform) Generates lifestyle and on-model images from a t-shirt, tote, mug or other merch product image. Says tiny text and intricate artwork may need regeneration. _Use when:_ turning flat POD mockups into lifestyle images; check the print stays exact. <https://ai-flow.net/print-on-demand-product-photos> `id:ai-flow-print-on-demand-product-photos`
+- **Amboras** (platform, unknown) Hosted commerce platform whose AI agents build online stores, test page and ad variants and run Meta ads. _Use when:_ evaluating an all-in-one AI store and ads platform as an alternative to a Shopify app stack. <https://www.amboras.com/> `id:amboras`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website) Vendor-written comparison of AI e-commerce video tools (Arcads, Creatify, Pippit, Topview, HeyGen, Runway, Higgsfield) with inputs, prices and best uses, checked in 2026. Written by a competitor, so cross-check. _Use when:_ shortlisting hosted video-ad tools and checking their inputs and prices. <https://www.arcads.ai/blog/ecommerce-video-ad-generator> `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **Aspire** (platform) Influencer and creator marketing platform with a creator marketplace and creator-ad tools for brands. _Use when:_ running creator campaigns at a larger brand budget. <https://www.aspire.io/> `id:aspire`
 - **Atelia** (platform) Mobile app where you describe a garment, AI designs it front and back, generates a factory-ready tech pack, lets you try it on your photo and sends it to partner factories for samples and small runs. _Use when:_ you want a prompt-to-sample route through partner factories for a first product. <https://www.atelia.app/> `id:atelia-app`

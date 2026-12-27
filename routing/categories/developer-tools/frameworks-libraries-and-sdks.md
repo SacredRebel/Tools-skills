@@ -1,6 +1,6 @@
 # Developer Tools: Frameworks, libraries and SDKs
 
-Full detail for 89 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 90 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -90,6 +90,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **svgpathtools** (library, MIT) A collection of tools for manipulating and analyzing SVG Path objects and Bezier curves. _Use when:_ a script must analyze, simplify or transform SVG paths programmatically. <https://github.com/mathandy/svgpathtools> `id:mathandy-svgpathtools`
 - **text-to-svg** (library) Converts text to SVG path data without native dependencies. _Use when:_ you need text outlined as SVG paths. <https://github.com/shrhdk/text-to-svg> `id:shrhdk-text-to-svg`
 - **thorvg** (library, MIT) Production-ready C++ vector graphics engine supporting SVG and Lottie formats. _Use when:_ embedding lightweight SVG and Lottie rendering in an app. <https://github.com/thorvg/thorvg> `id:thorvg-thorvg`
+- **unkernel** (library, GPL-2.0-or-later (kernel); MIT (JavaScript SDK and page)) Real Linux kernel compiled to WebAssembly that boots to a shell in the browser or Node.js, with a JavaScript SDK. _Use when:_ a web page or Node app needs a disposable Linux environment without a server or container. <https://github.com/pithings/unkernel> `id:pithings-unkernel`
 - **Vapi TypeScript server SDK** (sdk) Official TypeScript SDK for the Vapi API: assistants, phone numbers and calls. _Use when:_ you script Vapi call campaigns from code. <https://github.com/VapiAI/server-sdk-typescript> `id:vapiai-server-sdk-typescript`
 - **Vibration** (library) Unity plugin for custom Android and iOS mobile vibrations. _Use when:_ a Unity game needs custom Android and iOS mobile vibration patterns. <https://github.com/BenoitFreslon/Vibration> `id:vibration`
 - **zx** (library, Apache-2.0) Tool for writing shell-style scripts in JavaScript that run across platforms. _Use when:_ you want shell-style scripts written in JavaScript that run on Windows too. <https://github.com/google/zx> `id:google-zx`

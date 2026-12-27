@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 79 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 80 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -64,6 +64,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **retargeting-threejs** (library, Apache-2.0) Animation and pose retargeting between 3D humanoid characters in three.js. _Use when:_ one walk or riding animation must play on a different character. <https://github.com/upf-gti/retargeting-threejs> `id:upf-gti-retargeting-threejs`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`
 - **rive-react** (library, MIT) React runtime for Rive animations. _Use when:_ using Rive animations in a React app. <https://github.com/rive-app/rive-react> `id:rive-app-rive-react`
+- **Sakuga VFX** (component-library, MIT) Anime-style interactive UI controls, one dependency-free custom element per file, with spring motion and drawn impact effects. _Use when:_ a playful site needs buttons, toggles or menus that react with expressive animation. <https://github.com/finktheartist/sakuga-vfx> `id:sakuga-vfx`
 - **shadcnspace** (component-library, MIT) Open-source shadcn/ui blocks, components, Templates and layouts built with React, Tailwind, Radix UI and Base UI. _Use when:_ you want shadcn/ui blocks, components and full templates. <https://github.com/shadcnspace/shadcnspace> `id:shadcnspace-shadcnspace`
 - **Skiper UI** (component-library) Registry of 100+ uncommon animated components for Next.js, installed one file at a time with the shadcn CLI (@skiper-ui). Some are free, some need a Pro licence; free use needs attribution. _Use when:_ you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. <https://skiper-ui.com/> `id:skiper-ui`
 - **snapcn** (component-library, MIT) A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command. _Use when:_ you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. <https://github.com/shadcn-labs/snapcn> `id:shadcn-labs-snapcn`

@@ -1,6 +1,6 @@
 # Design & UI: Frameworks, libraries and SDKs
 
-Full detail for 62 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 63 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -51,6 +51,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react bits** (library) The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. _Use when:_ you want copy-in animated, interactive React and Next.js components for a standout landing page. <https://github.com/DavidHDev/react-bits> `id:davidhdev-react-bits`
 - **react-zoom-pan-pinch** (library, MIT) React component and hooks for panning, zooming and pinching DOM content with controlled transforms, bounds, wheel and touch interactions. _Use when:_ a DOM-based board or preview needs a focused pan/zoom/pinch viewport without adopting a complete canvas or node-editor framework. <https://github.com/BetterTyped/react-zoom-pan-pinch> `id:bettertyped-react-zoom-pan-pinch`
 - **recursive** (library) Recursive Mono & Sans is a variable font family for code & UI _Use when:_ you want a free variable font family that works for both code and UI. <https://github.com/arrowtype/recursive> `id:arrowtype-recursive`
+- **Sakuga VFX** (component-library, MIT) Anime-style interactive UI controls, one dependency-free custom element per file, with spring motion and drawn impact effects. _Use when:_ a playful site needs buttons, toggles or menus that react with expressive animation. <https://github.com/finktheartist/sakuga-vfx> `id:sakuga-vfx`
 - **shadcnspace** (component-library, MIT) Open-source shadcn/ui blocks, components, Templates and layouts built with React, Tailwind, Radix UI and Base UI. _Use when:_ you want shadcn/ui blocks, components and full templates. <https://github.com/shadcnspace/shadcnspace> `id:shadcnspace-shadcnspace`
 - **ShaderKit** (library, MIT) A Swift package for composable Metal shaders and holographic UI effects in SwiftUI. _Use when:_ your app is SwiftUI and you want composable Metal shaders and holographic UI effects. <https://github.com/jamesrochabrun/ShaderKit> `id:jamesrochabrun-shaderkit`
 - **Skiper UI** (component-library) Registry of 100+ uncommon animated components for Next.js, installed one file at a time with the shadcn CLI (@skiper-ui). Some are free, some need a Pro licence; free use needs attribution. _Use when:_ you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. <https://skiper-ui.com/> `id:skiper-ui`

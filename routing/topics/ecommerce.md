@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 81 across 9 categories
+- Entries: 82 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (82 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
@@ -68,7 +68,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 - **vue-storefront** (framework): you need a composable storefront frontend over any commerce backend. `id:vuestorefront-vue-storefront`
 
-### Apps, platforms, APIs and websites (37) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (38) - full detail: [ecommerce/apps-platforms-apis-and-websites.md](ecommerce/apps-platforms-apis-and-websites.md)
 
 - **medusa** (platform): you want a headless Node.js commerce backend you can customize. `id:medusajs-medusa`
 - **saleor** (platform): you want a GraphQL-first headless commerce platform. `id:saleor-saleor`
@@ -76,6 +76,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **Shopify: product media types (3D models)** (website): preparing a 3D garment for a Shopify product page and you need the exact limits. `id:shopify-product-media-types-3d-models`
 - **spree** (platform): you need an open-source commerce platform for direct-to-consumer or B2B. `id:spree-spree`
 - **Vendure** (platform): you want a customizable TypeScript commerce backend with a plugin system. `id:vendure-ecommerce-vendure`
+- **Amboras** (platform): evaluating an all-in-one AI store and ads platform as an alternative to a Shopify app stack. `id:amboras`
 - **Arcads: best AI video tools for ecommerce (vendor guide)** (website): shortlisting hosted video-ad tools and checking their inputs and prices. `id:arcads-best-ai-video-tools-for-ecommerce-vendor-guide`
 - **atlas-marketing-studio** (app): you want a self-hostable AI video ad studio for e-commerce: UGC product ads and reference-ad remakes. `id:atlascloudai-atlas-marketing-studio`
 - **ByeDispute** (platform): Stripe dispute rates or chargeback fees are threatening your payment account. `id:byedispute`

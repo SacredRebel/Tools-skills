@@ -2,7 +2,7 @@
 
 Everything for professional brand images and videos: official prompt guides, image and video skills, prompt libraries, ComfyUI and FLUX, image-to-video models, storyboard skills, Remotion and HyperFrames, editing MCPs, upscaling, captions and website delivery.
 
-- Entries: 224 across 11 categories
+- Entries: 225 across 11 categories
 - Categories to also check: [`AI Image & Video`](../categories/ai-image-and-video.md), [`Video & Motion`](../categories/video-and-motion.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/brand-image-and-video-studio.md`](../../workflow
 
 ## Everything tagged for this topic
 
-Large list (224 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (225 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (72) - full detail: [brand-image-and-video-studio/agent-skills-and-collections.md](brand-image-and-video-studio/agent-skills-and-collections.md)
 
@@ -270,12 +270,13 @@ Large list (224 entries): every entry is listed below in brief. Open the group f
 - **withoutbg-python** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:withoutbg-withoutbg-python`
 - **ZIM** (model): you need a clean cutout of a graphic or garment design from a concept image or screenshot. `id:naver-ai-zim`
 
-### Learning, examples and other (6) - full detail: [brand-image-and-video-studio/learning-examples-and-other.md](brand-image-and-video-studio/learning-examples-and-other.md)
+### Learning, examples and other (7) - full detail: [brand-image-and-video-studio/learning-examples-and-other.md](brand-image-and-video-studio/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **AI animation pipeline (lyrics to video)** (example): Use as a worked example of making animation without paid tools. `id:xliuliu66x-maker-ai-animation-pipeline`
 - **Awesome Opus 5.5 Videos** (repository): you want proven prompt examples for Claude-generated motion graphics and video scenes to adapt rather than starting from blank. `id:awesome-opus-5-5-videos`
 - **creativly.ai-brand-video-remotion** (example): you want a full worked Remotion brand video with 17 scenes to study or adapt. `id:naveen-annam-creativly-ai-brand-video-remotion`
 - **DepthFlow** (repository): you want to turn a still image into a 3D parallax video. `id:brokensource-depthflow`
+- **Keyframes** (digital-product): you want a ready-made paid starting point for explainer reels and do not want to build the pipeline yourself. `id:keyframes-video-packs`
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 

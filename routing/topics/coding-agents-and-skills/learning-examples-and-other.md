@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Learning, examples and other
 
-Full detail for 27 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 28 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **draw ui** (repository, unknown) UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。 _Use when:_ you want Claude Code or Codex to draw a UI mock-up and then rebuild it as a working page. <https://github.com/oil-oil/draw-ui> `id:oil-oil-draw-ui`
 - **how-claude-code-works** (repository, MIT) Deep dive into how Claude Code works inside: architecture, agent loop and context engineering, useful for designing better workflows. _Use when:_ you want to understand how Claude Code works inside, to design better workflows. <https://github.com/Windy3f3f3f3f/how-claude-code-works> `id:windy3f3f3f3f-how-claude-code-works`
 - **img2threejs** (repository, Apache-2.0) Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. _Use when:_ you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. <https://github.com/img2threejs/img2threejs> `id:img2threejs-img2threejs`
+- **Keyframes** (digital-product, unknown) Paid packs of editable video projects, run through Claude Code or Codex, for making narrated explainer reels with synced captions and animated interfaces. _Use when:_ you want a ready-made paid starting point for explainer reels and do not want to build the pipeline yourself. <https://getkeyframes.com/> `id:keyframes-video-packs`
 - **marketing os** (repository, MIT) An entire marketing department as one Claude skill. 14 modules: audits scored 0-100, an 18-tactic hook engine, copy graded before you see it, ad diagnosis, GEO, email, launches, pricing. Works in Claude, Codex and Cursor. _Use when:_ you want one Claude skill that covers marketing audits, hooks, graded copy, ad diagnosis, GEO and email. <https://github.com/Yuzzyuk/marketing-os> `id:yuzzyuk-marketing-os`
 - **MengTo Skills** (repository) Open-source agent skills for designers and builders using Codex, Claude Code, Cursor and similar agents. _Use when:_ you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. <https://github.com/MengTo/skills> `id:mengto-skills`
 - **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`

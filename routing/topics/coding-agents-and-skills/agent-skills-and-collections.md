@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Agent skills and collections
 
-Full detail for 252 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 253 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -229,6 +229,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **social-ai-team** (agent-skill) A social team of skills for small businesses: brand setup, content calendar, captions, creative and posting. _Use when:_ a small business needs a calendar, captions and creative from one setup. <https://github.com/stevenflanagan1/social-ai-team> `id:stevenflanagan1-social-ai-team`
 - **social-media-skills** (agent-skill, MIT) Skills for social content strategy, creation and analysis on text-first platforms. _Use when:_ planning and analysing posts for LinkedIn, X or Threads. <https://github.com/blacktwist/social-media-skills> `id:blacktwist-social-media-skills`
 - **Spline Agent Skill (MCP)** (agent-skill) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
+- **stick-scene** (agent-skill, MIT) Agent skill that draws small animated stick-figure scenes on a canvas showing what a product does, played on scroll, click or hover. _Use when:_ a landing page or portfolio needs a light, hand-drawn animation that explains one feature. <https://github.com/nilbuild/stick-scene> `id:stick-scene`
 - **Stickman Shorts** (agent-skill) Claude Code skill that writes, animates, voices and renders 2D stick-figure "You Decide" story shorts for YouTube Shorts, TikTok and Reels, and can clone the format of any video you show it. _Use when:_ you want an agent to produce interactive-style stick-figure story shorts end to end. <https://github.com/SyedBahjat/claude-stickman-shorts> `id:syedbahjat-claude-stickman-shorts`
 - **Stickman Video Director** (agent-skill, MIT) Agent skill for Claude Code, Codex and others that turns a topic, article or script into an animated stickman video with 16+ styles, voiceover, captions and sound effects, for faceless YouTube, Shorts and TikTok. _Use when:_ you want an agent to produce a finished narrated stickman video from one message. <https://github.com/kaomei/stickman-video-director> `id:kaomei-stickman-video-director`
 - **stickman-video-director (Muse edition)** (agent-skill) Chinese and English agent skill for the Muse agent that plans scenes, generates, voices, scores and edits a complete stickman video, with 16 styles from Studio Ghibli to Greek mythology. _Use when:_ you run the Muse agent and want a stickman video director skill with many visual styles. <https://github.com/CryptoYuyyy02/stickman-video-director> `id:cryptoyuyyy02-stickman-video-director`

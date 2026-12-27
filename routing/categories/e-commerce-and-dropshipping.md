@@ -2,7 +2,7 @@
 
 Open-source commerce platforms and storefront backends.
 
-- Entries: 49 | Featured: 8
+- Entries: 50 | Featured: 8
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`ecommerce`](../topics/ecommerce.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -58,7 +58,7 @@ Open-source commerce platforms and storefront backends.
 - **liquidjs** (library, MIT) A simple, expressive, safe and Shopify compatible template engine in pure JavaScript. _Use when:_ you need Shopify-compatible Liquid templating in JavaScript. <https://github.com/harttle/liquidjs> `id:harttle-liquidjs`
 - **vue-storefront** (framework) Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to deliver exceptional customer experiences quickly and easily. _Use when:_ you need a composable storefront frontend over any commerce backend. <https://github.com/vuestorefront/vue-storefront> `id:vuestorefront-vue-storefront`
 
-### Apps, platforms, APIs and websites (28)
+### Apps, platforms, APIs and websites (29)
 
 - **medusa** (platform) The world's most flexible commerce platform for agents and developers _Use when:_ you want a headless Node.js commerce backend you can customize. <https://github.com/medusajs/medusa> `id:medusajs-medusa`
 - **saleor** (platform, BSD-3-Clause) Saleor Core: the high performance, composable, headless commerce API. _Use when:_ you want a GraphQL-first headless commerce platform. <https://github.com/saleor/saleor> `id:saleor-saleor`
@@ -66,6 +66,7 @@ Open-source commerce platforms and storefront backends.
 - **Shopify: product media types (3D models)** (website) Shopify's official rules for product media: 3D models as GLB or USDZ up to 500 MB, files over 15 MB auto-optimized, both formats generated, theme must support 3D. _Use when:_ preparing a 3D garment for a Shopify product page and you need the exact limits. <https://help.shopify.com/en/manual/products/product-media/product-media-types> `id:shopify-product-media-types-3d-models`
 - **spree** (platform, BSD-3-Clause) Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees. _Use when:_ you need an open-source commerce platform for direct-to-consumer or B2B. <https://github.com/spree/spree> `id:spree-spree`
 - **Vendure** (platform) Extensible headless commerce framework built with TypeScript and GraphQL. _Use when:_ you want a customizable TypeScript commerce backend with a plugin system. <https://github.com/vendure-ecommerce/vendure> `id:vendure-ecommerce-vendure`
+- **Amboras** (platform, unknown) Hosted commerce platform whose AI agents build online stores, test page and ad variants and run Meta ads. _Use when:_ evaluating an all-in-one AI store and ads platform as an alternative to a Shopify app stack. <https://www.amboras.com/> `id:amboras`
 - **compress-glb: add 3D models to Shopify and keep them fast** (website) Practical guide to Shopify 3D requirements, how the model viewer and AR button work in themes, and how to cut GLB size. Published by a GLB compression vendor. _Use when:_ your exported garment GLB is too heavy for a product page. <https://compress-glb.com/blog/shopify-3d-models/> `id:compress-glb-add-3d-models-to-shopify-and-keep-them-fast`
 - **Dynamic Mockups (Shopify app)** (platform) Shopify app with 1,000+ mockup templates, bulk generation synced to product media, POD print files and live customer personalization; a free tier has watermarked exports. _Use when:_ you want automatic mockup galleries for apparel, mugs and wall art in Shopify. <https://apps.shopify.com/dynamic-mockups> `id:dynamic-mockups-shopify-app`
 - **InvenTree** (platform, MIT) Open-source inventory management system for parts, stock levels, suppliers and builds, with a REST API. _Use when:_ you track stock and parts for a physical product business. <https://github.com/inventree/InvenTree> `id:inventree-inventree`

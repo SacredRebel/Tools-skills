@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 146 | Featured: 14
+- Entries: 147 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (146 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (147 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (31) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
@@ -76,7 +76,7 @@ Large list (146 entries): every entry is listed below in brief. Open the group f
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (62) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (63) - full detail: [design-and-ui/frameworks-libraries-and-sdks.md](design-and-ui/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
@@ -125,6 +125,7 @@ Large list (146 entries): every entry is listed below in brief. Open the group f
 - **react bits** (library): you want copy-in animated, interactive React and Next.js components for a standout landing page. `id:davidhdev-react-bits`
 - **react-zoom-pan-pinch** (library): a DOM-based board or preview needs a focused pan/zoom/pinch viewport without adopting a complete canvas or node-editor framework. `id:bettertyped-react-zoom-pan-pinch`
 - **recursive** (library): you want a free variable font family that works for both code and UI. `id:arrowtype-recursive`
+- **Sakuga VFX** (component-library): a playful site needs buttons, toggles or menus that react with expressive animation. `id:sakuga-vfx`
 - **shadcnspace** (component-library): you want shadcn/ui blocks, components and full templates. `id:shadcnspace-shadcnspace`
 - **ShaderKit** (library): your app is SwiftUI and you want composable Metal shaders and holographic UI effects. `id:jamesrochabrun-shaderkit`
 - **Skiper UI** (component-library): you want standout interaction effects such as image reveals or a dynamic island in a shadcn project. `id:skiper-ui`

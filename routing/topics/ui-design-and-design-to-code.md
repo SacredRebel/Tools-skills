@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 168 across 18 categories
+- Entries: 169 across 18 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,9 +26,9 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (169 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (37) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
+### Agent skills and collections (38) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **awesome-claude-design** (collection): you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. `id:voltagent-awesome-claude-design`
@@ -58,6 +58,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **simple-icons** (collection): you need SVG icons of social and company brands. `id:simple-icons-simple-icons`
 - **skills** (collection): an agent should follow a respected designer-engineer's UI and animation craft rules. `id:emilkowalski-skills`
 - **skills** (agent-skill): working on design work with an agent skill. `id:pascalorg-skills`
+- **stick-scene** (agent-skill): a landing page or portfolio needs a light, hand-drawn animation that explains one feature. `id:stick-scene`
 - **Stitch Design Skills** (agent-skill): an agent should design or build interfaces through Google Stitch. `id:google-labs-code-stitch-skills`
 - **stylekit** (collection): you need a named visual style and a copy-ready AI prompt for web and UI design. `id:anxforever-stylekit`
 - **system design primer** (collection): you are learning large-scale system design or preparing for a system design interview. `id:donnemartin-system-design-primer`

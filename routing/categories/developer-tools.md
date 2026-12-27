@@ -2,7 +2,7 @@
 
 General developer utilities, frameworks, MCP-adjacent dev tools and web stack picks.
 
-- Entries: 190 | Featured: 19
+- Entries: 192 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`ecommerce`](../topics/ecommerce.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,7 +40,7 @@ General developer utilities, frameworks, MCP-adjacent dev tools and web stack pi
 
 ## Full list by group (every entry in this category)
 
-Large list (190 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (10) - full detail: [developer-tools/agent-skills-and-collections.md](developer-tools/agent-skills-and-collections.md)
 
@@ -55,7 +55,7 @@ Large list (190 entries): every entry is listed below in brief. Open the group f
 - **PhotoCraft Corpus** (collection): you need ground-truth PSD files to test a PSD reader or renderer. `id:storytold-photocraft-corpus`
 - **system design primer** (collection): you are learning large-scale system design or preparing for a system design interview. `id:donnemartin-system-design-primer`
 
-### MCP servers and agent tools (12) - full detail: [developer-tools/mcp-servers-and-agent-tools.md](developer-tools/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (13) - full detail: [developer-tools/mcp-servers-and-agent-tools.md](developer-tools/mcp-servers-and-agent-tools.md)
 
 - **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
 - **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
@@ -68,9 +68,10 @@ Large list (190 entries): every entry is listed below in brief. Open the group f
 - **mcp chrome** (agent-tool): Let a trusted agent interact with the user's browser tabs using a Chrome extension and MCP; review browser permissions. `id:github-hangwin-mcp-chrome`
 - **Netlify MCP server** (agent-tool): Claude should deploy a finished static site straight to Netlify. `id:netlify-mcp-server`
 - **REA** (agent-tool): you want an agent to reverse engineer how an application or piece of software behaves. `id:rea`
+- **rust-anything** (agent-tool): porting slow code to Rust and every step must keep the original behaviour. `id:rust-anything`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (89) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (90) - full detail: [developer-tools/frameworks-libraries-and-sdks.md](developer-tools/frameworks-libraries-and-sdks.md)
 
 - **ai** (sdk): building AI features in TypeScript apps with one provider-agnostic SDK. `id:vercel-ai`
 - **colour** (library): you must measure colour difference (CIE ΔE 2000) between a render and a reference. `id:colour-science-colour`
@@ -158,6 +159,7 @@ Large list (190 entries): every entry is listed below in brief. Open the group f
 - **svgpathtools** (library): a script must analyze, simplify or transform SVG paths programmatically. `id:mathandy-svgpathtools`
 - **text-to-svg** (library): you need text outlined as SVG paths. `id:shrhdk-text-to-svg`
 - **thorvg** (library): embedding lightweight SVG and Lottie rendering in an app. `id:thorvg-thorvg`
+- **unkernel** (library): a web page or Node app needs a disposable Linux environment without a server or container. `id:pithings-unkernel`
 - **Vapi TypeScript server SDK** (sdk): you script Vapi call campaigns from code. `id:vapiai-server-sdk-typescript`
 - **Vibration** (library): a Unity game needs custom Android and iOS mobile vibration patterns. `id:vibration`
 - **zx** (library): you want shell-style scripts written in JavaScript that run on Windows too. `id:google-zx`

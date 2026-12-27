@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 92 across 19 categories
+- Entries: 93 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (93 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (25) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (26) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
 
 - **browser-use** (framework): an LLM must operate a real browser to finish web tasks. `id:browser-use-browser-use`
 - **Crawl4AI** (framework): pages can be read directly and you need clean text for an agent. `id:unclecode-crawl4ai`
@@ -77,6 +77,7 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **Scrapling** (framework): Build website extraction and data collection tools for permitted sources, observing service terms and rate limits. `id:github-d4vinci-scrapling`
 - **standardized-audio-context** (library): a web audio app misbehaves in Safari or Firefox and you want one consistent API. `id:standardized-audio-context`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
+- **unkernel** (library): a web page or Node app needs a disposable Linux environment without a server or container. `id:pithings-unkernel`
 
 ### Apps, platforms, APIs and websites (50) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 

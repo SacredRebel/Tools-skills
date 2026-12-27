@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 89 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 90 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -73,6 +73,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **retargeting-threejs** (library, Apache-2.0) Animation and pose retargeting between 3D humanoid characters in three.js. _Use when:_ one walk or riding animation must play on a different character. <https://github.com/upf-gti/retargeting-threejs> `id:upf-gti-retargeting-threejs`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`
 - **rive-react** (library, MIT) React runtime for Rive animations. _Use when:_ using Rive animations in a React app. <https://github.com/rive-app/rive-react> `id:rive-app-rive-react`
+- **Sakuga VFX** (component-library, MIT) Anime-style interactive UI controls, one dependency-free custom element per file, with spring motion and drawn impact effects. _Use when:_ a playful site needs buttons, toggles or menus that react with expressive animation. <https://github.com/finktheartist/sakuga-vfx> `id:sakuga-vfx`
 - **shader-doodle** (library, MIT) A friendly web-component for writing and rendering shaders. _Use when:_ you want a web component that renders a Shadertoy-style GLSL shader inside any HTML page. <https://github.com/mmmerl/shader-doodle> `id:mmmerl-shader-doodle`
 - **shader-park-core** (library, MIT) A JavaScript library for creating real-time 2D and 3D shaders. JS -> Shader. https://shaderpark.com/ https://twitter.com/shaderpark _Use when:_ you want to write real-time 2D and 3D shaders in plain JavaScript (SDF shapes, raymarching) without writing GLSL. <https://github.com/shader-park/shader-park-core> `id:shader-park-shader-park-core`
 - **ShaderKit** (library, MIT) A Swift package for composable Metal shaders and holographic UI effects in SwiftUI. _Use when:_ your app is SwiftUI and you want composable Metal shaders and holographic UI effects. <https://github.com/jamesrochabrun/ShaderKit> `id:jamesrochabrun-shaderkit`

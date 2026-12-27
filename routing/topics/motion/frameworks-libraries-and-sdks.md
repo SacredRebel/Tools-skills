@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 44 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 45 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -40,6 +40,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Revideo** (framework, MIT) Create videos programmatically with TypeScript, a Motion Canvas fork focused on rendering and APIs. _Use when:_ you need code-driven video rendered via an API. <https://github.com/midrender/revideo> `id:midrender-revideo`
 - **Rive runtime** (library, MIT) Core runtime for Rive interactive vector animations, with wrappers for web, React, Flutter and more. _Use when:_ embedding interactive Rive animations. <https://github.com/rive-app/rive-runtime> `id:rive-app-rive-runtime`
 - **rive-react** (library, MIT) React runtime for Rive animations. _Use when:_ using Rive animations in a React app. <https://github.com/rive-app/rive-react> `id:rive-app-rive-react`
+- **Sakuga VFX** (component-library, MIT) Anime-style interactive UI controls, one dependency-free custom element per file, with spring motion and drawn impact effects. _Use when:_ a playful site needs buttons, toggles or menus that react with expressive animation. <https://github.com/finktheartist/sakuga-vfx> `id:sakuga-vfx`
 - **snapcn** (component-library, MIT) A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command. _Use when:_ you want a shadcn registry of Remotion components (text reveal, device frame, terminal) for product demo videos. <https://github.com/shadcn-labs/snapcn> `id:shadcn-labs-snapcn`
 - **spine-runtimes** (sdk) 2D skeletal animation runtimes for Spine. _Use when:_ you want runtimes to play Spine 2D skeletal animations in engines and the web. <https://github.com/EsotericSoftware/spine-runtimes> `id:esotericsoftware-spine-runtimes`
 - **ssgoi** (library, MIT) animated page transition for major ssr frameworks and browsers, including Safari _Use when:_ you need animated page transitions that also work in Safari across SSR frameworks. <https://github.com/meursyphus/ssgoi> `id:meursyphus-ssgoi`

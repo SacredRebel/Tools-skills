@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 50 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 51 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -50,6 +50,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **seedance-skill** (agent-skill) Seedance 2.0 motion graphics skill for Claude Code — liquid glass prompting, Fal AI integration, App Store scraping _Use when:_ Claude Code should prompt Seedance 2.0 for motion-graphics-style video through fal. <https://github.com/robonuggets/seedance-skill> `id:robonuggets-seedance-skill`
 - **skills** (collection, MIT) Agent skills for designers and engineers from Emil Kowalski, focused on polished UI and animation craft. _Use when:_ an agent should follow a respected designer-engineer's UI and animation craft rules. <https://github.com/emilkowalski/skills> `id:emilkowalski-skills`
 - **spine-animation-ai** (agent-skill) AI-powered Claude skill for Spine 2D skeletal animation — auto-rig, animate, and preview characters _Use when:_ you want an agent skill that auto-rigs and animates in Spine. <https://github.com/GenielabsOpenSource/spine-animation-ai> `id:genielabsopensource-spine-animation-ai`
+- **stick-scene** (agent-skill, MIT) Agent skill that draws small animated stick-figure scenes on a canvas showing what a product does, played on scroll, click or hover. _Use when:_ a landing page or portfolio needs a light, hand-drawn animation that explains one feature. <https://github.com/nilbuild/stick-scene> `id:stick-scene`
 - **Stikman Cerita** (agent-skill) Indonesian Claude skill that makes 2D stickman story animations with cinematic camera moves: attach a voiceover and script and it plans scenes, camera, music and effects into an MP4, using 12 built-in characters. _Use when:_ you want Indonesian-language stickman stories with ready characters and camera recipes. <https://github.com/ridwantamami/Stickman-animation-skill> `id:ridwantamami-stickman-animation-skill`
 - **video-shotcraft** (agent-skill, Apache-2.0) Video skill for Claude Code and Codex that makes editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, a Motion Workbench and JianYing export. _Use when:_ you want an agent to turn your real product pages into a cinematic, editable promo video. <https://github.com/Vincentwei1021/video-shotcraft> `id:vincentwei1021-video-shotcraft`
 - **video-talkcraft** (agent-skill) Agent skill for talking-head explainer videos: word-level voiceover sync, 108 motion recipe cards, a layered anti-slideshow shot system and triple acceptance checks, rendered with Remotion. _Use when:_ a script and finished voiceover should become a video whose visuals sync word by word. <https://github.com/Vincentwei1021/video-talkcraft> `id:vincentwei1021-video-talkcraft`
