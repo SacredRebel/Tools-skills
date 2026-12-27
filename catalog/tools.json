@@ -71842,5 +71842,79 @@
     "added_at": "2026-12-25",
     "last_reviewed": "2026-12-25",
     "featured": false
+  },
+  {
+    "id": "gokayfem-conceptual-smooth-rigging",
+    "name": "Conceptual Smooth Rigging",
+    "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+    "category": "3D & Immersive",
+    "kind": "agent-skill",
+    "description": "Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action.",
+    "tags": [
+      "blender",
+      "rigging",
+      "animation",
+      "agent-skill",
+      "claude-code",
+      "codex"
+    ],
+    "use_when": "Use when a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "unknown",
+    "language": "Python",
+    "verification_note": "No license file found in the repo on 2026-12-27; ask the author before reusing its code or assets. Docs read, scripts not run."
+  },
+  {
+    "id": "patch-blendi-motion-lab",
+    "name": "Patch Motion Lab",
+    "url": "https://patch.gg/blendi/motion-lab",
+    "category": "3D & Immersive",
+    "kind": "example",
+    "description": "Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools.",
+    "tags": [
+      "threejs",
+      "blender",
+      "mocap",
+      "animation",
+      "ai-video",
+      "glb"
+    ],
+    "use_when": "Use when you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own.",
+    "source": "website",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "unknown",
+    "verification_note": "Read from the project page, not run. License terms are in the project's LICENSE and NOTICES.md files, which were not reviewed."
+  },
+  {
+    "id": "na-bey-gait-motion",
+    "name": "Gait Motion",
+    "url": "https://github.com/na-bey/gait-motion",
+    "category": "Video & Motion",
+    "kind": "utility",
+    "description": "Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle.",
+    "tags": [
+      "bvh",
+      "walk-cycle",
+      "animation",
+      "python",
+      "blender",
+      "procedural"
+    ],
+    "use_when": "Use when you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts.",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-27",
+    "last_reviewed": "2026-12-27",
+    "featured": false,
+    "license": "MIT",
+    "language": "Python",
+    "verification_note": "README is in Japanese. Skeleton only, no mesh; not for medical gait analysis. Code not run."
   }
 ]

@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 90 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 91 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -71,6 +71,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **openskp** (repository, unknown) Open-source SketchUp (.skp) reader, writer, and converter - parse, create, and edit .skp files; export to GLB, OBJ, STL, PLY, DXF, IFC4, and Fragments. Python, TypeScript, .NET, Dart, C++, and Rust. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/iamahsanmehmood/openskp> `id:iamahsanmehmood-openskp`
 - **OpenStudio** (repository, unknown) OpenStudio is a cross-platform collection of software tools to support whole building energy modeling using EnergyPlus and advanced daylight analysis using Radiance. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/NatLabRockies/OpenStudio> `id:natlabrockies-openstudio`
 - **osm-simple3d-editor** (repository, unknown) Browser-based 3D building editor for OpenStreetMap (Simple 3D Buildings): MapLibre + three.js, no backend _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/FelisPimeja/osm-simple3d-editor> `id:felispimeja-osm-simple3d-editor`
+- **Patch Motion Lab** (example, unknown) Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools. _Use when:_ you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. <https://patch.gg/blendi/motion-lab> `id:patch-blendi-motion-lab`
 - **PDAL** (repository, unknown) PDAL is Point Data Abstraction Library. GDAL for point cloud data. _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/PDAL/PDAL> `id:pdal-pdal`
 - **postgis** (repository, unknown) PostGIS spatial database extension to PostgreSQL [mirror] _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/postgis/postgis> `id:postgis-postgis`
 - **project_sunroof_india** (repository, unknown) Analyzed Google Satellite images to generate a report on individual house rooftop's solar power potential _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/AKASH2907/project_sunroof_india> `id:akash2907-project-sunroof-india`

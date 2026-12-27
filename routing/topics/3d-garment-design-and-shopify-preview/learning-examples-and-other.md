@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Learning, examples and other
 
-Full detail for 11 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 12 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **etsy-engine** (example, MIT) Open-source Etsy digital product engine: demand-validated printables, mockups, SEO and drafts. Images by Raywake. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/oguzhankayan/etsy-engine> `id:oguzhankayan-etsy-engine`
 - **etsy-store-full-auto** (example) Multi-agent AI system for Etsy digital products. Scrape competitors Analyze gaps Generate PDFs Track performance. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/28AXE/etsy-store-full-auto> `id:28axe-etsy-store-full-auto`
 - **glTF** (repository) glTF – Runtime 3D Asset Delivery _Use when:_ you need the glTF 3D asset format specification and extensions. <https://github.com/KhronosGroup/glTF> `id:khronosgroup-gltf`
+- **Patch Motion Lab** (example, unknown) Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools. _Use when:_ you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. <https://patch.gg/blendi/motion-lab> `id:patch-blendi-motion-lab`
 - **pod-automation-system** (example, MIT) AI-powered Print-on-Demand automation system with n8n, Claude 3.5 Sonnet, Printify & Etsy integration _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/kristynamarie99/pod-automation-system> `id:kristynamarie99-pod-automation-system`
 - **print_on_demand_printify_automation** (example) This is a print on demand x stable diffusion x shopify integration which automatically creates, does the SEO for, and then uploads, print on demand images on any produc you want. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/IncomeStreamSurfer/print_on_demand_printify_automation> `id:incomestreamsurfer-print-on-demand-printify-automation`
 - **skyprint** (example, MIT) Printify/Shopify automation to get rich off t shirt sales. _Use when:_ you want a worked example of automating print-on-demand listings from generated designs. <https://github.com/peppajoke/skyprint> `id:peppajoke-skyprint`

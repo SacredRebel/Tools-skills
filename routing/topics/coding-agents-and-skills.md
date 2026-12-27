@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 335 across 28 categories
+- Entries: 336 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (335 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (336 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (206) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (207) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -123,6 +123,7 @@ Large list (335 entries): every entry is listed below in brief. Open the group f
 - **claude-youtube** (agent-skill): Plan, package and audit a YouTube channel's videos and Shorts from inside Claude Code. Recommended for GameplayBrozz. `id:github-agricidaniel-claude-youtube`
 - **claude-youtube-editor** (agent-skill): you record talking-head footage and want Claude Code to perform the edit rather than cutting manually. `id:github-hassancs91-claude-youtube-editor`
 - **color-grade-ai** (agent-skill): you want a generated LUT file for a look instead of hand-grading in Resolve or Premiere. `id:github-isaacrowntree-color-grade-ai`
+- **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **Consistency Frame** (agent-skill): a series needs written rules for identity, voice and performance on any agent. `id:msujoy149-consistency-frame`
 - **context-engineering-kit** (collection): you want hand-crafted skills that improve agent result quality. `id:neolabhq-context-engineering-kit`
 - **Craft Skills** (collection): an agent will work on or drive the Craft apps and needs the maintainers' shared skills. `id:storytold-craft-skills`

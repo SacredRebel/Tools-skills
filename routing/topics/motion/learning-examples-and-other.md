@@ -1,6 +1,6 @@
 # Motion design and animation: Learning, examples and other
 
-Full detail for 21 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 22 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion graphics** (repository) Motion-graphics skills for Claude Code and Codex. _Use when:_ you want your coding agent to produce motion-graphics work, with skills for both Claude Code and Codex. <https://github.com/Barty-Bart/motion-graphics> `id:barty-bart-motion-graphics`
 - **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
+- **Patch Motion Lab** (example, unknown) Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools. _Use when:_ you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. <https://patch.gg/blendi/motion-lab> `id:patch-blendi-motion-lab`
 - **react motion** (repository, MIT) A spring that solves your animation problems. _Use when:_ you want spring-based animation for React components. <https://github.com/chenglou/react-motion> `id:chenglou-react-motion`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`

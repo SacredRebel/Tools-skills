@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 161 across 13 categories
+- Entries: 164 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,9 +37,9 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (161 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (164 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (28) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (29) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
@@ -51,6 +51,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **awesome-regression-testing** (collection): you want a curated list of visual regression testing tools. `id:mojoaxel-awesome-regression-testing`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
+- **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **Design Skills for Solo Founders** (agent-skill): an AI-built page looks generic or before shipping a screen. `id:jensheitmann-design-skills`
 - **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **Interface skills (jakubkrehel)** (agent-skill): an agent should review or polish an interface with concrete numeric rules. `id:jakubkrehel-skills`
@@ -157,7 +158,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 
-### Apps, platforms, APIs and websites (34) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (35) - full detail: [website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md](website-polish-ui-ux-and-motion/apps-platforms-apis-and-websites.md)
 
 - **hyperframes** (app): Generate and refine code-editable videos and motion designs using the HyperFrames editor. `id:github-heygen-com-hyperframes`
 - **lighthouse** (utility): auditing page speed, SEO and accessibility. `id:googlechrome-lighthouse`
@@ -171,6 +172,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **design-md-chrome** (utility): you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. `id:bergside-design-md-chrome`
 - **design-tokens** (utility): you want to export Figma styles as design tokens JSON for Style Dictionary. `id:lukasoppermann-design-tokens`
 - **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
+- **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **Google Stitch** (platform): you want AI-generated UI mockups with code export. `id:google-stitch`
 - **lighthouse-ci** (utility): you want Lighthouse to run on every commit and fail on regressions. `id:googlechrome-lighthouse-ci`
 - **lighthouse-ci-action** (utility): you want a GitHub Action that audits URLs with Lighthouse. `id:treosh-lighthouse-ci-action`
@@ -198,7 +200,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 
 - **AnimateDiff** (model): you want to animate an existing Stable Diffusion style or character checkpoint. `id:guoyww-animatediff`
 
-### Learning, examples and other (17) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (18) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
@@ -213,6 +215,7 @@ Large list (161 entries): every entry is listed below in brief. Open the group f
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **open-react-template** (repository): you want a free React and Next.js landing page template for SaaS or open-source projects. `id:cruip-open-react-template`
+- **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 - **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`

@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 239 across 18 categories
+- Entries: 242 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,9 +36,9 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (239 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (242 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (33) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
+### Agent skills and collections (34) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
@@ -55,6 +55,7 @@ Large list (239 entries): every entry is listed below in brief. Open the group f
 - **awesome-godot** (collection): you want a curated map of Godot plugins, scripts and add-ons. `id:calinou-awesome-godot`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
+- **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **Craft Launcher Assets** (collection): you want previews of the Craft apps at their current state. `id:storytold-craft-launcher-assets`
 - **Fluent UI Emoji** (collection): a design needs a consistent emoji or icon asset set in several styles. `id:microsoft-fluentui-emoji`
 - **github-media** (collection): you want the intro videos and screenshots used in ArtCraft READMEs. `id:storytold-github-media`
@@ -175,7 +176,7 @@ Large list (239 entries): every entry is listed below in brief. Open the group f
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 
-### Apps, platforms, APIs and websites (65) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (66) - full detail: [game-development-pipeline/apps-platforms-apis-and-websites.md](game-development-pipeline/apps-platforms-apis-and-websites.md)
 
 - **dagster** (platform): orchestrating data pipelines and assets. `id:dagster-io-dagster`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -202,6 +203,7 @@ Large list (239 entries): every entry is listed below in brief. Open the group f
 - **Editor** (app): you want a community visual editor for building Babylon.js scenes. `id:babylonjs-editor`
 - **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
 - **Freepik AI** (platform): you want AI generation next to stock assets. `id:freepik-ai`
+- **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
 - **glslViewer** (utility): you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. `id:patriciogonzalezvivo-glslviewer`
 - **GodSVG** (app): you want an editor that works directly on SVG code structure. `id:mewpurpur-godsvg`
@@ -261,7 +263,7 @@ Large list (239 entries): every entry is listed below in brief. Open the group f
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (31) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (32) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
@@ -286,6 +288,7 @@ Large list (239 entries): every entry is listed below in brief. Open the group f
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
+- **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **procedural-animation-godot** (example): Use to study how legs of a horse or fox can adapt to ground. `id:thebogdichhd-procedural-animation-godot`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`

@@ -1,6 +1,6 @@
 # Video & Motion: Apps, platforms, APIs and websites
 
-Full detail for 66 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 67 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **EffectCraft** (app, MIT OR Apache-2.0) Open-source compositor for motion graphics and visual effects: compositions, layers, keyframes, 308 effects, expressions, 3D cameras and lights and a render queue. Young but usable. _Use when:_ you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. <https://github.com/storytold/effectcraft> `id:storytold-effectcraft`
 - **FilmCraft** (app, MIT OR Apache-2.0) Open-source, Premiere-style non-linear video editor with familiar panels and shortcuts, native on macOS, Windows and Linux and in the browser via WebAssembly. _Use when:_ you want a free non-linear video editor that runs natively or in the browser. <https://github.com/storytold/filmcraft> `id:storytold-filmcraft`
 - **flowboard** (app) Flowboard — open-source infinite canvas for AI product videos. Drag nodes for model, product, scene, video — connect them, click Generate. Auto-prompts write themselves. Runs locally; powered by Google Flow + Claude CLI. _Use when:_ you want an open-source infinite canvas where model, product and scene nodes are wired together to generate AI product videos. <https://github.com/crisng95/flowboard> `id:crisng95-flowboard`
+- **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **HotClip** (app, AGPL-3.0) Free open-source AI clipping tool for long videos, live replays and podcasts: finds highlights, uses danmaku heat, adds subtitles, reframes to vertical, and can publish to Chinese platforms. Chinese-language README. _Use when:_ clipping live-stream replays or posting to Douyin, Bilibili or Xiaohongshu. <https://github.com/xixihhhh/hotclip> `id:xixihhhh-hotclip`
 - **igedits** (platform, AGPL-3.0) Self-hosted OpusClip alternative with Docker: ingests a YouTube URL or upload, transcribes, has an AI agent pick 3-7 viral segments, and renders 9:16 clips with captions and face-centered crop. AGPL-licensed. _Use when:_ you want a self-hosted clipping service your agents can call. <https://github.com/tass055/igedits> `id:tass055-igedits`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`

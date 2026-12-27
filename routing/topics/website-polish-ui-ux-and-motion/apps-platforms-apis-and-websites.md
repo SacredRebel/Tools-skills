@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 35 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **design-md-chrome** (utility, MIT) Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI _Use when:_ you want to extract the styles of any website into a DESIGN.md and design skill; extract from sites you may reference, not to clone them. <https://github.com/bergside/design-md-chrome> `id:bergside-design-md-chrome`
 - **design-tokens** (utility, MIT) Figma plugin to export design tokens to json in an amazon style dictionary compatible format. _Use when:_ you want to export Figma styles as design tokens JSON for Style Dictionary. <https://github.com/lukasoppermann/design-tokens> `id:lukasoppermann-design-tokens`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
+- **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`
 - **lighthouse-ci** (utility, Apache-2.0) Automate running Lighthouse for every commit, viewing the changes, and preventing regressions _Use when:_ you want Lighthouse to run on every commit and fail on regressions. <https://github.com/GoogleChrome/lighthouse-ci> `id:googlechrome-lighthouse-ci`
 - **lighthouse-ci-action** (utility, MIT) Audit URLs using Lighthouse and test performance with Lighthouse CI. _Use when:_ you want a GitHub Action that audits URLs with Lighthouse. <https://github.com/treosh/lighthouse-ci-action> `id:treosh-lighthouse-ci-action`

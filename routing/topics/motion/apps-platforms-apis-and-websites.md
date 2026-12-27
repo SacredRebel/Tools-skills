@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 28 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 29 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **DigiHuman** (app, GPL-3.0) Automatic 3D Character animation using Pose Estimation and Landmark Generation techniques _Use when:_ you want automatic Unity character animation from pose and landmark estimation. <https://github.com/Danial-Kord/DigiHuman> `id:danial-kord-digihuman`
 - **EffectCraft** (app, MIT OR Apache-2.0) Open-source compositor for motion graphics and visual effects: compositions, layers, keyframes, 308 effects, expressions, 3D cameras and lights and a render queue. Young but usable. _Use when:_ you want a free layer-and-keyframe compositor for motion graphics and VFX, and can accept an early-stage project. <https://github.com/storytold/effectcraft> `id:storytold-effectcraft`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
+- **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **gorest-2d-animation-spritesheet-generator** (utility, MIT) Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. _Use when:_ you want a local agent-assisted 2D animation spritesheet generator. <https://github.com/NO6KIKO/gorest-2d-animation-spritesheet-generator> `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **inochi-creator** (app, BSD-2-Clause) Inochi2D Rigging Application _Use when:_ you want an open-source 2D puppet rigging app for animated characters. <https://github.com/Inochi2D/inochi-creator> `id:inochi2d-inochi-creator`
 - **Jitter** (platform) Browser tool for making motion design and animated videos, with templates. Freemium; verify current plans. _Use when:_ a designer wants quick motion work without code. <https://jitter.video/> `id:jitter-video`

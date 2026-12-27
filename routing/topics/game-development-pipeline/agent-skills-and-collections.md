@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Agent skills and collections
 
-Full detail for 33 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 34 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-godot** (collection) A curated list of free/libre plugins, scripts and add-ons for Godot _Use when:_ you want a curated map of Godot plugins, scripts and add-ons. <https://github.com/Calinou/awesome-godot> `id:calinou-awesome-godot`
 - **Claude Animated Shorts** (agent-skill, MIT) Free Claude skill for 55-70 second vertical animated story shorts with 2D characters in a 3D world, rendered with three.js and Remotion, including a style bible measured from 20 reference shorts. _Use when:_ you want an agent to produce a stylised animated short end to end on your own PC. <https://github.com/mromidev/claude-animated-shorts> `id:mromidev-claude-animated-shorts`
 - **Claude Design Skillstack** (collection) Claude Code plugin marketplace of 22 3D, animation and web-design skills, including React Three Fiber, Rive, Lottie, Spline, PixiJS, PlayCanvas, Framer Motion and scroll-reveal libraries. _Use when:_ you want a broad pre-built set of 3D and animation skills installed into an agent in one go. <https://github.com/freshtechbro/claudedesignskills> `id:freshtechbro-claudedesignskills`
+- **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
 - **Craft Launcher Assets** (collection) Screenshots for each Craft app's details page that ArtCraft Launcher downloads at run time instead of bundling. _Use when:_ you want previews of the Craft apps at their current state. <https://github.com/storytold/craft-launcher-assets> `id:storytold-craft-launcher-assets`
 - **Fluent UI Emoji** (collection, MIT) Microsoft's emoji set in 3D, color, flat and high-contrast styles, distributed as SVG and PNG assets. _Use when:_ a design needs a consistent emoji or icon asset set in several styles. <https://github.com/microsoft/fluentui-emoji> `id:microsoft-fluentui-emoji`
 - **github-media** (collection) Temporary repository holding videos and images for the ArtCraft READMEs. _Use when:_ you want the intro videos and screenshots used in ArtCraft READMEs. <https://github.com/storytold/github-media> `id:storytold-github-media`

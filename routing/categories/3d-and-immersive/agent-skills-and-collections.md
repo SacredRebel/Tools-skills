@@ -1,6 +1,6 @@
 # 3D & Immersive: Agent skills and collections
 
-Full detail for 20 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 21 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome-3D-Scene-Generation** (collection) A curated list of awesome 3D scene generation papers. (IJCV 2026) _Use when:_ you want a curated list of 3D scene generation research. <https://github.com/hzxie/Awesome-3D-Scene-Generation> `id:hzxie-awesome-3d-scene-generation`
 - **awesome-3d-skills** (collection, unknown) MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/zhuyansen/awesome-3d-skills> `id:zhuyansen-awesome-3d-skills`
 - **Awesome-AECO** (collection, unknown) Curated open-source tools for Architecture, Engineering, Construction and Operations (AECO): BIM, IFC, CAD, Revit, simulation, structural analysis, parametric design, digital twins, GIS, cost estimation and AI. _Use when:_ Use for floor plans, massing and design; check it against the property's own country and city. <https://github.com/awesome-aeco/Awesome-AECO> `id:awesome-aeco-awesome-aeco`
+- **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
 - **Godot4-OpenAnimationLibraries** (collection) Ready-to-use Animation libraries to retarget to bones in Godot4 _Use when:_ you want ready animation libraries to retarget to Godot 4 skeletons. <https://github.com/catprisbrey/Godot4-OpenAnimationLibraries> `id:catprisbrey-godot4-openanimationlibraries`
 - **mesh-avatar-studio** (agent-skill, MIT) Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor _Use when:_ you want a coding agent to turn one illustration into an animated 2D mesh avatar. <https://github.com/shinshin86/mesh-avatar-studio> `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection) Data recorded in the team's motion-capture sessions. _Use when:_ you want raw mocap session data to experiment with. <https://github.com/storytold/motion-capture-data> `id:storytold-motion-capture-data`

@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 48 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 49 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **claude-remotion-skill** (agent-skill, MIT) Open-source skill that teaches Claude Code, Desktop and web to create Remotion videos. _Use when:_ Claude should write Remotion video code. <https://github.com/haidrrrry/claude-remotion-skill> `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill, MIT) Interactive longform-to-shortform video creator, a Claude Code skill with Remotion-rendered output. _Use when:_ Claude should turn long videos into short-form clips with Remotion graphics. <https://github.com/AgriciDaniel/claude-shorts> `id:agricidaniel-claude-shorts`
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
+- **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
 - **Godot4-OpenAnimationLibraries** (collection) Ready-to-use Animation libraries to retarget to bones in Godot4 _Use when:_ you want ready animation libraries to retarget to Godot 4 skeletons. <https://github.com/catprisbrey/Godot4-OpenAnimationLibraries> `id:catprisbrey-godot4-openanimationlibraries`
 - **Huashu Art Motion** (agent-skill, MIT) Agent skill that writes art styles as moving pictures: 36 art styles, 9 explainer grammars, 8 parameterised clips and reference code for talking-head videos. Installs with npx skills add. _Use when:_ you want an agent to animate in a named art style (Monet-like, ink, pixel and others) or build a narrated explainer. <https://github.com/alchaincyf/huashu-art-motion> `id:alchaincyf-huashu-art-motion`
 - **huashu-motion** (agent-skill) Agent skill that makes a product launch film from one line, composes its own music, and opens a browser editor where you click a frame and say what to change. _Use when:_ you want a launch video generated and then revised by pointing at frames. <https://github.com/alchaincyf/huashu-motion> `id:alchaincyf-huashu-motion`

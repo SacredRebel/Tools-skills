@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 65 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 66 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,6 +29,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Editor** (app, Apache-2.0) Community managed visual editor for Babylon.js _Use when:_ you want a community visual editor for building Babylon.js scenes. <https://github.com/BabylonJS/Editor> `id:babylonjs-editor`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
 - **Freepik AI** (platform) Freepik's AI image and video tools alongside its stock library. _Use when:_ you want AI generation next to stock assets. <https://www.freepik.com/ai> `id:freepik-ai`
+- **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **geometry-script** (utility, GPL-3.0) A scripting API for Blender's Geometry Nodes _Use when:_ you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. <https://github.com/carson-katri/geometry-script> `id:carson-katri-geometry-script`
 - **glslViewer** (utility, BSD-3-Clause) Console-based GLSL Sandbox for 2D/3D shaders _Use when:_ you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. <https://github.com/patriciogonzalezvivo/glslViewer> `id:patriciogonzalezvivo-glslviewer`
 - **GodSVG** (app, MIT) Vector graphics application for structured SVG editing across all major desktop platforms. _Use when:_ you want an editor that works directly on SVG code structure. <https://github.com/MewPurPur/GodSVG> `id:mewpurpur-godsvg`

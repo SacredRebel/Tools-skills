@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Learning, examples and other
 
-Full detail for 31 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 32 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion canvas** (repository, MIT) Visualize Your Ideas With Code _Use when:_ you want to build animated explainer visuals as code and preview them in an editor. <https://github.com/motion-canvas/motion-canvas> `id:motion-canvas-motion-canvas`
 - **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
 - **oil motion** (repository, MIT) Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。 _Use when:_ you want Claude Code or Codex to build scroll- and mouse-driven web animation. <https://github.com/oil-oil/oil-motion> `id:oil-oil-oil-motion`
+- **Patch Motion Lab** (example, unknown) Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools. _Use when:_ you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. <https://patch.gg/blendi/motion-lab> `id:patch-blendi-motion-lab`
 - **procedural-animation-godot** (example, MIT) Procedural animation system for four-legged creatures in Godot 4.4. _Use when:_ Use to study how legs of a horse or fox can adapt to ground. <https://github.com/TheBogdichHD/procedural-animation-godot> `id:thebogdichhd-procedural-animation-godot`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`

@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 61 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 62 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **editor** (app, MIT) Browser-based visual editor for building WebGL, WebGPU, WebXR apps _Use when:_ you want a browser-based visual editor for WebGL, WebGPU and WebXR scenes. <https://github.com/playcanvas/editor> `id:playcanvas-editor`
 - **Editor** (app, Apache-2.0) Community managed visual editor for Babylon.js _Use when:_ you want a community visual editor for building Babylon.js scenes. <https://github.com/BabylonJS/Editor> `id:babylonjs-editor`
 - **Effekseer** (app, MIT) Particle effect editing tool and runtime for creating game visual effects, with plug-ins for many engines. _Use when:_ you want to author explosions, magic and other particle effects in an editor and play them in your game. <https://github.com/effekseer/Effekseer> `id:effekseer-effekseer`
+- **Gait Motion** (utility, MIT) Standard-library Python teaching package that generates a 27-joint skeleton's walk, jog and walk-to-jog transition as BVH files with CSV tables of ground contact and knee angle. _Use when:_ you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. <https://github.com/na-bey/gait-motion> `id:na-bey-gait-motion`
 - **Garment Tool for Blender documentation** (website) Documentation for Garment Tool, a Blender add-on that turns 2D sewing pattern curves into simulated clothes, with stitching, cloth presets and a garment library. _Use when:_ you want a Blender-based way to build and simulate garments from pattern curves. <https://joseconseco.github.io/GarmentToolDocs> `id:garment-tool-blender-docs`
 - **geometry-script** (utility, GPL-3.0) A scripting API for Blender's Geometry Nodes _Use when:_ you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. <https://github.com/carson-katri/geometry-script> `id:carson-katri-geometry-script`
 - **glslViewer** (utility, BSD-3-Clause) Console-based GLSL Sandbox for 2D/3D shaders _Use when:_ you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. <https://github.com/patriciogonzalezvivo/glslViewer> `id:patriciogonzalezvivo-glslviewer`
