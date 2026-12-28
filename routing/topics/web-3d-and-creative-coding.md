@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 228 across 16 categories
+- Entries: 230 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,9 +26,9 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (228 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (230 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (22) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
+### Agent skills and collections (23) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
@@ -45,6 +45,7 @@ Large list (228 entries): every entry is listed below in brief. Open the group f
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
+- **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
 - **Letadev parkour skill and kit** (agent-skill): a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. `id:leta-gamedev`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
@@ -148,7 +149,7 @@ Large list (228 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (74) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (75) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -183,6 +184,7 @@ Large list (228 entries): every entry is listed below in brief. Open the group f
 - **Editor** (app): you want a community visual editor for building Babylon.js scenes. `id:babylonjs-editor`
 - **Effekseer** (app): you want to author explosions, magic and other particle effects in an editor and play them in your game. `id:effekseer-effekseer`
 - **Foot locking and two-bone IK reference** (app): planted feet slide or legs pop between clips and you want readable code to adapt. `id:mulualem-tekle-ik-test`
+- **Gaffer On Games networking** (website): Read when choosing between lockstep, snapshots and state sync. `id:gaffer-on-games-networking`
 - **Gait Motion** (utility): you need a small, offline, editable walk or jog cycle to study or retarget, without motion-capture data or accounts. `id:na-bey-gait-motion`
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`

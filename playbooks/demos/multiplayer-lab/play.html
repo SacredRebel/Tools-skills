@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop and go</title><style>body{margin:0;background:#111a17;text-align:center;font-family:system-ui}
+canvas{width:min(100%,420px);touch-action:none;user-select:none}p{color:#eef}</style></head><body>
+<canvas id="c" width="360" height="600"></canvas><p>Hold the field (or space) to run. Reload for a new round.</p>
+<script type="module">
+import { Client } from './core.js';
+import { draw } from './draw.js';
+const ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host);
+const client = new Client(m => ws.readyState === 1 && ws.send(JSON.stringify(m)));
+ws.onmessage = e => client.receive(JSON.parse(e.data), performance.now());
+ws.onopen = () => { client.ping(performance.now()); setInterval(() => client.ping(performance.now()), 1000); };
+let held = false;
+const hold = on => { if (held !== on) { held = on; client.press(on, performance.now()); } };
+const c = document.getElementById('c');
+c.onpointerdown = e => { c.setPointerCapture(e.pointerId); hold(true); };
+c.onpointerup = c.onpointercancel = () => hold(false);
+addEventListener('keydown', e => e.code === 'Space' && hold(true));
+addEventListener('keyup', e => e.code === 'Space' && hold(false));
+addEventListener('blur', () => hold(false));
+(function frame() { draw(c, client.view(performance.now())); requestAnimationFrame(frame); })();
+</script></body></html>

@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Agent skills and collections
 
-Full detail for 22 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 23 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Claude Design Skillstack** (collection, MIT) Claude Code plugin marketplace of 22 3D, animation and web-design skills, including React Three Fiber, Rive, Lottie, Spline, PixiJS, PlayCanvas, Framer Motion and scroll-reveal libraries. _Use when:_ you want a broad pre-built set of 3D and animation skills installed into an agent in one go. <https://github.com/freshtechbro/claudedesignskills> `id:freshtechbro-claudedesignskills`
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
 - **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
+- **Game Creator add-multiplayer** (collection, MIT) Game-building agent skills, including one that adds PartyKit multiplayer to a Phaser or Three.js browser game. _Use when:_ a single-player browser game made with this kit needs rooms. <https://github.com/PlayableIntelligence/game-creator> `id:playableintelligence-game-creator`
 - **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
 - **opus-video-skills** (agent-skill) Video-making skills for Claude Code where every frame and note is generated in code. _Use when:_ exploring code-generated video skills. <https://github.com/tuzhechen2005/opus-video-skills> `id:tuzhechen2005-opus-video-skills`
 - **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`

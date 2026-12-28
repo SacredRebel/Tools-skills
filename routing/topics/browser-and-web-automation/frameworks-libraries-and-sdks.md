@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Frameworks, libraries and SDKs
 
-Full detail for 26 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 27 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **llm-scraper** (library, MIT) TypeScript library that turns any webpage into typed structured data using an LLM and a schema. _Use when:_ turning a webpage into typed structured data with an LLM. <https://github.com/mishushakov/llm-scraper> `id:mishushakov-llm-scraper`
 - **MidiPlayerJS** (library, MIT) MIDI parser & player engine for browser or Node. As a parser converts MIDI events into JSON. Works well with single or multitrack MIDI files. _Use when:_ you want to parse and play MIDI files in the browser. <https://github.com/grimmdude/MidiPlayerJS> `id:grimmdude-midiplayerjs`
 - **opus-recorder** (library) Library that encodes and decodes Web Audio as Ogg Opus in the browser through WebAssembly. _Use when:_ recordings must be small, good-quality Opus files made in the browser. <https://github.com/chris-rudmin/opus-recorder> `id:opus-recorder`
+- **PeerJS** (library, MIT) Wrapper that simplifies WebRTC peer connections in the browser. _Use when:_ Use for a simple two-player peer-to-peer prototype. <https://github.com/peers/peerjs> `id:peerjs`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **playwright** (framework, Apache-2.0) Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. _Use when:_ you need dependable cross-browser automation and end-to-end tests. <https://github.com/microsoft/playwright> `id:microsoft-playwright`
 - **potrace** (library, GPL-2.0) JavaScript port of Potrace for tracing bitmaps to SVG in the browser. _Use when:_ a web page must vectorize images client-side. <https://github.com/kilobtye/potrace> `id:kilobtye-potrace`

@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 113 across 25 categories
+- Entries: 117 across 25 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,9 +25,9 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (65) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
+### Agent skills and collections (66) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
 - **Awesome Claude Skills** (collection): you want to browse a large directory of ready-made Claude skills before writing your own. `id:composiohq-awesome-claude-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -81,6 +81,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **Codebase to Course** (agent-skill): someone needs to learn how a repository works through a guided page. `id:zarazhangrui-codebase-to-course`
 - **data-engineer-handbook** (collection): you need a map of data engineering resources. `id:dataexpert-io-data-engineer-handbook`
 - **ecommerce-ai-skills** (collection): you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. `id:kangise-ecommerce-ai-skills`
+- **Game Networking Resources** (collection): a specific netcode problem needs deeper reading. `id:game-networking-resources`
 - **gpt-image-2.5-for-e-commerce** (collection): you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. `id:evolink-ai-gpt-image-2-5-for-e-commerce`
 - **image2svg-awesome** (collection): you are choosing a raster-to-vector tool and want a survey of options. `id:fromtheexchange-image2svg-awesome`
 - **mg-styles-15** (collection): you want proven style prompts for motion graphics. `id:vincentwei1021-mg-styles-15`
@@ -105,7 +106,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **promptfoo** (framework): testing prompts, agents and RAG, including red-team scans, in CI. `id:promptfoo-promptfoo`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
 
-### Apps, platforms, APIs and websites (22) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (25) - full detail: [learning-and-prompting/apps-platforms-apis-and-websites.md](learning-and-prompting/apps-platforms-apis-and-websites.md)
 
 - **langfuse** (platform): you need tracing, prompt management and evals for LLM apps. `id:langfuse-langfuse`
 - **prompt-optimizer** (app): you want a tool that rewrites prompts to get better results. `id:linshenkx-prompt-optimizer`
@@ -115,7 +116,9 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **Awesome Copilot website** (website): you want to search Copilot skills and agents in a web UI instead of the repository. `id:awesome-copilot-site`
 - **Chrome Music Lab** (website): you want proven, simple interaction patterns for teaching sound and harmony visually. `id:chrome-music-lab`
 - **CymaVis** (website): you want more cymatics interface references; its frequency pages cover what the evidence says. `id:cymavis`
+- **Fast-Paced Multiplayer** (website): Read first, before writing any netcode. `id:gambetta-fast-paced-multiplayer`
 - **FlowGPT** (platform): you want to browse community-shared prompts or AI characters; quality varies and content is user-generated. `id:flowgpt`
+- **Gaffer On Games networking** (website): Read when choosing between lockstep, snapshots and state sync. `id:gaffer-on-games-networking`
 - **GPTZero** (platform): Use as one signal only, never as sole evidence. `id:gptzero`
 - **Learn Anything — Explore** (website): Discover structured learning material, topic maps, and references across technical and general subjects. `id:learn-anything-explore`
 - **Luma: 50 AI video prompts** (website): you want prompt examples to adapt for brand videos. `id:luma-50-ai-video-prompts`
@@ -123,6 +126,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **Practical Malware Analysis & Triage (TCM Security)** (website): you want a guided video course for malware triage; the labs are free on GitHub as huskyhacks-pmat-labs. `id:tcm-pmat-course`
 - **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
 - **sonic-pi** (app): making music by writing code. `id:sonic-pi-net-sonic-pi`
+- **Source Multiplayer Networking** (website): Read when tuning hit registration and interpolation delay. `id:valve-source-multiplayer-networking`
 - **The Coding Train: Islamic Star Patterns** (website): you want a step-by-step tutorial to build star patterns in code. `id:the-coding-train-islamic-star-patterns`
 - **The Tonnetz Environment (paper)** (website): you want the maths behind circle-of-fifths, chromatic circle and Tonnetz torus representations. `id:the-tonnetz-environment-paper`
 - **Tonnetz (IMAGINARY)** (website): you want a reference for how the Tonnetz places notes by thirds and fifths, with source code you can study. `id:tonnetz-imaginary`

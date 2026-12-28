@@ -15,5 +15,8 @@ Read by an AI agent from post text, on-screen text and sampled frames. Audio was
 | [DhbFapateJF](https://www.instagram.com/reel/DhbFapateJF/) | holcdenis | Snow rally, twelve techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | - |
 | [DhW7PdXTx3u](https://www.instagram.com/reel/DhW7PdXTx3u/) | ali.builds.things | Pirate chase, twelve techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | Prompts (comment-gated) |
 | [DhPKVtHNrFF](https://www.instagram.com/reel/DhPKVtHNrFF/) | twentyai.xyz | Jungle cabin, eleven keywords | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | - |
+| [DhdCwL4TEg4](https://www.instagram.com/reel/DhdCwL4TEg4/) | ali.builds.things | Eight multiplayer words on two phones | 27 catalog entries; [playbook](../../playbooks/notes/multiplayer-for-a-web-game.md); [lab](../../playbooks/demos/multiplayer-lab/README.md) | Eight prompts, code and game (comment-gated) |
 
 The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR materials, cloth simulation, GPU instancing, depth absorption, raymarched clouds, GPU particles, fractal lightning, Voronoi fracture, inverse kinematics.
+
+The multiplayer reel's eight words: WebSocket, authoritative server, client-side prediction, interpolation, clock synchronization, lag compensation, matchmaking, spectator mode.

@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Apps, platforms, APIs and websites
 
-Full detail for 53 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 54 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Shopify AI Toolkit docs** (website) Shopify's AI Toolkit documentation: install the official skills with npx skills add Shopify/shopify-ai-toolkit, or connect the local Dev MCP server (no authentication) to Claude Code, Codex, Cursor and others. _Use when:_ giving an agent accurate Shopify API and theme knowledge. <https://shopify.dev/docs/api/ai-toolkit> `id:shopify-ai-toolkit-docs`
 - **Skill_Seekers** (utility, MIT) Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection _Use when:_ you want to turn documentation sites, repos or PDFs into agent skills. <https://github.com/yusufkaraaslan/Skill_Seekers> `id:yusufkaraaslan-skill-seekers`
 - **skills.sh** (website) Directory for discovering and installing agent skills, with a skills CLI used by several skill packs for installation. _Use when:_ you want to find or install published agent skills from a public directory instead of copying folders by hand. <https://skills.sh/> `id:skills-sh`
+- **SpacetimeDB** (platform, BUSL-1.1) Database that runs server logic as modules and syncs state to clients, shipping agent skills for server and client languages; source-available, not open source. _Use when:_ game state should live in one database-server; read the license first. <https://github.com/clockworklabs/SpacetimeDB> `id:spacetimedb`
 - **T3 Code** (app) Interface that runs coding agents on your machine (Claude Code, Codex, Cursor, OpenCode and any ACP agent) with desktop, web and phone clients and threads that can hand tasks between agents. _Use when:_ you want one fast front end for several coding agents instead of separate terminals. <https://github.com/pingdotgg/t3code> `id:pingdotgg-t3code`
 - **ultracodex** (utility, Apache-2.0) Run Claude Code workflow scripts, unmodified, on the OpenAI Codex CLI — fable plans, codex executes, fable verifies. Parallel agent fleets, builder–verifier loops, token budgets, full-screen TUI. _Use when:_ you want to run Claude Code workflow scripts unchanged on the OpenAI Codex CLI. <https://github.com/YuanpingSong/ultracodex> `id:yuanpingsong-ultracodex`
 - **vibe kanban** (app, Apache-2.0) Get 10X more out of Claude Code, Codex or any coding agent _Use when:_ Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. <https://github.com/BloopAI/vibe-kanban> `id:github-bloopai-vibe-kanban`

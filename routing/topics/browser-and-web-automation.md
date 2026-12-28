@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 94 across 19 categories
+- Entries: 95 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (95 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (26) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (27) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
 
 - **browser-use** (framework): an LLM must operate a real browser to finish web tasks. `id:browser-use-browser-use`
 - **Crawl4AI** (framework): pages can be read directly and you need clean text for an agent. `id:unclecode-crawl4ai`
@@ -69,6 +69,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **llm-scraper** (library): turning a webpage into typed structured data with an LLM. `id:mishushakov-llm-scraper`
 - **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`
 - **opus-recorder** (library): recordings must be small, good-quality Opus files made in the browser. `id:opus-recorder`
+- **PeerJS** (library): Use for a simple two-player peer-to-peer prototype. `id:peerjs`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **playwright** (framework): you need dependable cross-browser automation and end-to-end tests. `id:microsoft-playwright`
 - **potrace** (library): a web page must vectorize images client-side. `id:kilobtye-potrace`

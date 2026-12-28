@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 65 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 66 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -56,6 +56,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Codebase to Course** (agent-skill, unknown) Claude Code skill that turns a codebase into a single-page interactive HTML course with animations, quizzes and plain-English code translations. _Use when:_ someone needs to learn how a repository works through a guided page. <https://github.com/zarazhangrui/codebase-to-course> `id:zarazhangrui-codebase-to-course`
 - **data-engineer-handbook** (collection) This is a repo with links to everything you'd ever want to learn about data engineering _Use when:_ you need a map of data engineering resources. <https://github.com/DataExpert-io/data-engineer-handbook> `id:dataexpert-io-data-engineer-handbook`
 - **ecommerce-ai-skills** (collection, CC0-1.0) Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-constraint ontology, and 9 skills as a Claude Code plugin or over MCP. Factual claims are dated and CI-verified. CC0. _Use when:_ you want a read-and-install knowledge base for cross-border e-commerce with guides, prompts and skills. <https://github.com/kangise/ecommerce-ai-skills> `id:kangise-ecommerce-ai-skills`
+- **Game Networking Resources** (collection, unknown) Curated list of articles and talks on game networking. _Use when:_ a specific netcode problem needs deeper reading. <https://github.com/ThusSpokeNomad/GameNetworkingResources> `id:game-networking-resources`
 - **gpt-image-2.5-for-e-commerce** (collection) GPT Image 2.5 for e-commerce: prompt cookbook for listing photos, model try-on, product showcases, interaction scenes, and social commerce creatives. _Use when:_ you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. <https://github.com/Evolink-AI/gpt-image-2.5-for-e-commerce> `id:evolink-ai-gpt-image-2-5-for-e-commerce`
 - **image2svg-awesome** (collection) Curated list of tools and apps for converting raster images (JPG, PNG) to vector SVG through image tracing, with tips for preprocessing low-resolution images. _Use when:_ you are choosing a raster-to-vector tool and want a survey of options. <https://github.com/fromtheexchange/image2svg-awesome> `id:fromtheexchange-image2svg-awesome`
 - **mg-styles-15** (collection, MIT) 15 motion design styles, each made by an AI model writing code from one prompt; a reference for style prompts. _Use when:_ you want proven style prompts for motion graphics. <https://github.com/Vincentwei1021/mg-styles-15> `id:vincentwei1021-mg-styles-15`

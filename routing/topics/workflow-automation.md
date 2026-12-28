@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 77 across 16 categories
+- Entries: 78 across 17 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-Large list (77 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
@@ -74,7 +74,7 @@ Large list (77 entries): every entry is listed below in brief. Open the group fi
 - **ruflo** (framework): you need multi-agent swarms coordinated on top of Claude Code. `id:ruvnet-ruflo`
 - **swarms** (framework): you need multi-agent orchestration patterns in Python. `id:kyegomez-swarms`
 
-### Apps, platforms, APIs and websites (35) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (36) - full detail: [workflow-automation/apps-platforms-apis-and-websites.md](workflow-automation/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **airflow** (platform): scheduling and monitoring batch data pipelines. `id:apache-airflow`
@@ -90,6 +90,7 @@ Large list (77 entries): every entry is listed below in brief. Open the group fi
 - **Agent orchestration for software teams (Replicas)** (website): choosing how to delegate work across many agents. `id:agent-orchestration-for-software-teams-replicas`
 - **agent-orchestrator** (app): you want to plan, run and supervise many agents from task to merged PR. `id:orchestratorinc-agent-orchestrator`
 - **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
+- **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
 - **AI clipping ComfyUI nodes** (utility): your video pipeline already lives in ComfyUI. `id:anil-matcha-ai-clipping-comfyui`
 - **Airtable** (platform): a team needs a hosted no-code database; github-gristlabs-grist-core is the self-hosted alternative. `id:airtable`
 - **Anthropic: building effective agents** (website): architecting multi-agent systems and deciding between workflows and autonomous agents. `id:anthropic-building-effective-agents`

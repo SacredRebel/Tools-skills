@@ -4,6 +4,7 @@
 - [Make a generated 3D scene real one named technique at a time](3d-realism-keyword-ladder.md) - Replace vague requests such as make it realistic with named rendering techniques, switched on one by one in the same scene and compared. (documented)
 - [Agent loop for store ads](ai-store-and-ads-loop.md) - Connect the store and ad account, let an agent study results and brand material, draft new creatives, and keep a person on approval and spend. (documented)
 - [Anatomy of a working system, a portfolio showcase method](anatomy-of-a-working-system.md) - Show each service as an interactive machine a visitor can run, slow down and inspect, then export short loops from it. (documented)
+- [Multiplayer for a real-time web game](multiplayer-for-a-web-game.md) - Eight netcode ideas, the order to build them in, the tools for each, and a working reference lab. (documented)
 - [No-show system for a trade business](no-show-system-for-trades.md) - An automated confirm, remind, on-the-way and refill loop for booked visits, pitched as a service to sell to electricians and other local trades. (documented)
 - [One typed line to an explainer reel](one-line-to-a-reel.md) - A seven-step routine for making narrated, captioned explainer reels by prompting a coding agent inside a prepared video project. (documented)
 - [Flowing third-person parkour, broken down into moves](parkour-movement-tachyon-flow.md) - A 56 second parkour gameplay reel broken into moves with game movement theory and the clips and kits that can rebuild them. (documented)

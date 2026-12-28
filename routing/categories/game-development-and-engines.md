@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 80 | Featured: 7
+- Entries: 107 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,12 +28,17 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (80 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (3) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
+### Agent skills and collections (8) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Claude Code Game Studios** (agent-skill): you want structure, review passes and specialist roles around solo game development with Claude. `id:donchitos-claude-code-game-studios`
+- **Claude Game Skills** (agent-skill): an agent must pick a netcode model before building a co-op or versus web game. `id:xyloforge-claude-game-skills`
+- **Cloudflare skills** (collection): game rooms will run on Cloudflare Durable Objects. `id:cloudflare-skills`
+- **Colyseus agent skill** (agent-skill): an agent is writing a Colyseus game, so it does not use outdated APIs. `id:colyseus-agent-skill`
+- **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
+- **Game Networking Resources** (collection): a specific netcode problem needs deeper reading. `id:game-networking-resources`
 - **Letadev parkour skill and kit** (agent-skill): a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. `id:leta-gamedev`
 
 ### MCP servers and agent tools (2) - full detail: [game-development-and-engines/mcp-servers-and-agent-tools.md](game-development-and-engines/mcp-servers-and-agent-tools.md)
@@ -41,7 +46,7 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **godot-mcp** (agent-tool): you want an agent to drive Godot directly while building a game. `id:coding-solo-godot-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 
-### Frameworks, libraries and SDKs (43) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (58) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -55,6 +60,9 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **ecctrl** (library): a React Three Fiber game needs walking, driving or drone-style flight on Rapier. `id:pmndrs-ecctrl`
 - **EventCenterPlugin** (library): an Unreal project needs to react to events from outside the engine. `id:storytold-eventcenterplugin`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
+- **FishNet** (library): a Unity game wants a Mirror alternative with prediction features. `id:fishnet`
+- **GameNetworkingSockets** (library): Use for native C++ games needing their own transport. `id:gamenetworkingsockets`
+- **geckos.io** (library): lost packets should be skipped rather than delay later ones. `id:geckos-io`
 - **godot-motion-matching** (library): Use only in Godot when blend trees feel stiff. `id:guilhermegsousa-godot-motion-matching`
 - **howler.js** (library): Use for hoofbeats, wind, footsteps and music. `id:goldfire-howler-js`
 - **Kinema** (framework): Use as a working reference for good movement feel, or as a starting point. `id:2600th-kinema`
@@ -63,17 +71,26 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **Mirror** (library): Use for Unity multiplayer without per-user SaaS costs or lock-in. `id:mirror-networking`
 - **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
+- **Netcode for GameObjects** (library): Use for Unity games that stay with first-party networking. `id:unity-netcode-gameobjects`
+- **netfox** (library): Use for Godot games that need prediction and rollback. `id:netfox`
+- **NetplayJS** (framework): a small deterministic web game should use rollback. `id:netplayjs`
 - **nipplejs** (library): the game must be playable on a phone. `id:yoannmoinet-nipplejs`
 - **NOSHOT First Person Controller** (library): Use for first-person parkour movement in Godot. `id:godot-noshot-controller`
+- **Open Match** (framework): Use as a reference when designing skill-based matchmaking at scale. `id:open-match`
 - **OpenAL Soft** (library): Use for positional/spatial audio in custom engines or games without built-in 3D sound. `id:openal-soft`
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
+- **PartyKit and PartyServer** (framework): you want one server object per room without running your own machines. `id:partykit`
+- **PeerJS** (library): Use for a simple two-player peer-to-peer prototype. `id:peerjs`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
+- **Playroom Kit** (sdk): Use for casual party games or prototypes; not when the server must enforce rules. `id:playroom-kit`
 - **ply2d** (library): pixel art should become a turnable pseudo-3D object in a page or game. `id:danielwh2-ply2d`
 - **Recast Navigation** (library): enemies and NPCs must find their way around arbitrary level geometry. `id:recastnavigation-recastnavigation`
 - **recast-navigation-js** (library): many creatures must path around terrain and each other. `id:isaac-mason-recast-navigation-js`
 - **Runtime Audio Importer** (library): an Unreal game must load audio files that were not packaged with the build. `id:storytold-runtimeaudioimporter`
 - **Runtime Files Downloader** (library): an Unreal game needs to fetch files from a server at runtime. `id:storytold-runtimefilesdownloader`
 - **SDL** (library): building custom engine technology or needing direct control of windowing, input and audio across platforms. `id:sdl2`
+- **Snapshot Interpolation** (library): remote players stutter and you want ready-made interpolation. `id:geckos-snapshot-interpolation`
+- **Socket.IO** (library): Use for turn-based or casual games that need reconnection more than custom netcode. `id:socket-io`
 - **Sprite stack engine** (library): you want a lightweight pseudo-3D sprite-stack renderer a chat agent can extend. `id:loktar00-sprite-stack-engine`
 - **Steamworks** (sdk): shipping on Steam — required for its platform features beyond basic upload. `id:steamworks`
 - **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
@@ -81,25 +98,35 @@ Large list (80 entries): every entry is listed below in brief. Open the group fi
 - **three-gamepad-controls** (library): Use to add controller support to a three.js game. `id:luckasnix-three-gamepad-controls`
 - **three-pathfinding** (library): Use for simple pathfinding over a prepared navmesh. `id:donmccurdy-three-pathfinding`
 - **three-player-controller** (library): a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. `id:hh-hang-three-player-controller`
+- **Trystero** (library): Use for serverless co-op among friends where cheating does not matter. `id:trystero`
 - **UE4-OSC** (library): Unreal needs to talk OSC with music or lighting software. `id:storytold-ue4-osc`
 - **UnrealZeroMQ** (library): an Unreal project must exchange messages with external processes over ZeroMQ. `id:storytold-unrealzeromq`
+- **uWebSockets.js** (library): one server process must hold very many connections. `id:uwebsockets-js`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
+- **ws** (library): writing your own game protocol on Node.js. `id:websockets-ws`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (17) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (24) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
+- **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
 - **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
+- **Edgegap** (platform): dedicated servers need regional hosting without running a cluster. `id:edgegap`
 - **Effekseer** (app): you want to author explosions, magic and other particle effects in an editor and play them in your game. `id:effekseer-effekseer`
+- **Fast-Paced Multiplayer** (website): Read first, before writing any netcode. `id:gambetta-fast-paced-multiplayer`
 - **FMOD** (platform): audio ambition exceeds engine basics — adaptive scores, bus mixing, audio-engineer workflows. `id:fmod`
 - **Foot locking and two-bone IK reference** (app): planted feet slide or legs pop between clips and you want readable code to adapt. `id:mulualem-tekle-ik-test`
+- **Gaffer On Games networking** (website): Read when choosing between lockstep, snapshots and state sync. `id:gaffer-on-games-networking`
 - **itch.io** (platform): Use for friction-free publishing of prototypes and indie games, and for sourcing affordable niche assets. `id:itch-io`
 - **Material Maker** (app): you need to author tileable PBR textures and materials for a game or 3D scene without Substance. `id:rodzill4-material-maker`
 - **mod.io** (platform): a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. `id:mod-io`
 - **Photon** (platform): multiplayer must work at scale quickly and managed infrastructure beats running your own servers. `id:photon-engine`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
+- **Rivet** (platform): each match should be its own stateful actor you can self-host. `id:rivet`
 - **Sketchbook** (app): Use as a reading reference for character state design and vehicle enter and exit; it is archived. `id:swift502-sketchbook`
+- **Source Multiplayer Networking** (website): Read when tuning hit registration and interpolation delay. `id:valve-source-multiplayer-networking`
+- **SpacetimeDB** (platform): game state should live in one database-server; read the license first. `id:spacetimedb`
 - **Third-person controller in a Gaussian splat scene** (app): a character must walk inside a splat capture of a real place. `id:icurtis1-third-person-controller-splat`
 - **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
 - **three.js animation examples** (app): you need the reference way to blend, layer or retarget clips before adding a library. `id:threejs-official-animation-examples`

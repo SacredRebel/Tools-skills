@@ -1,10 +1,15 @@
 # Game Development & Engines: Agent skills and collections
 
-Full detail for 3 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 8 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Awesome GameDev Agent Skills** (agent-skill, Apache-2.0) Collection of game-development AI agent skills and a skill router covering Godot, Unity, Unreal, Roblox, Three.js, Phaser and additional engines; upstream README describes 79 skills. _Use when:_ Equip a coding agent with game-engine-specific implementation, debugging and development guidance. <https://github.com/gamedev-skills/awesome-gamedev-agent-skills> `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Claude Code Game Studios** (agent-skill, MIT) Turns a Claude Code session into a coordinated game-dev studio of 49 agents, 74 skills, hooks and rules, with design reviews and QA gates; can build a playable browser game from a one-page brief. _Use when:_ you want structure, review passes and specialist roles around solo game development with Claude. <https://github.com/Donchitos/Claude-Code-Game-Studios> `id:donchitos-claude-code-game-studios`
+- **Claude Game Skills** (agent-skill, MIT) Claude Code skills for web games, including a real-time multiplayer guide on choosing a netcode model and testing with lag. _Use when:_ an agent must pick a netcode model before building a co-op or versus web game. <https://github.com/Xyloforge/claude-game-skills> `id:xyloforge-claude-game-skills`
+- **Cloudflare skills** (collection, Apache-2.0) Official Cloudflare agent skills, including Durable Objects for stateful WebSocket rooms. _Use when:_ game rooms will run on Cloudflare Durable Objects. <https://github.com/cloudflare/skills> `id:cloudflare-skills`
+- **Colyseus agent skill** (agent-skill, MIT) Official Agent Skill teaching the Colyseus 0.18 room, state, client and netcode APIs, including prediction and lag compensation. _Use when:_ an agent is writing a Colyseus game, so it does not use outdated APIs. <https://github.com/colyseus/skill> `id:colyseus-agent-skill`
+- **Game Creator add-multiplayer** (collection, MIT) Game-building agent skills, including one that adds PartyKit multiplayer to a Phaser or Three.js browser game. _Use when:_ a single-player browser game made with this kit needs rooms. <https://github.com/PlayableIntelligence/game-creator> `id:playableintelligence-game-creator`
+- **Game Networking Resources** (collection, unknown) Curated list of articles and talks on game networking. _Use when:_ a specific netcode problem needs deeper reading. <https://github.com/ThusSpokeNomad/GameNetworkingResources> `id:game-networking-resources`
 - **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
 

@@ -1,6 +1,6 @@
 # Workflow automation and orchestration: Apps, platforms, APIs and websites
 
-Full detail for 35 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
+Full detail for 36 entries. Back to the index: [../workflow-automation.md](../workflow-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Agent orchestration for software teams (Replicas)** (website) Comparison of orchestration patterns: subagents, agent teams, dynamic workflows, git worktrees with tmux, provider clouds and orchestration platforms, with when each fits. Published by an orchestration vendor. _Use when:_ choosing how to delegate work across many agents. <https://replicas.dev/resources/agent-orchestration> `id:agent-orchestration-for-software-teams-replicas`
 - **agent-orchestrator** (app, Apache-2.0) Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents. _Use when:_ you want to plan, run and supervise many agents from task to merged PR. <https://github.com/OrchestratorInc/agent-orchestrator> `id:orchestratorinc-agent-orchestrator`
 - **Agents Office** (app, PolyForm Noncommercial (plus Sahni.ai terms; non-permissive)) Isometric 3D office visualization that drives headless Claude Code and Codex agents: six departments with 35 agent roles, markdown-brain memory, and a three.js office floor where agents visibly work at desks. _Use when:_ you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. <https://github.com/ajsahni/agents-office> `id:ajsahni-agents-office`
+- **Agones** (platform, Apache-2.0) Kubernetes-based hosting and scaling of dedicated game servers. _Use when:_ you run many dedicated server processes on a cluster. <https://github.com/googleforgames/agones> `id:agones`
 - **AI clipping ComfyUI nodes** (utility, MIT) ComfyUI nodes for AI video clipping that turn long videos and podcasts into short clips, an Opus Clip alternative inside ComfyUI workflows. _Use when:_ your video pipeline already lives in ComfyUI. <https://github.com/Anil-matcha/ai-clipping-comfyui> `id:anil-matcha-ai-clipping-comfyui`
 - **Airtable** (platform) Spreadsheet-database hybrid for building collaborative apps, workflows and AI agents on structured data. _Use when:_ a team needs a hosted no-code database; github-gristlabs-grist-core is the self-hosted alternative. <https://www.airtable.com/> `id:airtable`
 - **Anthropic: building effective agents** (website) Anthropic's guide to agent and workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and when to keep things simple. _Use when:_ architecting multi-agent systems and deciding between workflows and autonomous agents. <https://www.anthropic.com/engineering/building-effective-agents> `id:anthropic-building-effective-agents`

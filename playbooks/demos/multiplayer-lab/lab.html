@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiplayer lab: two phones, one referee</title>
+<style>body{font-family:system-ui;background:#111a17;color:#eef;max-width:640px;margin:0 auto;padding:16px}
+.phones{display:flex;gap:12px}figure{flex:1;margin:0;min-width:0}canvas{width:100%;border-radius:12px;touch-action:none;display:block}
+button{width:100%;padding:16px;margin-top:8px;font-size:1rem;border:0;border-radius:10px;background:#4cc9f0;user-select:none;touch-action:none}
+label{display:block;margin:8px 0}input[type=range]{width:100%}#reset{background:#f4d35e}</style></head><body>
+<h1>Two phones, one referee</h1>
+<p>Hold a button to run. Let go before the field turns red. Switch a feature off, start a new round and feel what it did.</p>
+<div class="phones">
+<figure><figcaption>Your phone (A key)</figcaption><canvas id="c0" width="260" height="420"></canvas><button id="b0">Hold to run</button></figure>
+<figure><figcaption>Friend's phone (L key)</figcaption><canvas id="c1" width="260" height="420"></canvas><button id="b1">Hold to run</button></figure>
+</div>
+<label>Your one-way delay: <output id="o0"></output> ms<input id="l0" type="range" min="0" max="280" value="120"></label>
+<label>Friend's one-way delay: <output id="o1"></output> ms<input id="l1" type="range" min="0" max="280" value="200"></label>
+<label><input id="predict" type="checkbox" checked> Client-side prediction</label>
+<label><input id="interp" type="checkbox" checked> Interpolation</label>
+<label><input id="lag" type="checkbox" checked> Lag compensation</label>
+<button id="reset">New round</button>
+<script type="module">
+import { Room, Client, link, CFG } from './core.js';
+import { draw } from './draw.js';
+const $ = id => document.getElementById(id), now = () => performance.now();
+let room, phones, timers = [];
+function start() {
+  timers.forEach(clearInterval);
+  room = new Room({ lagComp: $('lag').checked, seats: 2, seed: Date.now() });
+  phones = ['you', 'friend'].map((id, n) => {
+    let client; const delay = () => +$('l' + n).value;
+    const down = link((m, t) => client.receive(m, t), delay, 15), up = link((m, t) => room.receive(id, m, t), delay, 15);
+    client = new Client(m => up.send(m, now()), { predict: $('predict').checked, interpolate: $('interp').checked });
+    room.join(id, now(), m => down.send(m, now()));
+    client.ping(now());
+    return { client, up, down, held: false };
+  });
+  timers = [setInterval(() => room.tick(now()), CFG.TICK), setInterval(() => phones.forEach(p => p.client.ping(now())), 1000)];
+}
+function hold(n, on) { const p = phones[n]; if (p.held !== on) { p.held = on; p.client.press(on, now()); } }
+[0, 1].forEach(n => {
+  const b = $('b' + n);
+  b.onpointerdown = e => { b.setPointerCapture(e.pointerId); hold(n, true); };
+  b.onpointerup = b.onpointercancel = () => hold(n, false);
+});
+const keys = { a: 0, l: 1 };
+addEventListener('keydown', e => e.key in keys && hold(keys[e.key], true));
+addEventListener('keyup', e => e.key in keys && hold(keys[e.key], false));
+$('reset').onclick = start; ['predict', 'interp', 'lag'].forEach(id => $(id).onchange = start);
+function frame() {
+  const t = now();
+  phones.forEach((p, n) => { p.up.pump(t); p.down.pump(t); draw($('c' + n), p.client.view(t)); $('o' + n).textContent = $('l' + n).value; });
+  requestAnimationFrame(frame);
+}
+start(); frame();
+</script></body></html>
