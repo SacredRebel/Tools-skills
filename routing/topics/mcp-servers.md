@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 230 across 34 categories
+- Entries: 249 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,9 +27,9 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (230 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (249 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (17) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
+### Agent skills and collections (19) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
 - **awesome mcp servers** (collection): Discover and compare MCP servers for specific tools and workflows; review source trust. `id:github-punkpeye-awesome-mcp-servers`
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
@@ -44,12 +44,14 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **claude plugins official** (collection): Find Anthropic-maintained Claude Code plugin listings. `id:github-anthropics-claude-plugins-official`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
 - **GojiberryAI Sales OS** (agent-skill): you want a ready team of agents for prospecting and outreach and already use or accept GojiberryAI. `id:romangojiberryai-gojiberryai-sales-os`
+- **hyperrealistic3d** (agent-skill): modelling a hero prop to realistic standard. `id:hyper3dp-hyperrealistic3d`
+- **jithinolickal/blender** (agent-skill): driving Blender from an agent for general 3D work. `id:jithinolickal-blender`
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
 - **mcp** (collection): an agent should work with AWS services through official MCP servers. `id:awslabs-mcp`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 
-### MCP servers and agent tools (134) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (151) - full detail: [mcp-servers/mcp-servers-and-agent-tools.md](mcp-servers/mcp-servers-and-agent-tools.md)
 
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
@@ -82,6 +84,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **Revit MCP (Original)** (agent-tool): Connecting an AI assistant to Revit modeling workflows; inspect archived upstream before considering it for a new integration. `id:revit-mcp-original`
 - **Spectral** (agent-tool): you want MCP tools for an app that has no public API, for an account and service you are allowed to automate. `id:spectral-mcp-spectral`
 - **Video Studio Editor** (agent-tool): Claude should cut, caption and reformat videos by itself and check its own output. `id:maowiz-video-studio-editor`
+- **3d-asset-server** (agent-tool): a tool needs one search endpoint across asset sites. `id:arielshad-3d-asset-server`
 - **Adobe Premiere Pro MCP** (agent-tool): an agent should edit in Premiere Pro. `id:hetpatel-11-adobe-premiere-pro-mcp`
 - **ads-mcp** (agent-tool): an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. `id:amekala-ads-mcp`
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
@@ -93,12 +96,15 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **beehiiv MCP server** (agent-tool): an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what `id:beehiiv-mcp`
 - **better-design** (agent-tool): an agent should apply a consistent design system through an MCP server and shadcn registry. `id:marvkr-better-design`
 - **BIMwright RVT MCP** (agent-tool): Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. `id:bimwright-rvt-mcp`
+- **blender-assets-mcp** (agent-tool): dressing a Blender scene with free assets. `id:timothefcn-blender-assets-mcp`
 - **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
 - **BrowserForge MCP** (agent-tool): an agent needs your logged-in browser with click-to-approve safety and API capture. `id:zoghlamimostafa-browserforge-mcp`
+- **cc0-mcp** (agent-tool): you need CC0-only asset search from an agent or script. `id:3dcghub-cc0-mcp`
 - **Cesium ion MCP server** (agent-tool): an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. `id:cesium-ion-mcp-server`
 - **claude-context** (agent-tool): Claude Code should search an entire codebase semantically through MCP. `id:zilliztech-claude-context`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
 - **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
+- **comfyui-mcp** (agent-tool): generating textures or concept targets through ComfyUI. `id:artokun-comfyui-mcp`
 - **context7** (agent-tool): Retrieve up-to-date library documentation as context in an AI coding workflow. `id:github-upstash-context7`
 - **cursor-talk-to-figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:grab-cursor-talk-to-figma-mcp`
 - **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
@@ -113,12 +119,15 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **ffmpeg-mcp-lite** (agent-tool): you need a small, simple ffmpeg MCP. `id:kevinwatt-ffmpeg-mcp-lite`
 - **figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:matthewdailey-figma-mcp`
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
+- **game-asset-mcp (local library)** (agent-tool): agents must find assets already on disk. `id:jbcom-game-asset-mcp`
+- **game-assets MCP** (agent-tool): an agent needs free models, textures, sky or sound from many libraries. `id:rare-works-game-assets`
 - **GenAI Toolbox for Databases** (agent-tool): agents need controlled MCP access to databases such as Postgres, MySQL and BigQuery. `id:googleapis-genai-toolbox`
 - **GIMP MCP** (agent-tool): you want an agent to edit images in GIMP and check its own results as it goes. `id:gimp-mcp-gimp-mcp`
 - **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
 - **github mcp server** (agent-tool): Work with authorized GitHub repositories and workflows through GitHub's official MCP server. `id:github-github-github-mcp-server`
 - **GitMCP** (agent-tool): an AI coding tool keeps guessing at a library's API and you want it to read the repo's own docs via MCP. `id:idosal-git-mcp`
 - **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
+- **godot-ai** (agent-tool): an agent works inside the Godot editor. `id:hi-godot-godot-ai`
 - **godot-mcp** (agent-tool): you want an MCP server plus Godot plugin for AI-assisted game development. `id:tomyud1-godot-mcp`
 - **Godot-MCP** (agent-tool): you want an MCP that lets an assistant create and edit Godot game projects. `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
@@ -128,6 +137,7 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **ios-icon-mcp** (agent-tool): you want an MCP client to reorganise an iPhone's home screen layout. `id:huangzheng2016-ios-icon-mcp`
 - **iphone-mcp** (agent-tool): an agent should drive an iPhone's apps and screen through Appium via MCP for testing or personal automation. `id:lakr233-iphone-mcp`
 - **iphone-use** (agent-tool): an agent should operate a connected iPhone for tasks and tests. `id:leeguooooo-iphone-use`
+- **IvanMurzak Unity-MCP** (agent-tool): one MCP stack should cover several engines. `id:ivanmurzak-unity-mcp`
 - **KiCAD-MCP-Server** (agent-tool): an agent should design PCBs with KiCad through MCP. `id:mixelpixx-kicad-mcp-server`
 - **KinoPipe MCP** (agent-tool): an agent needs cloud video editing without local ffmpeg. `id:nicolascoutureau-kinopipe-mcp`
 - **magic mcp** (agent-tool): Use only to keep old Magic MCP configs working; new setups should use the 21st MCP through the 21st CLI. `id:21st-dev-magic-mcp`
@@ -135,12 +145,14 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **mcp** (agent-tool): an MCP client should control your local browser. `id:browsermcp-mcp`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
+- **MCP for Unity** (agent-tool): an agent works inside Unity. `id:coplaydev-unity-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **mcp-gateway** (agent-tool): you want to run and secure MCP servers in containers. `id:docker-mcp-gateway`
 - **mcp-playwright** (agent-tool): you want a Playwright MCP with extra browser and API testing tools. `id:executeautomation-mcp-playwright`
 - **mcp-server-cloudflare** (agent-tool): an agent should manage Cloudflare Workers and settings. `id:cloudflare-mcp-server-cloudflare`
 - **mcp-server-kubernetes** (agent-tool): an agent should inspect and manage a Kubernetes cluster. `id:flux159-mcp-server-kubernetes`
 - **mcp-youtube** (agent-tool): an agent researches YouTube channels and videos cheaply. `id:kirbah-mcp-youtube`
+- **Meshy MCP server** (agent-tool): a specific prop does not exist in free libraries. `id:meshy-dev-meshy-mcp-server`
 - **mitmproxy-mcp (snapspecter)** (agent-tool): Claude should read live proxy traffic from your own testing. `id:snapspecter-mitmproxy-mcp`
 - **nanobanana-mcp-server** (agent-tool): an agent should generate or edit images with Google's Gemini image models through MCP. `id:zhongweili-nanobanana-mcp-server`
 - **Netlify MCP server** (agent-tool): Claude should deploy a finished static site straight to Netlify. `id:netlify-mcp-server`
@@ -148,6 +160,8 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **NVIDIA SkillSpector** (agent-tool): Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. `id:nvidia-skillspector`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 - **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
+- **Poly Pizza MCP** (agent-tool): an agent needs quick GLB props. `id:matthewhallcom-poly-pizza-mcp`
+- **polyhaven-mcp** (agent-tool): only Poly Haven is needed. `id:rn0000-polyhaven-mcp`
 - **postgres-mcp** (agent-tool): an agent should query and tune Postgres safely. `id:crystaldba-postgres-mcp`
 - **PostHog MCP** (agent-tool): an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. `id:posthog-mcp`
 - **premiere-pro-mcp** (agent-tool): Use as an alternative Premiere MCP to compare. `id:leancoderkavy-premiere-pro-mcp`
@@ -169,12 +183,17 @@ Large list (230 entries): every entry is listed below in brief. Open the group f
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 - **terraform-mcp-server** (agent-tool): an agent writes or reviews Terraform with registry data. `id:hashicorp-terraform-mcp-server`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
+- **three.ws 3D Toolkit MCP** (agent-tool): you want draw calls and triangles with each screenshot. `id:nirholas-three-ws-3d-toolkit`
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
+- **ThreeNative Asset MCP** (agent-tool): an agent should fetch CC0 materials itself. `id:threenativehq-threenative-asset-mcp`
+- **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
+- **Tripo MCP** (agent-tool): generating a model with Tripo from an agent. `id:vast-ai-research-tripo-mcp`
 - **TubeLab YouTube MCP** (agent-tool): Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. `id:tubelab-youtube-mcp`
 - **Twilio MCP** (agent-tool): Claude should send texts and manage calls and numbers through Twilio. `id:twilio-labs-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 - **Unreal_mcp** (agent-tool): you want a broad MCP server for automating the Unreal Editor. `id:chir24-unreal-mcp`
+- **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 - **unreal-mcp** (agent-tool): you want an AI client to control Unreal Engine through natural language via MCP. `id:chongdashu-unreal-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **Vapi MCP server** (agent-tool): Claude should create assistants and place or schedule real outbound calls through Vapi. `id:vapiai-mcp-server`

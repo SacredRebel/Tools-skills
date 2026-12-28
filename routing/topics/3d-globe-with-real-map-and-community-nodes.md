@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 167 across 19 categories
+- Entries: 193 across 19 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,43 +42,62 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (167 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (193 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (4) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
+### Agent skills and collections (6) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **maplibre-agent-skills** (agent-skill): you want community agent skills that teach an AI coding assistant to write correct MapLibre GL JS code. `id:maplibre-maplibre-agent-skills`
 - **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
+- **hyperrealistic3d** (agent-skill): modelling a hero prop to realistic standard. `id:hyper3dp-hyperrealistic3d`
+- **jithinolickal/blender** (agent-skill): driving Blender from an agent for general 3D work. `id:jithinolickal-blender`
 
-### MCP servers and agent tools (24) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (41) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
 
 - **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
 - **Google Maps Grounding Lite MCP** (agent-tool): an agent must find local businesses and their details, for example shops with no website. `id:google-maps-grounding-lite-mcp`
 - **playwright mcp** (agent-tool): Give coding agents controlled browser interaction and UI testing through Playwright MCP. `id:github-microsoft-playwright-mcp`
+- **3d-asset-server** (agent-tool): a tool needs one search endpoint across asset sites. `id:arielshad-3d-asset-server`
 - **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
 - **Audacity MCP** (agent-tool): an agent should drive Audacity directly - cleaning voiceovers, cutting audio, applying effects - instead of manual editing. `id:github-xdarkzx-audacity-mcp`
 - **AutoCAD MCP** (agent-tool): an agent must produce or edit real DXF or DWG drawings; headless mode needs no AutoCAD. `id:u-c4n-autocad-mcp`
 - **beehiiv MCP server** (agent-tool): an agent should analyze newsletter performance data or draft content and automations inside a beehiiv workspace, e.g. mining A/B-test history for what `id:beehiiv-mcp`
+- **blender-assets-mcp** (agent-tool): dressing a Blender scene with free assets. `id:timothefcn-blender-assets-mcp`
+- **cc0-mcp** (agent-tool): you need CC0-only asset search from an agent or script. `id:3dcghub-cc0-mcp`
 - **Cesium ion MCP server** (agent-tool): an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. `id:cesium-ion-mcp-server`
+- **comfyui-mcp** (agent-tool): generating textures or concept targets through ComfyUI. `id:artokun-comfyui-mcp`
 - **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
+- **game-asset-mcp (local library)** (agent-tool): agents must find assets already on disk. `id:jbcom-game-asset-mcp`
+- **game-assets MCP** (agent-tool): an agent needs free models, textures, sky or sound from many libraries. `id:rare-works-game-assets`
 - **gis-mcp** (agent-tool): you want an MCP server that connects an agent to GIS operations such as buffers, intersections and projections. `id:mahdin75-gis-mcp`
+- **godot-ai** (agent-tool): an agent works inside the Godot editor. `id:hi-godot-godot-ai`
 - **Horizun Revit MCP** (agent-tool): Use only if you have Revit on Windows. `id:horizungroup-horizun-revit-mcp`
 - **Hostinger MCP server** (agent-tool): an agent should deploy or administer Hostinger websites, DNS or VPS infrastructure through conversation rather than the hPanel dashboard. `id:hostinger-mcp`
 - **idfkit-mcp** (agent-tool): an agent should run energy studies; simulation needs EnergyPlus installed. `id:idfkit-idfkit-mcp`
+- **IvanMurzak Unity-MCP** (agent-tool): one MCP stack should cover several engines. `id:ivanmurzak-unity-mcp`
 - **Mapbox MCP Server docs** (agent-tool): an agent needs geocoding, routing and quick spatial calculations while building a map or globe app. `id:mapbox-mcp-server-docs`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
+- **MCP for Unity** (agent-tool): an agent works inside Unity. `id:coplaydev-unity-mcp`
+- **Meshy MCP server** (agent-tool): a specific prop does not exist in free libraries. `id:meshy-dev-meshy-mcp-server`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 - **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
+- **Poly Pizza MCP** (agent-tool): an agent needs quick GLB props. `id:matthewhallcom-poly-pizza-mcp`
+- **polyhaven-mcp** (agent-tool): only Poly Haven is needed. `id:rn0000-polyhaven-mcp`
 - **PostHog MCP** (agent-tool): an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool): an agent should look up parcels, check county coverage and generate Regrid API code. `id:regrid-mcp-server`
 - **Resend MCP** (agent-tool): an agent has to send transactional or outreach email through a Resend account. `id:resend-resend-mcp`
 - **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
 - **SketchUp MCP** (agent-tool): Use only if you have SketchUp and want an agent to drive it. `id:mhyrr-sketchup-mcp`
+- **three.ws 3D Toolkit MCP** (agent-tool): you want draw calls and triangles with each screenshot. `id:nirholas-three-ws-3d-toolkit`
+- **ThreeNative Asset MCP** (agent-tool): an agent should fetch CC0 materials itself. `id:threenativehq-threenative-asset-mcp`
+- **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
+- **Tripo MCP** (agent-tool): generating a model with Tripo from an agent. `id:vast-ai-research-tripo-mcp`
 - **TubeLab YouTube MCP** (agent-tool): Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. `id:tubelab-youtube-mcp`
+- **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 - **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
-### Frameworks, libraries and SDKs (68) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (71) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -104,8 +123,10 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
 - **flutter-maplibre-gl** (library): your app is Flutter and you want a MapLibre plugin. `id:maplibre-flutter-maplibre-gl`
+- **geo-three** (library): a game needs real-world ground. `id:tentone-geo-three`
 - **geojson-vt** (library): you want to slice GeoJSON into vector tiles in the browser on the fly. `id:mapbox-geojson-vt`
 - **geopandas** (library): an agent needs Python to clean, join and reproject parcel and boundary data before tiling. `id:geopandas-geopandas`
+- **godot_heightmap_plugin** (library): sculpting terrain in Godot. `id:zylann-godot-heightmap-plugin`
 - **HexStrike AI MCP Agents** (framework): running authorized penetration tests and you want an MCP execution layer over standard security tooling; requires strict isolation, allowlists and aud `id:hexstrike-ai`
 - **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
@@ -142,6 +163,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **three-forcegraph** (library): you want a force-directed graph as a three.js object to combine with a globe in one scene. `id:vasturiano-three-forcegraph`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
 - **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
+- **threejs-worldgen** (library): you want terrain plus grass presets in one package; new and unproven. `id:ahzs645-threejs-worldgen`
 - **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
 - **v-mapbox** (library): you want declarative Vue 3 components that work with both Mapbox GL and MapLibre GL. `id:vinayakkulkarni-v-mapbox`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
@@ -149,7 +171,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (47) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (48) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
 
 - **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
@@ -194,6 +216,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **tileserver-gl** (utility): you want to self-host vector tiles and render raster tiles from MapLibre styles. `id:maptiler-tileserver-gl`
 - **titiler** (utility): you want dynamic raster tile services from Cloud Optimized GeoTIFFs for satellite layers. `id:developmentseed-titiler`
 - **tylertoo** (utility): you want to convert GeoParquet straight to PMTiles. `id:geoparquet-io-tylertoo`
+- **Unreal Heightmap** (app): terrain should look like a real location. `id:manticorp-unrealheightmap`
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
 - **versatiles-rs** (utility): you want a toolkit to convert, serve and validate map tiles. `id:versatiles-org-versatiles-rs`
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
@@ -209,13 +232,14 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
-### Learning, examples and other (17) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
+### Learning, examples and other (20) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
 - **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
 - **explore-site** (example): you want a reference app showing Overture themes on a MapLibre map. `id:overturemaps-explore-site`
+- **false-earth** (example): studying a WebGPU outdoor scene in R3F. `id:momentchan-false-earth`
 - **geocoding-playground** (example): you want an example of in-browser geocoding on Overture data with DuckDB-WASM and no server. `id:walkthru-earth-geocoding-playground`
 - **gods-eye-view** (example): you want an example of a cinematic spatial globe interface built in the browser. `id:bilawalsidhu-gods-eye-view`
 - **land-acquisition-intel** (repository): you need Claude to screen and rank land parcels against infrastructure and zoning-style criteria without paying for a GIS data subscription. `id:land-acquisition-intel`
@@ -227,5 +251,7 @@ Large list (167 entries): every entry is listed below in brief. Open the group f
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
 - **storytelling** (example): telling a place-based story with a scrolling map. `id:mapbox-storytelling`
+- **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
+- **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
 

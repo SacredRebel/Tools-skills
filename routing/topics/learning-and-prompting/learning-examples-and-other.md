@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Learning, examples and other
 
-Full detail for 22 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 23 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Cloth-Simulation-WebGPU** (example) Cloth simulation using WebGPU compute shaders, a small example of how browser cloth solvers run on the GPU. _Use when:_ learning how browser cloth solvers work on the GPU. <https://github.com/nakjun/Cloth-Simulation-WebGPU> `id:nakjun-cloth-simulation-webgpu`
 - **CodeFast** (digital-product) Paid coding course focused on building and shipping an online business product quickly. _Use when:_ a non-developer wants a structured course aimed at shipping a first web product rather than general computer science. <https://codefa.st/> `id:codefast`
 - **data-engineering-zoomcamp** (repository) Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼 _Use when:_ learning data engineering from a free course. <https://github.com/DataTalksClub/data-engineering-zoomcamp> `id:datatalksclub-data-engineering-zoomcamp`
+- **FluffyGrass** (example, MIT) Simple, fast grass in three.js with a tutorial. _Use when:_ you want good grass that runs on weak hardware. <https://github.com/thebenezer/FluffyGrass> `id:thebenezer-fluffygrass`
 - **generative-ai-for-beginners** (repository, MIT) 21 Lessons, Get Started Building with Generative AI _Use when:_ onboarding someone to building with generative AI. <https://github.com/microsoft/generative-ai-for-beginners> `id:microsoft-generative-ai-for-beginners`
 - **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`
 - **machine-learning-for-trading** (repository, MIT) Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. _Use when:_ learning machine learning for trading from worked code. Education only. <https://github.com/stefan-jansen/machine-learning-for-trading> `id:stefan-jansen-machine-learning-for-trading`

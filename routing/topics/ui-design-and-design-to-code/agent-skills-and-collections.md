@@ -1,6 +1,6 @@
 # UI design and design-to-code: Agent skills and collections
 
-Full detail for 38 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 39 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **inter** (collection, OFL-1.1) The Inter typeface for screens. _Use when:_ you need the Inter typeface for screens. <https://github.com/rsms/inter> `id:rsms-inter`
 - **Interface skills (jakubkrehel)** (agent-skill) Collection of agent skills for UI quality: better-interface, better-ui, better-motion, better-typography and better-colors, with exact values for radius, easing, type scale and contrast. _Use when:_ an agent should review or polish an interface with concrete numeric rules. <https://github.com/jakubkrehel/skills> `id:jakubkrehel-skills`
 - **jstack (JensAI skills collection)** (collection, MIT) Claude Code skills for design extraction, brand kits, brand voice, naming scores, UI workflow, Remotion video, video watching and course writing. _Use when:_ you need one ready skill for a brand, UI or video chore; install only the folder you need. <https://github.com/JensHeitmann/jstack> `id:jensheitmann-jstack`
+- **juice-it** (agent-skill, MIT) Skill that lists every game event, assigns a feel response behind a switch, with reduced-motion and phone limits. _Use when:_ polishing feel without changing rules. <https://github.com/theclancyjack/juice-it> `id:theclancyjack-juice-it`
 - **KY Design to HTML skill** (agent-skill) Codex and Claude skill that restores an existing UI screenshot or design as HTML and CSS, focused on separating assets, fitting the canvas, verifying with screenshots and correcting visual error. _Use when:_ you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. <https://github.com/KyrieCheungYep/ky-design-to-html-skill> `id:kyriecheungyep-ky-design-to-html-skill`
 - **material-3-skill** (agent-skill, MIT) Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit _Use when:_ an agent should build UI that follows Material Design 3 rules. <https://github.com/hamen/material-3-skill> `id:hamen-material-3-skill`
 - **refactoring-ui-skill** (agent-skill) Unofficial Claude Skill derived from the book Refactoring UI — a design rulebook and diagnostic layer for web UI. 151 tracked rules, design token generation, and Tailwind mappings. _Use when:_ an agent should apply practical UI design rules to polish layouts. <https://github.com/edisonmbli/refactoring-ui-skill> `id:edisonmbli-refactoring-ui-skill`

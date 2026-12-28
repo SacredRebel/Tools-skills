@@ -1,6 +1,6 @@
 # E-commerce and online stores: MCP servers and agent tools
 
-Full detail for 6 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
+Full detail for 7 entries. Back to the index: [../ecommerce.md](../ecommerce.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,4 +10,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **printify-mcp** (agent-tool, ISC) MCP server for Printify: product creation, cost-based pricing, Shopify sales-channel publishing, and ad creative _Use when:_ an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printify-mcp, one commit at time of checking. <https://github.com/Plaaasma/printify-mcp> `id:plaaasma-printify-mcp`
 - **shopify-mcp** (agent-tool, MIT) MCP server for Shopify api, usable on mcp hosts such as Claude and Cursor _Use when:_ an agent should read and manage Shopify products and orders through the Admin API via MCP. <https://github.com/GeLi2001/shopify-mcp> `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool) MCP connector for Claude and ChatGPT that exposes The New Black AI studio: design from a prompt, dress a model, virtual try-on, edits, image to video, HD upscaling, tech packs, moodboards, and publishing to Shopify. Free connector; generations use your account credits. _Use when:_ Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. <https://thenewblack.ai/clothing_fashion_api_integrations/mcp> `id:the-new-black-ai-mcp`
+- **Threesmith** (agent-tool, unknown) Headless checks for console errors, lost context, blank frames, screenshots and scene-graph queries. _Use when:_ verifying a scene renders at all after a change. <https://glama.ai/mcp/servers/laaielichter/Threesmith/tools/three_check> `id:laaielichter-threesmith`
 

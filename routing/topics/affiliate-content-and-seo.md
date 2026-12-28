@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 92 across 8 categories
+- Entries: 95 across 10 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (92 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (95 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (26) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
@@ -72,10 +72,11 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
 - **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
-### Frameworks, libraries and SDKs (5) - full detail: [affiliate-content-and-seo/frameworks-libraries-and-sdks.md](affiliate-content-and-seo/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (6) - full detail: [affiliate-content-and-seo/frameworks-libraries-and-sdks.md](affiliate-content-and-seo/frameworks-libraries-and-sdks.md)
 
 - **advertools** (library): Bulk SEO and keyword analysis in Python notebooks or scripts. `id:github-eliasdabbas-advertools`
 - **bloggrify** (framework): you want to run a blog from Markdown files with themes, SEO and a newsletter. `id:bloggrify-bloggrify`
+- **geo-three** (library): a game needs real-world ground. `id:tentone-geo-three`
 - **geolook** (framework): optimizing for AI search answers (GEO) with an end-to-end open implementation. `id:aigclink-geolook`
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
@@ -125,6 +126,11 @@ Large list (92 entries): every entry is listed below in brief. Open the group fi
 - **trends-checker** (utility): checking search demand trends before picking a niche. `id:akvise-trends-checker`
 - **Ubersuggest** (platform): you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. `id:ubersuggest`
 - **Yoast SEO** (app): a WordPress site needs baseline on-page SEO machinery without custom development. `id:yoast-seo`
+
+### Models, research and datasets (2) - full detail: [affiliate-content-and-seo/models-research-and-datasets.md](affiliate-content-and-seo/models-research-and-datasets.md)
+
+- **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
+- **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
 
 ### Learning, examples and other (11) - full detail: [affiliate-content-and-seo/learning-examples-and-other.md](affiliate-content-and-seo/learning-examples-and-other.md)
 

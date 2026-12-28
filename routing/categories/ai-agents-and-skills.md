@@ -2,7 +2,7 @@
 
 Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend an agent with skills or tools, or to build one.
 
-- Entries: 354 | Featured: 42
+- Entries: 396 | Featured: 42
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`coding-agents-and-skills`](../topics/coding-agents-and-skills.md), [`mcp-servers`](../topics/mcp-servers.md), [`browser-and-web-automation`](../topics/browser-and-web-automation.md), [`workflow-automation`](../topics/workflow-automation.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -63,9 +63,9 @@ Agent frameworks, skills collections, MCP servers and SDKs. Start here to extend
 
 ## Full list by group (every entry in this category)
 
-Large list (354 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (396 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (180) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (205) - full detail: [ai-agents-and-skills/agent-skills-and-collections.md](ai-agents-and-skills/agent-skills-and-collections.md)
 
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
 - **agentic-awesome-skills** (collection): you want a very large library of reusable skills across coding agents. `id:sickn33-agentic-awesome-skills`
@@ -103,6 +103,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **awesome-claude-video-skills** (collection): looking for more video and motion agent skills beyond this catalog. `id:zhuyansen-awesome-claude-video-skills`
 - **awesome-digital-civil-engineering** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:ayberkrk-awesome-digital-civil-engineering`
 - **awesome-frontend-gis** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:joewdavies-awesome-frontend-gis`
+- **awesome-gamedev-agent-skills: game-feel** (agent-skill): actions feel weightless. `id:gamedev-skills-game-feel`
 - **awesome-geodata** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:kartoza-awesome-geodata`
 - **Awesome-Geospatial** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:sacridini-awesome-geospatial`
 - **awesome-geospatial-companies** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:chrieke-awesome-geospatial-companies`
@@ -113,6 +114,8 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **awesome-real-estate** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:etewiah-awesome-real-estate`
 - **awesome-real-estate-investing** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:deal-scale-awesome-real-estate-investing`
 - **Awesome-Urban-Planning-Agents** (collection): Use for giving an AI agent property skills; check it against the property's own country and city. `id:ireliya-awesome-urban-planning-agents`
+- **Blender Hyperrealism skill** (agent-skill): making renders or baked assets that must look photographed. `id:bartindigital-blender-hyperrealism-skill`
+- **Blender101** (agent-skill): lookdev of assets before export. `id:yatharthjorwal-blender101`
 - **boring-marketing-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:boringmarketer-boring-marketing-skills`
 - **Brand-building-skills** (agent-skill): working on brand identity with an agent skill. `id:arnabbagxd-brand-building-skills`
 - **brand-design-skill** (agent-skill): you want logo exploration plus applications on real items and a brand guide page. `id:ziguishian-brand-design-skill`
@@ -130,6 +133,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **claude-code-playground** (collection): you want to see how Anthropic's DevRel team sets up Claude Code, treating it as inspiration rather than best practice. `id:anthropics-claude-code-playground`
 - **claude-design-skill** (agent-skill): working on design work with an agent skill. `id:jiji262-claude-design-skill`
 - **claude-ffmpeg-skill** (agent-skill): Claude should run ffmpeg jobs for you; compare with kajisho5/ffmpeg-skill. `id:ychoi-kr-claude-ffmpeg-skill`
+- **claude-modeling-skills** (agent-skill): an asset must match a real object. `id:colinurbs-claude-modeling-skills`
 - **claude-remotion-skill** (agent-skill): Claude should write Remotion video code. `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill): Claude should turn long videos into short-form clips with Remotion graphics. `id:agricidaniel-claude-shorts`
 - **claude-skill** (agent-skill): you want ready cinematic page designs to adapt. `id:motionsites-ai-claude-skill`
@@ -155,10 +159,16 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **extract-design-system** (agent-skill): working on typography and design systems with an agent skill. `id:arvindrk-extract-design-system`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
 - **Film Studio Skills** (agent-skill): characters and places must stay identical across many generated shots. `id:machina-exm-film-studio-skills`
+- **game-art-2d-3d** (agent-skill): setting asset rules before many assets are made. `id:hectorjm0894-game-art-2d-3d`
+- **game-feel-skills** (agent-skill): one specific feel trick is missing. `id:sharathravi88-game-feel-skills`
+- **game-juice** (agent-skill): auditing a game for missing or excessive feedback. `id:m4bwav-game-juice`
+- **GD-Agentic-Skills** (agent-skill): choosing a GI or shadow method in Godot. `id:thedivergentai-gd-agentic-skills`
 - **genai-mesh-gradient** (agent-skill): working on design work with an agent skill. `id:9929y-genai-mesh-gradient`
 - **GEO-Content-Optimizer-Skill** (agent-skill): working on SEO and AI search with an agent skill. `id:liangdabiao-geo-content-optimizer-skill`
 - **geoai-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:muend-geoai-skills`
 - **geoai-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:terralabai-geoai-skills`
+- **godot-skill-quality** (agent-skill): a Godot 3D scene looks flat; its ideas also transfer to Three.js. `id:laurentvv-godot-skill-quality`
+- **GodotPrompter** (agent-skill): configuring Godot's environment. `id:jame581-godotprompter`
 - **GojiberryAI Sales OS** (agent-skill): you want a ready team of agents for prospecting and outreach and already use or accept GojiberryAI. `id:romangojiberryai-gojiberryai-sales-os`
 - **goose-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:gooseworks-ai-goose-skills`
 - **Graphify** (agent-skill): an agent keeps re-reading a large project and you want reusable structured context across sessions. `id:safishamsi-graphify`
@@ -170,13 +180,18 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **Hermes video editing skill** (agent-skill): you want a ready toolkit of video operations an agent can call. `id:argus-metis-hermes-video-editing`
 - **Humanizer** (agent-skill): drafts for product pages, captions or emails sound machine-written and need a natural rewrite. `id:blader-humanizer`
 - **humanizer-stack** (agent-skill): titles, descriptions, emails or site copy still read as machine written after a wording-only pass. `id:jensheitmann-humanizer-stack`
+- **hyperrealistic3d** (agent-skill): modelling a hero prop to realistic standard. `id:hyper3dp-hyperrealistic3d`
 - **ICM Architect** (agent-skill): a repo, vault or knowledge base must be navigable by an agent with zero prior context - small routing entry files, per-folder contracts, walk-test val `id:icm-architect`
 - **Impeccable** (agent-skill): your agent's UI output looks generic and you want design commands and automatic design checks. `id:pbakaus-impeccable`
 - **inkworks-skill** (agent-skill): explaining how a window, roof or wall system works on an interactive page. `id:moh4696-inkworks-skill`
+- **jithinolickal/blender** (agent-skill): driving Blender from an agent for general 3D work. `id:jithinolickal-blender`
 - **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
+- **juice** (agent-skill): you need concrete numbers for hitstop, shake and flash in a canvas or DOM game. `id:ch3aly-jpg-juice`
+- **juice-it** (agent-skill): polishing feel without changing rules. `id:theclancyjack-juice-it`
 - **knowledge-work-plugins** (collection): you want ready role-based plugin bundles to customise for your team's workflows. `id:anthropics-knowledge-work-plugins`
 - **last30days-skill** (agent-skill): an agent should research what people said about a topic in the last 30 days across social sites. `id:mvanhorn-last30days-skill`
 - **launch-your-agent** (agent-skill): you want a guided walkthrough for building an agent on Claude Managed Agents. `id:anthropics-launch-your-agent`
+- **lighting-rendering-color** (agent-skill): a scene looks flat or washed out and needs a lighting recipe. `id:saifmhalrefay-lighting-rendering-color`
 - **linkedin-skills** (agent-skill): working on social posts with an agent skill. `id:sergebulaev-linkedin-skills`
 - **logo-brand-designer** (agent-skill): exporting a chosen logo into clean SVG and icon files with a review record. `id:webkubor-logo-brand-designer`
 - **logo-design-skill** (agent-skill): designing or testing a logo and you want a method, not one-shot output. `id:kaankiziltug-logo-design-skill`
@@ -187,11 +202,13 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **mblode/agent-skills** (collection): you want an agent to polish interface micro-interactions and UI motion beyond basic opacity and transform tweaks. `id:mblode-agent-skills`
 - **mcp** (collection): an agent should work with AWS services through official MCP servers. `id:awslabs-mcp`
 - **mcp-google-map** (agent-skill): working on SEO and AI search with an agent skill. `id:cablate-mcp-google-map`
+- **MengTo Skills (3d-realism-with-dream-loop, threejs)** (agent-skill): you want a realism-specific variant of the target-image loop. `id:mengto-skills-dream-loop-3d`
 - **mono-color-skill** (agent-skill): you want an agent skill that renders images as one-ink halftone prints suited to screen printing. `id:yanliudesign-mono-color-skill`
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
 - **n8n-skills** (agent-skill): Claude Code should build correct n8n workflows. `id:czlonkowski-n8n-skills`
 - **obsidian-skills** (collection): an agent should read and write Obsidian vaults and open formats correctly. `id:obsidianmd-obsidian-skills`
 - **open-3d-skills** (agent-skill): a page needs a 3D scene or an exploded view of a product or wall build-up. `id:moh4696-open-3d-skills`
+- **OpenEyes Claude Blender skills** (agent-skill): you want measurable realism targets instead of adjectives. `id:openeyesai-claude-blender-skills`
 - **openmapstack-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:jaakla-openmapstack-skills`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
@@ -202,6 +219,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **prompt-master** (agent-skill): you want a skill that writes tailored prompts for any AI tool. `id:nidhinjs-prompt-master`
 - **prosperity-real-estate-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:theprosperityagent-prosperity-real-estate-skills`
 - **qiaomu-design** (agent-skill): choosing a visual direction by comparing styles on your own content. `id:joeseesun-qiaomu-design`
+- **R3F Skills** (agent-skill): the game is written in React Three Fiber. `id:enzed-r3f-skills`
 - **re-walkthrough-pro** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:charlesdove977-re-walkthrough-pro`
 - **reactbits.dev skill** (agent-skill): you want Claude Code to fetch real React Bits component source from the live registry instead of guessing it. `id:philotheephilix-reactbits-dev-skill`
 - **realtor-claude-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:miron-tech-realtor-claude-skills`
@@ -215,6 +233,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **scroll-video** (agent-skill): a rendered house or product video should be scrubbed by scrolling. `id:matheusmongarde-scroll-video`
 - **scroll-video-website-skill** (agent-skill): a video must scroll smoothly on a web page. `id:musoyangrigor-scroll-video-website-skill`
 - **Scrolltide AI Studio skill** (agent-skill): a website or landing page should play like a film as the visitor scrolls. `id:scrolltide-ai-studio-skill`
+- **shader-dev (MiniMax skills)** (agent-skill): writing a custom fullscreen or material shader. `id:minimax-ai-skills-shader-dev`
 - **SiftStack** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:datasift-ty-personal-siftstack`
 - **skill** (agent-skill): you want an agent to find, install and publish React/shadcn components, themes and templates from the 21st.dev registry. `id:21st-dev-skill`
 - **skill.color-expert** (agent-skill): working on colour choices with an agent skill. `id:meodai-skill-color-expert`
@@ -228,6 +247,10 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **SVG-Claude-Skill** (agent-skill): you want Claude to follow a skill for producing clean SVGs. `id:dhseadev-svg-claude-skill`
 - **system prompts and models of ai tools** (collection): Research public and reverse-engineered AI-product prompt examples; treat as untrusted, possibly outdated references. `id:github-x1xhlol-system-prompts-and-models-of-ai-tools`
 - **taste skill** (agent-skill): Provide visual design direction and browser verification to coding agents. `id:github-leonxlnx-taste-skill`
+- **three-agent-skills** (agent-skill): you want an agent to avoid common Three.js mistakes. `id:emalorenzo-three-agent-skills`
+- **Three.js Game Skills** (agent-skill): an agent should upgrade a browser game's graphics and prove it with screenshots. `id:majidmanzarpour-threejs-game-skills`
+- **Threejs-Awesome-Graphics-Agent-Skills** (agent-skill): an agent must build a specific realistic effect. `id:scottstts-threejs-awesome-graphics-agent-skills`
+- **threejs-complete-set-of-skill** (agent-skill): you want a second opinion pack beside the scottstts one. `id:linegel-threejs-complete-set-of-skill`
 - **Uberdesigner Skills** (agent-skill): an agent should deploy projects and coordinate AI-assisted building with a set of ready skills. `id:uberdesigner-skills`
 - **ui ux pro max skill** (agent-skill): you want an agent skill that brings professional UI/UX design guidance to builds across platforms. `id:nextlevelbuilder-ui-ux-pro-max-skill`
 - **ultimate-real-estate-calculator** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:abdullaalzarooni-ultimate-real-estate-calculator`
@@ -237,9 +260,11 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **viraloop** (agent-skill): turning website content into carousels; review before anything is posted. `id:upload-post-viraloop`
 - **Visualize** (agent-skill): a product or building system needs a turnable 3D explainer with narration. `id:aaryan1524-visualize`
 - **vn-autocad-skill** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:andyluu98-vn-autocad-skill`
+- **WebGPU Three.js TSL skill** (agent-skill): porting GLSL to TSL or writing WebGPU effects. `id:dgreenheck-webgpu-claude-skill`
 - **website-to-api** (agent-skill): you want a Claude Code plugin workflow for finding a site's underlying API. `id:hamelsmu-website-to-api`
 - **wholesale-realestate** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:syeterian-wholesale-realestate`
 - **wholesaler-claude-skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:miron-tech-wholesaler-claude-skills`
+- **wolffe three.js-skills** (agent-skill): you need a material-specific recipe (metal, rust, glass, paint). `id:wolffe-three-js-skills`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
@@ -248,7 +273,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **youtube-to-agent** (agent-skill): you want to train an agent for a role from YouTube teachers you trust; upstream targets macOS or Linux. `id:jensheitmann-youtube-to-agent`
 - **zAI-Skills** (agent-skill): Use for giving an AI agent property skills; check it against the property's own country and city. `id:aznatkoiny-zai-skills`
 
-### MCP servers and agent tools (83) - full detail: [ai-agents-and-skills/mcp-servers-and-agent-tools.md](ai-agents-and-skills/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (100) - full detail: [ai-agents-and-skills/mcp-servers-and-agent-tools.md](ai-agents-and-skills/mcp-servers-and-agent-tools.md)
 
 - **affiliate-networks-mcp** (agent-tool): Claude should read earnings and generate tracking links across several affiliate networks you already belong to. `id:bobberrisford-affiliatemcp`
 - **browse2mcp** (agent-tool): you want a quick MCP server built from a recorded browsing session. `id:danielthedm-browse2mcp`
@@ -260,6 +285,7 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **har-mcp** (agent-tool): Claude must analyze a large HAR capture to understand an API. `id:xuxu777xu-har-mcp`
 - **mcp-dealfinder** (agent-tool): an agent should answer shopping questions from your own affiliate product feeds with your tracked links and disclosure. `id:petrovicistefan-mcp-dealfinder`
 - **Spectral** (agent-tool): you want MCP tools for an app that has no public API, for an account and service you are allowed to automate. `id:spectral-mcp-spectral`
+- **3d-asset-server** (agent-tool): a tool needs one search endpoint across asset sites. `id:arielshad-3d-asset-server`
 - **Adobe Premiere Pro MCP** (agent-tool): an agent should edit in Premiere Pro. `id:hetpatel-11-adobe-premiere-pro-mcp`
 - **After Effects MCP** (agent-tool): an agent should script After Effects projects. `id:dakkshin-after-effects-mcp`
 - **Agent Reach** (agent-tool): Giving agents access to research and search workflows across multiple public online communities; check platform access and authentication. `id:agent-reach`
@@ -269,13 +295,16 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **ArtCraft Command Bridge** (agent-tool): an agent must drive many ArtCraft apps without loading hundreds of tool schemas. `id:xiewg1987-artcraft-command-bridge`
 - **beads** (agent-tool): Maintain persistent issue/task context for coding agents and long-running projects. `id:github-gastownhall-beads`
 - **Beads** (agent-tool): long-running coding agents need persistent, dependency-aware task tracking across sessions. `id:steveyegge-beads`
+- **blender-assets-mcp** (agent-tool): dressing a Blender scene with free assets. `id:timothefcn-blender-assets-mcp`
 - **BrowserForge MCP** (agent-tool): an agent needs your logged-in browser with click-to-approve safety and API capture. `id:zoghlamimostafa-browserforge-mcp`
 - **caveman** (agent-tool): Reduce agent token usage via concise responses and compressed tooling context. `id:github-juliusbrussee-caveman`
+- **cc0-mcp** (agent-tool): you need CC0-only asset search from an agent or script. `id:3dcghub-cc0-mcp`
 - **claude code router** (agent-tool): Route agent requests between supported LLM endpoints and model providers. `id:github-musistudio-claude-code-router`
 - **claude hud** (agent-tool): Display Claude Code context usage, agent progress, tools and active tasks. `id:github-jarrodwatts-claude-hud`
 - **claude mem** (agent-tool): Maintain persistent relevant context across agent coding sessions. `id:github-thedotmack-claude-mem`
 - **CLI-Anything** (agent-tool): Let an AI coding agent work with supported desktop or other software through generated command-line interfaces; check upstream requirements before ins `id:hkuds-cli-anything`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
+- **comfyui-mcp** (agent-tool): generating textures or concept targets through ComfyUI. `id:artokun-comfyui-mcp`
 - **context7** (agent-tool): Retrieve up-to-date library documentation as context in an AI coding workflow. `id:github-upstash-context7`
 - **cursor-talk-to-figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:grab-cursor-talk-to-figma-mcp`
 - **DaVinci Resolve MCP** (agent-tool): an agent should drive Resolve for cuts and color. `id:samuelgursky-davinci-resolve-mcp`
@@ -289,28 +318,36 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **ffmpeg-mcp-lite** (agent-tool): you need a small, simple ffmpeg MCP. `id:kevinwatt-ffmpeg-mcp-lite`
 - **figma-mcp** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:matthewdailey-figma-mcp`
 - **figwright** (agent-tool): Claude should read and edit Figma files for design work through MCP. `id:awdr74100-figwright`
+- **game-asset-mcp (local library)** (agent-tool): agents must find assets already on disk. `id:jbcom-game-asset-mcp`
+- **game-assets MCP** (agent-tool): an agent needs free models, textures, sky or sound from many libraries. `id:rare-works-game-assets`
 - **GenAI Toolbox for Databases** (agent-tool): agents need controlled MCP access to databases such as Postgres, MySQL and BigQuery. `id:googleapis-genai-toolbox`
 - **geod-agent** (agent-tool): Use for giving an AI agent property skills; check it against the property's own country and city. `id:gaopengbin-geod-agent`
 - **GIMP MCP** (agent-tool): you want an agent to edit images in GIMP and check its own results as it goes. `id:gimp-mcp-gimp-mcp`
 - **github mcp server** (agent-tool): Work with authorized GitHub repositories and workflows through GitHub's official MCP server. `id:github-github-github-mcp-server`
+- **godot-ai** (agent-tool): an agent works inside the Godot editor. `id:hi-godot-godot-ai`
 - **graphify** (agent-tool): Create an interactive knowledge graph across code, configuration and documentation. `id:github-graphify-labs-graphify`
 - **headroom** (agent-tool): Compress tool output and context passed into coding agents to reduce context overhead. `id:github-headroomlabs-ai-headroom`
 - **Headroom** (agent-tool): agent runs burn tokens on long logs and tool output and you want compression in front of the model. `id:chopratejas-headroom`
+- **IvanMurzak Unity-MCP** (agent-tool): one MCP stack should cover several engines. `id:ivanmurzak-unity-mcp`
 - **KinoPipe MCP** (agent-tool): an agent needs cloud video editing without local ffmpeg. `id:nicolascoutureau-kinopipe-mcp`
 - **LoopnetMCP** (agent-tool): Use for giving an AI agent property skills; check it against the property's own country and city. `id:johnstenner-loopnetmcp`
 - **magic mcp** (agent-tool): Use only to keep old Magic MCP configs working; new setups should use the 21st MCP through the 21st CLI. `id:21st-dev-magic-mcp`
+- **MCP for Unity** (agent-tool): an agent works inside Unity. `id:coplaydev-unity-mcp`
 - **mcp-gateway** (agent-tool): you want to run and secure MCP servers in containers. `id:docker-mcp-gateway`
 - **mcp-playwright** (agent-tool): you want a Playwright MCP with extra browser and API testing tools. `id:executeautomation-mcp-playwright`
 - **mcp-server** (agent-tool): Use for giving an AI agent property skills; check it against the property's own country and city. `id:repliers-io-mcp-server`
 - **mcp-server-cloudflare** (agent-tool): an agent should manage Cloudflare Workers and settings. `id:cloudflare-mcp-server-cloudflare`
 - **mcp-server-kubernetes** (agent-tool): an agent should inspect and manage a Kubernetes cluster. `id:flux159-mcp-server-kubernetes`
 - **mcp-youtube** (agent-tool): an agent researches YouTube channels and videos cheaply. `id:kirbah-mcp-youtube`
+- **Meshy MCP server** (agent-tool): a specific prop does not exist in free libraries. `id:meshy-dev-meshy-mcp-server`
 - **mitmproxy-mcp (snapspecter)** (agent-tool): Claude should read live proxy traffic from your own testing. `id:snapspecter-mitmproxy-mcp`
 - **modelcontextprotocol** (agent-tool): Query Perplexity search and research through its official MCP server; requires a supported account and API access. `id:github-perplexityai-modelcontextprotocol`
 - **notion-mcp-server** (agent-tool): an agent should read and write your Notion workspace. `id:makenotion-notion-mcp-server`
 - **NVIDIA SkillSpector** (agent-tool): Review third-party agent skills and MCP integrations for security risks before installation; treat scanner results as one check, not a guarantee. `id:nvidia-skillspector`
 - **pdf2takeoff** (agent-tool): Use for giving an AI agent property skills; check it against the property's own country and city. `id:ajflow-pdf2takeoff`
 - **PINE** (agent-tool): you want agents that react to events and file or site changes rather than only waiting for chat prompts. `id:pmndre-pine`
+- **Poly Pizza MCP** (agent-tool): an agent needs quick GLB props. `id:matthewhallcom-poly-pizza-mcp`
+- **polyhaven-mcp** (agent-tool): only Poly Haven is needed. `id:rn0000-polyhaven-mcp`
 - **premiere-pro-mcp** (agent-tool): Use as an alternative Premiere MCP to compare. `id:leancoderkavy-premiere-pro-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 - **real-estate-ai-agent** (agent-tool): Use for giving an AI agent property skills; check it against the property's own country and city. `id:brightdata-real-estate-ai-agent`
@@ -325,9 +362,14 @@ Large list (354 entries): every entry is listed below in brief. Open the group f
 - **svgl-mcp-server** (agent-tool): an agent needs official brand logos as SVG. `id:souravrax-svgl-mcp-server`
 - **terraform-mcp-server** (agent-tool): an agent writes or reviews Terraform with registry data. `id:hashicorp-terraform-mcp-server`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
+- **three.ws 3D Toolkit MCP** (agent-tool): you want draw calls and triangles with each screenshot. `id:nirholas-three-ws-3d-toolkit`
+- **ThreeNative Asset MCP** (agent-tool): an agent should fetch CC0 materials itself. `id:threenativehq-threenative-asset-mcp`
+- **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
+- **Tripo MCP** (agent-tool): generating a model with Tripo from an agent. `id:vast-ai-research-tripo-mcp`
 - **Twilio MCP** (agent-tool): Claude should send texts and manage calls and numbers through Twilio. `id:twilio-labs-mcp`
 - **Unbrowse** (agent-tool): agents repeat the same web lookups and a direct API call would be cheaper than browsing. `id:unbrowse-ai-unbrowse`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
+- **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 - **Vapi MCP server** (agent-tool): Claude should create assistants and place or schedule real outbound calls through Vapi. `id:vapiai-mcp-server`
 - **youtube-mcp-server** (agent-tool): an agent should read and manage YouTube channel data. `id:zubeidhendricks-youtube-mcp-server`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`

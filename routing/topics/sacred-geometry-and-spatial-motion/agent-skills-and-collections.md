@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Agent skills and collections
 
-Full detail for 7 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 9 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,5 +10,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-audio-visualization** (collection) A curated list about Audio Visualization. _Use when:_ you want a curated list of audio-visualization libraries and demos for audio-reactive site visuals. <https://github.com/willianjusten/awesome-audio-visualization> `id:willianjusten-awesome-audio-visualization`
 - **awesome-creative-coding** (collection) Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. _Use when:_ you want a curated map of creative-coding tools, tutorials and generative-art resources to find more options. <https://github.com/terkelg/awesome-creative-coding> `id:terkelg-awesome-creative-coding`
 - **Claude Drawing Skill** (agent-skill, MIT) Claude Code skill plus a small numpy and Pillow painting library with 83 code-drawn styles, from ink wash and oil to stained glass. Runs offline on CPU, is seed-reproducible and can animate stroke by stroke. _Use when:_ you want an agent to paint or illustrate in code, with exact control, no image model and reproducible output. <https://github.com/cloveric/claude-drawing-skill> `id:cloveric-claude-drawing-skill`
+- **shader-dev (MiniMax skills)** (agent-skill, unknown) ShaderToy-style GLSL technique library (raymarching, ocean, atmosphere, lighting) with WebGL2 adaptation rules. _Use when:_ writing a custom fullscreen or material shader. <https://github.com/MiniMax-AI/skills/tree/main/skills/shader-dev> `id:minimax-ai-skills-shader-dev`
 - **Spline Agent Skill (MCP)** (agent-skill, unknown) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`
+- **WebGPU Three.js TSL skill** (agent-skill, unknown) Skill for Three.js WebGPURenderer, TSL node materials, compute shaders and post-processing. _Use when:_ porting GLSL to TSL or writing WebGPU effects. <https://github.com/dgreenheck/webgpu-claude-skill> `id:dgreenheck-webgpu-claude-skill`
 

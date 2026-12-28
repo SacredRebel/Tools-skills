@@ -1,6 +1,6 @@
 # Voice, speech and AI calling agents: Frameworks, libraries and SDKs
 
-Full detail for 16 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
+Full detail for 17 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ElevenLabs Python SDK** (sdk, MIT) Official Python SDK for ElevenLabs text to speech, voices and conversational AI agents. _Use when:_ scripting ElevenLabs agents and voices from Python. <https://github.com/elevenlabs/elevenlabs-python> `id:elevenlabs-elevenlabs-python`
 - **Faceless Video Pipeline** (framework, MIT) Open-source toolkit for producing faceless YouTube videos at scale: script to TTS patches, HTML slides, video assembly, intros, thumbnails, subtitles and metadata, all by command line. _Use when:_ an agent should produce repeatable faceless videos from scripts. <https://github.com/Deady456/faceless-video-pipeline> `id:deady456-faceless-video-pipeline`
 - **FunASR** (library, MIT) Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving. _Use when:_ you need a full speech recognition toolkit including streaming. <https://github.com/modelscope/FunASR> `id:modelscope-funasr`
+- **HeadTTS** (library, MIT) Free in-browser speech synthesis with viseme timings for lip sync. _Use when:_ characters need to speak with matching mouths. <https://github.com/met4citizen/HeadTTS> `id:met4citizen-headtts`
 - **sherpa-onnx** (library, Apache-2.0) Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages _Use when:_ you need offline speech recognition, synthesis and diarization on many platforms. <https://github.com/k2-fsa/sherpa-onnx> `id:k2-fsa-sherpa-onnx`
 - **storyteller-ml** (library) Tacotron core from the Storyteller (FakeYou) team, intended to host more models later. _Use when:_ you want the team's early Tacotron training code. <https://github.com/storytold/storyteller-ml> `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library, MIT) Efficiently finetunable version of a heavily modified VITS speech-synthesis model that can be trained on Colab. _Use when:_ you want to fine-tune a VITS text-to-speech voice on modest hardware. <https://github.com/storytold/vits-finetuning> `id:storytold-vits-finetuning`

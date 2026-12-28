@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 80 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 81 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -77,6 +77,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Tailwind CSS** (framework, MIT) Utility-first CSS framework — the styling layer for standalone briefing docs; CDN build (cdn.tailwindcss.com) styles offline-capable HTML with zero build step. _Use when:_ Style standalone HTML reports and briefing docs via the CDN build — polished folio layouts with no build tooling, everything inline in one file. <https://tailwindcss.com/> `id:tailwindcss`
 - **Theatre.js** (library) Animation library for high-fidelity motion graphics that can be used both in code and visually through a studio editor. Development is partly in a private repo ahead of 1.0. _Use when:_ you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. <https://github.com/theatre-js/theatre> `id:theatre-js-theatre`
 - **theme-toggle-effect** (library) theme toggle effect using view transitions api _Use when:_ you want a smooth animated dark and light mode toggle using view transitions. <https://github.com/rudrodip/theme-toggle-effect> `id:rudrodip-theme-toggle-effect`
+- **three-ws-retarget** (library, unknown) Retargets animation clips onto any humanoid GLB with rest-pose correction. _Use when:_ one animation set must drive many characters. <https://github.com/nirholas/three-ws-retarget> `id:nirholas-three-ws-retarget`
 - **tremor** (library, Apache-2.0) Copy & Paste React components to build modern web applications. _Use when:_ you want copy-and-paste React, Tailwind and Radix components for dashboards and web apps. <https://github.com/tremorlabs/tremor> `id:tremorlabs-tremor`
 - **ui** (component-library) Audio UI components for React, built the shadcn way. _Use when:_ you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. <https://github.com/audiocn/ui> `id:audiocn-ui`
 - **ui-components** (component-library, MIT) Free animated components for React, Next.js and React Native. _Use when:_ you need a set of ready animated components across React, Next.js and React Native. <https://github.com/starc007/ui-components> `id:starc007-ui-components`

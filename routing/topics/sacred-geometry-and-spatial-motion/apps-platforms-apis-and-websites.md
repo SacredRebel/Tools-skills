@@ -1,6 +1,6 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Apps, platforms, APIs and websites
 
-Full detail for 16 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 17 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Patatap** (website) Interactive keyboard-triggered sound and animation kit combining colorful motion graphics with musical samples. _Use when:_ Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. <https://patatap.com/> `id:patatap-sound-animation`
 - **Shadertoy** (platform) Browser-based shader creation and sharing community: thousands of GLSL effects with source, the reference learning ground for shader craft. _Use when:_ Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. <https://www.shadertoy.com> `id:shadertoy`
 - **Silk — WeaveSilk** (website) Interactive generative art canvas for drawing symmetrical flowing light and silk-like patterns. _Use when:_ Experiment with symmetric light-trail art and study real-time generative visual interactions. <https://weavesilk.com/> `id:weavesilk-generative-art`
+- **Spector.js** (app, MIT) Captures one WebGL frame to list every draw call and state (WebGL only). _Use when:_ finding why a frame is expensive or a pass is wrong. <https://github.com/BabylonJS/Spector.js> `id:babylonjs-spector-js`
 - **Spectro** (app, MIT) Real-time spectrogram for the web, drawn with WebGL, from the microphone or a file. _Use when:_ you want a fast scrolling spectrogram as a reference or starting point. <https://github.com/calebj0seph/spectro> `id:spectro`
 - **Sverchok** (utility, GPL-3.0) Node-based parametric geometry add-on for Blender. _Use when:_ shapes such as domes, lattices or sacred geometry should be driven by rules. <https://github.com/nortikin/sverchok> `id:nortikin-sverchok`
 - **Synesthesia** (app) Paid desktop VJ application that runs audio-reactive shader scenes, including imported Shadertoy and ISF shaders. _Use when:_ you want a finished tool for performing audio-reactive visuals live. <https://synesthesia.live/> `id:synesthesia-live`

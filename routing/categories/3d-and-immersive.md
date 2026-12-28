@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 421 | Featured: 39
+- Entries: 579 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,9 +60,9 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (421 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (579 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (21) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (25) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
@@ -70,6 +70,7 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **maplibre-agent-skills** (agent-skill): you want community agent skills that teach an AI coding assistant to write correct MapLibre GL JS code. `id:maplibre-maplibre-agent-skills`
+- **100 Avatars** (collection): you need stylised crowd avatars fast. `id:madjin-100avatars`
 - **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
 - **animation-library** (collection): you want a ready animation library for humanoid avatars. `id:readyplayerme-animation-library`
 - **awesome 3DReconstruction list** (collection): you want a reading list of papers and resources on 3D reconstruction from images. `id:openmvg-awesome-3dreconstruction-list`
@@ -79,7 +80,10 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **awesome-3d-skills** (collection): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:zhuyansen-awesome-3d-skills`
 - **Awesome-AECO** (collection): Use for floor plans, massing and design; check it against the property's own country and city. `id:awesome-aeco-awesome-aeco`
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
+- **glTF-Sample-Assets** (collection): checking that materials render correctly. `id:khronosgroup-gltf-sample-assets`
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
+- **KayKit Adventurers** (collection): you prototype movement before realistic characters exist. `id:kaykit-game-assets-kaykit-character-pack-adventures-1-0`
+- **M3 base meshes** (collection): you need base meshes over git. `id:m3-org-base-meshes`
 - **mesh-avatar-studio** (agent-skill): you want a coding agent to turn one illustration into an animated 2D mesh avatar. `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
 - **Quixel Megascans** (collection): archviz renders need photoreal scanned materials, rocks and plants, especially inside Unreal Engine or Blender. `id:quixel-megascans`
@@ -129,7 +133,7 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **solidworks-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:just1step-solidworks-mcp`
 - **Solidworks-MCP-Server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:harrierpigeon-solidworks-mcp-server`
 
-### Frameworks, libraries and SDKs (111) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (215) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -152,31 +156,65 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **3DTilesRendererJS** (library): you want to stream massive 3D Tiles scenes (cities, terrain) in three.js or Babylon.js. `id:nasa-ammos-3dtilesrendererjs`
 - **aframe** (framework): you want an HTML-based framework for VR and spatial web experiences. `id:aframevr-aframe`
 - **ai4animationpy** (framework): you want a Python framework for AI-driven character animation. `id:facebookresearch-ai4animationpy`
+- **AllWeatherJS** (library): you want one weather system with sky and sound; find the repo first. `id:allweatherjs`
+- **ambientCG API** (library): you need to bulk fetch CC0 PBR materials by script. `id:ambientcg-api`
+- **Anny** (library): you generate varied realistic body shapes by code. `id:naver-anny`
 - **anymap-ts** (library): you want interactive MapLibre maps in Python and Jupyter. `id:opengeos-anymap-ts`
 - **AR.js** (library): you want augmented reality on the web with image and marker tracking. `id:ar-js-org-ar-js`
 - **assimp** (library): converting between 3D formats such as OBJ, FBX and glTF in code. `id:assimp-assimp`
 - **Audio2Face-3D** (sdk): a 3D character should lip-sync and emote from recorded or generated speech. `id:nvidia-audio2face-3d`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
+- **basis_universal** (library): textures use too much video memory. `id:binomialllc-basis-universal`
+- **batched-mesh-extensions** (library): many different meshes share one material and draw calls are the limit. `id:agargaro-batched-mesh-extensions`
 - **bevy-mocap** (library): a Bevy character should be driven by ARKit facial capture. `id:storytold-bevy-mocap`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **blueprint3d** (library): Use as a base for a room planner; older code. `id:furnishup-blueprint3d`
+- **breakable.js** (library): a showpiece collapse on a strong GPU; very new. `id:adriisuizo-breakable-js`
 - **camera-controls** (library): camera moves must glide between views instead of snapping. `id:yomotsu-camera-controls`
+- **cannon-es** (library): a small project needs basic rigid bodies; little recent activity. `id:pmndrs-cannon-es`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **cesium-unreal** (library): you want a streamed real-world globe inside Unreal Engine. `id:cesiumgs-cesium-unreal`
+- **CHORD** (library): you have a tileable colour image and need roughness, normal and metalness. `id:ubisoft-ubisoft-laforge-chord`
 - **CloudCamPlugin** (library): you want live depth-camera point clouds rendered in Unreal. `id:storytold-cloudcamplugin`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
+- **Comfy Tatami** (library): you want an Apache-licensed image-to-material step on a GPU or cloud. `id:comfy-tatami`
+- **ComfyUI-Chord** (library): you run material generation in ComfyUI, local or cloud. `id:ubisoft-comfyui-chord`
+- **detect-gpu** (library): choosing low, medium or high automatically. `id:pmndrs-detect-gpu`
 - **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **dioramas** (framework): you want a framework for cinematic interactive 3D websites built with AI-generated assets. `id:blendi-remade-dioramas`
+- **draco** (library): model downloads are too big. `id:google-draco`
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **engine** (library): you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. `id:playcanvas-engine`
+- **EZ-Tree** (library): a browser 3D scene needs this effect. `id:dgreenheck-ez-tree`
+- **fft-ocean** (library): a browser 3D scene needs this effect. `id:jbouny-fft-ocean`
+- **FFT-Ocean** (library): you need the ocean maths to port. `id:gasgiant-fft-ocean`
+- **filament** (library): you need correct PBR formulas and material values. `id:google-filament`
 - **FineTrainers (conditioning fork)** (library): you want to fine-tune open video-generation models with LoRA. `id:storytold-finetrainers-conditioning`
+- **FLIP** (library): pixel counts mislead and you need how different it looks. `id:nvlabs-flip`
 - **flutter-maplibre-gl** (library): your app is Flutter and you want a MapLibre plugin. `id:maplibre-flutter-maplibre-gl`
+- **Freesound API** (library): an agent must search for a specific sound. `id:freesound`
+- **gainmap-js** (library): an HDR environment file is too big to ship. `id:monogrid-gainmap-js`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **GaussianSplats3D** (library): showing captured real places; spark is the newer choice. `id:mkkellogg-gaussiansplats3d`
+- **geo-three** (library): a game needs real-world ground. `id:tentone-geo-three`
 - **geojson-vt** (library): you want to slice GeoJSON into vector tiles in the browser on the fly. `id:mapbox-geojson-vt`
+- **gi** (library): you want bounced light for moving scenes without baking; young project. `id:pmndrs-gi`
+- **glsl-atmosphere** (library): you want a believable sky without a full atmosphere library. `id:wwwtyro-glsl-atmosphere`
+- **glsl-curl-noise** (library): smoke or dust should swirl. `id:cabbibo-glsl-curl-noise`
+- **glTF Asset Auditor** (library): you want assets to fail automatically when over budget. `id:khronosgroup-gltf-asset-auditor`
+- **godot_heightmap_plugin** (library): sculpting terrain in Godot. `id:zylann-godot-heightmap-plugin`
+- **gpu-renderer** (library): you need a ground-truth still or product shot, not gameplay. `id:tinypoly-gpu-renderer`
 - **gsplat** (library): you want a fast CUDA gaussian splatting library for training and rendering. `id:nerfstudio-project-gsplat`
+- **GVHMR** (library): you film an action and want it on a character. `id:zju3dv-gvhmr`
+- **HeadTTS** (library): characters need to speak with matching mouths. `id:met4citizen-headtts`
+- **Hunyuan3D-Part** (library): an AI mesh must be separated into doors, wheels or limbs. `id:tencent-hunyuan-hunyuan3d-part`
+- **HunyuanWorld 1.0** (library): you want a generated backdrop or blockout world. `id:tencent-hunyuan-hunyuanworld-1-0`
+- **HY-World 2.0** (library): you have cloud GPUs and need whole environments. `id:hy-world-2`
 - **Hypar Elements** (library): Use to generate building elements from code. `id:hypar-io-elements`
 - **immersive-web-sdk** (framework): you want WebXR experiences with spatial UI, hand interactions and locomotion on top of three.js. `id:meta-immersive-web-sdk`
+- **instanced-mesh** (library): thousands of trees, rocks or people must stay smooth. `id:agargaro-instanced-mesh`
 - **iTwin.js** (library): building a large digital twin product on the web. `id:itwin-itwinjs-core`
+- **JoltPhysics.js** (library): you need stable large stacks, vehicles or ragdolls. `id:jrouwe-joltphysics-js`
 - **k4a-sys (Linux patch)** (library): you need Azure Kinect Rust bindings that compile on Linux. `id:storytold-k4a-sys-temp`
 - **kalidokit** (library): you want to drive a rigged character from webcam face, pose and hand tracking in the browser. `id:yeemachine-kalidokit`
 - **KTX-Software** (library): GLB textures must be compressed to KTX2 to hit a size budget. `id:khronosgroup-ktx-software`
@@ -185,6 +223,7 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **live2d-py** (library): you want Live2D models loaded and animated from Python. `id:easylive2d-live2d-py`
 - **live2d-widget** (library): you want a Live2D mascot character widget on a web page. `id:stevenjoezhang-live2d-widget`
 - **LuxCoreRender** (library): Use for realistic light in final stills; slow without a graphics card. `id:luxcorerender-luxcore`
+- **maath** (library): motion should ease the same at any frame rate. `id:pmndrs-maath`
 - **mapbox-gl-draw** (library): you want classic draw tools; check its MapLibre-compatible forks and versions first. `id:mapbox-mapbox-gl-draw`
 - **mapbox-gl-js** (library): you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. `id:mapbox-mapbox-gl-js`
 - **maplibre-cog-protocol** (library): you want to display Cloud Optimized GeoTIFFs and elevation data directly in MapLibre. `id:geomatico-maplibre-cog-protocol`
@@ -200,50 +239,119 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **maplibre-three-plugin** (library): you want a bridge that renders three.js models inside a MapLibre GL JS map. `id:dvt3d-maplibre-three-plugin`
 - **maptiler-sdk-js** (library): you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. `id:maptiler-maptiler-sdk-js`
 - **mediapipe** (framework): you want on-device hand, pose and face tracking for gesture control of an interface in the browser or apps. `id:google-ai-edge-mediapipe`
+- **meshline** (library): trails in an R3F app. `id:pmndrs-meshline`
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **mmpose** (library): you want a pose estimation toolbox for body, hand and face keypoints. `id:open-mmlab-mmpose`
+- **Momentum Human Rig** (library): you need a modern rigged body from recovery models. `id:facebookresearch-mhr`
+- **MV-Adapter** (library): you script text or image driven mesh texturing. `id:huanngzh-mv-adapter`
+- **N8AO** (library): a browser 3D scene needs this effect. `id:n8python-n8ao`
 - **nerfstudio** (framework): you want a collaborative studio to train and view NeRFs and splats from photos or video. `id:nerfstudio-project-nerfstudio`
 - **ngx-maplibre-gl** (library): your app is Angular and you want MapLibre bindings. `id:maplibre-ngx-maplibre-gl`
 - **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
+- **octahedral-impostor** (library): a forest must reach the horizon; marked work in progress. `id:agargaro-octahedral-impostor`
+- **OpenMVS** (library): you finish a COLMAP solve into a textured mesh on CPU. `id:cdcseacave-openmvs`
 - **OpenUSD** (library): you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. `id:pixaranimationstudios-openusd`
 - **ossos** (library): you want a web-based character animation and IK system. `id:sketchpunklabs-ossos`
 - **Pannellum** (library): Use for walk-around 360 rooms in a property tour. `id:mpetroff-pannellum`
 - **Photo Sphere Viewer** (library): a tour needs hotspots and linked 360 scenes. `id:mistic100-photo-sphere-viewer`
+- **Pixal3D** (library): the generated mesh must match the reference image. `id:tencentarc-pixal3d`
 - **player** (library): you want a lightweight 2.5D animated character player for a website. `id:livliv-dev-player`
 - **pmndrs math** (library): Use for vector and quaternion math in per-frame code without garbage. `id:pmndrs-math`
 - **pmtiles-rs** (library): you need a Rust PMTiles reader and writer. `id:stadiamaps-pmtiles-rs`
+- **Poly Haven Public API** (library): a script or agent must fetch CC0 HDRIs, textures or scans itself. `id:poly-haven-public-api`
+- **Poly Pizza API** (library): you need quick placeholder or background props. `id:poly-pizza-api`
+- **poppom** (library): flat ground or walls need depth without more triangles. `id:nwpointer-poppom`
 - **pose2sim** (library): you want 3D kinematics from multiple camera views. `id:perfanalytics-pose2sim`
+- **precomputed_atmospheric_scattering** (library): you need correct planet-scale sky from ground to space. `id:ebruneton-precomputed-atmospheric-scattering`
+- **procedural-grass-threejs** (library): a meadow needs wind-blown grass. `id:ck42bb-procedural-grass-threejs`
+- **procedural-weather-threejs** (library): a scene needs weather quickly. `id:ck42bb-procedural-weather-threejs`
+- **psrdnoise** (library): animated water, clouds or lava need good noise. `id:stegu-psrdnoise`
 - **py-maplibregl** (library): you want Python bindings for MapLibre GL JS. `id:eoda-dev-py-maplibregl`
+- **QuadriFlow** (library): you script remeshing. `id:hjwdzh-quadriflow`
+- **r3f-perf** (library): you need draw calls and GPU time on screen. `id:utsuboco-r3f-perf`
 - **react-force-graph** (library): you want 2D, 3D, VR or AR force-directed graphs as React components. `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
 - **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
 - **react-planner** (library): Use for a browser plan editor. `id:cvdlab-react-planner`
 - **react-postprocessing** (library): a React three.js scene needs a cinematic look. `id:pmndrs-react-postprocessing`
 - **react-spring** (library): you want spring-physics animation across React and react-three-fiber. `id:pmndrs-react-spring`
+- **react-three-lightmap** (library): an R3F scene is static and needs baked soft light. `id:pmndrs-react-three-lightmap`
 - **react-three-rapier** (library): a React Three Fiber scene needs rigid-body physics without wiring Rapier's WASM API by hand. `id:react-three-rapier`
+- **realism-effects** (library): a browser 3D scene needs this effect. `id:0beqz-realism-effects`
+- **Resemble.js** (library): diffing screenshots in a JS harness. `id:rsmbl-resemble-js`
 - **retargeting-threejs** (library): one walk or riding animation must play on a different character. `id:upf-gti-retargeting-threejs`
+- **SAM 3D Body** (library): you need poses or body shapes from photos. `id:facebookresearch-sam-3d-body`
+- **SAM 3D Objects** (library): you want real objects out of an ordinary photo. `id:facebookresearch-sam-3d-objects`
+- **scatter** (library): placing rocks and plants naturally in Godot. `id:hungryproton-scatter`
+- **screen-space-reflections** (library): reading an older WebGL SSR implementation; prefer three.js SSRNode for new work. `id:0beqz-screen-space-reflections`
 - **sigma.js** (library): you need to draw very large community graphs (thousands of nodes) fast in 2D. `id:jacomyal-sigma-js`
+- **Sketchfab Download API** (library): an app or agent must pull licensed models on demand. `id:sketchfab-download-api`
+- **Sky3D** (library): a Godot game needs a moving sun and sky. `id:tokisangames-sky3d`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
 - **solid-map-gl** (library): your app is SolidJS and you want MapLibre components. `id:gishub4-solid-map-gl`
+- **space-3d** (library): a browser 3D scene needs this effect. `id:wwwtyro-space-3d`
+- **SPAR3D** (library): the back side of a generated model must be corrected. `id:stability-ai-stable-point-aware-3d`
 - **spine-runtimes** (sdk): you want runtimes to play Spine 2D skeletal animations in engines and the web. `id:esotericsoftware-spine-runtimes`
+- **Stable Fast 3D** (library): you have a small GPU or free hosted demo and want many props. `id:stability-ai-stable-fast-3d`
+- **StableMaterials** (library): no library has the material and you have a GPU. `id:stablematerials`
+- **stats-gl** (library): measuring the cost of each effect. `id:renaudrohlinger-stats-gl`
+- **subsurface-scattering-wgsl** (library): a close-up face needs soft skin light. `id:nff747-subsurface-scattering-wgsl`
 - **svelte-maplibre** (library): your app is Svelte and you want declarative MapLibre components. `id:dimfeld-svelte-maplibre`
 - **svelte-maplibre-gl** (library): you want a newer Svelte wrapper for MapLibre GL JS. `id:mierune-svelte-maplibre-gl`
 - **tellux** (library): you want an open-source Three.js Earth engine for digital globes and digital twins. `id:cyanfish-x-tellux`
 - **terriajs** (framework): you want a ready platform for 2D and 3D geospatial data catalogs, built on Cesium. `id:terriajs-terriajs`
+- **TextureAlchemy** (library): you automate map processing in ComfyUI. `id:amtarr-comfyui-texturealchemy`
+- **three-bvh-csg** (library): you need holes, cuts or carved shapes. `id:gkjohnson-three-bvh-csg`
+- **three-csm** (library): a browser 3D scene needs this effect. `id:strandedkitty-three-csm`
+- **three-csm** (library): an older WebGL project needs sharp sun shadows over a large area. `id:vhawk-three-csm`
+- **THREE-CustomShaderMaterial** (library): a browser 3D scene needs this effect. `id:farazzshaikh-three-custom-shader-material`
+- **three-drape** (library): dressing an animated character in draped clothing. `id:serdarozturk-three-drape`
 - **three-forcegraph** (library): you want a force-directed graph as a three.js object to combine with a globe in one scene. `id:vasturiano-three-forcegraph`
+- **three-geospatial** (library): a browser 3D scene needs this effect. `id:takram-three-geospatial`
+- **three-good-godrays** (library): a browser 3D scene needs this effect. `id:ameobea-three-good-godrays`
+- **three-gpu-baker** (library): a static level needs soft bounced light at almost no frame cost. `id:hoodgail-three-gpu-baker`
 - **three-gpu-pathtracer** (library): Use for photo-like stills inside a web 3D scene. `id:gkjohnson-three-gpu-pathtracer`
+- **three-impostor** (library): distant props need cheap stand-ins; impostors cast no shadows. `id:richardmonette-three-impostor`
 - **three-mesh-bvh** (library): ground checks or collisions against detailed meshes are slow. `id:gkjohnson-three-mesh-bvh`
+- **three-nebula** (library): you want data-driven particle effects. `id:creativelifeform-three-nebula`
+- **three-pinata** (library): objects should break or be cut. `id:dgreenheck-three-pinata`
+- **three-simplecloth** (library): capes, skirts or flags should move with a character. `id:bandinopla-three-simplecloth`
+- **three-thirdperson-camera** (library): a character game needs a camera that does not clip walls. `id:iniglowee-three-thirdperson-camera`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
+- **three-volumetric-pass** (library): you need ground fog or a cloud layer in a WebGL composer. `id:ameobea-three-volumetric-pass`
+- **three-ws-retarget** (library): one animation set must drive many characters. `id:nirholas-three-ws-retarget`
+- **three.js LightMapper addon** (library): a static scene needs soft baked shadows. `id:threejs-lightmapper`
+- **THREE.MeshLine** (library): drawing tracers, ropes or motion trails. `id:spite-three-meshline`
+- **threejs-pom** (library): you want a drop-in PBR material with relief. `id:promontis-threejs-pom`
+- **threejs-silhouette-pom** (library): relief must show at edges. `id:skyeshark-threejs-silhouette-pom`
+- **threejs-water** (library): a browser 3D scene needs this effect. `id:martinrenou-threejs-water`
+- **threejs-weather** (library): checking for a small ready-made weather package; inspect before use. `id:threejs-weather-npm`
+- **threejs-worldgen** (library): you want terrain plus grass presets in one package; new and unproven. `id:ahzs645-threejs-worldgen`
+- **threepipe** (library): building a product viewer or configurator that must look photographic. `id:repalash-threepipe`
+- **ToneMapping** (library): colours shift or blow out and you need to pick a tone mapper. `id:khronosgroup-tonemapping`
+- **TRELLIS.2** (library): you have a concept image and a 24GB-class cloud GPU. `id:microsoft-trellis-2`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
+- **TripoSG** (library): you want shape now and will texture separately. `id:vast-ai-research-triposg`
+- **tsl-textures** (library): you want surface variety without image downloads. `id:boytchev-tsl-textures`
+- **tslPostProcessing** (library): you want the common WebGPU effects wired together. `id:lijuhong1981-tslpostprocessing`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 - **use-gesture** (library): you want drag, pinch and wheel gestures for 3D and UI interaction. `id:pmndrs-use-gesture`
 - **v-mapbox** (library): you want declarative Vue 3 components that work with both Mapbox GL and MapLibre GL. `id:vinayakkulkarni-v-mapbox`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
+- **WebGL Fluid Simulation** (library): a browser 3D scene needs this effect. `id:paveldogreat-webgl-fluid-simulation`
+- **webgl-noise** (library): a shader needs noise with no dependency. `id:ashima-webgl-noise`
+- **webgpu-grass** (library): close-up grass must look like plants. `id:jakobholmelund-webgpu-grass`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
+- **WeedsJS** (library): meadows or fields need variety. `id:maxliebscher-weedsjs`
+- **Woosh** (library): no recording fits and you have a GPU. `id:sonyresearch-woosh`
+- **xatlas** (library): a mesh needs a second non-overlapping UV set by code. `id:jpcy-xatlas`
+- **xatlas-three** (library): you generate lightmap or AO UVs in the browser. `id:repalash-xatlas-three`
+- **XeGTAO** (library): porting or tuning an ambient occlusion shader. `id:gametechdev-xegtao`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
+- **ZzFX** (library): you need UI and arcade blips at zero download size. `id:killedbyapixel-zzfx`
 
-### Apps, platforms, APIs and websites (122) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (158) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -253,14 +361,18 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **supersplat** (app): you want to clean up and edit gaussian splat scenes in the browser. `id:playcanvas-supersplat`
 - **tippecanoe** (utility): you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. `id:felt-tippecanoe`
 - **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
+- **100STYLE motion dataset** (website): you need varied walks and runs. `id:100style`
+- **3D Textures** (website): you want extra CC0 material variety at 1K. `id:3dtextures-me`
 - **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **AccuRIG** (app): a custom humanoid mesh needs a clean skeleton before receiving shared clips. `id:reallusion-accurig`
+- **ActorCore AccuRIG** (app): you need a clean humanoid rig without a GPU. `id:accurig`
 - **ai4anim-webgpu** (app): you want to see how far AI-driven locomotion goes in the browser; needs WebGPU and is experimental. `id:sweriko-ai4anim-webgpu`
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
 - **Anderson Rohr free mocap packs** (app): you want extra captured moves in FBX to retarget onto a game rig. `id:anderson-rohr-free-mocap`
 - **AnimViewer** (app): a clip must be retargeted, checked and shrunk without opening Blender. `id:eyrid-animviewer`
 - **Autodesk Forma** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:autodesk-forma`
+- **AutoRemesher** (app): Instant Meshes output is not good enough. `id:huxingyi-autoremesher`
 - **Avaturn** (app): players should make their own avatar now that Ready Player Me is closed; check current terms. `id:avaturn`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
@@ -272,10 +384,13 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **BlenderTools** (utility): you want Blender add-ons for a smoother Unreal Engine asset pipeline. `id:epicgames-blendertools`
 - **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
 - **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
+- **Buildify** (app): you need many believable buildings from modules. `id:buildify`
 - **Cascadeur** (app): one missing move must be made or cleaned by hand; check that the plan allows export and commercial use. `id:cascadeur`
 - **cc_blender_tools** (utility): you want to import Character Creator characters into Blender with auto-setup. `id:soupday-cc-blender-tools`
+- **cgbookcase** (website): ambientCG and Poly Haven lack the surface you need. `id:cgbookcase`
 - **charbaby** (app): new realistic characters should be generated on your own machine; check the hardware it needs. `id:directed-games-charbaby`
 - **CHARM** (app): a move is easier to act out on camera than to find in a library; student project. `id:josephmorris7-charm`
+- **CharMorph** (app): you want an alternative to MPFB inside Blender. `id:upliner-charmorph`
 - **Cinevva Animation Library** (website): Use to preview and retarget free clips without opening Blender. `id:cinevva-animation-library`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
@@ -289,12 +404,16 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **ComfyUI-3D-Pack** (utility): you want ComfyUI nodes to process 3D meshes and generate 3D assets. `id:mrforexample-comfyui-3d-pack`
 - **ComfyUI-Yedp-Action-Director** (utility): you want ControlNet pose and depth passes from Mixamo animations in ComfyUI. `id:yedp123-comfyui-yedp-action-director`
 - **Costumy** (app): you want a lightweight reference for going from 2D pattern pieces to a 3D preview. `id:cdrinmatane-costumy`
+- **DeepBump** (app): you have only a colour photo and need surface relief. `id:hugotini-deepbump`
 - **DigiHuman** (app): you want automatic Unity character animation from pose and landmark estimation. `id:danial-kord-digihuman`
+- **Dream Textures** (app): you want quick concept textures in Blender. `id:carson-katri-dream-textures`
 - **earth-view** (app): you want an example 3D satellite imagery explorer using NASA GIBS and Copernicus layers. `id:colincode0-earth-view`
 - **FEMA flood map service** (website): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:fema-flood-maps`
 - **font-maker** (utility): you need to convert font files into MapLibre glyph fontstacks for custom label typography. `id:maplibre-font-maker`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
 - **Giraffe** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:giraffe-build`
+- **Glint glTF optimiser** (app): you want a one-off optimise with a report and no install. `id:glint-optimizer`
+- **glTF Compressor** (app): you want to pick compression by eye without installing anything. `id:khronosgroup-gltf-compressor`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
 - **glTF-Sample-Viewer** (app): you want Khronos's reference PBR renderer to cross-check how a GLB should look. `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
@@ -303,11 +422,15 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **Google Map Tiles API: Photorealistic 3D Tiles** (api): you want realistic city detail at close zoom on a globe by streaming tiles instead of modelling buildings; check cost and terms first. `id:google-map-tiles-api-photorealistic-3d-tiles`
 - **gorest-2d-animation-spritesheet-generator** (utility): you want a local agent-assisted 2D animation spritesheet generator. `id:no6kiko-gorest-2d-animation-spritesheet-generator`
 - **gotiler** (utility): you want to convert point clouds and gaussian splats into 3D Tiles. `id:mfbonfigli-gotiler`
+- **Graswald free vegetation** (website): you need realistic ground plants. `id:graswald-vegetation`
+- **HDRMaps freebies** (website): you need a specific free sky and accept a custom licence. `id:hdrmaps-freebies`
 - **history** (app): you want an example AI-driven interactive globe that explains the history of any location. `id:yorkeccak-history`
 - **inochi-creator** (app): you want an open-source 2D puppet rigging app for animated characters. `id:inochi2d-inochi-creator`
+- **Instant Meshes** (app): a scan or AI mesh needs cleaner topology on a CPU machine. `id:wjakob-instant-meshes`
 - **kepler.gl** (app): you want a no-code geospatial analysis and map visualisation tool. `id:keplergl-kepler-gl`
 - **klo3d** (app): following a very early browser CLO3D alternative project; pre-MVP, so not for production yet. `id:jyee4187-klo3d`
 - **LichtFeld-Studio** (app): you want to train, inspect and export 3D Gaussian Splatting scenes in one app. `id:mrnerf-lichtfeld-studio`
+- **LilySurfaceScraper** (app): you collect materials by pasting links. `id:eliemichel-lilysurfacescraper`
 - **LiveScan3D** (app): you want multi-sensor live 3D capture of a person or room. `id:storytold-livescan3d`
 - **LuxCoreRender** (app): unbiased photorealistic still renders are needed without license costs and render time is acceptable. `id:luxcorerender`
 - **Magnific** (platform): Use as the finishing step when AI or draft renders need resolution and micro-detail for client presentation. `id:magnific`
@@ -317,8 +440,10 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **maputnik** (app): you want a visual editor to design custom map styles. `id:maplibre-maputnik`
 - **martin** (utility): you want a fast tile server for PostGIS, MBTiles and PMTiles. `id:maplibre-martin`
 - **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
+- **MatSynth dataset** (website): you want thousands of materials at once or train a model. `id:matsynth`
 - **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
 - **Meshroom** (app): you want open-source photogrammetry to turn photos into textured 3D models. `id:alicevision-meshroom`
+- **Meshy** (app): there is no GPU and you accept credits. `id:meshy`
 - **Meshy AI** (platform): outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. `id:meshy-ai`
 - **MetaPerson Creator** (app): you want realistic player likenesses and accept a hosted paid service. `id:metaperson-creator`
 - **Microsoft Rocketbox** (app): humanoid characters need real captured starts, stops, turns and idles that already share one skeleton. `id:microsoft-rocketbox`
@@ -327,7 +452,9 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
 - **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`
 - **openfreemap** (platform): you want free open-source map tiles and styles for sites and apps. `id:hyperknot-openfreemap`
+- **OpenGameArt** (website): you want free game-ready sounds or sprites. `id:opengameart`
 - **OpenGeoWorld** (app): you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. `id:opengeoworld`
+- **OpenHDRI** (website): Poly Haven has no sky that fits. `id:openhdri`
 - **openmaptiles** (utility): you want the standard OSM vector tile schema and build pipeline. `id:openmaptiles-openmaptiles`
 - **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
 - **overture-tiles** (utility): you want to build PMTiles of Overture Maps data for a MapLibre base layer. `id:overturemaps-overture-tiles`
@@ -335,48 +462,70 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **PMTiles** (utility): you want to host map tiles as one static file with no tile server. `id:protomaps-pmtiles`
 - **point-generator** (utility): Use only as a historical reference for the earlier point-cloud demo. `id:storytold-point-generator`
 - **Poly Haven** (website): you need free studio lighting HDRIs for garment renders. `id:poly-haven`
+- **Poly Haven Assets add-on** (app): you assemble scenes in Blender from Poly Haven assets. `id:poly-haven-polyhavenassets`
 - **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
 - **prompt2rig** (app): you want a prompt-to-rigged-character-performance pipeline to learn from. `id:blendi-remade-prompt2rig`
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
+- **Quixel Megascans on Fab** (website): you want the most photoreal scans and can download by hand with an Epic account. `id:megascans-on-fab`
 - **rigby2d** (app): you want an open-source 2D skeletal animation editor with auto-rig. `id:jaisurya-dev-art-rigby2d`
 - **rigcheck** (app): many clips or characters were retargeted and broken ones must be caught before players see them. `id:gourav2609-rigcheck`
 - **Rigi-All** (utility): an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. `id:rigi-all`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
+- **ShareTextures** (website): you need grime, imperfection or architecture textures. `id:sharetextures`
 - **Sketchfab** (platform): sourcing CC0 or CC-BY assets legally, or embedding interactive 3D models in client presentations and web pages. `id:sketchfab`
+- **Smithsonian 3D open access** (website): a scene needs real historical or natural-history objects. `id:smithsonian-3d-cc0`
 - **smolglb** (utility): you want a quick browser-based GLB optimizer for a product model. `id:sweriko-smolglb`
+- **Sonniss GameAudioGDC archive** (website): the game needs real recorded ambience, foley and impacts. `id:sonniss-gdc`
+- **Spector.js** (app): finding why a frame is expensive or a pass is wrong. `id:babylonjs-spector-js`
 - **splat-transform** (utility): you want to convert and compress splat files for web delivery. `id:playcanvas-splat-transform`
 - **spreet** (utility): you need to build MapLibre sprite sheets from your own SVG icons. `id:flother-spreet`
 - **springbones** (utility): you want bouncy secondary motion on hair, tails and cloth bones in Blender. `id:artellblender-springbones`
+- **StableGen** (app): a bare mesh or whole scene needs AI textures. `id:sakalond-stablegen`
 - **Style3D** (platform): you want an AI-forward 3D garment pipeline from sketch to production files. `id:style3d-fashion-ai`
 - **SysMocap** (app): you want real-time motion capture driving a 3D virtual character. `id:xianfei-sysmocap`
 - **SystemAnimatorOnline** (app): you want browser-based AI full-body motion capture and XR avatar animation. `id:butzyung-systemanimatoronline`
 - **terrastories** (app): you want a community geostorytelling app as a model for place-linked community stories. `id:terrastories-terrastories`
 - **Text-To-VRMA** (app): VRM characters need a new gesture or action described in words. `id:kirakun0328-text-to-vrma`
+- **TexTools** (app): you bake normals, AO and IDs from high to low poly. `id:franmarz-textools-blender`
+- **Texture Ninja** (website): you need raw photo textures for decals or to make your own PBR maps. `id:texture-ninja`
+- **TextureLab** (app): Material Maker does not suit you. `id:njbrown-texturelab`
 - **tgen** (utility): you need seamless procedural textures for fabrics and materials. `id:schalkt-tgen`
+- **The Base Mesh** (website): you want to model detail on a good starting shape. `id:the-base-mesh`
 - **The New Black AI: CLO3D alternatives** (website): picking tools by whether you need simulation, patterns or just product images. `id:the-new-black-ai-clo3d-alternatives`
+- **The Plant Library** (website): you dress environments in Blender before export. `id:the-plant-library`
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
 - **tileserver-gl** (utility): you want to self-host vector tiles and render raster tiles from MapLibre styles. `id:maptiler-tileserver-gl`
 - **titiler** (utility): you want dynamic raster tile services from Cloud Optimized GeoTIFFs for satellite layers. `id:developmentseed-titiler`
+- **Tripo** (app): you compare hosted generators without a GPU. `id:tripo`
 - **TurboSquid** (platform): free libraries lack a specific product or furniture piece and buying a model beats modeling it. `id:turbosquid`
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 - **tylertoo** (utility): you want to convert GeoParquet straight to PMTiles. `id:geoparquet-io-tylertoo`
+- **ucupaint** (app): hand-painting PBR layers for game assets. `id:ucupumar-ucupaint`
+- **Unity Labs VFX flipbooks** (website): particles look flat and need simulated sprite sheets. `id:unity-labs-vfx-flipbooks`
+- **UniV** (app): UVs waste texture space. `id:oxicid-univ`
 - **Universal Animation Library 2** (app): a character needs parkour, combat or activity clips beyond walking and running. `id:quaternius-universal-animation-library-2`
 - **Universal Base Characters** (app): you need stylised characters that accept the Quaternius clips without retargeting work. `id:quaternius-universal-base-characters`
+- **Unreal Heightmap** (app): terrain should look like a real location. `id:manticorp-unrealheightmap`
 - **versatiles-rs** (utility): you want a toolkit to convert, serve and validate map tiles. `id:versatiles-org-versatiles-rs`
 - **VRM-Addon-for-Blender** (utility): you want to import, export and edit VRM avatars in Blender. `id:saturday06-vrm-addon-for-blender`
 - **VRoid Studio** (app): you want stylised characters that load in three.js through three-vrm. `id:vroid-studio`
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (34) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (48) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
+- **100 Three.js Performance Tips** (research): setting budgets. `id:utsubo-threejs-100-tips`
 - **100STYLE** (dataset): Use to give walks and runs a distinct character; it has no parkour moves. `id:100style-dataset`
 - **360Cam-PGM-3DGS-Tools** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:mistral-yu-360cam-pgm-3dgs-tools`
+- **3D prompt collection** (research): looking for prompt wording that produced 3D scenes. `id:petergpt-3d-prompt-collection`
 - **AniGen** (model): you want animatable 3D assets generated rather than static meshes. `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
+- **awesome-cc0** (research): you are hunting a new public-domain source. `id:madjin-awesome-cc0`
 - **Bandai Namco Research Motion Dataset** (dataset): Use for research only; the license forbids commercial use. `id:bandai-namco-motion-dataset`
+- **Blender-to-three.js realism mapping** (research): translating a Blender look into a Three.js pipeline. `id:askalice-threejs-photoreal-issue`
+- **Building the AAA Lighting Pipeline in Three.js** (research): ordering GI, AO, reflections and upscaling. `id:ben3d-aaa-lighting-pipeline`
 - **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
 - **EasyMocap** (research): you want research-grade human motion capture from video. `id:zju3dv-easymocap`
 - **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
@@ -390,10 +539,12 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **ll3m** (research): you want to see how an LLM writes Blender Python to build 3D assets. `id:threedle-ll3m`
 - **mapterhorn** (dataset): you want public global terrain tiles for 3D relief on web maps. `id:mapterhorn-mapterhorn`
 - **MIDI-3D** (model): you want a 3D scene with several objects generated from a single image. `id:vast-ai-research-midi-3d`
+- **Mint lighting and PBR guide** (research): setting up the first realistic lighting pass. `id:mint-threejs-lighting-guide`
 - **motion-diffusion-model** (model): you want text-to-human-motion generation, the reference MDM model. `id:guytevet-motion-diffusion-model`
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
 - **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
+- **Playwright visual comparisons** (research): guarding that a realism change did not break other views. `id:microsoft-playwright-tohavescreenshot`
 - **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
 - **potree** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:potree-potree`
 - **rasterio** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:rasterio-rasterio`
@@ -401,6 +552,13 @@ Large list (421 entries): every entry is listed below in brief. Open the group f
 - **SceneGen** (research): you want to study single-image 3D scene generation. `id:mengmouxu-scenegen`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **Tell2Design** (dataset): Use for floor plans, massing and design; check it against the property's own country and city. `id:lengsicong-tell2design`
+- **Three.js AI prompt takeaways** (research): writing a prompt for a technical game feature. `id:ryanfitzpatrickio-ai-prompts-takeaways`
+- **three.js camera shake and hit feedback** (research): hits and explosions feel weightless. `id:paprika3d-camera-shake`
+- **Three.js Global Illumination guide** (research): choosing a bounced-light method. `id:threejsresources-gi-guide`
+- **Three.js headless without GPU** (research): capturing WebGL on a machine with no graphics card. `id:paprika3d-headless-guide`
+- **three.js looks different from Blender** (research): an exported scene looks wrong in the browser. `id:paprika3d-blender-match`
+- **threejs-game-optimization** (research): a browser game is slow and needs proven fixes. `id:iniglowee-threejs-game-optimization`
+- **threejsresources AI skills directory** (research): looking for newer Three.js agent skills. `id:threejsresources-ai-skills`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`

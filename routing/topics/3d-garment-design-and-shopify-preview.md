@@ -2,7 +2,7 @@
 
 Free and open-source ways to draft, sew and drape garments in 3D (Vitryne, FashionCraft, Blender add-ons, Drapewright), patterns and avatars, texture and GLB tools, and Shopify and Printify or Printful docs for putting 3D previews on a store.
 
-- Entries: 163 across 12 categories
+- Entries: 200 across 12 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Research & Data`](../categories/research-and-data.md), [`Business Operations`](../categories/business-operations.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,15 +36,18 @@ Step-by-step guide: [`workflows/free-3d-garment-preview-to-shopify.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (200 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (11) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
+### Agent skills and collections (14) - full detail: [3d-garment-design-and-shopify-preview/agent-skills-and-collections.md](3d-garment-design-and-shopify-preview/agent-skills-and-collections.md)
 
 - **blender-skill** (agent-skill): an agent must check, optimize and render GLB assets with headless Blender, with a cache for batch runs. `id:kajisho5-blender-skill`
 - **Kenney Assets** (collection): Use for prototypes, jams and even shipped games needing legally clean placeholder or final art fast. `id:kenney-assets`
+- **100 Avatars** (collection): you need stylised crowd avatars fast. `id:madjin-100avatars`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **creative-architect** (agent-skill): you want a Claude Code skill that acts as an art director for product photos, avatars, UGC and ad video; written in Spanish. `id:hainrixz-creative-architect`
+- **game-art-2d-3d** (agent-skill): setting asset rules before many assets are made. `id:hectorjm0894-game-art-2d-3d`
+- **glTF-Sample-Assets** (collection): checking that materials render correctly. `id:khronosgroup-gltf-sample-assets`
 - **OpenCloth** (collection): learning how cloth simulation works. `id:mmmovania-opencloth`
 - **Quixel Megascans** (collection): archviz renders need photoreal scanned materials, rocks and plants, especially inside Unreal Engine or Blender. `id:quixel-megascans`
 - **sealeap-ecommerce-skills** (agent-skill): you want 195 MIT-licensed agent skills for selling on Shopify, Etsy, eBay, TikTok Shop, Walmart and other marketplaces. `id:xjli360-sealeap-ecommerce-skills`
@@ -52,7 +55,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Shopify-agent-skills** (agent-skill): an agent needs community Shopify skills. `id:dragnoir-shopify-agent-skills`
 - **Shopify-AI-Toolkit** (agent-skill): you want Shopify's official agent plugins and skills (Admin and Storefront GraphQL, Liquid, Functions, Hydrogen) for Claude Code, Codex, Cursor and ot `id:shopify-shopify-ai-toolkit`
 
-### MCP servers and agent tools (13) - full detail: [3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md](3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (15) - full detail: [3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md](3d-garment-design-and-shopify-preview/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **CLO Atelier** (agent-tool): you want Claude to build a garment in CLO from scratch: pieces, seams, fabric, simulation and export. `id:benproj-clo-atelier`
@@ -60,32 +63,50 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **clo3d-mcp-extended** (agent-tool): you need the widest control of CLO3D from an agent, including grading and fabric layout. `id:adriendelmas-clo3d-mcp-extended`
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
 - **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
+- **cc0-mcp** (agent-tool): you need CC0-only asset search from an agent or script. `id:3dcghub-cc0-mcp`
 - **clo3d-mcp (Lilbonner)** (agent-tool): you want a CLO MCP whose listener keeps the CLO interface usable while Claude works. `id:lilbonner-clo3d-mcp`
 - **fashionINSTA Parametric Patterns MCP** (agent-tool): Claude should generate real DXF sewing patterns and size runs from chat. `id:fashioninsta-pattern-mcp`
+- **game-assets MCP** (agent-tool): an agent needs free models, textures, sky or sound from many libraries. `id:rare-works-game-assets`
 - **glbforge** (agent-tool): you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP `id:glbforge-glbforge`
 - **MPFB2 (MakeHuman for Blender)** (agent-tool): you want to create human bodies for clothing fit inside Blender. `id:makehumancommunity-mpfb2`
 - **printify-mcp** (agent-tool): an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printif `id:plaaasma-printify-mcp`
 - **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
 
-### Frameworks, libraries and SDKs (14) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (30) - full detail: [3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md](3d-garment-design-and-shopify-preview/frameworks-libraries-and-sdks.md)
 
 - **glTF-Transform** (library): shrinking and cleaning a garment GLB (textures, meshes, compression) before uploading to Shopify. `id:donmccurdy-gltf-transform`
 - **hydrogen** (framework): building a custom headless Shopify storefront in React. `id:shopify-hydrogen`
 - **model-viewer** (library): a web page or Shopify theme must show an interactive 3D model with AR; Shopify's 3D viewer is built on it. `id:google-model-viewer`
 - **three-vrm** (library): you want to load and animate VRM avatars on a three.js website. `id:pixiv-three-vrm`
 - **bin-pack-with-constraints** (library): you need to nest pattern pieces on a fabric width to save material. `id:freesewing-bin-pack-with-constraints`
+- **CHORD** (library): you have a tileable colour image and need roughness, normal and metalness. `id:ubisoft-ubisoft-laforge-chord`
+- **Comfy Tatami** (library): you want an Apache-licensed image-to-material step on a GPU or cloud. `id:comfy-tatami`
+- **ComfyUI-Chord** (library): you run material generation in ComfyUI, local or cloud. `id:ubisoft-comfyui-chord`
 - **dicebear** (library): you want generated avatar styles and an avatar API for user profiles and characters. `id:dicebear-dicebear`
 - **DiffCloth** (library): fitting cloth parameters by gradient descent. `id:omegaiota-diffcloth`
+- **filament** (library): you need correct PBR formulas and material values. `id:google-filament`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **glTF Asset Auditor** (library): you want assets to fail automatically when over budget. `id:khronosgroup-gltf-asset-auditor`
 - **maplibre-three-plugin** (library): you want a bridge that renders three.js models inside a MapLibre GL JS map. `id:dvt3d-maplibre-three-plugin`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **NvidiaWarp-GarmentCode** (library): you need local GPU cloth simulation for generated garments. `id:maria-korosteleva-nvidiawarp-garmentcode`
 - **OpenUSD** (library): you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. `id:pixaranimationstudios-openusd`
+- **Pixal3D** (library): the generated mesh must match the reference image. `id:tencentarc-pixal3d`
+- **Poly Pizza API** (library): you need quick placeholder or background props. `id:poly-pizza-api`
+- **Sketchfab Download API** (library): an app or agent must pull licensed models on demand. `id:sketchfab-download-api`
+- **StableMaterials** (library): no library has the material and you have a GPU. `id:stablematerials`
+- **TextureAlchemy** (library): you automate map processing in ComfyUI. `id:amtarr-comfyui-texturealchemy`
+- **three-drape** (library): dressing an animated character in draped clothing. `id:serdarozturk-three-drape`
+- **three-simplecloth** (library): capes, skirts or flags should move with a character. `id:bandinopla-three-simplecloth`
+- **threejs-pom** (library): you want a drop-in PBR material with relief. `id:promontis-threejs-pom`
+- **threepipe** (library): building a product viewer or configurator that must look photographic. `id:repalash-threepipe`
+- **ToneMapping** (library): colours shift or blow out and you need to pick a tone mapper. `id:khronosgroup-tonemapping`
+- **TRELLIS.2** (library): you have a concept image and a 24GB-class cloud GPU. `id:microsoft-trellis-2`
 - **trimesh** (library): scripting mesh cleanup and conversion in Python. `id:mikedh-trimesh`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
 
-### Apps, platforms, APIs and websites (88) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (95) - full detail: [3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md](3d-garment-design-and-shopify-preview/apps-platforms-apis-and-websites.md)
 
 - **Caimera** (platform): you need concept images turned into vector sketches, repeat prints and a tech pack in one tool. `id:caimera-ai`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -95,6 +116,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Shopify: 3D modeling standards checklist** (website): checking a draped garment model before upload. `id:shopify-3d-modeling-standards-checklist`
 - **Shopify: product media types (3D models)** (website): preparing a 3D garment for a Shopify product page and you need the exact limits. `id:shopify-product-media-types-3d-models`
 - **vitryne** (app): you want a free open-source browser app to draw patterns, sew them and drape them on an avatar as a CLO3D stand-in; needs WebGPU and can be self-hoste `id:h4kken-vitryne`
+- **3D Textures** (website): you want extra CC0 material variety at 1K. `id:3dtextures-me`
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
 - **AnimViewer** (app): a clip must be retargeted, checked and shrunk without opening Blender. `id:eyrid-animviewer`
@@ -109,6 +131,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Browzwear VStitcher API** (api): automating a Browzwear workflow or learning how artwork placement data is exported. `id:browzwear-vstitcher-api`
 - **Caimera guide: tech pack from one product image** (website): you want step-by-step instructions for generating a tech pack from an image with Caimera. `id:caimera-tech-pack-guide`
 - **Caimera help center: what is Caimera** (website): you want a map of what each Caimera tool does before choosing one. `id:caimera-what-is`
+- **cgbookcase** (website): ambientCG and Poly Haven lack the surface you need. `id:cgbookcase`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **Claid.ai** (platform): you sell clothing and want on-model shots from flat or hanger photos, or an API to automate catalog images. `id:claid-ai`
 - **CLO 3D** (website): you want the official source for CLO downloads, plans and learning material. `id:clo3d-site`
@@ -127,6 +150,8 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Genpire getting started guide** (website): you want Genpire's own walkthrough from idea to downloadable tech pack. `id:genpire-getting-started-guide`
 - **Genpire help: what does Genpire do** (website): you need the plain explanation of how Genpire gets from idea to a factory quote. `id:genpire-help-what-it-does`
 - **Genpire MCP server reference** (api): Claude should create products and tech packs in Genpire through MCP. `id:genpire-mcp-reference`
+- **Glint glTF optimiser** (app): you want a one-off optimise with a report and no install. `id:glint-optimizer`
+- **glTF Compressor** (app): you want to pick compression by eye without installing anything. `id:khronosgroup-gltf-compressor`
 - **gltf-pipeline** (utility): converting glTF to GLB and applying Draco compression from the command line. `id:cesiumgs-gltf-pipeline`
 - **glTF-Sample-Viewer** (app): you want Khronos's reference PBR renderer to cross-check how a GLB should look. `id:khronosgroup-gltf-sample-viewer`
 - **gltfjsx** (utility): turning a GLB into a React Three Fiber component for a custom storefront viewer. `id:pmndrs-gltfjsx`
@@ -137,6 +162,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **makehuman2** (app): you need a free adjustable human body base for draping garments; alpha status. `id:makehumancommunity-makehuman2`
 - **Marvelous Designer Python API docs** (api): you need to script Marvelous Designer or learn the API shared in spirit with CLO. `id:marvelous-designer-api-docs`
 - **Marvelous Designer: best 3D clothing design software** (website): you want a neutral-ish map of the 3D garment software landscape. `id:marvelous-designer-best-3d-clothing-design-software`
+- **MatSynth dataset** (website): you want thousands of materials at once or train a model. `id:matsynth`
 - **Merch Mockup Generator** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:sanjarbek404-merch-mockup-generator`
 - **Mesh2Motion** (app): you want a free, open-source Mixamo alternative, especially for animals or creatures, with assets cleared for commercial use. `id:mesh2motion`
 - **Microsoft Rocketbox** (app): humanoid characters need real captured starts, stops, turns and idles that already share one skeleton. `id:microsoft-rocketbox`
@@ -156,6 +182,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Refabric** (platform): a brand or manufacturer needs design, tech packs and product imagery in one tool. `id:refabric`
 - **Seamly** (website): you want downloads and community help for Seamly2D. `id:seamly-site`
 - **Seamly2D** (app): you need to draft parametric patterns that regrade automatically for every size. `id:fashionfreedom-seamly2d`
+- **ShareTextures** (website): you need grime, imperfection or architecture textures. `id:sharetextures`
 - **Shopify AI Toolkit docs** (website): giving an agent accurate Shopify API and theme knowledge. `id:shopify-ai-toolkit-docs`
 - **Shopify Help: generating content with Sidekick** (website): you want to know what Shopify's built-in AI can already do before buying another app. `id:shopify-help-generating-content-with-sidekick`
 - **Shopify Help: media generation in the file editor** (website): cleaning up product images without leaving Shopify admin. `id:shopify-help-media-generation-in-the-file-editor`
@@ -169,6 +196,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Sparkit** (platform): you want to see a full idea-to-factory fashion agent platform and its MCP, to compare with your own Printify or Printful flow. `id:sparkit-fashion-agents`
 - **Style3D Studio** (website): you want a CLO alternative whose agent MCP is built in. `id:style3d-studio`
 - **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
+- **TextureLab** (app): Material Maker does not suit you. `id:njbrown-texturelab`
 - **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
 - **The New Black AI: CLO3D alternatives** (website): picking tools by whether you need simulation, patterns or just product images. `id:the-new-black-ai-clo3d-alternatives`
 - **threadforge** (utility): you need product mockups of your designs on apparel generated in bulk instead of by hand. `id:zyadhajaji-threadforge`
@@ -176,11 +204,13 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **TURNA: 3D clothing in Blender** (website): making drape previews for free in Blender. `id:turna-3d-clothing-in-blender`
 - **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 
-### Models, research and datasets (25) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
+### Models, research and datasets (30) - full detail: [3d-garment-design-and-shopify-preview/models-research-and-datasets.md](3d-garment-design-and-shopify-preview/models-research-and-datasets.md)
 
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
+- **Adobe: The PBR Guide part 2** (research): textures react wrongly to light. `id:adobe-pbr-guide-part-2`
 - **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
 - **awesome-virtual-try-on** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:minar09-awesome-virtual-try-on`
+- **Calibrating Lighting and Materials in Far Cry 3** (research): making textures from your own photos. `id:farcry3-calibration-notes`
 - **CatVTON-Page** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:zheng-chong-catvton-page`
 - **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
 - **Deep Fashion3D** (dataset): you need 3D garment examples for training or evaluation. `id:gap-lab-cuhk-sz-deepfashion3d`
@@ -202,20 +232,27 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **OutfitAnyone** (model): you want to preview designs on garments or models, or study how fashion image generation works. `id:humanaigc-outfitanyone`
 - **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
 - **StableVITON** (model): you need research code for diffusion-based virtual try-on; check its licence before any commercial use. `id:rlawjdghek-stableviton`
+- **three.js forum: why does three.js look so bad** (research): a model looks right in Blender but wrong in Three.js. `id:discourse-threejs-render-comparison`
+- **three.js looks different from Blender** (research): an exported scene looks wrong in the browser. `id:paprika3d-blender-match`
+- **Unreal: Physically based materials** (research): picking believable base colours. `id:epic-pbr-materials-docs`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (12) - full detail: [3d-garment-design-and-shopify-preview/learning-examples-and-other.md](3d-garment-design-and-shopify-preview/learning-examples-and-other.md)
+### Learning, examples and other (16) - full detail: [3d-garment-design-and-shopify-preview/learning-examples-and-other.md](3d-garment-design-and-shopify-preview/learning-examples-and-other.md)
 
 - **AI-Tshirts** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:th3ssalus-ai-tshirts`
+- **APEX GT** (example): studying a realistic-leaning WebGL racer. `id:sharoofkhan8917-apex-gt`
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
 - **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
 - **dawn** (repository): you need Shopify's reference theme as a base for theme work. `id:shopify-dawn`
 - **etsy-engine** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:oguzhankayan-etsy-engine`
 - **etsy-store-full-auto** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:28axe-etsy-store-full-auto`
 - **glTF** (repository): you need the glTF 3D asset format specification and extensions. `id:khronosgroup-gltf`
+- **Hyper-realistic 3D game engine** (repository): studying a from-scratch realistic WebGPU renderer. `id:palych65-hyper-realistic-3d-game-engine`
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **pod-automation-system** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:kristynamarie99-pod-automation-system`
 - **print_on_demand_printify_automation** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:incomestreamsurfer-print-on-demand-printify-automation`
 - **skyprint** (example): you want a worked example of automating print-on-demand listings from generated designs. `id:peppajoke-skyprint`
+- **webgpu_compute_cloth** (example): you need working source for GPU cloth. `id:threejs-example-webgpu-compute-cloth`
+- **webgpu-spring-mesh** (example): learning position-based dynamics in TSL. `id:erik2810-webgpu-spring-mesh`
 - **XPBD-Cloth** (example): studying a GPU XPBD cloth solver implementation. `id:steampower33-xpbd-cloth`
 

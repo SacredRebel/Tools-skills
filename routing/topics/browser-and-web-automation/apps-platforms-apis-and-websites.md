@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 51 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 52 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -30,6 +30,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **efflux-tracker** (app, MIT) Browser based music making application driving synthesizers, samplers and effects using both a tracker and piano roll/loop based interface. Supports MIDI control and provides both local and cloud based project storage. _Use when:_ you want a browser tracker-style music making app. <https://github.com/igorski/efflux-tracker> `id:igorski-efflux-tracker`
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **GitHub1s** (app, MIT) Browser-based, VS Code-style code explorer for GitHub repositories with search, change review and an AI chat; swap github.com for github1s.com. _Use when:_ you want to read a repo in a VS Code-like view without cloning it. <https://github.com/conwnet/github1s> `id:conwnet-github1s`
+- **glTF Compressor** (app, Apache-2.0) Browser tool to compare KTX2, WebP, Draco and Meshopt settings side by side. _Use when:_ you want to pick compression by eye without installing anything. <https://github.com/KhronosGroup/glTF-Compressor> `id:khronosgroup-gltf-compressor`
 - **Hermes skill: HAR-derived API client** (website) Full SKILL.md for recording a site's XHR into a HAR and deriving a plain HTTP client, with Playwright and CDP capture scripts. It captures and replays; it does not bypass auth or bot detection. _Use when:_ Use as a ready-made skill text to copy into your own agent. <https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/web-development/web-development-har-derived-api-client> `id:hermes-har-derived-api-client`
 - **Hypar** (platform) Web platform for generative building design where building systems are composable code functions, producing coordinated BIM-ready geometry in the browser. _Use when:_ Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. <https://hypar.io> `id:hypar`
 - **isomiddleearth** (app) An isometric world‑builder set in Tolkien’s Middle‑earth, where you create and shape your own landscapes inspired by its iconic lands and lore. _Use when:_ you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. <https://github.com/hasanharman/isomiddleearth> `id:hasanharman-isomiddleearth`

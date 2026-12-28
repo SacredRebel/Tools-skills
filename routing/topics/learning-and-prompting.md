@@ -2,7 +2,7 @@
 
 Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
-- Entries: 117 across 25 categories
+- Entries: 123 across 25 categories
 - Categories to also check: [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md), [`Productivity & Learning`](../categories/productivity-and-learning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Courses, cookbooks, prompt guides, curated lists and best-practice repos.
 
 ## Everything tagged for this topic
 
-Large list (117 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (123 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (66) - full detail: [learning-and-prompting/agent-skills-and-collections.md](learning-and-prompting/agent-skills-and-collections.md)
 
@@ -134,7 +134,15 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **Winston AI** (platform): Use as one signal when reviewing text origin. `id:winston-ai`
 - **Zeltser: Start Learning Malware Analysis** (website): you are starting malware analysis and want the order to learn things in before choosing courses. `id:zeltser-malware-analysis-roadmap`
 
-### Learning, examples and other (22) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
+### Models, research and datasets (5) - full detail: [learning-and-prompting/models-research-and-datasets.md](learning-and-prompting/models-research-and-datasets.md)
+
+- **3D prompt collection** (research): looking for prompt wording that produced 3D scenes. `id:petergpt-3d-prompt-collection`
+- **Codrops: Building efficient Three.js scenes** (research): a good-looking scene runs slowly. `id:codrops-efficient-threejs-scenes`
+- **Three.js AI prompt takeaways** (research): writing a prompt for a technical game feature. `id:ryanfitzpatrickio-ai-prompts-takeaways`
+- **Three.js Journey: Realistic render lesson** (research): a person wants a guided walkthrough. `id:threejs-journey-realistic-render`
+- **Wael Yasmina: ultra-realistic scenes in Three.js** (research): setting up image-based lighting for the first time. `id:waelyasmina-ultra-realistic-threejs`
+
+### Learning, examples and other (23) - full detail: [learning-and-prompting/learning-examples-and-other.md](learning-and-prompting/learning-examples-and-other.md)
 
 - **agents-course** (repository): learning agents with a hands-on free course. `id:huggingface-agents-course`
 - **ai-agents-for-beginners** (repository): onboarding someone to building AI agents. `id:microsoft-ai-agents-for-beginners`
@@ -148,6 +156,7 @@ Large list (117 entries): every entry is listed below in brief. Open the group f
 - **Cloth-Simulation-WebGPU** (example): learning how browser cloth solvers work on the GPU. `id:nakjun-cloth-simulation-webgpu`
 - **CodeFast** (digital-product): a non-developer wants a structured course aimed at shipping a first web product rather than general computer science. `id:codefast`
 - **data-engineering-zoomcamp** (repository): learning data engineering from a free course. `id:datatalksclub-data-engineering-zoomcamp`
+- **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
 - **generative-ai-for-beginners** (repository): onboarding someone to building with generative AI. `id:microsoft-generative-ai-for-beginners`
 - **llama-cookbook** (repository): building with Llama models using official examples. `id:meta-llama-llama-cookbook`
 - **machine-learning-for-trading** (repository): learning machine learning for trading from worked code. Education only. `id:stefan-jansen-machine-learning-for-trading`

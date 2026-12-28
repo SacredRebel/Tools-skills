@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 95 across 11 categories
+- Entries: 98 across 13 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,12 +28,13 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (95 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (3) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
+### Agent skills and collections (4) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
 - **Kenney Assets** (collection): Use for prototypes, jams and even shipped games needing legally clean placeholder or final art fast. `id:kenney-assets`
 - **awesome-ai-voice** (collection): surveying open-source voice and music generation models. `id:wildminder-awesome-ai-voice`
+- **juice** (agent-skill): you need concrete numbers for hitstop, shake and flash in a canvas or DOM game. `id:ch3aly-jpg-juice`
 - **musicinformationretrieval.com** (collection): you want instructional notebooks for music information retrieval with librosa. `id:musicinformationretrieval-musicinformationretrieval-com`
 
 ### MCP servers and agent tools (2) - full detail: [audio-and-music/mcp-servers-and-agent-tools.md](audio-and-music/mcp-servers-and-agent-tools.md)
@@ -41,12 +42,13 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (48) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (50) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
 - **librosa** (library): animation must sync to a song's beats. `id:librosa-librosa`
 - **pedalboard** (library): applying studio effects and VST plugins in Python. `id:spotify-pedalboard`
+- **AllWeatherJS** (library): you want one weather system with sky and sound; find the repo first. `id:allweatherjs`
 - **audio.cpp** (library): running audio models in a single C++ engine. `id:0xshug0-audio-cpp`
 - **audioFlux** (library): you want fast audio and music analysis and feature extraction. `id:libaudioflux-audioflux`
 - **band.js** (library): you want a music composer interface for the Web Audio API. `id:meenie-band-js`
@@ -56,6 +58,7 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **Elementary Audio** (library): you need custom synthesis or effects in JavaScript with sample-accurate control. `id:elementary-audio`
 - **fundsp** (library): synthesizing or processing audio in Rust. `id:samiperttu-fundsp`
 - **glicol** (library): you want a graph-oriented live-coding music language and DSP library that runs in the browser. `id:chaosprint-glicol`
+- **HeadTTS** (library): characters need to speak with matching mouths. `id:met4citizen-headtts`
 - **howler.js** (library): Use for hoofbeats, wind, footsteps and music. `id:goldfire-howler-js`
 - **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
 - **JZZ** (library): you want a MIDI library that works with Web MIDI and Node, including virtual ports. `id:jazz-soft-jzz`

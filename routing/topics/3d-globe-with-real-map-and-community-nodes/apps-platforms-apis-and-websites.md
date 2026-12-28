@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 47 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 48 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -47,6 +47,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tileserver-gl** (utility) Vector and raster maps with GL styles. Server side rendering by MapLibre GL Native. Map tile server for MapLibre GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc. _Use when:_ you want to self-host vector tiles and render raster tiles from MapLibre styles. <https://github.com/maptiler/tileserver-gl> `id:maptiler-tileserver-gl`
 - **titiler** (utility, MIT) Build your own Raster dynamic map tile services _Use when:_ you want dynamic raster tile services from Cloud Optimized GeoTIFFs for satellite layers. <https://github.com/developmentseed/titiler> `id:developmentseed-titiler`
 - **tylertoo** (utility, Apache-2.0) GeoParquet to PMTiles in Rust. _Use when:_ you want to convert GeoParquet straight to PMTiles. <https://github.com/geoparquet-io/tylertoo> `id:geoparquet-io-tylertoo`
+- **Unreal Heightmap** (app, unknown) Browser tool that exports 16-bit heightmaps of real places. _Use when:_ terrain should look like a real location. <https://github.com/manticorp/unrealheightmap> `id:manticorp-unrealheightmap`
 - **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
 - **versatiles-rs** (utility, MIT) Core Rust implementation of the VersaTiles toolkit for converting, validating, and serving map tiles in multiple formats. _Use when:_ you want a toolkit to convert, serve and validate map tiles. <https://github.com/versatiles-org/versatiles-rs> `id:versatiles-org-versatiles-rs`
 - **WhiteboxTools** (utility) Open-source geospatial analysis engine with 400+ tools for DEM and terrain processing, hydrology, lidar and raster analysis, scriptable from Python. _Use when:_ Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. <https://github.com/jblindsay/whitebox-tools> `id:whitebox-tools`

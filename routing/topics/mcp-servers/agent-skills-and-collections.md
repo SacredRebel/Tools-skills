@@ -1,6 +1,6 @@
 # MCP servers and tooling: Agent skills and collections
 
-Full detail for 17 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 19 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **claude plugins official** (collection, Apache-2.0) Official, Anthropic-managed directory of high quality Claude Code Plugins. _Use when:_ Find Anthropic-maintained Claude Code plugin listings. <https://github.com/anthropics/claude-plugins-official> `id:github-anthropics-claude-plugins-official`
 - **Figma MCP Server Guide** (agent-skill) Figma's guide and agent skills for its MCP server, which gives coding agents design context from Figma files and can write to them. Rate limits apply by plan and seat. _Use when:_ an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. <https://github.com/figma/mcp-server-guide> `id:figma-mcp-server-guide`
 - **GojiberryAI Sales OS** (agent-skill, MIT) Open-sourced outbound sales team as cooperating agents that find signals, check ICP fit, research accounts, contact and qualify prospects. Agents use the GojiberryAI MCP. _Use when:_ you want a ready team of agents for prospecting and outreach and already use or accept GojiberryAI. <https://github.com/romangojiberryAI/gojiberryai-sales-os> `id:romangojiberryai-gojiberryai-sales-os`
+- **hyperrealistic3d** (agent-skill, unknown) Claude skill for photoreal Blender modelling via Blender MCP: wear, camera, colour, compositing. _Use when:_ modelling a hero prop to realistic standard. <https://github.com/hyper3dp/hyperrealistic3d> `id:hyper3dp-hyperrealistic3d`
+- **jithinolickal/blender** (agent-skill, unknown) Agent skill for 3D design in Blender over MCP. _Use when:_ driving Blender from an agent for general 3D work. <https://github.com/jithinolickal/blender> `id:jithinolickal-blender`
 - **Marketing Skills for Claude** (agent-skill, unknown) Collection of Claude marketing skills for Google Ads, Meta Ads, SEO and AI-search visibility, plus optional Ryze advertising MCP integrations. _Use when:_ Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP permissions before connecting. <https://github.com/irinabuht12-oss/marketing-skills> `id:irinabuht12-oss-marketing-skills`
 - **mcp** (collection, Apache-2.0) Official AWS Labs collection of open-source MCP servers for working with AWS services from an agent. _Use when:_ an agent should work with AWS services through official MCP servers. <https://github.com/awslabs/mcp> `id:awslabs-mcp`
 - **Spline Agent Skill (MCP)** (agent-skill, unknown) A single SKILL.md that teaches coding agents when to use the Spline MCP server and its authoring contract, so they build editable Spline scenes instead of hand-written Three.js. _Use when:_ someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. <https://docs.spline.design/generate/spline-agent-skill> `id:spline-agent-skill`

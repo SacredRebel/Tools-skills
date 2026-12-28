@@ -2,7 +2,7 @@
 
 Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code.
 
-- Entries: 39 across 5 categories
+- Entries: 40 across 5 categories
 - Categories to also check: [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,11 +38,12 @@ Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries 
 - **BIMwright RVT MCP** (agent-tool, Apache-2.0) BIMwright AI-native MCP server for Autodesk Revit, with documented support for Revit 2022–2027. _Use when:_ Evaluating a Revit MCP integration for AI-assisted BIM automation; confirm supported Revit version and setup. <https://github.com/bimwright/rvt-mcp> `id:bimwright-rvt-mcp`
 - **KiCAD-MCP-Server** (agent-tool, MIT) KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. _Use when:_ an agent should design PCBs with KiCad through MCP. <https://github.com/mixelpixx/KiCAD-MCP-Server> `id:mixelpixx-kicad-mcp-server`
 
-### Frameworks, libraries and SDKs (10)
+### Frameworks, libraries and SDKs (11)
 
 - **build123d** (library, Apache-2.0) Python library for parametric CAD modeling of precise solids with a clean API. _Use when:_ you want a modern Python CAD API for precise solids. <https://github.com/gumyr/build123d> `id:gumyr-build123d`
 - **cadquery** (library) A python parametric CAD scripting framework based on OCCT _Use when:_ an agent should generate parametric CAD models from Python code. <https://github.com/CadQuery/cadquery> `id:cadquery-cadquery`
 - **FreeSewing** (library, MIT) JavaScript library and monorepo for parametric sewing patterns: designs are code, driven by measurements and options, with sampling, SVG output and a developer API. Development moved to Codeberg; GitHub holds the original repo. _Use when:_ an agent should generate custom-fit garment patterns programmatically. <https://github.com/freesewing/freesewing> `id:freesewing-freesewing`
+- **Anny** (library, Apache-2.0 (some assets NC)) Parametric human body covering infants to elders, built on MakeHuman knowledge. _Use when:_ you generate varied realistic body shapes by code. <https://github.com/naver/anny> `id:naver-anny`
 - **atopile** (framework, MIT) Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ _Use when:_ designing circuit boards as code with reusable modules. <https://github.com/atopile/atopile> `id:atopile-atopile`
 - **BOSL2** (library, BSD-2-Clause) The Belfry OpenScad Library, v2.0. An OpenSCAD library of shapes, masks, and manipulators to make working with OpenSCAD easier. BETA _Use when:_ writing OpenSCAD and you need a rich shape and helper library. <https://github.com/BelfrySCAD/BOSL2> `id:belfryscad-bosl2`
 - **brepjs** (library, Apache-2.0) TypeScript CAD library producing exact solids that agents can write and check. _Use when:_ parts or building elements must be exact solids generated from code. <https://github.com/andymai/brepjs> `id:andymai-brepjs`

@@ -2,7 +2,7 @@
 
 Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, particles, audio-reactive visuals and live-coding tools for geometric, mandala and fractal-style site visuals.
 
-- Entries: 94 across 8 categories
+- Entries: 113 across 9 categories
 - Categories to also check: [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,9 +35,9 @@ Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](
 
 ## Everything tagged for this topic
 
-Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (7) - full detail: [sacred-geometry-and-spatial-motion/agent-skills-and-collections.md](sacred-geometry-and-spatial-motion/agent-skills-and-collections.md)
+### Agent skills and collections (9) - full detail: [sacred-geometry-and-spatial-motion/agent-skills-and-collections.md](sacred-geometry-and-spatial-motion/agent-skills-and-collections.md)
 
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
@@ -45,13 +45,15 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **awesome-audio-visualization** (collection): you want a curated list of audio-visualization libraries and demos for audio-reactive site visuals. `id:willianjusten-awesome-audio-visualization`
 - **awesome-creative-coding** (collection): you want a curated map of creative-coding tools, tutorials and generative-art resources to find more options. `id:terkelg-awesome-creative-coding`
 - **Claude Drawing Skill** (agent-skill): you want an agent to paint or illustrate in code, with exact control, no image model and reproducible output. `id:cloveric-claude-drawing-skill`
+- **shader-dev (MiniMax skills)** (agent-skill): writing a custom fullscreen or material shader. `id:minimax-ai-skills-shader-dev`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
+- **WebGPU Three.js TSL skill** (agent-skill): porting GLSL to TSL or writing WebGPU effects. `id:dgreenheck-webgpu-claude-skill`
 
 ### MCP servers and agent tools (1) - full detail: [sacred-geometry-and-spatial-motion/mcp-servers-and-agent-tools.md](sacred-geometry-and-spatial-motion/mcp-servers-and-agent-tools.md)
 
 - **touchdesigner-mcp** (agent-tool): you want an agent to build and control TouchDesigner networks through MCP for real-time visuals. `id:8beeeaaat-touchdesigner-mcp`
 
-### Frameworks, libraries and SDKs (59) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (68) - full detail: [sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md](sacred-geometry-and-spatial-motion/frameworks-libraries-and-sdks.md)
 
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
 - **drei** (library): building React Three Fiber scenes and you want the standard helper kit: orbit and scroll controls, text, environment, shaders, float and camera rigs. `id:pmndrs-drei`
@@ -71,6 +73,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
 - **audioMotion-analyzer** (library): you need an accurate, good-looking spectrum display; AGPL licence. `id:audiomotion-analyzer`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
+- **breakable.js** (library): a showpiece collapse on a strong GPU; very new. `id:adriisuizo-breakable-js`
 - **Butterchurn** (library): you want rich ready-made audio-reactive visuals in a web app with little work. `id:butterchurn`
 - **canvas-sketch** (framework): you want a framework for generative artwork with export of high-resolution images and video. `id:mattdesl-canvas-sketch`
 - **canvas-sketch-util** (library): you want maths and random helpers for generative pattern code. `id:mattdesl-canvas-sketch-util`
@@ -84,6 +87,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **engine** (library): you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. `id:playcanvas-engine`
 - **FastNoiseLite** (library): you want a fast portable noise library (Perlin, simplex, cellular) in JS, GLSL and other languages for organic motion fields. `id:auburn-fastnoiselite`
 - **GL Transitions** (library): you need ready-made shader transitions between clips or scenes instead of writing your own GLSL. `id:github-gl-transitions-gl-transitions`
+- **glsl-atmosphere** (library): you want a believable sky without a full atmosphere library. `id:wwwtyro-glsl-atmosphere`
 - **immersive-web-sdk** (framework): you want WebXR experiences with spatial UI, hand interactions and locomotion on top of three.js. `id:meta-immersive-web-sdk`
 - **L7** (library): you want large-scale WebGL geospatial layers with simple declarative config. `id:antvis-l7`
 - **liquid-logo** (library): you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. `id:paper-design-liquid-logo`
@@ -94,6 +98,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **openFrameworks** (framework): you want a C++ creative-coding toolkit for installations and heavy real-time visuals outside the browser. `id:openframeworks-openframeworks`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **pixijs** (library): you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. `id:pixijs-pixijs`
+- **psrdnoise** (library): animated water, clouds or lava need good noise. `id:stegu-psrdnoise`
 - **pts** (library): you want a compact TypeScript library for geometry, canvas or SVG visuals, particles and pattern studies. `id:williamngan-pts`
 - **r3f-scroll-rig** (library): you want 3D meshes synced with DOM elements while scrolling. `id:14islands-r3f-scroll-rig`
 - **raytk** (library): you want a raymarching shader toolkit inside TouchDesigner for fractal and geometric forms. `id:t3kt-raytk`
@@ -101,19 +106,25 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **regl** (library): you want functional, stateless WebGL for fast custom visuals such as fractals, particles and procedural patterns. `id:regl-project-regl`
 - **rive-react** (library): using Rive animations in a React app. `id:rive-app-rive-react`
 - **samila** (library): you want a Python generator for seeded mathematical art images. `id:sepandhaghighi-samila`
+- **screen-space-reflections** (library): reading an older WebGL SSR implementation; prefer three.js SSRNode for new work. `id:0beqz-screen-space-reflections`
 - **shader-doodle** (library): you want a web component that renders a Shadertoy-style GLSL shader inside any HTML page. `id:mmmerl-shader-doodle`
 - **shader-park-core** (library): you want to write real-time 2D and 3D shaders in plain JavaScript (SDF shapes, raymarching) without writing GLSL. `id:shader-park-shader-park-core`
 - **sigma.js** (library): you need to draw very large community graphs (thousands of nodes) fast in 2D. `id:jacomyal-sigma-js`
+- **space-3d** (library): a browser 3D scene needs this effect. `id:wwwtyro-space-3d`
 - **SwiftUIShaders** (library): you want 41 drop-in SwiftUI Metal shader effects such as kaleidoscope, holographic foil and neon for iOS motion polish. `id:krispuckett-swiftuishaders`
 - **Theatre.js** (library): you need detailed, editable keyframe animation for the web or Three.js scenes with a visual timeline. `id:theatre-js-theatre`
+- **three-csm** (library): an older WebGL project needs sharp sun shadows over a large area. `id:vhawk-three-csm`
+- **THREE-CustomShaderMaterial** (library): a browser 3D scene needs this effect. `id:farazzshaikh-three-custom-shader-material`
 - **three-gpu-pathtracer** (library): Use for photo-like stills inside a web 3D scene. `id:gkjohnson-three-gpu-pathtracer`
 - **twgl.js** (library): you want a tiny helper layer over raw WebGL for shader experiments without a full engine. `id:greggman-twgl-js`
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
+- **WebGL Fluid Simulation** (library): a browser 3D scene needs this effect. `id:paveldogreat-webgl-fluid-simulation`
+- **webgl-noise** (library): a shader needs noise with no dependency. `id:ashima-webgl-noise`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (16) - full detail: [sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md](sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (17) - full detail: [sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md](sacred-geometry-and-spatial-motion/apps-platforms-apis-and-websites.md)
 
 - **hydra** (utility): you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. `id:hydra-synth-hydra`
 - **Bomomo** (website): Explore playful procedural drawing behaviors and creative web interaction patterns. `id:bomomo-interactive-drawing`
@@ -123,6 +134,7 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **Patatap** (website): Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. `id:patatap-sound-animation`
 - **Shadertoy** (platform): Use for learning shader techniques, prototyping visual effects and finding proven approaches to rendering problems. `id:shadertoy`
 - **Silk — WeaveSilk** (website): Experiment with symmetric light-trail art and study real-time generative visual interactions. `id:weavesilk-generative-art`
+- **Spector.js** (app): finding why a frame is expensive or a pass is wrong. `id:babylonjs-spector-js`
 - **Spectro** (app): you want a fast scrolling spectrogram as a reference or starting point. `id:spectro`
 - **Sverchok** (utility): shapes such as domes, lattices or sacred geometry should be driven by rules. `id:nortikin-sverchok`
 - **Synesthesia** (app): you want a finished tool for performing audio-reactive visuals live. `id:synesthesia-live`
@@ -132,17 +144,24 @@ Large list (94 entries): every entry is listed below in brief. Open the group fi
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Learning, examples and other (11) - full detail: [sacred-geometry-and-spatial-motion/learning-examples-and-other.md](sacred-geometry-and-spatial-motion/learning-examples-and-other.md)
+### Learning, examples and other (18) - full detail: [sacred-geometry-and-spatial-motion/learning-examples-and-other.md](sacred-geometry-and-spatial-motion/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
 - **matrix** (example): you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. `id:rezmason-matrix`
 - **motion** (repository): you want a modern animation library for React or plain JavaScript (formerly Framer Motion). `id:motiondivision-motion`
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
+- **ocean** (example): you want a simple ocean shader to read; unmaintained. `id:jbouny-ocean`
 - **Patatap** (repository): Study the open-source code of a sound-triggered visual animation playground. `id:github-jonobr1-patatap`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
+- **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
+- **three-rc** (example): studying how radiance cascades work in a three.js scene. `id:codyjasonbennett-three-rc`
 - **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
+- **threejs-water** (example): a pool or small water body needs to look clear and responsive. `id:jeantimex-threejs-water`
 - **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
+- **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
 - **Web Audio Spectrogram** (example): you want a small, permissively licensed spectrogram example to adapt. `id:borismus-spectrogram`
+- **webgl-water** (example): learning how heightfield water and caustics are done. `id:evanw-webgl-water`
 - **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

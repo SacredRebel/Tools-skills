@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 48 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 50 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **audiocraft** (library, MIT) Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. _Use when:_ generating music or sound from text with open models. <https://github.com/facebookresearch/audiocraft> `id:facebookresearch-audiocraft`
 - **librosa** (library) Python library for audio and music analysis, including beat tracking for music-synced motion. _Use when:_ animation must sync to a song's beats. <https://github.com/librosa/librosa> `id:librosa-librosa`
 - **pedalboard** (library, GPL-3.0) Spotify's Python library for audio: apply studio effects, load VST plugins and process files fast. _Use when:_ applying studio effects and VST plugins in Python. <https://github.com/spotify/pedalboard> `id:spotify-pedalboard`
+- **AllWeatherJS** (library, MIT) Weather library for three.js with volumetric clouds, rain, snow, lightning and synthesized storm audio. _Use when:_ you want one weather system with sky and sound; find the repo first. <https://tympanus.net/codrops/discover/allweatherjs/> `id:allweatherjs`
 - **audio.cpp** (library) An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. _Use when:_ running audio models in a single C++ engine. <https://github.com/0xShug0/audio.cpp> `id:0xshug0-audio-cpp`
 - **audioFlux** (library, MIT) A library for audio and music analysis, feature extraction. _Use when:_ you want fast audio and music analysis and feature extraction. <https://github.com/libAudioFlux/audioFlux> `id:libaudioflux-audioflux`
 - **band.js** (library) Band.js - Music composer interface for the Web Audio API. _Use when:_ you want a music composer interface for the Web Audio API. <https://github.com/meenie/band.js> `id:meenie-band-js`
@@ -17,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Elementary Audio** (library, MIT) JavaScript library for writing audio signal processing as functions, running in the browser or natively. _Use when:_ you need custom synthesis or effects in JavaScript with sample-accurate control. <https://github.com/elemaudio/elementary> `id:elementary-audio`
 - **fundsp** (library, Apache-2.0) Rust library for audio synthesis and processing using a concise graph notation. _Use when:_ synthesizing or processing audio in Rust. <https://github.com/SamiPerttu/fundsp> `id:samiperttu-fundsp`
 - **glicol** (library, MIT) Graph-oriented live coding language and music/audio DSP library written in Rust _Use when:_ you want a graph-oriented live-coding music language and DSP library that runs in the browser. <https://github.com/chaosprint/glicol> `id:chaosprint-glicol`
+- **HeadTTS** (library, MIT) Free in-browser speech synthesis with viseme timings for lip sync. _Use when:_ characters need to speak with matching mouths. <https://github.com/met4citizen/HeadTTS> `id:met4citizen-headtts`
 - **howler.js** (library, MIT) Web audio library with sprites and spatial sound. _Use when:_ Use for hoofbeats, wind, footsteps and music. <https://github.com/goldfire/howler.js> `id:goldfire-howler-js`
 - **isobar** (library, MIT) A Python package for creating and manipulating musical patterns, designed for use in algorithmic composition, generative music and sonification. Can be used to generate MIDI events, MIDI files, OSC messages, or custom actions. _Use when:_ you want to create and manipulate musical patterns for algorithmic composition. <https://github.com/ideoforms/isobar> `id:ideoforms-isobar`
 - **JZZ** (library, MIT) MIDI library for Node.js and web-browsers _Use when:_ you want a MIDI library that works with Web MIDI and Node, including virtual ports. <https://github.com/jazz-soft/JZZ> `id:jazz-soft-jzz`

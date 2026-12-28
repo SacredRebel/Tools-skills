@@ -48,7 +48,7 @@ Vague adjectives give an agent nothing to act on; the name of a technique does. 
 
 ## Not seen
 - The full prompts are behind comment prompts and were not collected.
-- The space reel showed only some of its words; the other three showed their lists on screen.
+- All twelve words of the space reel were later read and are in [space-race-twelve-words](space-race-twelve-words.html).
 
 ## Agent instructions
 1. Ask what the scene must show and which device it must run smoothly on.

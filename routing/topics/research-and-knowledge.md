@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 126 across 22 categories
+- Entries: 130 across 22 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (126 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -42,15 +42,16 @@ Large list (126 entries): every entry is listed below in brief. Open the group f
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`
 
-### MCP servers and agent tools (5) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (6) - full detail: [research-and-knowledge/mcp-servers-and-agent-tools.md](research-and-knowledge/mcp-servers-and-agent-tools.md)
 
+- **game-asset-mcp (local library)** (agent-tool): agents must find assets already on disk. `id:jbcom-game-asset-mcp`
 - **mcp-youtube** (agent-tool): an agent researches YouTube channels and videos cheaply. `id:kirbah-mcp-youtube`
 - **notion-mcp-server** (agent-tool): an agent should read and write your Notion workspace. `id:makenotion-notion-mcp-server`
 - **repo-context-mcp** (agent-tool): agents need token-aware context packs and code search over a repo. `id:nduc99911-repo-context-mcp`
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
-### Frameworks, libraries and SDKs (23) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (24) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
 
 - **qlib** (framework): doing AI-oriented quantitative research and backtests. `id:microsoft-qlib`
 - **tonal** (library): you need a JavaScript music theory engine for notes, intervals, scales, chords, keys and chord-scale relationships in the browser or Node, ideal for r `id:tonaljs-tonal`
@@ -62,6 +63,7 @@ Large list (126 entries): every entry is listed below in brief. Open the group f
 - **DiffCloth** (library): fitting cloth parameters by gradient descent. `id:omegaiota-diffcloth`
 - **diffvg** (library): you want to fit or optimize vector graphics against images or models. `id:bachili-diffvg`
 - **ESRGAN** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:xinntao-esrgan`
+- **Freesound API** (library): an agent must search for a specific sound. `id:freesound`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
 - **jwave** (library): you want differentiable wave and acoustic simulation, for example to compute vibration modes and Chladni-style patterns. `id:ucl-bug-jwave`
 - **KAIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:cszn-kair`
@@ -160,7 +162,7 @@ Large list (126 entries): every entry is listed below in brief. Open the group f
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-### Learning, examples and other (8) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
+### Learning, examples and other (10) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
 
 - **Prompt-Engineering-Guide** (repository): learning prompt and context engineering methods. `id:dair-ai-prompt-engineering-guide`
 - **advanced-context-engineering-for-coding-agents** (repository): you want the advanced research-plan-implement approach for coding agents on large codebases. `id:humanlayer-advanced-context-engineering-for-coding-agents`
@@ -169,5 +171,7 @@ Large list (126 entries): every entry is listed below in brief. Open the group f
 - **ignorant** (security-tool): Analyze potential phone-account exposure only for your own numbers or with explicit authorization. `id:github-megadose-ignorant`
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **Music-Source-Separation-Training** (repository): you want to train or run state-of-the-art source separation models. `id:zfturbo-music-source-separation-training`
+- **nanite-webgpu** (example): studying extreme geometry LOD. `id:scthe-nanite-webgpu`
 - **phoneinfoga** (security-tool): Investigate phone-number metadata in an authorized privacy or fraud review; respect individual privacy. `id:github-sundowndev-phoneinfoga`
+- **three-rc** (example): studying how radiance cascades work in a three.js scene. `id:codyjasonbennett-three-rc`
 

@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 95 across 19 categories
+- Entries: 97 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (95 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (97 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -80,7 +80,7 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 - **unkernel** (library): a web page or Node app needs a disposable Linux environment without a server or container. `id:pithings-unkernel`
 
-### Apps, platforms, APIs and websites (51) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (52) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -108,6 +108,7 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **efflux-tracker** (app): you want a browser tracker-style music making app. `id:igorski-efflux-tracker`
 - **gallery-dl** (utility): you need to bulk-collect images or media from supported sites you may legally use. `id:mikf-gallery-dl`
 - **GitHub1s** (app): you want to read a repo in a VS Code-like view without cloning it. `id:conwnet-github1s`
+- **glTF Compressor** (app): you want to pick compression by eye without installing anything. `id:khronosgroup-gltf-compressor`
 - **Hermes skill: HAR-derived API client** (website): Use as a ready-made skill text to copy into your own agent. `id:hermes-har-derived-api-client`
 - **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
 - **isomiddleearth** (app): you want an example isometric world-builder in the browser as inspiration for map-based builder UIs. `id:hasanharman-isomiddleearth`
@@ -133,6 +134,10 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **Timeline Studio** (app): Use for light editing in the browser; some AI features use WebGPU. `id:martindelophy-ai-video-editor`
 - **unlighthouse** (utility): a brand kit, website or campaign needs unlighthouse for measuring results. `id:harlan-zw-unlighthouse`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
+
+### Models, research and datasets (1) - full detail: [browser-and-web-automation/models-research-and-datasets.md](browser-and-web-automation/models-research-and-datasets.md)
+
+- **Playwright visual comparisons** (research): guarding that a realism change did not break other views. `id:microsoft-playwright-tohavescreenshot`
 
 ### Learning, examples and other (5) - full detail: [browser-and-web-automation/learning-examples-and-other.md](browser-and-web-automation/learning-examples-and-other.md)
 

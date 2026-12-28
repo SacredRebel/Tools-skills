@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 107 | Featured: 7
+- Entries: 202 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (107 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (202 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (8) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -134,21 +134,119 @@ Large list (107 entries): every entry is listed below in brief. Open the group f
 - **Unity** (platform): the team knows C#, needs the asset-store ecosystem, or targets many platforms with one codebase. `id:unity`
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`
 
-### Learning, examples and other (15) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
+### Models, research and datasets (23) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
+
+- **80.lv: cheap visual tricks behind games** (research): an effect is too expensive to simulate. `id:80lv-cheap-visual-tricks`
+- **Adobe: The PBR Guide part 2** (research): textures react wrongly to light. `id:adobe-pbr-guide-part-2`
+- **AlphaSignal: dream-loop critic loop** (research): an agent's visual work needs an outside judge. `id:alphasignal-dream-loop-writeup`
+- **Calibrating Lighting and Materials in Far Cry 3** (research): making textures from your own photos. `id:farcry3-calibration-notes`
+- **Codrops: Building efficient Three.js scenes** (research): a good-looking scene runs slowly. `id:codrops-efficient-threejs-scenes`
+- **GDC: Inertialization in Gears of War** (research): blends cause mush or foot sliding. `id:gdcvault-inertialization-gears`
+- **GDC: Juicing Your Cameras With Math** (research): a camera feels stiff or shake feels random. `id:gdcvault-juicing-cameras`
+- **Godot docs: Environment and post-processing** (research): working on visuals in Godot. `id:godot-docs-environment-post`
+- **Godot forum: realistic lighting in Godot 4** (research): you need starting numbers for sun colour, energy and fog. `id:godot-forum-realistic-lighting`
+- **Scroll Back: cameras in side-scrollers** (research): designing how a camera follows a player. `id:gamedeveloper-scroll-back-cameras`
+- **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
+- **The Technical Art of Uncharted 4** (research): studying how a shipped game layered materials. `id:naughtydog-uncharted4-tech-art`
+- **three.js forum: making Three.js look good** (research): an R3F scene looks like old CGI. `id:discourse-threejs-mini-tutorial-look-good`
+- **three.js forum: photorealism, light and shadows** (research): planning lighting for a static or semi-static scene. `id:discourse-threejs-photorealism-shadows`
+- **three.js forum: why does three.js look so bad** (research): a model looks right in Blender but wrong in Three.js. `id:discourse-threejs-render-comparison`
+- **Three.js Journey: Realistic render lesson** (research): a person wants a guided walkthrough. `id:threejs-journey-realistic-render`
+- **three.js manual: Color management** (research): colours look washed out or too dark. `id:threejs-manual-color-management`
+- **Unity: Making believable visuals** (research): deciding what to do first in a realism pass. `id:unity-believable-visuals-guide`
+- **Unreal: Physically based materials** (research): picking believable base colours. `id:epic-pbr-materials-docs`
+- **Vibe code a 3D browser game with Claude and Three.js** (research): writing prompts and rules for a coding agent. `id:threejsresources-vibe-code-guide`
+- **Wael Yasmina: ultra-realistic scenes in Three.js** (research): setting up image-based lighting for the first time. `id:waelyasmina-ultra-realistic-threejs`
+- **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
+- **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
+
+### Learning, examples and other (87) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
 
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
+- **APEX GT** (example): studying a realistic-leaning WebGL racer. `id:sharoofkhan8917-apex-gt`
+- **aqua-threejs-open** (example): studying interactive water. `id:cybrdelic-aqua-threejs-open`
 - **ArcheAge PlayerBots (master)** (repository): studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. `id:jensheitmann-archeage-playerbots`
+- **eyeseeyou** (example): comparing eye rendering approaches; shading not inspected. `id:foureveur-eyeseeyou`
+- **f1-racer** (example): a simple racing base to make realistic step by step. `id:jatt47508-f1-racer`
+- **false-earth** (example): studying a WebGPU outdoor scene in R3F. `id:momentchan-false-earth`
+- **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
+- **folio-2025** (example): studying art direction and performance of a polished web world. `id:brunosimon-folio-2025`
+- **frostbitten-hair-webgpu** (example): researching strand hair; far too heavy for game use on weak GPUs. `id:scthe-frostbitten-hair-webgpu`
 - **GDQuest third-person controller** (example): Use only if the game is built in Godot. `id:gdquest-demos-godot-4-3d-third-person-controller`
+- **Godot demo projects** (example): you need a minimal working example of a Godot effect. `id:godotengine-godot-demo-projects`
+- **Godot TPS demo** (repository): studying how a polished scene is lit and built. `id:godotengine-tps-demo`
+- **godot-volumetric-cloud-demo** (example): a Godot sky needs real clouds. `id:clayjohn-godot-volumetric-cloud-demo`
+- **GodotGrass** (example): a Godot game needs dense grass. `id:2retr0-godotgrass`
+- **GodotOceanWaves** (example): a Godot project needs a realistic sea. `id:2retr0-godotoceanwaves`
 - **hanashi-graphics-demo** (example): you want to see a Fyrox scene running in the browser. `id:storytold-hanashi-graphics-demo`
+- **Hyper-realistic 3D game engine** (repository): studying a from-scratch realistic WebGPU renderer. `id:palych65-hyper-realistic-3d-game-engine`
 - **HyperJail** (example): you want an example of a UE5 VTuber show driven by motion capture. `id:storytold-hyperjail`
+- **last-stop-motel** (example): copying a worker-based breakage setup. `id:cyberdreadx-last-stop-motel`
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
+- **nanite-webgpu** (example): studying extreme geometry LOD. `id:scthe-nanite-webgpu`
+- **ocean** (example): you want a simple ocean shader to read; unmaintained. `id:jbouny-ocean`
+- **open-water** (example): forking a boat game. `id:bob6664569-open-water`
 - **Parapet** (example): Use to study the movement feel and code of a small browser parkour game. `id:starknightt-parapet`
 - **Parkour Game (Godot movement study)** (example): Use only as reading for tuning values; its AGPL license makes copying the code restrictive. `id:dragon-fish-parkour-game`
 - **Parkour Template** (example): Use as a starting point or reference for third-person parkour in three.js. `id:virtuanista-parkour-template`
+- **physics_rapier_character_controller** (example): you need working source for a Rapier character controller. `id:threejs-example-physics-rapier-character-controller`
+- **physics_rapier_vehicle_controller** (example): you need working source for a Rapier vehicle controller. `id:threejs-example-physics-rapier-vehicle-controller`
 - **procedural-animation-godot** (example): Use to study how legs of a horse or fox can adapt to ground. `id:thebogdichhd-procedural-animation-godot`
+- **Quick_Grass** (example): ground looks bare and you want to study cheap dense grass. `id:simondevyoutube-quick-grass`
+- **R3F game template** (repository): starting a React Three Fiber adventure game. `id:jclyons52-game-template`
+- **sketches** (example): looking for a working pattern for a mechanic or effect. `id:isaac-mason-sketches`
+- **Splash** (example): comparing fluid rendering approaches. `id:matsuoka-601-splash`
+- **spooky-eyeball** (example): making an eye with iris and glossy cornea. `id:dgreenheck-spooky-eyeball`
 - **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
+- **Storm Passage** (example): studying storm mood and water. `id:heldeneye-storm-passage`
 - **storyteller-bevy** (example): you want a small Rust and Bevy experiment to read. `id:storytold-storyteller-bevy`
 - **StreamTwo** (example): you want a worked UE project set up for live streaming. `id:storytold-streamtwo`
+- **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
+- **TetSim** (example): something should squash and wobble. `id:zalo-tetsim`
+- **three-game-starter** (repository): starting a new plain Three.js game. `id:luckasnix-three-game-starter`
+- **three-grass-demo** (example): learning the basic wind-sway shader. `id:james-smyth-three-grass-demo`
+- **three-rc** (example): studying how radiance cascades work in a three.js scene. `id:codyjasonbennett-three-rc`
+- **Three.js ocean simulator + skills** (repository): a game needs a realistic sea with no asset downloads. `id:jesusgalindez-threejs-ocean-simulator-skills`
+- **threejs-agent-game-starter** (repository): an agent will build the game and asset compression matters. `id:bandinopla-threejs-agent-game-starter`
+- **ThreeJS-Game-Template** (repository): you need a controllable character before graphics work. `id:iwolski99-threejs-game-template`
+- **threejs-kit** (repository): you want a decent-looking baseline with perf checks on day one. `id:nuro-finance-threejs-kit`
+- **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
+- **threejs-vr-avatar** (example): feet or hands must reach targets. `id:qmisslin-threejs-vr-avatar`
+- **threejs-water** (example): a pool or small water body needs to look clear and responsive. `id:jeantimex-threejs-water`
+- **Threejs-WebGPU-IFFT-Ocean** (example): an open sea needs many wave scales on a GPU machine. `id:spiri0-threejs-webgpu-ifft-ocean`
+- **ThreeNative** (repository): the same game should ship to web and desktop. `id:threenativehq-threenative-engine`
+- **tidewater** (example): you want to see and copy how a whole realistic scene fits together. `id:dgreenheck-tidewater`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
+- **UnrealEngineSkyAtmosphere** (example): porting a fast lookup-table sky to WebGPU. `id:sebh-unrealengineskyatmosphere`
+- **vrm-game-starter** (repository): starting a third-person game with avatars. `id:norio-vrm-game-starter`
 - **wasm-boids** (example): Use as a reference for bird flocks or fish schools. `id:tokachi269-wasm-boids`
+- **WaterBall** (example): a stylised water planet or orb. `id:matsuoka-601-waterball`
+- **Wave Riders** (example): forking a racing game on water. `id:developmentation-wave-riders`
+- **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
+- **webgl-water** (example): learning how heightfield water and caustics are done. `id:evanw-webgl-water`
+- **webgpu_animation_retargeting** (example): you need working source for animation retargeting. `id:threejs-example-webgpu-animation-retargeting`
+- **webgpu_baking_lightprobes** (example): you need working source for baking light probes. `id:threejs-example-webgpu-baking-lightprobes`
+- **webgpu_compute_cloth** (example): you need working source for GPU cloth. `id:threejs-example-webgpu-compute-cloth`
+- **webgpu_compute_particles_rain** (example): you need working source for GPU rain. `id:threejs-example-webgpu-compute-particles-rain`
+- **webgpu_compute_particles_snow** (example): you need working source for GPU snow. `id:threejs-example-webgpu-compute-particles-snow`
+- **webgpu_lightprobes** (example): you need working source for a light probe grid for bounced light. `id:threejs-example-webgpu-lightprobes`
+- **webgpu_loader_texture_ktx2** (example): you need working source for KTX2 compressed textures. `id:threejs-example-webgpu-loader-texture-ktx2`
+- **webgpu_lod_transition** (example): you need working source for smooth LOD cross-fade. `id:threejs-example-webgpu-lod-transition`
+- **webgpu_materials_sss** (example): you need working source for subsurface scattering material. `id:threejs-example-webgpu-materials-sss`
+- **webgpu_mesh_batch** (example): you need working source for BatchedMesh. `id:threejs-example-webgpu-mesh-batch`
+- **webgpu_ocean** (example): you need working source for an ocean plane with sky reflection. `id:threejs-example-webgpu-ocean`
+- **webgpu_parallax_occlusion_mapping** (example): you need working source for parallax occlusion mapping. `id:threejs-example-webgpu-parallax-occlusion-mapping`
+- **webgpu_postprocessing_ao** (example): you need working source for ground-truth ambient occlusion. `id:threejs-example-webgpu-postprocessing-ao`
+- **webgpu_postprocessing_ssgi** (example): you need working source for screen-space global illumination. `id:threejs-example-webgpu-postprocessing-ssgi`
+- **webgpu_postprocessing_ssr_stochastic** (example): you need working source for stochastic screen-space reflections. `id:threejs-example-webgpu-postprocessing-ssr-stochastic`
+- **webgpu_postprocessing_traa** (example): you need working source for temporal anti-aliasing. `id:threejs-example-webgpu-postprocessing-traa`
+- **webgpu_shadow_contact** (example): you need working source for soft contact shadows. `id:threejs-example-webgpu-shadow-contact`
+- **webgpu_shadowmap_csm** (example): you need working source for cascaded sun shadows. `id:threejs-example-webgpu-shadowmap-csm`
+- **webgpu_sky** (example): you need working source for a physical sky. `id:threejs-example-webgpu-sky`
+- **webgpu_upscaling_taau** (example): you need working source for temporal upscaling. `id:threejs-example-webgpu-upscaling-taau`
+- **webgpu_volume_cloud** (example): you need working source for a raymarched 3D cloud. `id:threejs-example-webgpu-volume-cloud`
+- **webgpu_volume_lighting** (example): you need working source for volumetric light shafts. `id:threejs-example-webgpu-volume-lighting`
+- **WebGPU-Ocean** (example): you need splashy 3D liquid as a showpiece. `id:matsuoka-601-webgpu-ocean`
+- **webgpu-spring-mesh** (example): learning position-based dynamics in TSL. `id:erik2810-webgpu-spring-mesh`
+- **webgpu-water** (example): the project is already on WebGPU and needs pool water. `id:jeantimex-webgpu-water`
 

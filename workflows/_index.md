@@ -24,6 +24,7 @@
 - [Free 3D garment previews for a Shopify store (CLO3D alternatives)](free-3d-garment-preview-to-shopify.md)
 - [Game development pipeline — prototype to shipped game](game-development-pipeline.md)
 - [Game movement, controls and animation](game-movement-controls-and-animation.md)
+- [Making a game look and feel more realistic](game-realism.md)
 - [Workflow: designing garments and placing artwork on real cuts (CLO3D and alternatives)](garment-design-and-print-placement.md)
 - [iPhone over USB: manage, back up and inspect (an "iTunes-like" toolkit)](iphone-usb-management-and-backup.md)
 - [Local whiteboard, infinite canvas and drag-and-drop dashboard toolkit](local-whiteboard-and-dashboard-toolkit.md)

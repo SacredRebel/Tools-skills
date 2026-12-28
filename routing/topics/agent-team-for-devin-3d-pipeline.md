@@ -2,7 +2,7 @@
 
 Devin CLI subagents, skills and hooks, Blender and glTF automation (headless Blender skills and MCP servers), QA tools for landmarks, SSIM and colour difference, task runners with caching for Windows, and quality skill packs for a local coding agent doing 3D garment previews.
 
-- Entries: 54 across 8 categories
+- Entries: 59 across 8 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -57,7 +57,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../../work
 - **glbforge** (agent-tool, MIT) CLI and MCP server that makes GLB assets web-ready: analyze against versioned performance budgets, SSIM-checked optimization, LOD chains, GLB and USD inspection and diff, and USDZ export. New project with few users. _Use when:_ you want versioned performance budgets, GLB inspect and diff, SSIM-checked optimization, LOD chains and a pure-TypeScript USDZ writer as a CLI and MCP; new project with few users. <https://github.com/glbforge/glbforge> `id:glbforge-glbforge`
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 
-### Frameworks, libraries and SDKs (18)
+### Frameworks, libraries and SDKs (20)
 
 - **BMAD-METHOD** (framework) Breakthrough Method for Agile Ai Driven Development _Use when:_ you want a full agile agent team method with analyst, PM, architect and dev roles from PRD to code. <https://github.com/bmad-code-org/BMAD-METHOD> `id:bmad-code-org-bmad-method`
 - **colour** (library, BSD-3-Clause) Colour science for Python: colour conversions and colour-difference metrics such as CIE ΔE 2000. _Use when:_ you must measure colour difference (CIE ΔE 2000) between a render and a reference. <https://github.com/colour-science/colour> `id:colour-science-colour`
@@ -66,6 +66,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../../work
 - **opencv** (library, Apache-2.0) Open Source Computer Vision Library: image alignment, feature detection and measurement for Python, C++ and more. _Use when:_ you need to align a render to a mockup, detect landmarks or measure offsets in pixels. <https://github.com/opencv/opencv> `id:opencv-opencv`
 - **spec-kit** (framework, MIT) Toolkit to help you get started with SDD or any other process! _Use when:_ you want a structured spec, plan and tasks flow before agents write code. <https://github.com/github/spec-kit> `id:github-spec-kit`
 - **BackstopJS** (framework, MIT) Visual regression testing tool that compares screenshots of web pages across changes; aimed at catching CSS layout regressions. _Use when:_ regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. <https://github.com/garris/BackstopJS> `id:garris-backstopjs`
+- **basis_universal** (library, Apache-2.0) The GPU texture compressor behind KTX2. _Use when:_ textures use too much video memory. <https://github.com/BinomialLLC/basis_universal> `id:binomialllc-basis-universal`
 - **claude-task-master** (framework) AI task-management system with an MCP server that breaks a PRD into tracked tasks for agents. Licensed MIT with Commons Clause, so you can sell products built with it but not Task Master itself. _Use when:_ a long project needs an AI task manager that turns a PRD into tracked tasks; licence is MIT with Commons Clause (you may sell products built with it, not Task Master itself). <https://github.com/eyaltoledano/claude-task-master> `id:eyaltoledano-claude-task-master`
 - **jest-image-snapshot** (library, Apache-2.0) Jest matcher for image comparisons. Most commonly used for visual regression testing. _Use when:_ you want image snapshot assertions in Jest for visual regression. <https://github.com/americanexpress/jest-image-snapshot> `id:americanexpress-jest-image-snapshot`
 - **KTX-Software** (library) Khronos KTX texture library and tools for creating and transcoding KTX2 compressed textures. _Use when:_ GLB textures must be compressed to KTX2 to hit a size budget. <https://github.com/KhronosGroup/KTX-Software> `id:khronosgroup-ktx-software`
@@ -74,6 +75,7 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../../work
 - **pixelmatch** (library, ISC) Smallest, simplest and fastest JavaScript pixel-level image comparison library, used by Playwright for screenshot diffs. _Use when:_ comparing two screenshots pixel by pixel in Node or the browser, as Playwright does internally. <https://github.com/mapbox/pixelmatch> `id:mapbox-pixelmatch`
 - **playwright** (framework, Apache-2.0) Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. _Use when:_ you need dependable cross-browser automation and end-to-end tests. <https://github.com/microsoft/playwright> `id:microsoft-playwright`
 - **reg-suit** (framework, MIT) Visual regression testing tool that compares screenshots in CI and publishes diff reports using a snapshot store plugin. _Use when:_ you want CI visual regression reports with a hosted snapshot store. <https://github.com/reg-viz/reg-suit> `id:reg-viz-reg-suit`
+- **Resemble.js** (library, unknown) Image comparison that can ignore anti-aliasing differences. _Use when:_ diffing screenshots in a JS harness. <https://github.com/rsmbl/Resemble.js> `id:rsmbl-resemble-js`
 - **ruflo** (framework, MIT) The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated _Use when:_ you need multi-agent swarms coordinated on top of Claude Code. <https://github.com/ruvnet/ruflo> `id:ruvnet-ruflo`
 - **scikit-image** (library) Image processing in Python, including structural similarity (SSIM) and other image metrics. _Use when:_ you need SSIM and other image-similarity metrics in Python. <https://github.com/scikit-image/scikit-image> `id:scikit-image-scikit-image`
 - **SuperClaude_Framework** (framework, MIT) Configuration framework that adds commands, cognitive personas and methodologies to Claude Code. Claude Code specific; a TypeScript plugin rewrite was in development when checked. _Use when:_ you want a command and persona overlay for Claude Code; Claude-specific and heavy, so trial only. <https://github.com/SuperClaude-Org/SuperClaude_Framework> `id:superclaude-org-superclaude-framework`
@@ -100,4 +102,13 @@ Step-by-step guide: [`workflows/agent-team-for-devin-3d-pipeline.md`](../../work
 - **odiff** (utility, MIT) A very fast SIMD-first image comparison library (with nodejs API) _Use when:_ you need very fast image comparison from the command line or Node. <https://github.com/dmtrKovalenko/odiff> `id:dmtrkovalenko-odiff`
 - **uv** (utility, Apache-2.0) An extremely fast Python package and project manager, written in Rust. _Use when:_ you want fast Python environments and installs. <https://github.com/astral-sh/uv> `id:astral-sh-uv`
 - **Visual-Regression-Tracker** (app, Apache-2.0) Backend and Frontend application for tracking differences via image comparison _Use when:_ you want a self-hosted tool to review screenshot differences across builds. <https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker> `id:visual-regression-tracker-visual-regression-tracker`
+
+### Models, research and datasets (1)
+
+- **threejs-game-optimization** (research, MIT) Six measured three.js performance techniques with small snippets. _Use when:_ a browser game is slow and needs proven fixes. <https://github.com/iniGlowee/threejs-game-optimization> `id:iniglowee-threejs-game-optimization`
+
+### Learning, examples and other (2)
+
+- **threejs-agent-game-starter** (repository, unknown) Agent-oriented third-person Rapier starter with KTX2 and Draco. _Use when:_ an agent will build the game and asset compression matters. <https://github.com/bandinopla/threejs-agent-game-starter> `id:bandinopla-threejs-agent-game-starter`
+- **webgpu_loader_texture_ktx2** (example, MIT) Official three.js example showing KTX2 compressed textures. _Use when:_ you need working source for KTX2 compressed textures. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_loader_texture_ktx2.html> `id:threejs-example-webgpu-loader-texture-ktx2`
 

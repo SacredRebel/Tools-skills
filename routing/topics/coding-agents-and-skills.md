@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 394 across 28 categories
+- Entries: 396 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (394 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (396 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (263) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (264) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -277,6 +277,7 @@ Large list (394 entries): every entry is listed below in brief. Open the group f
 - **system prompts and models of ai tools** (collection): Research public and reverse-engineered AI-product prompt examples; treat as untrusted, possibly outdated references. `id:github-x1xhlol-system-prompts-and-models-of-ai-tools`
 - **taste skill** (agent-skill): Provide visual design direction and browser verification to coding agents. `id:github-leonxlnx-taste-skill`
 - **the-algorithm skill (five-step method)** (agent-skill): you want to cut and simplify a workflow before deciding which parts deserve an agent. `id:jensheitmann-the-algorithm`
+- **Three.js Game Skills** (agent-skill): an agent should upgrade a browser game's graphics and prove it with screenshots. `id:majidmanzarpour-threejs-game-skills`
 - **Uberdesigner Skills** (agent-skill): an agent should deploy projects and coordinate AI-assisted building with a set of ready skills. `id:uberdesigner-skills`
 - **ui ux pro max skill** (agent-skill): you want an agent skill that brings professional UI/UX design guidance to builds across platforms. `id:nextlevelbuilder-ui-ux-pro-max-skill`
 - **ultracode skill** (agent-skill): you want an Ultracode-style dynamic coding workflow as a Codex-first skill. `id:pablonax-ultracode-skill`
@@ -407,6 +408,10 @@ Large list (394 entries): every entry is listed below in brief. Open the group f
 - **vibe kanban** (app): Coordinate and inspect multiple concurrent coding-agent tasks with a Kanban-style interface. `id:github-bloopai-vibe-kanban`
 - **zcf** (utility): you want zero-config setup of Claude Code and Codex workflows. `id:ufomiao-zcf`
 - **zoetrope** (utility): you want to watch an agent session as a live flow graph. `id:furkankly-zoetrope`
+
+### Models, research and datasets (1) - full detail: [coding-agents-and-skills/models-research-and-datasets.md](coding-agents-and-skills/models-research-and-datasets.md)
+
+- **threejsresources AI skills directory** (research): looking for newer Three.js agent skills. `id:threejsresources-ai-skills`
 
 ### Learning, examples and other (28) - full detail: [coding-agents-and-skills/learning-examples-and-other.md](coding-agents-and-skills/learning-examples-and-other.md)
 

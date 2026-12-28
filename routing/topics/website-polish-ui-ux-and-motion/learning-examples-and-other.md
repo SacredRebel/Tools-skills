@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Learning, examples and other
 
-Full detail for 18 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 20 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,5 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`
+- **threejs-vr-avatar** (example, unknown) Analytic IK for arms and legs with Mixamo retargeting. _Use when:_ feet or hands must reach targets. <https://github.com/qmisslin/threejs-vr-avatar> `id:qmisslin-threejs-vr-avatar`
 - **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
+- **webgpu_animation_retargeting** (example, MIT) Official three.js example showing animation retargeting. _Use when:_ you need working source for animation retargeting. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_animation_retargeting.html> `id:threejs-example-webgpu-animation-retargeting`
 

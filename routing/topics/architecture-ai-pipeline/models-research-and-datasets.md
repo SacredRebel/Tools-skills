@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Models, research and datasets
 
-Full detail for 12 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 13 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **osm-liberty** (dataset) A free Mapbox GL basemap style for everyone _Use when:_ you want a free ready-made OSM basemap style to restyle for your app. <https://github.com/maputnik/osm-liberty> `id:maputnik-osm-liberty`
 - **sketch-rnn** (model) Multilayer LSTM and mixture density network that models path-level SVG vector graphics, the sketch-rnn drawing model. _Use when:_ you want a classic model that draws strokes as vector paths. <https://github.com/hardmaru/sketch-rnn> `id:hardmaru-sketch-rnn`
 - **Text2CAD (NeurIPS Research)** (research) NeurIPS 2024 Spotlight research on generating sequential CAD designs from natural-language prompts. _Use when:_ Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. <https://github.com/SadilKhan/Text2CAD> `id:text2cad-neurips-research`
+- **Three.js Journey: Realistic render lesson** (research, proprietary) Paid course lesson on environment maps, tone mapping, antialiasing and shadow settings. _Use when:_ a person wants a guided walkthrough. <https://threejs-journey.com/lessons/realistic-render> `id:threejs-journey-realistic-render`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
 - **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 

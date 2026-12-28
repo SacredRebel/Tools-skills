@@ -2,7 +2,7 @@
 
 Visual and code workflow engines, app connectors, automation templates and durable job runners.
 
-- Entries: 78 across 17 categories
+- Entries: 79 across 17 categories
 - Categories to also check: [`Workflow Automation`](../categories/workflow-automation.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Visual and code workflow engines, app connectors, automation templates and durab
 
 ## Everything tagged for this topic
 
-Large list (78 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [workflow-automation/agent-skills-and-collections.md](workflow-automation/agent-skills-and-collections.md)
 
@@ -112,6 +112,10 @@ Large list (78 entries): every entry is listed below in brief. Open the group fi
 - **windmill** (platform): turning scripts into workflows and internal tools. `id:windmill-labs-windmill`
 - **Zapier** (platform): you want hosted app-to-app automation without coding. `id:zapier`
 - **zcf** (utility): you want zero-config setup of Claude Code and Codex workflows. `id:ufomiao-zcf`
+
+### Models, research and datasets (1) - full detail: [workflow-automation/models-research-and-datasets.md](workflow-automation/models-research-and-datasets.md)
+
+- **Unity: Making believable visuals** (research): deciding what to do first in a realism pass. `id:unity-believable-visuals-guide`
 
 ### Learning, examples and other (5) - full detail: [workflow-automation/learning-examples-and-other.md](workflow-automation/learning-examples-and-other.md)
 

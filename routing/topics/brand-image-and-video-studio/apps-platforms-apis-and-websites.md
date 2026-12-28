@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 90 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 91 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -84,6 +84,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Runway: camera terms and examples** (website) Runway's list of camera shot sizes, angles and movements with example prompts. _Use when:_ you need film vocabulary for camera direction in any AI video model. <https://help.runwayml.com/hc/en-us/articles/47313504791059-Camera-Terms-Prompts-Examples> `id:runway-camera-terms-and-examples`
 - **Runway: introduction to prompting** (website) Runway's official introduction to prompting its video models, covering visual and motion descriptions. _Use when:_ starting with Runway and you want the vendor's prompt structure. <https://help.runwayml.com/hc/en-us/articles/47313698911891-Introduction-to-Prompting> `id:runway-introduction-to-prompting`
 - **Runway: text to video prompting guide** (website) Runway's guide to text-to-video prompts with a camera, subject, action and environment pattern. _Use when:_ writing text-to-video prompts for Runway. <https://help.runwayml.com/hc/en-us/articles/47313737321107-Text-to-Video-Prompting-Guide> `id:runway-text-to-video-prompting-guide`
+- **StableGen** (app, GPL-3.0) Blender add-on that textures existing meshes with diffusion through ComfyUI. _Use when:_ a bare mesh or whole scene needs AI textures. <https://github.com/sakalond/StableGen> `id:sakalond-stablegen`
 - **storybook-design-token** (utility, MIT) Display design token documentation generated from your stylesheets and icon files. Preview design token changes in the browser. Add your design tokens to your Storybook Docs pages using the custom Doc Blocks. _Use when:_ you want design tokens from your stylesheets documented inside Storybook. <https://github.com/UX-and-I/storybook-design-token> `id:ux-and-i-storybook-design-token`
 - **Submagic** (platform) Commercial captioning and short-form editing SaaS with animated captions, B-roll and zooms. Verify pricing and API terms. _Use when:_ you want polished animated captions without running your own pipeline. <https://www.submagic.co/> `id:submagic`
 - **threadforge** (utility, MIT) Open-source mockup platform for clothing brands t-shirt mockup generator, brand kit, collections & exports. Built with Next.js 14, Fabric.js, Prisma, Stripe. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/zyadhajaji/threadforge> `id:zyadhajaji-threadforge`

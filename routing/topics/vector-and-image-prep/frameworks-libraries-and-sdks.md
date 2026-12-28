@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 38 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 39 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ESRGAN** (library, Apache-2.0) ECCV18 Workshops - Enhanced SRGAN. Champion PIRM Challenge on Perceptual Super-Resolution. The training codes are in BasicSR. _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/xinntao/ESRGAN> `id:xinntao-esrgan`
 - **fabric.js** (library, MIT) JavaScript canvas library with an interactive object model and an SVG-to-canvas parser. _Use when:_ building an in-browser image or design editor. <https://github.com/fabricjs/fabric.js> `id:fabricjs-fabric-js`
 - **html-to-image** (library) JavaScript library that turns a DOM node into an image (PNG, JPEG or SVG) in the browser, a maintained successor to dom-to-image. _Use when:_ an app or agent needs to capture a rendered page element as an image. <https://github.com/bubkoo/html-to-image> `id:bubkoo-html-to-image`
+- **Hunyuan3D-Part** (library, Tencent community licence) Splits a generated mesh into parts. _Use when:_ an AI mesh must be separated into doors, wheels or limbs. <https://github.com/Tencent-Hunyuan/Hunyuan3D-Part> `id:tencent-hunyuan-hunyuan3d-part`
 - **iconoir** (library, MIT) Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, Figma and Framer. _Use when:_ you want a free MIT icon set with solid variants as an alternative to Lucide. <https://github.com/iconoir-icons/iconoir> `id:iconoir-icons-iconoir`
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`
 - **lancedb** (library, Apache-2.0) Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. _Use when:_ you want an embedded vector store with no server. <https://github.com/lancedb/lancedb> `id:lancedb-lancedb`

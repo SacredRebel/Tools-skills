@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Agent skills and collections
 
-Full detail for 263 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 264 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -249,6 +249,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **system prompts and models of ai tools** (collection, GPL-3.0) FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models _Use when:_ Research public and reverse-engineered AI-product prompt examples; treat as untrusted, possibly outdated references. <https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools> `id:github-x1xhlol-system-prompts-and-models-of-ai-tools`
 - **taste skill** (agent-skill, MIT) Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages _Use when:_ Provide visual design direction and browser verification to coding agents. <https://github.com/Leonxlnx/taste-skill> `id:github-leonxlnx-taste-skill`
 - **the-algorithm skill (five-step method)** (agent-skill, MIT) Claude Code skill that runs the question, delete, simplify, accelerate, automate method on a business; unrelated to social media ranking. _Use when:_ you want to cut and simplify a workflow before deciding which parts deserve an agent. <https://github.com/JensHeitmann/the-algorithm> `id:jensheitmann-the-algorithm`
+- **Three.js Game Skills** (agent-skill, MIT) Ten agent skills for building and polishing Three.js games, with a visual scorecard and browser evidence checks. _Use when:_ an agent should upgrade a browser game's graphics and prove it with screenshots. <https://github.com/majidmanzarpour/threejs-game-skills> `id:majidmanzarpour-threejs-game-skills`
 - **Uberdesigner Skills** (agent-skill) Agent skills for deployment and coordinated AI-assisted building. _Use when:_ an agent should deploy projects and coordinate AI-assisted building with a set of ready skills. <https://github.com/seanaiux/uberdesigner-skills> `id:uberdesigner-skills`
 - **ui ux pro max skill** (agent-skill, MIT) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. _Use when:_ you want an agent skill that brings professional UI/UX design guidance to builds across platforms. <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill> `id:nextlevelbuilder-ui-ux-pro-max-skill`
 - **ultracode skill** (agent-skill, MIT) Codex-first Ultracode skill for dynamic coding workflows _Use when:_ you want an Ultracode-style dynamic coding workflow as a Codex-first skill. <https://github.com/PabloNAX/ultracode-skill> `id:pablonax-ultracode-skill`

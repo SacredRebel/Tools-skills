@@ -1,6 +1,6 @@
 # Research and knowledge tools: Frameworks, libraries and SDKs
 
-Full detail for 23 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 24 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **DiffCloth** (library, MIT) Differentiable cloth simulation with dry frictional contact for optimizing garment parameters. _Use when:_ fitting cloth parameters by gradient descent. <https://github.com/omegaiota/DiffCloth> `id:omegaiota-diffcloth`
 - **diffvg** (library, Apache-2.0) Differentiable vector graphics rasterization, the SIGGRAPH Asia 2020 code that lets you optimize SVG paths by gradient descent. _Use when:_ you want to fit or optimize vector graphics against images or models. <https://github.com/BachiLi/diffvg> `id:bachili-diffvg`
 - **ESRGAN** (library, Apache-2.0) ECCV18 Workshops - Enhanced SRGAN. Champion PIRM Challenge on Perceptual Super-Resolution. The training codes are in BasicSR. _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/xinntao/ESRGAN> `id:xinntao-esrgan`
+- **Freesound API** (library, per sound CC0, CC-BY, CC-BY-NC; API free for non-commercial) Searchable sound collection with API key search and OAuth for original downloads. _Use when:_ an agent must search for a specific sound. <https://freesound.org/docs/api/> `id:freesound`
 - **GarmentCode** (framework, MIT) Modular programming framework for designing parametric sewing patterns, with a GUI and 3D draping of the generated garments. _Use when:_ you want sewing patterns defined as Python programs that can be varied and simulated. <https://github.com/maria-korosteleva/GarmentCode> `id:maria-korosteleva-garmentcode`
 - **jwave** (library, LGPL-3.0) A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs _Use when:_ you want differentiable wave and acoustic simulation, for example to compute vibration modes and Chladni-style patterns. <https://github.com/ucl-bug/jwave> `id:ucl-bug-jwave`
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`

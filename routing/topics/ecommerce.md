@@ -2,7 +2,7 @@
 
 Commerce platforms, storefronts, inventory, payments and e-commerce agent skills.
 
-- Entries: 82 across 9 categories
+- Entries: 84 across 9 categories
 - Categories to also check: [`E-commerce & Dropshipping`](../categories/e-commerce-and-dropshipping.md), [`Business Operations`](../categories/business-operations.md), [`Developer Tools`](../categories/developer-tools.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Commerce platforms, storefronts, inventory, payments and e-commerce agent skills
 
 ## Everything tagged for this topic
 
-Large list (82 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [ecommerce/agent-skills-and-collections.md](ecommerce/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (82 entries): every entry is listed below in brief. Open the group fi
 - **Shopify-AI-Toolkit** (agent-skill): you want Shopify's official agent plugins and skills (Admin and Storefront GraphQL, Liquid, Functions, Hydrogen) for Claude Code, Codex, Cursor and ot `id:shopify-shopify-ai-toolkit`
 - **zgg-find-ecommerce-skills** (collection): you need a navigation directory of open-source e-commerce AI skills by platform and need; docs Chinese. `id:zarockfat-zgg-find-ecommerce-skills`
 
-### MCP servers and agent tools (6) - full detail: [ecommerce/mcp-servers-and-agent-tools.md](ecommerce/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (7) - full detail: [ecommerce/mcp-servers-and-agent-tools.md](ecommerce/mcp-servers-and-agent-tools.md)
 
 - **blender-mcp** (agent-tool): you want a headless Blender MCP (inspect, convert, optimize, render, run bpy) with no add-on; very new, so review before trusting. `id:nirholas-blender-mcp`
 - **codexQIYU-image-workflow** (agent-tool): a Codex user wants a cross-border e-commerce image workflow (quick generation, main image and detail page batches, one-to-one recreation); docs mostly `id:qiyu-jackman-codexqiyu-image-workflow`
@@ -58,6 +58,7 @@ Large list (82 entries): every entry is listed below in brief. Open the group fi
 - **printify-mcp** (agent-tool): an agent should create Printify products, price them from cost, publish them to Shopify sales channels and render ad creative; a fork of TSavo/printif `id:plaaasma-printify-mcp`
 - **shopify-mcp** (agent-tool): an agent should read and manage Shopify products and orders through the Admin API via MCP. `id:geli2001-shopify-mcp`
 - **The New Black AI MCP connector** (agent-tool): Claude should generate fashion designs and visuals and publish them to a Shopify store from chat. `id:the-new-black-ai-mcp`
+- **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 
 ### Frameworks, libraries and SDKs (6) - full detail: [ecommerce/frameworks-libraries-and-sdks.md](ecommerce/frameworks-libraries-and-sdks.md)
 
@@ -108,6 +109,10 @@ Large list (82 entries): every entry is listed below in brief. Open the group fi
 - **Topview AI product video** (platform): you only need product videos, not films. `id:topview-ai-product-video`
 - **VirtualThreads** (platform): you need garment mockups or short product videos with your exact print file wrapped on moving 3D clothing - especially proofing all-over prints and co `id:virtualthreads`
 - **woocommerce** (platform): your site runs on WordPress and needs a store. `id:woocommerce-woocommerce`
+
+### Models, research and datasets (1) - full detail: [ecommerce/models-research-and-datasets.md](ecommerce/models-research-and-datasets.md)
+
+- **Three.js headless without GPU** (research): capturing WebGL on a machine with no graphics card. `id:paprika3d-headless-guide`
 
 ### Learning, examples and other (13) - full detail: [ecommerce/learning-examples-and-other.md](ecommerce/learning-examples-and-other.md)
 

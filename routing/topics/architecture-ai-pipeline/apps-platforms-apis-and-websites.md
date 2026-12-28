@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Apps, platforms, APIs and websites
 
-Full detail for 68 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 69 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -66,6 +66,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Text to CAD (AI Product Design)** (app, MIT) AI-powered text-to-CAD project focused on designing physical products from natural-language prompts. _Use when:_ Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. <https://github.com/earthtojake/text-to-cad> `id:text-to-cad-ai-product-design`
 - **tilemaker** (utility) Make OpenStreetMap vector tiles without the stack _Use when:_ you want OpenStreetMap vector tiles built without a database stack. <https://github.com/systemed/tilemaker> `id:systemed-tilemaker`
 - **Unreal Engine** (platform) Epic Games' real-time 3D creation engine and editor used for games, film, simulation, architecture and immersive experiences. _Use when:_ a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. <https://www.unrealengine.com/> `id:unreal-engine`
+- **Unreal Heightmap** (app, unknown) Browser tool that exports 16-bit heightmaps of real places. _Use when:_ terrain should look like a real location. <https://github.com/manticorp/unrealheightmap> `id:manticorp-unrealheightmap`
 - **valhalla** (utility) Open Source Routing Engine for OpenStreetMap _Use when:_ you want an open-source routing engine for travel times and isochrones between nodes. <https://github.com/valhalla/valhalla> `id:valhalla-valhalla`
 - **VEXOS by The Render Pros** (platform) Interactive touchscreen sales experience for real-estate developments (interactive floor plans, unit exploration) built by The Render Pros studio in Miami; delivered as a service, not self-serve. _Use when:_ Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. <https://therenderpros.com/vexos> `id:the-render-pros-vexos`
 - **Vibe3D** (platform) AI architectural-visualization platform: converts a 2D floor-plan image into a furnished editable 3D home model with walkthrough, chat edits, rendering and flythrough videos; floor-plan-to-3D is a paid-plan feature. _Use when:_ you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documented in research-briefings. <https://vibe3d.ai/> `id:vibe3d`

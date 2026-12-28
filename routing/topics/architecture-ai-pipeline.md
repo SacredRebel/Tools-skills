@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 158 across 14 categories
+- Entries: 171 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (158 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (171 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -63,7 +63,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 
-### Frameworks, libraries and SDKs (49) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (56) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
 
 - **build123d** (library): you want a modern Python CAD API for precise solids. `id:gumyr-build123d`
 - **cadquery** (library): an agent should generate parametric CAD models from Python code. `id:cadquery-cadquery`
@@ -72,6 +72,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **IfcOpenShell** (library): reading, writing or checking BIM models in code. `id:ifcopenshell-ifcopenshell`
 - **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
 - **abcjs** (library): you want to render and play ABC notation in a web app. `id:paulrosen-abcjs`
+- **Anny** (library): you generate varied realistic body shapes by code. `id:naver-anny`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **BOSL2** (library): writing OpenSCAD and you need a rich shape and helper library. `id:belfryscad-bosl2`
 - **brepjs** (library): parts or building elements must be exact solids generated from code. `id:andymai-brepjs`
@@ -80,7 +81,11 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
+- **FLIP** (library): pixel counts mislead and you need how different it looks. `id:nvlabs-flip`
 - **GarmentCode** (framework): you want sewing patterns defined as Python programs that can be varied and simulated. `id:maria-korosteleva-garmentcode`
+- **GaussianSplats3D** (library): showing captured real places; spark is the newer choice. `id:mkkellogg-gaussiansplats3d`
+- **geo-three** (library): a game needs real-world ground. `id:tentone-geo-three`
+- **godot_heightmap_plugin** (library): sculpting terrain in Godot. `id:zylann-godot-heightmap-plugin`
 - **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **Infographic** (framework): generating infographics from structured data or text. `id:antvis-infographic`
 - **isobar** (library): you want to create and manipulate musical patterns for algorithmic composition. `id:ideoforms-isobar`
@@ -93,6 +98,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **MLT Multimedia Framework** (framework): an agent should build a long timeline as a file and render it without a window. `id:mltframework-mlt`
+- **OpenMVS** (library): you finish a COLMAP solve into a textured mesh on CPU. `id:cdcseacave-openmvs`
 - **opensheetmusicdisplay** (library): you want to display MusicXML sheet music in the browser. `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
 - **pythonocc-core** (library): you need Python access to the OpenCascade CAD kernel. `id:tpaviot-pythonocc-core`
@@ -109,13 +115,14 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **three-gpu-pathtracer** (library): Use for photo-like stills inside a web 3D scene. `id:gkjohnson-three-gpu-pathtracer`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
 - **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
+- **threejs-worldgen** (library): you want terrain plus grass presets in one package; new and unproven. `id:ahzs645-threejs-worldgen`
 - **turf** (library): doing geospatial analysis in JavaScript. `id:turfjs-turf`
 - **vexflow** (library): you want to render music notation and guitar tablature on a page. `id:0xfe-vexflow`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (68) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (69) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -179,6 +186,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **Text to CAD (AI Product Design)** (app): Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. `id:text-to-cad-ai-product-design`
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`
+- **Unreal Heightmap** (app): terrain should look like a real location. `id:manticorp-unrealheightmap`
 - **valhalla** (utility): you want an open-source routing engine for travel times and isochrones between nodes. `id:valhalla-valhalla`
 - **VEXOS by The Render Pros** (platform): Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. `id:the-render-pros-vexos`
 - **Vibe3D** (platform): you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documente `id:vibe3d`
@@ -186,7 +194,7 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Models, research and datasets (12) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
+### Models, research and datasets (13) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
 
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
@@ -198,21 +206,26 @@ Large list (158 entries): every entry is listed below in brief. Open the group f
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`
 - **Text2CAD (NeurIPS Research)** (research): Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. `id:text2cad-neurips-research`
+- **Three.js Journey: Realistic render lesson** (research): a person wants a guided walkthrough. `id:threejs-journey-realistic-render`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
-### Learning, examples and other (12) - full detail: [architecture-ai-pipeline/learning-examples-and-other.md](architecture-ai-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (16) - full detail: [architecture-ai-pipeline/learning-examples-and-other.md](architecture-ai-pipeline/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
 - **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
 - **CAD Coder** (repository): you want research code for generating CAD models from text prompts with chain-of-thought and geometric rewards. `id:gudo7208-cad-coder`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **false-earth** (example): studying a WebGPU outdoor scene in R3F. `id:momentchan-false-earth`
+- **Godot demo projects** (example): you need a minimal working example of a Godot effect. `id:godotengine-godot-demo-projects`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
 - **islamic-geometry** (example): you want generative computational design code for Islamic geometric patterns. `id:thebeachlab-islamic-geometry`
 - **land-acquisition-intel** (repository): you need Claude to screen and rank land parcels against infrastructure and zoning-style criteria without paying for a GIS data subscription. `id:land-acquisition-intel`
 - **roomGPT** (repository): Use as a self-hostable quick interior restyle mockup tool or as the reference implementation for building your own redesign service. `id:roomgpt`
 - **Scene Inlay** (digital-product): building a custom interactive property-sales application on Unreal Engine rather than starting from an empty project. `id:scene-inlay`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
+- **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
+- **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
 - **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
 

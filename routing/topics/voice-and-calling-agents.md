@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 74 across 8 categories
+- Entries: 75 across 9 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 
 ## Everything tagged for this topic
 
-Large list (74 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (75 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
 
@@ -48,7 +48,7 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **Vapi MCP server** (agent-tool): Claude should create assistants and place or schedule real outbound calls through Vapi. `id:vapiai-mcp-server`
 - **YouTube Automation Agent** (agent-tool): Faceless AI-generated channels only. Not for real gameplay channels: mass AI content risks YouTube monetization (inauthentic content) rules. `id:github-darkzogx-youtube-automation-agent`
 
-### Frameworks, libraries and SDKs (16) - full detail: [voice-and-calling-agents/frameworks-libraries-and-sdks.md](voice-and-calling-agents/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (17) - full detail: [voice-and-calling-agents/frameworks-libraries-and-sdks.md](voice-and-calling-agents/frameworks-libraries-and-sdks.md)
 
 - **edge-tts** (library): you want free neural text-to-speech from Python or CLI. `id:rany2-edge-tts`
 - **faster-whisper** (library): Turn local audio/video into a timestamped transcript on your own machine; the fallback when a video has no captions and zero-download policy applies. `id:github-systran-faster-whisper`
@@ -63,6 +63,7 @@ Large list (74 entries): every entry is listed below in brief. Open the group fi
 - **ElevenLabs Python SDK** (sdk): scripting ElevenLabs agents and voices from Python. `id:elevenlabs-elevenlabs-python`
 - **Faceless Video Pipeline** (framework): an agent should produce repeatable faceless videos from scripts. `id:deady456-faceless-video-pipeline`
 - **FunASR** (library): you need a full speech recognition toolkit including streaming. `id:modelscope-funasr`
+- **HeadTTS** (library): characters need to speak with matching mouths. `id:met4citizen-headtts`
 - **sherpa-onnx** (library): you need offline speech recognition, synthesis and diarization on many platforms. `id:k2-fsa-sherpa-onnx`
 - **storyteller-ml** (library): you want the team's early Tacotron training code. `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library): you want to fine-tune a VITS text-to-speech voice on modest hardware. `id:storytold-vits-finetuning`

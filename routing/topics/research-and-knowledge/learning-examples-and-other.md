@@ -1,6 +1,6 @@
 # Research and knowledge tools: Learning, examples and other
 
-Full detail for 8 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 10 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,5 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ignorant** (security-tool, GPL-3.0) ignorant allows you to check if a phone number is used on different sites like snapchat, instagram. _Use when:_ Analyze potential phone-account exposure only for your own numbers or with explicit authorization. <https://github.com/megadose/ignorant> `id:github-megadose-ignorant`
 - **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
 - **Music-Source-Separation-Training** (repository, MIT) Repository for training models for music source separation. _Use when:_ you want to train or run state-of-the-art source separation models. <https://github.com/ZFTurbo/Music-Source-Separation-Training> `id:zfturbo-music-source-separation-training`
+- **nanite-webgpu** (example, MIT) Meshlet LOD hierarchy and software raster in WebGPU, after Unreal Nanite. _Use when:_ studying extreme geometry LOD. <https://github.com/Scthe/nanite-webgpu> `id:scthe-nanite-webgpu`
 - **phoneinfoga** (security-tool, GPL-3.0) Information gathering framework for phone numbers _Use when:_ Investigate phone-number metadata in an authorized privacy or fraud review; respect individual privacy. <https://github.com/sundowndev/phoneinfoga> `id:github-sundowndev-phoneinfoga`
+- **three-rc** (example, unknown) Radiance cascades GI in 3D for three.js using three-mesh-bvh. _Use when:_ studying how radiance cascades work in a three.js scene. <https://github.com/CodyJasonBennett/three-rc> `id:codyjasonbennett-three-rc`
 
