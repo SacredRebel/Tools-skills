@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 255 across 18 categories
+- Entries: 258 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,9 +36,9 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (255 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (258 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (37) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
+### Agent skills and collections (38) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
@@ -61,6 +61,7 @@ Large list (255 entries): every entry is listed below in brief. Open the group f
 - **github-media** (collection): you want the intro videos and screenshots used in ArtCraft READMEs. `id:storytold-github-media`
 - **godogen** (agent-skill): you want agent skills that build complete Godot games and 3D projects from a prompt. `id:htdt-godogen`
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
+- **Letadev parkour skill and kit** (agent-skill): a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. `id:leta-gamedev`
 - **Lottie generator (Diffusion Studio)** (agent-skill): an agent should produce Lottie animations for web or apps. `id:diffusionstudio-lottie`
 - **mesh-avatar-studio** (agent-skill): you want a coding agent to turn one illustration into an animated 2D mesh avatar. `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
@@ -88,7 +89,7 @@ Large list (255 entries): every entry is listed below in brief. Open the group f
 - **Godot-MCP** (agent-tool): you want an MCP that lets an assistant create and edit Godot game projects. `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool): you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. `id:youichi-uda-godot-mcp-pro`
 
-### Frameworks, libraries and SDKs (90) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (91) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
@@ -138,6 +139,7 @@ Large list (255 entries): every entry is listed below in brief. Open the group f
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
 - **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
+- **NOSHOT First Person Controller** (library): Use for first-person parkour movement in Godot. `id:godot-noshot-controller`
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **pixelfx** (library): a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. `id:pixelfx`
@@ -276,7 +278,7 @@ Large list (255 entries): every entry is listed below in brief. Open the group f
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (32) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (33) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
@@ -301,6 +303,7 @@ Large list (255 entries): every entry is listed below in brief. Open the group f
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
+- **Parkour Game (Godot movement study)** (example): Use only as reading for tuning values; its AGPL license makes copying the code restrictive. `id:dragon-fish-parkour-game`
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **procedural-animation-godot** (example): Use to study how legs of a horse or fox can adapt to ground. `id:thebogdichhd-procedural-animation-godot`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`

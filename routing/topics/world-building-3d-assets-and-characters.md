@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 116 across 10 categories
+- Entries: 119 across 10 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (119 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -140,10 +140,12 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (12) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
+### Models, research and datasets (15) - full detail: [world-building-3d-assets-and-characters/models-research-and-datasets.md](world-building-3d-assets-and-characters/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
+- **100STYLE** (dataset): Use to give walks and runs a distinct character; it has no parkour moves. `id:100style-dataset`
+- **Bandai Namco Research Motion Dataset** (dataset): Use for research only; the license forbids commercial use. `id:bandai-namco-motion-dataset`
 - **FlashWorld** (research): you want fast high-quality 3D scene generation from text or images. `id:imlixinyang-flashworld`
 - **floorplan-to-3d** (model): an existing plan image should become rough 3D walls. `id:yytsi-floorplan-to-3d`
 - **gaussian-splatting** (research): you need the original 3D Gaussian Splatting reference code; check its non-commercial licence. `id:graphdeco-inria-gaussian-splatting`
@@ -153,6 +155,7 @@ Large list (116 entries): every entry is listed below in brief. Open the group f
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
+- **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
 ### Learning, examples and other (12) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)

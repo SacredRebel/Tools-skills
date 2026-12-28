@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 90 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 91 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
 - **Motion for Vue** (library, MIT) Motion animation library for Vue. _Use when:_ animating a Vue app. <https://github.com/motiondivision/motion-vue> `id:motiondivision-motion-vue`
 - **MotionMatching for Unity** (library, MIT) Motion matching implementation for the Unity engine. _Use when:_ Use only if the game is built in Unity. <https://github.com/JLPM22/MotionMatching> `id:jlpm22-motionmatching`
+- **NOSHOT First Person Controller** (library, MIT) Godot first-person controller with sprint, slide, wall run and vertical wall run. _Use when:_ Use for first-person parkour movement in Godot. <https://github.com/theRealUnd3rdog/Godot_Noshot_Controller> `id:godot-noshot-controller`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`

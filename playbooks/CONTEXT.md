@@ -15,6 +15,7 @@ One job: hold each idea or workflow as one markdown note and one generated HTML 
 ## Outputs
 - `notes/<slug>.md` and `notes/<slug>.html`, the generated `notes/_index.md`, and `index.html` (copied to `dist/playbooks/` by the build)
 - Working showcases built from a note, in [demos/](demos/CONTEXT.md)
+- Character moves as data with a viewer, in [movement-db/](movement-db/CONTEXT.md)
 
 ## Check
 `python playbooks/_tools/build.py --check` passes (required sections, claim verdicts, tool ids, pages up to date) and the page has been looked at in a browser.

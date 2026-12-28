@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-ha-style="teaching">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move lab: character movement database</title>
+<style>
+:root{--sky:#dcecf9;--paper:#fff;--ink:#14233a;--mute:#52637c;--block:#8ea6c6;--blockdark:#5f789c;--line:#c5d5e8;--runner:#14233a;--far:#7a4bb0;--mark:#c8361d}
+@media (prefers-color-scheme:dark){:root{--sky:#152338;--paper:#0f1a2b;--ink:#e8f0fb;--mute:#a3b4ce;--block:#3c567c;--blockdark:#2b4060;--line:#2a3c59;--runner:#f2f6fd;--far:#c39bf0;--mark:#ff8a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{color:inherit}
+header{padding:20px 20px 8px}
+h1{margin:0;font-size:2rem;line-height:1.1;letter-spacing:-.02em}
+header p{margin:6px 0 0;color:var(--mute);max-width:76ch}
+.lab{display:grid;grid-template-columns:230px minmax(0,1fr) 340px;gap:16px;padding:8px 20px 20px;align-items:start}
+nav{display:flex;flex-direction:column;gap:4px;max-height:640px;overflow:auto;padding:2px}
+button{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:6px 10px;text-align:left;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--mark);outline-offset:1px}
+nav button{flex:none}
+nav h3{font-size:.85rem;margin:10px 0 2px;color:var(--mute)}
+.stage{background:var(--sky);border-radius:14px;padding:10px;min-width:0}
+svg{display:block;width:100%;height:auto}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:8px}
+.controls input[type=range]{flex:1;min-width:140px;min-height:44px}
+.controls button{text-align:center}
+.timeline{margin-top:10px}
+.bar{position:relative;height:34px;background:var(--paper);border-radius:6px;overflow:hidden}
+.bar button{position:absolute;top:0;bottom:0;min-height:0;padding:0;border:0;border-radius:2px;background:var(--blockdark)}
+.bar button.on{background:var(--mark)}
+.scale{display:flex;justify-content:space-between;font-size:.8rem;color:var(--mute)}
+.inspector{border-left:3px solid var(--line);padding-left:14px;max-height:640px;overflow:auto}
+.move h2{margin:0 0 6px;font-size:1.3rem}
+dl{margin:0}dt{font-weight:700;margin-top:10px;font-size:.9rem}dd{margin:0}dd ul{margin:0;padding-left:18px}
+.js .move{display:none}.js .move.on{display:block}
+footer{padding:0 20px 32px;max-width:90ch;color:var(--mute)}
+footer h2{color:var(--ink);font-size:1.15rem}
+@media (max-width:1000px){.lab{grid-template-columns:1fr}nav{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;max-height:none}nav h3{display:none}nav button{white-space:nowrap}.inspector{border-left:0;padding-left:0;max-height:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Move lab</h1>
+<p>Character movement database, built from %REF%. Pick a move, scrub through it, then read why it works and which ready-made clips cover it.</p>
+</header>
+<main class="lab">
+<nav id="rail" aria-label="Moves"></nav>
+<section>
+<div class="stage">
+<svg id="view" viewBox="-6 -6 12 6.6" role="img" aria-label="Stick figure showing the selected move"></svg>
+<div class="controls">
+<button id="play" type="button">Pause</button>
+<input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Position in the move">
+<button id="ghost" type="button" aria-pressed="false">Show key poses</button>
+</div>
+<p id="nopose" hidden>No pose drawing for this move yet. It was not seen in the reel.</p>
+</div>
+<div class="timeline">
+<p>Where it happens in the 56.5 second reel</p>
+<div class="bar" id="bar"></div>
+<div class="scale"><span>0 s</span><span>14 s</span><span>28 s</span><span>42 s</span><span>56.5 s</span></div>
+</div>
+</section>
+<div class="inspector" id="inspector">
+%CARDS%
+</div>
+</main>
+<footer>
+<h2>How to read this</h2>
+<p>%NOTE% Sampling: %SAMPLING%.</p>
+<p>The figure is a hand-written sketch of each move. Pose numbers: %POSE%</p>
+<p>For agents: the whole database is in the <code>movement-db</code> script tag of this page, and in <code>moves.json</code> next to it.</p>
+<h2>Clip sources</h2>
+<ul>%SOURCES%</ul>
+</footer>
+<script type="application/json" id="movement-db">%DATA%</script>
+<script>
+(function(){
+const DB=JSON.parse(document.getElementById('movement-db').textContent);
+const $=id=>document.getElementById(id);
+document.documentElement.classList.add('js');
+const families={ground:'On the ground',jump:'Jumps',landing:'Landings',wall:'Walls',vault:'Vaults and climbs',trick:'Tricks',other:'Other'};
+let current,t=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,ghost=false,last=null;
+for(const f in families){
+  const list=DB.moves.filter(m=>m.family===f);if(!list.length)continue;
+  const h=document.createElement('h3');h.textContent=families[f];$('rail').append(h);
+  for(const m of list){const b=document.createElement('button');b.type='button';b.textContent=m.name;b.dataset.id=m.id;b.onclick=()=>select(m.id);$('rail').append(b);}
+}
+for(const m of DB.moves)for(const [a,z] of m.seen){
+  const b=document.createElement('button');b.type='button';b.dataset.id=m.id;
+  b.style.left=(a/DB.reference.length_s*100)+'%';b.style.width=Math.max(.8,(z-a)/DB.reference.length_s*100)+'%';
+  b.title=m.name+', '+a+' to '+z+' s';b.setAttribute('aria-label',b.title);b.onclick=()=>select(m.id);$('bar').append(b);
+}
+const rad=d=>d*Math.PI/180;
+function figure(p,alpha){
+  const [x,y,spin,torso,ta,ka,tb,kb,sa,ea,sb,eb]=p;
+  const hip=[0,0],seg=(from,ang,len)=>[from[0]+Math.sin(rad(ang))*len,from[1]+Math.cos(rad(ang))*len];
+  const neck=seg(hip,180-torso,1.25),head=seg(neck,180-torso,.36);
+  const leg=(th,kn)=>{const k=seg(hip,th,.98);return [hip,k,seg(k,th-kn,.98)];};
+  const arm=(sh,el)=>{const s=seg(hip,180-torso,1.12),k=seg(s,sh,.68);return [s,k,seg(k,sh+el,.66)];};
+  const line=(pts,color,w)=>'<polyline points="'+pts.map(q=>q[0].toFixed(3)+','+q[1].toFixed(3)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>';
+  return '<g opacity="'+alpha+'" transform="translate('+x+' '+(-y)+') rotate('+spin+' 0 -0.5)">'+
+    line(leg(tb,kb),'var(--far)',.19)+line(arm(sb,eb),'var(--far)',.15)+
+    line([hip,neck],'var(--runner)',.3)+'<circle cx="'+head[0]+'" cy="'+head[1]+'" r=".3" fill="var(--runner)"/>'+
+    line(leg(ta,ka),'var(--runner)',.21)+line(arm(sa,ea),'var(--runner)',.16)+'</g>';
+}
+function at(poses,u){
+  const n=poses.length-1,i=Math.min(n-1,Math.floor(u*n)),f=u*n-i;
+  const p=(k,j)=>poses[Math.max(0,Math.min(n,k))][j];
+  return poses[0].map((_,j)=>{const a=p(i-1,j),b=p(i,j),c=p(i+1,j),d=p(i+2,j);
+    return .5*(2*b+(c-a)*f+(2*a-5*b+4*c-d)*f*f+(3*b-a-3*c+d)*f*f*f);});
+}
+function draw(){
+  const m=current;
+  let s='<rect x="-6" y="0" width="12" height=".6" fill="var(--blockdark)"/>';
+  const wall=m.family==='wall'&&m.id!=='wall-climb-kick';
+  for(const [x,y,w,h] of m.scene)s+='<rect x="'+x+'" y="'+(-(y+h))+'" width="'+w+'" height="'+h+'" fill="var(--block)" opacity="'+(wall?.45:1)+'"/>';
+  if(m.poses.length){
+    if(ghost)for(const p of m.poses)s+=figure(p,.28);
+    s+=figure(at(m.poses,t),1);
+  }
+  $('view').innerHTML=s;
+  $('scrub').value=Math.round(t*1000);
+}
+function select(id){
+  current=DB.moves.find(m=>m.id===id);t=playing?0:.45;
+  for(const b of document.querySelectorAll('#rail button'))b.setAttribute('aria-pressed',b.dataset.id===id);
+  for(const b of $('bar').children)b.classList.toggle('on',b.dataset.id===id);
+  for(const a of document.querySelectorAll('.move'))a.classList.toggle('on',a.dataset.id===id);
+  $('nopose').hidden=current.poses.length>0;
+  $('inspector').scrollTop=0;
+  if(history.replaceState)try{history.replaceState(null,'','#'+id)}catch(e){}
+  draw();
+}
+function label(){$('play').textContent=playing?'Pause':'Play';}
+$('play').onclick=()=>{playing=!playing;label();};
+$('scrub').oninput=e=>{playing=false;label();t=e.target.value/1000;draw();};
+$('ghost').onclick=()=>{ghost=!ghost;$('ghost').setAttribute('aria-pressed',ghost);draw();};
+function tick(now){
+  if(playing&&last!==null&&current.poses.length){t=(t+Math.min(.05,(now-last)/1000)/1.6)%1;draw();}
+  last=now;requestAnimationFrame(tick);
+}
+const start=location.hash.slice(1);
+select(DB.moves.some(m=>m.id===start)?start:'wall-run-side');
+label();requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

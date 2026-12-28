@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 51 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 52 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Interface skills (jakubkrehel)** (agent-skill) Collection of agent skills for UI quality: better-interface, better-ui, better-motion, better-typography and better-colors, with exact values for radius, easing, type scale and contrast. _Use when:_ an agent should review or polish an interface with concrete numeric rules. <https://github.com/jakubkrehel/skills> `id:jakubkrehel-skills`
 - **jstack (JensAI skills collection)** (collection, MIT) Claude Code skills for design extraction, brand kits, brand voice, naming scores, UI workflow, Remotion video, video watching and course writing. _Use when:_ you need one ready skill for a brand, UI or video chore; install only the folder you need. <https://github.com/JensHeitmann/jstack> `id:jensheitmann-jstack`
 - **Lemo Opuscar** (agent-skill, MIT) 99 film styles for a coding agent: pick a style, bring a story, and the agent makes the short film entirely in code. Includes a gallery; built and tuned for Claude models. _Use when:_ you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. <https://github.com/lemomo-ai/lemo-opuscar> `id:lemomo-lemo-opuscar`
+- **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
 - **Lottie generator (Diffusion Studio)** (agent-skill, MIT) Generate production-ready Lottie animations with Claude Code or Codex. _Use when:_ an agent should produce Lottie animations for web or apps. <https://github.com/diffusionstudio/lottie> `id:diffusionstudio-lottie`
 - **Marketing videos with a coding agent** (agent-skill, MIT) Remotion and Claude Code skills for marketing videos, including an AI footage pipeline. _Use when:_ Use for product and campaign videos around a series. <https://github.com/sub-level/marketing-videos> `id:sub-level-marketing-videos`
 - **mesh-avatar-studio** (agent-skill, MIT) Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor _Use when:_ you want a coding agent to turn one illustration into an animated 2D mesh avatar. <https://github.com/shinshin86/mesh-avatar-studio> `id:shinshin86-mesh-avatar-studio`

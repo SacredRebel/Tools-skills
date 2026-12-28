@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 124 across 22 categories
+- Entries: 126 across 22 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (124 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (126 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -119,13 +119,14 @@ Large list (124 entries): every entry is listed below in brief. Open the group f
 - **Vibe-Trading** (app): exploring an agent-based personal trading research tool. Not financial advice. `id:hkuds-vibe-trading`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 
-### Models, research and datasets (36) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
+### Models, research and datasets (38) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
 
 - **opensanctions** (dataset): Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. `id:github-opensanctions-opensanctions`
 - **star-vector** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:joanrod-star-vector`
 - **AniGen** (model): you want animatable 3D assets generated rather than static meshes. `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
 - **Any2anyTryon** (model): you need research code for versatile virtual clothing tasks; check its licence before any commercial use. `id:logn-2024-any2anytryon`
+- **Bandai Namco Research Motion Dataset** (dataset): Use for research only; the license forbids commercial use. `id:bandai-namco-motion-dataset`
 - **clamp3** (model): you want music embeddings for similarity and retrieval across formats. `id:sanderwood-clamp3`
 - **deepsvg** (model): you want a learned model for generating or interpolating SVG icons. `id:alexandre01-deepsvg`
 - **DiffSinger** (model): you want singing voice synthesis research code. `id:moonintheriver-diffsinger`
@@ -154,6 +155,7 @@ Large list (124 entries): every entry is listed below in brief. Open the group f
 - **SVGDreamer** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:ximinng-svgdreamer`
 - **SVGDreamerV2** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:ximinng-svgdreamerv2`
 - **Text2CAD (NeurIPS Research)** (research): Studying or experimenting with text-conditioned sequential CAD model generation and associated research code. `id:text2cad-neurips-research`
+- **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **VectorFusion-pytorch** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:ximinng-vectorfusion-pytorch`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`

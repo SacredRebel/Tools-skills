@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 415 | Featured: 39
+- Entries: 421 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (415 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (421 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (21) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -243,7 +243,7 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 
-### Apps, platforms, APIs and websites (121) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (122) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -276,6 +276,7 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **cc_blender_tools** (utility): you want to import Character Creator characters into Blender with auto-setup. `id:soupday-cc-blender-tools`
 - **charbaby** (app): new realistic characters should be generated on your own machine; check the hardware it needs. `id:directed-games-charbaby`
 - **CHARM** (app): a move is easier to act out on camera than to find in a library; student project. `id:josephmorris7-charm`
+- **Cinevva Animation Library** (website): Use to preview and retarget free clips without opening Blender. `id:cinevva-animation-library`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **Clothink: CLO 3D alternatives** (website): comparing free and paid CLO 3D replacements and their licence limits. `id:clothink-clo-3d-alternatives`
 - **cloud-worker** (utility): you want to run an open-weights video model on rented GPUs through ComfyUI. `id:storytold-cloud-worker`
@@ -367,13 +368,15 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (31) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (34) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
+- **100STYLE** (dataset): Use to give walks and runs a distinct character; it has no parkour moves. `id:100style-dataset`
 - **360Cam-PGM-3DGS-Tools** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:mistral-yu-360cam-pgm-3dgs-tools`
 - **AniGen** (model): you want animatable 3D assets generated rather than static meshes. `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research): you want to study pose-driven character image animation; check availability and licence. `id:humanaigc-animateanyone`
+- **Bandai Namco Research Motion Dataset** (dataset): Use for research only; the license forbids commercial use. `id:bandai-namco-motion-dataset`
 - **ContourCraft** (research): exploring learned multi-garment simulation research. `id:dolorousrtur-contourcraft`
 - **EasyMocap** (research): you want research-grade human motion capture from video. `id:zju3dv-easymocap`
 - **FabricDiffusion** (model): you want to extract a print or fabric from a photo and apply it to a 3D garment. `id:humansensinglab-fabric-diffusion`
@@ -399,9 +402,10 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **Step1X-3D** (model): you want controllable textured 3D generation as an alternative image-to-3D model. `id:stepfun-ai-step1x-3d`
 - **Tell2Design** (dataset): Use for floor plans, massing and design; check it against the property's own country and city. `id:lengsicong-tell2design`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
+- **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`
 
-### Learning, examples and other (91) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+### Learning, examples and other (93) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
 
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
 - **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
@@ -432,6 +436,7 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **dxf-kit** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:arbaev-dxf-kit`
 - **dxf-parser** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:gdsestimating-dxf-parser`
 - **EUReCA** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:betalab-team-eureca`
+- **Ewer22 Parkour Pack** (digital-product): free clips do not cover wall runs and flips and a paid pack is acceptable. `id:ewer22-parkour-animation-pack`
 - **explore-site** (example): you want a reference app showing Overture themes on a MapLibre map. `id:overturemaps-explore-site`
 - **ezdxf** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:mozman-ezdxf`
 - **Fiona** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:toblerity-fiona`
@@ -487,6 +492,7 @@ Large list (415 entries): every entry is listed below in brief. Open the group f
 - **text2room** (repository): you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). `id:lukashoel-text2room`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
 - **UnityGaussianCapture** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:killiancartelier-unitygaussiancapture`
+- **Universal Animation Library** (digital-product): Use for the base walk, jog, sprint and jump set on one humanoid rig. `id:quaternius-universal-animation-library`
 - **UrbanEye3D** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:zkir-urbaneye3d`
 - **web-ifc-viewer** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:thatopen-web-ifc-viewer`
 - **webxr** (repository): you need the WebXR Device API specification. `id:immersive-web-webxr`

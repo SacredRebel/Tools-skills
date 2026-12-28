@@ -1,6 +1,6 @@
 # Game Development & Engines: Frameworks, libraries and SDKs
 
-Full detail for 42 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 43 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mirror** (library) The leading open-source high-level networking library for Unity: server-authoritative, no per-CCU fees. _Use when:_ Use for Unity multiplayer without per-user SaaS costs or lock-in. <https://github.com/MirrorNetworking/Mirror> `id:mirror-networking`
 - **MotionMatching for Unity** (library, MIT) Motion matching implementation for the Unity engine. _Use when:_ Use only if the game is built in Unity. <https://github.com/JLPM22/MotionMatching> `id:jlpm22-motionmatching`
 - **nipplejs** (library, MIT) Virtual joystick for touch screens. _Use when:_ the game must be playable on a phone. <https://github.com/yoannmoinet/nipplejs> `id:yoannmoinet-nipplejs`
+- **NOSHOT First Person Controller** (library, MIT) Godot first-person controller with sprint, slide, wall run and vertical wall run. _Use when:_ Use for first-person parkour movement in Godot. <https://github.com/theRealUnd3rdog/Godot_Noshot_Controller> `id:godot-noshot-controller`
 - **OpenAL Soft** (library) Open implementation of the OpenAL 3D positional audio API, used by many engines and games for spatial sound. _Use when:_ Use for positional/spatial audio in custom engines or games without built-in 3D sound. <https://github.com/kcat/openal-soft> `id:openal-soft`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`

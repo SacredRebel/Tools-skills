@@ -2,7 +2,7 @@
 
 Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games.
 
-- Entries: 25 across 2 categories
+- Entries: 26 across 2 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/game-movement-controls-and-animation.md`](../../
 
 ## Everything tagged for this topic
 
-### Frameworks, libraries and SDKs (17)
+### Frameworks, libraries and SDKs (18)
 
 - **BVHEcctrl** (library, MIT) Character controller for React Three Fiber that uses three-mesh-bvh collision instead of a physics engine. _Use when:_ you need light walking over detailed scenery without a physics engine. <https://github.com/pmndrs/BVHEcctrl> `id:pmndrs-bvhecctrl`
 - **camera-controls** (library, MIT) Camera control for three.js with smooth transitions. _Use when:_ camera moves must glide between views instead of snapping. <https://github.com/yomotsu/camera-controls> `id:yomotsu-camera-controls`
@@ -40,6 +40,7 @@ Step-by-step guide: [`workflows/game-movement-controls-and-animation.md`](../../
 - **Koota** (library, ISC) Entity component system for state in real-time apps and games. _Use when:_ many animals, riders and items need organised state. <https://github.com/pmndrs/koota> `id:pmndrs-koota`
 - **MotionMatching for Unity** (library, MIT) Motion matching implementation for the Unity engine. _Use when:_ Use only if the game is built in Unity. <https://github.com/JLPM22/MotionMatching> `id:jlpm22-motionmatching`
 - **nipplejs** (library, MIT) Virtual joystick for touch screens. _Use when:_ the game must be playable on a phone. <https://github.com/yoannmoinet/nipplejs> `id:yoannmoinet-nipplejs`
+- **NOSHOT First Person Controller** (library, MIT) Godot first-person controller with sprint, slide, wall run and vertical wall run. _Use when:_ Use for first-person parkour movement in Godot. <https://github.com/theRealUnd3rdog/Godot_Noshot_Controller> `id:godot-noshot-controller`
 - **pmndrs math** (library, MIT) Small allocation-free math library for web graphics. _Use when:_ Use for vector and quaternion math in per-frame code without garbage. <https://github.com/pmndrs/math> `id:pmndrs-math`
 - **recast-navigation-js** (library, MIT) Recast and Detour navigation meshes and crowd simulation for web and Node, with three.js integration. _Use when:_ many creatures must path around terrain and each other. <https://github.com/isaac-mason/recast-navigation-js> `id:isaac-mason-recast-navigation-js`
 - **retargeting-threejs** (library, Apache-2.0) Animation and pose retargeting between 3D humanoid characters in three.js. _Use when:_ one walk or riding animation must play on a different character. <https://github.com/upf-gti/retargeting-threejs> `id:upf-gti-retargeting-threejs`

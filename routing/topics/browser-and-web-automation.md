@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 93 across 19 categories
+- Entries: 94 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (93 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -79,7 +79,7 @@ Large list (93 entries): every entry is listed below in brief. Open the group fi
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 - **unkernel** (library): a web page or Node app needs a disposable Linux environment without a server or container. `id:pithings-unkernel`
 
-### Apps, platforms, APIs and websites (50) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (51) - full detail: [browser-and-web-automation/apps-platforms-apis-and-websites.md](browser-and-web-automation/apps-platforms-apis-and-websites.md)
 
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
 - **firecrawl** (platform): Explore permitted web search, page extraction and structured crawl capabilities. `id:github-firecrawl-firecrawl`
@@ -100,6 +100,7 @@ Large list (93 entries): every entry is listed below in brief. Open the group fi
 - **BrowserAct** (platform): you want no-code scraping or browser automation and accept a hosted service; respect site terms and robots rules. `id:browseract`
 - **chili3d** (app): you want a browser-based 3D CAD that can be AI-assisted. `id:xiangechen-chili3d`
 - **Chrome Music Lab** (website): you want proven, simple interaction patterns for teaching sound and harmony visually. `id:chrome-music-lab`
+- **Cinevva Animation Library** (website): Use to preview and retarget free clips without opening Blender. `id:cinevva-animation-library`
 - **Cinevva Auto Rigger** (website): a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. `id:cinevva-auto-rigger`
 - **crawlseo** (platform): you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. `id:crawlseo-crawlseo`
 - **daw** (app): you want a browser DAW for ideas on a web music studio interface. `id:gridsound-daw`

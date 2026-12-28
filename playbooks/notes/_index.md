@@ -6,4 +6,5 @@
 - [Anatomy of a working system, a portfolio showcase method](anatomy-of-a-working-system.md) - Show each service as an interactive machine a visitor can run, slow down and inspect, then export short loops from it. (documented)
 - [No-show system for a trade business](no-show-system-for-trades.md) - An automated confirm, remind, on-the-way and refill loop for booked visits, pitched as a service to sell to electricians and other local trades. (documented)
 - [One typed line to an explainer reel](one-line-to-a-reel.md) - A seven-step routine for making narrated, captioned explainer reels by prompting a coding agent inside a prepared video project. (documented)
+- [Flowing third-person parkour, broken down into moves](parkour-movement-tachyon-flow.md) - A 56 second parkour gameplay reel broken into moves with game movement theory and the clips and kits that can rebuild them. (documented)
 - [Personal brand as world building, in seven elements](personal-brand-world-building.md) - A content strategy that treats you as the hero of a story and defines seven recurring elements that make the brand recognisable. (documented)

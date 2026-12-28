@@ -1,6 +1,6 @@
 # Coding agents, harnesses and skills: Agent skills and collections
 
-Full detail for 258 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
+Full detail for 259 entries. Back to the index: [../coding-agents-and-skills.md](../coding-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -164,6 +164,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **launch-your-agent** (agent-skill, Apache-2.0) Anthropic's reference Claude Code skill that interviews a founder and helps them build an internal worker or customer-facing agent on Claude Managed Agents. Not maintained; token-heavy because it explains each step. _Use when:_ you want a guided walkthrough for building an agent on Claude Managed Agents. <https://github.com/anthropics/launch-your-agent> `id:anthropics-launch-your-agent`
 - **launchpad** (agent-skill) Claude Code plugin that takes an app through a production checklist: cloud builds, signing, release channel, secrets vault, crash reports, analytics, uptime alerts and store paperwork, with a local Mission Control dashboard. Paid one-time licence. _Use when:_ you want Claude Code to walk an app from a laptop to live hosting, payments and analytics step by step. <https://github.com/shiplaunchpad/launchpad> `id:shiplaunchpad-launchpad`
 - **Lemo Opuscar** (agent-skill, MIT) 99 film styles for a coding agent: pick a style, bring a story, and the agent makes the short film entirely in code. Includes a gallery; built and tuned for Claude models. _Use when:_ you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. <https://github.com/lemomo-ai/lemo-opuscar> `id:lemomo-lemo-opuscar`
+- **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
 - **linkedin-skills** (agent-skill, MIT) Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en _Use when:_ working on social posts with an agent skill. <https://github.com/sergebulaev/linkedin-skills> `id:sergebulaev-linkedin-skills`
 - **logo-brand-designer** (agent-skill, MIT) Logo skill that compares outlines and colours, records review notes and delivers transparent SVG and app icons. _Use when:_ exporting a chosen logo into clean SVG and icon files with a review record. <https://github.com/webkubor/logo-brand-designer> `id:webkubor-logo-brand-designer`
 - **logo-design-skill** (agent-skill, MIT) Logo design skill with principles, process, SVG craft and testing tools. _Use when:_ designing or testing a logo and you want a method, not one-shot output. <https://github.com/kaankiziltug/logo-design-skill> `id:kaankiziltug-logo-design-skill`

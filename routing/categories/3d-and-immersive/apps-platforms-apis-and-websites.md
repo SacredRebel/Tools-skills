@@ -1,6 +1,6 @@
 # 3D & Immersive: Apps, platforms, APIs and websites
 
-Full detail for 121 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 122 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -35,6 +35,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cc_blender_tools** (utility, GPL-3.0) Add-on for Blender, for importing and auto-setup of character creator 3 & 4 and iClone 7 & 8 character exports into Blender. _Use when:_ you want to import Character Creator characters into Blender with auto-setup. <https://github.com/soupday/cc_blender_tools> `id:soupday-cc-blender-tools`
 - **charbaby** (app, MIT) Local headless engine that turns an image into a realistic 3D character for three.js and Blender. _Use when:_ new realistic characters should be generated on your own machine; check the hardware it needs. <https://github.com/directed-games/charbaby> `id:directed-games-charbaby`
 - **CHARM** (app, unknown) Captures motion from a video or webcam and retargets it onto a rigged character in the browser. _Use when:_ a move is easier to act out on camera than to find in a library; student project. <https://github.com/JosephMorris7/CHARM> `id:josephmorris7-charm`
+- **Cinevva Animation Library** (website, unknown) Browser tool to preview free humanoid clips on your own character and export them as GLB. _Use when:_ Use to preview and retarget free clips without opening Blender. <https://app.cinevva.com/tools/animations> `id:cinevva-animation-library`
 - **Cinevva Auto Rigger** (website, unknown) Browser auto-rigger that takes GLB, FBX or OBJ models, fits a biped or quadruped skeleton and exports an animated GLB. _Use when:_ a static character or four-legged model needs a quick rig and preset clips in the browser, without installing Blender. <https://app.cinevva.com/tools/rigger> `id:cinevva-auto-rigger`
 - **Clothink: CLO 3D alternatives** (website) Comparison of CLO 3D alternatives with pricing. Notes that Style3D Studio's free version is non-commercial and that Blender and Seamly2D are free for parts of the job. Published by an AI fashion vendor. _Use when:_ comparing free and paid CLO 3D replacements and their licence limits. <https://clothink.ai/blog/clo-3d-alternatives> `id:clothink-clo-3d-alternatives`
 - **cloud-worker** (utility) Tooling to run the MiniMax H3 open-weights video model (stereo audio, 24 fps, 5-15 s) on RunPod GPU machines through ComfyUI. _Use when:_ you want to run an open-weights video model on rented GPUs through ComfyUI. <https://github.com/storytold/cloud-worker> `id:storytold-cloud-worker`

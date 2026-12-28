@@ -1,6 +1,6 @@
 # Game Development & Engines: Learning, examples and other
 
-Full detail for 12 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 15 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -10,6 +10,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **hanashi-graphics-demo** (example) Demo of the Fyrox engine's WebAssembly build. _Use when:_ you want to see a Fyrox scene running in the browser. <https://github.com/storytold/hanashi-graphics-demo> `id:storytold-hanashi-graphics-demo`
 - **HyperJail** (example) UE5-powered VTubing experiment from the Storyteller team. _Use when:_ you want an example of a UE5 VTuber show driven by motion capture. <https://github.com/storytold/HyperJail> `id:storytold-hyperjail`
 - **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
+- **Parapet** (example, MIT) First-person rooftop parkour game in three.js with vault, slide and wall run. _Use when:_ Use to study the movement feel and code of a small browser parkour game. <https://github.com/StarKnightt/parapet> `id:starknightt-parapet`
+- **Parkour Game (Godot movement study)** (example, AGPL-3.0) Godot parkour prototype that documents the numbers behind each move, compared against an older parkour game. _Use when:_ Use only as reading for tuning values; its AGPL license makes copying the code restrictive. <https://github.com/dragon-fish/parkour-game> `id:dragon-fish-parkour-game`
+- **Parkour Template** (example, MIT) Third-person browser parkour template with vault, mantle, ledge and wall run moves. _Use when:_ Use as a starting point or reference for third-person parkour in three.js. <https://github.com/virtuanista/parkour-template> `id:virtuanista-parkour-template`
 - **procedural-animation-godot** (example, MIT) Procedural animation system for four-legged creatures in Godot 4.4. _Use when:_ Use to study how legs of a horse or fox can adapt to ground. <https://github.com/TheBogdichHD/procedural-animation-godot> `id:thebogdichhd-procedural-animation-godot`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`

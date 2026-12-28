@@ -1,14 +1,16 @@
 # 3D & Immersive: Models, research and datasets
 
-Full detail for 31 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 34 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Hunyuan3D-2** (model) High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. _Use when:_ you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2> `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model) Microsoft's open-source 3D asset generation model turning images or text into detailed textured GLB assets via structured latent radiance fields. _Use when:_ generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. <https://github.com/microsoft/TRELLIS> `id:trellis`
+- **100STYLE** (dataset, CC-BY-4.0) Motion capture of one hundred walking and running styles. _Use when:_ Use to give walks and runs a distinct character; it has no parkour moves. <https://zenodo.org/record/8127870> `id:100style-dataset`
 - **360Cam-PGM-3DGS-Tools** (dataset, unknown) A toolkit for turning 360° video captures into photogrammetry (PGM) datasets or 3D Gaussian Splatting (3DGS) datasets. _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/Mistral-Yu/360Cam-PGM-3DGS-Tools> `id:mistral-yu-360cam-pgm-3dgs-tools`
 - **AniGen** (model) SIGGRAPH 2026] AniGen: Unified S^3 Fields for Animatable 3D Asset Generation _Use when:_ you want animatable 3D assets generated rather than static meshes. <https://github.com/VAST-AI-Research/AniGen> `id:vast-ai-research-anigen`
 - **AnimateAnyone** (research, Apache-2.0) Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation _Use when:_ you want to study pose-driven character image animation; check availability and licence. <https://github.com/HumanAIGC/AnimateAnyone> `id:humanaigc-animateanyone`
+- **Bandai Namco Research Motion Dataset** (dataset, CC-BY-NC-4.0) Styled locomotion and action motion capture for non-commercial work. _Use when:_ Use for research only; the license forbids commercial use. <https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset> `id:bandai-namco-motion-dataset`
 - **ContourCraft** (research, MIT) Code for the SIGGRAPH 2024 paper ContourCraft: learning to resolve intersections in neural multi-garment simulations. _Use when:_ exploring learned multi-garment simulation research. <https://github.com/Dolorousrtur/ContourCraft> `id:dolorousrtur-contourcraft`
 - **EasyMocap** (research) Make human motion capture easier. _Use when:_ you want research-grade human motion capture from video. <https://github.com/zju3dv/EasyMocap> `id:zju3dv-easymocap`
 - **FabricDiffusion** (model) SIGGRAPH Asia 2024 code for transferring a fabric texture from a clothing photo onto 3D garments with high fidelity. _Use when:_ you want to extract a print or fabric from a photo and apply it to a 3D garment. <https://github.com/humansensinglab/fabric-diffusion> `id:humansensinglab-fabric-diffusion`
@@ -34,5 +36,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Step1X-3D** (model, Apache-2.0) Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets _Use when:_ you want controllable textured 3D generation as an alternative image-to-3D model. <https://github.com/stepfun-ai/Step1X-3D> `id:stepfun-ai-step1x-3d`
 - **Tell2Design** (dataset, unknown) [ACL2023 Area Chair Award] Official repo for the paper "Tell2Design: A Dataset for Language-Guided Floor Plan Generation". _Use when:_ Use for floor plans, massing and design; check it against the property's own country and city. <https://github.com/LengSicong/Tell2Design> `id:lengsicong-tell2design`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
+- **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset, CC-BY-NC-ND-4.0) High-quality motion capture used in animation research. _Use when:_ Use for research only; it may not be used commercially or shared in modified form. <https://github.com/ubisoft/ubisoft-laforge-animation-dataset> `id:ubisoft-lafan1`
 - **UniRig** (model, MIT) SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig _Use when:_ you want automatic skeleton rigging for diverse 3D models. <https://github.com/VAST-AI-Research/UniRig> `id:vast-ai-research-unirig`
 

@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Agent skills and collections
 
-Full detail for 37 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 38 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **github-media** (collection) Temporary repository holding videos and images for the ArtCraft READMEs. _Use when:_ you want the intro videos and screenshots used in ArtCraft READMEs. <https://github.com/storytold/github-media> `id:storytold-github-media`
 - **godogen** (agent-skill, MIT) Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well _Use when:_ you want agent skills that build complete Godot games and 3D projects from a prompt. <https://github.com/htdt/godogen> `id:htdt-godogen`
 - **Godot4-OpenAnimationLibraries** (collection) Ready-to-use Animation libraries to retarget to bones in Godot4 _Use when:_ you want ready animation libraries to retarget to Godot 4 skeletons. <https://github.com/catprisbrey/Godot4-OpenAnimationLibraries> `id:catprisbrey-godot4-openanimationlibraries`
+- **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
 - **Lottie generator (Diffusion Studio)** (agent-skill, MIT) Generate production-ready Lottie animations with Claude Code or Codex. _Use when:_ an agent should produce Lottie animations for web or apps. <https://github.com/diffusionstudio/lottie> `id:diffusionstudio-lottie`
 - **mesh-avatar-studio** (agent-skill, MIT) Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor _Use when:_ you want a coding agent to turn one illustration into an animated 2D mesh avatar. <https://github.com/shinshin86/mesh-avatar-studio> `id:shinshin86-mesh-avatar-studio`
 - **motion-capture-data** (collection) Data recorded in the team's motion-capture sessions. _Use when:_ you want raw mocap session data to experiment with. <https://github.com/storytold/motion-capture-data> `id:storytold-motion-capture-data`

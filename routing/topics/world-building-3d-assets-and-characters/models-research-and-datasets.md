@@ -1,11 +1,13 @@
 # World building, 3D assets, characters and gamified interfaces: Models, research and datasets
 
-Full detail for 12 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 15 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Hunyuan3D-2** (model) High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. _Use when:_ you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. <https://github.com/Tencent-Hunyuan/Hunyuan3D-2> `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model) Microsoft's open-source 3D asset generation model turning images or text into detailed textured GLB assets via structured latent radiance fields. _Use when:_ generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. <https://github.com/microsoft/TRELLIS> `id:trellis`
+- **100STYLE** (dataset, CC-BY-4.0) Motion capture of one hundred walking and running styles. _Use when:_ Use to give walks and runs a distinct character; it has no parkour moves. <https://zenodo.org/record/8127870> `id:100style-dataset`
+- **Bandai Namco Research Motion Dataset** (dataset, CC-BY-NC-4.0) Styled locomotion and action motion capture for non-commercial work. _Use when:_ Use for research only; the license forbids commercial use. <https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset> `id:bandai-namco-motion-dataset`
 - **FlashWorld** (research, Apache-2.0) Code for "FlashWorld: High-quality 3D Scene Generation within Seconds" (ICLR 2026 Oral) _Use when:_ you want fast high-quality 3D scene generation from text or images. <https://github.com/imlixinyang/FlashWorld> `id:imlixinyang-flashworld`
 - **floorplan-to-3d** (model, MIT) Neural network that finds walls, doors, windows and floors in a plan drawing and extrudes them in a browser viewer. _Use when:_ an existing plan image should become rough 3D walls. <https://github.com/Yytsi/floorplan-to-3d> `id:yytsi-floorplan-to-3d`
 - **gaussian-splatting** (research) Original reference implementation of "3D Gaussian Splatting for Real-Time Radiance Field Rendering" _Use when:_ you need the original 3D Gaussian Splatting reference code; check its non-commercial licence. <https://github.com/graphdeco-inria/gaussian-splatting> `id:graphdeco-inria-gaussian-splatting`
@@ -15,5 +17,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
 - **Step1X-3D** (model, Apache-2.0) Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets _Use when:_ you want controllable textured 3D generation as an alternative image-to-3D model. <https://github.com/stepfun-ai/Step1X-3D> `id:stepfun-ai-step1x-3d`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
+- **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset, CC-BY-NC-ND-4.0) High-quality motion capture used in animation research. _Use when:_ Use for research only; it may not be used commercially or shared in modified form. <https://github.com/ubisoft/ubisoft-laforge-animation-dataset> `id:ubisoft-lafan1`
 - **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
 
