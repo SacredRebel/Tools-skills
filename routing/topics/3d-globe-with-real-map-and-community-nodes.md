@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 196 across 19 categories
+- Entries: 199 across 19 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (196 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (199 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
@@ -98,7 +98,7 @@ Large list (196 entries): every entry is listed below in brief. Open the group f
 - **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 - **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
-### Frameworks, libraries and SDKs (71) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (72) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -152,6 +152,7 @@ Large list (196 entries): every entry is listed below in brief. Open the group f
 - **osmnx** (library): analyzing street networks from OpenStreetMap. `id:gboeing-osmnx`
 - **pmtiles-rs** (library): you need a Rust PMTiles reader and writer. `id:stadiamaps-pmtiles-rs`
 - **py-maplibregl** (library): you want Python bindings for MapLibre GL JS. `id:eoda-dev-py-maplibregl`
+- **PyGeoHydro** (library): Use to add flood zones, streams and soil data to a land study. `id:hyriver-pygeohydro`
 - **react-force-graph** (library): you want 2D, 3D, VR or AR force-directed graphs as React components. `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library): your app is React and you want globe.gl as a component. `id:vasturiano-react-globe-gl`
 - **react-map-components-maplibre** (library): you want a React component framework for building GIS-style apps on MapLibre. `id:mapcomponents-react-map-components-maplibre`
@@ -172,7 +173,7 @@ Large list (196 entries): every entry is listed below in brief. Open the group f
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (50) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (52) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
 
 - **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
@@ -180,6 +181,7 @@ Large list (196 entries): every entry is listed below in brief. Open the group f
 - **tippecanoe** (utility): you want to turn huge GeoJSON files (such as parcels) into small vector tilesets that load fast at any zoom. `id:felt-tippecanoe`
 - **3d-tiles-validator** (utility): you need to validate tilesets you generate before serving them. `id:cesiumgs-3d-tiles-validator`
 - **basemaps** (utility): you want to generate your own basemap PMTiles and styles from OpenStreetMap, served from static storage. `id:protomaps-basemaps`
+- **Basesheet site base plan** (app): Use to get real site context for any US address before drawing a layout. `id:hthillman-site-base-plan`
 - **BeatDesign** (app): you want a Higgsfield-style board you control. `id:beatapi-beatdesign`
 - **BlenderGIS** (utility): you want to bring real-world maps, terrain and OSM data into Blender. `id:domlysz-blendergis`
 - **DevAssistant** (platform): an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into p `id:devassistant`
@@ -191,6 +193,7 @@ Large list (196 entries): every entry is listed below in brief. Open the group f
 - **gotiler** (utility): you want to convert point clouds and gaussian splats into 3D Tiles. `id:mfbonfigli-gotiler`
 - **IfcSheet** (app): the model is IFC and you want an open-source drawing set an agent can produce. `id:bimvoice-ifcsheet`
 - **kepler.gl** (app): you want a no-code geospatial analysis and map visualisation tool. `id:keplergl-kepler-gl`
+- **Lot Split Feasibility** (app): Use as a reference for rule-based lot layout; ask the author about reuse before copying code. `id:hartc17-lot-split-feasibility`
 - **mago-3d-tiler** (utility): you want to convert city and building models into 3D Tiles. `id:gaia3d-mago-3d-tiler`
 - **maputnik** (app): you want a visual editor to design custom map styles. `id:maplibre-maputnik`
 - **martin** (utility): you want a fast tile server for PostGIS, MBTiles and PMTiles. `id:maplibre-martin`

@@ -2,7 +2,7 @@
 
 Research data, OSINT-style lookups, vector-graphics and garment research code.
 
-- Entries: 57 | Featured: 10
+- Entries: 64 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`vector-and-image-prep`](../topics/vector-and-image-prep.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`research-and-knowledge`](../topics/research-and-knowledge.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,17 +42,19 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 
 - **Google Maps Grounding Lite MCP** (agent-tool) Google's hosted MCP server (mapstools.googleapis.com/mcp) giving LLMs place search, weather and route data from Google Maps. _Use when:_ an agent must find local businesses and their details, for example shops with no website. <https://developers.google.com/maps/ai/grounding-lite> `id:google-maps-grounding-lite-mcp`
 
-### Frameworks, libraries and SDKs (7)
+### Frameworks, libraries and SDKs (9)
 
 - **Crawl4AI** (framework, Apache-2.0) Open-source web crawler and scraper that outputs LLM-ready markdown and structured data, with a hosted cloud option. _Use when:_ pages can be read directly and you need clean text for an agent. <https://github.com/unclecode/crawl4ai> `id:unclecode-crawl4ai`
 - **DiffCloth** (library, MIT) Differentiable cloth simulation with dry frictional contact for optimizing garment parameters. _Use when:_ fitting cloth parameters by gradient descent. <https://github.com/omegaiota/DiffCloth> `id:omegaiota-diffcloth`
 - **diffvg** (library, Apache-2.0) Differentiable vector graphics rasterization, the SIGGRAPH Asia 2020 code that lets you optimize SVG paths by gradient descent. _Use when:_ you want to fit or optimize vector graphics against images or models. <https://github.com/BachiLi/diffvg> `id:bachili-diffvg`
 - **img2vec** (library) PyTorch library that extracts a feature vector for any image, for ranking in recommenders, clustering and similarity search. _Use when:_ an agent needs image embeddings for similarity or clustering. <https://github.com/christiansafka/img2vec> `id:christiansafka-img2vec`
+- **Py3DEP** (library, MIT) Python library that fetches USGS 3DEP elevation, slope and elevation profiles. _Use when:_ Use to pull real ground height for a US site in a script. <https://github.com/hyriver/py3dep> `id:hyriver-py3dep`
+- **PyGeoHydro** (library, MIT) Python library for US water, flood-hazard, land-cover and soil datasets. _Use when:_ Use to add flood zones, streams and soil data to a land study. <https://github.com/hyriver/pygeohydro> `id:hyriver-pygeohydro`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **Soup — LLM Fine-tuning** (framework, Apache-2.0) Fine-tune LLMs from YAML configurations with layer-streaming techniques intended to reduce GPU memory needs; upstream claims 8B-model training with a 4 GB GPU. _Use when:_ Experiment with low-memory LLM fine-tuning; independently verify hardware, performance and model compatibility. <https://github.com/MakazhanAlpamys/Soup> `id:makazhanalpamys-soup`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 
-### Apps, platforms, APIs and websites (14)
+### Apps, platforms, APIs and websites (19)
 
 - **AmazonMonitor** (app, GPL-3.0) Amazon price checker, item monitor and stock monitor, all shoved into a Discord bot _Use when:_ you want Amazon price and stock alerts in a Discord community. <https://github.com/SpikeHD/AmazonMonitor> `id:spikehd-amazonmonitor`
 - **Consensus** (platform) AI search engine over scientific papers that summarizes evidence. _Use when:_ you need evidence from peer-reviewed research. <https://consensus.app/> `id:consensus`
@@ -60,12 +62,17 @@ Research data, OSINT-style lookups, vector-graphics and garment research code.
 - **NotebookLM** (platform) Google's source-grounded notebook that answers from documents you upload and can create audio summaries. _Use when:_ you want answers grounded only in your own documents. <https://notebooklm.google/> `id:notebooklm`
 - **Perplexity** (platform) AI answer engine that searches the web and cites sources. _Use when:_ you want quick cited research answers. <https://www.perplexity.ai/> `id:perplexity`
 - **pricebuddy** (app, GPL-3.0) A self hostable app that tracks prices and sends you notifications when prices match your preferences _Use when:_ you want a self-hosted price tracker to power deal posts and price-drop alerts. <https://github.com/jez500/pricebuddy> `id:jez500-pricebuddy`
+- **Basesheet site base plan** (app, MIT) Builds a planning-level base plan for a US address from public parcel, LiDAR, flood, wetland and soil data, with CAD and GIS exports. _Use when:_ Use to get real site context for any US address before drawing a layout. <https://github.com/hthillman/site-base-plan> `id:hthillman-site-base-plan`
 - **floorplan-detection** (utility, MIT) Wall and room detection in floor plan images, returning geometry. _Use when:_ Use to read walls and rooms from a scanned or exported plan. <https://github.com/xmarva/floorplan-detection> `id:xmarva-floorplan-detection`
 - **gallery-dl** (utility, GPL-2.0) Command-line downloader for image galleries and media collections from many sites. Respect each site's terms and copyright. _Use when:_ you need to bulk-collect images or media from supported sites you may legally use. <https://github.com/mikf/gallery-dl> `id:mikf-gallery-dl`
 - **Gemini Notebook (formerly NotebookLM)** (platform) Google's source-grounded AI research and study notebook, formerly called NotebookLM, for working with uploaded documents and other supported source materials. _Use when:_ Summarize, explore and study a curated set of documents or research sources using Google's notebook assistant. <https://notebook.google/> `id:gemini-notebook`
 - **Google Maps** (platform) Google's mapping and local-business directory, a main source for local lead lists and location research. _Use when:_ you need local-business discovery or location research; for agent access use google-maps-grounding-lite-mcp. <https://www.google.com/maps/about/> `id:google-maps`
 - **Hugging Face Daily Papers** (website) Daily curated feed of trending AI research papers on Hugging Face with discussion and linked models. _Use when:_ you want a fast daily scan of notable new AI papers with linked code and models. <https://huggingface.co/papers> `id:huggingface-papers`
+- **Land Feasibility 3D** (app, MIT) Browser land study with USGS LiDAR terrain in 3D, slope classes, lot layout, cut and fill, flood and stream checks and a simple pro forma. _Use when:_ Use to screen a tract before paying for a survey, or as a starting point for a site-plan tool. <https://github.com/chasebuilds/land-feasibility-3d> `id:chasebuilds-land-feasibility-3d`
+- **Lot Split Feasibility** (app, unknown) Tests whether a parcel can be split under entered zoning rules, existing buildings and FEMA flood zones. _Use when:_ Use as a reference for rule-based lot layout; ask the author about reuse before copying code. <https://github.com/hartc17/lot-split-feasibility> `id:hartc17-lot-split-feasibility`
+- **Lotline** (app, unknown) Site feasibility and parking planner wired to live parcel and utility data for Athens-Clarke County, Georgia. _Use when:_ Use as an example of connecting one county's GIS layers to a planner. <https://github.com/rreynolds26/lotline> `id:rreynolds26-lotline`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
+- **PlotPlanner** (app, unknown) Draws a site plan on a parcel you outline, with 2D and 3D views, units, parking, costs and returns. _Use when:_ Use as a reference for live re-planning as setbacks and building types change. <https://github.com/manandhameliya888/real-estate-map-planner> `id:manandhameliya888-real-estate-map-planner`
 - **Vane (formerly Perplexica)** (platform, MIT) Open-source, self-hostable AI answer engine for web research with cited sources, configurable models and retrieval modes. _Use when:_ Run Perplexity-style research with a chosen model and search backend; model, search, hosting and API costs may still apply. <https://github.com/ItzCrazyKns/Vane> `id:github-itzcrazykns-vane`
 - **Visualping** (platform) Website change-detection service that alerts by email, SMS, Slack or API when a page changes. _Use when:_ you need hosted page-change alerts without running a server; github-dgtlmoon-changedetection-io is the self-hosted alternative. <https://visualping.io/> `id:visualping`
 

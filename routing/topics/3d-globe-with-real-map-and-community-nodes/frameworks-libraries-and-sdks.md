@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Frameworks, libraries and SDKs
 
-Full detail for 71 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 72 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -56,6 +56,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
 - **pmtiles-rs** (library, Apache-2.0) Rust implementation of PMTiles _Use when:_ you need a Rust PMTiles reader and writer. <https://github.com/stadiamaps/pmtiles-rs> `id:stadiamaps-pmtiles-rs`
 - **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`
+- **PyGeoHydro** (library, MIT) Python library for US water, flood-hazard, land-cover and soil datasets. _Use when:_ Use to add flood zones, streams and soil data to a land study. <https://github.com/hyriver/pygeohydro> `id:hyriver-pygeohydro`
 - **react-force-graph** (library, MIT) React component for 2D, 3D, VR and AR force directed graphs _Use when:_ you want 2D, 3D, VR or AR force-directed graphs as React components. <https://github.com/vasturiano/react-force-graph> `id:vasturiano-react-force-graph`
 - **react-globe.gl** (library, MIT) React component for Globe Data Visualization using ThreeJS/WebGL _Use when:_ your app is React and you want globe.gl as a component. <https://github.com/vasturiano/react-globe.gl> `id:vasturiano-react-globe-gl`
 - **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`

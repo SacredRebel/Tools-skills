@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 192 across 13 categories
+- Entries: 193 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (193 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (43) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
@@ -226,7 +226,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **GDC: Inertialization in Gears of War** (research): blends cause mush or foot sliding. `id:gdcvault-inertialization-gears`
 - **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
 
-### Learning, examples and other (20) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
+### Learning, examples and other (21) - full detail: [website-polish-ui-ux-and-motion/learning-examples-and-other.md](website-polish-ui-ux-and-motion/learning-examples-and-other.md)
 
 - **community-group** (repository): you want brand colors, type and spacing stored as a portable design-token file that tools and agents can read. `id:design-tokens-community-group`
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
@@ -244,6 +244,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
+- **Spring-It-On** (example): animation changes pop or feel stiff and you want the underlying formulas. `id:orangeduck-spring-it-on`
 - **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
 - **threejs-vr-avatar** (example): feet or hands must reach targets. `id:qmisslin-threejs-vr-avatar`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`

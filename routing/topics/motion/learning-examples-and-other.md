@@ -1,6 +1,6 @@
 # Motion design and animation: Learning, examples and other
 
-Full detail for 25 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 26 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **react motion** (repository, MIT) A spring that solves your animation problems. _Use when:_ you want spring-based animation for React components. <https://github.com/chenglou/react-motion> `id:chenglou-react-motion`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
+- **Spring-It-On** (example, MIT) Small example programs and an article on springs for games, including the maths behind inertialization. _Use when:_ animation changes pop or feel stiff and you want the underlying formulas. <https://github.com/orangeduck/Spring-It-On> `id:orangeduck-spring-it-on`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **Studio in a Folder — elasthic** (digital-product) Creator-published Blender and Python cinematic-animation production workflow designed for AI coding agents such as Claude Code. Includes an art-direction approach and project materials; full package contents and purchase access are not independently verified. _Use when:_ Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, file contents and required Blender/Claude versions before use. <https://www.patreon.com/elasthicmotion/posts/studio-in-folder-176031342> `id:elasthic-studio-in-a-folder`
 - **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`

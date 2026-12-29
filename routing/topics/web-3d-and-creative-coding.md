@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 372 across 16 categories
+- Entries: 374 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (372 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (374 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (40) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -203,7 +203,7 @@ Large list (372 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (87) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (89) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -250,6 +250,7 @@ Large list (372 entries): every entry is listed below in brief. Open the group f
 - **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
 - **hyperfy** (platform): you want to host editable 3D virtual worlds on the web. `id:hyperfy-xyz-hyperfy`
 - **I-Simpa** (app): you want open-source 3D sound propagation modelling software. `id:universite-gustave-eiffel-i-simpa`
+- **Land Feasibility 3D** (app): Use to screen a tract before paying for a survey, or as a starting point for a site-plan tool. `id:chasebuilds-land-feasibility-3d`
 - **Lando Norris official site (OFF+BRAND)** (website): collecting references for high-end interactive site design, especially cursor-driven 3D reveals. `id:lando-norris-site`
 - **LilySurfaceScraper** (app): you collect materials by pasting links. `id:eliemichel-lilysurfacescraper`
 - **LuxCoreRender** (app): unbiased photorealistic still renders are needed without license costs and render time is acceptable. `id:luxcorerender`
@@ -260,6 +261,7 @@ Large list (372 entries): every entry is listed below in brief. Open the group f
 - **Mohammed Alkebsi portfolio (MKebsi)** (website): collecting references for scroll-driven particle and point-cloud effects on personal sites. `id:mkebsi-site`
 - **NeonPlan 3D** (app): a finished house plan should double as its smart home dashboard. `id:mastershort-neonplan3d`
 - **OpenGeoWorld** (app): you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. `id:opengeoworld`
+- **PlotPlanner** (app): Use as a reference for live re-planning as setbacks and building types change. `id:manandhameliya888-real-estate-map-planner`
 - **Poly Haven Assets add-on** (app): you assemble scenes in Blender from Poly Haven assets. `id:poly-haven-polyhavenassets`
 - **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
 - **rigcheck** (app): many clips or characters were retargeted and broken ones must be caught before players see them. `id:gourav2609-rigcheck`

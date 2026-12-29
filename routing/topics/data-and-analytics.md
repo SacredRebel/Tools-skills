@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 68 across 19 categories
+- Entries: 70 across 19 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -44,7 +44,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **TubeLab YouTube MCP** (agent-tool) MCP server that gives Claude live YouTube channel data and outlier/viral-video detection for content strategy. _Use when:_ Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. <https://tubelab.net/youtube-mcp/claude> `id:tubelab-youtube-mcp`
 - **vidIQ for Claude** (agent-tool) Official vidIQ connector for Claude providing YouTube analytics, keyword research and competitor data, listed in Claude's connector directory. _Use when:_ you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. <https://vidiq.com/claude/> `id:vidiq-claude-connector`
 
-### Frameworks, libraries and SDKs (18)
+### Frameworks, libraries and SDKs (19)
 
 - **dbt Core** (framework, Apache-2.0) Data transformation tool that manages warehouse SQL models as tested, versioned code. _Use when:_ you manage analytics transformations as tested code in a warehouse. <https://github.com/dbt-labs/dbt-core> `id:dbt-labs-dbt-core`
 - **dnd-kit** (library, MIT) Modern drag-and-drop toolkit with React and framework adapters, sensors, sortable primitives, keyboard support, screen-reader announcements and customizable collision detection. _Use when:_ you need palette-to-canvas dragging, kanban columns, sortable sidebars, reorderable panels or accessible drag-and-drop outside the freeform canvas engine. <https://github.com/clauderic/dnd-kit> `id:clauderic-dnd-kit`
@@ -59,13 +59,14 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
 - **pandas** (library, BSD-3-Clause) Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more _Use when:_ you need the standard Python data analysis library. <https://github.com/pandas-dev/pandas> `id:pandas-dev-pandas`
 - **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
+- **PyGeoHydro** (library, MIT) Python library for US water, flood-hazard, land-cover and soil datasets. _Use when:_ Use to add flood zones, streams and soil data to a land study. <https://github.com/hyriver/pygeohydro> `id:hyriver-pygeohydro`
 - **quantstats** (library, Apache-2.0) Python portfolio analytics: performance metrics, risk stats and HTML tear sheets for quants. _Use when:_ you need portfolio performance analytics and tear sheets. <https://github.com/ranaroussi/quantstats> `id:ranaroussi-quantstats`
 - **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`
 - **SQLite** (library, Public domain) Embedded, serverless SQL database engine in a single file, with FTS5 full-text search built in. _Use when:_ an app or agent needs a zero-server local database or fast full-text search over local data. <https://www.sqlite.org/> `id:sqlite`
 - **turf** (library, MIT) A modular geospatial engine written in JavaScript and TypeScript _Use when:_ doing geospatial analysis in JavaScript. <https://github.com/Turfjs/turf> `id:turfjs-turf`
 - **Vanna** (framework) Python framework for text-to-SQL that trains on your schema and example queries so users can ask data questions in plain language. _Use when:_ you want a text-to-SQL layer trained on your own schema. <https://github.com/vanna-ai/vanna> `id:vanna-ai-vanna`
 
-### Apps, platforms, APIs and websites (34)
+### Apps, platforms, APIs and websites (35)
 
 - **affeasy** (platform, AGPL-3.0) Open-source affiliate link platform: create branded, cloaked affiliate links for many networks with analytics, QR codes and geo targeting. AGPL-licensed. _Use when:_ you want to create and manage affiliate links across many networks in one open-source app. <https://github.com/afftester/affeasy> `id:afftester-affeasy`
 - **Apache Superset** (platform) Apache's open-source business intelligence platform for exploring data and building dashboards and charts from SQL databases; an alternative to Power BI. _Use when:_ you want self-hosted dashboards and charts over your databases. <https://github.com/apache/superset> `id:apache-superset`
@@ -76,6 +77,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 - **WrenAI** (platform) GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. _Use when:_ business users should ask data questions in plain language over a governed model. <https://github.com/Canner/WrenAI> `id:canner-wrenai`
 - **anylabeling** (app, GPL-3.0) Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!! _Use when:_ labeling images with AI assistance. <https://github.com/vietanhdev/anylabeling> `id:vietanhdev-anylabeling`
 - **AutoClipper** (app, MIT) AI-powered desktop app to auto-cut, caption, and publish viral short videos to YouTube, TikTok & Facebook. Built with Electron, Next.js & FFmpeg. _Use when:_ you want a local desktop app that cuts long videos into captioned shorts and schedules them to YouTube, TikTok and Facebook. <https://github.com/revanapriyandi/AutoClipper> `id:revanapriyandi-autoclipper`
+- **Basesheet site base plan** (app, MIT) Builds a planning-level base plan for a US address from public parcel, LiDAR, flood, wetland and soil data, with CAD and GIS exports. _Use when:_ Use to get real site context for any US address before drawing a layout. <https://github.com/hthillman/site-base-plan> `id:hthillman-site-base-plan`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
 - **Bloomberg Terminal** (platform) Bloomberg's professional financial data, news, analytics and trading terminal. _Use when:_ institutional-grade market data is required; openbb-finance-openbb is the open-source research alternative without equivalent data coverage. <https://www.bloomberg.com/professional/products/bloomberg-terminal/> `id:bloomberg-terminal`
 - **ChainGPT** (platform) Blockchain-focused AI platform offering crypto chat, analytics, smart-contract tooling and NFT generation. _Use when:_ you need crypto- and blockchain-specific AI tooling; verify any contract or trading output independently. <https://www.chaingpt.org/> `id:chaingpt`

@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Learning, examples and other
 
-Full detail for 56 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 57 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -49,6 +49,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Roblox Game Boilerplate** (repository, Unlicense) Roblox starter project with networking, player data and agent instructions already in place; vendored packages keep their own licences. _Use when:_ Use to start a Roblox game from a structured base after rewriting its author-specific AGENTS.md. <https://github.com/frrazer/roblox-game-boilerplate> `id:frrazer-roblox-game-boilerplate`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **sketches** (example, MIT) Many open sketches on physics, graphics and game AI in three.js. _Use when:_ looking for a working pattern for a mechanic or effect. <https://github.com/isaac-mason/sketches> `id:isaac-mason-sketches`
+- **Spring-It-On** (example, MIT) Small example programs and an article on springs for games, including the maths behind inertialization. _Use when:_ animation changes pop or feel stiff and you want the underlying formulas. <https://github.com/orangeduck/Spring-It-On> `id:orangeduck-spring-it-on`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`
 - **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`

@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Frameworks, libraries and SDKs
 
-Full detail for 56 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 57 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -40,6 +40,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenMVS** (library, AGPL-3.0) Dense reconstruction and texturing after camera solving. _Use when:_ you finish a COLMAP solve into a textured mesh on CPU. <https://github.com/cdcseacave/openMVS> `id:cdcseacave-openmvs`
 - **opensheetmusicdisplay** (library, BSD-3-Clause) OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OSMD is brought to you by PhonicScore.com. _Use when:_ you want to display MusicXML sheet music in the browser. <https://github.com/opensheetmusicdisplay/opensheetmusicdisplay> `id:opensheetmusicdisplay-opensheetmusicdisplay`
 - **osmnx** (library, MIT) Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. _Use when:_ analyzing street networks from OpenStreetMap. <https://github.com/gboeing/osmnx> `id:gboeing-osmnx`
+- **PyGeoHydro** (library, MIT) Python library for US water, flood-hazard, land-cover and soil datasets. _Use when:_ Use to add flood zones, streams and soil data to a land study. <https://github.com/hyriver/pygeohydro> `id:hyriver-pygeohydro`
 - **pythonocc-core** (library, LGPL-3.0) Python bindings for the OpenCascade kernel: 3D geometry, CAD and BIM operations from code. _Use when:_ you need Python access to the OpenCascade CAD kernel. <https://github.com/tpaviot/pythonocc-core> `id:tpaviot-pythonocc-core`
 - **QTO Buccaneer** (library) Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, built on IfcOpenShell. _Use when:_ Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. <https://github.com/simondilhas/qto_buccaneer> `id:qto-buccaneer`
 - **react-map-components-maplibre** (library) A react component framework for declarative GIS application development. _Use when:_ you want a React component framework for building GIS-style apps on MapLibre. <https://github.com/mapcomponents/react-map-components-maplibre> `id:mapcomponents-react-map-components-maplibre`

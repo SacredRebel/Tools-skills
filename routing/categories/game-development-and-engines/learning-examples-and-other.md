@@ -1,6 +1,6 @@
 # Game Development & Engines: Learning, examples and other
 
-Full detail for 118 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 119 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -61,6 +61,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **sketches** (example, MIT) Many open sketches on physics, graphics and game AI in three.js. _Use when:_ looking for a working pattern for a mechanic or effect. <https://github.com/isaac-mason/sketches> `id:isaac-mason-sketches`
 - **Splash** (example, MIT) A second interactive WebGPU 3D fluid simulation. _Use when:_ comparing fluid rendering approaches. <https://github.com/matsuoka-601/Splash> `id:matsuoka-601-splash`
 - **spooky-eyeball** (example, unknown) A whole eyeball drawn by one custom shader. _Use when:_ making an eye with iris and glossy cornea. <https://github.com/dgreenheck/spooky-eyeball> `id:dgreenheck-spooky-eyeball`
+- **Spring-It-On** (example, MIT) Small example programs and an article on springs for games, including the maths behind inertialization. _Use when:_ animation changes pop or feel stiff and you want the underlying formulas. <https://github.com/orangeduck/Spring-It-On> `id:orangeduck-spring-it-on`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
 - **Storm Passage** (example, MIT) Small boat-in-a-storm game in Three.js/WebGL2. _Use when:_ studying storm mood and water. <https://github.com/heldeneye/storm-passage> `id:heldeneye-storm-passage`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`

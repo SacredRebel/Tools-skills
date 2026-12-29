@@ -26,3 +26,6 @@ The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR mat
 
 The multiplayer reel's eight words: WebSocket, authoritative server, client-side prediction, interpolation, clock synchronization, lag compensation, matchmaking, spectator mode.
 | [Dhgog5SDv11](https://www.threads.com/@leohartman.ai/post/Dhgog5SDv11) (Threads) | leohartman.ai | Twelve graphics words on a samurai horse ride (frames read 2026-12-28) | [twelve words](../../playbooks/notes/samurai-ride-twelve-words.md) and [word and device guide](../../playbooks/notes/realism-words-and-device-rules.md); 14 catalog entries |
+| [DhibK6mTDEv](https://www.instagram.com/reel/DhibK6mTDEv/) | ali.builds.things | Fifteen movement words on a Wukong character (frames read 2026-12-29) | [movement guide](../../playbooks/notes/character-movement-fifteen-words.md) | 1 catalog entry |
+| [Dhh2F0ENG2l](https://www.instagram.com/reel/Dhh2F0ENG2l/) | withunclehoss | Ten optimisation prompts for crowd games (caption and frames read 2026-12-29) | [performance guide](../../playbooks/notes/game-optimisation-ten-prompts.md) | none |
+| [DhiR_f8AcI9](https://www.threads.com/@custom_ai_systems/post/DhiR_f8AcI9) (Threads) | custom_ai_systems | 3D site-plan tool for land developers (frames read 2026-12-29) | [land study guide](../../playbooks/notes/land-site-plan-3d-studies.md) | 7 catalog entries |
