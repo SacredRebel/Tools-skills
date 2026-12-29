@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Apps, platforms, APIs and websites
 
-Full detail for 95 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 96 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -67,6 +67,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Online3DViewer** (app, MIT) A solution to visualize and explore 3D models in your browser. _Use when:_ you need to preview and convert 3D files in the browser. <https://github.com/kovacsv/Online3DViewer> `id:kovacsv-online3dviewer`
 - **OSM2World** (utility) Converts OpenStreetMap data into 3D city models exportable as OBJ and glTF, usable outside Blender pipelines. _Use when:_ generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. <https://osm2world.org> `id:osm2world`
 - **papercraft** (utility, GPL-2.0) Unfolds STL models to make laser-cut patterns. _Use when:_ a 3D shape must be flattened into cut pieces. <https://github.com/osresearch/papercraft> `id:osresearch-papercraft`
+- **Patina** (utility, Apache-2.0) Toolset where a language model writes recipes that build seamless procedural PBR textures and meshes without diffusion models. _Use when:_ Use to make editable, tileable materials that no free library has. <https://github.com/Kim2091/patina-toolset> `id:kim2091-patina-toolset`
 - **Patternfy** (utility) Texture transformation for sewing pattern generation, mapping artwork onto pattern pieces. _Use when:_ you need to map a texture or design onto flat pattern pieces. <https://github.com/caretdashcaret/Patternfy> `id:caretdashcaret-patternfy`
 - **PhotopeaAPI** (utility, MIT) JS Promises-based wrapper for the Photopea API _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/yikuansun/PhotopeaAPI> `id:yikuansun-photopeaapi`
 - **Photoroom** (platform) AI photo editor for e-commerce: product photography and staging, background removal, shadows, recolor, batch edit, brand library, an image API, marketplace sync to Shopify and a video ad maker. Paid plans; free plan exists. _Use when:_ you want the most established hosted tool to turn a product photo into clean, on-brand listing images in bulk. <https://www.photoroom.com/> `id:photoroom`

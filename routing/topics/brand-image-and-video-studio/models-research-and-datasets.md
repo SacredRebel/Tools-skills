@@ -1,6 +1,6 @@
 # Brand image and video studio: Models, research and datasets
 
-Full detail for 28 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 29 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **MotionClone (Bujiazi)** (research) Motion cloning research code for video generation, listed in the source reel; the repo was confirmed to exist but not reviewed in detail. Check its README for scope and licence. _Use when:_ exploring motion-cloning research implementations. <https://github.com/Bujiazi/MotionClone> `id:bujiazi-motionclone`
 - **MotionClone (LPengYang)** (research) ICLR 2025 research code: training-free motion cloning for controllable video generation, copying the motion of a reference video. No licence listed. _Use when:_ you need to transfer motion from a reference clip to new generated video. <https://github.com/LPengYang/MotionClone> `id:lpengyang-motionclone`
 - **MuseTalk** (model, MIT) Lip sync model that matches a face to new audio; tested by its authors on a 4 GB Nvidia card. _Use when:_ a speaking face must match narration or dubbing. <https://github.com/TMElyralab/MuseTalk> `id:tmelyralab-musetalk`
+- **PBRify Remix** (model, CC0-1.0) Models and a processing chain that upscale textures and generate normal, roughness and height maps from a colour map. _Use when:_ Use to give an old flat colour texture depth and roughness. <https://github.com/Kim2091/PBRify_Remix> `id:kim2091-pbrify-remix`
 - **PersonaLive** (research, Apache-2.0) [CVPR 2026] PersonaLive! : Expressive Portrait Image Animation for Live Streaming _Use when:_ Study expressive portrait animation for live streaming, with consent from people whose images are processed. <https://github.com/GVCLab/PersonaLive> `id:github-gvclab-personalive`
 - **Phantom** (model, Apache-2.0) Subject-consistent video generation from reference images. _Use when:_ a character from reference images must appear in generated video on a GPU. <https://github.com/Phantom-video/Phantom> `id:phantom-video-phantom`
 - **RMBG-3.0** (model) Bria RMBG 2.0 - image background removee _Use when:_ you need a clean cutout of a graphic or garment design from a concept image or screenshot. <https://github.com/Bria-AI/RMBG-3.0> `id:bria-ai-rmbg-3-0`

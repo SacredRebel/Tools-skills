@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 191 across 13 categories
+- Entries: 192 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,13 +37,14 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (191 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (42) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (43) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
 - **anidoodle** (agent-skill): an agent should draw illustrations and looping animations in code. `id:alexgreensh-anidoodle`
+- **Awesome Code Animation** (collection): Use to find a project that already produces a look you want. `id:syydaniel-awesome-code-animation`
 - **awesome-claude-design** (collection): you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. `id:voltagent-awesome-claude-design`
 - **awesome-claude-design** (collection): you want DESIGN.md prompts grouped by aesthetic family with remix recipes and skills. `id:rohitg00-awesome-claude-design`
 - **awesome-design-skills** (collection): you want 67 DESIGN.md and SKILL.md design skill files for Claude, Codex and similar agents. `id:bergside-awesome-design-skills`

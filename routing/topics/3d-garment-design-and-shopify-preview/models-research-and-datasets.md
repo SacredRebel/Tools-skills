@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Models, research and datasets
 
-Full detail for 30 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 31 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -28,6 +28,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OOTDiffusion** (model) [AAAI 2025] Official implementation of "OOTDiffusion: Outfitting Fusion based Latent Diffusion for Controllable Virtual Try-on" _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/levihsu/OOTDiffusion> `id:levihsu-ootdiffusion`
 - **opentryon** (model) Open-source APIs, SDKs, and models for building virtual try-on and fashion AI applications. Generate models, edit garments, create photoshoots, and build personalized fashion experiences. _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/tryonlabs/opentryon> `id:tryonlabs-opentryon`
 - **OutfitAnyone** (model) Outfit Anyone: Ultra-high quality virtual try-on for Any Clothing and Any Person _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/HumanAIGC/OutfitAnyone> `id:humanaigc-outfitanyone`
+- **PBRify Remix** (model, CC0-1.0) Models and a processing chain that upscale textures and generate normal, roughness and height maps from a colour map. _Use when:_ Use to give an old flat colour texture depth and roughness. <https://github.com/Kim2091/PBRify_Remix> `id:kim2091-pbrify-remix`
 - **Polyfork catalog** (dataset) Public index of Polyfork's 3,600+ free low-poly 3D models and themed kits for three.js, games and the web, usable as GLB or ES modules, with a catalog.json for tools and agents. _Use when:_ an agent needs free 3D assets and a machine-readable list of what exists. <https://github.com/lucas-martinic/polyfork-catalog> `id:lucas-martinic-polyfork-catalog`
 - **StableVITON** (model) CVPR2024] StableVITON: Learning Semantic Correspondence with Latent Diffusion Model for Virtual Try-On _Use when:_ you need research code for diffusion-based virtual try-on; check its licence before any commercial use. <https://github.com/rlawjdghek/StableVITON> `id:rlawjdghek-stableviton`
 - **three.js forum: why does three.js look so bad** (research, unknown) A debugging thread where a flat result was traced to texture colour space, a flipped normal map and tone mapping. _Use when:_ a model looks right in Blender but wrong in Three.js. <https://discourse.threejs.org/t/photorealistic-render-comparison-why-does-three-js-look-so-bad/25617> `id:discourse-threejs-render-comparison`

@@ -1,12 +1,13 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Agent skills and collections
 
-Full detail for 42 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 43 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **awesome-design-md** (collection, MIT) A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. _Use when:_ you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. <https://github.com/VoltAgent/awesome-design-md> `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill, MIT) Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. _Use when:_ an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. <https://github.com/addyosmani/web-quality-skills> `id:addyosmani-web-quality-skills`
 - **anidoodle** (agent-skill, Apache-2.0) Art and animation written as code: illustrations, doodles, loops, interactive web art and launch videos for coding agents. _Use when:_ an agent should draw illustrations and looping animations in code. <https://github.com/alexgreensh/anidoodle> `id:alexgreensh-anidoodle`
+- **Awesome Code Animation** (collection, CC0-1.0) List of open-source projects for making animation with code, grouped by visual style. _Use when:_ Use to find a project that already produces a look you want. <https://github.com/syydaniel/awesome-code-animation> `id:syydaniel-awesome-code-animation`
 - **awesome-claude-design** (collection, MIT) Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one shot. _Use when:_ you want 68 ready design-system inspirations in DESIGN.md format to scaffold a polished UI with an agent. <https://github.com/VoltAgent/awesome-claude-design> `id:voltagent-awesome-claude-design`
 - **awesome-claude-design** (collection, MIT) Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes. _Use when:_ you want DESIGN.md prompts grouped by aesthetic family with remix recipes and skills. <https://github.com/rohitg00/awesome-claude-design> `id:rohitg00-awesome-claude-design`
 - **awesome-design-skills** (collection, MIT) List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools _Use when:_ you want 67 DESIGN.md and SKILL.md design skill files for Claude, Codex and similar agents. <https://github.com/bergside/awesome-design-skills> `id:bergside-awesome-design-skills`

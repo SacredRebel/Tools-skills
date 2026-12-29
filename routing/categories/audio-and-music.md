@@ -2,7 +2,7 @@
 
 Music and audio generation, analysis and sound libraries.
 
-- Entries: 199 | Featured: 18
+- Entries: 200 | Featured: 18
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`voice-and-calling-agents`](../topics/voice-and-calling-agents.md), [`audio-and-music`](../topics/audio-and-music.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`sound-and-visual-sound-pipeline`](../topics/sound-and-visual-sound-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -39,7 +39,7 @@ Music and audio generation, analysis and sound libraries.
 
 ## Full list by group (every entry in this category)
 
-Large list (199 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (200 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (7) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -153,7 +153,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 - **xen-dev-utils** (library): you only need the low-level ratio and cents maths for a tuner or a just-intonation comparison. `id:xen-dev-utils`
 
-### Apps, platforms, APIs and websites (71) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (72) - full detail: [audio-and-music/apps-platforms-apis-and-websites.md](audio-and-music/apps-platforms-apis-and-websites.md)
 
 - **fifths** (app): you want an interactive circle of fifths with major and minor rings, chord scales and a playable instrument, as the model for the chord-polygon ring i `id:chromatone-fifths`
 - **openDAW** (app): you want a next-generation web digital audio workstation to study or build on. `id:andremichelle-opendaw`
@@ -178,6 +178,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **dexed** (app): you want an open-source DX7-style FM synth plugin. `id:asb2m10-dexed`
 - **easyeffects** (app): you want mic and output effects (EQ, compressor, noise reduction) on Linux. `id:wwmm-easyeffects`
 - **efflux-tracker** (app): you want a browser tracker-style music making app. `id:igorski-efflux-tracker`
+- **Epidemic Sound** (platform): a project needs licensed sound and a subscription is acceptable. `id:epidemic-sound`
 - **friture** (app): you want real-time spectrum and spectrogram views for analysing a mic input. `id:tlecomte-friture`
 - **gtr-cof** (app): you want a design reference for showing keys, circle of fifths and fretboard relationships together for guitar practice. `id:mikehadlow-gtr-cof`
 - **guitar** (app): you want an online guitar toy and tablature recorder and player as a small reference. `id:1j01-guitar`

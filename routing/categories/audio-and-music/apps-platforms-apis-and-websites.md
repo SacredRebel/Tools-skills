@@ -1,6 +1,6 @@
 # Audio & Music: Apps, platforms, APIs and websites
 
-Full detail for 71 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 72 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **dexed** (app, GPL-3.0) DX7 FM multi plaform/multi format plugin _Use when:_ you want an open-source DX7-style FM synth plugin. <https://github.com/asb2m10/dexed> `id:asb2m10-dexed`
 - **easyeffects** (app, GPL-3.0) Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications _Use when:_ you want mic and output effects (EQ, compressor, noise reduction) on Linux. <https://github.com/wwmm/easyeffects> `id:wwmm-easyeffects`
 - **efflux-tracker** (app, MIT) Browser based music making application driving synthesizers, samplers and effects using both a tracker and piano roll/loop based interface. Supports MIDI control and provides both local and cloud based project storage. _Use when:_ you want a browser tracker-style music making app. <https://github.com/igorski/efflux-tracker> `id:igorski-efflux-tracker`
+- **Epidemic Sound** (platform, proprietary) Subscription library of music and sound effects. _Use when:_ a project needs licensed sound and a subscription is acceptable. <https://www.epidemicsound.com/> `id:epidemic-sound`
 - **friture** (app, GPL-3.0) Real-time audio visualizations (spectrum, spectrogram, etc.) _Use when:_ you want real-time spectrum and spectrogram views for analysing a mic input. <https://github.com/tlecomte/friture> `id:tlecomte-friture`
 - **gtr-cof** (app, MIT) Interactive music theory dashboard for guitarists. _Use when:_ you want a design reference for showing keys, circle of fifths and fretboard relationships together for guitar practice. <https://github.com/mikehadlow/gtr-cof> `id:mikehadlow-gtr-cof`
 - **guitar** (app, MIT) Online guitar toy and tablature recorder/player _Use when:_ you want an online guitar toy and tablature recorder and player as a small reference. <https://github.com/1j01/guitar> `id:1j01-guitar`

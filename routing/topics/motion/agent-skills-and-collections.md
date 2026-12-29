@@ -1,6 +1,6 @@
 # Motion design and animation: Agent skills and collections
 
-Full detail for 52 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 53 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **animaciones (30 animation styles)** (agent-skill, MIT) 30 code-drawn animation styles for Claude Code, in Spanish: hologram, cyberpunk neon, paper cutout, isometric, blueprint, thermal cam, anime, Matrix, watercolor, claymation and more, rendered with Remotion. _Use when:_ you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. <https://github.com/remonkevin99-collab/animaciones> `id:remonkevin99-collab-animaciones`
 - **animation-library** (collection) Ready Player Me Animation Library _Use when:_ you want a ready animation library for humanoid avatars. <https://github.com/readyplayerme/animation-library> `id:readyplayerme-animation-library`
 - **anything2explainer** (agent-skill) Claude Code and Codex skill that turns a topic into a narrated motion-graphics explainer video with voiceover, word-aligned subtitles and a chapter bar, built on a Remotion template. _Use when:_ you want an agent to produce a full explainer video from just a topic. <https://github.com/Vincentwei1021/anything2explainer> `id:vincentwei1021-anything2explainer`
+- **Awesome Code Animation** (collection, CC0-1.0) List of open-source projects for making animation with code, grouped by visual style. _Use when:_ Use to find a project that already produces a look you want. <https://github.com/syydaniel/awesome-code-animation> `id:syydaniel-awesome-code-animation`
 - **Bang Motion** (agent-skill, MIT) Agent skill that makes an AI coding agent work like a motion designer: openers, promos, product demos, kinetic typography and explainers built as a single index.html that plays like video. _Use when:_ you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. <https://github.com/bangtutorial/bang-motion> `id:bangtutorial-bang-motion`
 - **cinetic** (agent-skill, MIT) Cinematic launch films and motion design from code, directed by your coding agent. _Use when:_ an agent should make polished product launch videos from code. <https://github.com/Leonxlnx/cinetic> `id:leonxlnx-cinetic`
 - **Claude Animated Shorts** (agent-skill, MIT) Free Claude skill for 55-70 second vertical animated story shorts with 2D characters in a 3D world, rendered with three.js and Remotion, including a style bible measured from 20 reference shorts. _Use when:_ you want an agent to produce a stylised animated short end to end on your own PC. <https://github.com/mromidev/claude-animated-shorts> `id:mromidev-claude-animated-shorts`

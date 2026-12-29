@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 251 | Featured: 7
+- Entries: 264 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,35 +28,43 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (251 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (264 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (11) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
+### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Claude Code Game Studios** (agent-skill): you want structure, review passes and specialist roles around solo game development with Claude. `id:donchitos-claude-code-game-studios`
+- **ArtIfexia3D** (agent-skill): Use to turn a photo of a real surface into game materials. `id:donaldtuttle-artifexia3d`
+- **Awesome Code Animation** (collection): Use to find a project that already produces a look you want. `id:syydaniel-awesome-code-animation`
 - **Claude Game Skills** (agent-skill): an agent must pick a netcode model before building a co-op or versus web game. `id:xyloforge-claude-game-skills`
 - **Cloudflare skills** (collection): game rooms will run on Cloudflare Durable Objects. `id:cloudflare-skills`
 - **Colyseus agent skill** (agent-skill): an agent is writing a Colyseus game, so it does not use outdated APIs. `id:colyseus-agent-skill`
 - **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
 - **Game Networking Resources** (collection): a specific netcode problem needs deeper reading. `id:game-networking-resources`
+- **game-dev-skill (Make It Realistic)** (agent-skill): Use as a checklist of realism upgrades for a browser game; ask the author about reuse before copying code. `id:junaedkhandakar-game-dev-skill`
 - **game-dev-skills (chenho1998)** (agent-skill): Use to brief a coding agent on a Three.js game stack. `id:chenho1998-game-dev-skills`
 - **Letadev parkour skill and kit** (agent-skill): a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. `id:leta-gamedev`
+- **Procedural Clouds skill** (agent-skill): the sky looks empty or flat. `id:ck42bb-procedural-clouds-threejs`
+- **Procedural Texture Generation skill** (agent-skill): Use for original seamless materials with no downloads or photographs. `id:cbevss-procedural-texture-generation`
 - **Roblox Dev Skill** (agent-skill): Use so a coding agent writes current Luau and checks engine APIs before using them. `id:msayib-roblox-dev-skill`
 - **roblox-brain** (agent-skill): an agent already writes Luau but trips on Roblox-specific limits and defaults. `id:tabooharmony-roblox-brain`
 
-### MCP servers and agent tools (3) - full detail: [game-development-and-engines/mcp-servers-and-agent-tools.md](game-development-and-engines/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (4) - full detail: [game-development-and-engines/mcp-servers-and-agent-tools.md](game-development-and-engines/mcp-servers-and-agent-tools.md)
 
 - **godot-mcp** (agent-tool): you want an agent to drive Godot directly while building a game. `id:coding-solo-godot-mcp`
 - **Roblox Studio MCP (Chrrxs)** (agent-tool): Studio's built-in MCP server lacks the debugging or profiling tools you need; try it on a test place. `id:chrrxs-robloxstudio-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
+- **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (65) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (69) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
 - **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
 - **raylib** (library): you want full control with minimal abstraction — from prototypes to shipped small-to-mid games — or want to learn how games actually work. `id:raylib`
+- **@pmndrs/upscaler** (library): Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. `id:pmndrs-upscaler`
 - **ActorSpawningPlugin** (library): you want to spawn actors and content into a running Unreal game from outside. `id:storytold-actorspawningplugin`
+- **AllWeatherJS** (library): Use to give an outdoor game one weather system that drives sky, rain, wind and sound. `id:maxliebscher-allweatherjs`
 - **boardgame.io** (framework): Use for table and card games inside a larger game. `id:boardgameio-boardgame-io`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
@@ -97,6 +105,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **Runtime Audio Importer** (library): an Unreal game must load audio files that were not packaged with the build. `id:storytold-runtimeaudioimporter`
 - **Runtime Files Downloader** (library): an Unreal game needs to fetch files from a server at runtime. `id:storytold-runtimefilesdownloader`
 - **SDL** (library): building custom engine technology or needing direct control of windowing, input and audio across platforms. `id:sdl2`
+- **SeedOcean** (library): Use to drop a configurable ocean into a scene after testing its frame cost. `id:reed-soul-seedocean`
 - **Snapshot Interpolation** (library): remote players stutter and you want ready-made interpolation. `id:geckos-snapshot-interpolation`
 - **Socket.IO** (library): Use for turn-based or casual games that need reconnection more than custom netcode. `id:socket-io`
 - **Sprite stack engine** (library): you want a lightweight pseudo-3D sprite-stack renderer a chat agent can extend. `id:loktar00-sprite-stack-engine`
@@ -106,6 +115,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **three-gamepad-controls** (library): Use to add controller support to a three.js game. `id:luckasnix-three-gamepad-controls`
 - **three-pathfinding** (library): Use for simple pathfinding over a prepared navmesh. `id:donmccurdy-three-pathfinding`
 - **three-player-controller** (library): a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. `id:hh-hang-three-player-controller`
+- **Three.js Water Free** (library): Use as a second ocean option when you want a small TSL implementation. `id:baditaflorin-threejs-water-free`
 - **Trystero** (library): Use for serverless co-op among friends where cheating does not matter. `id:trystero`
 - **UE4-OSC** (library): Unreal needs to talk OSC with music or lighting software. `id:storytold-ue4-osc`
 - **UnrealZeroMQ** (library): an Unreal project must exchange messages with external processes over ZeroMQ. `id:storytold-unrealzeromq`
@@ -118,7 +128,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **XState** (library): Use to model quest, mission and creature states. `id:statelyai-xstate`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 
-### Apps, platforms, APIs and websites (32) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (33) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
 - **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
 - **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
@@ -134,6 +144,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **Luau Language Server** (utility): Use for autocomplete and type errors when editing Roblox code outside Studio. `id:johnnymorganz-luau-lsp`
 - **Material Maker** (app): you need to author tileable PBR textures and materials for a game or 3D scene without Substance. `id:rodzill4-material-maker`
 - **mod.io** (platform): a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. `id:mod-io`
+- **Patina** (utility): Use to make editable, tileable materials that no free library has. `id:kim2091-patina-toolset`
 - **Photon** (platform): multiplayer must work at scale quickly and managed infrastructure beats running your own servers. `id:photon-engine`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
@@ -153,7 +164,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`
 - **Wally** (utility): Use to install and pin shared Luau packages. `id:upliftgames-wally`
 
-### Models, research and datasets (23) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
+### Models, research and datasets (24) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
 
 - **80.lv: cheap visual tricks behind games** (research): an effect is too expensive to simulate. `id:80lv-cheap-visual-tricks`
 - **Adobe: The PBR Guide part 2** (research): textures react wrongly to light. `id:adobe-pbr-guide-part-2`
@@ -164,6 +175,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **GDC: Juicing Your Cameras With Math** (research): a camera feels stiff or shake feels random. `id:gdcvault-juicing-cameras`
 - **Godot docs: Environment and post-processing** (research): working on visuals in Godot. `id:godot-docs-environment-post`
 - **Godot forum: realistic lighting in Godot 4** (research): you need starting numbers for sun colour, energy and fog. `id:godot-forum-realistic-lighting`
+- **PBRify Remix** (model): Use to give an old flat colour texture depth and roughness. `id:kim2091-pbrify-remix`
 - **Scroll Back: cameras in side-scrollers** (research): designing how a camera follows a player. `id:gamedeveloper-scroll-back-cameras`
 - **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
 - **The Technical Art of Uncharted 4** (research): studying how a shipped game layered materials. `id:naughtydog-uncharted4-tech-art`
@@ -179,7 +191,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 - **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
 
-### Learning, examples and other (117) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
+### Learning, examples and other (118) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
 
 - **Ability Casting Sandbox** (repository): Use for ultimate abilities. `id:achrefelouafi-abilitycastingthreejs`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
@@ -271,6 +283,7 @@ Large list (251 entries): every entry is listed below in brief. Open the group f
 - **WaterThreeJS** (repository): Use for water worlds and water powers. `id:achrefelouafi-waterthreejs`
 - **Wave Riders** (example): forking a racing game on water. `id:developmentation-wave-riders`
 - **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
+- **Web Ocean 3D** (example): Use as reference code for sea and island scenes on strong hardware. `id:2600th-web-ocean-3d`
 - **webgl-water** (example): learning how heightfield water and caustics are done. `id:evanw-webgl-water`
 - **webgpu_animation_retargeting** (example): you need working source for animation retargeting. `id:threejs-example-webgpu-animation-retargeting`
 - **webgpu_baking_lightprobes** (example): you need working source for baking light probes. `id:threejs-example-webgpu-baking-lightprobes`

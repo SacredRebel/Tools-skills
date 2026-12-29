@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 66 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 67 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome ai anatomy** (agent-skill, MIT) Source code teardowns of 15 AI coding agents. What is actually inside Claude Code, Dify, OpenHands, Cline, MemPalace, oh-my-codex, Goose, Codex CLI, and 7 more. Architecture diagrams, design patterns. Every claim fact-checked. _Use when:_ you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. <https://github.com/NeuZhou/awesome-ai-anatomy> `id:neuzhou-awesome-ai-anatomy`
 - **awesome claude skills** (collection, unknown) A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code _Use when:_ Browse curated Claude skills and agent integration resources. <https://github.com/travisvn/awesome-claude-skills> `id:github-travisvn-awesome-claude-skills`
 - **Awesome Cloth Simulation** (collection) Collection of cloth simulation papers. _Use when:_ you want a reading list for cloth simulation methods. <https://github.com/coreqode/awesome-cloth-simulation> `id:coreqode-awesome-cloth-simulation`
+- **Awesome Code Animation** (collection, CC0-1.0) List of open-source projects for making animation with code, grouped by visual style. _Use when:_ Use to find a project that already produces a look you want. <https://github.com/syydaniel/awesome-code-animation> `id:syydaniel-awesome-code-animation`
 - **awesome email marketing** (collection, MIT) ✉️ An awesome list of resources for email marketing. _Use when:_ you want another curated list of email-marketing resources. <https://github.com/LLazyEmail/awesome-email-marketing> `id:llazyemail-awesome-email-marketing`
 - **Awesome GitHub Copilot** (collection, MIT) Community-created collection of custom agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot, with a learning hub. _Use when:_ you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. <https://github.com/github/awesome-copilot> `id:github-awesome-copilot`
 - **awesome-3D-gaussian-splatting** (collection, MIT) Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. _Use when:_ you want a curated list of 3D Gaussian Splatting papers and tools. <https://github.com/MrNeRF/awesome-3D-gaussian-splatting> `id:mrnerf-awesome-3d-gaussian-splatting`

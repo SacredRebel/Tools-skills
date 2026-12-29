@@ -1,6 +1,6 @@
 # Web 3D and creative coding: MCP servers and agent tools
 
-Full detail for 14 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 15 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,4 +18,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three.ws 3D Toolkit MCP** (agent-tool, unknown) Screenshot tool returning canvas, errors, WebGL errors and renderer.info. _Use when:_ you want draw calls and triangles with each screenshot. <https://glama.ai/mcp/servers/nirholas/three-ws-3d-toolkit> `id:nirholas-three-ws-3d-toolkit`
 - **threejs-devtools-mcp** (agent-tool, MIT) MCP server with 69 tools to inspect Three.js scenes in real time, try changes live in the browser, capture frames and run Playwright helpers. Works with vanilla Three.js and React Three Fiber. _Use when:_ an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. <https://github.com/DmitriyGolub/threejs-devtools-mcp> `id:dmitriygolub-threejs-devtools-mcp`
 - **Threesmith** (agent-tool, unknown) Headless checks for console errors, lost context, blank frames, screenshots and scene-graph queries. _Use when:_ verifying a scene renders at all after a change. <https://glama.ai/mcp/servers/laaielichter/Threesmith/tools/three_check> `id:laaielichter-threesmith`
+- **VibeTextureDesigner** (agent-tool, MIT) Lets a coding agent texture a 3D model from a short recipe, layering scanned and procedural PBR materials by mesh shape. _Use when:_ a model needs believable wear and materials and Blender is available. <https://github.com/ViniCortez/VibeTextureDesigner> `id:vinicortez-vibetexturedesigner`
 

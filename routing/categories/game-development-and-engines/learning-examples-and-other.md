@@ -1,6 +1,6 @@
 # Game Development & Engines: Learning, examples and other
 
-Full detail for 117 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 118 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -94,6 +94,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **WaterThreeJS** (repository, MIT) Real-time ocean in Three.js with grabbable floating objects. _Use when:_ Use for water worlds and water powers. <https://github.com/achrefelouafi/WaterThreeJS> `id:achrefelouafi-waterthreejs`
 - **Wave Riders** (example, MIT) Kids' boat racing on a real FFT ocean in Three.js/WebGL2. _Use when:_ forking a racing game on water. <https://github.com/developmentation/wave-riders> `id:developmentation-wave-riders`
 - **waves** (example, MIT) WebGL ocean wave simulation. _Use when:_ you want a compact WebGL FFT ocean example. <https://github.com/dli/waves> `id:dli-waves`
+- **Web Ocean 3D** (example, MIT) Browser demo of a live FFT ocean and tropical island with foam, caustics, buoyancy and volumetric sky. _Use when:_ Use as reference code for sea and island scenes on strong hardware. <https://github.com/2600th/web-ocean-3d> `id:2600th-web-ocean-3d`
 - **webgl-water** (example, unknown) The classic WebGL pool with ripples, caustics and refraction. _Use when:_ learning how heightfield water and caustics are done. <https://github.com/evanw/webgl-water> `id:evanw-webgl-water`
 - **webgpu_animation_retargeting** (example, MIT) Official three.js example showing animation retargeting. _Use when:_ you need working source for animation retargeting. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_animation_retargeting.html> `id:threejs-example-webgpu-animation-retargeting`
 - **webgpu_baking_lightprobes** (example, MIT) Official three.js example showing baking light probes. _Use when:_ you need working source for baking light probes. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_baking_lightprobes.html> `id:threejs-example-webgpu-baking-lightprobes`

@@ -1,6 +1,6 @@
 # Game Development & Engines: Apps, platforms, APIs and websites
 
-Full detail for 32 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 33 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Luau Language Server** (utility, MIT) Language server for Luau with completion and type checking in external editors. _Use when:_ Use for autocomplete and type errors when editing Roblox code outside Studio. <https://github.com/JohnnyMorganz/luau-lsp> `id:johnnymorganz-luau-lsp`
 - **Material Maker** (app, MIT) Godot-based tool to create textures procedurally with a node graph and to paint 3D models. _Use when:_ you need to author tileable PBR textures and materials for a game or 3D scene without Substance. <https://github.com/RodZill4/material-maker> `id:rodzill4-material-maker`
 - **mod.io** (platform) Cross-platform user-generated-content and mod hosting as a service, with SDKs for major engines. _Use when:_ a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. <https://mod.io> `id:mod-io`
+- **Patina** (utility, Apache-2.0) Toolset where a language model writes recipes that build seamless procedural PBR textures and meshes without diffusion models. _Use when:_ Use to make editable, tileable materials that no free library has. <https://github.com/Kim2091/patina-toolset> `id:kim2091-patina-toolset`
 - **Photon** (platform) Commercial multiplayer SaaS: PUN, Fusion and Realtime with relay/matchmaking infrastructure and generous free tiers. _Use when:_ multiplayer must work at scale quickly and managed infrastructure beats running your own servers. <https://www.photonengine.com> `id:photon-engine`
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app, unknown) Small example of a kinematic character controller with Rapier and three.js. _Use when:_ movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. <https://github.com/doppl3r/kinematic-character-controller-example> `id:doppl3r-kinematic-character-controller-example`

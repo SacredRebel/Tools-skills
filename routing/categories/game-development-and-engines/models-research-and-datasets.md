@@ -1,6 +1,6 @@
 # Game Development & Engines: Models, research and datasets
 
-Full detail for 23 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 24 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GDC: Juicing Your Cameras With Math** (research, unknown) Squirrel Eiserloh's talk on smoothed camera motion, framing and trauma-based shake. _Use when:_ a camera feels stiff or shake feels random. <https://gdcvault.com/play/1023146/Math-for-Game-Programmers-Juicing> `id:gdcvault-juicing-cameras`
 - **Godot docs: Environment and post-processing** (research, CC-BY) Official reference for tonemappers, SDFGI, SSAO and volumetric fog in Godot. _Use when:_ working on visuals in Godot. <https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html> `id:godot-docs-environment-post`
 - **Godot forum: realistic lighting in Godot 4** (research, unknown) One user's settings for sun, sky, fog and GI at different times of day. _Use when:_ you need starting numbers for sun colour, energy and fog. <https://forum.godotengine.org/t/tutorial-realistic-lighting-in-godot-4/87219> `id:godot-forum-realistic-lighting`
+- **PBRify Remix** (model, CC0-1.0) Models and a processing chain that upscale textures and generate normal, roughness and height maps from a colour map. _Use when:_ Use to give an old flat colour texture depth and roughness. <https://github.com/Kim2091/PBRify_Remix> `id:kim2091-pbrify-remix`
 - **Scroll Back: cameras in side-scrollers** (research, unknown) Itay Keren's catalogue of 2D camera follow, framing and smoothing methods. _Use when:_ designing how a camera follows a player. <https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers> `id:gamedeveloper-scroll-back-cameras`
 - **The Orange Duck: Dead Blending** (research, unknown) A worked alternative to cross-fading for animation transitions. _Use when:_ implementing smooth animation switches in code. <https://theorangeduck.com/page/dead-blending> `id:theorangeduck-dead-blending`
 - **The Technical Art of Uncharted 4** (research, unknown) Naughty Dog's SIGGRAPH 2016 material on shading, ageing and art techniques. _Use when:_ studying how a shipped game layered materials. <https://advances.realtimerendering.com/other/2016/naughty_dog/index.html> `id:naughtydog-uncharted4-tech-art`

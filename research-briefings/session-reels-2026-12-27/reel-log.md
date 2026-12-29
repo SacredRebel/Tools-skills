@@ -25,3 +25,4 @@ Read by an AI agent from post text, on-screen text and sampled frames. Audio was
 The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR materials, cloth simulation, GPU instancing, depth absorption, raymarched clouds, GPU particles, fractal lightning, Voronoi fracture, inverse kinematics.
 
 The multiplayer reel's eight words: WebSocket, authoritative server, client-side prediction, interpolation, clock synchronization, lag compensation, matchmaking, spectator mode.
+| [Dhgog5SDv11](https://www.threads.com/@leohartman.ai/post/Dhgog5SDv11) (Threads) | leohartman.ai | Twelve graphics words on a samurai horse ride (frames read 2026-12-28) | [twelve words](../../playbooks/notes/samurai-ride-twelve-words.md) and [word and device guide](../../playbooks/notes/realism-words-and-device-rules.md); 14 catalog entries |
