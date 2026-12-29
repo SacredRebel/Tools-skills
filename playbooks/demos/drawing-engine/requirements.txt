@@ -1,0 +1,7 @@
+trimesh==5.2.6
+shapely>=2.0
+ezdxf>=1.4
+numpy
+scipy
+networkx
+manifold3d

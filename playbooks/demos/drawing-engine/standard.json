@@ -1,0 +1,10 @@
+{
+  "default": {"colour": "#111111", "line_weight": 0.18, "cut_weight": 0.5, "fill": "#ffffff", "layer": "X-OTHER"},
+  "objects": {
+    "Brick wall":    {"layer": "A-WALL", "cut_weight": 0.6, "hatch": {"angle": 45, "spacing": 0.08}},
+    "Concrete slab": {"layer": "S-SLAB", "cut_weight": 0.6, "fill": "#cfcfcf"},
+    "Roof":          {"layer": "A-ROOF", "cut_weight": 0.5, "hatch": {"angle": -45, "spacing": 0.06}},
+    "Glazing":       {"layer": "A-GLAZ", "cut_weight": 0.25, "line_weight": 0.13, "colour": "#2b6c8f", "fill": "#d8edf5"},
+    "Table":         {"layer": "I-FURN", "line_weight": 0.13, "cut_weight": 0.25, "colour": "#666666"}
+  }
+}
