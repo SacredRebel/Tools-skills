@@ -1,0 +1,18 @@
+# Intro  [00:00:00 - 00:00:36]
+[00:00:00] How many Claude skills do you have that
+[00:00:01] you've forgotten the name of, can't
+[00:00:03] remember what they do, and haven't
+[00:00:05] updated in months? That's what happens
+[00:00:07] when you build skills instead of a
+[00:00:09] system. With a system, you run your
+[00:00:11] estimating agent like this. All I do is
+[00:00:14] type forward slash estimator and say
+[00:00:16] what I want. It knows my process, does
+[00:00:19] the task the way I want it, and hands it
+[00:00:21] back for me to check. In this video,
+[00:00:23] I'll show you the five parts that make
+[00:00:25] up a proper agent, how to build it
+[00:00:27] inside of Claude, and how to manage your
+[00:00:30] memory and reference documents, and then
+[00:00:33] I'll show you it all in action with a
+[00:00:35] demo.

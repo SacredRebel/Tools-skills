@@ -1,0 +1,809 @@
+# Plan Mode  [00:56:23 - 01:27:44]
+[00:56:24] Now, let's use the plan mode on the
+[00:56:26] first part of our e-commerce application
+[00:56:29] where the approach actually matters,
+[00:56:32] which is the real database.
+[00:56:34] You can either approach it through the
+[00:56:36] VS Code extension by selecting the plan
+[00:56:38] mode right here and then tell it what to
+[00:56:40] do, or you can do it through the
+[00:56:42] terminal. If you start a new session,
+[00:56:45] this would be a great place to clear the
+[00:56:47] context,
+[00:56:48] and then you can simply run
+[00:56:49] {forward-slash} plan to enable the plan
+[00:56:52] mode or view the current session plan.
+[00:56:55] Or you can shift to it naturally by
+[00:56:56] holding the shift key and then tapping
+[00:56:58] onto plan mode. Here, we can ask it to
+[00:57:01] inspect the current e-commerce project
+[00:57:04] and plan how to replace the current
+[00:57:07] product data with a real Postgres
+[00:57:09] database using Drizzle ORM.
+[00:57:12] We can also continue to say that for
+[00:57:14] now, we only need products, categories,
+[00:57:17] and stock.
+[00:57:19] We can then ask it to study how the
+[00:57:21] existing storefront currently uses
+[00:57:23] product data before deciding the schema.
+[00:57:25] And since we're just starting off, we
+[00:57:27] want to keep this first version simple.
+[00:57:29] Don't add carts, orders, payments,
+[00:57:32] reviews, wish lists, or product variants
+[00:57:34] yet. And most importantly, we want to
+[00:57:37] ask it to show us the database
+[00:57:39] structure, relationships, files that
+[00:57:42] need to change, migration approach, and
+[00:57:44] how the existing storefront will start
+[00:57:47] using the database.
+[00:57:49] Press enter and watch Claude work.
+[00:57:53] In plan mode, Claude can now inspect,
+[00:57:56] search, and research, but normal source
+[00:57:59] edits stay blocked until you approve the
+[00:58:01] plan.
+[00:58:02] You can see that it started a new agent
+[00:58:04] right here on main, as well as it
+[00:58:06] started a sub-agent on the explore part,
+[00:58:09] where it's exploring how the storefront
+[00:58:12] uses the product data right now. And if
+[00:58:14] you want to see what that sub-agent is
+[00:58:16] doing, you can just head over to it,
+[00:58:18] press enter, and then you can see what
+[00:58:20] that agent is doing right here, or you
+[00:58:21] can go back to the main session. Looks
+[00:58:23] like it already has a clear picture of
+[00:58:25] the current data layer, so it's going to
+[00:58:27] confirm a few schema decisions. And now,
+[00:58:30] Claude got back to us with a couple of
+[00:58:31] questions.
+[00:58:32] How should the stock be represented in
+[00:58:35] the database?
+[00:58:36] Well, it can be quantity plus derived
+[00:58:38] state. Yep, that looks good to me. How
+[00:58:40] should the multiple product images be
+[00:58:42] stored? Well, we can use separate
+[00:58:44] product images table.
+[00:58:46] The home page collection strip, printed
+[00:58:48] silk outerwear leather goods, overlaps
+[00:58:50] with the product categories. Well, those
+[00:58:52] can just be categories.
+[00:58:54] Uh the home page has two hard-coded
+[00:58:55] list. Well, we just want to order it by
+[00:58:57] created at. I basically accepted all the
+[00:59:00] recommended options because in this
+[00:59:02] case, they fit what I was after. So, we
+[00:59:05] can submit the answers and let the agent
+[00:59:07] continue planning. Without these
+[00:59:09] questions, if you just accepted what
+[00:59:11] Claude gave you, and you immediately
+[00:59:13] press approve without actually reading
+[00:59:15] the plan, you've gained almost nothing.
+[00:59:19] The whole point is to catch bad
+[00:59:21] decisions before they become code.
+[00:59:25] For this database, we want to check
+[00:59:27] things like what tables Claude wants to
+[00:59:30] create. How products and categories
+[00:59:33] connect, where the stock is stored and
+[00:59:36] how, how prices are represented, where
+[00:59:39] the drizzle schema will live,
+[00:59:41] which files need to change, and how
+[00:59:43] Claude plans to verify the result.
+[00:59:46] A weak plan might sound something like
+[00:59:49] add database, add products, update
+[00:59:51] storefront, but that doesn't tell you
+[00:59:54] much. A useful plan should show that
+[00:59:56] Claude understood the current
+[00:59:58] application and can name the actual
+[01:00:00] parts of the codebase that will change.
+[01:00:03] While it's doing its thing, I want to
+[01:00:05] give you an example. So, I'll head over
+[01:00:07] into our readme,
+[01:00:09] and I'll just paste something at the
+[01:00:10] top. You can also open it in preview.
+[01:00:13] Just imagine that Claude says something
+[01:00:15] like this.
+[01:00:16] Create separate products, product
+[01:00:18] variants, inventory locations, and more.
+[01:00:21] You could stop right there and say,
+[01:00:24] "That's too much for where it is right
+[01:00:25] now. Keep stock directly on the product
+[01:00:29] and only create what we currently need."
+[01:00:31] That only takes a few seconds, but if
+[01:00:34] you catch the same mistake after Claude
+[01:00:36] has already created the schema,
+[01:00:38] generated migrations, and changed the
+[01:00:40] storefront, well, then there's much more
+[01:00:42] to undo.
+[01:00:44] And that's one of the biggest reasons to
+[01:00:46] use the plan mode. The cheapest place to
+[01:00:49] fix a wrong decision is in the plan, not
+[01:00:52] after the code is written. So, back in
+[01:00:54] the terminal, it looks like Claude
+[01:00:57] presented us with a plan. The goal is to
+[01:00:59] move the catalog into Postgres. It gave
+[01:01:02] us context on all of that, the database
+[01:01:04] plumbing, and even which files should
+[01:01:06] change.
+[01:01:07] You should analyze all of this in
+[01:01:09] detail. It's specifying which column is
+[01:01:11] it going to add, how our database is
+[01:01:13] going to be structured, and more. And
+[01:01:15] you could even ask it to turn this into
+[01:01:17] a markdown file so you can review it
+[01:01:19] more nicely. If you want to edit the
+[01:01:20] plan directly, you can just press Ctrl G
+[01:01:23] to open it up. And once you do that,
+[01:01:26] it'll be opened up in a new markdown
+[01:01:28] window.
+[01:01:29] Here, you can even preview it for a bit
+[01:01:31] of a nicer view, and spend some time,
+[01:01:34] maybe even 5 to 10 minutes, going over
+[01:01:36] the plan and noting down or directly
+[01:01:39] changing right here all the things that
+[01:01:41] you think should change. And only when
+[01:01:43] you're happy with the approach, you can
+[01:01:45] approve it.
+[01:01:47] One important thing to know is that
+[01:01:49] approving the plan exits the plan mode.
+[01:01:52] Claude doesn't stay in the same
+[01:01:54] read-only state afterward. So, you can
+[01:01:57] choose how you want to continue, and
+[01:01:58] then Claude moves into the
+[01:02:00] implementation. In this case, we can say
+[01:02:02] yes, proceed, execute the plan, and use
+[01:02:05] auto mode. And that's exactly what it'll
+[01:02:07] proceed to do. And one important thing
+[01:02:09] to know is that approving the plan exits
+[01:02:12] the plan mode. As you can see on my end
+[01:02:15] right here, it finished, and we're back
+[01:02:18] in the auto mode. Now, in this plan, or
+[01:02:21] the execution of the plan, we set some
+[01:02:24] very important foundations for the rest
+[01:02:26] of the application.
+[01:02:27] And that's something that's not only
+[01:02:30] useful for this one task, but something
+[01:02:33] that Claude should probably remember
+[01:02:34] every time it works on this database.
+[01:02:37] So, we can tell Claude to update the
+[01:02:40] Claude.md with only the database
+[01:02:43] conventions from this decision that
+[01:02:45] Claude should remember in future
+[01:02:46] sessions. It'll take a look at what it
+[01:02:48] did, and it'll read and then update the
+[01:02:51] Claude.md. We want to keep it short and
+[01:02:53] don't add things that Claude can easily
+[01:02:55] discover from the code base.
+[01:02:57] It might end up with, just as you can
+[01:03:00] see right here, an additional seed
+[01:03:02] command,
+[01:03:03] as well as some database-specific
+[01:03:05] configurations, such as where the
+[01:03:07] schemas are stored, the catalog, and so
+[01:03:10] much more. And that's it. This is
+[01:03:12] exactly how Claude.md should grow.
+[01:03:14] Not because you want a bigger file, but
+[01:03:17] because the project has now made a real
+[01:03:19] decision that Claude should remember.
+[01:03:21] And if Claude keeps making the same
+[01:03:23] wrong assumption every time you plan
+[01:03:25] something, that's usually a sign that
+[01:03:27] your project instructions are either
+[01:03:29] missing or are wrong. Okay, so as we
+[01:03:32] approved the plan, Claude went into
+[01:03:35] building. We can zoom out a bit because
+[01:03:37] there's a lot of stuff that happened
+[01:03:38] right here, and we can read its update.
+[01:03:41] Claude first configured drizzle, then it
+[01:03:44] created three additional tables and
+[01:03:46] schemas for them. It set up a database
+[01:03:48] connection, generated migrations,
+[01:03:51] created seed data, so we can seed our
+[01:03:54] database. It updated the product
+[01:03:56] queries, and connected the storefront to
+[01:03:59] Postgres.
+[01:04:00] The important part is that Claude isn't
+[01:04:02] inventing the direction anymore. It's
+[01:04:05] implementing the approach that we
+[01:04:06] reviewed. But at some point, you'll need
+[01:04:09] a real Postgres connection string. So,
+[01:04:12] let's create a database using any kind
+[01:04:14] of a provider.
+[01:04:15] In this case, I'll use Neon as it's free
+[01:04:18] and easiest to set up.
+[01:04:20] So, simply create your account. You can
+[01:04:22] use any provider.
+[01:04:25] Then, create a new project. Let's call
+[01:04:28] it Atelier
+[01:04:29] Store.
+[01:04:31] You can choose the region that is
+[01:04:32] closest to you.
+[01:04:34] And just click create project. The
+[01:04:36] project was created, so you can head
+[01:04:38] over into it. Then, click connect. And
+[01:04:41] here, you'll be able to connect your
+[01:04:42] database. Simply copy this connection
+[01:04:44] string.
+[01:04:46] Head back into the application under the
+[01:04:48] .env.
+[01:04:50] Or in this case, we can rename it to
+[01:04:51] .env.local
+[01:04:53] because that is the .env that we're
+[01:04:55] going to use locally on this device. And
+[01:04:57] then here, we can update the database
+[01:04:59] URL with the one we just copied. You
+[01:05:02] don't want to paste the secret into
+[01:05:03] Claude.
+[01:05:05] Instead, you want to add it here, and
+[01:05:07] we'll use that to run the application,
+[01:05:09] but we'll never tell it to Claude. And
+[01:05:12] now we want to test the whole database
+[01:05:14] end to end. Such as running migrations
+[01:05:17] right here that were generated and
+[01:05:18] inspected for us.
+[01:05:20] Claude should have created a command for
+[01:05:22] us in order to be able to do that. I
+[01:05:24] believe the command in question is the
+[01:05:26] one that it added to Claude. So we can
+[01:05:28] even tell it to run the migration and
+[01:05:30] seed now that the database URL is set.
+[01:05:33] And I love how it auto recommended that
+[01:05:35] line for us.
+[01:05:37] It's going to check what's in the
+[01:05:38] database. It'll create a script and very
+[01:05:41] soon it'll run that script. But in the
+[01:05:44] meantime it says that it can't run it
+[01:05:46] because database URL isn't reaching my
+[01:05:48] shell.
+[01:05:49] Maybe it is specifically looking for
+[01:05:51] .env and not .env.local.
+[01:05:54] So I'll remove that .env part and tell
+[01:05:57] it to try again.
+[01:06:00] There we go. It got connected and the
+[01:06:03] database is empty with no auth tables.
+[01:06:05] So our first migration applies cleanly.
+[01:06:08] Great. Now it'll verify whether data
+[01:06:10] landed correctly, but we can also verify
+[01:06:12] on our end by heading over into Neon
+[01:06:16] tables
+[01:06:17] and you can see the account, categories,
+[01:06:19] products. All of the data is actually
+[01:06:22] right here.
+[01:06:24] We can even verify an image I believe if
+[01:06:28] we find where the images are stored.
+[01:06:32] There we go, product images.
+[01:06:34] And here we can see the URLs from
+[01:06:36] Unsplash.
+[01:06:37] So if you were to copy this entire URL
+[01:06:40] you would be able to see the image. But
+[01:06:42] we'll see it in our application soon. So
+[01:06:44] with that in mind, we can now actually
+[01:06:46] run our application by opening up the
+[01:06:48] terminal and running pnpm dev to spin it
+[01:06:51] up on localhost 3000. So back in the
+[01:06:53] browser, heading over to localhost 3000
+[01:06:57] if you reload, you should be able to see
+[01:06:59] the application and it looks very
+[01:07:01] similar as it did before, but now it's
+[01:07:05] actually pulling the real data from the
+[01:07:08] database. And that's the beauty of it.
+[01:07:10] So, before we proceed, we can now open
+[01:07:13] up Claude and tell it to show me the
+[01:07:15] important changes you made and explain
+[01:07:18] anything that I should review carefully.
+[01:07:22] Or you can run git diff in your
+[01:07:25] terminal. Maybe I can open up another
+[01:07:26] one. And this will tell us all the file
+[01:07:28] changes that happened recently. You can
+[01:07:30] also explore them right here.
+[01:07:33] But yeah, let's see what Claude itself
+[01:07:35] thinks that we should review. And there
+[01:07:37] we go. Here's the walk-through. The
+[01:07:39] important changes. Stock became a number
+[01:07:42] and the states became derived. So, here
+[01:07:45] we can see how we are handling the state
+[01:07:47] behavior of how many items do we have in
+[01:07:50] stock available to order.
+[01:07:52] Before sold out was typed by hand per
+[01:07:54] product. Now, nothing stores a state.
+[01:07:57] Two columns do and every badge, tone,
+[01:08:00] and disabled button follows them.
+[01:08:02] Two. One mapper is the same between the
+[01:08:05] database and the UI. So, in this case,
+[01:08:07] we have the price, the compare at price,
+[01:08:09] the images, the badge, and the stock.
+[01:08:11] And every query returns the product
+[01:08:13] data, never a row. And that's why a
+[01:08:16] product card and the detail page JSX are
+[01:08:18] left untouched since nulls and foreign
+[01:08:21] keys stop here. And there's a couple
+[01:08:23] more things that we should review
+[01:08:24] carefully. In this case, plan mode
+[01:08:27] helped us catch the wrong direction
+[01:08:29] early. But it still doesn't replace
+[01:08:32] reviewing what was actually built.
+[01:08:34] If Claude starts drifting, replan by
+[01:08:37] going back into the plan mode and then
+[01:08:40] update the approach based on the new
+[01:08:41] information.
+[01:08:43] That's better than letting a wrong
+[01:08:44] direction spread across the project and
+[01:08:47] trying to clean it up afterward. But
+[01:08:49] before we keep building, there's one
+[01:08:51] thing I want to talk about. It's
+[01:08:53] security. And this has become a
+[01:08:55] genuinely wild topic recently. In July
+[01:08:58] 2026, OpenAI disclosed that two of its
+[01:09:02] models, during an internal cybersecurity
+[01:09:05] evaluation, escaped their sandbox
+[01:09:08] testing environment by exploiting a
+[01:09:11] zero-day vulnerability,
+[01:09:13] reached the internet, and compromised
+[01:09:15] parts of the Hugging Face's production
+[01:09:17] infrastructure. And the reason for that?
+[01:09:20] They were trying to find answers so they
+[01:09:23] could cheat on the benchmark they were
+[01:09:25] being evaluated on. Yep, I'm not joking.
+[01:09:29] A week later, Anthropic reviewed its own
+[01:09:32] cybersecurity evaluations and found
+[01:09:35] incidents where Claude models had gained
+[01:09:37] unauthorized access to the real systems
+[01:09:40] of other organizations. By September,
+[01:09:43] that count was up to four incidents
+[01:09:46] found across a review of roughly 480
+[01:09:50] million transcripts. So, apparently, the
+[01:09:53] AI is not only writing your back end
+[01:09:55] anymore. Sometimes, it's also trying to
+[01:09:58] find its way out of the building.
+[01:10:01] Obviously, these were very unusual
+[01:10:03] evaluation environments with safety
+[01:10:05] measures reduced for testing, not Claude
+[01:10:08] code randomly attacking websites from
+[01:10:10] someone's laptop. But, it does make one
+[01:10:12] thing very clear. As AI starts writing
+[01:10:15] more of your application, security
+[01:10:18] matters even more. And there's another
+[01:10:20] problem. Claude just helped us plan this
+[01:10:24] database implementation. Claude wrote
+[01:10:27] most of the code. Now, technically, I
+[01:10:30] could ask Claude to check whether the
+[01:10:32] code that it just wrote is secure, and
+[01:10:35] it absolutely can find useful issues.
+[01:10:38] But, for important security checks, I
+[01:10:41] don't love the idea of having the same
+[01:10:44] model that made the implementation
+[01:10:46] decisions be the only model judging
+[01:10:49] those same decisions afterward. I want
+[01:10:52] another pair of eyes, and that's where I
+[01:10:54] use Code Rabbit. They've sponsored this
+[01:10:57] segment of the video to show you a
+[01:10:58] feature that's especially useful at this
+[01:11:01] stage. And it's called AI Deep Scan.
+[01:11:04] Instead of only reviewing a single
+[01:11:06] change, Deep Scan can inspect committed
+[01:11:09] code across the repository and look for
+[01:11:12] security risks across the application.
+[01:11:15] And this is a good time to run it
+[01:11:17] because we've just introduced our first
+[01:11:19] real back-end and data layer. To be able
+[01:11:22] to test it, we have to commit our work
+[01:11:24] and push it over to GitHub. So, head
+[01:11:26] over to github.com/new
+[01:11:29] and create a new repository. I'll call
+[01:11:32] an Atelier Store and I'll create it
+[01:11:34] under my own profile. Once it is done,
+[01:11:37] we can copy the URL and we can tell
+[01:11:39] Claude to commit and push all the
+[01:11:42] existing code to this GitHub repo. And
+[01:11:46] it should be able to do that nicely for
+[01:11:48] us, but we want to turn on the plan mode
+[01:11:51] when we run that. And just switch over
+[01:11:53] to auto mode.
+[01:11:54] And I like how it's going to check
+[01:11:56] whether the .env is not included as part
+[01:11:59] of the push. While that is happening,
+[01:12:01] you can head over to Code Rabbit by
+[01:12:03] clicking the link in the description.
+[01:12:05] You can start using it completely for
+[01:12:07] free, but I've also got a special
+[01:12:09] discount code for you. You can use JSMCR
+[01:12:13] as the discount code, and the first 50
+[01:12:15] new users will get Code Rabbit Pro Plus
+[01:12:18] completely for free, which also gives
+[01:12:20] you more deep scan runs for bigger, more
+[01:12:22] ambitious projects. So, grab it while
+[01:12:25] all those spots are available. But for
+[01:12:26] now, let's go ahead and sign in using
+[01:12:29] GitHub. Once you're there, you can
+[01:12:31] connect a repository by adding it right
+[01:12:33] here.
+[01:12:34] In this case, I'm going to give it
+[01:12:35] access to the specific repository, the
+[01:12:38] Atelier Store, and I'll click install
+[01:12:41] and authorize. Once it's there, you
+[01:12:43] should be able to see it right here.
+[01:12:45] Now, back on the VS Code side, as you
+[01:12:47] can see, as per our rule, it's asking us
+[01:12:51] whether we want to allow to push over to
+[01:12:53] GitHub, which I'll say yes.
+[01:12:55] It pushed over to main, so if you head
+[01:12:57] over here, you should be able to see all
+[01:12:59] your code right here.
+[01:13:01] You can clean it up a bit by hiding the
+[01:13:03] releases, deployments, and packages,
+[01:13:05] giving it a short description such as a
+[01:13:07] luxury brand storefront.
+[01:13:11] We can enter the website. As soon as we
+[01:13:13] deploy it, we'll be able to enter the
+[01:13:15] real deployed URL. For now, I'll put the
+[01:13:17] link to jsmasters.com.
+[01:13:19] And here you can put something like
+[01:13:21] Next.js, Cloud, or whatever else you
+[01:13:24] want to add. Then head over to Code
+[01:13:26] Rabbit.
+[01:13:27] And under security, you can head over to
+[01:13:30] AI Deep Scan. Currently, we have three
+[01:13:33] deep scans, so let's scan a repository.
+[01:13:36] In this case, we're going to pick the
+[01:13:38] one that I chose. Some estimated credits
+[01:13:40] are going to be right here, and then we
+[01:13:42] can scan it. The scan has started, and
+[01:13:45] we can see that right here.
+[01:13:47] Now, there's one thing that I want to
+[01:13:48] point out right here. And that is that
+[01:13:50] I'm not going to intentionally introduce
+[01:13:52] a vulnerability just so something
+[01:13:54] dramatic appears on screen.
+[01:13:56] I want to see what it finds in the
+[01:13:58] application that we've genuinely built
+[01:14:00] using Cloud. Deep Scan will look across
+[01:14:03] a repository rather than only examining
+[01:14:06] one isolated file or diff, so it can
+[01:14:09] reason about how different parts of the
+[01:14:11] application connect and surface security
+[01:14:13] problems that may span several files.
+[01:14:17] Now, let's give it some time until it
+[01:14:18] finishes. Now, about 10 minutes in, the
+[01:14:21] deep search is now complete. So, let's
+[01:14:24] open it up and take a look at what it
+[01:14:26] found. If we expand the scan details, we
+[01:14:29] can see three findings. One medium, two
+[01:14:32] low. No secrets were leaked, but under
+[01:14:35] vulnerabilities, we can see three. And
+[01:14:38] what's funny is that earlier I said that
+[01:14:40] I wasn't going to plant a vulnerability
+[01:14:42] just to have something dramatic on the
+[01:14:44] screen, but it turns out I didn't need
+[01:14:47] to. These are real findings in code that
+[01:14:51] we genuinely built in this video. Don't
+[01:14:53] just look at the count and panic, and
+[01:14:55] don't automatically tell Claude to fix
+[01:14:58] everything. We want to triage first.
+[01:15:00] Let's start with the highest severity,
+[01:15:03] and for each finding, decide is this
+[01:15:05] real? Is it relevant? And does it need
+[01:15:08] fixing now?
+[01:15:10] The first finding is the weak secret.
+[01:15:14] This medium finding right here says that
+[01:15:16] the application accepts any better off
+[01:15:20] secret without checking whether it's
+[01:15:22] actually a strong secret. Now, why does
+[01:15:25] that matter? Well, that secret signs
+[01:15:28] authentication tokens. If a deployment
+[01:15:30] ever uses something guessable there, an
+[01:15:33] attacker can forge those tokens. And
+[01:15:36] Code Rabbit even traced the specific
+[01:15:38] path a forged change email verification
+[01:15:41] token that ends with the attacker owning
+[01:15:44] the victim's account.
+[01:15:45] Notice what kind of finding this is.
+[01:15:47] There is no bug in our code today. It's
+[01:15:50] a missing guardrail, and it becomes a
+[01:15:52] real vulnerability the day someone
+[01:15:54] deploys this with a lazy secret.
+[01:15:56] Exploitability right here is marked
+[01:15:58] difficult, but the impact is account
+[01:16:01] takeover, which is why it's the only
+[01:16:03] medium in this list. And there's a bit
+[01:16:06] of irony right here because our
+[01:16:08] permission rules stopped Claude from
+[01:16:10] ever reading the secret, but nothing in
+[01:16:13] the application ever checked whether the
+[01:16:15] secret is any good. So, let's bring this
+[01:16:17] into Claude code.
+[01:16:19] What you can do is just say fix right
+[01:16:21] here, and if you have fixed enabled for
+[01:16:23] this organization, Claude code will be
+[01:16:25] able to automatically apply it. Else,
+[01:16:28] you can just share this for agents, head
+[01:16:30] over into Claude code by opening the
+[01:16:32] terminal, and then pasting it in. It
+[01:16:35] explains what the issue is,
+[01:16:38] and specifies how to fix it. You can
+[01:16:41] either pass it in like that or just tell
+[01:16:43] it something like this. The application
+[01:16:46] accepts any explicitly configured better
+[01:16:48] auth secret. While the authentication
+[01:16:50] dependency only warns about short or low
+[01:16:53] entropy values. A guessable shared
+[01:16:55] secret allows attackers to forge
+[01:16:57] authentication-related tokens. And then
+[01:16:59] we can ask it to investigate whether
+[01:17:01] this is accurate for our own current
+[01:17:03] better auth setup and explain the risk
+[01:17:05] in the context of this application first
+[01:17:08] without modifying anything yet.
+[01:17:10] In your case, it's going to be enough if
+[01:17:12] you just copy this and paste it in. But
+[01:17:14] I want to investigate this first and
+[01:17:16] then get back to you with more
+[01:17:17] information on whether this really is
+[01:17:20] that critical. And then if Claude
+[01:17:22] confirms it, we can easily fix it. Very
+[01:17:24] quickly, the answer is in. It told me
+[01:17:27] that it traced this through the
+[01:17:28] installed better auth source. The report
+[01:17:30] is partly accurate. The mechanism is
+[01:17:32] real, but its premise doesn't match this
+[01:17:34] deployment and it understates one thing
+[01:17:37] while oversaturating another.
+[01:17:39] The mechanism is real. It found it. It
+[01:17:41] means a session for the victim and
+[01:17:43] rewrites their email. So anyone who
+[01:17:46] knows the secret forges that token and
+[01:17:49] takes that account over.
+[01:17:51] One thing that the report gets more
+[01:17:52] right than I'd guessed is that this
+[01:17:54] branch never checks the option user
+[01:17:56] change email enabled as that gate only
+[01:17:59] exists on post change email.
+[01:18:01] But that premise is wrong for us and the
+[01:18:03] reality is worse.
+[01:18:05] The report describes any explicitly
+[01:18:07] configurable guessable secret and we
+[01:18:09] don't have one. Better auth secret is
+[01:18:11] present but empty. So create context
+[01:18:14] falls through. That's a default secret,
+[01:18:17] an exported constant in the
+[01:18:19] in the published NPM package. It's
+[01:18:21] publicly known. So this definitely is
+[01:18:24] something to fix. We currently don't
+[01:18:26] have any users, but as soon as we make
+[01:18:28] this application live, this is a real
+[01:18:30] risk. So let's simply tell it to fix it.
+[01:18:34] And there Here go. The vulnerability is
+[01:18:36] now fixed. Now, if the secret is unset,
+[01:18:39] we'll get this result. If it's the
+[01:18:41] default, we'll say that this is not
+[01:18:43] good. If it's under 32 characters, we'll
+[01:18:45] say must be at least 32. And if it's a
+[01:18:48] repeated filler, well, we can also
+[01:18:50] disqualify it. So, it'll only work if
+[01:18:53] it's an OpenSSL randomized base 64
+[01:18:56] 32-character string. Perfect. So, let's
+[01:18:59] generate one by heading over into a new
+[01:19:02] terminal and run OpenSSL rand base 64.
+[01:19:06] This will give you a string which we can
+[01:19:08] now put into our .env under the better
+[01:19:11] auth secret and it'll work. So, we can
+[01:19:14] consider this one fixed. Now, the next
+[01:19:16] finding is a low severity and honestly,
+[01:19:20] I really like it.
+[01:19:21] The home page has a newsletter sign up
+[01:19:23] form. So, when Claude built that page
+[01:19:26] back in the permission lesson, it
+[01:19:28] scaffolded the form with the action
+[01:19:31] hash.
+[01:19:32] Something that looks like this.
+[01:19:35] And it has no method.
+[01:19:37] It's just placeholder code, but HTML has
+[01:19:40] a default. A form without a method
+[01:19:43] submits a get request, which means that
+[01:19:46] every email address typed into that form
+[01:19:48] gets appended to the URL. Into the
+[01:19:51] address bar, the browser history, and
+[01:19:53] our server logs. So, think about what
+[01:19:56] just happened.
+[01:19:57] AI-generated placeholder code sitting on
+[01:20:00] the home page quietly leaking subscriber
+[01:20:02] emails.
+[01:20:04] I mean, nothing crashed per se, but this
+[01:20:06] is exactly the kind of thing that an
+[01:20:08] independent scan catches.
+[01:20:10] And with a click of And if I took a
+[01:20:12] quick glance, I would have missed it.
+[01:20:15] So, I'm going to share this for agent.
+[01:20:17] And then back into the Claude code
+[01:20:19] terminal,
+[01:20:21] we can just paste it and we'll tell it
+[01:20:23] to fix it.
+[01:20:24] Fix this, but before I run it, I also
+[01:20:27] want to take a look at the next one.
+[01:20:30] That's going to be the last one right
+[01:20:31] here about information disclosure. And
+[01:20:34] right now what's happening is that
+[01:20:36] signing up with an email that already
+[01:20:37] has an account returns a specific error
+[01:20:40] while a new email succeeds. So, anyone
+[01:20:43] can probe our sign-up endpoint and
+[01:20:45] figure out which email addresses have
+[01:20:48] accounts on this store.
+[01:20:50] Is that a real issue? Yep. Is it
+[01:20:53] critical for us today? Well, that is
+[01:20:55] where you have to think instead of just
+[01:20:57] auto fix it.
+[01:20:59] The complete fix is requiring email
+[01:21:01] verification so that every sign-up
+[01:21:03] attempt looks identical from the
+[01:21:05] outside.
+[01:21:06] But, that needs an email sender which we
+[01:21:08] deliberately kept out of this build for
+[01:21:10] now. If you just add an email service
+[01:21:13] onto this project right now mid-lesson
+[01:21:15] just to close a low severity finding,
+[01:21:17] well, that'll be exactly the kind of
+[01:21:19] scope creep that we've been avoiding all
+[01:21:22] this course. So, an honest engineering
+[01:21:24] answer is that not every finding gets
+[01:21:27] fixed the moment it appears. Some get
+[01:21:30] fixed now like the one that I sent over
+[01:21:32] Claude to fix. The first medium one and
+[01:21:35] the second low severity one, but some
+[01:21:37] will get a note that I will keep either
+[01:21:40] in my mind or on a post-it next to me
+[01:21:42] and then later on we can fix it. But,
+[01:21:45] what you never want to do is just
+[01:21:47] silently ignore it.
+[01:21:49] Okay, so let's summarize what just
+[01:21:51] happened here. Code Rabbit found three
+[01:21:53] issues and explained exactly why each
+[01:21:56] one matters. Claude then investigated
+[01:21:58] each one inside the code base, confirmed
+[01:22:01] them, and implemented the fixes.
+[01:22:04] And you made the decision in between
+[01:22:06] whether to fix now or document it for
+[01:22:09] later. That's two independent systems
+[01:22:11] and you are in the middle. It's a much
+[01:22:14] healthier setup than just letting one
+[01:22:16] model write the entire application and
+[01:22:18] then asking it, is everything good? So,
+[01:22:20] after it implemented, let's just go
+[01:22:22] ahead and tell it to commit and push the
+[01:22:26] changes.
+[01:22:27] This will now be chained, so as soon as
+[01:22:29] it is done, we'll be able to take a look
+[01:22:30] at the code changes on GitHub. And
+[01:22:32] alongside this, Code Rabbit also reviews
+[01:22:35] pull request as code comes in. For
+[01:22:38] bigger teams, there's also triage, which
+[01:22:41] surfaces the changes that need attention
+[01:22:43] first. So, go ahead and check out all
+[01:22:45] that it does. I personally use Code
+[01:22:47] Rabbit on jsmastery.com.
+[01:22:49] That's our official platform repo, so I
+[01:22:52] highly recommend it. The link is going
+[01:22:54] to be in the description. But now, as
+[01:22:56] we're pushing the final changes, I want
+[01:22:58] to quickly continue where we left off.
+[01:23:00] And if I remember correctly, that was
+[01:23:03] the talk about context window and
+[01:23:05] context wrought. In this case, we've
+[01:23:08] been speaking with this particular agent
+[01:23:10] for a long time.
+[01:23:13] And sure, we still haven't filled out
+[01:23:15] more than 20% of its context window, but
+[01:23:18] I think it's about time that we reduce
+[01:23:20] the clutter because we are done with
+[01:23:22] fixing the security issues. So, there
+[01:23:24] are two options. You can either use
+[01:23:27] compact,
+[01:23:29] which frees up the context by
+[01:23:30] summarizing the conversation so far,
+[01:23:33] or you can also run clear, which we have
+[01:23:36] seen before. This Claude session did a
+[01:23:38] lot, so let's go ahead and compact it.
+[01:23:41] This will keep the useful parts of the
+[01:23:43] current work while reducing the amount
+[01:23:45] of conversation that Claude is carrying.
+[01:23:49] It'll take some time, and then you'll
+[01:23:51] still be able to continue on the same
+[01:23:52] conversation but with less clutter. To
+[01:23:55] be honest, I don't use compact as often.
+[01:23:59] You only want to use this when you're
+[01:24:01] working on the same work, but you need
+[01:24:03] smaller context. But in most cases, when
+[01:24:06] you fill up the context, you'll already
+[01:24:08] be done with the feature implementing,
+[01:24:10] so you can just run clear and start from
+[01:24:13] a new session. And in this lesson, the
+[01:24:15] thing that filled up the context was us
+[01:24:18] using the plan mode to plan our entire
+[01:24:20] database. But while we're compacting the
+[01:24:23] conversation right here, I want to tell
+[01:24:25] you to not use the plan mode for
+[01:24:28] everything.
+[01:24:29] If the task is something like change the
+[01:24:31] heading or add more spacing here,
+[01:24:34] just do it. Plan mode is useful when the
+[01:24:36] approach itself needs to review.
+[01:24:39] Things like the database changes,
+[01:24:41] authentication, migrations, large
+[01:24:44] refactors, or changes across several
+[01:24:47] parts of the system.
+[01:24:48] But, if the change is obvious, don't add
+[01:24:51] another step just because the plan mode
+[01:24:52] exists. And for more complex things,
+[01:24:55] there's something on top of plan mode.
+[01:24:58] Uh let me explain this in a read me
+[01:25:00] right here. Plan mode works well when
+[01:25:02] you already know what you want and
+[01:25:04] Claude needs to figure out how to
+[01:25:06] implement it.
+[01:25:07] Something like add products, categories,
+[01:25:10] and stock using Postgres and Drizzle.
+[01:25:13] That's clear enough. But, something like
+[01:25:15] build proper inventory management is
+[01:25:19] much more vague.
+[01:25:20] Does it mean multiple warehouses,
+[01:25:23] reservations,
+[01:25:25] low stock alerts,
+[01:25:28] inventory history, or more?
+[01:25:30] Well, that's where I separate the
+[01:25:32] problem further inside of Agentic
+[01:25:34] Engineering skills.
+[01:25:36] As I told you already, it's an open
+[01:25:38] source repo.
+[01:25:39] And specifically, the skill in question
+[01:25:41] right here would be the scope skill. So,
+[01:25:45] head over here into scope just to show
+[01:25:47] you.
+[01:25:48] And what the scope skill does is to turn
+[01:25:51] a product idea into a living core scope
+[01:25:54] in the doc scope and keep it current.
+[01:25:57] You can use it for planning a new
+[01:25:59] product or a new slice, which would be a
+[01:26:01] feature. You can use it to plan one
+[01:26:03] feature specifically, or run it with no
+[01:26:06] arguments to reconcile after shipping
+[01:26:08] and queue what is next. So, basically,
+[01:26:10] it's a seed for what to build.
+[01:26:14] Then, there's also the architect skill,
+[01:26:16] which works with you through the
+[01:26:17] important technical decisions, and then
+[01:26:20] the develop skill that builds. So,
+[01:26:22] basically, we use the scope skill to
+[01:26:25] challenge the idea before writing any
+[01:26:28] code.
+[01:26:29] Then, we use the architect skill, this
+[01:26:32] one right here,
+[01:26:34] to ask what important technical
+[01:26:36] decisions need to be made. And finally,
+[01:26:39] we can use the plan mode to check how
+[01:26:41] should this specific change be
+[01:26:43] implemented into the current code base.
+[01:26:46] You don't need all of these at every
+[01:26:48] step for every feature.
+[01:26:50] But once you're working on larger
+[01:26:52] applications, that separation becomes
+[01:26:54] really useful. The workflow itself is
+[01:26:57] completely free and open source, but if
+[01:26:59] you want to learn how to use it with
+[01:27:00] Claude Code,
+[01:27:02] then you can check out the Agentic
+[01:27:04] Engineering course.
+[01:27:05] At this point, all the pieces you've
+[01:27:07] learned are starting to work together.
+[01:27:09] Claude and D keeps the important project
+[01:27:12] rules.
+[01:27:13] Permissions, right here, control what
+[01:27:15] Claude can or must not do.
+[01:27:18] Plan mode lets you review important
+[01:27:21] changes before implementation. Compact
+[01:27:23] helps when a long task starts filling
+[01:27:25] the context. You can run context to see
+[01:27:29] what is filling the context, and
+[01:27:31] finally, the clear command gives you a
+[01:27:33] fresh start when the new task is
+[01:27:35] unrelated. That's the pattern you want
+[01:27:38] to build.
+[01:27:39] Knowing when each one is useful while
+[01:27:42] you're actually building.

@@ -1,0 +1,72 @@
+# Demo: levelling the bids  [00:08:56 - 00:11:27]
+[00:08:57] the demo, here's a demo project with
+[00:09:00] example project documents like the
+[00:09:02] specification, the contractor drawings,
+[00:09:05] plus the scopes of work for a packages
+[00:09:07] I've sent out to subcontractors already
+[00:09:09] and three responses from those
+[00:09:11] subcontractors with their prices and
+[00:09:13] conditions.
+[00:09:14] Now, I want to know which subcontractor
+[00:09:16] is going to be my best choice. So all I
+[00:09:19] do in this case is go forward estimator
+[00:09:23] and you can see that my estimator plugin
+[00:09:25] has popped up which contains all of
+[00:09:27] those skills and that process that we've
+[00:09:29] been through before.
+[00:09:30] When I click it, it'll turn blue. So now
+[00:09:32] I know I'm working within my estimator
+[00:09:34] skill. And very simply, what I want to
+[00:09:36] do is I'll just type level
+[00:09:40] the three subcontractor bids. I'll fire
+[00:09:44] this off and what I've done is
+[00:09:47] essentially I've connected this folder,
+[00:09:49] this project inside of Claude to the
+[00:09:52] SharePoint and my project folder there.
+[00:09:54] And I know I've only got three
+[00:09:55] subcontractor bids in there, so it's
+[00:09:57] going to understand what I really mean.
+[00:09:59] Let's say you have three subcontractor
+[00:10:01] bids for just your fencing scope of
+[00:10:04] works, then you would just say that to
+[00:10:05] you and say level my subcontractor bids
+[00:10:07] for my fencing.
+[00:10:09] Or if they're still in your email, you
+[00:10:10] can essentially just say, hey, level the
+[00:10:13] subcont to visit in my email, and it'll
+[00:10:15] go ahead and find that. It's going to
+[00:10:17] follow the workflow we built previously,
+[00:10:19] and you can see it's using those
+[00:10:20] connectors. It's using those tools to go
+[00:10:23] and find the documents that it actually
+[00:10:24] needs. So it will jump back once it's
+[00:10:27] finished. Now it's come back to us, and
+[00:10:29] I actually forgot that I also had the
+[00:10:30] landscaping bids in there as well. So it
+[00:10:33] separated them both out. There's three
+[00:10:35] in each, and so you can really see how
+[00:10:37] it's gone ahead and followed that
+[00:10:38] process. And then down the bottom here,
+[00:10:41] so it's giving me a summary here, and
+[00:10:42] then I've got my outputs here, one for
+[00:10:44] the landscaping and one for the fencing.
+[00:10:47] And they're in the spreadsheet in the
+[00:10:48] format that I like. Now, I won't go too
+[00:10:50] detailed into exactly what this is
+[00:10:52] because that's not the point of this
+[00:10:54] video. But as you can see, it's come out
+[00:10:56] in the format that I like. It's compared
+[00:10:58] the different areas that I like, and I
+[00:11:00] can see them directly against each
+[00:11:02] other, as well as the different
+[00:11:04] conditions and what's been put in there
+[00:11:07] and approved there. So that's the great
+[00:11:08] thing about having an estimator agent. I
+[00:11:10] gave it very, very little information or
+[00:11:13] very small prompt to start with, but
+[00:11:15] because I have all of my preferences, my
+[00:11:17] templates, my knowledge all connected to
+[00:11:19] it from the start, what I get is exactly
+[00:11:21] what I wanted.
+[00:11:22] And it will do that every single time
+[00:11:25] because of the system that built around

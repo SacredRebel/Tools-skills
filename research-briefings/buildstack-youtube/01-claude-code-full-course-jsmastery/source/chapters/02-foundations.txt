@@ -1,0 +1,479 @@
+# Foundations  [00:04:59 - 00:24:02]
+[00:05:00] So, what is Claude code?
+[00:05:03] You can already open Claude, ask it
+[00:05:05] coding questions, give it files, and
+[00:05:08] build things with it.
+[00:05:09] So, you might be thinking,
+[00:05:11] "Why do you need Claude code?"
+[00:05:14] Well, Claude code can work directly
+[00:05:16] inside your development environment.
+[00:05:18] You open your project, run Claude code,
+[00:05:22] and it can read files, search through
+[00:05:24] your code base, edit code, run terminal
+[00:05:27] commands, use Git, run tests, and check
+[00:05:30] whether its own changes actually worked.
+[00:05:33] Imagine you're building the e-commerce
+[00:05:35] app in this course, and customers can
+[00:05:37] add more units to their cart than you
+[00:05:40] actually have in stock. Instead of
+[00:05:42] finding the cart logic yourself, copying
+[00:05:46] it into Claude and explaining everything
+[00:05:48] around it, you could simply say,
+[00:05:50] "Customers can add more units to their
+[00:05:52] cart than what we have in stock."
+[00:05:55] Find out why and fix it.
+[00:05:58] Claude can then search for the cart
+[00:06:00] logic, inspect both your product and
+[00:06:03] inventory code, follow the flow, make
+[00:06:05] the necessary change, and then run the
+[00:06:08] tests. That's what makes Claude Code an
+[00:06:11] agentic coding tool.
+[00:06:13] The Claude model is still doing the
+[00:06:16] reasoning underneath,
+[00:06:17] but Claude Code gives that model the
+[00:06:20] tools, project context, and environment
+[00:06:23] it needs to actually work on your code.
+[00:06:27] That's the important difference. So,
+[00:06:29] wait, does it mean that Claude can see
+[00:06:32] my private code?
+[00:06:34] Yes, Claude Code can read files inside
+[00:06:37] your project you've given it access to.
+[00:06:40] It searches your project locally rather
+[00:06:42] than first uploading and then indexing
+[00:06:45] the entire repository somewhere else.
+[00:06:48] But, when Claude needs the contents of a
+[00:06:50] file to reason about your task, relevant
+[00:06:53] information can still be sent to the
+[00:06:55] Claude model. So, Claude Code runs
+[00:06:58] locally does not mean that everything
+[00:07:01] always stays in my machine. If you're
+[00:07:03] working with private company code,
+[00:07:06] understand the data policy of the
+[00:07:07] account you're using, and follow
+[00:07:09] whatever rules your company has around
+[00:07:11] AI tools. And then, there's the obvious
+[00:07:14] next question. What about the .env?
+[00:07:17] Later on in this course, our e-commerce
+[00:07:19] app will contain a .env files with
+[00:07:22] things like a database URL, a better
+[00:07:25] auth secret, or even a Stripe secret
+[00:07:28] key. You shouldn't assume that Claude
+[00:07:30] automatically knows those values are
+[00:07:32] sensitive and should never touch them.
+[00:07:35] Claude Code has a permission system
+[00:07:37] where you can explicitly control what it
+[00:07:40] can read, edit, or execute.
+[00:07:43] You can block files such as the .env or
+[00:07:47] .env.anything,
+[00:07:49] secrets, or any kind of credentials, and
+[00:07:52] therefore control which tools Claude is
+[00:07:55] allowed to use. I'll show you how you
+[00:07:57] can set this up properly later in the
+[00:07:59] course. And we'll actually test it by
+[00:08:02] blocking an environment file, asking
+[00:08:04] Claude to read it, and checking whether
+[00:08:06] that access is refused. For now, just
+[00:08:10] remember that sensitive files should be
+[00:08:12] explicitly protected. Okay. Now, let's
+[00:08:16] talk about how Claude code actually
+[00:08:18] works.
+[00:08:20] Now that Claude can work directly inside
+[00:08:23] your project, how does it decide what to
+[00:08:26] do? Most tasks follow a simple loop.
+[00:08:29] Gather context, take action, and then
+[00:08:32] verify the result.
+[00:08:34] So, imagine one of your inventory tests
+[00:08:36] starts failing.
+[00:08:38] You ask, "Find out why the inventory
+[00:08:40] test is failing and fix it."
+[00:08:43] Claude might first run the test,
+[00:08:46] then read the error, then search for the
+[00:08:48] inventory logic, then inspect the
+[00:08:50] relevant files, then make a change, and
+[00:08:53] then run the test again. And if it still
+[00:08:55] fails, Claude gets new information from
+[00:08:58] that result and continues. That's the
+[00:09:01] basic example of an agentic loop.
+[00:09:04] And while this is happening, you'll
+[00:09:06] actually see the tools that Claude is
+[00:09:08] using. Read when it opens a file,
+[00:09:11] glob when it's looking for files
+[00:09:14] matching a pattern,
+[00:09:15] grep when it's searching through the
+[00:09:17] file contents,
+[00:09:18] edit when it's changing an existing
+[00:09:20] file, write when it's creating a file,
+[00:09:24] and bash when it's running something in
+[00:09:26] your terminal, such as pnpm build, test,
+[00:09:29] or git status.
+[00:09:30] And if Claude needs information from
+[00:09:33] outside your project, you may see web
+[00:09:35] search and web fetch.
+[00:09:38] Later, for example, Claude might use the
+[00:09:41] web to check the current drizzle
+[00:09:42] documentation or research a design
+[00:09:44] reference for the storefront. So, don't
+[00:09:47] only read Claude's final answer.
+[00:09:50] Watch what it's doing. If you see it
+[00:09:52] reading your product schema while
+[00:09:54] debugging stock, you know what it's
+[00:09:56] investigating.
+[00:09:58] And if you see tests running through
+[00:09:59] bash, you know it's verifying its work.
+[00:10:02] And if you see web search,
+[00:10:04] it looks like Claude decided it needed
+[00:10:05] information from outside the project,
+[00:10:08] maybe from Stack Overflow, who knows.
+[00:10:10] And you can totally interrupt Claude
+[00:10:12] while it's working. If it makes a wrong
+[00:10:15] assumption or starts heading somewhere
+[00:10:17] else you don't want, correct it instead
+[00:10:19] of waiting for the entire task to
+[00:10:20] finish. You can do that by simply
+[00:10:22] pressing the escape key. Now, what can
+[00:10:25] Claude code do by default?
+[00:10:27] Before you add any skills, MCP servers,
+[00:10:30] sub agents, or anything more advanced,
+[00:10:33] Claude code can already do you a lot.
+[00:10:36] It can read, create, and edit files,
+[00:10:39] search through your code base, run shell
+[00:10:41] commands, start servers, run tests, work
+[00:10:44] with Git, search the web, fetch
+[00:10:46] documentation, and use the supported
+[00:10:48] code intelligence, such as errors,
+[00:10:51] definitions, and references. That's
+[00:10:53] already enough to build a large part of
+[00:10:56] the e-commerce app in this course.
+[00:10:58] And you'll learn each of these in more
+[00:11:00] detail as they start helping you build
+[00:11:02] faster. So,
+[00:11:04] let's install it. Claude code is
+[00:11:06] available in several places, including
+[00:11:08] the terminals, IDEs, desktop, and the
+[00:11:11] web. For this course, I'll start mostly
+[00:11:14] from the terminal because it makes it
+[00:11:16] very easy to see what Claude is actually
+[00:11:18] doing. So, head over to Claude code
+[00:11:21] website and follow the instructions for
+[00:11:23] your operating system. Once you install
+[00:11:25] it, you can verify it by running Claude
+[00:11:28] {dash} {dash} version.
+[00:11:30] And if you'd rather work inside an
+[00:11:32] editor, Claude Code is also available
+[00:11:34] through supported IDE integrations such
+[00:11:37] as VS Code, and you can use it through
+[00:11:39] compatible editors like Cursor as well.
+[00:11:42] Once we check it out in the terminal, I
+[00:11:44] would highly recommend that you also
+[00:11:45] download Claude Code as a VS Code
+[00:11:48] extension and then check it out there.
+[00:11:50] It has a bit of a friendlier UI. And as
+[00:11:53] I said, there are also web, desktop, and
+[00:11:56] even remote ways to use Claude Code such
+[00:11:58] as from your phone. But you don't need
+[00:12:00] to learn every option right now.
+[00:12:02] Either way, the core workflow is the
+[00:12:05] same and we'll use other surfaces later
+[00:12:07] on when they actually become useful.
+[00:12:10] Another important question is how do you
+[00:12:12] access Claude Code? Well, the exact
+[00:12:15] plans and usage limits can change over
+[00:12:18] time, so understand what they offer and
+[00:12:20] see what's enough for you.
+[00:12:22] You can use Claude Code through
+[00:12:24] supported Claude subscription plans.
+[00:12:26] There's even team or organization plans
+[00:12:29] or through API-based billing through the
+[00:12:31] Claude console.
+[00:12:33] If you're learning and building normal
+[00:12:35] projects, a subscription will give you
+[00:12:37] predictable usage, so definitely start
+[00:12:39] there. And if you're using Claude Code
+[00:12:41] heavily every day on bigger projects or
+[00:12:44] longer sessions, you'll naturally need a
+[00:12:46] higher tier.
+[00:12:48] And API billing charges per token
+[00:12:51] instead of a subscription allowance.
+[00:12:53] That's usually the right choice for
+[00:12:55] automation and CI pipelines, not for
+[00:12:57] following a course because heavy
+[00:12:59] interactive sessions add up quickly when
+[00:13:02] you're paying per token. And that's
+[00:13:04] really all you need to know for this
+[00:13:05] course. Check out Anthropic's current
+[00:13:07] pricing page whenever you're choosing a
+[00:13:09] plan because details can change.
+[00:13:12] So now, let's actually use Claude Code.
+[00:13:15] Create an empty folder on your desktop,
+[00:13:17] MKDIR,
+[00:13:19] and call it Atelier Store. We're going
+[00:13:22] to build an e-commerce store for a
+[00:13:24] luxury brand like Gucci, for example.
+[00:13:27] So, create it and then see the over into
+[00:13:30] it. Once you do, we can actually open
+[00:13:32] that folder up within VS Code. And we're
+[00:13:35] in. Then, we can start Claude Code.
+[00:13:39] I will open up my terminal and expand
+[00:13:41] it, and then within it, simply run
+[00:13:44] Claude.
+[00:13:45] The first time you use it, you'll be
+[00:13:47] asked to sign in.
+[00:13:49] So, sign in. And then, you'll be asked
+[00:13:51] whether you trust this folder.
+[00:13:54] I'll say yes, we trust it.
+[00:13:56] And then, you're in.
+[00:13:58] When you take a first look at it, it
+[00:14:00] seems like there's a lot of stuff
+[00:14:01] happening right here.
+[00:14:03] If this looks daunting,
+[00:14:05] I would highly recommend hitting over to
+[00:14:07] extensions
+[00:14:08] and then search for Claude Code.
+[00:14:11] I can even update it right here. It's a
+[00:14:13] super popular Visual Studio Code
+[00:14:15] extension
+[00:14:17] that you can open up by simply pressing
+[00:14:19] command shift P
+[00:14:20] and searching for Claude Code.
+[00:14:23] It'll open up that same session that we
+[00:14:25] saw right here as part of our UI. And as
+[00:14:29] you can see, we need to be logged in, so
+[00:14:31] we can log in either through our
+[00:14:32] subscription or through the Entropic
+[00:14:34] console.
+[00:14:36] In this case, most likely, you have an
+[00:14:38] active subscription, so let's go with
+[00:14:40] that. It'll open up a new browser
+[00:14:41] window, so simply continue with
+[00:14:43] whichever provider you chose.
+[00:14:45] And then, you're in.
+[00:14:47] As you can see here, you can see the
+[00:14:49] model you're using.
+[00:14:51] You can see the permissions and modes,
+[00:14:53] such as whether you're in auto, plan,
+[00:14:55] edit automatically, and so on. And you
+[00:14:57] can also upload some files or run some
+[00:15:00] additional commands.
+[00:15:02] Anything that you can do within
+[00:15:03] terminal, you can also do right here
+[00:15:05] using the Claude Code VS Code extension.
+[00:15:08] So, from this point onward, whether
+[00:15:10] you're following along through a
+[00:15:11] terminal or through the extension,
+[00:15:13] either way works. I might even switch
+[00:15:16] between the two.
+[00:15:17] Now, here it says not logged in, but we
+[00:15:20] just logged in through our extension, so
+[00:15:22] if I just rerun Claude, it should be
+[00:15:24] able to get access to our account. And
+[00:15:27] we're in.
+[00:15:28] Here, you can see which model we're
+[00:15:30] using, and which effort is currently
+[00:15:32] selected. Here, you can see some tips on
+[00:15:35] how we can switch the model anytime by
+[00:15:37] running the model command, and then
+[00:15:39] switching between different models. At
+[00:15:41] the bottom, you can also see which model
+[00:15:42] you're using, how much of the context
+[00:15:44] you have spent, and on which mode you're
+[00:15:46] on. You can hold the shift tab to cycle
+[00:15:48] between different modes. But yeah, let's
+[00:15:50] give Claude the first real task.
+[00:15:54] Let's tell it to set up a new Next.js
+[00:15:58] e-commerce app in this folder using
+[00:16:02] TypeScript,
+[00:16:04] Tailwind,
+[00:16:05] Better Auth,
+[00:16:07] Drizzle ORM, and Postgres via Neon. I'll
+[00:16:11] hold the shift key to be able to enter a
+[00:16:13] couple of empty spaces, and tell it to
+[00:16:16] only create the initial project
+[00:16:19] structure, dependencies,
+[00:16:22] configuration, .env example, and minimal
+[00:16:26] integrations.
+[00:16:28] I'll tell it very clearly, do not build
+[00:16:32] e-commerce features, full auth flows,
+[00:16:36] schemas, UI, payments, or deployment.
+[00:16:40] That's going to come in later.
+[00:16:43] So yeah, this is going to be our first
+[00:16:45] prompt.
+[00:16:46] So, just press enter and watch what
+[00:16:50] Claude does. You'll probably see a lot
+[00:16:52] of different commands like bash, write,
+[00:16:55] read, and edit as it creates the
+[00:16:57] project, installs packages, and checks
+[00:17:00] its work. This is the agentic loop that
+[00:17:03] you just learned about happening on the
+[00:17:06] actual app you're going to be building
+[00:17:08] throughout this course. If you want to,
+[00:17:10] you can also expand specific pieces, and
+[00:17:13] you can see that here it used the bash
+[00:17:14] command to run something. Then, it's
+[00:17:17] installing off and DB dependencies. So,
+[00:17:20] let's give it some time until it
+[00:17:22] finishes running this command. And in
+[00:17:24] less than 2 and 1/2 minutes, it is done.
+[00:17:28] It's scaffolded the project, verified
+[00:17:30] it, and gave us info on the text stack
+[00:17:32] it used, as well as the files it
+[00:17:34] created.
+[00:17:35] So, what you just saw right here was
+[00:17:38] running Claude code interactively. You
+[00:17:41] can stop the current session by pressing
+[00:17:43] control C two times.
+[00:17:45] And if you run Claude, like we just ran
+[00:17:48] it right now, opens a new session that
+[00:17:50] stays active.
+[00:17:52] You give Claude a task, it works, you
+[00:17:55] respond, and the conversation continues.
+[00:17:58] But, you can also start Claude with the
+[00:18:00] first task already included.
+[00:18:02] You can do something like this.
+[00:18:04] Claude, explain how this project is
+[00:18:07] structured. That'll start the session,
+[00:18:10] and then automatically prompt the agent
+[00:18:12] to give you the answer.
+[00:18:13] And there you go. The answer is in. But,
+[00:18:16] in this way, the session will remain
+[00:18:18] active. So, you can continue speaking
+[00:18:21] with the agent. But, if you just want to
+[00:18:23] ask it something, and then call it a
+[00:18:25] day,
+[00:18:26] there's also a one-off mode,
+[00:18:30] where Claude performs a task, prints the
+[00:18:33] results, and then exits. You can use it
+[00:18:35] that way by adding the P tag, and then
+[00:18:38] asking it a specific question. If you do
+[00:18:41] that,
+[00:18:43] Claude will perform the task, print out
+[00:18:45] the result, and then exit.
+[00:18:48] There you go.
+[00:18:49] Back in the terminal. But, you can even
+[00:18:51] pipe something into it,
+[00:18:53] like this.
+[00:18:55] Tail N 200 app logs, Claude P find
+[00:19:00] anything unusual in these logs. So, if
+[00:19:02] there were some logs, it will be able to
+[00:19:05] go through it and share its output
+[00:19:07] directly into the terminal. This becomes
+[00:19:09] very useful later on for automation and
+[00:19:12] CI.
+[00:19:14] For now, just remember that Claude keeps
+[00:19:17] the session open and Claude {dash} P
+[00:19:20] runs one task and then exits. Then, the
+[00:19:23] next major question is which model
+[00:19:26] should you be using?
+[00:19:28] So, if you're within the Claude window
+[00:19:30] and you type {forward slash} model, you
+[00:19:33] can see which models are currently
+[00:19:35] available.
+[00:19:36] The exact model names will change over
+[00:19:38] time, so don't memorize the list from
+[00:19:41] this video. Instead, think about them in
+[00:19:44] terms of the task. Use a faster,
+[00:19:46] general-purpose model for normal
+[00:19:48] development, small fixes, and everyday
+[00:19:51] coding. Use a stronger reasoning model
+[00:19:54] when you're dealing with things like
+[00:19:55] architecture, difficult debugging,
+[00:19:58] larger refactors, or several systems
+[00:20:01] integrating at once.
+[00:20:02] For example, changing the layout of a
+[00:20:04] product card probably doesn't need your
+[00:20:07] strongest model. Figuring out how the
+[00:20:09] inventory should behave across the
+[00:20:11] database, storefront, and checkout,
+[00:20:13] well, that might need a stronger one.
+[00:20:16] So, yeah, whenever you want to switch
+[00:20:18] the model, you can simply use the
+[00:20:19] {forward slash} model command. But,
+[00:20:22] yeah, that's enough for now. You'll
+[00:20:24] understand the model choices much better
+[00:20:26] once you actually start working on the
+[00:20:28] harder parts of our e-commerce app. And
+[00:20:31] other than that, you don't need to know
+[00:20:33] 50 other commands. I will show you some
+[00:20:36] of the more important ones, but don't
+[00:20:38] try to remember all of them.
+[00:20:40] That's exactly why I included that free
+[00:20:42] cheat sheet in the description down
+[00:20:44] below, so you can open it up, have it
+[00:20:46] side by side. Whenever you need
+[00:20:48] something, you know where it is. And
+[00:20:50] with time, you'll naturally remember it.
+[00:20:52] So, you can start Claude like this.
+[00:20:56] You can start Claude with a task, as you
+[00:20:58] know. You can run one task and then exit
+[00:21:02] by using the {dash} P command.
+[00:21:05] You can also continue from your most
+[00:21:08] recent session by running Claude-c.
+[00:21:12] You can also resume an older session by
+[00:21:15] running Claude-r, and then you can
+[00:21:17] select which session you want to run.
+[00:21:19] You can see which other commands are
+[00:21:21] available by running Claude, and then
+[00:21:23] within it, you can run help. Here, you
+[00:21:25] can see all the information. And one
+[00:21:28] more, which is super important, is
+[00:21:31] forward-slash clear. But, the question
+[00:21:33] is, when should you use clear to start a
+[00:21:36] new session with an empty context? Well,
+[00:21:39] suppose that later on, you spend half an
+[00:21:41] hour debugging some authentication
+[00:21:44] connection.
+[00:21:45] Claude has read your auth code, seen
+[00:21:48] several errors, and tried a few
+[00:21:50] different approaches. Then, you suddenly
+[00:21:52] say, "Redesign the product cards."
+[00:21:55] Claude is still carrying all that
+[00:21:57] authentication conversation in the
+[00:21:58] current session. So, that information
+[00:22:01] probably isn't helping with the product
+[00:22:03] card task. That's when running clear is
+[00:22:06] useful,
+[00:22:07] as it gives you a fresh conversation.
+[00:22:10] You don't need to use it after every
+[00:22:11] task. Use it when you're moving onto
+[00:22:14] something genuinely unrelated.
+[00:22:17] You'll learn more about context
+[00:22:18] compaction and sub-agents later on.
+[00:22:22] Or, if you want to dive deeper, you can
+[00:22:23] check out the Agentic Engineering
+[00:22:25] course. I believe that under the third
+[00:22:27] module, I'm covering a lot of stuff
+[00:22:30] regarding your agents, like what the
+[00:22:32] agent sees, how they read your code
+[00:22:34] base, context windows, context rod,
+[00:22:37] topic switching, clearing versus
+[00:22:38] compacting, and much more.
+[00:22:41] But, yeah. Now that the initial setup is
+[00:22:43] finished, you can simply ask the agent
+[00:22:45] to explain the code base,
+[00:22:48] such as the architecture, technologies,
+[00:22:50] the main folders, and important parts
+[00:22:52] currently connect. Now, if you watch
+[00:22:54] Claude again, you'll probably see it use
+[00:22:57] bash, glob, or grep, as it searches
+[00:23:00] through the project and builds an
+[00:23:02] The point isn't only to read the final
+[00:23:04] explanation.
+[00:23:06] Pay attention to how Claude finds the
+[00:23:09] answer. That's one of the most useful
+[00:23:11] habits you can build while learning
+[00:23:13] Claude code. You should understand what
+[00:23:15] Claude code is doing even when Claude is
+[00:23:17] doing most of the actual file and
+[00:23:20] command work for you. But with this,
+[00:23:22] another problem appears immediately.
+[00:23:25] As the app grows, you don't want to keep
+[00:23:27] telling Claude some specific rules, like
+[00:23:30] use pnpm or we're using Drizzle.
+[00:23:35] Or this is how tests should run. Or to
+[00:23:39] keep the design consistent, Claude needs
+[00:23:42] a way to know those project instructions
+[00:23:45] every time you start a new session.
+[00:23:47] And that's exactly where the claude.md
+[00:23:52] or as of super recently agents.md, which
+[00:23:56] now Claude code is reading as well,
+[00:23:58] comes in. So, let's cover those in the
+[00:24:00] next lesson.

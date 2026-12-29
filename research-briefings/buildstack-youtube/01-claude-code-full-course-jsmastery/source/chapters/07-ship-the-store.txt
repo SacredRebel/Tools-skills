@@ -1,0 +1,318 @@
+# Ship the Store  [01:43:30 - 01:56:04]
+[01:43:31] At this point, you've learned quite a
+[01:43:33] few Cloud Code features individually.
+[01:43:36] Cloud MD for project context,
+[01:43:38] permissions for control, plan mode for
+[01:43:41] expensive decisions, and your own skills
+[01:43:44] for repeatable processes.
+[01:43:46] And our storefront looks like a real
+[01:43:49] store now.
+[01:43:50] But you still can't actually buy
+[01:43:53] anything.
+[01:43:54] We're missing authentication, a cart,
+[01:43:57] stock enforcement, checkout orders, and
+[01:44:00] the customer account. But here's the
+[01:44:02] thing.
+[01:44:03] Building all of that is the exact same
+[01:44:06] loop you've already learned over and
+[01:44:09] over. Describe the feature,
+[01:44:12] plan when the decision is expensive, and
+[01:44:15] let Cloud build, review, and verify it.
+[01:44:18] So, I'm not going to build it at you.
+[01:44:21] This is your assessment.
+[01:44:24] You're going to ship the rest of the
+[01:44:25] store yourself, and I'll give you
+[01:44:27] everything you need. Every prompt in
+[01:44:30] order in the free resources linked
+[01:44:32] below.
+[01:44:33] But before you start, let me show you
+[01:44:35] three things that make this assessment
+[01:44:38] much easier. Because you don't have to
+[01:44:40] do all of it with plain prompts. First,
+[01:44:43] the UI. You already built the build UI
+[01:44:47] skill in the last lesson.
+[01:44:49] The cart page, the account overview,
+[01:44:51] order history, those are exactly what
+[01:44:54] the skill is for.
+[01:44:55] So, you can just use the build UI skill
+[01:44:58] and tell it to build the cart page, or
+[01:45:03] build the account overview.
+[01:45:05] It is the same process, just a different
+[01:45:08] feature. And that's the whole point of
+[01:45:10] encoding your workflow into a skill.
+[01:45:12] This assessment will reuse it. But
+[01:45:15] second, you're going to have to work on
+[01:45:17] authentication. You could prompt it from
+[01:45:20] scratch,
+[01:45:21] but remember how skills work.
+[01:45:24] They don't have to come from you.
+[01:45:26] Libraries, such as BetterAuth, can
+[01:45:29] publish skills that teach agents how
+[01:45:31] their APIs and workflows are supposed to
+[01:45:34] be used.
+[01:45:36] So, BetterAuth does exactly that, so we
+[01:45:38] can install their skills.
+[01:45:40] Back within our application, you can
+[01:45:42] open up a new terminal window and run
+[01:45:44] MPX skills add BetterAuth skills, like
+[01:45:48] this.
+[01:45:49] It'll then ask you which skills you want
+[01:45:51] to install. You can install some
+[01:45:52] additional ones or just the core auth
+[01:45:55] skills, which I'll select. I'll select
+[01:45:57] it for my Claude code.
+[01:46:00] Press enter a few more times and they're
+[01:46:02] going to get installed immediately.
+[01:46:04] That'll install BetterAuth's official
+[01:46:06] skill pack. And you can even see that
+[01:46:08] right here, how we have our own skill,
+[01:46:11] we now also have this agents folder,
+[01:46:13] within it we have skills, and then there
+[01:46:16] are two skills. One is called create
+[01:46:18] auth and the other one is called
+[01:46:20] BetterAuth best practices.
+[01:46:22] Now that you know how to create your own
+[01:46:23] skill, you also should understand how
+[01:46:26] some other people or companies can
+[01:46:29] create their own skills maintained by
+[01:46:32] the developers who build a library and
+[01:46:34] instead of hoping Claude remembers
+[01:46:36] exactly how the latest version works,
+[01:46:38] the maintainers give your agent
+[01:46:41] instructions directly. And the habit
+[01:46:43] from the last lesson still applies. A
+[01:46:46] skill can contain instructions, scripts
+[01:46:49] and tools. These come from BetterAuth
+[01:46:51] itself, but always look at what you just
+[01:46:54] gave your agent. For example, make sure
+[01:46:56] that the skill will actually get
+[01:46:58] executed based on your prompt. Oh, and
+[01:47:00] one more tip when you do the auth part
+[01:47:02] of the assessment. Run it in plan mode
+[01:47:05] first. Authentication touches the
+[01:47:07] database, sessions, protected routes and
+[01:47:10] customer data, which is exactly what
+[01:47:12] kind of change the plan mode is for.
+[01:47:14] And I'll leave the exact planning prompt
+[01:47:16] in the resources down below. On top of
+[01:47:18] the skills that we have built and the
+[01:47:21] skills that you going to install,
+[01:47:22] there's also a third thing called
+[01:47:25] plugins.
+[01:47:27] In the same way that specific tools can
+[01:47:29] create their own skills, some more
+[01:47:31] well-established tools can publish
+[01:47:33] official Claude plugins.
+[01:47:36] The Stripe plugin, for example, which
+[01:47:38] we'll have to use for checkout, allows
+[01:47:40] Claude to connect to Stripe's MCP
+[01:47:42] server, enabling AI-assisted payment
+[01:47:45] integration development.
+[01:47:46] As a skill, it provides everything that
+[01:47:48] a skill does, such as best practices,
+[01:47:51] guidance for implementing checkout
+[01:47:53] flows, subscriptions, and more, as well
+[01:47:55] as more on top of it, such as helping
+[01:47:57] you avoid deprecated APIs and follow
+[01:48:00] Stripe's recommended patterns.
+[01:48:02] So, you can very easily install it by
+[01:48:04] copying this installation command.
+[01:48:07] You can do that in the terminal by
+[01:48:09] running Claude plugin install
+[01:48:11] stripe@claude-plugins-official.
+[01:48:14] And just press enter. It'll ask you
+[01:48:16] whether you want to install the plugin,
+[01:48:18] and very soon it'll be installed.
+[01:48:21] So, now if you run Claude,
+[01:48:24] and you run {forward slash} plugins,
+[01:48:27] you'll be able to see which plugins you
+[01:48:29] might have installed before. I have a
+[01:48:31] couple, but in this case, we are looking
+[01:48:33] for the Stripe plugin, which might
+[01:48:36] already be under installed. There we go.
+[01:48:40] You just need to press enter to
+[01:48:41] authenticated from Stripe. So, go ahead
+[01:48:44] and press authenticate, and it'll be
+[01:48:46] opened in a new browser window, where
+[01:48:48] you'll have to sign into your Stripe
+[01:48:50] account. Then, you'll have to enable
+[01:48:53] your MCP.
+[01:48:54] I'll do it for the test environment and
+[01:48:56] give it all the necessary permissions
+[01:48:58] and authorize.
+[01:49:00] And that's it. You can now close this
+[01:49:02] tab and return to Claude Code.
+[01:49:05] And just like that, you have
+[01:49:06] successfully authenticated your plugin.
+[01:49:09] So, now you know not only how to create
+[01:49:11] your own skills, but install other
+[01:49:13] people's skills, as well as plugins.
+[01:49:16] There's one small distinction between
+[01:49:18] the two. You can think of a skill as a
+[01:49:20] one reusable process, whereas a plugin
+[01:49:23] is a package that can include skills as
+[01:49:26] well as other Cloud Code capabilities,
+[01:49:29] such as MCPs.
+[01:49:31] And you can also browse what's installed
+[01:49:33] with the {forward slash} plugin command.
+[01:49:36] And same rule as always applies, don't
+[01:49:38] install random plugins. They can contain
+[01:49:42] much more than markdown, so trust where
+[01:49:44] they come from. So now you have
+[01:49:47] everything you need. Your BuildUI skill
+[01:49:49] for the pages, Better Auth community
+[01:49:51] skills for authentication, and Stripe's
+[01:49:53] official plugin for the checkout.
+[01:49:56] The full assessment is in the free
+[01:49:58] resource linked below.
+[01:50:00] It contains a couple of prompts in order
+[01:50:02] from authentication all the way to the
+[01:50:04] customer accounts. So build it, break
+[01:50:07] it, fix it, use the plan mode where the
+[01:50:09] decision is expensive, and skip it where
+[01:50:12] it isn't.
+[01:50:13] And that's where everything from this
+[01:50:14] course actually becomes yours.
+[01:50:17] If you're just following along, you're
+[01:50:19] not learning as much.
+[01:50:21] But now that you've been watching this
+[01:50:22] video for more than an hour, it's time
+[01:50:24] for you to actually give it a shot.
+[01:50:27] And when you're done, tell me in the
+[01:50:29] comments how it went. I do read all of
+[01:50:31] the comments.
+[01:50:33] Pause this video, do it, and then let's
+[01:50:35] continue together. So, how did it go?
+[01:50:38] After I ran a couple of these prompts,
+[01:50:41] the last step was to create and hook up
+[01:50:44] my Stripe account. Thankfully, that was
+[01:50:47] easy thanks to the Stripe package and
+[01:50:49] the CLI. So I was more or less able to
+[01:50:52] do it directly to the terminal, but I
+[01:50:54] simply got the Stripe secret key and
+[01:50:56] added it to the ENVs, so Cloud doesn't
+[01:50:58] have access to it. With that in mind,
+[01:51:01] our application now not only looks good,
+[01:51:04] but has a real database and a real
+[01:51:07] checkout where we can actually buy
+[01:51:09] stuff.
+[01:51:10] So let me add this to a bag. You can see
+[01:51:13] that now we can sign in. So, this is a
+[01:51:15] beautiful looking sign in page, which
+[01:51:17] looks exactly as I would expect it from
+[01:51:20] a luxury storefront. So, let me go ahead
+[01:51:23] and enter my contact information. In
+[01:51:25] this case, of course, we can't sign in
+[01:51:27] because we never created an account, but
+[01:51:29] let's go ahead and create one.
+[01:51:32] I'll call myself JS Mastery.
+[01:51:35] And I'll create a new account.
+[01:51:39] There we go. Looks like we are now
+[01:51:41] signed in successfully. So, we can go
+[01:51:43] ahead and add some items to the cart.
+[01:51:46] Let's go ahead and add this uh Bordeaux
+[01:51:48] croc embossed flap bag, close to 3,000
+[01:51:52] bucks.
+[01:51:53] As well as let's try to add something
+[01:51:56] else, maybe these sunglasses right here
+[01:52:00] or this card holder. Let's go with Oh,
+[01:52:02] it's sold out. This is nice. So, the
+[01:52:04] sold out functionality works as well.
+[01:52:07] And you can see that there's email me
+[01:52:09] when it returns functionality, which we
+[01:52:10] can implement later on as well.
+[01:52:13] Let's go with this backpack.
+[01:52:15] Okay, we have added those two to the bag
+[01:52:18] and you can now see how that looks like.
+[01:52:20] Only to modify the design slightly, so
+[01:52:22] it looks a bit better, but let's try to
+[01:52:25] proceed to the checkout. This actually
+[01:52:27] opens up a complete Stripe checkout in
+[01:52:31] sandbox mode. And oh my god, I would
+[01:52:34] never pay close to 5,000 bucks for a bag
+[01:52:38] and a backpack. But thankfully, I can
+[01:52:40] use my test card right here by just
+[01:52:42] pressing the letters four and two one
+[01:52:45] after another. And with that, we can now
+[01:52:47] pay.
+[01:52:48] In about a minute, it looks like it's
+[01:52:50] exceeded and we can see a thank you
+[01:52:52] page.
+[01:52:53] Of course, the next natural steps would
+[01:52:55] be to take a screenshot of this page
+[01:52:57] right here that says thank you, as well
+[01:53:00] as of the other pages that we have seen,
+[01:53:02] which don't look as good and then fix
+[01:53:05] the UI of them. But that will be super
+[01:53:08] simple. Like, I can remain on this page
+[01:53:10] right now, head over to the code, and
+[01:53:12] then simply drag and drop the photo
+[01:53:15] while holding the shift key,
+[01:53:17] and then tell it
+[01:53:18] the design seems off. Improve the UI of
+[01:53:25] the thank you page.
+[01:53:28] And we can say use front-end skills.
+[01:53:32] This should take about a minute, and
+[01:53:33] then without reloading, we should be
+[01:53:36] able to see this page get to its proper
+[01:53:38] look to match the rest of this beautiful
+[01:53:40] design. And it looks like it found it
+[01:53:43] pretty quickly. It'll load the design
+[01:53:44] skill before reworking the page and fix
+[01:53:47] it. And in about a minute, this is much
+[01:53:51] much better.
+[01:53:52] Or should I say much worse because now I
+[01:53:54] can more clearly see this huge amount
+[01:53:57] that was spent, well, thankfully on my
+[01:53:59] testing account. But, yeah, as you can
+[01:54:01] see, with the right tools and the right
+[01:54:03] process, I didn't even have to tell you
+[01:54:05] how to fix this because I've taught you
+[01:54:07] the process of developing on your own.
+[01:54:10] And believe it or not, this is it. We
+[01:54:13] have successfully implemented the full
+[01:54:15] functionality for logging in, for adding
+[01:54:17] the items of the cart, as well as
+[01:54:20] purchasing the items for our account
+[01:54:23] through our Atelier store. Wonderful.
+[01:54:26] And these items are also getting
+[01:54:29] updated, so you can see since we added
+[01:54:31] this backpack, maybe this one has more
+[01:54:33] items in stock, but if we take a look at
+[01:54:35] this one, this one only has three left.
+[01:54:39] So, yeah, the store is officially done.
+[01:54:42] You can go ahead and play with the
+[01:54:43] design a bit more, fix a couple of those
+[01:54:45] pages that didn't look as good, or
+[01:54:47] modify this hero section, or center the
+[01:54:50] items in the navigation bar. At least
+[01:54:52] that's something that I would do if I
+[01:54:53] was continuing to develop this
+[01:54:55] application further. But, now that we
+[01:54:57] have a fully functional e-commerce
+[01:54:59] store, somebody still has to run it.
+[01:55:02] There's no place to create products, to
+[01:55:05] update the inventory, or manage orders.
+[01:55:08] We need an admin side. So, in this
+[01:55:11] video, I'll teach you how to do that,
+[01:55:13] too. And keep in mind that that admin
+[01:55:15] side touches almost everything.
+[01:55:18] It touches the database, which we
+[01:55:20] haven't opened in some time. So, now
+[01:55:22] would be a good time if you head over
+[01:55:24] into tables, you can see the exact
+[01:55:27] number of items that we have for each
+[01:55:30] specific product. You can see that these
+[01:55:33] two are low in stock, and for now we can
+[01:55:37] update the stock manually like this.
+[01:55:39] But, we don't really want to do that. We
+[01:55:41] want to do that through an admin system
+[01:55:43] that touches the database,
+[01:55:45] authentication, products, inventory,
+[01:55:47] orders, and all of that. Now, Claude
+[01:55:49] could investigate all of that inside of
+[01:55:52] our main conversation, but it would fill
+[01:55:54] the same context that we need to use for
+[01:55:57] building. And that's where the sub
+[01:55:59] agents come in. So, let me teach you a
+[01:56:01] bit about them in the next lesson.

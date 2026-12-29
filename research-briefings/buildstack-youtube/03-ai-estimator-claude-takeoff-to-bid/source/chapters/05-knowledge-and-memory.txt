@@ -1,0 +1,103 @@
+# Knowledge and memory  [00:05:21 - 00:08:56]
+[00:05:21] three is setting up that knowledge. So,
+[00:05:24] most of it will already sit in your
+[00:05:26] project folders and probably somewhere
+[00:05:28] in your SharePoint. What you need to get
+[00:05:30] right is the general information every
+[00:05:32] project uses, like your templates, your
+[00:05:35] standard conditions of contract, your
+[00:05:37] lessons learned from past projects, your
+[00:05:40] subcontractors and how they've performed
+[00:05:42] over time, your cost data libraries, and
+[00:05:45] so on.
+[00:05:46] Put it in one place in SharePoint or
+[00:05:48] Google Drive that you point the agent at
+[00:05:51] and it will keep and you keep it up to
+[00:05:53] date. For example, a folder called AI
+[00:05:56] context. Inside, it will have a
+[00:05:58] templates folder with all your
+[00:05:59] templates. So, when you update a
+[00:06:01] template, you can just do it there and
+[00:06:03] you don't have to go and touch the
+[00:06:05] skill. Or a register folder which has
+[00:06:08] like your Excel sheets for things like
+[00:06:09] your lessons learned, the subcontractors
+[00:06:11] you've used in the past. Like Excel is
+[00:06:13] fine to start with and then later on as
+[00:06:16] they get bigger, you might move to a
+[00:06:18] database and then you just point the
+[00:06:20] agent there instead.
+[00:06:22] And then also have one for your Word
+[00:06:23] documents or PDFs that have like your
+[00:06:25] standard inclusions and exclusions, your
+[00:06:28] team and maybe their roles as well if
+[00:06:30] that's relevant. It's a living folder,
+[00:06:32] your editor as things change without
+[00:06:35] having to update the agent each time
+[00:06:37] something does change. It essentially
+[00:06:39] becomes your source of truth.
+[00:06:41] Now step four is memory. So construction
+[00:06:44] is a little unique here because memory
+[00:06:46] comes in sort of three kinds. The first
+[00:06:49] is the project. So the agent knows the
+[00:06:51] latest drawings or which quotes have
+[00:06:53] come in because it reads the project
+[00:06:55] documents and the outputs are saved
+[00:06:57] there too and that's in SharePoint.
+[00:06:59] The second is things like your past
+[00:07:01] projects. So as you finish jobs, you log
+[00:07:04] lessons and you update your
+[00:07:05] subcontractor register. So the AI
+[00:07:07] context folder always builds up over
+[00:07:10] time and that's memory too.
+[00:07:12] Third is preferences. So be careful with
+[00:07:15] these particularly when the agent is
+[00:07:16] shared with a team. When someone tells
+[00:07:19] the agent how they want something done,
+[00:07:21] it shouldn't shouldn't necessarily
+[00:07:22] change itself then for all of them going
+[00:07:25] forward.
+[00:07:26] What it can do is it can write it in a
+[00:07:28] lessons file in the AI context folder
+[00:07:30] which is sort of marked as proposed. So
+[00:07:33] then your team reviews that file on a
+[00:07:35] regular basis and agrees which changes
+[00:07:37] to actually approve and that's how the
+[00:07:40] agent keeps improving over time.
+[00:07:42] That's the knowledge and the memory
+[00:07:44] done. So now we step five and that's
+[00:07:46] essentially the front door. So now we
+[00:07:49] create the estimating orchestrator
+[00:07:52] skill.
+[00:07:52] This is the one that you call on and
+[00:07:54] it's its core instructions are things
+[00:07:56] like you're the estimating agent for
+[00:07:58] this business. Your knowledge is in
+[00:08:00] these SharePoint folders. Here are the
+[00:08:02] skills you can call on and what each one
+[00:08:05] of them is for.
+[00:08:06] Pick the right one for the point the
+[00:08:08] project is at and the request that's
+[00:08:10] being given. Then here's how to handle
+[00:08:12] preferences and improvements. So if I
+[00:08:14] say make this a preference going
+[00:08:17] forward, it logs it in a lessons file
+[00:08:20] for approval.
+[00:08:21] And now you have every part of your
+[00:08:22] agent built and you're ready to actually
+[00:08:24] go out and use it. Just quickly, before
+[00:08:26] we put this into action, if you want a
+[00:08:28] head start getting this into your work
+[00:08:30] or business, our community contractor is
+[00:08:33] the place to be.
+[00:08:34] You get all of these workflows and
+[00:08:36] templates plus in-depth courses and live
+[00:08:39] calls each week so you can get genuinely
+[00:08:41] useful results from AI as fast as
+[00:08:44] possible. Plus, you'll stay ahead
+[00:08:46] because we're constantly testing and
+[00:08:47] updating our approach as models and
+[00:08:50] harnesses improve. So if this sounds
+[00:08:52] like you, I'd love to see you in there.
+[00:08:54] The link for that is just down in the
+[00:08:55] description. Cool. So now jumping into

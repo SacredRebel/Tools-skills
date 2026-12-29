@@ -1,0 +1,374 @@
+[00:00:00] How many Claude skills do you have that
+[00:00:01] you've forgotten the name of, can't
+[00:00:03] remember what they do, and haven't
+[00:00:05] updated in months? That's what happens
+[00:00:07] when you build skills instead of a
+[00:00:09] system. With a system, you run your
+[00:00:11] estimating agent like this. All I do is
+[00:00:14] type forward slash estimator and say
+[00:00:16] what I want. It knows my process, does
+[00:00:19] the task the way I want it, and hands it
+[00:00:21] back for me to check. In this video,
+[00:00:23] I'll show you the five parts that make
+[00:00:25] up a proper agent, how to build it
+[00:00:27] inside of Claude, and how to manage your
+[00:00:30] memory and reference documents, and then
+[00:00:33] I'll show you it all in action with a
+[00:00:35] demo.
+[00:00:36] So, first things first, for those of you
+[00:00:38] who don't know what a skill is, it's a
+[00:00:39] set of instructions for one task that
+[00:00:41] you do. So, think bid leveling, drafting
+[00:00:44] an RFI, or reviewing a submittal. It
+[00:00:47] stores how you like to do that task,
+[00:00:49] essentially your preferences, plus
+[00:00:51] things like your templates, so you can
+[00:00:53] get reliable outputs in the format that
+[00:00:55] you want every time. It's become the
+[00:00:58] standard way to store the tasks you do
+[00:01:00] often with AI. So, they work across
+[00:01:02] Claude, ChatGPT, Copilot, and Gemini.
+[00:01:05] So, in this video, we'll build an agent
+[00:01:07] that has access to multiple skills and
+[00:01:09] picks the right one for you on each
+[00:01:11] request that you give it.
+[00:01:13] So, what actually is an agent? It's a
+[00:01:15] confusing term for most people, and I
+[00:01:17] think it's been very poorly defined for
+[00:01:20] the longest time now. It's simply a
+[00:01:22] digital worker. It takes in a request
+[00:01:24] and then understands the goal. So, it
+[00:01:26] connects to your knowledge base to
+[00:01:28] understand what that means for you. Then
+[00:01:32] it breaks the work into steps and works
+[00:01:34] through that until the task is done.
+[00:01:36] Using an agent is a very different
+[00:01:38] experience from general chat, and it has
+[00:01:41] five core parts. It's got the model, the
+[00:01:45] instructions and guardrails, the tools
+[00:01:47] and integrations, memory, knowledge, and
+[00:01:50] the orchestration loop which ties it all
+[00:01:52] together.
+[00:01:53] So, the model is the brain that does the
+[00:01:55] work. In this case, that's Opus 5.5
+[00:01:58] running in Claude Cowork. instructions
+[00:02:00] are packaged into skills, one for each
+[00:02:03] task you do often. Each skill says how
+[00:02:06] you want the work done and carries your
+[00:02:09] templates so you get repeatable,
+[00:02:11] reliable outputs.
+[00:02:13] The tools are what it can reach and what
+[00:02:15] it can make. So the apps it can reach
+[00:02:18] like SharePoint or your email to bring
+[00:02:20] in the right context and the documents
+[00:02:23] it can create like in Word, Excel, PDF.
+[00:02:27] And the knowledge is what it can look
+[00:02:28] up. So what your business does, the
+[00:02:31] projects you've completed, your price
+[00:02:33] history, and the subcontractors you've
+[00:02:35] used in the past.
+[00:02:37] And then memory is what it stores over
+[00:02:39] time. So like your preferences or what
+[00:02:42] happened on a task. That's how your
+[00:02:44] agent gets better over time. And once
+[00:02:46] you've improved what it learned, and
+[00:02:49] then when you ask it a question, it just
+[00:02:51] knows.
+[00:02:52] And the orchestration loop is simply
+[00:02:54] plan, do, check. So it gathers what it
+[00:02:57] needs, does the step, checks it worked,
+[00:03:00] and repeats it until the task is done.
+[00:03:03] And then it hands it back for you to
+[00:03:04] review. So now let's pull that together
+[00:03:07] with a bid leveling example. So when you
+[00:03:09] ask your agent to level the bids, it
+[00:03:11] runs on the model you've picked. So Opus
+[00:03:14] 5.5 in Cowork, which is the app that
+[00:03:16] runs it. It makes a plan for how it's
+[00:03:20] going to level these bids. So it checks
+[00:03:23] what instructions it has and it will
+[00:03:25] find the bid leveling skill.
+[00:03:27] It then reads the steps and the template
+[00:03:29] for the output and it uses its tools to
+[00:03:32] find the quotes in your SharePoint or in
+[00:03:34] your email. The knowledge tells it where
+[00:03:37] to look plus the project context and
+[00:03:40] what you've used the subcontractors
+[00:03:42] before.
+[00:03:43] Then the loop takes over. So it breaks
+[00:03:45] the job into steps and for each one it
+[00:03:48] gathers, does and checks until the
+[00:03:50] leveling is finished. And you get the
+[00:03:53] finished leveling back to review and see
+[00:03:56] how it's done.
+[00:03:57] So now with the parts explained, let's
+[00:03:59] build each one into our estimating
+[00:04:01] agent. And what we're going to create is
+[00:04:03] a plugin. It holds all the instructions
+[00:04:06] our estimating agent needs and where to
+[00:04:09] find its knowledge and memory so you can
+[00:04:11] share it across the whole team.
+[00:04:13] A plugin is really a zip file you can
+[00:04:15] share. It contains the instructions, the
+[00:04:18] skills, and the connectors the agent
+[00:04:20] needs to run it your way. So, step one
+[00:04:24] is mapping the role.
+[00:04:26] You want to spend quite some time
+[00:04:28] working through what the role actually
+[00:04:29] does. So, things like your estimator
+[00:04:31] will create a register of everything
+[00:04:33] that's required to do as part of the
+[00:04:35] project.
+[00:04:36] Come up with the clarifications to ask
+[00:04:38] the client or the engineer. Structure
+[00:04:40] the estimating workbook into your work
+[00:04:42] breakdown structure. Write scopes of
+[00:04:45] works for the subcontractors that you
+[00:04:47] need prices from, then level those
+[00:04:49] prices when they come back.
+[00:04:51] Thinking these through tells you what
+[00:04:53] your agent essentially needs to be able
+[00:04:55] to do or know how to do. And step two is
+[00:04:58] turning each one of these tasks into a
+[00:05:00] skill.
+[00:05:01] So, that list becomes your build list of
+[00:05:04] skills essentially. Each skill makes
+[00:05:06] sure the agent does that task in the way
+[00:05:09] that you would want. And as you build
+[00:05:11] each one, you want to ask yourself, what
+[00:05:14] extra context does it need to do a good
+[00:05:17] job or an even better job? And that will
+[00:05:19] be really important later. Then step
+[00:05:21] three is setting up that knowledge. So,
+[00:05:24] most of it will already sit in your
+[00:05:26] project folders and probably somewhere
+[00:05:28] in your SharePoint. What you need to get
+[00:05:30] right is the general information every
+[00:05:32] project uses, like your templates, your
+[00:05:35] standard conditions of contract, your
+[00:05:37] lessons learned from past projects, your
+[00:05:40] subcontractors and how they've performed
+[00:05:42] over time, your cost data libraries, and
+[00:05:45] so on.
+[00:05:46] Put it in one place in SharePoint or
+[00:05:48] Google Drive that you point the agent at
+[00:05:51] and it will keep and you keep it up to
+[00:05:53] date. For example, a folder called AI
+[00:05:56] context. Inside, it will have a
+[00:05:58] templates folder with all your
+[00:05:59] templates. So, when you update a
+[00:06:01] template, you can just do it there and
+[00:06:03] you don't have to go and touch the
+[00:06:05] skill. Or a register folder which has
+[00:06:08] like your Excel sheets for things like
+[00:06:09] your lessons learned, the subcontractors
+[00:06:11] you've used in the past. Like Excel is
+[00:06:13] fine to start with and then later on as
+[00:06:16] they get bigger, you might move to a
+[00:06:18] database and then you just point the
+[00:06:20] agent there instead.
+[00:06:22] And then also have one for your Word
+[00:06:23] documents or PDFs that have like your
+[00:06:25] standard inclusions and exclusions, your
+[00:06:28] team and maybe their roles as well if
+[00:06:30] that's relevant. It's a living folder,
+[00:06:32] your editor as things change without
+[00:06:35] having to update the agent each time
+[00:06:37] something does change. It essentially
+[00:06:39] becomes your source of truth.
+[00:06:41] Now step four is memory. So construction
+[00:06:44] is a little unique here because memory
+[00:06:46] comes in sort of three kinds. The first
+[00:06:49] is the project. So the agent knows the
+[00:06:51] latest drawings or which quotes have
+[00:06:53] come in because it reads the project
+[00:06:55] documents and the outputs are saved
+[00:06:57] there too and that's in SharePoint.
+[00:06:59] The second is things like your past
+[00:07:01] projects. So as you finish jobs, you log
+[00:07:04] lessons and you update your
+[00:07:05] subcontractor register. So the AI
+[00:07:07] context folder always builds up over
+[00:07:10] time and that's memory too.
+[00:07:12] Third is preferences. So be careful with
+[00:07:15] these particularly when the agent is
+[00:07:16] shared with a team. When someone tells
+[00:07:19] the agent how they want something done,
+[00:07:21] it shouldn't shouldn't necessarily
+[00:07:22] change itself then for all of them going
+[00:07:25] forward.
+[00:07:26] What it can do is it can write it in a
+[00:07:28] lessons file in the AI context folder
+[00:07:30] which is sort of marked as proposed. So
+[00:07:33] then your team reviews that file on a
+[00:07:35] regular basis and agrees which changes
+[00:07:37] to actually approve and that's how the
+[00:07:40] agent keeps improving over time.
+[00:07:42] That's the knowledge and the memory
+[00:07:44] done. So now we step five and that's
+[00:07:46] essentially the front door. So now we
+[00:07:49] create the estimating orchestrator
+[00:07:52] skill.
+[00:07:52] This is the one that you call on and
+[00:07:54] it's its core instructions are things
+[00:07:56] like you're the estimating agent for
+[00:07:58] this business. Your knowledge is in
+[00:08:00] these SharePoint folders. Here are the
+[00:08:02] skills you can call on and what each one
+[00:08:05] of them is for.
+[00:08:06] Pick the right one for the point the
+[00:08:08] project is at and the request that's
+[00:08:10] being given. Then here's how to handle
+[00:08:12] preferences and improvements. So if I
+[00:08:14] say make this a preference going
+[00:08:17] forward, it logs it in a lessons file
+[00:08:20] for approval.
+[00:08:21] And now you have every part of your
+[00:08:22] agent built and you're ready to actually
+[00:08:24] go out and use it. Just quickly, before
+[00:08:26] we put this into action, if you want a
+[00:08:28] head start getting this into your work
+[00:08:30] or business, our community contractor is
+[00:08:33] the place to be.
+[00:08:34] You get all of these workflows and
+[00:08:36] templates plus in-depth courses and live
+[00:08:39] calls each week so you can get genuinely
+[00:08:41] useful results from AI as fast as
+[00:08:44] possible. Plus, you'll stay ahead
+[00:08:46] because we're constantly testing and
+[00:08:47] updating our approach as models and
+[00:08:50] harnesses improve. So if this sounds
+[00:08:52] like you, I'd love to see you in there.
+[00:08:54] The link for that is just down in the
+[00:08:55] description. Cool. So now jumping into
+[00:08:57] the demo, here's a demo project with
+[00:09:00] example project documents like the
+[00:09:02] specification, the contractor drawings,
+[00:09:05] plus the scopes of work for a packages
+[00:09:07] I've sent out to subcontractors already
+[00:09:09] and three responses from those
+[00:09:11] subcontractors with their prices and
+[00:09:13] conditions.
+[00:09:14] Now, I want to know which subcontractor
+[00:09:16] is going to be my best choice. So all I
+[00:09:19] do in this case is go forward estimator
+[00:09:23] and you can see that my estimator plugin
+[00:09:25] has popped up which contains all of
+[00:09:27] those skills and that process that we've
+[00:09:29] been through before.
+[00:09:30] When I click it, it'll turn blue. So now
+[00:09:32] I know I'm working within my estimator
+[00:09:34] skill. And very simply, what I want to
+[00:09:36] do is I'll just type level
+[00:09:40] the three subcontractor bids. I'll fire
+[00:09:44] this off and what I've done is
+[00:09:47] essentially I've connected this folder,
+[00:09:49] this project inside of Claude to the
+[00:09:52] SharePoint and my project folder there.
+[00:09:54] And I know I've only got three
+[00:09:55] subcontractor bids in there, so it's
+[00:09:57] going to understand what I really mean.
+[00:09:59] Let's say you have three subcontractor
+[00:10:01] bids for just your fencing scope of
+[00:10:04] works, then you would just say that to
+[00:10:05] you and say level my subcontractor bids
+[00:10:07] for my fencing.
+[00:10:09] Or if they're still in your email, you
+[00:10:10] can essentially just say, hey, level the
+[00:10:13] subcont to visit in my email, and it'll
+[00:10:15] go ahead and find that. It's going to
+[00:10:17] follow the workflow we built previously,
+[00:10:19] and you can see it's using those
+[00:10:20] connectors. It's using those tools to go
+[00:10:23] and find the documents that it actually
+[00:10:24] needs. So it will jump back once it's
+[00:10:27] finished. Now it's come back to us, and
+[00:10:29] I actually forgot that I also had the
+[00:10:30] landscaping bids in there as well. So it
+[00:10:33] separated them both out. There's three
+[00:10:35] in each, and so you can really see how
+[00:10:37] it's gone ahead and followed that
+[00:10:38] process. And then down the bottom here,
+[00:10:41] so it's giving me a summary here, and
+[00:10:42] then I've got my outputs here, one for
+[00:10:44] the landscaping and one for the fencing.
+[00:10:47] And they're in the spreadsheet in the
+[00:10:48] format that I like. Now, I won't go too
+[00:10:50] detailed into exactly what this is
+[00:10:52] because that's not the point of this
+[00:10:54] video. But as you can see, it's come out
+[00:10:56] in the format that I like. It's compared
+[00:10:58] the different areas that I like, and I
+[00:11:00] can see them directly against each
+[00:11:02] other, as well as the different
+[00:11:04] conditions and what's been put in there
+[00:11:07] and approved there. So that's the great
+[00:11:08] thing about having an estimator agent. I
+[00:11:10] gave it very, very little information or
+[00:11:13] very small prompt to start with, but
+[00:11:15] because I have all of my preferences, my
+[00:11:17] templates, my knowledge all connected to
+[00:11:19] it from the start, what I get is exactly
+[00:11:21] what I wanted.
+[00:11:22] And it will do that every single time
+[00:11:25] because of the system that built around
+[00:11:27] it. Now, you might be thinking, this is
+[00:11:28] great, but it's just helping me do my
+[00:11:30] job faster with a bit more detail and
+[00:11:32] make better decisions.
+[00:11:34] I'm not really pushing the limits of
+[00:11:35] what AI can do. So then the next step is
+[00:11:38] to build on the agent that you have with
+[00:11:40] things that you wouldn't usually do, but
+[00:11:42] can now with AI. So, for example, when
+[00:11:45] the drawings come in, you may have it
+[00:11:47] build a 3D model for you that you can
+[00:11:49] click through to see each part of the
+[00:11:51] project in 3D. And you can use that for
+[00:11:54] your communication or just general
+[00:11:56] project understanding, or turn it into a
+[00:11:58] 4D model where you can see things come
+[00:12:00] together with the project team and start
+[00:12:02] to have really productive conversations
+[00:12:05] about your methodology.
+[00:12:06] Or you can run a thousand simulated
+[00:12:08] versions of the program to see the
+[00:12:10] likely finish date and which activities
+[00:12:13] are carrying the most risk. Or you want
+[00:12:15] to check at the end of the bid against
+[00:12:16] your past estimates to catch everything
+[00:12:18] that looks out of line. The list is
+[00:12:21] endless. So it takes the agent from
+[00:12:24] helping you work faster to giving you a
+[00:12:26] real edge on the bids that you submit.
+[00:12:28] Now, these these use cases will keep
+[00:12:31] changing and keep getting better as the
+[00:12:33] models continue to improve. So subscribe
+[00:12:36] if you want to keep up with that. So
+[00:12:38] that's how to build a role-based agent
+[00:12:39] inside of Claude. It makes it simple for
+[00:12:42] you and the team to get genuinely useful
+[00:12:45] results with AI working with your
+[00:12:47] knowledge and your processes so the
+[00:12:49] output is actually useful.
+[00:12:51] Now you can apply this across as many
+[00:12:53] roles as you'd like, and what you end up
+[00:12:55] building are digital teammates that you
+[00:12:57] and the team can call on to improve the
+[00:12:59] way you work. Now, it doesn't happen
+[00:13:01] overnight, but it is something that you
+[00:13:03] can set a certain team member on who's
+[00:13:05] really interested in this sort of stuff,
+[00:13:07] and it will help the team out
+[00:13:08] considerably. And it's a valuable
+[00:13:10] process to go through, and it will make
+[00:13:12] a big difference in the way that you run
+[00:13:14] your projects. And that's the ultimate
+[00:13:16] goal. So if you want to fast track that,
+[00:13:18] Contract OS is the community for you.
+[00:13:20] The link for that is just in the
+[00:13:21] description. And if you want to stay up
+[00:13:21] to date with AI in construction,
+[00:13:21] subscribe and I'll keep you posted. So
+[00:13:22] with that, have a great rest of your day
+[00:13:22] and I'll catch you in the next video.

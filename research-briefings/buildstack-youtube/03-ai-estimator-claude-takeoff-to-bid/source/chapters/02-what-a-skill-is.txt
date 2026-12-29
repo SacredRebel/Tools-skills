@@ -1,0 +1,18 @@
+# What a skill is  [00:00:36 - 00:01:13]
+[00:00:36] So, first things first, for those of you
+[00:00:38] who don't know what a skill is, it's a
+[00:00:39] set of instructions for one task that
+[00:00:41] you do. So, think bid leveling, drafting
+[00:00:44] an RFI, or reviewing a submittal. It
+[00:00:47] stores how you like to do that task,
+[00:00:49] essentially your preferences, plus
+[00:00:51] things like your templates, so you can
+[00:00:53] get reliable outputs in the format that
+[00:00:55] you want every time. It's become the
+[00:00:58] standard way to store the tasks you do
+[00:01:00] often with AI. So, they work across
+[00:01:02] Claude, ChatGPT, Copilot, and Gemini.
+[00:01:05] So, in this video, we'll build an agent
+[00:01:07] that has access to multiple skills and
+[00:01:09] picks the right one for you on each
+[00:01:11] request that you give it.

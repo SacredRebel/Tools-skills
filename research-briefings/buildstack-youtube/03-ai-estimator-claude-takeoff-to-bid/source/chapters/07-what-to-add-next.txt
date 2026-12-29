@@ -1,0 +1,61 @@
+# What to add next  [00:11:27 - 00:13:25]
+[00:11:27] it. Now, you might be thinking, this is
+[00:11:28] great, but it's just helping me do my
+[00:11:30] job faster with a bit more detail and
+[00:11:32] make better decisions.
+[00:11:34] I'm not really pushing the limits of
+[00:11:35] what AI can do. So then the next step is
+[00:11:38] to build on the agent that you have with
+[00:11:40] things that you wouldn't usually do, but
+[00:11:42] can now with AI. So, for example, when
+[00:11:45] the drawings come in, you may have it
+[00:11:47] build a 3D model for you that you can
+[00:11:49] click through to see each part of the
+[00:11:51] project in 3D. And you can use that for
+[00:11:54] your communication or just general
+[00:11:56] project understanding, or turn it into a
+[00:11:58] 4D model where you can see things come
+[00:12:00] together with the project team and start
+[00:12:02] to have really productive conversations
+[00:12:05] about your methodology.
+[00:12:06] Or you can run a thousand simulated
+[00:12:08] versions of the program to see the
+[00:12:10] likely finish date and which activities
+[00:12:13] are carrying the most risk. Or you want
+[00:12:15] to check at the end of the bid against
+[00:12:16] your past estimates to catch everything
+[00:12:18] that looks out of line. The list is
+[00:12:21] endless. So it takes the agent from
+[00:12:24] helping you work faster to giving you a
+[00:12:26] real edge on the bids that you submit.
+[00:12:28] Now, these these use cases will keep
+[00:12:31] changing and keep getting better as the
+[00:12:33] models continue to improve. So subscribe
+[00:12:36] if you want to keep up with that. So
+[00:12:38] that's how to build a role-based agent
+[00:12:39] inside of Claude. It makes it simple for
+[00:12:42] you and the team to get genuinely useful
+[00:12:45] results with AI working with your
+[00:12:47] knowledge and your processes so the
+[00:12:49] output is actually useful.
+[00:12:51] Now you can apply this across as many
+[00:12:53] roles as you'd like, and what you end up
+[00:12:55] building are digital teammates that you
+[00:12:57] and the team can call on to improve the
+[00:12:59] way you work. Now, it doesn't happen
+[00:13:01] overnight, but it is something that you
+[00:13:03] can set a certain team member on who's
+[00:13:05] really interested in this sort of stuff,
+[00:13:07] and it will help the team out
+[00:13:08] considerably. And it's a valuable
+[00:13:10] process to go through, and it will make
+[00:13:12] a big difference in the way that you run
+[00:13:14] your projects. And that's the ultimate
+[00:13:16] goal. So if you want to fast track that,
+[00:13:18] Contract OS is the community for you.
+[00:13:20] The link for that is just in the
+[00:13:21] description. And if you want to stay up
+[00:13:21] to date with AI in construction,
+[00:13:21] subscribe and I'll keep you posted. So
+[00:13:22] with that, have a great rest of your day
+[00:13:22] and I'll catch you in the next video.

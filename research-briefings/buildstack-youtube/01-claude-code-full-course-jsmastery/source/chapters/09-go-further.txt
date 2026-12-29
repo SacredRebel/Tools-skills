@@ -1,0 +1,81 @@
+# Go further  [02:10:24 - 02:13:33]
+[02:10:26] At this point, you've gone quite a bit
+[02:10:28] further than simply opening Claude Code
+[02:10:31] and asking it to build something. You've
+[02:10:33] learned how to give Claude proper
+[02:10:35] project context with Claude and agent
+[02:10:38] CMD files.
+[02:10:39] Control what it can do with permissions.
+[02:10:42] Use plan mode when the approach matters.
+[02:10:45] Turn repeatable processes into skills
+[02:10:48] and delegate focused work to sub agents
+[02:10:51] without filling your main context.
+[02:10:53] And honestly, this is where Claude Code
+[02:10:56] starts becoming much more interesting.
+[02:10:59] Because once you understand those
+[02:11:01] pieces, you can start building much
+[02:11:03] larger workflows around them. For
+[02:11:05] example, the next thing I would normally
+[02:11:08] teach are using Git work trees, so
+[02:11:11] agents can safely work on different
+[02:11:13] features at the same time.
+[02:11:16] Connecting Claude to external tools
+[02:11:18] through MCPs. Using hooks when something
+[02:11:21] should happen automatically every time.
+[02:11:24] And combining everything into a complete
+[02:11:27] engineering workflow where Claude can
+[02:11:29] plan, build, verify, review, and even
+[02:11:32] coordinate work across several agents.
+[02:11:36] And that's where you stop using Claude
+[02:11:38] Code like a really powerful coding
+[02:11:40] assistant. And start treating it more
+[02:11:43] like an actual engineering system around
+[02:11:46] your application. So, here's what I'll
+[02:11:48] do.
+[02:11:49] If this crash course gets enough likes
+[02:11:51] and comments, and you want a more
+[02:11:53] detailed video,
+[02:11:55] I'll continue from exactly where this
+[02:11:56] lesson ends and cover the next layer in
+[02:11:59] detail.
+[02:12:00] Work trees, MCPs, hooks, multi-agent
+[02:12:03] workflows. And if you already got that
+[02:12:05] Claude Code cheat sheet, that means I
+[02:12:07] have your email, so whenever I do put
+[02:12:09] that video out, I'll let you know via
+[02:12:11] email. But, if you don't want to wait,
+[02:12:14] and if you want to immediately dive much
+[02:12:16] deeper than that second video would go.
+[02:12:19] The agentic engineering course that I
+[02:12:20] showed you earlier already covers that
+[02:12:23] entire layer.
+[02:12:24] From parallel feature development and
+[02:12:26] isolated work trees to hooks, automated
+[02:12:29] verification, and the complete process
+[02:12:32] that I use on larger applications and
+[02:12:35] even existing codebases. As part of it,
+[02:12:37] I'll also hold a live workshop that you
+[02:12:40] can join and ask any questions you might
+[02:12:42] have.
+[02:12:43] So, I'll link it below. For now though,
+[02:12:46] you already have everything you need to
+[02:12:48] start building very differently with
+[02:12:50] Claude Code. Don't try to use every
+[02:12:53] feature just because you learned it.
+[02:12:55] Start with the basics.
+[02:12:57] Give Claude Code good context.
+[02:12:59] Keep your tasks small.
+[02:13:01] Review what it does.
+[02:13:03] Turn repeated processes into skills. Use
+[02:13:06] sub-agents when work can happen
+[02:13:08] separately. And slowly give Claude more
+[02:13:10] freedom as you understand how it behaves
+[02:13:13] on your own projects. That's the
+[02:13:15] foundation.
+[02:13:16] And everything after this is scaling
+[02:13:18] that approach to a larger applications
+[02:13:21] and more serious engineering work.
+[02:13:24] And when you're ready for that,
+[02:13:26] you know where to find it.
+[02:13:27] Now, go build something.
+[02:13:30] I'll see you in the next one.

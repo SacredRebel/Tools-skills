@@ -1,0 +1,122 @@
+# Introduction  [00:00:00 - 00:04:59]
+[00:00:00] This is Claude code refusing to read my
+[00:00:03] environment file because I told it that
+[00:00:06] it's never allowed to. This is it laying
+[00:00:09] out its entire database plan and waiting
+[00:00:12] for my approval before it writes a
+[00:00:15] single line of code. And this is it
+[00:00:18] splitting one big investigation across
+[00:00:21] five parallel agents because I asked it
+[00:00:24] to. If your entire Claude code
+[00:00:26] experience so far is typing something
+[00:00:28] like build this feature and then hitting
+[00:00:30] enter, you're using maybe 10% of what
+[00:00:34] this tool allows you to do. So,
+[00:00:36] let me ask you this. Do you really know
+[00:00:40] when to use skills, sub agents, project
+[00:00:43] rules, plan mode, permissions, and all
+[00:00:46] the other parts of Claude code that
+[00:00:48] decide how your agent actually works?
+[00:00:52] Because if your answer to some of these
+[00:00:54] is no,
+[00:00:55] then yes, there is still quite a lot to
+[00:00:58] learn. And companies are already paying
+[00:01:01] engineers $200,000
+[00:01:04] a year to build AI agents, orchestration
+[00:01:08] systems, and production workflows. Not
+[00:01:10] because these engineers can type build
+[00:01:13] this feature into a prompt any better
+[00:01:14] than you can, because knowing how to
+[00:01:17] work with an agent while building a real
+[00:01:20] software is a completely different skill
+[00:01:23] from just getting one to generate code.
+[00:01:25] And that's the skill this video is
+[00:01:27] about.
+[00:01:28] Hi there and welcome to this Claude code
+[00:01:31] crash course where I'm going to spend
+[00:01:33] the next few hours showing you random
+[00:01:35] commands one after another and expecting
+[00:01:38] you to remember all of them.
+[00:01:40] Oh, wait.
+[00:01:42] Wrong script. Instead, you're going to
+[00:01:44] learn Claude code by actually using it
+[00:01:47] on a real app. Throughout this course,
+[00:01:49] we'll work on an e-commerce app inspired
+[00:01:52] by a real luxury storefront. But here's
+[00:01:55] the important part. Every feature we
+[00:01:57] build exists for one reason.
+[00:02:00] It's the moment a Claude Code concept
+[00:02:03] actually becomes useful. A design system
+[00:02:07] when you learn how permissions work. A
+[00:02:09] real Postgres database when you learn
+[00:02:11] why the plan mode exists. Reusable
+[00:02:14] workflows when you notice the same
+[00:02:16] process repeating.
+[00:02:18] Separate agents when the code base gets
+[00:02:20] big enough that one context can't carry
+[00:02:23] everything. And if you've been on this
+[00:02:25] channel a while, you know I love a long
+[00:02:28] build. This isn't that. This video is
+[00:02:32] optimized for one thing. That you walk
+[00:02:35] away actually understanding how to work
+[00:02:38] with an AI coding agent in a couple of
+[00:02:40] hours and not a couple of weekends.
+[00:02:43] So, along the way, you'll learn how
+[00:02:46] Claude works inside your code base. How
+[00:02:48] to give it persistent project context
+[00:02:50] with Claude and agent.md file. How
+[00:02:53] permissions control what it can access.
+[00:02:56] When plan mode is actually worth it.
+[00:02:59] How skills turn processes you keep
+[00:03:01] repeating into reusable workflows.
+[00:03:04] And how sub agents let Claude hand over
+[00:03:08] focused work to another agent without
+[00:03:11] filling your main context with
+[00:03:13] everything else it had to read along the
+[00:03:15] way. The goal isn't that you know 50
+[00:03:18] Claude Code commands by the end.
+[00:03:20] The goal is that you understand how to
+[00:03:22] work with a coding agent and know
+[00:03:24] exactly when and why to reach for any of
+[00:03:27] these. Because pretty soon, simply
+[00:03:30] saying I use AI to code isn't going to
+[00:03:34] mean very much.
+[00:03:35] Almost everyone will. What will matter
+[00:03:38] is how well you work with it. And to
+[00:03:41] make it even easier, you don't need to
+[00:03:43] memorize anything in this video.
+[00:03:45] I've created a completely free Claude
+[00:03:47] Code cheat sheet with the commands
+[00:03:49] you'll actually to coming back to, such
+[00:03:51] as sessions, context management,
+[00:03:53] permissions, models, plan mode, skills.
+[00:03:56] All of it is there.
+[00:03:57] So, you can just grab it from the link
+[00:03:59] in the description and keep it open
+[00:04:00] beside you instead of trying to remember
+[00:04:03] everything. Oh, and one more thing
+[00:04:05] before we start. Everything in this
+[00:04:06] crash course scales up into a complete
+[00:04:09] engineering workflow that I've built and
+[00:04:12] open-sourced for free. And there's a
+[00:04:13] full agentic engineering course if you
+[00:04:16] ever want to go deeper. We've been
+[00:04:17] testing it with a close group of
+[00:04:19] engineers who went through the full
+[00:04:20] course and loved it.
+[00:04:22] And as of today, it is officially
+[00:04:24] public.
+[00:04:25] I'll leave the link down in the
+[00:04:26] description. And with it, you'll also
+[00:04:28] get a discount on top of the current
+[00:04:30] offer.
+[00:04:31] Preparing for that course for the past 2
+[00:04:33] years built the foundation that I'm
+[00:04:36] going to use right now to teach you the
+[00:04:37] Claude code skills in this video. So,
+[00:04:40] for now, we'll proceed with that, but if
+[00:04:42] at any point in time you want to go
+[00:04:43] deeper,
+[00:04:44] you know where to find it. But, that's
+[00:04:46] all I'll say about it for now. So, let's
+[00:04:48] get into Claude code.

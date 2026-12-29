@@ -1,0 +1,405 @@
+# Skills & Reusable Workflows  [01:27:44 - 01:43:30]
+[01:27:45] At this point, you've already built
+[01:27:48] several parts of our luxury storefront,
+[01:27:51] and you're probably [clears throat]
+[01:27:52] starting to notice something. The
+[01:27:54] features change, but a lot of the
+[01:27:56] process doesn't. When Claude builds
+[01:27:59] another page, you still want it to
+[01:28:01] inspect what already exists, reuse the
+[01:28:04] design system, search for existing
+[01:28:07] components, keep the page responsive,
+[01:28:09] avoid unrelated changes, and verify what
+[01:28:12] it built.
+[01:28:13] You could keep writing all of that
+[01:28:15] inside every prompt, or you can teach
+[01:28:18] Claude that process once, and then reuse
+[01:28:20] it.
+[01:28:21] And that's what skills are for.
+[01:28:25] A skill is a reusable procedure or piece
+[01:28:28] of knowledge that Claude can load when
+[01:28:31] it becomes relevant.
+[01:28:33] At its simplest, a skill is a folder
+[01:28:35] containing a skill.md file.
+[01:28:38] Inside of that file, you describe what
+[01:28:41] the skill does and how Claude should
+[01:28:43] handle that kind of work. You can call a
+[01:28:45] skill yourself with a forward slash,
+[01:28:47] like build UI.
+[01:28:49] Or Claude can use it automatically when
+[01:28:51] your request matches what the skill is
+[01:28:54] meant for.
+[01:28:55] This is different from Claude.md,
+[01:28:57] because your Claude or agents.md loads
+[01:29:00] into every conversation for this
+[01:29:02] project. But a skill loads its full
+[01:29:04] instructions only when it's actually
+[01:29:07] needed. So a detailed UI workflow
+[01:29:11] doesn't take up context while you're
+[01:29:12] debugging a database migration. So when
+[01:29:16] should you write something into the
+[01:29:17] Claude.md, or when should you invoke a
+[01:29:20] skill? The answer is simple. Just ask
+[01:29:22] yourself, is this a project fact, or is
+[01:29:26] it a repeatable process? Use PNPM, use
+[01:29:30] Drizzle, reuse the existing design
+[01:29:32] system, those are facts, and they belong
+[01:29:35] in Claude.md.
+[01:29:37] But inspect the implementation, find
+[01:29:40] reusable components, build the UI, check
+[01:29:42] responsive behavior, run the app,
+[01:29:45] verify, type check, summarize, is a
+[01:29:47] process. Claude only needs it when doing
+[01:29:50] that kind of work.
+[01:29:52] That's a skill.
+[01:29:54] So project fact goes into Claude.md,
+[01:29:57] repeatable process is a skill, and a
+[01:29:59] one-time task, well, just ask Claude.
+[01:30:02] Anthropic specifically recommends skills
+[01:30:05] when you keep repeating the same
+[01:30:06] instructions or when something inside
+[01:30:09] Cloud MD starts becoming a procedure
+[01:30:11] rather than project context. And this is
+[01:30:13] something that we go into a lot of
+[01:30:15] detail about within the skills module of
+[01:30:18] the course.
+[01:30:19] Such as how to understand the skills,
+[01:30:21] read them, build your own, and when you
+[01:30:24] should use MCPs instead of skills as
+[01:30:26] well.
+[01:30:27] But let me tell you a bit about them
+[01:30:28] here as well.
+[01:30:30] Project skills live inside of the dot
+[01:30:32] cloud folder and then within the skills
+[01:30:35] folder.
+[01:30:36] So, let me show you how to create a
+[01:30:37] skill.
+[01:30:38] Head over into dot cloud, create a new
+[01:30:41] folder called skills, and then within
+[01:30:43] skills create another folder called
+[01:30:46] build-ui.
+[01:30:48] And then within it, you can also create
+[01:30:50] a new file called skill .md just like
+[01:30:54] this.
+[01:30:55] The directory name becomes the command.
+[01:30:59] Build UI. Because this skill is specific
+[01:31:03] to our store, keeping it inside of the
+[01:31:05] project means you can commit it with the
+[01:31:07] code and everyone gets the same
+[01:31:09] workflow.
+[01:31:10] A skill for all your projects would live
+[01:31:13] not under this cloud folder, but under
+[01:31:15] the cloud folder of your computer.
+[01:31:18] Now, a skill has a YAML formatter and
+[01:31:21] markdown instructions. And that looks
+[01:31:23] something like this. You start with
+[01:31:25] three dashes, then you give it a name
+[01:31:28] such as build UI as well as a
+[01:31:31] description. And here we can say
+[01:31:33] something like build or update
+[01:31:37] customer
+[01:31:38] facing
+[01:31:40] e-commerce UI
+[01:31:42] using the existing design system
+[01:31:46] components,
+[01:31:47] product patterns, and responsive
+[01:31:51] conventions.
+[01:31:52] And here you also have to tell it when
+[01:31:54] should it invoke it. So, we can tell it
+[01:31:56] to use it when creating or significantly
+[01:31:59] changing pages, sections, or customer
+[01:32:02] facing components. Then, you close this
+[01:32:04] header with three more dashes, and
+[01:32:07] you're ready to write the body of a
+[01:32:08] skill.
+[01:32:10] In this case, we can say build or update
+[01:32:13] the following UI.
+[01:32:14] And skills can also accept arguments.
+[01:32:18] You use the dollar sign, and then say
+[01:32:20] arguments.
+[01:32:21] So, we're asking it to build a UI off
+[01:32:24] whatever we pass into it. So, we're
+[01:32:26] telling it to build a UI off whatever
+[01:32:29] they pass here.
+[01:32:30] Arguments going to be filled in with
+[01:32:32] whatever you type after the command. So,
+[01:32:34] the skill carries over the process, and
+[01:32:36] you only describe the feature. And then,
+[01:32:38] we can give it some steps,
+[01:32:40] such as inspect the current
+[01:32:41] implementation and related components,
+[01:32:43] search for reusable components before
+[01:32:45] creating new ones, reuse the existing
+[01:32:47] design system, and so on.
+[01:32:51] Notice how we're not turning this
+[01:32:52] skill.md into a huge manual. Rather, it
+[01:32:55] is focused.
+[01:32:57] If it eventually needs large references,
+[01:32:59] materials, or scripts, those can be
+[01:33:01] moved into separate files within the
+[01:33:03] build UI folder. And the part that
+[01:33:06] matters much more than it looks like is
+[01:33:09] the description.
+[01:33:10] The description isn't just documentation
+[01:33:12] for you.
+[01:33:13] It's how Claude decides whether this
+[01:33:16] skill is relevant.
+[01:33:18] Claude reads the names and descriptions
+[01:33:20] of available skills, and matches them
+[01:33:23] against your request.
+[01:33:25] If you give it a description of useful
+[01:33:28] UI workflow, well, that basically tells
+[01:33:31] it nothing. But if you specify it like
+[01:33:33] this, that tells Claude what the skill
+[01:33:36] does and when to use it.
+[01:33:38] So, a weak description is going to be
+[01:33:40] the main reason that a skill doesn't
+[01:33:42] trigger when you expect it to. So, now,
+[01:33:45] instead of that same long checklist, we
+[01:33:48] can just open up Claude and tell it
+[01:33:51] /build
+[01:33:53] UI,
+[01:33:54] which is going to build or update
+[01:33:55] customer-facing e-commerce UI using the
+[01:33:58] existing design system components and so
+[01:34:00] on. And then we can tell it build a new
+[01:34:04] arrivals
+[01:34:05] page using the latest
+[01:34:08] products
+[01:34:09] from the database.
+[01:34:12] Keep it consistent with the home page
+[01:34:15] product listing and product detail pages
+[01:34:20] already in the application.
+[01:34:23] Perfect.
+[01:34:24] Now that we have the skill, it's much
+[01:34:26] easier as we don't have to have such
+[01:34:28] detailed and accurate prompts.
+[01:34:31] So, let's see how it approaches it. And
+[01:34:33] I'm running it with auto mode on. And
+[01:34:36] there we go. In a couple of minutes, the
+[01:34:38] new arrivals is now live and reachable
+[01:34:41] from Chrome. It added a new page, server
+[01:34:44] components, breadcrumbs, hairline rule,
+[01:34:47] empty states with no new colors,
+[01:34:49] classes, or components.
+[01:34:51] So, we can explore it on localhost:3000.
+[01:34:54] Back in the browser, we can browse our
+[01:34:56] existing collections or product pages,
+[01:34:59] or you can head over into this new in at
+[01:35:02] the top left and see what seems to be a
+[01:35:05] category page sorted by the newest
+[01:35:08] pieces right here. It did it incredibly
+[01:35:11] well, and of course, even from here, you
+[01:35:13] can visit a specific product page.
+[01:35:16] And if you take a closer look at how it
+[01:35:18] did it, Claude simply loaded the skill
+[01:35:21] and inspected the existing
+[01:35:22] implementation. You can see that right
+[01:35:24] here. Skill loaded successfully.
+[01:35:27] And then it searched for one pattern,
+[01:35:29] read three files, listed one directory,
+[01:35:31] and only then did it start with the
+[01:35:33] implementation.
+[01:35:35] So, the skill follows the workflow, but
+[01:35:38] we only described what we are building.
+[01:35:41] And it's completely reusable. You can
+[01:35:44] also tell it to do something else, such
+[01:35:45] as build UI, add a category collection
+[01:35:48] page, and let's see how quickly and how
+[01:35:51] well does it do that. And just like
+[01:35:54] that, again, in about 2 minutes, it
+[01:35:56] added a new page.
+[01:35:58] So, back in the browser, we can test it
+[01:36:01] out by heading over to a specific
+[01:36:03] collection, like going to maybe
+[01:36:06] sunglasses, and then right here using
+[01:36:08] breadcrumbs, you can head over to
+[01:36:10] eyewear. And you'll see that we have
+[01:36:12] three pieces belonging to eyewear right
+[01:36:14] here. You can also browse other things
+[01:36:17] such as leather goods, and I can notice
+[01:36:19] that we still have to connect it from
+[01:36:21] our navigation bar, but right now we can
+[01:36:23] navigate over from the collections part.
+[01:36:25] So, you can see we have leather, we have
+[01:36:28] eyewear, there's jewelry as well. So,
+[01:36:31] you can see that now we have full-on
+[01:36:33] product categories. And that was pretty
+[01:36:35] simple to build, right? This was the
+[01:36:37] same process as running the initial
+[01:36:40] prompt, just on a different feature.
+[01:36:42] And this is where skills become much
+[01:36:44] more useful than saving prompts
+[01:36:46] somewhere. You're turning the way you
+[01:36:47] work into something reusable. And that's
+[01:36:50] exactly why I've built the agentic
+[01:36:52] engineering workflow I mentioned at the
+[01:36:54] start of the video. What you just did
+[01:36:56] with the build UI skill is the same idea
+[01:36:59] applied to the entire engineering
+[01:37:02] workflow. Instead of repeatedly telling
+[01:37:03] an AI to inspect the project, decide
+[01:37:06] what should be built,
+[01:37:08] make the technical decisions, develop
+[01:37:10] the features,
+[01:37:12] verify them, test them, check them,
+[01:37:14] review them, and keep the project
+[01:37:16] context updated with sync, each one of
+[01:37:18] those becomes a reusable skill. Scope is
+[01:37:22] the first one. It figures out what
+[01:37:25] should actually be built. Then, there's
+[01:37:27] the audit, which studies what already
+[01:37:30] exists.
+[01:37:31] Architect works through the important
+[01:37:33] technical decision. Develop
+[01:37:36] implements the feature. Check simply
+[01:37:38] verifies or reviews the work.
+[01:37:42] Test handles testing. Document updates
+[01:37:45] documentation. Sync keeps the project
+[01:37:48] context up to date, and debug gives you
+[01:37:51] a proper debugging process instead of
+[01:37:53] letting it randomly change files until
+[01:37:55] something works. The workflow is
+[01:37:57] completely free and open source, and
+[01:38:00] because it's built on skills, it works
+[01:38:02] with Claude Code, Cursor, Codex, or any
+[01:38:04] other agent.
+[01:38:06] And on top of it, the Agentic
+[01:38:08] Engineering course is where I show you
+[01:38:10] how to use all of it properly on larger
+[01:38:12] applications, legacy codebases, and
+[01:38:15] monorepos. Both links are going to be in
+[01:38:17] the description in case you want to
+[01:38:19] check it out. But to get back to skills
+[01:38:21] briefly, I want to tell you that you
+[01:38:23] don't always have to manually type
+[01:38:25] buildUI or any other skill name. If you
+[01:38:28] properly wrote the name of the skill and
+[01:38:31] its description,
+[01:38:32] running something like add a new
+[01:38:34] arrivals page using the current design
+[01:38:36] system should be enough because Claude
+[01:38:39] can see the skill description, recognize
+[01:38:41] the match, and load it automatically.
+[01:38:43] And that's one of the major differences
+[01:38:45] between skills and older custom {slash}
+[01:38:48] commands, user invoked versus model
+[01:38:51] invoked. But you don't always want both.
+[01:38:54] Imagine you create something like a
+[01:38:56] deploy skill or a commit skill.
+[01:38:59] Those have real side effects, and you
+[01:39:02] probably don't want Claude deciding on
+[01:39:04] its own, everything looks ready, I'll
+[01:39:06] deploy it.
+[01:39:07] So for workflows like that,
+[01:39:09] you can head over to that specific
+[01:39:11] skill,
+[01:39:12] and you can modify its front matter
+[01:39:16] with an additional line, disable model
+[01:39:19] invocation set to true.
+[01:39:21] Now only you can trigger it manually.
+[01:39:24] And another reason why skills scale
+[01:39:26] better than simply stuffing Claude MD is
+[01:39:29] how they load.
+[01:39:31] There are three layers.
+[01:39:33] First, Claude sees the metadata, which
+[01:39:36] is the name and the description. When
+[01:39:38] the skill becomes relevant, it loads the
+[01:39:40] skill MD file. And if the skill has
+[01:39:43] extra references right here in the same
+[01:39:45] folder, for example, scripts or
+[01:39:47] examples, we can load those only when
+[01:39:50] necessary. So, the main skill MD doesn't
+[01:39:53] need the entire design system inside it.
+[01:39:55] It can point Claude to something like
+[01:39:57] references design system MD whenever
+[01:40:00] deeper guidance is needed. Anthropic
+[01:40:02] calls this progressive disclosure. If
+[01:40:05] you take a look at the skills of the
+[01:40:06] agentic engineering workflow, and
+[01:40:08] specifically the scope or architect
+[01:40:10] skills, you can see that alongside the
+[01:40:13] skill MD, there's so much more stuff
+[01:40:15] right here. Such as the scope template
+[01:40:18] that it can read whenever it needs to.
+[01:40:20] The modes, such as the brownfield
+[01:40:23] project, greenfield project, plan,
+[01:40:26] replan, and more.
+[01:40:27] Three different development approaches,
+[01:40:29] facade, journey, skateboard, and tracer
+[01:40:31] bullet, which are actual software
+[01:40:33] development workflows to follow when
+[01:40:35] building applications, as well as the
+[01:40:37] YAML file right here.
+[01:40:40] All of those are part of a larger skills
+[01:40:43] setup. And in the course, we go a bit
+[01:40:45] deeper into how to build your own skill.
+[01:40:48] Oh, and another pro tip is that you
+[01:40:50] don't have to write every skill MD by
+[01:40:51] hand. Anthropic has something called a
+[01:40:54] skill creator workflow that builds and
+[01:40:57] improves skills through conversation.
+[01:40:59] And it can even run evaluation cases
+[01:41:01] with and without the skill to check
+[01:41:03] whether it actually improves Claude's
+[01:41:05] behavior. Because a skill that sounds
+[01:41:07] good isn't necessarily a skill that
+[01:41:10] works. So, test it. You can run it
+[01:41:12] easily by running the skill creator
+[01:41:14] skill and tell it what skill you want to
+[01:41:16] create. Another pro tip is to not turn
+[01:41:19] this Claude skills folder into a mess.
+[01:41:23] Every skill adds metadata that Claude
+[01:41:25] has to consider.
+[01:41:27] 10 useful skills are fine, but 100
+[01:41:29] random ones aren't. There's also a
+[01:41:32] custom skill called skill doctor, which
+[01:41:35] can show you which loaded skills are
+[01:41:37] unused and costing context. That way,
+[01:41:41] you can just delete them.
+[01:41:43] And also, be careful with the skills you
+[01:41:45] download. They can contain scripts,
+[01:41:48] command executions, and tool access. So,
+[01:41:51] read the skill.md and any scripts before
+[01:41:53] installing. Whenever you do try to
+[01:41:55] install them, you'll also get some
+[01:41:57] information on whether they might
+[01:41:58] include something sketchy. If we install
+[01:42:01] my own skills right here by exiting the
+[01:42:05] Claude and MPX skills latest js mastery
+[01:42:08] pro skills, you'll need to install the
+[01:42:10] skills package. Select which skills to
+[01:42:13] install.
+[01:42:14] You can do them either on a project or a
+[01:42:16] global basis. And you can see that here
+[01:42:19] you'll see that most of them are safe.
+[01:42:21] And for some reason, if something got
+[01:42:22] changed in the meantime, maybe some are
+[01:42:24] going to be medium or high risk or some
+[01:42:27] are going to be like, "Please don't
+[01:42:28] install them." But I can assure you that
+[01:42:31] these skills are more than safe. And
+[01:42:33] yeah, the last pro tip would be to try
+[01:42:36] not to design the perfect skill on day
+[01:42:39] one.
+[01:42:40] Rather, use it. Watch where Claude still
+[01:42:43] makes mistake and then fix that skill.
+[01:42:46] Add some kind of a missing rule or
+[01:42:48] sharpen the verification step. Fix a
+[01:42:50] description that triggers it whenever
+[01:42:52] you need it and not at the wrong times.
+[01:42:54] Skills improve from the actual usage.
+[01:42:58] So, by this point, you've already moved
+[01:43:00] beyond giving Claude some random
+[01:43:02] individual prompts.
+[01:43:04] Your Claude MD now keeps the rules that
+[01:43:07] should always be available. Permissions
+[01:43:09] control what Claude can do. Plan mode
+[01:43:12] reviews the approach before the
+[01:43:13] implementations. And skills can give you
+[01:43:16] reusable workflows that load only when
+[01:43:19] needed.
+[01:43:20] The next step is what happens when one
+[01:43:22] Claude session doesn't need to do every
+[01:43:25] part of the work itself.
+[01:43:27] So, let's work on that next.

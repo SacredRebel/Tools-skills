@@ -1,0 +1,393 @@
+# CLAUDE.md  [00:24:02 - 00:39:21]
+[00:24:03] Now that you've got your store project
+[00:24:05] running, what happens when you close
+[00:24:08] Claude code and then come back tomorrow?
+[00:24:11] Claude won't automatically remember that
+[00:24:14] you're using pnpm, how you're using
+[00:24:16] Drizzle or RAM to define your Postgres
+[00:24:18] schemas, or that same mistake that you
+[00:24:21] already corrected twice.
+[00:24:23] You don't want to keep explaining the
+[00:24:25] same project every time you start a new
+[00:24:28] session.
+[00:24:29] And that's exactly where the claude.md
+[00:24:32] or the agents.md file comes in.
+[00:24:34] Claude.md is simply a markdown file
+[00:24:37] where you give Claude instructions about
+[00:24:39] your project.
+[00:24:41] Claude loads it automatically when a
+[00:24:43] session starts, so those instructions
+[00:24:45] are already there before you even give
+[00:24:47] it your first task. For example, use
+[00:24:50] pnpm instead of npm. Use Drizzle for
+[00:24:54] database access. Or run pnpm type check
+[00:24:57] before finishing larger changes.
+[00:25:00] Instead of repeating those things again
+[00:25:02] and again, you put them in a Claude MD.
+[00:25:05] Then, whenever Claude works on this
+[00:25:07] project, it already knows them.
+[00:25:09] And as of recently, it is official.
+[00:25:13] Claude is finally adding support for
+[00:25:15] agents MD to Claude code. Starting today
+[00:25:18] in the newest version, if there is no
+[00:25:21] Claude MD in a folder, Claude will check
+[00:25:24] for and use the agents MD file. So,
+[00:25:27] whenever I mention anything about the
+[00:25:29] Claude MD, the same rules go for the
+[00:25:32] agents MD file. This agents MD file has
+[00:25:35] been the standard for all other coding
+[00:25:37] tools, and it looks like Claude code is
+[00:25:39] catching up, too. But, there's one thing
+[00:25:42] you need to understand. Claude MD gives
+[00:25:44] Claude instructions. It doesn't
+[00:25:47] technically block Claude from doing
+[00:25:49] something.
+[00:25:50] So, if you write never modify migration
+[00:25:53] files manually,
+[00:25:54] Claude should follow that rule. But, it
+[00:25:57] still technically has access to those
+[00:26:00] files. If something absolutely shouldn't
+[00:26:02] happen, that's where permissions,
+[00:26:05] sandboxing, and hooks come in. And we'll
+[00:26:08] get to those next.
+[00:26:10] But, before going further, you should
+[00:26:12] understand the context window.
+[00:26:15] This is basically the information Claude
+[00:26:18] is working with during the current
+[00:26:20] session.
+[00:26:21] That includes your conversation, files
+[00:26:24] that Claude has read, terminal output,
+[00:26:27] tool results, Claude MD file, and all
+[00:26:30] the other memory Claude has loaded.
+[00:26:33] And that context has a limit.
+[00:26:35] So, if you keep loading unnecessary
+[00:26:38] information into it, you're using space
+[00:26:40] and attention that Claude could be using
+[00:26:43] on the actual task. And that's also why
+[00:26:46] Claude MD shouldn't become some massive
+[00:26:49] document. As more information enters the
+[00:26:53] context window, Claude has more things
+[00:26:55] competing for its attention.
+[00:26:57] You can think of it like an attention
+[00:26:59] budget.
+[00:27:00] Every line inside the Claude or Agent MD
+[00:27:03] files is using some of that budget
+[00:27:06] because Claude keeps loading that file
+[00:27:08] while working on your project. So, don't
+[00:27:10] put something there just because Claude
+[00:27:12] might need to use it one day. Put things
+[00:27:14] there because Claude should know them
+[00:27:16] whenever it works on the project. And
+[00:27:19] you'll often see the guidance around
+[00:27:20] keeping Claude MD well under 200 lines,
+[00:27:23] but don't treat 200 lines as a target.
+[00:27:26] If everything useful fits into 30 or 40
+[00:27:29] lines, that's even better. And talking
+[00:27:32] about the context budget, in one of the
+[00:27:34] lessons in the course, I go over
+[00:27:36] something that even I didn't know before
+[00:27:38] I started working on it. And that's
+[00:27:40] context rot.
+[00:27:42] I mean, I knew about the concept of
+[00:27:44] context rot. You shouldn't fill up your
+[00:27:46] context window because agent's
+[00:27:48] performance drops significantly, but I
+[00:27:50] didn't know it was this severe.
+[00:27:53] Don't wait until the window is nearly
+[00:27:56] full because a model advertising 200,000
+[00:27:59] token window can show real, measurable
+[00:28:02] degradation starting at 50,000 tokens,
+[00:28:06] which is only a quarter in.
+[00:28:08] So, the number on the box is the
+[00:28:10] technical ceiling, but it is not the
+[00:28:12] point where the quality starts to slip.
+[00:28:16] So, as a rule of thumb, context rot
+[00:28:18] isn't something that happens near the
+[00:28:19] edge of a full window. It starts well
+[00:28:22] before that, continuously, not as a
+[00:28:24] cliff. So, whenever you start working on
+[00:28:26] something new, clear the context. Now,
+[00:28:29] let's talk about where does the Claude
+[00:28:31] MD or Agent MD file lives because there
+[00:28:35] isn't only one place you can have it.
+[00:28:37] Claude supports different levels of
+[00:28:39] instructions. You can have personal
+[00:28:41] instructions under the dot Claude folder
+[00:28:44] and then Claude MD file, which applies
+[00:28:46] across all your projects.
+[00:28:49] So, if there's something you personally
+[00:28:51] want Claude to follow everywhere, you
+[00:28:53] can put it there.
+[00:28:54] Then, there are project instructions.
+[00:28:58] Inside your project in the root of the
+[00:28:59] application, you can just put the Claude
+[00:29:01] or agent MD file there.
+[00:29:04] This is usually the one you'll use the
+[00:29:05] most. For our luxury store application,
+[00:29:08] this is where you can keep things like
+[00:29:10] your stack, commands, database rules,
+[00:29:13] testing rules, and storefront design
+[00:29:16] rules. And you can also commit this file
+[00:29:18] to get, so everyone working on the
+[00:29:20] project gives Claude the same project
+[00:29:23] instructions. This is something you
+[00:29:24] might not have known about, but there
+[00:29:26] are also local project instructions. You
+[00:29:29] can also have something like a
+[00:29:30] .claud.local.md,
+[00:29:33] which is a file that only applies to you
+[00:29:36] on this specific project. Maybe you use
+[00:29:38] a local test account. Maybe you have
+[00:29:41] your own sandbox URL. Things like that
+[00:29:44] can live here and normally stay out of
+[00:29:46] Git. And Claude can then use
+[00:29:48] instructions from all of these levels
+[00:29:50] together. And if you're working on a
+[00:29:52] much larger code base or a monorepo,
+[00:29:55] this can go quite a bit further.
+[00:29:57] You can have multiple nested Claude MD
+[00:30:00] files across different parts of the
+[00:30:02] project. So, Claude only pulls the
+[00:30:04] instructions that are relevant to that
+[00:30:06] area it's actually working on. I don't
+[00:30:08] want to go too deep into that here
+[00:30:10] because this is a crash course, but this
+[00:30:12] is exactly the kind of concept that I
+[00:30:14] cover inside of the Agentic Engineering
+[00:30:16] course. And because that course uses
+[00:30:19] that completely free open-source Agentic
+[00:30:21] Engineering workflow, you get a set of
+[00:30:24] those reusable skills and commands that
+[00:30:26] inspect your code base and help you set
+[00:30:29] up the right project context
+[00:30:30] automatically.
+[00:30:32] What does that mean? Well, if your
+[00:30:34] project is small, it may create only one
+[00:30:36] Claude MD file.
+[00:30:38] But, if the code base is much larger, it
+[00:30:40] can create multiple nested Claude MD
+[00:30:43] files, so each one is loaded only when
+[00:30:46] Claude starts working on that specific
+[00:30:48] part of the project.
+[00:30:50] The workflow, of course, goes beyond
+[00:30:52] context files, too, as it's built around
+[00:30:54] helping you develop applications with
+[00:30:56] stronger engineering and system design
+[00:30:58] practices instead of just throwing
+[00:31:00] prompts at an agent randomly. And yeah,
+[00:31:02] you can use the workflow completely on
+[00:31:04] your own since it's free and
+[00:31:05] open-source, but if you want to learn
+[00:31:07] how to use it properly alongside more
+[00:31:09] advanced Claude concepts and the real
+[00:31:11] agentic engineering course workflows,
+[00:31:14] well, then check out the agentic
+[00:31:15] engineering course. But for our Gucci
+[00:31:18] store application, just having one
+[00:31:20] project-level Claude MD file is more
+[00:31:23] than enough for now. And you might also
+[00:31:25] think, "But wait, doesn't Claude already
+[00:31:28] have memory?"
+[00:31:29] Well, it does. Claude code also has
+[00:31:32] auto-memory, but the difference is
+[00:31:35] simple. Claude MD is what you
+[00:31:37] intentionally tell Claude.
+[00:31:40] Auto-memory is what Claude learns while
+[00:31:42] working with you. For example, while
+[00:31:44] working on our Gucci store, Claude
+[00:31:47] discovers some weird issue with your
+[00:31:49] local setup. Or maybe you correct the
+[00:31:51] same project-specific behavior a couple
+[00:31:53] of times.
+[00:31:54] Claude can save useful things like that,
+[00:31:57] so they can be used again in future
+[00:31:59] sessions. Each project gets its own
+[00:32:01] memory folder with a memory.md as the
+[00:32:04] main file.
+[00:32:05] Claude can also create other memory
+[00:32:07] files for more specific things. To see
+[00:32:10] what is stored, you can just run
+[00:32:13] and you can see that the auto-memory has
+[00:32:15] been turned on with the project
+[00:32:17] instructions checked in at the Claude MD
+[00:32:19] file.
+[00:32:20] There are some additional instructions
+[00:32:22] and user instructions.
+[00:32:25] And you can also open up the auto-memory
+[00:32:27] folder. And then to see what Claude has
+[00:32:29] stored within your current session, you
+[00:32:31] can just run context.
+[00:32:34] This will show you how much of the
+[00:32:35] context has currently been spent and
+[00:32:37] show you the estimated usage by the
+[00:32:40] category. So, the main question is
+[00:32:43] what should actually go into a Claude or
+[00:32:46] Agent MD file?
+[00:32:48] A simple rule is like this.
+[00:32:50] If removing this instruction would
+[00:32:52] probably make Claude assume the wrong
+[00:32:55] thing,
+[00:32:56] then keep it.
+[00:32:57] Otherwise, ask whether Claude really
+[00:33:00] needs it in every session.
+[00:33:02] For example, inside of our Gucci store,
+[00:33:05] we can give it some commands to run.
+[00:33:07] Like a package manager is PNPM with the
+[00:33:10] start dev server command being PNPM dev.
+[00:33:13] And we can also share the commands to
+[00:33:15] run the tests or run the type check.
+[00:33:18] Later on, once you add the database, we
+[00:33:20] can also give it some information such
+[00:33:22] as use drizzle for all database access.
+[00:33:25] We can specify where the database schema
+[00:33:28] lives, such as in source DB schema.
+[00:33:31] And we can also tell it to never write
+[00:33:33] raw SQL queries unless specifically
+[00:33:36] requested. These are some important
+[00:33:37] pieces of info. And once we set up the
+[00:33:39] storefront design, we can also tell it
+[00:33:42] to keep the customer-facing pages
+[00:33:44] editorial and product-focused. To reuse
+[00:33:47] the existing design system, to avoid the
+[00:33:49] dashboard style UI, and to not include
+[00:33:52] any of those purple gradients.
+[00:33:55] These are useful because they actually
+[00:33:57] change how Claude should work.
+[00:34:00] Now, compare that with something like
+[00:34:02] write high-quality code, follow best
+[00:34:05] practices, make the UI beautiful, or
+[00:34:08] keep everything clean.
+[00:34:10] These sound nice, but they don't really
+[00:34:13] tell Claude anything useful. It's the
+[00:34:16] same with make the landing page premium.
+[00:34:19] But what does that actually mean?
+[00:34:22] Instead, you could say use large product
+[00:34:24] imagery, generous spacing, and
+[00:34:27] restrained controls on storefront pages.
+[00:34:30] That's something Claude can actually
+[00:34:32] follow. And don't dump your entire
+[00:34:34] project structure or huge API
+[00:34:36] documentation into Claude or agent MD
+[00:34:38] file either. Keep the things Claude
+[00:34:41] should know every time it works on this
+[00:34:43] project. And the wording matters, too.
+[00:34:46] Instead of saying format the code
+[00:34:48] properly, say use two space indentation.
+[00:34:52] Or instead test your work, say something
+[00:34:55] like run pnpm test before finishing the
+[00:34:57] task. Or instead of keep the API code
+[00:35:01] organized, you can say something like
+[00:35:03] API handlers live in source API
+[00:35:06] handlers. The more specific you are, the
+[00:35:09] less Claude has to guess what you meant.
+[00:35:12] And if the file starts becoming huge,
+[00:35:15] don't just keep throwing everything at
+[00:35:16] it. Claude code also supports the Claude
+[00:35:19] rules, where you can split instructions
+[00:35:22] into separate files. For example, within
+[00:35:25] the dot Claude folder, you can have the
+[00:35:27] Claude MD file, and then you can have
+[00:35:29] the additional rules folder, within
+[00:35:31] which you can have something like
+[00:35:33] testing.md, database.md, storefront, or
+[00:35:37] security.md.
+[00:35:38] You can even make rules apply only to
+[00:35:40] certain files by giving it a specific
+[00:35:43] path and setting out the rules.
+[00:35:46] Now, Claude only needs those rules when
+[00:35:49] it's working in matching files.
+[00:35:51] That helps you keep the rest of the
+[00:35:53] context clear. And if something isn't
+[00:35:55] really a rule, but rather a process that
+[00:35:58] you keep doing again and again, that
+[00:36:00] usually belongs in a skill, but we'll
+[00:36:03] get to that later.
+[00:36:05] For now, we can create our first Claude
+[00:36:07] MD file by running init.
+[00:36:10] There's no need to do it from scratch.
+[00:36:12] So, just have your Claude window open
+[00:36:14] and type init. And as you can see, this
+[00:36:17] will initialize a new Claude MD with the
+[00:36:20] codebase documentation. It'll pick up
+[00:36:22] things like the package manager, the
+[00:36:24] framework, the build commands, tests,
+[00:36:26] and other project conventions.
+[00:36:29] And if you already have a Claude MD, in
+[00:36:31] it can suggest changes instead of simply
+[00:36:34] replacing it.
+[00:36:35] But don't just accept whatever Claude
+[00:36:37] creates.
+[00:36:38] Read it. Once it's done, you can either
+[00:36:40] read it right here, or you can head over
+[00:36:43] into the Claude MD or the agent MD file
+[00:36:46] that it created. We can then preview it
+[00:36:49] either in markdown or with a nice
+[00:36:51] previewer like this, which you can
+[00:36:52] install as a VS Code extension. Here you
+[00:36:55] can see the commands, the architecture,
+[00:36:57] the Next JS 16 notes as well.
+[00:37:00] It is all here.
+[00:37:02] But if Claude added something it can
+[00:37:04] easily figure out from package.json, ask
+[00:37:06] whether you really need it taking up the
+[00:37:08] context every time.
+[00:37:10] And if something is wrong, fix it.
+[00:37:12] And then add the things that Claude
+[00:37:14] couldn't know just by reading the code.
+[00:37:16] For example, Claude can see that we are
+[00:37:18] using Tailwind, but it can't
+[00:37:20] automatically know that we're building a
+[00:37:22] Gucci store, which needs to feel
+[00:37:24] editorial and product focused, or that
+[00:37:27] you don't want a simple dashboard style
+[00:37:29] UI.
+[00:37:30] That's the kind of information that
+[00:37:32] belongs here. And how do you know this
+[00:37:34] file is actually getting loaded? Well,
+[00:37:36] open up Claude and run context. If you
+[00:37:39] do it and then check the memory files,
+[00:37:42] you can see the memory right here,
+[00:37:44] and you can run {slash} context all to
+[00:37:47] expand it.
+[00:37:48] That way, you can see exactly where your
+[00:37:51] context is being spent.
+[00:37:53] And on top of checking the context, you
+[00:37:55] can also check the memory.
+[00:37:57] And here you can see where it's
+[00:37:58] extracting it from. Now, another pro tip
+[00:38:01] with the Claude MD file is to not just
+[00:38:04] create it once and then forget about it.
+[00:38:07] Your project changes, commands change,
+[00:38:09] and the architecture changes, too.
+[00:38:11] Maybe your database layer lives in one
+[00:38:13] folder today, and later you move it
+[00:38:16] somewhere else.
+[00:38:17] If Claude MD still tells Claude to use
+[00:38:19] the old location, you're now giving it
+[00:38:22] wrong information before it even starts
+[00:38:24] the task. So, keep the file updated.
+[00:38:27] Remove things that aren't true anymore,
+[00:38:30] and don't keep adding new rules forever,
+[00:38:32] either.
+[00:38:33] Sometimes, the right change is just
+[00:38:35] deleting an old one. And in our Agentic
+[00:38:38] engineering workflow, we have a skill
+[00:38:40] for that.
+[00:38:42] It's called sync. What it does is it
+[00:38:45] keeps all the context files up to date.
+[00:38:48] It checks your latest Git commits,
+[00:38:50] figures out what changed, and updates
+[00:38:52] the information automatically across
+[00:38:54] your ClaudeMD and AgentMD files
+[00:38:57] automatically. So, now that we have this
+[00:38:59] ClaudeMD file, Claude knows how you want
+[00:39:02] this project to work. But, the next
+[00:39:03] question is, how much freedom should you
+[00:39:06] give it? When should Claude stop and
+[00:39:09] show you a plan first?
+[00:39:11] Or, which files should it be allowed to
+[00:39:13] touch?
+[00:39:14] Which commands should it be allowed to
+[00:39:15] run?
+[00:39:16] That's where the plan mode and the
+[00:39:18] additional permissions come in.

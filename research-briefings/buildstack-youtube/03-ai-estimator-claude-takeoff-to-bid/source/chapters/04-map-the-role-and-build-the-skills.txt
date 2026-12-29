@@ -1,0 +1,39 @@
+# Map the role and build the skills  [00:03:57 - 00:05:21]
+[00:03:57] So now with the parts explained, let's
+[00:03:59] build each one into our estimating
+[00:04:01] agent. And what we're going to create is
+[00:04:03] a plugin. It holds all the instructions
+[00:04:06] our estimating agent needs and where to
+[00:04:09] find its knowledge and memory so you can
+[00:04:11] share it across the whole team.
+[00:04:13] A plugin is really a zip file you can
+[00:04:15] share. It contains the instructions, the
+[00:04:18] skills, and the connectors the agent
+[00:04:20] needs to run it your way. So, step one
+[00:04:24] is mapping the role.
+[00:04:26] You want to spend quite some time
+[00:04:28] working through what the role actually
+[00:04:29] does. So, things like your estimator
+[00:04:31] will create a register of everything
+[00:04:33] that's required to do as part of the
+[00:04:35] project.
+[00:04:36] Come up with the clarifications to ask
+[00:04:38] the client or the engineer. Structure
+[00:04:40] the estimating workbook into your work
+[00:04:42] breakdown structure. Write scopes of
+[00:04:45] works for the subcontractors that you
+[00:04:47] need prices from, then level those
+[00:04:49] prices when they come back.
+[00:04:51] Thinking these through tells you what
+[00:04:53] your agent essentially needs to be able
+[00:04:55] to do or know how to do. And step two is
+[00:04:58] turning each one of these tasks into a
+[00:05:00] skill.
+[00:05:01] So, that list becomes your build list of
+[00:05:04] skills essentially. Each skill makes
+[00:05:06] sure the agent does that task in the way
+[00:05:09] that you would want. And as you build
+[00:05:11] each one, you want to ask yourself, what
+[00:05:14] extra context does it need to do a good
+[00:05:17] job or an even better job? And that will
+[00:05:19] be really important later. Then step

@@ -1,0 +1,70 @@
+# The five parts of an agent  [00:01:13 - 00:03:57]
+[00:01:13] So, what actually is an agent? It's a
+[00:01:15] confusing term for most people, and I
+[00:01:17] think it's been very poorly defined for
+[00:01:20] the longest time now. It's simply a
+[00:01:22] digital worker. It takes in a request
+[00:01:24] and then understands the goal. So, it
+[00:01:26] connects to your knowledge base to
+[00:01:28] understand what that means for you. Then
+[00:01:32] it breaks the work into steps and works
+[00:01:34] through that until the task is done.
+[00:01:36] Using an agent is a very different
+[00:01:38] experience from general chat, and it has
+[00:01:41] five core parts. It's got the model, the
+[00:01:45] instructions and guardrails, the tools
+[00:01:47] and integrations, memory, knowledge, and
+[00:01:50] the orchestration loop which ties it all
+[00:01:52] together.
+[00:01:53] So, the model is the brain that does the
+[00:01:55] work. In this case, that's Opus 5.5
+[00:01:58] running in Claude Cowork. instructions
+[00:02:00] are packaged into skills, one for each
+[00:02:03] task you do often. Each skill says how
+[00:02:06] you want the work done and carries your
+[00:02:09] templates so you get repeatable,
+[00:02:11] reliable outputs.
+[00:02:13] The tools are what it can reach and what
+[00:02:15] it can make. So the apps it can reach
+[00:02:18] like SharePoint or your email to bring
+[00:02:20] in the right context and the documents
+[00:02:23] it can create like in Word, Excel, PDF.
+[00:02:27] And the knowledge is what it can look
+[00:02:28] up. So what your business does, the
+[00:02:31] projects you've completed, your price
+[00:02:33] history, and the subcontractors you've
+[00:02:35] used in the past.
+[00:02:37] And then memory is what it stores over
+[00:02:39] time. So like your preferences or what
+[00:02:42] happened on a task. That's how your
+[00:02:44] agent gets better over time. And once
+[00:02:46] you've improved what it learned, and
+[00:02:49] then when you ask it a question, it just
+[00:02:51] knows.
+[00:02:52] And the orchestration loop is simply
+[00:02:54] plan, do, check. So it gathers what it
+[00:02:57] needs, does the step, checks it worked,
+[00:03:00] and repeats it until the task is done.
+[00:03:03] And then it hands it back for you to
+[00:03:04] review. So now let's pull that together
+[00:03:07] with a bid leveling example. So when you
+[00:03:09] ask your agent to level the bids, it
+[00:03:11] runs on the model you've picked. So Opus
+[00:03:14] 5.5 in Cowork, which is the app that
+[00:03:16] runs it. It makes a plan for how it's
+[00:03:20] going to level these bids. So it checks
+[00:03:23] what instructions it has and it will
+[00:03:25] find the bid leveling skill.
+[00:03:27] It then reads the steps and the template
+[00:03:29] for the output and it uses its tools to
+[00:03:32] find the quotes in your SharePoint or in
+[00:03:34] your email. The knowledge tells it where
+[00:03:37] to look plus the project context and
+[00:03:40] what you've used the subcontractors
+[00:03:42] before.
+[00:03:43] Then the loop takes over. So it breaks
+[00:03:45] the job into steps and for each one it
+[00:03:48] gathers, does and checks until the
+[00:03:50] leveling is finished. And you get the
+[00:03:53] finished leveling back to review and see
+[00:03:56] how it's done.

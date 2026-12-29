@@ -1,0 +1,47 @@
+id: EOiv-YGrML4
+title: Build an AI Estimator in Claude (Takeoffs → Bid)
+author: Josh Turner | Construction AI
+length_seconds: 811
+publish_date: 20261220
+thumbnail_url: https://i.ytimg.com/vi_webp/EOiv-YGrML4/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:00:36] What a skill is
+  03. [00:01:13] The five parts of an agent
+  04. [00:03:57] Map the role and build the skills
+  05. [00:05:21] Knowledge and memory
+  06. [00:08:56] Demo: levelling the bids
+  07. [00:11:27] What to add next
+
+description:
+Grab the agents: https://www.skool.com/contractor-os/about
+
+Work with us: https://contractoros.build/work-with-us?by=josh&video=EOiv-YGrML4
+
+If you want an AI estimator in Claude, a pile of separate skills won't get you there. You forget the names, lose track of what each one does, and months go by without an update. This video shows how to build an AI estimator in Claude as one agent instead: you type /estimator, say what you want done, and it picks the right skill, reads your templates and subcontractor history, and hands the work back for you to check.
+
+It starts with the five parts of an agent: the model, the instructions, the tools, memory and knowledge, and the loop that ties them together. Then it builds the estimator in five steps. Map what an estimator does, from the requirements register and clarifications through to scopes of work and bid levelling. Turn each task into a skill. Set up an AI Context folder in SharePoint or Google Drive for your templates, registers and standard exclusions, so you edit the file and leave the agent alone. Decide how it remembers, including why one person's preference is logged as proposed until the team agrees to it. Then write the orchestrator skill you call. In the demo, one short prompt levels three fencing bids and three landscaping bids. The last section covers what to add next: a clickable 3D model from the drawings, a simulated programme, and a check against your past estimates.
+
+The demo is a test project with example bids, not a live tender.
+
+0:00 Intro
+0:36 What a skill is
+1:13 The five parts of an agent
+3:57 Map the role and build the skills
+5:21 Knowledge and memory
+8:56 Demo: levelling the bids
+11:27 What to add next
+
+📚 Related videos:
+→ I Tested AI Agents on Construction Work (Here’s What Works): https://www.youtube.com/watch?v=1k03BWK9ARc
+
+→ AI for Construction Estimating & Takeoffs (What Actually Works): https://www.youtube.com/watch?v=2gDamCmMYsc
+
+→ AI Agents for Construction - What They're Actually For (and What They're Not): https://www.youtube.com/watch?v=J0nsq4iwiz0
+
+For estimators, preconstruction managers and small contractors who want one agent that works the way their business does.
+
+#construction #constructionai #claude #estimating #aiagents

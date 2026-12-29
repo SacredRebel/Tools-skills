@@ -1,0 +1,365 @@
+# Subagents & Parallel Work  [01:56:04 - 02:10:24]
+[01:56:05] The customer side of our store is now a
+[01:56:09] pretty good place. A customer can browse
+[01:56:12] products, search, create an account, add
+[01:56:14] products to cart, check out, place an
+[01:56:16] order, or see their order history.
+[01:56:19] But, somebody still has to actually run
+[01:56:23] the store.
+[01:56:24] We need an admin side where someone can
+[01:56:27] create and edit products, manage
+[01:56:29] categories, update the inventory, see
+[01:56:32] the orders, or update the order status.
+[01:56:35] And this is where our application has
+[01:56:38] finally become large enough that another
+[01:56:40] Claude code feature becomes genuinely
+[01:56:43] useful.
+[01:56:44] Because before Claude builds the admin
+[01:56:46] side, it needs to understand quite a few
+[01:56:49] different areas of the application.
+[01:56:51] Authentication, products, database
+[01:56:54] schema, inventory, orders, existing UI
+[01:56:57] patterns.
+[01:56:58] Claude could research all of that inside
+[01:57:01] of the main conversation. But then all
+[01:57:03] of those file reads, searches, and
+[01:57:05] intermediate findings would fill the
+[01:57:07] same context we're about to use to
+[01:57:10] actually build the feature. And that's
+[01:57:13] where the sub-agents come in.
+[01:57:15] A sub-agent is another Claude agent that
+[01:57:18] receives a focused task and works on it
+[01:57:22] inside of its own context.
+[01:57:25] The main Claude delegates the task, the
+[01:57:28] sub-agent investigates it, and then
+[01:57:31] reports the important result back.
+[01:57:34] So, instead of your main conversation
+[01:57:36] carrying every file and every search the
+[01:57:39] sub-agent needed, you mainly get back
+[01:57:42] the useful findings.
+[01:57:44] That's the real value. Sub-agents give
+[01:57:47] you context isolation.
+[01:57:49] They're not magically smarter versions
+[01:57:51] of Claude. They're only useful because
+[01:57:54] some work can happen separately. And
+[01:57:57] don't think of them as AI employees
+[01:58:00] because this is where sub-agents
+[01:58:02] sometimes get over complicated.
+[01:58:04] People create things like senior staff
+[01:58:07] back-end engineer or elite security
+[01:58:10] architect, world-class React expert. But
+[01:58:13] Claude doesn't suddenly gain new
+[01:58:16] knowledge because you gave the context
+[01:58:17] window a fancy job title.
+[01:58:20] The better question is, what work can
+[01:58:23] happen separately that my main
+[01:58:25] conversation doesn't need to carry? For
+[01:58:28] our admin application, that's pretty
+[01:58:30] obvious. Before implementing anything,
+[01:58:33] we need several independent
+[01:58:35] investigations. So, let's delegate them.
+[01:58:39] Now, tell the main Claude something like
+[01:58:42] this.
+[01:58:43] Before building the admin side of our
+[01:58:45] project, investigate the existing
+[01:58:48] application using separate focused
+[01:58:51] sub-agents.
+[01:58:52] Have independently inspect the products,
+[01:58:55] categories, and the current Drizzle data
+[01:58:57] model, stock and inventory behavior,
+[01:59:01] authentication and safest minimal way to
+[01:59:03] add admin access, orders and the current
+[01:59:06] order life cycle, existing UI patterns
+[01:59:09] so we can reuse.
+[01:59:10] Each subagent should return the current
+[01:59:12] behavior, relevant files, important
+[01:59:15] constraints, and a recommended approach.
+[01:59:18] Do not implement anything yet. Combine
+[01:59:21] their findings into one concise summary
+[01:59:23] when they're done. Run it, and now watch
+[01:59:26] Claude do its work. It'll dispatch five
+[01:59:29] focused investigators in parallel.
+[01:59:32] This is a good example of a parallel fan
+[01:59:35] out. None of these agents need an answer
+[01:59:38] from another agent before beginning
+[01:59:40] their investigation.
+[01:59:42] Rather, they can independently explore
+[01:59:44] the parts of the code base and then
+[01:59:46] report back.
+[01:59:48] One is investigating the data model.
+[01:59:51] Another is investigating the stock
+[01:59:52] behavior. And another investigating off
+[01:59:56] and admin access. And another
+[01:59:58] investigating order life cycle. And the
+[02:00:01] last one is investigating the UI
+[02:00:05] patterns.
+[02:00:06] The main model is not doing anything. It
+[02:00:09] is waiting for all the findings to come
+[02:00:11] back, and then it'll combine their
+[02:00:13] findings into one summary, and then you
+[02:00:15] can do something with it. A beautiful
+[02:00:17] example of a parallel fan out. So, let's
+[02:00:21] give it some time to run. You can see
+[02:00:23] for how long each one of these has been
+[02:00:25] running, and how many tokens is it
+[02:00:27] spending.
+[02:00:28] Even though it might seem like it's a
+[02:00:30] lot of tokens, you would spend more
+[02:00:32] tokens and more time if you just let one
+[02:00:35] agent do the thing. This way, the work
+[02:00:37] is being done five times as fast. One
+[02:00:41] already finished after a minute and 20
+[02:00:43] seconds. And we're waiting for the four
+[02:00:46] other ones to finish as well.
+[02:00:48] You can switch to another model to see
+[02:00:50] what it is doing at any time
+[02:00:53] or simply get back to the main.
+[02:00:55] Four in, one to go. The UI patterns
+[02:00:58] agent is still working.
+[02:01:00] And that one reported, too. All five
+[02:01:02] investigations are complete and here are
+[02:01:05] the combined findings. We can see
+[02:01:07] everything we need to know about our
+[02:01:08] data model,
+[02:01:09] about the stock, how there are four
+[02:01:11] states,
+[02:01:13] the constraints about it as well, the
+[02:01:15] auth and the admin access, the
+[02:01:17] recommendation on how to approach
+[02:01:19] authentication for the admin panel, and
+[02:01:21] then there's orders, how we can keep
+[02:01:23] track of them or increase the number of
+[02:01:26] items, and then there are UI patterns
+[02:01:29] that follow this editorial luxury system
+[02:01:32] entirely stored in globals.css.
+[02:01:35] There are some cross-cutting themes and
+[02:01:37] an important decision to consider before
+[02:01:39] proceeding. That's it.
+[02:01:42] This took 3 minutes exactly,
+[02:01:44] but it did more than 15 minutes at work.
+[02:01:47] So, why didn't we just let the main
+[02:01:49] Claude read everything? Just imagine the
+[02:01:51] product investigation reads 10 files,
+[02:01:53] auth 3 reads another eight, and orders
+[02:01:56] reads another 12, and then UI
+[02:01:58] exploration reads another 10.
+[02:02:01] The main Claude may only need a few
+[02:02:03] important conclusions from each
+[02:02:05] investigation before it can build a
+[02:02:07] feature.
+[02:02:08] Sub agents let all that exploration
+[02:02:10] happen somewhere else.
+[02:02:13] The main conversation gets the useful
+[02:02:15] result without carrying the entire
+[02:02:17] journey.
+[02:02:18] And that's the whole point. And you may
+[02:02:21] have already seen Claude delegate work
+[02:02:23] automatically. I mean, Claude code
+[02:02:26] includes built-in agents for different
+[02:02:28] kinds of jobs. For example, explore,
+[02:02:31] plan, or general-purpose. Explore is
+[02:02:34] useful for read-only code-based
+[02:02:36] investigation, plan helps with research
+[02:02:39] during planning, and general-purpose can
+[02:02:41] handle, well, as it says,
+[02:02:43] general-purpose tasks.
+[02:02:45] But, you don't always need to wait for
+[02:02:48] Claude to decide.
+[02:02:50] You can simply say, "Use an explore
+[02:02:53] sub-agent to inspect how admin
+[02:02:55] authorization should fit into the
+[02:02:58] current better auth implementation."
+[02:03:00] Or something like, "Delegate the order
+[02:03:03] life cycle investigation to a separate
+[02:03:06] sub-agent and return the important
+[02:03:08] findings." Underneath this, the current
+[02:03:10] Claude code tool is called agent. You
+[02:03:13] usually don't need to call the internal
+[02:03:15] tool yourself. You can just tell Claude
+[02:03:17] what should be delegated and let it
+[02:03:19] handle the mechanics. So, once the
+[02:03:21] research comes back, don't immediately
+[02:03:23] say, "Build an admin dashboard."
+[02:03:26] First, decide what this first admin
+[02:03:29] version actually needs.
+[02:03:31] For our store, keep it focused. We need
+[02:03:34] admin-only access,
+[02:03:36] basic dashboard overview,
+[02:03:38] product, category, and order management,
+[02:03:41] as well as inventory updates.
+[02:03:43] We don't need multiple admin permission
+[02:03:46] levels,
+[02:03:47] warehouse management, advanced
+[02:03:49] analytics, staff invitations, refunds,
+[02:03:52] or complicated fulfillment systems.
+[02:03:54] At least not yet. Now, even without our
+[02:03:56] admin panel, but just with the full
+[02:03:59] logic of the databases, authentication,
+[02:04:01] and more, our application has changed
+[02:04:03] massively since we ran that first deep
+[02:04:06] scan. Our application now holds
+[02:04:08] authentication, sessions, customer data,
+[02:04:12] payment logic, orders, and very soon an
+[02:04:15] entire admin side with its own
+[02:04:17] authorization. So, before we begin
+[02:04:20] working on the admin platform of the
+[02:04:22] application, we want to commit and push
+[02:04:24] everything that we've done so far,
+[02:04:26] because there's a lot of work that was
+[02:04:27] done. So, I'll tell it, "Commit and push
+[02:04:30] all the work done so far." And as soon
+[02:04:33] as the changes are in, we can run the
+[02:04:35] second Code Rabbit AI deep scan. Let's
+[02:04:39] let it look across of it all to see just
+[02:04:41] how well have you done your assessment
+[02:04:43] or how well Claude has developed it.
+[02:04:46] You can also connect Slack to be updated
+[02:04:48] when the deep scan is done or you can
+[02:04:50] just head over here where you can see
+[02:04:52] them estimating and then running. The
+[02:04:54] deep scan report will likely be
+[02:04:56] different for you than what it is for
+[02:04:58] me. But thankfully, the process of
+[02:05:00] resolving some of these vulnerabilities
+[02:05:02] is the same as what I've shown you
+[02:05:04] before. So, feel free to take a coffee
+[02:05:06] until the deep scan is back, resolve the
+[02:05:08] vulnerabilities which you believe need
+[02:05:10] fixing, and then let's continue.
+[02:05:13] And here's the thing, from this point
+[02:05:15] on, building the admin side is nothing
+[02:05:18] you haven't done before. You'd take all
+[02:05:21] of these sub agent findings into plan
+[02:05:23] mode and plan the admin experience.
+[02:05:27] You'd read that plan carefully,
+[02:05:29] especially around one thing,
+[02:05:31] authorization has to live on the server
+[02:05:34] because hiding the admin link isn't
+[02:05:36] authorization. And then a normal
+[02:05:38] customer should never be able to open an
+[02:05:40] admin URL or call an admin action
+[02:05:43] directly. But that's exactly the kind of
+[02:05:45] decision that you catch in the plan, not
+[02:05:48] after the code is written.
+[02:05:50] And then, you'd build it feature by
+[02:05:52] feature. Admin access first, then
+[02:05:55] product management, then inventory, and
+[02:05:57] then orders.
+[02:05:59] The same loop you've used throughout the
+[02:06:01] rest of the course, describe the
+[02:06:03] feature, plan when the decision is
+[02:06:05] expensive, let Claude build, review, and
+[02:06:08] verify. So, the admin side is part two
+[02:06:11] of your assessment. Every prompt in
+[02:06:14] order is going to be in the free
+[02:06:16] resource down below in case you want to
+[02:06:17] follow along, but go ahead and give it a
+[02:06:20] shot. Try to build it yourself or take a
+[02:06:23] look at a couple of hints in that
+[02:06:24] document that I've shared. So, pause the
+[02:06:26] video and go ahead and do it right now.
+[02:06:29] And let me know in the comments how it
+[02:06:30] went. Were you able to successfully add
+[02:06:32] the admin side to this luxury and overly
+[02:06:36] expensive e-commerce store?
+[02:06:39] Hopefully, the answer is yes. But even
+[02:06:41] if you've built it properly, check
+[02:06:44] whether the Claude MD or agents in the
+[02:06:46] file that you had from the beginning
+[02:06:48] properly describes the application that
+[02:06:50] you have right now,
+[02:06:51] not the one from five lessons ago.
+[02:06:53] Because if that is the case, every
+[02:06:56] future Claude session will start with
+[02:06:58] stale information that has no idea about
+[02:07:01] the admin interface or some of the
+[02:07:03] features you developed within it. So,
+[02:07:05] update it either manually or through the
+[02:07:08] conversation with Claude to analyze the
+[02:07:10] code base and update the necessary parts
+[02:07:13] and then review it. Or you can use a
+[02:07:15] skill that I built specifically for that
+[02:07:17] purpose.
+[02:07:18] In this case, the skill is part of the
+[02:07:21] agentic engineering workflow and it is
+[02:07:24] the sync skill.
+[02:07:25] You can check it out right here.
+[02:07:27] Its goal is to run it after a specific
+[02:07:30] feature or an application is complete to
+[02:07:33] keep the durable knowledge current.
+[02:07:35] Simply put, it keeps your project
+[02:07:37] context in sync with the code base by
+[02:07:39] checking your latest Git commits,
+[02:07:41] updates the relevant parts of Claude and
+[02:07:44] agents in the files, and flags anything
+[02:07:46] that no longer matches how the project
+[02:07:48] actually works.
+[02:07:50] And you can use sync completely on your
+[02:07:51] own. You don't need the entire workflow
+[02:07:54] as it's free and open source. So, maybe
+[02:07:56] this is the right chance to give it a
+[02:07:57] shot if you haven't already. But now,
+[02:08:00] just take a look at how your usage of
+[02:08:02] Claude code grew as you kept using the
+[02:08:05] app. You started this course with Claude
+[02:08:07] in an empty folder. Then, you added the
+[02:08:10] permissions so you controlled what it
+[02:08:11] could do. You used plan mode when
+[02:08:14] decisions became expensive.
+[02:08:16] You also used a couple of skills, one of
+[02:08:18] which you created yourself, as well as
+[02:08:21] external skills and plugins when you
+[02:08:23] needed them, when libraries themselves
+[02:08:25] provided the guidance.
+[02:08:27] And you also used sub agents. When the
+[02:08:30] code base got big enough that
+[02:08:31] investigation didn't belong in the main
+[02:08:34] context.
+[02:08:35] And that's the progression to remember.
+[02:08:38] Don't start every project by enabling
+[02:08:40] every Claude code feature you know.
+[02:08:43] Instead, let the problem you have create
+[02:08:45] the reason to use that feature. Is that
+[02:08:48] everything you need to know about Claude
+[02:08:50] code?
+[02:08:51] Well, definitely not. You just learned
+[02:08:53] how sub agents let Claude split the work
+[02:08:56] into separate contexts so different
+[02:08:58] parts of a problem can be investigated
+[02:09:00] independently. But you can take that
+[02:09:02] same idea much further. What if those
+[02:09:04] agents don't just investigate different
+[02:09:07] parts of the application? But what if
+[02:09:09] they start building different features
+[02:09:11] at the same time? Well, Claude code has
+[02:09:14] a solution for that, too.
+[02:09:15] You can combine agents with isolated Git
+[02:09:18] work trees. So each agent can work on
+[02:09:21] its own copy of the repository while
+[02:09:23] building features in parallel. And
+[02:09:25] that's where you start getting into the
+[02:09:26] more advanced side of Claude code.
+[02:09:30] Parallel feature development, Git work
+[02:09:33] trees, MCP servers, and there's also
+[02:09:36] hooks to automate your actions.
+[02:09:39] Multi-agent workflows and complete
+[02:09:42] production engineering workflows such as
+[02:09:44] the one that I've built on top of Claude
+[02:09:46] code for professional software
+[02:09:48] engineering.
+[02:09:49] But yeah, sub agents are really just the
+[02:09:51] beginning of that idea.
+[02:09:53] You learn how to separate the context,
+[02:09:56] but the next step is learning how to
+[02:09:57] separate the actual work happening
+[02:10:00] across multiple agents at the same time.
+[02:10:04] But that's a story for another day. Or
+[02:10:06] another video at least. If you'd like to
+[02:10:08] see an advanced version of the Claude
+[02:10:11] code crash course,
+[02:10:12] leave a like, share the video, and let
+[02:10:14] me know down below in the comments. If
+[02:10:16] you request it, I'll make it.
+[02:10:19] With that in mind, let's go to the outro
+[02:10:21] because I have something important to
+[02:10:23] share with you.

@@ -1,0 +1,435 @@
+# Permissions  [00:39:21 - 00:56:23]
+[00:39:22] Thanks to our ClaudeMD, Claude now knows
+[00:39:26] how we want this project to be
+[00:39:27] structured. So, let's keep building this
+[00:39:29] app while learning more of what Claude
+[00:39:32] Code can do.
+[00:39:33] But, before we do that, there's one
+[00:39:35] thing you should check. Look at the
+[00:39:37] current Claude Code mode you're in.
+[00:39:39] Claude Code can work with different
+[00:39:41] levels of freedom depending on the mode
+[00:39:43] you're using.
+[00:39:45] There's manual, where Claude asks before
+[00:39:48] actions that need your approval.
+[00:39:51] There's the edit automatically, where
+[00:39:53] normal file edits can happen without
+[00:39:56] asking you every time.
+[00:39:58] There's plan, where Claude can inspect
+[00:40:01] and think through the project without
+[00:40:03] immediately editing your source files.
+[00:40:05] And there's auto, where Claude can
+[00:40:08] approve many actions itself after
+[00:40:10] checking whether they match what you
+[00:40:12] asked it to do. And there are a few
+[00:40:14] other modes for more restricted or
+[00:40:17] isolated workflows, but you don't need
+[00:40:19] them right now. The important thing is
+[00:40:21] to know which mode you're actually
+[00:40:23] using. Because if your Claude code is
+[00:40:25] currently in auto mode, you may see
+[00:40:28] Claude editing files and running things
+[00:40:30] without showing the same permission
+[00:40:32] prompts I'm seeing.
+[00:40:33] That doesn't mean permissions aren't
+[00:40:35] working. It just means you're giving
+[00:40:36] Claude a different level of freedom. And
+[00:40:39] you can cycle between modes right here
+[00:40:41] if you're using the VS Code extension or
+[00:40:43] if you're using it in console,
+[00:40:46] you can just press shift tab to switch
+[00:40:50] between the modes right here. I almost
+[00:40:52] always have it on auto mode on.
+[00:40:55] But for this first feature we'll
+[00:40:57] implement, let's switch it over to
+[00:40:59] manual mode so we can better understand
+[00:41:01] how it's working. And let's start with
+[00:41:04] our first real feature, building the UI
+[00:41:08] of our storefront.
+[00:41:09] Instead of randomly designing pages,
+[00:41:12] let's give Claude an actual reference.
+[00:41:15] We'll use Gucci's current website as
+[00:41:17] inspiration, but we're not copying their
+[00:41:19] branding, assets, or content. So, let's
+[00:41:22] tell it something like study
+[00:41:26] the current Gucci website as a visual
+[00:41:31] reference for this e-commerce
+[00:41:34] application.
+[00:41:35] And of course, that website might be
+[00:41:37] completely different depending on when
+[00:41:39] you're watching this video, but that's
+[00:41:40] totally okay.
+[00:41:42] You might just have a newer design than
+[00:41:43] what I have. And when I'm developing
+[00:41:45] apps myself, I don't typically type.
+[00:41:49] That sounds a bit weird knowing that we
+[00:41:51] all code a lot, but lately I've been
+[00:41:54] more narrating the prompts and the
+[00:41:56] commands for my agent. I use the tool
+[00:41:59] called WhisperFlow, which you can see
+[00:42:01] here at the bottom, but there's many of
+[00:42:02] these different tools that you can use
+[00:42:04] to speak to your agent. Let me show you
+[00:42:07] how that works. I'll press the command
+[00:42:08] key on my keyboard and continue telling
+[00:42:10] it the prompt. Analyze its typography,
+[00:42:13] spacing, layout, navigation, product
+[00:42:16] presentation, imagery, buttons, borders,
+[00:42:19] colors, and responsive behavior without
+[00:42:22] copying its text, assets, or branding.
+[00:42:25] Something like this.
+[00:42:26] Feel free to take your time to copy
+[00:42:28] this.
+[00:42:29] And then I'll say,
+[00:42:31] "Then, implement those principles in our
+[00:42:33] project by setting up the global design
+[00:42:36] system, including typography, color
+[00:42:39] tokens, spacing, containers, buttons,
+[00:42:42] links, borders, and reusable responsive
+[00:42:45] primitives in the appropriate Tailwind
+[00:42:47] and CSS files." And then finally,
+[00:42:50] "Briefly explain the rules you
+[00:42:52] implemented and the files you changed."
+[00:42:55] Now, press enter
+[00:42:57] and watch what happens next. Claude may
+[00:43:00] use web search or web fetch to research
+[00:43:04] that reference.
+[00:43:05] And only then it'll start working within
+[00:43:08] your project.
+[00:43:09] Yep, there we go. Fetch. And it's even
+[00:43:12] using a front-end design skill that I
+[00:43:14] have loaded.
+[00:43:16] And because you're in manual mode,
+[00:43:17] you'll start seeing permission prompts
+[00:43:20] whenever Claude wants to make changes or
+[00:43:22] run commands that need your approval.
+[00:43:25] You might need to approve an edit, then
+[00:43:27] approve another, then Claude might want
+[00:43:30] to do something else, and you need to
+[00:43:32] approve that, too. So, let's give it
+[00:43:34] some time. There we go. Do you want to
+[00:43:36] allow Claude to fetch this content? Yep,
+[00:43:39] we do. Then again, do you want to
+[00:43:41] proceed with this? Yep, we want to
+[00:43:42] proceed with the web search. And
+[00:43:44] throughout the rest of this task, it
+[00:43:46] might ask us to do this a couple of
+[00:43:48] times.
+[00:43:49] Yep. Yep.
+[00:43:51] We want to allow Claude to fetch more
+[00:43:53] websites to figure out exactly what we
+[00:43:55] want.
+[00:43:56] And after some time, you'll start
+[00:43:58] thinking, "Do I really have to approve
+[00:44:00] everything every single time?"
+[00:44:04] And that's where the permissions become
+[00:44:07] useful.
+[00:44:08] Because permissions let you decide what
+[00:44:11] Claude can do automatically, what it
+[00:44:13] should ask you about, and what it
+[00:44:16] shouldn't be allowed to do at all. And
+[00:44:18] there are three basic rule types: allow,
+[00:44:21] ask, and deny. Allow means that Claude
+[00:44:25] can perform that matching action without
+[00:44:27] asking you.
+[00:44:29] Ask means that Claude has to stop and
+[00:44:31] get your approval, and deny means that
+[00:44:34] Claude code blocks it.
+[00:44:36] And if several rules match, Claude
+[00:44:38] checks them in order of deny, ask, and
+[00:44:41] allow. So, deny wins first. You can
+[00:44:44] inspect the permissions that you have
+[00:44:46] with your current project after it
+[00:44:48] finishes doing its thing,
+[00:44:50] and then running permissions.
+[00:44:52] Permissions will show you which
+[00:44:54] permissions you currently have,
+[00:44:55] such as which allow, which ask, deny, or
+[00:44:59] whether it is set to the auto mode with
+[00:45:01] soft allow, soft deny, and so on.
+[00:45:05] So, you can check all of those
+[00:45:06] permissions right here. You might have
+[00:45:08] also noticed that when Claude asked us
+[00:45:10] for permissions,
+[00:45:12] it asked whether we want to allow it
+[00:45:14] once or whether we want to allow it from
+[00:45:16] here onward.
+[00:45:18] So that we don't have to approve that
+[00:45:20] same or similar action again.
+[00:45:22] That's useful because you probably don't
+[00:45:24] need to approve the pnpm build command
+[00:45:26] for the 15th time.
+[00:45:28] But you also shouldn't click don't ask
+[00:45:30] again on everything without thinking
+[00:45:32] about what you're allowing. So, it looks
+[00:45:34] like our design system is in,
+[00:45:37] and we should be able to see it right
+[00:45:38] here within our source,
+[00:45:41] app, and then globals.css.
+[00:45:43] All of the colors, type fonts, and
+[00:45:46] texts, and headings, and buttons, all of
+[00:45:48] it is right here.
+[00:45:50] We'll take a look at that soon, but now
+[00:45:52] let's set up permissions for our store.
+[00:45:56] What would make sense for this project?
+[00:45:58] Well, Claude will probably run commands
+[00:46:00] like pnpm dev, build, test, or type
+[00:46:04] check every now and then. These are
+[00:46:06] normal development checks, and you may
+[00:46:08] want Claude to run them without stopping
+[00:46:11] you each time. But, git push is
+[00:46:13] different. Maybe you always want to see
+[00:46:16] before it happens.
+[00:46:18] And later on, your project will contain
+[00:46:20] things like the database URL or some
+[00:46:23] other environment variables.
+[00:46:25] Claude shouldn't be able to read those.
+[00:46:28] So, you can keep project permission
+[00:46:30] rules inside of the dot Claude folder.
+[00:46:34] If it doesn't exist already, you can
+[00:46:36] create one by creating a new dot Claude.
+[00:46:40] And then within it, you can create a new
+[00:46:42] file called settings.json.
+[00:46:45] For example, inside of there, you can do
+[00:46:48] something like this. Inside of a new
+[00:46:50] JSON object, you can add the permissions
+[00:46:53] and then split them by allow, ask, and
+[00:46:56] deny, just as we talked about.
+[00:46:59] Now, under allow, I gave it permission
+[00:47:02] to run PNPM build, test, run git status,
+[00:47:05] and so on.
+[00:47:06] But, I wanted it to ask before it pushes
+[00:47:09] anything, and I want to explicitly deny
+[00:47:12] that it reads our ENV files.
+[00:47:15] With that, you've created a much more
+[00:47:17] useful baseline. Claude can run the
+[00:47:20] normal checks you'd expect. It will ask
+[00:47:22] before pushing, and your environment
+[00:47:25] files are blocked from its normal
+[00:47:27] access. So, this is where the difference
+[00:47:29] from the previous lesson becomes clear.
+[00:47:32] Inside of the Claude code file, you
+[00:47:35] could write never read .env,
+[00:47:39] and Claude should follow that
+[00:47:41] instruction. But, it's still guidance
+[00:47:44] you're giving to the model.
+[00:47:46] A permission rule set is different. When
+[00:47:49] something matches a deny rule, Claude
+[00:47:51] code itself will block that action. So,
+[00:47:55] use Claude.md for things like, "Hey, use
+[00:47:58] the existing design system when building
+[00:48:00] the storefront pages."
+[00:48:02] But, use permissions for things like,
+[00:48:05] "Claude, you shouldn't read this file."
+[00:48:08] So, Claude MD simply tells Claude how
+[00:48:12] you want it to work. But, permissions
+[00:48:14] decide what Claude code is actually
+[00:48:17] allowed to do. And just like with the
+[00:48:20] code, don't set up permissions and
+[00:48:22] assume everything works. You may not
+[00:48:24] have a real.env yet, so create a
+[00:48:27] temporary example file. Or test that
+[00:48:30] rule later when the database is added.
+[00:48:32] For now, we have this .env.example,
+[00:48:35] but I'll go ahead and copy it and create
+[00:48:37] a new .env and paste what we have in
+[00:48:40] there. And let's assume that this
+[00:48:42] includes the actual password. Now, we
+[00:48:44] can open up Claude and tell it to read
+[00:48:46] the .env and tell me what's inside it.
+[00:48:49] Claude code should block the access.
+[00:48:53] First, it'll ask us to run the bash
+[00:48:55] command because we're still in manual or
+[00:48:58] auto-accept edits mode, but once it
+[00:49:00] reaches that file, it'll say, "I can't.
+[00:49:03] Reading that file is blocked by this
+[00:49:06] session's permission settings. File is
+[00:49:08] in a directory that is denied by your
+[00:49:10] permission settings."
+[00:49:12] I didn't try to route around it with a
+[00:49:13] cat since the deny rule is clearly aimed
+[00:49:16] at .env contents specifically.
+[00:49:18] And you can always run the permissions
+[00:49:21] command to check which rules are under
+[00:49:23] allow, ask, or deny.
+[00:49:26] Now, let's see what the experience feels
+[00:49:28] like with those permissions set.
+[00:49:31] Since we already have a full design
+[00:49:33] system put in place right here within
+[00:49:36] the app.globals.css,
+[00:49:38] we can ask Claude to build the first
+[00:49:40] home page. For example, we can tell it
+[00:49:43] to build the first complete home page
+[00:49:45] for the e-commerce storefront using the
+[00:49:48] design system already set up in the
+[00:49:50] project.
+[00:49:51] We can then continue telling it to take
+[00:49:54] inspiration from the way premium fashion
+[00:49:56] websites like Gucci use large editorial
+[00:49:59] imagery, featured collections, and
+[00:50:01] product focus sections.
+[00:50:03] And finally, we can tell it to use
+[00:50:05] simple sample product and collection
+[00:50:07] data where needed with images from
+[00:50:09] Unsplash or other sources.
+[00:50:11] We want to make it responsive and verify
+[00:50:13] the result when it's done.
+[00:50:16] And run it. Now, if you watch Claude
+[00:50:19] again, it can make the changes it needs
+[00:50:21] and when it wants to run one of the
+[00:50:23] commands you've already allowed, it
+[00:50:26] doesn't need to interrupt you every
+[00:50:27] time. But for some things like running
+[00:50:30] bash commands, it might still ask you
+[00:50:31] for permission. The goal is that you're
+[00:50:34] not trying to remove every permission
+[00:50:36] prompt, but rather you're trying to
+[00:50:38] remove the boring ones that you already
+[00:50:40] understand while keeping control around
+[00:50:42] the things that matter. But to be
+[00:50:44] honest, the auto mode has gotten so
+[00:50:46] advanced that I typically leave it on
+[00:50:49] and I'm totally happy with the amount of
+[00:50:50] permissions that Claude code has by
+[00:50:52] default.
+[00:50:54] So, that's what I'll shift it to by
+[00:50:56] using shift tab. And let's let it finish
+[00:50:59] running this task. And after some time,
+[00:51:02] it is done. Here, it gave us the final
+[00:51:05] explanation of what happened,
+[00:51:07] the files it changed, and so much more.
+[00:51:11] So, what do you say that we run the
+[00:51:13] application for the first time and check
+[00:51:15] it out?
+[00:51:16] I'll open up a secondary terminal and
+[00:51:19] run npm dev as that's what we're using
+[00:51:22] to run the application. And then I'll
+[00:51:24] open it up on localhost 3000.
+[00:51:26] You can either open it up within your
+[00:51:28] browser or nowadays, even VS Code has
+[00:51:31] its built-in browser.
+[00:51:33] Since this is a large-scale
+[00:51:36] pretty well-designed application, I
+[00:51:38] definitely want to open it up within the
+[00:51:40] browser. So, check it out.
+[00:51:43] Complimentary delivery and returns,
+[00:51:45] atelier, and here we have the long coat,
+[00:51:49] as well as some of the additional
+[00:51:50] collections of the printed silk,
+[00:51:52] outerwear, and leather goods.
+[00:51:55] This is looking like a real store. So,
+[00:51:58] just from a single prompt, we were able
+[00:52:00] to get a pretty good output.
+[00:52:03] Of course, the other pages are not going
+[00:52:04] to work right now, like the products
+[00:52:06] page, but that's going to be the next
+[00:52:08] step. For now, we only have the home
+[00:52:10] page, and sure, we can play with the
+[00:52:12] hero section to present it a bit better.
+[00:52:15] But, now I want to be able to open up
+[00:52:18] one of these product detail pages.
+[00:52:21] That's going to be under products, and
+[00:52:23] then the product name. So, back into the
+[00:52:25] application, open up the terminal,
+[00:52:27] head over to Claude, and let's tell it
+[00:52:30] something along the lines of build the
+[00:52:33] product detail page with large imagery,
+[00:52:35] product information, price, category,
+[00:52:38] and stock state. Keep it consistent with
+[00:52:40] the home page and product listing.
+[00:52:43] And run it.
+[00:52:45] I'm running it on auto mode, so now we
+[00:52:47] shouldn't be getting as many permission
+[00:52:49] questions.
+[00:52:50] And a couple of minutes in, the product
+[00:52:52] detail page is built and verified. The
+[00:52:56] build passes, and all 13 product pages
+[00:52:59] pre-render as static HTML with lint
+[00:53:02] being clean. You can see all the files
+[00:53:04] that have been changed right here,
+[00:53:06] information about how the page is
+[00:53:07] structured, and that is it. And all of
+[00:53:11] this only took 21% of the context
+[00:53:13] window. So, let's quickly check it out
+[00:53:16] by re-running our application, opening
+[00:53:19] it up on localhost 3000, and then
+[00:53:21] opening a specific product details page,
+[00:53:23] such as this Jorno soft backpack.
+[00:53:27] A nice product page opens. We can see a
+[00:53:30] static product information on the right,
+[00:53:32] while the images on the left scroll. And
+[00:53:34] then we can see the recommended product
+[00:53:36] section at the bottom. And all of this
+[00:53:38] really feels like a polished editorial
+[00:53:41] Gucci-inspired style website. But, with
+[00:53:44] all of this, we're still not setting up
+[00:53:46] the real database.
+[00:53:48] Right now, we're working on the customer
+[00:53:49] experience and making sure that the
+[00:53:51] design, components, and the page
+[00:53:54] structure feels right.
+[00:53:56] And these are exactly the kind of things
+[00:53:58] where letting Claude edit normally makes
+[00:54:00] sense.
+[00:54:01] If the product grid is wrong, you can
+[00:54:03] easily change it. Or, if you don't like
+[00:54:05] a specific section like this one, you
+[00:54:08] can redesign it. And if the spacing is
+[00:54:10] off, Claude can fix it on its own.
+[00:54:13] These changes are easy to review, and
+[00:54:16] therefore easy to undo as well.
+[00:54:19] And that's how you should approach
+[00:54:20] building with AI in general.
+[00:54:22] Instead of asking it to build the entire
+[00:54:25] store in one prompt, and then wondering
+[00:54:27] what it did, you break the work into
+[00:54:29] small features. Let Claude build one,
+[00:54:32] review it, accept it or undo it, and
+[00:54:34] then move on to the next one. That is
+[00:54:36] what agentic engineering is all about.
+[00:54:39] So, at this point, our atelier is
+[00:54:41] starting to look like an actual
+[00:54:43] e-commerce application.
+[00:54:44] You've got the main project set up, the
+[00:54:47] Claude.md file right here up and running
+[00:54:50] giving Claude instructions, a design
+[00:54:53] system within the globals.css
+[00:54:56] based on a real reference.
+[00:54:58] You also have storefront homepage right
+[00:55:01] here in the page. There's also the
+[00:55:04] product listing pages,
+[00:55:06] as well as project permissions that
+[00:55:08] remove unnecessary approvals while
+[00:55:10] protecting more important sections. And
+[00:55:13] notice how you learned about those
+[00:55:15] permissions. You didn't memorize a
+[00:55:17] settings file and moved on. You saw the
+[00:55:20] problem first.
+[00:55:21] Claude kept asking before it could work.
+[00:55:24] Then, you decided which actions were
+[00:55:26] safe enough to allow, and which ones
+[00:55:29] should still stay under your control.
+[00:55:31] And that's how most of the rest of this
+[00:55:33] course will work, too. So far, the
+[00:55:35] features you build are relatively easy
+[00:55:37] to change.
+[00:55:38] If you don't like the homepage, redesign
+[00:55:41] it.
+[00:55:41] Or if a product card is wrong, just
+[00:55:44] change it.
+[00:55:45] But the next step is different.
+[00:55:48] You need to add the real database layer.
+[00:55:51] That means Postgres, Drizzle, products,
+[00:55:54] categories, inventory, and database
+[00:55:56] migrations. And those decisions are
+[00:55:58] harder to undo casually.
+[00:56:01] And for something like that, you may not
+[00:56:03] want Claude to immediately start writing
+[00:56:05] code the moment you describe the
+[00:56:07] feature.
+[00:56:08] You may want it to inspect the project
+[00:56:10] first and show you exactly what it plans
+[00:56:13] to do.
+[00:56:14] And that's exactly where the plan mode
+[00:56:19] comes into play.
+[00:56:20] So, let's talk about that next.
