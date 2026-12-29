@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 337 across 18 categories
+- Entries: 341 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (337 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (341 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (48) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -338,16 +338,19 @@ Large list (337 entries): every entry is listed below in brief. Open the group f
 - **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (52) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (56) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
 - **AI animation pipeline (lyrics to video)** (example): Use as a worked example of making animation without paid tools. `id:xliuliu66x-maker-ai-animation-pipeline`
 - **animata** (repository): you want copy-paste animation and interaction snippets for a React site. `id:codse-animata`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
+- **Bending Sandbox** (repository): Use as a starting point for elemental powers. `id:achrefelouafi-avatarcastingabilitiesthreejs`
 - **BrowserQuest** (repository): Use as a short, readable example of a web MMO. `id:mozilla-browserquest`
 - **By The Lee** (repository): Use for reference on wind and sail forces. `id:leeboardtools-bythelee`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **Elemental Sandbox (line casting)** (repository): Use for aimed line and area spells. `id:achrefelouafi-linearabiltycastingthreejs`
+- **GASDocumentation** (repository): Use to design abilities, costs, cooldowns and status effects. `id:tranek-gasdocumentation`
 - **GDQuest third-person controller** (example): Use only if the game is built in Godot. `id:gdquest-demos-godot-4-3d-third-person-controller`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
 - **Godot demo projects** (example): you need a minimal working example of a Godot effect. `id:godotengine-godot-demo-projects`
@@ -390,6 +393,7 @@ Large list (337 entries): every entry is listed below in brief. Open the group f
 - **threejs-vr-avatar** (example): feet or hands must reach targets. `id:qmisslin-threejs-vr-avatar`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
 - **Veloren** (repository): Use for design ideas on travel and groups; copying its code requires GPL. `id:veloren-veloren`
+- **WaterThreeJS** (repository): Use for water worlds and water powers. `id:achrefelouafi-waterthreejs`
 - **webgpu_animation_retargeting** (example): you need working source for animation retargeting. `id:threejs-example-webgpu-animation-retargeting`
 - **World of ClaudeCraft** (repository): Use to study how to share one rules core between client, server and tests. `id:levy-street-world-of-claudecraft`
 

@@ -1,6 +1,6 @@
 # Game Development & Engines: Frameworks, libraries and SDKs
 
-Full detail for 64 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 65 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -62,6 +62,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **UE4-OSC** (library, MIT) OSC (Open Sound Control) plugin for Unreal Engine 4 Blueprints. Fork of the original plugin. _Use when:_ Unreal needs to talk OSC with music or lighting software. <https://github.com/storytold/UE4-OSC> `id:storytold-ue4-osc`
 - **UnrealZeroMQ** (library) Unreal Engine 4 plugin for ZeroMQ using cppzmq bindings. _Use when:_ an Unreal project must exchange messages with external processes over ZeroMQ. <https://github.com/storytold/UnrealZeroMQ> `id:storytold-unrealzeromq`
 - **uWebSockets.js** (library, Apache-2.0) High-performance WebSocket and HTTP server for Node.js. _Use when:_ one server process must hold very many connections. <https://github.com/uNetworking/uWebSockets.js> `id:uwebsockets-js`
+- **vfx-threejs** (library, PolyForm-Shield-1.0.0) Player for converted particle effect packages in Three.js. _Use when:_ Use to play authored effects after reading the licence terms. <https://github.com/vfxmake/vfx-threejs> `id:vfxmake-vfx-threejs`
 - **Voxel Tools for Godot** (library, MIT) C++ module and extension for creating volumetric terrains in Godot Engine 4. _Use when:_ you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. <https://github.com/Zylann/godot_voxel> `id:zylann-godot-voxel`
 - **voxelize** (framework, MIT) Framework for multiplayer voxel worlds in the browser. _Use when:_ Use for shared block-building worlds. <https://github.com/voxelize/voxelize> `id:voxelize-voxelize`
 - **Wasm-4** (framework) Fantasy console targeting WebAssembly: write tiny games in any wasm-capable language, extreme constraints, instant web deployment. _Use when:_ Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. <https://github.com/adventuring/wasm4> `id:wasm-4`

@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 238 | Featured: 7
+- Entries: 251 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (238 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (251 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (11) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **Roblox Studio MCP (Chrrxs)** (agent-tool): Studio's built-in MCP server lacks the debugging or profiling tools you need; try it on a test place. `id:chrrxs-robloxstudio-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 
-### Frameworks, libraries and SDKs (64) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (65) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -110,6 +110,7 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **UE4-OSC** (library): Unreal needs to talk OSC with music or lighting software. `id:storytold-ue4-osc`
 - **UnrealZeroMQ** (library): an Unreal project must exchange messages with external processes over ZeroMQ. `id:storytold-unrealzeromq`
 - **uWebSockets.js** (library): one server process must hold very many connections. `id:uwebsockets-js`
+- **vfx-threejs** (library): Use to play authored effects after reading the licence terms. `id:vfxmake-vfx-threejs`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **voxelize** (framework): Use for shared block-building worlds. `id:voxelize-voxelize`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
@@ -178,22 +179,28 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 - **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
 
-### Learning, examples and other (105) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
+### Learning, examples and other (117) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
 
+- **Ability Casting Sandbox** (repository): Use for ultimate abilities. `id:achrefelouafi-abilitycastingthreejs`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
 - **APEX GT** (example): studying a realistic-leaning WebGL racer. `id:sharoofkhan8917-apex-gt`
 - **aqua-threejs-open** (example): studying interactive water. `id:cybrdelic-aqua-threejs-open`
 - **ArcheAge PlayerBots (master)** (repository): studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. `id:jensheitmann-archeage-playerbots`
+- **Bending Sandbox** (repository): Use as a starting point for elemental powers. `id:achrefelouafi-avatarcastingabilitiesthreejs`
 - **Biomes** (repository): Use to study the architecture of a large browser world. `id:ill-inc-biomes-game`
 - **BrowserQuest** (repository): Use as a short, readable example of a web MMO. `id:mozilla-browserquest`
 - **By The Lee** (repository): Use for reference on wind and sail forces. `id:leeboardtools-bythelee`
+- **chidori** (repository): Use to study seal sequences; read only, no licence. `id:abrahamkong-chidori`
 - **Cozy Meadow Farm** (repository): Use to study first-person farming, lighting and sound in the browser. `id:max-2004-123-cozy-meadow-farm`
+- **Elemental Arena** (repository): Use to see spell effects inside a game loop. `id:waitlens-elemental-arena`
+- **Elemental Sandbox (line casting)** (repository): Use for aimed line and area spells. `id:achrefelouafi-linearabiltycastingthreejs`
 - **eyeseeyou** (example): comparing eye rendering approaches; shading not inspected. `id:foureveur-eyeseeyou`
 - **f1-racer** (example): a simple racing base to make realistic step by step. `id:jatt47508-f1-racer`
 - **false-earth** (example): studying a WebGPU outdoor scene in R3F. `id:momentchan-false-earth`
 - **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
 - **folio-2025** (example): studying art direction and performance of a polished web world. `id:brunosimon-folio-2025`
 - **frostbitten-hair-webgpu** (example): researching strand hair; far too heavy for game use on weak GPUs. `id:scthe-frostbitten-hair-webgpu`
+- **GASDocumentation** (repository): Use to design abilities, costs, cooldowns and status effects. `id:tranek-gasdocumentation`
 - **GDQuest third-person controller** (example): Use only if the game is built in Godot. `id:gdquest-demos-godot-4-3d-third-person-controller`
 - **Godot demo projects** (example): you need a minimal working example of a Godot effect. `id:godotengine-godot-demo-projects`
 - **Godot TPS demo** (repository): studying how a polished scene is lit and built. `id:godotengine-tps-demo`
@@ -201,11 +208,14 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **GodotGrass** (example): a Godot game needs dense grass. `id:2retr0-godotgrass`
 - **GodotOceanWaves** (example): a Godot project needs a realistic sea. `id:2retr0-godotoceanwaves`
 - **hanashi-graphics-demo** (example): you want to see a Fyrox scene running in the browser. `id:storytold-hanashi-graphics-demo`
+- **Hand Cast Ability Sandbox** (repository): Use to study casting from the hand. `id:achrefelouafi-handcastabilitythreejs`
 - **Harness Hollow** (repository): Use to study shared-world farming, saving and browser tests for a game. `id:krasimirkralev-harvest-hollow`
 - **Harvest Haven** (repository): Use as a small licensed starting point for a browser farm loop. `id:carlomigueldy-harvest-haven`
 - **Hollowbrook** (repository): Use to study how many life-game functions fit in a browser game without an engine. `id:wolfxxx-hollowbrook-farming`
 - **Hyper-realistic 3D game engine** (repository): studying a from-scratch realistic WebGPU renderer. `id:palych65-hyper-realistic-3d-game-engine`
 - **HyperJail** (example): you want an example of a UE5 VTuber show driven by motion capture. `id:storytold-hyperjail`
+- **Jutsu hand-seal recogniser** (repository): Use for optional webcam gesture casting. `id:parshvcrafts-naruto`
+- **Jutsu Hero** (repository): Use to study seal timing; no commercial use. `id:bunkerapps-jutsu-hero`
 - **Kaetram** (repository): Use to study MMO systems such as quests and items. `id:kaetram-kaetram-open`
 - **last-stop-motel** (example): copying a worker-based breakage setup. `id:cyberdreadx-last-stop-motel`
 - **Meadowlight Farm** (repository): Use to study testable game state, saving and replay. `id:0xel1yahu-meadowlight-farm`
@@ -245,17 +255,20 @@ Large list (238 entries): every entry is listed below in brief. Open the group f
 - **ThreeJS-Game-Template** (repository): you need a controllable character before graphics work. `id:iwolski99-threejs-game-template`
 - **threejs-kit** (repository): you want a decent-looking baseline with perf checks on day one. `id:nuro-finance-threejs-kit`
 - **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
+- **threejs-vfx** (repository): Use to pick spell effects for many schools of magic. `id:majidmanzarpour-threejs-vfx`
 - **threejs-vr-avatar** (example): feet or hands must reach targets. `id:qmisslin-threejs-vr-avatar`
 - **threejs-water** (example): a pool or small water body needs to look clear and responsive. `id:jeantimex-threejs-water`
 - **Threejs-WebGPU-IFFT-Ocean** (example): an open sea needs many wave scales on a GPU machine. `id:spiri0-threejs-webgpu-ifft-ocean`
 - **ThreeNative** (repository): the same game should ship to web and desktop. `id:threenativehq-threenative-engine`
 - **tidewater** (example): you want to see and copy how a whole realistic scene fits together. `id:dgreenheck-tidewater`
+- **Ultra Elements** (repository): spell effects must run on phones. `id:humpalumps-ultra-elements`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
 - **UnrealEngineSkyAtmosphere** (example): porting a fast lookup-table sky to WebGPU. `id:sebh-unrealengineskyatmosphere`
 - **Veloren** (repository): Use for design ideas on travel and groups; copying its code requires GPL. `id:veloren-veloren`
 - **vrm-game-starter** (repository): starting a third-person game with avatars. `id:norio-vrm-game-starter`
 - **wasm-boids** (example): Use as a reference for bird flocks or fish schools. `id:tokachi269-wasm-boids`
 - **WaterBall** (example): a stylised water planet or orb. `id:matsuoka-601-waterball`
+- **WaterThreeJS** (repository): Use for water worlds and water powers. `id:achrefelouafi-waterthreejs`
 - **Wave Riders** (example): forking a racing game on water. `id:developmentation-wave-riders`
 - **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
 - **webgl-water** (example): learning how heightfield water and caustics are done. `id:evanw-webgl-water`

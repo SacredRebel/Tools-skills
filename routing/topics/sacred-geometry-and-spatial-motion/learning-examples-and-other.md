@@ -1,10 +1,12 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Learning, examples and other
 
-Full detail for 18 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 21 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **GSAP** (repository, unknown) GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web _Use when:_ you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. <https://github.com/greensock/GSAP> `id:greensock-gsap`
+- **Bending Sandbox** (repository, MIT) Three.js sandbox that casts fire, water, earth and air along a drawn path. _Use when:_ Use as a starting point for elemental powers. <https://github.com/achrefelouafi/AvatarCastingAbilitiesThreeJS> `id:achrefelouafi-avatarcastingabilitiesthreejs`
+- **Elemental Sandbox (line casting)** (repository, MIT) Skillshot spell effects in Three.js with live tuning controls. _Use when:_ Use for aimed line and area spells. <https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS> `id:achrefelouafi-linearabiltycastingthreejs`
 - **FluffyGrass** (example, MIT) Simple, fast grass in three.js with a tutorial. _Use when:_ you want good grass that runs on weak hardware. <https://github.com/thebenezer/FluffyGrass> `id:thebenezer-fluffygrass`
 - **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`
 - **matrix** (example, MIT) matrix (web-based green code rain, made with love) _Use when:_ you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. <https://github.com/Rezmason/matrix> `id:rezmason-matrix`
@@ -17,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three-rc** (example, unknown) Radiance cascades GI in 3D for three.js using three-mesh-bvh. _Use when:_ studying how radiance cascades work in a three.js scene. <https://github.com/CodyJasonBennett/three-rc> `id:codyjasonbennett-three-rc`
 - **threejs-audio-reactive-visual** (example, MIT) Compact audio-reactive 3D visual made with three.js and the Web Audio analyser. _Use when:_ you want a clean example of wiring audio analysis to three.js geometry and shaders. <https://github.com/kekkorider/threejs-audio-reactive-visual> `id:threejs-audio-reactive-visual`
 - **threejs-water** (example, unknown) Three.js interactive water with raytraced reflections, refraction and caustics. _Use when:_ a pool or small water body needs to look clear and responsive. <https://github.com/jeantimex/threejs-water> `id:jeantimex-threejs-water`
+- **WaterThreeJS** (repository, MIT) Real-time ocean in Three.js with grabbable floating objects. _Use when:_ Use for water worlds and water powers. <https://github.com/achrefelouafi/WaterThreeJS> `id:achrefelouafi-waterthreejs`
 - **Wavefield** (example, MIT) WebGL visual instrument that turns sound into wave-field patterns inspired by cymatics and Chladni plates. New and small. _Use when:_ you want a shader-based starting point for cymatics-style visuals driven by live sound. <https://github.com/niko-dellic/wavefield> `id:wavefield`
 - **waves** (example, MIT) WebGL ocean wave simulation. _Use when:_ you want a compact WebGL FFT ocean example. <https://github.com/dli/waves> `id:dli-waves`
 - **Web Audio Spectrogram** (example, Apache-2.0) Compact live spectrogram built on the Web Audio API. _Use when:_ you want a small, permissively licensed spectrogram example to adapt. <https://github.com/borismus/spectrogram> `id:borismus-spectrogram`

@@ -2,7 +2,7 @@
 
 Shader and WebGL libraries, procedural pattern and noise libraries, three.js and React Three Fiber, scroll-driven and spatial motion, particles, audio-reactive visuals and live-coding tools for geometric, mandala and fractal-style site visuals.
 
-- Entries: 113 across 9 categories
+- Entries: 116 across 9 categories
 - Categories to also check: [`Creative Coding`](../categories/creative-coding.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Step-by-step guide: [`workflows/sacred-geometry-and-spatial-motion-toolkit.md`](
 
 ## Everything tagged for this topic
 
-Large list (113 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (116 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [sacred-geometry-and-spatial-motion/agent-skills-and-collections.md](sacred-geometry-and-spatial-motion/agent-skills-and-collections.md)
 
@@ -144,9 +144,11 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **tsl-Uniform-UI-Vite-Plugin** (utility): you want automatic Tweakpane controls for your three.js shader uniforms while tuning visuals. `id:bhushan6-tsl-uniform-ui-vite-plugin`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Learning, examples and other (18) - full detail: [sacred-geometry-and-spatial-motion/learning-examples-and-other.md](sacred-geometry-and-spatial-motion/learning-examples-and-other.md)
+### Learning, examples and other (21) - full detail: [sacred-geometry-and-spatial-motion/learning-examples-and-other.md](sacred-geometry-and-spatial-motion/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
+- **Bending Sandbox** (repository): Use as a starting point for elemental powers. `id:achrefelouafi-avatarcastingabilitiesthreejs`
+- **Elemental Sandbox (line casting)** (repository): Use for aimed line and area spells. `id:achrefelouafi-linearabiltycastingthreejs`
 - **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
 - **matrix** (example): you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. `id:rezmason-matrix`
@@ -159,6 +161,7 @@ Large list (113 entries): every entry is listed below in brief. Open the group f
 - **three-rc** (example): studying how radiance cascades work in a three.js scene. `id:codyjasonbennett-three-rc`
 - **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
 - **threejs-water** (example): a pool or small water body needs to look clear and responsive. `id:jeantimex-threejs-water`
+- **WaterThreeJS** (repository): Use for water worlds and water powers. `id:achrefelouafi-waterthreejs`
 - **Wavefield** (example): you want a shader-based starting point for cymatics-style visuals driven by live sound. `id:wavefield`
 - **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
 - **Web Audio Spectrogram** (example): you want a small, permissively licensed spectrogram example to adapt. `id:borismus-spectrogram`

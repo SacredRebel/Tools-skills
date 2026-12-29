@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 171 across 19 categories
+- Entries: 172 across 19 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (171 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (172 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (39) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -200,7 +200,7 @@ Large list (171 entries): every entry is listed below in brief. Open the group f
 - **vue-fabric-editor** (app): you need a self-hosted Canva-like template editor. `id:ikuaitu-vue-fabric-editor`
 - **YuzuMarker.FontDetection** (utility): you need to identify the fonts used in a screenshot or concept image. `id:jeffersonqin-yuzumarker-fontdetection`
 
-### Learning, examples and other (11) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
+### Learning, examples and other (12) - full detail: [ui-design-and-design-to-code/learning-examples-and-other.md](ui-design-and-design-to-code/learning-examples-and-other.md)
 
 - **12-factor-agents** (repository): designing LLM software that is reliable enough for production. `id:humanlayer-12-factor-agents`
 - **claude motion design** (repository): you want Claude Code to make motion-design videos in pure code with HTML, Playwright and ffmpeg, without After Effects or Remotion. `id:howseen-ai-claude-motion-design`
@@ -208,6 +208,7 @@ Large list (171 entries): every entry is listed below in brief. Open the group f
 - **design inspiration** (repository): you want a list of websites to spark design ideas. `id:emmabostian-design-inspiration`
 - **design2code** (repository): you want to convert a web design screenshot into HTML and CSS. `id:mostafasadeghi97-design2code`
 - **draw ui** (repository): you want Claude Code or Codex to draw a UI mock-up and then rebuild it as a working page. `id:oil-oil-draw-ui`
+- **GASDocumentation** (repository): Use to design abilities, costs, cooldowns and status effects. `id:tranek-gasdocumentation`
 - **MengTo Skills** (repository): you want a designer-authored skill pack to improve the visual quality of agent-built interfaces. `id:mengto-skills`
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **Nextjs-tailwindcss-blog-template** (example): you want an SEO-ready Next.js blog template. `id:codebucks27-nextjs-tailwindcss-blog-template`

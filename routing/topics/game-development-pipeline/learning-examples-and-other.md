@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Learning, examples and other
 
-Full detail for 52 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 56 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,9 +9,12 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **AI animation pipeline (lyrics to video)** (example, MIT) Low-cost recipe: storyboard from lyrics, locked first frames, image-to-video on free GPU tiers, frame review and FFmpeg assembly. _Use when:_ Use as a worked example of making animation without paid tools. <https://github.com/xliuliu66x-maker/ai-animation-pipeline> `id:xliuliu66x-maker-ai-animation-pipeline`
 - **animata** (repository, MIT) Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. _Use when:_ you want copy-paste animation and interaction snippets for a React site. <https://github.com/codse/animata> `id:codse-animata`
 - **AnimationTest (HyperJail show)** (example) UE5 project for the HyperJail VTuber show. _Use when:_ you want the animation project behind the HyperJail VTuber show. <https://github.com/storytold/AnimationTest> `id:storytold-animationtest`
+- **Bending Sandbox** (repository, MIT) Three.js sandbox that casts fire, water, earth and air along a drawn path. _Use when:_ Use as a starting point for elemental powers. <https://github.com/achrefelouafi/AvatarCastingAbilitiesThreeJS> `id:achrefelouafi-avatarcastingabilitiesthreejs`
 - **BrowserQuest** (repository, MPL-2.0 (code; see licence file)) Small classic HTML5 multiplayer adventure with a Node server. _Use when:_ Use as a short, readable example of a web MMO. <https://github.com/mozilla/BrowserQuest> `id:mozilla-browserquest`
 - **By The Lee** (repository, Apache-2.0) JavaScript sailing simulation. _Use when:_ Use for reference on wind and sail forces. <https://github.com/leeboardtools/bythelee> `id:leeboardtools-bythelee`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
+- **Elemental Sandbox (line casting)** (repository, MIT) Skillshot spell effects in Three.js with live tuning controls. _Use when:_ Use for aimed line and area spells. <https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS> `id:achrefelouafi-linearabiltycastingthreejs`
+- **GASDocumentation** (repository, MIT) Guide to Unreal's Gameplay Ability System with a multiplayer sample. _Use when:_ Use to design abilities, costs, cooldowns and status effects. <https://github.com/tranek/GASDocumentation> `id:tranek-gasdocumentation`
 - **GDQuest third-person controller** (example, unknown) Godot 4 demo with a third-person character controller. _Use when:_ Use only if the game is built in Godot. <https://github.com/gdquest-demos/godot-4-3d-third-person-controller> `id:gdquest-demos-godot-4-3d-third-person-controller`
 - **GetLayers 3D Scenes** (gallery) GetLayers collection of cinematic 3D scene designs and prompts. _Use when:_ you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. <https://www.getlayers.ai/3d-scenes> `id:getlayers-3d-scenes`
 - **Godot demo projects** (example, unknown) Official demo collection including 3D lighting, materials and post-processing examples. _Use when:_ you need a minimal working example of a Godot effect. <https://github.com/godotengine/godot-demo-projects> `id:godotengine-godot-demo-projects`
@@ -54,6 +57,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **threejs-vr-avatar** (example, unknown) Analytic IK for arms and legs with Mixamo retargeting. _Use when:_ feet or hands must reach targets. <https://github.com/qmisslin/threejs-vr-avatar> `id:qmisslin-threejs-vr-avatar`
 - **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
 - **Veloren** (repository, GPL-3.0) Open-source voxel multiplayer role-playing game. _Use when:_ Use for design ideas on travel and groups; copying its code requires GPL. <https://github.com/veloren/veloren> `id:veloren-veloren`
+- **WaterThreeJS** (repository, MIT) Real-time ocean in Three.js with grabbable floating objects. _Use when:_ Use for water worlds and water powers. <https://github.com/achrefelouafi/WaterThreeJS> `id:achrefelouafi-waterthreejs`
 - **webgpu_animation_retargeting** (example, MIT) Official three.js example showing animation retargeting. _Use when:_ you need working source for animation retargeting. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_animation_retargeting.html> `id:threejs-example-webgpu-animation-retargeting`
 - **World of ClaudeCraft** (repository, MIT) Browser MMO in Three.js with a server-owned simulation that runs without graphics, parties, dungeons and quests. _Use when:_ Use to study how to share one rules core between client, server and tests. <https://github.com/levy-street/world-of-claudecraft> `id:levy-street-world-of-claudecraft`
 

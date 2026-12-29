@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 104 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 105 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -104,6 +104,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Unlumen UI** (component-library) Animated shadcn-compatible React components with canvas and WebGL effects. _Use when:_ you need shadcn-compatible React components with canvas or WebGL effects. <https://ui.unlumen.com/> `id:unlumen-ui`
 - **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
+- **vfx-threejs** (library, PolyForm-Shield-1.0.0) Player for converted particle effect packages in Three.js. _Use when:_ Use to play authored effects after reading the licence terms. <https://github.com/vfxmake/vfx-threejs> `id:vfxmake-vfx-threejs`
 - **vue-cesium** (library, MIT) Vue 3.x components for CesiumJS. _Use when:_ your app is Vue and you want CesiumJS components. <https://github.com/zouyaoji/vue-cesium> `id:zouyaoji-vue-cesium`
 - **WebGL Fluid Simulation** (library, MIT) Real-time 2D fluid simulation in the browser. _Use when:_ a browser 3D scene needs this effect. <https://github.com/PavelDoGreat/WebGL-Fluid-Simulation> `id:paveldogreat-webgl-fluid-simulation`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
