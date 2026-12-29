@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 97 across 19 categories
+- Entries: 98 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (97 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
@@ -50,7 +50,7 @@ Large list (97 entries): every entry is listed below in brief. Open the group fi
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **unbrowser** (agent-tool): agents need cheap page discovery without launching Chrome. `id:protostatis-unbrowser`
 
-### Frameworks, libraries and SDKs (27) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (28) - full detail: [browser-and-web-automation/frameworks-libraries-and-sdks.md](browser-and-web-automation/frameworks-libraries-and-sdks.md)
 
 - **browser-use** (framework): an LLM must operate a real browser to finish web tasks. `id:browser-use-browser-use`
 - **Crawl4AI** (framework): pages can be read directly and you need clean text for an agent. `id:unclecode-crawl4ai`
@@ -65,6 +65,7 @@ Large list (97 entries): every entry is listed below in brief. Open the group fi
 - **cursor-effects** (library): you want playful cursor effects for a site; use sparingly for accessibility and performance. `id:tholman-cursor-effects`
 - **cypress** (framework): writing end-to-end browser tests. `id:cypress-io-cypress`
 - **ffmpeg.wasm** (library): a website must process video in the user's browser without a server. `id:ffmpegwasm-ffmpeg-wasm`
+- **HeadAudio** (library): live voice needs better mouth shapes than a volume or frequency-band estimate. `id:met4citizen-headaudio`
 - **lissajous** (library): you want programmatic audio performance and Lissajous patterns in the browser. `id:kylestetz-lissajous`
 - **llm-scraper** (library): turning a webpage into typed structured data with an LLM. `id:mishushakov-llm-scraper`
 - **MidiPlayerJS** (library): you want to parse and play MIDI files in the browser. `id:grimmdude-midiplayerjs`

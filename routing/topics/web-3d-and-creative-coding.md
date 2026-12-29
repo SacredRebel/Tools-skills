@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 370 across 16 categories
+- Entries: 372 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (370 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (372 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (40) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -89,7 +89,7 @@ Large list (370 entries): every entry is listed below in brief. Open the group f
 - **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (109) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (111) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -107,6 +107,7 @@ Large list (370 entries): every entry is listed below in brief. Open the group f
 - **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
 - **@pmndrs/upscaler** (library): Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. `id:pmndrs-upscaler`
 - **AllWeatherJS** (library): Use to give an outdoor game one weather system that drives sky, rain, wind and sound. `id:maxliebscher-allweatherjs`
+- **Aniface** (library): Use as a starting point for optional webcam expressions on a player's avatar. `id:alysachan830-aniface`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
@@ -197,6 +198,7 @@ Large list (370 entries): every entry is listed below in brief. Open the group f
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 - **vfx-threejs** (library): Use to play authored effects after reading the licence terms. `id:vfxmake-vfx-threejs`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
+- **Wawa Lipsync** (library): Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. `id:wass08-wawa-lipsync`
 - **WebGL Fluid Simulation** (library): a browser 3D scene needs this effect. `id:paveldogreat-webgl-fluid-simulation`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`

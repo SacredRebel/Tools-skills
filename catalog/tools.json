@@ -84129,5 +84129,101 @@
       "subscription"
     ],
     "verification_note": "Seen named in a creator video on 2026-12-28; plans and licence terms not read; not used."
+  },
+  {
+    "category": "Game Development & Engines",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-28",
+    "last_reviewed": "2026-12-28",
+    "featured": false,
+    "access": "cost: free",
+    "id": "wass08-wawa-lipsync",
+    "name": "Wawa Lipsync",
+    "url": "https://github.com/wass08/wawa-lipsync",
+    "kind": "library",
+    "license": "MIT",
+    "language": "TypeScript",
+    "description": "Small browser library that turns live audio into viseme mouth shapes using the Web Audio API.",
+    "use_when": "Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app.",
+    "tags": [
+      "lipsync",
+      "viseme",
+      "threejs",
+      "audio"
+    ],
+    "verification_note": "README or repository head and licence file read 2026-12-28; not installed or run."
+  },
+  {
+    "category": "Game Development & Engines",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-28",
+    "last_reviewed": "2026-12-28",
+    "featured": false,
+    "access": "cost: free",
+    "id": "met4citizen-headaudio",
+    "name": "HeadAudio",
+    "url": "https://github.com/met4citizen/HeadAudio",
+    "kind": "library",
+    "license": "MIT",
+    "language": "JavaScript",
+    "description": "Audio worklet that detects visemes from speech in the browser and outputs Oculus viseme blend-shape values.",
+    "use_when": "Use when live voice needs better mouth shapes than a volume or frequency-band estimate.",
+    "tags": [
+      "lipsync",
+      "viseme",
+      "audio-worklet",
+      "browser"
+    ],
+    "verification_note": "README or repository head and licence file read 2026-12-28; not installed or run."
+  },
+  {
+    "category": "Game Development & Engines",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-28",
+    "last_reviewed": "2026-12-28",
+    "featured": false,
+    "access": "cost: free",
+    "id": "mrxz-wlipsync",
+    "name": "wLipSync",
+    "url": "https://github.com/mrxz/wLipSync",
+    "kind": "library",
+    "license": "MIT",
+    "language": "JavaScript",
+    "description": "Web Audio lip-sync library using MFCC analysis in WebAssembly, ported from uLipSync.",
+    "use_when": "Use for browser lip sync that can be calibrated to a particular voice.",
+    "tags": [
+      "lipsync",
+      "webaudio",
+      "wasm",
+      "viseme"
+    ],
+    "verification_note": "README or repository head and licence file read 2026-12-28; not installed or run."
+  },
+  {
+    "category": "Game Development & Engines",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-28",
+    "last_reviewed": "2026-12-28",
+    "featured": false,
+    "access": "cost: free",
+    "id": "alysachan830-aniface",
+    "name": "Aniface",
+    "url": "https://github.com/alysachan830/aniface",
+    "kind": "library",
+    "license": "MIT",
+    "language": "TypeScript",
+    "description": "Drives a Three.js avatar's face from a webcam using MediaPipe face tracking and ARKit blendshapes.",
+    "use_when": "Use as a starting point for optional webcam expressions on a player's avatar.",
+    "tags": [
+      "face-tracking",
+      "arkit-blendshapes",
+      "mediapipe",
+      "threejs"
+    ],
+    "verification_note": "README or repository head and licence file read 2026-12-28; not installed or run."
   }
 ]

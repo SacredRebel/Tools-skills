@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 109 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 111 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
 - **@pmndrs/upscaler** (library, MIT) Temporal upscaler that renders fewer pixels and rebuilds the full frame on WebGPU. _Use when:_ Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. <https://github.com/pmndrs/upscaler> `id:pmndrs-upscaler`
 - **AllWeatherJS** (library, MIT) Three.js library for procedural skies, rain, snow, wind and weather sound on WebGPU and WebGL 2. _Use when:_ Use to give an outdoor game one weather system that drives sky, rain, wind and sound. <https://github.com/maxliebscher/AllWeatherJS> `id:maxliebscher-allweatherjs`
+- **Aniface** (library, MIT) Drives a Three.js avatar's face from a webcam using MediaPipe face tracking and ARKit blendshapes. _Use when:_ Use as a starting point for optional webcam expressions on a player's avatar. <https://github.com/alysachan830/aniface> `id:alysachan830-aniface`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
@@ -110,6 +111,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 - **vfx-threejs** (library, PolyForm-Shield-1.0.0) Player for converted particle effect packages in Three.js. _Use when:_ Use to play authored effects after reading the licence terms. <https://github.com/vfxmake/vfx-threejs> `id:vfxmake-vfx-threejs`
 - **vue-cesium** (library, MIT) Vue 3.x components for CesiumJS. _Use when:_ your app is Vue and you want CesiumJS components. <https://github.com/zouyaoji/vue-cesium> `id:zouyaoji-vue-cesium`
+- **Wawa Lipsync** (library, MIT) Small browser library that turns live audio into viseme mouth shapes using the Web Audio API. _Use when:_ Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. <https://github.com/wass08/wawa-lipsync> `id:wass08-wawa-lipsync`
 - **WebGL Fluid Simulation** (library, MIT) Real-time 2D fluid simulation in the browser. _Use when:_ a browser 3D scene needs this effect. <https://github.com/PavelDoGreat/WebGL-Fluid-Simulation> `id:paveldogreat-webgl-fluid-simulation`
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`

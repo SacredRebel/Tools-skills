@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 99 across 13 categories
+- Entries: 100 across 13 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (99 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (100 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -42,7 +42,7 @@ Large list (99 entries): every entry is listed below in brief. Open the group fi
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (50) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (51) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
@@ -92,6 +92,7 @@ Large list (99 entries): every entry is listed below in brief. Open the group fi
 - **videojs-record** (library): you want a browser recording plugin for audio and video. `id:collab-project-videojs-record`
 - **vue-audio-visual** (library): your app is Vue and you want audio visualisation components. `id:staskobzar-vue-audio-visual`
 - **wad** (library): you want a small Web Audio library for synthesis, effects and sample playback. `id:rserota-wad`
+- **Wawa Lipsync** (library): Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. `id:wass08-wawa-lipsync`
 - **web-audio-api** (library): you want the Web Audio API in Node for tests and offline rendering. `id:audiojs-web-audio-api`
 - **WebPd** (library): you want to run Pure Data patches in the browser. `id:sebpiq-webpd`
 

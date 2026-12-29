@@ -1,6 +1,6 @@
 # ROUTER: start here (for any LLM or agent)
 
-This repo is a catalog of 3751 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
+This repo is a catalog of 3755 tools, skills, MCP servers, repos and sites in 36 categories. Do not read `catalog/tools.json` first. Route in 3 steps.
 
 ## Step 1: classify the task
 
@@ -30,13 +30,13 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | `voice-and-calling-agents` | Voice, speech and AI calling agents: Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents. | 75 | [topics/voice-and-calling-agents.md](topics/voice-and-calling-agents.md) |
 | `affiliate-and-marketing` | Affiliate, marketing and SEO: Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach. | 198 | [topics/affiliate-and-marketing.md](topics/affiliate-and-marketing.md) |
 | `mcp-servers` | MCP servers and tooling: MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers. | 252 | [topics/mcp-servers.md](topics/mcp-servers.md) |
-| `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 97 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
+| `browser-and-web-automation` | Browser agents, scraping and web automation: Browser agents, headless browsers, crawlers, scrapers and site-to-API tools. | 98 | [topics/browser-and-web-automation.md](topics/browser-and-web-automation.md) |
 | `llm-infrastructure` | LLM infrastructure and fine-tuning: Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits. | 51 | [topics/llm-infrastructure.md](topics/llm-infrastructure.md) |
 | `evals-and-security` | Evals, observability and security: LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning. | 43 | [topics/evals-and-security.md](topics/evals-and-security.md) |
 | `workflow-automation` | Workflow automation and orchestration: Visual and code workflow engines, app connectors, automation templates and durable job runners. | 79 | [topics/workflow-automation.md](topics/workflow-automation.md) |
-| `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 370 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
+| `web-3d-and-creative-coding` | Web 3D and creative coding: three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art. | 372 | [topics/web-3d-and-creative-coding.md](topics/web-3d-and-creative-coding.md) |
 | `ui-design-and-design-to-code` | UI design and design-to-code: Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders. | 172 | [topics/ui-design-and-design-to-code.md](topics/ui-design-and-design-to-code.md) |
-| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 99 | [topics/audio-and-music.md](topics/audio-and-music.md) |
+| `audio-and-music` | Audio, music and sound effects: Music generation, sound effects, audio analysis, DAWs and audio libraries. | 100 | [topics/audio-and-music.md](topics/audio-and-music.md) |
 | `ecommerce` | E-commerce and online stores: Commerce platforms, storefronts, inventory, payments and e-commerce agent skills. | 84 | [topics/ecommerce.md](topics/ecommerce.md) |
 | `cad-and-hardware` | CAD, 3D printing and electronics: Parametric and text-to-CAD, FreeCAD and KiCad MCPs, slicers, OpenSCAD libraries and circuit design as code. | 40 | [topics/cad-and-hardware.md](topics/cad-and-hardware.md) |
 | `finance-and-trading` | Finance, trading and accounting: Market data, backtesting, quant research, personal finance apps and accounting. Research only, not financial advice. | 42 | [topics/finance-and-trading.md](topics/finance-and-trading.md) |
@@ -92,7 +92,7 @@ Pick ALL topics and categories that apply. Tasks often span several (for example
 | Evals, Observability & Safety | 19 | LLM evals, tracing, red-teaming and agent security scanners. Start here before trusting a model, agent or MCP server in production. | [categories/evals-observability-and-safety.md](categories/evals-observability-and-safety.md) |
 | Finance & Trading | 44 | Market data, quant research and trading research agents. Research only, not financial advice. | [categories/finance-and-trading.md](categories/finance-and-trading.md) |
 | Game & World Building | 47 | Game engines, level and map editors, procedural world and terrain generators, fantasy map makers, voxel tools, engine MCP servers and agent  | [categories/game-and-world-building.md](categories/game-and-world-building.md) |
-| Game Development & Engines | 264 | Game engines, physics, navigation and game-dev agent skills. | [categories/game-development-and-engines.md](categories/game-development-and-engines.md) |
+| Game Development & Engines | 268 | Game engines, physics, navigation and game-dev agent skills. | [categories/game-development-and-engines.md](categories/game-development-and-engines.md) |
 | LLM Infrastructure & Fine-tuning | 32 | Running, serving, routing and fine-tuning models: inference engines, gateways, local apps, training toolkits. | [categories/llm-infrastructure-and-fine-tuning.md](categories/llm-infrastructure-and-fine-tuning.md) |
 | Learning & Prompt Engineering | 46 | Courses, cookbooks, prompt guides and curated lists for learning AI engineering. | [categories/learning-and-prompt-engineering.md](categories/learning-and-prompt-engineering.md) |
 | Marketing & Launch | 130 | Marketing skills, launch lists, affiliate and fashion-business tools. | [categories/marketing-and-launch.md](categories/marketing-and-launch.md) |

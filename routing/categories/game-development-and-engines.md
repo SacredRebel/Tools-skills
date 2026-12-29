@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 264 | Featured: 7
+- Entries: 268 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (264 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (268 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -56,7 +56,7 @@ Large list (264 entries): every entry is listed below in brief. Open the group f
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (69) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (73) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -65,6 +65,7 @@ Large list (264 entries): every entry is listed below in brief. Open the group f
 - **@pmndrs/upscaler** (library): Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. `id:pmndrs-upscaler`
 - **ActorSpawningPlugin** (library): you want to spawn actors and content into a running Unreal game from outside. `id:storytold-actorspawningplugin`
 - **AllWeatherJS** (library): Use to give an outdoor game one weather system that drives sky, rain, wind and sound. `id:maxliebscher-allweatherjs`
+- **Aniface** (library): Use as a starting point for optional webcam expressions on a player's avatar. `id:alysachan830-aniface`
 - **boardgame.io** (framework): Use for table and card games inside a larger game. `id:boardgameio-boardgame-io`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
@@ -79,6 +80,7 @@ Large list (264 entries): every entry is listed below in brief. Open the group f
 - **GameNetworkingSockets** (library): Use for native C++ games needing their own transport. `id:gamenetworkingsockets`
 - **geckos.io** (library): lost packets should be skipped rather than delay later ones. `id:geckos-io`
 - **godot-motion-matching** (library): Use only in Godot when blend trees feel stiff. `id:guilhermegsousa-godot-motion-matching`
+- **HeadAudio** (library): live voice needs better mouth shapes than a volume or frequency-band estimate. `id:met4citizen-headaudio`
 - **howler.js** (library): Use for hoofbeats, wind, footsteps and music. `id:goldfire-howler-js`
 - **Kinema** (framework): Use as a working reference for good movement feel, or as a starting point. `id:2600th-kinema`
 - **Koota** (library): many animals, riders and items need organised state. `id:pmndrs-koota`
@@ -124,6 +126,8 @@ Large list (264 entries): every entry is listed below in brief. Open the group f
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **voxelize** (framework): Use for shared block-building worlds. `id:voxelize-voxelize`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
+- **Wawa Lipsync** (library): Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. `id:wass08-wawa-lipsync`
+- **wLipSync** (library): Use for browser lip sync that can be calibrated to a particular voice. `id:mrxz-wlipsync`
 - **ws** (library): writing your own game protocol on Node.js. `id:websockets-ws`
 - **XState** (library): Use to model quest, mission and creature states. `id:statelyai-xstate`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`

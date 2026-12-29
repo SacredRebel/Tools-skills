@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 50 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 51 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -52,6 +52,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **videojs-record** (library, MIT) video.js plugin for recording audio/video/image files _Use when:_ you want a browser recording plugin for audio and video. <https://github.com/collab-project/videojs-record> `id:collab-project-videojs-record`
 - **vue-audio-visual** (library, MIT) VueJS audio visualization components _Use when:_ your app is Vue and you want audio visualisation components. <https://github.com/staskobzar/vue-audio-visual> `id:staskobzar-vue-audio-visual`
 - **wad** (library, MIT) Web Audio DAW. Use the Web Audio API for dynamic sound synthesis. It's like jQuery for your ears. _Use when:_ you want a small Web Audio library for synthesis, effects and sample playback. <https://github.com/rserota/wad> `id:rserota-wad`
+- **Wawa Lipsync** (library, MIT) Small browser library that turns live audio into viseme mouth shapes using the Web Audio API. _Use when:_ Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. <https://github.com/wass08/wawa-lipsync> `id:wass08-wawa-lipsync`
 - **web-audio-api** (library, MIT) Web Audio API outside browsers _Use when:_ you want the Web Audio API in Node for tests and offline rendering. <https://github.com/audiojs/web-audio-api> `id:audiojs-web-audio-api`
 - **WebPd** (library, LGPL-3.0) Run your Pure Data patches on the web. _Use when:_ you want to run Pure Data patches in the browser. <https://github.com/sebpiq/WebPd> `id:sebpiq-webpd`
 

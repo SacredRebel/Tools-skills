@@ -1,6 +1,6 @@
 # Game Development & Engines: Frameworks, libraries and SDKs
 
-Full detail for 69 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 73 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **@pmndrs/upscaler** (library, MIT) Temporal upscaler that renders fewer pixels and rebuilds the full frame on WebGPU. _Use when:_ Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. <https://github.com/pmndrs/upscaler> `id:pmndrs-upscaler`
 - **ActorSpawningPlugin** (library) Unreal Engine plugin to spawn all kinds of content in-engine. _Use when:_ you want to spawn actors and content into a running Unreal game from outside. <https://github.com/storytold/ActorSpawningPlugin> `id:storytold-actorspawningplugin`
 - **AllWeatherJS** (library, MIT) Three.js library for procedural skies, rain, snow, wind and weather sound on WebGPU and WebGL 2. _Use when:_ Use to give an outdoor game one weather system that drives sky, rain, wind and sound. <https://github.com/maxliebscher/AllWeatherJS> `id:maxliebscher-allweatherjs`
+- **Aniface** (library, MIT) Drives a Three.js avatar's face from a webcam using MediaPipe face tracking and ARKit blendshapes. _Use when:_ Use as a starting point for optional webcam expressions on a player's avatar. <https://github.com/alysachan830/aniface> `id:alysachan830-aniface`
 - **boardgame.io** (framework, MIT) Engine for turn-based games with synced state and lobbies. _Use when:_ Use for table and card games inside a larger game. <https://github.com/boardgameio/boardgame.io> `id:boardgameio-boardgame-io`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
@@ -25,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **GameNetworkingSockets** (library, BSD-3-Clause) Valve C++ library for reliable and unreliable messages over UDP with encryption. _Use when:_ Use for native C++ games needing their own transport. <https://github.com/ValveSoftware/GameNetworkingSockets> `id:gamenetworkingsockets`
 - **geckos.io** (library, BSD-3-Clause) Client and server library sending unreliable, unordered messages over WebRTC data channels with a Node.js server. _Use when:_ lost packets should be skipped rather than delay later ones. <https://github.com/geckosio/geckos.io> `id:geckos-io`
 - **godot-motion-matching** (library, MIT) Motion matching extension integrated with Godot AnimationTree. _Use when:_ Use only in Godot when blend trees feel stiff. <https://github.com/GuilhermeGSousa/godot-motion-matching> `id:guilhermegsousa-godot-motion-matching`
+- **HeadAudio** (library, MIT) Audio worklet that detects visemes from speech in the browser and outputs Oculus viseme blend-shape values. _Use when:_ live voice needs better mouth shapes than a volume or frequency-band estimate. <https://github.com/met4citizen/HeadAudio> `id:met4citizen-headaudio`
 - **howler.js** (library, MIT) Web audio library with sprites and spatial sound. _Use when:_ Use for hoofbeats, wind, footsteps and music. <https://github.com/goldfire/howler.js> `id:goldfire-howler-js`
 - **Kinema** (framework, MIT) Small browser 3D platformer and framework with a tuned controller, creatures, portals, vehicles, level editor, gamepad and touch. _Use when:_ Use as a working reference for good movement feel, or as a starting point. <https://github.com/2600th/Kinema> `id:2600th-kinema`
 - **Koota** (library, ISC) Entity component system for state in real-time apps and games. _Use when:_ many animals, riders and items need organised state. <https://github.com/pmndrs/koota> `id:pmndrs-koota`
@@ -70,6 +72,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Voxel Tools for Godot** (library, MIT) C++ module and extension for creating volumetric terrains in Godot Engine 4. _Use when:_ you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. <https://github.com/Zylann/godot_voxel> `id:zylann-godot-voxel`
 - **voxelize** (framework, MIT) Framework for multiplayer voxel worlds in the browser. _Use when:_ Use for shared block-building worlds. <https://github.com/voxelize/voxelize> `id:voxelize-voxelize`
 - **Wasm-4** (framework) Fantasy console targeting WebAssembly: write tiny games in any wasm-capable language, extreme constraints, instant web deployment. _Use when:_ Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. <https://github.com/adventuring/wasm4> `id:wasm-4`
+- **Wawa Lipsync** (library, MIT) Small browser library that turns live audio into viseme mouth shapes using the Web Audio API. _Use when:_ Use to make a 3D or 2D character's mouth follow recorded or live speech in a web app. <https://github.com/wass08/wawa-lipsync> `id:wass08-wawa-lipsync`
+- **wLipSync** (library, MIT) Web Audio lip-sync library using MFCC analysis in WebAssembly, ported from uLipSync. _Use when:_ Use for browser lip sync that can be calibrated to a particular voice. <https://github.com/mrxz/wLipSync> `id:mrxz-wlipsync`
 - **ws** (library, MIT) Minimal WebSocket client and server library for Node.js. _Use when:_ writing your own game protocol on Node.js. <https://github.com/websockets/ws> `id:websockets-ws`
 - **XState** (library, MIT) State machines and statecharts for JavaScript. _Use when:_ Use to model quest, mission and creature states. <https://github.com/statelyai/xstate> `id:statelyai-xstate`
 - **Yuka** (library, MIT) JavaScript game AI library with agents, steering behaviors and state and goal driven logic. _Use when:_ animals or NPCs should wander, flock, follow or flee. <https://github.com/Mugen87/yuka> `id:mugen87-yuka`
