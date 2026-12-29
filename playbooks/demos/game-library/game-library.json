@@ -1,0 +1,722 @@
+{
+ "movement": [
+  [
+   "Walk, run, sprint",
+   "Base travel",
+   "Controller and blend tree",
+   "All",
+   "S"
+  ],
+  [
+   "Jump and double jump",
+   "Reach ledges",
+   "Grounded test, air counter",
+   "All",
+   "S"
+  ],
+  [
+   "Crouch and crawl",
+   "Slip under and hide",
+   "Smaller capsule, ceiling test",
+   "Ruins, caves",
+   "S"
+  ],
+  [
+   "Vault",
+   "Hop a fence without stopping",
+   "Ray at waist and head height",
+   "Ranch, city",
+   "M"
+  ],
+  [
+   "Mantle and ledge hang",
+   "Pull up onto a ledge",
+   "Ledge detection, two clips",
+   "Mountains",
+   "M"
+  ],
+  [
+   "Climb walls and ladders",
+   "Go up marked surfaces",
+   "Climb state, stamina",
+   "Cliffs, giant trees",
+   "M"
+  ],
+  [
+   "Swim",
+   "Move on the surface",
+   "Water volume, buoyancy",
+   "Lakes, sea",
+   "M"
+  ],
+  [
+   "Dive",
+   "Go under, hold breath",
+   "Depth and air meter",
+   "Sunken city",
+   "M"
+  ],
+  [
+   "Glide",
+   "Slow fall with a wing",
+   "Lift and drag values",
+   "Sky islands",
+   "M"
+  ],
+  [
+   "Grapple and swing",
+   "Pull to a point",
+   "Rope joint, aim marker",
+   "Canopy, ruins",
+   "L"
+  ],
+  [
+   "Zipline",
+   "Ride a cable",
+   "Path follow",
+   "Valleys",
+   "S"
+  ],
+  [
+   "Slide and surf",
+   "Speed down slopes",
+   "Slope force, friction",
+   "Dunes, snow",
+   "M"
+  ],
+  [
+   "Skate or board",
+   "Trick movement",
+   "Rail snap, momentum",
+   "Sky city",
+   "L"
+  ],
+  [
+   "Ride a horse",
+   "Faster travel on a mount",
+   "Mount and dismount, rider pose",
+   "Ranch",
+   "M"
+  ],
+  [
+   "Ride a flying creature",
+   "Three-axis flight",
+   "Flight controller, landing test",
+   "Fantasy",
+   "L"
+  ],
+  [
+   "Ride a swimming creature",
+   "Fast underwater travel",
+   "Water flight variant",
+   "Ocean",
+   "M"
+  ],
+  [
+   "Drive a cart or wagon",
+   "Carry people and cargo",
+   "Vehicle joints, seats",
+   "Ranch, frontier",
+   "M"
+  ],
+  [
+   "Row a boat",
+   "Two oars, two people",
+   "Force per oar",
+   "Rivers",
+   "M"
+  ],
+  [
+   "Sail",
+   "Wind matters",
+   "Lift and drag on sail",
+   "Ocean",
+   "L"
+  ],
+  [
+   "Airship",
+   "Crew flies one ship",
+   "Stations on a moving deck",
+   "Sky",
+   "L"
+  ],
+  [
+   "Portal and fast travel",
+   "Change world",
+   "Save, load, spawn point",
+   "Hub",
+   "S"
+  ],
+  [
+   "Low gravity",
+   "Long floating jumps",
+   "Gravity per volume",
+   "Moon, dream",
+   "S"
+  ],
+  [
+   "Walk on walls and ceilings",
+   "Gravity follows the surface",
+   "Custom gravity",
+   "Dream, space",
+   "L"
+  ],
+  [
+   "Shapeshift",
+   "Become an animal with its movement",
+   "Swap controller and model",
+   "Spirit world",
+   "L"
+  ],
+  [
+   "Follow and hold hands",
+   "Guide a friend",
+   "Attach follower to leader",
+   "Social",
+   "S"
+  ]
+ ],
+ "actions": {
+  "Ranch and farm": [
+   "till",
+   "sow",
+   "water",
+   "fertilise",
+   "weed",
+   "harvest",
+   "replant",
+   "graft a tree",
+   "pick fruit",
+   "mow hay",
+   "stack bales",
+   "build fence",
+   "repair fence",
+   "open and close gates",
+   "feed",
+   "water animals",
+   "brush",
+   "milk",
+   "shear",
+   "collect eggs",
+   "muck out",
+   "herd",
+   "lasso",
+   "train a dog",
+   "breed",
+   "hatch",
+   "name an animal",
+   "treat a sick animal",
+   "shoe a horse",
+   "keep bees"
+  ],
+  "Gather and craft": [
+   "forage",
+   "chop",
+   "mine",
+   "dig",
+   "fish",
+   "trap crabs",
+   "cook",
+   "bake",
+   "brew",
+   "preserve",
+   "spin",
+   "weave",
+   "dye",
+   "carve",
+   "throw pottery",
+   "forge",
+   "tan",
+   "tinker",
+   "enchant",
+   "repair"
+  ],
+  "Build": [
+   "place",
+   "rotate",
+   "snap",
+   "paint",
+   "terraform",
+   "raise a frame",
+   "lay a road",
+   "build a bridge",
+   "plumb water",
+   "power a mill",
+   "furnish",
+   "blueprint",
+   "demolish with undo"
+  ],
+  "Explore": [
+   "examine",
+   "read",
+   "sketch",
+   "photograph",
+   "track footprints",
+   "listen",
+   "dowse",
+   "excavate",
+   "decipher",
+   "map by hand",
+   "plant a flag",
+   "light a beacon",
+   "open a shortcut"
+  ],
+  "Social": [
+   "wave",
+   "bow",
+   "dance",
+   "sit",
+   "play an instrument",
+   "sing in harmony",
+   "give a gift",
+   "trade",
+   "share food",
+   "point and ping",
+   "thumbs up",
+   "hug",
+   "invite",
+   "follow",
+   "leave a note",
+   "vote",
+   "take a group photo"
+  ],
+  "Fantasy": [
+   "cast",
+   "combine elements",
+   "tame a creature",
+   "summon light",
+   "grow vines",
+   "freeze water",
+   "move stones",
+   "see hidden things",
+   "speak with animals",
+   "dream walk",
+   "restore a ruin",
+   "purify a spring"
+  ],
+  "Danger, if you want combat": [
+   "guard",
+   "dodge",
+   "block",
+   "aim",
+   "throw",
+   "revive a friend",
+   "carry a friend",
+   "draw a monster away",
+   "set a trap",
+   "calm instead of defeat"
+  ]
+ },
+ "coop_missions": [
+  [
+   "The stampede",
+   "2-4",
+   "rider, gate keeper",
+   "Turn a running herd into the right pen",
+   "Separate places, one clock"
+  ],
+  [
+   "Barn raising",
+   "2-8",
+   "lifters, pegger",
+   "Lift a frame together, then peg it",
+   "Same object"
+  ],
+  [
+   "Night foaling",
+   "2",
+   "holder, fetcher",
+   "Keep a mare calm while the other brings supplies",
+   "Complementary jobs"
+  ],
+  [
+   "Bucket line",
+   "3-8",
+   "line members",
+   "Pass water to a fire",
+   "Chain of hands"
+  ],
+  [
+   "Flood gates",
+   "2-4",
+   "wheel turners",
+   "Open gates in order as the river rises",
+   "Timing"
+  ],
+  [
+   "Lost lamb",
+   "2-4",
+   "trackers, caller",
+   "Read tracks and call in fog",
+   "Different information"
+  ],
+  [
+   "Harvest before the storm",
+   "1-8",
+   "cutters, haulers",
+   "Fill the barn before rain",
+   "Shared goal"
+  ],
+  [
+   "The long wagon",
+   "3",
+   "driver, brakeman, scout",
+   "Take cargo down a pass",
+   "Roles on one vehicle"
+  ],
+  [
+   "Two keys",
+   "2",
+   "one each side",
+   "Turn locks far apart at once",
+   "Synchrony"
+  ],
+  [
+   "Blind bridge",
+   "2",
+   "walker, seer",
+   "One sees the safe stones and talks the other across",
+   "Asymmetric view"
+  ],
+  [
+   "Split map",
+   "2",
+   "two half-maps",
+   "Combine clues to find a door",
+   "Split information"
+  ],
+  [
+   "Shadow and lantern",
+   "2",
+   "carrier, walker",
+   "Light makes paths solid",
+   "One enables the other"
+  ],
+  [
+   "Weight and water",
+   "2-4",
+   "weights",
+   "Stand on plates to move water levels",
+   "Bodies as tools"
+  ],
+  [
+   "Echo song",
+   "2-4",
+   "singers",
+   "Each holds one note to wake a gate",
+   "Harmony"
+  ],
+  [
+   "Giant's breakfast",
+   "3-6",
+   "cooks",
+   "Cook an oversized recipe with timed steps",
+   "Parallel stations"
+  ],
+  [
+   "Airship crew",
+   "2-6",
+   "helm, engine, lookout",
+   "Cross a storm",
+   "Stations"
+  ],
+  [
+   "Deep dive",
+   "2",
+   "diver, pump keeper",
+   "Keep air flowing while the diver searches",
+   "Dependency"
+  ],
+  [
+   "The sleeping giant",
+   "2-4",
+   "climbers, soother",
+   "Climb it while another keeps it asleep",
+   "Attention split"
+  ],
+  [
+   "Creature rescue",
+   "2-4",
+   "freer, decoy",
+   "Distract a guardian and untie a net",
+   "Decoy"
+  ],
+  [
+   "Root and branch",
+   "2",
+   "grower, climber",
+   "One grows vines the other climbs",
+   "Ability synergy"
+  ],
+  [
+   "Frost crossing",
+   "2",
+   "freezer, runner",
+   "Freeze water just ahead of the runner",
+   "Ability synergy"
+  ],
+  [
+   "Relay courier",
+   "2-8",
+   "runners",
+   "Pass a fragile item between mounts",
+   "Handoff"
+  ],
+  [
+   "Escort the seed",
+   "2-4",
+   "bearer, clearers",
+   "Bearer cannot jump or fight",
+   "Protect one role"
+  ],
+  [
+   "Festival build",
+   "2-20",
+   "anyone",
+   "Fill a town board of small jobs",
+   "Community total"
+  ],
+  [
+   "Seasonal restoration",
+   "server",
+   "anyone",
+   "Everyone's deliveries rebuild a landmark",
+   "World state"
+  ],
+  [
+   "Ghost trial",
+   "1-2",
+   "you and a recording",
+   "Act with your own earlier run",
+   "Works alone or paired"
+  ],
+  [
+   "The translator",
+   "2",
+   "speaker, reader",
+   "One hears a creature, one reads the runes",
+   "Split senses"
+  ],
+  [
+   "Star alignment",
+   "3-4",
+   "ring turners",
+   "Turn linked rings so a symbol forms",
+   "Linked puzzle"
+  ],
+  [
+   "Night watch",
+   "2-4",
+   "watchers",
+   "Keep lamps lit around a camp",
+   "Area coverage"
+  ],
+  [
+   "Great migration",
+   "4-12",
+   "riders, markers",
+   "Guide a herd across worlds",
+   "Scale"
+  ]
+ ],
+ "quest_shapes": [
+  [
+   "Fetch with a twist",
+   "The item can be found several ways",
+   "Item in hand"
+  ],
+  [
+   "Deliver",
+   "Carry something that changes on the way",
+   "Receiver reacts"
+  ],
+  [
+   "Mend",
+   "Something broken changes the area until fixed",
+   "Fixed state persists"
+  ],
+  [
+   "Grow",
+   "Come back after days",
+   "Crop or creature matured"
+  ],
+  [
+   "Befriend",
+   "Learn what someone likes",
+   "Trust level reached"
+  ],
+  [
+   "Track",
+   "Follow signs to a source",
+   "Arrive by clues"
+  ],
+  [
+   "Witness",
+   "Be somewhere at a certain time",
+   "Event seen"
+  ],
+  [
+   "Recreate",
+   "Rebuild from a picture or song",
+   "Match within tolerance"
+  ],
+  [
+   "Choose",
+   "Two neighbours want opposite things",
+   "Choice saved and shown later"
+  ],
+  [
+   "Collect stories",
+   "Hear accounts that disagree",
+   "Journal entries unlocked"
+  ],
+  [
+   "Open the way",
+   "Solve a gate to a new area",
+   "Gate stays open"
+  ],
+  [
+   "Teach",
+   "Show a character or new player how",
+   "Learner performs it"
+  ],
+  [
+   "Mystery",
+   "Gather clues and name a cause",
+   "Right answer with evidence"
+  ],
+  [
+   "Rescue",
+   "Bring someone home",
+   "Person is back in town"
+  ],
+  [
+   "Challenge",
+   "Race, contest or trial",
+   "Score beaten"
+  ],
+  [
+   "Stewardship",
+   "Keep a place healthy over weeks",
+   "Meter stays high"
+  ],
+  [
+   "Chain",
+   "Each result starts the next",
+   "Last link done"
+  ],
+  [
+   "Daily board",
+   "Small jobs that rotate",
+   "Board ticked"
+  ]
+ ],
+ "worlds": [
+  [
+   "Ranch",
+   "Horse",
+   "Herd",
+   "The stampede"
+  ],
+  [
+   "Forest of giants",
+   "Climb and zipline",
+   "Forage",
+   "The sleeping giant"
+  ],
+  [
+   "Ocean and reef",
+   "Sail and dive",
+   "Fish",
+   "Deep dive"
+  ],
+  [
+   "Sky islands",
+   "Glide and flying mount",
+   "Map",
+   "Airship crew"
+  ],
+  [
+   "Desert ruins",
+   "Slide",
+   "Excavate",
+   "Split map"
+  ],
+  [
+   "Snow peaks",
+   "Surf and mantle",
+   "Track",
+   "Frost crossing"
+  ],
+  [
+   "Caves",
+   "Crawl and grapple",
+   "Mine",
+   "Shadow and lantern"
+  ],
+  [
+   "Spirit dream",
+   "Low gravity",
+   "Restore",
+   "Echo song"
+  ],
+  [
+   "Market town",
+   "Cart",
+   "Trade",
+   "Festival build"
+  ],
+  [
+   "Underwater city",
+   "Swimming creature",
+   "Decipher",
+   "The translator"
+  ],
+  [
+   "Floating gardens",
+   "Vine climb",
+   "Grow",
+   "Root and branch"
+  ],
+  [
+   "Star observatory",
+   "Walk on walls",
+   "Align",
+   "Star alignment"
+  ]
+ ],
+ "story_structures": [
+  [
+   "Hub and spokes",
+   "One home, each world a chapter"
+  ],
+  [
+   "Braided",
+   "Three character lines that meet at festivals"
+  ],
+  [
+   "Seasonal",
+   "A new event each season changes the world"
+  ],
+  [
+   "Player-built",
+   "The town's history records what groups did"
+  ],
+  [
+   "Mystery arc",
+   "Each world holds one piece of a truth"
+  ],
+  [
+   "Family",
+   "Choices shape what relatives become"
+  ],
+  [
+   "Rival and ally",
+   "A character whose path answers yours"
+  ],
+  [
+   "Returning traveller",
+   "Places remember your last visit"
+  ]
+ ]
+}

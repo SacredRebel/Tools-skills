@@ -19,6 +19,8 @@ Read by an AI agent from post text, on-screen text and sampled frames. Audio was
 | [Dhdc7SKgjnA](https://www.instagram.com/reel/Dhdc7SKgjnA/) | jamiesmasteryofficial | Story built around the call to action (audio transcribed) | [playbook](../../playbooks/notes/story-as-call-to-action.md) | What the comment word sends |
 | [Dg75xZph-op](https://www.instagram.com/reel/Dg75xZph-op/) | one_two.explainer | NVIDIA MotionBricks motion generator (audio transcribed, read 2026-12-28) | 3 catalog entries; [playbook](../../playbooks/notes/motionbricks-real-time-motion.md) | Link behind the comment word |
 | [Dhf1eUNs3jN](https://www.instagram.com/p/Dhf1eUNs3jN/) | occlusia.app | Drawings computed from a 3D model (audio transcribed, read 2026-12-28) | 3 catalog entries (OpenSKP already listed); [playbook](../../playbooks/notes/drawings-from-a-3d-model.md); [demo](../../playbooks/demos/drawing-engine/) | - |
+| [DhgLOpriA1Q](https://www.threads.com/@nick_saraev/post/DhgLOpriA1Q) (Threads) | nick_saraev | 14 repos for Roblox with Claude Code (audio transcribed, read 2026-12-28) | 13 catalog entries (one already listed); [playbook](../../playbooks/notes/roblox-game-with-claude-code.md) | Maker Zero community |
+| [DgmzV-vAqZm](https://www.instagram.com/reel/DgmzV-vAqZm/) | arcadiandaysgame | Arcadian Days, a cozy farm and exploration game (frames read 2026-12-28) | [function list and build order](../../playbooks/notes/arcadian-days-game-functions.md) | none |
 
 The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR materials, cloth simulation, GPU instancing, depth absorption, raymarched clouds, GPU particles, fractal lightning, Voronoi fracture, inverse kinematics.
 
