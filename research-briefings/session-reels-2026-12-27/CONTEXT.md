@@ -1,11 +1,11 @@
 # research-briefings/session-reels-2026-12-27/ - evidence collection
 
 ## Inputs
-- Twenty-one Instagram and Threads videos and posts the owner shared in chat on 2026-12-27 to 2026-12-29, read in the owner's desktop browser
+- Twenty-two Instagram and Threads videos and posts the owner shared in chat on 2026-12-27 to 2026-12-29, read in the owner's desktop browser
 
 ## Process
 - One table row per reel in [reel-log.md](reel-log.md): what was read, what landed, what stayed gated
-- No video, frames or transcripts are stored; observations come from post text, on-screen text and sampled frames
+- No video, frames or transcripts are stored; observations come from post text, on-screen text, sampled frames and, for some, speech transcribed in passing
 
 ## Outputs
 - Catalog entries in `../../catalog/tools.json` and notes in `../../playbooks/notes/` trace back to these rows
