@@ -1,0 +1,340 @@
+{
+ "elements": [
+  [
+   "Fire",
+   "Ember bolt, flame fan",
+   "Heat ring",
+   "Jet burst",
+   "Light forges and lamps",
+   "Feed an air user's wind to make a firestorm"
+  ],
+  [
+   "Water",
+   "Water whip, tide push",
+   "Bubble shell",
+   "Surf a wave",
+   "Water crops, put out fires",
+   "Freeze or boil a partner's water"
+  ],
+  [
+   "Earth",
+   "Stone throw, tremor",
+   "Raise a wall",
+   "Ride a rolling slab",
+   "Build paths, dig",
+   "Raise a ramp for a partner"
+  ],
+  [
+   "Air",
+   "Gust, pressure pop",
+   "Deflecting whirl",
+   "Air ball ride, long leap",
+   "Turn windmills, scatter seed",
+   "Lift a partner to a ledge"
+  ],
+  [
+   "Lightning",
+   "Chain spark",
+   "Static field",
+   "Blink dash",
+   "Power old machines",
+   "Shock water a partner poured"
+  ],
+  [
+   "Ice",
+   "Shard volley",
+   "Ice dome",
+   "Slide on a frost trail",
+   "Bridge a river",
+   "Freeze what water users shape"
+  ],
+  [
+   "Plant",
+   "Vine lash",
+   "Thorn hedge",
+   "Vine swing",
+   "Grow food, make ladders",
+   "Water users speed the growth"
+  ],
+  [
+   "Light",
+   "Glare flash",
+   "Ward circle",
+   "Ride a beam",
+   "Reveal hidden things",
+   "Lantern path for a walker"
+  ]
+ ],
+ "energy_arts": [
+  [
+   "Water walk",
+   "Stand and run on water",
+   "Drains energy, sink at zero"
+  ],
+  [
+   "Wall run",
+   "Run up or along walls",
+   "Timed, marked surfaces first"
+  ],
+  [
+   "Great leap",
+   "Jump between branches and roofs",
+   "Short cooldown"
+  ],
+  [
+   "Flash step",
+   "Very short dash",
+   "Cannot pass solid walls"
+  ],
+  [
+   "Stand-in",
+   "Swap places with a log when hit",
+   "One charge, long recharge"
+  ],
+  [
+   "Echo doubles",
+   "Make decoys that copy you",
+   "Decoys deal no damage"
+  ],
+  [
+   "Palm sphere",
+   "Charge a spinning ball, then carry it in",
+   "Slow while charging"
+  ],
+  [
+   "Storm hand",
+   "Charge a crackling strike",
+   "Only hits in a straight dash"
+  ],
+  [
+   "Sealed scroll",
+   "Store an item or spell for later",
+   "Limited slots"
+  ],
+  [
+   "Summoned companion",
+   "Call a creature to help",
+   "One at a time"
+  ],
+  [
+   "Sensing",
+   "See energy trails through walls",
+   "Shows direction, not exact place"
+  ],
+  [
+   "Inner gates",
+   "Temporary boost",
+   "Leaves the player tired afterwards"
+  ]
+ ],
+ "spirit_powers": [
+  [
+   "Levitation",
+   "Float and drift a little above ground",
+   "Stillness trial"
+  ],
+  [
+   "Flight",
+   "Full three-axis flight",
+   "Long quest chain"
+  ],
+  [
+   "Telekinesis",
+   "Lift, hold, pull and throw objects",
+   "Practise on stones, then heavier things"
+  ],
+  [
+   "Shared lifting",
+   "Two or more minds move one huge object",
+   "Co-op trial"
+  ],
+  [
+   "Telepathy",
+   "Send thoughts to another player without voice",
+   "Friendship quest"
+  ],
+  [
+   "Mind circle",
+   "A party shares thoughts and pings",
+   "Party quest"
+  ],
+  [
+   "Waypoint teleport",
+   "Jump to a shrine you have visited",
+   "Find and wake the shrine"
+  ],
+  [
+   "Partner teleport",
+   "Pull a friend to you",
+   "Friend must accept"
+  ],
+  [
+   "Short blink",
+   "Hop a few metres in view",
+   "Skill tree"
+  ],
+  [
+   "Gate making",
+   "Open a doorway others can use",
+   "Two casters hold it"
+  ],
+  [
+   "Spirit walk",
+   "Leave the body to scout",
+   "Body stays and needs a guard"
+  ],
+  [
+   "Spirit sight",
+   "See spirits and hidden writing",
+   "Story reward"
+  ],
+  [
+   "Dream sharing",
+   "Visit a friend's dream space",
+   "Invitation"
+  ],
+  [
+   "Time echo",
+   "Replay your last few seconds as a helper",
+   "Late game puzzle"
+  ],
+  [
+   "Healing flow",
+   "Restore a friend or a place",
+   "Care quests"
+  ],
+  [
+   "Shapeshift",
+   "Take an animal form and its movement",
+   "Befriend the animal"
+  ]
+ ],
+ "combos": [
+  [
+   "Steam",
+   "Fire + Water",
+   "Cloud that hides the party"
+  ],
+  [
+   "Mud",
+   "Water + Earth",
+   "Slows whatever walks in"
+  ],
+  [
+   "Lava",
+   "Fire + Earth",
+   "Temporary barrier"
+  ],
+  [
+   "Firestorm",
+   "Fire + Air",
+   "Wide moving flame"
+  ],
+  [
+   "Storm",
+   "Water + Lightning",
+   "Chains through wet targets"
+  ],
+  [
+   "Sandstorm",
+   "Earth + Air",
+   "Cover and blindness"
+  ],
+  [
+   "Glass bridge",
+   "Fire + Earth",
+   "Sand fused into a path"
+  ],
+  [
+   "Snowfall",
+   "Water + Air",
+   "Soft landing zone"
+  ],
+  [
+   "Living wall",
+   "Plant + Earth",
+   "Wall that regrows"
+  ],
+  [
+   "Prism",
+   "Light + Ice",
+   "Beam splits to hit switches"
+  ]
+ ],
+ "unlock_path": [
+  [
+   "1. Breathe",
+   "Energy bar and meditation",
+   "Sit and match a breathing rhythm"
+  ],
+  [
+   "2. First element",
+   "One strike and one world use",
+   "Help a village with that element"
+  ],
+  [
+   "3. Move",
+   "Leap, water walk or surf",
+   "Cross a river course"
+  ],
+  [
+   "4. Guard",
+   "A shield",
+   "Protect a farm in a storm"
+  ],
+  [
+   "5. Partner",
+   "First combo",
+   "A mission that needs two elements"
+  ],
+  [
+   "6. Mind",
+   "Telekinesis, then telepathy",
+   "Lift together, then speak without words"
+  ],
+  [
+   "7. Cross",
+   "Waypoint teleport",
+   "Wake three shrines"
+  ],
+  [
+   "8. Spirit",
+   "Spirit walk and flight",
+   "The long story chain"
+  ]
+ ],
+ "ability_example": {
+  "id": "telekinesis.lift",
+  "school": "mind",
+  "unlock": {
+   "quest": "stone-circle"
+  },
+  "cost": {
+   "energy": 20,
+   "per_second": 4
+  },
+  "cast": {
+   "input": [
+    "hold",
+    "aim"
+   ],
+   "windup_s": 0.3,
+   "range_m": 12
+  },
+  "target": "loose-object",
+  "server_checks": [
+   "unlocked",
+   "energy",
+   "range",
+   "object_free"
+  ],
+  "cooldown_s": 2,
+  "interrupt_on": [
+   "hit",
+   "release",
+   "disconnect"
+  ],
+  "animation": "cast_hold",
+  "effect": "glow_tether"
+ }
+}
