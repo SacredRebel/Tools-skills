@@ -5,6 +5,7 @@
 - [research-briefings/ai-monetization/ - evidence collection](ai-monetization/CONTEXT.md)
 - [research-briefings/architecture-video-briefings/ - evidence collection](architecture-video-briefings/CONTEXT.md)
 - [research-briefings/architecture/ - evidence collection](architecture/CONTEXT.md)
+- [buildstack-youtube/ — deep forensic learning documents (owner's build stack)](buildstack-youtube/CONTEXT.md)
 - [research-briefings/captures-dec-2026/ - evidence collection](captures-dec-2026/CONTEXT.md)
 - [research-briefings/game-development/ - evidence collection](game-development/CONTEXT.md)
 - [research-briefings/geometric-astrology/ - evidence collection](geometric-astrology/CONTEXT.md)
