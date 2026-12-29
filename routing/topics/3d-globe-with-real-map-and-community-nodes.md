@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 193 across 19 categories
+- Entries: 195 across 19 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (193 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (195 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
@@ -171,7 +171,7 @@ Large list (193 entries): every entry is listed below in brief. Open the group f
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (48) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (50) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
 
 - **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
@@ -188,12 +188,14 @@ Large list (193 entries): every entry is listed below in brief. Open the group f
 - **Google Map Tiles API overview** (api): you need to choose which Google tile type to stream into a custom map or globe. `id:google-map-tiles-api-overview`
 - **Google Map Tiles API: Photorealistic 3D Tiles** (api): you want realistic city detail at close zoom on a globe by streaming tiles instead of modelling buildings; check cost and terms first. `id:google-map-tiles-api-photorealistic-3d-tiles`
 - **gotiler** (utility): you want to convert point clouds and gaussian splats into 3D Tiles. `id:mfbonfigli-gotiler`
+- **IfcSheet** (app): the model is IFC and you want an open-source drawing set an agent can produce. `id:bimvoice-ifcsheet`
 - **kepler.gl** (app): you want a no-code geospatial analysis and map visualisation tool. `id:keplergl-kepler-gl`
 - **mago-3d-tiler** (utility): you want to convert city and building models into 3D Tiles. `id:gaia3d-mago-3d-tiler`
 - **maputnik** (app): you want a visual editor to design custom map styles. `id:maplibre-maputnik`
 - **martin** (utility): you want a fast tile server for PostGIS, MBTiles and PMTiles. `id:maplibre-martin`
 - **Nominatim** (utility): you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. `id:osm-search-nominatim`
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
+- **Occlusia** (platform): Use to get office-standard 2D drawings from a 3D model without building the drawing engine. `id:occlusia`
 - **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
 - **openfreemap** (platform): you want free open-source map tiles and styles for sites and apps. `id:hyperknot-openfreemap`
 - **OpenGeoWorld** (app): you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. `id:opengeoworld`

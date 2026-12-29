@@ -1,7 +1,7 @@
 # research-briefings/session-reels-2026-12-27/ - evidence collection
 
 ## Inputs
-- Twelve Instagram reels the owner shared in chat on 2026-12-27, read in the owner's desktop browser
+- Fifteen Instagram reels and posts the owner shared in chat on 2026-12-27 and 2026-12-28, read in the owner's desktop browser
 
 ## Process
 - One table row per reel in [reel-log.md](reel-log.md): what was read, what landed, what stayed gated

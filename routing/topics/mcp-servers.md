@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 249 across 34 categories
+- Entries: 251 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (249 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (251 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -218,7 +218,7 @@ Large list (249 entries): every entry is listed below in brief. Open the group f
 - **Omega** (framework): you want to build agents or agent teams that run for long periods and improve themselves, and you want an MCP-aware TypeScript base. `id:future-agi-omega`
 - **Stripe agent toolkit** (sdk): agents must handle Stripe operations; start in test mode and restrict API key permissions. `id:stripe-agent-toolkit`
 
-### Apps, platforms, APIs and websites (59) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (61) - full detail: [mcp-servers/apps-platforms-apis-and-websites.md](mcp-servers/apps-platforms-apis-and-websites.md)
 
 - **activepieces** (platform): you want Zapier-style automation with hundreds of MCP servers. `id:activepieces-activepieces`
 - **AutoClip** (app): you want an agent-drivable clipper that runs on your own machine. `id:zhouxiaoka-autoclip`
@@ -254,12 +254,14 @@ Large list (249 entries): every entry is listed below in brief. Open the group f
 - **goose** (app): you want an extensible local agent that installs, runs and tests code and uses MCP. `id:aaif-goose-goose`
 - **Hi Energy affiliate MCP server** (website): Claude should find affiliate programs and deals to promote in a niche. `id:hienergy-affiliate-mcp`
 - **Higgsfield AI** (platform): you want hosted top-tier video and image models inside Claude via MCP and accept a subscription. `id:higgsfield-ai`
+- **IfcSheet** (app): the model is IFC and you want an open-source drawing set an agent can produce. `id:bimvoice-ifcsheet`
 - **Krypt Marketo** (app): studying agent-run reel production and posting; check each platform's automation rules before use. `id:krypt-marketo`
 - **LightCraft** (app): you want a free RAW developer for non-destructive photo edits, with optional agent control over MCP. `id:storytold-lightcraft`
 - **Lightdash** (platform): you want Looker-style governed analytics that agents can query through MCP. `id:lightdash-lightdash`
 - **mcp.run** (platform): you want to host your own MCP tools securely instead of running them on a laptop. `id:mcp-run`
 - **Mobbin** (website): Research proven interface patterns, onboarding and checkout flows, screen layouts and animations before designing a new app or website; review plan re `id:mobbin-design-inspiration`
 - **Netlify MCP and agent setup docs** (website): you need current connection steps for the Netlify MCP server in a specific agent. `id:netlify-mcp-docs`
+- **Occlusia** (platform): Use to get office-standard 2D drawings from a 3D model without building the drawing engine. `id:occlusia`
 - **openapi-mcp-generator** (utility): you have an OpenAPI spec and want an MCP server for it. `id:harsha-iiiv-openapi-mcp-generator`
 - **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`

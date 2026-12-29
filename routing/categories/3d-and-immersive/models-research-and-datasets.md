@@ -1,6 +1,6 @@
 # 3D & Immersive: Models, research and datasets
 
-Full detail for 48 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 49 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **MIDI-3D** (model, Apache-2.0) CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation _Use when:_ you want a 3D scene with several objects generated from a single image. <https://github.com/VAST-AI-Research/MIDI-3D> `id:vast-ai-research-midi-3d`
 - **Mint lighting and PBR guide** (research, unknown) Concrete renderer, HDRI, shadow and bloom settings for Three.js. _Use when:_ setting up the first realistic lighting pass. <https://docs.mint.gg/guides/threejs-lighting-shadows-pbr-environment-maps-and-postprocessing-guide> `id:mint-threejs-lighting-guide`
 - **motion-diffusion-model** (model, MIT) The official PyTorch implementation of the paper "Human Motion Diffusion Model" _Use when:_ you want text-to-human-motion generation, the reference MDM model. <https://github.com/GuyTevet/motion-diffusion-model> `id:guytevet-motion-diffusion-model`
+- **MotionBricks** (model, Apache-2.0) Real-time model and Python runtime that generates character motion between recent poses and target poses on SOMA and Unitree G1 skeletons. _Use when:_ Use to generate transitions, locomotion and object interactions from target poses on an NVIDIA GPU. <https://github.com/NVlabs/motionbricks> `id:nvlabs-motionbricks`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`
 - **openfreemap-styles** (dataset) Styles for OpenFreeMap _Use when:_ you want the style JSON files for OpenFreeMap to copy and customise. <https://github.com/hyperknot/openfreemap-styles> `id:hyperknot-openfreemap-styles`
 - **osm-liberty** (dataset) A free Mapbox GL basemap style for everyone _Use when:_ you want a free ready-made OSM basemap style to restyle for your app. <https://github.com/maputnik/osm-liberty> `id:maputnik-osm-liberty`

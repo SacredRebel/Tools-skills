@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 215 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 217 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -112,6 +112,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`
 - **mmpose** (library, Apache-2.0) OpenMMLab Pose Estimation Toolbox and Benchmark. _Use when:_ you want a pose estimation toolbox for body, hand and face keypoints. <https://github.com/open-mmlab/mmpose> `id:open-mmlab-mmpose`
 - **Momentum Human Rig** (library, Apache-2.0) Meta's parametric human rig used by SAM 3D Body. _Use when:_ you need a modern rigged body from recovery models. <https://github.com/facebookresearch/MHR> `id:facebookresearch-mhr`
+- **motion-bricks.cpp** (library, Apache-2.0) Community C++ port of the MotionBricks Unitree G1 model that runs on CPU or Vulkan behind a C interface. _Use when:_ Use to run the G1 motion model without Python or an NVIDIA GPU. <https://github.com/localai-org/motion-bricks.cpp> `id:localai-org-motion-bricks-cpp`
+- **motionbricks-mlx** (library, unknown) Community MLX port of MotionBricks for Apple hardware that follows the upstream runtime interface. _Use when:_ Use to try the MotionBricks runtime interface on a Mac. <https://github.com/natchster/motionbricks-mlx> `id:natchster-motionbricks-mlx`
 - **MV-Adapter** (library, Apache-2.0) Multi-view diffusion used to texture meshes consistently from all sides. _Use when:_ you script text or image driven mesh texturing. <https://github.com/huanngzh/MV-Adapter> `id:huanngzh-mv-adapter`
 - **N8AO** (library, CC0-1.0) Screen-space ambient occlusion for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/N8python/n8ao> `id:n8python-n8ao`
 - **nerfstudio** (framework, Apache-2.0) A collaboration friendly studio for NeRFs _Use when:_ you want a collaborative studio to train and view NeRFs and splats from photos or video. <https://github.com/nerfstudio-project/nerfstudio> `id:nerfstudio-project-nerfstudio`

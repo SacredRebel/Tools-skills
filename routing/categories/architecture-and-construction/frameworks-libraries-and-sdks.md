@@ -1,6 +1,6 @@
 # Architecture & Construction: Frameworks, libraries and SDKs
 
-Full detail for 13 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
+Full detail for 14 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **QTO Buccaneer** (library) Python toolkit for quantity takeoff from IFC models: YAML-defined metric logic, per-room and project-wide calculations, benchmarking and Excel/report exports, built on IfcOpenShell. _Use when:_ Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. <https://github.com/simondilhas/qto_buccaneer> `id:qto-buccaneer`
 - **sectionproperties** (library, MIT) Python finite element analysis of arbitrary cross-sections. _Use when:_ a custom beam or profile needs its section properties. <https://github.com/robbievanleeuwen/section-properties> `id:robbievanleeuwen-section-properties`
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
+- **three-edge-projection** (library, MIT) Library that projects the edges of three.js geometry into flat line segments with hidden parts removed. _Use when:_ Use to compute clean 2D line views of a mesh in the browser. <https://github.com/gkjohnson/three-edge-projection> `id:gkjohnson-three-edge-projection`
 - **TopologicPy** (library, LGPL-3.0) Python library for spatial modelling, topology and graph analysis of buildings. _Use when:_ Use to analyse how rooms and spaces connect. <https://github.com/wassimj/topologicpy> `id:wassimj-topologicpy`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 

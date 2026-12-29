@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 102 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 103 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -85,6 +85,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three-csm** (library, MIT) Cascaded shadow maps for large Three.js scenes. _Use when:_ a browser 3D scene needs this effect. <https://github.com/StrandedKitty/three-csm> `id:strandedkitty-three-csm`
 - **three-csm** (library, MIT) Cascaded shadow maps for three.js. _Use when:_ an older WebGL project needs sharp sun shadows over a large area. <https://github.com/vHawk/three-csm> `id:vhawk-three-csm`
 - **THREE-CustomShaderMaterial** (library, MIT) Adds custom shader code to standard Three.js materials. _Use when:_ a browser 3D scene needs this effect. <https://github.com/FarazzShaikh/THREE-CustomShaderMaterial> `id:farazzshaikh-three-custom-shader-material`
+- **three-edge-projection** (library, MIT) Library that projects the edges of three.js geometry into flat line segments with hidden parts removed. _Use when:_ Use to compute clean 2D line views of a mesh in the browser. <https://github.com/gkjohnson/three-edge-projection> `id:gkjohnson-three-edge-projection`
 - **three-gamepad-controls** (library, MIT) Gamepad input for three.js with sticks, buttons and haptics; not yet at version 1.0. _Use when:_ Use to add controller support to a three.js game. <https://github.com/luckasnix/three-gamepad-controls> `id:luckasnix-three-gamepad-controls`
 - **three-geospatial** (library, MIT) Atmosphere and volumetric cloud rendering for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/takram-design-engineering/three-geospatial> `id:takram-three-geospatial`
 - **three-good-godrays** (library, unknown) Raymarched sunbeams for Three.js on the pmndrs postprocessing library. _Use when:_ a browser 3D scene needs this effect. <https://github.com/Ameobea/three-good-godrays> `id:ameobea-three-good-godrays`

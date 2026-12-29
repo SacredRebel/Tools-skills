@@ -1,6 +1,6 @@
 # Reel log, 2026-12-27
 
-Read by an AI agent from post text, on-screen text and sampled frames. Audio was not transcribed. Claims are graded in the playbooks, not here.
+Read by an AI agent from post text, on-screen text and sampled frames. Audio was not transcribed, except where a row says so. Claims are graded in the playbooks, not here.
 
 | Reel | Creator | What it shows | Where it landed | Not collected |
 |---|---|---|---|---|
@@ -16,6 +16,9 @@ Read by an AI agent from post text, on-screen text and sampled frames. Audio was
 | [DhW7PdXTx3u](https://www.instagram.com/reel/DhW7PdXTx3u/) | ali.builds.things | Pirate chase, twelve techniques | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | Prompts (comment-gated) |
 | [DhPKVtHNrFF](https://www.instagram.com/reel/DhPKVtHNrFF/) | twentyai.xyz | Jungle cabin, eleven keywords | [playbook](../../playbooks/notes/3d-realism-keyword-ladder.md) | - |
 | [DhdCwL4TEg4](https://www.instagram.com/reel/DhdCwL4TEg4/) | ali.builds.things | Eight multiplayer words on two phones | 27 catalog entries; [playbook](../../playbooks/notes/multiplayer-for-a-web-game.md); [lab](../../playbooks/demos/multiplayer-lab/README.md) | Eight prompts, code and game (comment-gated) |
+| [Dhdc7SKgjnA](https://www.instagram.com/reel/Dhdc7SKgjnA/) | jamiesmasteryofficial | Story built around the call to action (audio transcribed) | [playbook](../../playbooks/notes/story-as-call-to-action.md) | What the comment word sends |
+| [Dg75xZph-op](https://www.instagram.com/reel/Dg75xZph-op/) | one_two.explainer | NVIDIA MotionBricks motion generator (audio transcribed, read 2026-12-28) | 3 catalog entries; [playbook](../../playbooks/notes/motionbricks-real-time-motion.md) | Link behind the comment word |
+| [Dhf1eUNs3jN](https://www.instagram.com/p/Dhf1eUNs3jN/) | occlusia.app | Drawings computed from a 3D model (audio transcribed, read 2026-12-28) | 3 catalog entries (OpenSKP already listed); [playbook](../../playbooks/notes/drawings-from-a-3d-model.md); [demo](../../playbooks/demos/drawing-engine/) | - |
 
 The pirate reel's twelve words: Gerstner waves, buoyancy, Jacobian foam, PBR materials, cloth simulation, GPU instancing, depth absorption, raymarched clouds, GPU particles, fractal lightning, Voronoi fracture, inverse kinematics.
 

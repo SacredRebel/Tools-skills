@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 579 | Featured: 39
+- Entries: 582 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (579 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (582 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -133,7 +133,7 @@ Large list (579 entries): every entry is listed below in brief. Open the group f
 - **solidworks-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:just1step-solidworks-mcp`
 - **Solidworks-MCP-Server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:harrierpigeon-solidworks-mcp-server`
 
-### Frameworks, libraries and SDKs (215) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (217) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -243,6 +243,8 @@ Large list (579 entries): every entry is listed below in brief. Open the group f
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **mmpose** (library): you want a pose estimation toolbox for body, hand and face keypoints. `id:open-mmlab-mmpose`
 - **Momentum Human Rig** (library): you need a modern rigged body from recovery models. `id:facebookresearch-mhr`
+- **motion-bricks.cpp** (library): Use to run the G1 motion model without Python or an NVIDIA GPU. `id:localai-org-motion-bricks-cpp`
+- **motionbricks-mlx** (library): Use to try the MotionBricks runtime interface on a Mac. `id:natchster-motionbricks-mlx`
 - **MV-Adapter** (library): you script text or image driven mesh texturing. `id:huanngzh-mv-adapter`
 - **N8AO** (library): a browser 3D scene needs this effect. `id:n8python-n8ao`
 - **nerfstudio** (framework): you want a collaborative studio to train and view NeRFs and splats from photos or video. `id:nerfstudio-project-nerfstudio`
@@ -512,7 +514,7 @@ Large list (579 entries): every entry is listed below in brief. Open the group f
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (48) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (49) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
@@ -541,6 +543,7 @@ Large list (579 entries): every entry is listed below in brief. Open the group f
 - **MIDI-3D** (model): you want a 3D scene with several objects generated from a single image. `id:vast-ai-research-midi-3d`
 - **Mint lighting and PBR guide** (research): setting up the first realistic lighting pass. `id:mint-threejs-lighting-guide`
 - **motion-diffusion-model** (model): you want text-to-human-motion generation, the reference MDM model. `id:guytevet-motion-diffusion-model`
+- **MotionBricks** (model): Use to generate transitions, locomotion and object interactions from target poses on an NVIDIA GPU. `id:nvlabs-motionbricks`
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
 - **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`

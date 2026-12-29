@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 49 across 15 categories
+- Entries: 51 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **dsh-our-free-model** (agent-tool) Plugin for the DeepSeek Harness (dsh) that gives access to free models such as DeepSeek and Kimi through public upstream gateways with no sign-up or key. Prompts may be logged upstream, so avoid secrets. _Use when:_ you want to try frontier models inside dsh without paying, on non-sensitive work only. <https://github.com/Ebony-Vinyl/dsh-our-free-model> `id:ebony-vinyl-dsh-our-free-model`
 - **mcp-gateway** (agent-tool, MIT) Docker's MCP Gateway and CLI plugin for running and managing MCP servers in containers. _Use when:_ you want to run and secure MCP servers in containers. <https://github.com/docker/mcp-gateway> `id:docker-mcp-gateway`
 
-### Frameworks, libraries and SDKs (18)
+### Frameworks, libraries and SDKs (20)
 
 - **axolotl** (framework, Apache-2.0) Config-driven toolkit for fine-tuning and training open LLMs with LoRA, full fine-tunes and multi-GPU setups. _Use when:_ you want config-driven LLM fine-tuning runs. <https://github.com/axolotl-ai-cloud/axolotl> `id:axolotl-ai-cloud-axolotl`
 - **litellm** (library) The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] _Use when:_ one OpenAI-style interface should reach 100+ LLM providers with spend tracking. <https://github.com/BerriAI/litellm> `id:berriai-litellm`
@@ -45,6 +45,8 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **FineTrainers (conditioning fork)** (library, Apache-2.0) storytold's copy of Hugging Face's finetrainers (formerly cogvideox-factory): accessible training of video models, with LoRA training for LTX-Video, HunyuanVideo and CogVideoX in Diffusers. _Use when:_ you want to fine-tune open video-generation models with LoRA. <https://github.com/storytold/FineTrainers-Conditioning> `id:storytold-finetrainers-conditioning`
 - **gsplat** (library, Apache-2.0) CUDA accelerated rasterization of gaussian splatting _Use when:_ you want a fast CUDA gaussian splatting library for training and rendering. <https://github.com/nerfstudio-project/gsplat> `id:nerfstudio-project-gsplat`
 - **lmdeploy** (framework, Apache-2.0) LMDeploy is a toolkit for compressing, deploying, and serving LLMs. _Use when:_ compressing and serving LLMs efficiently. <https://github.com/InternLM/lmdeploy> `id:internlm-lmdeploy`
+- **motion-bricks.cpp** (library, Apache-2.0) Community C++ port of the MotionBricks Unitree G1 model that runs on CPU or Vulkan behind a C interface. _Use when:_ Use to run the G1 motion model without Python or an NVIDIA GPU. <https://github.com/localai-org/motion-bricks.cpp> `id:localai-org-motion-bricks-cpp`
+- **motionbricks-mlx** (library, unknown) Community MLX port of MotionBricks for Apple hardware that follows the upstream runtime interface. _Use when:_ Use to try the MotionBricks runtime interface on a Mac. <https://github.com/natchster/motionbricks-mlx> `id:natchster-motionbricks-mlx`
 - **OpenLLM** (framework, Apache-2.0) Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. _Use when:_ running open LLMs as OpenAI-compatible endpoints. <https://github.com/bentoml/OpenLLM> `id:bentoml-openllm`
 - **oumi** (framework, Apache-2.0) Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM! _Use when:_ you fine-tune, evaluate and deploy open models in one flow. <https://github.com/oumi-ai/oumi> `id:oumi-ai-oumi`
 - **ray** (framework, Apache-2.0) Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. _Use when:_ scaling training, inference or agents across many machines. <https://github.com/ray-project/ray> `id:ray-project-ray`

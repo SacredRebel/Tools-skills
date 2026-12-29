@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 66 across 11 categories
+- Entries: 68 across 11 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -57,7 +57,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
 - **xeokit SDK** (sdk) High-performance WebGL viewer SDK for BIM and AEC: loads IFC, glTF, CityJSON and LAS/LAZ point clouds, with semantic picking, section planes and measurements. _Use when:_ building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. <https://github.com/xeokit/xeokit-sdk> `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (32)
+### Apps, platforms, APIs and websites (34)
 
 - **Bonsai BIM** (app) Free open-source BIM authoring inside Blender: native IFC creation and editing, drawings, quantities and IFC4 support, built on IfcOpenShell. _Use when:_ you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. <https://bonsaibim.org> `id:bonsai-bim`
 - **3D New Era** (app, Apache-2.0) Home design and floor plan editor where an AI draws walls, places furniture and renders photos, with a browser version. _Use when:_ you want to describe a room or house and get an editable 3D design. <https://github.com/3dneweraai/3d-new-era-ai> `id:3dneweraai-3d-new-era-ai`
@@ -78,9 +78,11 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **Higharc** (platform) Homebuilding design and sales platform that generates lot-specific plans, interactive 3D model homes and buyer-facing customization for production homebuilders. _Use when:_ scoping buyer-facing interactive home configurators for production builders rather than one-off custom homes. <https://higharc.com/> `id:higharc`
 - **house-planner** (app, MIT) Self-hosted private house planner with true-scale 2D plans, 3D preview, satellite overlay, utility networks and a priced material list. _Use when:_ a house must be planned on its real plot with utilities and costs. <https://github.com/egmalt/house-planner> `id:egmalt-house-planner`
 - **Hypar** (platform) Web platform for generative building design where building systems are composable code functions, producing coordinated BIM-ready geometry in the browser. _Use when:_ Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. <https://hypar.io> `id:hypar`
+- **IfcSheet** (app, MPL-2.0) Browser app, command line and MCP server that make plans, sections, elevations and sheets from IFC models and export PDF and DXF. _Use when:_ the model is IFC and you want an open-source drawing set an agent can produce. <https://github.com/BIMvoice/ifc-sheet> `id:bimvoice-ifcsheet`
 - **Massing** (platform) MIT self-hosted IFC-native AEC platform built around one IFC model from acquisition through operations, with in-browser BIM authoring, construction-document generation, code pre-checks and GC-portal features. _Use when:_ prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and QA tests first. <https://github.com/ibuilder/massing> `id:massing`
 - **MutinyBIM** (app, Apache-2.0) Browser BIM where a project team models a building, prints drawings and lets an AI assistant help. _Use when:_ you want collaborative BIM in the browser with agent help. <https://github.com/permitzip/mutinybim> `id:permitzip-mutinybim`
 - **NeonPlan 3D** (app, MIT) 3D floor plan for Home Assistant with a built-in editor showing lights, blinds and devices. _Use when:_ a finished house plan should double as its smart home dashboard. <https://github.com/Mastershort/neonplan3d> `id:mastershort-neonplan3d`
+- **Occlusia** (platform, proprietary) Hosted engine that turns SketchUp, IFC, FBX, glTF and USD models into styled plans, sections and elevations, in the browser or through a REST API and MCP server. _Use when:_ Use to get office-standard 2D drawings from a 3D model without building the drawing engine. <https://occlusia.app> `id:occlusia`
 - **Open Construction Simulator** (app, Apache-2.0) Open-source construction simulation project from Field Robotics Japan. _Use when:_ Exploring construction-site simulation and robotics-oriented construction modeling workflows. <https://github.com/Field-Robotics-Japan/OpenConstructionSimulator> `id:open-construction-simulator`
 - **OpenConstruction ERP** (platform, AGPL-3.0) Open-source construction ERP covering bill of quantities, PDF/CAD/BIM takeoff, AI-assisted cost matching and construction-management modules. _Use when:_ Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. <https://github.com/datadrivenconstruction/OpenConstructionERP> `id:openconstruction-erp`
 - **OpenConstructionDesign** (app) Open-source AGPL CAD-BIM editor written in Rust with its own geometry kernel, storing each project as one SQLite file with full change history, running on desktop, browser and CLI with IFC import/export and local, CLI and MCP agent control. _Use when:_ experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. <https://github.com/datadrivenconstruction/OpenConstructionDesign> `id:openconstructiondesign`

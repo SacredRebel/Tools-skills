@@ -2,7 +2,7 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 76 | Featured: 10
+- Entries: 79 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (3) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
 
@@ -47,7 +47,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **idfkit-mcp** (agent-tool): an agent should run energy studies; simulation needs EnergyPlus installed. `id:idfkit-idfkit-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 
-### Frameworks, libraries and SDKs (13) - full detail: [architecture-and-construction/frameworks-libraries-and-sdks.md](architecture-and-construction/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (14) - full detail: [architecture-and-construction/frameworks-libraries-and-sdks.md](architecture-and-construction/frameworks-libraries-and-sdks.md)
 
 - **engine_web-ifc** (library): reading and writing IFC files in the browser at native speed. `id:thatopen-engine-web-ifc`
 - **IfcOpenShell** (library): reading, writing or checking BIM models in code. `id:ifcopenshell-ifcopenshell`
@@ -60,10 +60,11 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **QTO Buccaneer** (library): Use for scripted, custom quantity extraction and design-to-cost metrics from IFC models when a full ERP is too heavy. `id:qto-buccaneer`
 - **sectionproperties** (library): a custom beam or profile needs its section properties. `id:robbievanleeuwen-section-properties`
 - **Speckle connectors (speckle-sharp)** (framework): moving design data between AEC applications. `id:specklesystems-speckle-sharp`
+- **three-edge-projection** (library): Use to compute clean 2D line views of a mesh in the browser. `id:gkjohnson-three-edge-projection`
 - **TopologicPy** (library): Use to analyse how rooms and spaces connect. `id:wassimj-topologicpy`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (46) - full detail: [architecture-and-construction/apps-platforms-apis-and-websites.md](architecture-and-construction/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (48) - full detail: [architecture-and-construction/apps-platforms-apis-and-websites.md](architecture-and-construction/apps-platforms-apis-and-websites.md)
 
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
 - **mnml.ai** (platform): Use for instant concept-quality renders from rough massing models or sketches before committing to a full render pipeline. `id:mnml-ai`
@@ -92,11 +93,13 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **Higharc** (platform): scoping buyer-facing interactive home configurators for production builders rather than one-off custom homes. `id:higharc`
 - **house-planner** (app): a house must be planned on its real plot with utilities and costs. `id:egmalt-house-planner`
 - **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
+- **IfcSheet** (app): the model is IFC and you want an open-source drawing set an agent can produce. `id:bimvoice-ifcsheet`
 - **Ladybug Tools** (platform): sun studies, daylight autonomy or energy performance should inform real design decisions instead of guesses. `id:ladybug-tools`
 - **Maket** (platform): Use for early-stage residential plan exploration when requirements can be stated as text and many variants are wanted fast. `id:maket-ai`
 - **Massing** (platform): prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and `id:massing`
 - **MutinyBIM** (app): you want collaborative BIM in the browser with agent help. `id:permitzip-mutinybim`
 - **NeonPlan 3D** (app): a finished house plan should double as its smart home dashboard. `id:mastershort-neonplan3d`
+- **Occlusia** (platform): Use to get office-standard 2D drawings from a 3D model without building the drawing engine. `id:occlusia`
 - **Open Construction Simulator** (app): Exploring construction-site simulation and robotics-oriented construction modeling workflows. `id:open-construction-simulator`
 - **OpenConstruction ERP** (platform): Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. `id:openconstruction-erp`
 - **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`

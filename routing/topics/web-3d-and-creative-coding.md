@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 338 across 16 categories
+- Entries: 339 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (338 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (339 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (37) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -85,7 +85,7 @@ Large list (338 entries): every entry is listed below in brief. Open the group f
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 
-### Frameworks, libraries and SDKs (102) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (103) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -168,6 +168,7 @@ Large list (338 entries): every entry is listed below in brief. Open the group f
 - **three-csm** (library): a browser 3D scene needs this effect. `id:strandedkitty-three-csm`
 - **three-csm** (library): an older WebGL project needs sharp sun shadows over a large area. `id:vhawk-three-csm`
 - **THREE-CustomShaderMaterial** (library): a browser 3D scene needs this effect. `id:farazzshaikh-three-custom-shader-material`
+- **three-edge-projection** (library): Use to compute clean 2D line views of a mesh in the browser. `id:gkjohnson-three-edge-projection`
 - **three-gamepad-controls** (library): Use to add controller support to a three.js game. `id:luckasnix-three-gamepad-controls`
 - **three-geospatial** (library): a browser 3D scene needs this effect. `id:takram-three-geospatial`
 - **three-good-godrays** (library): a browser 3D scene needs this effect. `id:ameobea-three-good-godrays`
