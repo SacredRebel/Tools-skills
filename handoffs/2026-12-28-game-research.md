@@ -1,6 +1,6 @@
 # Game research: Roblox, Arcadian Days, farm games and the multiplayer worlds library
 
-2026-12-28. For an agent picking up the game work. Start with the [multiplayer worlds library](../playbooks/notes/multiplayer-worlds-library.md). The catalog holds 3724 entries; this session added the 36 listed below, all `unverified-active`. Read upstream code before installing, and check the license before copying.
+2026-12-28. For an agent picking up the game work. Start with the [multiplayer worlds library](../playbooks/notes/multiplayer-worlds-library.md). The catalog holds 3737 entries; this session added 36 in the first push (listed below) and 13 more for [powers](#added-later-elemental-and-spirit-powers), all `unverified-active`. Read upstream code before installing, and check the license before copying.
 
 ## The game
 `SacredRebel/lemuria-worlds`, read at commit `cbe6fa8` and not changed. Three.js, React Three Fiber and Rapier. Online rooms, chat and voice are built, but `community/live-acceptance.json` says `accepted: false` and `docs/design/live.md` says closed, with no voice relay set up. Follow that repo's `AGENTS.md`.
@@ -68,6 +68,27 @@ Data for agents: [game-library.json](../playbooks/demos/game-library/game-librar
 | [upliftgames-wally](https://github.com/UpliftGames/wally) | Use to install and pin shared Luau packages. | MPL-2.0 |
 | [rojo-rbx-rokit](https://github.com/rojo-rbx/rokit) | Use so every machine and agent runs the same Rojo, selene and Wally versions. | MIT |
 | [1axen-blink](https://github.com/1Axen/blink) | Use when remote events cost too much bandwidth or need typed validation. | MIT |
+
+## Added later: elemental and spirit powers
+Read [elemental-and-spirit-powers](../playbooks/notes/elemental-and-spirit-powers.md) ([page](../playbooks/notes/elemental-and-spirit-powers.html)): 8 elements with 40 moves, 12 energy arts, 16 spirit and mind powers, 10 combos and an unlock path. Data: [powers-library.json](../playbooks/demos/powers-library/powers-library.json).
+
+Build in this order: one energy bar and one ability as data with a test, then telekinesis on a stone two players both see, then telepathy (a blocked player must not reach you), then water plus fire for steam, then waypoint teleport. The server must treat teleport as a granted jump, or a speed or distance check may reject it. Powers are our own design: use original names, characters and art. Not run: any of these projects.
+
+| id | Use it when | License |
+|---|---|---|
+| [achrefelouafi-avatarcastingabilitiesthreejs](https://github.com/achrefelouafi/AvatarCastingAbilitiesThreeJS) | Use as a starting point for elemental powers. | MIT |
+| [achrefelouafi-linearabiltycastingthreejs](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS) | Use for aimed line and area spells. | MIT |
+| [achrefelouafi-handcastabilitythreejs](https://github.com/achrefelouafi/HandCastAbilityThreeJS) | Use to study casting from the hand. | MIT |
+| [achrefelouafi-abilitycastingthreejs](https://github.com/achrefelouafi/AbilityCastingThreeJS) | Use for ultimate abilities. | MIT |
+| [achrefelouafi-waterthreejs](https://github.com/achrefelouafi/WaterThreeJS) | Use for water worlds and water powers. | MIT |
+| [majidmanzarpour-threejs-vfx](https://github.com/majidmanzarpour/threejs-vfx) | Use to pick spell effects for many schools of magic. | MIT |
+| [humpalumps-ultra-elements](https://github.com/Humpalumps/ultra-elements) | Use when spell effects must run on phones. | MIT |
+| [waitlens-elemental-arena](https://github.com/waitlens/elemental-arena) | Use to see spell effects inside a game loop. | MIT |
+| [parshvcrafts-naruto](https://github.com/ParshvCrafts/Naruto) | Use for optional webcam gesture casting. | MIT |
+| [bunkerapps-jutsu-hero](https://github.com/bunkerapps/Jutsu-Hero) | Use to study seal timing; no commercial use. | PolyForm-Noncommercial-1.0.0 |
+| [abrahamkong-chidori](https://github.com/AbrahamKong/chidori) | Use to study seal sequences; read only, no licence. | unknown |
+| [tranek-gasdocumentation](https://github.com/tranek/GASDocumentation) | Use to design abilities, costs, cooldowns and status effects. | MIT |
+| [vfxmake-vfx-threejs](https://github.com/vfxmake/vfx-threejs) | Use to play authored effects after reading the licence terms. | PolyForm-Shield-1.0.0 |
 
 ## Also pushed on 2026-12-28, before this handoff
 | Commit | What |
