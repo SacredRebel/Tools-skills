@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 339 across 16 categories
+- Entries: 353 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,9 +26,9 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (339 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (353 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (37) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
+### Agent skills and collections (38) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
 - **Awesome GameDev Agent Skills** (agent-skill): Equip a coding agent with game-engine-specific implementation, debugging and development guidance. `id:gamedev-skills-awesome-gamedev-agent-skills`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
@@ -49,6 +49,7 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **claude-skill-awwwards** (agent-skill): an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. `id:tponscr-debug-claude-skill-awwwards`
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
+- **game-dev-skills (chenho1998)** (agent-skill): Use to brief a coding agent on a Three.js game stack. `id:chenho1998-game-dev-skills`
 - **hyperrealistic3d** (agent-skill): modelling a hero prop to realistic standard. `id:hyper3dp-hyperrealistic3d`
 - **jithinolickal/blender** (agent-skill): driving Blender from an agent for general 3D work. `id:jithinolickal-blender`
 - **juice** (agent-skill): you need concrete numbers for hitstop, shake and flash in a canvas or DOM game. `id:ch3aly-jpg-juice`
@@ -85,7 +86,7 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **threejs-devtools-mcp** (agent-tool): an agent should inspect and tune a live Three.js scene, capture frames and run Playwright helpers. `id:dmitriygolub-threejs-devtools-mcp`
 - **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 
-### Frameworks, libraries and SDKs (103) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (104) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -114,6 +115,7 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
 - **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
+- **ecctrl-vrm** (library): Use to move custom humanoid avatars in React Three Fiber. `id:norio-ecctrl-vrm`
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **engine** (library): you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. `id:playcanvas-engine`
 - **EZ-Tree** (library): a browser 3D scene needs this effect. `id:dgreenheck-ez-tree`
@@ -312,20 +314,25 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **Wael Yasmina: ultra-realistic scenes in Three.js** (research): setting up image-based lighting for the first time. `id:waelyasmina-ultra-realistic-threejs`
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 
-### Learning, examples and other (70) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
+### Learning, examples and other (82) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
 - **AI Atelier Playbook** (digital-product): implementing the surveyor/jury/detailing/QC agent decomposition for architectural drawing production; the evidence briefing grades its claims. `id:ai-atelier-playbook`
 - **aqua-threejs-open** (example): studying interactive water. `id:cybrdelic-aqua-threejs-open`
+- **By The Lee** (repository): Use for reference on wind and sail forces. `id:leeboardtools-bythelee`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
+- **Cozy Meadow Farm** (repository): Use to study first-person farming, lighting and sound in the browser. `id:max-2004-123-cozy-meadow-farm`
 - **cup-demo** (example): studying a 3D product configurator where users place artwork on a product in real time. `id:iosorin-cup-demo`
 - **f1-racer** (example): a simple racing base to make realistic step by step. `id:jatt47508-f1-racer`
 - **false-earth** (example): studying a WebGPU outdoor scene in R3F. `id:momentchan-false-earth`
 - **FluffyGrass** (example): you want good grass that runs on weak hardware. `id:thebenezer-fluffygrass`
 - **folio-2025** (example): studying art direction and performance of a polished web world. `id:brunosimon-folio-2025`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
+- **Harness Hollow** (repository): Use to study shared-world farming, saving and browser tests for a game. `id:krasimirkralev-harvest-hollow`
+- **Harvest Haven** (repository): Use as a small licensed starting point for a browser farm loop. `id:carlomigueldy-harvest-haven`
+- **Hollowbrook** (repository): Use to study how many life-game functions fit in a browser game without an engine. `id:wolfxxx-hollowbrook-farming`
 - **Hunyuan3D 1** (repository): you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. `id:tencent-hunyuan-hunyuan3d-1`
 - **Hyperbolic-Honeycombs** (example): you want to study hyperbolic honeycombs and sphere packings for advanced sacred-geometry forms. `id:neozhaoliang-hyperbolic-honeycombs`
 - **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
@@ -333,10 +340,13 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
 - **islamic-geometry** (example): you want generative computational design code for Islamic geometric patterns. `id:thebeachlab-islamic-geometry`
 - **matrix** (example): you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. `id:rezmason-matrix`
+- **Meadowlight Farm** (repository): Use to study testable game state, saving and replay. `id:0xel1yahu-meadowlight-farm`
 - **mini-macau** (example): you want an example 3D city transit visualisation with MapLibre and deck.gl. `id:asdfghj1237890-mini-macau`
 - **modly** (repository): you want a desktop app that makes 3D models from images or prompts entirely on your own GPU. `id:lightningpixel-modly`
+- **Notblox** (repository): Use to study synced physics and entities in a browser game. `id:iercann-notblox`
 - **ocean** (example): you want a simple ocean shader to read; unmaintained. `id:jbouny-ocean`
 - **open-water** (example): forking a boat game. `id:bob6664569-open-water`
+- **Paraglider Trainer** (repository): Use to study gliding feel; read only, no licence. `id:pawas-shrivastava-paraglider-sim`
 - **Parapet** (example): Use to study the movement feel and code of a small browser parkour game. `id:starknightt-parapet`
 - **Parkour Template** (example): Use as a starting point or reference for third-person parkour in three.js. `id:virtuanista-parkour-template`
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
@@ -348,10 +358,13 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **sketches** (example): looking for a working pattern for a mechanic or effect. `id:isaac-mason-sketches`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
 - **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
+- **Sunny Acres** (repository): Use as a small, readable example of splitting game rules from drawing. `id:stickn6-sunny-acres`
+- **Talons Farm** (repository): Use to study economy, crafting queues and offline timers. `id:muammeryldrm42-farm-game`
 - **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
 - **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
 - **three-game-starter** (repository): starting a new plain Three.js game. `id:luckasnix-three-game-starter`
 - **three-rc** (example): studying how radiance cascades work in a three.js scene. `id:codyjasonbennett-three-rc`
+- **three-sails** (repository): Use to study sailing movement. `id:qusaialbonni-three-sails`
 - **Three.js ocean simulator + skills** (repository): a game needs a realistic sea with no asset downloads. `id:jesusgalindez-threejs-ocean-simulator-skills`
 - **threejs-audio-reactive-visual** (example): you want a clean example of wiring audio analysis to three.js geometry and shaders. `id:threejs-audio-reactive-visual`
 - **threejs-water** (example): a pool or small water body needs to look clear and responsive. `id:jeantimex-threejs-water`
@@ -383,5 +396,6 @@ Large list (339 entries): every entry is listed below in brief. Open the group f
 - **webgpu_volume_cloud** (example): you need working source for a raymarched 3D cloud. `id:threejs-example-webgpu-volume-cloud`
 - **webgpu_volume_lighting** (example): you need working source for volumetric light shafts. `id:threejs-example-webgpu-volume-lighting`
 - **WebGPU-Ocean** (example): you need splashy 3D liquid as a showpiece. `id:matsuoka-601-webgpu-ocean`
+- **World of ClaudeCraft** (repository): Use to study how to share one rules core between client, server and tests. `id:levy-street-world-of-claudecraft`
 - **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Agent skills and collections
 
-Full detail for 37 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 38 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`
 - **Conceptual Smooth Rigging** (agent-skill, unknown) Agent skill that guides creating, animating and repairing editable Blender rigs and scenes, with reference guides, scripts and checks for joint shape and contact across a whole action. _Use when:_ a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. <https://github.com/gokayfem/conceptual-smooth-rigging> `id:gokayfem-conceptual-smooth-rigging`
 - **Game Creator add-multiplayer** (collection, MIT) Game-building agent skills, including one that adds PartyKit multiplayer to a Phaser or Three.js browser game. _Use when:_ a single-player browser game made with this kit needs rooms. <https://github.com/PlayableIntelligence/game-creator> `id:playableintelligence-game-creator`
+- **game-dev-skills (chenho1998)** (agent-skill, MIT) Agent skills for Blender, glTF, React Three Fiber, Rapier and postprocessing. _Use when:_ Use to brief a coding agent on a Three.js game stack. <https://github.com/chenho1998/game-dev-skills> `id:chenho1998-game-dev-skills`
 - **hyperrealistic3d** (agent-skill, unknown) Claude skill for photoreal Blender modelling via Blender MCP: wear, camera, colour, compositing. _Use when:_ modelling a hero prop to realistic standard. <https://github.com/hyper3dp/hyperrealistic3d> `id:hyper3dp-hyperrealistic3d`
 - **jithinolickal/blender** (agent-skill, unknown) Agent skill for 3D design in Blender over MCP. _Use when:_ driving Blender from an agent for general 3D work. <https://github.com/jithinolickal/blender> `id:jithinolickal-blender`
 - **juice** (agent-skill, MIT) Game-feel skill plus a dependency-free juice.js with ordered layers and starting values. _Use when:_ you need concrete numbers for hitstop, shake and flash in a canvas or DOM game. <https://github.com/ch3aly-jpg/juice> `id:ch3aly-jpg-juice`

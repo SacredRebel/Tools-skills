@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: MCP servers and agent tools
 
-Full detail for 41 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 42 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **PostHog MCP** (agent-tool, MIT) MCP server from PostHog that lets an agent query product analytics, feature flags and experiments. _Use when:_ an agent must read PostHog product analytics or flags; check the repo first, it is archived upstream. <https://github.com/PostHog/mcp> `id:posthog-mcp`
 - **Regrid MCP server** (agent-tool) Regrid's MCP server lets an LLM query parcel data, coverage and field definitions in plain English; a no-account mode answers questions about coverage, and a token gives live parcel records. _Use when:_ an agent should look up parcels, check county coverage and generate Regrid API code. <https://regrid.com/mcp> `id:regrid-mcp-server`
 - **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`
+- **Roblox Studio MCP (Chrrxs)** (agent-tool, MIT) Community MCP server that lets a coding agent edit a Roblox place, run Luau in live playtests and collect logs, screenshots and profiler captures. _Use when:_ Studio's built-in MCP server lacks the debugging or profiling tools you need; try it on a test place. <https://github.com/Chrrxs/robloxstudio-mcp> `id:chrrxs-robloxstudio-mcp`
 - **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **SketchUp MCP** (agent-tool, unknown) MCP server that lets Claude create and change models inside SketchUp. _Use when:_ Use only if you have SketchUp and want an agent to drive it. <https://github.com/mhyrr/sketchup-mcp> `id:mhyrr-sketchup-mcp`
 - **three.ws 3D Toolkit MCP** (agent-tool, unknown) Screenshot tool returning canvas, errors, WebGL errors and renderer.info. _Use when:_ you want draw calls and triangles with each screenshot. <https://glama.ai/mcp/servers/nirholas/three-ws-3d-toolkit> `id:nirholas-three-ws-3d-toolkit`

@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and screenshot-to-code, UI skills, anti-slop design skills and AI UI builders.
 
-- Entries: 170 across 18 categories
+- Entries: 171 across 19 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`Developer Tools`](../categories/developer-tools.md), [`Creative Apps & Editors`](../categories/creative-apps-and-editors.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Component libraries, design systems, design-to-code and screenshot-to-code, UI s
 
 ## Everything tagged for this topic
 
-Large list (170 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (171 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (39) - full detail: [ui-design-and-design-to-code/agent-skills-and-collections.md](ui-design-and-design-to-code/agent-skills-and-collections.md)
 
@@ -80,7 +80,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 - **reactbits mcp server** (agent-tool): you want an MCP server that lets an assistant browse and pull 135+ animated React Bits components; some components are incomplete. `id:ceorkm-reactbits-mcp-server`
 
-### Frameworks, libraries and SDKs (58) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (59) - full detail: [ui-design-and-design-to-code/frameworks-libraries-and-sdks.md](ui-design-and-design-to-code/frameworks-libraries-and-sdks.md)
 
 - **Magic UI** (component-library): you need ready animated React components for a landing page. `id:magicuidesign-magicui`
 - **motion-primitives** (component-library): you want copy-paste animated React and Tailwind components built on Motion. `id:ibelick-motion-primitives`
@@ -105,6 +105,7 @@ Large list (170 entries): every entry is listed below in brief. Open the group f
 - **flutter** (framework): building one app for iOS, Android and web in Dart. `id:flutter-flutter`
 - **fontsource** (library): you need self-hosted open fonts for websites. `id:fontsource-fontsource`
 - **fonttools** (library): you need to edit and convert font files from Python. `id:fonttools-fonttools`
+- **Fusion** (library): Use to build Roblox menus, shops and HUDs from state. `id:dphfox-fusion`
 - **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
 - **jsPDF** (library): a brand kit, website or campaign needs jsPDF for design and content work. `id:parallax-jspdf`
 - **Kokonut UI** (library): building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. `id:kokonut-ui`

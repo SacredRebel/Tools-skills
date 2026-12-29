@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Learning, examples and other
 
-Full detail for 19 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 20 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,5 +22,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **threejs-procedural-dungeon** (example, MIT) Real-time procedural dungeon generator in Three.js - deterministic seeds, Delaunay/MST graph layouts, room semantics, five themes, and a custom bloom/tilt-shift pipeline. _Use when:_ you want a seeded real-time procedural dungeon generator in three.js to copy from. <https://github.com/majidmanzarpour/threejs-procedural-dungeon> `id:majidmanzarpour-threejs-procedural-dungeon`
 - **threejs-procedural-planets** (example, MIT) Procedural planet generation in three.js. _Use when:_ building a planet seen from space. <https://github.com/dgreenheck/threejs-procedural-planets> `id:dgreenheck-threejs-procedural-planets`
 - **toyxyz RGB MoCap** (repository) Webcam/RGB video motion capture pipeline turning camera footage into skeletal animation data usable in Blender and game engines. _Use when:_ walkthroughs or presentations need human motion/avatars captured without mocap hardware. <https://github.com/toyxyz/toyxyz_rgbmocap> `id:toyxyz-rgbmocap`
+- **Veloren** (repository, GPL-3.0) Open-source voxel multiplayer role-playing game. _Use when:_ Use for design ideas on travel and groups; copying its code requires GPL. <https://github.com/veloren/veloren> `id:veloren-veloren`
 - **vrm-game-starter** (repository, unknown) Three.js WebGPU starter with VRM avatars, shared animation retargeting, foot IK and follow camera. _Use when:_ starting a third-person game with avatars. <https://github.com/norio/vrm-game-starter> `id:norio-vrm-game-starter`
 

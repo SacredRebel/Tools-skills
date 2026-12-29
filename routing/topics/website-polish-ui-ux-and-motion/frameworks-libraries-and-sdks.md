@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 81 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 82 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **daisyui** (component-library, MIT) The most popular, free and open-source Tailwind CSS component library _Use when:_ you want the most popular free Tailwind CSS component library with themes and plain class names. <https://github.com/saadeghi/daisyui> `id:saadeghi-daisyui`
 - **dotLottie web** (library, MIT) Web player for dotLottie animations from LottieFiles. _Use when:_ playing compact Lottie files in the browser. <https://github.com/LottieFiles/dotlottie-web> `id:lottiefiles-dotlottie-web`
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
+- **Fusion** (library, MIT) Reactive Luau library for building interfaces that update when state changes. _Use when:_ Use to build Roblox menus, shops and HUDs from state. <https://github.com/dphfox/Fusion> `id:dphfox-fusion`
 - **godot-motion-matching** (library, MIT) Motion matching extension integrated with Godot AnimationTree. _Use when:_ Use only in Godot when blend trees feel stiff. <https://github.com/GuilhermeGSousa/godot-motion-matching> `id:guilhermegsousa-godot-motion-matching`
 - **goey-toast** (component-library, MIT) A gooey, morphing toast component built on Sonner with Framer Motion animations _Use when:_ you want a gooey morphing toast component built on Sonner. <https://github.com/anl331/goey-toast> `id:anl331-goey-toast`
 - **iconoir** (library, MIT) Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, Figma and Framer. _Use when:_ you want a free MIT icon set with solid variants as an alternative to Lucide. <https://github.com/iconoir-icons/iconoir> `id:iconoir-icons-iconoir`

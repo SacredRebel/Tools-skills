@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 396 across 28 categories
+- Entries: 399 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (396 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (399 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (264) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (267) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -166,6 +166,7 @@ Large list (396 entries): every entry is listed below in brief. Open the group f
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
+- **game-dev-skills (chenho1998)** (agent-skill): Use to brief a coding agent on a Three.js game stack. `id:chenho1998-game-dev-skills`
 - **GEO-Content-Optimizer-Skill** (agent-skill): working on SEO and AI search with an agent skill. `id:liangdabiao-geo-content-optimizer-skill`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
 - **GodModeSkill** (agent-skill): you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. `id:99xagency-godmodeskill`
@@ -241,6 +242,8 @@ Large list (396 entries): every entry is listed below in brief. Open the group f
 - **Remotion Superpowers** (agent-skill): episodes or promos are built as code with Remotion. `id:dojocodinglabs-remotion-superpowers`
 - **remotion-cuongit-template** (agent-skill): making vertical explainer or comparison videos in Remotion. `id:cuongyd196-remotion-cuongit-template`
 - **remotion-templates** (collection): an AI coding agent needs curated Remotion templates for captions and visuals. `id:ali-abassi-remotion-templates`
+- **Roblox Dev Skill** (agent-skill): Use so a coding agent writes current Luau and checks engine APIs before using them. `id:msayib-roblox-dev-skill`
+- **roblox-brain** (agent-skill): an agent already writes Luau but trips on Roblox-specific limits and defaults. `id:tabooharmony-roblox-brain`
 - **Rocket Fuel skill** (agent-skill): you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. `id:jensheitmann-rocket-fuel-skill`
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
 - **Salesably Marketplace** (collection): you want Claude to follow established sales and marketing playbooks via installable plugins. `id:salesably-salesably-marketplace`

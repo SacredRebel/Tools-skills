@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 326 across 18 categories
+- Entries: 337 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (326 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (337 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (48) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -107,7 +107,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **IvanMurzak Unity-MCP** (agent-tool): one MCP stack should cover several engines. `id:ivanmurzak-unity-mcp`
 - **polyhaven-mcp** (agent-tool): only Poly Haven is needed. `id:rn0000-polyhaven-mcp`
 
-### Frameworks, libraries and SDKs (116) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (118) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
@@ -129,6 +129,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
+- **boardgame.io** (framework): Use for table and card games inside a larger game. `id:boardgameio-boardgame-io`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **cannon-es** (library): a small project needs basic rigid bodies; little recent activity. `id:pmndrs-cannon-es`
@@ -220,6 +221,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **Vanta** (library): a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. `id:vanta`
 - **VFX-JS** (library): adding shader effects to web elements. `id:fand-vfx-js`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
+- **voxelize** (framework): Use for shared block-building worlds. `id:voxelize-voxelize`
 - **vue-cesium** (library): your app is Vue and you want CesiumJS components. `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework): Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. `id:wasm-4`
 - **WeedsJS** (library): meadows or fields need variety. `id:maxliebscher-weedsjs`
@@ -336,13 +338,15 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 
-### Learning, examples and other (43) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (52) - full detail: [game-development-pipeline/learning-examples-and-other.md](game-development-pipeline/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
 - **AI animation pipeline (lyrics to video)** (example): Use as a worked example of making animation without paid tools. `id:xliuliu66x-maker-ai-animation-pipeline`
 - **animata** (repository): you want copy-paste animation and interaction snippets for a React site. `id:codse-animata`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
+- **BrowserQuest** (repository): Use as a short, readable example of a web MMO. `id:mozilla-browserquest`
+- **By The Lee** (repository): Use for reference on wind and sail forces. `id:leeboardtools-bythelee`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
 - **GDQuest third-person controller** (example): Use only if the game is built in Godot. `id:gdquest-demos-godot-4-3d-third-person-controller`
 - **GetLayers 3D Scenes** (gallery): you want cinematic 3D scene designs and the prompts behind them as inspiration or a starting point. `id:getlayers-3d-scenes`
@@ -352,11 +356,13 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **GodotGrass** (example): a Godot game needs dense grass. `id:2retr0-godotgrass`
 - **GodotOceanWaves** (example): a Godot project needs a realistic sea. `id:2retr0-godotoceanwaves`
 - **hanashi-graphics-demo** (example): you want to see a Fyrox scene running in the browser. `id:storytold-hanashi-graphics-demo`
+- **Harness Hollow** (repository): Use to study shared-world farming, saving and browser tests for a game. `id:krasimirkralev-harvest-hollow`
 - **Hunyuan3D 1** (repository): you want an open framework for text-to-3D and image-to-3D generation from Tencent Hunyuan. `id:tencent-hunyuan-hunyuan3d-1`
 - **Hyperbolic-Honeycombs** (example): you want to study hyperbolic honeycombs and sphere packings for advanced sacred-geometry forms. `id:neozhaoliang-hyperbolic-honeycombs`
 - **image to 3dlab** (repository): you want to turn a prompt or picture into a textured, rigged, animated game character locally on Apple Silicon or NVIDIA. `id:bingeljell-image-to-3dlab`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
 - **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
+- **Kaetram** (repository): Use to study MMO systems such as quests and items. `id:kaetram-kaetram-open`
 - **KitBash3D** (digital-product): renders need high-quality surrounding city or environment buildings fast and the budget allows commercial kits. `id:kitbash3d`
 - **matrix** (example): you want a polished web implementation of the Matrix code-rain effect as a reference for shader and canvas text effects. `id:rezmason-matrix`
 - **mini-macau** (example): you want an example 3D city transit visualisation with MapLibre and deck.gl. `id:asdfghj1237890-mini-macau`
@@ -365,6 +371,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **Motion** (repository): you want animations and transitions for an iOS app. `id:cosmicmind-motion`
 - **motion canvas** (repository): you want to build animated explainer visuals as code and preview them in an editor. `id:motion-canvas-motion-canvas`
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
+- **Notblox** (repository): Use to study synced physics and entities in a browser game. `id:iercann-notblox`
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **Parkour Game (Godot movement study)** (example): Use only as reading for tuning values; its AGPL license makes copying the code restrictive. `id:dragon-fish-parkour-game`
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
@@ -372,13 +379,17 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **physics_rapier_vehicle_controller** (example): you need working source for a Rapier vehicle controller. `id:threejs-example-physics-rapier-vehicle-controller`
 - **procedural-animation-godot** (example): Use to study how legs of a horse or fox can adapt to ground. `id:thebogdichhd-procedural-animation-godot`
 - **react native motion** (repository): you want an animation helper library for React Native. `id:xotahal-react-native-motion`
+- **Roblox Game Boilerplate** (repository): Use to start a Roblox game from a structured base after rewriting its author-specific AGENTS.md. `id:frrazer-roblox-game-boilerplate`
 - **Sheer kit** (repository): you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. `id:sheer-kit`
 - **sketches** (example): looking for a working pattern for a mechanic or effect. `id:isaac-mason-sketches`
 - **Sprite stack animation** (example): you want a worked example of animating stacked-sprite characters, with nothing to install. `id:loktar00-sprite-stack-animation`
 - **storyteller-bevy** (example): you want a small Rust and Bevy experiment to read. `id:storytold-storyteller-bevy`
 - **The Wanted Engine** (digital-product): you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. `id:wanted-engine`
+- **three-sails** (repository): Use to study sailing movement. `id:qusaialbonni-three-sails`
 - **threejs-procedural-dungeon** (example): you want a seeded real-time procedural dungeon generator in three.js to copy from. `id:majidmanzarpour-threejs-procedural-dungeon`
 - **threejs-vr-avatar** (example): feet or hands must reach targets. `id:qmisslin-threejs-vr-avatar`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
+- **Veloren** (repository): Use for design ideas on travel and groups; copying its code requires GPL. `id:veloren-veloren`
 - **webgpu_animation_retargeting** (example): you need working source for animation retargeting. `id:threejs-example-webgpu-animation-retargeting`
+- **World of ClaudeCraft** (repository): Use to study how to share one rules core between client, server and tests. `id:levy-street-world-of-claudecraft`
 

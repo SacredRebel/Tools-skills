@@ -2,7 +2,7 @@
 
 IFC and BIM libraries, Revit automation and MCP, design pipelines and construction tools.
 
-- Entries: 68 across 11 categories
+- Entries: 69 across 12 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -100,7 +100,7 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **LADBS Building Permits Issued 2020-present** (dataset) City of Los Angeles open dataset of issued building permits since 2020 on the Socrata platform: addresses, permit types, valuations, contractors - queryable and exportable. _Use when:_ prospecting construction or real-estate services in LA - filter new permits by type and value to find active projects and their contractors, as demonstrated in the source reel. <https://data.lacity.org/City-Infrastructure-Service-Requests/Building-Permits-Issued-2020-present/pi9x-tg5x/about> `id:ladbs-building-permits`
 - **OpenConstruction Estimate (DDC CWICR)** (dataset) Multilingual construction cost and work-item database for estimators and AI agents, with regional data and semantic-search integrations. _Use when:_ Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. <https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR> `id:openconstruction-estimate-ddc-cwicr`
 
-### Learning, examples and other (8)
+### Learning, examples and other (9)
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
@@ -109,5 +109,6 @@ IFC and BIM libraries, Revit automation and MCP, design pipelines and constructi
 - **how-claude-code-works** (repository, MIT) Deep dive into how Claude Code works inside: architecture, agent loop and context engineering, useful for designing better workflows. _Use when:_ you want to understand how Claude Code works inside, to design better workflows. <https://github.com/Windy3f3f3f3f/how-claude-code-works> `id:windy3f3f3f3f-how-claude-code-works`
 - **intent-driven-template** (example, MIT) OpenSpec template for intent-driven development with specs, ADRs, C4 diagrams, Gherkin, TDD, multi-model adversarial spec authoring, domain glossary, and reusable engineering workflows. Works with OpenCode, Codex CLI, Copilot CLI, and Claude Code. Spec-as-source capable. _Use when:_ you want a template that combines specs, ADRs, C4 diagrams and Gherkin for architecture-led AI development. <https://github.com/intent-driven-dev/intent-driven-template> `id:intent-driven-dev-intent-driven-template`
 - **Mr Mak Workspace** (repository) Agent workspace setup for architecture workflows: structured folders, prompts and Claude Code skills for architectural production, referenced across multiple architecture-AI briefings. _Use when:_ Use as a reference structure when building an agent-driven architecture production workspace. <https://github.com/witnesstodark/mr-mak-workspace> `id:mr-mak-workspace`
+- **Sunny Acres** (repository, unknown) Small touch-first 3D farming game that keeps data, rules and rendering in separate files. _Use when:_ Use as a small, readable example of splitting game rules from drawing. <https://github.com/stickn6/farmgame> `id:stickn6-sunny-acres`
 - **Twitter recommendation algorithm (2023 source)** (repository, AGPL-3.0) Twitter's 2023 open-sourced services for the For You timeline and recommended notifications. _Use when:_ you want to study how a large feed system is assembled; for current X behavior use xai-org/x-algorithm. <https://github.com/twitter/the-algorithm> `id:twitter-the-algorithm`
 

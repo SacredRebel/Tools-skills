@@ -2,7 +2,7 @@
 
 Character, vehicle and flight controllers, camera and input, animals and riding, smooth animation for games.
 
-- Entries: 26 across 2 categories
+- Entries: 27 across 2 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,11 +29,12 @@ Step-by-step guide: [`workflows/game-movement-controls-and-animation.md`](../../
 
 ## Everything tagged for this topic
 
-### Frameworks, libraries and SDKs (18)
+### Frameworks, libraries and SDKs (19)
 
 - **BVHEcctrl** (library, MIT) Character controller for React Three Fiber that uses three-mesh-bvh collision instead of a physics engine. _Use when:_ you need light walking over detailed scenery without a physics engine. <https://github.com/pmndrs/BVHEcctrl> `id:pmndrs-bvhecctrl`
 - **camera-controls** (library, MIT) Camera control for three.js with smooth transitions. _Use when:_ camera moves must glide between views instead of snapping. <https://github.com/yomotsu/camera-controls> `id:yomotsu-camera-controls`
 - **ecctrl** (library, MIT) Physics-driven character, vehicle, drone and custom-gravity controllers for React Three Fiber and Rapier, with touch controls. _Use when:_ a React Three Fiber game needs walking, driving or drone-style flight on Rapier. <https://github.com/pmndrs/ecctrl> `id:pmndrs-ecctrl`
+- **ecctrl-vrm** (library, MIT) Fork of the ecctrl character controller that drives VRM avatars with foot placement and a climbing demo. _Use when:_ Use to move custom humanoid avatars in React Three Fiber. <https://github.com/norio/ecctrl-vrm> `id:norio-ecctrl-vrm`
 - **godot-motion-matching** (library, MIT) Motion matching extension integrated with Godot AnimationTree. _Use when:_ Use only in Godot when blend trees feel stiff. <https://github.com/GuilhermeGSousa/godot-motion-matching> `id:guilhermegsousa-godot-motion-matching`
 - **howler.js** (library, MIT) Web audio library with sprites and spatial sound. _Use when:_ Use for hoofbeats, wind, footsteps and music. <https://github.com/goldfire/howler.js> `id:goldfire-howler-js`
 - **Kinema** (framework, MIT) Small browser 3D platformer and framework with a tuned controller, creatures, portals, vehicles, level editor, gamepad and touch. _Use when:_ Use as a working reference for good movement feel, or as a starting point. <https://github.com/2600th/Kinema> `id:2600th-kinema`

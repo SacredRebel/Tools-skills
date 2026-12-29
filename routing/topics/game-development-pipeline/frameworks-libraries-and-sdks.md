@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 116 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 118 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
+- **boardgame.io** (framework, MIT) Engine for turn-based games with synced state and lobbies. _Use when:_ Use for table and card games inside a larger game. <https://github.com/boardgameio/boardgame.io> `id:boardgameio-boardgame-io`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
 - **cannon-es** (library, MIT) Lightweight JavaScript physics engine. _Use when:_ a small project needs basic rigid bodies; little recent activity. <https://github.com/pmndrs/cannon-es> `id:pmndrs-cannon-es`
@@ -115,6 +116,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Vanta** (library) MIT-licensed library of animated 3D and digital-art backgrounds rendered by three.js/WebGL or p5.js that attach to any HTML element with a few lines of JavaScript and react to mouse and touch. _Use when:_ a landing page or site needs an animated interactive background quickly; test mobile performance and note the maintenance status before committing. <https://github.com/tengbao/vanta> `id:vanta`
 - **VFX-JS** (library, MIT) WebGL effects for DOM elements, images and videos. _Use when:_ adding shader effects to web elements. <https://github.com/fand/vfx-js> `id:fand-vfx-js`
 - **Voxel Tools for Godot** (library, MIT) C++ module and extension for creating volumetric terrains in Godot Engine 4. _Use when:_ you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. <https://github.com/Zylann/godot_voxel> `id:zylann-godot-voxel`
+- **voxelize** (framework, MIT) Framework for multiplayer voxel worlds in the browser. _Use when:_ Use for shared block-building worlds. <https://github.com/voxelize/voxelize> `id:voxelize-voxelize`
 - **vue-cesium** (library, MIT) Vue 3.x components for CesiumJS. _Use when:_ your app is Vue and you want CesiumJS components. <https://github.com/zouyaoji/vue-cesium> `id:zouyaoji-vue-cesium`
 - **Wasm-4** (framework) Fantasy console targeting WebAssembly: write tiny games in any wasm-capable language, extreme constraints, instant web deployment. _Use when:_ Use for constrained web-native prototypes in Rust, C, Zig, Go or AssemblyScript. <https://github.com/adventuring/wasm4> `id:wasm-4`
 - **WeedsJS** (library, MIT) Procedural grass, crops and wildflower habitats for Three.js and WebGPU. _Use when:_ meadows or fields need variety. <https://github.com/maxliebscher/WeedsJS> `id:maxliebscher-weedsjs`

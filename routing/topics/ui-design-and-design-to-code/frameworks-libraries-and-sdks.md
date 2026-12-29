@@ -1,6 +1,6 @@
 # UI design and design-to-code: Frameworks, libraries and SDKs
 
-Full detail for 58 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
+Full detail for 59 entries. Back to the index: [../ui-design-and-design-to-code.md](../ui-design-and-design-to-code.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **flutter** (framework, BSD-3-Clause) Flutter makes it easy and fast to build beautiful apps for mobile and beyond _Use when:_ building one app for iOS, Android and web in Dart. <https://github.com/flutter/flutter> `id:flutter-flutter`
 - **fontsource** (library, MIT) Self-hosted open fonts for websites. _Use when:_ you need self-hosted open fonts for websites. <https://github.com/fontsource/fontsource> `id:fontsource-fontsource`
 - **fonttools** (library, MIT) Edit and convert font files from Python. _Use when:_ you need to edit and convert font files from Python. <https://github.com/fonttools/fonttools> `id:fonttools-fonttools`
+- **Fusion** (library, MIT) Reactive Luau library for building interfaces that update when state changes. _Use when:_ Use to build Roblox menus, shops and HUDs from state. <https://github.com/dphfox/Fusion> `id:dphfox-fusion`
 - **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **jsPDF** (library, MIT) Make PDF one-pagers and price sheets in code. _Use when:_ a brand kit, website or campaign needs jsPDF for design and content work. <https://github.com/parallax/jsPDF> `id:parallax-jspdf`
 - **Kokonut UI** (library) Open-source React component collection focused on AI chat and agent interfaces plus the inputs, cards and buttons around them, installable through the shadcn CLI or MCP. _Use when:_ building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. <https://kokonutui.com/> `id:kokonut-ui`

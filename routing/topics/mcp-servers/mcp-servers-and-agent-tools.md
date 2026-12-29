@@ -1,6 +1,6 @@
 # MCP servers and tooling: MCP servers and agent tools
 
-Full detail for 151 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 152 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -123,6 +123,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Resend MCP** (agent-tool, MIT) Official MCP server from Resend for sending emails and interacting with a Resend account from an AI agent. _Use when:_ an agent has to send transactional or outreach email through a Resend account. <https://github.com/resend/resend-mcp> `id:resend-resend-mcp`
 - **Retell AI MCP server** (agent-tool) Community MCP server for Retell AI to manage agents and calls from MCP clients. _Use when:_ Claude should create Retell agents and calls; check against Retell's own hosted MCP. <https://github.com/abhaybabbar/retellai-mcp-server> `id:abhaybabbar-retellai-mcp-server`
 - **rever-browser** (agent-tool, MIT) Rust desktop browser pairing a real tab with an agent through 170+ MCP tools for traffic capture, request diffing, JavaScript and WASM analysis and replay. Work in progress and builds from source only. _Use when:_ reversing signed or obfuscated site APIs that need script and bundle analysis. <https://github.com/greekr4/rever-browser> `id:greekr4-rever-browser`
+- **Roblox Studio MCP (Chrrxs)** (agent-tool, MIT) Community MCP server that lets a coding agent edit a Roblox place, run Luau in live playtests and collect logs, screenshots and profiler captures. _Use when:_ Studio's built-in MCP server lacks the debugging or profiling tools you need; try it on a test place. <https://github.com/Chrrxs/robloxstudio-mcp> `id:chrrxs-robloxstudio-mcp`
 - **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
 - **Semrush MCP** (agent-tool, MIT) MCP server exposing Semrush SEO APIs such as keyword and domain data to MCP clients; needs a Semrush API key. _Use when:_ Claude should research keywords and competitor affiliate sites. <https://github.com/mrkooblu/semrush-mcp> `id:mrkooblu-semrush-mcp`
 - **Sentry MCP** (agent-tool) Official Sentry MCP server so agents can look up errors, issues and traces from production. _Use when:_ an agent should triage production errors from Sentry while debugging. <https://github.com/getsentry/sentry-mcp> `id:getsentry-sentry-mcp`

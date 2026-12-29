@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 103 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 104 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
 - **css-doodle** (library, MIT) Web component for drawing patterns with CSS and generating art. _Use when:_ generating pattern art and loops with CSS. <https://github.com/css-doodle/css-doodle> `id:css-doodle-css-doodle`
+- **ecctrl-vrm** (library, MIT) Fork of the ecctrl character controller that drives VRM avatars with foot placement and a climbing demo. _Use when:_ Use to move custom humanoid avatars in React Three Fiber. <https://github.com/norio/ecctrl-vrm> `id:norio-ecctrl-vrm`
 - **encom-globe** (library) WebGL globe based on the boardroom scene from Tron: Legacy _Use when:_ you want a sci-fi hologram-style globe look to borrow from. <https://github.com/arscan/encom-globe> `id:arscan-encom-globe`
 - **engine** (library, MIT) Open-source web graphics engine built on WebGPU and WebGL2 _Use when:_ you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. <https://github.com/playcanvas/engine> `id:playcanvas-engine`
 - **EZ-Tree** (library, MIT) Procedural tree generator for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/dgreenheck/ez-tree> `id:dgreenheck-ez-tree`

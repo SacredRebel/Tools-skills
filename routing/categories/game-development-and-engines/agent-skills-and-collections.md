@@ -1,6 +1,6 @@
 # Game Development & Engines: Agent skills and collections
 
-Full detail for 8 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 11 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,5 +11,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Colyseus agent skill** (agent-skill, MIT) Official Agent Skill teaching the Colyseus 0.18 room, state, client and netcode APIs, including prediction and lag compensation. _Use when:_ an agent is writing a Colyseus game, so it does not use outdated APIs. <https://github.com/colyseus/skill> `id:colyseus-agent-skill`
 - **Game Creator add-multiplayer** (collection, MIT) Game-building agent skills, including one that adds PartyKit multiplayer to a Phaser or Three.js browser game. _Use when:_ a single-player browser game made with this kit needs rooms. <https://github.com/PlayableIntelligence/game-creator> `id:playableintelligence-game-creator`
 - **Game Networking Resources** (collection, unknown) Curated list of articles and talks on game networking. _Use when:_ a specific netcode problem needs deeper reading. <https://github.com/ThusSpokeNomad/GameNetworkingResources> `id:game-networking-resources`
+- **game-dev-skills (chenho1998)** (agent-skill, MIT) Agent skills for Blender, glTF, React Three Fiber, Rapier and postprocessing. _Use when:_ Use to brief a coding agent on a Three.js game stack. <https://github.com/chenho1998/game-dev-skills> `id:chenho1998-game-dev-skills`
 - **Letadev parkour skill and kit** (agent-skill, MIT) Agent skill with three.js parkour code and a CC0 clip file covering sprint, jump, slide, climb and roll. _Use when:_ a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. <https://github.com/Lahmacunbey1/Leta-gamedev> `id:leta-gamedev`
+- **Roblox Dev Skill** (agent-skill, MIT) Agent skill that routes Roblox tasks to guides on strict Luau, server-side validation, engine API checks and playtesting. _Use when:_ Use so a coding agent writes current Luau and checks engine APIs before using them. <https://github.com/MSayib/roblox-dev-skill> `id:msayib-roblox-dev-skill`
+- **roblox-brain** (agent-skill, MIT) Set of 23 agent skills that hold Roblox facts coding agents often get wrong, such as changed APIs and limits. _Use when:_ an agent already writes Luau but trips on Roblox-specific limits and defaults. <https://github.com/TabooHarmony/roblox-brain> `id:tabooharmony-roblox-brain`
 
