@@ -1,0 +1,68 @@
+# MARKETING-YOUTUBE — deep forensic learning documents
+
+**Campaign started:** 2026-12-29 · **Owner directive:** deep forensic learning documents for LLMs, then join everything into ONE marketing system. Push after each video.
+
+**Who the marketing is for:** a small California company supplying European windows, doors, floors, tiles, facades and prefab houses. Offer: "Send your plans, get them priced line by line, free." Buyers: architects, builders, developers, owner-builders. No US customers yet, no reviews, almost no ad budget. Goal: first paying clients, then steady leads.
+
+**Evidence discipline:** every claim graded `speaker's own claim` / `proven by a source` / `not verified`; numbers recalculated. Fitness flags when advice needs what we don't have (roofing ops, software, big budgets, face on camera, existing reviews). Reject-and-name: fake reviews, invented scarcity, pressure tricks, bought lists, automated cold calls/texts, made-up results.
+
+**Dedupe baseline:** Hormozi Offers+Leads, StoryBrand and 11 more frameworks already summarized in founder-playbook; general SEO = buildstack-youtube/19; dropshipping = buildstack-youtube/09; general copywriting covered. Documents extract only the delta.
+
+## Status board
+
+| # | Video | Length | Group | Status | Folder | Pushed |
+|---|---|---|---|---|---|---|
+| 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ⬜ queued | | |
+| 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ⬜ queued | | |
+| 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ⬜ queued | | |
+| 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ⬜ queued | | |
+| 5 | [How to Package Your Service — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 13m | A | ⬜ queued | | |
+| 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
+| 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ⬜ queued | | |
+| 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ⬜ queued | | |
+| 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ⬜ queued | | |
+| 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
+| 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ⬜ queued | | |
+| 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ⬜ queued | | |
+| 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ⬜ queued | | |
+| 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ⬜ queued | | |
+| 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ⬜ queued | | |
+| 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ⬜ queued | | |
+| 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ⬜ queued | | |
+| 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ⬜ queued | | |
+| 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ⬜ queued | | |
+| 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
+| 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ⬜ queued | | |
+| 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
+| 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ⬜ queued | | |
+| 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ⬜ queued | | |
+| 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
+| 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ⬜ queued | | |
+| 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ⬜ queued | | |
+| 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ⬜ queued | | |
+| 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ⬜ queued | | |
+| 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ⬜ queued | | |
+
+## Final synthesis deliverables (after all videos pushed)
+
+| Deliverable | Status |
+|---|---|
+| PLAYBOOK.md — A-to-Z marketing system | ⬜ |
+| SKILL.md — marketing-agent operating procedure | ⬜ |
+| templates/ — offers, lead magnets, hooks, posts, emails, follow-up, sales script, objections, onboarding | ⬜ |
+| FIRST-30-DAYS.md — day-by-day plan, 1-2h/day, no ad budget | ⬜ |
+| Test — 3 made-up requests through the skill | ⬜ |
+
+## Top lessons per video (accumulates as videos land)
+
+(pending)
+
+## What to use first (updated as evidence accumulates)
+
+(pending)
+
+## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
+
+| # | Bytes |
+|---|---|
+(pending)
