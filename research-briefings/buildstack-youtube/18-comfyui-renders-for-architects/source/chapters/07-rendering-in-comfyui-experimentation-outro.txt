@@ -1,0 +1,7 @@
+# Rendering in ComfyUI experimentation & outro  [00:08:00 - 00:09:55]
+[00:08:25] “Play around with different prompts,  tweak values, and explore variations.
+[00:09:16] Each workflow can give you breathtaking  results in unique styles. That’s the beauty
+[00:09:20] of ComfyUI — it’s like Lego for architects,  but with pixels. Build, break, remix, repeat.”
+[00:09:28] “So that’s one type of workflow you can build  in ComfyUI for AI Architecture and AI Interior
+[00:09:33] Design renders. If you enjoyed this, make sure  to subscribe and hit the bell icon — because
+[00:09:37] you don’t want to miss the next comfy ride.  Thanks for watching, and see you next time!”

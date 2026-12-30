@@ -1,0 +1,79 @@
+id: RAMs89SS6cM
+title: ComfyUI for Architects: Generate Renders in Minutes (Not Hours)
+author: architutors
+length_seconds: 622
+publish_date: 20260326
+thumbnail_url: https://i.ytimg.com/vi/RAMs89SS6cM/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro – Getting Comfy with ComfyUI
+  02. [00:00:27] ComfyUI Canvas Setup – Laying the Foundation
+  03. [00:00:56] ComfyUI – Image Prep (Resizing & Scaling)
+  04. [00:02:00] ComfyUI – Latent Space & Model Loading
+  05. [00:04:00] ComfyUI – Sampling & Conditioning
+  06. [00:06:00] ComfyUI – Decoding, Saving & Prompt Magic
+  07. [00:08:00] Rendering in ComfyUI experimentation & outro
+
+description:
+Welcome back to Architutors! This tutorial demonstrates how to use the free Comfy UI Cloud version to create realistic renders of architectural projects, focusing on learning AI for architects and building a node-based graph for image generation. We explore a different workflow for architectural visualization, proving that architects don't live on one model alone when it comes to AI architecture. Learn to configure sampling parameters to achieve the desired rendering output with this powerful ai image generator. 
+
+This ComfyUI beginner full course is designed specifically for the architectural workflow. We cover everything from the initial setup to advanced node-based workflows that give you total control over your AI architecture render.
+
+🔍 What You’ll Learn:
+• ComfyUI for beginners: Navigating the interface without the overwhelm.
+• ComfyUI for archviz: Setting up nodes for realistic textures and lighting.
+• AI architecture generator: How to use your existing models/sketches to guide the AI.
+• Step-by-step workflow: A ComfyUI from zero tutorial that actually makes sense for designers.
+
+🎓 Take Your Skills Further:
+If you want to master these tools, check out our dedicated AI course for architects at ArchiTutors. We simplify complex tech so you can focus on design.
+
+✅Download your e-book now:
+👉 Architutors Store: https://architutors-shop.fourthwall.com/products/promptitecture 
+
+👍 Like, Share & Subscribe for more architectural visualization content!
+
+📌 Timestamps:
+0:00 - Intro – Getting Comfy with ComfyUI
+0:27 - ComfyUI Canvas Setup – Laying the Foundation
+0:56 - ComfyUI – Image Prep (Resizing & Scaling)
+2:00 - ComfyUI – Latent Space & Model Loading
+4:00 - ComfyUI – Sampling & Conditioning
+6:00 - ComfyUI – Decoding, Saving & Prompt Magic
+8:00 - Rendering in ComfyUI experimentation & outro
+
+🔗 Resources:
+Architutors Merchandise: https://architutors-shop.fourthwall.com/
+
+🎬 Related Videos:
+Watch AI Architecture Transform 100 Projects | Nano Banana Showcase
+https://youtu.be/4NXvy1WIlz8
+Create AI-Powered Architecture Walkthroughs in Minutes https://youtu.be/6CxkHHPk5Y0
+BIM Just Got a MASSIVE Upgrade with Gemini Integration https://youtu.be/e31CP3aj48M
+This AI App Just Did My Entire Interior Design Project https://youtu.be/9EGarPgN7hA
+SketchUp for Everyone: How to Model Your Dream Room in 5 Steps https://youtu.be/BV4ocmD6iyo
+AI Just Turned My Simple Sketch into 3D with Gemini Nano! https://youtu.be/82u2KpWfkdA
+Is Nano Banana AI the Game Changer for 2D to 3D Architecture? https://youtu.be/EoU7vKRAqfs
+How to use ChatGPT prompt for Architecture Presentations https://youtu.be/D8BditIuWRU
+You are an Architect – A Song for Every Designer https://youtu.be/wYmIrPrM3Qk
+The Architect Who Got Trapped inside an AutoCAD File https://youtu.be/oUikLf2c8og
+
+🤖 AI in Architecture Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxDpxz4rqyOcHKXZ2kmOOuqc
+
+🔧 Rhino and Grasshopper Tutorial Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxDgK3-e_uYmh4Sc_0Us1Gpk
+
+🏛️ Parametric Architecture Tutorial Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxAM_Gm-vEPflPY3au5e2gPu
+
+🧱 Parametric Facade Design Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxCMg1wSQKfTCickNVVwLgof
+
+🪑 Parametric Furniture Design https://www.youtube.com/playlist?list=PLEpANUutWGxD0Pgkx4qM7-bjFR0h6CAZy
+
+🏗️ Sketchup Tutorial Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxADI0cWC1UfbxDHSPpArh6Z
+
+🏠 House Design 3D Modeling Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxAcERNCe2eScJEnlzfOO-Bs
+
+🎨 Rendering and Postproduction Playlist https://www.youtube.com/playlist?list=PLEpANUutWGxBdL4y8B1Q1zYV3Nv9zjfrS
+
+#ComfyUI #AIArchitecture #InteriorDesign #FreeAITool #Architects2026 #SketchUp #VisualScripting #ComfyUITutorial #ArchitectureRendering #DesignWorkflow #AIArchitecture #AIRender #InteriorDesignAI #ArchitectureStudents #AIForDesign #AIArchitectureDesign #AIInArchitecture #ArchitectureTutorial #AIForArchitecture #ArchitecturalDesign #architutors

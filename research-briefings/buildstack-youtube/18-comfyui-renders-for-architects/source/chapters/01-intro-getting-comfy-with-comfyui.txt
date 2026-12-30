@@ -1,0 +1,6 @@
+# Intro – Getting Comfy with ComfyUI  [00:00:00 - 00:00:27]
+[00:00:00] “Welcome back to Architutors! Today we’re  diving into another ComfyUI architecture
+[00:00:06] tutorial — this time using the free ComfyUI  cloud version to create realistic renders
+[00:00:11] of your projects. In our last tutorial, we  worked with the Qwen model and assets. But hey,
+[00:00:17] architects don’t live on one model alone  — so today we’ll switch gears and try a
+[00:00:21] different workflow. Buckle up, because  this canvas is about to get comfy!”

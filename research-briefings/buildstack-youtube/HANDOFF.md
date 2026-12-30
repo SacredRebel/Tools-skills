@@ -31,7 +31,7 @@
 | 15 | Building on a slope | 21m | ✅ complete | `15-building-on-a-slope/` | ✅ 7cca7db |
 | 16 | Blender for architects, full course | 3h38 | ✅ complete | `16-blender-for-architects-course/` | ✅ d938621 |
 | 17 | Blender exterior rendering masterclass | 2h48 | 🔵 in progress | | |
-| 18 | ComfyUI renders for architects | 10m | ⬜ queued | | |
+| 18 | ComfyUI renders for architects | 10m | ✅ complete | `18-comfyui-renders-for-architects/` | ✅ this commit |
 | 19 | Complete SEO and AI SEO course 2026 | 51m | ⬜ queued | | |
 | 20 | Construction project management, complete guide | 8h58 | ⬜ queued | | |
 
@@ -149,6 +149,13 @@
 4. Blender is not parametric: F9 covers only the last operation — exact input first time or delete and recreate
 5. Version-pinning is fleet doctrine: Python API breaks addons between minor versions (Line Art broke 5.1, fixed 5.2; Collada dead 5.0+) — keep versions side by side. Freeform vs BIM: this course is the massing companion to video 05's semantic modeling
 
+**From 18 — ComfyUI for architects:**
+1. Node signatures fingerprint workflows better than narrators: the Flux Kontext chain identifies the editing model with certainty even though the instructor never names it
+2. Kontext is the massing->render bridge: clay export in, photoreal styled render out, geometry preserved, styles iterated by prompt alone (cfg 1.0/steps 20/euler/guidance ~2.5)
+3. Don't hand-build what ships as a template: Workflow -> Browse Templates -> Flux.1 Kontext Dev is the identical graph in one click
+4. Even specialist educators mis-explain their tools: the instructor's central node explanation contradicts documented behavior — verify semantics against docs before re-teaching
+5. Execution realities never mentioned: output ~1.3MP without upscale stage; pin seeds once client picks a direction; dev weights are NON-COMMERCIAL — client-invoiced pitches need BFL license or pro/max API
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -173,6 +180,7 @@
 | 14 | 414,624 |
 | 15 | 1,741,554 |
 | 16 | 5,853,982 |
+| 18 | 546,693 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

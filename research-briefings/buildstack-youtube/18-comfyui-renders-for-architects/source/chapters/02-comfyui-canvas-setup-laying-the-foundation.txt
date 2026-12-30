@@ -1,0 +1,5 @@
+# ComfyUI Canvas Setup – Laying the Foundation  [00:00:27 - 00:00:56]
+[00:00:27] “Here’s the ComfyUI canvas — our digital  drafting board. First step: insert the Load Image
+[00:00:33] component. Just double‑click, type ‘Load Image,’  and drag it onto the canvas. Easy as dragging
+[00:00:38] furniture in SketchUp. Now, let’s upload a file —  I’m using a 3D model image exported from SketchUp.
+[00:00:47] Select, import, and voilà — our base is ready.  Think of this as laying the foundation stone.”

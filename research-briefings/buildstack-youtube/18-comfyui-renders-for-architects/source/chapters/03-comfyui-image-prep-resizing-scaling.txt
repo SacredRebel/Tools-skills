@@ -1,0 +1,9 @@
+# ComfyUI – Image Prep (Resizing & Scaling)  [00:00:56 - 00:02:00]
+[00:00:56] “Next, we add Image Resize by Longer Side.  This is like resizing your blueprint — we’re
+[00:01:06] defining the pixel dimensions. Let’s set it  to 2000 pixels and press OK. Then comes Flux
+[00:01:16] Kontext Image Scale. This little guy decides  how much respect the generation gives to your
+[00:01:20] reference image. Higher values = strict  architect, lower values = wild artist.
+[00:01:25] It’s basically the difference between a  disciplined engineer and a free‑spirited painter.”
+[00:01:32] “Now, insert VAE Encode. This compresses our  image into latent space — imagine rolling up
+[00:01:37] your drawing into a neat scroll so  AI can read it. Then add Load VAE,
+[00:01:50] which is the translator between  pixels and latent space.

@@ -1,0 +1,10 @@
+# ComfyUI – Latent Space & Model Loading  [00:02:00 - 00:04:00]
+[00:02:21] Click ‘Use’ to load it, and connect the output
+[00:02:23] to VAE Encode. Boom — our image is  now speaking AI’s secret language.”
+[00:02:28] “Next, we need the brains of the operation: Load  Diffusion Model. This provides the weights for
+[00:02:33] image generation. Add Load LoRa too — think of it  as extra seasoning that tweaks the model’s flavor.
+[00:02:42] For this workflow, we’re going with the Flux1  model. Search, import, and connect. Same for LoRa.
+[00:03:22] Now our canvas is starting to look like  a recipe card for architectural magic.”
+[00:03:27] “Insert KSampler. This is the chef  — it takes random latent noise and
+[00:03:31] cooks it into a refined image. Connect  the model inputs and latent. Then add
+[00:03:47] DualClipLoader to load paired CLIP models  for richer conditioning. Select the CLIP.

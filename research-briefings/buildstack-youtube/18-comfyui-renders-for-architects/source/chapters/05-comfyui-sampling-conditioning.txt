@@ -1,0 +1,8 @@
+# ComfyUI – Sampling & Conditioning  [00:04:00 - 00:06:00]
+[00:04:03] Next, insert CLIP Text Encode — this  is where we’ll feed our prompt later.
+[00:04:15] Add Reference Latent to guide generation,  and Conditioning Zero Out to nullify prompt
+[00:04:20] conditioning. Finally, sprinkle in  Flux Guidance and connect outputs
+[00:04:35] with KSampler. It’s like adding a GPS to  your design — keeps the workflow on track.”
+[00:05:22] “We’re almost at the finish line. Add VAE Decode
+[00:05:25] and connect it with the output  from KSampler and the VAE model.
+[00:05:45] Then insert Save Image — the treasure  chest where our final render will appear.”

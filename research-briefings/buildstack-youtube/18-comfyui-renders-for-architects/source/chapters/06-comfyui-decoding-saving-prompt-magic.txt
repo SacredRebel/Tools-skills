@@ -1,0 +1,6 @@
+# ComfyUI – Decoding, Saving & Prompt Magic  [00:06:00 - 00:08:00]
+[00:06:15] “Of course, no render without a prompt. Change  the CLIP defined earlier, and provide your text
+[00:06:34] prompt. Here’s where you can go wild: specify  textures, materials, lighting, or even the vibe
+[00:06:56] of the environment. Want Scandinavian minimalism?  Industrial chic? Tropical resort? Just type it in.
+[00:07:25] Hit Run —
+[00:07:43] wait a few seconds — and boom, your render  is ready. And trust me, it looks amazing.”
