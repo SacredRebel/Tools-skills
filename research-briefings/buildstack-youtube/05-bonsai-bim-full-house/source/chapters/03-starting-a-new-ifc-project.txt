@@ -1,0 +1,27 @@
+# Starting a New IFC Project  [00:02:06 - 00:03:09]
+[00:02:06] is the house we are going to do the at
+[00:02:09] the moment I didn't put any any
+[00:02:11] structured
+[00:02:13] elements like uh we only have slabs and
+[00:02:16] uh and the
+[00:02:19] and I want to show it on what I did
+[00:02:21] already because it's like let me let me
+[00:02:24] load it for you. Uh I think this is the
+[00:02:27] house. Okay.
+[00:02:28] >> Mhm.
+[00:02:28] >> So this is the house once finished
+[00:02:31] or the building rather. So this is what
+[00:02:33] you download from the internet uh in the
+[00:02:36] in the sample accessible from the main
+[00:02:39] page. Okay. So now that we have the
+[00:02:42] house we can start a new project. So I
+[00:02:44] start a new project. I select the 4x3
+[00:02:46] and then I explain you why because we
+[00:02:48] have certain classes available in this
+[00:02:50] particular format. Now we have also the
+[00:02:53] chance to select the kilogram that would
+[00:02:56] be useful for quantities purpose and the
+[00:02:58] unit for me is like they if we want to
+[00:03:00] use a time schedule. So then I create
+[00:03:03] the model and here we are. This is the
+[00:03:07] the opium page where we have a few

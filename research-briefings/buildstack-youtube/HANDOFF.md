@@ -18,8 +18,8 @@
 | 2 | Construction quantity take-offs complete guide | 3h32 | ✅ complete | `02-quantity-takeoffs-complete-guide/` | ✅ this commit |
 | 3 | Build an AI estimator in Claude, takeoff to bid | 14m | ✅ complete | `03-ai-estimator-claude-takeoff-to-bid/` | ✅ 6496a2b |
 | 4 | Claude runs a full architecture project in Revit | 21m | ✅ complete | `04-claude-revit-architecture-project/` | ✅ this commit |
-| 5 | Model a full house in Bonsai BIM from scratch | 1h26 | 🔵 in progress | | |
-| 6 | Real estate development financial model in Excel | 2h29 | ⬜ queued | | |
+| 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ✅ complete | `05-bonsai-bim-full-house/` | ✅ this commit |
+| 6 | Real estate development financial model in Excel | 2h29 | 🔵 in progress | | |
 | 7 | QGIS mapping full course | 4h36 | ⬜ queued | | |
 | 8 | 3D product configurator, React Three Fiber | 51m | ⬜ queued | | |
 | 9 | High ticket dropshipping with AI, full course | 6h19 | ⬜ queued | | |
@@ -65,6 +65,13 @@
 4. Production deliverables as validation probes: color plans exposed room-area corruption, X-ray views exposed floating geometry — use the output to test the model
 5. Agentic BIM reliability = operating discipline: stop after attempt budget, small transactions, rollback-test uncertain operations, fresh-session blind checks
 
+**From 05 — Bonsai BIM full house:**
+1. IFC/BIM quality is semantic discipline — classes, types, containers, elevations — not merely clean geometry
+2. The `.ifc` file is the source of truth; `.blend` is not authoritative
+3. Copy/duplicate operations are drafts: audit spatial container, elevation, type independence and quantities after every one
+4. Excavations and openings should remain editable IFC void/feature subtractions — insertion ghosts and visual gaps are not proof
+5. Quantity output is not evidence by itself — gross/net anomalies require independent calculation before estimating
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -77,6 +84,7 @@
 | 2 | ~4,906,106 |
 | 3 | 762,570 |
 | 4 | 569,469 |
+| 5 | 2,721,707 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

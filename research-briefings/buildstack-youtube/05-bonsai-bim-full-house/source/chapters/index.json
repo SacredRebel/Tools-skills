@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "title": "Introduction and the FZK House",
+  "start": 0,
+  "end": 44,
+  "file": "01-introduction-and-the-fzk-house.txt",
+  "lines": 17,
+  "words": 112,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 2,
+  "title": "Preparing Drawings in QCAD",
+  "start": 44,
+  "end": 126,
+  "file": "02-preparing-drawings-in-qcad.txt",
+  "lines": 38,
+  "words": 250,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 3,
+  "title": "Starting a New IFC Project",
+  "start": 126,
+  "end": 189,
+  "file": "03-starting-a-new-ifc-project.txt",
+  "lines": 26,
+  "words": 185,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 4,
+  "title": "The Element Planning Table",
+  "start": 189,
+  "end": 231,
+  "file": "04-the-element-planning-table.txt",
+  "lines": 14,
+  "words": 108,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 5,
+  "title": "Setting Up Building Stories",
+  "start": 231,
+  "end": 381,
+  "file": "05-setting-up-building-stories.txt",
+  "lines": 52,
+  "words": 388,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 6,
+  "title": "Adding the Terrain",
+  "start": 381,
+  "end": 656,
+  "file": "06-adding-the-terrain.txt",
+  "lines": 110,
+  "words": 708,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 7,
+  "title": "Cutting an Excavation",
+  "start": 656,
+  "end": 1035,
+  "file": "07-cutting-an-excavation.txt",
+  "lines": 122,
+  "words": 884,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 8,
+  "title": "Creating the Strip Footing",
+  "start": 1035,
+  "end": 1411,
+  "file": "08-creating-the-strip-footing.txt",
+  "lines": 143,
+  "words": 926,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 9,
+  "title": "Foundation Walls",
+  "start": 1411,
+  "end": 1645,
+  "file": "09-foundation-walls.txt",
+  "lines": 84,
+  "words": 583,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 10,
+  "title": "The Ground Floor Slab",
+  "start": 1645,
+  "end": 2202,
+  "file": "10-the-ground-floor-slab.txt",
+  "lines": 173,
+  "words": 1125,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 11,
+  "title": "Materials and Colors",
+  "start": 2202,
+  "end": 2496,
+  "file": "11-materials-and-colors.txt",
+  "lines": 103,
+  "words": 693,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 12,
+  "title": "Walls Around the Slab",
+  "start": 2496,
+  "end": 2935,
+  "file": "12-walls-around-the-slab.txt",
+  "lines": 169,
+  "words": 1075,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 13,
+  "title": "Floor Slab and Copying to Levels",
+  "start": 2935,
+  "end": 3135,
+  "file": "13-floor-slab-and-copying-to-levels.txt",
+  "lines": 66,
+  "words": 463,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 14,
+  "title": "Moving the Model Into Place",
+  "start": 3135,
+  "end": 3331,
+  "file": "14-moving-the-model-into-place.txt",
+  "lines": 61,
+  "words": 378,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 15,
+  "title": "Partition Walls",
+  "start": 3331,
+  "end": 3700,
+  "file": "15-partition-walls.txt",
+  "lines": 112,
+  "words": 743,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 16,
+  "title": "Doors and Openings",
+  "start": 3700,
+  "end": 4351,
+  "file": "16-doors-and-openings.txt",
+  "lines": 198,
+  "words": 1286,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 17,
+  "title": "Windows",
+  "start": 4351,
+  "end": 4620,
+  "file": "17-windows.txt",
+  "lines": 86,
+  "words": 600,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ },
+ {
+  "n": 18,
+  "title": "Wrapping Up",
+  "start": 4620,
+  "end": 5178.719,
+  "file": "18-wrapping-up.txt",
+  "lines": 199,
+  "words": 1267,
+  "word_count_basis": "verbatim-stream lexical tokens; full transcript raw whitespace total is 11957 and marker-stripped lexical total is 11748"
+ }
+]

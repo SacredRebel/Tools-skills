@@ -1,0 +1,70 @@
+id: JE4Y8sgS9Dk
+title: modeling a full house in Bonsai BIM from scratch
+author: BIMvoice
+length_seconds: 5177
+publish_date: 20260617
+thumbnail_url: https://i.ytimg.com/vi_webp/JE4Y8sgS9Dk/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction and the FZK House
+  02. [00:00:44] Preparing Drawings in QCAD
+  03. [00:02:06] Starting a New IFC Project
+  04. [00:03:09] The Element Planning Table
+  05. [00:03:51] Setting Up Building Stories
+  06. [00:06:21] Adding the Terrain
+  07. [00:10:56] Cutting an Excavation
+  08. [00:17:15] Creating the Strip Footing
+  09. [00:23:31] Foundation Walls
+  10. [00:27:25] The Ground Floor Slab
+  11. [00:36:42] Materials and Colors
+  12. [00:41:36] Walls Around the Slab
+  13. [00:48:55] Floor Slab and Copying to Levels
+  14. [00:52:15] Moving the Model Into Place
+  15. [00:55:31] Partition Walls
+
+description:
+Free: 14 checks to run on every IFC delivery: https://bimvoice.com/resources/14-ifc-checks/?utm_source=youtube&utm_medium=description&utm_campaign=JE4Y8sgS9Dk
+buildingSMART certification, Foundation and openBIM Practitioner. Book a call with me: https://tidycal.com/bimvoice/openbim-certification-orientation
+
+🚀 Learn practical openBIM for free inside BIMvoice Academy: https://www.skool.com/bimvoice-friends-3158
+Join the community and access the free courses, course resources, files, and practical openBIM workflows.
+
+━━━━━━━━━━━━━━━━━━
+
+This is a full modeling session in Bonsai BIM. Stefano Verugi models the FZK house, the well known sample building from IfcOpenShell, from scratch, while I ask the questions a beginner would ask along the way.
+
+It is a complete walkthrough. Preparing the reference drawings in QCAD, starting a new IFC4X3 project, setting up the building stories, adding terrain and cutting an excavation, creating strip footings and foundation walls, slabs, walls, materials and colors, doors, windows, and openings. Stefano works the way you actually work on a real model, mistakes included, and shows how to fix them when things go wrong.
+
+This is made for people who want to learn how to model in Bonsai BIM for the first time, not for advanced users. If you want the full course context and resources for this lesson, you can find them inside BIMvoice Academy.
+
+━━━━━━━━━━━━━━━━━━
+
+Questions? Contact me, Petru Conduraru:
+🔗 https://www.linkedin.com/in/petruconduraru/
+📧 petru@bimvoice.com
+
+━━━━━━━━━━━━━━━━━━
+
+Timestamps:
+0:00 Introduction and the FZK House
+0:44 Preparing Drawings in QCAD
+2:06 Starting a New IFC Project
+3:09 The Element Planning Table
+3:51 Setting Up Building Stories
+6:21 Adding the Terrain
+10:56 Cutting an Excavation
+17:15 Creating the Strip Footing
+23:31 Foundation Walls
+27:25 The Ground Floor Slab
+36:42 Materials and Colors
+41:36 Walls Around the Slab
+48:55 Floor Slab and Copying to Levels
+52:15 Moving the Model Into Place
+55:31 Partition Walls
+61:40 Doors and Openings
+72:31 Windows
+77:00 Wrapping Up
+
+#openBIM #BonsaiBIM #IFC #BIM #OpenSourceBIM #AEC #DigitalConstruction #BIMmodeling #IFCmodel #BonsaiBIMtutorial #BIMtutorial #freeBIMsoftware #IFC4X3

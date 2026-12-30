@@ -1,0 +1,104 @@
+# Materials and Colors  [00:36:42 - 00:41:36]
+[00:36:42] >> Let me ask you, do you have a point
+[00:36:45] where you are going to uh talk at all
+[00:36:48] about materials? Are you going to add
+[00:36:50] any materials? Yeah.
+[00:36:51] >> One minute.
+[00:36:53] >> Okay. Good.
+[00:36:54] >> At any at any point, let's say. So we
+[00:36:56] wanted let's let's look at the at the
+[00:36:58] table.
+[00:36:59] >> Yeah. I just wanted to to add that we
+[00:37:02] >> No because we
+[00:37:05] colors so that we can see a bit
+[00:37:07] different and happier colors than this
+[00:37:10] gray depressing gray.
+[00:37:12] >> Yeah. It's difficult to follow
+[00:37:13] otherwise. No. Um let's see for instance
+[00:37:17] the we did the the footing right. So the
+[00:37:20] footing I set this is dummy data of
+[00:37:22] course is not in but just for us to have
+[00:37:24] a reference no. So I want to the the
+[00:37:27] footing to have this material co 2530.
+[00:37:31] Okay. So I copy
+[00:37:34] and I want to create a material. So we
+[00:37:37] can come here. So JC materials let's
+[00:37:40] create some materials
+[00:37:44] plus
+[00:37:47] and we set it under the cate concrete.
+[00:37:51] Okay. Once the the this particular
+[00:37:54] material is created we can create some
+[00:37:57] uh style. So we can use the style to
+[00:37:59] visualize the particular material. So
+[00:38:02] concrete surface style plus let's let's
+[00:38:05] do this uh I don't know yellow so we can
+[00:38:09] see very well
+[00:38:11] and I come here I don't know whe you can
+[00:38:13] see [clears throat]
+[00:38:15] okay I choose the I pick up you can use
+[00:38:17] also the the X value if you have a color
+[00:38:20] palette save and now the yellow is being
+[00:38:23] chosen so I can I can assign it to the
+[00:38:25] material so I use this enable start
+[00:38:30] and Select yellow assign style. Now the
+[00:38:34] material hasn't been assigned to the
+[00:38:36] type. Normally materials I tend to
+[00:38:39] assign to the type rather than instances
+[00:38:41] rather rather than the objects. So I
+[00:38:44] select the type again. So or I come
+[00:38:46] here. I want to se select the material
+[00:38:48] to this one. So to this footing. So I
+[00:38:52] come here and I have the footing the
+[00:38:54] element selected from here. But now I
+[00:38:56] can go down here and select the the
+[00:38:59] type.
+[00:39:01] I say this one select type but it's also
+[00:39:04] type is but select type. Now this the
+[00:39:07] type is selected not the element. And
+[00:39:09] once the is selected I can assign the
+[00:39:12] material. So uh is unnamed now. So edit
+[00:39:17] edit again.
+[00:39:21] save angel.
+[00:39:24] Okay,
+[00:39:26] this is basically um what you should do
+[00:39:29] beforehand. But of course, as I said
+[00:39:31] before, uh coloring, materials, uh um
+[00:39:35] profiles, thicknesses are all into the
+[00:39:38] template you normally prepare. So the
+[00:39:40] types are already somewhere and then we
+[00:39:42] just import them into the into the
+[00:39:44] model. Um according to the drawings, now
+[00:39:47] we I think it's time to do some slab. H
+[00:39:51] the slab is 20 cm. It goes across the
+[00:39:54] whole floor.
+[00:39:56] Normally you you have the
+[00:39:59] normally you have the you back field
+[00:40:01] this empty. So we can create again we
+[00:40:05] can create an
+[00:40:07] an element like uh not a type an element
+[00:40:11] I can come here and fill
+[00:40:15] networks field back field if I want to.
+[00:40:18] Okay, perhaps this I don't know the this
+[00:40:20] point in time if you want to move on
+[00:40:22] with the construction itself. But the
+[00:40:25] point is like we can also create filling
+[00:40:28] elements so that they can also be part
+[00:40:30] of the of the quantity take off.
+[00:40:34] So um so the filling element will fit
+[00:40:37] into this into this space. Uh let's go
+[00:40:40] to the slab. So the slab slab tool
+[00:40:45] I select the slab to there is no slab.
+[00:40:48] So again same I'm sorry
+[00:40:50] so I don't know SLB uh let's say 200
+[00:40:55] and at this point in time we we set the
+[00:40:58] base slab so it's not a floor it's a
+[00:41:00] base slab representation no I said this
+[00:41:03] is why did you choose the slab okay
+[00:41:13] or horizontal layers okay now that this
+[00:41:16] lab is select Ed. So the type is
+[00:41:18] selected again. I come here.
+[00:41:21] Edit. Edit
+[00:41:24] point 2.
+[00:41:28] This time we want to make sure that this
+[00:41:30] is the foundation is typically depending
+[00:41:32] on the which uh uh let's say school you

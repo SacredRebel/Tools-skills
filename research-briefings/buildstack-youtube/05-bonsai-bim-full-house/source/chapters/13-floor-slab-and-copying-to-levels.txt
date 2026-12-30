@@ -1,0 +1,67 @@
+# Floor Slab and Copying to Levels  [00:48:55 - 00:52:15]
+[00:48:55] now that the walls are in place uh we
+[00:48:58] can do the the slab and for this I can
+[00:49:03] um create another slab type. So this is
+[00:49:06] this slab is a base slab. I want to
+[00:49:09] create a floor slab. So because of the
+[00:49:11] predefined type it changes. We have to
+[00:49:13] create another type but I can duplicate
+[00:49:17] this one since the the thicknesses are
+[00:49:19] the same. So I go into the slab tool.
+[00:49:24] I have to click somewhere to exit
+[00:49:26] because if I this one and then I want to
+[00:49:28] go in there tool I have to click
+[00:49:30] somewhere else. So the slab tool appears
+[00:49:34] and let's see if this time around
+[00:49:35] doesn't give me error. So I create
+[00:49:37] another slab which is a duplicate of the
+[00:49:39] previous one. So the thickness is the
+[00:49:41] same. So close. Let's say this
+[00:49:46] type slab unnamed. I select this one.
+[00:49:50] Let's say floor
+[00:49:53] slab. Instead of base lab, I want to
+[00:49:56] have a floor slab. Save. Now that the
+[00:50:00] floor slab has been uh created, the flow
+[00:50:02] slab, let me be consistent with the SLB
+[00:50:07] 200F.
+[00:50:12] I can uh do what? I can uh use this one
+[00:50:14] as a reference. I can come here. I
+[00:50:18] select the S1 as um my
+[00:50:23] elevation. So select default
+[00:50:27] and
+[00:50:29] I use this to
+[00:50:32] copy to container.
+[00:50:36] You see it created the this one at the
+[00:50:40] at the level that I was supposed to have
+[00:50:43] but it went too far.
+[00:50:47] But what I was trying to show it didn't
+[00:50:49] work well but in a way gives it gives an
+[00:50:52] idea.
+[00:50:52] >> Yeah.
+[00:50:53] >> Is that once you select an element and
+[00:50:56] then you can you can copy and that is
+[00:50:59] very useful if you have for instance a
+[00:51:00] multi-story project. No you can select
+[00:51:03] all the walls
+[00:51:04] >> and this the you can copy paste at the
+[00:51:07] different container. So in a different
+[00:51:09] elevation different story.
+[00:51:12] So now this lab is a different type that
+[00:51:15] I want. So this is the base lab. I want
+[00:51:18] to change the type. So now the type is
+[00:51:22] this edit and I want the floor type
+[00:51:27] and now this is the floor type. Not much
+[00:51:29] change but anyway now the same geometry
+[00:51:31] now adopts the the different type. So
+[00:51:34] this is um the origin is here. So this
+[00:51:38] is 0.9.
+[00:51:40] Let me check if it's at the right in the
+[00:51:42] right container. Yes, s1. uh but the
+[00:51:45] elevation is not correct. So 2.9
+[00:51:49] and now it is
+[00:51:53] now that we have the the slab uh let me
+[00:51:56] look at the at the drawing itself
+[00:52:00] because we did build the the whole lot
+[00:52:03] in the where the foundation supposed to
+[00:52:05] be. I mean where the foundation drawings
+[00:52:08] were. So I want to select them all.

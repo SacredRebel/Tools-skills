@@ -1,0 +1,85 @@
+# Foundation Walls  [00:23:31 - 00:27:25]
+[00:23:31] it works in the in different way. But
+[00:23:34] for first of uh most importantly now
+[00:23:36] this one should go minus.9
+[00:23:39] and now it's minus point. Now this is
+[00:23:42] the ground floor level. This is minus.9
+[00:23:46] and we need to do create the
+[00:23:49] the voice. So as we did before n to
+[00:23:52] close this menu on the right. So I press
+[00:23:55] uh since this is a horizontal layer I
+[00:23:57] press the space bar
+[00:24:00] and I I want to create this squares
+[00:24:03] inside to create the voice. So this is a
+[00:24:06] very useful I place the shift right
+[00:24:09] click to place the 3D cursor somewhere
+[00:24:11] and I use this very useful tools. They
+[00:24:13] come from uh cut tools. So and yeah add
+[00:24:18] the first the first um um the all all of
+[00:24:22] these geometries are we adding now they
+[00:24:24] will work as void so you create the the
+[00:24:28] the boy so to select edges and now I can
+[00:24:34] do this
+[00:24:36] gy
+[00:24:38] gx looks tidious at the beginning but if
+[00:24:40] you can practice it's not bad so so and
+[00:24:43] alt and I select the whole geometry
+[00:24:46] Okay. Shift D X.
+[00:24:49] And now I can G I can adjust it. So once
+[00:24:53] I create the first square, let's say uh
+[00:24:56] shift D Y.
+[00:24:59] I select GY
+[00:25:02] GX
+[00:25:05] and P shift D Y.
+[00:25:08] >> We see I Stefano. Sorry for interrupting
+[00:25:11] again. We have
+[00:25:12] >> No, this one is okay.
+[00:25:13] >> What's going to happen? What does that
+[00:25:15] mean? Do we have to do something when we
+[00:25:17] finish adding the geometry or?
+[00:25:18] >> No, that I I need to I need to once I do
+[00:25:21] this, I press um space bar and now it's
+[00:25:25] okay. It's gone.
+[00:25:26] >> So this is telling us that the geometry
+[00:25:28] changes will be lost. But uh the lost we
+[00:25:33] need to save it, right? Okay. So once
+[00:25:35] it's saved, it's saved.
+[00:25:36] >> Let's try. We want to if you like we can
+[00:25:40] reload the model, but trust me, they are
+[00:25:42] saved.
+[00:25:43] >> I trust.
+[00:25:43] >> So um Select GY.
+[00:25:48] Sorry, GY. Sometimes the snap on the on
+[00:25:50] the on the DXF, not but most of the time
+[00:25:55] I work. So,
+[00:25:58] G uh X
+[00:26:01] JY. Okay. Now, basically this is one way
+[00:26:05] of doing this. It could have be done
+[00:26:07] like a beam. So, you select the the
+[00:26:10] profile and then you extrude the beam
+[00:26:12] all all around. In this case, since it's
+[00:26:15] a is a regular thickness, I prefer to do
+[00:26:18] this instead. The volume is calculated
+[00:26:20] in the same way. Unless in this for this
+[00:26:23] footing, you don't unless you want to
+[00:26:26] use a particular segment of the footing
+[00:26:28] to put it in relation to the with the
+[00:26:31] reinforcement. So, you need a separate
+[00:26:34] elements. In my case, for the
+[00:26:35] foundation, I prefer to do this, but
+[00:26:38] there are several ways of doing. So,
+[00:26:40] press tab again. And now I have my foot.
+[00:26:44] So look at the um uh quantities. Now I
+[00:26:47] can I can use blender and the quantities
+[00:26:52] is now giving me the the gross volume
+[00:26:55] and the net volume as the same. If I use
+[00:26:58] open shell
+[00:27:01] the um the net volume and the gross
+[00:27:04] volume the same. So this unfortunately
+[00:27:06] is something that uh needs to be
+[00:27:08] adjusted. But the 20 I I I use it
+[00:27:11] several times. I cross check the 20
+[00:27:13] cubic is accurate. Okay. So that would
+[00:27:17] be in in case of you have boys that
+[00:27:19] should be deducting the the void from
+[00:27:21] the uh element without void. So but

@@ -1,0 +1,87 @@
+# Windows  [01:12:31 - 01:17:00]
+[01:12:31] windows. So the windows we have uh two
+[01:12:35] windows I guess. Yes. One is 2 m the
+[01:12:38] other one is 1.2 one one is 2 m by 1 m.2
+[01:12:41] which is a sliding window. So hold
+[01:12:44] select the window tool create a window
+[01:12:47] type. So let's say window uh let's say
+[01:12:51] W1
+[01:12:53] it's a window and I use window. So okay
+[01:12:58] since it's created
+[01:13:00] I come here it's selected make sure that
+[01:13:02] the window is selected the window type.
+[01:13:05] So I can come here and use the windows
+[01:13:09] parameter. So sliding single panel
+[01:13:12] double panel vertical uh width is 2 m
+[01:13:16] and the height is 1.2
+[01:13:19] and the offset of the mullion. So the
+[01:13:22] central part of the vertical um element
+[01:13:25] of the window is half 1.2 so 1.2 divid
+[01:13:29] by two no it's 2 ma I can put one meter
+[01:13:32] I can also put the the operation. So now
+[01:13:36] that I have this window I can apply.
+[01:13:40] So one is here. I don't know whe it's
+[01:13:42] visible but um you can see the window
+[01:13:45] position here.
+[01:13:47] Of course I could have also done
+[01:13:50] something else. I could have used this u
+[01:13:55] this particular um elevations and
+[01:14:00] convert them to IFC element for
+[01:14:03] annotation. So I can use this one too.
+[01:14:06] But
+[01:14:09] I hope this way is know it's not too
+[01:14:13] difficult to follow.
+[01:14:15] Um let me turn this off. So window
+[01:14:21] window one add and I use the window.
+[01:14:28] Now there is a setting here which is
+[01:14:30] basically the
+[01:14:33] the level 1 m. So now the when I
+[01:14:36] position the the window it goes up to 1
+[01:14:38] meter. So this happens to be also the
+[01:14:40] the the
+[01:14:42] elevation of the the window itself. If
+[01:14:45] instead it was like a 0.5 let's say and
+[01:14:49] I add the window window selected the
+[01:14:51] shift a and you see that it's now a.5. I
+[01:14:55] don't want it. So it needs to be a point
+[01:14:57] needs to be one because the the the seal
+[01:15:01] the window seal is at at that level.
+[01:15:04] Uh so add
+[01:15:09] here they are short windows. These are
+[01:15:11] the big windows.
+[01:15:16] >> When you finish the windows Stephano
+[01:15:18] let's have a look at the agenda and see
+[01:15:20] how what is left. Uh so we can decide if
+[01:15:22] we are going to finish this in one
+[01:15:24] session or
+[01:15:25] >> I think we can close it up to finish the
+[01:15:27] window and then and then I quickly do
+[01:15:30] the I quickly modded the roof and that's
+[01:15:32] it if you like.
+[01:15:33] >> Okay.
+[01:15:34] >> Okay. Good. Yeah. Yeah. That's fine. But
+[01:15:36] we can look into your document and see
+[01:15:38] so we don't miss anything. But if the
+[01:15:40] roof it's left it then cool. Yeah.
+[01:15:43] >> Now sometimes it plays a bit of a of an
+[01:15:45] issue with this. Um,
+[01:15:49] so let me let me see whether So let me
+[01:15:53] see if I don't have a problem placing
+[01:15:56] this window. Okay, now it's okay.
+[01:16:00] But you see it doesn't pick the the
+[01:16:02] right one.
+[01:16:05] So which is a little bit annoy. So I I
+[01:16:07] want to
+[01:16:09] I use this. Okay. Now I use the top
+[01:16:13] border for the for the window.
+[01:16:16] to snap it. GX,
+[01:16:21] shift G,
+[01:16:24] shift A.
+[01:16:29] You see it doesn't pick the So, I need
+[01:16:31] to delete top at the top of the wall
+[01:16:35] to have it
+[01:16:48] I need to snap to the top of the wall to
+[01:16:50] to put it on the right in the on the
+[01:16:53] right wall.
+[01:16:57] This is the last window to make. Is it
+[01:16:58] okay? Can I do the wing or you want to

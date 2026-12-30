@@ -1,0 +1,144 @@
+# Creating the Strip Footing  [00:17:15 - 00:23:31]
+[00:17:15] hide these two. We don't need this now.
+[00:17:18] So each auto.
+[00:17:22] So okay the first the first uh thing I'm
+[00:17:25] going to prepare I want to prepare some
+[00:17:27] uh footing the way let me show you the
+[00:17:29] again the so it will be some footing
+[00:17:34] under the walls and this is the only uh
+[00:17:36] for now the only such element I want to
+[00:17:38] introduce the the footing would take
+[00:17:41] under the wall so as a supporter to the
+[00:17:43] wall. So if you look at the sections
+[00:17:46] here, this is the wall before the slab,
+[00:17:49] the ground floor slab and this is the
+[00:17:51] footing. Okay. So the footing I
+[00:17:53] essentially use um [clears throat] many
+[00:17:56] options are available but uh in my view
+[00:17:59] the for this particular job since the
+[00:18:02] the footing has a fixed thickness I use
+[00:18:06] 50 cm footing for the with the
+[00:18:09] horizontal layer. This means what? Uh so
+[00:18:13] let's so let's go to um
+[00:18:18] so we need to create a type normally
+[00:18:22] normally type types
+[00:18:24] available from the template but in this
+[00:18:27] case we want to show how to create type
+[00:18:30] so where the footing the footing is here
+[00:18:33] so you go to to to show this one is a T
+[00:18:37] menu hold you can select the column you
+[00:18:41] can select
+[00:18:43] Now there is no footing
+[00:18:46] type as such and we go here at the top
+[00:18:50] footing tool no I found bound. So I
+[00:18:53] create one
+[00:18:55] I I give you the footing now I guess
+[00:18:58] quickly go through this strip footing
+[00:19:01] and then no ex profile but horizontal
+[00:19:04] layers. Okay now I didn't introduce
+[00:19:07] anything just a type [clears throat]
+[00:19:09] made. So I just let me in case a bit of
+[00:19:11] water otherwise I choke.
+[00:19:15] >> It's okay. No worries. [clears throat]
+[00:19:19] >> So I come here to geometry materials.
+[00:19:22] The type is selected geometry materials
+[00:19:24] and I want to select here. So I do it
+[00:19:27] again. Material layer set edit pencil
+[00:19:31] edit.5.
+[00:19:34] Save change and save. This is a double
+[00:19:37] because we enter into a layer set and we
+[00:19:40] want to set the specific layer. So it's
+[00:19:43] a set of layers that can be also put
+[00:19:45] together. But in this case we are
+[00:19:47] setting the the one inside the nested
+[00:19:49] one the layer itself. [clears throat] So
+[00:19:52] now that the the thickness has been set
+[00:19:55] I can go here the footing is there and
+[00:19:59] add.
+[00:20:01] So the we see the
+[00:20:04] the reference. Okay. So we want to go
+[00:20:07] around and do the same here. So add
+[00:20:16] and I just trace the J. Sometimes is a
+[00:20:20] bit you need to be patient because
+[00:20:23] now where did I put this one? I I I had
+[00:20:27] the ground level set. So automatically
+[00:20:31] this element has been
+[00:20:34] put under the ground floor level.
+[00:20:39] >> So but you can see the footing here. The
+[00:20:41] footing should be going foundation
+[00:20:43] >> so we don't lose the progress if it
+[00:20:45] crashes or something.
+[00:20:48] >> Sometimes Yeah. Yeah. I remember like uh
+[00:20:51] sometimes it just happens on my Mac at
+[00:20:53] least. I get a lot of crashes
+[00:20:54] unfortunately. But yeah, especially when
+[00:20:56] I model something.
+[00:20:58] >> Yeah, especially when you have a very
+[00:21:00] important things in the short time.
+[00:21:02] >> Yeah. Well, is the only tool that's
+[00:21:04] crashing. We know that for sure. But
+[00:21:06] yeah, it's good to it's a good habit to
+[00:21:08] have, I guess.
+[00:21:10] >> Indeed. Now, you can see that all the
+[00:21:12] elements I created so far are all into
+[00:21:14] the ground floor, which shouldn't be the
+[00:21:16] case. So I want to take a all of them
+[00:21:19] into into foundation for instance it's
+[00:21:22] relatively easy. So you use a you can
+[00:21:24] see all these icons. No. So if I set
+[00:21:28] this one I I can hide or visualize. You
+[00:21:31] see?
+[00:21:32] >> Yeah.
+[00:21:32] >> But if I want to select all of the items
+[00:21:34] all the elements that are into this
+[00:21:36] particular container it's called I I
+[00:21:40] hold the alt key and I select them all.
+[00:21:43] Now they are all selected and I select
+[00:21:46] the foundation and I take them here.
+[00:21:49] So you can see now I didn't select. So
+[00:21:52] this one now I can go. It's only the
+[00:21:55] footing.
+[00:21:56] >> Mhm.
+[00:21:57] >> So I select the uh old
+[00:22:03] because it's not visible. I don't know.
+[00:22:05] Geographic element doesn't go the way I
+[00:22:09] want. Uh but we can also do it from
+[00:22:11] here. So the geographic element is so
+[00:22:13] alt h to show everything to show what is
+[00:22:16] hidden. Now I can go to uh object
+[00:22:19] information
+[00:22:21] special container now is in ground. I
+[00:22:23] want to take it to
+[00:22:26] foundation level.
+[00:22:27] >> Okay. Now it's in foundation level and
+[00:22:29] for some reason it says this because I
+[00:22:32] didn't unlock the
+[00:22:35] the here is a bit unknown. It should be
+[00:22:37] should be handled differently but I
+[00:22:38] didn't unlock it.
+[00:22:41] Okay. So, let's try it again.
+[00:22:46] Now, it's
+[00:22:48] foundation. Okay. So, it gave it went
+[00:22:51] there, but it gave me the
+[00:22:52] >> It just gave an error. Yeah. Thrown an
+[00:22:54] error. A reminder.
+[00:22:55] >> Yeah. So, okay. Let's hide it back.
+[00:22:58] >> Also, also a good habit is to go and
+[00:23:00] refresh the special decomposition place
+[00:23:03] and save.
+[00:23:04] >> Yeah. What I normally do if I don't I
+[00:23:07] just do this and do that. So
+[00:23:09] >> there is also that two arrow button in
+[00:23:11] the right.
+[00:23:12] >> Yeah.
+[00:23:12] >> There.
+[00:23:13] >> That's why I like to use that one.
+[00:23:15] >> Look. Yeah. To refresh the Yes.
+[00:23:17] >> Yeah.
+[00:23:18] >> Okay. So make sure.
+[00:23:20] >> So this this ground floor this is not
+[00:23:24] the ground floor. This is the the
+[00:23:27] this is
+[00:23:27] >> foundation.
+[00:23:28] >> The foundation. Stupid. So but the
+[00:23:30] foundation doesn't work like this. No,

@@ -1,0 +1,113 @@
+# Partition Walls  [00:55:31 - 01:01:40]
+[00:55:31] Alt H to show them again. Okay. H the
+[00:55:35] ter there
+[00:55:38] we can shift it later.
+[00:55:42] Now uh what's left now the the
+[00:55:45] buildings. So the
+[00:55:50] the ter bulk excavation excavation strip
+[00:55:53] foundation foundation solid walls slabon
+[00:55:56] grid ground floor. Ah the partition
+[00:55:58] walls partition walls. Now we can hide
+[00:56:02] this one. and seven to set and we create
+[00:56:05] another we need to create another uh
+[00:56:07] wall type. So I'll come here
+[00:56:11] create wall type SLB 150 for instance
+[00:56:15] and I partition it
+[00:56:18] the representation will be vertical this
+[00:56:21] okay
+[00:56:22] I need to normally when you create one
+[00:56:25] is automatically selected in fact you
+[00:56:27] can see here it's selected so I can go
+[00:56:29] straight to the geometry materials and
+[00:56:32] define the thickness
+[00:56:36] and save changes since I'm Here I also
+[00:56:39] want to add um different blocks.
+[00:56:43] Actually this one is 10 in.
+[00:56:47] I duplicated the material
+[00:56:54] and so they will be in the same
+[00:56:56] container. If I had assigned some
+[00:56:57] properties to this one would be
+[00:56:59] duplicated accord.
+[00:57:01] So this is wall concrete. So the the the
+[00:57:06] wall type is selected and um
+[00:57:11] I can now choose the walls. Okay. Ch the
+[00:57:16] material the thickness is okay and
+[00:57:18] everything now is okay.
+[00:57:21] Okay. Let's do it. I want to create this
+[00:57:25] walls.
+[00:57:27] I pick it up from here. Slab wall.
+[00:57:31] I think there must be some issue here.
+[00:57:34] SLB because I didn't change the name
+[00:57:37] SLB. The wall SLB doesn't work
+[00:57:43] wall partitioning. Okay, now the the the
+[00:57:47] name makes sense and the name is here.
+[00:57:51] Okay, so it's 2.7. Okay, add and come
+[00:57:55] here. Why?
+[00:58:01] Let's see. It didn't copy into a
+[00:58:05] container S1.
+[00:58:10] How many times do I do this? Set default
+[00:58:12] G1. Let's do this again.
+[00:58:20] this this snap when the when the there
+[00:58:23] is a is a bit annoying but let's do it.
+[00:58:28] So is right in the center. GB to the
+[00:58:31] center and X and I
+[00:58:36] GB on the standard side X
+[00:58:41] for some reason GB I had to struggle a
+[00:58:44] bit but
+[00:58:46] okay let's say it's okay
+[00:58:52] I can now
+[00:58:54] B grab X shift. Okay,
+[00:59:01] need to do this one. So, shift D Y
+[00:59:06] uh shift R to rotate. G I let me put it
+[00:59:10] on seven. Show it.
+[00:59:14] GB
+[00:59:17] Y.
+[00:59:22] Where is it?
+[00:59:29] I hope it's not too confusing the way
+[00:59:31] I'm doing.
+[00:59:33] Petro,
+[00:59:34] >> it's all right. No worries.
+[00:59:38] It it should be exactly for uh I think
+[00:59:41] it's it hits the perfect the purpose
+[00:59:43] perfectly. Like I mentioned, uh it's not
+[00:59:45] for advanced users. Uh most probably
+[00:59:48] those people who are going to watch
+[00:59:49] this, they want to learn how to do it
+[00:59:51] for the first time and
+[00:59:53] >> including mistakes. I'm I'm exactly I'm
+[00:59:56] very happy to find to get as many as
+[00:59:59] possible because like I said that's how
+[01:00:01] you learn when you troubleshoot things
+[01:00:03] not when everything works fine.
+[01:00:06] >> Okay. So in this case I I think I set
+[01:00:08] this wall right. So in is in the is the
+[01:00:10] center to the to the grid lineh. So in
+[01:00:14] this case again so shift d to duplicate
+[01:00:16] it's free. So y to constrain on the y-
+[01:00:19] axis. But before I do y g b
+[01:00:25] y y y y y y y y y y y y y y y y y y y y
+[01:00:25] y y y y y y y y y y y y y y y y y y y y
+[01:00:25] y instead. Now I can use the B the
+[01:00:28] reference of the grid line to have it
+[01:00:32] placed in the right way and then this
+[01:00:35] one continues up to here. So we can do
+[01:00:38] this and it
+[01:00:41] okay so all the walls have been placed
+[01:00:43] and it took us uh
+[01:00:46] I don't think including mistakes. It
+[01:00:49] took us a few minutes I believe. I don't
+[01:00:51] have the time right now but
+[01:00:54] sometimes out of let's say um I don't
+[01:00:58] want to argue about this but many people
+[01:01:00] actually proposed to using this uh
+[01:01:02] artificial intelligence to interpret
+[01:01:04] this. If you if you are if you are
+[01:01:08] familiar let's say with the interface
+[01:01:10] and you have already reference ruins you
+[01:01:13] can see that it doesn't take much to to
+[01:01:16] define the the plan the floor plan into
+[01:01:19] 3D. Okay, but that's for the another
+[01:01:23] another topic.
+[01:01:25] Now this um
+[01:01:30] let's uh select all and G Z. So I want
+[01:01:35] to lift it up a bit so I can see that.

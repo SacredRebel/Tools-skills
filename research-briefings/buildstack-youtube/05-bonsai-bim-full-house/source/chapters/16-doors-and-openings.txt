@@ -1,0 +1,199 @@
+# Doors and Openings  [01:01:40 - 01:12:31]
+[01:01:40] Now we have to to to
+[01:01:42] go to after the walls are placed before
+[01:01:46] doing the the second floor with the with
+[01:01:48] the with the roof and so on. Uh I want
+[01:01:52] to these um I want to add some windows.
+[01:01:59] So you see the windows here
+[01:02:03] doors and windows. So there are
+[01:02:06] [clears throat]
+[01:02:07] there's a number of doors and number of
+[01:02:08] windows. So uh how to create the doors
+[01:02:10] and windows? They are exactly three
+[01:02:12] doors and two windows. Let's do the
+[01:02:14] extended door first. It's a 2x 220.
+[01:02:21] Okay. So let's create a type door.
+[01:02:27] Let's say door uh D01.
+[01:02:30] D01.
+[01:02:33] It's a door. And I create the
+[01:02:35] representation door. Okay. And I have a
+[01:02:38] door. Now the door is created. So I can
+[01:02:41] close and go straight to the geometry
+[01:02:44] materials. So I can also um adjust the
+[01:02:47] parametric geometry. So I select door
+[01:02:50] and I edited the door. So I don't I
+[01:02:52] don't edit I don't model the door. I use
+[01:02:55] the parametric tool. So it's a double
+[01:02:58] door single swing over height 2.2 over
+[01:03:03] width two. And pretty much this is it.
+[01:03:08] If I wanted to add if I had already set
+[01:03:11] some materials for the door panel, the
+[01:03:14] if any glazing inside, this is the the
+[01:03:16] place where to put it. So I finish. And
+[01:03:19] now the door is being created.
+[01:03:23] Uh now that I have the door, I can add
+[01:03:26] it to our our wall.
+[01:03:29] Now, uh, let me see this
+[01:03:35] collection. It's not in the right place.
+[01:03:37] GZ, let me let me take it down a bit.
+[01:03:41] Okay. So I want to see only the walls
+[01:03:46] because the the first the first
+[01:03:55] the first door will be will be here from
+[01:03:58] here to here.
+[01:04:01] So with this in mind let me
+[01:04:05] door the door01 add.
+[01:04:09] Now with the door there is a bit of um
+[01:04:12] okay first of all let me see if G1 is
+[01:04:14] selected. Okay so add and then you see
+[01:04:17] the the door sometimes skips a bit but
+[01:04:21] in this case now is is okay. So I added
+[01:04:24] the door and now it's placed in the
+[01:04:26] right place.
+[01:04:28] Uh the origin is here. So I need to
+[01:04:32] to use this line. I don't know whether
+[01:04:34] it's visible but this is the opening of
+[01:04:36] the door. So, select GX to slide on the
+[01:04:39] on the axis and then the position. Shift
+[01:04:42] G to adjust the that's it basically.
+[01:04:46] [clears throat] So, the other door
+[01:04:49] it's here. Let me show you the the
+[01:04:51] drawing again.
+[01:04:53] There's one door here, D2 and D1 here.
+[01:04:56] And then D3, the three on the in the
+[01:04:58] corridor.
+[01:05:02] So, I created the um D2
+[01:05:08] D1. Let's create another door. D2 this
+[01:05:11] time.
+[01:05:13] It's a door.
+[01:05:15] Do door. Okay. Now the door has been
+[01:05:17] created. The type is selected. I can go
+[01:05:20] again here and do single. And then I can
+[01:05:24] set single swift. Okay. Overall width is
+[01:05:28] one meter and this is 2.2. That's it.
+[01:05:32] Finish it.
+[01:05:34] Now that the door is selected, I want to
+[01:05:37] add it here. This is the the opening
+[01:05:41] preference.
+[01:05:43] So So the door selected
+[01:05:46] door two add.
+[01:05:57] And now the the shoe with this. Okay, I
+[01:05:59] need to
+[01:06:02] let me let me turn off the
+[01:06:05] Okay.
+[01:06:10] Oh, the door is here.
+[01:06:14] Again, um this door gy to slide it on
+[01:06:19] the Y axis and then lock it here. Shift
+[01:06:21] G to position. Okay, technically the
+[01:06:26] slab if that's the concrete slab the
+[01:06:28] door should be rather not at zero but it
+[01:06:31] should be at zero plus 5 cm because you
+[01:06:35] have the the floor thickness but that's
+[01:06:38] an detail for architects right but that
+[01:06:41] depends of course on the drawings I
+[01:06:43] think this session is more or less to
+[01:06:44] introduce people to modeling right
+[01:06:47] okay so uh the last the three the other
+[01:06:50] door is the 95 cm door you can do it
+[01:06:53] duplicate in this duplicate type. Okay,
+[01:06:58] now that I have the door unnamed, I come
+[01:07:00] here
+[01:07:02] and I call it the door 03.
+[01:07:07] Save the door is uh now I need to change
+[01:07:10] the
+[01:07:13] knife and this to the internal door will
+[01:07:15] be 2.1
+[01:07:18] good so all the doors have been set. Now
+[01:07:22] I position the doors here. In order to
+[01:07:26] do that I I reselect this
+[01:07:31] GH I have to select Z.
+[01:07:38] Okay, now I can see perhaps
+[01:07:43] I have to turn this off.
+[01:07:46] Let's try.
+[01:07:50] So, door three and and I want it. Yeah.
+[01:08:04] GX.
+[01:08:08] This is a bit of a hit or miss,
+[01:08:12] but of course in a better um way there
+[01:08:14] should be um
+[01:08:18] the the But the the
+[01:08:21] drawing the underline drawing should be
+[01:08:23] better used in a way. This is just a I'm
+[01:08:26] using a I didn't convert anything to
+[01:08:29] reference drawings. We're using drawings
+[01:08:32] now. So it's like
+[01:08:34] >> what is the difference? What do you mean
+[01:08:36] with reference drawings?
+[01:08:37] >> No, I you see that it always creates
+[01:08:40] some some issues. No. So if I select a
+[01:08:42] collection for instance, let let's
+[01:08:44] select all these um
+[01:08:47] >> elements.
+[01:08:49] house on the right. So I I hit
+[01:08:53] everything now. So this is a these are
+[01:09:00] uh curves. Okay. If I want the the
+[01:09:02] openings for instance I have it because
+[01:09:05] I imported into they were in layers in
+[01:09:07] the original drawing. So uh this is it
+[01:09:10] opening curve. So I can I can convert
+[01:09:13] this to an FC element.
+[01:09:17] So annotation control line
+[01:09:19] >> to have it like if you want to save you
+[01:09:21] mean that if you want to save it within
+[01:09:23] the model.
+[01:09:25] >> Yeah. And now another assigned is is an
+[01:09:27] element is no longer in there in this
+[01:09:29] >> outside. Yeah. Yeah. Because like if you
+[01:09:31] open again bonsai you are not going to
+[01:09:33] get
+[01:09:35] and now that this is something I can
+[01:09:39] hide. I guess it's not there. No
+[01:09:42] >> you can use this to snap better. Yeah.
+[01:09:44] Correct.
+[01:09:48] hopefully at least. [laughter]
+[01:09:57] So, we were at the point where we want
+[01:09:59] to add the other two doors. Then I think
+[01:10:02] we we can go to the
+[01:10:04] to the door. So, the three
+[01:10:09] and
+[01:10:12] so ignore the blue ghost here. You need
+[01:10:15] to look at the the the white line.
+[01:10:22] Gy,
+[01:10:25] shift G,
+[01:10:27] GX,
+[01:10:30] shift G.
+[01:10:33] Now they are in place. There is an
+[01:10:36] opening here. I believe you can see it.
+[01:10:40] This is the opening in the reward. Let
+[01:10:42] me see. Let me show it to you in the
+[01:10:44] drawing. This is an opening the the
+[01:10:46] paper one.
+[01:10:49] So there's no door but there's an
+[01:10:50] opening in the wall. So let's create an
+[01:10:51] opening in the wall.
+[01:10:53] I think I have a section where it's
+[01:10:55] visible. So this is the opening.
+[01:11:01] Okay. So they take the wall and uh shift
+[01:11:04] right click to position the the 3D
+[01:11:07] cursor and we want to add an opening. So
+[01:11:10] let's uh follow the tool
+[01:11:14] add void
+[01:11:17] and then creates
+[01:11:20] this this uh cube that represents a
+[01:11:22] void. So if I press alt o it it shows
+[01:11:26] the the void. So al again we want to
+[01:11:30] model this guy. So tab tab
+[01:11:35] and now we can gx
+[01:11:40] gx I think this is one this one g y gz
+[01:11:45] zed sorry
+[01:11:47] and this g zed let me pick this one I
+[01:11:50] know it's 27 but g y minus.5
+[01:11:59] g Z
+[01:12:04] where is it? No, I made a mistake. G Y
+[01:12:07] sorry
+[01:12:10] G Z minus.5.
+[01:12:12] Okay,
+[01:12:14] now that the opening has been modeled, I
+[01:12:17] have the opening of the wall H.
+[01:12:19] [clears throat]
+[01:12:20] I don't know. Was it confusing? No, the
+[01:12:23] procedure. Okay, good. I save just in
+[01:12:26] case. So uh now is the is for the

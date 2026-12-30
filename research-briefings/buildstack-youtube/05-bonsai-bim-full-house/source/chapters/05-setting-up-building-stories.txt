@@ -1,0 +1,53 @@
+# Setting Up Building Stories  [00:03:51 - 00:06:21]
+[00:03:51] what I want to do. So let's go back to
+[00:03:54] this u and the first thing I want to do
+[00:03:57] is um let's see the so the check the
+[00:04:00] reference um drawing which I showed you
+[00:04:03] now I showed you the drawings the IC
+[00:04:05] schema will be 4x3 and we can go now
+[00:04:08] into the special composition units. So
+[00:04:11] in order to do that I I I quickly check
+[00:04:15] the the drawing and I can see I prepared
+[00:04:17] myself. We have a few levels here. So
+[00:04:20] the foundation level, the slab, the
+[00:04:23] ground floor slab, the first floor slab
+[00:04:25] and then there will be three levels that
+[00:04:27] I want to set up in in my in my model.
+[00:04:31] So I normally I will save this
+[00:04:35] immediately say project as and I I
+[00:04:37] select it somewhere. I'm I'm I'm
+[00:04:39] selecting as a as a my model. Let's say
+[00:04:43] my model is in a different window, but I
+[00:04:46] think you get it. So, let me see. So, I
+[00:04:49] set my model and save FC. Now, it's
+[00:04:52] saved. So, whenever I I I press Ctrl S,
+[00:04:55] it saves the IFC, not the brand model.
+[00:04:58] Huh.
+[00:04:58] >> Okay. Control S.
+[00:04:59] >> So, okay. Let's set up the the the the
+[00:05:04] stories. No. So, the building story. So
+[00:05:06] [clears throat] the first one is already
+[00:05:07] here. I normally call it and my but
+[00:05:09] that's my my preference let's say my my
+[00:05:13] way to do this. So it's G1 that the
+[00:05:15] second floor the first floor will be S1
+[00:05:17] as in story. So the first one is a
+[00:05:19] ground floor. I click on building. If I
+[00:05:21] go to too fast please let me know. Click
+[00:05:24] here. Story S1.
+[00:05:28] And why not? I also set the roof level
+[00:05:31] R1. R1. Okay. Now the the G1 is zero the
+[00:05:37] um and then I I need to add one more. So
+[00:05:40] which is the
+[00:05:42] I select the building then I select the
+[00:05:45] story and add F1 which is the foundation
+[00:05:48] level. Okay.
+[00:05:50] Now I have everything. So the foundation
+[00:05:52] level is uh is uh 90 minus 90.
+[00:06:00] Foundation levels minus 90. And then I
+[00:06:03] can
+[00:06:04] I double click on this one minus 90. I
+[00:06:08] work here in meters of course. And this
+[00:06:12] slab
+[00:06:14] will be at 2.7 + 22.9
+[00:06:18] 2.9 mters. I'm I'm using the same uh

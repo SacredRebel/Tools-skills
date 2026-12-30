@@ -1,0 +1,111 @@
+# Adding the Terrain  [00:06:21 - 00:10:56]
+[00:06:21] dimensions of measurements that they can
+[00:06:23] find in the original model.
+[00:06:24] >> Mhm.
+[00:06:25] >> Now the roof level.
+[00:06:26] >> One quick thing. Um, do you have that uh
+[00:06:29] plugin that shows which key are you
+[00:06:33] pressing on
+[00:06:35] >> on screen or something?
+[00:06:36] >> Of course, of course.
+[00:06:37] >> If you have that, please enable it.
+[00:06:39] Screen.
+[00:06:40] >> No, I already Is he visible or you want
+[00:06:42] me to?
+[00:06:42] >> No, it's too small. Can you please
+[00:06:44] increase the font? Put it like 40. No,
+[00:06:46] no, no, no, no. 30. Something like that.
+[00:06:48] Much larger.
+[00:06:49] >> Okay.
+[00:06:50] >> 30. Just do 30.
+[00:06:51] >> 30.
+[00:06:51] >> Perfect.
+[00:06:52] >> It's busy.
+[00:06:53] >> Thank you very much.
+[00:06:55] >> Okay, you can see it now. Sorry, I
+[00:06:57] forgot.
+[00:06:57] >> No problem.
+[00:06:58] >> Okay, so let's let's go. Now we the
+[00:07:01] first thing to do is to we set up the
+[00:07:05] the levels the building of course will
+[00:07:07] be I don't know house or something like
+[00:07:09] that. Here is very very convenient
+[00:07:11] because many most of the editing can be
+[00:07:14] done directly on the on this panel.
+[00:07:16] Okay. So to import the DX F the one I
+[00:07:21] prepared already I go I select
+[00:07:23] collection. So all the imported uh ele
+[00:07:27] uh drawing will be insideed here. So
+[00:07:30] file import and then select autocad. To
+[00:07:34] have this one of course you have to have
+[00:07:36] the preferences uh get extension add-ons
+[00:07:41] and sorry get extension and you have
+[00:07:43] this um import auto card DXF DXF. Yeah.
+[00:07:47] Yeah. Auto DXF. DXF. No it doesn't
+[00:07:49] import a DWG DXF but you can easily
+[00:07:52] export it. So now the collection is
+[00:07:54] selected. Uh what I do is like import
+[00:07:59] autocard and then opens the autocard and
+[00:08:03] I go to the okay I have it here.
+[00:08:08] So this is my file I save today. I
+[00:08:10] import now it shows I press seven to go
+[00:08:14] top view on the numpad. And here I have
+[00:08:18] the the house with the elevations with
+[00:08:20] the section. Let me let me visualize
+[00:08:23] them. Select them. And as you can see
+[00:08:26] now is everything is in collection. So
+[00:08:27] if I want to turn on and off, I can do
+[00:08:29] it.
+[00:08:32] Okay. So um my my model will be here. So
+[00:08:36] the axis will be in 0 0 the origin of
+[00:08:39] the model. But I also prepared this for
+[00:08:42] the uh foundation. So let me quickly go
+[00:08:46] through the foundation and uh then we
+[00:08:49] move the foundations back to the the
+[00:08:51] place. Now why did I choose forex3?
+[00:08:54] Because
+[00:08:56] three has a chance to work with the
+[00:08:59] pattern field. I don't know whether this
+[00:09:01] will be part of this but it would be
+[00:09:02] useful to have. So I can I can quick
+[00:09:05] this is the what I would like to have as
+[00:09:07] outline of the terrain. It's very easy
+[00:09:09] to add a terrain. So let's say T tr I
+[00:09:13] always use the three letters to to
+[00:09:17] and then if I want to sorry add element
+[00:09:20] and I I don't do much I go to here on
+[00:09:23] the on the magnifying class and so
+[00:09:26] terrain and then immediately gives me
+[00:09:27] this option
+[00:09:28] >> terrain.
+[00:09:29] >> Mhm.
+[00:09:29] >> So terrain. So okay so the terrain is
+[00:09:32] selected the geometry will be a
+[00:09:34] horizontal layer can be anything else
+[00:09:36] but I select the horizontal layer. uh I
+[00:09:39] set okay now that the element has been
+[00:09:42] created
+[00:09:47] I can use it or my
+[00:09:51] I click on this uh multiobject tool
+[00:09:54] because terrain is not available here so
+[00:09:56] multiobject and I have it here and then
+[00:10:00] so I press on add and I I just place the
+[00:10:06] um so I even se the constrain pressing X
+[00:10:09] I can constrain not on the Y
+[00:10:14] sometimes the
+[00:10:16] >> the snapping not really working
+[00:10:17] >> the snapping is not probably that that
+[00:10:19] accurate but for this purpose I think
+[00:10:21] we're okay
+[00:10:22] >> so now I press N to visualize the level
+[00:10:25] so the the Z value of this one now is Z
+[00:10:29] but in my drawing uh the ground level is
+[00:10:32] minus 30
+[00:10:35] >> mh
+[00:10:35] >> so the zero level is actually the slab
+[00:10:38] the finish of this lap. So, let me let
+[00:10:41] me do this.
+[00:10:44] Uh, so I I select this one minus 30.
+[00:10:48] Now that the terrain is minus 30, what I
+[00:10:50] I'd like quickly to show you u to show
+[00:10:53] everybody actually is how to cut through

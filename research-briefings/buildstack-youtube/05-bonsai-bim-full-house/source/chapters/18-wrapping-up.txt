@@ -1,0 +1,200 @@
+# Wrapping Up  [01:17:00 - 01:26:18]
+[01:17:01] go to the roof window? Okay. So the the
+[01:17:04] second window you can to make it faster
+[01:17:06] we can duplicate this
+[01:17:10] uh duplicate window close
+[01:17:14] instead of 1.2 it will be a single panel
+[01:17:18] uh over width 1.2.
+[01:17:22] Okay.
+[01:17:24] Save just in case.
+[01:17:45] Well, I don't know what happened, but I
+[01:17:47] think they copied. So, now this one is
+[01:17:54] Okay. No, I changed this. I used the
+[01:17:57] other one and then it changed my
+[01:18:02] Okay, now it's okay. I selected the the
+[01:18:04] the original window, then I modified
+[01:18:06] that one. So, uh 1.2.
+[01:18:10] No, again.
+[01:18:13] Very annoying. Uh I hope I don't know if
+[01:18:15] you want to cut this part. [laughter]
+[01:18:17] >> No, no, I'm not cutting anything.
+[01:18:20] >> Okay, let's create another window
+[01:18:21] duplicating. Apparently duplicating part
+[01:18:23] is is a bit annoying.
+[01:18:25] >> Actually this happened to me as well. So
+[01:18:27] it's good for people to see that
+[01:18:29] something sometimes things can go wrong.
+[01:18:32] >> I want to create a new one. Window.
+[01:18:34] Window. Okay. So now that the new one is
+[01:18:38] created close. And now I can edit this
+[01:18:41] instead. So overall right 1.2 and this
+[01:18:45] you see the the arrows here. If you want
+[01:18:47] to play with that
+[01:18:49] >> you can use these arrows. I never used.
+[01:18:51] >> Yeah.
+[01:18:53] >> So, okay. Now, we want to uh put this
+[01:18:56] new window instead of two, but to add
+[01:18:59] and [snorts]
+[01:19:02] if I slide over the top should be okay.
+[01:19:11] So gy
+[01:19:15] gy
+[01:19:22] this is okay. Z Y.
+[01:19:38] Yeah, this uh this blue thing that goes
+[01:19:40] around in the wrong place is probably
+[01:19:42] not so helpful. Okay, all the windows
+[01:19:45] are placed. We can I save. And now I can
+[01:19:48] I can put the the the roof on top. Of
+[01:19:52] course, there will be other things to to
+[01:19:54] do, but so this line is actually the the
+[01:19:58] outline of the of the roof.
+[01:20:01] >> Mhm.
+[01:20:06] >> The dot line, dash line.
+[01:20:07] >> Mhm.
+[01:20:08] >> So, it's relatively simple because we
+[01:20:11] also have the parametric roof available.
+[01:20:15] >> So, I know already that the the angle
+[01:20:17] the slope is 30°.
+[01:20:20] So uh we create a come here to the roof.
+[01:20:23] Where is the roof here? Roof tool. So
+[01:20:26] note roof type.
+[01:20:28] Let's create a roof.
+[01:20:30] >> For everyone who doesn't know how to
+[01:20:31] change to roof, it's extreme. It's
+[01:20:33] important to press long to long press on
+[01:20:36] that,
+[01:20:37] right? Because you don't get uh if you
+[01:20:40] press only once.
+[01:20:40] >> Slab hold roof.
+[01:20:43] >> Mhm.
+[01:20:44] >> Hold stair. There's also for the next
+[01:20:47] session we have a set to create. So now
+[01:20:50] that the roof tool is set. So I come
+[01:20:53] here roof arrow I don't know 30°
+[01:20:58] bar roof. This one doesn't change much
+[01:21:00] but hip gable roof is fine. Roof
+[01:21:04] representation. Okay. Close. Uh roof
+[01:21:08] it's really easy. Let's make sure
+[01:21:13] this one add.
+[01:21:16] And I have a roof already made.
+[01:21:19] Of course, I didn't I didn't select the
+[01:21:20] right container, but I can do this now.
+[01:21:26] I come here uh F1
+[01:21:29] to be R1 to be R1. Okay. So now that the
+[01:21:34] the roof is in the right place, let's
+[01:21:36] set it to
+[01:21:38] uh GZ to set it at the right height. So
+[01:21:41] seven. How to edit the roof? Is
+[01:21:44] relatively easy. So we press tab and
+[01:21:47] then offs the the four vertices of this
+[01:21:50] current roof. So a you can see the green
+[01:21:53] lines like a poly line identifying like
+[01:21:56] a slab. So uh pressing two I can select
+[01:22:00] the the edge I want to move. gx
+[01:22:06] gx and then I can set this one gy
+[01:22:10] and this gy of course for my far more
+[01:22:14] complex. If I press tab now the roof is
+[01:22:18] like this but my roof is has two cables.
+[01:22:22] So I come into
+[01:22:25] into geometry materials. I can go to
+[01:22:27] roof parametric and I want to set the
+[01:22:30] slope angle to 30°
+[01:22:33] and immediately has been generated. But
+[01:22:37] these two short sides are gabled. So I
+[01:22:40] come into edit. I select this tool
+[01:22:45] set g cable roof angle
+[01:22:48] and I select this and I do the same. And
+[01:22:51] now our roof is the way we want it.
+[01:22:55] >> Solid. the very last bit of our uh job.
+[01:23:01] If I if I move this uh for instance, if
+[01:23:03] I create a wall here,
+[01:23:07] let's set S1 at default wall
+[01:23:13] uh wall
+[01:23:16] add
+[01:23:18] one.
+[01:23:22] I just want to
+[01:23:25] set these and these to the same
+[01:23:28] alignment on the on the x-axis.
+[01:23:33] Okay. So when I have this one, let me
+[01:23:35] let me extend it to full length like
+[01:23:40] this one. And I want to so E to extend
+[01:23:45] it to the height to the top and and
+[01:23:48] shift E to extend it to the sides.
+[01:23:51] So by positioning the 3D cursor but the
+[01:23:55] nice thing about this I I sect this and
+[01:23:57] this shift E and it cuts off the
+[01:24:01] >> nice.
+[01:24:02] >> So now now
+[01:24:04] I think this one if you like closes the
+[01:24:08] this session. What do you think?
+[01:24:11] >> Yeah. Well done. Thank you so much.
+[01:24:13] Great. You said that uh we have to do uh
+[01:24:16] something on a on a stair. Stair takes a
+[01:24:18] bit of time to do that. Well, to
+[01:24:21] complete this one. Yes. The stair. Let
+[01:24:23] me let me show you the
+[01:24:24] >> and maybe other details. Yeah. Maybe we
+[01:24:25] can look on the
+[01:24:26] >> Yeah. Yeah. Then we have to do the Okay.
+[01:24:30] The If you like I was like there are so
+[01:24:32] many things.
+[01:24:32] >> For sure. For sure.
+[01:24:33] >> Like attributes, properties, quantities,
+[01:24:36] we can set.
+[01:24:37] >> So we have to do another session then we
+[01:24:39] are going to do that or if
+[01:24:40] >> the plastering the covering for instance
+[01:24:42] the internal plastering, external
+[01:24:44] plastering, flooring and scaring.
+[01:24:46] >> So there are so many things to do if you
+[01:24:48] like.
+[01:24:48] >> Okay. Sure. Then we we we stop here and
+[01:24:51] then we continue from where we left.
+[01:24:53] Okay. Maybe you can note in your
+[01:24:55] document to know where we left so we
+[01:24:57] don't uh
+[01:24:58] >> I save the I save the file and I I put
+[01:25:01] the check mark next to the
+[01:25:03] >> Okay.
+[01:25:03] >> After that please book another call uh
+[01:25:05] sometimes towards the end of this week
+[01:25:08] if you can or or after that.
+[01:25:09] >> Yeah. Yeah. Sure. We can do the next
+[01:25:11] next uh Saturday if you like. Okay.
+[01:25:14] Let's let's look at your agenda first.
+[01:25:16] >> Yeah. Yeah. Yeah. Look, because next
+[01:25:17] week
+[01:25:19] so uh but this this uh this Saturday
+[01:25:21] works.
+[01:25:22] >> Thank you so much, Stefano. I
+[01:25:25] >> really I hope it was useful.
+[01:25:26] >> I can't wait to It is very useful. I
+[01:25:29] can't wait to replicate what you did
+[01:25:30] here.
+[01:25:31] >> Anytime.
+[01:25:32] >> Thank you so much.
+[01:25:32] >> It's much better, by the way. Much
+[01:25:34] better for me to even though there are
+[01:25:36] so many mistakes and stuff, but at least
+[01:25:38] I don't have to when you do editing and
+[01:25:41] record the video is for me is a
+[01:25:43] disaster. I'm not meant for you are good
+[01:25:44] at this. I'm not I'm not sure.
+[01:25:46] [laughter] It takes
+[01:25:47] >> a lot of work behind that. But again,
+[01:25:48] like I
+[01:25:49] >> you would have taken me the whole day.
+[01:25:50] >> I enjoyed this uh this session. It it's
+[01:25:53] it's nice and I think like it's good
+[01:25:55] because we get also to cover things that
+[01:25:57] maybe you would not for think about and
+[01:25:59] >> yeah we didn't do profiles for the
+[01:26:02] extrusion profile for beams or columns.
+[01:26:04] In fact in a traditional way they should
+[01:26:06] be columns it should be beams
+[01:26:08] >> and that will be probably next time we
+[01:26:10] can do that.
+[01:26:11] >> Yeah for sure. Okay.
+[01:26:12] >> Thank you so much for uh today. It was
+[01:26:14] great. Okay.
+[01:26:14] >> And see you next time.
+[01:26:16] >> Talk to you soon.

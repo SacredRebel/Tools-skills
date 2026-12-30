@@ -1,0 +1,62 @@
+# Moving the Model Into Place  [00:52:15 - 00:55:31]
+[00:52:15] Um I want to select all the elements.
+[00:52:17] Let's say
+[00:52:21] everything is selected now as an
+[00:52:23] elements seven.
+[00:52:26] Show this again.
+[00:52:30] Uh so
+[00:52:32] GB to get the anchor point.
+[00:52:43] I have to hold
+[00:52:46] alt and now they are not moving.
+[00:52:51] This is convenient. I want to show the
+[00:52:54] how to move everything to this one. So I
+[00:52:56] collect house everything in the house.
+[00:53:00] Alt arrow to select them all.
+[00:53:03] Let me move this one. So I I use one
+[00:53:06] reference like this corner. GB
+[00:53:13] shift Z not to move anything around. And
+[00:53:16] now it's supposed to be in place. Yes.
+[00:53:21] I hope I didn't mess up too much. But
+[00:53:23] essentially now we move the everything
+[00:53:25] into our final uh arrangement. So the
+[00:53:29] 000 is in the right corner as per the
+[00:53:31] drawings. These are the original
+[00:53:33] drawings in I could have used this one
+[00:53:36] and shift it and but show because but I
+[00:53:39] think this is quick. Now now that this
+[00:53:43] is uh in the right place hopefully
+[00:53:48] S1 yes we can also toggle visualize
+[00:53:52] toggle the various things. So if I want
+[00:53:55] to hide I can
+[00:54:00] hide
+[00:54:02] there's now a change there's a proposal
+[00:54:04] to to have the these particular icons
+[00:54:07] even here. So there is a new a new
+[00:54:11] option if but it's not official yet
+[00:54:13] where you can import
+[00:54:16] you go to edit preferences and addons
+[00:54:20] bonsai and then you have extras and
+[00:54:23] container high show isolate. So if I can
+[00:54:26] select here and I click here there
+[00:54:28] should be something here. Do you see now
+[00:54:31] the iconsh?
+[00:54:33] So if I want to show it I I select this
+[00:54:36] one. If I want to hide it, it doesn't
+[00:54:38] work.
+[00:54:40] Al maybe, I don't know. So, but again is
+[00:54:43] a at the moment is a let's say
+[00:54:45] experiment.
+[00:54:47] So, I wouldn't go. But I was just trying
+[00:54:49] to
+[00:54:53] Let's remove it. Now, they disappeared.
+[00:54:55] So, if I want to to toggle
+[00:54:59] on off the the ground floor where we
+[00:55:01] have the the walls, I come here and alt
+[00:55:06] and it doesn't work. I don't know what
+[00:55:09] happens.
+[00:55:12] So I select the all the elements in
+[00:55:14] ground like this. Okay.
+[00:55:16] Set to hide all the listed item. Now it
+[00:55:21] works.
+[00:55:22] Okay.
+[00:55:25] Now I can also isolate them.

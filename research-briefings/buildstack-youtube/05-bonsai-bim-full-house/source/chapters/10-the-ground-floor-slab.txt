@@ -1,0 +1,174 @@
+# The Ground Floor Slab  [00:27:25 - 00:36:42]
+[00:27:25] that's uh let's go to now to the walls.
+[00:27:28] So, uh, I want to show the
+[00:27:32] I want to show the
+[00:27:36] So, we did the the yellow thing and now
+[00:27:39] we do the starter walls. No, the
+[00:27:41] foundation walls. So, the foundation
+[00:27:43] walls will be 70 cm tall and they will
+[00:27:48] run at at the center of the of the
+[00:27:50] footing. So, the wall it's um
+[00:27:54] it's a 20 cm w. Okay. In this case, I
+[00:27:57] want to use a solid world.
+[00:28:01] So, we have the wall tool
+[00:28:05] and I create another wall. I this one
+[00:28:09] create a wall, but it automatically
+[00:28:12] did this. Uh, let me Okay, let me not
+[00:28:17] quick create a wall type. I want to go
+[00:28:18] here and create a new wall type. So
+[00:28:22] let's say wall uh I don't know uh 200s
+[00:28:25] as in solid uh element tool solid
+[00:28:29] vertical layers for walls I use vertical
+[00:28:31] layers okay so this is but the the layer
+[00:28:35] the thickness hasn't been set so by
+[00:28:37] default is 10 cm so I close I select the
+[00:28:40] wall from here I can set it in many
+[00:28:42] other ways but I sect it from here
+[00:28:45] I go to geome materials as I did before
+[00:28:48] and I set the point
+[00:28:53] Okay. Now seven to look from the top. I
+[00:28:58] want to follow these guidelines. No to
+[00:29:00] to set the
+[00:29:03] so the world the tool is selected here.
+[00:29:06] Add or I can also use a shift a shift a
+[00:29:10] and I I put the first one. Now uh I
+[00:29:14] always use constraints when possible
+[00:29:16] because it's like it's more let's say
+[00:29:19] accurate. Now you see the wall now that
+[00:29:21] the origin is offset from the center. So
+[00:29:25] what after the first one is created I
+[00:29:27] can come here and use center and offset
+[00:29:30] walls. Now all the walls I'm going to
+[00:29:33] create are set on the center which so I
+[00:29:35] can follow the the center line of the on
+[00:29:37] my drawing.
+[00:29:39] Now the the wall is here and the height
+[00:29:42] is a bit too much. So 7.
+[00:29:46] Now the wall went to of course I didn't
+[00:29:49] I didn't use the this one. So now F1 set
+[00:29:53] default.
+[00:29:55] So when I now create a wall again
+[00:29:59] add
+[00:30:02] a X to constrain on the X-axis.
+[00:30:06] Now the wall went right to the point
+[00:30:09] where it's okay. So let's quickly finish
+[00:30:12] up the the walls. We can um select the
+[00:30:16] wall here. E with the E we extend to the
+[00:30:20] wall. Make sure that either the wall or
+[00:30:22] this multi-object tool are selected.
+[00:30:24] Once the first wall is selected is
+[00:30:26] relatively easy. I can use the
+[00:30:29] the grids to multi to duplicate. So uh
+[00:30:33] sh um so I do shift D to duplicate and
+[00:30:37] then uh uh Y to constrain and then I go
+[00:30:40] to the um I use the grid line. Okay. Now
+[00:30:45] it did not uh so G B
+[00:30:51] Y and Okay. So I I should have done
+[00:30:55] this. So shift D
+[00:30:58] Y
+[00:31:00] B
+[00:31:02] and B. Okay. Now everything is in line.
+[00:31:08] Shift B to
+[00:31:11] Y.
+[00:31:14] I didn't do it properly.
+[00:31:19] GB
+[00:31:21] Y. Okay,
+[00:31:24] the this is done. So, um that's the
+[00:31:29] shift R, shift R, shift R, shift R. So,
+[00:31:32] shift D is free. Shift uh I can put it
+[00:31:37] here. Shift R gy
+[00:31:41] 7 to get it from the top. Now this is
+[00:31:45] the the junction. You can see that the
+[00:31:47] junction is uh there are two options
+[00:31:49] here. So if you want the miter, this is
+[00:31:52] called the miter.
+[00:31:54] You press the two volts shift Y. It
+[00:31:58] doesn't work because I didn't select
+[00:32:00] this. One and two. Shift Oh, sorry. One
+[00:32:05] and two. Shift Y. Hey, shift Y. It
+[00:32:09] doesn't work. I'm very sorry about this,
+[00:32:12] but I don't know why it didn't work. So,
+[00:32:15] let me let me do this. Shift E.
+[00:32:21] Shift D. Not shift Y. Shift E.
+[00:32:25] So, this is the meta wall. if you like I
+[00:32:30] prefer the the head junction joint
+[00:32:35] because it calculates the the quantities
+[00:32:37] in a better way.
+[00:32:40] So I I have the actual length of the
+[00:32:42] wall.
+[00:32:44] But that that's a if for probably for
+[00:32:47] architectural purposes you want to use
+[00:32:49] the
+[00:32:50] the shift
+[00:32:54] uh
+[00:32:56] the shifty for
+[00:32:58] >> Yeah. So you say that if if we cut the
+[00:33:02] then uh then the quantities are getting
+[00:33:04] affected by that. But uh like just do it
+[00:33:06] what you think is better for quantities
+[00:33:08] to be honest. Also uh when the the walls
+[00:33:11] if they are made of concrete and they
+[00:33:13] are casted like this most of the time
+[00:33:15] they are going to be casted like
+[00:33:17] straight I guess and
+[00:33:20] or yeah
+[00:33:23] >> no sorry I didn't get the the casting
+[00:33:25] one the casting part
+[00:33:27] >> I mean like uh they are not getting cast
+[00:33:29] with angle
+[00:33:31] >> no
+[00:33:32] >> they're getting cast straight
+[00:33:33] >> a single pour or like yeah as you
+[00:33:37] pointed I said so the last
+[00:33:40] >> it depends I think there are different
+[00:33:41] uh approaches but yeah I think like if
+[00:33:44] if you're aware of uh
+[00:33:46] >> given the given the height yes but most
+[00:33:50] most of the times for this single
+[00:33:51] bungalow let's say you can also
+[00:33:53] sometimes people use solid blocks
+[00:33:56] >> concrete made
+[00:33:57] >> so shift dx and we come here
+[00:34:03] and we adjust uh so the wall gx sometime
+[00:34:07] times is a bit so GX.
+[00:34:12] Okay. GB
+[00:34:14] X
+[00:34:17] the the
+[00:34:20] GB where is it X I can and then I okay
+[00:34:25] on the at the end of the of the grid is
+[00:34:28] okay it can snap other than that will be
+[00:34:30] sometimes it's not easy
+[00:34:33] um
+[00:34:35] GB
+[00:34:38] Y okay it's the
+[00:34:46] a bit. There's a bit of
+[00:34:49] Okay,
+[00:34:51] last one. Shift DX
+[00:34:54] uh here.
+[00:35:04] This is not actually up to here. It's up
+[00:35:07] to here.
+[00:35:13] Let me turn off this one because it's
+[00:35:15] now disturbing.
+[00:35:18] Okay, now I can see all the joints. I I
+[00:35:22] need the wall here.
+[00:35:24] Shift DX and let me
+[00:35:31] There's a one trick. If you want to
+[00:35:32] position for instance this wall at the
+[00:35:34] center of this, what I normally do is GB
+[00:35:37] and I grab the the center part with the
+[00:35:39] triangle and then I move it on the
+[00:35:42] X-axis and I come here at the first A
+[00:35:47] and the second A. So this position this
+[00:35:49] into into the center
+[00:35:51] A.
+[00:35:53] I don't know whether that makes sense,
+[00:35:54] but the A is a is quite a nice trick.
+[00:36:00] So E, I'm shortening. So I do it again.
+[00:36:03] GB to get the center. X to constrain
+[00:36:07] along the So I I hover on the on the
+[00:36:10] vertex. A A A.
+[00:36:14] And now I can I can extend this to point
+[00:36:18] where I want. I think we are done.
+[00:36:21] Almost.
+[00:36:27] That's it. So
+[00:36:34] nice. Let's save it.

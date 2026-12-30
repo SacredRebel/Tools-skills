@@ -1,0 +1,123 @@
+# Cutting an Excavation  [00:10:56 - 00:17:15]
+[00:10:56] the terrain. So, we can also simulate
+[00:10:58] some level of excavation which could be
+[00:11:00] uh convenient. Uh so I I just add one
+[00:11:06] element like a blend element. So as as a
+[00:11:09] a mesh and a cube. So here's a cube and
+[00:11:14] look at it cube from the top. So, gx to
+[00:11:17] move it on the x-axis. And I am try to
+[00:11:22] gx
+[00:11:24] uh uh okay gy
+[00:11:30] and then a tab to and shift z to open to
+[00:11:35] go into wireframe mode. So I can select
+[00:11:37] all the
+[00:11:39] all the vertices. So why am I doing
+[00:11:43] this? so that I can have the
+[00:11:49] uh maybe be a more accurate gx.
+[00:11:52] Okay, now that I have this done, it's a
+[00:11:55] it's a geometry that works in I select
+[00:11:59] one numpad want to look at it from the
+[00:12:01] front. So, G Z and I have it. So, GB to
+[00:12:06] select the vertx Z. I use a lot of uh
+[00:12:09] keyboard shortcut. I hope it's fine. So
+[00:12:13] once the element is been selected, shift
+[00:12:15] Z to get back to the view. So I have
+[00:12:18] this one. I want to create an opening an
+[00:12:20] escalation and I get in a minute I get
+[00:12:23] why I get to the point why. So I select
+[00:12:26] this one and add element and then
+[00:12:28] geographical element instead I use a
+[00:12:32] feature element. So cut
+[00:12:36] base excavation is the predefined type.
+[00:12:38] So I select a geographic element where
+[00:12:40] I'm going to dig through. No. And then I
+[00:12:43] I I use the test seleation from object.
+[00:12:46] And I select the
+[00:12:50] uh the the thing is I can use it here.
+[00:12:55] Where is it? Um
+[00:12:58] sorry. Yeah. Just a second. Is it? Okay.
+[00:13:01] Now I can see add element
+[00:13:07] geographical
+[00:13:08] custom script object and I select this
+[00:13:12] one. Now that this is this is uh
+[00:13:15] selected
+[00:13:18] and for some reason it went back to the
+[00:13:21] object
+[00:13:23] cube. Okay. Okay. And it gives me error.
+[00:13:27] I don't know why it was working 10
+[00:13:29] minutes ago. So uh there is let me let
+[00:13:33] me do this another way. So element base
+[00:13:35] excavation uh custom custom. Okay. Now
+[00:13:41] that I have the custom this one
+[00:13:45] tab
+[00:13:47] and I can
+[00:13:51] I can enlarge I I just
+[00:13:56] Oh, and it doesn't work because I have
+[00:13:59] So I'm very sorry about I I I did this
+[00:14:02] uh I did this. Okay, just to show the
+[00:14:05] the the feature not to There you go. So
+[00:14:09] this is the excavation. Why am I doing
+[00:14:11] this? Because this model we're doing
+[00:14:13] probably in the at the end we want to
+[00:14:16] extract some quantities. So the reason
+[00:14:18] why I'm showing this because of course
+[00:14:20] pressing alt O I can select this is the
+[00:14:24] excavation that can be calculated not in
+[00:14:28] shell but in blender and now I have the
+[00:14:30] excavation value this I can use in the
+[00:14:32] in the BQ.
+[00:14:34] So and then there will be other other
+[00:14:36] things that you add but I think as as a
+[00:14:38] starting point I don't know whether
+[00:14:40] people like it or less but this will be
+[00:14:43] will be useful for for
+[00:14:45] >> of course I think it's extremely useful
+[00:14:46] actually uh one thing one note that I
+[00:14:49] have here is that you took like a square
+[00:14:53] or like a rectangle excavation right how
+[00:14:56] do we handle this when we have uh
+[00:14:58] something that is not so regulated so so
+[00:15:01] easy to
+[00:15:01] >> you press good question so you press the
+[00:15:03] space bar to see that to toggle the
+[00:15:06] edit.
+[00:15:06] >> So once you select this, you will notice
+[00:15:09] that the this is the the geographic
+[00:15:12] detail.
+[00:15:13] >> Mhm.
+[00:15:14] >> And now that is an alt O
+[00:15:17] alt O to toggle the to visualize if
+[00:15:21] there are some openings. Okay. This the
+[00:15:23] same with the walls and other elements.
+[00:15:25] It's not just specific for but once you
+[00:15:28] press you click on auto also this the
+[00:15:31] networks is now visible. So is not a
+[00:15:35] geometry that shows as as a as a an
+[00:15:39] object but it's an object representing a
+[00:15:41] void. Now you your question is okay go
+[00:15:45] into edit mode. So I can if I want to
+[00:15:48] select this one GY I can I can move it
+[00:15:51] GX. I can press CtrlR and I add one more
+[00:15:57] uh vertx G and I select it where I want
+[00:16:01] G and I select it here for instance.
+[00:16:03] Let's add one here just to uh gy
+[00:16:12] and this one perhaps GX. Let's say we
+[00:16:16] have this. So when I press tab again, oh
+[00:16:20] now this the the shape of this uh
+[00:16:23] foundation has been done in a in a funny
+[00:16:25] way. But this is I think this is what
+[00:16:27] you were you were asking for. So I show
+[00:16:31] alt O tab.
+[00:16:34] So G and then I can move it to where I
+[00:16:37] want. So grab G.
+[00:16:41] Grab G.
+[00:16:46] If I uh Ctrl X to Ctrl X2, now I if I if
+[00:16:52] I press the the space bar again, now the
+[00:16:55] the shape has changed. When I press uh
+[00:16:58] alt O, it goes back to the point where
+[00:17:00] we were supposed to be. Okay. So now
+[00:17:03] that I want to for as I said I want to
+[00:17:06] show the the
+[00:17:09] excavation is here and these are the
+[00:17:11] quantities.
+[00:17:13] Now let's uh if you like we can we can

@@ -1,0 +1,170 @@
+# Walls Around the Slab  [00:41:36 - 00:48:55]
+[00:41:36] follow the ground floor slab on grade is
+[00:41:38] part of the foundation.
+[00:41:40] Not always but generally. So we make
+[00:41:43] sure that the F1 is selected. It will go
+[00:41:45] down because F1 is at the at the minus
+[00:41:48] 9. But then we can lift it up. So seven
+[00:41:53] for the top view. The slab is selected.
+[00:41:56] Add
+[00:41:58] one
+[00:41:59] two. As you can see without
+[00:42:05] a X
+[00:42:08] done. So now this slab as you can see
+[00:42:12] the slab the origin is at the top. So we
+[00:42:14] want to have this one as zero.
+[00:42:18] So uh n to visualize this zero.
+[00:42:25] So the now the slab is on place. Now
+[00:42:28] there is an advant advantage because we
+[00:42:30] have the slab. So the the walls we can
+[00:42:33] create the walls in a very nice
+[00:42:35] convenient way. Since the external walls
+[00:42:37] let's look at the at the drawing again.
+[00:42:40] Since the standard walls are basically a
+[00:42:43] perimeter around the slab, they work as
+[00:42:46] a perimeter around the slab. They are
+[00:42:48] easy to to create.
+[00:42:52] So first we we need to say I want to use
+[00:42:55] a different type of
+[00:42:57] wall be like a hollow block for instance
+[00:43:01] concrete but not solid but hollow. Uh so
+[00:43:06] I go I select the wall again but I
+[00:43:08] create another one
+[00:43:10] is 200 still. So I can duplicate
+[00:43:14] this type and change the the name. So
+[00:43:18] there will be wall uh 200 I don't know H
+[00:43:22] just to say that this is a hollow type
+[00:43:25] but and this is something very annoying.
+[00:43:30] So wall it's created.
+[00:43:34] I don't know why all this uh
+[00:43:38] problems. So the the the the 200 H.
+[00:43:42] Let's close it and select it from here.
+[00:43:47] So we have two H and S. S is the one we
+[00:43:50] use for the foundation solid. So now we
+[00:43:52] want to create another material
+[00:43:56] and we call it a concrete um CMU. So
+[00:44:00] like uh
+[00:44:03] materials
+[00:44:06] create a new one. Let's say wall uh 6 in
+[00:44:11] color
+[00:44:14] and this is blocks.
+[00:44:21] Once you create the material, we have a
+[00:44:23] blocks. So this material I want to
+[00:44:24] assign to the to the wall. So the wall
+[00:44:27] here is selected selected. So I come
+[00:44:30] here and I instead of unknown now we
+[00:44:33] have wall
+[00:44:36] save and okay.
+[00:44:39] Now select the wall selected. These are
+[00:44:42] selected and everything instead of um I
+[00:44:45] can just select the slab and I press
+[00:44:48] shift A. And let's see if the magic
+[00:44:50] happens.
+[00:44:52] It did, but it created the walls in a
+[00:44:54] different place. So it created the walls
+[00:44:57] in the
+[00:45:00] in the basement [laughter] in the
+[00:45:02] foundation
+[00:45:02] >> because we have because
+[00:45:06] Yes. So I I I make this mistake
+[00:45:09] basically on regular basis. So
+[00:45:12] >> that's very good because we don't need a
+[00:45:14] perfect uh tutorial. We need something
+[00:45:16] uh real and this is going to happen.
+[00:45:19] >> Yeah. In real life especially me I
+[00:45:20] always forget things. So
+[00:45:21] >> it's not only like this will happen and
+[00:45:23] it's very good for people to know what
+[00:45:25] they are going to do what they can do
+[00:45:26] when this happens right
+[00:45:27] >> when they find themselves in a
+[00:45:28] particular situation. Yes. Which is very
+[00:45:31] often. So I select the the container G1
+[00:45:34] and then I set the F and also since the
+[00:45:37] wall is selected formally before I I set
+[00:45:41] the wall to 7 to 70 cm now it's 2.7
+[00:45:47] and now since I selected again the slab
+[00:45:50] and the wall is selected shift A and
+[00:45:54] shift A and now the walls are correctly
+[00:45:56] positioned. Okay.
+[00:45:59] But the accurate position at the at the
+[00:46:01] different level for some
+[00:46:02] >> uh Stefano just one second.
+[00:46:05] >> Uh can you show me how we do this
+[00:46:07] without using shortcut? How we add the
+[00:46:09] walls without where is this uh this
+[00:46:12] button so that in case somebody doesn't
+[00:46:14] the shortcut doesn't work.
+[00:46:16] >> Okay. Let me see. So uh again
+[00:46:19] >> two two very important things here. We
+[00:46:20] have to be on the wall tool uh in the
+[00:46:23] toolbar and we have to select the slab
+[00:46:25] and after that
+[00:46:27] >> yeah I think if you press N we get there
+[00:46:29] you have to press N I think
+[00:46:33] and then tool
+[00:46:36] >> yeah wall tool uh
+[00:46:40] add the tools I don't I don't I never
+[00:46:42] use this one so so basically
+[00:46:44] >> uh there should be showing some there
+[00:46:48] you go
+[00:46:50] >> see if I select the slab,
+[00:46:52] but I need to select the wall. And now
+[00:46:54] we have the add.
+[00:46:55] >> Uh-huh. Okay.
+[00:46:56] >> Okay.
+[00:46:57] >> Press. And let's see what's happening.
+[00:46:59] >> Uh, so no. If I select the the tool, of
+[00:47:02] course, I have the the wall some.
+[00:47:04] >> Yeah. But then you have to snap it. I
+[00:47:05] mean, how do you add like around because
+[00:47:08] that used to be a button.
+[00:47:09] >> I think we we should have something on
+[00:47:10] top here. Let me see. Let me try.
+[00:47:12] >> Yeah.
+[00:47:13] >> Um, if I select and then the wall is
+[00:47:16] selected. Let me see. Add element. is
+[00:47:19] not that one.
+[00:47:20] >> No, it's not this one.
+[00:47:21] >> That will add just an element.
+[00:47:23] >> The because the slab is you see by
+[00:47:26] selecting the wall now the wall is
+[00:47:28] selected. But if I select the slab, it
+[00:47:30] comes to edit slab edit tools.
+[00:47:33] >> Ah, okay. So that's why
+[00:47:34] >> so
+[00:47:35] >> but I remember at some point it was I've
+[00:47:37] seen also that there but yeah like so
+[00:47:40] shift a what you press on
+[00:47:42] >> always a shift a to add them add is
+[00:47:45] always that. So in this particular case
+[00:47:47] if you select a slab it automatic
+[00:47:51] semi-automatically let's say generated
+[00:47:53] these walls around the slab.
+[00:47:54] >> Yeah because that's exactly what I
+[00:47:56] remember there used to be a button uh
+[00:47:58] and it was written on it like add walls
+[00:48:01] around
+[00:48:02] >> the compos. No. Um, but to be honest, to
+[00:48:05] be honest, I don't I don't know
+[00:48:08] >> this part. I don't know. I will I will
+[00:48:09] shift.
+[00:48:10] >> It's okay. It's okay.
+[00:48:12] >> And now the the the walls have come to a
+[00:48:16] a different
+[00:48:18] 09 even though the we selected the G1
+[00:48:23] which is zero. So we need to be patient
+[00:48:25] a bit. So select one wall and select all
+[00:48:28] the walls.
+[00:48:29] By the way, I saw that the levels don't
+[00:48:31] have the the right uh elevation. I think
+[00:48:34] you didn't set you have menu with zero.
+[00:48:37] Still
+[00:48:37] >> G1 is zero.
+[00:48:39] >> Yeah. R1 R1 also zero.
+[00:48:42] >> Uh roof I don't know 2.7.
+[00:48:45] >> Yeah,
+[00:48:49] good.
+[00:48:50] >> Okay,
+[00:48:50] >> thank you.
+[00:48:51] >> I I just lift up the the walls. Yeah. So

@@ -1,0 +1,1773 @@
+[00:00:00] I prepared a small uh
+[00:00:02] a small list of the things we are going
+[00:00:05] to deal with today. Essentially we
+[00:00:09] we are showing uh the the modeling of
+[00:00:12] the small building. A small building is
+[00:00:14] a is I I chose a particularly let's say
+[00:00:18] famous one which is the it's called FJK.
+[00:00:24] It's the same building that you can open
+[00:00:26] um from the web page of
+[00:00:30] open shell. So I don't know whether
+[00:00:32] Petro you recognize this uh building.
+[00:00:34] >> Yeah, it's from the car institute I
+[00:00:37] think the
+[00:00:38] >> correct correct the sample models. I
+[00:00:40] never use the drawings but only the
+[00:00:42] models. So
+[00:00:42] >> no no I I I made these drawings this
+[00:00:44] morning. Ah, okay. The drawing was
+[00:00:47] already it was already.
+[00:00:49] >> No, no. I just sketch up I just sketch
+[00:00:51] up some uh possible for us to have a
+[00:00:54] reference you know when we we start
+[00:00:56] modeling instead of starting.
+[00:00:58] >> What do you use? What tool do you have
+[00:00:59] here? QAD.
+[00:01:01] >> Q card. Yes. I know no longer use uh uh
+[00:01:04] I mean my colleagues of course they use
+[00:01:05] C3D. I no longer use auto cut.
+[00:01:08] >> I only use Q card.
+[00:01:11] >> Okay. for my for what I have to do what
+[00:01:12] I I need to do actually as a Q card is
+[00:01:14] more than sufficient
+[00:01:16] >> but it's not [clears throat]
+[00:01:17] is it free is Q card free
+[00:01:19] >> there is a free it's uh let's say 90% of
+[00:01:22] the features are available
+[00:01:24] >> there are a few features like importing
+[00:01:26] DWG and there are a few things that I
+[00:01:29] need to pay but it's a it's a the
+[00:01:31] payment is not like a yearly payment or
+[00:01:34] stuff you pay once and is 30 €4.
+[00:01:38] >> Wow.
+[00:01:38] >> So it's it's very affordable. [laughter]
+[00:01:40] Yeah,
+[00:01:41] >> therefore it doesn't do massive I mean
+[00:01:44] if the the drawing is particularly
+[00:01:46] complex let's say it struggles but uh
+[00:01:49] for for me to have something like editor
+[00:01:52] like uh to prepare something to import
+[00:01:55] >> is uh is okay it's more than okay
+[00:01:57] actually
+[00:01:57] >> amazing
+[00:01:58] >> okay then I can import a DXF I can
+[00:02:00] export SVG I can export the PDF it's
+[00:02:03] it's quite a useful tool now uh so this
+[00:02:06] is the house we are going to do the at
+[00:02:09] the moment I didn't put any any
+[00:02:11] structured
+[00:02:13] elements like uh we only have slabs and
+[00:02:16] uh and the
+[00:02:19] and I want to show it on what I did
+[00:02:21] already because it's like let me let me
+[00:02:24] load it for you. Uh I think this is the
+[00:02:27] house. Okay.
+[00:02:28] >> Mhm.
+[00:02:28] >> So this is the house once finished
+[00:02:31] or the building rather. So this is what
+[00:02:33] you download from the internet uh in the
+[00:02:36] in the sample accessible from the main
+[00:02:39] page. Okay. So now that we have the
+[00:02:42] house we can start a new project. So I
+[00:02:44] start a new project. I select the 4x3
+[00:02:46] and then I explain you why because we
+[00:02:48] have certain classes available in this
+[00:02:50] particular format. Now we have also the
+[00:02:53] chance to select the kilogram that would
+[00:02:56] be useful for quantities purpose and the
+[00:02:58] unit for me is like they if we want to
+[00:03:00] use a time schedule. So then I create
+[00:03:03] the model and here we are. This is the
+[00:03:07] the opium page where we have a few
+[00:03:09] things. Normally what I do is to have um
+[00:03:14] I prepare beforehand something that
+[00:03:16] could be useful. I'm not sure that you
+[00:03:19] want to talk about this but this is
+[00:03:21] these are the the elements once I go
+[00:03:23] through the drawings I prepare a small
+[00:03:26] table I believe you can see it the table
+[00:03:30] okay the table with the with the all the
+[00:03:32] elements and the various attributes
+[00:03:36] naming and stuff so that would be uh
+[00:03:39] helpful for me to pre-prepare the
+[00:03:42] elements and the way the IFC classes are
+[00:03:44] going to be set out later so I don't
+[00:03:47] have to go too much uh astray for from
+[00:03:51] what I want to do. So let's go back to
+[00:03:54] this u and the first thing I want to do
+[00:03:57] is um let's see the so the check the
+[00:04:00] reference um drawing which I showed you
+[00:04:03] now I showed you the drawings the IC
+[00:04:05] schema will be 4x3 and we can go now
+[00:04:08] into the special composition units. So
+[00:04:11] in order to do that I I I quickly check
+[00:04:15] the the drawing and I can see I prepared
+[00:04:17] myself. We have a few levels here. So
+[00:04:20] the foundation level, the slab, the
+[00:04:23] ground floor slab, the first floor slab
+[00:04:25] and then there will be three levels that
+[00:04:27] I want to set up in in my in my model.
+[00:04:31] So I normally I will save this
+[00:04:35] immediately say project as and I I
+[00:04:37] select it somewhere. I'm I'm I'm
+[00:04:39] selecting as a as a my model. Let's say
+[00:04:43] my model is in a different window, but I
+[00:04:46] think you get it. So, let me see. So, I
+[00:04:49] set my model and save FC. Now, it's
+[00:04:52] saved. So, whenever I I I press Ctrl S,
+[00:04:55] it saves the IFC, not the brand model.
+[00:04:58] Huh.
+[00:04:58] >> Okay. Control S.
+[00:04:59] >> So, okay. Let's set up the the the the
+[00:05:04] stories. No. So, the building story. So
+[00:05:06] [clears throat] the first one is already
+[00:05:07] here. I normally call it and my but
+[00:05:09] that's my my preference let's say my my
+[00:05:13] way to do this. So it's G1 that the
+[00:05:15] second floor the first floor will be S1
+[00:05:17] as in story. So the first one is a
+[00:05:19] ground floor. I click on building. If I
+[00:05:21] go to too fast please let me know. Click
+[00:05:24] here. Story S1.
+[00:05:28] And why not? I also set the roof level
+[00:05:31] R1. R1. Okay. Now the the G1 is zero the
+[00:05:37] um and then I I need to add one more. So
+[00:05:40] which is the
+[00:05:42] I select the building then I select the
+[00:05:45] story and add F1 which is the foundation
+[00:05:48] level. Okay.
+[00:05:50] Now I have everything. So the foundation
+[00:05:52] level is uh is uh 90 minus 90.
+[00:06:00] Foundation levels minus 90. And then I
+[00:06:03] can
+[00:06:04] I double click on this one minus 90. I
+[00:06:08] work here in meters of course. And this
+[00:06:12] slab
+[00:06:14] will be at 2.7 + 22.9
+[00:06:18] 2.9 mters. I'm I'm using the same uh
+[00:06:21] dimensions of measurements that they can
+[00:06:23] find in the original model.
+[00:06:24] >> Mhm.
+[00:06:25] >> Now the roof level.
+[00:06:26] >> One quick thing. Um, do you have that uh
+[00:06:29] plugin that shows which key are you
+[00:06:33] pressing on
+[00:06:35] >> on screen or something?
+[00:06:36] >> Of course, of course.
+[00:06:37] >> If you have that, please enable it.
+[00:06:39] Screen.
+[00:06:40] >> No, I already Is he visible or you want
+[00:06:42] me to?
+[00:06:42] >> No, it's too small. Can you please
+[00:06:44] increase the font? Put it like 40. No,
+[00:06:46] no, no, no, no. 30. Something like that.
+[00:06:48] Much larger.
+[00:06:49] >> Okay.
+[00:06:50] >> 30. Just do 30.
+[00:06:51] >> 30.
+[00:06:51] >> Perfect.
+[00:06:52] >> It's busy.
+[00:06:53] >> Thank you very much.
+[00:06:55] >> Okay, you can see it now. Sorry, I
+[00:06:57] forgot.
+[00:06:57] >> No problem.
+[00:06:58] >> Okay, so let's let's go. Now we the
+[00:07:01] first thing to do is to we set up the
+[00:07:05] the levels the building of course will
+[00:07:07] be I don't know house or something like
+[00:07:09] that. Here is very very convenient
+[00:07:11] because many most of the editing can be
+[00:07:14] done directly on the on this panel.
+[00:07:16] Okay. So to import the DX F the one I
+[00:07:21] prepared already I go I select
+[00:07:23] collection. So all the imported uh ele
+[00:07:27] uh drawing will be insideed here. So
+[00:07:30] file import and then select autocad. To
+[00:07:34] have this one of course you have to have
+[00:07:36] the preferences uh get extension add-ons
+[00:07:41] and sorry get extension and you have
+[00:07:43] this um import auto card DXF DXF. Yeah.
+[00:07:47] Yeah. Auto DXF. DXF. No it doesn't
+[00:07:49] import a DWG DXF but you can easily
+[00:07:52] export it. So now the collection is
+[00:07:54] selected. Uh what I do is like import
+[00:07:59] autocard and then opens the autocard and
+[00:08:03] I go to the okay I have it here.
+[00:08:08] So this is my file I save today. I
+[00:08:10] import now it shows I press seven to go
+[00:08:14] top view on the numpad. And here I have
+[00:08:18] the the house with the elevations with
+[00:08:20] the section. Let me let me visualize
+[00:08:23] them. Select them. And as you can see
+[00:08:26] now is everything is in collection. So
+[00:08:27] if I want to turn on and off, I can do
+[00:08:29] it.
+[00:08:32] Okay. So um my my model will be here. So
+[00:08:36] the axis will be in 0 0 the origin of
+[00:08:39] the model. But I also prepared this for
+[00:08:42] the uh foundation. So let me quickly go
+[00:08:46] through the foundation and uh then we
+[00:08:49] move the foundations back to the the
+[00:08:51] place. Now why did I choose forex3?
+[00:08:54] Because
+[00:08:56] three has a chance to work with the
+[00:08:59] pattern field. I don't know whether this
+[00:09:01] will be part of this but it would be
+[00:09:02] useful to have. So I can I can quick
+[00:09:05] this is the what I would like to have as
+[00:09:07] outline of the terrain. It's very easy
+[00:09:09] to add a terrain. So let's say T tr I
+[00:09:13] always use the three letters to to
+[00:09:17] and then if I want to sorry add element
+[00:09:20] and I I don't do much I go to here on
+[00:09:23] the on the magnifying class and so
+[00:09:26] terrain and then immediately gives me
+[00:09:27] this option
+[00:09:28] >> terrain.
+[00:09:29] >> Mhm.
+[00:09:29] >> So terrain. So okay so the terrain is
+[00:09:32] selected the geometry will be a
+[00:09:34] horizontal layer can be anything else
+[00:09:36] but I select the horizontal layer. uh I
+[00:09:39] set okay now that the element has been
+[00:09:42] created
+[00:09:47] I can use it or my
+[00:09:51] I click on this uh multiobject tool
+[00:09:54] because terrain is not available here so
+[00:09:56] multiobject and I have it here and then
+[00:10:00] so I press on add and I I just place the
+[00:10:06] um so I even se the constrain pressing X
+[00:10:09] I can constrain not on the Y
+[00:10:14] sometimes the
+[00:10:16] >> the snapping not really working
+[00:10:17] >> the snapping is not probably that that
+[00:10:19] accurate but for this purpose I think
+[00:10:21] we're okay
+[00:10:22] >> so now I press N to visualize the level
+[00:10:25] so the the Z value of this one now is Z
+[00:10:29] but in my drawing uh the ground level is
+[00:10:32] minus 30
+[00:10:35] >> mh
+[00:10:35] >> so the zero level is actually the slab
+[00:10:38] the finish of this lap. So, let me let
+[00:10:41] me do this.
+[00:10:44] Uh, so I I select this one minus 30.
+[00:10:48] Now that the terrain is minus 30, what I
+[00:10:50] I'd like quickly to show you u to show
+[00:10:53] everybody actually is how to cut through
+[00:10:56] the terrain. So, we can also simulate
+[00:10:58] some level of excavation which could be
+[00:11:00] uh convenient. Uh so I I just add one
+[00:11:06] element like a blend element. So as as a
+[00:11:09] a mesh and a cube. So here's a cube and
+[00:11:14] look at it cube from the top. So, gx to
+[00:11:17] move it on the x-axis. And I am try to
+[00:11:22] gx
+[00:11:24] uh uh okay gy
+[00:11:30] and then a tab to and shift z to open to
+[00:11:35] go into wireframe mode. So I can select
+[00:11:37] all the
+[00:11:39] all the vertices. So why am I doing
+[00:11:43] this? so that I can have the
+[00:11:49] uh maybe be a more accurate gx.
+[00:11:52] Okay, now that I have this done, it's a
+[00:11:55] it's a geometry that works in I select
+[00:11:59] one numpad want to look at it from the
+[00:12:01] front. So, G Z and I have it. So, GB to
+[00:12:06] select the vertx Z. I use a lot of uh
+[00:12:09] keyboard shortcut. I hope it's fine. So
+[00:12:13] once the element is been selected, shift
+[00:12:15] Z to get back to the view. So I have
+[00:12:18] this one. I want to create an opening an
+[00:12:20] escalation and I get in a minute I get
+[00:12:23] why I get to the point why. So I select
+[00:12:26] this one and add element and then
+[00:12:28] geographical element instead I use a
+[00:12:32] feature element. So cut
+[00:12:36] base excavation is the predefined type.
+[00:12:38] So I select a geographic element where
+[00:12:40] I'm going to dig through. No. And then I
+[00:12:43] I I use the test seleation from object.
+[00:12:46] And I select the
+[00:12:50] uh the the thing is I can use it here.
+[00:12:55] Where is it? Um
+[00:12:58] sorry. Yeah. Just a second. Is it? Okay.
+[00:13:01] Now I can see add element
+[00:13:07] geographical
+[00:13:08] custom script object and I select this
+[00:13:12] one. Now that this is this is uh
+[00:13:15] selected
+[00:13:18] and for some reason it went back to the
+[00:13:21] object
+[00:13:23] cube. Okay. Okay. And it gives me error.
+[00:13:27] I don't know why it was working 10
+[00:13:29] minutes ago. So uh there is let me let
+[00:13:33] me do this another way. So element base
+[00:13:35] excavation uh custom custom. Okay. Now
+[00:13:41] that I have the custom this one
+[00:13:45] tab
+[00:13:47] and I can
+[00:13:51] I can enlarge I I just
+[00:13:56] Oh, and it doesn't work because I have
+[00:13:59] So I'm very sorry about I I I did this
+[00:14:02] uh I did this. Okay, just to show the
+[00:14:05] the the feature not to There you go. So
+[00:14:09] this is the excavation. Why am I doing
+[00:14:11] this? Because this model we're doing
+[00:14:13] probably in the at the end we want to
+[00:14:16] extract some quantities. So the reason
+[00:14:18] why I'm showing this because of course
+[00:14:20] pressing alt O I can select this is the
+[00:14:24] excavation that can be calculated not in
+[00:14:28] shell but in blender and now I have the
+[00:14:30] excavation value this I can use in the
+[00:14:32] in the BQ.
+[00:14:34] So and then there will be other other
+[00:14:36] things that you add but I think as as a
+[00:14:38] starting point I don't know whether
+[00:14:40] people like it or less but this will be
+[00:14:43] will be useful for for
+[00:14:45] >> of course I think it's extremely useful
+[00:14:46] actually uh one thing one note that I
+[00:14:49] have here is that you took like a square
+[00:14:53] or like a rectangle excavation right how
+[00:14:56] do we handle this when we have uh
+[00:14:58] something that is not so regulated so so
+[00:15:01] easy to
+[00:15:01] >> you press good question so you press the
+[00:15:03] space bar to see that to toggle the
+[00:15:06] edit.
+[00:15:06] >> So once you select this, you will notice
+[00:15:09] that the this is the the geographic
+[00:15:12] detail.
+[00:15:13] >> Mhm.
+[00:15:14] >> And now that is an alt O
+[00:15:17] alt O to toggle the to visualize if
+[00:15:21] there are some openings. Okay. This the
+[00:15:23] same with the walls and other elements.
+[00:15:25] It's not just specific for but once you
+[00:15:28] press you click on auto also this the
+[00:15:31] networks is now visible. So is not a
+[00:15:35] geometry that shows as as a as a an
+[00:15:39] object but it's an object representing a
+[00:15:41] void. Now you your question is okay go
+[00:15:45] into edit mode. So I can if I want to
+[00:15:48] select this one GY I can I can move it
+[00:15:51] GX. I can press CtrlR and I add one more
+[00:15:57] uh vertx G and I select it where I want
+[00:16:01] G and I select it here for instance.
+[00:16:03] Let's add one here just to uh gy
+[00:16:12] and this one perhaps GX. Let's say we
+[00:16:16] have this. So when I press tab again, oh
+[00:16:20] now this the the shape of this uh
+[00:16:23] foundation has been done in a in a funny
+[00:16:25] way. But this is I think this is what
+[00:16:27] you were you were asking for. So I show
+[00:16:31] alt O tab.
+[00:16:34] So G and then I can move it to where I
+[00:16:37] want. So grab G.
+[00:16:41] Grab G.
+[00:16:46] If I uh Ctrl X to Ctrl X2, now I if I if
+[00:16:52] I press the the space bar again, now the
+[00:16:55] the shape has changed. When I press uh
+[00:16:58] alt O, it goes back to the point where
+[00:17:00] we were supposed to be. Okay. So now
+[00:17:03] that I want to for as I said I want to
+[00:17:06] show the the
+[00:17:09] excavation is here and these are the
+[00:17:11] quantities.
+[00:17:13] Now let's uh if you like we can we can
+[00:17:15] hide these two. We don't need this now.
+[00:17:18] So each auto.
+[00:17:22] So okay the first the first uh thing I'm
+[00:17:25] going to prepare I want to prepare some
+[00:17:27] uh footing the way let me show you the
+[00:17:29] again the so it will be some footing
+[00:17:34] under the walls and this is the only uh
+[00:17:36] for now the only such element I want to
+[00:17:38] introduce the the footing would take
+[00:17:41] under the wall so as a supporter to the
+[00:17:43] wall. So if you look at the sections
+[00:17:46] here, this is the wall before the slab,
+[00:17:49] the ground floor slab and this is the
+[00:17:51] footing. Okay. So the footing I
+[00:17:53] essentially use um [clears throat] many
+[00:17:56] options are available but uh in my view
+[00:17:59] the for this particular job since the
+[00:18:02] the footing has a fixed thickness I use
+[00:18:06] 50 cm footing for the with the
+[00:18:09] horizontal layer. This means what? Uh so
+[00:18:13] let's so let's go to um
+[00:18:18] so we need to create a type normally
+[00:18:22] normally type types
+[00:18:24] available from the template but in this
+[00:18:27] case we want to show how to create type
+[00:18:30] so where the footing the footing is here
+[00:18:33] so you go to to to show this one is a T
+[00:18:37] menu hold you can select the column you
+[00:18:41] can select
+[00:18:43] Now there is no footing
+[00:18:46] type as such and we go here at the top
+[00:18:50] footing tool no I found bound. So I
+[00:18:53] create one
+[00:18:55] I I give you the footing now I guess
+[00:18:58] quickly go through this strip footing
+[00:19:01] and then no ex profile but horizontal
+[00:19:04] layers. Okay now I didn't introduce
+[00:19:07] anything just a type [clears throat]
+[00:19:09] made. So I just let me in case a bit of
+[00:19:11] water otherwise I choke.
+[00:19:15] >> It's okay. No worries. [clears throat]
+[00:19:19] >> So I come here to geometry materials.
+[00:19:22] The type is selected geometry materials
+[00:19:24] and I want to select here. So I do it
+[00:19:27] again. Material layer set edit pencil
+[00:19:31] edit.5.
+[00:19:34] Save change and save. This is a double
+[00:19:37] because we enter into a layer set and we
+[00:19:40] want to set the specific layer. So it's
+[00:19:43] a set of layers that can be also put
+[00:19:45] together. But in this case we are
+[00:19:47] setting the the one inside the nested
+[00:19:49] one the layer itself. [clears throat] So
+[00:19:52] now that the the thickness has been set
+[00:19:55] I can go here the footing is there and
+[00:19:59] add.
+[00:20:01] So the we see the
+[00:20:04] the reference. Okay. So we want to go
+[00:20:07] around and do the same here. So add
+[00:20:16] and I just trace the J. Sometimes is a
+[00:20:20] bit you need to be patient because
+[00:20:23] now where did I put this one? I I I had
+[00:20:27] the ground level set. So automatically
+[00:20:31] this element has been
+[00:20:34] put under the ground floor level.
+[00:20:39] >> So but you can see the footing here. The
+[00:20:41] footing should be going foundation
+[00:20:43] >> so we don't lose the progress if it
+[00:20:45] crashes or something.
+[00:20:48] >> Sometimes Yeah. Yeah. I remember like uh
+[00:20:51] sometimes it just happens on my Mac at
+[00:20:53] least. I get a lot of crashes
+[00:20:54] unfortunately. But yeah, especially when
+[00:20:56] I model something.
+[00:20:58] >> Yeah, especially when you have a very
+[00:21:00] important things in the short time.
+[00:21:02] >> Yeah. Well, is the only tool that's
+[00:21:04] crashing. We know that for sure. But
+[00:21:06] yeah, it's good to it's a good habit to
+[00:21:08] have, I guess.
+[00:21:10] >> Indeed. Now, you can see that all the
+[00:21:12] elements I created so far are all into
+[00:21:14] the ground floor, which shouldn't be the
+[00:21:16] case. So I want to take a all of them
+[00:21:19] into into foundation for instance it's
+[00:21:22] relatively easy. So you use a you can
+[00:21:24] see all these icons. No. So if I set
+[00:21:28] this one I I can hide or visualize. You
+[00:21:31] see?
+[00:21:32] >> Yeah.
+[00:21:32] >> But if I want to select all of the items
+[00:21:34] all the elements that are into this
+[00:21:36] particular container it's called I I
+[00:21:40] hold the alt key and I select them all.
+[00:21:43] Now they are all selected and I select
+[00:21:46] the foundation and I take them here.
+[00:21:49] So you can see now I didn't select. So
+[00:21:52] this one now I can go. It's only the
+[00:21:55] footing.
+[00:21:56] >> Mhm.
+[00:21:57] >> So I select the uh old
+[00:22:03] because it's not visible. I don't know.
+[00:22:05] Geographic element doesn't go the way I
+[00:22:09] want. Uh but we can also do it from
+[00:22:11] here. So the geographic element is so
+[00:22:13] alt h to show everything to show what is
+[00:22:16] hidden. Now I can go to uh object
+[00:22:19] information
+[00:22:21] special container now is in ground. I
+[00:22:23] want to take it to
+[00:22:26] foundation level.
+[00:22:27] >> Okay. Now it's in foundation level and
+[00:22:29] for some reason it says this because I
+[00:22:32] didn't unlock the
+[00:22:35] the here is a bit unknown. It should be
+[00:22:37] should be handled differently but I
+[00:22:38] didn't unlock it.
+[00:22:41] Okay. So, let's try it again.
+[00:22:46] Now, it's
+[00:22:48] foundation. Okay. So, it gave it went
+[00:22:51] there, but it gave me the
+[00:22:52] >> It just gave an error. Yeah. Thrown an
+[00:22:54] error. A reminder.
+[00:22:55] >> Yeah. So, okay. Let's hide it back.
+[00:22:58] >> Also, also a good habit is to go and
+[00:23:00] refresh the special decomposition place
+[00:23:03] and save.
+[00:23:04] >> Yeah. What I normally do if I don't I
+[00:23:07] just do this and do that. So
+[00:23:09] >> there is also that two arrow button in
+[00:23:11] the right.
+[00:23:12] >> Yeah.
+[00:23:12] >> There.
+[00:23:13] >> That's why I like to use that one.
+[00:23:15] >> Look. Yeah. To refresh the Yes.
+[00:23:17] >> Yeah.
+[00:23:18] >> Okay. So make sure.
+[00:23:20] >> So this this ground floor this is not
+[00:23:24] the ground floor. This is the the
+[00:23:27] this is
+[00:23:27] >> foundation.
+[00:23:28] >> The foundation. Stupid. So but the
+[00:23:30] foundation doesn't work like this. No,
+[00:23:31] it works in the in different way. But
+[00:23:34] for first of uh most importantly now
+[00:23:36] this one should go minus.9
+[00:23:39] and now it's minus point. Now this is
+[00:23:42] the ground floor level. This is minus.9
+[00:23:46] and we need to do create the
+[00:23:49] the voice. So as we did before n to
+[00:23:52] close this menu on the right. So I press
+[00:23:55] uh since this is a horizontal layer I
+[00:23:57] press the space bar
+[00:24:00] and I I want to create this squares
+[00:24:03] inside to create the voice. So this is a
+[00:24:06] very useful I place the shift right
+[00:24:09] click to place the 3D cursor somewhere
+[00:24:11] and I use this very useful tools. They
+[00:24:13] come from uh cut tools. So and yeah add
+[00:24:18] the first the first um um the all all of
+[00:24:22] these geometries are we adding now they
+[00:24:24] will work as void so you create the the
+[00:24:28] the boy so to select edges and now I can
+[00:24:34] do this
+[00:24:36] gy
+[00:24:38] gx looks tidious at the beginning but if
+[00:24:40] you can practice it's not bad so so and
+[00:24:43] alt and I select the whole geometry
+[00:24:46] Okay. Shift D X.
+[00:24:49] And now I can G I can adjust it. So once
+[00:24:53] I create the first square, let's say uh
+[00:24:56] shift D Y.
+[00:24:59] I select GY
+[00:25:02] GX
+[00:25:05] and P shift D Y.
+[00:25:08] >> We see I Stefano. Sorry for interrupting
+[00:25:11] again. We have
+[00:25:12] >> No, this one is okay.
+[00:25:13] >> What's going to happen? What does that
+[00:25:15] mean? Do we have to do something when we
+[00:25:17] finish adding the geometry or?
+[00:25:18] >> No, that I I need to I need to once I do
+[00:25:21] this, I press um space bar and now it's
+[00:25:25] okay. It's gone.
+[00:25:26] >> So this is telling us that the geometry
+[00:25:28] changes will be lost. But uh the lost we
+[00:25:33] need to save it, right? Okay. So once
+[00:25:35] it's saved, it's saved.
+[00:25:36] >> Let's try. We want to if you like we can
+[00:25:40] reload the model, but trust me, they are
+[00:25:42] saved.
+[00:25:43] >> I trust.
+[00:25:43] >> So um Select GY.
+[00:25:48] Sorry, GY. Sometimes the snap on the on
+[00:25:50] the on the DXF, not but most of the time
+[00:25:55] I work. So,
+[00:25:58] G uh X
+[00:26:01] JY. Okay. Now, basically this is one way
+[00:26:05] of doing this. It could have be done
+[00:26:07] like a beam. So, you select the the
+[00:26:10] profile and then you extrude the beam
+[00:26:12] all all around. In this case, since it's
+[00:26:15] a is a regular thickness, I prefer to do
+[00:26:18] this instead. The volume is calculated
+[00:26:20] in the same way. Unless in this for this
+[00:26:23] footing, you don't unless you want to
+[00:26:26] use a particular segment of the footing
+[00:26:28] to put it in relation to the with the
+[00:26:31] reinforcement. So, you need a separate
+[00:26:34] elements. In my case, for the
+[00:26:35] foundation, I prefer to do this, but
+[00:26:38] there are several ways of doing. So,
+[00:26:40] press tab again. And now I have my foot.
+[00:26:44] So look at the um uh quantities. Now I
+[00:26:47] can I can use blender and the quantities
+[00:26:52] is now giving me the the gross volume
+[00:26:55] and the net volume as the same. If I use
+[00:26:58] open shell
+[00:27:01] the um the net volume and the gross
+[00:27:04] volume the same. So this unfortunately
+[00:27:06] is something that uh needs to be
+[00:27:08] adjusted. But the 20 I I I use it
+[00:27:11] several times. I cross check the 20
+[00:27:13] cubic is accurate. Okay. So that would
+[00:27:17] be in in case of you have boys that
+[00:27:19] should be deducting the the void from
+[00:27:21] the uh element without void. So but
+[00:27:25] that's uh let's go to now to the walls.
+[00:27:28] So, uh, I want to show the
+[00:27:32] I want to show the
+[00:27:36] So, we did the the yellow thing and now
+[00:27:39] we do the starter walls. No, the
+[00:27:41] foundation walls. So, the foundation
+[00:27:43] walls will be 70 cm tall and they will
+[00:27:48] run at at the center of the of the
+[00:27:50] footing. So, the wall it's um
+[00:27:54] it's a 20 cm w. Okay. In this case, I
+[00:27:57] want to use a solid world.
+[00:28:01] So, we have the wall tool
+[00:28:05] and I create another wall. I this one
+[00:28:09] create a wall, but it automatically
+[00:28:12] did this. Uh, let me Okay, let me not
+[00:28:17] quick create a wall type. I want to go
+[00:28:18] here and create a new wall type. So
+[00:28:22] let's say wall uh I don't know uh 200s
+[00:28:25] as in solid uh element tool solid
+[00:28:29] vertical layers for walls I use vertical
+[00:28:31] layers okay so this is but the the layer
+[00:28:35] the thickness hasn't been set so by
+[00:28:37] default is 10 cm so I close I select the
+[00:28:40] wall from here I can set it in many
+[00:28:42] other ways but I sect it from here
+[00:28:45] I go to geome materials as I did before
+[00:28:48] and I set the point
+[00:28:53] Okay. Now seven to look from the top. I
+[00:28:58] want to follow these guidelines. No to
+[00:29:00] to set the
+[00:29:03] so the world the tool is selected here.
+[00:29:06] Add or I can also use a shift a shift a
+[00:29:10] and I I put the first one. Now uh I
+[00:29:14] always use constraints when possible
+[00:29:16] because it's like it's more let's say
+[00:29:19] accurate. Now you see the wall now that
+[00:29:21] the origin is offset from the center. So
+[00:29:25] what after the first one is created I
+[00:29:27] can come here and use center and offset
+[00:29:30] walls. Now all the walls I'm going to
+[00:29:33] create are set on the center which so I
+[00:29:35] can follow the the center line of the on
+[00:29:37] my drawing.
+[00:29:39] Now the the wall is here and the height
+[00:29:42] is a bit too much. So 7.
+[00:29:46] Now the wall went to of course I didn't
+[00:29:49] I didn't use the this one. So now F1 set
+[00:29:53] default.
+[00:29:55] So when I now create a wall again
+[00:29:59] add
+[00:30:02] a X to constrain on the X-axis.
+[00:30:06] Now the wall went right to the point
+[00:30:09] where it's okay. So let's quickly finish
+[00:30:12] up the the walls. We can um select the
+[00:30:16] wall here. E with the E we extend to the
+[00:30:20] wall. Make sure that either the wall or
+[00:30:22] this multi-object tool are selected.
+[00:30:24] Once the first wall is selected is
+[00:30:26] relatively easy. I can use the
+[00:30:29] the grids to multi to duplicate. So uh
+[00:30:33] sh um so I do shift D to duplicate and
+[00:30:37] then uh uh Y to constrain and then I go
+[00:30:40] to the um I use the grid line. Okay. Now
+[00:30:45] it did not uh so G B
+[00:30:51] Y and Okay. So I I should have done
+[00:30:55] this. So shift D
+[00:30:58] Y
+[00:31:00] B
+[00:31:02] and B. Okay. Now everything is in line.
+[00:31:08] Shift B to
+[00:31:11] Y.
+[00:31:14] I didn't do it properly.
+[00:31:19] GB
+[00:31:21] Y. Okay,
+[00:31:24] the this is done. So, um that's the
+[00:31:29] shift R, shift R, shift R, shift R. So,
+[00:31:32] shift D is free. Shift uh I can put it
+[00:31:37] here. Shift R gy
+[00:31:41] 7 to get it from the top. Now this is
+[00:31:45] the the junction. You can see that the
+[00:31:47] junction is uh there are two options
+[00:31:49] here. So if you want the miter, this is
+[00:31:52] called the miter.
+[00:31:54] You press the two volts shift Y. It
+[00:31:58] doesn't work because I didn't select
+[00:32:00] this. One and two. Shift Oh, sorry. One
+[00:32:05] and two. Shift Y. Hey, shift Y. It
+[00:32:09] doesn't work. I'm very sorry about this,
+[00:32:12] but I don't know why it didn't work. So,
+[00:32:15] let me let me do this. Shift E.
+[00:32:21] Shift D. Not shift Y. Shift E.
+[00:32:25] So, this is the meta wall. if you like I
+[00:32:30] prefer the the head junction joint
+[00:32:35] because it calculates the the quantities
+[00:32:37] in a better way.
+[00:32:40] So I I have the actual length of the
+[00:32:42] wall.
+[00:32:44] But that that's a if for probably for
+[00:32:47] architectural purposes you want to use
+[00:32:49] the
+[00:32:50] the shift
+[00:32:54] uh
+[00:32:56] the shifty for
+[00:32:58] >> Yeah. So you say that if if we cut the
+[00:33:02] then uh then the quantities are getting
+[00:33:04] affected by that. But uh like just do it
+[00:33:06] what you think is better for quantities
+[00:33:08] to be honest. Also uh when the the walls
+[00:33:11] if they are made of concrete and they
+[00:33:13] are casted like this most of the time
+[00:33:15] they are going to be casted like
+[00:33:17] straight I guess and
+[00:33:20] or yeah
+[00:33:23] >> no sorry I didn't get the the casting
+[00:33:25] one the casting part
+[00:33:27] >> I mean like uh they are not getting cast
+[00:33:29] with angle
+[00:33:31] >> no
+[00:33:32] >> they're getting cast straight
+[00:33:33] >> a single pour or like yeah as you
+[00:33:37] pointed I said so the last
+[00:33:40] >> it depends I think there are different
+[00:33:41] uh approaches but yeah I think like if
+[00:33:44] if you're aware of uh
+[00:33:46] >> given the given the height yes but most
+[00:33:50] most of the times for this single
+[00:33:51] bungalow let's say you can also
+[00:33:53] sometimes people use solid blocks
+[00:33:56] >> concrete made
+[00:33:57] >> so shift dx and we come here
+[00:34:03] and we adjust uh so the wall gx sometime
+[00:34:07] times is a bit so GX.
+[00:34:12] Okay. GB
+[00:34:14] X
+[00:34:17] the the
+[00:34:20] GB where is it X I can and then I okay
+[00:34:25] on the at the end of the of the grid is
+[00:34:28] okay it can snap other than that will be
+[00:34:30] sometimes it's not easy
+[00:34:33] um
+[00:34:35] GB
+[00:34:38] Y okay it's the
+[00:34:46] a bit. There's a bit of
+[00:34:49] Okay,
+[00:34:51] last one. Shift DX
+[00:34:54] uh here.
+[00:35:04] This is not actually up to here. It's up
+[00:35:07] to here.
+[00:35:13] Let me turn off this one because it's
+[00:35:15] now disturbing.
+[00:35:18] Okay, now I can see all the joints. I I
+[00:35:22] need the wall here.
+[00:35:24] Shift DX and let me
+[00:35:31] There's a one trick. If you want to
+[00:35:32] position for instance this wall at the
+[00:35:34] center of this, what I normally do is GB
+[00:35:37] and I grab the the center part with the
+[00:35:39] triangle and then I move it on the
+[00:35:42] X-axis and I come here at the first A
+[00:35:47] and the second A. So this position this
+[00:35:49] into into the center
+[00:35:51] A.
+[00:35:53] I don't know whether that makes sense,
+[00:35:54] but the A is a is quite a nice trick.
+[00:36:00] So E, I'm shortening. So I do it again.
+[00:36:03] GB to get the center. X to constrain
+[00:36:07] along the So I I hover on the on the
+[00:36:10] vertex. A A A.
+[00:36:14] And now I can I can extend this to point
+[00:36:18] where I want. I think we are done.
+[00:36:21] Almost.
+[00:36:27] That's it. So
+[00:36:34] nice. Let's save it.
+[00:36:42] >> Let me ask you, do you have a point
+[00:36:45] where you are going to uh talk at all
+[00:36:48] about materials? Are you going to add
+[00:36:50] any materials? Yeah.
+[00:36:51] >> One minute.
+[00:36:53] >> Okay. Good.
+[00:36:54] >> At any at any point, let's say. So we
+[00:36:56] wanted let's let's look at the at the
+[00:36:58] table.
+[00:36:59] >> Yeah. I just wanted to to add that we
+[00:37:02] >> No because we
+[00:37:05] colors so that we can see a bit
+[00:37:07] different and happier colors than this
+[00:37:10] gray depressing gray.
+[00:37:12] >> Yeah. It's difficult to follow
+[00:37:13] otherwise. No. Um let's see for instance
+[00:37:17] the we did the the footing right. So the
+[00:37:20] footing I set this is dummy data of
+[00:37:22] course is not in but just for us to have
+[00:37:24] a reference no. So I want to the the
+[00:37:27] footing to have this material co 2530.
+[00:37:31] Okay. So I copy
+[00:37:34] and I want to create a material. So we
+[00:37:37] can come here. So JC materials let's
+[00:37:40] create some materials
+[00:37:44] plus
+[00:37:47] and we set it under the cate concrete.
+[00:37:51] Okay. Once the the this particular
+[00:37:54] material is created we can create some
+[00:37:57] uh style. So we can use the style to
+[00:37:59] visualize the particular material. So
+[00:38:02] concrete surface style plus let's let's
+[00:38:05] do this uh I don't know yellow so we can
+[00:38:09] see very well
+[00:38:11] and I come here I don't know whe you can
+[00:38:13] see [clears throat]
+[00:38:15] okay I choose the I pick up you can use
+[00:38:17] also the the X value if you have a color
+[00:38:20] palette save and now the yellow is being
+[00:38:23] chosen so I can I can assign it to the
+[00:38:25] material so I use this enable start
+[00:38:30] and Select yellow assign style. Now the
+[00:38:34] material hasn't been assigned to the
+[00:38:36] type. Normally materials I tend to
+[00:38:39] assign to the type rather than instances
+[00:38:41] rather rather than the objects. So I
+[00:38:44] select the type again. So or I come
+[00:38:46] here. I want to se select the material
+[00:38:48] to this one. So to this footing. So I
+[00:38:52] come here and I have the footing the
+[00:38:54] element selected from here. But now I
+[00:38:56] can go down here and select the the
+[00:38:59] type.
+[00:39:01] I say this one select type but it's also
+[00:39:04] type is but select type. Now this the
+[00:39:07] type is selected not the element. And
+[00:39:09] once the is selected I can assign the
+[00:39:12] material. So uh is unnamed now. So edit
+[00:39:17] edit again.
+[00:39:21] save angel.
+[00:39:24] Okay,
+[00:39:26] this is basically um what you should do
+[00:39:29] beforehand. But of course, as I said
+[00:39:31] before, uh coloring, materials, uh um
+[00:39:35] profiles, thicknesses are all into the
+[00:39:38] template you normally prepare. So the
+[00:39:40] types are already somewhere and then we
+[00:39:42] just import them into the into the
+[00:39:44] model. Um according to the drawings, now
+[00:39:47] we I think it's time to do some slab. H
+[00:39:51] the slab is 20 cm. It goes across the
+[00:39:54] whole floor.
+[00:39:56] Normally you you have the
+[00:39:59] normally you have the you back field
+[00:40:01] this empty. So we can create again we
+[00:40:05] can create an
+[00:40:07] an element like uh not a type an element
+[00:40:11] I can come here and fill
+[00:40:15] networks field back field if I want to.
+[00:40:18] Okay, perhaps this I don't know the this
+[00:40:20] point in time if you want to move on
+[00:40:22] with the construction itself. But the
+[00:40:25] point is like we can also create filling
+[00:40:28] elements so that they can also be part
+[00:40:30] of the of the quantity take off.
+[00:40:34] So um so the filling element will fit
+[00:40:37] into this into this space. Uh let's go
+[00:40:40] to the slab. So the slab slab tool
+[00:40:45] I select the slab to there is no slab.
+[00:40:48] So again same I'm sorry
+[00:40:50] so I don't know SLB uh let's say 200
+[00:40:55] and at this point in time we we set the
+[00:40:58] base slab so it's not a floor it's a
+[00:41:00] base slab representation no I said this
+[00:41:03] is why did you choose the slab okay
+[00:41:13] or horizontal layers okay now that this
+[00:41:16] lab is select Ed. So the type is
+[00:41:18] selected again. I come here.
+[00:41:21] Edit. Edit
+[00:41:24] point 2.
+[00:41:28] This time we want to make sure that this
+[00:41:30] is the foundation is typically depending
+[00:41:32] on the which uh uh let's say school you
+[00:41:36] follow the ground floor slab on grade is
+[00:41:38] part of the foundation.
+[00:41:40] Not always but generally. So we make
+[00:41:43] sure that the F1 is selected. It will go
+[00:41:45] down because F1 is at the at the minus
+[00:41:48] 9. But then we can lift it up. So seven
+[00:41:53] for the top view. The slab is selected.
+[00:41:56] Add
+[00:41:58] one
+[00:41:59] two. As you can see without
+[00:42:05] a X
+[00:42:08] done. So now this slab as you can see
+[00:42:12] the slab the origin is at the top. So we
+[00:42:14] want to have this one as zero.
+[00:42:18] So uh n to visualize this zero.
+[00:42:25] So the now the slab is on place. Now
+[00:42:28] there is an advant advantage because we
+[00:42:30] have the slab. So the the walls we can
+[00:42:33] create the walls in a very nice
+[00:42:35] convenient way. Since the external walls
+[00:42:37] let's look at the at the drawing again.
+[00:42:40] Since the standard walls are basically a
+[00:42:43] perimeter around the slab, they work as
+[00:42:46] a perimeter around the slab. They are
+[00:42:48] easy to to create.
+[00:42:52] So first we we need to say I want to use
+[00:42:55] a different type of
+[00:42:57] wall be like a hollow block for instance
+[00:43:01] concrete but not solid but hollow. Uh so
+[00:43:06] I go I select the wall again but I
+[00:43:08] create another one
+[00:43:10] is 200 still. So I can duplicate
+[00:43:14] this type and change the the name. So
+[00:43:18] there will be wall uh 200 I don't know H
+[00:43:22] just to say that this is a hollow type
+[00:43:25] but and this is something very annoying.
+[00:43:30] So wall it's created.
+[00:43:34] I don't know why all this uh
+[00:43:38] problems. So the the the the 200 H.
+[00:43:42] Let's close it and select it from here.
+[00:43:47] So we have two H and S. S is the one we
+[00:43:50] use for the foundation solid. So now we
+[00:43:52] want to create another material
+[00:43:56] and we call it a concrete um CMU. So
+[00:44:00] like uh
+[00:44:03] materials
+[00:44:06] create a new one. Let's say wall uh 6 in
+[00:44:11] color
+[00:44:14] and this is blocks.
+[00:44:21] Once you create the material, we have a
+[00:44:23] blocks. So this material I want to
+[00:44:24] assign to the to the wall. So the wall
+[00:44:27] here is selected selected. So I come
+[00:44:30] here and I instead of unknown now we
+[00:44:33] have wall
+[00:44:36] save and okay.
+[00:44:39] Now select the wall selected. These are
+[00:44:42] selected and everything instead of um I
+[00:44:45] can just select the slab and I press
+[00:44:48] shift A. And let's see if the magic
+[00:44:50] happens.
+[00:44:52] It did, but it created the walls in a
+[00:44:54] different place. So it created the walls
+[00:44:57] in the
+[00:45:00] in the basement [laughter] in the
+[00:45:02] foundation
+[00:45:02] >> because we have because
+[00:45:06] Yes. So I I I make this mistake
+[00:45:09] basically on regular basis. So
+[00:45:12] >> that's very good because we don't need a
+[00:45:14] perfect uh tutorial. We need something
+[00:45:16] uh real and this is going to happen.
+[00:45:19] >> Yeah. In real life especially me I
+[00:45:20] always forget things. So
+[00:45:21] >> it's not only like this will happen and
+[00:45:23] it's very good for people to know what
+[00:45:25] they are going to do what they can do
+[00:45:26] when this happens right
+[00:45:27] >> when they find themselves in a
+[00:45:28] particular situation. Yes. Which is very
+[00:45:31] often. So I select the the container G1
+[00:45:34] and then I set the F and also since the
+[00:45:37] wall is selected formally before I I set
+[00:45:41] the wall to 7 to 70 cm now it's 2.7
+[00:45:47] and now since I selected again the slab
+[00:45:50] and the wall is selected shift A and
+[00:45:54] shift A and now the walls are correctly
+[00:45:56] positioned. Okay.
+[00:45:59] But the accurate position at the at the
+[00:46:01] different level for some
+[00:46:02] >> uh Stefano just one second.
+[00:46:05] >> Uh can you show me how we do this
+[00:46:07] without using shortcut? How we add the
+[00:46:09] walls without where is this uh this
+[00:46:12] button so that in case somebody doesn't
+[00:46:14] the shortcut doesn't work.
+[00:46:16] >> Okay. Let me see. So uh again
+[00:46:19] >> two two very important things here. We
+[00:46:20] have to be on the wall tool uh in the
+[00:46:23] toolbar and we have to select the slab
+[00:46:25] and after that
+[00:46:27] >> yeah I think if you press N we get there
+[00:46:29] you have to press N I think
+[00:46:33] and then tool
+[00:46:36] >> yeah wall tool uh
+[00:46:40] add the tools I don't I don't I never
+[00:46:42] use this one so so basically
+[00:46:44] >> uh there should be showing some there
+[00:46:48] you go
+[00:46:50] >> see if I select the slab,
+[00:46:52] but I need to select the wall. And now
+[00:46:54] we have the add.
+[00:46:55] >> Uh-huh. Okay.
+[00:46:56] >> Okay.
+[00:46:57] >> Press. And let's see what's happening.
+[00:46:59] >> Uh, so no. If I select the the tool, of
+[00:47:02] course, I have the the wall some.
+[00:47:04] >> Yeah. But then you have to snap it. I
+[00:47:05] mean, how do you add like around because
+[00:47:08] that used to be a button.
+[00:47:09] >> I think we we should have something on
+[00:47:10] top here. Let me see. Let me try.
+[00:47:12] >> Yeah.
+[00:47:13] >> Um, if I select and then the wall is
+[00:47:16] selected. Let me see. Add element. is
+[00:47:19] not that one.
+[00:47:20] >> No, it's not this one.
+[00:47:21] >> That will add just an element.
+[00:47:23] >> The because the slab is you see by
+[00:47:26] selecting the wall now the wall is
+[00:47:28] selected. But if I select the slab, it
+[00:47:30] comes to edit slab edit tools.
+[00:47:33] >> Ah, okay. So that's why
+[00:47:34] >> so
+[00:47:35] >> but I remember at some point it was I've
+[00:47:37] seen also that there but yeah like so
+[00:47:40] shift a what you press on
+[00:47:42] >> always a shift a to add them add is
+[00:47:45] always that. So in this particular case
+[00:47:47] if you select a slab it automatic
+[00:47:51] semi-automatically let's say generated
+[00:47:53] these walls around the slab.
+[00:47:54] >> Yeah because that's exactly what I
+[00:47:56] remember there used to be a button uh
+[00:47:58] and it was written on it like add walls
+[00:48:01] around
+[00:48:02] >> the compos. No. Um, but to be honest, to
+[00:48:05] be honest, I don't I don't know
+[00:48:08] >> this part. I don't know. I will I will
+[00:48:09] shift.
+[00:48:10] >> It's okay. It's okay.
+[00:48:12] >> And now the the the walls have come to a
+[00:48:16] a different
+[00:48:18] 09 even though the we selected the G1
+[00:48:23] which is zero. So we need to be patient
+[00:48:25] a bit. So select one wall and select all
+[00:48:28] the walls.
+[00:48:29] By the way, I saw that the levels don't
+[00:48:31] have the the right uh elevation. I think
+[00:48:34] you didn't set you have menu with zero.
+[00:48:37] Still
+[00:48:37] >> G1 is zero.
+[00:48:39] >> Yeah. R1 R1 also zero.
+[00:48:42] >> Uh roof I don't know 2.7.
+[00:48:45] >> Yeah,
+[00:48:49] good.
+[00:48:50] >> Okay,
+[00:48:50] >> thank you.
+[00:48:51] >> I I just lift up the the walls. Yeah. So
+[00:48:55] now that the walls are in place uh we
+[00:48:58] can do the the slab and for this I can
+[00:49:03] um create another slab type. So this is
+[00:49:06] this slab is a base slab. I want to
+[00:49:09] create a floor slab. So because of the
+[00:49:11] predefined type it changes. We have to
+[00:49:13] create another type but I can duplicate
+[00:49:17] this one since the the thicknesses are
+[00:49:19] the same. So I go into the slab tool.
+[00:49:24] I have to click somewhere to exit
+[00:49:26] because if I this one and then I want to
+[00:49:28] go in there tool I have to click
+[00:49:30] somewhere else. So the slab tool appears
+[00:49:34] and let's see if this time around
+[00:49:35] doesn't give me error. So I create
+[00:49:37] another slab which is a duplicate of the
+[00:49:39] previous one. So the thickness is the
+[00:49:41] same. So close. Let's say this
+[00:49:46] type slab unnamed. I select this one.
+[00:49:50] Let's say floor
+[00:49:53] slab. Instead of base lab, I want to
+[00:49:56] have a floor slab. Save. Now that the
+[00:50:00] floor slab has been uh created, the flow
+[00:50:02] slab, let me be consistent with the SLB
+[00:50:07] 200F.
+[00:50:12] I can uh do what? I can uh use this one
+[00:50:14] as a reference. I can come here. I
+[00:50:18] select the S1 as um my
+[00:50:23] elevation. So select default
+[00:50:27] and
+[00:50:29] I use this to
+[00:50:32] copy to container.
+[00:50:36] You see it created the this one at the
+[00:50:40] at the level that I was supposed to have
+[00:50:43] but it went too far.
+[00:50:47] But what I was trying to show it didn't
+[00:50:49] work well but in a way gives it gives an
+[00:50:52] idea.
+[00:50:52] >> Yeah.
+[00:50:53] >> Is that once you select an element and
+[00:50:56] then you can you can copy and that is
+[00:50:59] very useful if you have for instance a
+[00:51:00] multi-story project. No you can select
+[00:51:03] all the walls
+[00:51:04] >> and this the you can copy paste at the
+[00:51:07] different container. So in a different
+[00:51:09] elevation different story.
+[00:51:12] So now this lab is a different type that
+[00:51:15] I want. So this is the base lab. I want
+[00:51:18] to change the type. So now the type is
+[00:51:22] this edit and I want the floor type
+[00:51:27] and now this is the floor type. Not much
+[00:51:29] change but anyway now the same geometry
+[00:51:31] now adopts the the different type. So
+[00:51:34] this is um the origin is here. So this
+[00:51:38] is 0.9.
+[00:51:40] Let me check if it's at the right in the
+[00:51:42] right container. Yes, s1. uh but the
+[00:51:45] elevation is not correct. So 2.9
+[00:51:49] and now it is
+[00:51:53] now that we have the the slab uh let me
+[00:51:56] look at the at the drawing itself
+[00:52:00] because we did build the the whole lot
+[00:52:03] in the where the foundation supposed to
+[00:52:05] be. I mean where the foundation drawings
+[00:52:08] were. So I want to select them all.
+[00:52:15] Um I want to select all the elements.
+[00:52:17] Let's say
+[00:52:21] everything is selected now as an
+[00:52:23] elements seven.
+[00:52:26] Show this again.
+[00:52:30] Uh so
+[00:52:32] GB to get the anchor point.
+[00:52:43] I have to hold
+[00:52:46] alt and now they are not moving.
+[00:52:51] This is convenient. I want to show the
+[00:52:54] how to move everything to this one. So I
+[00:52:56] collect house everything in the house.
+[00:53:00] Alt arrow to select them all.
+[00:53:03] Let me move this one. So I I use one
+[00:53:06] reference like this corner. GB
+[00:53:13] shift Z not to move anything around. And
+[00:53:16] now it's supposed to be in place. Yes.
+[00:53:21] I hope I didn't mess up too much. But
+[00:53:23] essentially now we move the everything
+[00:53:25] into our final uh arrangement. So the
+[00:53:29] 000 is in the right corner as per the
+[00:53:31] drawings. These are the original
+[00:53:33] drawings in I could have used this one
+[00:53:36] and shift it and but show because but I
+[00:53:39] think this is quick. Now now that this
+[00:53:43] is uh in the right place hopefully
+[00:53:48] S1 yes we can also toggle visualize
+[00:53:52] toggle the various things. So if I want
+[00:53:55] to hide I can
+[00:54:00] hide
+[00:54:02] there's now a change there's a proposal
+[00:54:04] to to have the these particular icons
+[00:54:07] even here. So there is a new a new
+[00:54:11] option if but it's not official yet
+[00:54:13] where you can import
+[00:54:16] you go to edit preferences and addons
+[00:54:20] bonsai and then you have extras and
+[00:54:23] container high show isolate. So if I can
+[00:54:26] select here and I click here there
+[00:54:28] should be something here. Do you see now
+[00:54:31] the iconsh?
+[00:54:33] So if I want to show it I I select this
+[00:54:36] one. If I want to hide it, it doesn't
+[00:54:38] work.
+[00:54:40] Al maybe, I don't know. So, but again is
+[00:54:43] a at the moment is a let's say
+[00:54:45] experiment.
+[00:54:47] So, I wouldn't go. But I was just trying
+[00:54:49] to
+[00:54:53] Let's remove it. Now, they disappeared.
+[00:54:55] So, if I want to to toggle
+[00:54:59] on off the the ground floor where we
+[00:55:01] have the the walls, I come here and alt
+[00:55:06] and it doesn't work. I don't know what
+[00:55:09] happens.
+[00:55:12] So I select the all the elements in
+[00:55:14] ground like this. Okay.
+[00:55:16] Set to hide all the listed item. Now it
+[00:55:21] works.
+[00:55:22] Okay.
+[00:55:25] Now I can also isolate them.
+[00:55:31] Alt H to show them again. Okay. H the
+[00:55:35] ter there
+[00:55:38] we can shift it later.
+[00:55:42] Now uh what's left now the the
+[00:55:45] buildings. So the
+[00:55:50] the ter bulk excavation excavation strip
+[00:55:53] foundation foundation solid walls slabon
+[00:55:56] grid ground floor. Ah the partition
+[00:55:58] walls partition walls. Now we can hide
+[00:56:02] this one. and seven to set and we create
+[00:56:05] another we need to create another uh
+[00:56:07] wall type. So I'll come here
+[00:56:11] create wall type SLB 150 for instance
+[00:56:15] and I partition it
+[00:56:18] the representation will be vertical this
+[00:56:21] okay
+[00:56:22] I need to normally when you create one
+[00:56:25] is automatically selected in fact you
+[00:56:27] can see here it's selected so I can go
+[00:56:29] straight to the geometry materials and
+[00:56:32] define the thickness
+[00:56:36] and save changes since I'm Here I also
+[00:56:39] want to add um different blocks.
+[00:56:43] Actually this one is 10 in.
+[00:56:47] I duplicated the material
+[00:56:54] and so they will be in the same
+[00:56:56] container. If I had assigned some
+[00:56:57] properties to this one would be
+[00:56:59] duplicated accord.
+[00:57:01] So this is wall concrete. So the the the
+[00:57:06] wall type is selected and um
+[00:57:11] I can now choose the walls. Okay. Ch the
+[00:57:16] material the thickness is okay and
+[00:57:18] everything now is okay.
+[00:57:21] Okay. Let's do it. I want to create this
+[00:57:25] walls.
+[00:57:27] I pick it up from here. Slab wall.
+[00:57:31] I think there must be some issue here.
+[00:57:34] SLB because I didn't change the name
+[00:57:37] SLB. The wall SLB doesn't work
+[00:57:43] wall partitioning. Okay, now the the the
+[00:57:47] name makes sense and the name is here.
+[00:57:51] Okay, so it's 2.7. Okay, add and come
+[00:57:55] here. Why?
+[00:58:01] Let's see. It didn't copy into a
+[00:58:05] container S1.
+[00:58:10] How many times do I do this? Set default
+[00:58:12] G1. Let's do this again.
+[00:58:20] this this snap when the when the there
+[00:58:23] is a is a bit annoying but let's do it.
+[00:58:28] So is right in the center. GB to the
+[00:58:31] center and X and I
+[00:58:36] GB on the standard side X
+[00:58:41] for some reason GB I had to struggle a
+[00:58:44] bit but
+[00:58:46] okay let's say it's okay
+[00:58:52] I can now
+[00:58:54] B grab X shift. Okay,
+[00:59:01] need to do this one. So, shift D Y
+[00:59:06] uh shift R to rotate. G I let me put it
+[00:59:10] on seven. Show it.
+[00:59:14] GB
+[00:59:17] Y.
+[00:59:22] Where is it?
+[00:59:29] I hope it's not too confusing the way
+[00:59:31] I'm doing.
+[00:59:33] Petro,
+[00:59:34] >> it's all right. No worries.
+[00:59:38] It it should be exactly for uh I think
+[00:59:41] it's it hits the perfect the purpose
+[00:59:43] perfectly. Like I mentioned, uh it's not
+[00:59:45] for advanced users. Uh most probably
+[00:59:48] those people who are going to watch
+[00:59:49] this, they want to learn how to do it
+[00:59:51] for the first time and
+[00:59:53] >> including mistakes. I'm I'm exactly I'm
+[00:59:56] very happy to find to get as many as
+[00:59:59] possible because like I said that's how
+[01:00:01] you learn when you troubleshoot things
+[01:00:03] not when everything works fine.
+[01:00:06] >> Okay. So in this case I I think I set
+[01:00:08] this wall right. So in is in the is the
+[01:00:10] center to the to the grid lineh. So in
+[01:00:14] this case again so shift d to duplicate
+[01:00:16] it's free. So y to constrain on the y-
+[01:00:19] axis. But before I do y g b
+[01:00:25] y y y y y y y y y y y y y y y y y y y y
+[01:00:25] y y y y y y y y y y y y y y y y y y y y
+[01:00:25] y instead. Now I can use the B the
+[01:00:28] reference of the grid line to have it
+[01:00:32] placed in the right way and then this
+[01:00:35] one continues up to here. So we can do
+[01:00:38] this and it
+[01:00:41] okay so all the walls have been placed
+[01:00:43] and it took us uh
+[01:00:46] I don't think including mistakes. It
+[01:00:49] took us a few minutes I believe. I don't
+[01:00:51] have the time right now but
+[01:00:54] sometimes out of let's say um I don't
+[01:00:58] want to argue about this but many people
+[01:01:00] actually proposed to using this uh
+[01:01:02] artificial intelligence to interpret
+[01:01:04] this. If you if you are if you are
+[01:01:08] familiar let's say with the interface
+[01:01:10] and you have already reference ruins you
+[01:01:13] can see that it doesn't take much to to
+[01:01:16] define the the plan the floor plan into
+[01:01:19] 3D. Okay, but that's for the another
+[01:01:23] another topic.
+[01:01:25] Now this um
+[01:01:30] let's uh select all and G Z. So I want
+[01:01:35] to lift it up a bit so I can see that.
+[01:01:40] Now we have to to to
+[01:01:42] go to after the walls are placed before
+[01:01:46] doing the the second floor with the with
+[01:01:48] the with the roof and so on. Uh I want
+[01:01:52] to these um I want to add some windows.
+[01:01:59] So you see the windows here
+[01:02:03] doors and windows. So there are
+[01:02:06] [clears throat]
+[01:02:07] there's a number of doors and number of
+[01:02:08] windows. So uh how to create the doors
+[01:02:10] and windows? They are exactly three
+[01:02:12] doors and two windows. Let's do the
+[01:02:14] extended door first. It's a 2x 220.
+[01:02:21] Okay. So let's create a type door.
+[01:02:27] Let's say door uh D01.
+[01:02:30] D01.
+[01:02:33] It's a door. And I create the
+[01:02:35] representation door. Okay. And I have a
+[01:02:38] door. Now the door is created. So I can
+[01:02:41] close and go straight to the geometry
+[01:02:44] materials. So I can also um adjust the
+[01:02:47] parametric geometry. So I select door
+[01:02:50] and I edited the door. So I don't I
+[01:02:52] don't edit I don't model the door. I use
+[01:02:55] the parametric tool. So it's a double
+[01:02:58] door single swing over height 2.2 over
+[01:03:03] width two. And pretty much this is it.
+[01:03:08] If I wanted to add if I had already set
+[01:03:11] some materials for the door panel, the
+[01:03:14] if any glazing inside, this is the the
+[01:03:16] place where to put it. So I finish. And
+[01:03:19] now the door is being created.
+[01:03:23] Uh now that I have the door, I can add
+[01:03:26] it to our our wall.
+[01:03:29] Now, uh, let me see this
+[01:03:35] collection. It's not in the right place.
+[01:03:37] GZ, let me let me take it down a bit.
+[01:03:41] Okay. So I want to see only the walls
+[01:03:46] because the the first the first
+[01:03:55] the first door will be will be here from
+[01:03:58] here to here.
+[01:04:01] So with this in mind let me
+[01:04:05] door the door01 add.
+[01:04:09] Now with the door there is a bit of um
+[01:04:12] okay first of all let me see if G1 is
+[01:04:14] selected. Okay so add and then you see
+[01:04:17] the the door sometimes skips a bit but
+[01:04:21] in this case now is is okay. So I added
+[01:04:24] the door and now it's placed in the
+[01:04:26] right place.
+[01:04:28] Uh the origin is here. So I need to
+[01:04:32] to use this line. I don't know whether
+[01:04:34] it's visible but this is the opening of
+[01:04:36] the door. So, select GX to slide on the
+[01:04:39] on the axis and then the position. Shift
+[01:04:42] G to adjust the that's it basically.
+[01:04:46] [clears throat] So, the other door
+[01:04:49] it's here. Let me show you the the
+[01:04:51] drawing again.
+[01:04:53] There's one door here, D2 and D1 here.
+[01:04:56] And then D3, the three on the in the
+[01:04:58] corridor.
+[01:05:02] So, I created the um D2
+[01:05:08] D1. Let's create another door. D2 this
+[01:05:11] time.
+[01:05:13] It's a door.
+[01:05:15] Do door. Okay. Now the door has been
+[01:05:17] created. The type is selected. I can go
+[01:05:20] again here and do single. And then I can
+[01:05:24] set single swift. Okay. Overall width is
+[01:05:28] one meter and this is 2.2. That's it.
+[01:05:32] Finish it.
+[01:05:34] Now that the door is selected, I want to
+[01:05:37] add it here. This is the the opening
+[01:05:41] preference.
+[01:05:43] So So the door selected
+[01:05:46] door two add.
+[01:05:57] And now the the shoe with this. Okay, I
+[01:05:59] need to
+[01:06:02] let me let me turn off the
+[01:06:05] Okay.
+[01:06:10] Oh, the door is here.
+[01:06:14] Again, um this door gy to slide it on
+[01:06:19] the Y axis and then lock it here. Shift
+[01:06:21] G to position. Okay, technically the
+[01:06:26] slab if that's the concrete slab the
+[01:06:28] door should be rather not at zero but it
+[01:06:31] should be at zero plus 5 cm because you
+[01:06:35] have the the floor thickness but that's
+[01:06:38] an detail for architects right but that
+[01:06:41] depends of course on the drawings I
+[01:06:43] think this session is more or less to
+[01:06:44] introduce people to modeling right
+[01:06:47] okay so uh the last the three the other
+[01:06:50] door is the 95 cm door you can do it
+[01:06:53] duplicate in this duplicate type. Okay,
+[01:06:58] now that I have the door unnamed, I come
+[01:07:00] here
+[01:07:02] and I call it the door 03.
+[01:07:07] Save the door is uh now I need to change
+[01:07:10] the
+[01:07:13] knife and this to the internal door will
+[01:07:15] be 2.1
+[01:07:18] good so all the doors have been set. Now
+[01:07:22] I position the doors here. In order to
+[01:07:26] do that I I reselect this
+[01:07:31] GH I have to select Z.
+[01:07:38] Okay, now I can see perhaps
+[01:07:43] I have to turn this off.
+[01:07:46] Let's try.
+[01:07:50] So, door three and and I want it. Yeah.
+[01:08:04] GX.
+[01:08:08] This is a bit of a hit or miss,
+[01:08:12] but of course in a better um way there
+[01:08:14] should be um
+[01:08:18] the the But the the
+[01:08:21] drawing the underline drawing should be
+[01:08:23] better used in a way. This is just a I'm
+[01:08:26] using a I didn't convert anything to
+[01:08:29] reference drawings. We're using drawings
+[01:08:32] now. So it's like
+[01:08:34] >> what is the difference? What do you mean
+[01:08:36] with reference drawings?
+[01:08:37] >> No, I you see that it always creates
+[01:08:40] some some issues. No. So if I select a
+[01:08:42] collection for instance, let let's
+[01:08:44] select all these um
+[01:08:47] >> elements.
+[01:08:49] house on the right. So I I hit
+[01:08:53] everything now. So this is a these are
+[01:09:00] uh curves. Okay. If I want the the
+[01:09:02] openings for instance I have it because
+[01:09:05] I imported into they were in layers in
+[01:09:07] the original drawing. So uh this is it
+[01:09:10] opening curve. So I can I can convert
+[01:09:13] this to an FC element.
+[01:09:17] So annotation control line
+[01:09:19] >> to have it like if you want to save you
+[01:09:21] mean that if you want to save it within
+[01:09:23] the model.
+[01:09:25] >> Yeah. And now another assigned is is an
+[01:09:27] element is no longer in there in this
+[01:09:29] >> outside. Yeah. Yeah. Because like if you
+[01:09:31] open again bonsai you are not going to
+[01:09:33] get
+[01:09:35] and now that this is something I can
+[01:09:39] hide. I guess it's not there. No
+[01:09:42] >> you can use this to snap better. Yeah.
+[01:09:44] Correct.
+[01:09:48] hopefully at least. [laughter]
+[01:09:57] So, we were at the point where we want
+[01:09:59] to add the other two doors. Then I think
+[01:10:02] we we can go to the
+[01:10:04] to the door. So, the three
+[01:10:09] and
+[01:10:12] so ignore the blue ghost here. You need
+[01:10:15] to look at the the the white line.
+[01:10:22] Gy,
+[01:10:25] shift G,
+[01:10:27] GX,
+[01:10:30] shift G.
+[01:10:33] Now they are in place. There is an
+[01:10:36] opening here. I believe you can see it.
+[01:10:40] This is the opening in the reward. Let
+[01:10:42] me see. Let me show it to you in the
+[01:10:44] drawing. This is an opening the the
+[01:10:46] paper one.
+[01:10:49] So there's no door but there's an
+[01:10:50] opening in the wall. So let's create an
+[01:10:51] opening in the wall.
+[01:10:53] I think I have a section where it's
+[01:10:55] visible. So this is the opening.
+[01:11:01] Okay. So they take the wall and uh shift
+[01:11:04] right click to position the the 3D
+[01:11:07] cursor and we want to add an opening. So
+[01:11:10] let's uh follow the tool
+[01:11:14] add void
+[01:11:17] and then creates
+[01:11:20] this this uh cube that represents a
+[01:11:22] void. So if I press alt o it it shows
+[01:11:26] the the void. So al again we want to
+[01:11:30] model this guy. So tab tab
+[01:11:35] and now we can gx
+[01:11:40] gx I think this is one this one g y gz
+[01:11:45] zed sorry
+[01:11:47] and this g zed let me pick this one I
+[01:11:50] know it's 27 but g y minus.5
+[01:11:59] g Z
+[01:12:04] where is it? No, I made a mistake. G Y
+[01:12:07] sorry
+[01:12:10] G Z minus.5.
+[01:12:12] Okay,
+[01:12:14] now that the opening has been modeled, I
+[01:12:17] have the opening of the wall H.
+[01:12:19] [clears throat]
+[01:12:20] I don't know. Was it confusing? No, the
+[01:12:23] procedure. Okay, good. I save just in
+[01:12:26] case. So uh now is the is for the
+[01:12:31] windows. So the windows we have uh two
+[01:12:35] windows I guess. Yes. One is 2 m the
+[01:12:38] other one is 1.2 one one is 2 m by 1 m.2
+[01:12:41] which is a sliding window. So hold
+[01:12:44] select the window tool create a window
+[01:12:47] type. So let's say window uh let's say
+[01:12:51] W1
+[01:12:53] it's a window and I use window. So okay
+[01:12:58] since it's created
+[01:13:00] I come here it's selected make sure that
+[01:13:02] the window is selected the window type.
+[01:13:05] So I can come here and use the windows
+[01:13:09] parameter. So sliding single panel
+[01:13:12] double panel vertical uh width is 2 m
+[01:13:16] and the height is 1.2
+[01:13:19] and the offset of the mullion. So the
+[01:13:22] central part of the vertical um element
+[01:13:25] of the window is half 1.2 so 1.2 divid
+[01:13:29] by two no it's 2 ma I can put one meter
+[01:13:32] I can also put the the operation. So now
+[01:13:36] that I have this window I can apply.
+[01:13:40] So one is here. I don't know whe it's
+[01:13:42] visible but um you can see the window
+[01:13:45] position here.
+[01:13:47] Of course I could have also done
+[01:13:50] something else. I could have used this u
+[01:13:55] this particular um elevations and
+[01:14:00] convert them to IFC element for
+[01:14:03] annotation. So I can use this one too.
+[01:14:06] But
+[01:14:09] I hope this way is know it's not too
+[01:14:13] difficult to follow.
+[01:14:15] Um let me turn this off. So window
+[01:14:21] window one add and I use the window.
+[01:14:28] Now there is a setting here which is
+[01:14:30] basically the
+[01:14:33] the level 1 m. So now the when I
+[01:14:36] position the the window it goes up to 1
+[01:14:38] meter. So this happens to be also the
+[01:14:40] the the
+[01:14:42] elevation of the the window itself. If
+[01:14:45] instead it was like a 0.5 let's say and
+[01:14:49] I add the window window selected the
+[01:14:51] shift a and you see that it's now a.5. I
+[01:14:55] don't want it. So it needs to be a point
+[01:14:57] needs to be one because the the the seal
+[01:15:01] the window seal is at at that level.
+[01:15:04] Uh so add
+[01:15:09] here they are short windows. These are
+[01:15:11] the big windows.
+[01:15:16] >> When you finish the windows Stephano
+[01:15:18] let's have a look at the agenda and see
+[01:15:20] how what is left. Uh so we can decide if
+[01:15:22] we are going to finish this in one
+[01:15:24] session or
+[01:15:25] >> I think we can close it up to finish the
+[01:15:27] window and then and then I quickly do
+[01:15:30] the I quickly modded the roof and that's
+[01:15:32] it if you like.
+[01:15:33] >> Okay.
+[01:15:34] >> Okay. Good. Yeah. Yeah. That's fine. But
+[01:15:36] we can look into your document and see
+[01:15:38] so we don't miss anything. But if the
+[01:15:40] roof it's left it then cool. Yeah.
+[01:15:43] >> Now sometimes it plays a bit of a of an
+[01:15:45] issue with this. Um,
+[01:15:49] so let me let me see whether So let me
+[01:15:53] see if I don't have a problem placing
+[01:15:56] this window. Okay, now it's okay.
+[01:16:00] But you see it doesn't pick the the
+[01:16:02] right one.
+[01:16:05] So which is a little bit annoy. So I I
+[01:16:07] want to
+[01:16:09] I use this. Okay. Now I use the top
+[01:16:13] border for the for the window.
+[01:16:16] to snap it. GX,
+[01:16:21] shift G,
+[01:16:24] shift A.
+[01:16:29] You see it doesn't pick the So, I need
+[01:16:31] to delete top at the top of the wall
+[01:16:35] to have it
+[01:16:48] I need to snap to the top of the wall to
+[01:16:50] to put it on the right in the on the
+[01:16:53] right wall.
+[01:16:57] This is the last window to make. Is it
+[01:16:58] okay? Can I do the wing or you want to
+[01:17:01] go to the roof window? Okay. So the the
+[01:17:04] second window you can to make it faster
+[01:17:06] we can duplicate this
+[01:17:10] uh duplicate window close
+[01:17:14] instead of 1.2 it will be a single panel
+[01:17:18] uh over width 1.2.
+[01:17:22] Okay.
+[01:17:24] Save just in case.
+[01:17:45] Well, I don't know what happened, but I
+[01:17:47] think they copied. So, now this one is
+[01:17:54] Okay. No, I changed this. I used the
+[01:17:57] other one and then it changed my
+[01:18:02] Okay, now it's okay. I selected the the
+[01:18:04] the original window, then I modified
+[01:18:06] that one. So, uh 1.2.
+[01:18:10] No, again.
+[01:18:13] Very annoying. Uh I hope I don't know if
+[01:18:15] you want to cut this part. [laughter]
+[01:18:17] >> No, no, I'm not cutting anything.
+[01:18:20] >> Okay, let's create another window
+[01:18:21] duplicating. Apparently duplicating part
+[01:18:23] is is a bit annoying.
+[01:18:25] >> Actually this happened to me as well. So
+[01:18:27] it's good for people to see that
+[01:18:29] something sometimes things can go wrong.
+[01:18:32] >> I want to create a new one. Window.
+[01:18:34] Window. Okay. So now that the new one is
+[01:18:38] created close. And now I can edit this
+[01:18:41] instead. So overall right 1.2 and this
+[01:18:45] you see the the arrows here. If you want
+[01:18:47] to play with that
+[01:18:49] >> you can use these arrows. I never used.
+[01:18:51] >> Yeah.
+[01:18:53] >> So, okay. Now, we want to uh put this
+[01:18:56] new window instead of two, but to add
+[01:18:59] and [snorts]
+[01:19:02] if I slide over the top should be okay.
+[01:19:11] So gy
+[01:19:15] gy
+[01:19:22] this is okay. Z Y.
+[01:19:38] Yeah, this uh this blue thing that goes
+[01:19:40] around in the wrong place is probably
+[01:19:42] not so helpful. Okay, all the windows
+[01:19:45] are placed. We can I save. And now I can
+[01:19:48] I can put the the the roof on top. Of
+[01:19:52] course, there will be other things to to
+[01:19:54] do, but so this line is actually the the
+[01:19:58] outline of the of the roof.
+[01:20:01] >> Mhm.
+[01:20:06] >> The dot line, dash line.
+[01:20:07] >> Mhm.
+[01:20:08] >> So, it's relatively simple because we
+[01:20:11] also have the parametric roof available.
+[01:20:15] >> So, I know already that the the angle
+[01:20:17] the slope is 30°.
+[01:20:20] So uh we create a come here to the roof.
+[01:20:23] Where is the roof here? Roof tool. So
+[01:20:26] note roof type.
+[01:20:28] Let's create a roof.
+[01:20:30] >> For everyone who doesn't know how to
+[01:20:31] change to roof, it's extreme. It's
+[01:20:33] important to press long to long press on
+[01:20:36] that,
+[01:20:37] right? Because you don't get uh if you
+[01:20:40] press only once.
+[01:20:40] >> Slab hold roof.
+[01:20:43] >> Mhm.
+[01:20:44] >> Hold stair. There's also for the next
+[01:20:47] session we have a set to create. So now
+[01:20:50] that the roof tool is set. So I come
+[01:20:53] here roof arrow I don't know 30°
+[01:20:58] bar roof. This one doesn't change much
+[01:21:00] but hip gable roof is fine. Roof
+[01:21:04] representation. Okay. Close. Uh roof
+[01:21:08] it's really easy. Let's make sure
+[01:21:13] this one add.
+[01:21:16] And I have a roof already made.
+[01:21:19] Of course, I didn't I didn't select the
+[01:21:20] right container, but I can do this now.
+[01:21:26] I come here uh F1
+[01:21:29] to be R1 to be R1. Okay. So now that the
+[01:21:34] the roof is in the right place, let's
+[01:21:36] set it to
+[01:21:38] uh GZ to set it at the right height. So
+[01:21:41] seven. How to edit the roof? Is
+[01:21:44] relatively easy. So we press tab and
+[01:21:47] then offs the the four vertices of this
+[01:21:50] current roof. So a you can see the green
+[01:21:53] lines like a poly line identifying like
+[01:21:56] a slab. So uh pressing two I can select
+[01:22:00] the the edge I want to move. gx
+[01:22:06] gx and then I can set this one gy
+[01:22:10] and this gy of course for my far more
+[01:22:14] complex. If I press tab now the roof is
+[01:22:18] like this but my roof is has two cables.
+[01:22:22] So I come into
+[01:22:25] into geometry materials. I can go to
+[01:22:27] roof parametric and I want to set the
+[01:22:30] slope angle to 30°
+[01:22:33] and immediately has been generated. But
+[01:22:37] these two short sides are gabled. So I
+[01:22:40] come into edit. I select this tool
+[01:22:45] set g cable roof angle
+[01:22:48] and I select this and I do the same. And
+[01:22:51] now our roof is the way we want it.
+[01:22:55] >> Solid. the very last bit of our uh job.
+[01:23:01] If I if I move this uh for instance, if
+[01:23:03] I create a wall here,
+[01:23:07] let's set S1 at default wall
+[01:23:13] uh wall
+[01:23:16] add
+[01:23:18] one.
+[01:23:22] I just want to
+[01:23:25] set these and these to the same
+[01:23:28] alignment on the on the x-axis.
+[01:23:33] Okay. So when I have this one, let me
+[01:23:35] let me extend it to full length like
+[01:23:40] this one. And I want to so E to extend
+[01:23:45] it to the height to the top and and
+[01:23:48] shift E to extend it to the sides.
+[01:23:51] So by positioning the 3D cursor but the
+[01:23:55] nice thing about this I I sect this and
+[01:23:57] this shift E and it cuts off the
+[01:24:01] >> nice.
+[01:24:02] >> So now now
+[01:24:04] I think this one if you like closes the
+[01:24:08] this session. What do you think?
+[01:24:11] >> Yeah. Well done. Thank you so much.
+[01:24:13] Great. You said that uh we have to do uh
+[01:24:16] something on a on a stair. Stair takes a
+[01:24:18] bit of time to do that. Well, to
+[01:24:21] complete this one. Yes. The stair. Let
+[01:24:23] me let me show you the
+[01:24:24] >> and maybe other details. Yeah. Maybe we
+[01:24:25] can look on the
+[01:24:26] >> Yeah. Yeah. Then we have to do the Okay.
+[01:24:30] The If you like I was like there are so
+[01:24:32] many things.
+[01:24:32] >> For sure. For sure.
+[01:24:33] >> Like attributes, properties, quantities,
+[01:24:36] we can set.
+[01:24:37] >> So we have to do another session then we
+[01:24:39] are going to do that or if
+[01:24:40] >> the plastering the covering for instance
+[01:24:42] the internal plastering, external
+[01:24:44] plastering, flooring and scaring.
+[01:24:46] >> So there are so many things to do if you
+[01:24:48] like.
+[01:24:48] >> Okay. Sure. Then we we we stop here and
+[01:24:51] then we continue from where we left.
+[01:24:53] Okay. Maybe you can note in your
+[01:24:55] document to know where we left so we
+[01:24:57] don't uh
+[01:24:58] >> I save the I save the file and I I put
+[01:25:01] the check mark next to the
+[01:25:03] >> Okay.
+[01:25:03] >> After that please book another call uh
+[01:25:05] sometimes towards the end of this week
+[01:25:08] if you can or or after that.
+[01:25:09] >> Yeah. Yeah. Sure. We can do the next
+[01:25:11] next uh Saturday if you like. Okay.
+[01:25:14] Let's let's look at your agenda first.
+[01:25:16] >> Yeah. Yeah. Yeah. Look, because next
+[01:25:17] week
+[01:25:19] so uh but this this uh this Saturday
+[01:25:21] works.
+[01:25:22] >> Thank you so much, Stefano. I
+[01:25:25] >> really I hope it was useful.
+[01:25:26] >> I can't wait to It is very useful. I
+[01:25:29] can't wait to replicate what you did
+[01:25:30] here.
+[01:25:31] >> Anytime.
+[01:25:32] >> Thank you so much.
+[01:25:32] >> It's much better, by the way. Much
+[01:25:34] better for me to even though there are
+[01:25:36] so many mistakes and stuff, but at least
+[01:25:38] I don't have to when you do editing and
+[01:25:41] record the video is for me is a
+[01:25:43] disaster. I'm not meant for you are good
+[01:25:44] at this. I'm not I'm not sure.
+[01:25:46] [laughter] It takes
+[01:25:47] >> a lot of work behind that. But again,
+[01:25:48] like I
+[01:25:49] >> you would have taken me the whole day.
+[01:25:50] >> I enjoyed this uh this session. It it's
+[01:25:53] it's nice and I think like it's good
+[01:25:55] because we get also to cover things that
+[01:25:57] maybe you would not for think about and
+[01:25:59] >> yeah we didn't do profiles for the
+[01:26:02] extrusion profile for beams or columns.
+[01:26:04] In fact in a traditional way they should
+[01:26:06] be columns it should be beams
+[01:26:08] >> and that will be probably next time we
+[01:26:10] can do that.
+[01:26:11] >> Yeah for sure. Okay.
+[01:26:12] >> Thank you so much for uh today. It was
+[01:26:14] great. Okay.
+[01:26:14] >> And see you next time.
+[01:26:16] >> Talk to you soon.
