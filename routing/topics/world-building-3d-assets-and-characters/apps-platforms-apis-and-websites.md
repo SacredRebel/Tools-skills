@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 54 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 55 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tiled** (app) Flexible level editor _Use when:_ you want the standard flexible tilemap and level editor with export to most engines. <https://github.com/mapeditor/tiled> `id:mapeditor-tiled`
 - **100STYLE motion dataset** (website, CC-BY-4.0) Large BVH locomotion dataset in 100 walking styles. _Use when:_ you need varied walks and runs. <https://ianxmason.github.io/100style> `id:100style`
 - **Agentshire** (app, MIT) OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — with social simulation, a map editor, and a character workshop. _Use when:_ you want AI agents shown as 3D NPCs in a game-like town as an agent-dashboard interface idea. <https://github.com/Agentshire/Agentshire> `id:agentshire-agentshire`
+- **AI Town** (app, MIT) Starter kit for a browser town where language-model characters move, talk and remember. _Use when:_ characters should hold open conversations and a model and hosting bill is acceptable. <https://github.com/a16z-infra/ai-town> `id:a16z-infra-ai-town`
 - **Anderson Rohr free mocap packs** (app, unknown) Free pay-what-you-want FBX motion capture packs for common game skeletons; link is the announcement page. _Use when:_ you want extra captured moves in FBX to retarget onto a game rig. <https://www.cgchannel.com/2026/09/download-130-free-fbx-mocap-moves-from-anderson-rohr/> `id:anderson-rohr-free-mocap`
 - **BlendArMocap** (utility, GPL-3.0) realtime motion tracking in blender using mediapipe and rigify _Use when:_ you want webcam motion tracking driving a Rigify rig in Blender. <https://github.com/cgtinker/BlendArMocap> `id:cgtinker-blendarmocap`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`

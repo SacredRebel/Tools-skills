@@ -1,6 +1,6 @@
 # Browser agents, scraping and web automation: Apps, platforms, APIs and websites
 
-Full detail for 52 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
+Full detail for 53 entries. Back to the index: [../browser-and-web-automation.md](../browser-and-web-automation.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **PriceGhost** (app) Self-hosted price tracking app that monitors product prices from many stores. _Use when:_ you need price history for comparison or deal content. <https://github.com/clucraft/PriceGhost> `id:clucraft-priceghost`
 - **skyvern** (platform, AGPL-3.0) Automates browser-based workflows with LLMs and computer vision, including on sites with no API. _Use when:_ automating browser workflows on sites with no API. <https://github.com/Skyvern-AI/skyvern> `id:skyvern-ai-skyvern`
 - **supersplat** (app, MIT) 3D Gaussian Splat Editor _Use when:_ you want to clean up and edit gaussian splat scenes in the browser. <https://github.com/playcanvas/supersplat> `id:playcanvas-supersplat`
+- **AI Town** (app, MIT) Starter kit for a browser town where language-model characters move, talk and remember. _Use when:_ characters should hold open conversations and a model and hosting bill is acceptable. <https://github.com/a16z-infra/ai-town> `id:a16z-infra-ai-town`
 - **allkaraoke** (app) Online Karaoke game with pitch detection in your browser _Use when:_ you want an example of in-browser pitch detection driving a game UI. <https://github.com/Asvarox/allkaraoke> `id:asvarox-allkaraoke`
 - **Anime2.5DRig** (app, MIT) Browser tool that auto-rigs a layered PSD into a moving 2.5D character. _Use when:_ a drawn character should move without manual rigging. <https://github.com/852wa/Anime2.5DRig> `id:852wa-anime2-5drig`
 - **Auto-Editor app** (app) Desktop and in-browser editor that finds silent and still sections and cuts them, exporting to media files or Premiere, Final Cut and Resolve. Paid one-time license from about $23.99; online version runs locally in the browser. _Use when:_ you want a GUI first pass that removes dead air. <https://app.auto-editor.com/> `id:auto-editor-app`

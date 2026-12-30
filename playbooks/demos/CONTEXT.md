@@ -11,6 +11,7 @@
 - [no-show-board.html](no-show-board.html): the no-show system as a breaker panel
 - [no-show-loop.mp4](no-show-loop.mp4): a 24-second recording of it for social posts and case studies
 - [multiplayer-lab/](multiplayer-lab/README.md): netcode reference with a two-phone lab, a server and tests
+- [npc-senses/](npc-senses/README.md): characters that notice, remember and pass on news, with tests
 
 ## Check
 - Every path runs on a wide and a phone screen, with reduced motion, without errors

@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 53 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 56 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,10 +32,12 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mapbox-gl-js** (library) Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL _Use when:_ you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. <https://github.com/mapbox/mapbox-gl-js> `id:mapbox-mapbox-gl-js`
 - **maplibre-contour** (library) Render contour lines from raster DEM tiles in maplibre-gl-js _Use when:_ you want contour lines generated on the fly from raster elevation tiles in MapLibre. <https://github.com/onthegomap/maplibre-contour> `id:onthegomap-maplibre-contour`
 - **MarkovJunior** (library, MIT) Probabilistic language based on pattern matching and constraint propagation, 153 examples _Use when:_ you want a probabilistic rewrite-rule language to generate dungeons, mazes, buildings and textures. <https://github.com/mxgmn/MarkovJunior> `id:mxgmn-markovjunior`
+- **Mistreevous** (library, MIT) Behaviour tree library for Node and the browser, with trees written in JSON or a small text language. _Use when:_ character decisions in a web game outgrow if statements and need readable, reusable trees. <https://github.com/nikkorn/mistreevous> `id:nikkorn-mistreevous`
 - **nerfstudio** (framework, Apache-2.0) A collaboration friendly studio for NeRFs _Use when:_ you want a collaborative studio to train and view NeRFs and splats from photos or video. <https://github.com/nerfstudio-project/nerfstudio> `id:nerfstudio-project-nerfstudio`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **Pixal3D** (library, unknown) Image to 3D on a TRELLIS.2 backbone that sticks closer to the input picture. _Use when:_ the generated mesh must match the reference image. <https://github.com/TencentARC/Pixal3D> `id:tencentarc-pixal3d`
 - **psrdnoise** (library, MIT) Tiling simplex flow noise for GLSL. _Use when:_ animated water, clouds or lava need good noise. <https://github.com/stegu/psrdnoise> `id:stegu-psrdnoise`
+- **PULSE** (library, unknown) Engine-independent module that decides how each character reacts from personality, relationship, memories and mood. _Use when:_ Use as reading material on NPC personality; no licence file was found, so do not copy its code. <https://github.com/gh0stfish/PULSE> `id:gh0stfish-pulse`
 - **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`
 - **pyxel** (framework) A retro game engine for Python _Use when:_ you want a tiny Python retro game engine with built-in pixel editor and sound tools. <https://github.com/kitao/pyxel> `id:kitao-pyxel`
 - **Rapier** (library, Apache-2.0) Free open-source 2D and 3D physics engines in Rust for games, animation and robotics, with f32 and f64 variants. _Use when:_ you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. <https://github.com/dimforge/rapier> `id:dimforge-rapier`
@@ -56,5 +58,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **WebWorldWind** (library) The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages. _Use when:_ you want an open NASA SDK for a 3D globe with terrain and imagery layers. <https://github.com/NASAWorldWind/WebWorldWind> `id:nasaworldwind-webworldwind`
 - **WeedsJS** (library, MIT) Procedural grass, crops and wildflower habitats for Three.js and WebGPU. _Use when:_ meadows or fields need variety. <https://github.com/maxliebscher/WeedsJS> `id:maxliebscher-weedsjs`
 - **Yuka** (library, MIT) JavaScript game AI library with agents, steering behaviors and state and goal driven logic. _Use when:_ animals or NPCs should wander, flock, follow or flee. <https://github.com/Mugen87/yuka> `id:mugen87-yuka`
+- **yuka-kit** (library, MIT) Helpers on top of Yuka for browser games: planning, state machines, vision and NPC routines. _Use when:_ already on Yuka and needing ready patterns for enemies and routines. <https://github.com/jbcom/yuka-kit> `id:jbcom-yuka-kit`
 - **ZzFX** (library, MIT) Tiny JavaScript synthesiser for sound effects with no files. _Use when:_ you need UI and arcade blips at zero download size. <https://github.com/KilledByAPixel/ZzFX> `id:killedbyapixel-zzfx`
 

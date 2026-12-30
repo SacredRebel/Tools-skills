@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 269 | Featured: 7
+- Entries: 281 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (269 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (281 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -56,7 +56,7 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (73) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (81) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -64,8 +64,11 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **raylib** (library): you want full control with minimal abstraction — from prototypes to shipped small-to-mid games — or want to learn how games actually work. `id:raylib`
 - **@pmndrs/upscaler** (library): Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. `id:pmndrs-upscaler`
 - **ActorSpawningPlugin** (library): you want to spawn actors and content into a running Unreal game from outside. `id:storytold-actorspawningplugin`
+- **Advanced Sight** (library): Use for free sight detection in an Unreal project. `id:foos-unreal-advancedsight`
 - **AllWeatherJS** (library): Use to give an outdoor game one weather system that drives sky, rain, wind and sound. `id:maxliebscher-allweatherjs`
 - **Aniface** (library): Use as a starting point for optional webcam expressions on a player's avatar. `id:alysachan830-aniface`
+- **behavior3-ts** (library): designers should edit character behaviour trees visually. `id:codetypess-behavior3-ts`
+- **BehaviourTree-AI** (library): one package should cover behaviour trees, utility scoring and state machines. `id:esengine-behaviourtree-ai`
 - **boardgame.io** (framework): Use for table and card games inside a larger game. `id:boardgameio-boardgame-io`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
@@ -85,8 +88,10 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **Kinema** (framework): Use as a working reference for good movement feel, or as a starting point. `id:2600th-kinema`
 - **Koota** (library): many animals, riders and items need organised state. `id:pmndrs-koota`
 - **Love2D** (framework): Use for 2D prototypes, jams and small complete games when you want to be playing with ideas within minutes. `id:love2d`
+- **LXR** (library): Use in an Unreal stealth game where light and shadow should matter; read its own licence first. `id:zurra-lxr`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **Mirror** (library): Use for Unity multiplayer without per-user SaaS costs or lock-in. `id:mirror-networking`
+- **Mistreevous** (library): character decisions in a web game outgrow if statements and need readable, reusable trees. `id:nikkorn-mistreevous`
 - **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
 - **Netcode for GameObjects** (library): Use for Unity games that stay with first-party networking. `id:unity-netcode-gameobjects`
 - **netfox** (library): Use for Godot games that need prediction and rollback. `id:netfox`
@@ -98,10 +103,12 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
 - **PartyKit and PartyServer** (framework): you want one server object per room without running your own machines. `id:partykit`
 - **PeerJS** (library): Use for a simple two-player peer-to-peer prototype. `id:peerjs`
+- **Perception Package** (library): Use as reading material on sound that goes round corners; no licence file was found. `id:fixer33-perceptionpackage`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
 - **Playroom Kit** (sdk): Use for casual party games or prototypes; not when the server must enforce rules. `id:playroom-kit`
 - **ply2d** (library): pixel art should become a turnable pseudo-3D object in a page or game. `id:danielwh2-ply2d`
 - **ProfileStore** (library): Use to save player progress without two servers writing the same profile. `id:madstudioroblox-profilestore`
+- **PULSE** (library): Use as reading material on NPC personality; no licence file was found, so do not copy its code. `id:gh0stfish-pulse`
 - **Recast Navigation** (library): enemies and NPCs must find their way around arbitrary level geometry. `id:recastnavigation-recastnavigation`
 - **recast-navigation-js** (library): many creatures must path around terrain and each other. `id:isaac-mason-recast-navigation-js`
 - **Runtime Audio Importer** (library): an Unreal game must load audio files that were not packaged with the build. `id:storytold-runtimeaudioimporter`
@@ -131,10 +138,12 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **ws** (library): writing your own game protocol on Node.js. `id:websockets-ws`
 - **XState** (library): Use to model quest, mission and creature states. `id:statelyai-xstate`
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
+- **yuka-kit** (library): already on Yuka and needing ready patterns for enemies and routines. `id:jbcom-yuka-kit`
 
-### Apps, platforms, APIs and websites (33) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
 - **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
+- **AI Town** (app): characters should hold open conversations and a model and hosting bill is acceptable. `id:a16z-infra-ai-town`
 - **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
 - **Blink** (utility): remote events cost too much bandwidth or need typed validation. `id:1axen-blink`
 - **Edgegap** (platform): dedicated servers need regional hosting without running a cluster. `id:edgegap`
@@ -195,11 +204,12 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 - **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
 
-### Learning, examples and other (119) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
+### Learning, examples and other (122) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
 
 - **Ability Casting Sandbox** (repository): Use for ultimate abilities. `id:achrefelouafi-abilitycastingthreejs`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
 - **APEX GT** (example): studying a realistic-leaning WebGL racer. `id:sharoofkhan8917-apex-gt`
+- **APS: Advanced Perception System** (digital-product): an Unreal Engine project wants ready-made NPC perception; study its public documentation for design ideas otherwise. `id:auragame-aps`
 - **aqua-threejs-open** (example): studying interactive water. `id:cybrdelic-aqua-threejs-open`
 - **ArcheAge PlayerBots (master)** (repository): studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. `id:jensheitmann-archeage-playerbots`
 - **Bending Sandbox** (repository): Use as a starting point for elemental powers. `id:achrefelouafi-avatarcastingabilitiesthreejs`
@@ -227,6 +237,7 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **Hand Cast Ability Sandbox** (repository): Use to study casting from the hand. `id:achrefelouafi-handcastabilitythreejs`
 - **Harness Hollow** (repository): Use to study shared-world farming, saving and browser tests for a game. `id:krasimirkralev-harvest-hollow`
 - **Harvest Haven** (repository): Use as a small licensed starting point for a browser farm loop. `id:carlomigueldy-harvest-haven`
+- **Hearsay** (example): Use to study how rumours travel and weaken between characters. `id:yashgurav002-hearsay`
 - **Hollowbrook** (repository): Use to study how many life-game functions fit in a browser game without an engine. `id:wolfxxx-hollowbrook-farming`
 - **Hyper-realistic 3D game engine** (repository): studying a from-scratch realistic WebGPU renderer. `id:palych65-hyper-realistic-3d-game-engine`
 - **HyperJail** (example): you want an example of a UE5 VTuber show driven by motion capture. `id:storytold-hyperjail`
@@ -239,6 +250,7 @@ Large list (269 entries): every entry is listed below in brief. Open the group f
 - **Motion-Matching (reference)** (example): Use to understand very fluid movement before building or picking a plugin. `id:orangeduck-motion-matching`
 - **nanite-webgpu** (example): studying extreme geometry LOD. `id:scthe-nanite-webgpu`
 - **Notblox** (repository): Use to study synced physics and entities in a browser game. `id:iercann-notblox`
+- **NPC RAG System** (example): Use as reading material on forgetting curves; no licence file was found, so do not copy its code. `id:olil123-npcragsystem`
 - **ocean** (example): you want a simple ocean shader to read; unmaintained. `id:jbouny-ocean`
 - **open-water** (example): forking a boat game. `id:bob6664569-open-water`
 - **Paraglider Trainer** (repository): Use to study gliding feel; read only, no licence. `id:pawas-shrivastava-paraglider-sim`

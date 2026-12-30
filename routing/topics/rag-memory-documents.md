@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 81 across 18 categories
+- Entries: 84 across 19 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-Large list (81 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (5) - full detail: [rag-memory-documents/agent-skills-and-collections.md](rag-memory-documents/agent-skills-and-collections.md)
 
@@ -42,7 +42,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
 - **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
 
-### Frameworks, libraries and SDKs (31) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (32) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
 
 - **docling** (library): you need to parse PDFs, tables and layouts for AI. `id:docling-project-docling`
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
@@ -71,6 +71,7 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **pdf-lib** (library): code must merge, split, fill forms in or draw on PDF files in the browser or Node. `id:hopding-pdf-lib`
 - **pdf-lib (Cantoo fork)** (library): you need pdf-lib with fixes the original has not released, for example encrypted-PDF handling. `id:cantoo-scribe-pdf-lib`
 - **PDF.js** (library): PDF text or page images must be extracted or rendered in the browser. `id:mozilla-pdf-js`
+- **PULSE** (library): Use as reading material on NPC personality; no licence file was found, so do not copy its code. `id:gh0stfish-pulse`
 - **schema-dts** (library): you need structured data types for schema.org. `id:google-schema-dts`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 - **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
@@ -119,11 +120,13 @@ Large list (81 entries): every entry is listed below in brief. Open the group fi
 - **clamp3** (model): you want music embeddings for similarity and retrieval across formats. `id:sanderwood-clamp3`
 - **Embeat** (model): you want an item-to-item music recommendation system approach. `id:gdstudio-org-embeat`
 
-### Learning, examples and other (5) - full detail: [rag-memory-documents/learning-examples-and-other.md](rag-memory-documents/learning-examples-and-other.md)
+### Learning, examples and other (7) - full detail: [rag-memory-documents/learning-examples-and-other.md](rag-memory-documents/learning-examples-and-other.md)
 
 - **ai-engineering-hub** (repository): you want deep tutorials on LLMs, RAG and agent apps. `id:patchy631-ai-engineering-hub`
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **ai-calling-agent (Twilio, OpenAI, Pinecone)** (example): your caller needs to answer from a knowledge base. `id:revolutionarybukhari-ai-calling-agent`
 - **claude-code-memory-setup** (example): you want persistent project memory that cuts tokens per session. `id:lucasrosati-claude-code-memory-setup`
+- **Hearsay** (example): Use to study how rumours travel and weaken between characters. `id:yashgurav002-hearsay`
+- **NPC RAG System** (example): Use as reading material on forgetting curves; no licence file was found, so do not copy its code. `id:olil123-npcragsystem`
 - **RAG_Techniques** (repository): you want worked examples of advanced RAG methods. `id:nirdiamant-rag-techniques`
 

@@ -1,10 +1,11 @@
 # Game Development & Engines: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 34 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Agones** (platform, Apache-2.0) Kubernetes-based hosting and scaling of dedicated game servers. _Use when:_ you run many dedicated server processes on a cluster. <https://github.com/googleforgames/agones> `id:agones`
+- **AI Town** (app, MIT) Starter kit for a browser town where language-model characters move, talk and remember. _Use when:_ characters should hold open conversations and a model and hosting bill is acceptable. <https://github.com/a16z-infra/ai-town> `id:a16z-infra-ai-town`
 - **Animouse** (app, MIT) Animation state machine and blend trees for three.js, including 2D directional blending. _Use when:_ walk, run and strafe clips must blend by speed and direction in plain three.js. <https://github.com/jango-git/animouse> `id:jango-git-animouse`
 - **Blink** (utility, MIT) Compiler that generates buffer-based Roblox networking code from a definition file and validates incoming data. _Use when:_ remote events cost too much bandwidth or need typed validation. <https://github.com/1Axen/blink> `id:1axen-blink`
 - **Edgegap** (platform, unknown) Commercial hosting that deploys containerised dedicated game servers near players. _Use when:_ dedicated servers need regional hosting without running a cluster. <https://edgegap.com> `id:edgegap`
