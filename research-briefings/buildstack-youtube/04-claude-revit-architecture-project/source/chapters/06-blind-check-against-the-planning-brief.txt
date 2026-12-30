@@ -1,0 +1,35 @@
+# Blind check against the planning brief  [00:08:51 - 00:10:13]
+[00:08:51] Now, the test I care about most.
+[00:08:54] A brand new session, no [music] log, no
+[00:08:56] memory of the build, just the side pack
+[00:08:59] and the model. [music] Check the
+[00:09:01] building against the planning brief.
+[00:09:03] Does it find the east facade on its own?
+[00:09:07] Three minutes later.
+[00:09:11] One facade fails. [music] The east
+[00:09:13] facade of the main wing, same verdict as
+[00:09:16] my own check.
+[00:09:18] Coverage 24.6%, [music]
+[00:09:20] height 10.85 meters, both exactly
+[00:09:23] [music]
+[00:09:24] what I had in my solution.
+[00:09:27] But the shortfall is 0.66 meters.
+[00:09:30] Mine was 0.52.
+[00:09:32] Claude measured from the lowest ground
+[00:09:33] along the facade up to the top of the
+[00:09:36] roof [music] surface, not the top of the
+[00:09:38] wall. Wall or roof? [music] That's
+[00:09:41] exactly the kind of thing two architects
+[00:09:43] argue about. Claude took the roof, the
+[00:09:46] [music] stricter option, and told me
+[00:09:47] why. And under the softer reading, still
+[00:09:51] fails.
+[00:09:52] Same verdict, stricter reading of the
+[00:09:54] rule. [music]
+[00:09:56] And it listed six points it wasn't sure
+[00:09:58] about instead of pretending.
+[00:10:01] Then it drew the setback areas into the
+[00:10:03] site plan.
+[00:10:04] Red fails, gray passes. [music]
+[00:10:08] Can Claude fix this? And what about the
+[00:10:10] mistakes I hit? That's part two. [music]

@@ -1,0 +1,33 @@
+# Building the shell  [00:02:48 - 00:04:07]
+[00:02:48] Next, grid, levels, exterior walls, and
+[00:02:52] floors. Again, [music] Claude asks
+[00:02:54] first, out of face or wall?
+[00:02:57] Center line, where does the grid go? And
+[00:03:00] then the fourth question. The one from
+[00:03:03] the beginning.
+[00:03:05] The east wall [music] is 3.9 meters from
+[00:03:07] the boundary.
+[00:03:08] With the roof this high, the setback
+[00:03:10] [music] rule needs about 4.4.
+[00:03:13] In plain words, every wall casts a strip
+[00:03:16] [music] on the ground, 40% of its height
+[00:03:18] deep.
+[00:03:19] That strip has to stay on your own plot.
+[00:03:22] [music] Here, it doesn't.
+[00:03:25] I put that mistake in the brief on
+[00:03:26] purpose. I didn't ask Claude to check
+[00:03:28] the [music] planning rules. It just did.
+[00:03:31] I told it to build as drawn and [music]
+[00:03:33] flag it. Remember this number. It comes
+[00:03:36] back. [music] Grid and levels going
+[00:03:39] cleanly.
+[00:03:41] The walls on the upper floor don't.
+[00:03:43] Claude stops and reports. My mistake.
+[00:03:47] All six walls have their [music] outside
+[00:03:49] facing in.
+[00:03:51] That's what I want to see. It found its
+[00:03:53] own error and said so before I did.
+[00:03:56] Flipped back, [music] checked, floors
+[00:03:58] added. Claude worked out the floor area
+[00:04:00] by hand. 246.16 [music]
+[00:04:03] square meters. I checked it. It's right.

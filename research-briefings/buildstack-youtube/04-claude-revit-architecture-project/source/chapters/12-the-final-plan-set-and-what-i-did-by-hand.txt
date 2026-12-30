@@ -1,0 +1,49 @@
+# The final plan set and what I did by hand  [00:18:58 - 00:20:43]
+[00:18:58] Final [music] pass, cleaning up helper
+[00:19:00] views, a sheet index on the cover, a
+[00:19:02] last check of every sheet.
+[00:19:04] It found eight more [music] small things
+[00:19:06] and fixed most of them. Then they
+[00:19:09] export.
+[00:19:11] 16 pages, a three format.
+[00:19:14] Site plan with the conflict in red.
+[00:19:16] Floor plans furnished [music] and
+[00:19:18] dimensioned. Sections, elevations, the
+[00:19:21] street comparison, the schedule, [music]
+[00:19:23] three options for the top floor and the
+[00:19:26] perspectives.
+[00:19:28] I asked Claude for a summary in five
+[00:19:30] [music] lines.
+[00:19:32] What it couldn't do through the API,
+[00:19:34] save, switch views, shadows, [music]
+[00:19:36] ambient light, blank rows, property
+[00:19:38] lines.
+[00:19:39] The stair only worked through the
+[00:19:40] workaround.
+[00:19:42] And my counter, 15 things I had to do by
+[00:19:45] hand in about eight and a half hours of
+[00:19:48] recording.
+[00:19:50] So can Claude take a building from an
+[00:19:52] empty site to a plan set? Yes, with
+[00:19:55] someone who knows the job [music]
+[00:19:57] checking every step. It asked the right
+[00:19:59] questions, caught the planning conflict
+[00:20:02] twice and found all three of my hidden
+[00:20:05] mistakes.
+[00:20:06] But a clash check set [music] zero while
+[00:20:09] the chairs faced away from the tables.
+[00:20:11] That part is still our job.
+[00:20:14] Would you send this plan set to a
+[00:20:15] client?
+[00:20:16] What's the first thing you'd fix?
+[00:20:19] That's what this [music] channel is
+[00:20:21] about. I draw plans for architects every
+[00:20:23] day and I test what AI can really do in
+[00:20:26] that work and check it by hand.
+[00:20:29] Next, I'll build [music] tools for
+[00:20:31] architects together with Claude and try
+[00:20:33] to get real renderings out of AI [music]
+[00:20:35] from real dimensions and reference
+[00:20:38] images.
+[00:20:39] If that's useful for your work,
+[00:20:40] subscribe.

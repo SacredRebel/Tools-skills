@@ -1,0 +1,17 @@
+# Claude found a planning conflict before building anything  [00:00:00 - 00:00:35]
+[00:00:00] Before it built a single wall, Claude
+[00:00:01] stopped and told me my building breaks
+[00:00:03] the planning rules. I draw plans for
+[00:00:06] architects for a living. I gave Claude
+[00:00:09] an empty site, [music] a brief, and full
+[00:00:11] control of Revit.
+[00:00:13] It built the house, checked it against
+[00:00:15] [music] the planning rules, and drew the
+[00:00:17] full plan set an office would send to a
+[00:00:19] client. Claude did the modeling. I only
+[00:00:23] checked.
+[00:00:24] And I counted [music] every single thing
+[00:00:26] I still had to do by hand.
+[00:00:28] So, can Claude really take a building
+[00:00:31] from an empty site to a plan set [music]
+[00:00:33] I'd send to a client?

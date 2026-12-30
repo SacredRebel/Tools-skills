@@ -1,0 +1,52 @@
+# Sheets: color plans, furniture, dimensions  [00:12:53 - 00:15:04]
+[00:12:53] Now the drawings the client actually
+[00:12:55] sees. First, color plans for marketing.
+[00:12:59] To make them, Claude had to read the
+[00:13:01] rooms [music] and it noticed that
+[00:13:03] bathroom and hall printed as 16.66 and 0
+[00:13:07] square meters. That's my first hidden
+[00:13:10] mistake. [music] A wall I had shortened
+[00:13:12] so the two rooms merged.
+[00:13:14] It fixed the wall because a marketing
+[00:13:17] plan with a 16 square meter bathroom is
+[00:13:19] [music] useless. Now 5.91 and 10.69.
+[00:13:26] Sheet A801.
+[00:13:28] The first version failed its own style
+[00:13:30] check. The second timed out. Third
+[00:13:33] attempt. Claude split the work into
+[00:13:36] small calls. [music]
+[00:13:38] The apartments in color, a key figure
+[00:13:40] table in the corner. This is the sheet a
+[00:13:42] developer actually uses to sell. Next,
+[00:13:46] furniture, like an interior designer
+[00:13:48] would plan it.
+[00:13:50] I asked for a clash check, door swings
+[00:13:52] and 90 cm walkways. Claude added
+[00:13:55] furniture against walls on [music] its
+[00:13:57] own. Its first check was wrong.
+[00:14:00] 75 false clashes. It noticed, ran it
+[00:14:03] again and moved the fridge that stood in
+[00:14:06] [music] front of a door. Result, zero
+[00:14:09] clashes. And then [music] I looked.
+[00:14:12] The chairs face away from the tables.
+[00:14:15] kitchen is just a countertop.
+[00:14:18] [music] Numbers can pass while the
+[00:14:19] drawing is wrong. That's the part an
+[00:14:21] architect has to look at. Real kitchen
+[00:14:24] runs, chairs turned, all three floors
+[00:14:27] furnished, floor finishes.
+[00:14:32] Furnished plans and technical plans stay
+[00:14:34] separate, like in an [music] office.
+[00:14:36] Furniture is for the client, dimensions
+[00:14:39] are for the builder. Then [music]
+[00:14:41] dimensions.
+[00:14:43] Some chains measured to the wrong
+[00:14:44] points, next to the wall corners instead
+[00:14:47] of on them. Claude rebuilt four [music]
+[00:14:49] of them. Spot elevations failed on two
+[00:14:52] of the three floors.
+[00:14:54] Not by code and not even by hand. Revit
+[00:14:57] found nothing to click on. [music]
+[00:15:00] Why? That question is about to answer
+[00:15:03] itself.
+[00:15:03] [music]

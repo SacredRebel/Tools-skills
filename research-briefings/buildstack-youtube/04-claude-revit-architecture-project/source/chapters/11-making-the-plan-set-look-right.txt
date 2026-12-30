@@ -1,0 +1,60 @@
+# Making the plan set look right  [00:16:36 - 00:18:58]
+[00:16:37] also judged by how it looks.
+[00:16:39] [music] And here I had to push. The
+[00:16:42] first section sheet was correct, but to
+[00:16:44] me it looked random. Markers and height
+[00:16:47] labels all over. Half the sheet [music]
+[00:16:50] empty.
+[00:16:51] I tightened the style rules. Claude
+[00:16:53] rebuilt it. Then I noticed [music] the
+[00:16:56] site plan was missing from the set. And
+[00:16:58] there it is again, the east facade.
+[00:17:02] Setback crosses boundary by 0.66 meters.
+[00:17:06] Same [music] strict reading as the blind
+[00:17:07] check in red on the sheet. The street
+[00:17:11] comparison went from functional to a
+[00:17:13] clean diagram after [music] two rounds
+[00:17:15] of feedback.
+[00:17:17] The door and window schedule hit the
+[00:17:19] limits of the API. No blank rows, no
+[00:17:22] dimensions [music] on legend components.
+[00:17:25] I placed one legend component by hand
+[00:17:27] and removed the blank row myself.
+[00:17:29] 86 doors and windows. The counts match
+[00:17:32] my reference list exactly.
+[00:17:34] Doors in [music] apricot and mint,
+[00:17:36] windows in light blue. Type marks from
+[00:17:39] D01 to W03.
+[00:17:42] The same ideas as the colored [music]
+[00:17:44] model, just on paper. Then the
+[00:17:47] perspectives. Real materials, shadows,
+[00:17:50] [music] two camera views.
+[00:17:52] And this is where it got frustrating.
+[00:17:55] The image crop was off three times in a
+[00:17:57] row. In the end, [music] I cropped the
+[00:17:59] street view by hand. And honestly, the
+[00:18:03] result [music] didn't look like an
+[00:18:04] office presentation.
+[00:18:05] It looked like a default render. I
+[00:18:08] described what I meant, [music] a calm
+[00:18:10] study style like a client comparison
+[00:18:12] sheet. Shaded [music] mode burns out in
+[00:18:15] the sun and it has no exposure control.
+[00:18:19] So So told Claude [music] to switch to
+[00:18:20] realistic with flat, untextured
+[00:18:23] materials.
+[00:18:24] Ambient light and shadows only exist in
+[00:18:26] the [music] interface. I set them by
+[00:18:29] hand. Then Claude calibrated.
+[00:18:32] Test image, measure the plaster color,
+[00:18:35] adjust, repeat. Target, [music] one warm
+[00:18:38] off white.
+[00:18:40] Here's where we started, the default
+[00:18:42] look.
+[00:18:43] [music] And here's the result. Two
+[00:18:45] sheets an office could put in front of a
+[00:18:47] client. Each one shows the [music] house
+[00:18:50] as it is and the three options for the
+[00:18:52] top floor.
+[00:18:53] One from the street, one from the
+[00:18:55] garden.

@@ -1,0 +1,42 @@
+# Inside: walls, doors, rooms  [00:04:07 - 00:05:53]
+[00:04:07] Inside [music] the house, interior
+[00:04:09] walls, doors, windows, rooms.
+[00:04:12] First limit of the connection. Claude
+[00:04:15] can't switch the active view. Every call
+[00:04:17] runs inside an open transaction and
+[00:04:19] Revit doesn't [music] allow it there. So
+[00:04:22] I open the views myself.
+[00:04:24] Interior walls, fine. Doors, Revit
+[00:04:27] refuses. Can't make type twice.
+[00:04:31] Claude doesn't guess. It sets up a test.
+[00:04:35] The same door goes into a 200 millimeter
+[00:04:37] wall without a problem. Into a 100
+[00:04:40] millimeter wall, it fails even with a
+[00:04:43] thinner frame.
+[00:04:45] So it's the wall, not the frame. Why
+[00:04:49] exactly this door family refuses thin
+[00:04:51] walls, we never found out. [music]
+[00:04:54] The fix is my call, not Claude's.
+[00:04:57] I went with a 125 millimeter stud wall,
+[00:05:00] which is common practice anyway. [music]
+[00:05:03] And that's the pattern for the whole
+[00:05:04] video. Claude does the work and the
+[00:05:07] research.
+[00:05:08] The decisions that change the design
+[00:05:10] stay with the architect.
+[00:05:13] After that, 17 [music] doors, 14
+[00:05:15] windows, 19 rooms on the ground floor.
+[00:05:18] At this point, the context was at 90%.
+[00:05:21] [music] That's Claude's working memory.
+[00:05:23] When it fills up, it starts to forget.
+[00:05:27] So I started a fresh session. It reads a
+[00:05:30] handover from its own log and picks up
+[00:05:32] where the last one stopped.
+[00:05:34] Watch this. First floor complete [music]
+[00:05:37] on the first attempt. 22 walls, 17
+[00:05:40] doors, 14 windows, 19 rooms, zero
+[00:05:43] warnings.
+[00:05:45] Everything it learned the hard way on
+[00:05:46] the ground floor, [music] it now did
+[00:05:48] right. Next come the parts I picked
+[00:05:51] because they're hard.

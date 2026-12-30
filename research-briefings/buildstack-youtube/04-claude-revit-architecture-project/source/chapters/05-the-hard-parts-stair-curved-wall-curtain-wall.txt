@@ -1,0 +1,81 @@
+# The hard parts: stair, curved wall, curtain wall  [00:05:53 - 00:08:51]
+[00:05:53] First, [music] a U-shaped stair through
+[00:05:55] three floors.
+[00:05:56] Before building anything, Claude does
+[00:05:58] the math. [music]
+[00:05:59] 18 risers of 167 millimeters, treads of
+[00:06:03] [music] 280. That's a comfortable stair.
+[00:06:06] And it found a design problem I hadn't
+[00:06:08] seen. Under the landing, there's no room
+[00:06:11] left for an entrance from the street. It
+[00:06:14] suggested moving the entrance to the
+[00:06:15] garden [music] side.
+[00:06:17] That's not a modeling error. That's a
+[00:06:19] design error, the kind you usually find
+[00:06:22] weeks later [music]
+[00:06:23] in a meeting when it's expensive.
+[00:06:25] I agreed. Then Claude reported, nothing
+[00:06:28] is built. Revit won't let code create a
+[00:06:31] stair from inside the connection.
+[00:06:33] Remember the open transaction? A stair
+[00:06:36] needs it closed. The connection always
+[00:06:39] keeps it open.
+[00:06:40] So by the rules, [music] this can't
+[00:06:42] work. Claude proposed a workaround. It
+[00:06:46] waits for Revit to be idle outside the
+[00:06:48] connection's transaction and builds the
+[00:06:50] stair there.
+[00:06:52] Two compile errors on the way, which
+[00:06:54] never reached Revit. And then
+[00:06:57] the stair. First attempt. Three floors,
+[00:07:01] railings, and the floor opening [music]
+[00:07:02] is exactly 14.18 square meters.
+[00:07:06] Next challenge, a curved corner with a 3
+[00:07:09] meter radius.
+[00:07:13] First attempt, [music]
+[00:07:14] four windows in the curve. Both floors
+[00:07:16] rebuilt to follow it, every room [music]
+[00:07:18] still closed.
+[00:07:20] And it reported what that cost. The
+[00:07:22] studio shrank from 45.06
+[00:07:25] to 43.5 [music]
+[00:07:26] square meters.
+[00:07:28] Third challenge, a glass curtain wall on
+[00:07:30] the stair core.
+[00:07:32] Revit, [music] one dialogue, four
+[00:07:34] errors. Can't keep elements joined.
+[00:07:37] I exported the error report and gave
+[00:07:39] [music] it to Claude.
+[00:07:41] Cancel, rolled back. Clean, at least.
+[00:07:44] Then the smartest move of the night.
+[00:07:47] [music]
+[00:07:47] Instead of trying again, Claude tested
+[00:07:50] its options inside the model and rolled
+[00:07:52] each test back.
+[00:07:53] No traces.
+[00:07:55] Embedding the glass cut [music] nothing.
+[00:07:57] Wall openings worked. So it built it
+[00:08:00] that way. Second attempt, 24 [music]
+[00:08:03] panels, 58 mullions up to plus 10.6.
+[00:08:07] And it [music] went through its own
+[00:08:09] work. It listed its own mistakes,
+[00:08:10] including a door swinging outward that
+[00:08:13] it [music] spotted in its own plan
+[00:08:14] export.
+[00:08:16] Last part of the build, the setback
+[00:08:17] [music] top floor and a mono pitch roof.
+[00:08:21] Seven of 10 doors were the wrong way
+[00:08:23] round. Claude caught it in its own plan
+[00:08:25] export. The roof took two attempts
+[00:08:28] because of its [music] own code error,
+[00:08:30] and it found that too.
+[00:08:32] Here's the whole building. Seven
+[00:08:34] apartments, [music]
+[00:08:35] a stair, a curve, a curtain wall, built
+[00:08:38] entirely by Claude. [music]
+[00:08:41] Part one took a little under two hours
+[00:08:43] of recording.
+[00:08:44] Most of [music] that was Claude working
+[00:08:45] or waiting for me. You saw the parts
+[00:08:48] where something actually [music]
+[00:08:49] happened.

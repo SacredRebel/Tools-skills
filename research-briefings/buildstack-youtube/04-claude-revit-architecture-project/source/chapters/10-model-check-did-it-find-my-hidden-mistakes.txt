@@ -1,0 +1,38 @@
+# Model check: did it find my hidden mistakes?  [00:15:04 - 00:16:36]
+[00:15:04] Before any plan set goes out, someone
+[00:15:07] checks the whole model. So I asked
+[00:15:09] [music] Claude to do it. It set up an
+[00:15:12] X-ray view, everything gray and
+[00:15:14] transparent, [music] the mistakes in
+[00:15:15] red.
+[00:15:17] 12 findings.
+[00:15:19] One, the floor slabs are a foundation
+[00:15:21] type. [music] That's why spot elevations
+[00:15:24] didn't work. Revit doesn't draw them in
+[00:15:26] the plans, so there's nothing to click.
+[00:15:30] Three, the building floats. The ground
+[00:15:33] is up to 1.33 [music]
+[00:15:34] meters lower than the walls.
+[00:15:37] Four, the entrance [music] door is a
+[00:15:39] meter above the ground with no steps.
+[00:15:42] Five, door 111 on the ground floor opens
+[00:15:45] into the hall and hits the apartment
+[00:15:47] door. That's my third mistake. [music]
+[00:15:51] All three found, two of them even twice.
+[00:15:54] And the other 10 on that list, I didn't
+[00:15:57] plant those. Nine were real. [music] One
+[00:16:01] was wrong. The curved windows were
+[00:16:03] already fausing out.
+[00:16:05] Claude flipped them, saw it changed
+[00:16:07] [music] nothing, flipped them back and
+[00:16:09] said so. It fixed most of the rest. A
+[00:16:13] few I left on [music] purpose. Moving
+[00:16:15] one facade by 15 centimeters would have
+[00:16:18] dragged the roof and the floor with it.
+[00:16:20] I logged it as a known [music]
+[00:16:21] deviation. Not every error is worth
+[00:16:25] fixing.
+[00:16:26] The X-ray after.
+[00:16:30] Quick question for you. Which of these
+[00:16:32] would you have caught in your own
+[00:16:33] office? Let me know below. A plan set is

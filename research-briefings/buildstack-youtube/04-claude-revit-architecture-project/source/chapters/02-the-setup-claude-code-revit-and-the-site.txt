@@ -1,0 +1,58 @@
+# The setup: Claude Code, Revit and the site  [00:00:35 - 00:02:48]
+[00:00:35] Here's the setup. Claude on the left,
+[00:00:38] Revit on the right. Claude talks to
+[00:00:40] Revit through an MCP connection, so it
+[00:00:43] can read the model and run its own code
+[00:00:45] inside it.
+[00:00:47] [music] The site is made up. A survey
+[00:00:49] with 102 points, two neighbors, a
+[00:00:52] street, and a planning brief with
+[00:00:54] setback rules. [music]
+[00:00:56] It's made up on purpose.
+[00:00:59] No client, no real address. But the
+[00:01:02] rules are the kind you'd find in any
+[00:01:04] German planning brief, and the [music]
+[00:01:06] house is the kind of building I draw at
+[00:01:08] work.
+[00:01:09] Two rules for Claude, [music] two
+[00:01:11] attempts per step. If it still fails,
+[00:01:13] stop and tell me why. First [music]
+[00:01:16] task, model the existing site. And the
+[00:01:19] first thing it does is ask, [music]
+[00:01:21] which ground level are the neighbors'
+[00:01:23] heights measured from?
+[00:01:25] The survey doesn't reach under their
+[00:01:26] [music] houses. And how do I model the
+[00:01:28] street when the survey stops halfway
+[00:01:31] across it? These are exactly the
+[00:01:34] questions I'd expect from a junior on
+[00:01:36] day one. [music] I answered them like I
+[00:01:38] would in the office.
+[00:01:40] That matters more than it sounds. A tool
+[00:01:43] that guesses quietly is dangerous
+[00:01:45] [music] in a drawing set.
+[00:01:47] A tool that asks, you can work with.
+[00:01:50] Then Revit throws this. [music]
+[00:01:52] I click cancel and everything is gone.
+[00:01:55] Cancel doesn't just close the dialog, it
+[00:01:58] rolls back the whole run.
+[00:02:00] Claude didn't even know the dialogue
+[00:02:02] existed. [music] It first blamed its own
+[00:02:04] code, then corrected itself once I told
+[00:02:07] it what I saw. The real problem, the
+[00:02:10] [music] terrain slab only reached 1
+[00:02:11] meter down, but the ground drops to
+[00:02:14] minus 2.1.
+[00:02:16] Two attempts, [music] both failed.
+[00:02:18] That's the rule. So I gave it one hint,
+[00:02:21] a deeper base or a thicker type. It
+[00:02:24] worked. [music] Then I clicked away a
+[00:02:26] warning about overlapping terrain, and
+[00:02:29] again, everything rolled back. So I
+[00:02:32] changed [music] the approach. One
+[00:02:34] transaction per element.
+[00:02:35] If a dialogue cancels one, the others
+[00:02:37] [music] stay. Third run, everything
+[00:02:40] stays. I clicked a survey point by hand.
+[00:02:44] Minus 2.10. [music]
+[00:02:46] Correct.

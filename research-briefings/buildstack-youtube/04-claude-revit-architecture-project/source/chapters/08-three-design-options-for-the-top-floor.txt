@@ -1,0 +1,32 @@
+# Three design options for the top floor  [00:11:38 - 00:12:53]
+[00:11:39] facade.
+[00:11:40] Claude has to fix it, and I asked for
+[00:11:42] three options for the top floor. It
+[00:11:45] reproduced the blind check first. 4.56
+[00:11:48] needed, [music] 3.9 available.
+[00:11:51] Then three ideas.
+[00:11:54] Option A, pull the top floor back two
+[00:11:56] meters on the east side [music] and gain
+[00:11:58] a terrace. Option B, keep the floor and
+[00:12:01] turn the east end of the roof into a
+[00:12:03] hip.
+[00:12:03] Option C, pull back one meter [music]
+[00:12:06] and build out over the side wing
+[00:12:07] instead.
+[00:12:09] Option B was originally different.
+[00:12:11] Claude's first version passed by 1 cm.
+[00:12:14] It threw that out [music] itself. 1 cm
+[00:12:17] is not a solution, it's a future
+[00:12:19] problem. Then the views.
+[00:12:22] I opened them. The volumes were
+[00:12:24] see-through and windows [music] floated
+[00:12:26] in the air. Claude fixed it and
+[00:12:29] reported. The volumes are opaque now. In
+[00:12:33] Revit, they were still see-through.
+[00:12:36] It's check said fine. My eyes said no.
+[00:12:39] Cause boolean cuts had reset the
+[00:12:41] material.
+[00:12:43] After a restyle in a study model look,
+[00:12:45] light gray and one accent color it
+[00:12:47] reads.
+[00:12:49] Sheet A901, three options side by side.

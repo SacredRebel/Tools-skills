@@ -1,0 +1,63 @@
+id: VoClKdwLrTk
+title: Claude Runs a Full ARCHITECTURE Project in REVIT
+author: renderdrop
+length_seconds: 1246
+publish_date: 20261216
+thumbnail_url: https://i.ytimg.com/vi/VoClKdwLrTk/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Claude found a planning conflict before building anything
+  02. [00:00:35] The setup: Claude Code, Revit and the site
+  03. [00:02:48] Building the shell
+  04. [00:04:07] Inside: walls, doors, rooms
+  05. [00:05:53] The hard parts: stair, curved wall, curtain wall
+  06. [00:08:51] Blind check against the planning brief
+  07. [00:10:13] Part two: cleaning up the model
+  08. [00:11:38] Three design options for the top floor
+  09. [00:12:53] Sheets: color plans, furniture, dimensions
+  10. [00:15:04] Model check: did it find my hidden mistakes?
+  11. [00:16:36] Making the plan set look right
+  12. [00:18:58] The final plan set and what I did by hand
+
+description:
+I gave Claude an empty site, a planning brief and full control of Revit. It modelled the site, built a seven-apartment house with a stair, a curved corner and a curtain wall, checked it against the planning rules and drew a 16-page plan set. I only checked, and I counted every single thing I still had to do by hand.
+
+What's in this video:
+• How Claude Code talks to Revit through an MCP connection, and where that connection hits its limits
+• The planning conflict Claude flagged before it built a single wall, and a blind check in a fresh session
+• The hard parts: a U-shaped stair, a curved wall and a curtain wall, including the workarounds
+• Three mistakes I hid in the model, and whether Claude found them
+• Sheets, schedules and perspectives, and where I had to push for an office-quality look
+
+The full plan set as a PDF and a short version of the prompt for every step are in our community Discord.
+
+💬 Get the plan set and prompts from this video in our Discord Community!
+https://discord.gg/3qvCbr8Jp7
+
+⏱️ TIMESTAMPS
+00:00 Claude found a planning conflict before building anything
+00:35 The setup: Claude Code, Revit and the site
+02:48 Building the shell
+04:07 Inside: walls, doors, rooms
+05:53 The hard parts: stair, curved wall, curtain wall
+08:51 Blind check against the planning brief
+10:13 Part two: cleaning up the model
+11:38 Three design options for the top floor
+12:53 Sheets: color plans, furniture, dimensions
+15:04 Model check: did it find my hidden mistakes?
+16:36 Making the plan set look right
+18:58 The final plan set and what I did by hand
+
+🔨 Tools mentioned:
+• Claude Code: https://claude.com/claude-code
+• Autodesk Revit 2026
+• Revit MCP server (mcp-servers-for-revit): https://github.com/mcp-servers-for-revit/mcp-servers-for-revit
+
+For architects, BIM coordinators and anyone who draws plans in Revit and wants to know what an AI agent can really do in a model today, and where a person still has to step in. Also useful if you are thinking about connecting Claude to Revit yourself.
+
+ℹ️ About the video:
+Recorded in December 2026 with Claude Code (Claude Opus 5.5) and Revit 2026, about 8.5 hours of recording in total. The site, the planning brief and the house are made up for this video, no real client and no real address. The three hidden mistakes were placed by me before part two. "By hand" counts only the steps that could not be done through code. Results can differ with other models, other MCP servers and later versions.
+
+#ClaudeAI #Revit #AIforArchitects

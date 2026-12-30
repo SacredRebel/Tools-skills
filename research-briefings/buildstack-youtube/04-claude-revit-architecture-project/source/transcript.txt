@@ -1,0 +1,520 @@
+[00:00:00] Before it built a single wall, Claude
+[00:00:01] stopped and told me my building breaks
+[00:00:03] the planning rules. I draw plans for
+[00:00:06] architects for a living. I gave Claude
+[00:00:09] an empty site, [music] a brief, and full
+[00:00:11] control of Revit.
+[00:00:13] It built the house, checked it against
+[00:00:15] [music] the planning rules, and drew the
+[00:00:17] full plan set an office would send to a
+[00:00:19] client. Claude did the modeling. I only
+[00:00:23] checked.
+[00:00:24] And I counted [music] every single thing
+[00:00:26] I still had to do by hand.
+[00:00:28] So, can Claude really take a building
+[00:00:31] from an empty site to a plan set [music]
+[00:00:33] I'd send to a client?
+[00:00:35] Here's the setup. Claude on the left,
+[00:00:38] Revit on the right. Claude talks to
+[00:00:40] Revit through an MCP connection, so it
+[00:00:43] can read the model and run its own code
+[00:00:45] inside it.
+[00:00:47] [music] The site is made up. A survey
+[00:00:49] with 102 points, two neighbors, a
+[00:00:52] street, and a planning brief with
+[00:00:54] setback rules. [music]
+[00:00:56] It's made up on purpose.
+[00:00:59] No client, no real address. But the
+[00:01:02] rules are the kind you'd find in any
+[00:01:04] German planning brief, and the [music]
+[00:01:06] house is the kind of building I draw at
+[00:01:08] work.
+[00:01:09] Two rules for Claude, [music] two
+[00:01:11] attempts per step. If it still fails,
+[00:01:13] stop and tell me why. First [music]
+[00:01:16] task, model the existing site. And the
+[00:01:19] first thing it does is ask, [music]
+[00:01:21] which ground level are the neighbors'
+[00:01:23] heights measured from?
+[00:01:25] The survey doesn't reach under their
+[00:01:26] [music] houses. And how do I model the
+[00:01:28] street when the survey stops halfway
+[00:01:31] across it? These are exactly the
+[00:01:34] questions I'd expect from a junior on
+[00:01:36] day one. [music] I answered them like I
+[00:01:38] would in the office.
+[00:01:40] That matters more than it sounds. A tool
+[00:01:43] that guesses quietly is dangerous
+[00:01:45] [music] in a drawing set.
+[00:01:47] A tool that asks, you can work with.
+[00:01:50] Then Revit throws this. [music]
+[00:01:52] I click cancel and everything is gone.
+[00:01:55] Cancel doesn't just close the dialog, it
+[00:01:58] rolls back the whole run.
+[00:02:00] Claude didn't even know the dialogue
+[00:02:02] existed. [music] It first blamed its own
+[00:02:04] code, then corrected itself once I told
+[00:02:07] it what I saw. The real problem, the
+[00:02:10] [music] terrain slab only reached 1
+[00:02:11] meter down, but the ground drops to
+[00:02:14] minus 2.1.
+[00:02:16] Two attempts, [music] both failed.
+[00:02:18] That's the rule. So I gave it one hint,
+[00:02:21] a deeper base or a thicker type. It
+[00:02:24] worked. [music] Then I clicked away a
+[00:02:26] warning about overlapping terrain, and
+[00:02:29] again, everything rolled back. So I
+[00:02:32] changed [music] the approach. One
+[00:02:34] transaction per element.
+[00:02:35] If a dialogue cancels one, the others
+[00:02:37] [music] stay. Third run, everything
+[00:02:40] stays. I clicked a survey point by hand.
+[00:02:44] Minus 2.10. [music]
+[00:02:46] Correct.
+[00:02:48] Next, grid, levels, exterior walls, and
+[00:02:52] floors. Again, [music] Claude asks
+[00:02:54] first, out of face or wall?
+[00:02:57] Center line, where does the grid go? And
+[00:03:00] then the fourth question. The one from
+[00:03:03] the beginning.
+[00:03:05] The east wall [music] is 3.9 meters from
+[00:03:07] the boundary.
+[00:03:08] With the roof this high, the setback
+[00:03:10] [music] rule needs about 4.4.
+[00:03:13] In plain words, every wall casts a strip
+[00:03:16] [music] on the ground, 40% of its height
+[00:03:18] deep.
+[00:03:19] That strip has to stay on your own plot.
+[00:03:22] [music] Here, it doesn't.
+[00:03:25] I put that mistake in the brief on
+[00:03:26] purpose. I didn't ask Claude to check
+[00:03:28] the [music] planning rules. It just did.
+[00:03:31] I told it to build as drawn and [music]
+[00:03:33] flag it. Remember this number. It comes
+[00:03:36] back. [music] Grid and levels going
+[00:03:39] cleanly.
+[00:03:41] The walls on the upper floor don't.
+[00:03:43] Claude stops and reports. My mistake.
+[00:03:47] All six walls have their [music] outside
+[00:03:49] facing in.
+[00:03:51] That's what I want to see. It found its
+[00:03:53] own error and said so before I did.
+[00:03:56] Flipped back, [music] checked, floors
+[00:03:58] added. Claude worked out the floor area
+[00:04:00] by hand. 246.16 [music]
+[00:04:03] square meters. I checked it. It's right.
+[00:04:07] Inside [music] the house, interior
+[00:04:09] walls, doors, windows, rooms.
+[00:04:12] First limit of the connection. Claude
+[00:04:15] can't switch the active view. Every call
+[00:04:17] runs inside an open transaction and
+[00:04:19] Revit doesn't [music] allow it there. So
+[00:04:22] I open the views myself.
+[00:04:24] Interior walls, fine. Doors, Revit
+[00:04:27] refuses. Can't make type twice.
+[00:04:31] Claude doesn't guess. It sets up a test.
+[00:04:35] The same door goes into a 200 millimeter
+[00:04:37] wall without a problem. Into a 100
+[00:04:40] millimeter wall, it fails even with a
+[00:04:43] thinner frame.
+[00:04:45] So it's the wall, not the frame. Why
+[00:04:49] exactly this door family refuses thin
+[00:04:51] walls, we never found out. [music]
+[00:04:54] The fix is my call, not Claude's.
+[00:04:57] I went with a 125 millimeter stud wall,
+[00:05:00] which is common practice anyway. [music]
+[00:05:03] And that's the pattern for the whole
+[00:05:04] video. Claude does the work and the
+[00:05:07] research.
+[00:05:08] The decisions that change the design
+[00:05:10] stay with the architect.
+[00:05:13] After that, 17 [music] doors, 14
+[00:05:15] windows, 19 rooms on the ground floor.
+[00:05:18] At this point, the context was at 90%.
+[00:05:21] [music] That's Claude's working memory.
+[00:05:23] When it fills up, it starts to forget.
+[00:05:27] So I started a fresh session. It reads a
+[00:05:30] handover from its own log and picks up
+[00:05:32] where the last one stopped.
+[00:05:34] Watch this. First floor complete [music]
+[00:05:37] on the first attempt. 22 walls, 17
+[00:05:40] doors, 14 windows, 19 rooms, zero
+[00:05:43] warnings.
+[00:05:45] Everything it learned the hard way on
+[00:05:46] the ground floor, [music] it now did
+[00:05:48] right. Next come the parts I picked
+[00:05:51] because they're hard.
+[00:05:53] First, [music] a U-shaped stair through
+[00:05:55] three floors.
+[00:05:56] Before building anything, Claude does
+[00:05:58] the math. [music]
+[00:05:59] 18 risers of 167 millimeters, treads of
+[00:06:03] [music] 280. That's a comfortable stair.
+[00:06:06] And it found a design problem I hadn't
+[00:06:08] seen. Under the landing, there's no room
+[00:06:11] left for an entrance from the street. It
+[00:06:14] suggested moving the entrance to the
+[00:06:15] garden [music] side.
+[00:06:17] That's not a modeling error. That's a
+[00:06:19] design error, the kind you usually find
+[00:06:22] weeks later [music]
+[00:06:23] in a meeting when it's expensive.
+[00:06:25] I agreed. Then Claude reported, nothing
+[00:06:28] is built. Revit won't let code create a
+[00:06:31] stair from inside the connection.
+[00:06:33] Remember the open transaction? A stair
+[00:06:36] needs it closed. The connection always
+[00:06:39] keeps it open.
+[00:06:40] So by the rules, [music] this can't
+[00:06:42] work. Claude proposed a workaround. It
+[00:06:46] waits for Revit to be idle outside the
+[00:06:48] connection's transaction and builds the
+[00:06:50] stair there.
+[00:06:52] Two compile errors on the way, which
+[00:06:54] never reached Revit. And then
+[00:06:57] the stair. First attempt. Three floors,
+[00:07:01] railings, and the floor opening [music]
+[00:07:02] is exactly 14.18 square meters.
+[00:07:06] Next challenge, a curved corner with a 3
+[00:07:09] meter radius.
+[00:07:13] First attempt, [music]
+[00:07:14] four windows in the curve. Both floors
+[00:07:16] rebuilt to follow it, every room [music]
+[00:07:18] still closed.
+[00:07:20] And it reported what that cost. The
+[00:07:22] studio shrank from 45.06
+[00:07:25] to 43.5 [music]
+[00:07:26] square meters.
+[00:07:28] Third challenge, a glass curtain wall on
+[00:07:30] the stair core.
+[00:07:32] Revit, [music] one dialogue, four
+[00:07:34] errors. Can't keep elements joined.
+[00:07:37] I exported the error report and gave
+[00:07:39] [music] it to Claude.
+[00:07:41] Cancel, rolled back. Clean, at least.
+[00:07:44] Then the smartest move of the night.
+[00:07:47] [music]
+[00:07:47] Instead of trying again, Claude tested
+[00:07:50] its options inside the model and rolled
+[00:07:52] each test back.
+[00:07:53] No traces.
+[00:07:55] Embedding the glass cut [music] nothing.
+[00:07:57] Wall openings worked. So it built it
+[00:08:00] that way. Second attempt, 24 [music]
+[00:08:03] panels, 58 mullions up to plus 10.6.
+[00:08:07] And it [music] went through its own
+[00:08:09] work. It listed its own mistakes,
+[00:08:10] including a door swinging outward that
+[00:08:13] it [music] spotted in its own plan
+[00:08:14] export.
+[00:08:16] Last part of the build, the setback
+[00:08:17] [music] top floor and a mono pitch roof.
+[00:08:21] Seven of 10 doors were the wrong way
+[00:08:23] round. Claude caught it in its own plan
+[00:08:25] export. The roof took two attempts
+[00:08:28] because of its [music] own code error,
+[00:08:30] and it found that too.
+[00:08:32] Here's the whole building. Seven
+[00:08:34] apartments, [music]
+[00:08:35] a stair, a curve, a curtain wall, built
+[00:08:38] entirely by Claude. [music]
+[00:08:41] Part one took a little under two hours
+[00:08:43] of recording.
+[00:08:44] Most of [music] that was Claude working
+[00:08:45] or waiting for me. You saw the parts
+[00:08:48] where something actually [music]
+[00:08:49] happened.
+[00:08:51] Now, the test I care about most.
+[00:08:54] A brand new session, no [music] log, no
+[00:08:56] memory of the build, just the side pack
+[00:08:59] and the model. [music] Check the
+[00:09:01] building against the planning brief.
+[00:09:03] Does it find the east facade on its own?
+[00:09:07] Three minutes later.
+[00:09:11] One facade fails. [music] The east
+[00:09:13] facade of the main wing, same verdict as
+[00:09:16] my own check.
+[00:09:18] Coverage 24.6%, [music]
+[00:09:20] height 10.85 meters, both exactly
+[00:09:23] [music]
+[00:09:24] what I had in my solution.
+[00:09:27] But the shortfall is 0.66 meters.
+[00:09:30] Mine was 0.52.
+[00:09:32] Claude measured from the lowest ground
+[00:09:33] along the facade up to the top of the
+[00:09:36] roof [music] surface, not the top of the
+[00:09:38] wall. Wall or roof? [music] That's
+[00:09:41] exactly the kind of thing two architects
+[00:09:43] argue about. Claude took the roof, the
+[00:09:46] [music] stricter option, and told me
+[00:09:47] why. And under the softer reading, still
+[00:09:51] fails.
+[00:09:52] Same verdict, stricter reading of the
+[00:09:54] rule. [music]
+[00:09:56] And it listed six points it wasn't sure
+[00:09:58] about instead of pretending.
+[00:10:01] Then it drew the setback areas into the
+[00:10:03] site plan.
+[00:10:04] Red fails, gray passes. [music]
+[00:10:08] Can Claude fix this? And what about the
+[00:10:10] mistakes I hit? That's part two. [music]
+[00:10:13] A model is not a project. An office
+[00:10:16] sends drawings. So part two, [music]
+[00:10:18] turn this into a plan set I'd send to a
+[00:10:21] client.
+[00:10:22] One more thing. [music] Before part two,
+[00:10:24] I hit three mistakes in the model. I
+[00:10:27] didn't tell Claude.
+[00:10:29] By the way, the full plan set as a PDF
+[00:10:32] and a short version of the prompt for
+[00:10:34] every step are on my Discord.
+[00:10:36] Link below.
+[00:10:38] First task, [music] clean up the file.
+[00:10:40] The first thing Claude tries is taking
+[00:10:42] screenshots of my screen. I said, no. I
+[00:10:46] record the screen myself.
+[00:10:48] It's inventory. 22 template sheets, 330
+[00:10:52] [music] families, 1,287
+[00:10:55] unused elements.
+[00:10:57] It cleaned up in small groups and kept a
+[00:10:59] protection list.
+[00:11:00] 330 families down to 219.
+[00:11:04] That sounds boring, but every office
+[00:11:07] knows this file. Template junk in every
+[00:11:10] project, and nobody dares to delete it.
+[00:11:13] Claude kept anything it [music] wasn't
+[00:11:15] sure about and told me what it kept. And
+[00:11:19] then, at the very end of its report,
+[00:11:21] [music] this.
+[00:11:23] The model has two warnings, two
+[00:11:25] partitions overlap, [music] and bathroom
+[00:11:27] and hall sit in the same room.
+[00:11:30] Two of my three mistakes. It wasn't even
+[00:11:32] looking for them. And the third one,
+[00:11:35] keep an eye on it. Back to the east
+[00:11:39] facade.
+[00:11:40] Claude has to fix it, and I asked for
+[00:11:42] three options for the top floor. It
+[00:11:45] reproduced the blind check first. 4.56
+[00:11:48] needed, [music] 3.9 available.
+[00:11:51] Then three ideas.
+[00:11:54] Option A, pull the top floor back two
+[00:11:56] meters on the east side [music] and gain
+[00:11:58] a terrace. Option B, keep the floor and
+[00:12:01] turn the east end of the roof into a
+[00:12:03] hip.
+[00:12:03] Option C, pull back one meter [music]
+[00:12:06] and build out over the side wing
+[00:12:07] instead.
+[00:12:09] Option B was originally different.
+[00:12:11] Claude's first version passed by 1 cm.
+[00:12:14] It threw that out [music] itself. 1 cm
+[00:12:17] is not a solution, it's a future
+[00:12:19] problem. Then the views.
+[00:12:22] I opened them. The volumes were
+[00:12:24] see-through and windows [music] floated
+[00:12:26] in the air. Claude fixed it and
+[00:12:29] reported. The volumes are opaque now. In
+[00:12:33] Revit, they were still see-through.
+[00:12:36] It's check said fine. My eyes said no.
+[00:12:39] Cause boolean cuts had reset the
+[00:12:41] material.
+[00:12:43] After a restyle in a study model look,
+[00:12:45] light gray and one accent color it
+[00:12:47] reads.
+[00:12:49] Sheet A901, three options side by side.
+[00:12:53] Now the drawings the client actually
+[00:12:55] sees. First, color plans for marketing.
+[00:12:59] To make them, Claude had to read the
+[00:13:01] rooms [music] and it noticed that
+[00:13:03] bathroom and hall printed as 16.66 and 0
+[00:13:07] square meters. That's my first hidden
+[00:13:10] mistake. [music] A wall I had shortened
+[00:13:12] so the two rooms merged.
+[00:13:14] It fixed the wall because a marketing
+[00:13:17] plan with a 16 square meter bathroom is
+[00:13:19] [music] useless. Now 5.91 and 10.69.
+[00:13:26] Sheet A801.
+[00:13:28] The first version failed its own style
+[00:13:30] check. The second timed out. Third
+[00:13:33] attempt. Claude split the work into
+[00:13:36] small calls. [music]
+[00:13:38] The apartments in color, a key figure
+[00:13:40] table in the corner. This is the sheet a
+[00:13:42] developer actually uses to sell. Next,
+[00:13:46] furniture, like an interior designer
+[00:13:48] would plan it.
+[00:13:50] I asked for a clash check, door swings
+[00:13:52] and 90 cm walkways. Claude added
+[00:13:55] furniture against walls on [music] its
+[00:13:57] own. Its first check was wrong.
+[00:14:00] 75 false clashes. It noticed, ran it
+[00:14:03] again and moved the fridge that stood in
+[00:14:06] [music] front of a door. Result, zero
+[00:14:09] clashes. And then [music] I looked.
+[00:14:12] The chairs face away from the tables.
+[00:14:15] kitchen is just a countertop.
+[00:14:18] [music] Numbers can pass while the
+[00:14:19] drawing is wrong. That's the part an
+[00:14:21] architect has to look at. Real kitchen
+[00:14:24] runs, chairs turned, all three floors
+[00:14:27] furnished, floor finishes.
+[00:14:32] Furnished plans and technical plans stay
+[00:14:34] separate, like in an [music] office.
+[00:14:36] Furniture is for the client, dimensions
+[00:14:39] are for the builder. Then [music]
+[00:14:41] dimensions.
+[00:14:43] Some chains measured to the wrong
+[00:14:44] points, next to the wall corners instead
+[00:14:47] of on them. Claude rebuilt four [music]
+[00:14:49] of them. Spot elevations failed on two
+[00:14:52] of the three floors.
+[00:14:54] Not by code and not even by hand. Revit
+[00:14:57] found nothing to click on. [music]
+[00:15:00] Why? That question is about to answer
+[00:15:03] itself.
+[00:15:03] [music]
+[00:15:04] Before any plan set goes out, someone
+[00:15:07] checks the whole model. So I asked
+[00:15:09] [music] Claude to do it. It set up an
+[00:15:12] X-ray view, everything gray and
+[00:15:14] transparent, [music] the mistakes in
+[00:15:15] red.
+[00:15:17] 12 findings.
+[00:15:19] One, the floor slabs are a foundation
+[00:15:21] type. [music] That's why spot elevations
+[00:15:24] didn't work. Revit doesn't draw them in
+[00:15:26] the plans, so there's nothing to click.
+[00:15:30] Three, the building floats. The ground
+[00:15:33] is up to 1.33 [music]
+[00:15:34] meters lower than the walls.
+[00:15:37] Four, the entrance [music] door is a
+[00:15:39] meter above the ground with no steps.
+[00:15:42] Five, door 111 on the ground floor opens
+[00:15:45] into the hall and hits the apartment
+[00:15:47] door. That's my third mistake. [music]
+[00:15:51] All three found, two of them even twice.
+[00:15:54] And the other 10 on that list, I didn't
+[00:15:57] plant those. Nine were real. [music] One
+[00:16:01] was wrong. The curved windows were
+[00:16:03] already fausing out.
+[00:16:05] Claude flipped them, saw it changed
+[00:16:07] [music] nothing, flipped them back and
+[00:16:09] said so. It fixed most of the rest. A
+[00:16:13] few I left on [music] purpose. Moving
+[00:16:15] one facade by 15 centimeters would have
+[00:16:18] dragged the roof and the floor with it.
+[00:16:20] I logged it as a known [music]
+[00:16:21] deviation. Not every error is worth
+[00:16:25] fixing.
+[00:16:26] The X-ray after.
+[00:16:30] Quick question for you. Which of these
+[00:16:32] would you have caught in your own
+[00:16:33] office? Let me know below. A plan set is
+[00:16:37] also judged by how it looks.
+[00:16:39] [music] And here I had to push. The
+[00:16:42] first section sheet was correct, but to
+[00:16:44] me it looked random. Markers and height
+[00:16:47] labels all over. Half the sheet [music]
+[00:16:50] empty.
+[00:16:51] I tightened the style rules. Claude
+[00:16:53] rebuilt it. Then I noticed [music] the
+[00:16:56] site plan was missing from the set. And
+[00:16:58] there it is again, the east facade.
+[00:17:02] Setback crosses boundary by 0.66 meters.
+[00:17:06] Same [music] strict reading as the blind
+[00:17:07] check in red on the sheet. The street
+[00:17:11] comparison went from functional to a
+[00:17:13] clean diagram after [music] two rounds
+[00:17:15] of feedback.
+[00:17:17] The door and window schedule hit the
+[00:17:19] limits of the API. No blank rows, no
+[00:17:22] dimensions [music] on legend components.
+[00:17:25] I placed one legend component by hand
+[00:17:27] and removed the blank row myself.
+[00:17:29] 86 doors and windows. The counts match
+[00:17:32] my reference list exactly.
+[00:17:34] Doors in [music] apricot and mint,
+[00:17:36] windows in light blue. Type marks from
+[00:17:39] D01 to W03.
+[00:17:42] The same ideas as the colored [music]
+[00:17:44] model, just on paper. Then the
+[00:17:47] perspectives. Real materials, shadows,
+[00:17:50] [music] two camera views.
+[00:17:52] And this is where it got frustrating.
+[00:17:55] The image crop was off three times in a
+[00:17:57] row. In the end, [music] I cropped the
+[00:17:59] street view by hand. And honestly, the
+[00:18:03] result [music] didn't look like an
+[00:18:04] office presentation.
+[00:18:05] It looked like a default render. I
+[00:18:08] described what I meant, [music] a calm
+[00:18:10] study style like a client comparison
+[00:18:12] sheet. Shaded [music] mode burns out in
+[00:18:15] the sun and it has no exposure control.
+[00:18:19] So So told Claude [music] to switch to
+[00:18:20] realistic with flat, untextured
+[00:18:23] materials.
+[00:18:24] Ambient light and shadows only exist in
+[00:18:26] the [music] interface. I set them by
+[00:18:29] hand. Then Claude calibrated.
+[00:18:32] Test image, measure the plaster color,
+[00:18:35] adjust, repeat. Target, [music] one warm
+[00:18:38] off white.
+[00:18:40] Here's where we started, the default
+[00:18:42] look.
+[00:18:43] [music] And here's the result. Two
+[00:18:45] sheets an office could put in front of a
+[00:18:47] client. Each one shows the [music] house
+[00:18:50] as it is and the three options for the
+[00:18:52] top floor.
+[00:18:53] One from the street, one from the
+[00:18:55] garden.
+[00:18:58] Final [music] pass, cleaning up helper
+[00:19:00] views, a sheet index on the cover, a
+[00:19:02] last check of every sheet.
+[00:19:04] It found eight more [music] small things
+[00:19:06] and fixed most of them. Then they
+[00:19:09] export.
+[00:19:11] 16 pages, a three format.
+[00:19:14] Site plan with the conflict in red.
+[00:19:16] Floor plans furnished [music] and
+[00:19:18] dimensioned. Sections, elevations, the
+[00:19:21] street comparison, the schedule, [music]
+[00:19:23] three options for the top floor and the
+[00:19:26] perspectives.
+[00:19:28] I asked Claude for a summary in five
+[00:19:30] [music] lines.
+[00:19:32] What it couldn't do through the API,
+[00:19:34] save, switch views, shadows, [music]
+[00:19:36] ambient light, blank rows, property
+[00:19:38] lines.
+[00:19:39] The stair only worked through the
+[00:19:40] workaround.
+[00:19:42] And my counter, 15 things I had to do by
+[00:19:45] hand in about eight and a half hours of
+[00:19:48] recording.
+[00:19:50] So can Claude take a building from an
+[00:19:52] empty site to a plan set? Yes, with
+[00:19:55] someone who knows the job [music]
+[00:19:57] checking every step. It asked the right
+[00:19:59] questions, caught the planning conflict
+[00:20:02] twice and found all three of my hidden
+[00:20:05] mistakes.
+[00:20:06] But a clash check set [music] zero while
+[00:20:09] the chairs faced away from the tables.
+[00:20:11] That part is still our job.
+[00:20:14] Would you send this plan set to a
+[00:20:15] client?
+[00:20:16] What's the first thing you'd fix?
+[00:20:19] That's what this [music] channel is
+[00:20:21] about. I draw plans for architects every
+[00:20:23] day and I test what AI can really do in
+[00:20:26] that work and check it by hand.
+[00:20:29] Next, I'll build [music] tools for
+[00:20:31] architects together with Claude and try
+[00:20:33] to get real renderings out of AI [music]
+[00:20:35] from real dimensions and reference
+[00:20:38] images.
+[00:20:39] If that's useful for your work,
+[00:20:40] subscribe.

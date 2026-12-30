@@ -1,0 +1,35 @@
+# Part two: cleaning up the model  [00:10:13 - 00:11:38]
+[00:10:13] A model is not a project. An office
+[00:10:16] sends drawings. So part two, [music]
+[00:10:18] turn this into a plan set I'd send to a
+[00:10:21] client.
+[00:10:22] One more thing. [music] Before part two,
+[00:10:24] I hit three mistakes in the model. I
+[00:10:27] didn't tell Claude.
+[00:10:29] By the way, the full plan set as a PDF
+[00:10:32] and a short version of the prompt for
+[00:10:34] every step are on my Discord.
+[00:10:36] Link below.
+[00:10:38] First task, [music] clean up the file.
+[00:10:40] The first thing Claude tries is taking
+[00:10:42] screenshots of my screen. I said, no. I
+[00:10:46] record the screen myself.
+[00:10:48] It's inventory. 22 template sheets, 330
+[00:10:52] [music] families, 1,287
+[00:10:55] unused elements.
+[00:10:57] It cleaned up in small groups and kept a
+[00:10:59] protection list.
+[00:11:00] 330 families down to 219.
+[00:11:04] That sounds boring, but every office
+[00:11:07] knows this file. Template junk in every
+[00:11:10] project, and nobody dares to delete it.
+[00:11:13] Claude kept anything it [music] wasn't
+[00:11:15] sure about and told me what it kept. And
+[00:11:19] then, at the very end of its report,
+[00:11:21] [music] this.
+[00:11:23] The model has two warnings, two
+[00:11:25] partitions overlap, [music] and bathroom
+[00:11:27] and hall sit in the same room.
+[00:11:30] Two of my three mistakes. It wasn't even
+[00:11:32] looking for them. And the third one,
+[00:11:35] keep an eye on it. Back to the east

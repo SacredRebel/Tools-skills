@@ -17,8 +17,8 @@
 | 1 | Claude Code full course — JS Mastery | 2h14 | ✅ complete | `01-claude-code-full-course-jsmastery/` | ✅ 9d07514 |
 | 2 | Construction quantity take-offs complete guide | 3h32 | ✅ complete | `02-quantity-takeoffs-complete-guide/` | ✅ this commit |
 | 3 | Build an AI estimator in Claude, takeoff to bid | 14m | ✅ complete | `03-ai-estimator-claude-takeoff-to-bid/` | ✅ 6496a2b |
-| 4 | Claude runs a full architecture project in Revit | 21m | 🔵 in progress | | |
-| 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ⬜ queued | | |
+| 4 | Claude runs a full architecture project in Revit | 21m | ✅ complete | `04-claude-revit-architecture-project/` | ✅ this commit |
+| 5 | Model a full house in Bonsai BIM from scratch | 1h26 | 🔵 in progress | | |
 | 6 | Real estate development financial model in Excel | 2h29 | ⬜ queued | | |
 | 7 | QGIS mapping full course | 4h36 | ⬜ queued | | |
 | 8 | 3D product configurator, React Three Fiber | 51m | ⬜ queued | | |
@@ -58,6 +58,13 @@
 4. The winning pattern isn't "AI guesses the bid" — it's AI making a controlled estimator workflow faster and harder to leak scope through, while humans own measurement, rate judgment, margin, submission
 5. Bid levelling discipline: normalize scope deviations explicitly (Gatekeeper's 2.1m vs specified 2.4m palisade = +$23,100 adjustment) before comparing prices
 
+**From 04 — Claude+Revit:**
+1. ⚠️ SECURITY: the popular Revit MCP bridge binds port 8080 on ALL interfaces with unauthenticated raw TCP + dynamic C# execution — effectively RCE inside your BIM process. Never expose it; prefer approval-gated bridge patterns (AEC Model Bridge) but verify maturity first
+2. Transaction state is the central Revit boundary: active-view switching and stair creation fail inside open transactions; one dialog cancel rolls back a whole run
+3. Numeric/API success is not design truth: zero clashes coexisted with chairs facing away from tables — human visual QA stays mandatory
+4. Production deliverables as validation probes: color plans exposed room-area corruption, X-ray views exposed floating geometry — use the output to test the model
+5. Agentic BIM reliability = operating discipline: stop after attempt budget, small transactions, rollback-test uncertain operations, fresh-session blind checks
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -69,6 +76,7 @@
 | 1 | 2,818,419 |
 | 2 | ~4,906,106 |
 | 3 | 762,570 |
+| 4 | 569,469 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`
