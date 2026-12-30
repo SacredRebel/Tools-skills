@@ -126,4 +126,4 @@
 | 7 | 2,482,993 |
 | 8 | 2,354,925 |
 
-Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation; that overhead is not included in the retained-artifact total above.
+Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation, plus a 55,290-byte local text copy of the Elixir article whose upstream web-content fetch was not byte-metered; neither is included in the retained-artifact total above.
