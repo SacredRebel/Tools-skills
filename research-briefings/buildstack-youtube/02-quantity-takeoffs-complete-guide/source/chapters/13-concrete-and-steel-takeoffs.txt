@@ -1,0 +1,349 @@
+# Concrete and steel takeoffs  [01:12:51 - 01:30:52]
+[01:12:52] summary, Earthworks quantity takeoffs
+[01:12:54] are really simple and straightforward.
+[01:12:56] We're basically working out the amount
+[01:12:57] of dirt we need to move from one spot to
+[01:13:00] another. It's basically as simple as
+[01:13:02] that. All right, so now we need to turn
+[01:13:05] this set of drawings into the key
+[01:13:08] Earthworks quantities that we can use to
+[01:13:10] schedule and price our project. So, the
+[01:13:12] first thing we're going to do is we're
+[01:13:14] going to open an Excel document that is
+[01:13:17] going to be used for our Earthworks
+[01:13:19] quantity takeoff. So we'll put
+[01:13:21] earthworks
+[01:13:26] BQ. When in the table we're simply going
+[01:13:29] to list
+[01:13:30] out key quantities we're going to
+[01:13:32] measure. So we're going to clearing and
+[01:13:35] grubbing. So top soil
+[01:13:38] removal. We're going to note down
+[01:13:41] our cut
+[01:13:43] volume. We'll call
+[01:13:47] excavation volume.
+[01:13:51] placement
+[01:13:53] volume. So, clearing and growing. This
+[01:13:56] is the amount of top soil we're going to
+[01:13:58] have to remove for our project. And this
+[01:14:00] is actually quite an easy measurement to
+[01:14:02] take. So, now for me, this set of
+[01:14:05] drawings is actually
+[01:14:07] relatively is hard to use because
+[01:14:09] they're all imperial measurements. But
+[01:14:11] some of you guys are in the US, so you
+[01:14:14] might prefer this. You might find it
+[01:14:16] easier to look at this set of drawings.
+[01:14:20] So all we're going to do to calculate
+[01:14:22] the clearing and grubbing. So this is
+[01:14:23] the amount of top saw removal is we're
+[01:14:25] going to look
+[01:14:26] at this typical section typical section
+[01:14:31] view and we're going to assume that the
+[01:14:34] widths of this burm. We're going to have
+[01:14:37] to make some assumptions around the
+[01:14:38] widths of the burm and then we're going
+[01:14:40] to be able to get the lengths of the
+[01:14:42] burm from this plan view. And we'll
+[01:14:44] assume we're to strip 100 mil of top
+[01:14:48] soil. So that B as a comment 100 mil
+[01:14:52] above top
+[01:14:54] soil
+[01:14:56] strip. And then what we're going to need
+[01:14:58] to work out is the length of the BM
+[01:15:02] multiplied by the width. And this will
+[01:15:05] give us the area. So if we flip that if
+[01:15:09] we
+[01:15:11] assume make a worst case assumption and
+[01:15:15] assume the width of the burm of the top
+[01:15:18] road is 10 ft then we'll
+[01:15:21] assume a 1 in4
+[01:15:25] batter and if the average height of the
+[01:15:29] wall which they're giving us here we
+[01:15:32] could take the average of these numbers
+[01:15:34] and work out an average height for the
+[01:15:36] wall and times it by four which gives us
+[01:15:39] because it's a 1 and four batter we know
+[01:15:41] the height of the wall will be four
+[01:15:43] times the width. So for this is actually
+[01:15:46] another useful tool you can use blueburn
+[01:15:48] for sorry you can go
+[01:15:51] file
+[01:15:54] export excel
+[01:15:56] workbook page
+[01:15:59] region and just select
+[01:16:03] that and basically you can just export a
+[01:16:07] table in blue beam to a set of
+[01:16:10] measurements. So once that
+[01:16:15] exports it's given us these numbers we
+[01:16:19] can just take this
+[01:16:25] average 8.9
+[01:16:28] ft. So if our height is 8.9 ft we can
+[01:16:33] note
+[01:16:36] down just write this here average
+[01:16:39] height
+[01:16:43] 8.9 then the width is going to
+[01:16:47] be well I should be more accurate in
+[01:16:51] that description length of
+[01:16:55] batter
+[01:16:57] say 8.9* * 4. So
+[01:17:01] 35.6. Now I'm going to convert these to
+[01:17:05] meters cuz feet I find feet confusing.
+[01:17:10] So we go 35.6
+[01:17:13] ft
+[01:17:17] is
+[01:17:19] 10.85 m.
+[01:17:22] So now I've got I
+[01:17:24] know the total width of BM is going to
+[01:17:31] be 10.85 + 2
+[01:17:40] plus three. So 3 m is that road at the
+[01:17:43] top for the golf cart. So if you look at
+[01:17:46] that we're we've measured that's on
+[01:17:48] average 11 m. That's on average 11 mters
+[01:17:51] and we're allowing three mters for the
+[01:17:53] road on the top which gives us a
+[01:17:56] width. Close that gives us a width of
+[01:17:59] the burm on average of 24 m. So then all
+[01:18:02] we need to do to get the clearing and
+[01:18:04] grubbing area is get the total length of
+[01:18:08] the burm which we can just we don't even
+[01:18:10] need to measure. We can just go off
+[01:18:11] these change markers. So it starts at
+[01:18:14] zero.
+[01:18:21] to
+[01:18:25] 50 or you can use the scale which is 1
+[01:18:30] to 200. So go tools
+[01:18:34] measure col
+[01:18:39] length and I'll just map out
+[01:18:55] this. Let's out this B.
+[01:19:16] scale is 1
+[01:19:20] 200 and then again it's given me the
+[01:19:23] unit length in millimeters which isn't
+[01:19:26] that useful. I want meters so it's
+[01:19:29] 128.24
+[01:19:31] m. Total width of the BM is
+[01:19:36] 28. And I should put another
+[01:19:41] column. What was
+[01:19:43] it? 28
+[01:19:49] m and the
+[01:19:51] width
+[01:19:55] 4.7 a bit.
+[01:20:00] So
+[01:20:03] area. So should rename that
+[01:20:17] measurement. So our clearing and
+[01:20:19] grubbing is
+[01:20:23] 3,161 m squared.
+[01:20:26] The next is going to be our excavated
+[01:20:29] volume. And so we can look at the
+[01:20:32] profile and we can pretty clearly see
+[01:20:36] that wherever we're looking the existing
+[01:20:39] ground level is much lower than the top
+[01:20:43] of
+[01:20:45] batter. So there's actually going to be
+[01:20:47] no
+[01:20:51] excavation. So we can mark this as 0 m
+[01:20:59] cubed. Now we need to calculate our
+[01:21:01] placement volume. So this placement
+[01:21:03] volume is going to be the amount of
+[01:21:05] compacted fill we need to place along
+[01:21:08] this
+[01:21:11] entire entire profile. The easiest way
+[01:21:14] to calculate that what that is in
+[01:21:17] practice that's going to be the
+[01:21:18] difference between the top of the burm
+[01:21:22] and the existing gram
+[01:21:25] level. Okay.
+[01:21:30] So the average height between this point
+[01:21:32] and there we could do this by
+[01:21:35] measuring the average calculating the
+[01:21:38] average height of the wall the entire
+[01:21:39] way along the profile or we just could
+[01:21:42] we could just use the data that they've
+[01:21:44] provided us which they've given the
+[01:21:46] actual height of the wall at each of
+[01:21:48] these separate points which we already
+[01:21:50] put into exported to Excel to give us
+[01:21:54] the average height of the wall. Now, I
+[01:21:56] actually noticed an error in how Blue
+[01:21:58] Beam exported the data. They didn't
+[01:22:02] have they didn't have a decimal place
+[01:22:04] between the seven to the two, which is
+[01:22:06] why we're getting an average height of
+[01:22:08] the wall of 9 ft when in practice it was
+[01:22:12] actually meant to be 3 ft. So that's
+[01:22:15] actually something you have to be
+[01:22:16] careful with in Blue Beam that sometimes
+[01:22:17] they do miss these little when you
+[01:22:19] export something directly to Excel.
+[01:22:22] Sometimes they'll miss things like
+[01:22:24] little decimal
+[01:22:26] places. So we've got an average height
+[01:22:28] of the wall of 3
+[01:22:30] ft. So up that distance three the
+[01:22:33] correct
+[01:22:34] measurement and we'll get average height
+[01:22:38] in meters is going to
+[01:22:44] be.92 m.
+[01:22:47] Now what we can what we need to
+[01:22:49] calculate is for this
+[01:22:53] boom based on an average wall height of
+[01:22:56] 3 m what is the area of fill we have to
+[01:22:59] place per
+[01:23:02] meter. I'll just close this
+[01:23:06] quickly. So the way we'll do that is
+[01:23:09] we'll calculate the area of the BM which
+[01:23:13] is going to
+[01:23:16] be BM is going to be made up of two
+[01:23:18] triangles and a
+[01:23:22] rectangle. So area of a triangle is half
+[01:23:25] base by height. So it's going to be
+[01:23:28] 0.5 by the base which will be the height
+[01:23:31] of the wall by the length of the
+[01:23:34] batter. It's going to be this time 2
+[01:23:38] plus
+[01:23:40] this box in
+[01:23:43] here. I think that's going to that's how
+[01:23:46] we're approximating the shape of the
+[01:23:49] BM. It's really one
+[01:23:54] rectangle and two triangles like this.
+[01:24:13] So, it's a pretty rough
+[01:24:16] approximation, but in the absence of
+[01:24:18] more accurate survey data in a 3D model,
+[01:24:21] it's probably going to be a pretty
+[01:24:23] accurate approximation. So, we get that.
+[01:24:26] That's the
+[01:24:27] triangle. Let's get the rectangle. It's
+[01:24:30] going to
+[01:24:32] be that 10 foot golf cart which is
+[01:24:38] 3 048 m by the average
+[01:24:42] height 2.8. And if we get area it's
+[01:24:45] going to be 2 * this plus
+[01:24:49] this. So that is the area of them.
+[01:24:55] So then if we multiply that by the
+[01:24:57] length, we get the placement volume,
+[01:25:00] which is the length by the
+[01:25:05] area, which is
+[01:25:09] 1,6 36 m cubed. What we should factor
+[01:25:13] into
+[01:25:15] this is placement for that 100 mil layer
+[01:25:20] of stripping. Because remember when we
+[01:25:22] cleaning grub to 100 mil, we're going to
+[01:25:23] in we're actually going to lower the
+[01:25:25] natural surface level by 100 mil. So we
+[01:25:27] should factor that
+[01:25:29] in. We're at that volume by the
+[01:25:34] depth 316 m cubed. Then we also have to
+[01:25:38] allow that we're going to be placing
+[01:25:41] compacted fill. So we're going to lose
+[01:25:43] some of the volume due to shrinkage when
+[01:25:45] we compact it. So if we allow for a 15%
+[01:25:48] compaction it will be the sum of
+[01:25:53] these times
+[01:25:55] 0.15. So an additional 200 m cubed. So
+[01:25:59] total placement will
+[01:26:03] be
+[01:26:04] [Music]
+[01:26:05] sum of these which gives us
+[01:26:10] 2,200 m
+[01:26:12] cubed. So what are the key quantities
+[01:26:15] we've got?
+[01:26:16] to strip
+[01:26:18] 3,161 m squared of top soil. We've got
+[01:26:21] to place
+[01:26:23] 2,245 m cubed of soil. And that's the
+[01:26:28] key quantities we need to complete this
+[01:26:30] earthworks
+[01:26:31] project. All right, so the final type of
+[01:26:35] civil takeoff we'll look at are
+[01:26:37] trenching takeoffs. So trenching
+[01:26:40] sometimes confuses people, but I think
+[01:26:41] it's by far the
+[01:26:44] easiest way to do a civil the easiest
+[01:26:47] item to do a civil takeoff for. So for
+[01:26:50] example, this is the type of drawing
+[01:26:51] you'd get for a trench. So you've got
+[01:26:53] this is for high voltage cables. So it
+[01:26:55] shows the power cables, three power
+[01:26:58] cables. There's a control cable,
+[01:27:01] communication cable, there's a sand
+[01:27:03] bedding. Then above that there's a
+[01:27:06] protective cover. So these are sometimes
+[01:27:08] like plastic high voltage cable marker
+[01:27:11] tape that's put above the cables.
+[01:27:14] There's sand and cement and then there's
+[01:27:16] base course and a road service. So to do
+[01:27:19] a takeoff of this trench, you'd first
+[01:27:22] need to know the length of the trench.
+[01:27:23] So if you get you'd get that from the
+[01:27:25] plan views which shows you could easily
+[01:27:27] calculate say it's 100 m long and then
+[01:27:30] this is the if you can imagine that's
+[01:27:33] looking down the trench what it's meant
+[01:27:35] to look at. So you'd then just simply go
+[01:27:38] and per meter calculate. This drawing
+[01:27:41] doesn't show you enough information to
+[01:27:42] be able to work this out. But if you
+[01:27:44] knew the depth of that, the depth of
+[01:27:46] that, the depth of that, then you just
+[01:27:48] work out per meter how much of the
+[01:27:51] 14-in1 sand cement mix you need, how
+[01:27:53] much of the 20-in one, how much of the
+[01:27:55] base course. So we assume that sort of
+[01:27:58] depth of the cables is 900 mil. If we we
+[01:28:02] can just simply assume that that's 300
+[01:28:04] that's 300 that's 300. You just break it
+[01:28:07] up into three 300 mil sections. Then for
+[01:28:10] your takeoff you work out how much you
+[01:28:12] need per call this material per
+[01:28:17] meter. I mean the other thing it doesn't
+[01:28:19] show you the width of the trench but if
+[01:28:21] we assume the width
+[01:28:24] is
+[01:28:27] 6
+[01:28:29] m. So you need of the 14 in1 sand and
+[01:28:32] cement mixture. We'll
+[01:28:36] assume it's got 14 and
+[01:28:39] one cement. Oh my spelling's off today.
+[01:28:43] sand/s
+[01:28:45] cement 300 mil
+[01:28:49] depth. Then the volume of that you're
+[01:28:51] going to need is going to be the
+[01:28:55] width*.3. So
+[01:29:00] it's.18 m cubed per meter. So that's the
+[01:29:04] metric you use for trenching me cubed
+[01:29:06] per meter.
+[01:29:08] So 20 in one sand
+[01:29:11] cement then it's going to be the sand
+[01:29:14] was.3 deep
+[01:29:17] by6.818 cub m cubed per
+[01:29:22] meter. Base course again assuming 300
+[01:29:27] mil
+[01:29:30] depth.18 m cubed per
+[01:29:34] meter. Then we're also going to need
+[01:29:36] marker tape. And there's two separate
+[01:29:39] runs of marker tape. So we're going to
+[01:29:42] use so per meter we're going to need 2
+[01:29:47] m. And then protective
+[01:29:51] covers. We say
+[01:29:54] it's 200 mil widths. Say it's three 200
+[01:29:58] mil widths of cover. We're going to need
+[01:30:00] 3 m per meter. Then basically to get
+[01:30:05] what we need for 100 meters, you just
+[01:30:07] times all these numbers by 100. That
+[01:30:10] makes sense because they're all meters
+[01:30:11] cubed per meter or meters per meter. So
+[01:30:14] for 100 m of trenching, we're going to
+[01:30:16] need 200 m of marker tape. For 100 m of
+[01:30:20] trenching, we're going to
+[01:30:22] need the 14 and 1 sand cement mix. We're
+[01:30:25] going to need a total
+[01:30:28] of 18 m cubed. And it really is that
+[01:30:33] easy. Trenching I think is trenching
+[01:30:36] quantities are super easy to work out.
+[01:30:38] You just need the trench profile view
+[01:30:40] and the length of the trench and that's
+[01:30:42] it. And this same principle can be
+[01:30:45] applied to drainage trenches, electrical
+[01:30:47] trenches, communications trenches or
+[01:30:50] other
+[01:30:51] utilities. Next we're going to talk

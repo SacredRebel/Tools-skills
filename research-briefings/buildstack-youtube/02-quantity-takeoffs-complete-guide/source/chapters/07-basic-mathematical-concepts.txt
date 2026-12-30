@@ -1,0 +1,244 @@
+# Basic mathematical concepts  [00:40:01 - 00:49:01]
+[00:40:03] basic mathematical concepts you need to
+[00:40:05] be able to complete a quantity takeoff.
+[00:40:10] I almost couldn't decide whether to
+[00:40:12] include this section in the course
+[00:40:14] because the mathematical concepts you
+[00:40:16] need to complete a quantity takeoff are
+[00:40:18] so simple. Basically, if you've done
+[00:40:20] year 8 maths, then you'll more than
+[00:40:22] understand the level of maths you need
+[00:40:24] to complete a quantity takeoff. The
+[00:40:26] maths is really, really simple. The hard
+[00:40:28] part is understanding the drawings,
+[00:40:30] understanding the
+[00:40:32] specifications, understanding the
+[00:40:34] specific quantities you need, and
+[00:40:36] understanding what the information is
+[00:40:37] going to be used for. But the maths, if
+[00:40:39] you're not good at maths or you're not
+[00:40:42] comfortable with complex arithmetic,
+[00:40:44] then don't worry. You can still very,
+[00:40:46] very easily complete a quantity takeoff.
+[00:40:49] The basic math skills you're going to
+[00:40:51] need to master to complete a quantity
+[00:40:53] takeoff are arithmetic, units of
+[00:40:56] measurements and conversion, geometry,
+[00:40:59] algebra, trigonometry, very, very basic
+[00:41:02] trigonometry, scale and proportion,
+[00:41:05] percentages, and rounding. That's it.
+[00:41:07] And that list is probably an
+[00:41:09] exaggeration from what you're actually
+[00:41:11] going to need to know in practice. All
+[00:41:13] right, so arithmetic. You're going to
+[00:41:15] need to know how to add. You're going to
+[00:41:17] need to know how to subtract. You're
+[00:41:19] going to need to know how to multiply.
+[00:41:20] And you're going to need to know how to
+[00:41:22] divide. That's about as complicated as
+[00:41:23] it gets. You need to take dimensions and
+[00:41:26] get areas and volumes. So you'll need
+[00:41:28] multiplication. And you need to get take
+[00:41:31] unit quantities to get total quantities
+[00:41:34] using multiplication. Next you need to
+[00:41:37] understand the different units of
+[00:41:38] measure the quantities will be. So if a
+[00:41:41] quantity is in millime or cm or me cubed
+[00:41:46] to convert between imperial and metric
+[00:41:49] and basically just how to convert
+[00:41:51] between different quantities. Then you
+[00:41:54] need to understand the different
+[00:41:55] geometry formulas for area and volume.
+[00:41:58] Be able to calculate the area of regular
+[00:42:00] and irregular shape. So for example,
+[00:42:02] square or rectangle, the area is by the
+[00:42:04] length multiplied with by the width. Got
+[00:42:06] a triangle. The area is a half by the
+[00:42:09] base by the height. But again, these are
+[00:42:11] all really, really basic. And you can
+[00:42:12] find the correct formulas in 2 seconds
+[00:42:15] with a Google search. Then you also need
+[00:42:17] to be able to know volumes. So if you've
+[00:42:19] got a cube, if you've got a big
+[00:42:21] rectangular slab, then the volume is
+[00:42:24] going to be the area by the height.
+[00:42:26] Again, you can just very simply find any
+[00:42:28] formula you need using Google. and also
+[00:42:31] perimeter. So, if you've got a boundary
+[00:42:33] fence, how do you work out the perimeter
+[00:42:35] of the fence? Again, these are just all
+[00:42:37] super super basic concepts. Next, you're
+[00:42:39] going to need to know some very basic
+[00:42:41] algebra. Almost couldn't decide whether
+[00:42:43] to include algebra because I feel like
+[00:42:45] I'm over complicating something that
+[00:42:46] really isn't that complicated. But in
+[00:42:49] some instances, you're going to need to
+[00:42:50] be able to reverse engineer quantity,
+[00:42:52] which basically is what algebra is. So,
+[00:42:54] it's solving for the unknown. So for
+[00:42:56] example, if you know the total me
+[00:42:58] squared of formwork and you know the
+[00:43:00] total me squar of wall formwork, then
+[00:43:03] you could work out the total formwork
+[00:43:04] less than.3 m high by subtracting one
+[00:43:07] from the other. Algebra is basically
+[00:43:09] solving for the unknown. And calling it
+[00:43:11] algebra is probably making it out to be
+[00:43:13] more complicated than what it is. But
+[00:43:15] basically you need to be able to know
+[00:43:17] how to solve for the unknown. And you're
+[00:43:20] also going to need to know some basic
+[00:43:21] linear functions. So these are just
+[00:43:23] proportionate functions. So for example,
+[00:43:25] if you have 10 m square of formwork in
+[00:43:28] one wall and you need to know to
+[00:43:30] calculate the quantity for 10 walls,
+[00:43:31] then you just multiply by 10. Again,
+[00:43:33] calling it algebra is probably
+[00:43:35] exaggerating a bit, but it's just
+[00:43:38] basically very simple linear functions.
+[00:43:41] The next is a very basic understanding
+[00:43:44] of trigonometry. And
+[00:43:46] again, you're not really going to need
+[00:43:48] to use this much, but it's basically
+[00:43:50] when there are missing dimensions, how
+[00:43:52] to solve for the unknown. So if you get
+[00:43:54] say two sides of a triangle and you want
+[00:43:56] to work out the length of a beam from
+[00:43:58] one corner to the other, you'll need to
+[00:44:00] know a really basic trigonometry
+[00:44:02] function. But I'm not going to walk
+[00:44:04] through how to do this in this video,
+[00:44:06] but you can very quickly and easily find
+[00:44:09] this stuff on Google. So if you Google
+[00:44:12] how to solve the unknown side of a
+[00:44:14] triangle, it'll take you to a website
+[00:44:15] that gives you a trigonometry
+[00:44:17] calculator. Next, you need to be able to
+[00:44:19] know scale and proportion. Now scale and
+[00:44:22] proportion can be confusing but not
+[00:44:25] because of the math side of things.
+[00:44:26] Scale and proportion is very very simple
+[00:44:29] concept to understand. So if you have on
+[00:44:32] a drawing there'll be a scale that says
+[00:44:34] 1 to 100 1 to 200 1 to 300. Basically it
+[00:44:38] means for every unit you measure on the
+[00:44:40] drawings in the real world it's 200 300
+[00:44:43] or whatever times the scale is that in
+[00:44:47] real life. So for example, if you have
+[00:44:49] measure something that's 1 cm on a
+[00:44:51] drawing and the scale is 1 to 100 in the
+[00:44:53] real world, it's 1 m. Now if the scale
+[00:44:57] you use to measure something is wrong,
+[00:44:59] the quantity takeoff will be wrong. And
+[00:45:01] that's why scale matters so much. The
+[00:45:05] other concept to understand is
+[00:45:07] proportions. So this is useful when
+[00:45:10] you're doing a parametric takeoff that
+[00:45:11] if you measure all the lights on one
+[00:45:13] floor then you can get the total number
+[00:45:15] of lights on 10 floors by simply
+[00:45:17] multiplying it by 10. Again these are
+[00:45:20] all sort of variants of mult addition,
+[00:45:23] multiplication, subtraction and
+[00:45:25] division. And so if you understand those
+[00:45:27] then it's really just applying them in
+[00:45:29] lots of different ways. And like I've
+[00:45:31] said the maths is very very simple. You
+[00:45:33] also need to be able to understand
+[00:45:35] percentages and how to use them. Now,
+[00:45:37] percentages are you're going to use in a
+[00:45:39] variety of different ways when you're
+[00:45:40] doing quantity take. Use percentages to
+[00:45:42] calculate how quantities change through
+[00:45:44] design development. So, the percentage
+[00:45:47] increase or decrease in quantity. You
+[00:45:49] could use them when you're applying
+[00:45:50] wastage factors. Or you could use them
+[00:45:52] when you're applying risk factors. Now,
+[00:45:55] percentages are really, really simple.
+[00:45:56] You basically, so say you measure the
+[00:45:59] volume of concrete in a slab is 10 m
+[00:46:01] cubed, and you want to add on a 10%
+[00:46:03] wastage. All you do is you multiply that
+[00:46:07] by 1 + the percentage divided by 100. So
+[00:46:11] if it's you're adding on a 10% wastage,
+[00:46:13] you multiply the 10 cubes of concrete by
+[00:46:16] 1 + 10 over 100. So by 1.1. So 10 m of
+[00:46:21] cubes of concrete with 10% wastage is 11
+[00:46:24] m cubed. But again, if you struggle with
+[00:46:27] that, just simply Google how to do it.
+[00:46:29] It's there's tons of good resources
+[00:46:31] explaining super super simply what you
+[00:46:33] have to do. But it's really just basic
+[00:46:35] addition and multiplication. And the
+[00:46:38] final mathematical concept you need to
+[00:46:40] understand is rounding. So basic
+[00:46:42] rounding of numbers. So if you end up
+[00:46:44] with say you measure something and it's
+[00:46:46] 9 1/2 m long, you round up to 10. If
+[00:46:48] it's 9.4 m long, you round down to 9.
+[00:46:51] Now in general, when you're doing a
+[00:46:53] quantity takeoff, you're never going to
+[00:46:54] round down because then you'll be
+[00:46:56] underestimating the quantity you need.
+[00:46:58] When you're talking about rounding,
+[00:46:59] probably the biggest application we'll
+[00:47:01] see of rounding is when you're talking
+[00:47:02] about units of material. So, for
+[00:47:04] example, if you're measuring the length
+[00:47:06] of conduit you need in a 100 m trench,
+[00:47:09] but conduit's only sold in 6 m lengths,
+[00:47:12] then the minimum amount you can round
+[00:47:15] down to is the closest 6 m length. So,
+[00:47:17] that'll be multiple of six greater than
+[00:47:20] 100. So, that's really what to get
+[00:47:22] accurate quantity takeoffs, you need to
+[00:47:24] understand the material units. And
+[00:47:26] that's probably the biggest application
+[00:47:28] you'll see when you're talking about
+[00:47:29] rounding. Overall, there's an expression
+[00:47:32] I love when talking about quantity
+[00:47:35] takeoffs or estimating or construction
+[00:47:37] management in general. You can be
+[00:47:40] precisely wrong or roughly correct. Now,
+[00:47:43] the way I like to think about things is
+[00:47:45] you always want to try and be roughly
+[00:47:47] correct. So, if you find yourself doing
+[00:47:49] super complicated maths and equations to
+[00:47:52] calculate something, you're almost
+[00:47:55] certainly going down the path and being
+[00:47:57] precisely wrong where you're trying to
+[00:47:58] calculate something way too accurately
+[00:48:01] in way too much detail and you're
+[00:48:03] probably missing the bigger picture when
+[00:48:06] as opposed to being roughly correct
+[00:48:07] where you're where you're basically
+[00:48:09] looking at the key information and
+[00:48:11] extrapolating it out and filling in the
+[00:48:13] blanks. That's the way you always want
+[00:48:15] to be. You always want to be roughly
+[00:48:16] correct with what you're going to do
+[00:48:18] because in practice you never things are
+[00:48:20] always going to be slightly different.
+[00:48:22] Your wastage amount's going to be
+[00:48:24] different. The volume of work's going to
+[00:48:26] be slightly different. Something will
+[00:48:28] change in the design. So if you try to
+[00:48:30] get way too smart, make things way too
+[00:48:32] complicated, people just aren't going to
+[00:48:34] understand what you're going to going to
+[00:48:36] have done. They're going to think you've
+[00:48:37] done it wrong.
+[00:48:38] So, and when you're thinking about the
+[00:48:40] maths that you use when you're doing a
+[00:48:42] quantity takeoff, it's very much the
+[00:48:44] same concept. It's really, really
+[00:48:46] simple. Addition, subtraction,
+[00:48:48] multiplication, and division to
+[00:48:51] calculate quantities. You're not going
+[00:48:52] to need to know how to do any
+[00:48:54] complicated quadratic formulas and
+[00:48:57] trigonometry. It's all going to be very,
+[00:48:59] very basic. Welcome to section two, the

@@ -1,0 +1,140 @@
+# Key MEP quantities measurement  [02:48:18 - 02:57:00]
+[02:48:18] we're looking at. And that's why you're
+[02:48:20] increasingly seeing building projects
+[02:48:23] the use of 3D models because it just
+[02:48:25] makes it easier to understand which
+[02:48:27] angle you're looking at and which
+[02:48:28] quantity you're
+[02:48:30] taking. So let's start off with the
+[02:48:34] lengths of the walls. So first we'll
+[02:48:36] look at the different heights of the
+[02:48:37] walls. So remember if we're looking from
+[02:48:40] this
+[02:48:41] angle that that is actually a window. So
+[02:48:45] if we find that drawing that there's a
+[02:48:48] window along the top there. So there's
+[02:48:49] in the north south axis we've got three
+[02:48:52] separate wall heights. We've got
+[02:48:56] um I'll just write this down. So
+[02:48:59] north
+[02:49:03] axis is axis
+[02:49:06] AI this
+[02:49:09] B say axis B
+[02:49:15] ais we'll just call this
+[02:49:20] axis axis A the
+[02:49:23] walls 3216
+[02:49:29] Access
+[02:49:31] B, it
+[02:49:34] is
+[02:49:36] 3623. And there's that 1815 window at
+[02:49:39] the
+[02:49:44] top. That's a good
+[02:49:47] point. And we same with axis
+[02:49:52] C. You pick the lengths of those as
+[02:49:55] well. And then in the north, sorry, in
+[02:49:58] the east west
+[02:49:59] direction,
+[02:50:01] there's worn on axis one and axis 2 and
+[02:50:05] axis
+[02:50:06] five. So axis
+[02:50:10] one, axis
+[02:50:14] two, axis five.
+[02:50:18] So wrong axis
+[02:50:21] one. Got to work
+[02:50:23] out the height of that
+[02:50:29] wall. Need to find a good drawing
+[02:50:34] and oh yeah that's
+[02:50:39] that pentagram
+[02:50:44] shape. So that if you imagine that that
+[02:50:46] is that
+[02:50:50] axis it's probably not really you know
+[02:50:52] going to be able to have to break that
+[02:50:54] into two separate sections that
+[02:50:57] wall then wrong axis
+[02:51:01] two which is that internal
+[02:51:10] wall again that will be the same shape
+[02:51:19] And
+[02:51:23] then the garage door is in
+[02:51:29] axis that axis one. If you can picture
+[02:51:32] that, that's that shape. That's that
+[02:51:35] section.
+[02:51:40] So to get the area of these
+[02:51:45] walls we
+[02:51:48] will so just get the lengths of the
+[02:51:52] north south. The axis
+[02:51:59] A, it's going to be
+[02:52:03] 1159 +
+[02:52:13] 3.88 14
+[02:52:16] raiders. X is B.
+[02:52:25] There is
+[02:52:27] only two small sections of
+[02:52:30] wall. That's a mistake. That should be
+[02:52:32] C. But there's a mistake on the
+[02:52:39] drawings. And then axis B will also
+[02:52:45] be
+[02:52:47] and to get area we just go multiply that
+[02:52:50] by
+[02:52:51] that that's going to give us the area of
+[02:52:54] wall in me
+[02:52:57] squared along axis
+[02:53:00] one. So this
+[02:53:03] axis we're actually going to need to
+[02:53:06] do a calculation. So you can represent
+[02:53:10] this
+[02:53:11] shape
+[02:53:13] as a
+[02:53:17] square and the
+[02:53:25] triangle. And then we'll also
+[02:53:27] need to make approximation
+[02:53:32] for this shape with a
+[02:53:39] square and a
+[02:53:43] triangle. Or we can make things easier
+[02:53:46] for ourselves and just use the area
+[02:53:49] function on blue beam. We just start off
+[02:53:54] just have to set the
+[02:54:05] scale is
+[02:54:08] that
+[02:54:15] 65 and I get tool measure this
+[02:54:23] area. You just get the measure the area
+[02:54:25] of this
+[02:54:27] entire
+[02:54:33] face. 41.41 41 square
+[02:54:46] meters in axis
+[02:54:49] two. It's going to be the
+[02:54:51] [Music]
+[02:54:56] same. And here we're double counting the
+[02:55:00] door
+[02:55:01] penetrations if you think about it
+[02:55:03] because there's a door there, but such a
+[02:55:06] small opening. We'll probably just leave
+[02:55:07] it in the garage door. However, we just
+[02:55:12] take that
+[02:55:15] area. Actually, that
+[02:55:18] is a different wall type
+[02:55:24] though. We just take that and right
+[02:55:39] out. So that's six square
+[02:55:43] meters and that
+[02:55:46] is 6.5
+[02:55:50] = 6 + 6.5.
+[02:55:55] And we've
+[02:55:56] got a total area this be
+[02:55:59] [Music]
+[02:56:02] some that 200 m
+[02:56:07] squ. So next we've got to work out the
+[02:56:11] treatments of the walls. So
+[02:56:14] there's there's painting over the blocks
+[02:56:17] the wall base prime. So that's going to
+[02:56:20] be the majority of the walls. And then
+[02:56:22] in the bathrooms there's bathroom
+[02:56:24] rendering with ceramic
+[02:56:26] tiles. So we got the total area of walls
+[02:56:29] just then and we get the area of
+[02:56:33] painting and the area of ceramic
+[02:56:37] tiles. So you get the area of painting.
+[02:56:41] It's going to be either side of the
+[02:56:43] blocks if you imagine that. So it'll be
+[02:56:45] twice the area of the walls minus
+[02:56:48] whatever we're doing on the tiling.
+[02:56:52] So if I go down to the
+[02:56:55] bathroom
+[02:56:59] drawings, you can see can imagine

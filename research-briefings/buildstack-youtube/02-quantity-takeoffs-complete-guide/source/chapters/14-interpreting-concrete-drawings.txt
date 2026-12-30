@@ -1,0 +1,182 @@
+# Interpreting concrete drawings  [01:30:52 - 01:39:17]
+[01:30:54] about quantity takeoffs for concrete and
+[01:30:56] steel reinforcement.
+[01:31:01] In this section, we want to understand
+[01:31:03] the key structural concrete quantities.
+[01:31:06] So, we're talking about concrete
+[01:31:08] formwork, steel, reinforcement,
+[01:31:10] construction joints. Basically, all the
+[01:31:12] quantities we need to know to adequately
+[01:31:15] describe a concrete structure. In this
+[01:31:17] section, we're going to talk about
+[01:31:19] concrete drawings and specifications,
+[01:31:21] the key quantities we need to measure,
+[01:31:23] and then go through and do a quantity
+[01:31:25] takeoff of a concrete structure. Let's
+[01:31:28] start by looking at some example
+[01:31:30] concrete drawings and
+[01:31:32] specifications. All right. So now let's
+[01:31:34] look at some different types of concrete
+[01:31:36] drawings. So out of all the different
+[01:31:37] types of engineering drawings you'll
+[01:31:39] look at, I personally find structures in
+[01:31:42] concrete drawings by far the most
+[01:31:44] confusing. So we're going to quickly go
+[01:31:46] through three different sets of
+[01:31:48] drawings. The first is just the simple
+[01:31:50] slab on ground. The second is the
+[01:31:54] abutments for a bridge. And then the
+[01:31:57] third are the footings for a new
+[01:32:00] warehouse. Now, they're all sort of
+[01:32:02] slightly the same, but they're all
+[01:32:03] pretty typical structures. So, if we
+[01:32:05] look at a slab on ground, what you can
+[01:32:08] see is a profile view of the slab. So,
+[01:32:12] if you imagine that's looking in the
+[01:32:14] north south
+[01:32:15] orientation, there's this the slab and
+[01:32:18] then there's beams. So, this type of
+[01:32:20] slab is referred to as a raft slab. And
+[01:32:22] then if you look in the east west
+[01:32:23] orientation, there's horizontal beams
+[01:32:26] running through the slab. What this
+[01:32:28] drawing is showing is that the depth of
+[01:32:31] the slab is 300 mil. And then you can
+[01:32:34] see each of these beams is 650 wide and
+[01:32:40] 800 mil
+[01:32:44] deep. And cast into the slab are these
+[01:32:48] steel plates to support the structural
+[01:32:50] steel. and they're given a detailed
+[01:32:52] cutout of the plate and how it's
+[01:32:55] anchored to the
+[01:32:56] slab. They've also given detail as to
+[01:32:59] the steel
+[01:33:02] reinforcement. So that's just a typical
+[01:33:04] slab on ground. The second one we'll
+[01:33:07] look at is a abupment for a bridge. So,
+[01:33:11] if you can imagine, this is at the edge
+[01:33:13] of a bridge and then this is going to
+[01:33:16] support pre-cast sections that will hold
+[01:33:20] up the bridge deck. So, what this is
+[01:33:23] showing us is you've got like an
+[01:33:26] isometric view of the
+[01:33:29] abutments. You can see what the
+[01:33:32] structure is meant to look like. Then
+[01:33:33] you've got a plan view.
+[01:33:38] So if you imagine there's two walls or
+[01:33:41] three walls and then a series of plints
+[01:33:44] on top of the
+[01:33:46] structure and then a number of
+[01:33:50] piles. So if you look at this is a plan
+[01:33:53] view where you can see all the different
+[01:33:57] dimensions and then you've also got a
+[01:34:00] front view at an angle which shows you
+[01:34:02] the heights. So they've given the
+[01:34:04] heights in terms of RLS above ground
+[01:34:06] level. So that's
+[01:34:09] 14.947. The top of the
+[01:34:12] structure is
+[01:34:15] 18.746
+[01:34:18] 19.052. And
+[01:34:19] then they're also given a section view
+[01:34:24] looking from
+[01:34:27] with the typical headstock.
+[01:34:34] Then the final set of concrete drawings
+[01:34:36] we'll look at, if you can imagine, this
+[01:34:38] is for a new warehouse. And we'll look
+[01:34:40] at the drawings for all of these
+[01:34:42] different footings for the beams. So we
+[01:34:45] go
+[01:34:46] down here, you can see a footing
+[01:34:48] schedule, which shows all the different
+[01:34:50] types of footings and the dimensions. So
+[01:34:52] 2500x 2,000 by 900, that's an F1
+[01:34:55] footing. Then they've also got details
+[01:34:57] of the steel reinforcement. So two
+[01:34:59] layers of SL81 mesh top and
+[01:35:05] bottom and then so if we look at the
+[01:35:07] plan view you can see that's an F1
+[01:35:09] footing that's an F3
+[01:35:12] footing
+[01:35:14] F3 and they've also given a consistent
+[01:35:17] finished FFL which is finished for level
+[01:35:21] at 31.25
+[01:35:28] 25. That's so that's how all the
+[01:35:31] footings are shown on this drawing. And
+[01:35:34] if we scroll down, they're also they've
+[01:35:38] also given us this is a jointing plan.
+[01:35:42] So it
+[01:35:43] shows for the actual surface slab. So
+[01:35:47] you can imagine all these footings
+[01:35:49] sit just find a section view. You can
+[01:35:52] imagine this is a typical footing detail
+[01:35:54] where you
+[01:35:55] have so say F1 the footing we were
+[01:35:58] looking at before there's the footing
+[01:36:01] and then there's a pavement on top of
+[01:36:03] that.
+[01:36:05] So, a
+[01:36:07] slab 900 date footing. There's a block
+[01:36:11] out for the
+[01:36:12] column. And then there's concrete slab
+[01:36:16] on top of that. And this
+[01:36:19] drawing
+[01:36:21] out is
+[01:36:23] showing all of the construction joints
+[01:36:26] within the slab.
+[01:36:36] So SCG will be slab construction
+[01:36:52] joint. And this drawing also shows
+[01:36:55] details of the
+[01:36:58] slabs. Look at that.
+[01:37:02] So even though this is quite a typical
+[01:37:04] design uh sorry quite a simple design
+[01:37:06] where you've got the different footings
+[01:37:08] in the slab and then there's just a
+[01:37:12] consistent finished floor level to get
+[01:37:15] the slab. You've also got details of all
+[01:37:17] the joints. Then you've got detailed
+[01:37:20] section views of all the footings.
+[01:37:23] So this is simply denoting that there's
+[01:37:26] steel reinforcement top and bottom which
+[01:37:28] if you look at the slab schedule sorry
+[01:37:31] not the sub schedule the footing
+[01:37:32] schedule it tells you all of these the
+[01:37:34] different types of reinforcements in the
+[01:37:37] footing the section
+[01:37:40] views details if you have a service
+[01:37:48] penetration and it provides all the
+[01:37:50] different section views
+[01:37:55] So particularly when looking at concrete
+[01:37:58] drawings, it's you need to pay attention
+[01:38:00] to the general notes. So if you go up to
+[01:38:02] the top of the drawing, there'll
+[01:38:03] generally be a page referred to as the
+[01:38:06] drawing general notes, which are like a
+[01:38:08] guideline for how to interpret the
+[01:38:10] drawings. So we look at what applies to
+[01:38:12] concrete. You can see there's footing
+[01:38:16] notes.
+[01:38:19] So comments on construction sequencing.
+[01:38:22] There's comments
+[01:38:24] on for example minimum cover for all the
+[01:38:31] reinforcement. There's comments
+[01:38:34] on the type of concrete testing that's
+[01:38:37] required. There's comments on all the
+[01:38:40] concrete mixes. So this is important to
+[01:38:42] look at when you're looking at noting
+[01:38:44] down the different types of concrete. So
+[01:38:46] you can see the warehouse slab has a
+[01:38:48] different concrete mix strength to the
+[01:38:50] office slab. So that would impact the
+[01:38:51] cost of the concrete you're ordering.
+[01:38:53] And so when you're doing a quantity take
+[01:38:55] off, you'll need to note down these
+[01:38:57] measurements
+[01:38:59] separately. There's a comment that
+[01:39:01] unless otherwise noted provide N12400
+[01:39:05] reinforcement wed 450 at splices. So for
+[01:39:08] where this reinforcement detail is not
+[01:39:10] shown properly on the drawings, you'd
+[01:39:12] refer back to the general
+[01:39:14] notes. Comments on the type of concrete
+[01:39:16] testing you need to

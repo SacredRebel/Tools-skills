@@ -1,0 +1,443 @@
+# Temporary works and site setup  [03:09:44 - 03:32:03]
+[03:09:45] layout diagram you can see the position
+[03:09:47] of all the rights and the sockets and
+[03:09:48] then how they all connect back to the
+[03:09:50] distribution board. So you can see these
+[03:09:53] are connected by an underground duct.
+[03:09:55] These are connected by a roof duct and
+[03:09:59] then there's an underground duct out to
+[03:10:02] the the rainwater tank pond. It also
+[03:10:05] just shows you as you go back you can
+[03:10:07] see which circuit these sit on in the
+[03:10:09] distribution board. So if we think of
+[03:10:12] this as a schematic, while this isn't
+[03:10:14] represented as a single line diagram,
+[03:10:16] you could imagine that each of these
+[03:10:17] represents a circuit and it shows all
+[03:10:20] the services connected to it, but it's
+[03:10:21] just represented in a table rather than
+[03:10:23] a single line diagram. Now if we go
+[03:10:26] defined our hydraulics
+[03:10:29] drawings, for example, this is an
+[03:10:32] internal layout of the building. It
+[03:10:34] shows the different valve types, the
+[03:10:38] connections to the shower, the different
+[03:10:42] services running. So you can see the
+[03:10:45] actual pipe work. So green represents
+[03:10:47] drain, green represents rainwater, so
+[03:10:50] drainage from the pipes. Pink represents
+[03:10:53] the sewer and blue represents the
+[03:10:57] drinkable water. So if we find there's
+[03:11:01] another layout drawing that shows the
+[03:11:03] sewage. So there's a floor drain
+[03:11:05] connection to the pipe and external
+[03:11:08] layout. So you can see the metering
+[03:11:10] point from the street, the connection of
+[03:11:12] the drinking water. Pink represents
+[03:11:15] sewer. And then we've also got the
+[03:11:17] rainwater drainage to the street, the
+[03:11:20] connections from the roof. So there'd be
+[03:11:23] roof plumbing and a box gutter and
+[03:11:25] collects the water that runs to the
+[03:11:27] tanks. So you can see in these drawings
+[03:11:30] that you've just got a simple layout
+[03:11:31] that shows the orientation and position
+[03:11:33] of where everything is, the different
+[03:11:35] types of water services, and how all the
+[03:11:38] drainage is
+[03:11:40] connected. Now we've understood how to
+[03:11:42] read mechanical, electrical, and
+[03:11:43] plumbing drawings. Let's now look at
+[03:11:45] what are the key quantities you're going
+[03:11:47] to need to measure to accurately
+[03:11:49] estimate, schedule, or procure. We'll
+[03:11:52] look at each of these key quantities
+[03:11:54] based on the different traits. So we'll
+[03:11:56] look at mechanical systems, electrical
+[03:11:58] systems, plumbing systems, and then also
+[03:12:01] fire protection systems. So fire
+[03:12:03] protection systems generally sometimes
+[03:12:05] fall under plumbing, but they are a big
+[03:12:07] part of any building project. For
+[03:12:10] mechanical systems, our key quantities
+[03:12:12] will be our duct work, our HVAC units,
+[03:12:15] and any room fittings. And so for any
+[03:12:18] duct work and pipes, we'll use linear
+[03:12:20] measurement. So, we'll simply measure
+[03:12:22] how long they are, all the different
+[03:12:23] types of duct work and sizes. And then
+[03:12:26] for the fixtures and HVAC units, we'll
+[03:12:28] do a count measurement. So, we'll simply
+[03:12:30] count out count up how many of each of
+[03:12:32] the different types there are. And then
+[03:12:35] we'll also note down all the different
+[03:12:37] material types and specifications so we
+[03:12:39] correctly categorize our measurements
+[03:12:42] and our counts. Cool. Systems. We want
+[03:12:44] to know the length of wiring conduites,
+[03:12:47] the number of outlets, the number of
+[03:12:49] switches, and the number of light
+[03:12:50] fixtures. And so, same with the
+[03:12:52] mechanical for any of our cabling and
+[03:12:55] conduites, we'll need to perform a
+[03:12:56] linear measurement of all the different
+[03:12:58] types and sizes. And then for our light
+[03:13:01] fittings and outlets and distribution
+[03:13:04] boards, we'll simply perform a count
+[03:13:05] measurement. It's also important to
+[03:13:09] consider data cabling versus electrical
+[03:13:12] cabling. and also the different sizes
+[03:13:15] and types of distribution boards and
+[03:13:17] panels. But that should all be shown
+[03:13:20] clearly in the drawings and
+[03:13:22] specifications. For our plumbing
+[03:13:24] systems, we'll need to know the
+[03:13:26] different length of pipes, the number of
+[03:13:28] fittings, the number of fixtures, and so
+[03:13:31] things like sinks, toilets, and showers,
+[03:13:34] and
+[03:13:35] also hot water units. And we need to
+[03:13:38] consider the different types of
+[03:13:39] services. So plumbing, there's obviously
+[03:13:43] potable water which is drinkable water.
+[03:13:45] There's drainage, there's sewage,
+[03:13:47] there's hot water. So we need to
+[03:13:49] consider all these different types of
+[03:13:51] plumbing services. And same with the
+[03:13:54] mechanical and electrical. For any pipe
+[03:13:56] work, we'll just simply perform a linear
+[03:13:58] measurement to record the different
+[03:14:00] quantities and types. And then for our
+[03:14:02] fixtures, we'll perform a count
+[03:14:04] measurement. And finally, for our fire
+[03:14:06] protection, we'll need to measure count
+[03:14:08] the number of sprinkler heads, the
+[03:14:10] length of piping, the number of valves,
+[03:14:13] the number of fire extinguishers, and
+[03:14:14] the number of lumps. And we should
+[03:14:16] consider that any of the fire systems
+[03:14:18] will be broken down into either the wet
+[03:14:20] fire, which is the reticulation of the
+[03:14:23] sprinklers, or any dry fire, which is
+[03:14:26] things like fire alarms or fire
+[03:14:28] extinguishers. And same with the others,
+[03:14:30] we'll perform a linear measurement for
+[03:14:32] all the piping and plumbing. and then
+[03:14:34] simply a count measurement for any of
+[03:14:36] the fixtures. Now, let's go on to our
+[03:14:38] worked example of measuring all of these
+[03:14:41] key quantities. To complete our quantity
+[03:14:44] takeoff, we'll review the electrical
+[03:14:46] drawings and the plumbing drawings. And
+[03:14:48] we want to measure all of the key
+[03:14:50] quantities. We just open an Excel
+[03:14:52] document to set this up. We'll set it
+[03:14:55] for
+[03:14:56] electrical. If you
+[03:15:00] want distribution
+[03:15:06] board, bunch the light
+[03:15:10] fittings, we power
+[03:15:12] outlets. Then we want the we'll call it
+[03:15:16] circuit cabling, the
+[03:15:19] underground
+[03:15:21] ducts. That'll be a length. turn
+[03:15:25] off and the roof
+[03:15:28] duct. That pretty much all the key
+[03:15:31] quantities that we want to go through
+[03:15:33] the drawings and we want to calculate.
+[03:15:35] So to begin with, we'll go back to that
+[03:15:37] electrical
+[03:15:38] layout and let's just make sure we've
+[03:15:42] got all
+[03:15:44] these shown down metering
+[03:15:50] point
+[03:15:52] once. Let's just double
+[03:15:55] check we got
+[03:15:58] everything and cabling. Sorry.
+[03:16:05] start and we'll record
+[03:16:10] quantity the number. So just one
+[03:16:12] distribution word. Next we want to get
+[03:16:15] all the different types of light
+[03:16:16] fittings. But remember they've given us
+[03:16:18] all this information ready to take from
+[03:16:20] here. So we don't actually have to
+[03:16:22] go calculate it individually. So we'll
+[03:16:25] just set up light fittings. We'll break
+[03:16:27] those down
+[03:16:31] into two type. What's the
+[03:16:34] terminology called a ceiling light and a
+[03:16:37] wall
+[03:16:45] light? Now, if they didn't give you this
+[03:16:47] information in table, it' be easy just
+[03:16:50] to go through the drawings and count
+[03:16:51] them up. Since we've already got it in
+[03:16:53] the table, we'll just take it from here.
+[03:16:55] So, there's five over the ceiling
+[03:16:56] lights, two of the wall
+[03:16:58] rides. I prefer that we can
+[03:17:03] Then with the power
+[03:17:09] outlets, they're just wall double
+[03:17:14] sockets. Rename that
+[03:17:18] wall
+[03:17:26] sockets. The wall double sockets.
+[03:17:29] There's
+[03:17:33] So we should get switches as well. I
+[03:17:35] missed
+[03:17:38] that. So five switches which would come
+[03:17:42] under
+[03:17:52] lighting. And then for the wall double
+[03:17:54] sockets, there's fives.
+[03:18:01] I already had cabling, man. So, let's
+[03:18:03] just do all
+[03:18:05] this
+[03:18:12] cadine. And what are the different types
+[03:18:14] of cing?
+[03:18:17] AWG 14, AWG
+[03:18:26] 12, and then we'll call it the main K
+[03:18:30] beam.
+[03:18:36] Now, this drawing has again I don't
+[03:18:40] think it's got a scale on it, but we
+[03:18:42] know the length of
+[03:18:44] building. So, I'll just quickly
+[03:18:47] calibrate. How long is a building?
+[03:18:50] Building is 11:059 + 3.88
+[03:19:00] Man 14 con 147. So we
+[03:19:05] know this
+[03:19:07] length equals set
+[03:19:11] scale a
+[03:19:20] standard. How long is it?
+[03:19:28] 10.1. So that's the internal lengths. Uh
+[03:19:32] then we have to get the external lengths
+[03:19:36] as well. So we can get those from
+[03:19:38] another drawing. We know the mains
+[03:19:41] cabling is going to run from that corner
+[03:19:43] and that corner. So you can just simply
+[03:19:46] go to this drawing.
+[03:19:53] But the same for
+[03:20:07] nine. Let's turn it up.
+[03:20:28] It's
+[03:20:29] 36.9 m. And when we're doing cabling, we
+[03:20:33] want to
+[03:20:35] allow
+[03:20:41] generally we will
+[03:20:44] allow 2 m at either end for
+[03:20:48] terminations. So we go
+[03:20:50] equals 2 m either end for termination.
+[03:20:53] So we go
+[03:20:54] equals and 5% for
+[03:20:57] wastage plus 2 by
+[03:21:01] two tinus
+[03:21:03] 1.05. So it would be 43.05
+[03:21:07] If I made the mains
+[03:21:16] cabling another external cabling is
+[03:21:20] there then we just do this one circuit
+[03:21:24] by circuit. So C1
+[03:21:27] C2
+[03:21:32] same the P
+[03:21:38] A front
+[03:21:42] to up.
+[03:21:57] side. Oh, and
+[03:22:00] C7 C7 is going to
+[03:22:13] move
+[03:22:16] 36. The B
+[03:22:30] So let's work
+[03:22:31] out. So
+[03:22:33] see I just put the actual lengths here
+[03:22:36] and we can
+[03:22:37] apply termination links to it after. So
+[03:22:41] it be equals this plus 4 because you got
+[03:22:45] terminations of both
+[03:22:47] length times 1.05. So 5%
+[03:22:52] wastage then we'll get the actual
+[03:22:54] length. So
+[03:22:59] C1
+[03:23:02] that
+[03:23:04] right to
+[03:23:06] that. So 13
+[03:23:10] m fast to that
+[03:23:14] switch that switch.
+[03:23:19] So for C1 that gives us a total length
+[03:23:22] of 13 + 7.5 +
+[03:23:30] 5.5 17
+[03:23:35] + 7.5 Five plus
+[03:23:55] 5.5 see
+[03:23:57] through the C2.
+[03:24:10] C2 goes
+[03:24:16] look goes through here.
+[03:24:26] That's 11
+[03:24:29] m
+[03:24:31] C3 is going to
+[03:24:33] be the
+[03:24:37] uh the
+[03:24:43] tanks 16.
+[03:24:48] Seeing
+[03:24:51] four next to save
+[03:24:53] four which
+[03:24:59] is
+[03:25:05] trying.
+[03:25:11] Oh, C4 is
+[03:25:15] a garage door engine.
+[03:25:18] So, it's that
+[03:25:20] one which they've labeled it
+[03:25:23] C5. I think it's wrong.
+[03:25:26] 7.9.
+[03:25:30] to go at 8 m and then C5
+[03:25:38] is his labels aren't correct which is a
+[03:25:42] little bit confusing
+[03:25:44] but the end of the day it doesn't matter
+[03:25:48] as
+[03:25:49] long
+[03:25:52] as as long as the quantities are
+[03:25:56] correct 2 meters for
+[03:26:00] that two is and we'll just apply the
+[03:26:03] same
+[03:26:06] formula. Sorry, that's C6 and C6 is the
+[03:26:12] power
+[03:26:16] to solve
+[03:26:20] uh C6 with C7. Same thing. Little bit
+[03:26:24] confusing because these labels are
+[03:26:26] wrong, but we'll just call out
+[03:26:30] three
+[03:26:36] mters. Delete those. And there we've got
+[03:26:39] our lengths of the different cablings.
+[03:26:42] Now, could go and do all these duct
+[03:26:46] lengths in detail, but I'll skip that
+[03:26:49] because the principle is the exact same.
+[03:26:50] We're just measuring lengths. So just
+[03:26:53] also fill out that we've got one
+[03:26:55] metering
+[03:26:58] coin
+[03:27:00] and two ocean points. And that's our
+[03:27:05] electrical
+[03:27:07] quantities. Then for our hydraulics
+[03:27:09] quantities, the principles are actually
+[03:27:11] exactly the same. We've just got to go
+[03:27:13] through the drawings, count up the
+[03:27:15] number of different floor drains,
+[03:27:20] fixtures,
+[03:27:22] bends,
+[03:27:24] lengths, and add them add them into a
+[03:27:27] bill of materials. So, the takeoff
+[03:27:29] principle is exactly the same. It's
+[03:27:31] going to involve measuring all these
+[03:27:33] lengths, counting the number of valves,
+[03:27:35] counting counting the number of
+[03:27:37] fixtures, and adding them to a table.
+[03:27:39] So, I won't go through and do that for
+[03:27:41] the hydraulics. That's something I'll
+[03:27:43] leave for you to do. And yeah, the
+[03:27:47] principles are all exactly the same.
+[03:27:49] It's just measuring lengths, calculating
+[03:27:53] quantities. So, we've covered the key
+[03:27:55] items. We've covered earthworks,
+[03:27:57] concrete structures, services, and
+[03:27:59] architectural works. So, but we also
+[03:28:01] need to give consideration to some other
+[03:28:03] key items that when you're completing
+[03:28:06] quantity takeoff, you need to consider.
+[03:28:08] So, we'll finish off section three by
+[03:28:10] talking about some of these other items
+[03:28:12] that don't fall into one of these main
+[03:28:15] [Music]
+[03:28:17] categories. In this section, we're going
+[03:28:19] to talk about temporary works, site
+[03:28:21] facilities, and safety and environmental
+[03:28:24] considerations. And because these items
+[03:28:25] vary so much from project to project,
+[03:28:27] we're not really going to do a detailed
+[03:28:29] example, but we're just going to talk
+[03:28:30] broadly about what you would consider
+[03:28:33] when documenting and calculating these
+[03:28:35] key quantities. Temporary works are any
+[03:28:37] non-permanent construction works that
+[03:28:39] are needed to facilitate the permanent
+[03:28:42] construction works. So for example, say
+[03:28:44] we're pouring a 5 m high concrete wall.
+[03:28:47] We'll need to get scaffold to access up
+[03:28:50] to this height and we'll need to get
+[03:28:51] propping to ensure the formwork's
+[03:28:53] properly supported. These materials can
+[03:28:56] come at a significant cost. So need to
+[03:28:58] be considered in our estimates and
+[03:29:00] therefore we need a way of quantifying
+[03:29:02] the amount of work there has to be done
+[03:29:04] to accurately calculate temporary works
+[03:29:07] quantities. We need to understand the
+[03:29:09] construction methodology in detail. So
+[03:29:11] we need to actually understand how
+[03:29:12] something's going to be built. We need
+[03:29:14] to refer to a temporary works design. So
+[03:29:17] this is a set of engineering plans that
+[03:29:19] refers specifically to how the temporary
+[03:29:21] works are going to be built. So, for
+[03:29:23] example, if we're talking about a 5 m
+[03:29:25] high concrete wall that we need to erect
+[03:29:27] scaffolding up to, we'll need to refer
+[03:29:30] to the temporary engineering works
+[03:29:32] drawings to quantify the amount of
+[03:29:34] scaffold. So, if we're looking at
+[03:29:35] scaffold as an example, we'd calculate
+[03:29:37] the area of scaffold in me squared and
+[03:29:40] then get the volume based on dimensions
+[03:29:42] of the scaffold and then potentially
+[03:29:45] have some several access towers to reach
+[03:29:48] the highest points of the scaffold. So
+[03:29:50] there's lots of different types of
+[03:29:52] temporary works we have to consider. So
+[03:29:53] scaffold's just one example. But the
+[03:29:55] general process from estimating or
+[03:29:57] quantifying temporary works is we need
+[03:30:00] to understand the construction
+[03:30:01] methodology and then refer to the
+[03:30:03] temporary works design to calculate the
+[03:30:06] key quantity we need. The next item we
+[03:30:09] need to consider are any non-permanent
+[03:30:11] site facilities. So these are things
+[03:30:13] like crib rooms, offices or toilets that
+[03:30:17] we need to set up to facilitate the
+[03:30:20] construction works. Again like temporary
+[03:30:23] works, these can come at a significant
+[03:30:25] cost to the project. So we need some way
+[03:30:27] of accurately quantifying them. So in
+[03:30:30] the same way that when we were talking
+[03:30:31] about temporary works, when we're
+[03:30:33] talking about site facilities, we need
+[03:30:34] to understand the logistics and running
+[03:30:37] of the construction site. We need to
+[03:30:39] understand things like the peak number
+[03:30:40] of workers on site to accurately size
+[03:30:43] the ruled lunchrooms and we overall need
+[03:30:45] a logistics and site running plan. We
+[03:30:48] then be able to refer to this plan to
+[03:30:50] calculate exactly what site facilities
+[03:30:53] we need. So for example, if our site is
+[03:30:56] 50 m by 50 m, we might have to allow to
+[03:30:59] erect temporary fencing around the site
+[03:31:01] to keep it secure at night. For that
+[03:31:04] example, we just simply do a linear
+[03:31:06] measurement calculation. The other
+[03:31:08] important thing to understand when we're
+[03:31:10] talking about side facilities is we need
+[03:31:12] as they're non-permanent is we also need
+[03:31:15] to understand higher durations which
+[03:31:17] we'd be able to find in the project
+[03:31:19] schedule. And the final other item we
+[03:31:21] need to consider when running our
+[03:31:23] construction project are environmental
+[03:31:26] and safety considerations. So in the
+[03:31:28] same way that we need temporary work so
+[03:31:29] we need site facilities, our
+[03:31:31] construction project will almost
+[03:31:33] certainly require safety and
+[03:31:35] environmental equipment. So, for
+[03:31:37] example, we might need signage at the
+[03:31:40] front of our construction site to show
+[03:31:41] the who the key site contacts are and
+[03:31:44] what the working hours are. We might
+[03:31:46] need safety barriers. We might need to
+[03:31:48] put fire extinguishers around the site.
+[03:31:51] And these we'll have to get from our
+[03:31:53] safety management plans and safety site
+[03:31:56] setups to accurately calculate the
+[03:31:58] quantity of all the items that we're
+[03:32:00] going to need for our Object.

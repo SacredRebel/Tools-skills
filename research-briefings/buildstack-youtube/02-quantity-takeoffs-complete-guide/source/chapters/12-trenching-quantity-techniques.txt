@@ -1,0 +1,58 @@
+# Trenching quantity techniques  [01:10:40 - 01:12:51]
+[01:10:40] going to talk about some basic
+[01:10:42] Earthworks concepts and definitions. So,
+[01:10:45] if we're talking about an Earthworks
+[01:10:47] quantity takeoff, first thing you need
+[01:10:49] to understand is cut and fill. So,
+[01:10:52] you'll hear these two terms thrown
+[01:10:54] around all the time when people talk
+[01:10:55] about earthworks. So, cut is another
+[01:10:58] word for excavate. So, it's basically
+[01:11:00] the process of removing excavated soil
+[01:11:03] from an area to lower the elevation. And
+[01:11:05] then there's fill. Fill is the opposite
+[01:11:07] of doing a cut. So it's adding soil or
+[01:11:10] rock to a site to raise the elevation to
+[01:11:12] the desired level. So when we talk about
+[01:11:14] earthworks quantities, they'll always
+[01:11:16] talk about cut volumes and fill volumes.
+[01:11:19] The next is swell and shrinkage. So
+[01:11:23] swell is when soil is excavated, it
+[01:11:26] occupies a larger volume because it's
+[01:11:28] not compacted. So when you dig up soil
+[01:11:31] from the ground, it loses its
+[01:11:32] compaction. So it swells. or the
+[01:11:35] opposite is when you fill material, the
+[01:11:37] volume of the material compresses as
+[01:11:40] it's compacted. So basically, it either
+[01:11:42] swells or it shrinks. And then there's
+[01:11:45] standard factors we apply to different
+[01:11:47] materials. So if we're talking about
+[01:11:49] clay, there might be a 15 to 30% swell
+[01:11:52] and shrinkage factor. Silt, there might
+[01:11:54] be 12 to 20%, and sand there'll be 8 to
+[01:11:57] 15% because the material is more
+[01:11:59] granular. So it compacts and swells
+[01:12:02] less. Next, we're going to look at on
+[01:12:04] our sample Earthworks design package how
+[01:12:06] to measure these key quantities. The key
+[01:12:09] quantities we're going to need to
+[01:12:10] measure are our volumes. So, our cut and
+[01:12:13] fill volume. So, the amount we need to
+[01:12:14] excavate and the amount we need to
+[01:12:16] place. Then our we'll also need to look
+[01:12:19] at mass hole diagrams. So, these are the
+[01:12:21] distances we need to move to cut and
+[01:12:23] fill material. Top soil quantities. So,
+[01:12:26] if we're talking about new excavation,
+[01:12:27] the amount of top soil we need to strip,
+[01:12:29] the amount of spoil we're going to need
+[01:12:32] to remove. So, this is when there's a
+[01:12:33] difference. Say we're moving the same
+[01:12:35] material from one area to another. If
+[01:12:37] there's an excess that we're excavating
+[01:12:40] over what we're filling, then there's
+[01:12:42] going to be a volume of spoil we need to
+[01:12:43] remove. This is our overburden. And then
+[01:12:46] also, we'll look at some trenching and
+[01:12:49] excavation quantity takeoffs. So, in

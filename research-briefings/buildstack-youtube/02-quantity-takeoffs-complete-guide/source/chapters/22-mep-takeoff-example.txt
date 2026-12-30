@@ -1,0 +1,231 @@
+# MEP takeoff example  [02:57:00 - 03:09:44]
+[02:57:05] that along four sides of the
+[02:57:09] walls we have this wall, this ceramic
+[02:57:13] tiles
+[02:57:19] And you just need to measure that
+[02:57:30] area. However, they don't seem to have
+[02:57:36] given the scale on the set of
+[02:57:41] drawings for the ceramic tiles.
+[02:58:03] which is unfortunate,
+[02:58:12] but we do have the height of these
+[02:58:15] windows. If you look at So, okay, that's
+[02:58:17] the measurement I was looking for. Your
+[02:58:20] 1790 is the height of the window. We can
+[02:58:23] see on this drawing the underside of the
+[02:58:26] tiles roughly aligns with the height
+[02:58:27] element. Now this isn't going to be
+[02:58:29] exact but going to make the best we can
+[02:58:32] do
+[02:58:33] with missing information. Just call this
+[02:58:38] 100 mil higher than the height of the
+[02:58:39] windows. We'll say the height of this is
+[02:58:43] 1890. And then the length of these tiles
+[02:58:46] is going to be the
+[02:58:51] perimeter
+[02:58:53] up of this bathroom room. It's going to
+[02:58:57] be 3880
+[02:58:59] * 2 + 2,00*
+[02:59:06] 2 by So we
+[02:59:10] go 1.89's 89 is the height by 3.88
+[02:59:15] by by 2 + 2x
+[02:59:22] 2 and that gives you
+[02:59:24] 22.24 m squared. It's going to be the
+[02:59:27] indoor ceramic
+[02:59:29] tiles. So the area of painting is going
+[02:59:32] to be total area of the walls times two
+[02:59:35] because you have to paint both sides of
+[02:59:36] the walls minus the area we're tiling.
+[02:59:41] and
+[02:59:42] 379 m
+[02:59:44] squared. The next thing we want to work
+[02:59:47] out is our floors. So, if we look at the
+[02:59:53] different floor types, we've
+[02:59:58] got
+[03:00:00] bathroom, the bathroom surface, and then
+[03:00:03] just the simple floor
+[03:00:06] hardener, finished floor hardener
+[03:00:08] applied to the garage.
+[03:00:11] So this is going to be
+[03:00:13] [Music]
+[03:00:14] pretty simple to work out.
+[03:00:19] So we'll just I'll just calibrate the
+[03:00:22] scale for this
+[03:00:41] drawing 7.2 to
+[03:00:43] meters and then just
+[03:00:48] go. So for the treated
+[03:00:51] concrete just do get this
+[03:01:02] area. It's 124 square meters. And the
+[03:01:06] bathroom
+[03:01:11] boring
+[03:01:28] 6.7. What was that? That was 124.
+[03:01:35] And then finally, we just want to work
+[03:01:38] out the numbers of doors and windows
+[03:01:39] we're going to need. So if we look at
+[03:01:44] this drawing
+[03:01:48] along, well, probably we'll just go to
+[03:01:50] the plan view first, but you can see at
+[03:01:53] the south entrance there's a garage door
+[03:01:57] and then we've got these one internal
+[03:01:59] door. Oh, sorry, two internal doors. and
+[03:02:02] the external door. So, we just start off
+[03:02:06] with doors. There's the garage
+[03:02:14] door. There's
+[03:02:24] the we call this door one. So, 1300 mil
+[03:02:30] external door.
+[03:02:33] Door
+[03:02:38] two,700 mil internal door and door three
+[03:02:43] is the 800 mil bathroom
+[03:02:48] door. The windows we've
+[03:02:57] got no windows on the north south
+[03:03:00] facads. So the east, west, or to south
+[03:03:04] facads on the north facade, we've got
+[03:03:07] these
+[03:03:09] four upper windows. So we'll call them
+[03:03:17] the upper
+[03:03:20] windows. Four upper
+[03:03:25] windows. And
+[03:03:33] then the smaller bathroom
+[03:03:42] window. And then the way I'm structuring
+[03:03:44] this isn't very organized or messy or
+[03:03:47] sophisticated, but it's all you
+[03:03:52] need. Then we've got this 14 14 by in 6
+[03:04:04] window 167
+[03:04:11] I 1624
+[03:04:17] window. And as you can
+[03:04:20] see from the drawings, we worked out our
+[03:04:23] total masonry wall
+[03:04:25] area. So, Brock work wall 200 m squared.
+[03:04:30] We've got our painting, our area of
+[03:04:32] ceramic tiles, the area of treated
+[03:04:34] concrete and the area of bathroom
+[03:04:37] flooring. We've worked out our doors.
+[03:04:39] We've worked out our windows. And so,
+[03:04:41] these are the key architectural
+[03:04:43] quantities that we need to then price or
+[03:04:46] schedule our job. Now, let's look at
+[03:04:49] mechanical, electrical, and plumbing
+[03:04:50] takeoffs. Now, for a lot of you civil
+[03:04:52] engineers out there, this is probably
+[03:04:54] going to be the most confusing section
+[03:04:57] because you're not familiar with looking
+[03:04:58] at mechanical drawings, electrical
+[03:05:00] drawings, or hydraulic drawings. But,
+[03:05:03] it's much simpler than you're probably
+[03:05:05] originally thinking. So, don't stress
+[03:05:07] too much. Just basically, we'll go
+[03:05:09] through understand the different types
+[03:05:11] of drawings, what's shown on the
+[03:05:12] drawings, and then we'll look at the key
+[03:05:14] quantities that you need to be able to
+[03:05:16] measure.
+[03:05:17] [Music]
+[03:05:19] So, in this section on MEP takeoffs,
+[03:05:21] we're going to talk about the different
+[03:05:23] MEP drawings and specifications, the
+[03:05:26] different types of quantities you'll be
+[03:05:27] measuring, and like with the other
+[03:05:29] sections, we'll go through a worked
+[03:05:31] example of how to measure these key
+[03:05:33] quantities. Let's start with looking at
+[03:05:35] an example drawing package of
+[03:05:37] mechanical, electrical, and plumbing.
+[03:05:39] and we'll go through all the different
+[03:05:40] types of drawings and what they're
+[03:05:42] representing and what they're
+[03:05:45] showing. All right. Now, we're going to
+[03:05:47] look at some example mechanical,
+[03:05:50] electrical, and plumbing drawings. And
+[03:05:52] you'll notice when you're looking at
+[03:05:53] these sorts of drawings, whether they're
+[03:05:56] mechanical, whether they're electrical,
+[03:05:57] they come in two categories. You've got
+[03:06:00] schematics and you've got layouts. So,
+[03:06:03] what a schematic tells us is basically
+[03:06:06] how everything's connected. They're like
+[03:06:07] a wiring diagram. So this really really
+[03:06:10] simple example shows the incoming supply
+[03:06:13] from the straight, the house
+[03:06:15] distribution panel and then the services
+[03:06:17] that are connected to the distribution
+[03:06:21] panel. So there's the writing, the hot
+[03:06:24] water, the washing machine and hot
+[03:06:25] water, the plugs and the kitchen. Now
+[03:06:29] this is just a really really basic
+[03:06:31] example of a single electrical single
+[03:06:33] line diagram or the schematic. Then as
+[03:06:36] well you'll need to read this
+[03:06:38] information in parallel with a layout
+[03:06:40] drawing. Now what a layout drawing tells
+[03:06:42] you is physically where everything is.
+[03:06:45] So this is an example of an electrical
+[03:06:47] layout that shows you where the lights
+[03:06:49] are, the recessed bites, the wall
+[03:06:53] mounted right where the fan is and the
+[03:06:56] power outlets. And there's also data
+[03:06:59] cabling for a telephone outlet and the
+[03:07:02] switches. So when we're talking about
+[03:07:04] electrical drawings, there'll be a
+[03:07:05] schematic that shows you the
+[03:07:07] interconnection of all the services and
+[03:07:09] there'll be a layout. Same with a
+[03:07:11] plumbing drawing. So this is an example
+[03:07:13] plumbing schematic for I mean this is
+[03:07:16] more complicated than a simple household
+[03:07:18] building, but there's a chiller, a
+[03:07:20] membrane, an air vacuum, but basically
+[03:07:23] even if we don't understand what all
+[03:07:24] this stuff does, they're all separate
+[03:07:27] pieces of equipment. And this diagram is
+[03:07:29] showing how they're interconnected.
+[03:07:31] Then we've got our plumbing layout that
+[03:07:34] shows where the pipes run. The different
+[03:07:37] water the different colors of the pipes
+[03:07:39] would represent the different services.
+[03:07:41] So red would be hot water, blue would be
+[03:07:44] drinking water and purple would be
+[03:07:47] drainage. We just look really simply
+[03:07:51] just tells us where everything is and
+[03:07:52] where everything connects. And then same
+[03:07:54] with the mechanical. We've got a
+[03:07:57] schematic drawing that shows how
+[03:07:59] everything's connected.
+[03:08:01] And then we've just got a simple layout
+[03:08:02] drawing that shows the actual position
+[03:08:06] of ducts of the
+[03:08:08] fans and where the ventilation points
+[03:08:11] are. So for our sample set of design
+[03:08:14] drawings, let's look at how the services
+[03:08:17] information is shown for our example
+[03:08:20] garage project. We've got firstly if we
+[03:08:22] look at the architectural layouts, you
+[03:08:24] can see there's a water tank slab with a
+[03:08:27] rainwater tank. There's a bathroom. So
+[03:08:30] there's obviously going to be water
+[03:08:31] running to the bathroom. And then within
+[03:08:33] the indoor areas, we're obviously going
+[03:08:35] to need riding and
+[03:08:38] power. So if we look, this is the
+[03:08:41] electrical drawing. You can see that the
+[03:08:44] schematic information is represented as
+[03:08:46] a table. So it shows the information
+[03:08:50] about the distribution board, the
+[03:08:52] information about the different circuits
+[03:08:56] and then it also shows on each circuit
+[03:08:58] what services are connected. So each of
+[03:09:00] these represents a light, each of these
+[03:09:02] represents a power
+[03:09:04] point. And then if we look at this,
+[03:09:06] we've got an internal building layout
+[03:09:09] and an external building layout. So this
+[03:09:11] is the power to the there's a motor
+[03:09:15] electric gate. So this is the power to
+[03:09:16] the gate and the earthing. This shows as
+[03:09:19] well that the incoming sorry that's the
+[03:09:22] power to the gate motor that's the meter
+[03:09:24] and the street supply and the earthing
+[03:09:26] point to the grid electric supply the
+[03:09:29] distribution board and in on the layout
+[03:09:34] drawing you can see electric you can see
+[03:09:37] what an underground duct there's roofing
+[03:09:40] duct and there's duct for the electric
+[03:09:43] door. So basically if you look at this

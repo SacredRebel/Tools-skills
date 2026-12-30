@@ -1,0 +1,107 @@
+# Takeoffs versus estimating  [00:12:52 - 00:16:44]
+[00:12:53] about the difference between quantity
+[00:12:55] takeoffs and estimating. So, what's the
+[00:12:58] difference between an estimate and a
+[00:13:00] takeoff? Well, they're super related
+[00:13:02] concepts and very very similar, but
+[00:13:05] there's an important distinction. A
+[00:13:07] quantity takeoff is purely about
+[00:13:09] measuring. It's about working out how
+[00:13:11] much of something we have to do.
+[00:13:14] Estimating takes us a step further and
+[00:13:16] applies a cost to a quantity. And a fair
+[00:13:19] question to ask, well, what about labor
+[00:13:22] and plant quantities? Aren't they
+[00:13:24] something we should calculate when we're
+[00:13:26] doing our quantity takeoffs? So if we
+[00:13:28] want to calculate labor and plant
+[00:13:29] quantities, what we need to do is we
+[00:13:31] take the quantity of work and we apply a
+[00:13:34] production factor to this based on a
+[00:13:36] methodology. For example, if we go
+[00:13:39] through the design drawings and we
+[00:13:40] measure that there's 1,000 m squared of
+[00:13:42] form work we need to do for our concrete
+[00:13:44] structure at 2 man hours per meter
+[00:13:47] squared. This gives us 2,000 man hours
+[00:13:50] of labor and that is the labor quantity
+[00:13:52] for the project. Some would argue that
+[00:13:56] this measuring of the labor quantity
+[00:13:57] forms part of the quantity takeoff and
+[00:14:00] to calculate it, it depends on our
+[00:14:02] methodology and resourcing. But this
+[00:14:05] methodology and resourcing can vary. So
+[00:14:08] for example, if you consider a concrete
+[00:14:09] wall and you're using you're trying to
+[00:14:12] calculate the planned quantities needed
+[00:14:14] to complete it, well, you could either
+[00:14:16] use one scissor lift or you could use
+[00:14:17] two scissor lifts. If you use two
+[00:14:20] scissor lifts, it'll also impact your
+[00:14:22] labor because if you're working with two
+[00:14:24] scissor lifts, you'll reduce the
+[00:14:26] duration that you need labor to complete
+[00:14:28] the wall because you'll be able to
+[00:14:29] complete both walls in parallel. That's
+[00:14:31] why when the way I think about it is I
+[00:14:34] exclude I don't think of labor and plant
+[00:14:37] quantities as part of a traditional
+[00:14:39] quantity takeoff because they depend on
+[00:14:40] the methodology. They depend on the
+[00:14:42] staging of the works and they depend on
+[00:14:44] our resource leveling and ultimately
+[00:14:47] they're subjective quantities. We can go
+[00:14:49] through the design drawings and measure
+[00:14:51] that we need 1,000 m squared of
+[00:14:53] formwork. However, if we then decide
+[00:14:56] we're going to be using two crews as
+[00:14:58] opposed to three crews, then it'll
+[00:15:01] impact how much scaffolding we need.
+[00:15:03] Then suddenly we're applying all these
+[00:15:04] subjective elements to the measurement
+[00:15:06] based on our methodology. That's why I
+[00:15:09] like to think of a quantity takeoff as
+[00:15:11] an objective measure. It's purely
+[00:15:13] measuring the volume of something we
+[00:15:14] need to do. So that's why in in my
+[00:15:17] opinion, when I think of a quantity
+[00:15:19] takeoff, I think of it as purely the
+[00:15:21] objective quantities of the work we need
+[00:15:23] to do. And so when I talk about quantity
+[00:15:25] takeoffs in this course, I'm purely
+[00:15:27] going to be looking at the objective
+[00:15:30] quantities that we need to complete our
+[00:15:32] project. If we're talking about
+[00:15:34] estimation, estimation and cost
+[00:15:36] estimating, then we need to apply
+[00:15:38] delivery methodology to this. And this
+[00:15:40] is where we start to get into subjective
+[00:15:43] areas. And that's where estimating
+[00:15:45] becomes and when we talk about
+[00:15:47] estimating, it can become almost more of
+[00:15:49] a art than a science. To be a good
+[00:15:51] estimator, you have to understand the
+[00:15:53] methodology, the sequence of the work,
+[00:15:56] the schedule, and all these other
+[00:15:58] external inputs. But in this course,
+[00:16:00] when we're talking about a quantity
+[00:16:02] takeoff, we're going to be talking
+[00:16:04] purely about measuring quantities. So,
+[00:16:07] just to quickly summarize what we spoke
+[00:16:09] about, we spoke about what quantity
+[00:16:10] takeoffs are. So, we define them the
+[00:16:12] process of taking a set of drawings,
+[00:16:15] measuring all the key quantities, and
+[00:16:17] producing a bill of quantities. We spoke
+[00:16:19] about what they're used for. We spoke
+[00:16:20] about how they're used for estimating,
+[00:16:22] scheduling, procurement, contract
+[00:16:24] management, and design management. And
+[00:16:26] we spoke about the difference between
+[00:16:28] estimation and quantity takeoffs. And
+[00:16:30] specifically that if we're going to
+[00:16:32] extend our quantity takeoff to talking
+[00:16:34] about measuring labor and plant, then I
+[00:16:37] would define that this falls into the
+[00:16:39] realm of cost estimation and outside of
+[00:16:42] what a traditional quantity takeoff is.

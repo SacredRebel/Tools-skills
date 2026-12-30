@@ -1,0 +1,168 @@
+# Core takeoff techniques  [00:56:26 - 01:02:36]
+[00:56:28] quantity takeoff
+[00:56:32] techniques. We're going to discuss what
+[00:56:34] are the very basic techniques that are
+[00:56:36] used to complete a quantity takeoff. The
+[00:56:39] techniques we're going to look at are
+[00:56:40] manual measurement, counting, linear
+[00:56:43] measurement, area measurement, volume
+[00:56:45] measurement, weights, assembly or system
+[00:56:48] estimation, parametric estimation, and
+[00:56:51] software assisted measurement. Manual
+[00:56:54] measurement is the most basic quantity
+[00:56:56] takeoffs technique and the one you
+[00:56:58] probably think of when you think of what
+[00:56:59] a quantity takeoff is. It's basically
+[00:57:02] taking a ruler and measuring things on a
+[00:57:04] set of drawings. Basically, you take a
+[00:57:06] ruler or a scale, you place it on the
+[00:57:09] drawing, you measure the length on the
+[00:57:11] drawing, and then you multiply it by the
+[00:57:13] scale. So, if you measure something on
+[00:57:15] the drawing as 5 cm, the scale is 1 to
+[00:57:18] 100, then in real life, the measurement
+[00:57:20] is 5 m. It's as simple as that. The next
+[00:57:24] is counting. So, counting is where you
+[00:57:27] try to measure an individual component
+[00:57:29] and you look at you basically go through
+[00:57:31] all the drawings and count up how much
+[00:57:32] of each of these items there are. So if
+[00:57:35] you're looking at the number of doors,
+[00:57:36] you just go through all the drawings and
+[00:57:38] counter doors or the number of light
+[00:57:40] fittings and go through all the drawings
+[00:57:41] and count up all the individual light
+[00:57:44] fittings. The next is linear
+[00:57:46] measurement. So this is where you're
+[00:57:48] measuring quantities that can be
+[00:57:50] summarized as a length. So if we're
+[00:57:52] talking about measuring drainage,
+[00:57:53] conduites, the length of cables or
+[00:57:56] structural beams, and it's just
+[00:57:57] measuring the distance between two
+[00:57:59] points. The next are area measurements.
+[00:58:02] So this is where the quantity depends on
+[00:58:03] the surface area. So this while the
+[00:58:06] specific formula will vary depending on
+[00:58:08] the shape. Typically we're talking about
+[00:58:10] measuring the length and width and
+[00:58:11] multiplying them together if it's a
+[00:58:13] square or rectangular shape. So we're
+[00:58:15] talking about the surface area of a
+[00:58:17] wall, surface area of a slab or the
+[00:58:20] amount of painting you need to do. The
+[00:58:22] next is a volume measurement. So volume
+[00:58:25] measurements are where you take length,
+[00:58:27] width, and depth. And that's used for
+[00:58:29] measurements like concrete, the amount
+[00:58:31] of earth works or the amount of
+[00:58:32] excavation we need to do. Next, the
+[00:58:34] measuring weights. So this is where we
+[00:58:36] have a say a set volume and we need to
+[00:58:39] apply a weight per unit of volume. So if
+[00:58:41] we're talking about for example
+[00:58:43] measuring how much steel reinforcement
+[00:58:45] we need, that would be measured in tons
+[00:58:48] or the amount of structural steel we
+[00:58:50] need or the amount of copper and cables.
+[00:58:52] And that's where we take we'll generally
+[00:58:54] be taking a volume and multiplying it by
+[00:58:57] the weight per unit of volume. The next
+[00:59:00] system we use is assembly or system
+[00:59:02] estimation. And this is where we
+[00:59:04] estimate the quantities for an entire
+[00:59:07] assembly or system and then we multiply
+[00:59:09] it by the number of individual systems
+[00:59:12] are up. So for example, if we want to
+[00:59:14] we're trying to work out the amount of
+[00:59:16] formwork consumables we need, generally
+[00:59:18] we'll work out the amount of consumables
+[00:59:20] we need per meter squared or maybe per
+[00:59:22] 10 m squared and then we'll multiply
+[00:59:24] that by the total me of formula. Or for
+[00:59:28] example, if we want to know how many how
+[00:59:30] many electrical consumables we need per
+[00:59:32] distribution board, we'd calculate
+[00:59:34] exactly how we need per one and then
+[00:59:36] multiply that by the number of
+[00:59:38] distribution boards. Or the amount of
+[00:59:40] equip mechanical equipment we need for a
+[00:59:42] pump. We work out how much we need for
+[00:59:44] one pump. Then we multiply it by the
+[00:59:46] number of pumps on the project. or if
+[00:59:49] you work on a solar farm, you need the
+[00:59:51] amount of cable ties you need on one row
+[00:59:54] multiplied by the number of rows for the
+[00:59:56] project. The next quantity takeoff
+[00:59:59] technique we're going to talk about is
+[01:00:01] parametric takeoffs. So, this is where
+[01:00:03] rather than counting individual items,
+[01:00:06] we basically take project information
+[01:00:08] from another project and multiply that
+[01:00:10] out by the quantity or parameter for our
+[01:00:14] project. Then this is really used in the
+[01:00:16] early stages of a project where there's
+[01:00:18] incomplete information. So say for
+[01:00:20] example we want to measure we want to
+[01:00:21] calculate the key quantities at the very
+[01:00:23] early stages of a solar farm development
+[01:00:26] and we know that a solar farm that was
+[01:00:28] 10 megawatt had this many trackers then
+[01:00:31] if our solar farm is going to be 30
+[01:00:33] megawatt then we could times that by
+[01:00:35] three to estimate the quantities on our
+[01:00:38] project. Or for example, if we want to
+[01:00:40] calculate the volume of earthworks on a
+[01:00:42] road and we know a road that was 1 km
+[01:00:44] long had x amount then if our road's
+[01:00:47] going to be 2 km long then we simply
+[01:00:50] multiply by two. So parametric quantity
+[01:00:53] takeoffs are basically where we find the
+[01:00:55] information from another project and we
+[01:00:57] just adjust it based on a parameter. The
+[01:01:00] final technique is where we do a
+[01:01:02] software assisted takeoff. So this is
+[01:01:04] really going to be understanding how to
+[01:01:06] use each individual type of software and
+[01:01:09] then mastering the use of that software
+[01:01:11] and then applying those tools. So we'll
+[01:01:14] talk about how to do that for Blue Beam
+[01:01:15] in this course, but you could use
+[01:01:18] anything. You could use Autodesk, you
+[01:01:20] could use Costex. So it's really just
+[01:01:22] about learning how to use that software
+[01:01:25] with digital drawings to measure all the
+[01:01:27] key quantities. In summary, there are
+[01:01:30] lots of different options we can use to
+[01:01:33] complete a quantity takeoff. So, the
+[01:01:35] choice of technique we use is going to
+[01:01:37] depend on the quantity being measured.
+[01:01:39] So, for instance, if you're measuring
+[01:01:41] the volume of concrete you need,
+[01:01:42] obviously you're measuring a volume.
+[01:01:44] It's going to be different to measuring
+[01:01:46] the length of drainage, which is a
+[01:01:47] length. It's also going to depend on the
+[01:01:49] available information. So, if it's early
+[01:01:51] stages of a project, you might use
+[01:01:52] parametric estimating. When if you have
+[01:01:55] an issue for construction drawing set,
+[01:01:57] you're obviously going to be completing
+[01:01:59] detailed measurements. Also depends on
+[01:02:01] the accuracy of the measurement you
+[01:02:02] need. If you just need a highle
+[01:02:04] conceptual figure, then you might just
+[01:02:06] use a parametric estimate. When if you
+[01:02:08] need to complete a detailed bill of
+[01:02:11] quantities that's going to go into a
+[01:02:12] subcontract and it has to be exactly
+[01:02:14] correct, then you're going to want to do
+[01:02:16] a more detailed measurement. But then
+[01:02:18] also individual preferences impact how
+[01:02:20] you do it. Some people prefer doing
+[01:02:22] things by hand on drawings when other
+[01:02:25] people are much more comfortable using
+[01:02:27] advanced software and so you're going to
+[01:02:30] get a lot of variance in the choice of
+[01:02:32] technique depending on the person
+[01:02:34] completing the quantity takeoff. Next,

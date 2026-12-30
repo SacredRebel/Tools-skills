@@ -1,0 +1,169 @@
+# Types of quantity takeoffs  [00:24:34 - 00:30:35]
+[00:24:34] Next, let's talk about the different
+[00:24:36] types of quantity
+[00:24:40] takeoffs. In this section, we're going
+[00:24:42] to understand the different categories
+[00:24:44] of quantity takeoffs that are used on
+[00:24:46] construction projects. We'll categorize
+[00:24:48] quantity takeoffs based on the
+[00:24:50] methodology used to complete the
+[00:24:51] takeoff, the discipline, so the area of
+[00:24:54] focus or whether it's civil or
+[00:24:56] electrical. And then also the level of
+[00:24:59] accuracy. There's really two different
+[00:25:01] methodologies we can use to complete a
+[00:25:03] takeoff. There's a manual takeoff. This
+[00:25:05] is where we print out a copy of the
+[00:25:07] drawings and using a scale and a ruler,
+[00:25:09] we measure every quantity by hand. Or
+[00:25:12] there's a digital takeoff. So this is
+[00:25:13] where we use a software tool like Blue
+[00:25:16] Beam or even a more advanced quantity
+[00:25:18] takeoff software and we measure all the
+[00:25:20] quantities on the computer with a
+[00:25:22] specialized tool. Quantity takeoff
+[00:25:25] software are specialized software for
+[00:25:27] completing quantity takeoff. So these
+[00:25:29] automate the process and they're
+[00:25:32] basically quicker and more accurate. So
+[00:25:34] examples of quantity takeoff software
+[00:25:37] are autodesk quantity takeoff plan swift
+[00:25:41] blueberry review which I'll be talking
+[00:25:43] about a bit later because that's a tool
+[00:25:44] I use and cost x. Next we can categorize
+[00:25:48] quantity takeoffs based on the different
+[00:25:50] discipline. So this is the category of
+[00:25:52] construction work that involves. So
+[00:25:54] whether it's civil work, electrical
+[00:25:56] work, mechanical work, structural work,
+[00:25:58] there's slight nuances and differences
+[00:26:00] in how we complete a quantity takeoff.
+[00:26:03] The overall process will remain the
+[00:26:05] same, but the specific quantities that
+[00:26:08] we're measuring will vary. The different
+[00:26:10] construction disciplines we're going to
+[00:26:12] talk about when looking at quantity
+[00:26:14] takeoffs are earth works, concrete
+[00:26:16] structures, MEP, mechanical, electrical
+[00:26:19] and plumbing, architectural works, and
+[00:26:22] other items. So things like temporary
+[00:26:24] works and scaffolding. So the next way
+[00:26:27] that our quantity takeoffs will vary
+[00:26:29] will be the level of accuracy. So the
+[00:26:32] level of accuracy will vary depending on
+[00:26:34] the stage of the project and
+[00:26:36] availability of information but also the
+[00:26:38] purpose of the takeoff. The available
+[00:26:40] information it's going to vary based on
+[00:26:42] the level of design information. So as
+[00:26:44] the project progresses, as the design
+[00:26:46] gets developed, there's going to be more
+[00:26:47] and more information. So a quantity
+[00:26:49] takeoff is going to be able to get more
+[00:26:51] and more accurate. It really depends as
+[00:26:53] well the purpose of the takeoff. So if
+[00:26:55] it's for a conceptual level four or
+[00:26:58] level three estimate, which is really a
+[00:27:00] high level plus or minus 30% estimate,
+[00:27:02] then our quantity takeoff doesn't have
+[00:27:04] to be super specific. So for example, if
+[00:27:06] we're estimating the cost of a concrete
+[00:27:08] foundation, we might be able to use a
+[00:27:10] highle figure for tons of steel
+[00:27:12] reinforcement based on a volume of
+[00:27:14] concrete. However, if we're trying to
+[00:27:17] actually procure the steel reinforcement
+[00:27:19] needed for the structure, then we're
+[00:27:21] probably going to we're going to need
+[00:27:22] something more accurate. So we'll need
+[00:27:24] to actually measure all the bars and
+[00:27:25] calculate the tons of steel. So the
+[00:27:28] level of accuracy our quantity takeoff
+[00:27:30] can have will depend on the design
+[00:27:32] information. So we design is always
+[00:27:35] developed in stages where you start off
+[00:27:37] with a concept design which is really a
+[00:27:39] highle outline of the project that might
+[00:27:41] be used in the early stage project
+[00:27:43] development and feasibility study. Then
+[00:27:45] you'll get a schematic design which is a
+[00:27:48] more detailed set of plans and drawings
+[00:27:50] that might be used to procure a
+[00:27:51] contractor. And then you've got detailed
+[00:27:54] issue for construction design drawings
+[00:27:56] that show exactly what we're going to be
+[00:27:57] building and exactly where everything
+[00:27:59] goes. So if we're talking about how
+[00:28:01] accurate our quantity takeoff's going to
+[00:28:03] be at each of these stages at a concept
+[00:28:05] design stage, our quantity takeoff is
+[00:28:07] probably going to be between - 255% to
+[00:28:10] plus 75%. When it's at schematic, when
+[00:28:12] we've got schematics, it will be -5% to
+[00:28:15] plus 30%. And then when it's detailed,
+[00:28:17] it will be from -5% to + 10%. When we're
+[00:28:22] missing all the available information we
+[00:28:24] need, there's some things we can do to
+[00:28:25] try to improve the accuracy of our
+[00:28:27] quantity takeoff. The first is we can
+[00:28:29] use parametric estimating. This is where
+[00:28:31] we don't know the exact quantity for our
+[00:28:34] project, but we can adjust other project
+[00:28:37] estimates and accurate information we've
+[00:28:38] got on other projects by a comparable
+[00:28:41] factor. So for example, if we don't have
+[00:28:43] a detailed steel reinforcement drawing
+[00:28:45] for our project, we could go we could
+[00:28:47] know from another project they have a
+[00:28:49] similar concrete foundation, then we
+[00:28:51] could simply adjust by the volume of
+[00:28:53] concrete to get the tons of steel using
+[00:28:56] the same the same parameter. Or for
+[00:28:58] example, if we don't know how many
+[00:29:00] lineal meters of trenching there's going
+[00:29:01] to be on our project, we could look at
+[00:29:03] another similar project and use that.
+[00:29:05] That way we can make accurate estimates
+[00:29:07] without available information based on
+[00:29:09] other project data. And we can use other
+[00:29:12] comparisons from past projects. Another
+[00:29:15] to improve our accuracy, we should
+[00:29:16] always try to overestimate rather than
+[00:29:18] underestimate. If we start
+[00:29:20] underestimating, this will start to have
+[00:29:22] impacts on our schedule estimates, our
+[00:29:24] budget
+[00:29:25] estimates. And we always want to be high
+[00:29:27] with our estimates rather than low. To
+[00:29:29] further improve our accuracy, if we have
+[00:29:31] an understanding of the underlying
+[00:29:34] design principles, then we can make
+[00:29:36] extrapolations. For example, if we're
+[00:29:38] estimating the number of foundations we
+[00:29:40] need, if we understand that the number
+[00:29:42] of foundations is driven by the number
+[00:29:45] of a certain type of equipment, then we
+[00:29:47] might be able to quickly find out how
+[00:29:48] much of that equipment is needed and
+[00:29:51] then fill out how many foundations are
+[00:29:53] needed. If we understand the fundamental
+[00:29:55] design principles driving the design
+[00:29:57] development, we can also improve the
+[00:29:59] accuracy of our quantity takeoffs when
+[00:30:01] we've got limited design information. In
+[00:30:03] summary, we spoke about the different
+[00:30:05] categories of quantity takeoffs. We
+[00:30:07] spoke about how they vary based on the
+[00:30:09] methodology. So whether we do a manual
+[00:30:11] takeoff as opposed to a digital takeoff.
+[00:30:14] We spoke about how they vary based on
+[00:30:15] the discipline. So if we're doing a
+[00:30:17] civil takeoff versus an electrical
+[00:30:19] takeoff versus a mechanical takeoff and
+[00:30:22] then we also spoke about how they vary
+[00:30:24] depending on the level of accuracy. So
+[00:30:26] if we're doing a quantity takeoff at an
+[00:30:27] earlier stage concept design versus if
+[00:30:30] we're doing a quantity takeoff with
+[00:30:32] finalized issue for construction
+[00:30:34] drawings. Next let's talk about how to

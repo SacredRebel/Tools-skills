@@ -14,10 +14,10 @@
 
 | # | Video | Duration | Status | Folder | Pushed |
 |---|---|---|---|---|---|
-| 1 | Claude Code full course — JS Mastery | 2h14 | 🔵 in progress | `01-…` | — |
-| 2 | Construction quantity take-offs complete guide | 3h32 | 🔵 in progress | `02-…` | — |
-| 3 | Build an AI estimator in Claude, takeoff to bid | 14m | 🔵 in progress | `03-…` | — |
-| 4 | Claude runs a full architecture project in Revit | 21m | ⬜ queued | | |
+| 1 | Claude Code full course — JS Mastery | 2h14 | ✅ complete | `01-claude-code-full-course-jsmastery/` | ✅ 9d07514 |
+| 2 | Construction quantity take-offs complete guide | 3h32 | ✅ complete | `02-quantity-takeoffs-complete-guide/` | ✅ this commit |
+| 3 | Build an AI estimator in Claude, takeoff to bid | 14m | ✅ complete | `03-ai-estimator-claude-takeoff-to-bid/` | ✅ 6496a2b |
+| 4 | Claude runs a full architecture project in Revit | 21m | 🔵 in progress | | |
 | 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ⬜ queued | | |
 | 6 | Real estate development financial model in Excel | 2h29 | ⬜ queued | | |
 | 7 | QGIS mapping full course | 4h36 | ⬜ queued | | |
@@ -36,13 +36,39 @@
 | 20 | Construction project management, complete guide | 8h58 | ⬜ queued | | |
 
 ## Top lessons across the series
-*(filled as documents land — the cream of each)*
+
+**From 01 — Claude Code full course:**
+1. "The cheapest place to fix a wrong decision is in the plan, not after the code is written" — plan mode with markdown editing before any schema/auth/migration work
+2. Verify-before-fix security triage: scanner finds → agent verifies against library source without modifying → human decides. Two independent systems, human in the middle
+3. Context rot is continuous from ~50k tokens, not a cliff — /clear between unrelated tasks; subagents are for context isolation, never persona role-play
+4. Env-file loading is runtime-dependent — the four-rule deny baseline `Read/Edit(.env)` + `Read/Edit(.env.*)` belongs in every repo we run agents in
+5. Skills routing rule: fact → CLAUDE.md, process → skill, one-off → just ask; free verified nine-skill chain at `npx skills add jsmastery-pro/skills -a claude-code`
+
+**From 02 — quantity takeoffs:**
+1. Measurement-first: convert design evidence into an auditable quantity register BEFORE pricing, scheduling or procurement — the register is the asset
+2. The course's own earthworks numbers don't reconcile (1,636+316+200=2,152 vs claimed 2,245) — proof that even instructors' arithmetic must be recomputed, never transcribed
+3. Major editorial fault exposed: architecture section repeats ~24 min inside MEP chapters (97.4% token similarity) — corrected map in the doc
+4. Bluebeam Revu 20 is end-of-life 2026-12-31 — new adoption should evaluate Revu 21 or alternatives
+5. Quantities derive from the same geometry we already model — the villa pipeline can generate registers directly
+
+**From 03 — AI estimator:**
+1. Build the front door before the task library — a routing orchestrator prevents skill sprawl
+2. Keep company truth outside skills: templates, cost data, vendor history live in a living AI Context folder, not copied into prompts
+3. Never let AI silently complete commercial unknowns — missing rates/quotes become explicit exceptions or stops: "list who is outstanding and stop; never rebuild a bidder's price from memory"
+4. The winning pattern isn't "AI guesses the bid" — it's AI making a controlled estimator workflow faster and harder to leak scope through, while humans own measurement, rate judgment, margin, submission
+5. Bid levelling discipline: normalize scope deviations explicitly (Gatekeeper's 2.1m vs specified 2.4m palisade = +$23,100 adjustment) before comparing prices
 
 ## What to use first
-*(updated as the series grows)*
+- **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
 ## Bandwidth ledger
 *(per-video acquisition bytes — media bytes always zero)*
+
+| # | bytes |
+|---|---|
+| 1 | 2,818,419 |
+| 2 | ~4,906,106 |
+| 3 | 762,570 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

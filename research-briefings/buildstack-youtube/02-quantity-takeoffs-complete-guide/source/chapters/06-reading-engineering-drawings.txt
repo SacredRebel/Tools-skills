@@ -1,0 +1,259 @@
+# Reading engineering drawings  [00:30:35 - 00:40:01]
+[00:30:36] read and interpret engineering drawings
+[00:30:39] by looking at typical structure of then
+[00:30:41] engineering design and the types of
+[00:30:43] design documentation you'll be using.
+[00:30:46] The different types of design
+[00:30:47] documentation you'll be using include
+[00:30:50] drawings,
+[00:30:51] specifications, schedules, reports, and
+[00:30:55] if you're working on a modern
+[00:30:56] construction project, digital models. So
+[00:30:59] things like BIM and 3D models of a
+[00:31:01] structure. Drawings are used to provide
+[00:31:04] detailed information about what we have
+[00:31:06] to build. So if you've ever heard the
+[00:31:08] saying, a picture tells a thousand
+[00:31:10] words, then that definitely applies on a
+[00:31:12] construction project. There is no way to
+[00:31:15] describe a bridge, a road without a
+[00:31:19] drawing. If it it would be pages and
+[00:31:21] pages of information, it would be so
+[00:31:23] open to interpretation. So,
+[00:31:25] architectural and engineering drawings
+[00:31:27] are used to explain exactly what needs
+[00:31:30] to be built. Drawings show lots of
+[00:31:32] different information. They show
+[00:31:33] different layouts, geometry, how things
+[00:31:36] connect together, and different detailed
+[00:31:38] sections. And overall, the drawing
+[00:31:40] should show us as construction managers
+[00:31:42] exactly what we need to be building. And
+[00:31:45] not all drawings are the same. There's
+[00:31:47] lots of different types of drawings
+[00:31:49] we'll be referring to in a construction
+[00:31:50] project. There's title pages, there's
+[00:31:53] general notes, there's layout and plan
+[00:31:56] views, there's section views, there's
+[00:31:58] schematics and symbols, there's
+[00:32:01] schedules, and then there's project
+[00:32:03] specific requirements. and we need to be
+[00:32:04] able to understand all of these
+[00:32:06] different drawings and how they work
+[00:32:07] together to paint a complete picture of
+[00:32:10] a project and what we're going to be
+[00:32:12] building. So, the first thing to note
+[00:32:14] when looking at a set of engineering
+[00:32:16] drawings is the title block. The title
+[00:32:18] block tells you who created the drawing,
+[00:32:21] what the drawing is, the date the
+[00:32:24] drawing was created, the stage of the
+[00:32:26] drawing, so whether it's at 30% design,
+[00:32:29] 70% design, 95% design or IFC. and then
+[00:32:33] also the type of drawing and the drawing
+[00:32:36] reference number. All this information
+[00:32:38] is found on the title block. Then we've
+[00:32:40] got our cover sheet. So a cover sheet is
+[00:32:43] generally the title of the project and
+[00:32:45] maybe an overall schematic view. And
+[00:32:47] these drawings are often quite helpful
+[00:32:49] to look at to understand the overall
+[00:32:52] orientation of the project and how
+[00:32:54] everything comes together. And often
+[00:32:56] whether it's on the title block or the
+[00:32:58] page after you you get a drawing
+[00:33:00] register on a design package. So, this
+[00:33:01] is a list of all the separate drawings
+[00:33:03] in a design package with the drawing
+[00:33:05] reference number. It's like a table of
+[00:33:07] contents in a book. So, that's another
+[00:33:09] really useful thing to look at when
+[00:33:10] you're first looking at a design
+[00:33:12] package. Then, we've got our general
+[00:33:14] notes. So, general notes are like a set
+[00:33:16] of applicable notes that apply to every
+[00:33:19] drawing. So, say you're looking at a
+[00:33:21] structural design package. The general
+[00:33:22] notes will say things like what type of
+[00:33:24] concrete's used, minimum cover to have
+[00:33:27] on concrete structures, and they
+[00:33:29] basically provide additional detail that
+[00:33:31] would be monotonous. That'd be too much
+[00:33:33] to put on every single drawing page. For
+[00:33:35] example, if you need 50 mil cover on all
+[00:33:37] the reinforcement, they wouldn't say
+[00:33:39] that on every single drawing. They just
+[00:33:40] say that in the general notes. So, it's
+[00:33:42] always a good when you first look at a
+[00:33:43] design package to look through and
+[00:33:46] understand what's in the general notes
+[00:33:47] because there'll be lots of little
+[00:33:49] specifics to a project that get captured
+[00:33:52] and summarized in the general notes. The
+[00:33:54] next drawing type we need to understand
+[00:33:56] is the layout or plan view. So, the
+[00:33:58] layout or plan view is an aerial view of
+[00:34:00] the project. And typically, you'll also
+[00:34:02] have north, south, or east, west grid
+[00:34:04] lines which show how the project's
+[00:34:06] broken up. And so the layout or plan
+[00:34:08] view is a really good way to understand
+[00:34:10] where everything is. So if you're
+[00:34:12] looking at a building, it'll show you
+[00:34:14] each room, the walls, the
+[00:34:16] orientation, or if it's a road project,
+[00:34:19] it'll show you the orientation of the
+[00:34:21] road, where the intersections are, where
+[00:34:24] the turns are, those sorts of things. So
+[00:34:26] the layout is just like a really good
+[00:34:28] drawing to look at to get an overall
+[00:34:30] orientation of the project. And then
+[00:34:32] it'll also have these cuts in it. So
+[00:34:35] it'll have little cuts that say D or A
+[00:34:38] and that refers to a section view. And
+[00:34:40] typically under that there'll be an
+[00:34:42] annotation with another number and this
+[00:34:44] number will be the the drawing number
+[00:34:47] that the section views on. So then you
+[00:34:49] can go and look at that section view to
+[00:34:51] understand that information in more
+[00:34:53] detail. So you can see on the example
+[00:34:55] drawing shown on screen that section D
+[00:34:58] refers to a drawing number and then it
+[00:35:00] says that it gives you a cut of section
+[00:35:03] D showing the two levels of the slab.
+[00:35:05] Now this would be information that's
+[00:35:07] impossible to see from the plan view.
+[00:35:09] But you can see if you look at the
+[00:35:10] section view which is a cut of the 3D
+[00:35:13] model or the cut of the 3D structure
+[00:35:16] that you can see that it's a slab
+[00:35:17] stepped down into two levels with a
+[00:35:19] wall. So if you look at the plan view
+[00:35:21] then you'll be able to note which
+[00:35:22] section views give you more relevant
+[00:35:24] information. Next we've got schematics
+[00:35:27] or symbols. So this is more typical for
+[00:35:29] electrical, mechanical or plumbing
+[00:35:30] drawings that they'll show you a layout
+[00:35:33] of a say like a electrical single line
+[00:35:35] diagram or a hydraulics drawing and then
+[00:35:38] there'll be a set of symbols that show
+[00:35:40] what each item represents. So if you
+[00:35:42] look at this is an example of a plumbing
+[00:35:44] drawing. You've got a schematic showing
+[00:35:46] how all the pipe work interconnects and
+[00:35:48] then a symbol to represent what each of
+[00:35:50] the different mechanical items is. Next,
+[00:35:54] we've got schedules. So, schedules are a
+[00:35:56] good way of summarizing a lot of
+[00:35:58] information into a small table. So, for
+[00:36:01] example, we've got a footing schedule on
+[00:36:03] one drawing which there's an annotation
+[00:36:05] for each different type of footing. So,
+[00:36:07] maybe on the plan view that will show
+[00:36:08] you all the foundations and it will say
+[00:36:10] F1, F2, F3, F4. Then you can go look at
+[00:36:13] the schedule and it says F1 is a
+[00:36:16] 2500x2000 by 900 deep footing with two
+[00:36:19] layers of steel reinforcement. So rather
+[00:36:21] than having to do a single drawing for
+[00:36:23] every footing, they simply summarize.
+[00:36:25] They'll have a layout drawing with all
+[00:36:26] the different types of footings and you
+[00:36:28] can go to the footing schedule to
+[00:36:29] understand in more detail what each
+[00:36:31] footing is. Similarly with a landscaping
+[00:36:33] design got a hardcape schedule which has
+[00:36:36] the different codes. So they might have
+[00:36:38] a plan view that shows all of these
+[00:36:40] different symbols and then against that
+[00:36:42] they'll have exactly what the product
+[00:36:45] they're referring to is. So schedules
+[00:36:47] are a really good way of interpreting a
+[00:36:50] lot of design information.
+[00:36:52] Specifications often supplement design
+[00:36:54] packages. So you might have an
+[00:36:56] Earthworks design package that shows
+[00:36:59] profiles and cut and fill diagrams, but
+[00:37:01] then it refers to an Earthworks
+[00:37:03] specification. And this provides more
+[00:37:05] clarification as the design requirements
+[00:37:07] and how things have to be built. And
+[00:37:10] it's more important when you're
+[00:37:11] understanding quality assurance and
+[00:37:13] tolerances and the construction
+[00:37:14] methodology. When you're doing quantity
+[00:37:16] takeoff, typically specifications won't
+[00:37:19] be as applicable. It's much more about
+[00:37:21] the actual drawings and understanding
+[00:37:22] the different volumes and measurements.
+[00:37:25] And in some instances, schedules won't
+[00:37:27] be shown on the drawings, but they'll
+[00:37:29] also be in the attached specifications
+[00:37:31] or as a separate document. So they might
+[00:37:33] for an architectural project for
+[00:37:35] example, they might list all the
+[00:37:36] products they're proposing to use in the
+[00:37:38] architectural schedule. And so this can
+[00:37:41] be useful when interpreting and
+[00:37:42] understanding the design requirements.
+[00:37:44] They might say wall type one is used,
+[00:37:46] but then you go into the architectural
+[00:37:48] schedule and they say wall type one is
+[00:37:51] made up of brick with a certain color
+[00:37:55] paint. And so they're just another good
+[00:37:57] way of interpreting in summarizing
+[00:37:59] design information. And then finally,
+[00:38:01] when a design is produced, typically the
+[00:38:04] architect or engineer will produce a
+[00:38:06] design report. A design report is a
+[00:38:09] document that explains how they
+[00:38:11] developed the design. And they discuss
+[00:38:14] the design rationale and the basis of
+[00:38:16] design, the key decisions they made, how
+[00:38:19] they engaged stakeholders, and also
+[00:38:21] safety and design. And this is a really
+[00:38:22] good document to go to, particularly if
+[00:38:25] you're trying to do a quantity takeoff
+[00:38:27] at the early stages of a project when
+[00:38:29] there's still insufficient design
+[00:38:31] information. You can use it to fill in
+[00:38:33] gaps by understanding the design
+[00:38:35] rationale. But often when you're doing a
+[00:38:38] quantity takeoff, you probably won't
+[00:38:40] need to look at the design reports, but
+[00:38:43] it's still useful to understand what
+[00:38:44] they are. And then finally, the last bit
+[00:38:47] of design documentation needed to
+[00:38:48] understand are 3D models. for typically
+[00:38:51] complicated structures like buildings,
+[00:38:54] tunnels, underground train stations, or
+[00:38:58] complex mechanical and electrical
+[00:39:00] processing plants. More and more you're
+[00:39:02] seeing 3D models being created. And this
+[00:39:05] is because they're just too complicated
+[00:39:07] to look at on a set of drawings and
+[00:39:09] plans. You'd end up with hundreds of
+[00:39:11] different section views showing how
+[00:39:13] everything goes. So pipe work doesn't
+[00:39:16] clash with cable tray, which doesn't
+[00:39:18] clash with a HVAC. And so 3D models are
+[00:39:21] used to basically detect clashes and
+[00:39:23] detailed every turn, every orientation,
+[00:39:27] every wall penetr penetration to show
+[00:39:30] that all these different services can
+[00:39:32] actually be built and fit into the
+[00:39:34] space. And so if you're working on a
+[00:39:35] project like a building or a train
+[00:39:38] station or something with a lot of
+[00:39:39] services and clashes, then you're going
+[00:39:42] to need to be able to look at and use a
+[00:39:43] 3D model to complete your quantity
+[00:39:46] takeoff. So typical examples of 3D
+[00:39:49] representations will be with software
+[00:39:51] like Reisto or Navas Works. So depending
+[00:39:54] on the type of project you'll be working
+[00:39:56] on, you'll need to understand how to use
+[00:39:58] these models to complete your quantity
+[00:40:00] takeoff. All right, let's talk about the

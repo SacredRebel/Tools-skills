@@ -1,0 +1,86 @@
+# Detailed reinforcement takeoffs  [01:44:10 - 01:47:19]
+[01:44:13] between structures. As I was talking
+[01:44:15] about when we're talking about concrete
+[01:44:16] placement, the concrete will be placed
+[01:44:18] in a series of different pores. That's
+[01:44:20] why when we're measuring concrete
+[01:44:22] quantities, we need to understand how
+[01:44:24] all the different slabs are joined. Now
+[01:44:27] talking about the different types of
+[01:44:28] joints, you've got control or
+[01:44:30] contraction joints. These are set
+[01:44:32] predetermined joints in the design which
+[01:44:35] allow when the concrete to set and
+[01:44:37] expand to prevent cracking. Same with
+[01:44:40] expansion joints that these are set
+[01:44:42] joints in the design that when the
+[01:44:44] concrete paused and set as it expands or
+[01:44:47] contracts, it will prevent cracking in
+[01:44:49] the slab. Then we've got construction
+[01:44:52] joints. So these are joints that are
+[01:44:53] specifically placed in the not placed in
+[01:44:56] the design but arise through
+[01:44:58] construction. So for example, if we're
+[01:45:00] pouring a 6 m high wall, we might pour
+[01:45:03] the wall in two different stages. Two 3
+[01:45:06] m high pores. At the 3 m mark, we'll
+[01:45:08] have a set construction joint. These
+[01:45:11] construction joints arise by how the
+[01:45:13] concrete's placed. And then we've also
+[01:45:14] got isolation joints. When we're talking
+[01:45:17] about construction joints, we want to
+[01:45:19] measure the total linear meters of all
+[01:45:21] the different types of joints because
+[01:45:23] there'll be set materials we need for a
+[01:45:25] joint and then set install and labor
+[01:45:28] rates to apply to the joint. Steel
+[01:45:30] reinforcement is used to be placed
+[01:45:32] inside the concrete structure. Concrete
+[01:45:35] is strong in compression but not strong
+[01:45:37] in tension. So therefore, steel is
+[01:45:39] placed inside the concrete to make the
+[01:45:41] overall structure stronger. There's
+[01:45:43] really two types of steel reinforcement.
+[01:45:46] we'll get bars or we'll get mesh. So
+[01:45:48] bars are long bars of steel that get
+[01:45:50] fixed into the concrete. And then mesh
+[01:45:53] is where you get pre-made and pre-made
+[01:45:55] mesh of steel reinforcement that's
+[01:45:57] placed in slabs. When we're talking
+[01:45:59] about steel reinforcement quantities,
+[01:46:01] we're always going to be talking about
+[01:46:03] tons. So how many tons of steel do we
+[01:46:05] need? To calculate the volume in tons,
+[01:46:07] they'll e we'll either do a detailed
+[01:46:09] reinforcement takeoff whereas we
+[01:46:11] individually measure the length of each
+[01:46:13] bar and know the weight per meter of the
+[01:46:16] bar or we'll simply apply ratios to the
+[01:46:19] volume of concrete. So for example, if
+[01:46:21] we've got 2 m cubed of concrete, we know
+[01:46:24] that 1 m cubes of concrete, 1 m cubes of
+[01:46:27] structural concrete on average has 180
+[01:46:29] kilos of steel reinforcement. So
+[01:46:32] therefore we can calculate the tons of
+[01:46:33] steel based on the volume of concrete.
+[01:46:36] Now the level of detail we need to go to
+[01:46:38] and the accuracy of our takeoff will
+[01:46:40] depend whether we just use which measure
+[01:46:42] we use. But overall we want to get the
+[01:46:44] volume of steel in tons. And then when
+[01:46:46] we're talking about steel mesh we'll get
+[01:46:48] the product type and then also the me
+[01:46:50] squared of mesh. Then finally when we're
+[01:46:53] talking about concrete structures we
+[01:46:55] need to know all the different casting
+[01:46:57] items. So these are the items placed
+[01:46:59] within the concrete structure. So
+[01:47:01] examples might include utilities and
+[01:47:04] services. So if we have an electrical
+[01:47:06] condute that goes through the slab or if
+[01:47:08] there's hold down bolts, say we're
+[01:47:09] installing a light pole, then we'll have
+[01:47:11] hold down bolts for the light pole that
+[01:47:13] have to get cast into the concrete. Or
+[01:47:15] there's a drainage system, a drainage
+[01:47:17] pit lid, and so on and so forth. And for

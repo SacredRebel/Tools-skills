@@ -1,0 +1,249 @@
+# Architectural takeoff example  [02:23:48 - 02:40:29]
+[02:23:50] one. So if you're looking at a set of
+[02:23:52] plans like
+[02:23:54] this, it can get a bit confusing looking
+[02:23:57] at all the different axis and the angles
+[02:23:59] we're looking at. And that's why you're
+[02:24:01] increasingly seeing building projects
+[02:24:04] the use of 3D models because it just
+[02:24:06] makes it easier to understand which
+[02:24:08] angle you're looking at and which
+[02:24:09] quantity you're
+[02:24:12] taking. So let's start off with the
+[02:24:15] lengths of the walls. So first we'll
+[02:24:17] look at the different heights of the
+[02:24:18] walls. So remember if we're looking from
+[02:24:21] this
+[02:24:22] angle that that is actually a window. So
+[02:24:26] if we find that drawing that there's a
+[02:24:29] window along the top there. So there's
+[02:24:30] in the north south axis we've got three
+[02:24:33] separate wall heights. We've got
+[02:24:37] um I'll just write this down. So
+[02:24:40] north
+[02:24:44] axis was axis
+[02:24:47] AI this
+[02:24:50] B say axis
+[02:24:56] BIS we'll just call this
+[02:25:01] axis axis A the
+[02:25:04] walls 3216
+[02:25:10] 16 access
+[02:25:12] B it
+[02:25:15] is
+[02:25:17] 3623 and there's that 1815 window at the
+[02:25:25] top that's a
+[02:25:28] bit and we same with axis
+[02:25:33] C we get the length of those as well.
+[02:25:36] And then in the north, sorry, in the
+[02:25:39] east west
+[02:25:41] direction,
+[02:25:42] there's wall on axis one and axis 2 and
+[02:25:46] axis
+[02:25:47] five. So axis
+[02:25:51] one, axis
+[02:25:55] two, axis
+[02:25:58] five. So long axis one.
+[02:26:03] Got to work
+[02:26:04] out the height of that
+[02:26:10] wall to find a good drawing
+[02:26:15] and oh yeah that's
+[02:26:20] that pentagram
+[02:26:25] shape. So that if you imagine that that
+[02:26:27] is that
+[02:26:31] axis it's probably not really you know
+[02:26:33] going to be able to have to break that
+[02:26:35] into two separate sections that
+[02:26:38] wall then wrong axis
+[02:26:42] two which is that internal
+[02:26:51] wall again that will be the same shape
+[02:27:00] And
+[02:27:04] then the garage door is in
+[02:27:10] axis that axis one. If you can picture
+[02:27:13] that, that's that shape. That's that
+[02:27:16] section.
+[02:27:21] So to get the area of these
+[02:27:27] walls we
+[02:27:29] will so just get the lengths of the
+[02:27:33] north south. So axis
+[02:27:40] A it's going to be
+[02:27:44] 1159 + 3.88.
+[02:27:54] 8 14
+[02:27:57] raers is
+[02:28:05] B. There is
+[02:28:08] only two small sections of
+[02:28:11] wall. That's a mistake. That should be
+[02:28:13] C. that there's a mistake on the
+[02:28:20] drawings and then axis B will also
+[02:28:26] be
+[02:28:28] and to get area we're just going to
+[02:28:30] multiply that by
+[02:28:32] that that's going to give us the area of
+[02:28:35] wall in me squared along axis
+[02:28:41] one so this axis
+[02:28:44] this we're actually going to need to
+[02:28:47] do a calculation. So you can represent
+[02:28:51] this
+[02:28:52] shape
+[02:28:54] as a
+[02:28:58] square and the
+[02:29:06] triangle. And then we'll also
+[02:29:09] need to make approximation
+[02:29:13] for this shape with a
+[02:29:21] square and a
+[02:29:24] triangle. Or we can make things easier
+[02:29:27] for ourselves and just use the area
+[02:29:30] function on blue beam. We just start off
+[02:29:35] just have to set the
+[02:29:46] scale is
+[02:29:49] that
+[02:29:56] 65 and I get tool measure this
+[02:30:04] area and just get the measure in the
+[02:30:06] area of this
+[02:30:09] entire
+[02:30:14] face. 41.41 41 square
+[02:30:27] meters in axis
+[02:30:30] 2. It's going to be the same.
+[02:30:38] And here we're double counting the door
+[02:30:42] penetrations if you think about it
+[02:30:44] because there's a door there, but such a
+[02:30:47] small opening. We'll probably just leave
+[02:30:49] it in the garage door. However, we just
+[02:30:53] take that
+[02:30:56] area. Actually, that
+[02:31:00] is a different wall type
+[02:31:05] though. We just take that
+[02:31:20] and that's six square
+[02:31:24] meters and that
+[02:31:27] is 6.5
+[02:31:31] = 6 +
+[02:31:34] 6.5. So we've
+[02:31:37] got a total area this be
+[02:31:40] [Music]
+[02:31:43] some that 200 m
+[02:31:47] squared. So next we've got to work out
+[02:31:51] the treatments of the walls. So
+[02:31:55] there's there's painting over the blocks
+[02:31:58] with wall base prime. So that's going to
+[02:32:01] be the majority of the walls. And then
+[02:32:03] in the bathrooms there's bathroom
+[02:32:05] rendering with ceramic
+[02:32:07] tiles. So we got the total area of walls
+[02:32:10] just then we get the area of
+[02:32:14] painting and the area of ceramic
+[02:32:18] tiles. So you get the area of painting.
+[02:32:22] It's going to be either side of the
+[02:32:24] blocks if you imagine that. So it'll be
+[02:32:26] twice the area of the walls minus
+[02:32:29] whatever we're doing on the tiling.
+[02:32:33] So if I go down to the
+[02:32:36] bathroom
+[02:32:40] drawings, you can see can imagine
+[02:32:46] that along four sides of the
+[02:32:50] walls we have this wall, this ceramic
+[02:32:54] tiles
+[02:33:00] and just meant to measure that
+[02:33:11] area. However, they don't seem to have
+[02:33:17] given a scale on the set of
+[02:33:22] drawings for the ceramic tiles.
+[02:33:38] Apple
+[02:33:43] cat, which is unfortunate.
+[02:33:53] But we do have the height of these
+[02:33:56] windows. If you look at So, okay, that's
+[02:33:58] the measurement I was looking for. Your
+[02:34:01] 1790 is the height of the window. We can
+[02:34:04] see on this drawing underside of the
+[02:34:07] tiles roughly with the height of the
+[02:34:09] window. Now, this isn't going to be
+[02:34:10] exact, but going to make the best we can
+[02:34:13] do with missing information. Just call
+[02:34:18] this 100 mil higher than the height of
+[02:34:20] the windows. We'll say the height of
+[02:34:21] this is
+[02:34:24] 1890. And then the length of these tiles
+[02:34:27] is going to be the
+[02:34:32] perimeter
+[02:34:35] up of this bathroom room. It's going to
+[02:34:38] read
+[02:34:39] 3880 * 2 + 2,00 *
+[02:34:48] 2 by So we
+[02:34:51] go 1.89's the height by 3.88
+[02:34:57] by by two + 2 by
+[02:35:03] 2 and that gives you 22.24 2 4 m
+[02:35:07] squared. It's going to be the indoor
+[02:35:09] ceramic
+[02:35:10] tiles. So the area of painting is going
+[02:35:14] to be total area of the walls times two
+[02:35:16] because you have to paint both sides of
+[02:35:18] the walls minus the area we're
+[02:35:21] tiling. That's
+[02:35:23] 279 m
+[02:35:25] squared. The next thing we want to work
+[02:35:28] out is our floors. So, if we look at the
+[02:35:34] different floor types, we've
+[02:35:39] got
+[02:35:41] bathroom, the bathroom surface, and then
+[02:35:44] just the simple floor
+[02:35:47] hardener, finished floor hardener
+[02:35:49] applied to the
+[02:35:51] garage. So, this is going to be
+[02:35:54] [Music]
+[02:35:55] pretty simple to work out.
+[02:36:00] So we'll just I just calibrate the scale
+[02:36:04] for this
+[02:36:22] drawing 7.2 into a
+[02:36:25] meters and then just
+[02:36:29] go. So for the treated
+[02:36:32] concrete just do get this
+[02:36:43] area. It's 124 square meters and the
+[02:36:47] bathroom boring.
+[02:37:09] 6.7. What was that? That was 124.
+[02:37:16] And then finally, we just want to work
+[02:37:19] out the numbers of doors and windows
+[02:37:20] we're going to need. So if we look at
+[02:37:25] this drawing
+[02:37:29] along, well, probably we'll just go to
+[02:37:31] the plan view first, but you can see at
+[02:37:34] the south entrance there's a garage door
+[02:37:38] and then we've got these one internal
+[02:37:40] door. Oh, sorry. Two internal
+[02:37:42] doors and the external door. So, we just
+[02:37:46] start off
+[02:37:47] with doors. There's the garage
+[02:37:55] door. There's
+[02:38:05] the We'll call this door one. See, 1300
+[02:38:10] mil external
+[02:38:13] door, door
+[02:38:18] two, 1700 mil internal door, and door
+[02:38:23] three is the 800
+[02:38:26] mil bathroom door.
+[02:38:30] the windows. We've
+[02:38:38] got no windows on the north, south
+[02:38:41] facads, sorry, the east, west, or to
+[02:38:43] south
+[02:38:45] facads. On the north facade, we've got
+[02:38:48] these
+[02:38:50] four upper windows. So, we'll call them
+[02:38:53] the
+[02:38:59] upper
+[02:39:02] windows. Four upper
+[02:39:06] windows and
+[02:39:14] then the smaller bathroom window.
+[02:39:24] And then the way I'm structuring this
+[02:39:25] isn't very organized or messy or
+[02:39:28] sophisticated, but it's all you need.
+[02:39:34] Then we've got this 14 14 t by in time 6
+[02:39:45] window
+[02:39:46] 167
+[02:39:52] I 1624
+[02:39:58] window. And as you can
+[02:40:01] see from the drawings, we worked out our
+[02:40:04] total masonry wall
+[02:40:06] area. So block work wall 200 m squared.
+[02:40:11] We've got our painting, our area of
+[02:40:13] ceramic tiles, the area of treated
+[02:40:15] concrete and the area of bathroom
+[02:40:18] flooring. We've worked out our doors.
+[02:40:20] We've worked out our windows. And so
+[02:40:22] these are the key architectural
+[02:40:24] quantities that we need to then price or
+[02:40:27] schedule our job. In this section, we're

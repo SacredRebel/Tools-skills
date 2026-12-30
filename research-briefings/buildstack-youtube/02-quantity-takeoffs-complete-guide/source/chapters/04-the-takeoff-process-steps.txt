@@ -1,0 +1,225 @@
+# The takeoff process steps  [00:16:44 - 00:24:34]
+[00:16:44] All right. Next, we're going to talk
+[00:16:46] about the quantity takeoff process.
+[00:16:52] Let's cover the steps you need to
+[00:16:54] complete to complete a construction
+[00:16:56] quantity takeoff. This is going to be
+[00:16:58] the basic process you need to follow to
+[00:17:01] complete any sort of quantity takeoff.
+[00:17:03] So, we're not going to make it specific
+[00:17:04] to civil, electrical or mechanical. And
+[00:17:08] we're going to not make it specific to
+[00:17:09] procurement or to estimating or to
+[00:17:12] scheduling. This will just be a generic
+[00:17:13] process you can follow for any sort of
+[00:17:16] quantity takeoff for any sort of scope.
+[00:17:19] The takeoff process is super super
+[00:17:21] simple and I'm probably making it more
+[00:17:23] complicated than it has to be by setting
+[00:17:25] it out like this, but this is just meant
+[00:17:27] to give you an idea of what steps you
+[00:17:30] need to follow to complete a takeoff.
+[00:17:32] So, to begin with, you need to review
+[00:17:33] the project documentation. You need to
+[00:17:35] look at the drawings and specifications
+[00:17:37] and get a high level of understanding of
+[00:17:40] what you're going to be measuring. Next,
+[00:17:42] you need to set up a takeoff structure.
+[00:17:44] So this will be an Excel document or
+[00:17:46] some sort of table that you're going to
+[00:17:48] fill out with your quantities. Next, you
+[00:17:50] need to find a tool to use to complete
+[00:17:52] the takeoff. So this can be a software
+[00:17:54] tool or this could be simply measuring
+[00:17:56] by hand with a ruler the old fashioned
+[00:17:59] way. Then you're going to measure and
+[00:18:01] quantify the key items in your takeoff.
+[00:18:04] And then you're going to finish by
+[00:18:05] reviewing, checking it's correct, and
+[00:18:08] adjusting as required. And now we'll
+[00:18:10] quickly go through each of these steps
+[00:18:12] in a little bit more detail. So the
+[00:18:14] first thing you're going to do is you're
+[00:18:15] going to review the design
+[00:18:16] documentation. You need to look through
+[00:18:18] the drawings and specifications and make
+[00:18:20] sure you understand what it is you need
+[00:18:22] to measure. You want to go through all
+[00:18:25] the drawings. You want to look at the
+[00:18:26] specifications and you want to
+[00:18:28] understand what the key information is,
+[00:18:31] the purpose of the takeoff, the
+[00:18:33] information you're looking for, the
+[00:18:35] accuracy you need to find, and the
+[00:18:37] format. So, for example, if you're doing
+[00:18:40] a takeoff of a concrete structure, you
+[00:18:42] want to check all the drawings to make
+[00:18:44] sure you understand where all the
+[00:18:46] concrete structures are you're going to
+[00:18:47] be looking at. So, using an example,
+[00:18:50] imagine you're a project engineer on
+[00:18:52] site and you need to order concrete for
+[00:18:54] the raft slabs showed on screen. Your
+[00:18:57] goal would be to measure the volume of
+[00:18:59] concrete very accurately and then you
+[00:19:01] want to apply a wastage factor to that
+[00:19:03] because if you're ordering concrete, the
+[00:19:05] worst thing you can do is underwater. So
+[00:19:07] you want to make sure that you're
+[00:19:08] measuring the minimum volume and then
+[00:19:10] adding on a wastage factor. So when it
+[00:19:12] comes to the concrete delivery, you're
+[00:19:15] not ordering less than you need. So to
+[00:19:17] do that, so you've reviewed the
+[00:19:18] documentation, you understand it's a
+[00:19:20] structural slab. The key information
+[00:19:23] you're looking for to place the order is
+[00:19:25] the volume of concrete and the type of
+[00:19:27] concrete. The purpose is to place an
+[00:19:30] order for concrete. And for your
+[00:19:32] accuracy, you want to order greater than
+[00:19:34] the volume you need and definitely not
+[00:19:36] less than. So it's important when you're
+[00:19:38] looking for the key information is you
+[00:19:40] need to understand what the quantity is
+[00:19:43] going to be useful. So if it's being
+[00:19:45] used for an estimate, it's going to be
+[00:19:46] different to whether it's used for
+[00:19:48] procurement. So for example, say you're
+[00:19:49] doing a formwork take off of structure.
+[00:19:52] If you're doing it to order formwork,
+[00:19:54] that's going to be slightly different to
+[00:19:56] if you're doing it for an estimate. So,
+[00:19:58] for example, if you're doing it for an
+[00:19:59] estimate, you'd want to be able to break
+[00:20:00] down the quantity of formwork used for
+[00:20:02] slabs versus the quantity of formwork
+[00:20:05] used for walls. When if you're doing it
+[00:20:07] to simply place an order for total me
+[00:20:09] square of formwork, that's might not be
+[00:20:11] an important distinction because if
+[00:20:13] you're just talking about ordering the
+[00:20:15] me square of formwork, you just want the
+[00:20:16] total me squared for the project. But if
+[00:20:18] you're talking about it for an estimate,
+[00:20:20] then you'd want to distinguish between
+[00:20:21] walls and slabs because you might have
+[00:20:23] different production rates for these
+[00:20:26] different types of structures. That's
+[00:20:27] why one of the most important things you
+[00:20:29] can do when you're doing a quantity
+[00:20:30] takeoff is you need to understand what
+[00:20:33] the information is you're getting and
+[00:20:35] what it's going to be used for. And if
+[00:20:37] you want to use a general principle,
+[00:20:39] it's better to break your quantity
+[00:20:41] takeoff down into more detail because
+[00:20:44] someone can always look at it and
+[00:20:45] summarize it later. When if you just
+[00:20:47] take highle quantities and you don't
+[00:20:49] break it down enough, then if it doesn't
+[00:20:52] have the detail they need, then you're
+[00:20:54] actually going to have to go back and
+[00:20:55] redo it. So I would say as a general
+[00:20:57] principle, well firstly understand what
+[00:20:59] it's going to be used for, but then also
+[00:21:02] if you don't exactly understand what
+[00:21:03] it's going to be used for, always are on
+[00:21:06] the side of adding more detail to the
+[00:21:08] takeoff because you can always summarize
+[00:21:09] and remove it later. Step two is to set
+[00:21:12] up a structure that you're going to
+[00:21:14] record your takeoff. So this is getting
+[00:21:16] an Excel spreadsheet and listing out
+[00:21:18] what are all the items you're going to
+[00:21:20] measure. So, for example, if we're
+[00:21:22] talking about the concrete slab we were
+[00:21:23] looking at before, we might break it
+[00:21:25] down into the north south ring beams,
+[00:21:28] the east west ground beams, and the
+[00:21:32] slab. But it really depends exactly what
+[00:21:35] you're going to be measuring. For us, we
+[00:21:37] just want to get the total meters cubed
+[00:21:38] of concrete to place an order. So, we
+[00:21:41] don't even have to break it down that
+[00:21:42] much. But a simple way of measuring it
+[00:21:44] would be just to have the ground beams
+[00:21:47] and the slab as the two measurements we
+[00:21:49] take. Step three is we want to find a
+[00:21:52] tool to measure our quantities. So this
+[00:21:54] can either be done manually where we
+[00:21:56] simply get the drawings by hand, use a
+[00:21:58] scaled ruler and measure the dimensions
+[00:22:01] or we can use a software tool. I
+[00:22:03] personally use Blue Beam for my takeoffs
+[00:22:05] and I'll be talking about I'll give you
+[00:22:07] a basic overview of how to use Blue Beam
+[00:22:09] later on but for now it's not really
+[00:22:12] it's just has you just have to find a
+[00:22:14] tool you can use to measure all the
+[00:22:15] dimensions and key quantities. Next is
+[00:22:18] you just measure the quantities simply
+[00:22:20] the takeoff structure you set up before
+[00:22:22] simply go through and input all the
+[00:22:24] measurements you recorded. So if you
+[00:22:26] took the ground beams was one you'd get
+[00:22:28] the length width and depth of the ground
+[00:22:31] beams and for the slab you just get the
+[00:22:34] depth and the area of the slab and
+[00:22:35] that's all you need. You'd be able to
+[00:22:37] calculate those together. Apply a
+[00:22:39] wastage factor and then you'd get your
+[00:22:41] volume of concrete. The final step is to
+[00:22:44] review and adjust. You want to do a
+[00:22:46] highle check that your takeoff's
+[00:22:48] correct. So for example, if you've done
+[00:22:50] the takeoff with the concrete needed for
+[00:22:52] that slab and you get
+[00:22:54] like.5 m cubed, it obviously doesn't
+[00:22:57] make sense. It's way too small. Or if
+[00:22:59] you get 500 m cubed, it's probably not
+[00:23:02] right either. So you want to do a highle
+[00:23:03] comparison and check that your quantity
+[00:23:06] makes sense. You also want to do a check
+[00:23:08] for errors and emissions. So again, go
+[00:23:10] back, look at the drawings, make sure
+[00:23:12] everything's accounted for. With with
+[00:23:14] the larger quantities, you could do a
+[00:23:16] full spot check and check the quantities
+[00:23:19] and measurements again. But overall, you
+[00:23:21] should do a check at the end to make
+[00:23:23] sure what you've calculated is correct.
+[00:23:25] Then you also just want to maintain your
+[00:23:29] quantity take off and if there's any
+[00:23:30] changes, say the depth of the slabs
+[00:23:32] increase. Say for example, you're
+[00:23:34] placing an order for the concrete, but
+[00:23:36] then you find out that they've over
+[00:23:37] excavated the ground beams. Then it's
+[00:23:40] simply a matter of adjusting your
+[00:23:42] quantity takeoff, which if you set up
+[00:23:44] the structure correctly, would be very
+[00:23:46] very easy to do. So to summarize, I've
+[00:23:49] probably taken it something super super
+[00:23:51] simple and made it out to be more
+[00:23:53] complicated than it than it is, but
+[00:23:55] quantity takeoffs are super easy. The
+[00:23:58] five steps we need to follow to complete
+[00:24:00] one is to review the drawings and
+[00:24:02] specifications to understand exactly
+[00:24:04] what we're going to be measuring and
+[00:24:05] what that information is going to be
+[00:24:07] used for. We need to set up a structure
+[00:24:10] for recording all the key items. We want
+[00:24:13] to find a tool that we're going to use
+[00:24:14] to measure the quantities. Then we're
+[00:24:16] going to measure the quantities. And
+[00:24:18] then we're going to review and adjust.
+[00:24:20] That's it. That's all you need to do to
+[00:24:22] complete a quantity takeoff. And again,
+[00:24:24] I probably shouldn't have made it into
+[00:24:25] this five-step process because I'm
+[00:24:27] probably just over complicating it a lot
+[00:24:29] more than it has to be done, but
+[00:24:30] quantity takeoffs are really, really
+[00:24:32] easy, and that's all you have to do.

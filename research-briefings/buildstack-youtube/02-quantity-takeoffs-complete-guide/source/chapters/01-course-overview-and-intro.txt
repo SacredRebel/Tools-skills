@@ -1,0 +1,120 @@
+# Course overview and intro  [00:00:00 - 00:04:21]
+[00:00:00] If you don't understand your quantities,
+[00:00:02] you don't understand your project.
+[00:00:04] That's not an exaggeration. That's a
+[00:00:06] fact. Quantities drive schedules,
+[00:00:09] contracts, estimates, procurement, and
+[00:00:12] almost every domain of project
+[00:00:14] management. That's why in this course,
+[00:00:16] we're going to teach you exactly how to
+[00:00:18] calculate all the key quantities on a
+[00:00:20] construction project. will take you
+[00:00:22] through civil quantity takeoffs,
+[00:00:23] structural building, MEP, so mechanical,
+[00:00:27] electrical and plumbing quantity
+[00:00:30] takeoffs. This course on construction
+[00:00:32] quantity takeoffs is broken down into
+[00:00:35] three sections. In section one, we'll
+[00:00:37] talk about the fundamentals of quantity
+[00:00:39] takeoffs. We'll define what they are and
+[00:00:41] what they're used for and how they're
+[00:00:43] used across the life cycle of a
+[00:00:45] construction project. In section two,
+[00:00:48] we'll look at some of the specific tools
+[00:00:50] and techniques you can use to complete a
+[00:00:51] quantity takeoff. And then in section
+[00:00:54] three, we'll go through detailed worked
+[00:00:56] examples of all of the different types
+[00:00:58] of takeoffs you'll need to be doing on a
+[00:01:00] construction project. So in detail,
+[00:01:03] section one, fundamentals of quantity
+[00:01:05] takeoffs. We're going to be going
+[00:01:06] through the principles of measuring
+[00:01:08] quantities, the takeoff process, the
+[00:01:11] different types of quantity takeoffs, a
+[00:01:14] basic overview of construction drawings
+[00:01:16] and specifications, and the basic
+[00:01:18] mathematical skills you need to know to
+[00:01:20] complete a quantity takeoff. In section
+[00:01:23] two, we talk about the different tools
+[00:01:25] and techniques you need to master to
+[00:01:27] complete a quantity takeoff. So, we'll
+[00:01:29] talk about the skills you need, the
+[00:01:31] techniques you'll need to know, and some
+[00:01:33] of the different software tools
+[00:01:34] available that you can use to complete a
+[00:01:36] quantity takeoff. Then, we'll look
+[00:01:39] specifically at Blue Beam. So, Blue
+[00:01:41] Beam's the quantity takeoff tool I use
+[00:01:43] and I think the easiest and best to use
+[00:01:45] when you're doing quantity takeoffs of
+[00:01:47] PDF drawings. We'll go through simply
+[00:01:50] how how to use Blue Beam and the basic
+[00:01:52] measuring tools you need. Then in
+[00:01:54] section three is where we go through in
+[00:01:57] detail all of the different types of
+[00:01:59] takeoffs for the different construction
+[00:02:01] activities. We'll talk about earthworks,
+[00:02:04] concrete structures, MEP, so mechanical,
+[00:02:07] electrical, and plumbing, architectural,
+[00:02:10] and other takeoffs. For each of these
+[00:02:12] examples, we'll look at a set of
+[00:02:14] engineering drawings, and then go
+[00:02:15] through an example takeoff to show you
+[00:02:17] how to do it in practice. I get a ton of
+[00:02:20] questions about certificates of
+[00:02:22] completion. So to get your certificate
+[00:02:24] of completion for this course, you need
+[00:02:27] to complete 100% of the content. If you
+[00:02:29] haven't watched every lecture from start
+[00:02:31] to finish and you haven't completed all
+[00:02:33] the practice activities and quizzes,
+[00:02:35] your course progress bar will not be at
+[00:02:37] 100%. So you won't be able to get the
+[00:02:39] certificate of completion. Only then
+[00:02:42] once you've done 100% of the content can
+[00:02:44] you get your certificate. You can use
+[00:02:46] this course as professional development
+[00:02:49] units. So whether you're doing this as
+[00:02:51] part of a PMP, so project management
+[00:02:54] professional through PMI, or whether
+[00:02:56] you're applying for an engineering
+[00:02:58] chart, once you get your certificate of
+[00:03:00] completion, you'll be able to upload
+[00:03:02] this to whatever organizational portal
+[00:03:04] to demonstrate that you've in fact done
+[00:03:06] the course, completed the practice
+[00:03:08] activities, and watched all the
+[00:03:09] lectures. And then you'll be able to use
+[00:03:11] these training hours you're doing here
+[00:03:13] to contribute to PDUs through your
+[00:03:16] organization. So a little bit about me
+[00:03:18] before we get started. So, my name is
+[00:03:20] Tim. I'm a senior project engineer with
+[00:03:22] almost 10 years of experience in the
+[00:03:24] industry. On top of that, I'm a
+[00:03:25] chartered professional engineer in
+[00:03:27] electrical engineering and project
+[00:03:29] management, and I've done my PMP. I
+[00:03:31] started building these courses a couple
+[00:03:33] of years ago because I thought there was
+[00:03:35] a massive gap in teaching people the
+[00:03:38] fundamental construction project
+[00:03:40] management and engineering skills used
+[00:03:43] on major projects. A lot of us study
+[00:03:46] technical engineering degrees at
+[00:03:47] university where we learn all about the
+[00:03:50] technical side of engineering. We learn
+[00:03:52] how to design an electrical circuit or
+[00:03:54] the foundations for a bridge. But no one
+[00:03:56] teaches us about project management,
+[00:03:59] which is if you're working for a major
+[00:04:01] general contractor or construction
+[00:04:03] company. These are the actual skills
+[00:04:05] you'll be applying 90% of the time in
+[00:04:07] your day job. And so these skills
+[00:04:09] matter. Mastering these fundamental
+[00:04:12] construction project management skills
+[00:04:14] will lead to you getting promoted
+[00:04:16] faster, doing better at your job, and
+[00:04:18] overall enjoying your work more. Welcome

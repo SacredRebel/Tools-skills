@@ -1,0 +1,94 @@
+# Earthworks takeoffs  [01:06:42 - 01:10:40]
+[01:06:42] right, we're going to start looking at
+[01:06:44] all the different types of quantity
+[01:06:46] takeoffs by looking at earthworks. So,
+[01:06:48] earthworks are major civil
+[01:06:52] [Music]
+[01:06:53] works. And in this section, we're going
+[01:06:56] to look at how to measure all of the key
+[01:06:58] earthworks quantities. We'll talk about
+[01:07:01] the different types of earthworks
+[01:07:02] drawings and specifications, the basic
+[01:07:05] concepts and definitions you need to
+[01:07:07] understand, and how to measure each of
+[01:07:09] these key quantities. So to start with,
+[01:07:11] we're going to talk about the different
+[01:07:13] Earthworks drawings and specifications,
+[01:07:15] and we're going to go through a sample
+[01:07:16] Earthworks design package and look at
+[01:07:18] all the typical drawings you'll see and
+[01:07:21] what types of drawings you need to be
+[01:07:23] familiar with. All right, so let's go
+[01:07:25] through a sample set of Earthworks
+[01:07:27] drawings. So you can see this project is
+[01:07:31] for uh some earthworks as part of a golf
+[01:07:34] course. And the project is to construct
+[01:07:37] this new burm along the edge of the golf
+[01:07:40] course as must be as part of flood
+[01:07:42] protection. So like the first drawing is
+[01:07:45] just a general overview and layout of
+[01:07:47] the
+[01:07:48] site. The next drawing we've got a more
+[01:07:51] detailed drawing that shows the
+[01:07:53] orientation of the burm and it's also
+[01:07:55] given us these distance markers. So
+[01:07:58] these distance markers are often
+[01:08:00] referred to as chainage markers and for
+[01:08:02] any longitudinal project they'll show
+[01:08:04] you what the proposed structure is going
+[01:08:07] to look like at each of these points.
+[01:08:09] And there's also a section view A and a
+[01:08:12] drawing reference. So C 317. So if we go
+[01:08:15] to C317 section A, we'll be able to see
+[01:08:19] a cut of the burm that shows the exact
+[01:08:21] design.
+[01:08:24] So we go to this drawing which is
+[01:08:27] C317 section view A. We've got a typical
+[01:08:30] elevation of the BM. So it shows natural
+[01:08:33] ground level. So ex or existing ground
+[01:08:37] level. Then the design for the burm
+[01:08:39] which shows a 1 and four batter with a
+[01:08:42] 10 ft road on top and compacted fill.
+[01:08:47] And then we've also got these diagrams
+[01:08:49] which were often referred to as cut and
+[01:08:52] fill diagrams which show a longitudinal
+[01:08:54] section of the burm or the if it's a
+[01:08:58] road it would be a longitudinal section
+[01:09:00] of the road and each of these chain edge
+[01:09:03] markers STA3 97 refers to a
+[01:09:08] point in the burm. So that's that STA
+[01:09:13] 397. So you could imagine this BM mapped
+[01:09:16] out along these markers if you're
+[01:09:18] looking at it horizont horizontally will
+[01:09:22] show you the actual design for the
+[01:09:25] B. So these diagrams are really useful
+[01:09:28] for working out cut and fill volumes cuz
+[01:09:30] we've got our existing gram level as the
+[01:09:33] dash line and then the finished level.
+[01:09:35] So we can take difference between these
+[01:09:37] two levels to work out the actual cut
+[01:09:40] and fill volume we need to complete. So
+[01:09:43] just to summarize, we've got our layout
+[01:09:45] or orientation
+[01:09:47] drawing, we've got our profile drawing,
+[01:09:51] and we've got our section view. So if
+[01:09:53] you're talking about earthworks
+[01:09:54] drawings, you're talking about a road,
+[01:09:55] you'd get the exact same three drawings.
+[01:09:58] You'd get a layout of the road, which is
+[01:10:00] useful for orientation and understanding
+[01:10:03] the setout. Then you'll get a profile
+[01:10:06] drawing, which shows existing ground
+[01:10:08] level to finish ground level. And then
+[01:10:11] you'll also get a section view. And you
+[01:10:13] can use these three drawings to
+[01:10:14] calculate all the key quantities you
+[01:10:17] need. And there's also some other
+[01:10:19] drawings showing this sedimentation
+[01:10:22] basin and other elements. But if we're
+[01:10:25] talking simply just understanding
+[01:10:27] earthworks drawings, it's really just
+[01:10:30] this layout or orientation view, this
+[01:10:33] profile view, and this section view. And
+[01:10:36] you can use these three to calculate all
+[01:10:38] the key quantities you need. Next, we're

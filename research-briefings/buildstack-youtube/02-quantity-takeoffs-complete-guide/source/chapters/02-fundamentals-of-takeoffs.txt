@@ -1,0 +1,229 @@
+# Fundamentals of takeoffs  [00:04:21 - 00:12:52]
+[00:04:22] to section one, the fundamentals of
+[00:04:24] quantity takeoffs. In this section,
+[00:04:26] we're going to lay out the absolute
+[00:04:28] basics of what a quantity takeoff is and
+[00:04:30] what they're used for. Now, remember in
+[00:04:32] the promotion, I said that quantities
+[00:04:34] drive construction projects, and that is
+[00:04:37] 100% true. In this section, we're going
+[00:04:39] to explain to you how quantity takeoffs
+[00:04:41] aren't just used for estimation, but
+[00:04:43] they're used for scheduling, cost
+[00:04:45] control, contract management,
+[00:04:47] procurement. Effectively, your ability
+[00:04:50] to do an accurate quantity takeoff will
+[00:04:53] impact every single domain of
+[00:04:55] construction project management. And the
+[00:04:57] purpose of this section is to lay out
+[00:05:00] the basics so you understand what a
+[00:05:02] quantity takeoff is, the role of
+[00:05:04] quantity takeoffs, and the general steps
+[00:05:06] that you need to follow to complete a
+[00:05:09] construction quantity takeoff. In this
+[00:05:12] first section, we're going to start off
+[00:05:13] with the principles of quantity
+[00:05:16] [Music]
+[00:05:21] takeoffs. Quantities drive everything on
+[00:05:25] construction projects. So to begin with
+[00:05:27] we need to understand what a quantity
+[00:05:30] takeoff is and why they matter. So what
+[00:05:32] is a quantity takeoff? The simplest
+[00:05:35] definition of a quantity takeoff is a
+[00:05:37] detailed analysis of the drawings and
+[00:05:40] specifications to determine all the
+[00:05:42] materials we need to complete a
+[00:05:45] construction project. A simpler way of
+[00:05:47] thinking about this is taking a set of
+[00:05:49] drawings, plans, and specifications and
+[00:05:52] turning it into a detailed bill of
+[00:05:54] materials or an itemized list of
+[00:05:57] everything we need to complete the
+[00:05:59] project. Examples of this can include
+[00:06:02] reviewing the drawings to work out how
+[00:06:03] many light fittings we need, the volume
+[00:06:06] of earth works, the lineal meters of
+[00:06:08] trenching, the number of drainage pits,
+[00:06:10] the total tons of steel reinforcement,
+[00:06:13] or the area of masonry walls. So to
+[00:06:16] complete a quantity takeoff we first
+[00:06:18] need to break the project down into all
+[00:06:20] its specific sections and then against
+[00:06:22] so for example we'll break a project
+[00:06:24] down into civil works architectural
+[00:06:27] works structural works and then against
+[00:06:30] each of these subsections of the project
+[00:06:32] we'll document all the materials needed.
+[00:06:34] So if we break the project down into
+[00:06:36] earthworks then we work out for the
+[00:06:38] earthworks the total volume of cut and
+[00:06:40] fill or the total volume of imported
+[00:06:43] materials we'll require. So the inputs
+[00:06:46] to a quantity takeoff will be the design
+[00:06:48] drawings and specifications and the
+[00:06:50] output will be an itemized list of all
+[00:06:53] the materials and key quantities that
+[00:06:56] are needed to complete the project. Who
+[00:06:58] uses quantity takeoffs? Well, firstly
+[00:07:01] project engineers need to be able to do
+[00:07:02] quantity takeoffs. Estimators need to be
+[00:07:05] able to do quantity takeoffs. So these
+[00:07:06] individuals who work out how much things
+[00:07:08] cost. Contract administrators need to be
+[00:07:10] able to do takeoffs for when managing
+[00:07:12] contracts and setting up the bill of
+[00:07:15] quantities in a contract, but also
+[00:07:17] project managers need to be able to do
+[00:07:18] it. Overall, quantity takeoffs are used
+[00:07:20] by pretty much everybody on a
+[00:07:22] construction project. Even the origins
+[00:07:24] of the job role quantity surveyor is
+[00:07:27] someone who's employed to track and
+[00:07:29] manage quantities. And by tracking and
+[00:07:30] manage quantities, they manage costs,
+[00:07:33] they manage value, they manage
+[00:07:35] contracts, they manage risk, and they
+[00:07:37] manage payment. Quantities is such a key
+[00:07:40] driver of every individual element of a
+[00:07:43] construction project. So why is this the
+[00:07:46] case? Why are quantities such a key
+[00:07:48] driver of every element of a
+[00:07:51] construction project? Well, to answer
+[00:07:53] that question, we'll look at the role of
+[00:07:55] quantities in estimating, scheduling,
+[00:07:59] procurement, contract management,
+[00:08:01] project controls, and also design
+[00:08:03] management. Estimating is the process of
+[00:08:06] accurately calculating construction
+[00:08:08] costs. And this is probably when you
+[00:08:10] think about it, the most direct link
+[00:08:11] between a quantity and a project
+[00:08:14] outcome. So if you talk about working
+[00:08:15] out how much something costs, well the
+[00:08:18] cost of the work is always going to be
+[00:08:20] directly proportionate to the volume of
+[00:08:22] the work. So if we have to do 50 m of
+[00:08:24] trenching, it's obviously going to cost
+[00:08:26] less than having to do 500 m of
+[00:08:29] trenching. So the quantity is a key
+[00:08:31] input to the project estimate.
+[00:08:34] Scheduling is the development of the
+[00:08:36] project timeline, the plan of how we're
+[00:08:38] going to complete the project and when
+[00:08:40] activities are going to occur and the
+[00:08:42] sequence they need to occur in. And
+[00:08:44] again in the same way that the cost of a
+[00:08:46] project is proportional to the volume of
+[00:08:48] work. So the quantity the duration of a
+[00:08:50] project is also proportionate to the
+[00:08:53] volume. So we think about our example of
+[00:08:55] 50 m of trenching versus 500 m of
+[00:08:57] trenching. Obviously 50 m of trenching
+[00:09:00] is going to be much quicker to complete
+[00:09:01] than 500 m. So the quantity of work is
+[00:09:05] also directly proportional to the
+[00:09:07] duration of the work. Procurement is the
+[00:09:10] process of acquiring the external goods
+[00:09:12] and services we need to complete the
+[00:09:14] project. Again, what we procure will
+[00:09:16] depend on our bill of quantities. So, if
+[00:09:19] we need to buy pipes to install in our
+[00:09:21] trench, well, the amount of pipe we're
+[00:09:23] going to need to procure will be
+[00:09:24] proportionate to the quantity. Again,
+[00:09:26] this is all super super obvious stuff
+[00:09:28] I'm saying, but I just want to make it
+[00:09:30] clear how quantity the quantity of work
+[00:09:32] is driving every individual element of
+[00:09:34] the project. And so we need to be able
+[00:09:36] to complete a quantity takeoff properly
+[00:09:39] to be able to impact our estimate, our
+[00:09:41] schedule, our procurement. Furthermore,
+[00:09:43] we're actually going to use quantities
+[00:09:45] to manage contracts. And while this link
+[00:09:48] may not seem as obvious, but all the
+[00:09:50] contracts we manage, whether how much we
+[00:09:53] pay people, how much we get paid by our
+[00:09:55] client will always depend on the volume
+[00:09:57] and quantity of work. So quantity is a
+[00:10:00] key driver to any contract. So, if we're
+[00:10:02] talking about a subcontract, we might be
+[00:10:04] paying a subcontractor to come to site
+[00:10:06] and complete concrete foundations. If in
+[00:10:10] their contract they have to do 20
+[00:10:11] concrete foundations, then the amount we
+[00:10:14] pay them when they can submit their
+[00:10:16] monthly payment claim, if they've done
+[00:10:18] five concrete foundations, their
+[00:10:20] contract volume is 20, then we'll be
+[00:10:22] able to certify 25% of that payment
+[00:10:24] claim because they've done 25% of the
+[00:10:26] work. And again, a quantity is a key
+[00:10:29] driver in managing the contract. Next
+[00:10:32] project controls is the cost and
+[00:10:34] schedule management during the project.
+[00:10:36] This is when we talk about earn value
+[00:10:38] management and how we monitor and track
+[00:10:40] cost and compare it compare our plan
+[00:10:42] performance against our actual
+[00:10:44] performance. And again quantities are a
+[00:10:47] key driver of this function of project
+[00:10:49] management. So if we look at we need to
+[00:10:51] understand the total quantum of work we
+[00:10:53] need to do and compare this to how much
+[00:10:55] we're doing versus how much we said
+[00:10:57] we're going to do. If our original
+[00:10:58] estimate of volume of work is wrong,
+[00:11:00] then when we start measuring progress,
+[00:11:02] we'll be measuring our completed
+[00:11:04] progress and our percentage complete
+[00:11:06] incorrectly if we initially estimated
+[00:11:09] our quantities wrong. And finally, when
+[00:11:11] we're talking about design management,
+[00:11:13] so during the development of the project
+[00:11:15] technical solution, we'll also need to
+[00:11:18] track and manage the quantum of work. So
+[00:11:20] if we're developing the design for a
+[00:11:22] pipeline at each design gate, we'll
+[00:11:24] likely measure the total length and
+[00:11:26] pipeline and try to keep it below a
+[00:11:28] fixed quantity because this means once
+[00:11:30] we know we can keep it below this fixed
+[00:11:32] quantity, we also know that we can
+[00:11:34] complete the project scope within the
+[00:11:36] budget original budget and schedule. So
+[00:11:39] I know I spoke about some different
+[00:11:40] domains of project management, but you
+[00:11:42] should be able to see that quantity
+[00:11:44] takeoffs aren't just an estimating
+[00:11:46] function. Quantity takeoffs impact every
+[00:11:48] single aspect of construction
+[00:11:50] management. They obviously impact our
+[00:11:52] estimate, but they also impact our
+[00:11:54] schedule, how we manage our design, how
+[00:11:56] we prepare our tender packages and
+[00:11:58] procurement, and even how we administer
+[00:12:00] and manage contracts. Being able to
+[00:12:02] complete accurate quantity takeoffs is
+[00:12:05] such a fundamental construction project
+[00:12:07] management skill and it impacts every
+[00:12:10] single domain of the project. We can
+[00:12:12] even simplify this and look at this
+[00:12:15] across a project life cycle and we'll
+[00:12:17] see we're going to be using quantity
+[00:12:18] takeoffs at every single stage of our
+[00:12:21] construction project. We'll be using
+[00:12:22] them in the initial early stage when we
+[00:12:25] tendering the work and preparing our
+[00:12:26] estimate. Then in the pre-construction
+[00:12:29] phase, we'll be using quantity takeoffs
+[00:12:31] during procurement and to manage the
+[00:12:33] design. During the construction phase,
+[00:12:35] we'll need them to manage the project co
+[00:12:39] schedule and budget using project
+[00:12:41] controls. We'll use them to manage
+[00:12:43] contracts and approve payment claims.
+[00:12:45] And then we'll even use them in the
+[00:12:46] project closeout phase to measure our
+[00:12:49] performance and update our estimating
+[00:12:51] libraries. Next, I want to briefly talk

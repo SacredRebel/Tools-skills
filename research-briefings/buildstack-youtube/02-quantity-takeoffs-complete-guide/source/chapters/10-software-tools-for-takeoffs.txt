@@ -1,0 +1,109 @@
+# Software tools for takeoffs  [01:02:36 - 01:06:42]
+[01:02:37] let's talk about quantity takeoff
+[01:02:40] [Music]
+[01:02:41] tools. We'll look at all the different
+[01:02:44] tools we've got available to us that we
+[01:02:46] can use to complete construction
+[01:02:48] quantity takeoffs. The three sets of
+[01:02:50] tools we're going to look at are
+[01:02:52] construction estimating software,
+[01:02:53] building information modeling, and
+[01:02:56] old-fashioned spreadsheets. Construction
+[01:02:58] estimating software consists of these
+[01:03:01] purpose-made softwares for estimating
+[01:03:04] and project management. So, these are
+[01:03:06] software systems specifically made for
+[01:03:08] construction estimation. And they're
+[01:03:10] created where you can upload digital
+[01:03:12] drawings. They offer up offer a variety
+[01:03:15] of manual and automatic measuring tools
+[01:03:18] and recording tools. And basically
+[01:03:20] they're set up as simply as possible to
+[01:03:24] take you through the whole quantity take
+[01:03:25] off and then estimating process with as
+[01:03:28] little effort as possible. So if we look
+[01:03:31] at some examples of these, we've got
+[01:03:33] Costex, which is a purpose-made
+[01:03:35] estimating software. And then we've got
+[01:03:37] Blue Be Review, which is the one we'll
+[01:03:39] talk about a bit later on in the course,
+[01:03:40] which is a PDF-based software
+[01:03:42] measurement system and I think is an
+[01:03:45] incredibly easy way to basically do
+[01:03:48] quantity takeoffs in PDF format. Then
+[01:03:51] we've got Plans Swift, which is a much
+[01:03:54] more basic version of Costex. So if you
+[01:03:56] look at Costex is more designed for
+[01:03:58] general contractors. Plans Swift is more
+[01:04:01] designed for trade contractors. And then
+[01:04:03] we've got Trimble Cubit, which is an
+[01:04:06] estimating tool, but specifically made
+[01:04:09] for mechanical and electrical
+[01:04:10] contractors. Then we've got good
+[01:04:12] old-fashioned spreadsheets. Probably the
+[01:04:14] most universally applicable construction
+[01:04:16] management tool. And this is we use
+[01:04:19] spreadsheets simply for just compiling
+[01:04:21] takeoff data. While they're not purpose
+[01:04:23] made for estimating or quantity
+[01:04:24] takeoffs, they're still incredibly
+[01:04:26] useful. We just simply record all the
+[01:04:28] information from the takeoff in a single
+[01:04:31] table. And it's easy to sum, add,
+[01:04:34] multiply, and we can basically just set
+[01:04:37] up a range of simple structures for
+[01:04:39] ourselves in Microsoft Excel for
+[01:04:41] collecting our takeoffs. And then
+[01:04:43] finally, we've got building information
+[01:04:45] modeling. So, as I've already spoken
+[01:04:46] about, these are 3D digital
+[01:04:48] representations of projects. We can look
+[01:04:50] at all the physical and functional
+[01:04:52] characteristics of a project in a 3D
+[01:04:54] view. And so these are really useful for
+[01:04:56] buildings where we've got a lot of
+[01:04:58] different services and utilities and
+[01:05:00] it's difficult to make sense of how they
+[01:05:02] work from simply looking at a set of
+[01:05:04] two-dimensional engineering drawings.
+[01:05:07] And these 3D models help us to simplify
+[01:05:10] and automate our takeoffs. And examples
+[01:05:13] of these include Autodesk and Navas
+[01:05:16] Works. With these more advanced
+[01:05:18] softwares, you can get really, really
+[01:05:20] detailed automated takeoffs. And they
+[01:05:22] can tell you a whole variety of things
+[01:05:24] like exactly how many service
+[01:05:26] penetrations there are in a slab, the
+[01:05:29] dimensions of pipe, all the different
+[01:05:30] types of pipe used, and the length of
+[01:05:32] pipe. Digital engineering really is the
+[01:05:34] future of construction management. But
+[01:05:37] still, even in 2024, a lot of stuff is
+[01:05:41] just still done by hand on 2D
+[01:05:44] dimensional drawing. So don't be afraid
+[01:05:46] to master the basic quantity takeoff
+[01:05:49] skills. So basically these are just the
+[01:05:52] most common simple tools at our
+[01:05:54] disposable to make the basic quantity
+[01:05:56] takeoff process easier. Okay, welcome to
+[01:06:00] section three. So so far we've covered
+[01:06:02] the fundamentals of quantity takeoffs
+[01:06:04] and then the different tools and
+[01:06:06] techniques used to complete a
+[01:06:08] construction quantity takeoff. In
+[01:06:10] section three, we're going to look
+[01:06:12] specifically at how to complete these
+[01:06:14] takeoffs for all of the different
+[01:06:16] construction activities involved in any
+[01:06:18] major construction project. We'll talk
+[01:06:20] about earthworks, concrete structures,
+[01:06:23] mechanical, electrical, and plumbing,
+[01:06:25] and architectural works. Now, for each
+[01:06:28] of these different domains, we'll do a
+[01:06:30] review of the engineering drawings and
+[01:06:32] specifications to understand what we're
+[01:06:34] looking for in the drawings and then
+[01:06:35] also go through a worked example of how
+[01:06:38] to complete a takeoff using blue beam
+[01:06:40] for each of these different types. All

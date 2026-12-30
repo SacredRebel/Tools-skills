@@ -1,0 +1,101 @@
+[03:28:19] to talk about temporary works, site
+[03:28:21] facilities, and safety and environmental
+[03:28:24] considerations. And because these items
+[03:28:25] vary so much from project to project,
+[03:28:27] we're not really going to do a detailed
+[03:28:29] example, but we're just going to talk
+[03:28:30] broadly about what you would consider
+[03:28:33] when documenting and calculating these
+[03:28:35] key quantities. Temporary works are any
+[03:28:37] non-permanent construction works that
+[03:28:39] are needed to facilitate the permanent
+[03:28:42] construction works. So for example, say
+[03:28:44] we're pouring a 5 m high concrete wall.
+[03:28:47] We'll need to get scaffold to access up
+[03:28:50] to this height and we'll need to get
+[03:28:51] propping to ensure the formwork's
+[03:28:53] properly supported. These materials can
+[03:28:56] come at a significant cost. So need to
+[03:28:58] be considered in our estimates and
+[03:29:00] therefore we need a way of quantifying
+[03:29:02] the amount of work there has to be done
+[03:29:04] to accurately calculate temporary works
+[03:29:07] quantities. We need to understand the
+[03:29:09] construction methodology in detail. So
+[03:29:11] we need to actually understand how
+[03:29:12] something's going to be built. We need
+[03:29:14] to refer to a temporary works design. So
+[03:29:17] this is a set of engineering plans that
+[03:29:19] refers specifically to how the temporary
+[03:29:21] works are going to be built. So, for
+[03:29:23] example, if we're talking about a 5 m
+[03:29:25] high concrete wall that we need to erect
+[03:29:27] scaffolding up to, we'll need to refer
+[03:29:30] to the temporary engineering works
+[03:29:32] drawings to quantify the amount of
+[03:29:34] scaffold. So, if we're looking at
+[03:29:35] scaffold as an example, we'd calculate
+[03:29:37] the area of scaffold in me squared and
+[03:29:40] then get the volume based on dimensions
+[03:29:42] of the scaffold and then potentially
+[03:29:45] have some several access towers to reach
+[03:29:48] the highest points of the scaffold. So
+[03:29:50] there's lots of different types of
+[03:29:52] temporary works we have to consider. So
+[03:29:53] scaffold's just one example. But the
+[03:29:55] general process from estimating or
+[03:29:57] quantifying temporary works is we need
+[03:30:00] to understand the construction
+[03:30:01] methodology and then refer to the
+[03:30:03] temporary works design to calculate the
+[03:30:06] key quantity we need. The next item we
+[03:30:09] need to consider are any non-permanent
+[03:30:11] site facilities. So these are things
+[03:30:13] like crib rooms, offices or toilets that
+[03:30:17] we need to set up to facilitate the
+[03:30:20] construction works. Again like temporary
+[03:30:23] works, these can come at a significant
+[03:30:25] cost to the project. So we need some way
+[03:30:27] of accurately quantifying them. So in
+[03:30:30] the same way that when we were talking
+[03:30:31] about temporary works, when we're
+[03:30:33] talking about site facilities, we need
+[03:30:34] to understand the logistics and running
+[03:30:37] of the construction site. We need to
+[03:30:39] understand things like the peak number
+[03:30:40] of workers on site to accurately size
+[03:30:43] the ruled lunchrooms and we overall need
+[03:30:45] a logistics and site running plan. We
+[03:30:48] then be able to refer to this plan to
+[03:30:50] calculate exactly what site facilities
+[03:30:53] we need. So for example, if our site is
+[03:30:56] 50 m by 50 m, we might have to allow to
+[03:30:59] erect temporary fencing around the site
+[03:31:01] to keep it secure at night. For that
+[03:31:04] example, we just simply do a linear
+[03:31:06] measurement calculation. The other
+[03:31:08] important thing to understand when we're
+[03:31:10] talking about side facilities is we need
+[03:31:12] as they're non-permanent is we also need
+[03:31:15] to understand higher durations which
+[03:31:17] we'd be able to find in the project
+[03:31:19] schedule. And the final other item we
+[03:31:21] need to consider when running our
+[03:31:23] construction project are environmental
+[03:31:26] and safety considerations. So in the
+[03:31:28] same way that we need temporary work so
+[03:31:29] we need site facilities, our
+[03:31:31] construction project will almost
+[03:31:33] certainly require safety and
+[03:31:35] environmental equipment. So, for
+[03:31:37] example, we might need signage at the
+[03:31:40] front of our construction site to show
+[03:31:41] the who the key site contacts are and
+[03:31:44] what the working hours are. We might
+[03:31:46] need safety barriers. We might need to
+[03:31:48] put fire extinguishers around the site.
+[03:31:51] And these we'll have to get from our
+[03:31:53] safety management plans and safety site
+[03:31:56] setups to accurately calculate the
+[03:31:58] quantity of all the items that we're
+[03:32:00] going to need for our Object.

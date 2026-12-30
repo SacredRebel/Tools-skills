@@ -1,0 +1,196 @@
+# MEP drawings and schematics  [02:40:29 - 02:48:18]
+[02:40:30] going to look at architectural quantity
+[02:40:31] takeoff. So, if we're talking buildings,
+[02:40:34] we're talking walls, facades, floors,
+[02:40:37] ceilings, these sorts of architectural
+[02:40:39] elements of a project. So, if you're
+[02:40:41] exclusively working on heavy civil
+[02:40:43] projects like roads or bridges or
+[02:40:45] tunnels, architectural quantity takeoffs
+[02:40:48] aren't going to be super relevant.
+[02:40:50] However, if you're working on a building
+[02:40:52] project, this section will probably be
+[02:40:54] the most relevant to the type of work
+[02:40:56] you're going to be supervising and
+[02:40:59] [Music]
+[02:41:01] managing. In this section, we're going
+[02:41:03] to look at how to understand
+[02:41:04] architectural drawings, the key
+[02:41:07] quantities you'll need to be measuring,
+[02:41:09] and then we'll go through a worked
+[02:41:11] example of how to measure all of these
+[02:41:13] key quantities. Let's start by
+[02:41:15] understanding architectural drawings.
+[02:41:18] All right. So, looking at a set of
+[02:41:19] architectural drawings, we want to try
+[02:41:21] and find the different wall types, the
+[02:41:23] different floor types, the number of
+[02:41:25] windows, and the number of doors. And
+[02:41:28] this is all
+[02:41:30] pretty standard things that you'd be
+[02:41:33] familiar with on most projects.
+[02:41:35] But basically, for each of these
+[02:41:38] different types of drawings, you want to
+[02:41:40] find a drawing that has architectural
+[02:41:43] typicals on it, like this drawing, which
+[02:41:45] shows some typical internal doors and
+[02:41:51] floors.
+[02:41:53] And there are layout drawings like this
+[02:41:56] one for example, which denotes all the
+[02:41:59] different FO4 types. And then we see can
+[02:42:03] see up in there in the notes the
+[02:42:05] different floor types it refers to. So
+[02:42:07] F1 is a floor hardener finished with
+[02:42:11] smooth and
+[02:42:12] polished and then F1 is the concrete
+[02:42:17] floor in the
+[02:42:19] cupboard and then the different wall
+[02:42:22] types. So W1 refers to garage painting
+[02:42:25] over the
+[02:42:28] blocks with a water-based primer. And
+[02:42:31] then W2 is bathroom rendering with
+[02:42:35] ceramic tiles. Then we've got roofs as
+[02:42:38] well. So R2 is the inside ceiling of
+[02:42:43] plaster
+[02:42:46] board and basically the different
+[02:42:48] details. There's a fence detail which
+[02:42:51] has a fixed fence and a sliding
+[02:42:54] fence. But basically, architectural
+[02:42:56] drawings refer to all the different
+[02:42:58] types of fixtures and
+[02:43:00] finishes used on the
+[02:43:02] project. And they've also got the
+[02:43:04] external floors
+[02:43:09] outside and then external facades. So
+[02:43:12] the architectural drawings will
+[02:43:13] basically
+[02:43:15] show plan layouts of the building and
+[02:43:18] all the different types of fixtures and
+[02:43:20] finishes, the roofing
+[02:43:24] detail. So the type of roof used, the
+[02:43:28] box
+[02:43:29] gutter, and they'll show all these
+[02:43:31] extensive details and all the different
+[02:43:33] wall
+[02:43:34] types and plan sections of the
+[02:43:37] buildings.
+[02:43:39] Now, let's look at the key quantities
+[02:43:41] you'll need to be going through the
+[02:43:43] drawings and working out how to measure.
+[02:43:45] The key architectural quantities you'll
+[02:43:47] need to be looking at are walls,
+[02:43:49] furnishings, fixtures and equipment,
+[02:43:52] windows and doors, and different surface
+[02:43:55] finishes. So, walls, when we're talking
+[02:43:58] about walls, we need to know the
+[02:44:00] different types of walls that are used.
+[02:44:02] So for example, whether they're a
+[02:44:04] loadbearing structural wall or an
+[02:44:05] internal wall and then also generally
+[02:44:08] we'll measure the area in meters squared
+[02:44:11] of a wall. And also we'll need to factor
+[02:44:13] in any opening. So door doors or windows
+[02:44:16] within the wall. When we're talking
+[02:44:17] about furnishings, we're looking at the
+[02:44:20] quantity and different types of
+[02:44:22] furnishings. So we'll look at things
+[02:44:23] like cabinets, countertops, and seating.
+[02:44:26] And then generally we'll just perform a
+[02:44:29] count measurement for all of the
+[02:44:30] different items that we're taking. In
+[02:44:32] some instances though, size will play a
+[02:44:34] role. For example, for built-in
+[02:44:36] cupboards, we might need to know the
+[02:44:37] volume of the cupboard or for
+[02:44:39] countertops, we might need to know the
+[02:44:40] length of countertops. But generally for
+[02:44:42] furnishings, it will just simply be a
+[02:44:45] count measurement. Next, we've got
+[02:44:47] fixtures and equipment. Now, generally,
+[02:44:49] when we're talking fixtures and
+[02:44:50] equipment, this will come under the
+[02:44:52] services drawing. So the mechanical,
+[02:44:54] electrical, and plumbing drawings and
+[02:44:56] count things like the number of light
+[02:44:58] fittings, the number of fire
+[02:44:59] extinguishers, or the number of light
+[02:45:02] switches. Now, we'll also cover these
+[02:45:05] under mechanical, electrical, and
+[02:45:06] plumbing. But in some instances, you can
+[02:45:08] have fixtures and equipment that fall
+[02:45:10] outside of the MEP takeoffs. So in those
+[02:45:13] instances, we'll need to capture them
+[02:45:15] under our architectural takeoff. Next,
+[02:45:17] we've got windows and doors. So windows
+[02:45:19] and doors will be the quantity and the
+[02:45:21] type and it will simply just be same
+[02:45:24] with the other types just the count
+[02:45:25] measurement on the drawings. We'll go
+[02:45:27] through count up all the different types
+[02:45:28] of doors and categorize them by their
+[02:45:31] different size and openings. Then we've
+[02:45:33] got finishes. So finishes are things
+[02:45:35] like painting, tiling, carpet. And for
+[02:45:40] all of these different types of
+[02:45:41] finishes, we'll be categorizing the
+[02:45:43] types and the quantities. So for
+[02:45:45] example, we'll need to know the me
+[02:45:46] squared of carpet, the me squared of
+[02:45:48] painting or the me squared of tiling.
+[02:45:51] And here it's important to distinguish
+[02:45:53] between the different trades as well. So
+[02:45:56] for example, under plumbing we might
+[02:45:58] have tiling might be captured under the
+[02:46:00] plumbing takeoff but as because it's a
+[02:46:02] wet area but not necessarily and that's
+[02:46:05] why it's important to distinguish
+[02:46:06] between what's going to fall under the
+[02:46:08] services scope and what's going to fall
+[02:46:10] under the architectural scope. So now
+[02:46:12] we've gone through the key quantities
+[02:46:13] we're going to be measuring. We're going
+[02:46:15] to go through a worked example of how to
+[02:46:17] actually measure these
+[02:46:18] quantities. So now we're going to
+[02:46:20] complete our quantity takeoff for the
+[02:46:22] architectural work. We're going to be
+[02:46:23] working out the area of the walls, the
+[02:46:26] amount of floor treatment we have to
+[02:46:27] provide, the different doors and
+[02:46:29] windows, and any of the furnishings
+[02:46:32] within the building. So we'll start off
+[02:46:34] with just setting up a spreadsheet that
+[02:46:37] we're going to record this information.
+[02:46:38] So we start out the items. So there'll
+[02:46:40] be the
+[02:46:41] walls, the painting of the
+[02:46:44] walls. Remember the structure for this
+[02:46:47] structure, there's a series of internal
+[02:46:49] walls that are all brwork masonry walls
+[02:46:52] that get different painting and within
+[02:46:55] the bathroom, they get tiled. If you
+[02:46:59] want to look at that information,
+[02:47:00] there's along the general notes on the
+[02:47:03] side of the drawing, you can see the
+[02:47:04] different floor treatments. So F2, F1,
+[02:47:07] F0, and then the different wall
+[02:47:11] types. And there's a drawing that
+[02:47:14] clearly you can see that there's three
+[02:47:16] different types of walls looking along
+[02:47:18] the different axis of the building. Uh
+[02:47:21] so three different heights of walls
+[02:47:22] looking along the axis of the
+[02:47:27] building. And there's several doors and
+[02:47:30] windows within
+[02:47:32] them. See windows along the top.
+[02:47:42] You can see there's the different floor
+[02:47:44] types, the different wall types, and
+[02:47:47] then
+[02:47:48] there's ceiling plaster board.
+[02:47:59] at. So to begin with, ah yes, this
+[02:48:03] drawing shows that within the bathroom,
+[02:48:05] there's a tiled wall, wall two, wall
+[02:48:09] one. So you're looking at a set of plans
+[02:48:12] like
+[02:48:13] this, it can get a bit confusing looking
+[02:48:16] at all the different axis and the angles

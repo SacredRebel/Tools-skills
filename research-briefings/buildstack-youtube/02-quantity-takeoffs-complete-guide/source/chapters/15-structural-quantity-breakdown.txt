@@ -1,0 +1,127 @@
+# Structural quantity breakdown  [01:39:17 - 01:44:10]
+[01:39:21] do, comments on the specific materials
+[01:39:24] of the
+[01:39:29] concrete that you need a subfra vapor
+[01:39:32] barrier. So that's an important thing to
+[01:39:34] note that while it might not be shown on
+[01:39:36] the drawings, there's a note here to say
+[01:39:37] that there's a subfloor vapor barrier
+[01:39:39] that we'd need to supply and install
+[01:39:42] that 2 mm
+[01:39:45] thick. There's comments on the joint
+[01:39:47] sealants. There's comments
+[01:39:51] on
+[01:39:53] construction. So again referring to a
+[01:39:56] vapor
+[01:39:59] barrier. There's comments on the joints.
+[01:40:01] So construction joints and saw cut
+[01:40:03] joints are to be constructed in
+[01:40:04] accordance with the typical details and
+[01:40:06] installed in the location shown on the
+[01:40:13] plan and just lots of comments about the
+[01:40:16] actual
+[01:40:18] construction slab
+[01:40:22] maintenance and yeah just referring to
+[01:40:25] these general notes will make it they
+[01:40:27] basically make the drawings made sense.
+[01:40:29] They capture all the missing information
+[01:40:31] that isn't shown on specific
+[01:40:34] plants. Let's look at the key quantities
+[01:40:37] we need to know and need to measure for
+[01:40:40] our concrete structure. When we're doing
+[01:40:42] a quantity takeover of a concrete
+[01:40:44] structure, the key quantities we're
+[01:40:45] going to need to measure are our
+[01:40:47] blinding, our formwork, our concrete,
+[01:40:50] our construction joints, our
+[01:40:52] reinforcement, and any castin items.
+[01:40:55] Blinding is a thin layer of concrete
+[01:40:58] poured when you have a slab on ground to
+[01:41:01] flatten the surface. It's basically a
+[01:41:03] thin layer of concrete poured across a
+[01:41:05] surface area and it's used to level the
+[01:41:08] surface. It protects the subgrade and it
+[01:41:11] provides a protective surface area that
+[01:41:14] people can work from. Usually it's
+[01:41:16] between a 30 to 50 mil layer of concrete
+[01:41:19] that gets poured as soon as the earth
+[01:41:21] works are finished. And this is when we
+[01:41:22] have a slab on ground or any concrete
+[01:41:25] structure that sits directly on the
+[01:41:26] ground. And so it does things like if it
+[01:41:29] rains then you don't lose you don't end
+[01:41:32] up with a whole lot of runoff and
+[01:41:33] pooling. And it basically protects the
+[01:41:36] ground. So when we're doing a blinding
+[01:41:38] takeoff, we really just want to know the
+[01:41:40] areas in meters cubed and then apply
+[01:41:42] this by and then get the volume by
+[01:41:44] applying the consistent thickness. So,
+[01:41:46] if we have a blinding that's 100 m
+[01:41:48] squared and it's 50 mil thick, then it's
+[01:41:51] an easy calculation to work out. We need
+[01:41:53] 5 m cubed of blinding. The next quantity
+[01:41:55] we need to know is the quantity of our
+[01:41:58] formwork. So, formwork is a temporary
+[01:42:00] mold or casing used when placing
+[01:42:03] concrete. So, it's basically when we're
+[01:42:05] pouring concrete, we'll build it either
+[01:42:07] wooden or aluminium frame that we pour
+[01:42:10] the concrete into for the concrete to
+[01:42:12] set. You can have timber formwork, you
+[01:42:14] can have aluminium formwork or you can
+[01:42:15] have different types of reusable
+[01:42:17] formwork systems. When we're measuring a
+[01:42:19] formwork quantity, we want to get the
+[01:42:21] area of formwork in me squared. And then
+[01:42:24] from this, we can also get the amount of
+[01:42:26] consumables we need to we need. So for
+[01:42:28] example, if we use x number of
+[01:42:30] consumables in 10 m squared or 1 m
+[01:42:33] squared based on our total amount of
+[01:42:35] formwork, we can calculate the
+[01:42:36] consumables. We also want to make sure
+[01:42:38] we're correctly measuring all of the
+[01:42:40] different formwork types. So, for
+[01:42:43] example, walls will typically use a
+[01:42:45] different type of formwork to if we're
+[01:42:47] pouring a concrete slab. So, you really
+[01:42:49] want to get the individual formwork
+[01:42:51] quantities for each of the different
+[01:42:53] types of structures on the project.
+[01:42:55] Concrete is a mixture of aggregate,
+[01:42:57] cement, and water that forms the
+[01:43:00] material that when we pour it into place
+[01:43:02] hardens over time, and it's really the
+[01:43:04] bedrock of the construction industry.
+[01:43:06] But if you're taking this course, you
+[01:43:08] probably already know what concrete is,
+[01:43:10] so I won't spend too much time
+[01:43:11] explaining it. What we do is we pour
+[01:43:13] concrete into formwork. When we're
+[01:43:15] talking about concrete, the quantity we
+[01:43:17] need to measure is the volume of
+[01:43:19] concrete. So we want to measure the
+[01:43:21] volume of concrete for each individual
+[01:43:23] structure. So we want to look at the
+[01:43:25] different types of structures. So
+[01:43:27] foundations, walls, peers, and beams.
+[01:43:30] Then on our set of drawings, we'll go
+[01:43:32] through and measure the volume of
+[01:43:33] concrete that goes into each of these
+[01:43:35] indiv individual structures. When
+[01:43:38] talking about concrete volumes, it's
+[01:43:40] also really important to understand the
+[01:43:42] construction methodology and the number
+[01:43:44] of pores. The number of pores will be a
+[01:43:46] key driver of the total cost. For
+[01:43:49] example, if we're talking about pouring
+[01:43:50] a 50 m cube slab, it's very different to
+[01:43:53] having to pour 10 5 m cube plits. We'll
+[01:43:56] get completely different production
+[01:43:58] rates. That's why when you're measuring
+[01:44:00] concrete quantities, you want to be sure
+[01:44:02] not just to measure the total volume of
+[01:44:04] concrete in a structure, the number of
+[01:44:07] pores and the volume of concrete per
+[01:44:09] pore. Joints are deliberate separations
