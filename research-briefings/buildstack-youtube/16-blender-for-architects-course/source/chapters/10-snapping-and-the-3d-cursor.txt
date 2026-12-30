@@ -1,0 +1,373 @@
+# Snapping and the 3D Cursor  [01:18:11 - 01:34:50]
+[01:18:13] For the third part of lesson three, I
+[01:18:16] want to start talking about the snapping
+[01:18:19] tools of Blender and how to manage two
+[01:18:22] things. First one is the 3D cursor, and
+[01:18:25] the second is the object origins.
+[01:18:29] So, let's get started. You now know how
+[01:18:32] to manage and use transformations in
+[01:18:34] Blender, so this is an important step.
+[01:18:37] But, doing transformations with only
+[01:18:39] numeric input is part of the process.
+[01:18:42] The second part, and this is a really
+[01:18:45] major factor for transformations, is how
+[01:18:48] to use these snapping tools.
+[01:18:50] Blender offers two types of snapping
+[01:18:53] systems. The first one, that is the
+[01:18:55] transformation snapping, and the second
+[01:18:57] one is the snapping related to the 3D
+[01:18:59] cursor in general.
+[01:19:02] If you look here at the top center of
+[01:19:04] your user interface, you will see that
+[01:19:06] we have the snapping options. You will
+[01:19:08] be able to enable or disable the
+[01:19:11] snapping by using shift tab or pressing
+[01:19:14] this button here for the snap. Now, if
+[01:19:18] you
+[01:19:19] click here on this icon,
+[01:19:22] Blender will display the options for the
+[01:19:24] snap target. This is like the snapping
+[01:19:28] options, for instance, from a CAD tool,
+[01:19:31] options that you find in AutoCAD,
+[01:19:33] SketchUp,
+[01:19:34] and for instance, let's say I will turn
+[01:19:37] on here the vertex. I will also want to
+[01:19:40] use the edge center, which is something
+[01:19:43] like the midpoint,
+[01:19:45] edge perpendicular, and the
+[01:19:48] central the center face or the center
+[01:19:50] point from a face with face center.
+[01:19:54] If you want to enable multiple of them,
+[01:19:56] just press and hold the shift key and
+[01:19:58] you can click on many of them.
+[01:20:01] You can enable or you can turn on and
+[01:20:03] off
+[01:20:04] any of the options here by pressing and
+[01:20:06] holding the shift key and clicking on
+[01:20:08] either of them.
+[01:20:11] Now, if I click here to close this tool,
+[01:20:14] but before we close that, let me just
+[01:20:16] give you another
+[01:20:18] overview here.
+[01:20:19] By default, your
+[01:20:23] snapping tools will only affect the move
+[01:20:26] transformations. If you want to affect
+[01:20:28] rotate or scale, you have to enable
+[01:20:30] these buttons here as well, I will keep
+[01:20:33] just the move to enable
+[01:20:36] by now.
+[01:20:37] If we need, you can always enable here
+[01:20:40] the rotate and scale. So, it means
+[01:20:42] when you make a rotate transformation,
+[01:20:46] Blender will ignore
+[01:20:48] any of the snapping tools.
+[01:20:51] Now, how can we use the snapping tools
+[01:20:53] in transformation? I have this simple
+[01:20:56] scene here with two
+[01:20:58] cubes and I want to try
+[01:21:01] to move these objects with precision
+[01:21:05] by placing, for instance, I want to get
+[01:21:07] this point here.
+[01:21:09] And I want to align it with this
+[01:21:13] vertex.
+[01:21:14] So, what is the best way to do that? I
+[01:21:17] have my snapping enabled.
+[01:21:20] So, let me try that.
+[01:21:22] Select the object that you want to move
+[01:21:25] and as you will see, we have the
+[01:21:27] snapping enabled.
+[01:21:29] And I will try to place my cursor near
+[01:21:32] or close as close as possible
+[01:21:35] to that vertex, press the G key, and
+[01:21:38] then I will try to move it to my target
+[01:21:40] location. And
+[01:21:42] in here, you will start seeing
+[01:21:45] one of the first problems that many
+[01:21:47] people complain about Blender, which is
+[01:21:50] this snapping mode will try to guess
+[01:21:53] what is your destination, what is your
+[01:21:56] origin and destination points.
+[01:22:00] And I can't really get that location.
+[01:22:04] For to fix this,
+[01:22:07] we have an option in Blender called snap
+[01:22:09] base. The snap base will make Blender
+[01:22:12] work as if it was a cat tool. So, to
+[01:22:15] cancel or to
+[01:22:17] skip this transformation, I will press
+[01:22:19] esc. You can do this in any
+[01:22:22] transformation that you want. Just press
+[01:22:24] esc and it will cancel
+[01:22:27] either a move, rotate, or scale
+[01:22:30] transformation.
+[01:22:31] Now, I will try to do the same thing
+[01:22:33] again,
+[01:22:35] but I will be using this snap base. What
+[01:22:37] is the secret? I will press G,
+[01:22:40] and if I move my cursor, Blender will
+[01:22:42] start moving my object around. But, if I
+[01:22:45] press the B key,
+[01:22:47] if I press B, Blender will wait for a
+[01:22:50] snap base. If you ever did, for
+[01:22:52] instance, a transformation or a move,
+[01:22:55] rotate, or scale in something like
+[01:22:58] AutoCAD or any CAD software, you know
+[01:23:00] that for those transformations,
+[01:23:03] uh you can select an origin point and a
+[01:23:06] destination point.
+[01:23:08] Uh this snap base will work the same
+[01:23:10] way.
+[01:23:11] Uh Blender will ask us for an origin
+[01:23:14] point, which is the snap base. I will
+[01:23:16] select this point right here. You will
+[01:23:18] see that the snapping will start looking
+[01:23:21] for objects
+[01:23:23] or references in the in the scene. And
+[01:23:27] if you see a small square, this is a
+[01:23:29] vertex. A triangle, it's the center of
+[01:23:32] or from an edge. A circle will be the
+[01:23:35] center of a face.
+[01:23:38] So, I will pick this point here,
+[01:23:40] and you will see that Blender will give
+[01:23:42] me the option to use this as the origin
+[01:23:45] point. Now, if I move my cursor here,
+[01:23:49] look how easy it is to just pick this
+[01:23:52] second vertex as the destination, click
+[01:23:54] there,
+[01:23:55] and you are done.
+[01:23:57] I just made this move using the snapping
+[01:24:01] options alone. No need to enter numeric
+[01:24:05] inputs or distances for this
+[01:24:07] transformation.
+[01:24:09] I will press Ctrl Z to go back. Let's
+[01:24:12] try something else. I want to try to
+[01:24:15] align this. Let me create here.
+[01:24:18] Let me uh increase the size of this
+[01:24:22] cube, and I will try to do something
+[01:24:25] different.
+[01:24:27] Let's try to pick here
+[01:24:29] the bottom
+[01:24:31] center of this face and I will try to
+[01:24:34] align it here
+[01:24:37] exactly at the top of this larger uh
+[01:24:41] cube face, the top face of this larger
+[01:24:45] cube. So, what is the What are the
+[01:24:47] steps?
+[01:24:49] If I select, of course, the object, I
+[01:24:53] have my snapping enabled. Let me z- s-
+[01:24:57] rotate or orbit my scene here. I want to
+[01:24:59] grab the center point of this
+[01:25:03] face, so I will press G and then I will
+[01:25:07] press the B key to grab the snap base
+[01:25:10] and since I have the face center
+[01:25:12] enabled, I can click here and start
+[01:25:14] moving my object around. Now, I have a I
+[01:25:18] have a problem.
+[01:25:20] If I try to orbit my scene,
+[01:25:23] Blender will not give me the option to
+[01:25:25] orbit. It will think that I want to lock
+[01:25:27] my transformation. Using the middle the
+[01:25:29] middle mouse button is another way to
+[01:25:32] lock your transformation. I need to
+[01:25:34] orbit my scene to grab that location.
+[01:25:37] Let me press Esc. And whenever you have
+[01:25:41] this type of scenario or this type of
+[01:25:44] task where you need to grab a point that
+[01:25:47] you can really see,
+[01:25:49] you can press and hold the Alt key
+[01:25:52] during a transformation. When you press
+[01:25:54] and hold the Alt key, you will be able
+[01:25:56] to change the zoom, orbit, or change
+[01:25:59] your point of view to select a point to
+[01:26:02] select a location or a reference that
+[01:26:05] you can actually see right now. That's
+[01:26:07] our case.
+[01:26:09] If I press G, B,
+[01:26:12] and I select here the center point,
+[01:26:14] and if I press and hold the Alt key, I
+[01:26:17] can orbit my scene.
+[01:26:21] I can zoom out. I can press and hold the
+[01:26:23] Shift key. I'm pressing Shift and Alt at
+[01:26:26] the same time.
+[01:26:28] And look how easy it is. I can clearly
+[01:26:31] see the top
+[01:26:34] uh face and I can select
+[01:26:36] the center point again.
+[01:26:38] Let me zoom in. I'm pressing the Alt key
+[01:26:41] again and I can click there.
+[01:26:44] Look how easy it was
+[01:26:46] when you know uh the shortcuts. The Alt
+[01:26:49] key is the secret here to give you this
+[01:26:52] option.
+[01:26:54] Now, let's try to do this with a
+[01:26:57] different type of snapping and changing
+[01:27:01] uh we will uh you will also learn how to
+[01:27:02] manage the origin points of objects here
+[01:27:05] in Blender.
+[01:27:07] Let me press Ctrl Z.
+[01:27:09] And if you take a closer look here when
+[01:27:12] you select an object in Blender, you
+[01:27:15] will see a small orange dot. This orange
+[01:27:19] dot is the origin point of the object
+[01:27:23] here in Blender.
+[01:27:25] We have the orange dot here as well.
+[01:27:29] Every object in Blender will display
+[01:27:32] this origin point. The origin point is
+[01:27:35] actually what you'll be looking at when
+[01:27:38] you try to uh identify the coordinates
+[01:27:41] of an object. For instance, I have this
+[01:27:43] cube here selected and if I zoom in here
+[01:27:47] on the coordinates of this object, you
+[01:27:49] will see that it's actually in the
+[01:27:52] X
+[01:27:54] minus 5.2,
+[01:27:56] Y 0, and Z 0. What is the point that
+[01:28:00] it's actually on those coordinates? It's
+[01:28:03] the origin point.
+[01:28:05] The origin point is important because uh
+[01:28:08] this is also used as a pivot point for
+[01:28:11] rotations and other operations in
+[01:28:14] Blender.
+[01:28:15] And one of the things that you will
+[01:28:16] probably want to learn really early in
+[01:28:19] the process of adopting your workflow to
+[01:28:23] do architectural modeling Blender is how
+[01:28:25] to manage and control the origin points
+[01:28:28] because it will also work as if it was
+[01:28:31] the insertion point for assets. For
+[01:28:34] instance, if you have a
+[01:28:36] furniture model that you want to insert
+[01:28:38] into a scene, the origin point of this
+[01:28:41] object will be used as the insertion
+[01:28:43] point
+[01:28:45] for that particular asset.
+[01:28:48] Now, how can we move the origin point of
+[01:28:51] an object? The best way to do this is by
+[01:28:54] using another Blender feature called 3D
+[01:28:57] cursor.
+[01:28:58] If you look again here to my scene, you
+[01:29:01] see that we have this crosshair.
+[01:29:05] This will be really important for the
+[01:29:06] next part of this of this lesson because
+[01:29:09] this is where we'll start creating new
+[01:29:12] objects in Blender.
+[01:29:13] What is this
+[01:29:16] crosshair? This is the 3D cursor. The 3D
+[01:29:19] cursor is something unique to Blender.
+[01:29:22] It has many different functions in
+[01:29:24] Blender. It marks the location where
+[01:29:26] you'll be creating new objects. You can
+[01:29:28] use that as a temporary pivot point for
+[01:29:31] transformations
+[01:29:33] for scale or rotation.
+[01:29:36] And you can use the 3D cursor as a
+[01:29:38] reference to have precise control to
+[01:29:41] reposition your origin point. Let me
+[01:29:44] show you how it works. First, how can
+[01:29:47] you move the 3D cursor?
+[01:29:50] If you right click anywhere on your
+[01:29:53] scene
+[01:29:55] while pressing the shift key, you can
+[01:29:58] reposition your
+[01:30:01] 3D cursor.
+[01:30:03] You also have a dedicated option here to
+[01:30:05] manage the 3D cursor on the tool shelf.
+[01:30:10] But,
+[01:30:11] uh most people just press and hold the
+[01:30:14] shift key and right click. And if you
+[01:30:17] have the snapping options from Blender
+[01:30:19] enabled and you try to press and hold
+[01:30:23] the shift key and right click near an
+[01:30:25] object, Blender will align your
+[01:30:29] 3D cursor
+[01:30:31] to uh key points of that object. For
+[01:30:34] instance, I'm just placing my 3D cursor
+[01:30:36] here at the center location of this
+[01:30:39] face. I can align my 3D cursor here to
+[01:30:42] this vertex,
+[01:30:44] to the
+[01:30:45] center point of this face, and I can
+[01:30:48] also place the my 3D cursor here at the
+[01:30:51] bottom the center uh the center of this
+[01:30:54] uh bottom face for this object. Now,
+[01:30:58] when you have an object selected like
+[01:31:00] this one, you can manage the origin
+[01:31:03] point location by coming here on uh the
+[01:31:06] object menu, set origin,
+[01:31:10] and you will see the list of options
+[01:31:13] here. And uh one of them has origin to
+[01:31:17] 3D cursor, so you can move your origin
+[01:31:20] point to the 3D cursor location. Let's
+[01:31:24] see how it works. For instance,
+[01:31:26] uh if I select this option right now,
+[01:31:29] take a closer look into this orange dot.
+[01:31:33] Object, set origin, origin to 3D cursor,
+[01:31:36] it will move the origin point location
+[01:31:40] and align it to the 3D cursor. If I move
+[01:31:43] my 3D cursor here, for instance,
+[01:31:46] go there, uh object, set origin, origin
+[01:31:49] to 3D cursor, it will move the origin
+[01:31:51] point there.
+[01:31:53] Why is this a big deal? Because you can
+[01:31:55] also use the origin point as a way to
+[01:31:58] move things around using the 3D cursor
+[01:32:01] snapping. Let me show you one example.
+[01:32:04] I'll try to do the exact same thing that
+[01:32:06] I did
+[01:32:07] earlier when I moved this smaller
+[01:32:12] cube and placed it it right here. So, I
+[01:32:15] will move my origin point or the origin
+[01:32:18] point for this object and align it with
+[01:32:20] the bottom of this the bottom face the
+[01:32:24] center of this bottom face and I will
+[01:32:28] just go to the object set origin origin
+[01:32:31] to the 3D cursor.
+[01:32:33] The origin point is there.
+[01:32:36] Now, I will
+[01:32:38] place the 3D cursor here at the top of
+[01:32:41] this face. Again, I have my snapping
+[01:32:44] options enabled so it's quite easy to
+[01:32:46] just select either vertex
+[01:32:50] or the center point here.
+[01:32:53] Now,
+[01:32:54] what are the
+[01:32:56] 3D cursor is snapping options? If you
+[01:32:58] press shift S or open here the object
+[01:33:02] snap,
+[01:33:04] this will give you a different list of
+[01:33:07] snapping options here in Blender and
+[01:33:09] you'll see that
+[01:33:11] we have the 3D cursor as one of the
+[01:33:14] options here from this from the list.
+[01:33:17] You can use selection to cursor. This
+[01:33:20] will move the selection the selected
+[01:33:23] object to the 3D cursor location or the
+[01:33:25] opposite which is cursor to selected.
+[01:33:29] And what is the point that will be used
+[01:33:31] to move the object? The origin point.
+[01:33:33] So, let's see how it works. I will
+[01:33:37] select this smaller object press shift S
+[01:33:43] and I will choose here
+[01:33:45] from the same set of options selection
+[01:33:48] to cursor.
+[01:33:49] And if I go there, you'll see that it
+[01:33:52] will move the object and align the
+[01:33:55] origin point to the 3D cursor location.
+[01:33:57] If the 3D cursor is here,
+[01:34:00] I press shift S again, selection to
+[01:34:02] cursor, it will align the origin point
+[01:34:06] to the 3D cursor location. Let's align
+[01:34:09] the 3D cursor here
+[01:34:11] to the midpoint to the center point of
+[01:34:14] this edge, press shift S,
+[01:34:17] selection selection to cursor,
+[01:34:20] and it will move it there.
+[01:34:22] The same applies for instance, if I try
+[01:34:24] to go with the opposite, press shift S,
+[01:34:29] cursor to selected, the 3D cursor will
+[01:34:32] jump to the origin point of the selected
+[01:34:35] object. So, this is a big list of
+[01:34:39] options
+[01:34:40] related to using the snapping and also
+[01:34:43] the 3D cursor, which we use we will use
+[01:34:46] a lot during the next videos and
+[01:34:49] lessons.

@@ -1,0 +1,103 @@
+# Creating a floor slab  [02:39:48 - 02:44:44]
+[02:39:51] Let's create now a floor slab. And one
+[02:39:54] of the good things of having a 3D model
+[02:39:56] like this is that you don't really have
+[02:39:58] to type dimensions anymore or lengths
+[02:40:02] because everything is set. Since we uh
+[02:40:05] do need to create a floor slab, we can
+[02:40:08] use the walls as a reference here in
+[02:40:11] Blender.
+[02:40:12] And I just explained how to use the P
+[02:40:15] key to separate objects, and we'll just
+[02:40:18] create a separated entity here to start
+[02:40:21] our floor slab. And the technique is
+[02:40:24] quite simple.
+[02:40:26] Change your selection mode to vertex and
+[02:40:28] select one vertex from each one of the
+[02:40:32] corners here that will define your floor
+[02:40:35] slab.
+[02:40:37] I will select this one here. Let me just
+[02:40:41] highlight
+[02:40:42] the selection so you in case you missed
+[02:40:45] it where I clicked
+[02:40:49] This is all the 1 2 3 4 5 6 vertices
+[02:40:54] that I selected. And with those objects
+[02:40:58] selected,
+[02:40:59] it will press Shift D.
+[02:41:03] Let me click here, press shift D. Uh
+[02:41:05] Blender will start to create a copy of
+[02:41:08] these vertices, press esc
+[02:41:11] because we want to create the copy at
+[02:41:13] the exact same location, and then press
+[02:41:16] the P key to separate these uh vertices
+[02:41:20] into a new object.
+[02:41:23] And if I go now to object mode
+[02:41:27] and try to separate, you'll see that
+[02:41:29] since we have this object uh with a
+[02:41:32] vertex only, Blender will create these
+[02:41:35] small dots
+[02:41:37] or these small squares
+[02:41:40] marking the location of the object. And
+[02:41:42] if I go to
+[02:41:45] edit mode, select this
+[02:41:47] square and go to edit mode by pressing
+[02:41:49] tab, I can easily select, for instance,
+[02:41:52] these two here and press the F key to
+[02:41:54] connect them.
+[02:41:57] These two here, press the F key.
+[02:42:02] I actually want to remove this
+[02:42:05] edge here.
+[02:42:07] X
+[02:42:09] edges, I
+[02:42:11] will start creating
+[02:42:14] an extrude from this side. So, select
+[02:42:17] this edge here
+[02:42:19] and extrude. Make sure you have your
+[02:42:22] snapping enabled
+[02:42:24] and lock the snapping
+[02:42:28] or the extrude to the X axis, press X.
+[02:42:33] Click here.
+[02:42:36] And I will
+[02:42:38] press extrude
+[02:42:39] X
+[02:42:41] click at this point.
+[02:42:45] Select this vertex, this vertex, extrude
+[02:42:48] Y
+[02:42:51] and go up to that point.
+[02:42:53] Press A to select everything
+[02:42:56] and we will remove uh all of the
+[02:42:59] duplicated vertices here. Right click
+[02:43:02] and choose merge vertices by distance.
+[02:43:07] Blender will remove three vertices.
+[02:43:11] And as you can see here, we already have
+[02:43:14] our
+[02:43:19] shape with the correct sizing. Press
+[02:43:22] extrude
+[02:43:23] and we'll extrude that in this
+[02:43:25] direction, so it will be 0.1, just 10
+[02:43:28] cm.
+[02:43:30] And we have our floor slab.
+[02:43:33] Now, in case you don't want to have
+[02:43:36] overlapping faces because the base of
+[02:43:39] the wall, we have faces here at the
+[02:43:41] base, you can easily remove them if you
+[02:43:44] want. This is not a requirement.
+[02:43:48] Let me change here my
+[02:43:53] shading to wireframe.
+[02:43:56] And if you look below our walls, you can
+[02:44:00] easily here press X,
+[02:44:03] faces, and Blender will remove the
+[02:44:05] faces, so you won't have overlapping
+[02:44:08] faces. I usually don't do this, just in
+[02:44:11] case you want um
+[02:44:14] uh your model to not uh do do not have
+[02:44:18] any overlapping faces. This is just
+[02:44:21] an option. I usually keep them like
+[02:44:23] this.
+[02:44:27] So, look how fast it was to create the
+[02:44:30] floor slab.
+[02:44:32] Just use what you already have, and you
+[02:44:34] will be able to quickly make those
+[02:44:37] changes or create new objects here,
+[02:44:39] derivated objects uh from what you have
+[02:44:42] already in your design.

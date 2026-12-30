@@ -1,0 +1,244 @@
+# Transformations and numeric input  [01:06:51 - 01:18:11]
+[01:06:53] And since we know now how to select
+[01:06:56] objects in Blender, we can start moving
+[01:06:59] and making transformations
+[01:07:01] here on the 3D
+[01:07:04] viewport. For instance, I have this
+[01:07:07] selected and how can I make a
+[01:07:10] transformation? How can I move it? How
+[01:07:12] can I rotate or scale this object?
+[01:07:17] There are many different ways as always
+[01:07:19] in Blender and you can use either
+[01:07:22] something like a widget that will help
+[01:07:24] you to move it visually or you can use a
+[01:07:27] shortcut.
+[01:07:29] If you take a look here on the tool
+[01:07:31] shelf, you see that we have the three
+[01:07:33] transformations on the left. You have
+[01:07:35] the move, rotate and scale. Let me zoom
+[01:07:38] there so you can take a look.
+[01:07:40] Move, rotate and scale.
+[01:07:42] And this is quite straightforward. If
+[01:07:45] you ever have had any experience for
+[01:07:48] instance with SketchUp or
+[01:07:51] 3DS Max, it will work in a very similar
+[01:07:55] way. If I enable here the move tool,
+[01:07:58] you will see that we will get this
+[01:08:00] widget
+[01:08:02] right here and you can click and drag in
+[01:08:05] either of the axis, the arrows.
+[01:08:09] I have here the red arrow for the X
+[01:08:13] axis, the green for Y and the blue for
+[01:08:17] Z. And if I click and drag, I can start
+[01:08:20] moving this object around. Let me move
+[01:08:23] it there. I can do the same for this
+[01:08:26] sofa. I can move it around here
+[01:08:29] on my scene.
+[01:08:33] The same applies for rotation. If I
+[01:08:37] click here, instead of arrows, you will
+[01:08:40] see arcs and you can rotate the object.
+[01:08:49] And if I try, let me press Ctrl Z to
+[01:08:53] undo this.
+[01:08:56] And if if you select this sofa here and
+[01:08:59] you try the scale, the scale will give
+[01:09:01] you handles and if I press and click
+[01:09:04] here on the X axis I can apply a scale
+[01:09:07] on the X axis only.
+[01:09:10] I can apply another scale here on the Z
+[01:09:13] axis
+[01:09:16] to change
+[01:09:17] the scale of this sofa.
+[01:09:21] Let me press control Z.
+[01:09:25] Now,
+[01:09:26] since we'll be using Blender or I guess
+[01:09:29] you are trying to use or you want to use
+[01:09:31] Blender to do architectural modeling,
+[01:09:33] uh you will probably want to uh have
+[01:09:37] numeric control over these
+[01:09:38] transformations and this is an excellent
+[01:09:41] opportunity to explain about the
+[01:09:43] operator panel in Blender. What is the
+[01:09:46] operator panel in Blender?
+[01:09:48] For many operations that you uh that you
+[01:09:51] will do here in Blender, you will see a
+[01:09:54] small menu here on the lower left side
+[01:09:58] corner of your screen,
+[01:10:00] which is the operator panel.
+[01:10:03] This panel will assume different shapes
+[01:10:07] or display uh different options
+[01:10:09] depending on what you are trying to do
+[01:10:11] in Blender. For instance, for
+[01:10:13] transformations, it will give you an
+[01:10:15] option to adjust the numeric
+[01:10:17] transformation. Let's say I want to move
+[01:10:19] this sofa here half a meter. So, I will
+[01:10:22] press I I will type 0.5 enter
+[01:10:26] and you will be able to control the
+[01:10:28] distance. Let's say I want to move it on
+[01:10:31] the Y axis, I will move it here. It will
+[01:10:34] display the value here
+[01:10:37] as 1.23. Let's say I just want to 1 m,
+[01:10:41] just replace the number, type one and it
+[01:10:44] will update the distance. This is the
+[01:10:47] operator panel.
+[01:10:49] Now, one important thing about the
+[01:10:51] operator panel.
+[01:10:53] Once you select another object, it will
+[01:10:57] disappear.
+[01:10:59] Let's say I want to adjust
+[01:11:01] that move transformation, I can't get
+[01:11:05] the operator panel here again displaying
+[01:11:09] that option. In some cases, if you press
+[01:11:13] the F9 key, you will get back the
+[01:11:16] operator panel.
+[01:11:18] This time it worked.
+[01:11:20] I can adjust here 1.5
+[01:11:23] and it will update the transformation,
+[01:11:25] but it will only work
+[01:11:28] if that was your last operation. If I
+[01:11:31] try to move, for instance, this sofa
+[01:11:33] here, it will display
+[01:11:36] the option for that sofa, that model.
+[01:11:39] I can update this to 3 m, but I can't
+[01:11:43] bring back the option for this sofa. For
+[01:11:46] instance, if I try to press F9 now, it
+[01:11:49] will display 3 m because this was my
+[01:11:52] last operation for this object and not
+[01:11:55] this sofa. So, keep that in mind. This
+[01:11:58] is important because, as you notice,
+[01:12:00] when we start creating new objects,
+[01:12:03] the operator panel will give you a
+[01:12:05] unique options when you create new
+[01:12:08] objects, but they will be unavailable
+[01:12:12] once you start doing anything else.
+[01:12:15] So, this is how to one of the ways to
+[01:12:18] get numeric control over transformations
+[01:12:21] and it works for move, rotate, and
+[01:12:24] scale. Let's try to rotate this 45°. I
+[01:12:27] can move it here.
+[01:12:29] And in the operator panel, I can just
+[01:12:32] type 45 and it will
+[01:12:35] give me numeric control over this
+[01:12:39] transformation.
+[01:12:42] Let me reset that to zero.
+[01:12:46] And the same applies for scale.
+[01:12:48] If I want, for instance,
+[01:12:50] a scale transformation here on the
+[01:12:54] X axis. If I want to double
+[01:12:58] the size of this object in the X axis, I
+[01:13:01] can just type two and it will double
+[01:13:04] the size of the object in the X axis. I
+[01:13:07] can reset that by just typing one
+[01:13:10] again.
+[01:13:13] Now, this is one of the options to work
+[01:13:17] with precise 3D transformations in
+[01:13:19] Blender. Uh,
+[01:13:21] what I usually recommend to my students
+[01:13:24] or everyone that is trying to start with
+[01:13:26] Blender for architectural design or
+[01:13:28] architectural modeling is to use
+[01:13:29] shortcuts because it will give you an
+[01:13:32] option
+[01:13:33] to use direct numeric input and you will
+[01:13:35] see that it's really, really fast
+[01:13:39] to make transformations using this
+[01:13:40] method. Let me show you how it works.
+[01:13:43] For instance, I will not use any of the
+[01:13:46] options from the tool shelf.
+[01:13:50] You can notice there, I'm not using
+[01:13:52] either of them.
+[01:13:54] And if I just click here on this sofa,
+[01:13:58] how can I move this object? By pressing
+[01:14:01] a shortcut. If I press the G key,
+[01:14:03] it will start moving the object.
+[01:14:10] If I press the R key, I will be able to
+[01:14:13] rotate the object. And if I press the S
+[01:14:17] key,
+[01:14:18] it will give me an option to scale the
+[01:14:21] object. So, let me draw or let me write
+[01:14:23] here on the screen. You'll be using G,
+[01:14:27] R, or S
+[01:14:30] to make a transformation.
+[01:14:34] So, besides G, R, and S, is there
+[01:14:38] anything else that I can do? For
+[01:14:39] instance, if I press G and start moving
+[01:14:42] my object around, you will see that it's
+[01:14:44] moving on random locations. How can I
+[01:14:47] lock it for instance
+[01:14:49] moving only on the x-axis?
+[01:14:53] If you press any of these keys either G
+[01:14:56] R or S and right after pressing these
+[01:15:00] keys
+[01:15:01] you press
+[01:15:03] X Y or Z Blender will lock your
+[01:15:07] transformation into that particular
+[01:15:10] axis.
+[01:15:11] For instance, let's try to move this
+[01:15:13] sofa here on the Y axis only. So press G
+[01:15:17] and Y and then you will be able to move
+[01:15:19] your
+[01:15:21] sofa on the Y axis only.
+[01:15:25] But this is not what I want to explain
+[01:15:27] to you or this is not how you use
+[01:15:30] numeric input. The secret here are the
+[01:15:32] productivity
+[01:15:34] secret here is to just type the
+[01:15:36] distance. You will see that when you
+[01:15:38] start to do this
+[01:15:40] at the top center of your screen you
+[01:15:42] start to see this numeric value here
+[01:15:45] which is the value that will be using
+[01:15:47] for your transformation.
+[01:15:49] Now
+[01:15:50] if I type 1.5
+[01:15:53] you will see that Blender will use this
+[01:15:56] as the input for your transformation.
+[01:15:58] So you can start just typing things and
+[01:16:01] pressing enter to accept the
+[01:16:03] transformation. For instance, let's say
+[01:16:05] I want to move I will try to make three
+[01:16:08] transformations in a row here. I will
+[01:16:11] move the sofa in this direction on the
+[01:16:13] x-axis then in this direction and then
+[01:16:17] in this direction here.
+[01:16:19] And in each one of them I will be using
+[01:16:22] numeric input. So
+[01:16:25] G X and then I will move it in this
+[01:16:29] direction. It will be a negative X. So I
+[01:16:31] will be typing minus three enter then G
+[01:16:35] Y
+[01:16:37] minus five enter
+[01:16:39] G X three
+[01:16:42] enter.
+[01:16:43] You can see that it's quite fast to just
+[01:16:45] type the
+[01:16:47] transformation shortcut, the axis, and
+[01:16:49] then the number that you need.
+[01:16:51] Let's apply the same thing with
+[01:16:54] rotation.
+[01:16:57] Let's try to rotate this sofa here. R Z
+[01:17:02] 45 enter.
+[01:17:04] Quite fast to make a 45° transformation.
+[01:17:07] You don't really need to use the
+[01:17:09] operator panel for this unless, of
+[01:17:11] course, you don't want to type those
+[01:17:14] numeric entries here for transformation.
+[01:17:18] Press control Z to undo. The same thing
+[01:17:21] applies for scale.
+[01:17:24] Let's try to scale this sofa here
+[01:17:26] by two.
+[01:17:28] Let's try to double the size of this
+[01:17:30] sofa on the Y axis. So, S Y two enter.
+[01:17:36] And you'll be able to double
+[01:17:39] the scale of the object on the Y axis.
+[01:17:44] With time, you start noticing that using
+[01:17:46] this method by pressing the shortcut and
+[01:17:50] typing the distance is the fastest way
+[01:17:52] to manage and work with precise 3D
+[01:17:55] modeling input here in Blender.
+[01:17:58] For everything, not only for
+[01:17:59] transformations, but you'll see that for
+[01:18:01] extrudes,
+[01:18:02] creating new objects, and 3D modeling in
+[01:18:06] general will benefit a lot from this
+[01:18:10] workflow.

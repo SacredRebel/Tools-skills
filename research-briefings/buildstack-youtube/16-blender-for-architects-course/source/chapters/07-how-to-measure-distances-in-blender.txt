@@ -1,0 +1,150 @@
+# How to measure distances in Blender?  [00:51:29 - 00:57:56]
+[00:51:32] Now that you know how to control units
+[00:51:33] in Blender, the next step is to learn
+[00:51:35] how to measure distances. And of course,
+[00:51:38] if you are trying to use Blender to do
+[00:51:39] architectural modeling, architectural
+[00:51:41] visualization, measuring distances is a
+[00:51:44] critical skill that you that you need to
+[00:51:46] learn to
+[00:51:48] take better control or to control your
+[00:51:50] workflow here in Blender. And
+[00:51:54] what is the best way to measure this is
+[00:51:57] in Blender? There are many different
+[00:51:58] alternatives. One of them one of the
+[00:52:01] easiest options is by using the measure
+[00:52:04] tool, which is this option right here
+[00:52:07] from the tool shelf.
+[00:52:10] And by the way, if you want, you can
+[00:52:12] place your cursor here.
+[00:52:14] Click and drag and review the names of
+[00:52:17] these tools here from the tool shelf.
+[00:52:20] Now, I will enable the measure tool and
+[00:52:23] once you do this, you can click and drag
+[00:52:25] anywhere on your screen
+[00:52:28] and Blender will start creating rulers.
+[00:52:31] And as you can see here, I just created
+[00:52:33] three of them.
+[00:52:34] Now, managing these rulers here in
+[00:52:37] Blender, it's quite different from you
+[00:52:40] are from what you probably are
+[00:52:44] use it to do with softwares like
+[00:52:46] SketchUp, AutoCAD.
+[00:52:48] For instance,
+[00:52:49] these are not 3D objects. They might
+[00:52:53] appear as 3D objects, but they do not
+[00:52:56] behave as 3D objects. For instance, one
+[00:52:58] of the things that you notice is that
+[00:53:01] once you disable or select any other
+[00:53:04] tool here in Blender, the rulers will
+[00:53:06] disappear. They will only be visible if
+[00:53:09] you have the measure tool enabled.
+[00:53:12] Now, to select, move, and control these
+[00:53:16] rulers, the secret here is to interact
+[00:53:20] with either the start or end or of each
+[00:53:23] one of the rulers. For instance, if I
+[00:53:25] place my cursor here, you will see that
+[00:53:28] let me zoom in so you can take a better
+[00:53:30] look.
+[00:53:31] If I zoom in, you will see that when I
+[00:53:33] place my cursor at the beginning or end
+[00:53:37] of a ruler, the cursor will change to
+[00:53:40] four
+[00:53:41] arrows. Now, if I click there, this is
+[00:53:44] the way to select your rulers. I will
+[00:53:48] select this one. You see that it will
+[00:53:49] became uh highlighted.
+[00:53:54] And if I place my cursor here at the
+[00:53:56] middle of each one any of these rulers,
+[00:54:00] you will see that it will turn into a
+[00:54:02] cross. And if I click and drag, I will
+[00:54:04] break the ruler and it will turn into an
+[00:54:07] angle measure instead of a distance.
+[00:54:10] So, a lot of people try to select it
+[00:54:13] the rulers
+[00:54:14] the first time they try to use this this
+[00:54:17] tool by clicking at the middle here and
+[00:54:19] they will end up breaking the ruler
+[00:54:21] turning the ruler into an angle
+[00:54:24] measurement
+[00:54:26] tool.
+[00:54:27] Now, when you have it selected, you can
+[00:54:29] for instance delete the tools or deleted
+[00:54:33] the rulers.
+[00:54:34] Let me select them. I will select the
+[00:54:37] ruler here.
+[00:54:40] Now,
+[00:54:41] I just created here random rulers in on
+[00:54:45] my 3D viewport. Now, how can I measure
+[00:54:49] distances from these objects here using
+[00:54:52] the rulers?
+[00:54:54] If you press and hold the control key
+[00:54:56] while using the rulers, you will enable
+[00:54:59] the snapping options from Blender.
+[00:55:03] Especially if you don't have it enabled
+[00:55:05] yet, I will explain about the snapping
+[00:55:08] tools all from from Blender in a later
+[00:55:11] uh
+[00:55:11] lesson. But right now, if you want to
+[00:55:14] start using the snapping tools, just
+[00:55:16] press and hold the control key while
+[00:55:19] creating a ruler. For instance, if I
+[00:55:22] press and hold control and try to create
+[00:55:25] a ruler here, you will see that Blender
+[00:55:26] will start capturing snapping points. I
+[00:55:29] will see here a small square for vertex,
+[00:55:32] a triangle for the mid location of an
+[00:55:36] edge, to the center point of an edge,
+[00:55:40] a circle for the center point of a face.
+[00:55:43] For instance, let's say I want to
+[00:55:45] measure the height of this cube. Press
+[00:55:47] and hold control,
+[00:55:49] click and drag
+[00:55:51] to create a ruler, and it will measure
+[00:55:54] the height of this
+[00:55:57] cube. If I want to measure this from
+[00:56:00] this point here, this distance, the
+[00:56:02] distance from this point to this point,
+[00:56:05] I can press and hold control,
+[00:56:09] Blender will capture the point, the
+[00:56:11] snapping, and I will draft here my
+[00:56:15] ruler. You can capture, for instance, I
+[00:56:17] will start from the mid location, the
+[00:56:19] center point of this edge
+[00:56:22] to the center point of this edge here.
+[00:56:24] It will create
+[00:56:26] the ruler.
+[00:56:27] The downside, of course, if you select
+[00:56:30] anything else here,
+[00:56:32] the rulers will disappear.
+[00:56:35] But, it's a valid way to measure
+[00:56:38] distances. Let's say I want to know what
+[00:56:40] is the distance between
+[00:56:42] this point here and this point.
+[00:56:47] I will press and hold control
+[00:56:49] and draft a ruler
+[00:56:52] between these two
+[00:56:54] points.
+[00:56:55] And Blender will create
+[00:56:59] the ruler showing this distance.
+[00:57:03] Uh what if I have an angle that I need
+[00:57:05] to measure?
+[00:57:07] You can create the ruler, let's say
+[00:57:11] I will create the ruler here,
+[00:57:15] and I want to measure this angle. Click
+[00:57:18] in the middle, press and hold control
+[00:57:21] until it snaps there
+[00:57:23] at the corner, and you will have the 90°
+[00:57:26] angle
+[00:57:27] measuring this uh
+[00:57:30] this angle here from from this object.
+[00:57:32] So, this is just a quick overview on how
+[00:57:35] to use the measure tool. There are other
+[00:57:37] ways to measure distances in Blender,
+[00:57:40] but using the measure tool is the
+[00:57:42] easiest because well, it's there on the
+[00:57:44] tool shelf on the left.
+[00:57:46] It's always there available for you to
+[00:57:49] make quick uh
+[00:57:52] this to make uh quick measurements uh in
+[00:57:55] Blender.

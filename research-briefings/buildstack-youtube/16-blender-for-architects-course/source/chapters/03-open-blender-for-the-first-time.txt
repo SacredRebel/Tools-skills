@@ -1,0 +1,331 @@
+# Open Blender for the first time  [00:14:58 - 00:29:05]
+[00:14:58] time.
+[00:15:01] So, let's begin section two of lesson
+[00:15:04] one, which is what you have to do once
+[00:15:06] you open Blender for the first time.
+[00:15:08] This is what you will find when you fire
+[00:15:11] up Blender for the first time. This is
+[00:15:13] the quick setup screen, which will offer
+[00:15:16] you
+[00:15:17] a few options and settings to get
+[00:15:20] started with Blender. Let's take a look
+[00:15:22] on how they work.
+[00:15:24] First, you can change the user interface
+[00:15:26] language from Blender. I'll be using, of
+[00:15:28] course, English, but if you click here,
+[00:15:30] you you will expand and you can
+[00:15:34] uh use Blender in any language that you
+[00:15:36] want. Just keep in mind that not uh all
+[00:15:40] not all options here for languages will
+[00:15:42] have a 100% translated
+[00:15:45] uh user interface. For instance, if you
+[00:15:48] scroll into
+[00:15:49] uh any of them, you'll see that Blender
+[00:15:51] will display, for instance, a Bulgarian
+[00:15:54] here has only 1% of the user interface
+[00:15:57] translated.
+[00:15:58] Another option is to choose the theme.
+[00:16:01] The default theme for Blender is Blender
+[00:16:03] Dark. I'll be using a modified version
+[00:16:06] of Blender Dark for this uh for this
+[00:16:08] course, which I call Blender Dark KDP.
+[00:16:11] This is the same
+[00:16:13] uh theme that I use to write to uh
+[00:16:16] to produce the screenshots for my books.
+[00:16:19] What is the difference between Blender
+[00:16:20] Dark and Blender KDP? I just made some
+[00:16:23] small tweaks. For instance, I increased
+[00:16:25] the size of the vertices. I increased
+[00:16:28] the size of edges, uh the thickness of
+[00:16:31] edges, and just some small tweaks into
+[00:16:35] colors. But, other than that, it's the
+[00:16:37] same theme.
+[00:16:38] When I open here the preferences panel,
+[00:16:41] I will show you exactly what I did to
+[00:16:43] make those changes.
+[00:16:45] Uh another option, in case you don't
+[00:16:47] like the dark theme, you can use Blender
+[00:16:49] Light, but one uh most of the users,
+[00:16:53] almost everyone prefer to use Blender
+[00:16:56] Dark. So, this is the theme that I'll be
+[00:16:58] using.
+[00:17:00] Another option is the key map. You can
+[00:17:03] choose other key maps. For instance, if
+[00:17:05] you are migrating from SketchUp, from
+[00:17:07] 3ds Max, from Maya, you can choose this
+[00:17:11] option here industry compatible, uh
+[00:17:14] which will try to get the hot keys, the
+[00:17:16] shortcuts from Blender
+[00:17:18] uh in a similar way to what you find in
+[00:17:21] other 3D tools.
+[00:17:23] If you are migrating from an older
+[00:17:25] version of Blender, you can choose
+[00:17:26] Blender 2.7x.
+[00:17:29] I'll be using the default key map for
+[00:17:31] Blender. You can choose here what is the
+[00:17:34] mouse button that you want to use for
+[00:17:36] selection. Fun fact, before Blender 2.8,
+[00:17:39] we we
+[00:17:41] we used to use the right mouse button to
+[00:17:44] select objects in Blender. Now, we use
+[00:17:46] the left mouse button as every other 3D
+[00:17:49] software.
+[00:17:50] We have another option here, which is
+[00:17:53] how to
+[00:17:54] which is to define the behavior of the
+[00:17:57] space bar.
+[00:17:58] Since I won't be making any animations
+[00:18:01] in this
+[00:18:03] introductory
+[00:18:04] course, I will change here the space bar
+[00:18:07] action from play to search.
+[00:18:11] Or in case you want, you can also use
+[00:18:13] tools.
+[00:18:14] Um
+[00:18:15] why do you want to change the space bar
+[00:18:17] behavior? Because you'll be losing the
+[00:18:19] space bar in case you are not using or
+[00:18:21] making any kind of animation. You'll be
+[00:18:24] collecting a massive key on your
+[00:18:26] keyboard with zero function in Blender.
+[00:18:30] So, after choosing here these options,
+[00:18:33] by the way, if you miss these options
+[00:18:35] here, you can change everything from
+[00:18:37] here on the Blender user preferences
+[00:18:40] panel.
+[00:18:41] So, to close this, click anywhere with
+[00:18:44] the left mouse button
+[00:18:46] on an empty location, and you will be
+[00:18:48] good to go.
+[00:18:50] One of the first things that I usually
+[00:18:51] recommend people to do is to take a look
+[00:18:53] into the user interface and see if the
+[00:18:56] resolution fits their needs. For
+[00:18:58] instance, I'm using a 4K monitor here,
+[00:19:00] and everything is really really small.
+[00:19:04] And the Blender user interface, most of
+[00:19:06] it is based on vector files, so you can
+[00:19:10] zoom in, zoom out, resize everything,
+[00:19:12] and it will adapt to your screen. How
+[00:19:16] can you do that? Do you have to change
+[00:19:18] the resolution of your system? No.
+[00:19:21] It's quite easy. You have to open here
+[00:19:23] the edit preferences.
+[00:19:26] And once you do that, you will see this
+[00:19:29] panel, which is the preferences. And on
+[00:19:33] the first tab, you see here the
+[00:19:35] interface, and you have this control
+[00:19:38] here, resolution scale.
+[00:19:40] With the resolution scale, you can
+[00:19:42] change the resolution scale, for
+[00:19:44] instance, to something like 1.3,
+[00:19:48] and you will increase the resolution of
+[00:19:51] your user interface by 30%.
+[00:19:54] If you type here something like 1.5,
+[00:19:58] it will go even higher. But, for us, I
+[00:20:02] think 1.3 works great, so I will leave
+[00:20:06] that with 1.3.
+[00:20:09] And by the way, if you want to make
+[00:20:10] changes to the to your theme the same
+[00:20:12] way as I did, you have the themes here
+[00:20:15] tab, and you can
+[00:20:18] come here and expand the options. Let me
+[00:20:21] just open here the 3D viewport section,
+[00:20:25] and if you scroll down,
+[00:20:27] you will see here these
+[00:20:29] These were the options that I
+[00:20:33] modified for this theme. It's basically
+[00:20:36] this list here. Let me take the screen
+[00:20:38] here again.
+[00:20:41] These were the options
+[00:20:45] that I changed, the wedge
+[00:20:47] the edge width, and
+[00:20:49] the vertex size, and the outline the the
+[00:20:53] outline, or sorry, the object origin
+[00:20:56] size. Just three quick settings. So, in
+[00:20:58] case you want to use the same theme as
+[00:21:00] as me, just change these settings here.
+[00:21:04] Again, in case you missed it. Open
+[00:21:09] your
+[00:21:10] team selector using the team tab.
+[00:21:13] Expand the 3D viewport, scroll down all
+[00:21:16] the way to this sequence here and change
+[00:21:20] the numbers. So, in case you want to
+[00:21:22] match the same team as me.
+[00:21:25] Now,
+[00:21:26] one fundamental thing or one aspect of
+[00:21:29] the Blender user interface that you
+[00:21:31] really needs to understand is that
+[00:21:33] Blender works based on editors. This is
+[00:21:37] the user interface.
+[00:21:39] You will see that many places here on
+[00:21:41] the user interface, you will find
+[00:21:43] small division, sometimes a large
+[00:21:45] division like this one that we have here
+[00:21:47] at the center. But, in each one of these
+[00:21:50] divisions here,
+[00:21:52] you will find an editor.
+[00:21:55] And what is an editor? We have four
+[00:21:59] editors here. An editor, you can think
+[00:22:02] of an editor as a mini application
+[00:22:04] inside Blender, which has
+[00:22:07] a dedicated job or is special is
+[00:22:10] specialized into into doing something.
+[00:22:13] For instance, you have the 3D viewport,
+[00:22:15] this one here, which is, of course,
+[00:22:18] specialized in display 3D data.
+[00:22:21] You have the outliner, which works
+[00:22:24] in a way, for instance, if you are
+[00:22:25] coming from SketchUp, if you it works as
+[00:22:28] the tag manager from SketchUp. If you
+[00:22:30] are coming from AutoCAD, it's the layer
+[00:22:33] manager.
+[00:22:34] You have here the edit
+[00:22:36] the properties editor. This is where you
+[00:22:39] will be making changes to selected
+[00:22:41] objects
+[00:22:42] properties like a numeric data, you can
+[00:22:45] apply materials, you can manage these
+[00:22:48] options from objects.
+[00:22:51] You have here at the bottom, you have
+[00:22:53] the timeline, which as the name implies,
+[00:22:55] this is an editor specialized into
+[00:22:57] creating and managing animation.
+[00:23:00] So, uh you can resize these divisions
+[00:23:04] here. You just need to place your mouse
+[00:23:06] cursor on an edge, a border between two
+[00:23:10] editors, and you will see that the
+[00:23:13] cursor will turn into a two arrow.
+[00:23:16] Uh it will uh gain two arrows, and you
+[00:23:18] can left click and
+[00:23:21] resize
+[00:23:23] the editors. Let me zoom out so you can
+[00:23:25] take a better look. You can resize in
+[00:23:26] any way
+[00:23:29] this editor.
+[00:23:34] And one good thing about these divisions
+[00:23:37] is that you can replace you can uh
+[00:23:39] replace your editors. For instance,
+[00:23:41] let's say I want another 3D viewport
+[00:23:44] here. You will notice that usually on
+[00:23:47] the top left of each editor, you will
+[00:23:49] find a selector. We have one here, we
+[00:23:52] have one here,
+[00:23:53] one here, and one here. You can see top
+[00:23:56] left of each one of the editors.
+[00:24:00] And if you click there,
+[00:24:03] it will expand and display all the
+[00:24:06] options that you have available here in
+[00:24:08] Blender to choose different editors. For
+[00:24:11] instance, you have the geometry node uh
+[00:24:13] editors, you have the shader editor to
+[00:24:16] control materials. You have here your
+[00:24:22] asset browser.
+[00:24:23] The asset browser will give you access
+[00:24:25] to something like a library of objects
+[00:24:28] that you create that you can create in
+[00:24:30] Blender to reuse. For instance,
+[00:24:32] furniture models or models from uh other
+[00:24:35] uh from other projects.
+[00:24:39] And let's say I need another 3D
+[00:24:42] viewport. I can just select here another
+[00:24:45] 3D viewport, and Blender will display uh
+[00:24:48] another editor for me here.
+[00:24:52] Now, what if we need more divisions? Is
+[00:24:55] there a way to create more divisions?
+[00:24:57] Yes. If you right click on the border
+[00:25:00] between two existing divisions,
+[00:25:05] you'll see that it will display here the
+[00:25:07] area options. And
+[00:25:10] I can choose for instance here to go
+[00:25:11] with a vertical split, horizontal split,
+[00:25:14] or you can join up or down an existing
+[00:25:17] division, or you can swap areas. For
+[00:25:19] instance, if we choose here to go with a
+[00:25:22] vertical split, it will give us the
+[00:25:24] option to divide our screen like this,
+[00:25:29] or go with an horizontal split.
+[00:25:34] And you can keep splitting uh creating
+[00:25:37] divisions here on the user interface and
+[00:25:39] choose different editors.
+[00:25:41] You can go crazy here. Choose many
+[00:25:44] different types of editors.
+[00:25:49] Let's go with the Python console.
+[00:25:52] And you can divide your user interface
+[00:25:54] in any way that you want. Now, how can
+[00:25:57] we get back into that
+[00:26:01] layout from Blender? How can we remove
+[00:26:04] those divisions? Right click again and
+[00:26:07] choose join join right or join left. You
+[00:26:10] will see that an arrow will point to the
+[00:26:12] direction where an existing division
+[00:26:15] will expand.
+[00:26:16] For instance, this one here will join
+[00:26:19] right, so it will expand to the right.
+[00:26:21] Uh we can do the same here. Right click,
+[00:26:24] join up. It will expand the Python
+[00:26:27] console.
+[00:26:28] And you can do the same here. Right
+[00:26:31] click,
+[00:26:32] join right, right click, join down, and
+[00:26:36] it will keep expanding things, and we
+[00:26:38] are back to that uh
+[00:26:41] initial layout minus the timeline editor
+[00:26:44] that I just removed it from uh from
+[00:26:47] below here, from the bottom of our
+[00:26:48] screen.
+[00:26:50] Another way to manage divisions in the
+[00:26:52] user interface, if you place your cursor
+[00:26:56] on the corners
+[00:26:57] of a screen, you'll see that it will
+[00:26:59] turn into a cross.
+[00:27:01] And when you when you get into that
+[00:27:04] location and you click and drag your
+[00:27:08] mouse cursor
+[00:27:09] on an horizontal direction, it will
+[00:27:12] create a vertical split. It's the
+[00:27:15] opposite of the direction where you move
+[00:27:17] the mouse.
+[00:27:18] For instance, if I place my cursor here
+[00:27:20] and move it vertically, it will create
+[00:27:23] an horizontal division.
+[00:27:26] You can do the same thing to join areas.
+[00:27:29] So, I can click here
+[00:27:31] and drag my mouse up. You'll see an
+[00:27:33] arrow pointing to the join areas
+[00:27:35] direction.
+[00:27:37] And it will
+[00:27:39] manage you'll be able to manage your the
+[00:27:42] divisions on on your user interface like
+[00:27:45] that.
+[00:27:46] When you are satisfied and you think now
+[00:27:49] this is this is a layout that I can work
+[00:27:52] with, you can save
+[00:27:54] any of the changes that you made into
+[00:27:56] the Blender user interface by coming
+[00:27:58] here under the file, defaults, and
+[00:28:02] saving this file here with save startup
+[00:28:05] file. When you save this file, this is a
+[00:28:07] small Blender file that will be created
+[00:28:10] on your computer preferences
+[00:28:13] on your settings, and Blender will read
+[00:28:15] this file
+[00:28:17] whenever it opens for the
+[00:28:19] the next time or it creates a new
+[00:28:22] project. So, anything that you save
+[00:28:25] right now will be used to create a new
+[00:28:28] file, even 3D models. So, if you want to
+[00:28:31] create a template or something that you
+[00:28:33] always will be
+[00:28:34] looking
+[00:28:35] or something that will be always
+[00:28:38] used it on future project, you can save
+[00:28:41] this file here with save startup file.
+[00:28:44] And in case you regret your uh choices
+[00:28:47] and you want to reset everything to the
+[00:28:49] way Blender opened for the first time,
+[00:28:52] just choose here load factory settings
+[00:28:54] and Blender will erase this file and
+[00:28:57] load the default settings uh and get it
+[00:29:00] back to the way it was when you open it
+[00:29:03] uh it for the first time.

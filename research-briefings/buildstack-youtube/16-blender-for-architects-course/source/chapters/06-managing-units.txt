@@ -1,0 +1,156 @@
+# Managing Units  [00:44:30 - 00:51:29]
+[00:44:32] And what is the next step? Now that you
+[00:44:33] know how to do 3D navigation in Blender,
+[00:44:36] the next natural step is to learn how to
+[00:44:39] control units here in Blender because if
+[00:44:41] you are willing to use Blender for
+[00:44:42] architecture, units are a critical
+[00:44:45] factor.
+[00:44:46] So, where can we make changes and see
+[00:44:49] what are the units that Blender is
+[00:44:52] using?
+[00:44:53] First, when you take a look into the
+[00:44:55] properties editor or anywhere in the
+[00:44:58] Blender user interface, you will see
+[00:45:00] that Blender will always start using
+[00:45:03] meters. So, if you take a look here, for
+[00:45:05] instance, on locations,
+[00:45:08] you will see that it's using meters. We
+[00:45:11] can see there that it's showing 0 m for
+[00:45:15] X, Y, and Z.
+[00:45:17] This is important because this is the
+[00:45:20] default setting of Blender. So, if you
+[00:45:23] are
+[00:45:23] looking to use Blender
+[00:45:25] with
+[00:45:26] imperial units, you have to make changes
+[00:45:29] to the Blender settings to to adjust the
+[00:45:33] units to your
+[00:45:35] project settings.
+[00:45:37] Now, where can we control the units? If
+[00:45:39] you open here the scene panel or the
+[00:45:42] scene tab in the properties panel, let
+[00:45:45] me expand this so you can take a better
+[00:45:46] look.
+[00:45:48] If you open here the scene tab, you will
+[00:45:50] see that we have an option called units.
+[00:45:54] And here on units, you will see that
+[00:45:57] we can control the unit system,
+[00:46:00] the length.
+[00:46:03] For instance, if you want to change
+[00:46:05] between the metric and imperial system,
+[00:46:08] just change here from metric to
+[00:46:11] imperial.
+[00:46:13] And you can change the length from, for
+[00:46:15] instance, feet to inches.
+[00:46:18] Let me go back here to metric. You can
+[00:46:22] change between meters, centimeters,
+[00:46:25] millimeters.
+[00:46:28] Let's choose centimeters.
+[00:46:30] If I Let me remove those annotations
+[00:46:33] and, for instance, I just selected
+[00:46:36] centimeters as my units.
+[00:46:39] If I open my sidebar here, the 3D
+[00:46:42] viewport sidebar, by pressing the N key,
+[00:46:45] and going to the item here, you will see
+[00:46:48] that one of the fields here will display
+[00:46:50] the dimensions of selected objects. And
+[00:46:55] let me zoom in. You will see that
+[00:46:57] Blender is currently displaying
+[00:46:59] centimeters. When I change here from
+[00:47:02] centimeters to meters, it will change to
+[00:47:04] meters. If I change to millimeters,
+[00:47:08] it will display millimeters. The same
+[00:47:10] applies if I try, for instance, to
+[00:47:12] change here to the imperial system and
+[00:47:15] choose feet, it will it will display the
+[00:47:18] lengths in feet.
+[00:47:21] Now, many people using imperial units
+[00:47:25] for architectural design will look or
+[00:47:28] want to display lengths or distances
+[00:47:31] using two units. Instead of using a
+[00:47:34] fraction, you'll be displaying lengths,
+[00:47:36] for instance, using
+[00:47:38] 1 ft and 6 in.
+[00:47:41] Can Blender do that? Yes, you can use
+[00:47:44] this type of notation in Blender by
+[00:47:47] coming here and choosing imperial, and
+[00:47:49] you have to enable this option here
+[00:47:52] called separate units.
+[00:47:55] Once you do this, let me enable this so
+[00:47:57] you can take a look, you will see that
+[00:47:59] Blender will display
+[00:48:01] lengths using
+[00:48:05] feet and inches. This is not restricted
+[00:48:08] restricted to Imperial units. If you
+[00:48:12] select here for instance the metric
+[00:48:14] system and go for instance with
+[00:48:18] 2.5, it will display 2 m and 50 cm.
+[00:48:24] So, the secret, in case you are trying
+[00:48:27] to use Blender with the Imperial system,
+[00:48:29] is to enable here the separate units to
+[00:48:33] display lengths and distances using feet
+[00:48:36] and inches.
+[00:48:39] Now, one important setting here that you
+[00:48:42] will see, of course, I just explained to
+[00:48:44] you that this panel here, the item tab,
+[00:48:47] will display the dimension of any
+[00:48:49] selected object. And you can type here
+[00:48:53] the size of the object. Let me place the
+[00:48:56] cube here and I will zoom in so you can
+[00:48:59] see what I'm doing.
+[00:49:02] Now, for instance, if I select this cube
+[00:49:05] and I type here the length, let's say
+[00:49:09] let me disable here the
+[00:49:11] separate units. Let's say I will type
+[00:49:13] here three.
+[00:49:15] Since I'm using meters, Blender will
+[00:49:18] fill here the option or the
+[00:49:20] the distance with 3 m. But Blender is
+[00:49:23] clever. Even if you use a different
+[00:49:27] uh
+[00:49:28] suffix for your distance, Blender will
+[00:49:32] make the conversion. For instance, if I
+[00:49:34] type here
+[00:49:36] 250
+[00:49:37] cm for centimeters, Blender will make
+[00:49:41] the conversion and it will turn that
+[00:49:43] into meters. If I type here 6,000
+[00:49:48] mm,
+[00:49:50] it will type that it will convert that
+[00:49:53] to meters. The same applies for imperial
+[00:49:57] units. For instance, if I type here just
+[00:50:00] 9
+[00:50:02] ft for feet,
+[00:50:04] it will understand that I want to use 9
+[00:50:06] ft. If I go with
+[00:50:10] 24
+[00:50:11] in,
+[00:50:12] it will convert that to 2 ft.
+[00:50:15] So, you can type here the distance and
+[00:50:18] Blender will make the conversion and
+[00:50:21] make the adjustments for you to display
+[00:50:24] the unit with what you are actually
+[00:50:26] using based it on what you uh
+[00:50:30] have on a scene from the scene tab.
+[00:50:35] So, in summary, if you are trying to use
+[00:50:37] or if you want to use Blender with
+[00:50:40] metric system and using meters, you
+[00:50:43] don't really have to do anything.
+[00:50:44] Blender will start that way. If you want
+[00:50:47] anything else, you have to make this
+[00:50:50] change here with for instance, imperial
+[00:50:53] units, separate units, and going here
+[00:50:56] choosing between feet or inches.
+[00:50:59] And by the way, remember,
+[00:51:01] if you make these changes here on the
+[00:51:03] units panel,
+[00:51:05] uh unless you come here under the file,
+[00:51:09] defaults, save startup file,
+[00:51:13] you have to make this change or change
+[00:51:15] your units every single time you open
+[00:51:18] Blender. So, make this
+[00:51:20] uh
+[00:51:21] pick your units, and save the startup
+[00:51:24] file so you don't have to do this every
+[00:51:26] time you start a new project in Blender.

@@ -142,6 +142,13 @@
 4. A grid is a scaffold, not a cage: 4ft x 8ft material module + scale ladder expose bad moves cheaply; break the grid deliberately
 5. Plan truth requires section: test tall spaces and bulk with crude massing; loop circular: sketch -> block digitally -> print -> sketch over
 
+**From 16 — Blender for architects:**
+1. Extrude Manifold + withheld faces = boolean-free openings: cheap, robust, agent-reproducible via Blender MCP servers
+2. Ctrl+A Apply Scale is an invariant, not a tip: edit-mode measurements read raw mesh and silently lie until applied — enforce as scripted check
+3. Esc mid-extrude leaves ghost geometry: the move cancels but the duplicate stays — undo instantly or Merge by Distance
+4. Blender is not parametric: F9 covers only the last operation — exact input first time or delete and recreate
+5. Version-pinning is fleet doctrine: Python API breaks addons between minor versions (Line Art broke 5.1, fixed 5.2; Collada dead 5.0+) — keep versions side by side. Freeform vs BIM: this course is the massing companion to video 05's semantic modeling
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -165,6 +172,7 @@
 | 13 | 454,835 |
 | 14 | 414,624 |
 | 15 | 1,741,554 |
+| 16 | 5,853,982 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

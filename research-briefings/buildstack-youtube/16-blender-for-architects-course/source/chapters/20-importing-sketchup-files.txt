@@ -1,0 +1,309 @@
+# Importing SketchUp Files  [02:50:36 - 03:05:02]
+[02:50:39] Let's begin lesson six, which will be
+[02:50:42] the last lesson from our introduction to
+[02:50:45] Blender for Architects. And I want to
+[02:50:47] begin this last lesson by covering how
+[02:50:51] to bring external data to Blender. And
+[02:50:54] one of the most popular file formats,
+[02:50:56] the one that I I get asked the most, is
+[02:51:01] SKP or the SketchUp file format. How can
+[02:51:04] you bring SketchUp files to Blender?
+[02:51:08] Due to many reasons. First, of course,
+[02:51:10] people have a large backlog of uh
+[02:51:13] projects, furniture models that they are
+[02:51:16] currently using in SketchUp and they
+[02:51:18] would like to bring to Blender.
+[02:51:21] And second is the 3D Warehouse. Uh
+[02:51:24] SketchUp is quite popular not only
+[02:51:25] because it has a really user-friendly
+[02:51:29] interface and it's
+[02:51:31] it's easy to model there,
+[02:51:33] but you have the 3D Warehouse with with
+[02:51:35] a massive uh library of uh furniture uh
+[02:51:40] furniture models, scenes,
+[02:51:43] and assets that you can easily bring
+[02:51:45] into a scene.
+[02:51:46] However,
+[02:51:48] uh you have to use them in SketchUp. Is
+[02:51:50] there a solution? Is there a way to
+[02:51:52] bring that uh here to Blender? Yes, we
+[02:51:55] have two ways to bring this type of file
+[02:51:58] to Blender.
+[02:51:59] First one, uh if you have if you still
+[02:52:02] have access to SketchUp Pro, you can
+[02:52:05] export your models there in SketchUp
+[02:52:09] using the OBJ
+[02:52:11] format. This format here, OBJ.
+[02:52:17] Or if you can export as an FBX, it will
+[02:52:20] also work. Blender can natively import
+[02:52:25] either either format.
+[02:52:28] For instance, let me show you here. If
+[02:52:30] you go to the file,
+[02:52:32] import,
+[02:52:34] you will see here that we have
+[02:52:37] OBJ,
+[02:52:38] and you also have FBX. FBX and OBJ, they
+[02:52:43] are universal of formats that you can
+[02:52:45] use to bring data, for instance, from
+[02:52:47] SketchUp, from 3ds Max, from AutoCAD,
+[02:52:51] from Rhinoceros.
+[02:52:53] Uh you can use uh them to move 3D data
+[02:52:57] around. But, what if you don't have
+[02:53:00] access to SketchUp, or if you just want
+[02:53:03] to visit the 3D the 3D Warehouse, find a
+[02:53:06] furniture model, and insert that here
+[02:53:09] into your Blender project? What is the
+[02:53:12] procedure?
+[02:53:13] In that case,
+[02:53:15] you will have to use either the SketchUp
+[02:53:18] file format, if that's the only option,
+[02:53:20] or you'll be using the USD file format,
+[02:53:24] if that uh that asset is available from
+[02:53:28] the 3D Warehouse. Let me show you here
+[02:53:32] what is the procedure.
+[02:53:34] Uh let's imagine, for instance, that you
+[02:53:36] have an old project. Let me explain
+[02:53:38] first the SKP, the SketchUp file format.
+[02:53:41] Let's imagine that you have an old
+[02:53:44] project that you developed uh in
+[02:53:46] SketchUp, and you want to try to render
+[02:53:50] that in Blender. So, you don't have
+[02:53:52] access to SketchUp anymore, and you will
+[02:53:55] be only saving that in the SketchUp file
+[02:53:58] format.
+[02:53:59] In that case, you will need to use an
+[02:54:02] add-on, a free add-on. It's this add-on
+[02:54:04] right here. Remember when I mentioned uh
+[02:54:07] back in the first lessons that you have
+[02:54:09] add-ons in Blender, and until this
+[02:54:11] point, we only used add-ons from the
+[02:54:14] Blender
+[02:54:15] extensions repository, and the process
+[02:54:18] to install them was using the edit
+[02:54:21] preferences,
+[02:54:22] and the get extensions. Just type the
+[02:54:25] add-on here, the name, and you can click
+[02:54:28] install and it will be installed online
+[02:54:32] from the Blender Foundation. This is the
+[02:54:34] first add-on that we'll be using here
+[02:54:36] that is not part of the Blender
+[02:54:38] Extensions repository. Let me bring the
+[02:54:42] page here that you will have to visit.
+[02:54:45] It's this one right here.
+[02:54:49] The SketchUp Importer from the Red Halo
+[02:54:53] Studio. This is not an architectural
+[02:54:56] studio. This Red Halo Studio, it's a
+[02:54:58] gaming studio, but they keep modeling
+[02:55:02] their scenes, their assets in SketchUp,
+[02:55:04] and they
+[02:55:06] want to bring them to Blender to add
+[02:55:08] textures, animation. So, they have this
+[02:55:10] really useful free add-on. And it's on
+[02:55:14] GitHub. It's free. And you And to
+[02:55:17] download this add-on, you'll be using
+[02:55:19] this link right here. I will leave this
+[02:55:22] address in the comments in the
+[02:55:26] in the video description in case you
+[02:55:28] want to visit that this address directly
+[02:55:31] to download this SketchUp Importer.
+[02:55:35] It's a zip file.
+[02:55:36] And once you download this zip file,
+[02:55:40] you will have to use here the edit
+[02:55:43] preferences,
+[02:55:44] either get extensions or add-ons. Click
+[02:55:48] on this arrow here, and you will see
+[02:55:50] this option, install from disk. Just
+[02:55:54] locate your zip file and install it into
+[02:55:57] Blender.
+[02:55:59] Keep in mind that this add-on, sometimes
+[02:56:02] it stop it stops working. Why? Because
+[02:56:06] it depends on the current state of the
+[02:56:09] Blender API, the Python API.
+[02:56:12] So, for instance, we are right now in
+[02:56:14] Blender 5.1. When we go to Blender 5.2,
+[02:56:19] it might stop working. So,
+[02:56:22] you might need to wait to
+[02:56:24] uh update Blender to to version 5.2 if
+[02:56:28] this is really important to you, or you
+[02:56:30] can keep using Blender 5.1 just to
+[02:56:32] import your SketchUp files, save with
+[02:56:35] the Blender native file format, and open
+[02:56:38] that into Blender 5.2. Remember when I
+[02:56:41] said that it's quite useful to have
+[02:56:43] access to old versions of Blender? This
+[02:56:45] is one of the reasons. You always have
+[02:56:48] access to
+[02:56:49] working
+[02:56:51] add-ons that are useful, in this case,
+[02:56:53] to bring SketchUp files.
+[02:56:56] I already have this add-on installed.
+[02:56:59] Let me scroll it down here. You will see
+[02:57:01] that I have here the SketchUp importer.
+[02:57:04] I will just enable the add-on.
+[02:57:09] And since I have it enabled,
+[02:57:12] if I go to the file, import, you will
+[02:57:14] see that I now have an option here to
+[02:57:16] export to import SketchUp files. So,
+[02:57:19] let's try to get one asset from the 3D
+[02:57:24] Warehouse. I want to bring like a
+[02:57:26] furniture model.
+[02:57:28] So, let me bring here
+[02:57:30] the 3D Warehouse.
+[02:57:34] Let me bring it here. I already have a
+[02:57:36] selection of furniture models that I can
+[02:57:39] include in our design.
+[02:57:42] So, let's try this lounge chair here.
+[02:57:46] If you open it, you will see that
+[02:57:49] here in the download section, you can
+[02:57:51] get this as an as as an SketchUp file or
+[02:57:55] as an USDZ
+[02:57:58] file or as a Collada file.
+[02:58:00] Blender do not support Collada files
+[02:58:02] anymore. The support for this type this
+[02:58:05] file format was removed back in Blender
+[02:58:08] 5. So, if you want to import Collada
+[02:58:11] files, you have to use Blender
+[02:58:13] 4.5, which is the last version
+[02:58:16] uh supporting this file format. Now,
+[02:58:18] let's try with SketchUp uh a SketchUp
+[02:58:22] file.
+[02:58:23] Let me click here to download.
+[02:58:26] And I just downloaded this SketchUp
+[02:58:29] file, and I will go back to Blender, and
+[02:58:31] I will try to import that. So, let me
+[02:58:34] let me move this out.
+[02:58:37] And I will go to the file, import,
+[02:58:41] SketchUp.
+[02:58:45] And as you see here, I have the SketchUp
+[02:58:47] file.
+[02:58:48] I'm already at the folder that I used to
+[02:58:51] download the asset. I will hit import
+[02:58:55] and wait.
+[02:58:57] Depending on the file size, it might
+[02:58:59] take some time. This is just
+[02:59:02] uh a furniture piece, so it will be
+[02:59:04] quite fast. You will see here that you
+[02:59:07] will get new objects, new collections
+[02:59:11] from the SKP imported data.
+[02:59:15] And this is the object. Now, now let's
+[02:59:17] try to locate our chair. It's right
+[02:59:19] there. It's inside
+[02:59:21] our
+[02:59:23] scene here. Let me try to select
+[02:59:26] everything from
+[02:59:36] Let me try to move it. I will have to
+[02:59:39] select these objects here in
+[02:59:43] wireframe mode.
+[02:59:46] Press and hold the shift key to remove
+[02:59:49] our
+[02:59:50] wall and floor slab.
+[02:59:58] Let me try a more drastic approach. I
+[03:00:01] will select the walls
+[03:00:03] and the floor slab. Let's go to the
+[03:00:05] select invert, so we can grab our
+[03:00:09] objects here. I guess we have
+[03:00:11] everything. Let me move it out.
+[03:00:14] G
+[03:00:15] X
+[03:00:20] And with all of these objects, you will
+[03:00:22] see that we have a name T. Let me see if
+[03:00:24] we need this empty. No, let me press X,
+[03:00:27] delete. And to make it easy to select
+[03:00:31] these objects here, I will
+[03:00:33] make a box selection.
+[03:00:35] Press the M key and I will create a new
+[03:00:38] collection
+[03:00:39] for this chair. Let me call this
+[03:00:41] collection chair.
+[03:00:45] And you will see that we have the
+[03:00:47] objects forming this
+[03:00:49] chair now as a separate collection here.
+[03:00:52] And the easiest way to select this
+[03:00:56] chair, if you don't want to invert your
+[03:00:59] selection anymore, is to grab just one
+[03:01:01] object from the collection, press shift
+[03:01:04] G
+[03:01:05] and select group. It will select the
+[03:01:07] collection and Blender will grab
+[03:01:09] everything. Now you can easily move this
+[03:01:14] to the interior here. G Y and
+[03:01:18] G X. Let me
+[03:01:20] rotate this.
+[03:01:24] G
+[03:01:26] Y G X
+[03:01:30] Let me set this to front view.
+[03:01:33] And it's just touching our
+[03:01:38] slab here.
+[03:01:40] And the scale seems to be correct.
+[03:01:43] Which is one of the uh
+[03:01:45] hardest things to get right here because
+[03:01:48] I don't really have any idea how this
+[03:01:50] model was created. So, we just brought
+[03:01:54] this uh furniture model here from the 3D
+[03:01:57] Warehouse.
+[03:01:58] Another option
+[03:02:00] is to use the S uh the USDZ file format.
+[03:02:04] So, let let me bring back here our model
+[03:02:07] and I will choose here download USDZ.
+[03:02:14] And I will try to import with this file
+[03:02:17] format. This is one option if you have
+[03:02:20] access to the 3D Warehouse and the asset
+[03:02:23] that you want to use
+[03:02:24] offers this USDZ, Blender can work with
+[03:02:27] USDZ as well.
+[03:02:29] The SketchUp file format it's useful for
+[03:02:32] instance for a models that you are that
+[03:02:35] you have
+[03:02:36] already created for assets that are not
+[03:02:39] in the 3D Warehouse and do not offer
+[03:02:41] support for USDZ.
+[03:02:44] To import USDZ, you have to go to the
+[03:02:46] file
+[03:02:47] import
+[03:02:49] and you will choose this option here.
+[03:02:52] Universal scene description USD
+[03:02:55] and the asterisk here you can replace
+[03:02:58] with D with Z. This file format has many
+[03:03:01] different extensions. One of them is the
+[03:03:03] Z which is the
+[03:03:05] which is just a zip file with everything
+[03:03:08] that you need for this particular asset.
+[03:03:11] So let me
+[03:03:12] choose this option.
+[03:03:16] And let me zoom out. I already have the
+[03:03:19] USDZ file here.
+[03:03:22] So let me select it.
+[03:03:25] Import USD.
+[03:03:27] And you will see the same model
+[03:03:30] appearing here.
+[03:03:32] Let me move it to the side G Y or G X.
+[03:03:40] And you will see that
+[03:03:42] we will have the model.
+[03:03:44] They look really similar.
+[03:03:48] I can select everything as I did with
+[03:03:51] the SketchUp file.
+[03:03:54] Press the M key, new collection.
+[03:04:00] Chair two.
+[03:04:02] And we have two
+[03:04:06] collections
+[03:04:07] with the same
+[03:04:09] 3D asset. Now, we would just learned how
+[03:04:12] to bring
+[03:04:13] 3D assets from the 3D Warehouse.
+[03:04:18] First, using a free add-on for Blender.
+[03:04:21] The first external free add-on that we
+[03:04:23] used. Uh this one it's quite useful.
+[03:04:26] It's really really popular. Anyone
+[03:04:28] trying to migrate from SketchUp to
+[03:04:29] Blender will uh use this a lot to bring
+[03:04:32] their files here to Blender and start uh
+[03:04:35] rendering them with Cycles, adding
+[03:04:37] materials, and doing things here in
+[03:04:40] Blender that you can't really do in
+[03:04:42] SketchUp. And second, if you are
+[03:04:44] developing a project in Blender, you can
+[03:04:47] use uh assets from the 3D Warehouse like
+[03:04:51] this one here with a furniture assets
+[03:04:53] with a furniture models to uh
+[03:04:56] give a sense of scale and create an
+[03:04:59] interior visualization of your design.

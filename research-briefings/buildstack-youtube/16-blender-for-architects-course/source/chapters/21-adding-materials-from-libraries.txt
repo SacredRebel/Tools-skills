@@ -1,0 +1,233 @@
+# Adding Materials from Libraries  [03:05:02 - 03:16:11]
+[03:05:05] And for this section, we'll be adding
+[03:05:06] materials and textures to this project.
+[03:05:10] We already have walls, we have the floor
+[03:05:13] here. We even added some assets. Let me
+[03:05:17] remove this here. And we can begin by
+[03:05:21] importing
+[03:05:22] a material pack that we'll be adding to
+[03:05:25] the
+[03:05:26] to the to the floor to the floor's lab.
+[03:05:29] And the best place one of the best
+[03:05:31] places to get these types of packs is
+[03:05:35] website here.
+[03:05:37] I will leave a link in the description
+[03:05:39] in case you want to go straight there
+[03:05:42] with no need to type Ambient CG, but
+[03:05:45] it's quite easy. Now, as you can see
+[03:05:47] here, we have more than 2,800
+[03:05:51] assets. And if you just want to locate
+[03:05:54] something quick, you can type here
+[03:05:57] something like floor.
+[03:05:59] Let's search this. By the way, with
+[03:06:01] Ambient CG, you have access to not only
+[03:06:03] materials, but you also can get
+[03:06:07] uh HDR maps, which are great for
+[03:06:09] lightning. So, let's get this wood floor
+[03:06:12] here.
+[03:06:13] And one thing that I want to highlight
+[03:06:15] about Ambient CG Ambient CG, which is
+[03:06:18] great about this uh library, is that you
+[03:06:21] can get USDZ compatible materials.
+[03:06:27] What does that mean? It means you can
+[03:06:30] download the zip files here. You can see
+[03:06:32] that we get zip files.
+[03:06:35] And once you get the zip file, you can
+[03:06:37] rename the zip files to USDZ. And once
+[03:06:40] you rename to USDZ, you can easily apply
+[03:06:44] uh those uh materials to Blender with no
+[03:06:47] need to build the entire uh material set
+[03:06:50] in the shader editor. So, let me show
+[03:06:52] you step by step what you have to do.
+[03:06:55] I will download this version here, this
+[03:06:57] 2K JPEG.
+[03:07:00] And as you can see here, this is uh
+[03:07:03] really small map, 16 MB. If you are
+[03:07:07] trying to or if you plan to go into
+[03:07:08] production, or if you want to create a
+[03:07:12] high resolution, a high-quality uh
+[03:07:14] render image from this project, I advise
+[03:07:17] you to go with either a 4K or maybe 8K.
+[03:07:22] Uh notice that it will add a lot of data
+[03:07:26] to your to your to your project file.
+[03:07:29] So, keep that in mind if you are if you
+[03:07:32] plan to render this with a GPU.
+[03:07:35] Now, I will click here uh to download
+[03:07:37] the 2K JPEG.
+[03:07:41] And it will offer me to get
+[03:07:45] a zip file. No problem. Go there and
+[03:07:48] save your file.
+[03:07:50] Let me open
+[03:07:52] that folder.
+[03:07:56] And as you can see, I already have here
+[03:08:00] the zip file and a USDZ. So, how do I
+[03:08:04] get a USDZ? It's easy. Just press F2 and
+[03:08:09] rename this asset here to USDZ.
+[03:08:13] And that's easy.
+[03:08:15] Let me set this to something like B.
+[03:08:18] Windows will give me a warning.
+[03:08:21] I will say yes, and there we have it.
+[03:08:24] This is how you convert a zip file
+[03:08:28] to USDZ. Now, the question is how can we
+[03:08:31] bring that to Blender? The process is
+[03:08:33] quite easy. Let's go back to Blender.
+[03:08:36] And uh to get this here in Blender, go
+[03:08:40] to the file,
+[03:08:41] import, and choose Universal Scene
+[03:08:44] Description.
+[03:08:48] If I choose this option,
+[03:08:51] and open that folder, we'll see that I
+[03:08:53] have It's the same file, just another
+[03:08:55] version.
+[03:08:56] Uh you will see that we have the USDZ
+[03:08:59] version here. How can I bring this to
+[03:09:02] Blender? Just select the file,
+[03:09:04] and choose here import USD. But, there
+[03:09:08] is something that you need to do if you
+[03:09:10] want to get the materials here in
+[03:09:13] Blender. Uh if you scroll down here
+[03:09:15] under the options, you will see that we
+[03:09:18] have a section called materials.
+[03:09:21] And in this section, you will see that
+[03:09:23] one option is disabled by default, which
+[03:09:27] is import all materials. You need to
+[03:09:30] mark that uh because if you don't do
+[03:09:34] this, Blender will not import the
+[03:09:36] materials from this file. Remember, this
+[03:09:39] is not a 3D model. Uh it won't import
+[03:09:41] anything unless you select here the
+[03:09:44] import all materials. So, we are getting
+[03:09:46] the materials only.
+[03:09:49] If I hit here the import USD,
+[03:09:53] apparently, no error appeared, nothing
+[03:09:57] no a warning, so something happens.
+[03:10:01] Do Did we get the material? Let's check.
+[03:10:06] If you select anything here like the
+[03:10:08] floor
+[03:10:09] object and open the material editor,
+[03:10:13] if you click here,
+[03:10:15] it will expand the material list.
+[03:10:18] And one of the objects you can see here,
+[03:10:20] we have the floor plan.
+[03:10:23] And we have the fake user, this F
+[03:10:25] letter here means we have the fake user
+[03:10:28] enabled. So, before we apply that to the
+[03:10:30] floor, let's do some clean up here
+[03:10:32] first.
+[03:10:34] I will select
+[03:10:37] the top faces here from my
+[03:10:39] floor, and I will create
+[03:10:42] just the top faces. The bottom I'm not
+[03:10:45] selecting.
+[03:10:47] Press the P key
+[03:10:49] and choose selection.
+[03:10:52] Let's rename everything now. I will
+[03:10:54] select this object here, press F2, and
+[03:10:57] call call it walls.
+[03:11:00] This object here, F2, will be
+[03:11:04] floor.
+[03:11:07] And I will select this bottom object
+[03:11:10] here, F2. This will be the floor
+[03:11:14] slab.
+[03:11:19] And this top face, let's apply
+[03:11:22] First, let's apply a white a plain white
+[03:11:25] material to the walls. Create uh
+[03:11:28] select here new,
+[03:11:31] and you'll see that we have a new
+[03:11:32] material here. Just select white,
+[03:11:35] and that's it. You have now a white
+[03:11:37] material applied to the walls. If you
+[03:11:40] want to check if uh your material is
+[03:11:43] correct, you can use here the material
+[03:11:45] preview.
+[03:11:48] Select this top face and we will select
+[03:11:51] here from our material list the wood
+[03:11:54] floor.
+[03:11:57] Apparently, it worked, but we need to do
+[03:12:00] some cleaning here to display our wood
+[03:12:04] floor. First, you can rename you can
+[03:12:06] easily rename
+[03:12:08] your material name by just selecting
+[03:12:11] here
+[03:12:12] this additional
+[03:12:14] letters. Let me erase everything. Press
+[03:12:17] enter.
+[03:12:19] And now, what do we have to do to fix
+[03:12:22] the display of this material? Let's open
+[03:12:25] the shader editor. I will create a new
+[03:12:27] division here.
+[03:12:28] Let's go to the shader editor.
+[03:12:31] And you will see that
+[03:12:33] importing that material will create the
+[03:12:35] nodes here that we need to display
+[03:12:38] this material. But, there is a problem.
+[03:12:41] You will see that this node here
+[03:12:46] call UV map is displaying an error. Just
+[03:12:50] erase. Press this X button here.
+[03:12:54] And click here again.
+[03:12:56] And choose UV map from the list. This
+[03:12:59] will fix the problem. But, we are still
+[03:13:03] nothing uh
+[03:13:05] the material it's not uh showing up
+[03:13:08] there yet.
+[03:13:12] And to fix this, we need to add a few
+[03:13:15] additional nodes. So, to make it easier
+[03:13:18] for you to see what I'm about to do, I
+[03:13:20] will expand the shader editor. And to
+[03:13:24] expand an editor, you can press control
+[03:13:26] space. And when you when you hit control
+[03:13:30] space, you will expand one
+[03:13:33] individual editor. You can press control
+[03:13:36] space again to minimize that.
+[03:13:39] Remember you uh you uh you want to press
+[03:13:41] this key when you have your
+[03:13:44] uh cursor uh above the editor as the
+[03:13:47] active editor. So, let's
+[03:13:50] go back here. I will erase this map.
+[03:13:54] And I will press shift A and I will add
+[03:13:57] here
+[03:13:59] one new node called texture coordinate.
+[03:14:03] Control shift A.
+[03:14:05] Let's go to
+[03:14:07] utilities, vector,
+[03:14:09] mapping.
+[03:14:12] And I will connect here. Just click and
+[03:14:14] drag
+[03:14:15] from the generated to vector.
+[03:14:19] And I will connect this vector here to
+[03:14:22] the vector.
+[03:14:24] Let me connect it here.
+[03:14:27] This one here.
+[03:14:28] And this one here.
+[03:14:32] And if I press control space again, you
+[03:14:35] will see that we can now see our
+[03:14:38] texture.
+[03:14:40] And you can control your scale
+[03:14:42] by changing the tiling size here. Let's
+[03:14:45] uh let's change this to 0.5 0.5. It will
+[03:14:50] increase the size, but we actually need
+[03:14:52] it to be smaller. So, let's go with
+[03:14:55] three.
+[03:14:57] And if you want, you can add a rotation.
+[03:14:59] Let's add few uh 45°.
+[03:15:02] as our rotation here
+[03:15:05] on the mapping.
+[03:15:10] And now we have
+[03:15:15] our material.
+[03:15:22] So, this is an easy way to add materials
+[03:15:25] in Blender. And by the way, in case you
+[03:15:27] want to reapply a material, just add a a
+[03:15:30] object and you can select the same
+[03:15:33] material here from the list. All of
+[03:15:35] these materials here that are showing up
+[03:15:37] in Blender, they came from the SketchUp
+[03:15:41] model that we use it. So, we can select
+[03:15:44] for instance the wood floor here again
+[03:15:47] and it will apply
+[03:15:48] the wood floor
+[03:15:51] to this cube or any other plane. Uh it's
+[03:15:54] showing up as this stretch here because
+[03:15:57] it's using a flat mapping right here. If
+[03:16:02] you change to box,
+[03:16:04] it will show it will change the mapping
+[03:16:07] of this object.

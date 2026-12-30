@@ -1,0 +1,267 @@
+# Download Blender  [00:03:47 - 00:14:58]
+[00:03:50] >> begin lesson one. You already know, you
+[00:03:53] took an overview of the course. You know
+[00:03:55] the sequence and we can start from the
+[00:03:57] very first step that you need to do
+[00:04:00] in order to get started with Blender for
+[00:04:02] architecture. And I'm assuming you are a
+[00:04:05] complete beginner. You don't even have
+[00:04:07] ever downloaded Blender before. So, the
+[00:04:10] first thing that you need to do is, of
+[00:04:12] course, downloading Blender. And the
+[00:04:15] best place to do this is on the Blender
+[00:04:19] Foundation website. This is the site
+[00:04:21] here.
+[00:04:22] blender.org
+[00:04:24] And to get Blender, this is the best
+[00:04:26] place. You will find all of the official
+[00:04:28] releases from Blender here on the
+[00:04:30] Blender Foundation website, blender.org.
+[00:04:33] I will leave a link in the description
+[00:04:34] in case you just want to click and go
+[00:04:37] there to download Blender.
+[00:04:39] You might be asking yourself, is there a
+[00:04:42] secret to download Blender?
+[00:04:45] Do we
+[00:04:46] Do I need to know anything about Blender
+[00:04:49] or a a trick to get Blender? Not really.
+[00:04:52] It's quite straightforward
+[00:04:54] to download Blender. But, I want to give
+[00:04:56] you an overview and a tour of the
+[00:04:58] Blender Foundation website and the
+[00:05:00] places where you can get not only
+[00:05:01] Blender, but different versions of
+[00:05:04] Blender.
+[00:05:05] So, when you visit when you first open
+[00:05:08] the website, you will see that Blender
+[00:05:10] will display here or the Blender
+[00:05:11] Foundation website will display you two
+[00:05:13] locations where you can get Blender.
+[00:05:15] First, you will see here a banner with
+[00:05:18] the latest version of Blender.
+[00:05:21] Right now, it's version 5.1. Fun fact,
+[00:05:25] not sure if you are aware, but Blender
+[00:05:27] receives an update every four months.
+[00:05:31] Yeah, it's crazy. Every four months
+[00:05:34] Blender receives a new version. So,
+[00:05:36] Blender 5.1
+[00:05:38] came out by the end of March.
+[00:05:41] Around June or July, we'll be getting
+[00:05:44] Blender 5.2.
+[00:05:47] And another place you will see that you
+[00:05:50] have a download button here to get
+[00:05:52] Blender and you can also get Blender
+[00:05:54] from here.
+[00:05:55] In the top menu, you will see a download
+[00:05:58] section. They will both take you here to
+[00:06:00] this screen.
+[00:06:02] In this screen, you will see that the
+[00:06:04] website will identify what is your
+[00:06:07] operating system
+[00:06:09] and it will offer you an option to
+[00:06:11] download. It's offering me here to
+[00:06:14] download the Blender installer.
+[00:06:17] And I'll be using Blender 5.1.1, which
+[00:06:20] is the latest version.
+[00:06:22] Now, if you just want to get Blender,
+[00:06:24] you don't really want to do anything
+[00:06:26] else, just click on this button, it will
+[00:06:28] start the download. But if you want to
+[00:06:30] explore more options
+[00:06:34] from the website, you can expand this
+[00:06:36] button here and you will see a lot more
+[00:06:39] options. For instance, you have an
+[00:06:41] option here to get the installer. This
+[00:06:43] is the same
+[00:06:44] installer that it was offering me
+[00:06:46] before.
+[00:06:47] And we have another alternative here to
+[00:06:50] download Blender, which is Windows
+[00:06:52] portable. What is a portable software?
+[00:06:55] This is a version of Blender that do not
+[00:06:58] require an installation process. For
+[00:07:00] instance, let's say you are a student
+[00:07:03] and you are using your
+[00:07:06] one computer from your from your school,
+[00:07:10] university, where your user do not have
+[00:07:13] permission to install software. If you
+[00:07:16] use a portable version, you just need to
+[00:07:18] extract the content and it will run
+[00:07:21] Blender with no need to install
+[00:07:23] anything.
+[00:07:24] Which is great. You can also run Blender
+[00:07:27] from a flash drive, from a portable hard
+[00:07:29] drive. It will work with no need to do
+[00:07:33] any kind of installation.
+[00:07:35] Another option is to get it from the
+[00:07:37] Microsoft Store. You will have options
+[00:07:39] here to get Blender with an arm version.
+[00:07:43] Both an installer and a portable version
+[00:07:46] for Mac silicon for for Apple silicon
+[00:07:48] for Mac OS. You have an option for to
+[00:07:51] download of course for Linux. You can
+[00:07:53] get Blender from Steam and in case you
+[00:07:56] want to dig into the Blender source
+[00:07:58] code, you can download it from here.
+[00:08:01] It's quite small
+[00:08:03] 86 megabytes
+[00:08:05] for the source code. One quick note here
+[00:08:08] in case you decided to get Blender from
+[00:08:11] either the Microsoft store or Steam,
+[00:08:14] you will probably get another version of
+[00:08:17] Blender. They will eventually catch up
+[00:08:19] with the with the version offered by the
+[00:08:22] Blender Foundation website, but in many
+[00:08:24] cases they will be a few weeks behind on
+[00:08:28] releases here
+[00:08:29] from the Blender Foundation website.
+[00:08:33] Besides getting Blender from here, if
+[00:08:36] you scroll down in this page, you will
+[00:08:38] see that we have an option here called
+[00:08:40] Blender experimental. If you click
+[00:08:42] there, you will see that we already have
+[00:08:45] an option to download the next release
+[00:08:49] from Blender, which is Blender 5.2 5.2
+[00:08:52] in alpha.
+[00:08:54] So, if you want to get Blender in alpha
+[00:08:57] Blender 5.2, you can already get it from
+[00:08:59] here. But, if you are a beginner, if you
+[00:09:02] are still learning how to get started
+[00:09:04] with Blender,
+[00:09:05] I do not recommend you to use an alpha
+[00:09:08] version. If even if you are an
+[00:09:10] experienced user, unless you know what
+[00:09:13] you are doing, an alpha version it
+[00:09:16] usually has features that they are not
+[00:09:19] still unfinished. They are unstable. And
+[00:09:23] unless you are willing to test them and
+[00:09:25] report bugs, stay away from an alpha
+[00:09:28] version. By the way, when
+[00:09:30] when we are close to the release of
+[00:09:32] Blender 5.2, the beta
+[00:09:34] will appear on this page in case you
+[00:09:36] want to try that before everyone else
+[00:09:40] before the stable release is available
+[00:09:43] for for the general public.
+[00:09:46] If we go back,
+[00:09:49] I
+[00:09:50] I also want to explore here the Blender
+[00:09:53] LTS. You have this icon here.
+[00:09:57] This link pointing to the LTS versions.
+[00:10:01] What is that? If you open this page,
+[00:10:05] you will see that it will display
+[00:10:07] version of versions of Blender with
+[00:10:10] long-term support. That's what
+[00:10:12] LTS stands for.
+[00:10:15] Those These are versions of Blender that
+[00:10:17] you can adopt and start using for
+[00:10:20] instance on your company, on your
+[00:10:22] business, and the Blender Foundation
+[00:10:24] will keep them up-to-date with security
+[00:10:27] patches and bug fixes for a longer
+[00:10:31] period. For instance, if you are not
+[00:10:33] willing to update to the latest
+[00:10:35] versions,
+[00:10:37] to the most up-to-date version of
+[00:10:38] Blender
+[00:10:39] for any
+[00:10:41] every 4 months, you can start using just
+[00:10:44] an LTS version and you will be good to
+[00:10:46] go. For instance, Blender 5 4.5, it will
+[00:10:51] be supported the LTS version will be
+[00:10:53] supported until July of next year, as
+[00:10:57] you can see here.
+[00:10:58] Another interesting, let me go back.
+[00:11:01] You will see that we have another link
+[00:11:04] here called previous versions. This one
+[00:11:06] here is really really useful, so pay
+[00:11:09] close attention. What can you get with
+[00:11:12] this previous versions?
+[00:11:14] You have an option to get a list with
+[00:11:17] every single Blender version released
+[00:11:21] all the way to Blender 1.0.
+[00:11:24] If you click here on this download any
+[00:11:27] Blender version, it will open this page
+[00:11:30] here with lots of folders, and if you
+[00:11:32] start to scroll down, you will see that
+[00:11:36] you will have Blender versions up to
+[00:11:38] Blender 1.0. If you open this page here,
+[00:11:42] you will see that you will get
+[00:11:44] the install files for Blender 1.0.
+[00:11:48] And if I'm not mistaken, the latest or
+[00:11:52] the most the oldest version of Blender
+[00:11:54] that you can run on Windows 10, Windows
+[00:11:56] 11 or
+[00:11:58] a modern
+[00:11:59] uh
+[00:12:00] version of an operating system that if
+[00:12:02] you want to try that,
+[00:12:04] it's Blender 1.8.
+[00:12:06] You can get it from here and it will run
+[00:12:09] on Windows 10, Windows 11. In case you
+[00:12:12] want to try that, just be prepared to
+[00:12:14] take a big scare on the user interface
+[00:12:17] because it was really really different.
+[00:12:20] Fun fact, this this here was the first
+[00:12:23] version.
+[00:12:25] This here was the version that I started
+[00:12:27] to use Blender back in 2005, Blender
+[00:12:31] 2.35.
+[00:12:34] So, why is this important? Why do you
+[00:12:38] want to keep this as as an option when
+[00:12:41] you start using Blender? Because Blender
+[00:12:43] is not immune to bugs or things breaking
+[00:12:47] down. For instance,
+[00:12:49] there is a feature right now in Blender
+[00:12:51] 5.1 to create a line arc to render for
+[00:12:54] instance vector files that do not work
+[00:12:57] with Blender 5.1. The feature is there,
+[00:13:00] the tools are there, but it doesn't
+[00:13:01] work. If you want to use this feature,
+[00:13:04] you have to roll back to Blender 5.0.
+[00:13:06] That's why you need
+[00:13:08] uh an easy way to get older versions of
+[00:13:11] Blender and this is one of the best
+[00:13:13] options. For instance, if you just need
+[00:13:15] Blender 5.0, just click on the link
+[00:13:17] here.
+[00:13:19] It will open a list of files that you
+[00:13:21] can download from uh from this location
+[00:13:25] to get uh the Blender version that you
+[00:13:27] need for your project.
+[00:13:30] So, if you don't really need anything
+[00:13:33] else from here, you can just go straight
+[00:13:36] to the to the download section, click
+[00:13:38] here, download Blender, and start
+[00:13:40] downloading the software.
+[00:13:42] Install, follow the prompts, and by the
+[00:13:45] way, just one quick
+[00:13:47] mention here because a lot of people get
+[00:13:49] confused about this. Blender is 100%
+[00:13:53] free and open source. You don't have to
+[00:13:55] pay anything to get started with
+[00:13:57] Blender.
+[00:13:58] To start using Blender.
+[00:14:00] Unlike other tools that we use in
+[00:14:02] architecture, for instance, if you have
+[00:14:04] an office, if you have a location with
+[00:14:07] 20 computers, 80 computers, 200
+[00:14:10] computers, you can install Blender on
+[00:14:12] all of them, and you won't be paying
+[00:14:15] anything. But, the Blender Foundation
+[00:14:18] needs funding, so you might see a prompt
+[00:14:23] here or there asking for a donation like
+[00:14:26] this one here, which is perfectly fine.
+[00:14:28] Remember, this is a donation.
+[00:14:31] If you want to help, you can donate
+[00:14:33] to the Blender Foundation. If you don't
+[00:14:36] If you can't or if you are not willing
+[00:14:38] to donate, it's perfectly fine. Just
+[00:14:40] download Blender and start using it for
+[00:14:43] your projects.
+[00:14:45] Now that you know how to download
+[00:14:46] Blender and many of the options that we
+[00:14:49] have here on the Blender Foundation
+[00:14:50] website, we can begin on our next
+[00:14:53] section, which is what you have to do
+[00:14:56] when you open Blender for the first

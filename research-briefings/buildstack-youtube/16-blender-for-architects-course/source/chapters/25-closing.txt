@@ -1,0 +1,64 @@
+# Closing  [03:35:46 - 03:38:28]
+[03:35:46] view.
+[03:35:49] And this is it. You reached the last
+[03:35:51] section from the last lesson of this
+[03:35:53] introduction to Blender for architects.
+[03:35:56] I really hope you liked the content and
+[03:35:58] you can consider Blender as part of your
+[03:36:01] uh modeling workflow, 3D modeling
+[03:36:03] workflow for your next uh project,
+[03:36:06] interior visualization, or any project
+[03:36:09] that you want to use
+[03:36:11] real-world dimensions in Blender.
+[03:36:13] Remember, Blender is free and open
+[03:36:15] source. And if you feel that you need
+[03:36:18] more exercises, more practice, or more
+[03:36:21] examples, don't forget I will leave
+[03:36:23] links in the description with additional
+[03:36:26] workshops.
+[03:36:27] I have one for instance called Blender
+[03:36:29] Precise 3D Modeling, where I teach you
+[03:36:31] how to use Blender as if it was a CAD
+[03:36:34] tool. I will go much further, uh uh much
+[03:36:37] beyond what I explained to you here in
+[03:36:40] this introduction. I will explore a lot
+[03:36:42] more free add-ons and tools resources to
+[03:36:45] close the gap fences between Blender and
+[03:36:48] something like SketchUp or even AutoCAD.
+[03:36:51] I have another workshop called Blender
+[03:36:54] for Architects where I will teach you
+[03:36:56] how to do 2D drafting. You create you
+[03:36:59] will create
+[03:37:00] PDFs
+[03:37:02] with CAD style output. I will teach you
+[03:37:04] how to work with dimension lines and a
+[03:37:07] lot other resources or tools that are
+[03:37:11] quite common to find in softwares like
+[03:37:13] SketchUp and Layout. So if you want to
+[03:37:16] learn more, don't forget check the links
+[03:37:19] in the description.
+[03:37:22] And besides workshops, I will also leave
+[03:37:25] links in the description for some of my
+[03:37:26] books. Remember, I wrote more than 18
+[03:37:30] titles about Blender. And if you want to
+[03:37:32] get any of them, you will find links
+[03:37:35] below.
+[03:37:36] And in case you are not aware, if you if
+[03:37:38] you are a pro member of the channel, you
+[03:37:41] will receive free access codes for
+[03:37:44] either workshops or books two times each
+[03:37:48] month. So if you join as a pro member of
+[03:37:52] of Blender 3D Architect, you will
+[03:37:54] receive free access to workshops or
+[03:37:57] books. So consider becoming
+[03:37:59] channel member. It will support my work
+[03:38:01] here in Blender 3D Architect.
+[03:38:04] So this is it. We reached the end of
+[03:38:06] this introduction to Blender for
+[03:38:09] Architects. If you liked the content,
+[03:38:11] please give me a thumbs up, subscribe to
+[03:38:13] the channel and consider sharing this
+[03:38:15] video with a fellow architect or anyone
+[03:38:18] that thinks that Blender is not fit to
+[03:38:22] do architectural 3D modeling.
+[03:38:25] See you next time. Bye.

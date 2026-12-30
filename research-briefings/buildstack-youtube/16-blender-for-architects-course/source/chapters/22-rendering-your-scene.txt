@@ -1,0 +1,95 @@
+# Rendering your scene  [03:16:11 - 03:21:10]
+[03:16:14] Now, how can we render this project? We
+[03:16:17] already have two materials, one for the
+[03:16:19] floor and one for the walls. I want to
+[03:16:23] start rendering this.
+[03:16:25] Uh
+[03:16:26] I'll be adding an HDR map as an
+[03:16:29] environment texture. This is the easiest
+[03:16:31] way or the fastest way to get a render
+[03:16:33] done or a lightning done with Cycles.
+[03:16:37] So, let's come here back to AmbientCG
+[03:16:41] and I will
+[03:16:42] go back to the first screen
+[03:16:46] and we will look here under HDR
+[03:16:50] uh I maps. Click there
+[03:16:53] and you can look into many different
+[03:16:56] options available here.
+[03:16:59] You'll see for instance that uh
+[03:17:02] we can pick any one of these maps.
+[03:17:05] Let's try to get one with a clear
+[03:17:07] daylight like this one here.
+[03:17:12] And as you will see,
+[03:17:14] it will give us a nice background with a
+[03:17:18] sky and the best part is that we can
+[03:17:21] replicate this type of light
+[03:17:24] inside uh
+[03:17:26] I will download a 2K map.
+[03:17:30] Let me click here.
+[03:17:35] And let's save this file.
+[03:17:42] I will go to the folder and I will
+[03:17:45] extract the contents.
+[03:17:49] Let me right click, choose extract all.
+[03:17:54] And here we have it. We have this file
+[03:17:57] here um
+[03:17:59] EXR.
+[03:18:01] This is the map that we'll be using
+[03:18:03] inside Blender.
+[03:18:05] So, let's go back to Blender. And where
+[03:18:08] we'll be adding this, if you take a look
+[03:18:11] here under the world tab,
+[03:18:15] you have this panel here, this option
+[03:18:17] called color.
+[03:18:18] Click on the yellow dot, the the yellow
+[03:18:21] circle, and choose
+[03:18:24] environment texture.
+[03:18:29] Uh here you'll see an option where you
+[03:18:31] can create a new texture, select one
+[03:18:34] that you have inside your project. We
+[03:18:35] don't have any.
+[03:18:37] Or you can open a new map. Let's open a
+[03:18:40] new map.
+[03:18:43] And I'm at that same folder that I saved
+[03:18:46] my file. This is the location and I will
+[03:18:50] import your or I will open the EXR
+[03:18:53] map. Open this image
+[03:18:56] and you'll see that it's now loaded into
+[03:18:59] Blender. In case you don't want to lose
+[03:19:01] this file, uh for instance, if you want
+[03:19:03] to save this Blender project here and
+[03:19:05] send to someone else, uh you can uh
+[03:19:09] uh enable this fake user here first to
+[03:19:12] make sure you don't lose this file.
+[03:19:14] And uh you can also go to the file
+[03:19:18] external data and choose this option
+[03:19:20] here called
+[03:19:23] pack resources. This will
+[03:19:26] attach any external file to your Blender
+[03:19:29] project, so you can move it around with
+[03:19:33] no need to send multiple files.
+[03:19:36] Uh let me back here. You will see that
+[03:19:38] Blender will display now a small box
+[03:19:42] next to the file name, meaning it's
+[03:19:45] packed into our project.
+[03:19:48] Now, how can we take a look into the
+[03:19:50] render of the scene using this map?
+[03:19:54] If you enable now, first let me change
+[03:19:56] here to cycles. I'm already in cycles.
+[03:20:00] If I go back here
+[03:20:04] to our render properties,
+[03:20:07] uh let's enable here the preview. I will
+[03:20:10] uh enable here the viewport shading as
+[03:20:13] rendered.
+[03:20:17] And you will see that Blender will start
+[03:20:22] rendering our project.
+[03:20:41] Of course, depending on your computer,
+[03:20:43] on your hardware, it might be easier or
+[03:20:46] faster to uh render this, but uh but you
+[03:20:49] can see a really nice preview on how
+[03:20:53] this light here will work
+[03:20:55] for this project. And of course, we need
+[03:20:58] a lot more samples here. Let's uh in the
+[03:21:02] next video, I will explain step by step
+[03:21:04] what you have to do to improve this
+[03:21:06] render here and display a much better
+[03:21:09] output.

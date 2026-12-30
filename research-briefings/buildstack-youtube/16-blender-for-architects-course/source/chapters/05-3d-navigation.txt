@@ -1,0 +1,173 @@
+# 3D Navigation  [00:36:44 - 00:44:30]
+[00:36:46] Let's begin lesson two where we will
+[00:36:48] start learning how to do 3D navigation
+[00:36:51] in blender. If you are coming from
+[00:36:54] something like SketchUp, AutoCAD, 3ds
+[00:36:56] Max, you will see that a lot of the
+[00:36:58] concepts and resource that you use there
+[00:37:01] to do 3D navigation will also work here
+[00:37:04] in blender with a few key differences.
+[00:37:07] Now as any 3D software I strongly advise
+[00:37:11] you to be productive to use a
+[00:37:14] combination of keyboard and mouse.
+[00:37:16] Blender will give you tools to use
+[00:37:19] something like a trackpad
+[00:37:21] to do 3D navigation but it will require
+[00:37:24] a few additional clicks to do some
+[00:37:27] tasks. So if you want to be productive,
+[00:37:29] I strongly advise you to use
+[00:37:32] a mouse.
+[00:37:33] Now
+[00:37:34] most of the 3D navigation or all of the
+[00:37:36] 3D navigation that we'll be doing will
+[00:37:38] be on the 3D viewport. So I will expand
+[00:37:42] my 3D viewport here and remove
+[00:37:45] the timeline so we won't be needing the
+[00:37:48] timeline for a lot of for anything that
+[00:37:51] we'll be doing in this in this course.
+[00:37:54] So what is the first key that I want to
+[00:37:57] teach you is the middle mouse button.
+[00:37:59] This is one of the most important keys
+[00:38:01] because it will give you a way to orbit
+[00:38:03] your scene. When you press the middle
+[00:38:05] mouse button or the mouse wheel
+[00:38:09] just press it
+[00:38:10] and it will move your mouse your cursor
+[00:38:14] and you will orbit the scene.
+[00:38:17] If you use the shift key with the middle
+[00:38:20] mouse button you will move your your
+[00:38:22] screen like a pan move.
+[00:38:27] If you use the control key, press and
+[00:38:29] hold control and use the middle mouse
+[00:38:31] button and drag your cursor up and down,
+[00:38:35] it will zoom in and zoom out.
+[00:38:40] If you use the scroll wheel on your
+[00:38:42] mouse, you will be able to zoom in and
+[00:38:44] zoom out as well.
+[00:38:47] Now, for architecture,
+[00:38:50] uh we'll be using a lot of orthographic
+[00:38:52] views. And how can we use orthographic
+[00:38:55] views in Blender? There are two ways.
+[00:38:58] First one is with a menu option, and the
+[00:39:01] second with is with a shortcut. Let me
+[00:39:04] show you the menu first so you can come
+[00:39:06] here under view
+[00:39:08] and go to viewport, and you will see the
+[00:39:11] shortcuts here, the list of options. You
+[00:39:14] can see here top, bottom, front, back,
+[00:39:17] right, and left. And their shortcuts,
+[00:39:20] they will use the numeric keyboard or
+[00:39:23] your numeric keypad.
+[00:39:26] So, let me show you how they work
+[00:39:28] in case you are not aware. Some people
+[00:39:31] do not know what is a numeric keyboard.
+[00:39:34] It's this part of the keyboard here. If
+[00:39:37] you are using a full-size keyboard, you
+[00:39:39] will see that on the right, you will get
+[00:39:41] numeric keys. And for instance, if I
+[00:39:44] press the number seven,
+[00:39:46] it will go to the top view. Let me just
+[00:39:48] bring Blender
+[00:39:50] here to
+[00:39:53] be active on my system. And if you press
+[00:39:56] again number seven, it will go to top
+[00:39:58] view. How do I know that it's the top
+[00:40:00] view? If you take a look here on the
+[00:40:03] top left side of your screen, you will
+[00:40:05] see that Blender will display the name
+[00:40:07] of your view
+[00:40:09] right here.
+[00:40:12] Now,
+[00:40:13] if I press for instance number one, it
+[00:40:16] will go to front view. Number three,
+[00:40:19] uh right view.
+[00:40:22] If I choose for instance number seven
+[00:40:24] again, and if you press control seven,
+[00:40:27] it will go to the opposite view. For
+[00:40:29] instance, seven will go to top. If I
+[00:40:32] press control seven,
+[00:40:34] it will go to the bottom. Number one,
+[00:40:37] it's front. Control one is back.
+[00:40:41] Number three is right. Control three is
+[00:40:45] left. If you press the number five, it
+[00:40:47] will change the projection of your
+[00:40:50] screen from
+[00:40:52] perspective to orthographic.
+[00:40:56] You'll find a similar uh there is a
+[00:40:57] similar option for instance in SketchUp
+[00:40:59] that you can uh do exactly like this,
+[00:41:02] changing from orthographic to
+[00:41:03] perspective.
+[00:41:05] Now, what if you are using a computer or
+[00:41:09] a device with a compact keyboard or
+[00:41:14] something like a laptop, uh small laptop
+[00:41:16] that doesn't have a numeric keyboard?
+[00:41:19] Can you still use or use the uh keys to
+[00:41:22] do 3D navigation? Yes, but you need to
+[00:41:25] enable an option here in the Blender
+[00:41:28] user preferences.
+[00:41:29] If you go to the edit
+[00:41:32] preferences, and here under input,
+[00:41:36] you will see that here
+[00:41:39] input tab, you will find this option
+[00:41:41] here called emulate numpad.
+[00:41:44] When you enable this option,
+[00:41:46] Blender will start using the
+[00:41:48] alphanumeric keys, the numeric keys
+[00:41:50] above your letters,
+[00:41:52] as if they were the numeric keyboard.
+[00:41:54] So, you can use them to do 3D
+[00:41:57] navigation. So, this is useful for
+[00:41:59] people using compact keyboards or a
+[00:42:02] device with no numeric with no uh
+[00:42:06] numeric keyboard like small laptops.
+[00:42:11] And besides these options, you will also
+[00:42:14] find here on this side of the screen
+[00:42:18] a few options to do 3D navigation. For
+[00:42:21] instance, you have this gizmo here,
+[00:42:24] which looks like something that you find
+[00:42:26] in softwares like AutoCAD, Revit, uh
+[00:42:30] that you can use with the mouse cursor
+[00:42:33] to do or to do 3D navigation. You can
+[00:42:36] orbit, you can set orthographic keys.
+[00:42:38] This is useful if you don't have a mouse
+[00:42:41] enabled. And you have these keys here,
+[00:42:44] which will also give ways
+[00:42:46] uh or options to do 3D navigation. Let
+[00:42:49] me show you how they work. First,
+[00:42:53] you can use this gizmo here. Just click
+[00:42:55] inside the circle area
+[00:42:58] and drag your cursor and it will do 3D
+[00:43:01] orbit.
+[00:43:03] This will work, for instance, if you
+[00:43:05] don't have a three uh mouse button. If
+[00:43:07] you don't have a If you don't have a
+[00:43:09] middle mouse button,
+[00:43:10] you can use, for instance, uh these uh
+[00:43:13] letters here with axes. For instance, if
+[00:43:15] I press on the Z, it will go to the top.
+[00:43:18] The X will go to the right. And if I
+[00:43:22] choose minus X, it will go to the left.
+[00:43:27] You can use this icon here to zoom in
+[00:43:30] and out. You can use this hand icon to
+[00:43:33] move your screen.
+[00:43:35] This will change to the active camera.
+[00:43:39] This camera icon.
+[00:43:41] And this
+[00:43:43] uh grid here will change from
+[00:43:45] perspective to orthographic.
+[00:43:50] And we do have a camera here, but let's
+[00:43:53] not talk about cameras right now. Let's
+[00:43:55] focus on learning how to do uh 3D
+[00:43:58] navigation and selecting objects will be
+[00:44:02] our next topic. So, right now,
+[00:44:05] the important thing is to learn or to uh
+[00:44:08] memorize these shortcuts to do 3D
+[00:44:10] navigation because you will be using
+[00:44:12] them a lot here in Blender. So,
+[00:44:15] middle mouse button,
+[00:44:17] shift middle mouse button to move your
+[00:44:19] screen, control middle mouse button, and
+[00:44:22] your numeric keys to set orthographic
+[00:44:25] views. So, let's move to selecting
+[00:44:28] objects in Blender.

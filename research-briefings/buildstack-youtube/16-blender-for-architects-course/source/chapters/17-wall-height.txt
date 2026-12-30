@@ -1,0 +1,176 @@
+# Wall height  [02:31:25 - 02:39:48]
+[02:31:28] And for section three of lesson five,
+[02:31:31] we'll be adding height to this flat
+[02:31:34] design here. You can see that we just
+[02:31:37] drafted the basis for this room. And
+[02:31:41] I'll be using again an extrude but
+[02:31:44] selecting the face or faces here as your
+[02:31:48] base as your selected entity. Press the
+[02:31:51] A key to select everything and start
+[02:31:55] using start adding your first extrude.
+[02:31:57] So press E and extra and start your
+[02:32:00] first extrude.
+[02:32:02] To add height for walls, I usually go
+[02:32:06] with two extrudes. You will see why in a
+[02:32:09] moment. Uh start with one extrude with 1
+[02:32:12] m. Press one and enter. This will be
+[02:32:16] your first extrude.
+[02:32:18] Now for the second extrude,
+[02:32:21] uh what I usually do here is I will
+[02:32:24] remove from the selection all of the
+[02:32:27] faces marking windows. We have this one
+[02:32:29] here, we have another one here, and
+[02:32:32] another one here. You can see that we
+[02:32:34] have four faces here marking windows. So
+[02:32:37] I will press and hold the shift key
+[02:32:42] and I will deselect them. Oh, I had my
+[02:32:47] edge mode selected here by mistake. I
+[02:32:50] will go back to
+[02:32:52] face. And how can I quickly select
+[02:32:55] everything again? I just removed
+[02:32:57] everything from the selection. Uh no
+[02:33:00] panic. Let me show you how you can
+[02:33:02] easily select everything. Set your view
+[02:33:05] to front, type the number one on your
+[02:33:08] numeric keyboard, change your shading to
+[02:33:12] wireframe, and draw a selection box.
+[02:33:17] Just enough to capture the top faces.
+[02:33:22] And as you can see here, I just selected
+[02:33:24] my top faces, everything.
+[02:33:28] Go back to
+[02:33:29] solid mode, and by the way, you can use
+[02:33:31] shift Z
+[02:33:33] to quickly switch between
+[02:33:36] wireframe and solid. And if you press
+[02:33:38] the Z key, just Z, you will be opening
+[02:33:41] this radio menu here, where you can
+[02:33:44] quickly choose between wireframe
+[02:33:46] or
+[02:33:47] solid.
+[02:33:50] Now, press and hold the shift key. Make
+[02:33:52] sure you have your face mode selected
+[02:33:55] only.
+[02:33:57] And I will click on this face, this
+[02:34:00] face, this face here, and this face.
+[02:34:04] Now, I will do more two extrudes here.
+[02:34:07] Extrude. Press the E key again.
+[02:34:11] And type one.
+[02:34:17] And now I will go with another extrude.
+[02:34:21] Extrude.
+[02:34:23] And I will be using 0.7 for this one.
+[02:34:28] So, I just did two extrudes.
+[02:34:31] But, let's imagine here that I forgot
+[02:34:35] that the first extrude that I did
+[02:34:38] was supposed to be 1.2
+[02:34:40] m. So, let me measure what is the
+[02:34:43] distance that I used.
+[02:34:46] 1 m.
+[02:34:48] So, I just realized it. Well, I got this
+[02:34:50] wrong. It was supposed to be 1.2. Do I
+[02:34:54] have to press control Z and do
+[02:34:55] everything again? No, we can just go
+[02:34:58] with a quick edit.
+[02:35:01] Let me delete this ruler.
+[02:35:04] I will set my view to or my selection
+[02:35:08] mode to vertex.
+[02:35:11] And here's what I'll be doing. Set your
+[02:35:13] view to front. Type the number one on
+[02:35:16] your numeric keyboard and change your
+[02:35:21] your shading to wireframe. Why do we
+[02:35:25] have to change the shading to wireframe?
+[02:35:27] Let me show you what will happen if we
+[02:35:29] try to select everything here
+[02:35:31] in
+[02:35:33] solid mode. If I try to select
+[02:35:36] these
+[02:35:37] edges here or these vertices just to
+[02:35:40] move things around, you will see that
+[02:35:43] the Blender will not select everything.
+[02:35:46] In fact, when you try to do this,
+[02:35:48] Blender will only select what you can
+[02:35:51] see. If you have a vertices occluded
+[02:35:55] behind a surface, Blender will ignore
+[02:35:58] them if you are in solid mode. The
+[02:36:01] solution or
+[02:36:02] the the solution for this is to use
+[02:36:05] either wireframe mode or to enable X-ray
+[02:36:09] mode. If you look here on your
+[02:36:13] shading selector,
+[02:36:15] you have this button here which which
+[02:36:17] which has a name of
+[02:36:19] X-ray mode. And when you enable X-ray
+[02:36:22] mode, you will be able to see
+[02:36:26] everything or it will be
+[02:36:28] semi-transparent
+[02:36:30] your your your faces and you will be
+[02:36:33] able to select
+[02:36:35] faces, edges, or
+[02:36:37] vertices that are behind surfaces. So,
+[02:36:41] if I try to do the exact same thing
+[02:36:43] again with X-ray mode enabled, you will
+[02:36:45] see that Blender will select
+[02:36:48] everything.
+[02:36:51] If I try to do the exact same thing, but
+[02:36:54] now in wireframe mode, it will work the
+[02:36:57] same way.
+[02:37:01] So, whenever you have to do something
+[02:37:03] like this, select an entire row or an
+[02:37:05] entire set of vertices, make sure you
+[02:37:09] are in either
+[02:37:11] X-ray mode or wireframe
+[02:37:14] to make sure you select everything.
+[02:37:17] Now,
+[02:37:18] I need to move everything here or my
+[02:37:20] entire selection
+[02:37:22] 20 cm up in the Z axis. Press
+[02:37:28] G,
+[02:37:29] Z, and you can type 0.2.
+[02:37:34] Enter.
+[02:37:35] And this is what we get. But, I also
+[02:37:39] need to move this
+[02:37:42] row here or this collection of vertices.
+[02:37:44] So, press G, Z,
+[02:37:46] 0.2.
+[02:37:49] And this is what we get.
+[02:37:50] If we go to solid mode, this will be
+[02:37:53] something like a stretch
+[02:37:56] in a CAD software.
+[02:37:57] You can easily reshape or re-
+[02:38:00] reposition, change the dimension, update
+[02:38:03] the dimensions of objects by just
+[02:38:05] selecting the vertices and moving things
+[02:38:08] around.
+[02:38:10] Now, a few details missing here.
+[02:38:13] We have our shape, but
+[02:38:16] we still need we still have a few gaps
+[02:38:18] to close.
+[02:38:20] For instance,
+[02:38:21] if I select
+[02:38:22] these two
+[02:38:24] faces here, if I press the F key,
+[02:38:27] Blender will try to connect them, but it
+[02:38:29] won't work because those are two
+[02:38:33] faces. To connect faces, Blender has a
+[02:38:37] dedicated tool called bridge faces.
+[02:38:40] And it's not with the F key that we will
+[02:38:42] trigger that. It It's with the right
+[02:38:45] mouse button.
+[02:38:46] Make sure you are in face select mode,
+[02:38:49] right click, and you will find here in
+[02:38:52] the context menu the bridge faces
+[02:38:54] option.
+[02:38:56] If you select the bridge faces, Blender
+[02:38:58] will connect both of them, and you can
+[02:39:00] repeat the same thing
+[02:39:03] with all of the parts
+[02:39:07] of this model. Bridge faces, right
+[02:39:10] click, and bridge faces.
+[02:39:14] Bridge faces.
+[02:39:21] Right click, bridge faces.
+[02:39:24] And there we have it.
+[02:39:27] We have our
+[02:39:30] Oh, I forgot one.
+[02:39:32] This one here.
+[02:39:35] Right click, bridge faces.
+[02:39:42] And we have the bases
+[02:39:46] of our interior model.

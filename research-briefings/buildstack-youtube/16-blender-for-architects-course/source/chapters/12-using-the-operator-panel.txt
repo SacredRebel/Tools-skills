@@ -1,0 +1,120 @@
+# Using the Operator Panel  [01:43:59 - 01:49:18]
+[01:44:02] Let's go to section two, lesson four,
+[01:44:04] where I will explain, once again, how to
+[01:44:07] manage and use the operator panel. This
+[01:44:10] is not really
+[01:44:12] an instruction, but just a reminder,
+[01:44:14] because I already talked about the
+[01:44:17] operator panel, but it's now
+[01:44:19] even more important for us, because you
+[01:44:22] just learned how to create new objects
+[01:44:24] in Blender, and a few options will be
+[01:44:27] only available from the operator panel.
+[01:44:30] For instance, if you create something
+[01:44:32] like a cylinder, let's add here Let's
+[01:44:35] press shift A, and go here and select
+[01:44:38] cylinder.
+[01:44:40] As you will notice here, if you zoom in,
+[01:44:44] you will be able to edit or change a few
+[01:44:47] settings from your cylinder.
+[01:44:50] Most of these options, they will be
+[01:44:53] available in the operator panel, and
+[01:44:56] they will be there right after you
+[01:44:59] create the object. One downside of using
+[01:45:02] Blender for this type of 3D modeling is
+[01:45:04] that Blender is
+[01:45:06] It's not a parametric 3D modeling
+[01:45:09] software.
+[01:45:10] So, what does that mean? For instance,
+[01:45:12] Blender do not know that this object
+[01:45:15] right here, it's a cylinder. It knows
+[01:45:18] right now, because you just created the
+[01:45:20] object.
+[01:45:22] Once you start doing something else or
+[01:45:24] create another object, Blender will
+[01:45:26] forget that this is a cylinder. It will
+[01:45:29] be just a mesh object, a collection of
+[01:45:31] vertices, edges, and faces. It will have
+[01:45:35] no idea that this is a cylinder.
+[01:45:38] And let me show you what that means by
+[01:45:41] making some changes here to this
+[01:45:43] cylinder. For instance, it will start
+[01:45:44] with 32 sides. Let's change this to 12.
+[01:45:49] The radius will be 0.75.
+[01:45:54] And the height here will be 1.85.
+[01:45:58] So, we made some changes to this
+[01:45:59] cylinder. Great. Fine. It's working.
+[01:46:03] Now,
+[01:46:04] I will move this cylinder
+[01:46:08] or um
+[01:46:09] to this location here, and I will add
+[01:46:12] another object. Let's add here, for
+[01:46:15] instance, something like a cone.
+[01:46:18] And I will make changes here to 16
+[01:46:20] sides.
+[01:46:22] Radius one will be 2 m, radius two will
+[01:46:26] be 1 m,
+[01:46:27] and the height will be 0.75.
+[01:46:31] Great. Made my changes here, my
+[01:46:34] adjustments to the cone. Now, I just
+[01:46:37] remembered that I really need this
+[01:46:40] cylinder right here
+[01:46:42] uh to have, instead of 12 sides, I need
+[01:46:46] it to
+[01:46:47] with 20 sides. I want to make a change
+[01:46:50] to that uh cylinder. So, uh if you take
+[01:46:54] a look here, you don't really see
+[01:46:56] anymore
+[01:46:58] the operator panel. It's not there.
+[01:47:03] How can I make this cylinder here with
+[01:47:06] How can I change the cylinder to have 20
+[01:47:09] sides instead of uh 12? You can't.
+[01:47:12] You have to delete the object and create
+[01:47:16] it again.
+[01:47:17] There is a way to bring back the
+[01:47:19] operator panel, which is pressing the F9
+[01:47:23] key. When you press F9, it will bring
+[01:47:26] the last operation. Since the last thing
+[01:47:28] that I did here was moving
+[01:47:31] this cone object, this is showing the
+[01:47:34] move options from the cone. For
+[01:47:37] instance, if I want to change here the
+[01:47:39] the coordinate or the the distance that
+[01:47:42] I used to move the object, I can make
+[01:47:45] that. I can do that in this operator
+[01:47:49] panel, but I can't really change
+[01:47:51] the cylinder.
+[01:47:52] So, I have to remove or delete the
+[01:47:55] cylinder, press Shift A again, let's go
+[01:47:58] with a cylinder. Blender will remember
+[01:48:01] the last settings. As you can see here,
+[01:48:03] it's using 12, 0.75,
+[01:48:07] and for the depth
+[01:48:09] 1.85.
+[01:48:11] And right now I can just press 20 and
+[01:48:16] make and change the number of sides of
+[01:48:19] this cylinder. If I start selecting
+[01:48:22] things here
+[01:48:24] and accidentally close the operator
+[01:48:27] panel,
+[01:48:29] I can press F9 and it will bring back
+[01:48:31] the cylinder.
+[01:48:33] And this is I can make changes to the
+[01:48:36] cylinder right now
+[01:48:38] because I didn't do anything here. I
+[01:48:41] didn't
+[01:48:43] made any transformations. I didn't
+[01:48:45] create a new object. Um
+[01:48:48] pressing F9 will bring the last
+[01:48:49] operation. And as long as your last
+[01:48:51] operation is adding the object that you
+[01:48:54] want to edit, you can bring back the
+[01:48:56] operator panel.
+[01:48:58] This is an important concept because you
+[01:49:00] can't go back and make changes into an
+[01:49:03] object as as soon as you start doing
+[01:49:07] something else. So, keep that in mind
+[01:49:09] when you create new objects in Blender.
+[01:49:11] Blender is not parametric. It won't
+[01:49:13] remember what is the starting point for
+[01:49:16] your mesh objects.

@@ -1,0 +1,179 @@
+# Fixing the Scale Problem  [01:57:43 - 02:05:47]
+[01:57:43] visualization.
+[01:57:46] And now that you already know how to use
+[01:57:48] edit mode, I think it's a great time to
+[01:57:51] talk about the scale problem in Blender
+[01:57:54] and how to fix it. First, what is the
+[01:57:57] scale problem? Let me remove everything
+[01:57:59] here from my scene, and I will add with
+[01:58:02] a shift A a new cube. And as you will
+[01:58:06] notice, if you open the 3D viewport
+[01:58:09] sidebar with the N key, you'll see that
+[01:58:12] Blender will create this cube with the
+[01:58:14] default measurements, 2 m for each one
+[01:58:18] of the sides.
+[01:58:20] So, this is the default settings for the
+[01:58:23] cube.
+[01:58:24] Now, if I resize this option or this
+[01:58:28] model, I can set this for instance the X
+[01:58:32] dimension here to
+[01:58:34] 3 m,
+[01:58:36] the Y to 6 m, and the Z to 2.95
+[01:58:43] m.
+[01:58:44] So, I just resized this object.
+[01:58:48] Now, one thing that I want to call your
+[01:58:49] attention is the scale factor that
+[01:58:52] Blender will add to these objects. And
+[01:58:56] as you can see, we have one scale factor
+[01:58:59] for X, one scale factor for Y, and one
+[01:59:02] scale factor for Z.
+[01:59:04] Uh when you are working in 3D modeling
+[01:59:07] software that uh has a
+[01:59:10] has a CAD background, for instance,
+[01:59:12] SketchUp, AutoCAD, Rhinoceros, 3ds Max,
+[01:59:15] 3ds Max will feature will give you a way
+[01:59:19] to use these scale factors, but this is
+[01:59:21] not quite common for SketchUp,
+[01:59:22] Rhinoceros, AutoCAD, and others.
+[01:59:26] Why do we have a scale factor here, and
+[01:59:28] what is the purpose of this scale
+[01:59:30] factor? Uh one thing that I want to
+[01:59:32] remind you is that Blender was never
+[01:59:35] designed to be a CAD tool or never
+[01:59:38] designed to be an architectural
+[01:59:40] software.
+[01:59:41] Uh it's uh we are using it as an
+[01:59:44] as an architectural tool because it's
+[01:59:46] it's free, and it's open source, and it
+[01:59:48] give us a lot of useful tools, but
+[01:59:53] at its core, it's an animation software.
+[01:59:55] This is what This is the purpose of
+[01:59:58] Blender. And those scale factors, they
+[02:00:01] work great they work great for
+[02:00:03] animation, but they don't really help us
+[02:00:06] that much uh with architectural
+[02:00:09] 3D modeling. In fact, they can cause a
+[02:00:12] lot of trouble or confusion if you don't
+[02:00:15] know how to manage them. For instance,
+[02:00:18] uh if you try to measure
+[02:00:21] the distance here or the size of this
+[02:00:24] object using the measure tool,
+[02:00:26] uh since I'm using the snapping here,
+[02:00:29] you don't really have to press and hold
+[02:00:30] the control key to use the measure.
+[02:00:33] So, if I try to measure the height,
+[02:00:35] 2.95,
+[02:00:37] great. It matches. This is exactly what
+[02:00:39] we did here
+[02:00:41] uh when changing the dimensions. If I
+[02:00:43] try to measure here
+[02:00:46] the width,
+[02:00:48] 3 m.
+[02:00:49] Matches. This is what we want.
+[02:00:52] However, there is another way to measure
+[02:00:56] distances here in Blender. I don't
+[02:00:58] remind I don't remember if I already
+[02:01:01] explained this, but I guess not because
+[02:01:03] this will require you to go into edit
+[02:01:06] mode.
+[02:01:08] If you go into edit mode, you will have
+[02:01:11] access here on this panel
+[02:01:14] to the mesh edit mode overlays. And in
+[02:01:18] the mesh edit mode overlays, we have a
+[02:01:20] panel here just for measurements.
+[02:01:24] And one of the options is edge length.
+[02:01:28] If I enable the edge length,
+[02:01:31] you will see the distance or the
+[02:01:33] measurement for each one of your
+[02:01:35] selected edges. And
+[02:01:38] at this point, you probably spotted
+[02:01:40] something really strange.
+[02:01:42] If you take a look, all of our edges
+[02:01:45] here, they are showing up with 2 m,
+[02:01:48] which it's quite strange. Why is that?
+[02:01:52] Because of because we are using a scale
+[02:01:54] factor.
+[02:01:55] The core reason to not being able to
+[02:01:59] display or view the current sizes of the
+[02:02:02] objects here, it's because we are using
+[02:02:05] a scale factor.
+[02:02:08] And how to fix this? Is there a way to
+[02:02:10] fix? How How do we reset that? There is
+[02:02:14] an easy fix. Whenever you apply a scale
+[02:02:17] to an object here in Blender, you have
+[02:02:19] to reset the scale factor. And you reset
+[02:02:23] that by pressing control A or going to
+[02:02:26] the object apply
+[02:02:29] and choose scale. You will see that you
+[02:02:31] can apply here not only the scale, but
+[02:02:33] you can apply
+[02:02:35] rotation. There is even an option to
+[02:02:37] apply both of them at the same time
+[02:02:39] because in many cases, you'll be uh
+[02:02:42] making a rotation to an object and you
+[02:02:45] want to reset that uh rotation to make
+[02:02:48] it the actual position of the object
+[02:02:52] with no
+[02:02:53] uh
+[02:02:54] no uh unapplied rotation
+[02:02:57] to the object. It can cause problems
+[02:02:59] later when you are using something like
+[02:03:01] uh
+[02:03:02] modifiers or constraints to create
+[02:03:05] animations here in Blender.
+[02:03:07] So,
+[02:03:09] easy fix,
+[02:03:10] press Ctrl A and apply scale. Take a
+[02:03:13] look into the scale factor panel there.
+[02:03:16] Look what will happen when I select
+[02:03:18] scale.
+[02:03:19] They will all reset to one. You will
+[02:03:23] even see Blender display a warning here
+[02:03:27] on the lower left corner. You will see
+[02:03:30] that Blender will
+[02:03:31] uh
+[02:03:32] highlight here with a warning that one
+[02:03:35] of the selected objects
+[02:03:37] uh has a non-uniform scale. And by
+[02:03:39] non-uniform scale, uh it has a scale
+[02:03:43] factor different
+[02:03:44] uh from one.
+[02:03:47] And when we apply the scale with Ctrl A,
+[02:03:51] this warning will disappear.
+[02:03:54] It won't be there anymore.
+[02:03:56] With Ctrl A, you can reset not only the
+[02:03:59] scale factor but rotation as I was
+[02:04:02] explaining. For instance, let's say I
+[02:04:05] wants to rotate this in the X axis 90°.
+[02:04:10] And I want this uh this position here,
+[02:04:13] this alignment of this object to be
+[02:04:16] their current
+[02:04:18] alignment. And if you take a look here,
+[02:04:22] we have a 90° rotation
+[02:04:25] to the object. If I press Ctrl A and
+[02:04:28] choose rotation,
+[02:04:30] it will reset the rotation of the object
+[02:04:33] and this will be the current uh position
+[02:04:36] and alignment of this object. So, this
+[02:04:39] is how you reset the scale uh the scale
+[02:04:42] factor. And now, if I go to
+[02:04:46] edit mode, you will see that all of the
+[02:04:49] edges, they are displaying the correct
+[02:04:52] length for each one of them.
+[02:04:58] And since we are here in
+[02:05:01] edit mode and I just explained about uh
+[02:05:04] the measurement section here, you have
+[02:05:07] other useful options here. For instance,
+[02:05:09] you can uh measure lengths, you can
+[02:05:12] measure
+[02:05:13] angles. You will see the angles here for
+[02:05:18] edges.
+[02:05:21] You can
+[02:05:22] measure here the face area.
+[02:05:26] This will give you the face area.
+[02:05:29] And you also have the face angle, the
+[02:05:32] angle that each one of the faces is
+[02:05:34] making with their uh with their uh their
+[02:05:37] uh their neighbors.
+[02:05:41] So, this is how you manage and fix the
+[02:05:44] scale problem in Blender.

@@ -1,0 +1,199 @@
+# Selecting objects  [00:57:56 - 01:06:51]
+[00:57:58] Let's begin lesson three. Up to this
+[00:58:00] point, you learned how to control the
+[00:58:02] user interface, manage editors. You
+[00:58:05] learned about units in Blender, the
+[00:58:07] active editor,
+[00:58:09] uh how to measure distances. And the
+[00:58:12] next step is to learn how to select
+[00:58:15] objects.
+[00:58:17] What is the easiest way to select
+[00:58:19] objects in Blender? A simple left click.
+[00:58:22] If you click in any of the objects here,
+[00:58:25] it will add them
+[00:58:27] to your selection.
+[00:58:28] How do you know that one object is
+[00:58:30] selected here in Blender? There are many
+[00:58:32] different uh clues here that will give
+[00:58:35] you uh hints that one object is
+[00:58:38] selected. First one, of course, is this
+[00:58:40] colored uh outliner
+[00:58:43] around the object around the selected
+[00:58:45] object. The color of this outline will
+[00:58:48] depend on the team that you are using
+[00:58:49] for Blender.
+[00:58:50] And another clues more clues, for
+[00:58:53] instance, on the top left, you will see
+[00:58:55] the name of the object here on the top
+[00:58:58] left. And you will also see uh the
+[00:59:01] object name
+[00:59:03] uh highlighted in the outliner the
+[00:59:05] outline the editor the outliner.
+[00:59:09] Now, what if you want to select
+[00:59:11] everything quickly in Blender? Well,
+[00:59:14] there is a shortcut for that. Press the
+[00:59:16] A key, and you will be able to select
+[00:59:18] everything. And if you press Alt A, it
+[00:59:22] will remove everything from the
+[00:59:24] selection. We do have a select menu here
+[00:59:28] on the top left with all of the options
+[00:59:31] related to selecting objects in Blender.
+[00:59:34] You have here the A key
+[00:59:36] to select everything. Uh you have the
+[00:59:38] none, alt A. You can invert a selection
+[00:59:42] with control I.
+[00:59:44] Now, one thing that you will probably
+[00:59:46] try here in Blender is to create or
+[00:59:48] draft uh draw a box select. That is how
+[00:59:52] we select a lot of things, a lot of
+[00:59:54] cities in CAD tools. For instance, if I
+[00:59:58] draw a box here,
+[01:00:01] Blender will select everything that it's
+[01:00:03] inside that box. And uh unlike many CAD
+[01:00:07] tools, we don't have two modes for box
+[01:00:09] selecting here in Blender. For instance,
+[01:00:11] if you draw a box from left to right
+[01:00:15] or right to left, it will work the same
+[01:00:18] way. And Blender always uses a crossed
+[01:00:22] window selection. Uh what is a crossed
+[01:00:24] window selection? This is the behavior
+[01:00:27] when you have, for instance, a box
+[01:00:29] selection and just the fact that
+[01:00:32] touching an object, the object doesn't
+[01:00:34] need to be
+[01:00:35] completely inside uh the selection
+[01:00:38] window, it will add the object to the
+[01:00:42] selection.
+[01:00:44] Now, what if you want to uh gain more
+[01:00:46] control over your selections? How to
+[01:00:50] uh for instance, select each one of them
+[01:00:53] uh using a simple uh click instead of
+[01:00:57] drafting or drawing a box selection?
+[01:01:00] Then, you have to use the shift key.
+[01:01:04] If you press and hold the shift key,
+[01:01:09] you can keep clicking on object and
+[01:01:11] blend uh on objects and Blender will add
+[01:01:14] them to the selection.
+[01:01:16] You can also press and hold the shift
+[01:01:19] key and control. For instance, I can
+[01:01:21] sell uh add or remove objects from a
+[01:01:24] selection.
+[01:01:25] But before we go
+[01:01:28] go forward and
+[01:01:30] try to do
+[01:01:31] try to do this, let me
+[01:01:33] explain another thing related to how
+[01:01:35] Blender works with multiple objects,
+[01:01:39] which is the the concept of the active
+[01:01:42] object in a selection. What is an active
+[01:01:45] object in a selection?
+[01:01:47] If you take a closer look here on this
+[01:01:49] four objects, you will see that
+[01:01:52] I clicked on the camera object as the
+[01:01:56] last one, and you will see that the
+[01:01:58] color here that it's using,
+[01:02:01] the orange tone here,
+[01:02:03] it's it's a little lighter. It's
+[01:02:07] it's brighter than what we have in the
+[01:02:10] other objects. This is a visual clue
+[01:02:14] telling me that this is the active
+[01:02:16] object in the selection.
+[01:02:19] The active object in a selection Blender
+[01:02:21] works, for instance, when you are trying
+[01:02:23] to create two or
+[01:02:26] make those objects interact between
+[01:02:28] them, the active one will be the object,
+[01:02:31] for instance, that will
+[01:02:33] remain or it will keep the origin point
+[01:02:35] and other features. For instance, when
+[01:02:37] you try to join multiple 3D objects, the
+[01:02:41] active object it's the one that will
+[01:02:44] keep the name, keep materials and other
+[01:02:47] properties.
+[01:02:50] You need to know how to manage active
+[01:02:52] objects because it will impact how you
+[01:02:55] add or remove objects from a selection.
+[01:02:58] Let me show you one example, it will be
+[01:03:00] clear what it means. For instance, let's
+[01:03:04] try to select
+[01:03:06] this camera here, press and hold shift,
+[01:03:08] select this light, select this
+[01:03:11] sofa, select this sofa here as the last
+[01:03:15] one, and as you can notice, this sofa
+[01:03:18] the outline here, it's uh it's a
+[01:03:21] brighter and this is the active object
+[01:03:25] because this was the last one selected.
+[01:03:28] It means that, for instance, let's say I
+[01:03:30] want to remove
+[01:03:32] this sofa here from the selection.
+[01:03:37] Since it's not the active object in a
+[01:03:40] selection, if I press and hold shift and
+[01:03:44] try to click there once,
+[01:03:47] Blender will turn this object into the
+[01:03:49] active one in the selection. If I press
+[01:03:52] and hold shift again and click one more
+[01:03:54] time, it will remove the object from the
+[01:03:57] selection. So, from there, you can uh
+[01:04:01] always consider that if the object it's
+[01:04:04] not the active one, you have to click on
+[01:04:07] the same on that entity twice to remove
+[01:04:10] it from a selection. I know it sounds
+[01:04:11] confusing, but with time, you will get
+[01:04:14] used it to that.
+[01:04:16] For instance, let's say I want to remove
+[01:04:18] this sofa here. As you can notice, this
+[01:04:21] is the active object. This is not the
+[01:04:23] active one. So, press and hold shift,
+[01:04:26] click once, twice, and it will remove
+[01:04:29] the object from the selection. If I
+[01:04:33] I have here three objects. Neither of
+[01:04:36] them is the active one. If I press and
+[01:04:37] hold shift, click at the camera, Blender
+[01:04:40] will turn this one into the active
+[01:04:43] object. And if I try to remove it, just
+[01:04:46] a single click will remove the active
+[01:04:49] object from a selection.
+[01:04:51] So, you have to get used it to using
+[01:04:54] this active object concept because
+[01:04:57] depending on if you if you have your
+[01:05:00] object as the active as as the active
+[01:05:03] object in a selection,
+[01:05:05] you have to click there once or twice to
+[01:05:08] either add or remove it from our
+[01:05:11] selection.
+[01:05:14] And just to finish this part about
+[01:05:16] selection, another way to select objects
+[01:05:19] is, of course, by name.
+[01:05:21] And if you have a large scene with
+[01:05:24] dozens, hundreds of objects, I strongly
+[01:05:28] advise you to assign unique names to
+[01:05:30] them.
+[01:05:31] And here in the outliner, you can type
+[01:05:33] the name of the object. Let me type here
+[01:05:35] sofa.
+[01:05:37] And Blender will highlight and point you
+[01:05:39] to the names of the objects with
+[01:05:42] sofa.
+[01:05:43] And since I have two of them, it will
+[01:05:45] highlight just the two objects. You can
+[01:05:48] see that we can't see anymore the camera
+[01:05:51] and light if I remove
+[01:05:54] this filter, it will not it will I go
+[01:05:57] back and display the names of all
+[01:05:59] objects in my scene. So, how can you
+[01:06:02] rename objects in Blender?
+[01:06:05] Just select the object that you want to
+[01:06:07] assign a unique name, and you can either
+[01:06:10] double-click here on the in the
+[01:06:12] outliner. Let's call this sofa
+[01:06:17] three seats.
+[01:06:27] And I will try to rename this object
+[01:06:30] here as well, this other sofa.
+[01:06:33] Another way to rename it is just
+[01:06:35] selecting the object and pressing F2 on
+[01:06:38] your keyboard, and
+[01:06:41] you can assign any name that you want.
+[01:06:42] Press enter,
+[01:06:44] and it will rename your object. So, this
+[01:06:46] is how you can assign unique names to
+[01:06:49] your objects in Blender.

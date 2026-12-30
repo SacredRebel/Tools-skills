@@ -1,0 +1,128 @@
+# Cycles settings  [03:21:10 - 03:27:17]
+[03:21:13] Now, let's try to improve this render
+[03:21:16] here. As you can see, it's quite noisy
+[03:21:19] and uh we want to gain control over
+[03:21:21] shadow direction. Let's do these two
+[03:21:23] things. Again, I'm using Cycles for
+[03:21:26] this, not Eevee.
+[03:21:29] I will go back to my solid view.
+[03:21:32] Let me create a few divisions here
+[03:21:35] because this preview here is taking way
+[03:21:37] too much time.
+[03:21:41] I'm using a really high resolution here,
+[03:21:43] so using my entire screen for the
+[03:21:46] preview will take a lot of resources.
+[03:21:49] So, this will be easier just use a small
+[03:21:52] section
+[03:21:53] of our screen.
+[03:21:55] Now, what is the first thing that I want
+[03:21:57] to do? I want to remove my
+[03:22:01] HDR image here from the background. As
+[03:22:04] you can see, we have a nice background,
+[03:22:06] but it doesn't match
+[03:22:07] with what we have here
+[03:22:10] in this scene.
+[03:22:11] To remove this uh
+[03:22:14] HDR map from the background, you have to
+[03:22:17] go here under ray visibility.
+[03:22:21] I got I'm in the world in the world tab
+[03:22:24] from my properties editor. Expand here
+[03:22:27] the ray visibility and disable
+[03:22:30] Let me get out of the way here so you
+[03:22:31] can see.
+[03:22:32] Uh
+[03:22:37] You will see here that the ray
+[03:22:38] visibility will give us control over
+[03:22:41] where you want to view your background,
+[03:22:44] your background texture, and I want to
+[03:22:46] disable the camera.
+[03:22:48] So, it will not show up in the camera,
+[03:22:51] but we will get that ugly black
+[03:22:54] background.
+[03:22:55] To fix this, you can use a transparent
+[03:22:58] background.
+[03:23:00] Open the render properties tab. Scroll
+[03:23:04] down here and look for film.
+[03:23:08] And under the film settings, you can
+[03:23:10] enable the transparent option. This will
+[03:23:12] give you a way to get a transparent
+[03:23:16] background.
+[03:23:23] Now, how can we get
+[03:23:26] uh
+[03:23:27] control over the
+[03:23:30] shadow direction? But before that, let
+[03:23:32] me since we are in the render settings
+[03:23:34] here,
+[03:23:35] uh you can enable the denoiser.
+[03:23:38] This is for the viewport. You will see
+[03:23:39] that we have two
+[03:23:41] denoisers. We have one here, and we have
+[03:23:44] another one right here. The top one is
+[03:23:46] for the viewport. The bottom is for the
+[03:23:49] final render. So, I will enable my
+[03:23:52] denoiser for the viewport.
+[03:23:55] And you will see that Blender will
+[03:23:57] remove some of the noise
+[03:24:00] from the render. And uh it looks like uh
+[03:24:03] it's look kind of washed. It's because
+[03:24:05] the denoiser process will add a small
+[03:24:07] amount of blur between each one of the
+[03:24:10] pixels. So, this is one of the ways that
+[03:24:12] Blender uses to remove noise.
+[03:24:18] Now, if you want to have control over
+[03:24:21] shadow direction, we need to go back to
+[03:24:25] uh the shader editor because it's it's
+[03:24:27] there that we will be adding uh
+[03:24:29] additional nodes to control shadow
+[03:24:31] direction. We will do something that
+[03:24:34] we will do something that looks like a
+[03:24:36] lot what we did with the floor texture.
+[03:24:40] So, I will open this. I will be using
+[03:24:42] this division here. Let's change to
+[03:24:45] shader editor.
+[03:24:47] And at the top of the shader editor, you
+[03:24:49] see that we have a selector where you
+[03:24:51] can choose between object and world.
+[03:24:53] This is what we want to edit.
+[03:24:56] When you change to world, Blender will
+[03:24:58] display the options here or any nodes
+[03:25:01] that you have in your world settings.
+[03:25:04] And for us, you will find the EXR
+[03:25:08] texture.
+[03:25:10] Press shift A and add the exact same
+[03:25:13] nodes that we
+[03:25:14] added to the floor material. Press shift
+[03:25:18] A.
+[03:25:19] Go to input texture coordinate.
+[03:25:24] Shift A.
+[03:25:25] Utilities.
+[03:25:27] And vector choose mapping.
+[03:25:30] Add it here.
+[03:25:33] And you can connect here the generated
+[03:25:36] to the vector and vector to vector.
+[03:25:41] And now you can rotate the Z axis here
+[03:25:45] from your texture. Let me show you the
+[03:25:48] results. Let's try to rotate this 45°.
+[03:25:53] You will see that we have
+[03:25:55] we are rotating our
+[03:25:58] texture. Let me rotate this
+[03:26:01] 60°.
+[03:26:04] You can even add an outside object here.
+[03:26:07] Let me press shift C.
+[03:26:10] Shift A. Mesh plane.
+[03:26:14] And
+[03:26:17] G X G Y
+[03:26:20] G Z minus 0.1.
+[03:26:24] And if I try to
+[03:26:27] render this preview again, you will see
+[03:26:29] that we have
+[03:26:40] cycles rendering
+[03:26:47] the scene.
+[03:26:51] So, this is this is the workflow that we
+[03:26:54] that you you you you will use
+[03:26:58] in any project that you want to render.
+[03:27:00] This is a quick setup, of course,
+[03:27:03] we could go with good go into much more
+[03:27:07] settings and adjustments, but you will
+[03:27:10] be able to get really a quick render
+[03:27:13] from your from your scenes using this

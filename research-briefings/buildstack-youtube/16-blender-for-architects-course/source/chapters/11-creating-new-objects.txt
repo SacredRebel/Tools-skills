@@ -1,0 +1,211 @@
+# Creating new objects  [01:34:50 - 01:43:59]
+[01:34:53] Now that you know how to use the
+[01:34:55] snapping, how to use the 3D cursor, the
+[01:34:57] snapping for the 3D cursor, and how to
+[01:35:00] manage object origins, it's time to
+[01:35:02] begin lesson four. This will be the
+[01:35:05] first section from lesson four, where I
+[01:35:07] will teach you how to create new objects
+[01:35:10] in Blender. And before explaining how to
+[01:35:13] create new objects,
+[01:35:15] let's learn how to delete them. Is there
+[01:35:18] any secret? Is there any trick to remove
+[01:35:21] objects from the scene here in Blender?
+[01:35:22] Actually, no.
+[01:35:24] I would just explain two different
+[01:35:26] options that you have to remove objects
+[01:35:28] from your scene. First one is and the
+[01:35:31] easiest one is to select an object and
+[01:35:34] press in the delete key. This will
+[01:35:36] remove the object from your scene.
+[01:35:39] Now, another option is to select the
+[01:35:42] object and instead of pressing delete,
+[01:35:44] you'll be using the X key. When you
+[01:35:47] press X,
+[01:35:49] Blender will prompt you before removing
+[01:35:53] anything from the scene. So, this is
+[01:35:55] just a safety measure in case you don't
+[01:35:58] want to accidentally delete things from
+[01:36:00] your scene.
+[01:36:01] Use the X key and it will ask you for
+[01:36:04] confirmation to remove anything from
+[01:36:08] your project.
+[01:36:10] From your from your scene.
+[01:36:12] Now, how can we create new objects in
+[01:36:15] here in Blender? Before we learn how to
+[01:36:17] create new objects in Blender, let me
+[01:36:19] just give you a quick explanation about
+[01:36:21] the Blender workflow, which is quite
+[01:36:24] different. For instance, if you are
+[01:36:25] coming from SketchUp, 3ds Max, AutoCAD,
+[01:36:28] if you are used to do your architectural
+[01:36:31] modeling work there, it's different for
+[01:36:34] instance from Rhino.
+[01:36:36] If you are used to do your architectural
+[01:36:38] work in one of those softwares, you will
+[01:36:40] find that Blender has a unique workflow
+[01:36:43] in comparison to them. For instance,
+[01:36:45] there
+[01:36:46] you if you want to create a cube, you
+[01:36:48] can draw a rectangle or create a
+[01:36:52] rectangular base or a square and from
+[01:36:55] that square it will add a height. You
+[01:36:58] can also create a cube here in Blender
+[01:37:01] in this with this type of workflow. You
+[01:37:05] can create a plane and extrude it.
+[01:37:07] But Blender uses something called
+[01:37:10] subdivision modeling as their core
+[01:37:12] modeling workflow, which means you will
+[01:37:15] always start from a 3D primitive.
+[01:37:18] And this 3D
+[01:37:21] will have
+[01:37:23] it it will have predefined measurements.
+[01:37:26] It will have a predefined size and from
+[01:37:29] that object it will add you will start
+[01:37:31] working with modifiers, you will make
+[01:37:34] modifications in edit mode to reshape it
+[01:37:37] into something else.
+[01:37:40] So, get used to this workflow. Now, how
+[01:37:43] can we create new objects here
+[01:37:46] You have to go to the Add menu.
+[01:37:49] And in here, this is one of the options.
+[01:37:52] You can use the Mesh
+[01:37:55] group here to create new mesh objects.
+[01:37:57] For instance, if you want to create a
+[01:37:58] new cube, select a new cube here. If you
+[01:38:01] want to create a curve, you can create a
+[01:38:03] curves, you can create text, you can
+[01:38:05] create lights. You can create a new
+[01:38:08] camera among other types of objects. For
+[01:38:12] instance, if I select a new cube here,
+[01:38:15] Blender will create a new cube object.
+[01:38:19] And if you want to create another one,
+[01:38:21] press and hold the Shift key, right
+[01:38:23] click here, it will move the 3D cursor,
+[01:38:26] and from here, you can add a new
+[01:38:29] cube.
+[01:38:31] But,
+[01:38:32] using the Add menu, it's not really uh
+[01:38:36] the best way to do this because it will
+[01:38:39] take you time to
+[01:38:40] uh
+[01:38:41] place your cursor there, open the menu,
+[01:38:43] select what you want. What most people
+[01:38:46] do in Blender is pressing the Shift A
+[01:38:50] key. When you press Shift A, it will
+[01:38:52] open the same panel here to create a new
+[01:38:56] object. And by the way, Shift A it's a
+[01:38:58] really important shortcut because it
+[01:39:00] will give you access to the Add menu
+[01:39:03] from the from many different editors.
+[01:39:06] For instance, if I use here the Shader
+[01:39:08] Editor, if you press Shift A, it will
+[01:39:11] open a similar menu,
+[01:39:14] but with nodes
+[01:39:16] to edit materials.
+[01:39:18] So, keep that in mind. Shift A it's a
+[01:39:20] really important shortcut for Blender.
+[01:39:24] Now, if you keep
+[01:39:27] moving here the 3D cursor, again, press
+[01:39:29] and hold the Shift and right click.
+[01:39:33] Shift A, let's add a cylinder.
+[01:39:36] I can move my 3D cursor here, Shift A.
+[01:39:40] Circle.
+[01:39:42] It will keep
+[01:39:44] creating new objects.
+[01:39:47] And
+[01:39:48] as I was explaining, Blender will use
+[01:39:51] those
+[01:39:52] 3D primitives as the starting point to
+[01:39:56] create new objects. For instance, if you
+[01:39:58] want to resize this cube here to create
+[01:40:01] a wall, you can use the dimensions panel
+[01:40:04] here. This is one of the ways.
+[01:40:06] And resize this to 0.15, for instance,
+[01:40:09] set a length here of 6 m
+[01:40:13] and the height to 2.7.
+[01:40:17] Just move it here.
+[01:40:21] Just
+[01:40:22] set this
+[01:40:25] cube as
+[01:40:27] a wall segment. You can create a plane,
+[01:40:30] shift A, plane. Let's apply a scale.
+[01:40:34] I will turn the snapping that you
+[01:40:36] already know how to use it.
+[01:40:38] Let me enable here the vertex select or
+[01:40:43] wall. G B for snap base. I will grab
+[01:40:46] this point and move it here.
+[01:40:49] So, look how you can start building
+[01:40:51] things here in Blender.
+[01:40:54] Now, one thing that a lot of people do,
+[01:40:56] including
+[01:40:57] myself included,
+[01:40:59] is using an add-on to expand the options
+[01:41:03] that we have to create the new objects
+[01:41:05] here in Blender. If you press shift A,
+[01:41:06] you will see that we have a limited
+[01:41:09] group of objects that you can create
+[01:41:11] here
+[01:41:12] in Blender.
+[01:41:14] There is a free add-on called extra mesh
+[01:41:17] objects that will give you a lot more
+[01:41:20] options.
+[01:41:21] Uh how to install it? Quite easy. Go to
+[01:41:24] the edit,
+[01:41:25] preferences, and here under get
+[01:41:28] extensions,
+[01:41:30] you can type there
+[01:41:32] extra.
+[01:41:34] I already have that. Let me just type it
+[01:41:36] again, so you can see
+[01:41:39] both add-ons here. We have one for mesh
+[01:41:42] objects and one for curve objects.
+[01:41:45] Uh I'll be using this for mesh objects.
+[01:41:49] And since I already have that installed,
+[01:41:51] I don't see here uninstall button, but
+[01:41:54] in your case, you can press the install
+[01:41:56] button to add it to your Blender.
+[01:42:00] Since I already have that installed, I
+[01:42:03] will just enable the add-on. I will be
+[01:42:05] using the add-ons tab,
+[01:42:07] and there it is, extra mesh objects. Let
+[01:42:11] me enable it.
+[01:42:14] And I will zoom out here.
+[01:42:16] And if I press shift A again,
+[01:42:19] you will see that it will add a lot more
+[01:42:23] options here
+[01:42:24] in my mesh menu. For instance, you can
+[01:42:27] create a new object based on a single
+[01:42:30] vertex, which is quite useful in case
+[01:42:33] you want to
+[01:42:34] draft objects or create, for instance, a
+[01:42:38] uh
+[01:42:39] in case you want to trace the shape of a
+[01:42:42] reference that you import from AutoCAD,
+[01:42:44] from SketchUp. You can create new
+[01:42:46] objects here. Let me show here the in
+[01:42:49] the extras. You have a beam factory.
+[01:42:54] You have a wall factory, which is not
+[01:42:56] really that much useful for
+[01:42:58] architecture. I would Let me show you
+[01:42:59] what it creates. It creates this type of
+[01:43:02] wall.
+[01:43:06] Not really that much useful, but it's
+[01:43:09] there.
+[01:43:11] If you want to create a beam here,
+[01:43:13] let me go to extras, beam,
+[01:43:17] and it will create a beam
+[01:43:19] object.
+[01:43:21] You can adjust the shape, size, height
+[01:43:24] here
+[01:43:26] using the
+[01:43:27] operator panel.
+[01:43:29] You have different profiles here for
+[01:43:31] this beam.
+[01:43:37] So, this is the extra meshes objects.
+[01:43:44] And this is how you create new objects
+[01:43:46] here in Blender.
+[01:43:49] Press shift A, select the primitive
+[01:43:51] object that you want to use, and you can
+[01:43:54] begin adding new shapes for here in your
+[01:43:58] scenes.

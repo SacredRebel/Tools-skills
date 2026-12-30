@@ -1,0 +1,176 @@
+# Shortcuts and Add-ons  [00:29:05 - 00:36:44]
+[00:29:07] Now that you already know how to use
+[00:29:08] editors in Blender and how to manage the
+[00:29:11] user interface, we can move forward and
+[00:29:13] begin section three from lesson one
+[00:29:15] where I will explain how to use add-ons
+[00:29:19] and we'll talk about shortcuts in
+[00:29:20] Blender. Let's begin with add-ons.
+[00:29:23] First, what are add-ons?
+[00:29:25] Add-ons, they uh are extensions. You can
+[00:29:28] think of them as if they were plugins
+[00:29:30] for Blender that will include or
+[00:29:33] make Blender do things that will go
+[00:29:35] beyond what it offers with the default
+[00:29:38] tools. You will find that many uh
+[00:29:41] professional Blender artists or
+[00:29:43] experienced Blender artists, they will
+[00:29:45] use a lot of add-ons because, well, they
+[00:29:48] are really powerful.
+[00:29:49] Now, how can you install add-ons? If you
+[00:29:52] want to install free and open source
+[00:29:54] add-ons from the Blender official
+[00:29:57] extensions repository, which you can
+[00:29:59] think as if it was something like an app
+[00:30:01] store for add-ons in Blender, you have
+[00:30:04] to go to the edit
+[00:30:05] preferences
+[00:30:07] and open here the get extensions tab.
+[00:30:10] When you open this tab, you will find
+[00:30:12] here
+[00:30:13] this message. If you are open it uh
+[00:30:16] opening uh it for the first time,
+[00:30:19] Blender will ask you to
+[00:30:21] uh access the internet because it needs
+[00:30:24] to download the add-on files to install
+[00:30:28] on your system. So, I will provide
+[00:30:31] Blender internet access here. It will
+[00:30:33] only ask you this once.
+[00:30:36] And now we can search for add-ons. If
+[00:30:40] you know the name of the add-on, you can
+[00:30:42] just type it here
+[00:30:44] and it will display the name of the
+[00:30:46] add-on right here.
+[00:30:48] I already have this screencast keys
+[00:30:50] add-on installed, so it's not displaying
+[00:30:53] for me an option to install it, but for
+[00:30:56] instance, you see that if you want to
+[00:30:58] install any add-on, just click
+[00:31:01] on the install button.
+[00:31:03] If you want to remove an add-on or
+[00:31:06] uninstall it, just click on this arrow,
+[00:31:08] choose uninstall.
+[00:31:11] Uninstall.
+[00:31:12] And for instance, in case you buy an
+[00:31:15] add-on, yes, there are paid add-ons in
+[00:31:17] Blender and some some add-ons, they are
+[00:31:20] not part of the Blender extensions
+[00:31:22] repository, so you have to download them
+[00:31:24] from places like GitHub
+[00:31:26] and you will get a zip file
+[00:31:29] that you need to install in Blender. In
+[00:31:30] that case, you can come here under get
+[00:31:33] extensions and use this arrow here and
+[00:31:36] choose install from disk.
+[00:31:39] And you will point to the zip file.
+[00:31:41] You also have here another tab called
+[00:31:44] add-ons. In this tab,
+[00:31:47] you can manage add-ons and by managing I
+[00:31:51] mean you can enable or disable an add-on
+[00:31:55] and keep it installed for so for
+[00:31:57] instance,
+[00:31:58] I have here the screencast keys,
+[00:32:01] but it's currently disabled. I can just
+[00:32:05] click here and I just enabled the
+[00:32:07] add-on.
+[00:32:08] Usually, when you enable an add-on, it
+[00:32:11] will make a change to the user
+[00:32:13] interface. For instance, in the case of
+[00:32:16] the screencast keys,
+[00:32:18] if you take a look here on my interface,
+[00:32:22] I can expand the sidebar here, the 3D
+[00:32:25] viewport sidebar and you will see a new
+[00:32:27] tab called screencast keys. This is from
+[00:32:30] the add-on.
+[00:32:31] I will enable the add-on here.
+[00:32:35] Let me just change here the
+[00:32:38] font size
+[00:32:40] to 64. And now what does this add-on did
+[00:32:45] here to my to my user interface? It will
+[00:32:48] include if you look here on the lower
+[00:32:51] left corner, you now see whenever I
+[00:32:53] press a key
+[00:32:54] or type a key
+[00:32:56] a keystroke on my user interface, it
+[00:32:59] will display.
+[00:33:01] Let me clear that.
+[00:33:04] It will display the key, even the mouse.
+[00:33:09] It will display
+[00:33:13] what keys I'm pressing.
+[00:33:17] Now, if you want to keep track of
+[00:33:20] everything that I'm doing here in
+[00:33:21] Blender, just take a look on the lower
+[00:33:23] left side of my screen and you will be
+[00:33:25] able to see for instance if I'm pressing
+[00:33:27] one particular key what or what is the
+[00:33:31] mouse button that I'm using to
+[00:33:33] navigating 3D.
+[00:33:35] Now, another important thing that you
+[00:33:37] need to keep in mind here is something
+[00:33:40] called the active
+[00:33:43] editor. I just explained what are
+[00:33:45] editors in Blender. You know that you
+[00:33:46] can select an editor using these buttons
+[00:33:49] here on the header of your uh
+[00:33:53] editor or of your current editor.
+[00:33:56] And you can select any other editor that
+[00:33:59] you want.
+[00:34:00] Now,
+[00:34:01] regarding shortcuts, Blender uses a lot
+[00:34:04] of shortcuts. You will see me uh using a
+[00:34:07] lot of keys, shortcuts, key combinations
+[00:34:09] to do a lot of stuff here related to
+[00:34:12] editing, 3D modeling, 3D navigation. And
+[00:34:15] one thing that you need to understand is
+[00:34:18] the concept of the active editor. What
+[00:34:20] is the active editor? The active editor
+[00:34:24] is the it's the editor where your mouse
+[00:34:27] cursor is currently above. For instance,
+[00:34:30] right now the core the active editor is
+[00:34:33] the 3D Viewport. If I move my mouse
+[00:34:36] here,
+[00:34:37] the current
+[00:34:38] the active editor is the timeline. If I
+[00:34:41] move my mouse cursor here,
+[00:34:45] the active editor is the property
+[00:34:47] editor. Uh why is that important?
+[00:34:50] Because depending on the active editor,
+[00:34:53] one shortcut might or might not work.
+[00:34:56] For instance,
+[00:34:58] if I press the N key now,
+[00:35:01] I will open and close my 3D Viewport
+[00:35:05] sidebar.
+[00:35:06] Just pressing the N key.
+[00:35:11] Easy, right?
+[00:35:12] But, if my mouse cursor is here on the
+[00:35:16] tree on the properties editor, if I
+[00:35:18] press N,
+[00:35:20] nothing will happen. You can see that
+[00:35:22] Blender is taking the N key. You can
+[00:35:25] keep track of the keys here on the on my
+[00:35:29] lower left side of the
+[00:35:31] of my screen. If I press the N key,
+[00:35:36] let me select Blender again. If I press
+[00:35:39] the N key, absolutely nothing is
+[00:35:41] happening. If I do the same with my
+[00:35:44] mouse cursor on the Outliner,
+[00:35:46] nothing's happening. If I try to do the
+[00:35:49] same on the timeline with my cursor with
+[00:35:53] my mouse cursor on
+[00:35:55] above the timeline the timeline,
+[00:35:58] nothing will happen. But, if I try the
+[00:36:01] same with the cursor with my mouse
+[00:36:03] cursor on the 3D Viewport, it will open
+[00:36:07] and close the sidebar. So, uh the point
+[00:36:10] here is that depending on where your
+[00:36:13] mouse cursor is, pressing a key might or
+[00:36:17] might not work to to call a function to
+[00:36:20] do something in Blender. So, if you
+[00:36:22] press a key and nothing happens, first
+[00:36:25] thing you have to look at is where is
+[00:36:28] your mouse cursor? What is
+[00:36:31] which one is the active editor in your
+[00:36:34] blender? So this is important because in
+[00:36:36] the next lesson the first thing that we
+[00:36:38] will start to do is a 3D navigation and
+[00:36:41] it uses a lot of shortcuts.

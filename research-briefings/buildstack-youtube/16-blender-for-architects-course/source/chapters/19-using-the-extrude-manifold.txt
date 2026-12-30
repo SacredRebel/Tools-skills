@@ -1,0 +1,130 @@
+# Using the Extrude Manifold  [02:44:44 - 02:50:36]
+[02:44:47] One last thing that I want to explain in
+[02:44:49] a lesson five is how to use the extrude
+[02:44:52] manifold which like I said on one of the
+[02:44:56] first sections of this lesson
+[02:44:59] looks like a lot to what we have in
+[02:45:02] SketchUp with the push pull tool.
+[02:45:06] And one of the main benefits of this
+[02:45:09] extrude option is that it will give you
+[02:45:12] a way to quickly make changes to your
+[02:45:16] 3D objects or to your 3D models here.
+[02:45:20] For instance, let's say you need to make
+[02:45:22] changes to your
+[02:45:26] door height.
+[02:45:28] And the easiest way to do this, let me
+[02:45:31] enable here the x-ray mode. I will
+[02:45:33] select this
+[02:45:36] face here and if you want to extrude
+[02:45:39] this or if you want to move this, look
+[02:45:41] how messy it will be if I just try to
+[02:45:45] move this up or down. It will basically
+[02:45:48] stretch everything here.
+[02:45:51] If I try to extrude extrude it up or
+[02:45:54] down,
+[02:45:56] it will create new geometry. Let me
+[02:45:58] press control Z.
+[02:46:00] Now, if you want to move things here and
+[02:46:04] make Blender to adjust automatically
+[02:46:09] your 3D objects, you need to use the
+[02:46:12] extrude manifold.
+[02:46:14] Let me apply the extrude manifold here
+[02:46:16] on a separate
+[02:46:18] object. It will be easier for you to
+[02:46:20] understand then I will apply that
+[02:46:23] to our
+[02:46:24] object. Now, if I select the top face
+[02:46:28] here, apply an extrude,
+[02:46:31] extrude,
+[02:46:34] and
+[02:46:35] let me select this face here.
+[02:46:37] For instance, let's say I want to
+[02:46:39] extrude this face here
+[02:46:41] into this direction.
+[02:46:45] If I try with a simple extrude, extrude,
+[02:46:49] press the E key and try to move it in
+[02:46:52] this direction, you will see that
+[02:46:53] Blender will not erase these extra faces
+[02:46:57] here.
+[02:46:59] So, uh you will end up
+[02:47:01] needing to remove this later manually.
+[02:47:06] Let me remove this.
+[02:47:09] Press control Z.
+[02:47:12] Now, we can try the same thing with the
+[02:47:14] extrude manifold. Uh is there a shortcut
+[02:47:17] for the extrude manifold? Uh extrude
+[02:47:19] manifold? Unfortunately, no. You have to
+[02:47:22] open the extrude menu.
+[02:47:25] And to open the extrude menu, you have
+[02:47:27] to press alt E.
+[02:47:29] When you press alt E, you will see a
+[02:47:31] list uh with many different types of
+[02:47:34] extrudes, and among them, you will find
+[02:47:37] the extrude manifold.
+[02:47:39] If I select extrude manifold, I will be
+[02:47:42] able to do to do the exact same thing
+[02:47:44] and notice the difference. Blender will
+[02:47:47] remove
+[02:47:48] the extra faces that we had here before.
+[02:47:52] So, with the extrude manifold, Blender
+[02:47:54] will cut and resize
+[02:47:57] your uh object based
+[02:48:00] on the type of extrude that you are
+[02:48:02] doing. Uh we don't have that face
+[02:48:04] anymore here, here,
+[02:48:06] and here. The extrude manifold took care
+[02:48:09] of them uh removing and cutting uh all
+[02:48:13] the necessary faces.
+[02:48:15] So, let's try to apply the exact same
+[02:48:19] thing
+[02:48:20] into our
+[02:48:22] model. Let me erase this.
+[02:48:26] And I will try to use the extrude
+[02:48:29] manifold here.
+[02:48:30] Enable the X-ray mode, so I can easily
+[02:48:33] select this face.
+[02:48:38] And with alt E, you can enable the
+[02:48:42] extrude manifold, and you will see that
+[02:48:44] I can easily move things up and down
+[02:48:47] with no distortions. For instance, I can
+[02:48:50] move it up.
+[02:48:52] Let's say
+[02:48:54] -0.10.
+[02:48:59] Enter. If I press tab,
+[02:49:02] Blender will make the necessary
+[02:49:04] adjustments for me with no need
+[02:49:09] to cut my
+[02:49:11] model.
+[02:49:12] The same thing applies for instance in
+[02:49:15] case you want to move
+[02:49:17] or create
+[02:49:20] a new detail here. Let's imagine for
+[02:49:23] instance that you need to create an
+[02:49:25] opening here.
+[02:49:26] You can select this
+[02:49:28] face, press Alt E,
+[02:49:30] extrude manifold, and Blender will give
+[02:49:34] you the option. Let me extrude this
+[02:49:36] -0.15.
+[02:49:39] And Blender
+[02:49:42] will create this type of detail for me.
+[02:49:44] Again, if you try to do this with the
+[02:49:46] regular extrude,
+[02:49:50] just typing extrude,
+[02:49:52] it won't work. As I It will work, but
+[02:49:55] Blender will not cut
+[02:49:56] the remaining faces
+[02:50:00] for you.
+[02:50:01] So, you need to use the extrude
+[02:50:03] manifold. Press Alt E again, extrude
+[02:50:07] manifold -0. 15.
+[02:50:09] 15. Enter.
+[02:50:12] So, the extrude manifold here in Blender
+[02:50:14] is the closest that you have
+[02:50:17] with SketchUp's
+[02:50:19] push pull, and it's a great resource to
+[02:50:23] work with architectural modeling because
+[02:50:25] it will give you a way to apply an
+[02:50:27] extrude with no need to make later
+[02:50:30] adjustments or cutting or removing faces
+[02:50:34] from your from your models.

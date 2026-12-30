@@ -1,0 +1,301 @@
+# Modeling Walls  [02:05:47 - 02:19:53]
+[02:05:49] Let's begin lesson five, first section
+[02:05:52] of lesson five, and it's time to start
+[02:05:54] working with architectural 3D modeling.
+[02:05:57] And what is the first thing that we will
+[02:05:59] learn how to uh create here in Blender?
+[02:06:01] Walls. Let me explain how to create
+[02:06:04] walls using the extrude tool from uh
+[02:06:08] here in Blender. And again, if you are
+[02:06:10] coming from other 3D packages that are
+[02:06:13] quite common in architectural uh
+[02:06:16] modeling like SketchUp, AutoCAD, 3ds
+[02:06:19] Max, Rhinoceros, you probably use it
+[02:06:21] extrude before. Maybe with a different
+[02:06:23] name like in SketchUp, you uh call
+[02:06:26] extrude push pull. But, the concept it's
+[02:06:29] uh it's exactly the same. You create a
+[02:06:31] 2D shape and from that 2D shape you will
+[02:06:35] pull that uh selection and you will
+[02:06:38] create a 3D object from there. Let me
+[02:06:41] show you how it works here in Blender
+[02:06:43] and I will start with a plane.
+[02:06:47] This is a personal choice. You can begin
+[02:06:49] with a cube, you can begin with many
+[02:06:51] different uh shapes here in Blender.
+[02:06:55] But for me, I like to start with a plane
+[02:06:58] because you can create a base for your
+[02:07:01] for your layout, for your rooms. And
+[02:07:04] from that shape you you will extrude
+[02:07:07] that to add some height to your
+[02:07:12] object, to your architectural design.
+[02:07:15] Now, let's uh imagine here that you want
+[02:07:17] to begin uh working with walls. And like
+[02:07:21] I said, I will start with a plane. So,
+[02:07:24] press shift A
+[02:07:26] and add a plane.
+[02:07:29] And as you can imagine, this plane will
+[02:07:31] use Blender default sizing, 2 m by 2 m.
+[02:07:36] And again, since we are starting a new
+[02:07:38] project, uh one thing that you have to
+[02:07:40] make to have to uh adjust here, it's
+[02:07:43] time uh to adjust its uh
+[02:07:46] the units.
+[02:07:47] I'll be using meters, but in case you
+[02:07:49] are using any other unit, in case you
+[02:07:52] want to uh work with centimeters,
+[02:07:54] meters, or sorry, feet, inches, this is
+[02:07:58] the time to make that change.
+[02:08:01] Now, Blender will create this plane with
+[02:08:04] 2 by 2 m. Let's uh change this to 0.15
+[02:08:09] and 0.15
+[02:08:12] here. So, we will have
+[02:08:15] a plane with the approximate
+[02:08:18] thickness of a brick wall, 15 cm. And if
+[02:08:23] you remember one of my previous uh
+[02:08:25] videos, we need to reset the scale to
+[02:08:28] avoid the scale problem. So, I will
+[02:08:31] press shift A and you will see that I
+[02:08:34] will reset the scale factor. So, choose
+[02:08:37] scale and we have the scale factor
+[02:08:40] reset.
+[02:08:42] Now, I want to start using the extrude
+[02:08:45] tool here in Blender. And the extrude
+[02:08:48] tool will be available to you here in
+[02:08:51] Blender when you go to edit mode. If you
+[02:08:54] press tab and go to edit mode, you will
+[02:08:57] see that a lot of the tools in the tool
+[02:09:00] shelf here, they will change. Let me
+[02:09:02] press
+[02:09:04] tab again, you will see that Blender
+[02:09:06] will
+[02:09:07] change the tools.
+[02:09:08] A lot of them will
+[02:09:11] disappear if you go to object mode and
+[02:09:14] one of them is the extrude.
+[02:09:18] And in Blender, you can extrude shapes
+[02:09:22] using two basic methods. The first one,
+[02:09:25] of course, is using this icon here and
+[02:09:27] the second is with
+[02:09:29] a shortcut. There are other ways, but
+[02:09:31] let's focus on those two.
+[02:09:34] Now, if you decide to use this option
+[02:09:36] here,
+[02:09:38] you will see that Blender will display
+[02:09:39] this gizmo here and I can click at the
+[02:09:43] gizmo and I will extrude the shape. It
+[02:09:47] will work in a very similar way to what
+[02:09:49] you have in SketchUp with the push pull.
+[02:09:53] 3ds Max also have something like this
+[02:09:56] with the extrude option.
+[02:09:59] But, in here,
+[02:10:02] you'll be using the gizmo and you can
+[02:10:04] set
+[02:10:05] height for this extrude using the
+[02:10:08] operator panel. Let's say I needed this
+[02:10:11] to be 0.3
+[02:10:14] m or 30 cm, you would make this change
+[02:10:17] in the operator panel.
+[02:10:21] Now, as you can imagine, I'll be using
+[02:10:23] the shortcut because using the shortcut
+[02:10:25] it's way faster than using this
+[02:10:30] this icon here with the gizmo.
+[02:10:33] And by the way, you can expand this
+[02:10:36] option here to review more extrude
+[02:10:38] tools. You'll see that we have an
+[02:10:40] extrude region, extrude manifold, which
+[02:10:42] by the way is very similar to what
+[02:10:46] to what SketchUp does with the push
+[02:10:49] pull.
+[02:10:50] You have the extrude along normals,
+[02:10:52] extrude individual, and extrude to
+[02:10:55] cursor. I will explain the extrude
+[02:10:57] manifold later,
+[02:10:59] but let's focus on extrude region, which
+[02:11:01] is the most common type of extrude that
+[02:11:05] we'll be using in Blender.
+[02:11:07] What is the shortcut to use an extrude
+[02:11:10] here in Blender? It's the E key. If you
+[02:11:13] press E with either a vertex, an edge,
+[02:11:17] or a face selected, you will be
+[02:11:19] extruding that shape. For instance, if I
+[02:11:21] select just one
+[02:11:24] vertex and press the E key,
+[02:11:27] I will extrude that vertex and I will
+[02:11:30] create
+[02:11:31] an edge with that. Let me press X Esc.
+[02:11:35] Ctrl Z.
+[02:11:37] I will select here an edge,
+[02:11:40] press extrude or E,
+[02:11:43] and I will create a plane based on that.
+[02:11:47] Press Esc. Ctrl Z. I will explain why
+[02:11:51] I'm pressing Ctrl Z in a moment.
+[02:11:55] If I select this face and press E,
+[02:12:00] I will extrude and create a volumetric
+[02:12:02] shape.
+[02:12:04] Press Esc. Ctrl Z.
+[02:12:07] Now, why am I pressing Ctrl Z? Because
+[02:12:09] when you start an extrude with the
+[02:12:12] shortcut, it will create a copy
+[02:12:16] of the exact uh the exact shape that you
+[02:12:19] are
+[02:12:20] extruding, that you are selecting.
+[02:12:23] And you will immediately start uh
+[02:12:27] transformation.
+[02:12:29] So, if I press here the Y key,
+[02:12:33] I can limit my extrude to the Y axis.
+[02:12:37] And if I click here, for instance, I
+[02:12:39] will finish my extrude and it will be
+[02:12:42] there. This will be the position, the
+[02:12:44] size of the weight of the extrude.
+[02:12:47] Now, if I press Ctrl Z
+[02:12:50] or esc
+[02:12:52] before I click anywhere to finish this
+[02:12:55] extrude, I will cancel the
+[02:12:57] transformation, but not the extrude.
+[02:12:59] What does that mean? It means that you
+[02:13:02] will have the geometry of that extrude
+[02:13:08] there
+[02:13:09] overlapping with the previous selection.
+[02:13:12] So, you have duplicated geometry.
+[02:13:16] Is that bad? Yes.
+[02:13:17] Uh later later on uh depending on what
+[02:13:20] you want to do here with this model, you
+[02:13:23] will probably find a lot of uh problems.
+[02:13:25] For instance, uh if this is something
+[02:13:27] that you are trying to model to create
+[02:13:29] uh for instance, uh a furniture piece
+[02:13:32] where you needed to smooth this surface,
+[02:13:35] you will find artifacts, 3D artifacts
+[02:13:38] uh that will uh make it look weird.
+[02:13:41] Uh
+[02:13:43] you might find problems, for instance,
+[02:13:44] when using modifiers uh because you will
+[02:13:47] have uh faces there with a size with a
+[02:13:50] scale of zero. So, you you will have a
+[02:13:53] lot of problems uh if you don't press
+[02:13:55] Ctrl Z. That's why if you cancel an
+[02:13:58] extrude, I strongly advise you to either
+[02:14:00] press Ctrl Z or later, you have to
+[02:14:04] select everything like I'm doing right
+[02:14:06] now. Right click with vertex mode
+[02:14:09] selected and you have to choose this
+[02:14:12] option here, merge vertices by distance.
+[02:14:16] This will merge all of the vertices that
+[02:14:19] are overlapping. You will see here, for
+[02:14:21] instance, that I'm
+[02:14:23] I just removed it two vertices. Blender
+[02:14:26] will show at the bottom that it removed
+[02:14:28] it two vertices. So, keep that in mind.
+[02:14:30] This is something that a lot of people
+[02:14:32] that are starting with Blender will
+[02:14:34] forget, and later on they will start
+[02:14:37] looking at some weird behavior when
+[02:14:41] adding modifiers or trying to do
+[02:14:44] simple simple tasks like cutting your
+[02:14:48] model, and Blender will not cut the
+[02:14:50] entire model because your loop uh
+[02:14:53] the your edge loop will be interrupted
+[02:14:56] by a face that it's uh
+[02:14:59] that was not supposed to be there.
+[02:15:02] Now, we have our
+[02:15:07] plane here, and I will start working on
+[02:15:10] my walls.
+[02:15:12] I will select this edge here at the top,
+[02:15:16] and I will press the E key to start an
+[02:15:19] extrude.
+[02:15:20] It will start creating here this shape.
+[02:15:23] I will press the Y key to limit my
+[02:15:26] extrude to the Y axis, and then you can
+[02:15:29] use that same numeric input method that
+[02:15:32] we used in a previous lesson. Just type
+[02:15:36] the length of your extrude. For
+[02:15:38] instance, I can use here
+[02:15:40] uh 3.5 m. Press enter. Just type 3.5,
+[02:15:47] and you just created a wall with 3.5 m.
+[02:15:51] Let's measure
+[02:15:54] from this point to this point. Actually,
+[02:15:56] it's not from here.
+[02:15:59] It's from here.
+[02:16:02] And as you can see, I have a
+[02:16:04] an extrude with 3.5 m.
+[02:16:08] Let me remove this ruler.
+[02:16:11] And I will select I will keep this edge
+[02:16:15] here selected. I will press extrude
+[02:16:17] again, E again.
+[02:16:20] Y
+[02:16:21] Let's use 0.15.
+[02:16:26] And then I will select this edge here.
+[02:16:30] Extrude.
+[02:16:32] X now.
+[02:16:34] And I will type 1.5.
+[02:16:38] Let's say I will add a window at this at
+[02:16:41] this location. So, I will create an
+[02:16:43] extrude with 2 m. Extrude X 2 m.
+[02:16:48] Extrude.
+[02:16:50] X 1.5.
+[02:16:54] Now, I want to hear
+[02:16:58] at this location
+[02:17:01] to create
+[02:17:02] the gap for a door. So, I will select
+[02:17:06] this edge.
+[02:17:08] Extrude X and then I will type 0.15.
+[02:17:13] Since I want a gap, you have two options
+[02:17:16] here to start uh creating this gap. You
+[02:17:19] will either work with an extrude and
+[02:17:22] then later you will remove the face or
+[02:17:25] you can also duplicate this edge.
+[02:17:28] So,
+[02:17:29] I'm in edit mode. Press Shift D.
+[02:17:33] X.
+[02:17:34] And then let's say I will create a door
+[02:17:36] with uh 80 cm. So, I can type 0.8.
+[02:17:41] Enter.
+[02:17:42] And from here I will keep creating my
+[02:17:45] extrudes. Extrude X. Now, as you can
+[02:17:49] notice, I'm using this snapping tool
+[02:17:52] here at the top.
+[02:17:54] And I want to create another
+[02:17:58] space here to create to add a window
+[02:18:01] later. I already have this window here
+[02:18:03] at the top market, so I can
+[02:18:06] use the snapping tool from Blender to
+[02:18:08] capture this point with no need to type
+[02:18:11] a length.
+[02:18:13] And as you can see here, I just created
+[02:18:16] an extrude, same sizing, they are
+[02:18:18] perfectly aligned
+[02:18:20] uh just using the snapping tool. So,
+[02:18:23] press extrude again, the E key, X
+[02:18:27] to limit our extrude to the X axis. Let
+[02:18:30] me
+[02:18:32] click at this vertex. I will repeat the
+[02:18:35] same process, extrude X
+[02:18:38] here.
+[02:18:40] And I will select these two
+[02:18:44] edges.
+[02:18:46] Extrude X 0.15.
+[02:18:50] And if you want, you can now select this
+[02:18:53] edge,
+[02:18:54] this edge here, and in the in edit mode
+[02:18:58] one useful shortcut it's the F key. When
+[02:19:02] you have two vertices selected
+[02:19:05] and press the F key, Blender will
+[02:19:07] connect them with an edge.
+[02:19:11] If you have two edges selected
+[02:19:14] and press F,
+[02:19:17] Blender will connect them with a face.
+[02:19:20] This is really really useful when doing
+[02:19:22] architectural 3D modeling here in
+[02:19:25] Blender, and we just drafted
+[02:19:27] the basis for a simple room.
+[02:19:31] So, you can you can keep that in mind
+[02:19:33] when you are starting working with
+[02:19:35] architectural modeling. You can use the
+[02:19:37] extrude to draft the base of your main
+[02:19:41] shape, and from that main shape we will
+[02:19:43] later
+[02:19:44] add some height with again another
+[02:19:47] extrude. In the next video, I will keep
+[02:19:49] developing this shape here that we'll be
+[02:19:52] creating in Blender.

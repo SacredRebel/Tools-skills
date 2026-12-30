@@ -1,0 +1,120 @@
+id: Zq5uOnFjAIE
+title: Blender for Architects: Complete Free Course by an Architect (3.5 Hours)
+author: Blender 3D Architect
+length_seconds: 13108
+publish_date: 20260506
+thumbnail_url: https://i.ytimg.com/vi_webp/Zq5uOnFjAIE/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:03:47] Download Blender
+  03. [00:14:58] Open Blender for the first time
+  04. [00:29:05] Shortcuts and Add-ons
+  05. [00:36:44] 3D Navigation
+  06. [00:44:30] Managing Units
+  07. [00:51:29] How to measure distances in Blender?
+  08. [00:57:56] Selecting objects
+  09. [01:06:51] Transformations and numeric input
+  10. [01:18:11] Snapping and the 3D Cursor
+  11. [01:34:50] Creating new objects
+  12. [01:43:59] Using the Operator Panel
+  13. [01:49:18] Work Modes
+  14. [01:57:43] Fixing the Scale Problem
+  15. [02:05:47] Modeling Walls
+  16. [02:19:53] Adding a room
+  17. [02:31:25] Wall height
+  18. [02:39:48] Creating a floor slab
+  19. [02:44:44] Using the Extrude Manifold
+  20. [02:50:36] Importing SketchUp Files
+  21. [03:05:02] Adding Materials from Libraries
+  22. [03:16:11] Rendering your scene
+  23. [03:21:10] Cycles settings
+  24. [03:27:17] Creating an Isometric Camera and Rendering
+  25. [03:35:46] Closing
+
+description:
+Complete free Blender course for architects, designers, and AEC professionals — taught by a licensed architect. In 3.5 hours, you'll go from zero Blender experience to modeling, organizing, and rendering an architectural project. No prior Blender knowledge required.
+This course was designed specifically for professionals coming from AutoCAD, SketchUp, Revit, or any other AEC tool. I explain every concept through the lens of architectural practice — not generic 3D modeling. You'll learn not just how Blender works, but how it fits into a professional architecture workflow.
+Why learn Blender as an architect? Blender is free, open-source, and increasingly used in professional architectural visualization. While tools like Revit and AutoCAD cost thousands per year in subscriptions, Blender offers modeling, rendering, and animation at no cost — with a growing ecosystem of architecture-focused add-ons and BIM tools.
+What you'll learn in this course:
+
+- Blender installation and essential configuration for architecture
+- Interface navigation for professionals coming from CAD tools
+- Units, measurements, and real-world scale setup
+- Object selection, transformation, and precise positioning
+- Edit Mode, Object Mode, and working between them
+- Origin points, 3D Cursor, and snapping for precision
+- Creating and editing architectural geometry
+- Modifiers for non-destructive modeling workflows
+- Importing SketchUp (SKP) and CAD files
+- Scene organization and management
+- Camera setup for architectural views
+- Your first architectural render
+
+This course is free and always will be. If you want to go deeper, I offer paid workshops on Udemy covering advanced topics, multiple project types, and professional output techniques.
+About the instructor: I'm a licensed architect with over 25 years of experience in architectural design and 3D visualization. I've authored multiple books on Blender, AutoCAD, and architectural visualization published on Amazon. This course combines real-world project experience with practical Blender education.
+
+Chapters:
+0:00 Intro
+3:47 Download Blender
+14:58 Open Blender for the first time
+29:05 Shortcuts and Add-ons
+36:44 3D Navigation
+44:30 Managing Units
+51:29 How to measure distances in Blender?
+57:56 Selecting objects
+1:06:51 Transformations and numeric input
+1:18:11 Snapping and the 3D Cursor
+1:34:50 Creating new objects
+1:43:59 Using the Operator Panel
+1:49:18 Work Modes
+1:57:43 Fixing the Scale Problem
+2:05:47 Modeling Walls
+2:19:53 Adding a room
+2:31:25 Wall height
+2:39:48 Creating a floor slab
+2:44:44 Using the Extrude Manifold
+2:50:36 Importing SketchUp Files
+3:05:02 Adding Materials from Libraries
+3:16:11 Rendering your scene
+3:21:10 Cycles settings
+3:27:17 Creating an Isometric Camera and Rendering
+3:35:46 Closing
+
+🎥 Go beyond the basics with Workshops:
+
+🎥Blender for architecture with Bonsai BIM (20 hours) → https://bit.ly/blenderbonsaiworkshop
+
+1️⃣ Blender for architects: From Zero to Scaled CAD-Style PDF  → https://bit.ly/blender2ddrafting
+2️⃣ Blender: Precise 3D Modeling → https://bit.ly/bprecisemodeling
+3️⃣ Blender for beginners → https://bit.ly/Blender43BeginnersU
+
+
+Pro channel members get workshops or books for free (one coupon code a month) - Join this channel to get access to perks:
+
+https://www.youtube.com/channel/UC2wnD4LJKwbsK48FKJ7TX3A/join
+
+
+➡️ Learning resources (Download PDF samples - Options for Google Play or Apple Books):
+
+📕 → Blender: Precise 3D Modeling (English, French, Spanish, German, and Italian) -  https://bit.ly/blender5precise
+📕 → Blender: The Beginners Guide (English, French, Spanish, German, and Italian) -  https://bit.ly/blender5beg
+
+Get the books from as Paperback or Digital (Blender: Precise 3D Modeling):
+
+🇺🇸 📕 English - https://geni.us/learnblender5x
+🇫🇷 📕 French - https://geni.us/ApprenezBlender5
+🇪🇸 📕 Spanish - https://geni.us/AprendeBlender5
+🇩🇪 📕 German - https://geni.us/Blender5lernen
+🇮🇹 📕 Italian - https://geni.us/ImparareBlender5
+
+Get the books from as Paperback or Digital (Blender: The Beginners Guide):
+
+🇺🇸 📕 English - https://geni.us/learnblender5x
+🇫🇷 📕 French - https://geni.us/ApprenezBlender5
+🇪🇸 📕 Spanish - https://geni.us/AprendeBlender5
+🇩🇪 📕 German - https://geni.us/Blender5lernen
+🇮🇹 📕 Italian - https://geni.us/ImparareBlender5
+🇧🇷 📕 Portuguese - https://geni.us/B5xstepsB

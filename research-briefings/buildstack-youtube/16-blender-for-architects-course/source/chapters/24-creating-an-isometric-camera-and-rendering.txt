@@ -1,0 +1,179 @@
+# Creating an Isometric Camera and Rendering  [03:27:17 - 03:35:46]
+[03:27:17] workflow.
+[03:27:20] Let's start our last and final section
+[03:27:23] of this introduction to Blender for
+[03:27:26] architects. And I want to create in this
+[03:27:29] section an isometric camera where we
+[03:27:32] will be rendering this project here.
+[03:27:35] Now, why do we need to create a camera
+[03:27:38] to render the project in Blender?
+[03:27:40] Because Blender will only render what
+[03:27:43] the active camera is looking. So, we
+[03:27:46] need a camera.
+[03:27:48] If you don't have one, you can easily
+[03:27:50] create with shift A and choosing here
+[03:27:54] camera.
+[03:27:55] Uh we just created a camera. Move the
+[03:27:58] camera up GZ, so it will stay here. Let
+[03:28:02] me disable my snapping.
+[03:28:06] And I will try to place my camera
+[03:28:08] somewhere around here.
+[03:28:11] So,
+[03:28:12] to align your camera, there is a
+[03:28:14] shortcut, of course, that will help you
+[03:28:17] a lot, which is control alt and the num
+[03:28:20] pad zero, the zero from your numeric
+[03:28:22] keyboard. So, control alt zero.
+[03:28:25] This will place the camera right here,
+[03:28:28] but this won't give us
+[03:28:30] an isometric camera.
+[03:28:32] To create an isometric camera, we have
+[03:28:34] to change a few settings from the camera
+[03:28:36] itself. So, make sure you have the
+[03:28:38] camera selected.
+[03:28:40] And open here the object tab. And in the
+[03:28:44] object tab, you will see that we have
+[03:28:46] rotation, the rotation controls for this
+[03:28:50] camera.
+[03:28:53] And to make things easier,
+[03:28:55] let's set this view here to the top, and
+[03:28:57] as you will notice, I'm in this corner,
+[03:29:00] so I will try to point the camera into
+[03:29:02] this direction. Here, let me zoom out so
+[03:29:05] you can take a better look.
+[03:29:07] Uh
+[03:29:07] I will try to place my camera or viewing
+[03:29:10] up pointing the camera in this direction
+[03:29:13] here from this corner.
+[03:29:15] Looking at this
+[03:29:18] uh location. Now, what is the secret?
+[03:29:20] What are the angles that you have to use
+[03:29:23] to manage this uh camera with an
+[03:29:26] isometric uh viewport. Let me change
+[03:29:29] here
+[03:29:30] the bottom
+[03:29:33] as the camera view to set to set your uh
+[03:29:35] view to the camera, press the zero off
+[03:29:38] from your numeric keyboard.
+[03:29:41] Now, I will change the angle here. First
+[03:29:44] one is uh the X rotation, it will be
+[03:29:46] 45°.
+[03:29:49] Oh, sorry, this will be 60°.
+[03:29:52] And my Z here will be minus 45 because I
+[03:29:56] want to create something like this. Let
+[03:29:59] me
+[03:30:00] show my camera view here. Let's move the
+[03:30:02] camera.
+[03:30:04] You can select the camera by clicking
+[03:30:06] here at the border and using the G key.
+[03:30:13] And if you want to zoom in or out from
+[03:30:16] the camera, you have to move move the
+[03:30:18] camera uh in the Z local axis. To do
+[03:30:22] this, you have to press G and Z twice.
+[03:30:25] When you do this, you can scroll up uh
+[03:30:28] in and out. You can see that the camera
+[03:30:31] is moving closer or away from the
+[03:30:34] object.
+[03:30:37] Now, this is not a true isometric camera
+[03:30:40] because we have to make one additional
+[03:30:42] change here to the camera, which is to
+[03:30:44] set this camera to an orthographic
+[03:30:47] projection because it's right now using
+[03:30:49] a perspective projection.
+[03:30:51] Let me open the camera properties. Make
+[03:30:53] sure you have the camera selected.
+[03:30:55] Open here the data uh the object data
+[03:30:58] properties and at the top you will see
+[03:31:00] that we have the type
+[03:31:03] option where you can change from
+[03:31:05] perspective to orthographic. And when
+[03:31:07] you do this, you will get this view here
+[03:31:11] with an
+[03:31:13] orthographic projection. Change the
+[03:31:15] orthographic scale here to change the
+[03:31:18] camera
+[03:31:22] zoom
+[03:31:24] or magnification. And you can change
+[03:31:26] here, for instance, this
+[03:31:32] the framing of the camera. Now we have
+[03:31:34] an isometric projection. Now, there is a
+[03:31:37] small distortion in the Blender camera.
+[03:31:40] So, you can't really use 60 here. You
+[03:31:42] have to use 54
+[03:31:48] .736.
+[03:31:50] 736.
+[03:31:52] This is the correct angle to get an
+[03:31:55] isometric projection.
+[03:31:58] Let me zoom out here so we can cover all
+[03:32:01] of the space.
+[03:32:03] And we now have an isometric projection.
+[03:32:06] If you want to know why
+[03:32:08] we have this we have to use this 54.736,
+[03:32:13] I have an entire
+[03:32:15] article in Blender 3D Architect
+[03:32:17] explaining this. It's quite It's kind of
+[03:32:19] old. It's from 2017, but it explains the
+[03:32:24] distortion
+[03:32:26] that you get when you try to use 60° for
+[03:32:30] an
+[03:32:33] isometric camera projection.
+[03:32:36] Now, we have the camera in place. So,
+[03:32:39] how can we start rendering? The render
+[03:32:41] process now it's quite easy. Go to the
+[03:32:44] render properties.
+[03:32:45] Make sure you are using the correct
+[03:32:47] number of samples here. 4,096
+[03:32:50] is a lot. Let's go with something much
+[03:32:53] uh
+[03:32:54] smaller like 2,000 256.
+[03:32:59] Make sure you have the denoise enabled.
+[03:33:02] Choose your resolution output.
+[03:33:05] I'm using full HD. You can see here that
+[03:33:07] we uh you will set up the output
+[03:33:10] resolution in the output tab in the
+[03:33:13] render settings with render controls.
+[03:33:18] I will scale down our output by 50% so
+[03:33:21] I'll get just half of this output to
+[03:33:25] make it faster.
+[03:33:26] And when you are ready, just press F12.
+[03:33:36] And Blender will start rendering.
+[03:33:48] Wait a few seconds. You will see a
+[03:33:50] preview here. You will see that Blender
+[03:33:52] will display the remaining time.
+[03:33:55] And here it will display the total time
+[03:33:58] used to render this project. You see
+[03:34:00] that we are just rendering a small image
+[03:34:03] just make sure everything's correct.
+[03:34:06] I will change the
+[03:34:09] the plane outside of this
+[03:34:13] project here just the color to make sure
+[03:34:15] we have a nice contrast.
+[03:34:18] Let me add something like
+[03:34:22] this color and we can increase here the
+[03:34:25] scale to 75%.
+[03:34:28] Let's try this one more time. F12 it's
+[03:34:32] the hotkey that you use to start
+[03:34:34] rendering
+[03:34:36] in Blender.
+[03:34:52] >> I will pause the video and get back when
+[03:34:54] the render is done.
+[03:34:58] And we just finished our render.
+[03:35:01] How to save this output? It's easy. Go
+[03:35:04] to the image
+[03:35:07] save as
+[03:35:08] and you can save this as a PNG file, a
+[03:35:12] JPEG, uh in case you want to send this
+[03:35:14] to someone
+[03:35:16] uh to evaluate your design. This is one
+[03:35:19] of the easiest ways here to save your
+[03:35:22] output.
+[03:35:23] And we are done. This is the final
+[03:35:26] result here. Uh you can keep adding more
+[03:35:28] furniture pieces. You can keep adding
+[03:35:30] more
+[03:35:31] uh objects to this design and improve
+[03:35:35] the output. And as you can see, we have
+[03:35:38] the camera here. It's ready, so you
+[03:35:40] don't really have to do anything else.
+[03:35:41] Just press the zero from your numeric
+[03:35:43] keyboard and it will go back to the

@@ -1,0 +1,190 @@
+# Work Modes  [01:49:18 - 01:57:43]
+[01:49:21] And the next step is work modes. Let's
+[01:49:24] learn how to use work modes in Blender
+[01:49:27] and what are work modes?
+[01:49:30] Until this point in the course, we used
+[01:49:34] object mode in Blender. What is object
+[01:49:36] mode? If you take a look into the top
+[01:49:39] left of your screen, you will see that
+[01:49:41] Blender has a right here
+[01:49:43] work mode selector and we are right now
+[01:49:46] in object mode. And as the name implies,
+[01:49:51] it's a mode where you will be managing,
+[01:49:54] selecting, and transforming objects as a
+[01:49:58] single entity. If you want to edit or
+[01:50:01] modify the shape of the objects,
+[01:50:04] remember what I said about the Blender
+[01:50:05] workflow. This will be done in edit
+[01:50:09] mode. And how can we change to edit
+[01:50:11] mode? Quite simple. Just click here.
+[01:50:15] I select an object first. Click here and
+[01:50:18] choose a different mode. And as you see
+[01:50:21] here, you have object mode, edit mode,
+[01:50:24] sculpt, vertex, weight paint, and
+[01:50:28] texture paint. Those are all different
+[01:50:30] types of modes that you can activate for
+[01:50:33] a mesh object. Depending on what you
+[01:50:35] have selected, Blender will display
+[01:50:38] different types of modes. For instance,
+[01:50:41] I don't have any cameras here. Let me
+[01:50:43] quickly add
+[01:50:45] camera.
+[01:50:47] And if you try to expand these options,
+[01:50:50] you will see that a camera
+[01:50:52] only has object mode because you can't
+[01:50:55] really edit
+[01:50:56] camera in the same way as a mesh object.
+[01:51:00] Now,
+[01:51:01] what can we do with
+[01:51:04] or in edit mode? If you select a mesh
+[01:51:07] object and change here to edit, you will
+[01:51:10] see that you will have access to
+[01:51:12] managing
+[01:51:15] the vertices, edges, or faces of an
+[01:51:19] object. This is a great time
+[01:51:21] to change your shading. As you will see
+[01:51:24] here, we have options to change the
+[01:51:26] shading of our
+[01:51:28] objects here. This is the menu where you
+[01:51:30] can change the shading.
+[01:51:32] Uh for instance, you can select here
+[01:51:35] wireframe.
+[01:51:38] You can select here
+[01:51:40] solid mode, which uh was the mode that
+[01:51:42] we were using until this point. You can
+[01:51:45] go to material preview.
+[01:51:48] We don't have any materials on our
+[01:51:50] objects at the moment. That's why they
+[01:51:52] are showing up as uh white
+[01:51:55] with this white color. And you can
+[01:51:58] preview your render. This will give you
+[01:52:00] something like a real-time render here
+[01:52:04] on your scene.
+[01:52:06] And if you want to use something like
+[01:52:09] I'm doing here, which is random colors
+[01:52:12] for your 3D objects, you can expand this
+[01:52:15] button here with viewport shading and
+[01:52:19] enable this option right here, which is
+[01:52:21] object color, and choose random.
+[01:52:26] I'm using random colors for the objects
+[01:52:29] here on my 3D viewport.
+[01:52:33] Now, if you select an object here again
+[01:52:36] and go to edit mode, you will see that
+[01:52:39] you can select for instance the
+[01:52:40] vertices. You can use the same
+[01:52:42] shortcuts, the same methods to select
+[01:52:44] objects.
+[01:52:46] I'm pressing and holding the shift key.
+[01:52:48] And from this point, for instance, let's
+[01:52:50] select these two vertices, press G, Z,
+[01:52:53] and you can deform that.
+[01:52:57] You can use the snapping. Let's select
+[01:53:00] this face here. I will enable here the
+[01:53:03] edge center
+[01:53:05] and the vertex.
+[01:53:08] I will press G B to grab here a snap
+[01:53:12] base and I want to re-remove this
+[01:53:15] up until it go until it finds here
+[01:53:19] the midpoint or the center point for
+[01:53:22] this edge. And notice something about
+[01:53:27] this object that I just made this small
+[01:53:30] edit.
+[01:53:31] I moved the vertices, but the origin
+[01:53:34] point remained
+[01:53:36] in the same spot. This is the dot, the
+[01:53:39] small orange dot that marks the object
+[01:53:43] origin point. And if I go back to object
+[01:53:46] mode,
+[01:53:47] it will be there. So, keep that in mind.
+[01:53:49] If you want to reset that, for instance,
+[01:53:51] I want to place the
+[01:53:53] my
+[01:53:55] origin point here.
+[01:53:57] Let me move. I have the vertex here
+[01:54:00] enabled.
+[01:54:02] I will align my 3D cursor there.
+[01:54:05] Object set origin origin to 3D cursor.
+[01:54:09] And I just fixed it
+[01:54:11] the origin point location for this
+[01:54:13] object. Now, as in any other or in many
+[01:54:18] different uh tools or
+[01:54:21] workflows in Blender, you have a
+[01:54:22] shortcut that will help you to go to
+[01:54:25] edit mode. And most of the time
+[01:54:28] uh that you'll be working in Blender,
+[01:54:30] you will be switching between object and
+[01:54:33] edit mode. And for that, we have a
+[01:54:35] shortcut, which is the tab key. If you
+[01:54:38] press tab on your keyboard, you can
+[01:54:41] easily change between object and edit
+[01:54:44] mode. Select any mesh object or any
+[01:54:47] object in Blender and press tab to go
+[01:54:50] into
+[01:54:51] object mode.
+[01:54:53] If you want, you can select more than
+[01:54:55] one object. I have two objects here
+[01:54:58] selected. Press tab, and I'm in edit
+[01:55:01] mode for both of them.
+[01:55:04] When you are in edit mode, you will also
+[01:55:07] notice that you have this
+[01:55:10] option here right next to the selector
+[01:55:13] where you can choose if you want to use
+[01:55:16] for instance or if you want to select a
+[01:55:19] vertex,
+[01:55:20] an edge, or a face.
+[01:55:23] Depending on what you want, for
+[01:55:25] instance, I want to select a face. Just
+[01:55:26] click on any face here from the objects
+[01:55:30] and Blender will add that
+[01:55:33] to the selection. Uh you can change here
+[01:55:35] to vertex or to edge and you'll be able
+[01:55:38] to grab the edge
+[01:55:41] of any object that you have
+[01:55:44] here on your screen and
+[01:55:48] you can also change to vertex. This way
+[01:55:50] you can select one,
+[01:55:53] two vertices.
+[01:55:55] You can keep pressing here with you can
+[01:55:58] press and hold the shift key and you can
+[01:56:00] keep clicking to select multiple
+[01:56:02] vertices here
+[01:56:04] on the screen.
+[01:56:06] So, you can easily change what type of
+[01:56:10] object or entity here that you want to
+[01:56:12] select from
+[01:56:15] edit mode from from the mesh object that
+[01:56:17] you are editing. The same applies for
+[01:56:20] for instance for curve objects. Let's
+[01:56:22] try to edit a curve here. I will move my
+[01:56:26] 3D cursor here, press shift A,
+[01:56:29] curve,
+[01:56:30] Bezier,
+[01:56:32] and
+[01:56:33] as you will notice Blender will add this
+[01:56:35] predefined shape. This is a Bezier
+[01:56:38] curve, but you will only see
+[01:56:40] the
+[01:56:41] the control points and handlers for a
+[01:56:44] Bezier curve once you go into edit mode.
+[01:56:46] If I press tab, you will see that we
+[01:56:48] have here
+[01:56:50] the control points and the handlers. I
+[01:56:53] can press the G key here to move things
+[01:56:55] in the form.
+[01:56:57] This
+[01:56:58] Bezier curve
+[01:57:01] to many different shapes.
+[01:57:05] So, this is the
+[01:57:07] basic workflow that you can use in any
+[01:57:11] 3D modeling workflow in Blender for
+[01:57:14] architecture.
+[01:57:16] Add a primitive shape,
+[01:57:18] go into edit mode. You will be using
+[01:57:20] extrude, a lot of different tools that
+[01:57:22] we'll be learning later, and you will
+[01:57:24] reshape the object until you you get
+[01:57:28] something like a wall of
+[01:57:31] door, window, roof, uh slab, anything
+[01:57:35] that you want to create here
+[01:57:38] for your for your architectural for your
+[01:57:40] 3D modeling in architectural

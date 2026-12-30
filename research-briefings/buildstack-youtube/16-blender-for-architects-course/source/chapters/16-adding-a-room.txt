@@ -1,0 +1,248 @@
+# Adding a room  [02:19:53 - 02:31:25]
+[02:19:56] Now, let's keep developing our um
+[02:19:59] project here and I just created this
+[02:20:02] draft for
+[02:20:04] a simple room.
+[02:20:06] And let's imagine that I want to add
+[02:20:08] another room right next to it. So, I uh
+[02:20:13] my plan here is to add another room
+[02:20:16] right here.
+[02:20:17] Don't mind my
+[02:20:19] perfect skills here drawing with the
+[02:20:21] mouse.
+[02:20:23] And I want to add another room like
+[02:20:25] this. So, we need to make a few changes.
+[02:20:29] First,
+[02:20:30] I will expand my extrude here. So, let
+[02:20:33] me select
+[02:20:36] this two
+[02:20:37] or this edge. You can select an edge by
+[02:20:40] picking two vertices.
+[02:20:43] And I will use the extrude Y again. And
+[02:20:47] we can use something like 3 m. Extrude Y
+[02:20:52] 0.15 again.
+[02:20:54] And from here, I will extrude
+[02:20:57] this edge and this edge. Extrude
+[02:21:01] X
+[02:21:03] and let's create this with 3 m.
+[02:21:06] Extrude X 0.15.
+[02:21:10] And I will
+[02:21:13] select this edge and this edge and press
+[02:21:17] the F key again.
+[02:21:20] Now, I just realized
+[02:21:22] something.
+[02:21:24] Uh we forgot
+[02:21:26] to add
+[02:21:27] a door here so people um
+[02:21:30] will need to go inside this room. And uh
+[02:21:33] we didn't add any windows here. No
+[02:21:37] windows. So, how can we add these
+[02:21:40] windows?
+[02:21:42] And let's imagine that I want to use the
+[02:21:44] exact same dimensions here. I want to
+[02:21:48] try or explore a few options uh related
+[02:21:52] to CAD modeling in Blender. For
+[02:21:55] instance,
+[02:21:57] I just added this
+[02:21:59] segment here to create
+[02:22:01] a window, and I want to copy this
+[02:22:04] segment to use as a reference to include
+[02:22:07] it here.
+[02:22:08] Shift D, I will place it right here.
+[02:22:13] Now, what I want?
+[02:22:14] I don't have any idea what is the
+[02:22:17] measurement. I I know, but because I
+[02:22:19] just type it this is it has 3 m, but
+[02:22:21] let's pretend that I don't know I don't
+[02:22:24] have any idea what is the length for
+[02:22:27] this wall here. What I want is to place
+[02:22:31] this segment here that will that marks
+[02:22:34] the location of a window exactly at the
+[02:22:37] center
+[02:22:38] of this edge.
+[02:22:40] And what is the procedure to do that?
+[02:22:43] You have two options, and one of the
+[02:22:45] easiest methods here is with the
+[02:22:48] snapping. Because if you don't remember,
+[02:22:51] we have in the snapping tools from
+[02:22:53] Blender the option to use the edge
+[02:22:56] center. Since we do have an edge here,
+[02:23:00] the process is quite simple. Select the
+[02:23:03] object that you want to move.
+[02:23:06] Press G then B, and you will capture
+[02:23:09] with the triangle here the edge center,
+[02:23:12] and you will place it in the other edge
+[02:23:14] center right here. You can select this
+[02:23:17] bottom face, press delete or X,
+[02:23:22] and choose faces. You will see the gap
+[02:23:24] here.
+[02:23:25] Just select this edge, this edge, press
+[02:23:30] F,
+[02:23:31] select both edges on the other side,
+[02:23:37] F,
+[02:23:38] and you will get yourself
+[02:23:41] this gap here for our window in the
+[02:23:45] exact middle location of that wall.
+[02:23:49] Now, let's do something else. Let's use
+[02:23:51] another method.
+[02:23:54] Let's imagine here that you do not have
+[02:23:58] this face.
+[02:24:00] We have a gap there.
+[02:24:02] And I want to do something like that,
+[02:24:05] but I don't really have
+[02:24:10] this uh object here.
+[02:24:14] So, uh the best uh the best option in
+[02:24:17] this case is of course to create uh a
+[02:24:19] new
+[02:24:21] edge and align it with the snap.
+[02:24:26] Let me select these two up just two
+[02:24:29] vertices.
+[02:24:30] Select this face.
+[02:24:32] GB
+[02:24:35] and you will move it
+[02:24:36] like this.
+[02:24:38] Easy.
+[02:24:40] Now, there is uh another option. This is
+[02:24:42] what I want to explain,
+[02:24:45] which is how to place this
+[02:24:49] face here in the middle location using
+[02:24:52] the 3D cursor. But, to do this, I will
+[02:24:55] need to separate
+[02:24:58] this object. Let's imagine that this is
+[02:25:00] a separate object. And to separate
+[02:25:02] objects here in Blender uh in edit mode,
+[02:25:05] what does the separate means? It means
+[02:25:07] uh Blender will create a new object
+[02:25:10] based on what you have selected.
+[02:25:12] I will press the P key. When you press
+[02:25:15] P, Blender will ask you to uh what uh
+[02:25:18] how do you want to separate what you
+[02:25:20] have selected? You can separate by
+[02:25:22] selection,
+[02:25:24] by material, or by loose parts. I will
+[02:25:26] separate it with uh selection. So, it
+[02:25:29] means Blender will create a new object.
+[02:25:32] You can see here that our object
+[02:25:35] uh is separated from the base walls.
+[02:25:40] And if you don't remember, uh when we
+[02:25:43] have this object separated, it will uh
+[02:25:45] inherit the origin point from the
+[02:25:49] uh initial object. So, you can see here
+[02:25:51] that our origin point is right here. So,
+[02:25:54] I will select
+[02:25:57] all vertices,
+[02:25:59] press shift S,
+[02:26:02] and choose cursor to selected. The 3D
+[02:26:04] cursor will align to this new object.
+[02:26:07] And I will go to the edit to the object,
+[02:26:11] set origin origin to to to 3D cursor.
+[02:26:16] I will select our walls again,
+[02:26:19] and I will select these two edges. Why
+[02:26:23] am I selecting those? Because I will
+[02:26:25] align the 3D cursor to them, and the 3D
+[02:26:28] cursor will be placed in the exact
+[02:26:30] center between those two uh those two
+[02:26:34] edges. Shift S, cursor to selected. So,
+[02:26:38] with the 3D cursor there,
+[02:26:40] and remember, when you move an object to
+[02:26:42] the 3D cursor location, it will use the
+[02:26:44] origin point. So, this method will only
+[02:26:47] work if you have the origin point at the
+[02:26:50] exact center of the object that you want
+[02:26:53] to move.
+[02:26:54] In this case, I will select this plane
+[02:26:58] here, press shift S,
+[02:27:00] selection to cursor, and it will go
+[02:27:03] exactly to the location where we
+[02:27:07] uh used to
+[02:27:09] where we want this uh
+[02:27:11] place to mark the location of window. I
+[02:27:14] know it sounds like a lot of steps,
+[02:27:16] especially this last one, but when you
+[02:27:18] have separated objects, this is one of
+[02:27:20] the best ways to place them in the exact
+[02:27:24] middle point between two vertices or two
+[02:27:27] edges. This works in a very similar way
+[02:27:30] to what we have, for instance, in
+[02:27:31] AutoCAD. We have a snap like this called
+[02:27:34] uh mid between two points, where you
+[02:27:36] select two points and you can grab uh
+[02:27:40] the exact middle location within those
+[02:27:42] two
+[02:27:43] end points
+[02:27:45] or these two points.
+[02:27:47] Now, I just placed this face here, but I
+[02:27:51] need to
+[02:27:52] join them together.
+[02:27:54] You use the P key to separate and to
+[02:27:57] join them you'll be using the control J.
+[02:28:01] And control J and the P key they are all
+[02:28:04] available here from the object menu. Let
+[02:28:06] me show here. You have the join control
+[02:28:10] J.
+[02:28:12] And the separate is right. Let me find
+[02:28:15] it here.
+[02:28:21] Oh, sorry. The separate it's on edit
+[02:28:24] mode.
+[02:28:27] It's on mesh.
+[02:28:29] Separate.
+[02:28:31] Again, this will only appear in edit
+[02:28:34] mode in object mode you won't be able
+[02:28:37] you you can't separate anything in
+[02:28:40] object mode.
+[02:28:42] Now, I will select
+[02:28:43] first this object here. Remember the
+[02:28:46] concept of active object? Well, I'll be
+[02:28:48] using it right now because I want to
+[02:28:52] join this object here and this object
+[02:28:56] and I want
+[02:28:58] the entire the final layout or the final
+[02:29:02] object to be or to use everything that
+[02:29:06] we have or all of the properties from
+[02:29:09] the wall. The large object. So, I will
+[02:29:13] keep that selected as the last one.
+[02:29:15] Select first the small one, then the
+[02:29:17] last one will be this
+[02:29:20] large wall. Press control J and you will
+[02:29:23] see that everything will remain with the
+[02:29:25] same color. This is
+[02:29:27] a visual feedback that
+[02:29:30] everything is now using
+[02:29:33] the properties of this object. If I
+[02:29:36] invert the selection, select this one as
+[02:29:38] the last one,
+[02:29:40] press Ctrl J, look how the color will
+[02:29:42] change and all of the properties of the
+[02:29:45] object, including the origin point, will
+[02:29:49] now
+[02:29:50] be from this last selected object. This
+[02:29:54] is one of the
+[02:29:56] many use cases of the active object in
+[02:29:59] Blender. One of the concepts that I
+[02:30:01] explained in one of the first lessons.
+[02:30:04] Let me press Ctrl Z here.
+[02:30:09] I will select these two again, Ctrl J.
+[02:30:13] And I will connect these
+[02:30:16] two edges, press F. These two edges
+[02:30:19] here, press F. And I will just open the
+[02:30:22] space here for a door.
+[02:30:26] And I will create the door right here.
+[02:30:29] Let me remove this face.
+[02:30:33] Press X.
+[02:30:35] Select this edge here.
+[02:30:39] Extrude Y 0.15.
+[02:30:42] Shift D to make a copy. Shift D Y 0.8.
+[02:30:48] And then I will select these two edges,
+[02:30:50] press F
+[02:30:52] and connect
+[02:30:53] both of them.
+[02:30:56] And there we have it. We have the base
+[02:31:00] of our walls. And I explained to you how
+[02:31:03] to manage
+[02:31:05] window openings and a few options to
+[02:31:09] locate the exact middle location
+[02:31:12] of a wall and how to use the 3D cursor
+[02:31:15] to align the same plane here in case you
+[02:31:18] want in case you have separated objects
+[02:31:21] uh
+[02:31:22] to align and find the center point.

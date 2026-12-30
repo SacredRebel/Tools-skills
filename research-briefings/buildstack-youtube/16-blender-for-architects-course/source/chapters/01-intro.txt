@@ -1,0 +1,89 @@
+# Intro  [00:00:00 - 00:03:47]
+[00:00:01] Hey, I'm Alan Brito. I'm an architect
+[00:00:03] and welcome to this introduction to
+[00:00:05] Blender for architects. In the next 3
+[00:00:08] and 1/2 hours, I will teach you how to
+[00:00:10] get started with Blender with a special
+[00:00:13] focus on architectural design. I do know
+[00:00:16] that a lot of 3D artists these days use
+[00:00:19] Blender to create architectural
+[00:00:21] visualization, but very few architects
+[00:00:24] consider Blender as part of their 3D
+[00:00:26] modeling workflow.
+[00:00:28] My objective here is to try to change
+[00:00:30] that. I'm an architect and I have been
+[00:00:32] using Blender for the past 20 years,
+[00:00:35] more than 20 years. I started with
+[00:00:37] Blender back in 2005 with Blender 2.35.
+[00:00:42] So, it's more than 20 years. I wrote
+[00:00:45] many books about Blender,
+[00:00:47] created many different workshops, and
+[00:00:50] gave live trainings about Blender. So, I
+[00:00:52] want to pass this experience here to
+[00:00:55] anyone trying to use Blender to do
+[00:00:57] architectural 3D modeling. And I will go
+[00:01:01] to
+[00:01:01] every step that a beginner or someone
+[00:01:04] that is starting with Blender needs to
+[00:01:06] know. For instance, I will go to the
+[00:01:07] user interface. I will explain about
+[00:01:10] editors, how to manage the user
+[00:01:11] interface, how to do 3D navigation,
+[00:01:14] how to manage precise 3D modeling,
+[00:01:16] units. You will learn how to manage
+[00:01:18] units with the metric system and the
+[00:01:20] imperial system. We will go to
+[00:01:24] managing materials, importing external
+[00:01:27] assets. For instance, how to import
+[00:01:28] SketchUp files to Blender and do some
+[00:01:32] basic rendering. This is an introduction
+[00:01:35] and my goal here is to make you feel
+[00:01:37] comfortable, make you feel that you can
+[00:01:40] take Blender and insert this incredible
+[00:01:44] resource into your 3D modeling workflow,
+[00:01:47] into your architectural modeling
+[00:01:50] workflow.
+[00:01:53] And once you finish this introduction, I
+[00:01:55] hope you will feel more comfortable
+[00:01:57] about exploring what else Blender can do
+[00:02:00] for architectural design. For instance,
+[00:02:03] uh do you know that you can uh
+[00:02:04] use Blender to do BIM modeling with Bone
+[00:02:08] Sai, the old Blender BIM? You can uh use
+[00:02:11] Blender to do 2D drafting. I know it
+[00:02:14] sounds crazy, but you can use Blender to
+[00:02:16] do uh 2D drafting. You can even use
+[00:02:19] Blender uh for for instance uh
+[00:02:22] environmental analysis. The problem with
+[00:02:25] all of these additional resources is
+[00:02:27] that uh you need to know the basics, and
+[00:02:29] this is what I want to teach you in this
+[00:02:32] introduction. And I can't forget, you
+[00:02:34] can of course use Blender to do
+[00:02:36] 3D animation for architecture. It's uh
+[00:02:39] really powerful to uh for um to make uh
+[00:02:44] presentations about your designs.
+[00:02:49] So, let's get ready to start this
+[00:02:52] introduction to Blender for architects.
+[00:02:54] And since the run time for this course
+[00:02:57] is close to 3 and 1/2 hours,
+[00:02:59] I will leave links in the description
+[00:03:01] with timestamps in case you want to jump
+[00:03:03] to any specific part of this course. And
+[00:03:06] by the way,
+[00:03:07] in the description, I will also leave
+[00:03:09] links for some of my workshops in case
+[00:03:11] you want to go beyond the basics
+[00:03:14] to uh what I'll be teaching you in this
+[00:03:17] introduction. Not only workshops, but
+[00:03:19] some of my books. I will leave links
+[00:03:22] here in case you want to get any of
+[00:03:24] them. And remember, if you are a member
+[00:03:26] of the channel, a pro member of the
+[00:03:28] channel, uh you can get those uh
+[00:03:31] workshops and books for free. So, if you
+[00:03:34] want to uh support my work, consider
+[00:03:36] becoming a member of the channel.
+[00:03:39] So, I think we are ready. Let's get
+[00:03:41] started with this uh introduction to
+[00:03:44] Blender for architects.
