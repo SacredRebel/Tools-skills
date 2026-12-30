@@ -1,0 +1,969 @@
+[00:00:00] hey there my name is Jesse Lane and in
+[00:00:01] this video I'm going to show you how to
+[00:00:03] read commercial construction blueprints
+[00:00:06] otherwise known as drawings or plans
+[00:00:09] that used to be called blueprints but
+[00:00:11] now I'm just going to refer to them as
+[00:00:12] the drawings of the project and so if
+[00:00:14] you're gonna be in construction you're
+[00:00:16] gonna have to know how to read
+[00:00:18] blueprints so I'm gonna take you on to
+[00:00:20] my overly expensive iMac Pro and I'm
+[00:00:23] gonna show you the basics of reading
+[00:00:25] commercial construction blueprints on
+[00:00:27] some of our example projects I'm gonna
+[00:00:30] take some of the projects that I worked
+[00:00:31] on with my company I'm going to start
+[00:00:33] with an iphone repair store a doctor's
+[00:00:35] office a yogurt shop a baseball park
+[00:00:37] restroom an office build out and Anytime
+[00:00:39] Fitness
+[00:00:40] an animal clinic and then show you some
+[00:00:42] other things like electrical and
+[00:00:44] plumbing and mechanical and some shop
+[00:00:46] drawings some basic stuff that you're
+[00:00:49] gonna need to know to get started in
+[00:00:51] commercial construction okay so let's
+[00:00:54] just jump right into it an iPhone repair
+[00:00:56] store so I just kind of had the PDF here
+[00:01:00] and I'm gonna open that up a lot of what
+[00:01:02] you'll be doing will be using it like a
+[00:01:05] PDF I mean once you're actually on site
+[00:01:08] you know you're gonna have to have a set
+[00:01:12] of the actual plans which I don't even
+[00:01:14] have any right here they're all in the
+[00:01:16] other room but long story short it's the
+[00:01:19] first page is gonna kind of look like so
+[00:01:21] it's gonna be you know an index of the
+[00:01:24] drawings so you can see here I got my
+[00:01:26] trackpad so I can kind of zoom in index
+[00:01:28] or the drawings the owner the contractor
+[00:01:30] the architect this is actually a
+[00:01:32] design-build project that we did and you
+[00:01:36] can see it's a super basic project I
+[00:01:38] mean I literally took a nail salon and I
+[00:01:41] turned it into and I fix it which is
+[00:01:44] like an iPhone or any kind of phone
+[00:01:45] repair store it tells you the first page
+[00:01:48] here and this is a for architectural
+[00:01:51] here you can see a zero point zero and
+[00:01:54] any any of these pages a two point zero
+[00:01:56] a two point one eight two point two it
+[00:01:59] is going to go like that they're going
+[00:02:00] to be numbered but a means architectural
+[00:02:03] because you have architectural
+[00:02:05] structural civil mechanical electrical
+[00:02:09] and plumbing and those are the the core
+[00:02:13] units of a set of drawings the
+[00:02:15] architectural plans typically start with
+[00:02:16] like a demo plan a demolition plan and
+[00:02:19] that goes to a proposed floor plan and
+[00:02:22] then it's going to go into what the
+[00:02:23] millwork is going to look like the
+[00:02:24] finishes the room schedules the door
+[00:02:26] schedules to the different things that
+[00:02:28] are components of the project that are
+[00:02:30] more architectural now this is important
+[00:02:32] I'm jumping back and forth between
+[00:02:33] cameras because I like to keep things
+[00:02:34] interesting so that was kind of like as
+[00:02:37] a dad a little bit half way a
+[00:02:39] professional businessman Deb the
+[00:02:41] architectural zhh are typically made by
+[00:02:43] an architect designed by an out AutoCAD
+[00:02:46] you know the whole thing the structural
+[00:02:49] plans are typically made by or they are
+[00:02:52] made by a structural engineer okay and
+[00:02:55] then so we'll attach the within the PDF
+[00:02:58] the structural plans
+[00:03:00] now the MEP plans are typically made by
+[00:03:03] a mechanical engineer from mechanical M
+[00:03:06] or E is electrical so that's made by an
+[00:03:09] electrical engineer a plumbing another
+[00:03:11] plumbing engineer but it's like
+[00:03:13] typically the same engineers that are
+[00:03:15] making MEP just do the whole package
+[00:03:17] because their MEP engineers or you can
+[00:03:19] have your subcontractors for like a
+[00:03:21] smaller project actually do like I'll
+[00:03:23] show you right now here's a plumbing
+[00:03:26] this is kind of about a plumbing riser
+[00:03:29] diagram looks like this is just a real
+[00:03:32] basic office build-out that we did and
+[00:03:34] it's just gonna show where the sanitary
+[00:03:36] lines are where the supply lines are
+[00:03:38] going some existing sanitary lines that
+[00:03:41] we were tying into stuff like that and
+[00:03:43] so that's just a basic plumbing now I'll
+[00:03:48] get into some of the more complex
+[00:03:50] projects that have full MEP sets like we
+[00:03:53] did a design-build on this animal clinic
+[00:03:56] which I'm going to get into at number
+[00:03:58] seven so so stay tuned and and by the
+[00:04:01] way if you're getting kind of antsy you
+[00:04:02] can actually speed the video up down on
+[00:04:04] this bottom right corner for you you
+[00:04:07] click the gear go to like 1.5 speed or
+[00:04:10] 1.75 speed and or click shift right
+[00:04:13] caret if you're on your desktop but it's
+[00:04:15] like so I started talking really fast
+[00:04:16] yeah when I laugh it's really funny
+[00:04:18] because it's like in fast motion anyway
+[00:04:20] so first one here this is an iPhone
+[00:04:23] repair store ok it's going to tell you
+[00:04:25] where the project is the
+[00:04:26] location map the vicinity map some
+[00:04:28] abbreviations within the the plans and
+[00:04:30] again this is the number one one that
+[00:04:33] I'm showing you here
+[00:04:34] iPhone repair store and so this is the
+[00:04:36] most basic office build-out right let's
+[00:04:39] not really build that to 10 it's a 10
+[00:04:40] improvement work which is a great place
+[00:04:42] to start with commercial construction
+[00:04:43] okay so as you can see this is the
+[00:04:46] portion of work this is actually the
+[00:04:48] Life Safety plan so a lot of times these
+[00:04:51] plans the first page will be kind of a
+[00:04:53] general overview of the project and
+[00:04:56] what's kind of going on and and it's a
+[00:04:58] tenant build-out for I fix it so that's
+[00:05:00] kind of getting everyone's brain because
+[00:05:03] the purpose of construction drawings is
+[00:05:05] to get everyone's brain on the same page
+[00:05:09] so from the design team to the general
+[00:05:11] contractor to the subcontractor to the
+[00:05:14] people actually you know doing the work
+[00:05:16] like the laborers like everyone the
+[00:05:18] superintendent of the general contractor
+[00:05:20] everyone needs to be the same page so
+[00:05:21] that's the purpose of construction
+[00:05:23] drawings is so and of course estimating
+[00:05:25] before all that happens you need to base
+[00:05:28] your estimate your numbers your scope of
+[00:05:31] work off of something and I'm kind of
+[00:05:33] jumping all around here but this is a
+[00:05:35] good just black overview just spewing
+[00:05:38] out information on to you about
+[00:05:40] commercial construction plans so um this
+[00:05:44] is just a super SuperDuper basic build
+[00:05:48] out you can see there's there's five
+[00:05:49] tenants in this building it's a block
+[00:05:52] building with both bar joist running
+[00:05:55] across and TPO roof and and with
+[00:05:58] scuppers and downspouts and you know
+[00:05:59] just a basic commercial building but
+[00:06:01] we're taking this one space and turning
+[00:06:04] it into a iphone repair store so the
+[00:06:08] first page is the life safety plan which
+[00:06:10] pretty much goes through hey the least
+[00:06:12] Traut amount of travel distance in like
+[00:06:15] linear feet or whatever to show the city
+[00:06:18] and so you can get up so you can get a
+[00:06:20] permit right how people can can egress
+[00:06:23] or escape the building if in case of an
+[00:06:27] emergency or a fire or something that so
+[00:06:29] types of construction so it's going to
+[00:06:31] go through different stuff see that
+[00:06:33] means of egress and it's going to go
+[00:06:34] through the building occupancy fire
+[00:06:37] extinguishers need to be in commercial
+[00:06:39] buildings and
+[00:06:40] exit signs and and and strobe lights and
+[00:06:43] horn strobes and you know different
+[00:06:45] things that need to be in a commercial
+[00:06:47] building it's kind of all listed there
+[00:06:48] in the first page so these are these
+[00:06:50] rectangles here which represents the
+[00:06:52] space we are working in right so you can
+[00:06:54] see we save some space on the plans and
+[00:06:57] again this is an architect that I've
+[00:06:58] brought in to this project I'm like I
+[00:07:00] went to the client and I'm like hey I'm
+[00:07:02] gonna design your project this is
+[00:07:03] actually like three or four years ago
+[00:07:05] small commercial project but so this is
+[00:07:09] it so this was a design-build project
+[00:07:11] like I said earlier but long story short
+[00:07:12] we put the demo plan and the floor plan
+[00:07:14] all kind of on the same page on most
+[00:07:16] projects it's it's split up and you'll
+[00:07:18] see as I keep going so as you can see
+[00:07:19] this demolition plan has these little
+[00:07:21] numbers and these arrows pointing to
+[00:07:23] specific parts of the project so say
+[00:07:25] number six and you go here general Dunc
+[00:07:29] a demolition legend that's what you want
+[00:07:31] to look for number six carefully removed
+[00:07:34] portions of the concrete slab to cap off
+[00:07:36] existing plumbing below two concrete
+[00:07:38] slab okay so long story short number
+[00:07:41] seven coordinated the concrete trenching
+[00:07:43] with a registered x desc
+[00:07:45] so we had to trench here for this new
+[00:07:49] see this this register here I'm pointing
+[00:07:51] but you can't even see it's only use my
+[00:07:53] mouse you see this sound cash register
+[00:07:55] the cash wrap you call it
+[00:07:56] we had to trench from this wall over to
+[00:08:00] run the electrical to that so the
+[00:08:02] electrical panel was back here and we
+[00:08:05] had to trench run through the wall and
+[00:08:07] then trench over to get to this this
+[00:08:10] cash register and there's actually a
+[00:08:12] video Jay Lane construction comm if you
+[00:08:14] want to check out the final project
+[00:08:16] walkthrough I actually did a project
+[00:08:17] walkthrough on this project so you can
+[00:08:19] see on my company website but this is
+[00:08:23] what the demolition plan is is it's
+[00:08:27] pretty much just call-outs and this is
+[00:08:28] the most basic demo plane you're ever
+[00:08:30] gonna see is just call-outs like number
+[00:08:32] five hey remove the plumbing in the
+[00:08:35] basement upper cabinets and then just
+[00:08:36] don't remove the soffit soffit to remain
+[00:08:38] right and there's different things like
+[00:08:40] vif if you ever see it on on plans that
+[00:08:42] means verify in field and there's a lot
+[00:08:44] of abbreviations that you'll just kind
+[00:08:45] of get used to okay then you move into
+[00:08:47] the floor plan and so there's walls
+[00:08:51] and there's notes and there's different
+[00:08:54] things see that like the 2-inch PVC
+[00:08:56] conduits under slap for the cash wrap
+[00:08:58] that's what we're in our electrical and
+[00:08:59] patch and repair gwb well what's GWB
+[00:09:02] well it's gypsum wallboard and that's
+[00:09:04] just another if that's just a fancy or a
+[00:09:06] short abbreviation for drywall or
+[00:09:09] sheetrock it's all the same thing you
+[00:09:10] can see this these A's and the B's well
+[00:09:12] what does that mean a that is referring
+[00:09:15] to a wall type so typically there will
+[00:09:18] be a cross-section kind of like this
+[00:09:22] this is a for the work counter that we
+[00:09:24] did for the back of the house people to
+[00:09:26] fix the phones on but on these basic
+[00:09:29] plans all that we did was right here
+[00:09:34] walls wall types legend so a is a non
+[00:09:38] rated which means it's non fire-rated
+[00:09:40] wall partition to six inches above the
+[00:09:43] finished ceiling or the a CT acoustical
+[00:09:46] ceiling tile so like the the ceilings
+[00:09:49] and a lot of commercial buildings are
+[00:09:50] acoustical ceiling tile and grid the
+[00:09:52] tiles slip into fit light lay into the
+[00:09:56] grid so it's a drop ceiling in other
+[00:09:58] words I'm three to five days 25 gauge
+[00:10:01] metal studs with 5/8 gypsum wallboard
+[00:10:03] each side brace to structure above that
+[00:10:06] four feet on center maximum each way
+[00:10:09] okay so that would those were those
+[00:10:10] walls that we built to separate the
+[00:10:12] front of the house from the back of the
+[00:10:14] house see that's the sales area and this
+[00:10:16] is the work room so we separated those
+[00:10:17] things out be is it it's an existing
+[00:10:21] that was just the existing firewall all
+[00:10:23] we did was take the drywall off of this
+[00:10:25] side so we can kind of coordinate
+[00:10:27] electrical and do some things there but
+[00:10:29] one our fire rated wall partition wall
+[00:10:32] partition ul the ul rating so it has to
+[00:10:35] do with like protections of barriers and
+[00:10:36] fires and stuff and we actually have a
+[00:10:38] whole separate ul sheet that the
+[00:10:40] inspector needs to see to know that it
+[00:10:44] was built right shows the components of
+[00:10:46] how the wall was put together and stuff
+[00:10:48] like that so it's a number 465 so the
+[00:10:50] you-all rating is 465 or the type in
+[00:10:53] front of the UL directly Bokke I'm not
+[00:10:55] gonna get all bogged down on that stuff
+[00:10:56] but you get the point of of a basic like
+[00:11:00] the most basic floor plan for for
+[00:11:04] construction right
+[00:11:05] and this happens to be a commercial
+[00:11:07] tenant and billet so our CP you're gonna
+[00:11:09] get that's another breviary you're gonna
+[00:11:11] pick up a lot from this video if you
+[00:11:12] watch the whole thing
+[00:11:13] hopefully I'll provide value to you as
+[00:11:15] much as possible stands for reflected
+[00:11:17] ceiling plan so here's a reflected
+[00:11:20] demolition plan - it shows us in the
+[00:11:22] ceiling sorry the the the demolition
+[00:11:24] floor plan of the demolition ceiling
+[00:11:26] play now we have the floor plan and then
+[00:11:28] the reflected ceiling plan which shows
+[00:11:30] us what it's going to be once we're done
+[00:11:32] with the project so you can see that
+[00:11:34] these are our lay and lights and again
+[00:11:36] the demolition legend here is is pulling
+[00:11:39] from from these these circle numbers
+[00:11:41] because it's on the reflected demolition
+[00:11:43] plan so if it's has numbers and it's
+[00:11:45] pointing to something look like okay
+[00:11:47] well what are those numbers saying it's
+[00:11:49] just the point is they're not going to
+[00:11:50] right
+[00:11:51] carefully remove partitions of existing
+[00:11:54] ceiling you know grid for new
+[00:11:56] construction typical and typical just
+[00:11:58] means it's happening across the entire
+[00:11:59] project and where it's you know but the
+[00:12:02] point is they're not gonna write that
+[00:12:03] whole sentence there there's gonna put a
+[00:12:04] number so it's clean
+[00:12:05] and you go to the spot where the legend
+[00:12:08] is and you read what the number is and
+[00:12:10] eventually just memorize what these
+[00:12:11] numbers are when you're looking at these
+[00:12:13] plans now the reflected ceiling plan
+[00:12:15] just shows where the lights are gonna go
+[00:12:17] this is not your electrical plan okay
+[00:12:20] it's just a reflected ceiling plan so
+[00:12:22] people know where to put the ceiling
+[00:12:24] tiles I know where to put the 2x4 lay in
+[00:12:28] electrical fixtures they know where to
+[00:12:30] put the supplies and return the
+[00:12:32] mechanical ductwork and that's that's
+[00:12:37] the that's the gist of it right so now
+[00:12:41] on a 2.3 you're gonna see and this is
+[00:12:44] again the most basic set of plans okay
+[00:12:46] so the room finished schedule pretty
+[00:12:47] much just tells you what every single
+[00:12:49] room is going to get and on a lot of
+[00:12:52] projects like you see this pnt - wanted
+[00:12:54] it means paint number one pane number
+[00:12:56] two P number three it's just the
+[00:12:57] different colors that you list out and a
+[00:12:59] separate part of the plans that shows
+[00:13:01] you like paint one would be the spec of
+[00:13:04] the paint Sherman Williams eggshell
+[00:13:06] midnight gold you know whatever the
+[00:13:09] color is and it's and it's that so but
+[00:13:11] this is a quick view of what's happening
+[00:13:14] in each room the door and frame schedule
+[00:13:16] you know it just shows us what
+[00:13:19] doors are existing and which are going
+[00:13:21] to remain the type the material is a
+[00:13:23] glass is it not whatever
+[00:13:24] so the lobby you know 3 8 by 9 oh that's
+[00:13:28] the width and height the thickness you
+[00:13:29] know so a lot of this is the most basic
+[00:13:31] thing I would probably have like one
+[00:13:33] door in here you know I mean so it's
+[00:13:34] like it's nothing but let's hop in and
+[00:13:37] take a look because we got a doctor's
+[00:13:40] office to look at so again where's the
+[00:13:43] project what's going on and the index of
+[00:13:48] drawings right so there's a there's a
+[00:13:50] bunch of stuff here as abbreviations
+[00:13:52] there's general notes always read the
+[00:13:54] general notes ok this is there's a lot
+[00:13:56] in here about what's expected of the day
+[00:13:59] of the contract or the general
+[00:14:00] contractor d1 you can see down here this
+[00:14:03] is another basic you know rectangular
+[00:14:06] build-out that again this is actually
+[00:14:09] funny it was another it was in a hair
+[00:14:11] salon right and we turned this into a
+[00:14:14] doctor's office there's actually like a
+[00:14:15] medical spa this is the floor plan
+[00:14:17] remember it's a demo plan is what its
+[00:14:19] existing and how to demo it and then the
+[00:14:22] floor plan what it's going to be when
+[00:14:23] you've done construction so you can see
+[00:14:26] these hatched lines on the walls show
+[00:14:29] what we're going to be building and then
+[00:14:31] the ones that are smooth are the ones
+[00:14:33] that were already there so we pretty
+[00:14:36] much built all this this millwork one
+[00:14:39] two three four and we had to trench
+[00:14:42] plumbing because their plumbing sanitary
+[00:14:44] line was back here so we ran a we saw
+[00:14:47] cut down through the slab into the dug
+[00:14:49] into the dirt and trench all the way
+[00:14:51] down this hallway and went zip zip and
+[00:14:53] zip and zip into each room with a new
+[00:14:55] plumbing line and the supply lines you
+[00:14:59] can run the supply lines through the
+[00:15:00] ceiling and down the walls but you can't
+[00:15:02] really run the sanitary we've done it
+[00:15:04] before with pumps and stuff but this we
+[00:15:06] just trench the sanitary covered up with
+[00:15:08] concrete after you termite spray never
+[00:15:10] forget the termite spray the dirt after
+[00:15:13] before you fill the concrete in because
+[00:15:15] if you don't do that you're totally
+[00:15:17] screwed and you have to like you know do
+[00:15:19] it all over so you can see like on the
+[00:15:20] last set of plans there's these numbers
+[00:15:22] one four one three well there must be a
+[00:15:26] demolition keynote boom demolition
+[00:15:28] keynotes remove existing partition
+[00:15:30] resistant case remove existing door and
+[00:15:32] door
+[00:15:33] however and all social components so
+[00:15:35] then this number for that is a separate
+[00:15:37] note because they want to maintain for
+[00:15:39] reuse because this is this one door
+[00:15:41] number for anything on the demo plan
+[00:15:43] that's - to means it's gonna go away
+[00:15:45] anything that solid means it's gonna
+[00:15:46] stay so like this we this was not a
+[00:15:49] bathroom this is just another office so
+[00:15:52] we we added we demoed this door demo
+[00:15:55] this opening we made all new doors
+[00:15:57] because the bathroom we needed we wanted
+[00:15:59] a couple openings one with this waiting
+[00:16:01] area so you can see the the final plan
+[00:16:03] the new accessible restroom see at the
+[00:16:06] front so again we trench plumbing we did
+[00:16:09] the whole thing to bring this up to an
+[00:16:11] ad a American with Disability Act that's
+[00:16:15] just standard term you'll hear anywhere
+[00:16:17] in construction a lot of times in
+[00:16:19] commercial because it needs to be
+[00:16:21] accessible for those with disabilities
+[00:16:24] like wheelchairs need to be able to turn
+[00:16:26] and get under the sinks and they need to
+[00:16:29] have grab bars too and there's there's
+[00:16:32] there's 12 inches and there's different
+[00:16:33] things that need to all happen now the
+[00:16:34] toilet also needs to be like 16 to 18
+[00:16:37] inches or so off the side wall to the
+[00:16:40] center of the toilet there's a lot of
+[00:16:42] different things that need to come
+[00:16:42] together for that bathroom to be ADA
+[00:16:44] compliant fun fact on this project the
+[00:16:47] electrical array no new circuits for
+[00:16:49] these special lasers for two of these
+[00:16:51] exam rooms and so there's a dedicated
+[00:16:53] circuits but long story short this was
+[00:16:55] another simple project again the life
+[00:16:58] safety plan and you can see like there's
+[00:16:59] no particular order so this life safety
+[00:17:01] plane came after the floor plan here but
+[00:17:04] look how this has these lines and it
+[00:17:05] shows you like okay the person is going
+[00:17:07] to travel and this is how they're going
+[00:17:08] to get out from this back corner of this
+[00:17:10] exam room you know if they're here how
+[00:17:12] they going to get out and it shows the
+[00:17:14] feet and etc so analysis shows if fire
+[00:17:18] extinguishers and egress lighting and
+[00:17:20] stuff like that and different things
+[00:17:22] okay so again reflected ceiling plan and
+[00:17:27] this shows what it's going to look like
+[00:17:28] once we're done and then it's going to
+[00:17:31] get into some door jams and this is door
+[00:17:33] schedule and details you can see so it's
+[00:17:37] going to show you the breakdown of this
+[00:17:39] is like a wall section the basic wall
+[00:17:41] section right because we built new
+[00:17:42] firewalls I'm going to show you if you
+[00:17:43] look at the floor plan here we built see
+[00:17:46] these one
+[00:17:46] that are our dark there was two
+[00:17:49] different spaces and so we put these
+[00:17:50] three in the fill of this wall this is
+[00:17:54] all open so we in filled we framed up
+[00:17:57] six inches above the grid and tied it
+[00:17:59] off and and fire we made a new fire wall
+[00:18:03] component fire caulking insulation you
+[00:18:07] know the 5/8 drywall as needed etc for a
+[00:18:09] one hour fire rated wall in between the
+[00:18:11] two tenants so now it's just this this
+[00:18:13] one tenant that's separated off but
+[00:18:16] that's what's kind of shown here with
+[00:18:18] the wall sections there's door sections
+[00:18:20] and again ad a restroom like I was
+[00:18:24] saying you know these need to have all
+[00:18:26] certain types of measurements and it
+[00:18:28] says all pretty much shown on the plans
+[00:18:30] okay there's a lot more about millwork
+[00:18:34] which which the millwork company in
+[00:18:36] addition to the detail on on the plans
+[00:18:41] the architectural plans could see where
+[00:18:42] stone architectural is millwork shop
+[00:18:45] drawings so each company like your metal
+[00:18:47] bar joist you know your millwork you
+[00:18:49] know your different things that need
+[00:18:51] shop drawings which all shop drawings
+[00:18:53] are is the subcontractor will submit
+[00:18:55] drawings from their shop showing hey
+[00:18:58] this is exactly how we're going to put
+[00:19:00] this project together this is how our
+[00:19:02] components are going to fit into your
+[00:19:04] space so here's an example of millwork
+[00:19:07] shop drawings okay this is another
+[00:19:10] office build out that we did but you can
+[00:19:12] see it's just a little bit more in-depth
+[00:19:14] and the architect can go and make their
+[00:19:16] notes and call out exactly like here no
+[00:19:20] bottom cabinets so see the detail for in
+[00:19:22] a 4.3 so they're just clarifying what's
+[00:19:25] good and then they'll approve the final
+[00:19:26] set and then the millwork company will
+[00:19:28] build it from from those specs from
+[00:19:30] those shop drawings and we're good to go
+[00:19:31] so reception desk okay so there's a
+[00:19:34] sanitary riser diagram this is actually
+[00:19:37] a really simple plumbing plan here for
+[00:19:39] this this project but okay so this is a
+[00:19:41] yogurt shop again rectangular tenant
+[00:19:44] space there's a demo plan here on page
+[00:19:46] d1 super basic plans right anyone all
+[00:19:50] this is is equipped as an equipment
+[00:19:53] schedule see and there's notes by each
+[00:19:56] one so one two three they're numbered
+[00:19:58] out and you can see the speck of exactly
+[00:20:01] what's going in here there's a door
+[00:20:02] scheduled and this is all just crammed
+[00:20:04] onto this one page so not every set of
+[00:20:06] plans is the same okay
+[00:20:09] technical error the QuickTime movie
+[00:20:11] literally stopped recording at 30
+[00:20:12] minutes
+[00:20:13] so I'd recorded another 30 minutes of
+[00:20:16] straight awesome stuff but didn't record
+[00:20:20] so it's really next day here different
+[00:20:22] shirt let's dive right back where we
+[00:20:24] were with this yogurt shop we're just
+[00:20:26] gonna keep moving here sorry but stick
+[00:20:28] with me you can see the bow showed you
+[00:20:29] the demo plan I showed you the
+[00:20:30] architectural plan and how these numbers
+[00:20:32] call out to the numbers here so these
+[00:20:35] are these are squares
+[00:20:36] so the square 11 is going to pull to the
+[00:20:40] square 11 off of the plan so you see all
+[00:20:43] those little numbers and there's also
+[00:20:44] letters which pull to the wall legend so
+[00:20:47] you can see here there's a wall Legend
+[00:20:48] and an equipment legend or as a schedule
+[00:20:51] and it's going to pull from from the
+[00:20:53] floor plan so the walls section is also
+[00:20:56] going to show you how this wall is
+[00:20:58] actually going to be built and I'm not
+[00:21:00] sure if I showed you this portion or not
+[00:21:02] but this is a slab repair detail which
+[00:21:04] once you cut in the slab for your
+[00:21:06] plumbing rough this is I'm showing you
+[00:21:08] we want 3,000 psi concrete with of
+[00:21:12] course the termite treatment and all the
+[00:21:15] different things that need to happen for
+[00:21:17] that detail so you're going to keep
+[00:21:19] moving it's going to show you the HVAC
+[00:21:21] rooftop detail how the arty use rooftop
+[00:21:24] units are going to attach to the roof
+[00:21:27] and get bolted down you can see here
+[00:21:29] this is the mechanical floor plan so you
+[00:21:31] can see we have off of these main trucks
+[00:21:33] we have branches of flex duct and so
+[00:21:35] those are all above the AC T the
+[00:21:38] acoustical ceiling tile and this is
+[00:21:40] going to show us exactly how the
+[00:21:41] mechanical guy needs to run his ductwork
+[00:21:43] you can see here our tu1 this shows a
+[00:21:47] new rooftop unit rooftop unit number one
+[00:21:50] and it shows you the CFM the 1200 the
+[00:21:53] fans the horsepower the compressors the
+[00:21:56] condenser fan all that kind of stuff
+[00:21:58] that electrical that it needs so you
+[00:22:00] going to make sure that your electrician
+[00:22:01] knows that it needs a 240 volt
+[00:22:03] single-phase you know all these things
+[00:22:06] that need to happen for the electrician
+[00:22:08] to work with the mechanical guy and make
+[00:22:11] sure everything fits together in one
+[00:22:13] Pease that's your job as a general
+[00:22:14] contractor so of course there's a bunch
+[00:22:16] of notes and the exhaust fan detail and
+[00:22:19] the methods of hanging you can see it
+[00:22:20] all here and your mechanical guy is
+[00:22:22] going to know in depth about what is his
+[00:22:25] job entails so this is e1 this is a very
+[00:22:28] basic build-out again so it's just
+[00:22:30] pretty much like one page per MEP and so
+[00:22:33] here's e electrical and you can see all
+[00:22:35] the different things and the phasing the
+[00:22:37] electrical riser plan and where each out
+[00:22:40] light fixture and outlet are going to go
+[00:22:43] and so how each wire is going to tied
+[00:22:45] together for each circuit and then how
+[00:22:48] it's going to home run back to the panel
+[00:22:50] and if there's any sub panels and we're
+[00:22:52] actually we were adding a panel this job
+[00:22:54] but here's the plumbing so p1 the the
+[00:22:56] riser and the sanitary riser and the
+[00:22:58] water riser so the water riser is for
+[00:23:01] the supply which comes from your your
+[00:23:03] water heater and then goes to the
+[00:23:04] building and then your sanitary riser is
+[00:23:06] where the stuff goes up because it's the
+[00:23:08] sanitary line and so a lot of times
+[00:23:10] there's a I think a three-inch yeah
+[00:23:12] there you go 3-inch and you can and you
+[00:23:14] can see it just it goes out to like the
+[00:23:17] sewer or whatever the new ad a toilet so
+[00:23:20] you're cutting in so let that's the
+[00:23:22] plumbing plan so you can see there's
+[00:23:23] architectural 's and then there's MEP s
+[00:23:25] and then on this there wasn't any
+[00:23:27] structural work because we're good this
+[00:23:28] is a baseball park that we did for the
+[00:23:31] City of Jacksonville actually you can
+[00:23:33] see again first first page kind of
+[00:23:35] telling you where the work is and this
+[00:23:37] was a at a school and there is this
+[00:23:39] baseball park in the school down in the
+[00:23:42] school but in the school a lot and you
+[00:23:45] know next to it I should say and we
+[00:23:47] pretty much remodeled this this tiny
+[00:23:49] little building and this is just a
+[00:23:50] really really basic set of plans but
+[00:23:52] just kind of showing you how basic these
+[00:23:54] can be sometimes it's a nothing to
+[00:23:56] really be scared of if you just start
+[00:23:57] now and so there's there's this basic
+[00:23:59] electrical notes I mean this is
+[00:24:00] literally it this is as simple as you
+[00:24:02] can get right just a little kind of
+[00:24:04] baseball park building restroom
+[00:24:07] renovation is what that was a bunch of
+[00:24:09] years back and that was our first job
+[00:24:11] for the city but here's a kind of
+[00:24:15] good-sized office build-out right so
+[00:24:18] again first page telling you tell you
+[00:24:20] where it is the wind zone information
+[00:24:22] the
+[00:24:23] Prada the building code summary and
+[00:24:26] general life safety notes and again site
+[00:24:28] plan telling you where this is located
+[00:24:30] that the work area on the site plan
+[00:24:33] where it's located on this on this lot
+[00:24:36] and so this is the life safety plan
+[00:24:38] again you see these lines this is
+[00:24:40] showing us well from the farthest
+[00:24:42] portion which is this corner here on the
+[00:24:43] left how this person exiting can get out
+[00:24:48] we actually ran into an issue on this
+[00:24:49] project where we needed an extra five
+[00:24:51] feet here because there was 20 foot max
+[00:24:53] in this hallway for it to be
+[00:24:55] egress a bull aggressive bull that's not
+[00:24:59] really work but the fire fire marshal
+[00:25:02] had some comments on that so we had to
+[00:25:03] readjust our floor plan but anyway
+[00:25:05] here's the rtu roof plan so they stuck
+[00:25:08] on this page a two point one see the
+[00:25:12] roof plan the first floor floor
+[00:25:14] demolitions plan on the second floor
+[00:25:16] plan so the reason they had the second
+[00:25:18] floor plan on there was because we were
+[00:25:20] running up to the rooftop units
+[00:25:21] condenser lines and all kinds of stuff
+[00:25:23] electrical for the new - new rooftop
+[00:25:26] units because this was two different
+[00:25:27] tenant build outs there was an Allstate
+[00:25:29] Insurance Company and a her go body
+[00:25:30] Pilates studio which we did kind of hand
+[00:25:33] in hand at the same time and so we we
+[00:25:35] ran all this stuff through the second
+[00:25:37] floor walls it was a two-story building
+[00:25:39] and then from the first storey up to the
+[00:25:42] roof so then with the floor support and
+[00:25:44] you can see the same call outs here and
+[00:25:47] then the same demolition legend so
+[00:25:49] number one carefully remove the brick at
+[00:25:50] the new window openings well here's
+[00:25:52] number one look it's hatched member
+[00:25:54] hatch some demo plan means it's going to
+[00:25:55] be removed and so the new firewall shown
+[00:26:00] here and you see these this little thing
+[00:26:02] right here a and then it goes a line has
+[00:26:05] a line through the wall and be a line
+[00:26:07] through the wall D align through the
+[00:26:08] wall well it's telling us something so
+[00:26:11] wall types legends wall types legend ABC
+[00:26:15] and D well it's sonís it's 5/8 gypsum
+[00:26:17] wallboard with you know inch and 5/8
+[00:26:20] metal studs and drywall on the other
+[00:26:23] side and so this is just going to run
+[00:26:26] you through everything need to know
+[00:26:27] about the project and so one fun thing
+[00:26:30] about this job was you know first of all
+[00:26:34] open bar joists in some area and you see
+[00:26:36] drywall in some areas this is the hard
+[00:26:39] lid like you'd have drywall on your
+[00:26:41] ceiling listen what we did here so we
+[00:26:43] had the two by two surface mounts and
+[00:26:46] electrical fixtures versus here the open
+[00:26:48] bar joists where we did DTM which is
+[00:26:51] direct to metal paint after we cleaned
+[00:26:54] the rust off and stuff like that we
+[00:26:56] added the track lights here so the track
+[00:26:59] lights were perfect for the open concept
+[00:27:01] ceiling because you can see straight up
+[00:27:04] through to the roof deck and the bar
+[00:27:06] joist and then we attach the ceiling
+[00:27:08] fans to there with you know strut and it
+[00:27:10] kind of made it all fit together but I
+[00:27:13] did want to show you here where we cut
+[00:27:14] in these windows so this was all brick
+[00:27:18] on the structural exterior wall so there
+[00:27:20] were some some details again here's your
+[00:27:23] door in the frame schedule your room
+[00:27:25] finish schedule this tells you exactly
+[00:27:26] each room what it was and what's going
+[00:27:29] to go into that room but let me get -
+[00:27:31] here we go the details which check this
+[00:27:34] out window schedule right hopefully not
+[00:27:36] losing yeah we're on page a 4.3 okay and
+[00:27:40] here's your window schedule so let's see
+[00:27:42] - on a four-point - well are we on a 4.2
+[00:27:46] know we're on a 4.3 so it must be the
+[00:27:49] page above so here's a 4.2 there's a
+[00:27:51] bunch of details or cross-sections
+[00:27:54] of this window type B so detail - on a
+[00:27:59] four point - well look the page right
+[00:28:01] above it a four point to see where I'm
+[00:28:02] circling the detail - there's detail to
+[00:28:05] see one two three four five six seven
+[00:28:09] eight nine 10 11 so there's 11 details
+[00:28:13] on page a 4.2 it's each other have a 4.2
+[00:28:16] so somewhere on these plans it's going
+[00:28:18] to pull a note to this page so detail -
+[00:28:22] on a four point - well that's going to
+[00:28:24] tell us exactly how we need to seven
+[00:28:26] days stuck over the five days fiberglass
+[00:28:28] and that sieving remove the existing
+[00:28:29] finish we did the conure try storefront
+[00:28:32] try fab versa clay is 451 thermally
+[00:28:35] broken window and liquid applied
+[00:28:37] waterproofing membrane and all stuff we
+[00:28:39] added new angle iron lentils which you
+[00:28:42] can see here with continuous aluminum
+[00:28:44] breaks around so we did like six or
+[00:28:46] seven new windows in this building and a
+[00:28:48] brick wall and this was all kind of
+[00:28:50] structural even adding some new steel
+[00:28:52] plates with 3/8 diameter anchors and and
+[00:28:56] every 10 feet the pond Center OC always
+[00:28:59] means on Center it so anyway you get the
+[00:29:01] gist of what a floor what a office
+[00:29:04] build-out is going to look like and this
+[00:29:06] was a fairly medium-sized complication
+[00:29:09] project here's all your duct work pepper
+[00:29:12] this is where the drywall was this is
+[00:29:14] where all the drywall sorry well the
+[00:29:16] well the duct workers are gonna run
+[00:29:18] where the drywall is so there's no
+[00:29:19] exposed ductwork or the bar joists are
+[00:29:22] with the open ceiling and here's a basic
+[00:29:24] electrical floor plan okay so I want to
+[00:29:26] kind of just is finish this video up
+[00:29:28] here's that just really quick run you
+[00:29:30] through this Anytime Fitness against
+[00:29:32] Tony where it is a bunch of ABA stuff
+[00:29:34] this is a corporate project so it's
+[00:29:35] going to be a lot more complicated when
+[00:29:37] it comes to the formalities and the
+[00:29:40] regulations for this corporate entity
+[00:29:42] that really wants to protect their
+[00:29:43] everything about their their businesses
+[00:29:45] so here's again open bar joist concept
+[00:29:47] and where these cross this is your RSVP
+[00:29:49] member the reflected same plan where
+[00:29:51] these cross hairs are that's actually
+[00:29:53] showing you the grid of the AC T the
+[00:29:55] acoustical ceiling tile your acoustical
+[00:29:57] ceiling towel sits in the the acoustical
+[00:29:59] ceiling grid you know which holds the
+[00:30:01] tiles it's all one system the tiles on
+[00:30:03] the grid and so which are suspended by
+[00:30:06] wires that get tied and screwed off to
+[00:30:09] the bar joist or however you want to to
+[00:30:11] the roof to every want to fasten those
+[00:30:13] but there's some metal steel plates that
+[00:30:17] needed to be added for the logo walls
+[00:30:20] which you can see right here logo well
+[00:30:22] in detail so that's a steel plate and
+[00:30:24] again another page for all their details
+[00:30:27] see logo while elevation there's like
+[00:30:29] the stone veneer all kinds of fun stuff
+[00:30:31] so long story short the bunch more
+[00:30:34] details wall sections and here's a bunch
+[00:30:36] of specs so you need to read all this
+[00:30:38] stuff this is all specs per division for
+[00:30:41] each trade and it's gonna go through
+[00:30:42] this is a look electrical ce-1 this is
+[00:30:46] m1c the all-new cylindrical ductwork
+[00:30:48] that was going in ductwork that's going
+[00:30:52] to go into this project that all new I'm
+[00:30:54] rooftop unit now this is a big this was
+[00:30:57] like a $40,000
+[00:30:58] HVAC number but one god did 60
+[00:31:03] kind of anyway mechanical to mechanical
+[00:31:05] 3 says Aldus pecs pecs pecs and so ii
+[00:31:09] 1.1 this is a bunch of electrical but
+[00:31:11] they're gonna get into low voltage to
+[00:31:12] you 3.1 buh-buh-bah ok e4 there we go
+[00:31:16] low 1 and low two right so low voltage
+[00:31:20] stuff for signage and whatever else is
+[00:31:22] is needed but that's those are those
+[00:31:23] plans it's not that complicated now this
+[00:31:25] is a animal clinic that we actually
+[00:31:29] design built so we designed these plans
+[00:31:31] and we're building or actually starting
+[00:31:33] this job in a week or two so you guys
+[00:31:34] Mabel - I'll do some vlogs feel but I
+[00:31:36] kind of track along with this project
+[00:31:37] this is the the animal clinic that we're
+[00:31:39] working on again we hired this this
+[00:31:41] architect to come in and and do the
+[00:31:43] designs and get everything we
+[00:31:45] coordinated the structural engineer and
+[00:31:47] the mechanical and electrical and
+[00:31:48] plumbing engineers to make sure
+[00:31:49] everything fit together into a package
+[00:31:52] again look life safety plan and the
+[00:31:55] demolition floorplanner anything that's
+[00:31:57] hatched is gonna be demoed and again
+[00:31:59] renovation keynotes
+[00:32:00] seems to Sam sees he's fancy so he's
+[00:32:02] doing hexagons here see there before is
+[00:32:05] 4x agon well here's a four hexagon
+[00:32:06] removed the existing millwork oh ok well
+[00:32:08] that's pretty straightforward but
+[00:32:10] there's also some demolition notes these
+[00:32:12] are just general notes it's separate
+[00:32:13] than the actual key notes because these
+[00:32:15] are these your key notes calling from
+[00:32:16] the numbers now the floor plan this is
+[00:32:20] what it's going to look like and you can
+[00:32:21] see these clouds and you can see this is
+[00:32:23] revision one see here in the top right
+[00:32:24] revision one with anything that's
+[00:32:27] clouded like this means it was a
+[00:32:29] revision you can see this this will
+[00:32:30] triangle one that means it's a revision
+[00:32:32] one different than this this kind of
+[00:32:34] diamond one or whatever that's um that's
+[00:32:37] a wall type legend so let me show you
+[00:32:39] this see a on a one point one pointing
+[00:32:43] to this logo wall here so a one point
+[00:32:46] one well I'm sorry detail the idea I'm
+[00:32:49] right detail a on a one point one so I'm
+[00:32:52] on a one point one so here it is look a
+[00:32:55] this is detail a so I can look at that
+[00:32:57] be like oh well that's because it's
+[00:32:59] pointing a direction towards that black
+[00:33:02] thing is pointing towards the wall so
+[00:33:04] it's like if I'm standing right here
+[00:33:05] I'm looking I'm looking this way this is
+[00:33:08] what it's going to look like and then
+[00:33:09] look at this detail - on a one point one
+[00:33:11] wow that's convenient I'm already on a
+[00:33:13] one point one well here's detail - well
+[00:33:16] okay
+[00:33:16] here's one one a and then two and these
+[00:33:20] are all on this page a 1.1 so detail -
+[00:33:23] ok so what that's saying is if I was to
+[00:33:26] stand in the middle of that wall and
+[00:33:28] then look through the wall like x-ray
+[00:33:30] vision this is what this wall is going
+[00:33:33] to look like so there's a new light
+[00:33:35] fixture there's this fiber cement panel
+[00:33:37] you know how it's going to fasten a slab
+[00:33:39] all that kind of stuff is going to be in
+[00:33:41] that wall section so that's how that
+[00:33:42] works now here's one it's a fun one al
+[00:33:45] one a on a 1.2 is is this line going
+[00:33:50] through this drop soffit on the ceiling
+[00:33:52] and then looking that way it's saying if
+[00:33:54] you're in the middle of this soffit
+[00:33:56] looking that way that's what's gonna
+[00:33:57] look like 1.2 1.2 detail a or there's
+[00:34:00] only one detail so it's pretty
+[00:34:02] straightforward but its detail a and
+[00:34:03] this is what its gonna look like three
+[00:34:05] and five-eighths metal studs framing a
+[00:34:06] 24 on center suspended from the from the
+[00:34:08] ceiling or the structure above with
+[00:34:10] half-inch sheetrock and that's what the
+[00:34:14] soffit is gonna be built out toilet
+[00:34:16] elevation it's a bunch of a DA stuff it
+[00:34:18] has to be you know people need to be
+[00:34:19] able to roll under the sink and there
+[00:34:22] needs to be like I think 60 inches or so
+[00:34:24] maybe it's 50 clearance and in a
+[00:34:27] diameter going around from the middle of
+[00:34:29] the ad a restroom
+[00:34:30] here's your millwork okay so the
+[00:34:33] millwork again I wanted to show you you
+[00:34:35] already already showed you I believe the
+[00:34:37] millwork shop drawings and this is just
+[00:34:39] more detail about once the millwork
+[00:34:42] right before it gets ordered what it's
+[00:34:44] actually going to look like in the field
+[00:34:48] and so this is just getting the millwork
+[00:34:49] guy the information he needs to bid the
+[00:34:52] project and the general concept so
+[00:34:54] there's actually like three pages this
+[00:34:57] is a third page here of millwork
+[00:34:59] drawings and it goes into the door
+[00:35:01] schedule which we've been over that
+[00:35:02] hardware schedule room finish schedule
+[00:35:05] the village and so all this information
+[00:35:06] is here for us to be able to build this
+[00:35:08] project okay so um that's it I mean
+[00:35:11] there's there's heavy MEP drawings here
+[00:35:14] that did a really great job as an exam
+[00:35:16] angam engineering and we hired them
+[00:35:19] separately than the architect to do the
+[00:35:21] MEP drawings them and we made sure that
+[00:35:23] all of it was going to function together
+[00:35:25] here's all of our new sinks and all of
+[00:35:26] our millwork here's the mob sink and
+[00:35:30] the fridge lines for the water supply
+[00:35:32] for that and just all kinds of different
+[00:35:34] stuff there is mechanical plan we
+[00:35:38] actually value engineered ve value
+[00:35:40] engineered this mechanical system
+[00:35:42] because before it was a cylindrical duct
+[00:35:44] it was like a big metal ductwork system
+[00:35:46] but no one's going to see it and so we
+[00:35:48] pretty much said well let's just do duct
+[00:35:49] board and flex trunks
+[00:35:51] let's run off the branches I'm off the
+[00:35:55] duct board trunk and we pretty much
+[00:35:57] saved thousands of dollars for the
+[00:35:59] client because we were able to value
+[00:36:01] engineer this mechanical system so
+[00:36:04] there's this is how it's going to hang
+[00:36:06] from the ceiling and these are the the
+[00:36:09] concealed ductwork installation detail
+[00:36:11] and the mounted detail on the makeup
+[00:36:13] there for the roof and everything that
+[00:36:15] needs to to do how it's going to
+[00:36:17] condensate
+[00:36:17] so here's electrical plans and you can
+[00:36:19] see there's exit signs and fire alarm
+[00:36:22] risers protection this building we're
+[00:36:24] not going to do a fire alarm because
+[00:36:25] it's not needed but anyway long story
+[00:36:27] short this was this was a good design
+[00:36:31] and we're gonna be starting this project
+[00:36:32] soon how our demo so I feel like you
+[00:36:36] kind of get the idea here sorry I had to
+[00:36:39] refill them a little bit but thank you
+[00:36:41] for watching and I really really
+[00:36:42] appreciate you guys being subscribed to
+[00:36:44] this channel make sure to follow me on
+[00:36:47] Instagram just laying TV if you wanna
+[00:36:49] follow me there see in the next month

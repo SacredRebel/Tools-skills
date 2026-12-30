@@ -121,6 +121,13 @@
 4. Custom properties (rent, capacity, ROI) are assumptions until externally evidenced
 5. A persuasive live report is communication, not proof sufficient for capital commitment — the video is spatial feasibility only, NOT investment feasibility (no market/cost/finance/NOI analysis)
 
+**From 13 — reading construction plans:**
+1. Plan reading is cross-reference resolution, not symbol memorization: every keynote, wall-type letter, detail bubble and schedule code must be chased to its defining sheet
+2. Never read only the proposed floor plan: demolition, keynotes, hidden slab work and protection/removal scope often carry the cost
+3. Wall types, schedules and details control truth: the floor plan is a map; assemblies, openings, finishes live elsewhere
+4. RCP is not electrical: ceiling, mechanical and electrical coordination are separate interacting layers
+5. Scale is the missing gate: the video omits it entirely — no modeling, measuring or estimating should proceed until scale/revision evidence is frozen and proven
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -141,6 +148,7 @@
 | 10 | 9,963,115 |
 | 11 | 2,043,847 |
 | 12 | 1,318,337 |
+| 13 | 454,835 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

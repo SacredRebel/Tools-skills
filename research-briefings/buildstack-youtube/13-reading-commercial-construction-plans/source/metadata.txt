@@ -1,0 +1,52 @@
+id: hftCbMzQm9w
+title: How to Read Commercial Construction Plans: A Beginners Guide
+author: Jesse Lane
+length_seconds: 2211
+publish_date: 20190427
+thumbnail_url: https://i.ytimg.com/vi_webp/hftCbMzQm9w/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction to Blueprints
+  02. [00:00:14] Blueprint Types and Layout
+  03. [00:02:00] Understanding Engineering Plans
+  04. [00:04:21] Demo and Architectural Plans
+  05. [00:07:15] Keynotes and Wall Schedules
+  06. [00:11:17] Reflected Ceiling and Schedules
+  07. [00:13:36] Doctor's Office Project
+  08. [00:17:24] ADA Requirements and Details
+  09. [00:18:53] Millwork and Shop Drawings
+  10. [00:19:32] Yogurt Shop HVAC and MEP
+  11. [00:22:15] Restroom Renovation Project
+  12. [00:24:12] Office Build-out and Details
+  13. [00:29:28] Gym Project Specifications
+  14. [00:31:27] Animal Clinic Construction
+
+description:
+🔥Learn More About Structur Software Here: https://www.structur.com/
+To grow your construction business, visit: https://jesselane.com 
+
+Get Started with Structur Software for Free Here: https://www.structur.com
+
+Jesse Lane | How to read Commercial Construction Plans!! How to read plans for construction. How to read blueprints for construction.
+Get digital templates for your business here ► https://www.jesselane.com/
+
+Thank you for watching! 
+
+► Add me on Facebook and LinkedIn - Jesse Lane
+
+►My company website - http://www.jlaneconstruction.com/ 
+Follow me on Instagram! ► @jesselane
+
+extended_metadata_at_extraction:
+  channel_follower_count: 60800
+  view_count: 267104
+  like_count: 3977
+  comment_count: 166
+  categories: Education
+  language: en-US
+  extraction_date: 2026-12-29
+  captions: automatic English via youtube-transcript-api; 969 snippets
+  tags_source: YoutubeTags package; matched yt-dlp metadata tags
+  media_downloaded: none (no video/audio bytes)
