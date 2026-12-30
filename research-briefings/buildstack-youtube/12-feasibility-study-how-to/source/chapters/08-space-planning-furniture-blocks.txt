@@ -1,0 +1,59 @@
+# Space planning & furniture blocks  [00:20:46 - 00:23:18]
+[00:20:46] stakeholders picture the space. Add a
+[00:20:48] sample floor plan with furniture.
+[00:20:50] [music] whether it's a living unit or an
+[00:20:52] office floor, placing blocks and objects
+[00:20:54] show scale, flow, and usability. So,
+[00:20:57] let's review Rayon's resources to do so.
+[00:21:00] Okay, having looked at the numbers,
+[00:21:01] we've now refined the layout slightly.
+[00:21:03] So, we can use furniture and different
+[00:21:06] elements to [music] start really
+[00:21:07] communicating how this space might be.
+[00:21:09] Obviously, we're still early days in the
+[00:21:11] process, so this is really just
+[00:21:12] indicative, but it does help people
+[00:21:14] understand the space better. So, we can
+[00:21:16] use Rayon's block library. So Rayon has
+[00:21:18] over 10,000 blocks in build. So the top,
+[00:21:22] side, and front views that I can just
+[00:21:24] drag and drop into my drawing. So you
+[00:21:27] can see here I can go into libraries. In
+[00:21:29] this dropdown I have things like
+[00:21:31] animals, bedroom accessories, carpets,
+[00:21:34] chairs, commercial kitchen layouts, all
+[00:21:36] the different things I could possibly
+[00:21:37] want. So I'm going to click on office
+[00:21:39] desk and chairs. and I could just see
+[00:21:42] how these different things
+[00:21:44] work and start dragging the modules in.
+[00:21:50] Now, that's one way of doing it or Rayon
+[00:21:53] have got a really helpful [music] um
+[00:21:55] template for space planning offices. So,
+[00:21:57] I'll just open that on another window.
+[00:21:59] So you'll see here Rayon have prepared
+[00:22:02] um a whole different array of workspace
+[00:22:05] layouts, meeting rooms, reception desks,
+[00:22:07] kitchens, dining areas, and leisure
+[00:22:10] spaces. So again, I can bring those in
+[00:22:13] as blocks or I can just copy as an
+[00:22:15] export [music] and bring
+[00:22:19] that in alongside my drawing. So you
+[00:22:23] know, we're working very roughly, very
+[00:22:25] indicatively at the moment.
+[00:22:30] I can just use these [music]
+[00:22:33] to very carefully but quickly plot out
+[00:22:39] number of desks might be in each of
+[00:22:41] these spaces.
+[00:22:45] Reception desk might be
+[00:22:49] where we might have a dining space.
+[00:22:54] So you can see there very quickly it
+[00:22:56] starts to bring the idea to life. And
+[00:22:58] again I can add things like hatches and
+[00:23:00] fills to you know start to delineate
+[00:23:03] different spaces. So for example I could
+[00:23:06] add like a gradient or a texture.
+[00:23:11] It's just about breaking up the spaces
+[00:23:12] and giving a bit of life to the drawing.
+[00:23:14] Try and explore how this space might be
+[00:23:16] used. Even if the block that you want

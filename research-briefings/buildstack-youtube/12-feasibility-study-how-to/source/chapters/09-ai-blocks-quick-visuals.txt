@@ -1,0 +1,28 @@
+# AI blocks & quick visuals  [00:23:18 - 00:24:26]
+[00:23:18] isn't in the rayon block library which
+[00:23:20] I'd be surprised at. You can generate
+[00:23:22] your own one with the array on AI tool.
+[00:23:24] So here I can go into um generate
+[00:23:28] product and I can say sofa for office.
+[00:23:37] So what it's doing is that it will be
+[00:23:39] generating an image and then it would
+[00:23:41] take an understanding of that image and
+[00:23:43] turn it into a CAD block. So you can see
+[00:23:46] there it's come up with an idea and
+[00:23:47] it'll be doing removing a background
+[00:23:50] generating the object representation
+[00:23:52] drawing those top side and front views
+[00:23:54] and then estimating the block dimension
+[00:23:55] so it can come into our drawing.
+[00:23:59] And you can see there it's generated
+[00:24:01] [music] a top front and a side view. I
+[00:24:04] can place that into my drawing. Swap out
+[00:24:06] that one for my nice curved one. And you
+[00:24:10] can see here if I wanted to use that
+[00:24:11] front view in a internal elevation, I
+[00:24:13] could do I can even go in here and I can
+[00:24:15] change the line style so it [music]
+[00:24:18] matches those I've already used. As a
+[00:24:21] final step, let's create a polish
+[00:24:23] presentation with a title block and
+[00:24:24] cover page featuring [music] a reference

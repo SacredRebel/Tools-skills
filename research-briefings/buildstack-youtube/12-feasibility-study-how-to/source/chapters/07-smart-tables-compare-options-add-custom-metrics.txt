@@ -1,0 +1,133 @@
+# Smart tables (compare options + add custom metrics)  [00:15:28 - 00:20:46]
+[00:15:28] So, let's have a look at Rayon's tables.
+[00:15:31] [music] Next, we'll use Rayon's table
+[00:15:33] tool to calculate and summarize the key
+[00:15:36] data for each alternative. Start by
+[00:15:38] naming each zone based on this scheme.
+[00:15:41] Select the zone, rename it from the top
+[00:15:42] right corner. Rayon then automatically
+[00:15:45] pulls the zone [music] names and tags
+[00:15:46] with their square meters into a table.
+[00:15:49] Now, let's take a quick look at how to
+[00:15:50] set that up. [music] So, we can add a
+[00:15:53] table and the table will be reading the
+[00:15:55] properties from the model space. So, I
+[00:15:58] can look at what model space canvas I'm
+[00:16:00] looking at. So, I'm going to be looking
+[00:16:01] at the floor plan. And here at the
+[00:16:03] moment, it's just giving you every
+[00:16:05] element in the model. So, all the walls,
+[00:16:07] all the windows, all the bits and
+[00:16:09] pieces. So, what I want to do is go into
+[00:16:12] categories. So, at the moment, we're
+[00:16:14] only interested in zones. So, these are
+[00:16:16] the areas basically. So, we can turn off
+[00:16:18] walls, we can turn off block instances,
+[00:16:21] and you can see there because we're in
+[00:16:23] this model canvas, we have option A
+[00:16:25] elements, we have option B elements, and
+[00:16:27] option C. So, the next thing we want to
+[00:16:29] do is filter them. So, we basically want
+[00:16:33] to say, right, we want a table for
+[00:16:35] option A. So, just the areas that we're
+[00:16:37] talking about in option A. So, we say
+[00:16:40] includes
+[00:16:43] option A. And that means anything that
+[00:16:46] says option A, so it's included in the
+[00:16:48] title of that zone. So as I said before,
+[00:16:50] the title of the zone is included here.
+[00:16:53] That is then included in our schedule.
+[00:16:56] The next thing we want to do is add a
+[00:16:58] column. And we want to add an area
+[00:17:00] column. So we can have lots of different
+[00:17:02] custom properties. Um, but obviously at
+[00:17:05] the moment the key property we want to
+[00:17:07] be aware of is area. So I'm going to
+[00:17:09] click on area. And this now tells you
+[00:17:12] the area that is related to these
+[00:17:14] different spaces. So for example, let's
+[00:17:18] find 13.42.
+[00:17:20] And see that there when I click on it,
+[00:17:21] it gets highlighted in my table list.
+[00:17:24] [music] And as before, if I move this
+[00:17:26] wall, it then gets updated. You can see
+[00:17:30] there in that table. So it's a smart
+[00:17:33] table. It's always looking at the
+[00:17:35] properties of the drawing. Now, one
+[00:17:37] thing we can do with that is bring that
+[00:17:39] into the drawing. So, say we wanted to
+[00:17:41] plot that on one of our presentation
+[00:17:42] sheets. We can insert that table and its
+[00:17:45] properties here. So, all I'd need to do
+[00:17:48] is make sure my text is set
+[00:17:53] about there. Yep, that looks good. And
+[00:17:54] that table can sit alongside
+[00:17:57] um my drawing. And then anytime I adjust
+[00:18:00] it, that table will update. The really
+[00:18:02] powerful thing I can do though is to be
+[00:18:04] able to group those elements. So, if we
+[00:18:07] go into we can go group by. So you want
+[00:18:09] to group by name. So now we're basically
+[00:18:12] collecting all of those office elements,
+[00:18:15] circulation elements, and public
+[00:18:16] elements and giving a grand total, which
+[00:18:18] is obviously really important if you
+[00:18:20] just want the highlights, you want the
+[00:18:21] summary. And we can open or collapse
+[00:18:24] those groups as we see fit. So if we're
+[00:18:26] just looking at this very quickly, we
+[00:18:28] can say this option gives 306 m of
+[00:18:32] office, 129 of circulation, and 91 of
+[00:18:35] public space. So that's obviously really
+[00:18:37] key, very easy to digest. Now, because
+[00:18:40] these are grouped, you can't place them
+[00:18:42] on um the model space itself, but you
+[00:18:44] can export these to um another piece of
+[00:18:47] software. So something like Google
+[00:18:49] Sheets or Excel. So you can see here I
+[00:18:52] can export a CSV file like that, my
+[00:18:55] table there, and then I can open that in
+[00:18:57] my software of our choice. The other
+[00:18:59] thing I can do is add custom properties
+[00:19:01] to these elements. So for example, let's
+[00:19:03] click on here and at the moment we can
+[00:19:06] add a zone property. So we have a number
+[00:19:08] of properties already built in. So
+[00:19:10] things around scale project name for
+[00:19:13] example. I can add a new property. So we
+[00:19:16] could say uh rental value for example.
+[00:19:20] We can have that as text as a number as
+[00:19:23] an area a length volume price. So we
+[00:19:26] could say that as a price and we could
+[00:19:29] say actually these units on this side
+[00:19:32] might be at a different rental value
+[00:19:34] than the ones on the south side. So a
+[00:19:36] north facing unit might get you know I'm
+[00:19:40] I'm spitballing here €200 per square
+[00:19:43] meter whereas the ones on the front make
+[00:19:47] sure we've got our rental value turned
+[00:19:48] on and then we could say the ones in the
+[00:19:50] front are actually 350. And then we can
+[00:19:53] go into our table. We can add in rental
+[00:19:56] value and you can obviously see those
+[00:19:59] values related to those office spaces
+[00:20:01] and how many square meters of certain
+[00:20:04] value office space you have. You know
+[00:20:05] that could be really really helpful if
+[00:20:07] you're running those numbers. Similarly,
+[00:20:09] you could do something like uh tenure
+[00:20:11] for example. So if we're talking about
+[00:20:13] having some elements of co-working
+[00:20:15] [music] and some elements of you know
+[00:20:17] letterable office space, we could add in
+[00:20:20] the tenure here. So we've got co-working
+[00:20:23] or we could say let for example. So we
+[00:20:26] could say this one is this. We can make
+[00:20:28] sure each of our spaces has got tenure
+[00:20:31] turned on. And then we can submit once
+[00:20:34] again. We just need to add a column. And
+[00:20:36] you can see the difference between
+[00:20:38] co-working and let. So you can keep
+[00:20:40] adding those properties to really update
+[00:20:42] your smart table. And whenever you make
+[00:20:44] a change, the table updates to help

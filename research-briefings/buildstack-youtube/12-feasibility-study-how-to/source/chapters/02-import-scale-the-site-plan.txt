@@ -1,0 +1,44 @@
+# Import & scale the site plan  [00:00:53 - 00:02:30]
+[00:00:53] The first step in any feasibility study
+[00:00:55] is solid due diligence. Start by
+[00:00:57] importing your DWG or PDF site plan into
+[00:01:00] Rayon and scaling it accurately in just
+[00:01:02] a few clicks. Okay, let's start by
+[00:01:04] importing our DWG. So, we've got a site
+[00:01:07] map and we can import that as either a
+[00:01:09] PDF or a DWG. We've got the DWG. So, I'm
+[00:01:13] going to find it here. It's just called
+[00:01:14] sitemap and I'm going to press open. So,
+[00:01:17] there are a number of options that I can
+[00:01:18] use. import hidden layers, import empty
+[00:01:20] layers, import blocks of our instances.
+[00:01:22] So I'm going to keep those not toggled
+[00:01:24] on and I'm just going to import. So this
+[00:01:25] just opens up a temporary window with
+[00:01:27] the site map in. And you can see that
+[00:01:30] here. So it's you can see the contours.
+[00:01:32] You can see a number of trees and then a
+[00:01:34] roadway and then the number of buildings
+[00:01:36] along that roadway. And we have this
+[00:01:38] designated site here which is shown as a
+[00:01:41] solid fill. Now it's going to be asking
+[00:01:43] me to draw a line by clicking on two
+[00:01:45] points. So for example, I know that this
+[00:01:49] building is roughly 24 m. So that coming
+[00:01:52] in at 24.71 m, I know that's going to be
+[00:01:55] accurate. So I could change the format
+[00:01:57] that that is measured in. I keep it as
+[00:01:59] meters and press continue. That then
+[00:02:01] allows it to process. And then I will
+[00:02:03] pick an insertion point. So I'm just
+[00:02:04] going to put it in there. And you'll see
+[00:02:06] that it comes in on an import layer. So
+[00:02:08] that's that. And then all of my sub
+[00:02:10] layers. So all of those layers that were
+[00:02:12] already in the DWG are within that. So
+[00:02:15] each of these has different information
+[00:02:18] on different paths that I can turn off
+[00:02:21] and on just like I would in AutoCAD say.
+[00:02:23] So one thing I want to do is block that.
+[00:02:25] So I'm just going to use that as my base
+[00:02:27] level map. Once your base plan is set,

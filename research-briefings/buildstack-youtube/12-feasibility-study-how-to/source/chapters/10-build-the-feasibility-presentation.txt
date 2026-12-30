@@ -1,0 +1,121 @@
+# Build the feasibility presentation  [00:24:26 - 00:29:53]
+[00:24:26] image. Consider adding a summary scheme
+[00:24:28] sheet to clearly compare your
+[00:24:30] alternatives. [music] This helps
+[00:24:32] stakeholders quickly grasp your proposal
+[00:24:33] at a glance. Okay, so I've just spent a
+[00:24:36] little bit more time refining that
+[00:24:37] drawing down. So you can see here some
+[00:24:40] interesting and compelling layouts that
+[00:24:42] look realistic but not too refined or
+[00:24:44] not too [music] resolved. So now I want
+[00:24:46] to be able to present this all. So what
+[00:24:48] do we do now? So we go to new canvas and
+[00:24:51] a new paper canvas. So we obviously
+[00:24:53] model things in the model canvas. We
+[00:24:55] create sheets in the paper canvas. So
+[00:24:57] I'll call that paper canvas number one.
+[00:24:59] [music]
+[00:25:00] And then I can add a page. So let's say
+[00:25:02] we want this as [music]
+[00:25:04] an A3. And maybe we'll have a front
+[00:25:07] cover, a sheet for the site, a sheet for
+[00:25:10] the options,
+[00:25:12] and a sheet for the final layout.
+[00:25:15] [music]
+[00:25:15] So with these blank sheets, I can do a
+[00:25:17] couple of things. So first of all, I
+[00:25:18] want to add a title sheet to this pages.
+[00:25:20] So if I go to title blocks and
+[00:25:22] annotations in my block library, there
+[00:25:24] are a number of title blocks already
+[00:25:26] made [music] that I can just drag and
+[00:25:27] drop into my sheet. So I'll do that
+[00:25:29] here. I can obviously scale this down.
+[00:25:32] for my front page. Maybe I want a um a
+[00:25:34] key image, just a kind of inspirational
+[00:25:36] one. So, why don't I create a new thread
+[00:25:40] in my rayon chat? And I could say
+[00:25:42] something like um a fivestory
+[00:25:48] rectal linear
+[00:25:51] office building
+[00:25:55] with
+[00:25:56] exposed floors
+[00:26:00] and
+[00:26:02] vertical glass panels.
+[00:26:07] some timber elements within a setting.
+[00:26:13] Perfect. So obviously this is just a
+[00:26:16] quite rough image just for inspiration.
+[00:26:22] I can do a number of things there. So I
+[00:26:25] can crop it. So I just hold alt when I
+[00:26:29] do that and I can bring in
+[00:26:34] I can give this a fill. I can turn that
+[00:26:38] off and I can [music] give it a
+[00:26:42] title. Um co
+[00:26:45] working and I can give these different
+[00:26:48] styles. So I could say this is heading
+[00:26:51] for example and maybe I want that white
+[00:26:54] and then maybe this is slightly smaller
+[00:26:58] less sharp color. Um
+[00:27:05] so very simple front cover. Obviously we
+[00:27:07] can contain information like our drawing
+[00:27:09] numbers and address um site location
+[00:27:12] things like that. In our actual drawing
+[00:27:13] sheets we can very quickly add our views
+[00:27:16] into our model canvas. So I'll go to B
+[00:27:19] base and think of that this like a
+[00:27:22] viewport into your model. So we're
+[00:27:24] basically taking a a snapshot to our
+[00:27:26] site.
+[00:27:28] Now you'll notice over here that I have
+[00:27:30] a scale. So I can say this drawing is
+[00:27:32] one to 200 or something and then a key
+[00:27:35] for example to explain what those
+[00:27:37] different elements are. Similarly with
+[00:27:40] our little studies I can do exactly the
+[00:27:43] same thing where I bring my I can easily
+[00:27:46] zoom in. [music]
+[00:27:48] So I can say maybe these are I can crop
+[00:27:50] there
+[00:27:52] and maybe even I can increase the size
+[00:27:56] of the
+[00:27:58] key for example and then I could even
+[00:28:01] below them have some [music] areas where
+[00:28:04] I state areas for example office. Okay.
+[00:28:09] So, number of options. So, even you know
+[00:28:11] through the document you're basically
+[00:28:13] saying we've looked at this, we've taken
+[00:28:15] it down to this um and you know explored
+[00:28:18] all those elements. On the next sheet we
+[00:28:21] can add in those more detail studies for
+[00:28:24] example.
+[00:28:26] Maybe these are a slightly larger scale.
+[00:28:31] And then we can even find our [music]
+[00:28:33] table. We can crop that. Can scale it to
+[00:28:36] fit. And that gives us our up-to-date
+[00:28:39] information. And last but not least, we
+[00:28:41] can add in our detail [music] page. So
+[00:28:44] again, we go to view, we go to detail,
+[00:28:46] and you can see there [music] that's our
+[00:28:49] more
+[00:28:51] detailed layout. So again, I can set a
+[00:28:54] scale. And I could even start looking
+[00:28:57] at, you know, one of the areas
+[00:29:00] in detail. for example. So these meeting
+[00:29:03] tables for example and I could scale
+[00:29:06] that drawing up and I could even use our
+[00:29:09] friendly AI tool to say
+[00:29:14] generate an exo
+[00:29:16] take a screenshot [music]
+[00:29:22] say office interior. There we go.
+[00:29:25] So obviously at this stage it's a very
+[00:29:29] rough sort of understanding of what this
+[00:29:30] space might be but it gives a an
+[00:29:33] interesting idea. So we can remove the
+[00:29:35] background here overlay those two things
+[00:29:38] looks quite compelling
+[00:29:40] and obviously we can just
+[00:29:44] create
+[00:29:47] a rear sheet for our report. With our
+[00:29:49] report completed we can then share it.
+[00:29:52] So we can either do a number of things.

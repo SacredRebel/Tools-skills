@@ -1,0 +1,95 @@
+id: tcGtSjlIOZg
+title: How to Conduct a Feasibility Study | Complete Guide
+author: Rayon Academy
+channel_handle: @rayon.design
+channel_url: https://www.youtube.com/channel/UCJBizn67P0CRTW_l1i6NT3g
+channel_id: UCJBizn67P0CRTW_l1i6NT3g
+channel_follower_count: 35700
+length_seconds: 1938
+publish_date: 20260205
+view_count: 2595
+like_count: 37
+comment_count: 6
+categories: People & Blogs
+language: en
+availability: public
+age_limit: 0
+thumbnail_url: https://i.ytimg.com/vi_webp/tcGtSjlIOZg/maxresdefault.webp
+webpage_url: https://www.youtube.com/watch?v=tcGtSjlIOZg
+extraction_note: metadata via yt-dlp; captions via youtube-transcript-api auto English; no video/audio media downloaded
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:00:53] Import & scale the site plan
+  03. [00:02:30] Site due diligence & constraints
+  04. [00:03:50] Site analysis diagrams (sun, wind, access, context)
+  05. [00:05:44] Zoning & massing options (side-by-side studies)
+  06. [00:06:10] Zones, cores & area logic (gross vs net)
+  07. [00:15:28] Smart tables (compare options + add custom metrics)
+  08. [00:20:46] Space planning & furniture blocks
+  09. [00:23:18] AI blocks & quick visuals
+  10. [00:24:26] Build the feasibility presentation
+  11. [00:29:53] Export, share & update live
+  12. [00:31:50] Outro
+
+description:
+Build a winning property development feasibility study—fast—with zoning options, smart area tables, and a polished presentation in Rayon Design.
+
+🚀  Signup (for free): https://rayon.design/r/chris_feasibility
+🔗 Open a free Rayon template: https://rayon.design/r/template_chris_feasibility
+📅  Book a demo: https://rayon.design/r/how_to_tutorials_demo
+
+Learn how to create a clear, compelling property development feasibility study that gets your proposal approved. In this step-by-step tutorial, you’ll import and scale a DWG/PDF site plan, annotate key constraints and opportunities, sketch multiple zoning/massing options, and use smart zone schedules (tables) to compare floor area mixes side-by-side. You’ll also add furniture blocks for quick space-planning, generate custom CAD blocks with AI when needed, and assemble everything into a client-ready report with title sheets, diagrams, and presentation pages—all inside Rayon Design. Perfect for architects, urban designers, and real estate professionals who want faster due diligence, clearer feasibility visuals, and stronger stakeholder buy-in.
+
+---
+
+00:00 Intro
+00:53 Import & scale the site plan
+02:30 Site due diligence & constraints
+03:50 Site analysis diagrams (sun, wind, access, context)
+05:44 Zoning & massing options (side-by-side studies)
+06:10 Zones, cores & area logic (gross vs net)
+15:28 Smart tables (compare options + add custom metrics)
+20:46 Space planning & furniture blocks
+23:18 AI blocks & quick visuals
+24:26 Build the feasibility presentation
+29:53 Export, share & update live
+31:50 Outro
+
+📚 Check our documentation to learn more: https://docs.rayon.design/
+
+---
+
+Follow Rayon on...
+
+🌍  Join our community: https://community.rayon.design/
+Instagram: https://www.instagram.com/rayon.design/
+TikTok: https://www.tiktok.com/@rayon.design
+LinkedIn: https://www.linkedin.com/company/rayon-app/?viewAsMember=true
+Twitter: https://twitter.com/Rayonapp
+Pinterest: https://fr.pinterest.com/rayonapp/
+Read our blog: https://www.rayon.design/blog
+Discover our resources: https://www.rayon.design/knowledge-base
+Download our assets: https://www.rayon.design/assets/libraries
+
+---
+
+#interiordesign #interiordesigner #architecture #collaboration #section #elevation #layout #floorplans #floorplan #drawings #drawing #rayon #rayonapp #cadblocks #blocks #furniture #furnituredesign #interiorarchitecture #interiorarchitectureanddesign #designJoin Chris, a UK-based architect, as he demonstrates how to turn architectural drawings into a polished, client-ready design presentation using Rayon.Design.
+
+---
+
+Follow Rayon on...
+
+🌍  Join our community: https://community.rayon.design/
+Instagram: https://www.instagram.com/rayon.design/
+TikTok: https://www.tiktok.com/@rayon.design
+LinkedIn: https://www.linkedin.com/company/rayon-app/?viewAsMember=true
+Twitter: https://twitter.com/Rayonapp
+Pinterest: https://fr.pinterest.com/rayonapp/
+Read our blog: https://www.rayon.design/blog
+Discover our resources: https://www.rayon.design/knowledge-base
+Download our assets: https://www.rayon.design/assets/libraries
+
+---
+
+#interiordesign #interiordesigner #architecture #collaboration #section #elevation #layout #floorplans #floorplan #drawings #drawing #rayon #rayonapp #cadblocks #blocks #furniture #furnituredesign #interiorarchitecture #interiorarchitectureanddesign #design

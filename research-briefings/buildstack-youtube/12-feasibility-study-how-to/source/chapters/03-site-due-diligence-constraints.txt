@@ -1,0 +1,35 @@
+# Site due diligence & constraints  [00:02:30 - 00:03:50]
+[00:02:30] don't skip the fundamentals. Things like
+[00:02:32] slope, access, and adjacencies are often
+[00:02:35] ignored early and [music] become
+[00:02:36] expensive problems later on. Mark those
+[00:02:39] key constraints and opportunities
+[00:02:41] directly on your site plan. And
+[00:02:42] highlight those value enhancers like
+[00:02:44] close to transit, maybe higher rents,
+[00:02:47] near a tech hub, [music] strong co-l
+[00:02:49] livingiving potential, and a tourist
+[00:02:50] area, so short-term rental upside. Clear
+[00:02:53] insights like these instantly strengthen
+[00:02:56] your pitch. Okay, with that map
+[00:02:57] imported, we want to start working up
+[00:02:59] the drawing. So, one thing I want to do
+[00:03:02] is just highlight the site. So, I can
+[00:03:04] use a polyline. So, you have a number of
+[00:03:06] drawing tools down here. A polyline will
+[00:03:08] allow me just to draw around the sort of
+[00:03:11] parcel of land as a continuous shape.
+[00:03:15] See there, I can go in and edit the line
+[00:03:17] afterwards. And I can give that a style.
+[00:03:20] So, say I want that to appear nice and
+[00:03:22] thick, maybe even in [music] a color.
+[00:03:26] And as with all things in Brail, I can
+[00:03:28] save a style. So, I'm going to say site
+[00:03:32] boundary. Obviously the thickness of the
+[00:03:34] stroke will be relative to your scale.
+[00:03:37] So at the moment we're viewing this at a
+[00:03:38] 1 to 200 scale. If we went even bigger
+[00:03:41] obviously that scale changes. So we can
+[00:03:44] work all of that when we plot the
+[00:03:45] drawing. So the next thing I want to do
+[00:03:47] is look at sort of analysis elements. So

@@ -1,0 +1,48 @@
+# Site analysis diagrams (sun, wind, access, context)  [00:03:50 - 00:05:44]
+[00:03:50] we have a template which is provided
+[00:03:52] within the rayon library with all of
+[00:03:54] these different site analysis symbols,
+[00:03:57] line types, figure ground elements,
+[00:03:59] things like sun paths, trees, north
+[00:04:02] points and you can obviously one you
+[00:04:04] could share this as a block library. So
+[00:04:06] this could become part of your drawing
+[00:04:08] or I can literally just copy and paste
+[00:04:10] these elements. If I right click on here
+[00:04:12] and say copy as export, I can go back
+[00:04:15] into my drawing. I can paste this into
+[00:04:18] my drawing and it'll give me that
+[00:04:20] variety of different symbols. So, you
+[00:04:23] know, I could understand very quickly
+[00:04:26] things like the sun path, the prevailing
+[00:04:30] wind direction, where there might be
+[00:04:33] noise coming from,
+[00:04:35] where a key view might be. And even if I
+[00:04:39] go in and say for example want to
+[00:04:41] highlight my major route, I could use a
+[00:04:44] curving line and that could follow this
+[00:04:47] roadway example.
+[00:04:53] And then I can pick a style [music] from
+[00:04:57] these line types. So you see there, I
+[00:04:59] can just pick on that line slightly
+[00:05:02] bigger. And then I could almost add
+[00:05:04] [music]
+[00:05:05] a polyline
+[00:05:07] that follows that color. Take that off
+[00:05:09] as my main sort of access route. That
+[00:05:11] gives you all of those sort of ideas of
+[00:05:13] how to best start. You know, you can
+[00:05:14] even start thinking about different
+[00:05:16] transport links. You know, where these
+[00:05:19] sort of key elements might be, for
+[00:05:22] example, [music]
+[00:05:23] where the parking for the site might end
+[00:05:26] up. It may be things like visual
+[00:05:28] barriers or elements of screening that
+[00:05:30] you want to introduce. So that very
+[00:05:32] quickly starts to help you understand
+[00:05:34] the site, the surroundings around you,
+[00:05:36] and help communicate that in a really
+[00:05:38] clear and graphic way. Now, let's focus
+[00:05:40] on the building and sketch a few zoning
+[00:05:42] options. Duplicate the massing and place

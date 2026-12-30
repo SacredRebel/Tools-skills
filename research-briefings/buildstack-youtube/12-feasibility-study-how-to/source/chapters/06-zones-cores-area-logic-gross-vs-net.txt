@@ -1,0 +1,224 @@
+# Zones, cores & area logic (gross vs net)  [00:06:10 - 00:15:28]
+[00:06:10] Okay. Now let's look at the zoning. So
+[00:06:13] first thing I want to do is extract the
+[00:06:15] site itself. And I just want to turn
+[00:06:17] this orthogonal to my viewport.
+[00:06:20] So this, as I said, this is our maximum
+[00:06:22] envelope. So when we're thinking about
+[00:06:25] the building itself, we want to be
+[00:06:28] thinking in very basic terms, very basic
+[00:06:30] blocks. So let's say for example, we
+[00:06:34] looked at a number of options. So the
+[00:06:36] first one might be just an extrusion of
+[00:06:39] the plot. So say we could offset the
+[00:06:42] plot by say 2 and 1/2 mters for example.
+[00:06:45] [music]
+[00:06:46] So there's a you know a buffer zone
+[00:06:47] around it. Maybe that's planted
+[00:06:49] something like that. So we could then
+[00:06:51] say that that was our maximum envelope.
+[00:06:54] Now when I'm doing this in rayon, we can
+[00:06:57] either do um pure zones, so these are
+[00:07:00] just, you know, the formal shapes, or we
+[00:07:02] can look at walls. So I'm going to show
+[00:07:03] you both ways. So say, for example, we
+[00:07:06] knew that this building, it's going to
+[00:07:07] be an office building, and maybe we've
+[00:07:10] got a 80/20 split gross area to net. So
+[00:07:14] what we could do first is take account
+[00:07:17] for the wall thickness. So let's say our
+[00:07:20] external walls are 0.5. So [music] half
+[00:07:22] a meter. You'll note that I'm in meters
+[00:07:25] in my length units which is there which
+[00:07:27] I can change to millimeters if I want.
+[00:07:29] And [music] I can introduce a zone
+[00:07:32] and a zone is basically an area region.
+[00:07:36] So it gives us a fill. You can see there
+[00:07:39] I can go in and I can adjust it and that
+[00:07:41] number will increase or decrease. So at
+[00:07:45] a maximum our gross internal area is
+[00:07:47] around 544 square meters.
+[00:07:51] Clean that up. [music]
+[00:07:53] And I can almost say
+[00:07:56] if I say save style this can be office
+[00:08:00] use. So I could say my office uses in
+[00:08:02] light blue. The reality is that 20% of
+[00:08:05] that floor plan will be the core and the
+[00:08:08] services. So again we could add in
+[00:08:11] another zone in the center. for
+[00:08:15] example, and I think 20% is around 110
+[00:08:20] [music]
+[00:08:21] square meters. So,
+[00:08:23] say our core is roughly that. And we can
+[00:08:25] change our color for our core. Maybe
+[00:08:28] make that pink. And again, I can save my
+[00:08:31] style and say core.
+[00:08:34] Now, obviously, I want to subtract one
+[00:08:36] from the other. So, I can just adjust
+[00:08:38] this shape by adding some [music]
+[00:08:41] points.
+[00:08:45] So then now we know that our net to
+[00:08:47] gross is about right. So obviously I can
+[00:08:50] change the title of this zone. So this
+[00:08:52] up in the top right hand corner I can
+[00:08:53] call this office and call this
+[00:08:58] cool. Now that's obviously a very very
+[00:09:00] basic way of doing it. And if I wanted
+[00:09:02] to look at the options let me just
+[00:09:04] change this style. Just attach that
+[00:09:06] style. I'll turn this into a nice solid
+[00:09:10] black line so it looks like the boundary
+[00:09:11] of the building. So say I wanted to do
+[00:09:13] another option very quickly. I could
+[00:09:16] almost just use these elements and say,
+[00:09:20] "Oh, actually maybe there's a a building
+[00:09:23] form that sits
+[00:09:25] to the back and this core sits
+[00:09:30] on the back of the building." Um like
+[00:09:33] that. We can follow that. And then I can
+[00:09:36] very simply
+[00:09:38] make this.
+[00:09:40] And then I can change this to
+[00:09:44] office.
+[00:09:47] Exactly the same thing. We could make
+[00:09:49] this as complex as we wanted. So you
+[00:09:53] know, we could almost say maybe there's
+[00:09:55] a a U shape form. So maybe there's sort
+[00:09:58] of 10 m wings.
+[00:10:02] And obviously because this is just the
+[00:10:05] shape we're basically adjusting. [music]
+[00:10:07] We just have to tweak the points to give
+[00:10:09] us the area like that. And you can see
+[00:10:11] the number updates. We can clean out
+[00:10:13] these working elements. So three very
+[00:10:16] simple options that we can do with those
+[00:10:19] basic zones. A way I probably prefer to
+[00:10:22] work is with the wall tool. So we can
+[00:10:24] set the wall tool up to be very simple.
+[00:10:27] So the wall tool here, if I just press
+[00:10:29] it on here, the wall easily connects.
+[00:10:32] cuz I can go in there and [music] I can
+[00:10:33] change the thickness. So I could almost
+[00:10:36] set up a series of feasibility type wall
+[00:10:39] um buildups. So I could save that as a
+[00:10:41] style and say external and it's just a
+[00:10:44] basic wall. So say for example I wanted
+[00:10:47] to recreate this one. Instead of doing
+[00:10:52] this as a line, I do this as a wall.
+[00:10:54] [music] And really it just allows the
+[00:10:55] drawing to be a little bit smarter
+[00:10:57] rather than just a shape. And zones act
+[00:11:00] slightly differently with walls. They
+[00:11:02] basically fill. So they sit they they
+[00:11:04] see where the surrounding wall is. You
+[00:11:07] click on it and you get a zone. And if I
+[00:11:10] adjust that,
+[00:11:12] it's a bit simpler in terms of how it
+[00:11:14] updates a bit um a bit easier. So for
+[00:11:17] example, if I then wanted to, you know,
+[00:11:20] have this core shape in here. Let me
+[00:11:22] just change my color
+[00:11:24] again. I can change
+[00:11:27] my wall type.
+[00:11:29] And you'll see there that it then
+[00:11:31] interacts with this new wall. I could
+[00:11:33] change my wall thickness to something
+[00:11:36] like 3. [music] Again, I could say that
+[00:11:38] as
+[00:11:40] wall. Um, my zone has interacted with my
+[00:11:43] inner wall [music] rather than my outer
+[00:11:44] wall. And I can create a new zone. So
+[00:11:47] zed as a shortcut. And then as we adjust
+[00:11:50] these, they both update rather than
+[00:11:52] having to trace. Basically that that's
+[00:11:54] why I prefer to work like this. And then
+[00:11:56] just very simply, we've updated these
+[00:12:00] to consist of walls rather than shapes.
+[00:12:02] And again, I can go in here, I can give
+[00:12:05] my style,
+[00:12:07] and I can go in and rename.
+[00:12:10] And that's a very basic look at how you
+[00:12:12] would put together these zones. [music]
+[00:12:15] The other thing you can do is look at
+[00:12:17] zone dividers. So you'll see down here
+[00:12:18] next to zone, there's something called a
+[00:12:20] zone divider. So this is really helpful
+[00:12:23] if you then start to think about how you
+[00:12:25] might segment that space even further.
+[00:12:27] So for example with this one we could
+[00:12:29] say I'm not quite sure but maybe this
+[00:12:31] core is actually separated into
+[00:12:33] different things like the stair the
+[00:12:35] riser some toilets for example. So at
+[00:12:38] this sort of feasibility level, we could
+[00:12:40] split that thing and say actually
+[00:12:42] because of those zone dividers, I can
+[00:12:45] add in, you know, a couple of different
+[00:12:48] um areas and maybe they're, you know,
+[00:12:50] consistent on a theme of color-wise sort
+[00:12:52] of thing, but they sit within the wider
+[00:12:56] um
+[00:12:58] space. Similarly, we could look at um
+[00:13:01] splitting the office space, for example.
+[00:13:03] So maybe we need to start looking at
+[00:13:05] different types of tenure. So maybe
+[00:13:07] there's um you know private offices and
+[00:13:09] maybe there's co-working. So you know on
+[00:13:11] a typical floor maybe we want to split
+[00:13:13] that office space. It's still office but
+[00:13:16] we could
+[00:13:18] just fundamentally split it without
+[00:13:20] adding [music] a wall. So I could even
+[00:13:22] use the same color code. So the zone
+[00:13:24] divider can be used to split a space or
+[00:13:26] a zone um without introducing a wall.
+[00:13:30] And obviously with all of those things
+[00:13:31] set we can you know add things like a
+[00:13:34] key for example. So, you know, any of
+[00:13:36] these elements, I can take a style, use
+[00:13:39] [music] my pick a style tool and very
+[00:13:42] quickly build up a palette, my text
+[00:13:45] element. So, I can do exactly the same
+[00:13:48] thing with styles. So, I can change the
+[00:13:51] size of the text and I can even save
+[00:13:55] that style as
+[00:13:58] its own [music] thing as well. So, if I
+[00:13:59] went in later and changed the color, it
+[00:14:01] would also change as well. So there we
+[00:14:03] have those sort of very basic ideas of
+[00:14:06] space and form that you would use in
+[00:14:08] your feasibilities. And that's it. You
+[00:14:10] now created the core of your property
+[00:14:12] feasibility study. Three floor plan
+[00:14:14] alternatives with three tables
+[00:14:15] indicating the ratio and mix of square
+[00:14:18] meters according to each use case. Feel
+[00:14:20] free to add information like the
+[00:14:21] capacity of each space type and a return
+[00:14:24] on investment benchmark and more as your
+[00:14:26] own custom properties. Okay, so with a
+[00:14:28] little bit more work, we've shortlisted
+[00:14:30] this first option and I've begun to
+[00:14:33] explore more in detail how the layout
+[00:14:36] might work and what the balance between,
+[00:14:38] you know, back of house spaces, front of
+[00:14:40] house spaces, what the sort of net to
+[00:14:42] grow might be in these three sub
+[00:14:44] options. So we've gone from, you know, a
+[00:14:46] big idea down to. So just like I showed
+[00:14:49] you before, each of these spaces
+[00:14:52] contained by a wall is a zone. So you
+[00:14:55] know any of these has all these
+[00:14:56] properties has this title that I can
+[00:14:59] change. Obviously has a color coding and
+[00:15:02] has a title and it gives us the square
+[00:15:04] meters. As mentioned before the good
+[00:15:07] thing about having these zones contained
+[00:15:09] within walls is that if we go back and
+[00:15:11] change those things you can see those
+[00:15:13] numbers changing. The other thing we've
+[00:15:15] done is to title them option A, option B
+[00:15:20] and option C. And I'll come on to why
+[00:15:22] this is really important. Obviously,
+[00:15:24] when we're talking um about early
+[00:15:26] projects, we are looking at the numbers.

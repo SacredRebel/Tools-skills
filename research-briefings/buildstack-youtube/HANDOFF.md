@@ -114,6 +114,13 @@
 4. Land price is residual: the market sets end value — overpaying for land cannot be fixed by wishing for a higher sale price (video example: $600k ask vs $480k supportable)
 5. The method outlived the websites: 2015 Australian tool list mostly dead/absorbed — LA execution uses ZIMAS/county GIS/EPIC-LA, Regrid, Census/ACS, OSM/Valhalla instead
 
+**From 12 — feasibility study (Rayon spatial test-fit):**
+1. Scale is the first feasibility metric: wrong base geometry creates false precision everywhere downstream
+2. Feasibility is comparative: one polished scheme is not analysis — you need competing test-fit options
+3. Geometry and numbers must remain linked through reproducible/smart schedules, not hand-transcribed
+4. Custom properties (rent, capacity, ROI) are assumptions until externally evidenced
+5. A persuasive live report is communication, not proof sufficient for capital commitment — the video is spatial feasibility only, NOT investment feasibility (no market/cost/finance/NOI analysis)
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -133,6 +140,7 @@
 | 9 | 10,301,267 |
 | 10 | 9,963,115 |
 | 11 | 2,043,847 |
+| 12 | 1,318,337 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`
