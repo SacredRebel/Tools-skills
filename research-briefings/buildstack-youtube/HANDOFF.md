@@ -23,14 +23,14 @@
 | 7 | QGIS mapping full course | 4h36 | ✅ complete | `07-qgis-mapping-full-course/` | ✅ this commit |
 | 8 | 3D product configurator, React Three Fiber | 51m | ✅ complete | `08-react-three-fiber-3d-product-configurator/` | ✅ this commit |
 | 9 | High ticket dropshipping with AI, full course | 6h19 | ✅ complete | `09-high-ticket-dropshipping-ai-course/` | ✅ this commit |
-| 10 | Learn RAG from scratch | 2h33 | ⬜ queued | | |
-| 11 | Property development due diligence checklist | 48m | ⬜ queued | | |
-| 12 | How to conduct a feasibility study | 32m | ⬜ queued | | |
-| 13 | How to read commercial construction plans | 37m | ⬜ queued | | |
-| 14 | Floor plan design tutorial by an architect | 9m | ⬜ queued | | |
-| 15 | Building on a slope | 21m | ⬜ queued | | |
-| 16 | Blender for architects, full course | 3h38 | ⬜ queued | | |
-| 17 | Blender exterior rendering masterclass | 2h48 | ⬜ queued | | |
+| 10 | Learn RAG from scratch | 2h33 | ✅ complete | `10-learn-rag-from-scratch/` | ✅ 90e2257 |
+| 11 | Property development due diligence checklist | 48m | ✅ complete | `11-property-dev-due-diligence-checklist/` | ✅ 4c81854 |
+| 12 | How to conduct a feasibility study | 32m | ✅ complete | `12-feasibility-study-how-to/` | ✅ d8cdf2e |
+| 13 | How to read commercial construction plans | 37m | ✅ complete | `13-reading-commercial-construction-plans/` | ✅ a16953f |
+| 14 | Floor plan design tutorial by an architect | 9m | ✅ complete | `14-floor-plan-design-tutorial-30x40/` | ✅ 2888fd5 |
+| 15 | Building on a slope | 21m | ✅ complete | `15-building-on-a-slope/` | ✅ 7cca7db |
+| 16 | Blender for architects, full course | 3h38 | ✅ complete | `16-blender-for-architects-course/` | ✅ d938621 |
+| 17 | Blender exterior rendering masterclass | 2h48 | 🔵 in progress | | |
 | 18 | ComfyUI renders for architects | 10m | ⬜ queued | | |
 | 19 | Complete SEO and AI SEO course 2026 | 51m | ⬜ queued | | |
 | 20 | Construction project management, complete guide | 8h58 | ⬜ queued | | |
