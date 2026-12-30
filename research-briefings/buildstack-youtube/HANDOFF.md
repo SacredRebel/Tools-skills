@@ -21,7 +21,7 @@
 | 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ✅ complete | `05-bonsai-bim-full-house/` | ✅ this commit |
 | 6 | Real estate development financial model in Excel | 2h29 | ✅ complete | `06-real-estate-dev-financial-model-excel/` | ✅ this commit |
 | 7 | QGIS mapping full course | 4h36 | ✅ complete | `07-qgis-mapping-full-course/` | ✅ this commit |
-| 8 | 3D product configurator, React Three Fiber | 51m | 🔵 in progress | | |
+| 8 | 3D product configurator, React Three Fiber | 51m | ✅ complete | `08-react-three-fiber-3d-product-configurator/` | ✅ this commit |
 | 9 | High ticket dropshipping with AI, full course | 6h19 | ✅ complete | `09-high-ticket-dropshipping-ai-course/` | ✅ this commit |
 | 10 | Learn RAG from scratch | 2h33 | ⬜ queued | | |
 | 11 | Property development due diligence checklist | 48m | ⬜ queued | | |
@@ -93,6 +93,13 @@
 4. ⚠️ The course demonstrates generating FAKE 5-star reviews with ChatGPT on camera — documented and rejected: illegal (FTC 16 CFR 465 / EU UCPD) and the #1 Merchant-Center suspension trigger
 5. EU adaptation is load-bearing: MAP/minimum-price enforcement is ILLEGAL under EU competition law — for the EU materials shop, margin defense must come from the configurator moat (made-to-measure defeats price comparison), not contractual price floors
 
+**From 08 — R3F product configurator:**
+1. DOM UI cannot live inside the R3F Canvas — put a shared state provider above both Canvas and configurator
+2. gltfjsx turns a monolithic glTF into addressable mesh nodes, making variant toggles simple `visible` state — exactly how our window/door configurators should swap options
+3. Texture tiling requires repeat AND wrapping applied consistently to every active PBR map
+4. Color swatches conflict with diffuse texture maps — disable `map` or design around texture×color multiplication
+5. Version-locked tutorials: use exact commit/lockfile for learning, then consciously port to the modern line for production (video stack is React 18/fiber 8; current is React 19/fiber 9)
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -108,6 +115,7 @@
 | 5 | 2,721,707 |
 | 6 | 4,724,866 |
 | 7 | 9,648,431 |
+| 8 | 894,956 |
 | 9 | 10,301,267 |
 
 ## Notes for the next agent

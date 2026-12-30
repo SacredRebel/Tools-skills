@@ -1,0 +1,207 @@
+# Generate Model Component  [00:13:35 - 00:25:35]
+[00:13:35] generate model components so what we did
+[00:13:39] here was to load the model without
+[00:13:42] knowing exactly what's inside and we
+[00:13:46] can't play with it easily without going
+[00:13:48] into gltf and knowing every properties
+[00:13:52] but there is another way to load our
+[00:13:55] model there is this beautiful tool named
+[00:13:58] jltf gf6
+[00:14:02] and it's a tool you will pass in the
+[00:14:04] model and it will generate a Javascript
+[00:14:08] file
+[00:14:09] pre-setup with what you will need
+[00:14:12] so let's use it and see how it works
+[00:14:16] so our model is here
+[00:14:20] um public
+[00:14:22] models
+[00:14:24] and chair
+[00:14:29] okay so now we have a chair.js
+[00:14:33] we will
+[00:14:34] rename it move it into the components
+[00:14:38] and let's look at what we have
+[00:14:41] it loaded my chair and it's separated
+[00:14:45] the different measures that constitute
+[00:14:47] the the model
+[00:14:50] so we have the share we have the chair
+[00:14:53] and the cushion and the separate legs
+[00:14:56] this way it will be easier for us to
+[00:14:58] manipulate them
+[00:15:02] what I don't like is the naming so I
+[00:15:05] will do cons const chair
+[00:15:13] and export
+[00:15:16] default chair
+[00:15:18] and I think the path is wrong so it's
+[00:15:23] models
+[00:15:25] I think it's options you can pass to the
+[00:15:28] library that I didn't look at them
+[00:15:31] so maybe it's okay we will see later
+[00:15:37] and here instead
+[00:15:39] of
+[00:15:40] gltaf gltf loader
+[00:15:44] we will directly use
+[00:15:47] our chair
+[00:15:52] and we have exactly the same we had
+[00:15:54] before but what is great is now I have
+[00:15:58] access to the mesh so I don't want to
+[00:16:00] see two legs at the same time so I can
+[00:16:02] just say visible equals to false
+[00:16:06] and now we have just one leg we will set
+[00:16:09] up later with the UI interface okay so
+[00:16:14] I'm
+[00:16:15] I'm not very happy with the default
+[00:16:17] materials because it looks a bit fake
+[00:16:21] and the 3D model I made looks quite fake
+[00:16:24] because you can see it's a low polygon
+[00:16:27] so we will try to add some realistic
+[00:16:30] material it's called PBR and it will
+[00:16:32] help us have a realistic rendering let's
+[00:16:35] go to 3D textures dot me and you have
+[00:16:38] free PBR textures
+[00:16:41] so the one we will use are leather
+[00:16:45] but you can choose whatever you like
+[00:16:47] it's just me I chose those ones
+[00:16:52] so just select one you like
+[00:16:56] I will go with this one we can colorize
+[00:16:59] it later so don't be afraid it's just
+[00:17:01] about the texture and the way the light
+[00:17:03] impacted so we can't see a bit of light
+[00:17:05] here so click on download all the maps
+[00:17:09] and download all the texture files
+[00:17:13] and we will also use another texture for
+[00:17:16] the cushion
+[00:17:17] and let's go with this one and of course
+[00:17:20] same applies download all the texture
+[00:17:23] even if we won't use all of them
+[00:17:26] but I will explain to you later why okay
+[00:17:29] so in our public folder
+[00:17:32] let's add another folder named textures
+[00:17:37] 1 4 leather
+[00:17:40] another one for fabric
+[00:17:46] and let's put inside our textures
+[00:17:54] now let's go to our chair
+[00:17:57] we won't use the default materials for
+[00:18:02] the chair and the cushion for the legs
+[00:18:05] it's already a metallic material which
+[00:18:07] looks fine so we will keep it so how to
+[00:18:10] load our texture
+[00:18:12] we can go here to the documentation and
+[00:18:15] read it read it carefully they have two
+[00:18:19] options the first one is to use use
+[00:18:22] loader and to have it in an array
+[00:18:26] or
+[00:18:28] the other way
+[00:18:30] is to use with an object and to name it
+[00:18:34] so you can destructurate it in the props
+[00:18:36] and it works way easily to do that
+[00:18:39] so let's do it
+[00:18:42] here
+[00:18:44] we will say leather texture props and
+[00:18:48] what do we have so let's open
+[00:18:51] here
+[00:18:55] we have the map which is for the color
+[00:19:00] which is named
+[00:19:03] leather
+[00:19:06] zero zero eight
+[00:19:10] base color
+[00:19:14] well we will rename it
+[00:19:18] will be easier
+[00:19:20] displacement map we won't use it
+[00:19:23] for the normals we will
+[00:19:26] have normal
+[00:19:30] we have ambient occlusion
+[00:19:33] and roughness
+[00:19:35] so it's roughness
+[00:19:39] and ambient
+[00:19:43] occlusion
+[00:19:44] okay so now we have our texture ready to
+[00:19:47] use
+[00:19:48] so instead of using the material
+[00:19:52] inside our mesh
+[00:19:55] we will add a new standard material
+[00:20:01] and we will destructure it
+[00:20:06] the leather texture props
+[00:20:14] now what does it look
+[00:20:16] we have an error
+[00:20:19] because used texture is not defined
+[00:20:23] control space and import it
+[00:20:31] another error which is
+[00:20:33] it doesn't find the texture itself
+[00:20:37] because I forgot to add the past
+[00:20:41] the correct path
+[00:20:43] so it's leather slush
+[00:20:52] now we have the leather but it looks a
+[00:20:55] bit too stretched
+[00:21:01] so what we can do
+[00:21:03] is to multiply it two times
+[00:21:07] so for example
+[00:21:09] we can go on map
+[00:21:12] on leather texture props
+[00:21:14] .map dot repeat
+[00:21:18] that set and let's multiply it by two
+[00:21:22] and we will do it for every textures
+[00:21:25] so normal roughness
+[00:21:31] and ambient occlusion
+[00:21:36] now we can see it looks better but it's
+[00:21:40] stretch
+[00:21:42] on some some places it looks good
+[00:21:46] just here but it's stretch on the other
+[00:21:50] side it's because we didn't Define the
+[00:21:53] correct way to wrap our texture when we
+[00:21:55] multiply it
+[00:21:56] what we need to do is to go on every
+[00:22:00] single texture
+[00:22:02] Define wrap s we'll say the same done
+[00:22:05] wrap t
+[00:22:07] to assign both of them directly
+[00:22:10] to 3 Dot repeat wrapping
+[00:22:15] and three won't be defined so what you
+[00:22:18] need to do is import
+[00:22:20] star
+[00:22:21] as 3 from 3.
+[00:22:29] and now it looks a bit better but we
+[00:22:31] still have an issue
+[00:22:35] and the issue is that I forgot to do it
+[00:22:37] on every texture
+[00:22:41] so an easy way to do it is to add all
+[00:22:45] texture here
+[00:22:48] so normal
+[00:22:52] roughness
+[00:22:56] okay and now our texture looks way
+[00:22:59] better
+[00:23:02] let's see if we need to do it three
+[00:23:04] times instead of two but it's a matter
+[00:23:07] of tastes
+[00:23:10] so let's modify two by three
+[00:23:22] um
+[00:23:24] yeah it looks more natural so we'll keep
+[00:23:27] it like that
+[00:23:31] okay now we will just do the same for
+[00:23:34] the fabric
+[00:23:40] so let's name it fabric
+[00:23:43] here instead of
+[00:23:46] this
+[00:23:50] it will be fabric
+[00:23:54] slush fabric
+[00:23:58] needed
+[00:23:59] zero zero six
+[00:24:09] but I'm not sure it's the same name so
+[00:24:11] it's base
+[00:24:13] color
+[00:24:15] a normal is
+[00:24:17] lowercase
+[00:24:20] k
+[00:24:24] occlusion his name MPN
+[00:24:28] occlusion okay
+[00:24:31] here we will do the same as well
+[00:24:49] and now we will add it to the cushion
+[00:24:53] so instead of using that material
+[00:24:58] we will use this
+[00:25:03] and it's fabric
+[00:25:08] okay so we have a black screen why is it
+[00:25:19] I think it's maybe because of suspense
+[00:25:22] so we will just get rid of it for the
+[00:25:24] moment
+[00:25:26] and yes it was the reason
+[00:25:29] now we have good looking textures
+[00:25:32] and what we will do is move to the

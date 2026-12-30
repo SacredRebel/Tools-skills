@@ -1,0 +1,14 @@
+Exact texture files present in the upstream repository at the video-time commit.
+The binaries are multi-megabyte image assets in aggregate and were not pulled into this zero-media briefing archive.
+
+public/textures/fabric/Fabric_Knitted_006_ambientOcclusion.jpg  484418 bytes
+public/textures/fabric/Fabric_Knitted_006_basecolor.jpg          249930 bytes
+public/textures/fabric/Fabric_Knitted_006_height.png             662216 bytes
+public/textures/fabric/Fabric_Knitted_006_normal.jpg             635087 bytes
+public/textures/fabric/Fabric_Knitted_006_opacity.jpg            145283 bytes
+public/textures/fabric/Fabric_Knitted_006_roughness.jpg          172830 bytes
+public/textures/leather/Leather_008_Ambient Occlusion.jpg        243448 bytes
+public/textures/leather/Leather_008_Base Color.jpg               260496 bytes
+public/textures/leather/Leather_008_Height.png                  1731563 bytes
+public/textures/leather/Leather_008_Normal.jpg                   290198 bytes
+public/textures/leather/Leather_008_Roughness.jpg                222877 bytes

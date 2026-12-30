@@ -1,0 +1,171 @@
+# Scene Setup  [00:04:22 - 00:13:35]
+[00:04:22] appealing
+[00:04:23] scene setup okay so to set up our scene
+[00:04:26] we won't start from scratch we will see
+[00:04:29] inside a reactory fiber documentation
+[00:04:31] what they have and what we could use so
+[00:04:34] in their documentation what I liked
+[00:04:38] was how they stage this model which is a
+[00:04:42] car
+[00:04:46] and everything is in place the lighting
+[00:04:49] setup is quite interesting while there
+[00:04:52] are just few lines of code look how
+[00:04:54] reactory fiber make it very easy
+[00:04:57] and
+[00:04:59] and yes so what can we use
+[00:05:02] first thing is they have a background so
+[00:05:05] let's add it to our scene too
+[00:05:09] we should add it inside the canvas
+[00:05:14] 10 is the color
+[00:05:16] so now you can see everything is black
+[00:05:19] but maybe it's a bit too black so let's
+[00:05:21] switch a bit
+[00:05:27] let's put random digits so here it's a
+[00:05:30] bit brighter
+[00:05:32] okay
+[00:05:33] what do we have we have a fog but we
+[00:05:37] will add it later
+[00:05:39] we have an environment and presentation
+[00:05:42] controls okay in this example they are
+[00:05:45] using an environment
+[00:05:47] which can be used directly on this stage
+[00:05:50] so what we will do is add the
+[00:05:52] presentation controls and the stage
+[00:05:58] we go into our experience
+[00:06:02] we add both of them but we will set up
+[00:06:06] differently than them
+[00:06:10] and we import them
+[00:06:16] what we want the environment we want use
+[00:06:19] new value but we will use some default
+[00:06:23] value we will use City
+[00:06:26] intensity 0.6 we won't use the shadow 2.
+[00:06:31] and Shadow bias we don't mind
+[00:06:36] okay what do we have so far
+[00:06:43] okay now we can turn around our Cube and
+[00:06:48] it works now let me explain to you why
+[00:06:51] presentation controls is from reactory
+[00:06:54] Drive Library which are helpers you can
+[00:06:57] go to their documentation which is their
+[00:07:00] GitHub page and you have all the helpers
+[00:07:03] available here
+[00:07:04] so if we go to stage
+[00:07:08] we have here an explanation of what it
+[00:07:11] is
+[00:07:12] and you have presentation controls too
+[00:07:15] and explain every single parameter
+[00:07:19] let's have a look at what polar do here
+[00:07:22] it's defined to minus 0.1 and a quarter
+[00:07:26] of circle
+[00:07:28] what it does is that I can't go below
+[00:07:32] the cube
+[00:07:34] and I can't go more than a quarter of
+[00:07:37] circle up
+[00:07:39] so if we play with them for example
+[00:07:43] um
+[00:07:45] minus one
+[00:07:48] here if I reload I can go below the cube
+[00:07:52] and if we do the same both a half a
+[00:07:57] circle we can go way above
+[00:08:02] but the default parameters were good to
+[00:08:05] me so we will keep it
+[00:08:10] okay so now let's look how they have
+[00:08:12] this glassy effect on the bottom which
+[00:08:15] looks very nice what they use is this
+[00:08:19] part so we'll copy it
+[00:08:22] don't be afraid to copy as long as you
+[00:08:25] train and understand what you're doing
+[00:08:27] it's nice so we want it to be next to
+[00:08:31] our stage
+[00:08:37] let's save it
+[00:08:40] and I don't think we will need a lot of
+[00:08:43] things more than that
+[00:08:48] how does it look okay I have an error
+[00:08:50] it's because I didn't import this
+[00:08:52] material which comes from which comes
+[00:08:55] from dry
+[00:08:56] here it is
+[00:08:59] and now it works and we have a nice
+[00:09:02] effect on the bottom
+[00:09:06] let's have a look at what we have we
+[00:09:08] have a mesh which is rotated over the
+[00:09:12] x-axis
+[00:09:13] we have a plane which is the the ground
+[00:09:17] the floor
+[00:09:19] and we have this special material which
+[00:09:22] looks very nice and is correct we say
+[00:09:25] that from the reactory fiber example
+[00:09:29] and we have this beautiful reflection
+[00:09:31] effects
+[00:09:36] now we won't use it but let's have a
+[00:09:38] look on other helpers you can look at
+[00:09:41] floats
+[00:09:42] which I think doesn't require too much
+[00:09:46] and we will wrap our mesh inside
+[00:09:50] of float
+[00:09:56] and let's see how it looks
+[00:10:00] okay I think it's poorly configurated so
+[00:10:05] we will add a range from zero to one
+[00:10:10] and let's load it again okay
+[00:10:13] so what it does it will automatically
+[00:10:16] animate your model your mesh around the
+[00:10:20] parameter it takes to give a floating
+[00:10:23] effect
+[00:10:24] it looks very cool maybe we will use it
+[00:10:26] at the end but for now we will skip it
+[00:10:28] if you are used to 3js you will know
+[00:10:32] that it's not an easy task to do it even
+[00:10:34] if it's doable for sure but it's way
+[00:10:37] more line of code okay so let's remove
+[00:10:41] it and we will also remove our mesh
+[00:10:44] because it's time to load our model
+[00:10:47] okay so how do we load it
+[00:10:50] first of all we can remove it and
+[00:10:53] reactory fiber provide useful things to
+[00:10:56] load a model
+[00:11:00] if you look at the documentation which I
+[00:11:02] highly recommend you to do to progress
+[00:11:04] and improve you can see they have a
+[00:11:07] tutorial here on loading model
+[00:11:10] and what they do
+[00:11:13] is basically use loader and they're
+[00:11:16] showing us a way to do it so let's copy
+[00:11:19] the import
+[00:11:21] foreign
+[00:11:26] let's have access to our gltf
+[00:11:30] which I haven't moved yet
+[00:11:34] and
+[00:11:37] use it inside our stage
+[00:11:41] okay so now we need a gltf model
+[00:11:49] so I create whoa
+[00:11:53] so I created a chair on blender which
+[00:11:57] comes with two legs
+[00:12:00] that we will set up later to change from
+[00:12:03] one to another so where we need to put
+[00:12:05] it in public let's create a folder named
+[00:12:08] models
+[00:12:10] and let's put our chair here
+[00:12:14] now we can say
+[00:12:16] models
+[00:12:19] slash chair Dot gltf
+[00:12:25] okay
+[00:12:31] and now we have any any error because
+[00:12:34] suspense is unknown so let's import it
+[00:12:37] it comes from react
+[00:12:42] and we reload and we have the chair we
+[00:12:45] can see that we have both legs visible
+[00:12:48] at the same time which looks quite bad
+[00:12:50] but we have the default with the default
+[00:12:53] material we set up in blender but we
+[00:12:58] will want to customize it so we won't
+[00:12:59] load the model this way but before going
+[00:13:02] further I'd like to add a fog here to
+[00:13:05] not have this line that is separating
+[00:13:08] the background from the plane and I know
+[00:13:11] they are using it here because we can't
+[00:13:13] see it
+[00:13:17] so let's go back to our app and attach
+[00:13:21] it with the same background color okay
+[00:13:24] so now we can see it's more diffused the
+[00:13:27] way the separation is made before moving
+[00:13:30] to the UI let's load our model
+[00:13:33] differently and apply some textures

@@ -1,0 +1,5 @@
+repository: https://github.com/wass08/chair-configurator-three-js-r3F-tutorial
+video-time commit: f23350600f0b84bef3ba342c62da59e3da6517c4
+commit subject: Git Setup
+commit date: 2022-11-19
+note: selective source snapshot; texture binaries omitted from this archive and listed in TEXTURE-MANIFEST.txt

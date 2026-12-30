@@ -1,0 +1,76 @@
+id: LNvn66zJyKs
+title: React Three Fiber tutorial - 3D Product Configurator
+author: Wawa Sensei
+length_seconds: 3087
+publish_date: 20221120
+thumbnail_url: https://i.ytimg.com/vi_webp/LNvn66zJyKs/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:00:46] Project Setup
+  03. [00:04:22] Scene Setup
+  04. [00:13:35] Generate Model Component
+  05. [00:25:35] User Interface
+  06. [00:50:37] Conclusion
+
+description:
+Let's build together a 3D Product Configurator using threejs with React Three Fiber. To follow the tutorial you will need to understand the basics of React hooks, but you should be able to reproduce easily.
+
+Link to the final result
+https://codesandbox.io/p/github/wass08/chair-configurator-three-js-r3F-tutorial/main?file=%2Fsrc%2FApp.jsx
+
+Link to the source code
+https://github.com/wass08/chair-configurator-three-js-r3F-tutorial
+
+React Three Fiber documentation
+https://docs.pmnd.rs/react-three-fiber/getting-started/introduction
+
+R3F Drei
+https://github.com/pmndrs/drei#readme
+
+PBR Textures
+https://3dtextures.me/
+
+Create your React App in a minute with Vite
+https://vitejs.dev/guide/
+
+If you want to dive deeper into Three.js I highly recommend you to follow Bruno Simon complete tutorial named Three.js Journey. 
+https://threejs-journey.com/
+I also have a discount code just for you to get -20%
+https://threejs-journey.xyz/join/wawasensei1
+
+#threejs #reactjs #r3f 
+
+===
+
+Intro: (00:00)
+Project Setup: (00:46)
+Scene Setup: (04:22)
+Generate Model Component: (13:35)
+User Interface: (25:35)
+Conclusion: (50:37)
+
+====
+
+💻 The Discord Community
+https://discord.gg/2wBhwchcWu
+
+📸 Instagram : 
+https://instagram.com/wawa.sensei
+
+🎎 Facebook :
+https://www.facebook.com/wawasenseiyt
+
+🐦Twitter : 
+https://twitter.com/wawasensei
+
+🐦TikTok : 
+https://www.tiktok.com/@wawasensei08
+
+💻 My website : 
+https://www.wawasensei.dev
+
+🎨 The end screen artist (aka My friend) :
+https://www.instagram.com/noemie_pulido

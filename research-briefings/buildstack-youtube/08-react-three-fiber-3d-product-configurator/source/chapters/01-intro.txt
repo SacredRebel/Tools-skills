@@ -1,0 +1,17 @@
+# Intro  [00:00:00 - 00:00:46]
+[00:00:00] let's build a 3D product configurator
+[00:00:02] using 3js and react 3 fiber
+[00:00:05] [Music]
+[00:00:15] hi maybe you're just like me and you
+[00:00:18] recently finished a New 3js Journey
+[00:00:20] lessons about reactory fiber but it's
+[00:00:23] time to go further and practice a little
+[00:00:25] bit I wanted to build something useful
+[00:00:27] that is a real case scenario and I
+[00:00:30] wanted to be able to share the process
+[00:00:32] with you so I had a look at dribble to
+[00:00:34] find some inspiration about 3D product
+[00:00:36] configurator I hope you won't mind too
+[00:00:39] much about my 3D skills and the poor
+[00:00:41] share I gave you I will improve soon I
+[00:00:44] promise are you ready let's go

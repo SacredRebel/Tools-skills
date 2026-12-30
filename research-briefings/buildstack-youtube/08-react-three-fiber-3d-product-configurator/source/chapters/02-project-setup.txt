@@ -1,0 +1,62 @@
+# Project Setup  [00:00:46 - 00:04:22]
+[00:00:47] project setup okay the first thing we're
+[00:00:49] going to do is to create our project
+[00:00:52] for this we are going to use yarn and
+[00:00:56] width so yarn create vid
+[00:01:00] project name let's call it chair
+[00:01:03] configurator we will choose react
+[00:01:07] and let's use JavaScript
+[00:01:11] okay so now our project is created let's
+[00:01:14] open it
+[00:01:16] chair configurator
+[00:01:18] open a new terminal and I will zoom in
+[00:01:22] so you can read more easily now add all
+[00:01:25] of the libraries we will require so it's
+[00:01:28] 3js and reactory fiber three react at 3
+[00:01:33] slash fiber and useful helpers
+[00:01:37] from the same team react 3 slash dry
+[00:01:42] okay so now it should be ready let's
+[00:01:45] start it to see what we have so far
+[00:01:48] yarn Dev and open it
+[00:01:51] okay so we have the boilerplate template
+[00:01:54] from from did and react
+[00:01:57] let's clean it a little bit so we remove
+[00:02:01] that
+[00:02:03] all of that okay
+[00:02:06] we don't need it
+[00:02:09] and
+[00:02:11] we won't need anything from here
+[00:02:14] now let's prepare our app
+[00:02:18] with
+[00:02:19] 100 viewport width and same for the hate
+[00:02:27] okay
+[00:02:30] now
+[00:02:31] we have an empty space
+[00:02:35] let's see how to add 3js to our scene
+[00:02:38] Okay so
+[00:02:41] let's add a canvas from react 3 fiber
+[00:02:45] and inside we will create our basic
+[00:02:48] component
+[00:02:49] which we will name experience let's add
+[00:02:53] a components folder
+[00:02:56] and experience
+[00:02:58] .j6
+[00:03:02] experience equals to return
+[00:03:13] okay we have our components let's import
+[00:03:17] it here
+[00:03:33] and yes we have an error because we
+[00:03:35] should enter div inside our canvas so
+[00:03:37] let's add a basic component to see that
+[00:03:41] 3js is working inside our scene
+[00:03:46] let's add a mesh
+[00:03:49] we will add a box geometry
+[00:03:52] so it will display a cube let's add a
+[00:03:56] mesh
+[00:03:57] a normal material
+[00:04:02] and we should see
+[00:04:04] our Cube here but it's only a square
+[00:04:07] because the camera is just in front of
+[00:04:09] it but at least we have
+[00:04:13] a canvas that is taking the whole screen
+[00:04:16] and we have a 3js setup because we can't
+[00:04:19] see our Cube even if it's not visually
