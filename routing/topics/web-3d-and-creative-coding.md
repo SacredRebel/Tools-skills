@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 374 across 16 categories
+- Entries: 377 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (374 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (377 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (40) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -203,7 +203,7 @@ Large list (374 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (89) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (92) - full detail: [web-3d-and-creative-coding/apps-platforms-apis-and-websites.md](web-3d-and-creative-coding/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -213,6 +213,7 @@ Large list (374 entries): every entry is listed below in brief. Open the group f
 - **ac9_cloth_retopo** (utility): CLO garments exported as meshes need clean topology for rendering or games. `id:openfashion-labs-ac9-cloth-retopo`
 - **Agents Office** (app): you want a spatial visual dashboard for a fleet of headless coding agents - watching agents work in a 3D office instead of reading terminal logs. `id:ajsahni-agents-office`
 - **Animouse** (app): walk, run and strafe clips must blend by speed and direction in plain three.js. `id:jango-git-animouse`
+- **ArmorPaint** (app): Use to hand-paint wear, decals and materials on a model. `id:armory3d-armorpaint`
 - **ArtCraft-X** (app): following ArtCraft's next-generation app; there are no releases yet. `id:storytold-artcraftx`
 - **Beforewear** (platform): you want AI-generated garments whose prints stay locked to the cloth across seams and folds. `id:beforewear-platform`
 - **BlendArMocap** (utility): you want webcam motion tracking driving a Rigify rig in Blender. `id:cgtinker-blendarmocap`
@@ -224,6 +225,7 @@ Large list (374 entries): every entry is listed below in brief. Open the group f
 - **BlenderTools** (utility): you want Blender add-ons for a smoother Unreal Engine asset pipeline. `id:epicgames-blendertools`
 - **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
 - **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
+- **Blosm for Blender** (app): Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything. `id:vvoovv-blosm`
 - **Bruno Simon portfolio** (website): collecting references for drivable, game-like 3D portfolio worlds or studying a production-grade Three.js/WebGPU codebase. `id:bruno-simon-site`
 - **Buildify** (app): you need many believable buildings from modules. `id:buildify`
 - **cables** (platform): you want to prototype audio-reactive visuals by patching nodes before writing code. `id:cables-gl`
@@ -247,6 +249,7 @@ Large list (374 entries): every entry is listed below in brief. Open the group f
 - **Garment Tool for Blender documentation** (website): you want a Blender-based way to build and simulate garments from pattern curves. `id:garment-tool-blender-docs`
 - **geometry-script** (utility): you want to script Blender Geometry Nodes in Python to generate procedural geometry and patterns. `id:carson-katri-geometry-script`
 - **glslViewer** (utility): you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. `id:patriciogonzalezvivo-glslviewer`
+- **Humanoit** (app): Use to make character variants; read LICENSES.md for each asset you export. `id:azakhary-humanoit`
 - **Hypar** (platform): Use for programmatic building layout experiments where rules are expressed as code rather than drawn by hand. `id:hypar`
 - **hyperfy** (platform): you want to host editable 3D virtual worlds on the web. `id:hyperfy-xyz-hyperfy`
 - **I-Simpa** (app): you want open-source 3D sound propagation modelling software. `id:universite-gustave-eiffel-i-simpa`

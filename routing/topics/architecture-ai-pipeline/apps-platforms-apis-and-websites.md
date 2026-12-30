@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Apps, platforms, APIs and websites
 
-Full detail for 72 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 74 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **BIMserver** (platform, AGPL-3.0) Open-source BIM server that stores, versions and queries IFC building models. _Use when:_ you need a server to store and query BIM models. <https://github.com/opensourceBIM/BIMserver> `id:opensourcebim-bimserver`
 - **Blender** (app) Free and open-source 3D creation suite covering modeling, sculpting, UVs, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. _Use when:_ a project needs full-featured free 3D authoring, rendering or animation, or as the host application for the many Blender MCP and plugin entries. <https://www.blender.org/> `id:blender`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
+- **Blosm for Blender** (app, unknown) Blender add-on that imports OpenStreetMap buildings, roads, Google 3D cities and real terrain. _Use when:_ Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything. <https://github.com/vvoovv/blosm> `id:vvoovv-blosm`
 - **CAD_Sketcher** (utility, GPL-3.0) Blender add-on for constraint-based 2D sketching in the style of CAD software. _Use when:_ you need constraint-based CAD-style sketching inside Blender. <https://github.com/hlorus/CAD_Sketcher> `id:hlorus-cad-sketcher`
 - **CADCraft** (app, MIT OR Apache-2.0) Open-source 2D CAD workflow with command line, object snaps, layers, dimensions, hatches, blocks and DXF drawings, native and in the browser. _Use when:_ you need free 2D drafting with familiar AutoCAD-style commands. <https://github.com/storytold/cadcraft> `id:storytold-cadcraft`
 - **chili3d** (app, AGPL-3.0) A browser-based 3D CAD for AI-assisted, parametric and direct modeling. _Use when:_ you want a browser-based 3D CAD that can be AI-assisted. <https://github.com/xiangechen/chili3d> `id:xiangechen-chili3d`
@@ -41,6 +42,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Massing** (platform) MIT self-hosted IFC-native AEC platform built around one IFC model from acquisition through operations, with in-browser BIM authoring, construction-document generation, code pre-checks and GC-portal features. _Use when:_ prototyping self-hosted BIM workflows around open IFC data rather than locked commercial ecosystems; validate the broad feature claims with viewer and QA tests first. <https://github.com/ibuilder/massing> `id:massing`
 - **Meshroom** (app) Node-based Visual Programming Toolbox _Use when:_ you want open-source photogrammetry to turn photos into textured 3D models. <https://github.com/alicevision/Meshroom> `id:alicevision-meshroom`
 - **Meshy AI** (platform) Commercial AI 3D generation platform: text-to-3D and image-to-3D with PBR texturing, remeshing and an API, plus a community model library. _Use when:_ outsourcing asset generation to a hosted API is acceptable and local open models do not reach the needed quality. <https://www.meshy.ai> `id:meshy-ai`
+- **MoonRay** (app, Apache-2.0) Production path-tracing renderer open-sourced by DreamWorks. _Use when:_ Use for offline film-quality renders such as trailers or key art; it does not run in a browser game. <https://github.com/OpenMoonRay/openmoonray> `id:openmoonray-moonray`
 - **MutinyBIM** (app, Apache-2.0) Browser BIM where a project team models a building, prints drawings and lets an AI assistant help. _Use when:_ you want collaborative BIM in the browser with agent help. <https://github.com/permitzip/mutinybim> `id:permitzip-mutinybim`
 - **Nominatim** (utility, GPL-3.0) Open Source search based on OpenStreetMap data _Use when:_ you want to self-host OpenStreetMap geocoding; follow the public usage policy if you use osm.org servers. <https://github.com/osm-search/Nominatim> `id:osm-search-nominatim`
 - **Obj2Tiles** (utility, AGPL-3.0) Converts OBJ files to OGC 3D tiles by performing splitting, decimation and conversion _Use when:_ you want to turn an OBJ model of a place into 3D Tiles levels of detail. <https://github.com/OpenDroneMap/Obj2Tiles> `id:opendronemap-obj2tiles`

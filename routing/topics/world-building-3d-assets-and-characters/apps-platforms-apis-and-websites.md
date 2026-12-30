@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 53 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 54 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Anderson Rohr free mocap packs** (app, unknown) Free pay-what-you-want FBX motion capture packs for common game skeletons; link is the announcement page. _Use when:_ you want extra captured moves in FBX to retarget onto a game rig. <https://www.cgchannel.com/2026/09/download-130-free-fbx-mocap-moves-from-anderson-rohr/> `id:anderson-rohr-free-mocap`
 - **BlendArMocap** (utility, GPL-3.0) realtime motion tracking in blender using mediapipe and rigify _Use when:_ you want webcam motion tracking driving a Rigify rig in Blender. <https://github.com/cgtinker/BlendArMocap> `id:cgtinker-blendarmocap`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
+- **Blosm for Blender** (app, unknown) Blender add-on that imports OpenStreetMap buildings, roads, Google 3D cities and real terrain. _Use when:_ Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything. <https://github.com/vvoovv/blosm> `id:vvoovv-blosm`
 - **Buildify** (app, unknown) Free Geometry Nodes building generator for Blender that works with OpenStreetMap footprints. _Use when:_ you need many believable buildings from modules. <https://www.cgchannel.com/2022/07/download-free-blender-3d-building-generator-buildify/> `id:buildify`
 - **charbaby** (app, MIT) Local headless engine that turns an image into a realistic 3D character for three.js and Blender. _Use when:_ new realistic characters should be generated on your own machine; check the hardware it needs. <https://github.com/directed-games/charbaby> `id:directed-games-charbaby`
 - **CHARM** (app, unknown) Captures motion from a video or webcam and retargets it onto a rigged character in the browser. _Use when:_ a move is easier to act out on camera than to find in a library; student project. <https://github.com/JosephMorris7/CHARM> `id:josephmorris7-charm`

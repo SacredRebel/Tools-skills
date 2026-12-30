@@ -84417,5 +84417,125 @@
       "game-dev"
     ],
     "verification_note": "README read and licence file checked 2026-12-29; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-29",
+    "last_reviewed": "2026-12-29",
+    "featured": false,
+    "access": "cost: free",
+    "id": "vvoovv-blosm",
+    "name": "Blosm for Blender",
+    "url": "https://github.com/vvoovv/blosm",
+    "kind": "app",
+    "license": "unknown",
+    "language": "unknown",
+    "description": "Blender add-on that imports OpenStreetMap buildings, roads, Google 3D cities and real terrain.",
+    "use_when": "Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything.",
+    "tags": [
+      "blender",
+      "openstreetmap",
+      "cities",
+      "terrain"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-29; main branch holds only a README, which says the source is GPL for paying customers; free base version and paid Pro on Gumroad; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-29",
+    "last_reviewed": "2026-12-29",
+    "featured": false,
+    "access": "cost: free",
+    "id": "wgsxm-partcrafter",
+    "name": "PartCrafter",
+    "url": "https://github.com/wgsxm/PartCrafter",
+    "kind": "model",
+    "license": "MIT",
+    "language": "Python",
+    "description": "Model that turns one image into a 3D mesh split into separate parts.",
+    "use_when": "Use when a generated prop or vehicle needs parts that move or swap, and a suitable GPU is available.",
+    "tags": [
+      "image-to-3d",
+      "mesh-generation",
+      "parts",
+      "ai"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-29; model weight terms not checked; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-29",
+    "last_reviewed": "2026-12-29",
+    "featured": false,
+    "access": "cost: free",
+    "id": "armory3d-armorpaint",
+    "name": "ArmorPaint",
+    "url": "https://github.com/armory3d/armortools",
+    "kind": "app",
+    "license": "zlib",
+    "language": "C",
+    "description": "Desktop tool for painting PBR textures directly onto 3D models.",
+    "use_when": "Use to hand-paint wear, decals and materials on a model.",
+    "tags": [
+      "pbr",
+      "texture-painting",
+      "3d",
+      "materials"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-29; ready-made builds may be paid; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-29",
+    "last_reviewed": "2026-12-29",
+    "featured": false,
+    "access": "cost: free",
+    "id": "openmoonray-moonray",
+    "name": "MoonRay",
+    "url": "https://github.com/OpenMoonRay/openmoonray",
+    "kind": "app",
+    "license": "Apache-2.0",
+    "language": "C++",
+    "description": "Production path-tracing renderer open-sourced by DreamWorks.",
+    "use_when": "Use for offline film-quality renders such as trailers or key art; it does not run in a browser game.",
+    "tags": [
+      "rendering",
+      "path-tracing",
+      "offline",
+      "film"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-29; built from source on Linux or macOS; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-29",
+    "last_reviewed": "2026-12-29",
+    "featured": false,
+    "access": "cost: free",
+    "id": "azakhary-humanoit",
+    "name": "Humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "kind": "app",
+    "license": "MIT (code); art and most assets excluded",
+    "language": "JavaScript",
+    "description": "Browser editor for shaping, dressing and animating 3D characters, with GLB and OBJ export.",
+    "use_when": "Use to make character variants; read LICENSES.md for each asset you export.",
+    "tags": [
+      "characters",
+      "character-creator",
+      "gltf",
+      "threejs"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-29; LICENSES.md excludes models, artwork and media from the MIT grant; not installed or run."
   }
 ]

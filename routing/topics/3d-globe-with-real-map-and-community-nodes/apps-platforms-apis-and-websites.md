@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 52 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 53 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Basesheet site base plan** (app, MIT) Builds a planning-level base plan for a US address from public parcel, LiDAR, flood, wetland and soil data, with CAD and GIS exports. _Use when:_ Use to get real site context for any US address before drawing a layout. <https://github.com/hthillman/site-base-plan> `id:hthillman-site-base-plan`
 - **BeatDesign** (app, Apache-2.0) Local-first canvas and editor for image and video workflows that MCP agents can work in; generation needs a provider key. _Use when:_ you want a Higgsfield-style board you control. <https://github.com/BeatAPI/BeatDesign> `id:beatapi-beatdesign`
 - **BlenderGIS** (utility, GPL-3.0) Blender addons to make the bridge between Blender and geographic data _Use when:_ you want to bring real-world maps, terrain and OSM data into Blender. <https://github.com/domlysz/BlenderGIS> `id:domlysz-blendergis`
+- **Blosm for Blender** (app, unknown) Blender add-on that imports OpenStreetMap buildings, roads, Google 3D cities and real terrain. _Use when:_ Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything. <https://github.com/vvoovv/blosm> `id:vvoovv-blosm`
 - **DevAssistant** (platform) AI creation studio aggregating leading video, image, audio and 3D models (Seedance, Kling, FLUX, Nano Banana, Eleven) behind one credit system, with camera-move controls, character consistency, a website/app builder and an MCP server that exposes the studio inside Claude and ChatGPT. _Use when:_ an agent-driven pipeline needs hosted video/image/3D generation through one MCP connection - e.g. turning Blender camera moves plus room stills into photoreal architectural walkthroughs - instead of wiring separate provider APIs. <https://devassistant.io> `id:devassistant`
 - **font-maker** (utility, BSD-3-Clause) Web app to convert font files into fontstacks for MapLibre GL _Use when:_ you need to convert font files into MapLibre glyph fontstacks for custom label typography. <https://github.com/maplibre/font-maker> `id:maplibre-font-maker`
 - **gltf-pipeline** (utility, Apache-2.0) Command-line tools to convert, optimize and Draco-compress glTF and GLB files. _Use when:_ converting glTF to GLB and applying Draco compression from the command line. <https://github.com/CesiumGS/gltf-pipeline> `id:cesiumgs-gltf-pipeline`

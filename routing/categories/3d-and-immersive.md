@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 582 | Featured: 39
+- Entries: 587 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (582 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (587 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (25) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -353,7 +353,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 - **ZzFX** (library): you need UI and arcade blips at zero download size. `id:killedbyapixel-zzfx`
 
-### Apps, platforms, APIs and websites (158) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (162) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -373,6 +373,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **ambientCG** (website): you need free fabric and material textures for garment previews. `id:ambientcg`
 - **Anderson Rohr free mocap packs** (app): you want extra captured moves in FBX to retarget onto a game rig. `id:anderson-rohr-free-mocap`
 - **AnimViewer** (app): a clip must be retargeted, checked and shrunk without opening Blender. `id:eyrid-animviewer`
+- **ArmorPaint** (app): Use to hand-paint wear, decals and materials on a model. `id:armory3d-armorpaint`
 - **Autodesk Forma** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:autodesk-forma`
 - **AutoRemesher** (app): Instant Meshes output is not good enough. `id:huxingyi-autoremesher`
 - **Avaturn** (app): players should make their own avatar now that Ready Player Me is closed; check current terms. `id:avaturn`
@@ -386,6 +387,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **BlenderTools** (utility): you want Blender add-ons for a smoother Unreal Engine asset pipeline. `id:epicgames-blendertools`
 - **BlenderUSDZ** (utility): you need a USDZ export from Blender for iOS AR Quick Look. `id:robmcrosby-blenderusdz`
 - **Blenvy** (utility): you want a Blender-to-Bevy level and component workflow. `id:kaosat-dev-blenvy`
+- **Blosm for Blender** (app): Use to block out a city or landscape from real map data; check map and imagery terms before shipping anything. `id:vvoovv-blosm`
 - **Buildify** (app): you need many believable buildings from modules. `id:buildify`
 - **Cascadeur** (app): one missing move must be made or cleaned by hand; check that the plan allows export and commercial use. `id:cascadeur`
 - **cc_blender_tools** (utility): you want to import Character Creator characters into Blender with auto-setup. `id:soupday-cc-blender-tools`
@@ -427,6 +429,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **Graswald free vegetation** (website): you need realistic ground plants. `id:graswald-vegetation`
 - **HDRMaps freebies** (website): you need a specific free sky and accept a custom licence. `id:hdrmaps-freebies`
 - **history** (app): you want an example AI-driven interactive globe that explains the history of any location. `id:yorkeccak-history`
+- **Humanoit** (app): Use to make character variants; read LICENSES.md for each asset you export. `id:azakhary-humanoit`
 - **inochi-creator** (app): you want an open-source 2D puppet rigging app for animated characters. `id:inochi2d-inochi-creator`
 - **Instant Meshes** (app): a scan or AI mesh needs cleaner topology on a CPU machine. `id:wjakob-instant-meshes`
 - **kepler.gl** (app): you want a no-code geospatial analysis and map visualisation tool. `id:keplergl-kepler-gl`
@@ -450,6 +453,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **MetaPerson Creator** (app): you want realistic player likenesses and accept a hosted paid service. `id:metaperson-creator`
 - **Microsoft Rocketbox** (app): humanoid characters need real captured starts, stops, turns and idles that already share one skeleton. `id:microsoft-rocketbox`
 - **mixamo-llm-mocap** (utility): you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. `id:squall01337-mixamo-llm-mocap`
+- **MoonRay** (app): Use for offline film-quality renders such as trailers or key art; it does not run in a browser game. `id:openmoonray-moonray`
 - **Motion2MixamoRig** (utility): you want human motion from video retargeted onto a Mixamo-rigged character. `id:maxliu22-motion2mixamorig`
 - **Obj2Tiles** (utility): you want to turn an OBJ model of a place into 3D Tiles levels of detail. `id:opendronemap-obj2tiles`
 - **Online3DViewer** (app): you need to preview and convert 3D files in the browser. `id:kovacsv-online3dviewer`
@@ -514,7 +518,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **worldview** (app): you want to browse global daily NASA satellite imagery and see how GIBS layers are used. `id:nasa-gibs-worldview`
 - **xsens-packet-send** (utility): you want to replay recorded Xsens mocap traffic into Unreal for testing. `id:storytold-xsens-packet-send`
 
-### Models, research and datasets (49) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
+### Models, research and datasets (50) - full detail: [3d-and-immersive/models-research-and-datasets.md](3d-and-immersive/models-research-and-datasets.md)
 
 - **Hunyuan3D-2** (model): you want high-resolution 3D asset generation from an image or text; check the model licence for commercial use. `id:tencent-hunyuan-hunyuan3d-2`
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
@@ -547,6 +551,7 @@ Large list (582 entries): every entry is listed below in brief. Open the group f
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
 - **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
+- **PartCrafter** (model): a generated prop or vehicle needs parts that move or swap, and a suitable GPU is available. `id:wgsxm-partcrafter`
 - **Playwright visual comparisons** (research): guarding that a realism change did not break other views. `id:microsoft-playwright-tohavescreenshot`
 - **Polyfork catalog** (dataset): an agent needs free 3D assets and a machine-readable list of what exists. `id:lucas-martinic-polyfork-catalog`
 - **potree** (dataset): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:potree-potree`

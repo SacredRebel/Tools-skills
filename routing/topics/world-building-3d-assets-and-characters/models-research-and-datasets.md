@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Models, research and datasets
 
-Full detail for 15 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 16 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -15,6 +15,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **HY-Motion-1.0** (model) HY-Motion model for 3D human motion or 3D character animation generation. _Use when:_ you want 3D character animation generated from text; check the licence. <https://github.com/Tencent-Hunyuan/HY-Motion-1.0> `id:tencent-hunyuan-hy-motion-1-0`
 - **motion-diffusion-model** (model, MIT) The official PyTorch implementation of the paper "Human Motion Diffusion Model" _Use when:_ you want text-to-human-motion generation, the reference MDM model. <https://github.com/GuyTevet/motion-diffusion-model> `id:guytevet-motion-diffusion-model`
 - **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
+- **PartCrafter** (model, MIT) Model that turns one image into a 3D mesh split into separate parts. _Use when:_ a generated prop or vehicle needs parts that move or swap, and a suitable GPU is available. <https://github.com/wgsxm/PartCrafter> `id:wgsxm-partcrafter`
 - **Step1X-3D** (model, Apache-2.0) Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets _Use when:_ you want controllable textured 3D generation as an alternative image-to-3D model. <https://github.com/stepfun-ai/Step1X-3D> `id:stepfun-ai-step1x-3d`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
 - **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset, CC-BY-NC-ND-4.0) High-quality motion capture used in animation research. _Use when:_ Use for research only; it may not be used commercially or shared in modified form. <https://github.com/ubisoft/ubisoft-laforge-animation-dataset> `id:ubisoft-lafan1`
