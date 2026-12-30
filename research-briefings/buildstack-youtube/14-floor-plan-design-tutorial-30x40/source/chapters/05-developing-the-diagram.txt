@@ -1,0 +1,16 @@
+# Developing the diagram  [00:03:05 - 00:04:03]
+[00:03:07] The diagram is a simple representation of what you're trying to achieve and how your
+[00:03:12] architecture is ordered.
+[00:03:13] The most basic diagram you can draw, if you're short on ideas, is one that divides public
+[00:03:19] and private.
+[00:03:20] More complex diagrams might talk about: light, movement, material, another ordering principle
+[00:03:25] like a courtyard, or an idea about massing.
+[00:03:28] I usually start diagramming in my sketchbook and not using any particular scale.
+[00:03:32] I'll also grab a few physical materials to have on hand to kind of set the building in
+[00:03:36] real terms and to start thinking about how it will actually feel to live there.
+[00:03:40] Here our diagram has to address how we're going to connect the two structures, how we’ll
+[00:03:45] locate the entry, and where the living spaces will orient.
+[00:03:48] Diagrams are quick and they're inaccurate, and I use them to describe general organization
+[00:03:53] principles.
+[00:03:54] Although there's an infinite number of diagrams that might work here let's keep it simple,
+[00:03:58] we'll use a bar diagram, and then another might be an l-shaped diagram, this will get

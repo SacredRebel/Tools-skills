@@ -135,6 +135,13 @@
 4. Water and access control determine whether slope construction proceeds at all: drainage, silt control, staged pours, delivery zones, cranage
 5. LA overlay (external, not from video): hillside trigger at 33.3% slope, LADBS grading/geotech regime, seismic load-path questions — never extend NZ practice into unsupported seismic claims
 
+**From 14 — floor plan design (30X40 Workshop):**
+1. The cheapest floor-plan mistake is designing before constraints exist: legal envelope, site forces, program and budget are hard inputs
+2. Room sizes are references, not puzzle pieces: exact-size collages produce spatial messes — ordering, light, movement, adjacency first
+3. Premature precision is a design failure mode: doors/windows stay unresolved until circulation and massing are stable
+4. A grid is a scaffold, not a cage: 4ft x 8ft material module + scale ladder expose bad moves cheaply; break the grid deliberately
+5. Plan truth requires section: test tall spaces and bulk with crude massing; loop circular: sketch -> block digitally -> print -> sketch over
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -156,6 +163,7 @@
 | 11 | 2,043,847 |
 | 12 | 1,318,337 |
 | 13 | 454,835 |
+| 14 | 414,624 |
 | 15 | 1,741,554 |
 
 ## Notes for the next agent

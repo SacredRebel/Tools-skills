@@ -1,0 +1,66 @@
+id: R7YxG4nsqeg
+title: Floor Plan Design TUTORIAL
+author: 30X40 Design Workshop
+length_seconds: 517
+publish_date: 20171109
+thumbnail_url: https://i.ytimg.com/vi_webp/R7YxG4nsqeg/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Project context
+  02. [00:00:46] Pre-sketching requirements
+  03. [00:01:41] Tools and inspiration
+  04. [00:02:13] Philosophy of design
+  05. [00:03:05] Developing the diagram
+  06. [00:04:03] Sketching the layout
+  07. [00:05:16] Implementing a grid
+  08. [00:06:33] Considering three dimensions
+  09. [00:07:34] Refining and iteration
+
+description:
+In this design tutorial I'll show you how I develop and sketch floor plan ideas quickly. From diagram to rough sketch and on to more formalized plan layouts, you can follow along as I show you everything you need to draw a floor plan using one of our new residential projects as an example.
+I discuss in detail: 
+- why you should start with diagrams (and not floor plans)
+- information you'll need before drawing
+- tools I use and recommend
+- tips for developing better ideas
+- form, space, and order (of course)
+- using grids
+- scale
+- and what I listen to when designing...
+
+metlhedz: what's the song at 3:03? be sure to let me know in the comments below. |m|
+
+// GEAR I USE //
+
+DRONE: 
+*Mavic Pro by DJI: http://amzn.to/2hW3dTA
+
+DSLR CAMERA:
+* Canon 80D: http://amzn.to/2fBWGMQ
+
+LENSES: 
+* Canon 24mm f2.8 Lens: http://amzn.to/29l7ac5 
+* Canon 40mm f2.8 Lens: http://amzn.to/29x2QcI 
+* Canon 10 - 18mm f4.5 - 5.6 IS Lens: http://amzn.to/2vyErvS
+
+AUDIO:
+* Rode VideoMic Pro (hotshoe mtd.): http://amzn.to/29qlNM3 
+* ATR-2100 USB (dynamic mic): http://amzn.to/2dFDaKp 
+
+ARCHITECTURE GEAR:
+* Prismacolor Markers: http://thirtybyforty.com/markers
+* Timelapse Camera: http://thirtybyforty.com/brinno 
+* AutoCAD LT: http://amzn.to/2dxjMDH 
+* SketchUp PRO: http://amzn.to/2cRcojz
+* HP T120 Plotter: http://amzn.to/2dBGf1O 
+* Adobe CC Photography (Photoshop/Lightroom) Plan: http://amzn.to/2dhq5ap
+
+STARTUP TOOLKIT:
+* Architect + Entrepreneur Startup Toolkit: http://thirtybyforty.com/SPL
+
+-~-~~-~~~-~~-~-
+Please watch: "Making a Site Model - The Outpost Project" 
+https://www.youtube.com/watch?v=VsJrDScS5ZI
+-~-~~-~~~-~~-~-

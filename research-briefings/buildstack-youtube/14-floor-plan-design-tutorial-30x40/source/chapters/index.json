@@ -1,0 +1,60 @@
+{
+  "video": "R7YxG4nsqeg",
+  "title": "Floor Plan Design TUTORIAL",
+  "chapters": [
+    {
+      "file": "01-project-context.txt",
+      "title": "Project context",
+      "start": "00:00:00",
+      "end": "00:00:46"
+    },
+    {
+      "file": "02-pre-sketching-requirements.txt",
+      "title": "Pre-sketching requirements",
+      "start": "00:00:46",
+      "end": "00:01:41"
+    },
+    {
+      "file": "03-tools-and-inspiration.txt",
+      "title": "Tools and inspiration",
+      "start": "00:01:41",
+      "end": "00:02:13"
+    },
+    {
+      "file": "04-philosophy-of-design.txt",
+      "title": "Philosophy of design",
+      "start": "00:02:13",
+      "end": "00:03:05"
+    },
+    {
+      "file": "05-developing-the-diagram.txt",
+      "title": "Developing the diagram",
+      "start": "00:03:05",
+      "end": "00:04:03"
+    },
+    {
+      "file": "06-sketching-the-layout.txt",
+      "title": "Sketching the layout",
+      "start": "00:04:03",
+      "end": "00:05:16"
+    },
+    {
+      "file": "07-implementing-a-grid.txt",
+      "title": "Implementing a grid",
+      "start": "00:05:16",
+      "end": "00:06:33"
+    },
+    {
+      "file": "08-considering-three-dimensions.txt",
+      "title": "Considering three dimensions",
+      "start": "00:06:33",
+      "end": "00:07:34"
+    },
+    {
+      "file": "09-refining-and-iteration.txt",
+      "title": "Refining and iteration",
+      "start": "00:07:34",
+      "end": "00:08:37"
+    }
+  ]
+}

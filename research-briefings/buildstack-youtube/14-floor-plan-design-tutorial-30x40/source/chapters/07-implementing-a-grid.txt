@@ -1,0 +1,19 @@
+# Implementing a grid  [00:05:16 - 00:06:33]
+[00:05:20] A grid is one of the most basic forms of order and I typically employ one in the beginning,
+[00:05:25] this keeps things sensible and it's just a hack that I use it may not work for you.
+[00:05:29] Later I'll choose where and how I want to break from it as I develop the plans further.
+[00:05:34] Now, grids don't have to be square necessarily here I'm using a 1 to 2 rectangular grid,
+[00:05:39] 4 feet by 8 feet, which relates to common building materials and I find its granular
+[00:05:44] enough to be adaptable to many different residential designs.
+[00:05:47] But, you can design using a tartan grid, and intersecting grids, triangular grids, whatever
+[00:05:52] you choose.
+[00:05:53] Now, starting at a really small scale helps establish the big moves of your design, but
+[00:05:57] the technical details will naturally be ignored.
+[00:06:00] Now, what might work at a small scale like 1/16 of an inch equals a foot, may change
+[00:06:05] when you enlarge it to 1/8 of an inch equals a foot.
+[00:06:08] I started by sketching designs at 1/16 inch and quickly moved to 1/8 inch to test ideas
+[00:06:13] with more specificity.
+[00:06:14] Feel free to bounce back and forth between BIM, CAD, SketchUp, whatever you're using
+[00:06:19] to technically draw the building.
+[00:06:21] Sometimes I'll do a sketch layout then quickly block out the dimensions in CAD, overlay a
+[00:06:25] grid and print it out to sketch over again.
