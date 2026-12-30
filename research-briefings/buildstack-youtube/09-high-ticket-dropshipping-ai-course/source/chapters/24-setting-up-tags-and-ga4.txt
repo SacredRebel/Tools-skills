@@ -1,0 +1,472 @@
+# Setting up tags and GA4  [05:03:28 - 05:21:57]
+[05:03:28] module ladies and gentlemen welcome to
+[05:03:30] the next module of the program so in
+[05:03:32] today's module we are going to go and
+[05:03:34] set up our tags for those that don't
+[05:03:36] know what a tag is this is how we use to
+[05:03:39] track the customers that come into our
+[05:03:42] website I don't know if how we use this
+[05:03:44] actually grammatically correct but we're
+[05:03:46] going to set up the tracking for our
+[05:03:48] website and that is being used through
+[05:03:50] the usage of tags so we're going to set
+[05:03:52] up our Google tag as well as our Google
+[05:03:55] analytics so today's video is going to
+[05:03:57] be very important for you guys because
+[05:03:59] if you don't track the right data if
+[05:04:02] your Google ads algorithm gets the wrong
+[05:04:05] information coming to it that means
+[05:04:07] you're going to be making skewed
+[05:04:09] decisions which basically means wrong
+[05:04:12] decisions because the data that you're
+[05:04:13] using imagine the data that you're
+[05:04:15] looking at is not going to be accurate
+[05:04:17] it's not right you can't have that you
+[05:04:19] have to make sure that all of your
+[05:04:21] information is set up correctly you have
+[05:04:23] to make sure that your ads is in
+[05:04:25] alignment with the kpis with the
+[05:04:28] conversions with the ATAC carts with the
+[05:04:30] ctrs with the clickthrough rates with
+[05:04:32] the clicks Impressions all of that stuff
+[05:04:34] and so in today's video we're going to
+[05:04:36] go ahead and set it up so if you guys
+[05:04:38] are just chiming in and randomly clicked
+[05:04:39] the upon this you'll probably not know
+[05:04:42] but now you'll know that we already set
+[05:04:44] up a lot of the Shopify store and we
+[05:04:46] already set up the merchant center and
+[05:04:48] our Google ads account in the previous
+[05:04:49] modules one of the roadblocks that we
+[05:04:51] were facing was the Google tag pretty
+[05:04:54] much like the conversion tracking like
+[05:04:56] the tracking of the Google tag and so in
+[05:04:58] today's video we're going to go ahead
+[05:05:00] and break down that monster and if I'm
+[05:05:02] being completely honest with you guys I
+[05:05:05] haven't done enough prep work for this
+[05:05:06] Google ads tag and so we're just going
+[05:05:08] to go break it down and really just try
+[05:05:11] to figure this out because I I know how
+[05:05:13] to do the analytics somewhat but this
+[05:05:16] Google tag we're just going to have to
+[05:05:18] break it down I'm I'm going to have to
+[05:05:20] ninja my weight and figure this out in
+[05:05:22] real time by reading and understanding
+[05:05:24] the situation so the global site tag is
+[05:05:27] now the Google tag so basically if you
+[05:05:28] guys are trying to figure out where your
+[05:05:31] tag is you want to go into your Google
+[05:05:33] tag option over here which I believe
+[05:05:36] it's in right over here so you click
+[05:05:38] this and then you're going to see the
+[05:05:40] installation instructions so that's
+[05:05:41] exactly what I'm going to do I'm just
+[05:05:43] going to go and look at the installation
+[05:05:44] so you're going to click set up your
+[05:05:46] platform Shopify a lot easier than I
+[05:05:48] thought okay look you're going to copy
+[05:05:50] this tag set up your tag you can measure
+[05:05:52] v data if you have a tag starting with
+[05:05:55] aw follow the steps below to set up your
+[05:05:58] Google analytics account with Shopify
+[05:06:00] add your Google tag manually in the
+[05:06:02] upper right corner go to the
+[05:06:04] configuration tab online store themes
+[05:06:08] edit code theme liquid after the head
+[05:06:11] paste the code beginning a lot of work
+[05:06:14] fellas all right let's figure this out
+[05:06:16] let's break this down all right so
+[05:06:18] didn't they say to have a Google
+[05:06:20] analytics account first okay so if they
+[05:06:23] mention Google analytics account first I
+[05:06:25] am going to have a Google analytics
+[05:06:27] account all right so what we're going to
+[05:06:29] do is open up the Google
+[05:06:32] analytics by clicking this let's get
+[05:06:35] started all right get started today and
+[05:06:38] we're logged into the right account so
+[05:06:40] now we're just going to click Start
+[05:06:41] measuring so this is going to be gazebo
+[05:06:45] Savvy and now we're going to uncheck all
+[05:06:48] of these I believe just double check
+[05:06:51] yeah you're going to uncheck these and
+[05:06:52] then we're going to enter the
+[05:06:54] information for a data stream so we're
+[05:06:56] going to click next and now we're going
+[05:06:58] to put gazebo Savvy guys hopefully you
+[05:07:00] guys see that I'm also not perfect when
+[05:07:02] it comes to setting up the ads there's a
+[05:07:04] lot of different special buttons and all
+[05:07:07] the stuff that you have to just know and
+[05:07:09] and so I've done this hundreds of times
+[05:07:10] so it's a little bit more fast foring
+[05:07:12] but I still require just looking at like
+[05:07:14] pictures well obviously I'm doing that
+[05:07:16] because I'm also filming just so I want
+[05:07:18] to make it perfect for you guys but this
+[05:07:19] is generally how it looks like right
+[05:07:21] like you do a little prep work you kind
+[05:07:23] of understand things and you just take
+[05:07:25] it about how it is like you
+[05:07:31] just have to figure things out all right
+[05:07:33] so what we want to do is we want to
+[05:07:34] drive online sales so we're going to
+[05:07:36] click continue anybody could do this
+[05:07:38] guys I promise promise you if a dummy
+[05:07:41] like me could you know make this work
+[05:07:43] you can most definitely do it too all
+[05:07:45] right so we're going to put our website
+[05:07:47] here which is gazebos savvy.com and I
+[05:07:50] believe just gazebo Savvy just to
+[05:07:54] confirm the right okay and now we're
+[05:07:57] just going to install the data stream so
+[05:08:00] we're going to click create stream we're
+[05:08:02] going to turn on the enhanced by the way
+[05:08:04] make sure that's turned on and now they
+[05:08:06] give you the installation instructions
+[05:08:08] which is copy your tag oh we probably
+[05:08:11] have to paste it into here tag ID that's
+[05:08:15] what I'm assuming would be tag ID so
+[05:08:17] let's just read this cuz it's the same
+[05:08:19] thing they were doing to us before the
+[05:08:21] easiest and fastest way to sub your
+[05:08:23] Google analytics tag Shopify account
+[05:08:25] online store preferences manage pixel
+[05:08:29] let's ninja this
+[05:08:32] preferences oh this is this is where it
+[05:08:34] is all right so Google analytics set up
+[05:08:38] your Google analytics account
+[05:08:40] boom watch this install so it to make
+[05:08:43] you install this very interesting get
+[05:08:46] started with your Google analytics for
+[05:08:48] so connect your Google account so we're
+[05:08:50] going to connect our Google account over
+[05:08:55] here
+[05:08:58] allow now we have our Google ads
+[05:09:02] property so we're going to click connect
+[05:09:05] now you successfully set up Google
+[05:09:07] analytics 4 amazing
+[05:09:10] let's go
+[05:09:12] back fantastic so this is done over here
+[05:09:15] probably should also fill in all of this
+[05:09:17] and verify this as well now what you're
+[05:09:19] going to go do is go back to online
+[05:09:22] store
+[05:09:24] preferences and now we'll see if we did
+[05:09:28] this
+[05:09:29] correctly all right so we did this
+[05:09:31] already now we're going to add the
+[05:09:33] Google tag manually you can set Google
+[05:09:34] ads manually manual setup is only
+[05:09:36] recommended for advanced
+[05:09:38] users okay so you didn't have to go
+[05:09:40] through we could have just done this I
+[05:09:42] rather just do this all right so
+[05:09:44] regardless so I believe this way you
+[05:09:46] could your your tags are set up though
+[05:09:48] probably so this should actually be good
+[05:09:51] because if you do it twice then you're
+[05:09:53] going to have double tracking which
+[05:09:55] silly me has done before so if you just
+[05:09:58] follow what I did over here you could
+[05:09:59] probably set it up but I honestly I
+[05:10:02] would recommend just going into here I'm
+[05:10:03] going to show you guys how to do it too
+[05:10:05] let's just test it first to see if it
+[05:10:06] worked or
+[05:10:07] not testing your website oh it worked
+[05:10:11] yeah so simple but basically if you were
+[05:10:14] to use this what you're going to do is
+[05:10:16] you're going to go into your online
+[05:10:18] store this is honestly a lot easier to
+[05:10:21] me um theme liquid just scroll way to
+[05:10:24] the bottom find the
+[05:10:28] head is right over here and then so yeah
+[05:10:31] okay so they already plugged it in for
+[05:10:33] me but basically all you would have to
+[05:10:34] do is just go like that and then just T
+[05:10:37] and then change this tag ID in this I'm
+[05:10:40] not going to do it so this is good so
+[05:10:43] Google analytics set up already I should
+[05:10:45] have just installed it manually but
+[05:10:47] let's just test this see if boom okay so
+[05:10:50] this is taken care of now we just have
+[05:10:52] to go into here set up your Google
+[05:10:56] tag all
+[05:10:57] right add your Google tag manually sign
+[05:11:01] to your Google ads account configuration
+[05:11:04] installation instructions wait is there
+[05:11:06] a manual boom Oh my God this is the same
+[05:11:08] thing as before
+[05:11:10] all right let's just test it to see if
+[05:11:11] it even works right now because if it
+[05:11:12] doesn't then we could go into some
+[05:11:14] diagnosis must be a valid
+[05:11:17] URL how is that not a valid
+[05:11:20] URL boom boom boom boom boom let's see
+[05:11:24] oh it works below is your Google Tags
+[05:11:27] account I did see this before in my
+[05:11:28] Google ads page so yeah it's right here
+[05:11:32] so I guess because everything was just
+[05:11:35] so connected Google did it for me which
+[05:11:39] eh
+[05:11:40] it is what it is but back then I didn't
+[05:11:44] have a website builder I didn't have a
+[05:11:45] Shopify integration I didn't have all
+[05:11:47] this stuff so basically what you would
+[05:11:49] have to do is the same thing you just go
+[05:11:51] into here and then you want to go into
+[05:11:54] the head and then probably it's the same
+[05:11:56] thing yeah Google tag manager it
+[05:11:58] installed it for me see if there's
+[05:12:00] [Music]
+[05:12:02] analytics they didn't install the analy
+[05:12:04] for me interesting but it said it was
+[05:12:07] there it said it was tested
+[05:12:10] all right so they said this is good too
+[05:12:13] all right so let's just check this
+[05:12:15] Google tag thing
+[05:12:18] again boom so we got the check mark the
+[05:12:21] tag has been detected in the last 48
+[05:12:24] hours so I believe that is a good sign
+[05:12:27] we could just click here manage Google
+[05:12:29] tag tag details gazebo Savvy yeah looks
+[05:12:33] like everything is good on the Google
+[05:12:35] tag side at least boom yeah looks neat
+[05:12:38] good clean done install this Google tag
+[05:12:41] let just click this to see okay we're
+[05:12:43] going to test it one more time just
+[05:12:47] because I want to make sure this is
+[05:12:49] perfect for you guys I want to make sure
+[05:12:51] like you guys understand how to do this
+[05:12:55] boom all right so Google tag is set up
+[05:12:57] over here and now analytics should have
+[05:13:00] been set up I'm just going to test it
+[05:13:02] one more time supposedly it is done all
+[05:13:04] right so what I'm going to do now is I'm
+[05:13:06] going to go click next data collection
+[05:13:09] is pending now it usually takes 48 hours
+[05:13:11] for this to kind of get
+[05:13:12] started to start collecting data make
+[05:13:14] sure a website is tagged using get
+[05:13:16] tagging instruction okay so what we're
+[05:13:20] going to do data collection isn't active
+[05:13:22] for your
+[05:13:23] site view tag
+[05:13:26] instructions let's
+[05:13:28] see let's see if this has been
+[05:13:30] implemented on our site or
+[05:13:33] no it's there already yes so I
+[05:13:35] definitely did it correctly so the only
+[05:13:37] way we could actually track this now and
+[05:13:40] just make sure this is good is we want
+[05:13:41] to go here and then if someone is on
+[05:13:45] gazebo Savvy we should be able to
+[05:13:47] get a few clicks or real time visitors
+[05:13:52] let's
+[05:13:54] see just keep waiting it probably
+[05:13:57] doesn't go that fast so we're probably
+[05:13:59] going to have to check back on it I as
+[05:14:01] as much as I want it to be just instant
+[05:14:03] you do have to wait for it which is fine
+[05:14:06] all right ladies and gentlemen the last
+[05:14:07] thing we're going to do is just very
+[05:14:09] verify and set up our ga4 so we already
+[05:14:12] did that but there's also this part in
+[05:14:14] your shopping fee where you're going to
+[05:14:17] want to go ahead and click this and
+[05:14:18] you're going to click sign in and you
+[05:14:20] want to sign into your account you're
+[05:14:22] going to click continue and then from
+[05:14:24] here on you going click
+[05:14:28] allow and then boom you just want to go
+[05:14:30] through the setup so this is the Google
+[05:14:33] ads account this is the
+[05:14:36] property this is the measurement ID
+[05:14:39] confirm your
+[05:14:41] account so now this is just connecting
+[05:14:43] and verifying everything which is
+[05:14:45] perfect so Google adds
+[05:14:47] account and then you're going to click
+[05:14:49] confirm account
+[05:14:51] linking and now you're going to click
+[05:14:53] yes I've all right so what you have to
+[05:14:56] do is go into your Google ads account
+[05:14:59] click the tools link accounts manage and
+[05:15:01] Link form a so it shows you what to do
+[05:15:05] so let's just do one step at a time so
+[05:15:07] is we have to go to Google ad account
+[05:15:09] you're going to go tools and settings
+[05:15:11] and then we're going to go under what
+[05:15:13] did it
+[05:15:14] say length
+[05:15:16] accounts so where is linked
+[05:15:22] accounts data
+[05:15:24] manager so this says linked already so
+[05:15:26] we're just going to click manage and
+[05:15:29] then click
+[05:15:31] manage boom save
+[05:15:34] changes
+[05:15:37] done activate
+[05:15:40] simple confirm account linking so this
+[05:15:44] is probably going to go connected with
+[05:15:45] your merchant center Google analytics
+[05:15:47] for property is successfully linked with
+[05:15:49] your merchant center account now you're
+[05:15:51] going to enable your Google analytics
+[05:15:53] event tracking she going to click enable
+[05:15:55] and
+[05:15:56] boom voila so we have all of the stuff
+[05:16:00] now and the Google analytics 4 event
+[05:16:03] tracking has been implemented
+[05:16:04] successfully now once you are finished
+[05:16:07] with the tag I know this was a pretty
+[05:16:09] long and Technical video I promise you
+[05:16:11] this is as technical as it gets and now
+[05:16:14] all you have to do to verify to make
+[05:16:16] sure everything is good is if somebody
+[05:16:18] comes on to your website this should be
+[05:16:19] tracking like this should be working and
+[05:16:22] we'll give it 48 hours just because I'm
+[05:16:24] pretty sure because it's a new account
+[05:16:26] it will be 4 48 hours but you can just
+[05:16:28] always just message some process over
+[05:16:30] here and say hey hello I'm looking to
+[05:16:35] verify that I set up my conversion
+[05:16:38] tracking as well as my
+[05:16:41] sris
+[05:16:42] app and then make sure you swell it
+[05:16:44] right please let me
+[05:16:48] know if you can confirm my ga4 tracking
+[05:16:53] has been set up for my store your store
+[05:16:57] name so gazebo.com
+[05:17:00] gazebos savvy.com
+[05:17:02] thank you so
+[05:17:04] much and then boom you just click submit
+[05:17:08] then you'll have some somebody verify to
+[05:17:09] make sure you set everything up
+[05:17:11] correctly and then you should also set
+[05:17:13] up your remarking conversion tag over
+[05:17:15] here so you just want to click this and
+[05:17:17] you want to go and sign into your
+[05:17:20] account and just set everything up
+[05:17:21] there's a lot of setting up guys
+[05:17:23] definitely for sure but that's okay
+[05:17:25] because you set this up one time
+[05:17:27] correctly and you're done you know you
+[05:17:30] don't have to set it up anytime you just
+[05:17:31] have to verify that it's good and then
+[05:17:33] you just now have to go through the same
+[05:17:34] process same process guys but I'm with
+[05:17:36] you like I'm doing this with you guys so
+[05:17:38] don't worry like we're going to make
+[05:17:39] sure that these tracking is set up
+[05:17:44] perfectly so all this is here but yeah
+[05:17:46] that's pretty much all you need to do
+[05:17:47] it's the Google
+[05:17:48] remarketing conversion tag and then the
+[05:17:51] G4 so we did that so create conversions
+[05:17:54] so it's cool because that's what the
+[05:17:55] shopping feed is it just makes all your
+[05:17:57] life a lot easier because back then I
+[05:17:59] don't know what they're doing on the
+[05:18:00] back end honestly but because we have
+[05:18:02] set this up correctly
+[05:18:06] boom looks good
+[05:18:09] needs
+[05:18:12] access so that's what we paid the
+[05:18:14] shopping feed app for it's just
+[05:18:16] connecting all of this data into the
+[05:18:19] merchant account from Shopify and then
+[05:18:21] you just want to enable enhance tracking
+[05:18:24] and then just click save you have not
+[05:18:27] enabled Google enhance tracking on your
+[05:18:29] Google ads account so again back into
+[05:18:33] more studying and just understanding
+[05:18:35] what to do so let's see it blow
+[05:18:40] so what do I
+[05:18:42] do okay so we're waiting for the part
+[05:18:47] where okay so they talked for 2 minutes
+[05:18:50] just to go into how to enable it so
+[05:18:52] that's why we have to skip through
+[05:18:53] videos you want to go to conversions
+[05:18:56] settings all right so let's do that so
+[05:18:58] we're going to go into
+[05:19:00] conversions conversions and then what
+[05:19:03] you're going to do is
+[05:19:06] settings thank you no need
+[05:19:11] settings enhanced
+[05:19:14] conversions enhanced conversion T oh
+[05:19:19] Google ads API boom that's it man
+[05:19:23] save enable and that should be
+[05:19:27] good boom let's try it
+[05:19:30] [Music]
+[05:19:34] again okay please follow the steps and
+[05:19:37] the video to enable so so in cases like
+[05:19:39] this right again like things is not
+[05:19:41] going to be perfect you could see me in
+[05:19:44] real time just trying to figure this
+[05:19:45] part out so there's two troubleshoots
+[05:19:47] for this the first reason is because
+[05:19:49] this is a fairly new account I just set
+[05:19:51] up everything and I did it pretty fast
+[05:19:53] so the data and all of the
+[05:19:55] configurations aren't capturing it fast
+[05:19:59] enough so what I would do is try again
+[05:20:00] in the next 24 hours or 48 hours and
+[05:20:03] then worst case even if it still doesn't
+[05:20:05] go through you could just message some
+[05:20:07] process and you could just ask hey my
+[05:20:09] Google ads enhanced conversion isn't
+[05:20:11] working which I don't even know if you
+[05:20:13] specifically really need it or not
+[05:20:14] because it's for enhanced conversion but
+[05:20:16] I can verify like these conversions were
+[05:20:19] set up correctly so you go ahead into
+[05:20:22] the conversions over here you could see
+[05:20:25] that these were set up and now it says
+[05:20:27] inactive because we well we just need
+[05:20:29] some purchases and we just need some ads
+[05:20:31] and everything to come on and everything
+[05:20:33] will be set up perfectly like that but
+[05:20:35] other than that Google ads account
+[05:20:37] Google Analytics itics account and then
+[05:20:40] the shopping feed app it seems that we
+[05:20:42] have created we have done this tag we've
+[05:20:44] done this tag we've synced the correct
+[05:20:47] settings from Shopify already I'm just
+[05:20:49] double checking to make sure you guys
+[05:20:51] all have the right settings so this is
+[05:20:53] good you want some in global format
+[05:20:55] Integrations I don't believe we have
+[05:20:57] anything you could we we do talk about
+[05:21:00] banging Facebook and Pinterest in the
+[05:21:02] future however for now inside this
+[05:21:06] program we're just showing you the
+[05:21:07] basics for Google ads and so the dynamic
+[05:21:10] remarking is set up these were set up
+[05:21:13] and then the last thing is just figuring
+[05:21:14] out this but it's crazy because I just
+[05:21:16] showed you guys I broke down on exactly
+[05:21:17] what they told us to do over here and I
+[05:21:19] did it so it's either the information
+[05:21:22] isn't transpiring fast enough or there's
+[05:21:25] maybe an error on my end which is also
+[05:21:27] possible so what I would do is I would
+[05:21:28] just troubleshoot with sypris and just
+[05:21:30] ask in for what's going on that's their
+[05:21:32] support team that's what they're
+[05:21:33] supposed to do I highly recommend the
+[05:21:35] sosis app and with that being said guys
+[05:21:37] this is all for this module hope you
+[05:21:39] guys had a lot of fun with me because I
+[05:21:42] certainly did thank you all so much for
+[05:21:43] your time make sure if you're interested
+[05:21:45] in me or Trevor helping you set up this
+[05:21:47] oneon-one help you get to $30,000 a
+[05:21:49] month in the next 24 weeks apply for a
+[05:21:52] mentorship application to see if we're a
+[05:21:53] good fit for each other and with that
+[05:21:55] being said thank you all so much for
+[05:21:56] your time I'll see you guys all in the

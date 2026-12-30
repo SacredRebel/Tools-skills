@@ -1,0 +1,610 @@
+# Creating your Google Shopping campaigns  [05:57:23 - 06:19:08]
+[05:57:23] see you guys all in the next video
+[05:57:25] ladies and gentlemen welcome to this
+[05:57:27] module of the program so today is a very
+[05:57:30] special module and probably one for the
+[05:57:32] ages we're going to go and create our
+[05:57:34] Google ads campaigns so if you just
+[05:57:37] randomly chimed in make sure you go
+[05:57:38] ahead and you check out all the previous
+[05:57:40] modules in the past because I go in
+[05:57:42] depth into setting up pretty much
+[05:57:44] everything you need before you actually
+[05:57:45] run your campaigns you need your
+[05:57:46] tracking you need all your apps set up
+[05:57:49] you need your pricing variables your
+[05:57:51] website visitors list you have to have
+[05:57:53] understand the entire highlevel overview
+[05:57:55] of how we're even targeting these things
+[05:57:57] before you should really dive and
+[05:57:59] understand this Google ads strategy but
+[05:58:01] pretty much if you have watched all the
+[05:58:03] previous modules you'll know that our
+[05:58:05] Target is is you target people at the
+[05:58:07] bottom of the funnel with our low funnel
+[05:58:10] campaigns and so today's video I'm going
+[05:58:12] to go ahead and set up all the campaigns
+[05:58:14] for you guys make sure if you guys need
+[05:58:16] help setting any of this stuff up with
+[05:58:18] your Hightech e-commerce store with your
+[05:58:19] Google ads go ahead and apply for
+[05:58:21] coaching mentorship if you have the
+[05:58:23] capital to invest if not completely okay
+[05:58:25] just watch this video we're about to
+[05:58:27] kill it with Google ads all right so in
+[05:58:28] today's video we actually going to use a
+[05:58:31] different High tick e-commerce store
+[05:58:32] account we're going to use Bel copia and
+[05:58:34] so the reason is simply cuz I prettyy
+[05:58:37] much set up all of my gazebo Savvy stuff
+[05:58:40] in like a few days and I just don't have
+[05:58:43] enough time to just wait for the
+[05:58:44] merchant center to be approved and then
+[05:58:46] go ahead and just run it like I want to
+[05:58:48] get you guys this information as good as
+[05:58:50] possible so I might as well just give
+[05:58:51] you guys insights into the back ends of
+[05:58:54] bell copia and so pretty much just to
+[05:58:57] give you guys some understanding you
+[05:58:58] want to make sure your negative keyword
+[05:59:00] lists are in play you want to make sure
+[05:59:02] that your audiences are created so you
+[05:59:04] can see we have a universal low and
+[05:59:06] medium keyword we also have the visitors
+[05:59:10] set up for our website audiences and so
+[05:59:14] now we're just going to go ahead and
+[05:59:15] just create the campaign now so let's
+[05:59:16] just get started so we're going to go
+[05:59:18] click sales and then we're just going to
+[05:59:20] choose the purchase conversion so we're
+[05:59:22] going to remove and then we're going to
+[05:59:24] remove this and then we're going to
+[05:59:25] click continue and then you're going to
+[05:59:27] go ahead and click shopping and then
+[05:59:29] we're going to toggle over to standard
+[05:59:31] shopping campaign and if you don't have
+[05:59:33] your merchant center approved you
+[05:59:35] probably won't be able to advertise with
+[05:59:36] the shopping Campaign which is exactly
+[05:59:39] why I'm using this account right now
+[05:59:40] because the merchant center is approved
+[05:59:42] over here and then I'm actually going to
+[05:59:44] just use Sunray sauna just so you guys
+[05:59:47] for clarity sake can understand how to
+[05:59:51] build out your Google ads campaigns to
+[05:59:53] the fullest extent and so what we're
+[05:59:55] going to do is name the campaign after
+[05:59:59] our brand so in this case it would be
+[06:00:00] Sunray high and that is pretty much what
+[06:00:04] I do go additional settings you don't
+[06:00:06] have to have any of these manual CPC
+[06:00:08] you're going to put it at just $5 budget
+[06:00:10] and you're going to put this as a high
+[06:00:11] campaign so this is going to be the top
+[06:00:13] of the funnel campaign so that's what
+[06:00:15] we're building at the top of the funnel
+[06:00:16] High campaign and you're going to
+[06:00:18] unclick search Network and you're going
+[06:00:20] to enter these locations so you're going
+[06:00:21] to tago United States Target you're
+[06:00:24] going to put
+[06:00:25] Hawaii exclude and you're going to put
+[06:00:28] Alaska exclude again and then you're
+[06:00:31] going to go and add group name and this
+[06:00:33] is going to be Sunray high so you want
+[06:00:37] to change that to Sunray high and you
+[06:00:38] just start the bid at 0.01 for those
+[06:00:40] that don't know what a bid is I'm
+[06:00:42] surprised they didn't give you a
+[06:00:42] definition they do a bid is the maximum
+[06:00:45] cost per click for the all proc campaign
+[06:00:47] what the hell is this saying so
+[06:00:49] basically your bid it's very like a
+[06:00:51] auction right so Google ADS works as a
+[06:00:53] auction platform what do you do when
+[06:00:55] you're in auctions you want to bid you
+[06:00:57] want to bid the highs you want to bid
+[06:00:58] the highs and that's exactly what a bid
+[06:00:59] is we are telling Google this is how
+[06:01:02] much we're willing to spend for a click
+[06:01:04] for this keyword or for this brand and
+[06:01:07] so that's what the cost per click is and
+[06:01:09] when it comes to your bidding but we're
+[06:01:10] just going to start off at just 0.01
+[06:01:12] just because we're going to set things
+[06:01:13] up later once we do have the campaign
+[06:01:16] settings fixed and so what we're going
+[06:01:18] to do now is first we're going to go
+[06:01:20] into settings and then we're going to go
+[06:01:22] into goals and you just want to make
+[06:01:24] sure that you are using the purchase
+[06:01:28] goal over here so you just want to make
+[06:01:29] sure this is campaign specific purchase
+[06:01:31] goal you going to click save then you
+[06:01:33] want to make sure this is high which is
+[06:01:35] good and then the next thing you want to
+[06:01:36] do is you want to go into the devices so
+[06:01:40] you're going to go into insights and
+[06:01:41] reports you're going to go when and
+[06:01:42] where showed ads and then we're going to
+[06:01:44] find devices and then you want to toggle
+[06:01:46] over to decrease this by 65% and the
+[06:01:50] reason we're decreasing the bid over
+[06:01:52] here is because when we're first
+[06:01:54] starting off to run our advertisements
+[06:01:57] we want to Target people on the computer
+[06:01:59] we notice that there's higher conversion
+[06:02:01] rates on the computer instead of mobile
+[06:02:03] phones and tablets so it's not that
+[06:02:04] we're not going to appear for mobile
+[06:02:06] phones or tablets we're just going to
+[06:02:07] appear for them 65% less we want to put
+[06:02:10] we want to tell Google let's spend more
+[06:02:12] money on the computers because when
+[06:02:14] someone is searching for a product when
+[06:02:16] someone is looking to buy they're most
+[06:02:18] likely on the computer to buy such an
+[06:02:21] expensive item nobody's just going to go
+[06:02:23] and just come on once from your mobile
+[06:02:25] phone and just buy a $5,000 $110,000
+[06:02:27] item like they might be super rich and
+[06:02:28] they do that but generally speaking you
+[06:02:30] want to Target people on the computers
+[06:02:33] so after that you want to go into your
+[06:02:35] ad groups over here you're going to
+[06:02:36] click insights again you add groups by
+[06:02:37] the way guys if you don't understand the
+[06:02:39] campaign structure of how Google ads
+[06:02:41] work it's very similar to Facebook you
+[06:02:43] have the campaign add group AD right
+[06:02:46] campaign add group AD layer one layer
+[06:02:48] two layer three campaign add group AD
+[06:02:50] layer one layer two level three so we're
+[06:02:53] going from the campaign side and we're
+[06:02:55] going into the ad group side which is
+[06:02:56] level two and then we're just going to
+[06:02:58] click add group and now we're in the ad
+[06:03:00] side which is the product group right
+[06:03:02] that's the product that's the last phase
+[06:03:04] and now we just have to segmented by the
+[06:03:07] brand and so I'm just going to go ahead
+[06:03:09] and just search Sunray because I just
+[06:03:11] had these uploaded the other night for
+[06:03:14] Bel copia and then you're just going to
+[06:03:15] click exclude and now because we set up
+[06:03:18] our price variables you going go custom
+[06:03:21] label to custom label zero and voila
+[06:03:23] you'll see all the price variables that
+[06:03:25] we set up previously you'll notice here
+[06:03:27] it doesn't say 0 to 500 or 8,000 plus or
+[06:03:29] 6 to 7,000 that's because the sunr Sonic
+[06:03:31] Cog doesn't have those price points but
+[06:03:33] again remember we are trying to Tar
+[06:03:35] Target all of the bestselling products
+[06:03:37] all the most expensive products this is
+[06:03:39] how you target it guys this is how you
+[06:03:41] go into hyper targeting so you're going
+[06:03:44] to click save without eding bids and now
+[06:03:46] we have these which is right here which
+[06:03:49] is good so the next thing we're going to
+[06:03:50] do once we have that is we're going to
+[06:03:52] go into keywords and then we have to add
+[06:03:54] the negative keywords into our list so
+[06:03:57] we're going to use the universal keyword
+[06:03:59] list the low funnel and the medium
+[06:04:01] funnel and we're just going to apply it
+[06:04:02] to this campaign so you'll see that has
+[06:04:05] all three of these negative keyword
+[06:04:07] lists and that's normal we're supposed
+[06:04:09] to have all three on the high campaign
+[06:04:10] and then what you want to do is you want
+[06:04:11] to go into your audience manager and
+[06:04:15] then what you're going to do is you're
+[06:04:16] going to click website visitors and then
+[06:04:18] you're going to type in your brand and
+[06:04:21] then website visitors and then like last
+[06:04:25] 100 days so basically you're going to do
+[06:04:27] last 100 days refine action and so how
+[06:04:30] you do this is basically if you go into
+[06:04:33] this product over here you'll see that
+[06:04:35] all of your products will have the slash
+[06:04:38] Sunray over here right so that's in this
+[06:04:40] case how it would look like slash Sunray
+[06:04:44] so that's what I did and basically boom
+[06:04:48] and you're going to click create segment
+[06:04:50] and now you're going to populate your
+[06:04:52] website visitors for this specific brand
+[06:04:55] so when people come on to your website
+[06:04:57] and your url has this/ Sunray it'll
+[06:05:01] track all of the Sunray people it's the
+[06:05:03] same thing with any of your retailers
+[06:05:05] that that are on your website if you
+[06:05:07] have that slash it'll track it it'll put
+[06:05:09] them into this list and now you're able
+[06:05:11] to Target them and so what you're going
+[06:05:13] to do is now you're going to go into
+[06:05:15] audiences and now you're going to click
+[06:05:17] add audience segment and you're going to
+[06:05:19] click add campaign and now because we
+[06:05:22] did all the pre-work before in the
+[06:05:24] previous modules everything's just going
+[06:05:26] to flow together because you can go to
+[06:05:29] the how to interact with your business
+[06:05:30] website visitors and then you're going
+[06:05:33] to find your
+[06:05:36] website visitors which is right over
+[06:05:37] here so we already created these in the
+[06:05:39] past so boom boom boom boom boom and
+[06:05:41] then we're going to go and find
+[06:05:44] Sunray which is right over here and so
+[06:05:47] you should have seven audiences and then
+[06:05:48] you're going to click save so now we
+[06:05:51] have the audiences we have the keywords
+[06:05:54] all we now have to do is go to the
+[06:05:57] audience segments over here and we're
+[06:06:00] going to have to change the bids so the
+[06:06:01] reason why we're not able to change the
+[06:06:03] bids right now is because we are
+[06:06:04] probably in the ad grou campaign side so
+[06:06:06] we have to go into the campaign we have
+[06:06:08] to go to the highest level which is over
+[06:06:10] here and now we're going to adjust these
+[06:06:11] bids so we're going to go over here and
+[06:06:14] then I like to start off on here so you
+[06:06:18] can increase these by
+[06:06:19] 50% and so basically what this means is
+[06:06:22] people that came on to your website in
+[06:06:25] the last 7 days and the last 14 days and
+[06:06:26] the last 21 days you're willing to pay
+[06:06:29] more for your ad to show up for them
+[06:06:32] again you're will to bid more inside the
+[06:06:33] auction system and the reason going to
+[06:06:36] bit morees because we already spent
+[06:06:38] money to acquire people at like the
+[06:06:40] bottom of the funnel and the middle of
+[06:06:41] the funnel and the best thing you can do
+[06:06:43] is to retarget them you see I'm adding
+[06:06:45] everything that I told you guys the
+[06:06:46] previous modules together that's why you
+[06:06:48] guys have to make sure you watch all the
+[06:06:49] previous modules for the foundational
+[06:06:50] part that's how life goes that's how
+[06:06:52] business goes It's all about setting up
+[06:06:54] the proper foundations and then just
+[06:06:55] hitting execution and trying and going
+[06:06:57] and never giving up so we're going to
+[06:07:00] continue doing this so 14 days is 40% 30
+[06:07:04] days you could do do 40 then you could
+[06:07:07] do
+[06:07:09] 30 then you could do
+[06:07:11] 20 and then 10 for 180 and then for your
+[06:07:14] last 100 days you just increase that by
+[06:07:16] 50 as well so boom so now that you have
+[06:07:19] your audiences we've done our keywords
+[06:07:21] we have all the keywords already the
+[06:07:23] settings is correct over here so boom
+[06:07:26] boom boom everything looks good now
+[06:07:29] we're going to go ahead back into the
+[06:07:31] campaign section like this and all of
+[06:07:33] the presets is already done so all we
+[06:07:35] have to do is just copy this and then
+[06:07:38] we're going to paste and we're going to
+[06:07:41] duplicate this campaign because all the
+[06:07:43] settings are in here already so now you
+[06:07:44] just have to make Minor Adjustments to
+[06:07:47] the campaign so this is why if you had
+[06:07:49] done the keyword list that I showed you
+[06:07:51] guys before it's so important because
+[06:07:53] now you're just plug in playing you
+[06:07:54] already did all of that keyword
+[06:07:56] refinement in the previous modules you
+[06:07:58] have all of your keywords in your proper
+[06:08:00] listes and now you're just literally
+[06:08:02] just plugging and playing into your
+[06:08:05] campaign so we're just going to wait for
+[06:08:07] the campaign to be duplicated all right
+[06:08:10] so boom we just got this campaign
+[06:08:11] duplicated and we're just going to
+[06:08:12] immediately change it so that our naming
+[06:08:15] is very organized so it's very important
+[06:08:17] that you guys organize the naming
+[06:08:18] correctly so this is going to be a
+[06:08:20] medium campaign and then there's only a
+[06:08:22] few settings we have to change make sure
+[06:08:24] again the rules the goals it's always
+[06:08:27] purchase on the campaign specific goals
+[06:08:29] but you want to go into the priority
+[06:08:32] over here you're going to change it to
+[06:08:33] medium because this is a medium campaign
+[06:08:35] see how it all correlates it's amazing
+[06:08:37] honestly this strategy is amazing and
+[06:08:40] then you just want to make sure your
+[06:08:41] devices are good so it wasn't good so we
+[06:08:43] have to just redo it so decrease by 65
+[06:08:46] and then decrease by 65
+[06:08:48] again like that and then your devices is
+[06:08:52] good we're going to go into keywords and
+[06:08:55] then all you're going to do is just
+[06:08:56] remove the medium funnel and just remove
+[06:08:59] it just like that and
+[06:09:02] now the last thing we're going to do
+[06:09:05] going to copy
+[06:09:08] this and now we're going to paste this
+[06:09:10] and create our low funnel which is the
+[06:09:12] bottom of the funnel campaign so now
+[06:09:15] we're just going to wait for the
+[06:09:16] campaign to be duplicated one more time
+[06:09:19] and then once we have the campaign
+[06:09:21] duplicated what we're probably going to
+[06:09:23] do is just make sure all the settings
+[06:09:25] are correct then we're going to adjust
+[06:09:27] the bid meaning I'll show you exactly
+[06:09:30] how you could spend more or tell Google
+[06:09:32] I want to spend more for a $7,000 item
+[06:09:35] versus a $500 item because we're able to
+[06:09:38] Target based off of the price variables
+[06:09:41] that we set up in the very beginning and
+[06:09:42] we'll know that anybody that's coming in
+[06:09:45] from our ads is going to be pulled in to
+[06:09:47] our remarketing audience which we
+[06:09:49] created you know last 7 Days 14 days 30
+[06:09:52] days it's already going to be here so
+[06:09:54] these already will also get extra bids
+[06:09:56] and so now we have a real campaign
+[06:09:58] that's just almost automated it's like
+[06:10:00] an automated printing machine that's
+[06:10:02] just going to generate us leads like
+[06:10:04] this is amazing so what's even more
+[06:10:06] amazing is the low campaign just finally
+[06:10:09] got duplicate so we're just going to
+[06:10:10] change it to low right over here you're
+[06:10:12] going to click save and then we're going
+[06:10:13] to go into the add group over here and
+[06:10:16] then we're also going to click save and
+[06:10:18] now all we have to change first is going
+[06:10:20] to be a settings always make sure this
+[06:10:21] is goals is campaign specific we're
+[06:10:24] going to change the campaign priority to
+[06:10:26] low and then we're also going to go into
+[06:10:30] the one and wear show ads just make sure
+[06:10:32] the devices are changed which sometimes
+[06:10:34] they just don't do it which is okay but
+[06:10:37] you want to make sure you do it and now
+[06:10:39] you want to decrease these and then the
+[06:10:42] last thing you want to do is go into the
+[06:10:46] campaign and you want to remove your
+[06:10:50] keyword which is the low so you just the
+[06:10:53] low you removed the low the medium you
+[06:10:54] remove the medium and now you're just
+[06:10:56] left with this like this is it boom and
+[06:10:59] now what you're going to do is you're
+[06:11:01] going to go ahead and add a shared
+[06:11:04] budget to it so we're just going to go
+[06:11:06] ahead and just create a shared budget
+[06:11:08] Sunray shared
+[06:11:11] budget we're going to create a shared
+[06:11:14] budget we're going to click
+[06:11:17] save and then boom I have to verify if
+[06:11:21] it's me so I can't do that right now but
+[06:11:24] basically you're going to create a
+[06:11:25] shared budget and then the budgets are
+[06:11:27] all going to be together so you want to
+[06:11:29] set set it off start it off at like $15
+[06:11:31] or $25 shared budget and now what we're
+[06:11:34] going to do is we're just going to go go
+[06:11:35] into the campaigns and just adjust the
+[06:11:37] biddings so the biddings is going to be
+[06:11:39] like this so I like to start off over
+[06:11:42] here up to 10 cents 10 to 15 cents so at
+[06:11:45] $11,000 I'll probably put it at like 3
+[06:11:49] cents 5 cents what's this 30 back
+[06:11:53] accident 7
+[06:11:55] cents and then for this because it's the
+[06:11:58] it's the largest one I'll do 10 cents
+[06:12:00] and then after that I'll go into the
+[06:12:02] medium Campaign which is over here and I
+[06:12:05] like to get things up to around $150 Max
+[06:12:09] so again this is how we target the
+[06:12:11] pricings right so you are able to adjust
+[06:12:14] how much you're willing to pay for a
+[06:12:16] click based off of the price so I could
+[06:12:20] pay for the keyword like sunra sauna the
+[06:12:23] $1,000 proxs I will probably start off
+[06:12:25] at like maybe 75 cents and then I'll do
+[06:12:29] $85 and then I'll do
+[06:12:32] A110 and then I'll get it up to like A1
+[06:12:35] 25 and then you could go a little bit
+[06:12:37] more aggressive if you want to get up to
+[06:12:38] $150 depending on your products and your
+[06:12:42] supplier but that's generally how I do
+[06:12:44] it everything else in Sunray there's
+[06:12:46] nothing here which is normal and then
+[06:12:47] again these are all the $1,000 products
+[06:12:49] these are all the $2,000 products and
+[06:12:51] these are all the $3,000 products all
+[06:12:53] over here so boom you can see 3,000 and
+[06:12:57] 4,000
+[06:12:59] 3,000 so amazing so beautiful how we're
+[06:13:02] able to segment everything so well so
+[06:13:04] neat so organized so now we're going to
+[06:13:06] go into low and this is where you could
+[06:13:08] go as crazy as you want however you
+[06:13:11] could probably just start off at like
+[06:13:12] 150 uh 175 just get up to like $2 at
+[06:13:15] most so I'll go like1 185 and then $2
+[06:13:19] now if you are really bullish if you
+[06:13:21] really believe in this brand and you
+[06:13:23] know like these products is going to
+[06:13:24] kill then you could kind of play around
+[06:13:26] with it see how you where you want to
+[06:13:28] take it but generally this is the area
+[06:13:29] that you should stay comfortable and
+[06:13:31] just going around anything above that
+[06:13:32] you might just overspend which you don't
+[06:13:34] also don't want in Google ads as well
+[06:13:36] you don't want to overspend on your
+[06:13:37] campaigns overspending will result in
+[06:13:40] you spending and wasting money onto
+[06:13:41] advertisement when you could have gotten
+[06:13:43] the same click for Less so that's why
+[06:13:45] the bidding thing there's no right or
+[06:13:47] wrong it's just finding your right
+[06:13:48] medium ground and in order for you to do
+[06:13:50] that you have to know how to read the
+[06:13:53] Google ads Matrix you have to understand
+[06:13:55] how to read these clicks Impressions
+[06:13:57] cost for conversion you have to
+[06:13:59] understand cpcs Benchmark cpcs Click
+[06:14:02] Share search impression share search
+[06:14:03] absolute share you have to learn how to
+[06:14:05] read all of this to make the proper
+[06:14:06] adjustments that is why having the right
+[06:14:09] conversion tracking is important that's
+[06:14:10] why having the right tracking setup your
+[06:14:12] pixel your Google analytics all of that
+[06:14:13] is important to set up so that you can
+[06:14:15] make the right decisions from your
+[06:14:17] Google ads but this is pretty much it
+[06:14:19] guys the only thing that I left in this
+[06:14:22] video was I can't share with you guys
+[06:14:24] how it looks like for a shared budget
+[06:14:26] however that's okay because you just go
+[06:14:27] into the shared budget you just put it
+[06:14:30] together like you literally just check
+[06:14:31] the three campaigns if you got to this
+[06:14:33] part over here you should have no Reon
+[06:14:35] reason to not be able to just make a
+[06:14:36] shared budget and then instead of 555
+[06:14:38] it's going to combine into like a 15
+[06:14:40] it'll just combine these all three into
+[06:14:42] like one budget a shared budget and now
+[06:14:45] this is how you do it for one brand now
+[06:14:48] imagine you have 10 brands you would
+[06:14:49] have 30 campaigns right because three
+[06:14:52] campaigns per one supplier if you have
+[06:14:55] 10 campaigns you would have 30 different
+[06:14:57] campaigns 10 sets of three just like
+[06:15:00] this 10 sets of three campaigns on a
+[06:15:03] shared budget with a high medium low
+[06:15:05] with the right audiences inside with the
+[06:15:08] right pricing variables and most
+[06:15:10] importantly the correct bidding for each
+[06:15:11] of these and then once you start
+[06:15:13] acquiring data once you start getting
+[06:15:16] keywords come inside of your Search
+[06:15:18] terms which is over here you'll see if
+[06:15:19] you go to insights and reports you go to
+[06:15:21] search terms you'll start seeing that
+[06:15:23] you're appearing for certain words and
+[06:15:25] then the words that are appearing you're
+[06:15:26] either ranking for the words that you
+[06:15:28] want to and if you don't then you want
+[06:15:30] to use a negative keyword list which we
+[06:15:32] showed you how to use but pretty much
+[06:15:35] like this is known as optimization this
+[06:15:38] is known as troubleshooting your ads and
+[06:15:40] by this part of the module by the course
+[06:15:43] the program you have no reason to not be
+[06:15:46] able to get your first High ticket
+[06:15:48] e-commerce sale not only will you'll be
+[06:15:51] ranking organically on the Google search
+[06:15:53] console you will also have free traffic
+[06:15:56] coming in because the merchant center
+[06:15:57] allows free shopping traffic so you'll
+[06:15:59] have the organic side taking over and if
+[06:16:01] you want to expand and grow on the
+[06:16:02] organic you could also repost vir videos
+[06:16:05] that have went out for your supplier
+[06:16:06] just repost it on your social media and
+[06:16:09] just grow and get the organic side here
+[06:16:11] and now you're paid is actually
+[06:16:13] sponsored because if you have the link
+[06:16:15] that we showed you when creating a
+[06:16:16] Google ads account you'll have $500 in
+[06:16:19] ad credit so you just spend $500 of
+[06:16:21] Google's money to get warm traffic
+[06:16:23] coming in everything is set up from the
+[06:16:25] conversion tracking to all the pixel
+[06:16:27] tracking to the audiences to the right
+[06:16:29] bidding and now you have the right
+[06:16:31] structure you have no reason to not get
+[06:16:34] your first tied to get e-commerce sale
+[06:16:36] so with that being said if you guys find
+[06:16:38] Val's video please just share it with
+[06:16:40] your friends family all of your
+[06:16:42] e-commerce friends make sure you guys go
+[06:16:44] through this video again and again on
+[06:16:46] repeat just so you get the right
+[06:16:48] settings and if you need help with
+[06:16:49] troubleshooting if you need help with
+[06:16:51] optimizing your ads and scaling your ads
+[06:16:53] to the next level I think that's where
+[06:16:54] the mentorship really comes in that's
+[06:16:56] exactly why I even built this entire
+[06:16:58] program in the first place it's so that
+[06:16:59] I can help you get to a nitty-gritty so
+[06:17:01] by the time you actually apply and by
+[06:17:03] the time we actually get the applicants
+[06:17:04] come in we already have tons of
+[06:17:06] applicants but a lot of your problems
+[06:17:08] could be solved from this free course
+[06:17:10] this free program that I created for you
+[06:17:12] guys so by the time you are really ready
+[06:17:14] to invest in yourself we are going to
+[06:17:17] help you fly to the moon because you
+[06:17:19] should have your merchant center set up
+[06:17:20] your Google ads setup your pixels your
+[06:17:23] pricing variables your website visitors
+[06:17:25] you have everything set up I'm just
+[06:17:26] coming in I'm just like okay boom boom
+[06:17:28] boom boom boom let's do this we'll build
+[06:17:29] a sales team customer service team we'll
+[06:17:30] help you get better margins with your
+[06:17:32] suppliers we're going to do all of the
+[06:17:34] next level scaling stuff which is where
+[06:17:37] really having mentors and people that
+[06:17:38] have been there done that really really
+[06:17:40] help so you know obviously guys just
+[06:17:43] check out the mentor application at your
+[06:17:45] own convenience and if you guys have any
+[06:17:47] questions on setting us up we also have
+[06:17:48] a free school community so if you guys
+[06:17:50] don't know what school is that is a
+[06:17:52] community hosted online so that's where
+[06:17:54] we probably putting all the course
+[06:17:56] information and maybe you're seeing our
+[06:17:57] course information over here but there's
+[06:17:59] a dashboard inside school where you can
+[06:18:02] just ask questions me and Trevor are
+[06:18:03] always there along with other coach just
+[06:18:04] to help you and just answer any of your
+[06:18:06] questions there and if you guys have any
+[06:18:09] other questions you can also leave any
+[06:18:10] comments or whatever and I'll do my best
+[06:18:12] to answer if I see enough people asking
+[06:18:15] the same question I'll probably make a
+[06:18:16] video about it as well and this is
+[06:18:18] pretty much how you set up Google ads
+[06:18:19] it's very important that if you are just
+[06:18:21] chiming into the video you have to go
+[06:18:23] through the previous modules to just get
+[06:18:25] your Basics foundations created you
+[06:18:28] cannot expect your plant to grow without
+[06:18:31] planting the soil harvesting the seeds
+[06:18:34] and putting it in and un watering it you
+[06:18:36] need to get your foundations in tune and
+[06:18:38] honestly that's what it means when I say
+[06:18:40] like your pricing variables your custom
+[06:18:43] labels your tracking your website
+[06:18:45] visitors all of that we have to do
+[06:18:46] together to set up for this campaign
+[06:18:49] setup today so hopefully you guys find
+[06:18:51] Value today's video thank you all so
+[06:18:52] much for your time make sure to follow
+[06:18:54] my Instagram channels YouTube channels
+[06:18:56] Tik Tok Twitter X and all of the
+[06:18:58] channels that we have on posted on our
+[06:19:00] social media platforms thank you all so
+[06:19:02] much for your support thank you all so
+[06:19:03] much for your time and I'll see see you
+[06:19:04] guys all in the next one

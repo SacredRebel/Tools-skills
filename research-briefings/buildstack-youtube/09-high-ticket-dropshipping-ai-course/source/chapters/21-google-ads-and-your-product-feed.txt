@@ -1,0 +1,257 @@
+# Google Ads and your product feed  [04:35:55 - 04:45:45]
+[04:35:55] I really appreciate it hope you guys got
+[04:35:57] to this part of this video and I'll see
+[04:35:59] you guys all in the next one peace
+[04:36:00] ladies and gentlemen welcome to this
+[04:36:03] part of the module where we go and dive
+[04:36:06] deep into ads now if you've been
+[04:36:08] watching me up until this point you'll
+[04:36:10] know that we created our gazel store we
+[04:36:13] went ahead and found suppliers we went
+[04:36:15] ahead and imported products into our
+[04:36:16] store and now in this video first I have
+[04:36:19] to go ahead and install some of the apps
+[04:36:21] for you guys before we go into the
+[04:36:23] nitty-gritty of ads and so the first
+[04:36:26] thing I'm going to do is introduce you
+[04:36:27] guys to the Google shopping feed app and
+[04:36:30] I know I mentioned this briefly in my
+[04:36:31] previous module so make sure you go
+[04:36:33] check those out if you haven't seen
+[04:36:34] those already but pretty much I'm just
+[04:36:37] going to go and install all the
+[04:36:38] necessary apps with you guys so that you
+[04:36:41] could just go through it with me and
+[04:36:42] just set it up together so let's just
+[04:36:44] get started first I'm going to go ahead
+[04:36:46] and open up the Gazebo store so I have
+[04:36:48] the store with me right now and I'm
+[04:36:50] going to go and set App Store and I'm
+[04:36:52] just going to go click all recommended
+[04:36:55] apps and then I'm going to go and click
+[04:36:57] the Shopify app store and the first
+[04:36:59] thing that I'm going to find is the
+[04:37:01] shopping feed app so Google shopping
+[04:37:04] feed I'm going to search it and I know
+[04:37:07] that simosis is going to be over here
+[04:37:09] now you can use other ones but I
+[04:37:10] recommend using sypris and so I'm just
+[04:37:12] going to click install and this is
+[04:37:14] pretty much what goes on you just click
+[04:37:16] install and you're going to click
+[04:37:18] install again and pretty much what the
+[04:37:21] Google shopping feed is is it connects
+[04:37:23] your Shopify store to the Google
+[04:37:25] merchant center and your Google merchant
+[04:37:28] center is what connects your Shopify
+[04:37:29] store to your Google ads so it's just
+[04:37:31] kind of like a little
+[04:37:35] matrixyl to create I have to create my
+[04:37:38] merchant center so I'm just going to go
+[04:37:40] ahead and just click continue and just
+[04:37:42] use this email for everything I'm going
+[04:37:44] to click allow and you just want to give
+[04:37:46] access and permission to Google shopping
+[04:37:48] feed and now it's going to connect my
+[04:37:50] merchant center account and I'm stuck
+[04:37:53] over here so the next thing I have to do
+[04:37:54] is going to be install and create my
+[04:37:57] merchant center which I'll do in the
+[04:37:58] later modules right now I'm just going
+[04:38:00] to go through all these apps and just
+[04:38:02] see if I could bypass this right now and
+[04:38:05] just not have a merchant center and see
+[04:38:07] how that goes no we have we actually
+[04:38:09] have to have a merchant center so I'll
+[04:38:11] make another video that goes into it in
+[04:38:14] a bit I just want to install all of the
+[04:38:16] apps right now so we have Tio already
+[04:38:19] we're going to install
+[04:38:20] clavio right now and I don't have the
+[04:38:24] marketings on this store yet but if you
+[04:38:27] guys watch the other modules you should
+[04:38:29] have your email marketing in place as
+[04:38:31] well so I'm just going to set up my
+[04:38:32] account right now so that we can
+[04:38:34] continue this so boom go through these
+[04:38:38] verification processes over here
+[04:38:42] motorcycles how did I miss that get
+[04:38:44] started and then the next app that I
+[04:38:47] wanted to install was judge me so this
+[04:38:51] is going to be your review app and this
+[04:38:53] is how you install reviews onto your
+[04:38:54] store so I'm just going to
+[04:38:56] click boom so now I have clavio inside
+[04:39:00] over here and boom gazebos saavy Port
+[04:39:03] gazebos savvy.com
+[04:39:06] boom email only check your email and
+[04:39:09] then I would have had clavio inst insted
+[04:39:12] I would have judg me installed by going
+[04:39:14] here start setup enable app and now go
+[04:39:18] to here and I believe this should be
+[04:39:21] enabled boom damn guys like the store is
+[04:39:25] coming together all I literally need is
+[04:39:27] just more procs on a catalog and then
+[04:39:29] probably some reviews and this could
+[04:39:30] probably go off as like a high tiet drop
+[04:39:32] stre so like you would probably see so
+[04:39:33] just goes to show like anybody could do
+[04:39:36] this like you definitely could do it so
+[04:39:37] I just click Next Step install review
+[04:39:39] widget and this has been installed
+[04:39:42] so next step boom you couldn't find it
+[04:39:45] what do you
+[04:39:47] mean review widget boom yeah
+[04:39:51] save this is good finish we couldn't
+[04:39:54] find a star Rings try again boom I think
+[04:39:56] that's good going click judge me now all
+[04:39:58] right so now we're over here and you can
+[04:40:00] just watch through and go through how to
+[04:40:01] use it but pretty much it's quite
+[04:40:04] straightforward you just have to go into
+[04:40:06] manage reviews and then you could click
+[04:40:10] import reviews and then from here on you
+[04:40:12] could import if you had other reviews
+[04:40:14] previously or you could just make your
+[04:40:16] own and I'll show you guys how to do
+[04:40:18] that so pretty much you just have to go
+[04:40:20] to import export and I believe they will
+[04:40:22] give you a sheet so you have to find
+[04:40:25] your sheet click this article and then
+[04:40:28] you'll see that they have this import
+[04:40:29] template sheet and then you just have to
+[04:40:31] make a copy of it so you're going to
+[04:40:34] tell you make a copy and this sheet is
+[04:40:36] where you just fill in the information
+[04:40:38] and this is the information that you
+[04:40:40] need to fill out your body the rating
+[04:40:43] and then the URL and so I have another
+[04:40:45] video in the module that I literally go
+[04:40:49] live example of importing like reviews
+[04:40:51] over here but this is how you're going
+[04:40:53] to do the review stuff I believe that's
+[04:40:54] it and the Boost filter so that's just
+[04:40:56] going to help filter all the prodcts
+[04:40:58] which I'm not going to install only
+[04:40:59] because I don't have that much prodcts
+[04:41:00] on this store right now but you pretty
+[04:41:03] much install boost and you'll have all
+[04:41:05] of your apps ready and so now I'm just
+[04:41:08] going to finalize it by just creating a
+[04:41:09] merchant center as well right now just
+[04:41:11] so I could connect the Google account
+[04:41:14] onto the sypr prois so basically I'm
+[04:41:17] going to go into Google merchant center
+[04:41:18] and now I have to go ahead and have to
+[04:41:20] confirm that it's me so let's do that so
+[04:41:25] I just got redirected to this which is
+[04:41:27] interesting but now I'm going to go into
+[04:41:28] the merchant center I'm going to click
+[04:41:30] sign in sign into to merchant center and
+[04:41:32] then do you sell products online yes
+[04:41:34] your store's website gazebos savy.com do
+[04:41:38] you have a physical store no show your
+[04:41:40] products on Google for free continue
+[04:41:43] Merchant Center business name gazebo
+[04:41:48] Savvy uncheck these cuz I don't want
+[04:41:50] emails now we're going to continue and
+[04:41:53] boom our merchant center has been
+[04:41:54] created now guys when it comes to your
+[04:41:56] merchant center you want to make sure
+[04:41:58] that you fill in all of this information
+[04:42:00] make sure that you set it up with the
+[04:42:02] phone number that I showed you how to
+[04:42:03] set up with either open phone or
+[04:42:04] Grasshopper And you add your business
+[04:42:06] address onto here you want to confirm
+[04:42:08] the online store you want to add all the
+[04:42:10] details like literally you just have to
+[04:42:11] go through all of these checklists that
+[04:42:13] the merchant center gives you and just
+[04:42:15] go through all of them and make sure
+[04:42:16] that's all completely set up and then
+[04:42:18] also make sure this is a new interface
+[04:42:21] that I haven't really seen too crazy yet
+[04:42:23] but it is what it is I mean you
+[04:42:26] basically just go through all these and
+[04:42:27] just fill in all of your right
+[04:42:28] information because you will need this
+[04:42:30] to advertise on Google like you have to
+[04:42:32] fill in all that info out so now this
+[04:42:35] should be connected to a merchant center
+[04:42:37] account so let's see right over
+[04:42:40] here launch connect confirm your account
+[04:42:44] and so now I have you're going to click
+[04:42:47] yes I've enabled programs and then boom
+[04:42:50] you just verify and now you've connected
+[04:42:52] your Google shopping feed into your
+[04:42:54] store so hopefully this will continue so
+[04:42:56] I'm just going to wait it out and just
+[04:42:58] make sure automatic domain did not
+[04:43:01] verify this is the interface that I was
+[04:43:03] used to back with merchant center also
+[04:43:05] so it's a little bit different but you
+[04:43:07] can still definitely do what you have to
+[04:43:08] do here so confirm online store store
+[04:43:11] you just want to confirm it so it's not
+[04:43:13] that hard just get the code so you're
+[04:43:16] going to add an use your e-commerce
+[04:43:18] platform I was going to do this but you
+[04:43:20] just do this right here copy the HTML
+[04:43:23] tag generated for your store so let's
+[04:43:25] just read some instructions open your
+[04:43:27] shopify.com go to stores add a code and
+[04:43:30] the theme liquid paste The Meta tag onto
+[04:43:34] the HTML tag right before the head click
+[04:43:37] save return a merchant verify your store
+[04:43:39] that's a lot of information so let just
+[04:43:41] click the first one and just take it one
+[04:43:42] at a time okay so this just back to the
+[04:43:44] Shopify and now we're going to go into
+[04:43:46] the Shopify theme and then we're going
+[04:43:48] to go click edit code and then what did
+[04:43:51] they say they said edit code in the
+[04:43:54] layout theme liquid metat tag before the
+[04:43:58] head so theme
+[04:44:01] liquid and then I believe the head tag
+[04:44:04] is we search
+[04:44:06] it the head tag is right here so
+[04:44:11] boom paste this and then click
+[04:44:15] save and now you just click verifier
+[04:44:17] online store and this should be verified
+[04:44:21] boom simple so click continue so now
+[04:44:24] this has been verified and now we just
+[04:44:26] going to go to here and just going to
+[04:44:28] click Auto verify domain and activate
+[04:44:31] app embedded so we're going to have to
+[04:44:33] embed this app on to here as well so
+[04:44:37] boom that click
+[04:44:39] save that's good revalidate domain and
+[04:44:42] now let's try one more time boom you see
+[04:44:45] guys you cannot fail if you do not give
+[04:44:48] up that's the big message I want you
+[04:44:50] guys to understand we going to skip the
+[04:44:52] shipping and settings for now and we're
+[04:44:54] going to click continue and now the
+[04:44:57] shopping feed app has properly connected
+[04:45:00] you into your Shopify store so now what
+[04:45:03] you have to do is you have to choose a
+[04:45:05] product ID format so I recommend you do
+[04:45:07] Global format right here and this is
+[04:45:09] pretty much good you click sync and now
+[04:45:12] it is syncing your products on your
+[04:45:14] Shopify store with the shopping feed so
+[04:45:16] now this is going to connect to your
+[04:45:18] merchant center which is this over here
+[04:45:20] and this merchant center is what's going
+[04:45:21] to connect you into Google ads so this
+[04:45:24] is how it all works congested and boom
+[04:45:26] we are live and that's it for this video
+[04:45:29] guys let me know if you guys have any
+[04:45:30] questions and if you guys are interested
+[04:45:32] in me and Trevor helping you set this up
+[04:45:34] with you guys side by side make sure you
+[04:45:36] apply for our one-on-one mentorship
+[04:45:38] program that's going to help you get to
+[04:45:39] $30,000 a month in 24 weeks or we will
+[04:45:43] work with you for free so let me know if

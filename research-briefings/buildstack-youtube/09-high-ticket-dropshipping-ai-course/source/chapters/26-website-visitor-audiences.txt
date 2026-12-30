@@ -1,0 +1,118 @@
+# Website visitor audiences  [05:32:18 - 05:36:59]
+[05:32:18] next module ladies and gentlemen welcome
+[05:32:20] to the next module of the program so in
+[05:32:22] today's module we are going to set up
+[05:32:24] our website visitors and the audience
+[05:32:27] side of our Google ads campaign now for
+[05:32:29] those that are wondering what this is or
+[05:32:31] for anybody that's just randomly chiming
+[05:32:33] in make sure you go ahead and you check
+[05:32:34] out the previous modules because in the
+[05:32:36] previous modules we set up our Google
+[05:32:37] ads account our analytics all of the
+[05:32:39] pixel tracking and we even set up the
+[05:32:41] negative keyword list so just go ahead
+[05:32:44] and check out those previous modules if
+[05:32:45] you haven't already because in today's
+[05:32:47] module we're going to set up the
+[05:32:49] audience section of our Google ads which
+[05:32:52] basically means when somebody comes onto
+[05:32:54] our website we make sure that we target
+[05:32:57] them by remarketing correctly and for
+[05:32:59] those that don't understand the power of
+[05:33:01] remarketing let me explain so imagine
+[05:33:03] you go on your first date with a lady
+[05:33:05] friend you know a lady and then you go
+[05:33:07] ahead and you take her out you treat her
+[05:33:10] to dinner you take her out on a very
+[05:33:11] nice date and then you lean in for a
+[05:33:14] kiss now you could either number one get
+[05:33:17] the kiss on the first date which means
+[05:33:19] you get the sale on the first try or you
+[05:33:21] might have to nudge your way and try
+[05:33:23] again and just you know play around and
+[05:33:25] see the vibe but that is what
+[05:33:28] remarketing is you don't just go ahead
+[05:33:30] and just kiss the date on the first go
+[05:33:32] like before you like take her out and
+[05:33:34] you treat her and you talk to her you
+[05:33:36] get to know her before all that imagine
+[05:33:38] you just like just go straight and no it
+[05:33:39] doesn't work like that you have to try
+[05:33:41] you have to set things up you have to
+[05:33:43] remarket and that's the power that's the
+[05:33:45] idea of remarketing funny enough this
+[05:33:47] was the same analogy that I was taught
+[05:33:49] about remarketing like 5 years ago when
+[05:33:52] I first started learning ads by one of
+[05:33:54] my OG people that I bought the course
+[05:33:56] from which is interesting I just
+[05:33:57] explained that as my metaphor but pretty
+[05:33:59] much we're going to set up the audience
+[05:34:01] section right now so we're just going to
+[05:34:03] go on to our tools and settings like I
+[05:34:04] told you guys tools and settings going
+[05:34:05] to be your best friends and you're going
+[05:34:07] to go into your audience manager and
+[05:34:09] you're going to click the plus sign
+[05:34:10] you're going to click website visitors
+[05:34:12] and we're going to set up our website
+[05:34:13] visitors just like this so we're going
+[05:34:16] to go ahead and set up 7 Days 14 days 30
+[05:34:18] days 60 days 90 days and 180 days we're
+[05:34:21] going to make sure the page URL contains
+[05:34:23] our website without putting in the www
+[05:34:27] so we're just going to go ahead and put
+[05:34:29] gazebo we're going to do website
+[05:34:31] visitors 7 Days website visitors 7
+[05:34:35] refine action page URL gazebos savy.com
+[05:34:40] and then going to click create segment
+[05:34:44] and then you're going to create
+[05:34:46] this for all of the
+[05:34:50] visitors refine action gazebos savvy.com
+[05:34:56] create
+[05:34:58] segment we going to do it again website
+[05:35:02] visitors what's the numbers now 30
+[05:35:05] 1690 30
+[05:35:09] [Music]
+[05:35:24] 60
+[05:35:25] [Music]
+[05:35:33] 90 and I believe it's 180
+[05:35:38] [Music]
+[05:35:41] so this is basically just for you to
+[05:35:44] categorize all of the people that come
+[05:35:46] onto your website so let's say someone
+[05:35:48] comes onto your website now it's tracked
+[05:35:51] inside like this pool like now they get
+[05:35:53] added into like this pool of last 3 days
+[05:35:56] last 7 Days 90 days 180 days and just
+[05:36:00] moving forward like that's pretty much
+[05:36:01] how you organize your website visitors
+[05:36:04] so now you'll see that it's populating
+[05:36:06] but obviously on this website now
+[05:36:07] there's zero because there's just not
+[05:36:08] many people that came on and done this
+[05:36:10] stuff but I'll also show you how a
+[05:36:13] proper account looks like once you do
+[05:36:15] get traffic visitors but pretty much
+[05:36:17] that's what website visitors as audience
+[05:36:19] means guys we're pretty much the people
+[05:36:21] that we pay to come on to our website
+[05:36:23] the traffic that we pay Google ads once
+[05:36:25] they come out everything is tracked
+[05:36:27] everything is fine to the foundation has
+[05:36:28] been set so they'll be automatically
+[05:36:31] segmented into our 7day 14-day 30-day
+[05:36:35] 60-day 90day and 180 audience inside the
+[05:36:38] window so that's pretty much the end of
+[05:36:41] today's module guys thank you all so
+[05:36:42] much for your time make sure if you want
+[05:36:44] help with me and Trevor to help set this
+[05:36:45] off for you one-on-one coaching apply to
+[05:36:48] see if you're a good fit for a
+[05:36:49] mentorship application and with that
+[05:36:50] being said check out all the previous
+[05:36:51] modules if you haven't already in the
+[05:36:53] next one we're going to go ahead and set
+[05:36:55] up our Google search console and I'll
+[05:36:57] see you guys all in the next module

@@ -1,0 +1,152 @@
+# Price variables for Google Ads  [04:45:45 - 04:52:17]
+[04:45:45] you guys have any questions and I'll see
+[04:45:47] you guys all in the next training ladies
+[04:45:49] and gentlemen welcome to the next module
+[04:45:50] of the program so in today's video we're
+[04:45:52] going to go over price variables for our
+[04:45:55] Google ads now for those that don't know
+[04:45:57] what a price variable is price variable
+[04:46:00] is pretty much what you need in order to
+[04:46:02] submit the information to Google based
+[04:46:05] off of the variable of your price that's
+[04:46:08] what price variable is standing for and
+[04:46:10] so the way we do that if you watch the
+[04:46:12] previous modules is that we use the
+[04:46:14] Google shopping feed so just to give you
+[04:46:16] guys a little refresh the Google
+[04:46:18] shopping fee is what connects your
+[04:46:20] Shopify store with the merchant center
+[04:46:23] what's the merchant center the merchant
+[04:46:25] center is what connects your Shopify
+[04:46:27] store to your Google ads so you can see
+[04:46:29] there's just lots of data transfer that
+[04:46:31] we have to set in play these are the
+[04:46:33] foundational steps and this is pretty
+[04:46:35] much how you go about it now make sure
+[04:46:37] if you guys haven't installed your apps
+[04:46:39] from the previous module you go ahead
+[04:46:41] and do that because right now we're
+[04:46:42] going to go and dive deep into the
+[04:46:45] Google sosis app all right so right now
+[04:46:48] I'm in my Google shopping feed and what
+[04:46:51] I'm going to do in order to set up the
+[04:46:52] price variables is I'm going to go to
+[04:46:54] settings right over here I'm going to go
+[04:46:55] to automated rules for feed and then
+[04:46:58] pretty much all we're going to do is
+[04:46:59] we're going to click the custom label
+[04:47:01] zero and we're going to go ahead and add
+[04:47:03] in our custom values so we're going to
+[04:47:06] toggle on to price is greater than 500
+[04:47:10] and now I have to pull up my notion
+[04:47:13] document because I put down what's
+[04:47:15] supposed to look like in terms of this
+[04:47:17] so price is greater than zero and less
+[04:47:20] than or equal to 500 so that's exactly
+[04:47:23] what I want to do price is zero and
+[04:47:26] price is less than 500 and we're going
+[04:47:30] to label it 0 to 500 and we're going to
+[04:47:32] click okay and then we're going to
+[04:47:34] continue adding it until we have all of
+[04:47:36] the ones that we set up so this is going
+[04:47:39] to be a little bit more robotic and and
+[04:47:41] I will either fast forward or I'll just
+[04:47:43] let you guys watch this raw as I just
+[04:47:44] build this up so let's just do it 500
+[04:47:48] less than 1,000 price is greater than
+[04:47:51] 500 and price is less than or equal to
+[04:47:57] [Music]
+[04:48:01] 1,000 next 1,000 and
+[04:48:08] 2,000 continue oh this is
+[04:48:11] need to be less than or equal to click
+[04:48:14] okay now price is greater than
+[04:48:22] 1,000 pric is less than
+[04:48:27] 2,000 so you'll see why we're doing all
+[04:48:30] of this but pretty much this is just so
+[04:48:31] that we could go ahead and sort and
+[04:48:34] organize our products correctly so I
+[04:48:37] believe the next is going to be 2 to
+[04:48:39] 3,000 so let's just see
+[04:48:41] yeah so it's 2 to 3 3 to 4 four to 5 5
+[04:48:44] to 6 6 to 7 2 3
+[04:48:51] 2,000 less than or equal to
+[04:48:56] 3,000 now we're starting to get into the
+[04:48:58] flow of it so it was 2 to 3 now it's 3
+[04:49:01] to 4 so a lot of repetition guys and
+[04:49:04] that's how life is honestly life is just
+[04:49:08] you might fail a few times in the
+[04:49:09] beginning but but you keep on trying you
+[04:49:12] keep on trying you keep on trying and
+[04:49:14] eventually the hard things gets a little
+[04:49:15] bit easier you're not going to be like
+[04:49:17] an expert overnight you're not going to
+[04:49:18] be a master but you just keep on trying
+[04:49:21] keep on trying and that's how life goes
+[04:49:24] guys absolutely anybody could do this
+[04:49:26] you just have to follow the buttons that
+[04:49:28] I am clicking right now beside you guys
+[04:49:31] and pretty much you just get into
+[04:49:32] advertising get into understanding how
+[04:49:34] these ads work and work with good rual
+[04:49:38] suppliers and you will most definitely
+[04:49:40] start making high take get sales
+[04:49:41] honestly speaking this is as targeted
+[04:49:43] and segmented as it goes and I'm just
+[04:49:47] speaking right now cuz I'm just trying
+[04:49:49] to go through and make the price points
+[04:49:51] but no seriously guys like anything is
+[04:49:54] possible in this world anything is
+[04:49:56] absolutely possible and you could
+[04:49:59] achieve and obtain anything you desire
+[04:50:02] in life as long as you are willing to
+[04:50:03] put in the work go through your reps do
+[04:50:06] what you have to do in order to be great
+[04:50:08] and that will come with sacrifice
+[04:50:11] that will come with feeling alone and
+[04:50:13] uncertain and that's just how it's
+[04:50:15] supposed to feel like and if you do feel
+[04:50:17] like that I'm with you so anyways we
+[04:50:20] finished up to the 6 to 7,000 so let's
+[04:50:24] go ahead and wrap it up by seeing what
+[04:50:25] we got to do here 7 to 8 and then price
+[04:50:28] is greater than 8,000 plus all right so
+[04:50:31] over here price 7 to
+[04:50:35] 8 less than or equal to 8,000
+[04:50:44] and then the final one is going to be
+[04:50:47] price is greater than 8,000 just to
+[04:50:52] confirm greater than 8,000
+[04:50:56] yep plus so now later once we do have
+[04:51:01] access into our Google ads and
+[04:51:03] everything what's basically going to
+[04:51:04] happen is we'll be able to set these
+[04:51:07] rules into our Google shopping fees so
+[04:51:10] basically later when we go ahead and do
+[04:51:12] our advertisements we'll be able to
+[04:51:15] separate our price point of the product
+[04:51:19] so that's very powerful I didn't know
+[04:51:21] how to do this in the very beginning but
+[04:51:22] this creates crazy cool segmentations
+[04:51:25] right so basically imagine like you know
+[04:51:27] the products are like $8,000 and above
+[04:51:30] you could spend more and tell Google I
+[04:51:32] want to put more money into these lines
+[04:51:34] of prodcts because those will give you
+[04:51:36] better margins and they're more worth it
+[04:51:38] however you also want to stay targeting
+[04:51:40] the other Lower Side of the Spectrum
+[04:51:43] which is maybe like 1,000 2,000 3,000
+[04:51:45] because those still yield profits and
+[04:51:47] then you'll be able to manage and
+[04:51:49] maneuver both sides of the pricing coin
+[04:51:52] so that's the point of these price
+[04:51:54] variables let me see if there's anything
+[04:51:56] else I'm
+[04:51:57] missing no I believe that's it guys so
+[04:52:01] that is it for today's video make sure
+[04:52:03] you go ahead and check out the future
+[04:52:04] modules like comment subscribe if you
+[04:52:05] are interested in oneon-one mentorship
+[04:52:08] go ahead and apply on the coaching
+[04:52:10] applic a Down Below we'll help you get
+[04:52:12] to $30,000 in 24 weeks or we'll work
+[04:52:15] with you for free and I'll see you guys

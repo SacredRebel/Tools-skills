@@ -1,0 +1,276 @@
+# Negative keywords  [05:21:57 - 05:32:18]
+[05:21:57] next module ladies and gentlemen welcome
+[05:21:59] to the next module of our program so in
+[05:22:01] today's module we're going to go over
+[05:22:03] negative keywords more specifically and
+[05:22:05] creating our negative keyword list now
+[05:22:08] if you guys are just randomly chiming in
+[05:22:10] make sure you check out all the previous
+[05:22:11] modules that we have done before because
+[05:22:14] today's very special video is just going
+[05:22:16] to go in depth about creating our
+[05:22:17] negative keywords so if you guys watch
+[05:22:19] the previous modules you'll know that a
+[05:22:21] negative keyword is a keyword that we
+[05:22:23] don't want inside our Google ads
+[05:22:25] campaign so let's just say we're trying
+[05:22:27] to rank for the word saunas and we don't
+[05:22:29] want to rank for sauna from China or
+[05:22:32] China SAA and we want to negative that
+[05:22:34] word out because it's not what we want
+[05:22:36] it's a negative so that's a negative
+[05:22:38] keyword and we don't want that and so
+[05:22:40] pretty much that's exactly what a
+[05:22:41] negative keyword list is a negative
+[05:22:43] keyword list is a list of a bunch of
+[05:22:45] negative keywords and so it's very
+[05:22:47] important for you to understand some of
+[05:22:49] the match types when it comes to these
+[05:22:50] keywords so you'll have phrase match you
+[05:22:53] will have broad match and you'll have
+[05:22:55] exact match so I generally don't use too
+[05:22:58] much broad match so you don't have to
+[05:23:00] know it too much but broad match is
+[05:23:02] going to be shown up let's say you're
+[05:23:04] trying to use the broad match of the
+[05:23:05] work blue car you would show up for blue
+[05:23:07] Tesla or blue race car because that's
+[05:23:10] just the broadest term possible I
+[05:23:12] usually dive either between phrase match
+[05:23:14] or exact match so phrase match is using
+[05:23:17] these apostrophes and you'll be
+[05:23:19] targeting keywords that contain that
+[05:23:21] keyword so let's just say you're phrase
+[05:23:24] matching blue car you'll target fast
+[05:23:26] blue car or Chevy blue car and an exact
+[05:23:29] match is more of the straightforward one
+[05:23:30] it's an exact match so all of these
+[05:23:33] phrase types are used to help segment
+[05:23:37] the keyword wordss that we're using for
+[05:23:40] our Google ads campaigns when we're
+[05:23:41] targeting specific keywords when I'm
+[05:23:43] telling you about how we control all of
+[05:23:45] this stuff we are controlling them via
+[05:23:48] this method like the match types so
+[05:23:51] that's a general overview of what the
+[05:23:52] match types are and now we're going to
+[05:23:54] go ahead and create some negative
+[05:23:56] keyword list so basically we're going to
+[05:23:58] create three negative keyword lists
+[05:24:00] we'll have the universal negative
+[05:24:02] keyword list we will have the medium
+[05:24:05] funnel keyword list and then we will
+[05:24:07] have the low funnel keyword list so
+[05:24:09] basically your low funnel keyword list
+[05:24:11] is going to be so that you could send
+[05:24:15] words and keywords to your low funnel
+[05:24:18] Campaign which I will explain more later
+[05:24:20] down in the module so don't even worry
+[05:24:21] if you don't know what that means but
+[05:24:23] three different campaigns for three
+[05:24:26] different keyword lists so that's the
+[05:24:28] idea so the first thing we're going to
+[05:24:30] go and just create is this negative
+[05:24:32] keyword list so this Universal negative
+[05:24:35] keyword list basically means these are
+[05:24:37] all of the keywords that we wouldn't
+[05:24:38] want to rank for so in this case you'll
+[05:24:41] see that we phrase match the word used
+[05:24:43] or cheap or AliExpress Amazon customer
+[05:24:46] service cuz we don't want to rank for
+[05:24:47] these words so this is a general
+[05:24:50] Universal keyword list that I'm going to
+[05:24:52] share with you so you don't want to rank
+[05:24:53] for procs that have the word used in it
+[05:24:56] use gazebo for sale used sauna for sale
+[05:24:59] we don't want that we don't want
+[05:25:00] AliExpress sauna AliExpress for sale or
+[05:25:03] sauna accessories or manual or
+[05:25:06] instructions or clearance or Ali Baba so
+[05:25:09] we're just going to go ahead and we're
+[05:25:10] going to copy this so I'm going to go
+[05:25:13] ahead and open up my gazebo store and
+[05:25:16] what I'm going to do is I'm going to go
+[05:25:18] into my tools and settings I'm going to
+[05:25:20] go negative keyword list and then I'm
+[05:25:22] going to create my Universal keyword
+[05:25:24] which I'm going to paste these but this
+[05:25:26] is going to be a little work cuz I have
+[05:25:28] to delete all the apostrophes that's
+[05:25:30] fine because show you guys that it's all
+[05:25:34] about the Reps guys don't be afraid to
+[05:25:37] do the work you know like I don't want
+[05:25:39] to manually delete these but someone's
+[05:25:42] got to do it and it's got to be done
+[05:25:43] fast might as well be me so we're going
+[05:25:46] to keep on going keep on getting it boom
+[05:25:48] done all right so boom
+[05:25:50] save words cannot contain these
+[05:25:55] characters
+[05:25:57] okay cheap
+[05:26:00] repair accessories
+[05:26:04] manual okay boom so it does work maybe
+[05:26:08] because we put on notion it changed it
+[05:26:10] up but you can pretty much just go and
+[05:26:11] add it manually in and it's just like 15
+[05:26:13] words guys not too crazy so we're going
+[05:26:16] to go back into the negative keyword
+[05:26:17] list again we're going to create our
+[05:26:19] medium funnel keyword list this is where
+[05:26:22] we put our supplier names so let me give
+[05:26:24] you guys some examples of what I mean so
+[05:26:26] I'm going to pull up the Keyword Planner
+[05:26:28] and what I'm going to do is I'm going to
+[05:26:30] search sunr
+[05:26:32] sauna and I'm going to go and you'll see
+[05:26:36] that Sunray has a lot of Search terms
+[05:26:41] but you'll notice that it's just this
+[05:26:43] that's the brand and that's exactly what
+[05:26:45] I'm going to do Sunray
+[05:26:47] sauna Sunray infr
+[05:26:50] sauna Sunray outdoor sauna traditional
+[05:26:55] so I'm choosing all of the
+[05:26:57] words that appear for the Sunray sauna
+[05:26:59] that isn't really too too too specific
+[05:27:03] so as we go down these are all super
+[05:27:04] specific so we're not going to use that
+[05:27:06] so we're going to go like this go here
+[05:27:09] and we're going to phrase match it so
+[05:27:11] we're phrase matching it because we want
+[05:27:13] the keywords to appear for these
+[05:27:17] specific words so like if someone
+[05:27:19] searches the word Sunray sauna right
+[05:27:21] anything that has the word Sunray sauna
+[05:27:23] in it we're going to appear for it but
+[05:27:25] maybe sometimes sunone is searching Sun
+[05:27:28] space Ray sauna you know just want to
+[05:27:30] make sure we got that or Sun Ray steam
+[05:27:32] sauna want make sure that is clear as
+[05:27:34] well so that is a medium funnel keyword
+[05:27:35] list and now it's going to be for the
+[05:27:38] low funnel keyword so basically it's
+[05:27:41] going to be these words so I have a
+[05:27:43] better way to kind of sort this out so
+[05:27:46] what I'm going to do is I'm going to
+[05:27:47] download this into Google Sheets and I'm
+[05:27:49] just going to click download and I'm
+[05:27:51] going to go through here and then it
+[05:27:54] should open up preparing report watch
+[05:27:56] this fellas you're going to click open
+[05:27:58] sheet and now you'll have all of the
+[05:27:59] keyword terms for the brands that you
+[05:28:02] are searching for and what you can
+[05:28:04] actually do is just take
+[05:28:07] this just put that into here open it and
+[05:28:11] then you could put medium you could put
+[05:28:15] low and this is what I usually do like
+[05:28:17] I'll just go through the words like
+[05:28:21] Sunray bold
+[05:28:26] wi let's see let delete this I put that
+[05:28:31] before what I put that no I actually
+[05:28:34] didn't put some of these perfect so boom
+[05:28:41] boom
+[05:28:43] traditional so sometimes Google's not
+[05:28:45] even going to tell you all I remember I
+[05:28:46] put this I'm not going to put that
+[05:28:48] sometimes you have to just go through
+[05:28:49] all of the nitty-gritty all right so
+[05:28:51] that's that so these are all the
+[05:28:53] specific keywords that Google's telling
+[05:28:55] us right like look at these any one of
+[05:28:58] these keywords is going to be a very
+[05:29:01] high purchase intent because if
+[05:29:02] someone's searching for Kon 4 person
+[05:29:04] outdoor sauna you see number one
+[05:29:05] everyone is following and adhering to
+[05:29:07] map policy right you'll see that
+[05:29:10] everyone is adhering to math policy I
+[05:29:12] believe it's probably going on promotion
+[05:29:14] I don't know but when somebody is
+[05:29:15] searching for this specific keyword and
+[05:29:17] we appear for it man this is the highest
+[05:29:19] purchase intent so what we're going to
+[05:29:20] do is we're going to add all these words
+[05:29:24] like this and delete put it
+[05:29:27] here like that oh like
+[05:29:32] that now boom this is what you have and
+[05:29:35] so you're going to put these words
+[05:29:38] into this tool which is a keyword match
+[05:29:41] type tool and put this you phrase match
+[05:29:44] it boom so I just save you guys tons of
+[05:29:47] time by sharing you this secret sauce I
+[05:29:49] would honestly not thinking about
+[05:29:50] sharing the keyword Mash tag tool but
+[05:29:54] honestly I want to save you guys time
+[05:29:55] and I'll just share with you guys it's
+[05:29:56] fine and then ooh so we made a mistake I
+[05:30:01] think there's two different keyword
+[05:30:02] lists so just going to go ahead and
+[05:30:04] delete one of
+[05:30:06] them just put this here here yeah so
+[05:30:08] this is fine we'll just re-enter this
+[05:30:10] stuff if any appears great all right so
+[05:30:12] guys it's little things like these where
+[05:30:15] having a mentor having experience really
+[05:30:17] comes into play that's why if you feel
+[05:30:18] like you're qualified you have some
+[05:30:20] Capital to invest into one-on-one
+[05:30:21] mentorship which honestly everybody
+[05:30:23] should be able to because if you
+[05:30:24] thinking about going to college or you
+[05:30:25] were in college you have money to
+[05:30:26] reinvest in yourself for your education
+[05:30:28] this is the same education if not even
+[05:30:30] way better than the traditional
+[05:30:31] schooling systems so highly recommend
+[05:30:34] you check out the application down below
+[05:30:35] if you want to get to $30,000 a month in
+[05:30:38] the next 24 weeks with $10,000 profit
+[05:30:41] per month and we'll work with you for
+[05:30:42] free until you get there just go ahead
+[05:30:44] and check out the application down below
+[05:30:46] but going back into our keyword list I'm
+[05:30:48] going to go ahead and add all of these
+[05:30:50] keywords now for my lows so I'm going to
+[05:30:53] go ahead and add this I'm going to put
+[05:30:54] it here phrase match boom now we're
+[05:30:57] going to go back into the keyword list
+[05:31:01] create the low funnel keyword
+[05:31:03] list and then boom and boom so now what
+[05:31:07] your you want basically you want to do
+[05:31:08] is you have to rinse and repeat and do
+[05:31:10] that times 10 for all the brands like by
+[05:31:12] this time you should have some suppliers
+[05:31:14] and you'll be able to just go on Google
+[05:31:16] search them up and then just dissect
+[05:31:19] their keyword do what I just did right
+[05:31:21] download it and then dissect all of
+[05:31:23] their keywords some brands have a lot
+[05:31:26] some brands have a little so it's up to
+[05:31:28] you to figure out your right medium put
+[05:31:29] them into here based off of the mash
+[05:31:32] types that I just showed you Universal
+[05:31:33] is going to be for all of your campaigns
+[05:31:35] that's basically all of the you know
+[05:31:36] used accessories the stuff that you just
+[05:31:38] never want to rank for your medium
+[05:31:40] keyword is going to be your brand
+[05:31:42] specific so it's not going to be think
+[05:31:44] of it as like this is warm but it's not
+[05:31:46] the warmest the warmest is going to be
+[05:31:48] your low fun on these are the words that
+[05:31:49] we want to specifically aggressively bid
+[05:31:52] for we want to pay more for these clicks
+[05:31:54] you want to just suck all these juice
+[05:31:56] out because these are the warmest
+[05:31:57] pockets of audience so that's exactly
+[05:31:59] how we're able to have such a microt
+[05:32:01] targeted ad strategy so it's having the
+[05:32:03] right negative keywords and just putting
+[05:32:06] the list and the keywords in play and
+[05:32:08] with that being said guys that's all for
+[05:32:09] today's module thank you all so much for
+[05:32:11] your time make sure you rewatch this
+[05:32:13] video if any of this does become unclear
+[05:32:15] and just hit me up if you have any
+[05:32:17] questions I'll see you guys all in the

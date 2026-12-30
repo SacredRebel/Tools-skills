@@ -21,8 +21,8 @@
 | 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ✅ complete | `05-bonsai-bim-full-house/` | ✅ this commit |
 | 6 | Real estate development financial model in Excel | 2h29 | ✅ complete | `06-real-estate-dev-financial-model-excel/` | ✅ this commit |
 | 7 | QGIS mapping full course | 4h36 | ✅ complete | `07-qgis-mapping-full-course/` | ✅ this commit |
-| 8 | 3D product configurator, React Three Fiber | 51m | ⬜ queued | | |
-| 9 | High ticket dropshipping with AI, full course | 6h19 | ⬜ queued | | |
+| 8 | 3D product configurator, React Three Fiber | 51m | 🔵 in progress | | |
+| 9 | High ticket dropshipping with AI, full course | 6h19 | ✅ complete | `09-high-ticket-dropshipping-ai-course/` | ✅ this commit |
 | 10 | Learn RAG from scratch | 2h33 | ⬜ queued | | |
 | 11 | Property development due diligence checklist | 48m | ⬜ queued | | |
 | 12 | How to conduct a feasibility study | 32m | ⬜ queued | | |
@@ -86,6 +86,13 @@
 4. Interest reserve is an early-screening approximation only — build a true draw schedule for material projects
 5. Auto-caption arithmetic can be impossible on its face (balance 958,530 on a positive-amortizing $520K loan) — recompute everything, transcript is not arithmetic evidence
 
+**From 09 — high-ticket dropshipping:**
+1. The 3-tier priority cascade: high/medium/low-priority Shopping campaigns + negative-keyword sculpting — counter-intuitively low priority = bottom funnel = highest intent = highest bids
+2. Custom-label price bucketing: feed rules tag products into price bands so bids scale with item economics — dimes on $500 items, dollars on $5k+ items
+3. Bottom-funnel-first entry: model-specific keywords (10–90 searches/mo) where the customer needs no persuasion — compete on ranking, not selling
+4. ⚠️ The course demonstrates generating FAKE 5-star reviews with ChatGPT on camera — documented and rejected: illegal (FTC 16 CFR 465 / EU UCPD) and the #1 Merchant-Center suspension trigger
+5. EU adaptation is load-bearing: MAP/minimum-price enforcement is ILLEGAL under EU competition law — for the EU materials shop, margin defense must come from the configurator moat (made-to-measure defeats price comparison), not contractual price floors
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -101,6 +108,7 @@
 | 5 | 2,721,707 |
 | 6 | 4,724,866 |
 | 7 | 9,648,431 |
+| 9 | 10,301,267 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`
