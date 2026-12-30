@@ -13,7 +13,7 @@
 | # | Video | Length | Group | Status | Folder | Pushed |
 |---|---|---|---|---|---|---|
 | 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ⬜ queued | | |
-| 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ⬜ queued | | |
+| 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ✅ complete | `02-moremozi-offers-that-sell/` | ✅ this commit |
 | 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ⬜ queued | | |
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ⬜ queued | | |
 | 5 | [How to Package Your Service — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 13m | A | ⬜ queued | | |
@@ -55,7 +55,13 @@
 
 ## Top lessons per video (accumulates as videos land)
 
-(pending)
+**From 02 — MoreMozi offers:**
+1. When buyers can compare you, win on ONE of faster / less risky / easier — and raise price to fund it. For us: ease first (accept any plan format, all takeoff internal), speed second (48-72h estimates as named promise)
+2. "No one wants to request a quote" — the free line-by-line estimate is already a textbook splinter lead magnet; rewrite pages in dream-outcome language, never process language
+3. Proof before everything: work for 10 target customers free, openly framed, harvest testimonials/reviews/referrals — the prescribed cure for exactly our zero-US-proof state
+4. Price tiers ~5x apart per buyer fractal (20% uptake x 5x = doubled revenue, arithmetic verified); tiers within 20-30% are the same buyer
+5. The three questions as standing hygiene: What does it mean? / How do you know that? / Who cares? — vague market fear never survives the drill
+*Forensic catch: the 75m compilation is 4 stitched recordings; minutes 29:02-42:20 are a verbatim replay of 0:00-13:18 (unique content ~61m). Zero scarcity/urgency teaching — a win for our constraints.*
 
 ## What to use first (updated as evidence accumulates)
 
@@ -65,4 +71,4 @@
 
 | # | Bytes |
 |---|---|
-(pending)
+| 2 | 2,254,612 |

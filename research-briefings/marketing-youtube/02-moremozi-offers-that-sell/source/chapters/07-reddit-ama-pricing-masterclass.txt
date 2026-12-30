@@ -1,0 +1,217 @@
+[00:17:59] into how much to charge uh increase how
+[00:18:02] much percentage and when. If currently
+[00:18:04] priced at commodity pricing a formula
+[00:18:06] which we can use all right um following
+[00:18:08] topic will be later I'm going to start
+[00:18:10] I'm going to stop at the first one so so
+[00:18:11] pricing wise there
+[00:18:18] the reason that pricing can be somewhat
+[00:18:19] amorphous is that in some ways it's like
+[00:18:24] pricing is speculative
+[00:18:27] for many people and many businesses.
+[00:18:29] Meaning if you have a house in the
+[00:18:31] middle of nowhere and there's no
+[00:18:32] comparables,
+[00:18:34] what that house is worth is directly
+[00:18:36] proportional to what someone else is
+[00:18:38] willing to pay. And that can have huge
+[00:18:40] variety. If there's a billionaire who
+[00:18:42] decides that that house is the house
+[00:18:43] that he has set his eyes on, the the
+[00:18:45] value of that house could be tremendous.
+[00:18:47] Now, there are some hard costs that can
+[00:18:48] be related to that, which is like how
+[00:18:49] much would it be for him to buy, you
+[00:18:51] know, the adjacent part of the mountain
+[00:18:53] and build the house themselves? That
+[00:18:55] would be kind of like the baseline. And
+[00:18:56] then the the value on top of it is just
+[00:18:58] how much time you're going to save that
+[00:18:59] person for not having to do that, right?
+[00:19:01] And so from a pricing perspective, there
+[00:19:03] are very formal ways. There's entire
+[00:19:05] books on pricing. Um, but I would say
+[00:19:07] that the back of the napkin way of
+[00:19:10] coming up with pricing is typically the
+[00:19:12] one that I use most often. And so I'll
+[00:19:14] give you two different ways of thinking
+[00:19:15] about pricing. Um, and then I'll give
+[00:19:16] you a bunch of wrong ways. So wrong way
+[00:19:18] number one of thinking about pricing is
+[00:19:20] look what everyone else is charging and
+[00:19:21] then take the average. That's number
+[00:19:22] one. That is how you guarantee that you
+[00:19:24] are a commodity in a commoditized
+[00:19:25] marketplace. Number two, do that and
+[00:19:28] then do a little bit more for a little
+[00:19:29] bit less. That's even worse. Number
+[00:19:31] three, cost plus pricing. This is far
+[00:19:33] more common. It cost me $10. I have a
+[00:19:36] fixed 50% markup. So $15 is what I
+[00:19:39] charge for everything and that's what it
+[00:19:40] is. 50% markup. That is at least better
+[00:19:43] in that you have some you've at least
+[00:19:45] thought of your margin. Um but worse in
+[00:19:47] that it's all about you. But it's not
+[00:19:49] about you. It's about the customer. It's
+[00:19:51] about what they're willing to pay, not
+[00:19:52] what you're willing to charge. All
+[00:19:53] right? So, the perfect price is one that
+[00:19:58] a customer will buy. That is the maximum
+[00:20:00] that they're able to spend. The
+[00:20:02] difficulty is that this changes within a
+[00:20:05] customer's purchasing history in the
+[00:20:08] moment and between customers. So, for
+[00:20:10] example, if I've had a long day of
+[00:20:13] skiing and I go to the lodge at the top
+[00:20:16] of the, you know, the hill in the
+[00:20:17] mountain and I want a beer, the value of
+[00:20:20] the first beer is significantly higher
+[00:20:22] than the value of the second beer. And
+[00:20:24] the value of the second is is higher
+[00:20:25] than the value of the third. And at some
+[00:20:27] point, they couldn't pay me to have
+[00:20:29] another beer.
+[00:20:31] And so, value diminishes. And this
+[00:20:34] happens all the time within existing
+[00:20:36] products. And so, how do you figure out
+[00:20:38] if the if the beer is worth, you know,
+[00:20:41] $7 for the first beer and then $3 for
+[00:20:44] the second beer and $1 for the third
+[00:20:45] beer? On the fourth beer, they don't
+[00:20:47] want it anymore. Okay. Well, how much
+[00:20:49] more is that first beer worth? And how
+[00:20:51] many average beers do people buy? And
+[00:20:53] so, we do some math until eventually
+[00:20:54] say, I think the average person will buy
+[00:20:55] three beers if the average price is uh
+[00:20:59] let's say $1. If it's $1, they're going
+[00:21:00] to buy one, two, three, and on the third
+[00:21:02] beer, we get $3 total. We got three
+[00:21:04] beers sold. Now, I said before the
+[00:21:06] second beer was $3. So, if I price it at
+[00:21:08] $3, I'm gonna get three and then three.
+[00:21:10] So, I'm g have $6. So, I had three at
+[00:21:12] $1. I have $6 at $2. Sorry, uh $6 at a
+[00:21:16] $3 price point. And then if I said the
+[00:21:17] first beer was worth worth seven, then I
+[00:21:19] should price my beer at seven and know
+[00:21:21] I'm only going to sell one beer cuz six
+[00:21:23] seven is higher than six.
+[00:21:26] That is how pricing can change within an
+[00:21:28] existing customer's experience, which
+[00:21:29] for many of you guys who sell recurring
+[00:21:31] stuff, this is very real. And this is
+[00:21:33] why I'm such a big advocate of not
+[00:21:34] having uh linear pricing when you can
+[00:21:37] when you can afford to do it. Meaning, I
+[00:21:38] like having onboarding fees. I like
+[00:21:40] having upfront charges because in the
+[00:21:42] beginning is when the person typically
+[00:21:44] has the most pain. They're the most
+[00:21:45] deprived of uh the service or or you
+[00:21:48] know, whatever promise that you're
+[00:21:49] delivering for them. Um
+[00:21:51] and this is also really common with
+[00:21:53] service businesses that you actually
+[00:21:54] have to frontload a lot of the work. And
+[00:21:55] so it makes sense to have the customer
+[00:21:57] pay for that additional onboarding
+[00:21:58] because it can help you offset the cost
+[00:21:59] of getting a customer. um while also
+[00:22:03] matching to their level of deprivation.
+[00:22:04] And so the big breakthrough that I had
+[00:22:05] in the gym industry, which is what I
+[00:22:06] mean fundamentally changed the large
+[00:22:07] group train large group training space
+[00:22:09] was that when people came in when I got
+[00:22:12] into the gym business, people would try
+[00:22:13] and sell them a trial. And I thought
+[00:22:14] that was really interesting because it's
+[00:22:15] like I paid all this money to get this
+[00:22:16] person in the door and the thing that
+[00:22:18] I'm trying to give them is free is a
+[00:22:21] taste. But today is the day they're the
+[00:22:24] most motivated they're going to be.
+[00:22:25] They're in the most pain today. They're
+[00:22:27] the most out of shape. they haven't done
+[00:22:29] anything for themselves and they've
+[00:22:30] decided to get their butt in the car and
+[00:22:32] drive to the gym. This moment is the
+[00:22:34] maximum moment where I can charge. And
+[00:22:36] so I flipped the model and I started
+[00:22:38] charging for 500, 2,000, 5,000 on those
+[00:22:41] first transactions and then having a
+[00:22:42] much cheaper price after the fact
+[00:22:44] because the value that was conferred
+[00:22:46] through a community of the gym was
+[00:22:48] valuable but less so than losing weight.
+[00:22:51] And so what also happens with any kind
+[00:22:53] of service, especially if it's
+[00:22:54] recurring, is the nature of the
+[00:22:55] deliverable will also change. The reason
+[00:22:57] people buy is not always the reason
+[00:22:58] people stay. And so we have to price
+[00:23:01] based on the on the relative value of
+[00:23:03] that specific moment. And so someone
+[00:23:06] might come to lose weight but then stay
+[00:23:07] for friends. Losing weight is more
+[00:23:10] valuable than making friends. And I'm
+[00:23:11] only saying this based on what people
+[00:23:12] are willing to pay for it. Not whether
+[00:23:13] that actually is true for your life. But
+[00:23:15] by willingness to pay, people are
+[00:23:16] willing to pay more. And so it would
+[00:23:20] make sense that I should have something
+[00:23:21] that is my weight loss price and my
+[00:23:22] community price and then have those
+[00:23:24] things reconcile. Now, the third element
+[00:23:28] of this is between customers. So, rich
+[00:23:32] guy, poor guy both get pitched the same
+[00:23:34] thing. For me, if $2,000 comes out of my
+[00:23:36] account and I'm rich guy, I might not
+[00:23:38] even notice it. In fact, 2,000 might
+[00:23:40] might be too cheap for me to even care.
+[00:23:42] If I'm poor guy, $2,000 might be all the
+[00:23:44] money in the entire world. And so, in
+[00:23:46] which case, I'm not the right fit for
+[00:23:47] this, even though the actual service is
+[00:23:48] the same. And we still might both still
+[00:23:50] need the the core deliverable. And so,
+[00:23:53] all of this comes down to what's the
+[00:23:54] sweet spot on pricing. How do we sell
+[00:23:56] the most number of units with the
+[00:23:58] maximum number of gross margin? And so
+[00:24:01] this is the this is the math. So if you
+[00:24:02] want the formula, it's number of units
+[00:24:04] sold times gross margin. That gives you
+[00:24:08] the highest absolute amount of money
+[00:24:10] that you make in a given marketplace.
+[00:24:12] typically. And just so you get a little
+[00:24:14] bit of uh you know uh you don't stress
+[00:24:16] yourself out about this, it's a curve.
+[00:24:18] Meaning there's two points on either
+[00:24:20] side where you will make the same amount
+[00:24:22] of money selling a lot more units and
+[00:24:24] selling fewer units at a higher price.
+[00:24:26] The question is what type of business
+[00:24:28] you want. And so for most service
+[00:24:30] businesses that include humans, I make a
+[00:24:32] very strong argument for being a premium
+[00:24:33] price leader. Because if you make the
+[00:24:35] same money serving 10 customers as 100
+[00:24:37] customers, wouldn't it be nicer to scale
+[00:24:38] the 10 customer business? Because once
+[00:24:40] you sell 100 once you're servicing 100
+[00:24:42] customers, you have the operational
+[00:24:43] infrastructure being able to deliver
+[00:24:45] those to that 100 customer base. You're
+[00:24:46] already 10 times as big in terms of
+[00:24:48] absolute profit and your ability to
+[00:24:49] advertise those people. Those people are
+[00:24:50] willing to pay, etc., etc., down the
+[00:24:53] road, right? And so you can make the
+[00:24:55] same amount of money on either side. And
+[00:24:56] so if you get stressed about this,
+[00:24:58] remember that these these decisions,
+[00:25:00] it's a zone, not a correct answer. And
