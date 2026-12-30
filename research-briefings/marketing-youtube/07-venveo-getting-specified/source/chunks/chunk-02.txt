@@ -1,0 +1,269 @@
+[00:10:00 - 00:20:00]
+[00:10:00] and that all of that is great like I
+[00:10:03] love to like to learn about those things
+[00:10:05] as an architect at a later time but
+[00:10:07] right now if I'm seeing that
+[00:10:09] manufacturer trying to wrap my head
+[00:10:11] around their products for the first time
+[00:10:12] ever I need to be able to just see what
+[00:10:16] are the applications of the product
+[00:10:18] um who will I be dealing with you know
+[00:10:20] if I do want to learn more about the
+[00:10:22] products do you offer samples of the
+[00:10:25] products do you have you know uh uh a
+[00:10:28] way for me apart from a form on your
+[00:10:31] site where like you'll ask me for a lot
+[00:10:33] of the information about the project but
+[00:10:34] I'm not even ready yet to interact with
+[00:10:37] you so I feel like there's like there
+[00:10:39] needs to be an initial return on value
+[00:10:42] for an architect
+[00:10:45] um you know who's interested to learn
+[00:10:46] more and then after that like like it it
+[00:10:49] can almost be the entry point of like
+[00:10:50] okay now you speak my interest and now I
+[00:10:53] need to learn more about like how you
+[00:10:54] can help me solve this problem this very
+[00:10:56] specific problem on the project
+[00:10:58] [Music]
+[00:10:59] okay so you set me up
+[00:11:01] me up late for the next thing I want to
+[00:11:03] ask you which is you so you mentioned a
+[00:11:05] couple of really important things really
+[00:11:07] about the Cadence of a project that
+[00:11:10] involves an architect and their
+[00:11:11] involvement in specification and things
+[00:11:13] like that and for a lot of Manufacturers
+[00:11:15] what we hear that their core belief is I
+[00:11:18] need to be involved at the very
+[00:11:20] beginning that's the goal for I don't
+[00:11:21] think I've ever heard anybody say I hope
+[00:11:23] that the spec gets started with the
+[00:11:24] project get started without me where
+[00:11:27] from an architect standpoint what's the
+[00:11:29] most beneficial
+[00:11:31] stage for a manufacturer to be involved
+[00:11:35] if you're actually talking to them you
+[00:11:37] know it's the same thing it's like like
+[00:11:39] right from scratch just because it will
+[00:11:41] avoid the architectural team the amount
+[00:11:43] of rework they'll have to do later in
+[00:11:45] the project which they might not even do
+[00:11:47] if they only find out about that
+[00:11:49] manufacturer as a viable option towards
+[00:11:52] the later stages of DD or even NCD at
+[00:11:56] that point they just go with like a
+[00:11:57] Frankenstein spec which I feel like is
+[00:12:00] used a lot as a word in the industry to
+[00:12:02] describe a recycle spec you know like
+[00:12:04] just something you're doing out of ease
+[00:12:07] and convenience but it's not really like
+[00:12:09] based on a very good understanding of
+[00:12:11] all the other available options in the
+[00:12:12] market so I feel like foreign architect
+[00:12:14] to be able to get the support they need
+[00:12:16] when they need it is the most important
+[00:12:18] thing and that would usually start in
+[00:12:20] like schematic design or like the early
+[00:12:22] stages of BD so that begs the question
+[00:12:24] how do we do it how do manufacturers
+[00:12:27] break through the noise and get an
+[00:12:30] architect to stop and talk to them
+[00:12:32] instead of just going to the default of
+[00:12:35] using the Frankenstein spec because they
+[00:12:38] have to solve so many other things for a
+[00:12:40] given project so I'll answer this in two
+[00:12:43] parts if that's okay so you know with a
+[00:12:44] slab it's really like three important
+[00:12:46] features in our entire like tool set
+[00:12:49] which help in architect uh utilize a
+[00:12:51] slab for the scope of the project in
+[00:12:53] terms of the product research it's
+[00:12:55] required and the products they end up
+[00:12:57] selecting on the project the first one
+[00:12:59] is like smart search tools
+[00:13:01] um information is everywhere and
+[00:13:04] anywhere and I feel like as an architect
+[00:13:06] if you have to go from like five to six
+[00:13:09] different sites to just find the data
+[00:13:10] attributes or the technical specs you
+[00:13:12] need it's a huge headache so like we've
+[00:13:14] built smart search tools which easily
+[00:13:16] help an architect understand who are the
+[00:13:19] right like the shortlist of the
+[00:13:21] manufacturers who might actually be in
+[00:13:23] The Sweet Spot for the requirements of
+[00:13:25] the project the second one is a project
+[00:13:27] works space oftentimes like I had like I
+[00:13:30] used to do this all the time like have a
+[00:13:32] Post-It note of a technical spec with
+[00:13:35] the name of a manufacturer on my screen
+[00:13:38] at the office
+[00:13:40] um and then you have to like make sense
+[00:13:43] of all of that like scattered
+[00:13:44] information at some point during the
+[00:13:45] project which is not very enjoyable when
+[00:13:48] you don't have it like recorded in the
+[00:13:50] same place so with a project workspace
+[00:13:52] any architect or an architectural team
+[00:13:55] is able to save these products on the
+[00:13:57] platform and the third one is a
+[00:14:00] collaboration portal with which
+[00:14:01] Architects are able to reach out to
+[00:14:03] manufacturers when they want to so
+[00:14:06] instead of a manufacturer having to cold
+[00:14:08] call or cold email Architects and it may
+[00:14:11] not even be the right Architects like
+[00:14:13] I feel like not all the architects in
+[00:14:16] the US are you know in the target
+[00:14:18] audience for every manufacturer in the
+[00:14:21] US and so for them to focus on that
+[00:14:23] niche of Architects and identify them
+[00:14:25] and help them at the right time in the
+[00:14:28] project which I really is in the early
+[00:14:30] stages of design we've built this portal
+[00:14:32] where an architect is easily able to
+[00:14:34] reach out to the manufacturer they
+[00:14:36] upload project details on the platform
+[00:14:38] so they don't have to repeat the same
+[00:14:39] information with five different
+[00:14:40] manufacturers and it makes this exchange
+[00:14:43] of information on knowledge very very
+[00:14:45] efficient now
+[00:14:47] to go over to the other side I will
+[00:14:49] share some insights from like what I've
+[00:14:51] learned or heard from from manufacturers
+[00:14:54] so far I think like one very effective
+[00:14:56] way to build relationships with
+[00:14:58] architecture firms is through lunch and
+[00:15:01] learns but that I honestly feel like
+[00:15:04] it's a double-ed sword
+[00:15:05] because if you go to an Architecture
+[00:15:07] Firm with 50 Architects and the
+[00:15:10] incentive
+[00:15:11] just the way it's presented is a free
+[00:15:13] lunch so you will have some architects
+[00:15:15] who are not that interested in your
+[00:15:17] Spiel it may be like you know that like
+[00:15:19] you're really really into your products
+[00:15:22] and you're able to sort of like speak to
+[00:15:23] them in like from you know the the
+[00:15:26] vantage point of an expert
+[00:15:28] but some Architects won't be interested
+[00:15:30] the other thing is you like you don't
+[00:15:34] know always if the firm even has a
+[00:15:37] project that's active that might be the
+[00:15:39] right fit for your products applications
+[00:15:42] and the third one which I experience a
+[00:15:44] lot as an entry-level architect is
+[00:15:46] oftentimes I would see a manufacturer do
+[00:15:49] a presentation where it beefed my
+[00:15:51] interest but I'm an entry-level
+[00:15:52] architect and my pm and the principal at
+[00:15:56] the firm is also in the room and I often
+[00:15:58] felt like I didn't have the authority to
+[00:16:00] be able to discuss a project with them
+[00:16:02] or to share any details about that
+[00:16:04] project
+[00:16:05] so that's with lunch and lunch I think
+[00:16:07] another thing you know with trade shows
+[00:16:10] I feel they're great I really enjoy
+[00:16:12] attending trade shows I think
+[00:16:15] like really heavily for its social value
+[00:16:17] I feel like it's a great place to see
+[00:16:19] folks from the industry or to make new
+[00:16:20] friends I'm yet to meet a manufacturer
+[00:16:23] who can explicitly tell me that they've
+[00:16:27] had a huge Roi or you know they're able
+[00:16:30] to track how many direct sales came from
+[00:16:32] that one specific trade show
+[00:16:34] um and I think it's a huge investment
+[00:16:36] and I think the third one is just
+[00:16:38] like
+[00:16:40] with a few of the spec platforms or like
+[00:16:43] lead databases I think a lot of times
+[00:16:45] you get like this like wrong like really
+[00:16:48] long spreadsheets with like a name of an
+[00:16:50] architect and their email maybe phone
+[00:16:53] number but like you don't really know if
+[00:16:56] those Architects like are in your sweet
+[00:16:58] spot if they'd be interested in your
+[00:17:00] products what type of projects they work
+[00:17:03] on and so on so I feel like those are
+[00:17:05] the things that I've heard
+[00:17:07] um from the other side and I think for
+[00:17:08] Architects you know at the end of the
+[00:17:10] day it's a part of the job that is
+[00:17:12] required it's it's something we own like
+[00:17:15] having to do the product research we're
+[00:17:16] still seen as the influencers for that
+[00:17:19] part of a project but we just need
+[00:17:22] um easier access to the information on
+[00:17:24] our terms so not when you know it's the
+[00:17:27] right time for a manufacturer but like
+[00:17:29] really when we need them and we need to
+[00:17:30] speak to an expert we expect that you
+[00:17:34] know we will be able to find these
+[00:17:36] resources in a efficient manner
+[00:17:39] making it as easy as possible don't make
+[00:17:41] me Wade through your company history and
+[00:17:45] a bunch of fluff just getting to the
+[00:17:47] people that can actually answer your
+[00:17:49] questions right
+[00:17:51] sounds sounds very easy I can tell you
+[00:17:53] from this side of the table it's it's
+[00:17:55] both definitely doable and sometimes it
+[00:17:58] feels a little bit trickier maybe even
+[00:18:00] than it should okay I've got a couple
+[00:18:02] more final questions for you one is
+[00:18:04] let's say I'm a manufacturer who's
+[00:18:06] missed that you know key sweet spot of
+[00:18:09] early stages I'm not in the early stages
+[00:18:12] but you haven't installed my product yet
+[00:18:14] or like the my product category yet you
+[00:18:16] haven't gotten to my phase yet is there
+[00:18:18] anything I can do to get in at that
+[00:18:21] point and help you avoid the
+[00:18:23] Frankenstein
+[00:18:24] but I would assume I have to make it as
+[00:18:26] easy as the Frankenstein is going to be
+[00:18:28] the key here is there anything to make
+[00:18:30] that situation as painless as possible
+[00:18:32] for an architect to ultimately win and I
+[00:18:34] guess effectively flip the spec would be
+[00:18:36] what that is right and I feel it's a
+[00:18:38] great time in history
+[00:18:40] to be really focusing on that I spoke to
+[00:18:43] a few people who were at IBS and they
+[00:18:45] told me that a lot of the conversations
+[00:18:47] they were having with Architects or
+[00:18:49] Builders there instead of being heavily
+[00:18:52] focused only on the product roadmap for
+[00:18:54] the country or the value differentiators
+[00:18:56] for the products a lot of the
+[00:18:58] conversations this year still were
+[00:19:00] focused on supply chain labor shortage
+[00:19:04] and so on and I feel like like we're
+[00:19:06] also seeing that on Isla where you know
+[00:19:09] Architects reach out to us all the time
+[00:19:11] where they'll say the project is still
+[00:19:14] in like later stages of BD or CD and the
+[00:19:16] architect will say hey we have a firm
+[00:19:20] favorite for Windows but unfortunately
+[00:19:22] they're no longer an option because
+[00:19:24] their lead times right now are 26 weeks
+[00:19:27] so we need to you know like like we need
+[00:19:30] to find an alternative who meets the
+[00:19:34] technical specs and optionality from
+[00:19:36] like a design standpoint but with
+[00:19:39] shorter lead times or just like more
+[00:19:40] service or it's easier to install and so
+[00:19:43] on
+[00:19:43] so I do feel like I think like a like a
+[00:19:46] really good opportunity there for
+[00:19:47] manufacturers is to focus on those
+[00:19:49] issues especially in dealing with
+[00:19:51] architects just because I feel like you
+[00:19:54] know with a project that's already
+[00:19:56] delayed oftentimes you need to find a
+[00:19:58] solution as fast as you can

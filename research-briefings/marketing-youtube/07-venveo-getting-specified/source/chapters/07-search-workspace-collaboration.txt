@@ -1,0 +1,64 @@
+[00:12:24] how do we do it how do manufacturers
+[00:12:27] break through the noise and get an
+[00:12:30] architect to stop and talk to them
+[00:12:32] instead of just going to the default of
+[00:12:35] using the Frankenstein spec because they
+[00:12:38] have to solve so many other things for a
+[00:12:40] given project so I'll answer this in two
+[00:12:43] parts if that's okay so you know with a
+[00:12:44] slab it's really like three important
+[00:12:46] features in our entire like tool set
+[00:12:49] which help in architect uh utilize a
+[00:12:51] slab for the scope of the project in
+[00:12:53] terms of the product research it's
+[00:12:55] required and the products they end up
+[00:12:57] selecting on the project the first one
+[00:12:59] is like smart search tools
+[00:13:01] um information is everywhere and
+[00:13:04] anywhere and I feel like as an architect
+[00:13:06] if you have to go from like five to six
+[00:13:09] different sites to just find the data
+[00:13:10] attributes or the technical specs you
+[00:13:12] need it's a huge headache so like we've
+[00:13:14] built smart search tools which easily
+[00:13:16] help an architect understand who are the
+[00:13:19] right like the shortlist of the
+[00:13:21] manufacturers who might actually be in
+[00:13:23] The Sweet Spot for the requirements of
+[00:13:25] the project the second one is a project
+[00:13:27] works space oftentimes like I had like I
+[00:13:30] used to do this all the time like have a
+[00:13:32] Post-It note of a technical spec with
+[00:13:35] the name of a manufacturer on my screen
+[00:13:38] at the office
+[00:13:40] um and then you have to like make sense
+[00:13:43] of all of that like scattered
+[00:13:44] information at some point during the
+[00:13:45] project which is not very enjoyable when
+[00:13:48] you don't have it like recorded in the
+[00:13:50] same place so with a project workspace
+[00:13:52] any architect or an architectural team
+[00:13:55] is able to save these products on the
+[00:13:57] platform and the third one is a
+[00:14:00] collaboration portal with which
+[00:14:01] Architects are able to reach out to
+[00:14:03] manufacturers when they want to so
+[00:14:06] instead of a manufacturer having to cold
+[00:14:08] call or cold email Architects and it may
+[00:14:11] not even be the right Architects like
+[00:14:13] I feel like not all the architects in
+[00:14:16] the US are you know in the target
+[00:14:18] audience for every manufacturer in the
+[00:14:21] US and so for them to focus on that
+[00:14:23] niche of Architects and identify them
+[00:14:25] and help them at the right time in the
+[00:14:28] project which I really is in the early
+[00:14:30] stages of design we've built this portal
+[00:14:32] where an architect is easily able to
+[00:14:34] reach out to the manufacturer they
+[00:14:36] upload project details on the platform
+[00:14:38] so they don't have to repeat the same
+[00:14:39] information with five different
+[00:14:40] manufacturers and it makes this exchange
+[00:14:43] of information on knowledge very very
+[00:14:45] efficient now

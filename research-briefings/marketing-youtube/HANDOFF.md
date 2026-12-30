@@ -18,7 +18,7 @@
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ✅ complete | `04-carly-meyers-lead-magnets/` | ✅ this commit |
 | 5 | [How to Package Your Service Correctly — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 12m39s | A | ✅ complete | `05-futur-package-your-service/` | ✅ this commit |
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
-| 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ⬜ queued | | |
+| 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ✅ complete | `07-venveo-getting-specified/` | ✅ this commit |
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ⬜ queued | | |
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ⬜ queued | | |
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
@@ -86,6 +86,14 @@
 5. The three questions as standing hygiene: What does it mean? / How do you know that? / Who cares? — vague market fear never survives the drill
 *Forensic catch: the 75m compilation is 4 stitched recordings; minutes 29:02-42:20 are a verbatim replay of 0:00-13:18 (unique content ~61m). Zero scarcity/urgency teaching — a win for our constraints.*
 
+**From 07 — Venveo getting specified:**
+1. Specification is friction management, not persuasion: architects reuse familiar Frankenstein specs because new products are hard to research/draw/defend under deadline — win by being easier than the recycled default
+2. Give an initial return on value BEFORE capture: ungated spec sheets/application guidance/installation details; the free line-by-line plan pricing IS a strong initial-value mechanism
+3. Timing determines the play: schematic design / early design development is the window; late entry only ethical when incumbent genuinely fails (lead time/service/fit) and equivalence is provable
+4. Junior researchers are influencers not final authority: give entry-level architects concise proof they can safely share upward — never force them to expose live project details
+5. Activity is not pipeline: lunch-and-learn attendance and lead spreadsheets are weak unless qualified by project fit and connected to real specification opportunities
+*Cross-ref with 06 mapped: Mitchell = spec defense/CEUs/contractor relationships; Venveo = digital self-service/design-stage timing/substitution risk.*
+
 **From 05 — The Futur package your service:**
 1. Productize the buyer's decision process, not merely the deliverables — for us, productize the estimate rather than the windows, doors or prefab packages themselves
 2. Inventory buyer fears first and answer each with a concrete mechanism: assumptions/exclusions, lead-time ranges, one named decision owner, consolidation windows and clear scope-change rules — not quality adjectives
@@ -107,3 +115,4 @@
 | 3 | 1,479,386 |
 | 4 | 509,800 |
 | 5 | 1,147,472 |
+| 7 | 2,482,993 |

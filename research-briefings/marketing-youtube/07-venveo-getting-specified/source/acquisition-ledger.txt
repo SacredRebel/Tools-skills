@@ -1,0 +1,12 @@
+Acquisition bandwidth ledger — exact local artifact bytes
+metadata.txt: 2373
+metadata-compact.json: 4774
+transcript.json: 48617
+tags.txt: 6
+thumb.webp: 52740
+sb.mhtml: 524463
+acelab-window-search.png: 220176
+episode-banner.jpg: 1629844
+TOTAL: 2482993 bytes
+Media pulled: none
+Notes: transcript.txt is derived locally from transcript.json. episode-banner.jpg was fetched during official-page research but not embedded because it is decorative; it is still counted.
