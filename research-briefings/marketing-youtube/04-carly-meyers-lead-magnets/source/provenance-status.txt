@@ -1,0 +1,34 @@
+VALIDATION / PROVENANCE STATUS — 2026-12-30
+
+index.html bytes: 418945
+SKILL.md bytes: 22042
+source archive bytes before this status file: 226504
+source files before this status file: 16
+frames embedded: 14 storyboard key frames + thumbnail + montage = 16 base64 images
+embedded image raw bytes: 221351
+transcript words: 4,382
+caption snippets: 601
+sections present: s1,s2,s3,s4,s5,s6,s7,s8,s9,s10,s11,blueprint
+media bytes downloaded: 0
+acquisition artifact bandwidth: 509,800 bytes
+
+Validation already performed:
+- ends </html>: yes
+- zero double-curly placeholders: yes
+- every base64 image decodes as JPEG: yes (16/16)
+- all embedded images 560px wide: yes
+- HTMLParser tag stack/errors: zero
+- youtu.be timestamp links: 9
+- evidence grading section: present
+- fitness flags: present
+- dedupe delta: explicit
+- reject-and-name warnbox: present
+- Blueprint lead magnets built on plans/estimates/3D houses: present
+- forbidden media files in output: none
+
+Extraction method:
+- metadata: yt-dlp
+- captions: youtube-transcript-api auto en
+- vision: YouTube storyboard sb0 only; 13 sprites -> 110 frames; no video/audio streams
+- tags: YoutubeTags
+- thumbnail: maxres webp, embedded as JPEG in HTML and archived as webp

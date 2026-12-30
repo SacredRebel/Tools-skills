@@ -15,7 +15,7 @@
 | 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ✅ complete | `01-yc-first-10-customers/` | ✅ this commit |
 | 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ✅ complete | `02-moremozi-offers-that-sell/` | ✅ this commit |
 | 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ✅ complete | `03-hormozi-customers-fast/` | ✅ this commit |
-| 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ⬜ queued | | |
+| 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ✅ complete | `04-carly-meyers-lead-magnets/` | ✅ this commit |
 | 5 | [How to Package Your Service — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 13m | A | ⬜ queued | | |
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ⬜ queued | | |
@@ -62,6 +62,14 @@
 4. Buyer-surface audit first: architects, builders, developers and owner-builders do NOT share one attention surface — a single construction-outreach blast is structurally wrong
 5. Delta tools made concrete: forwardable intro text, conference Calendly playbook, sub-75-word copy rule, 20-minutes-before-30-minutes reciprocity
 
+**From 04 — Carly Meyers lead magnets:**
+1. A lead magnet is not finished when it captures an email: it must produce a quick win, sort the lead, and route to one next step
+2. Bounded diagnostic/audit can outperform broad content for a no-audience expert business — prospect-specific reason to talk — but expert labor must be capped and measured
+3. A scorecard's real value is as intake/routing layer before expensive human work, not vanity quiz — the plan-readiness scorecard concept
+4. Templates must be implementation assets: for us plan-intake sheets, window/door schedules, estimate-input templates — not software snapshots
+5. Calculators only with transparent assumptions on real estimate logic: fake precision or fear-pressure destroys trust
+*Fitness: strong fit for free plan-pricing audit + scorecard + technical guide library; weak fit for GoHighLevel snapshots and creator-style comment automation.*
+
 **From 03 — Hormozi customers fast:**
 1. Costed, capped free plan pricing as a lead asset — know what each free estimate costs us, cap the volume, treat it as the primary lead magnet
 2. Founder-led acquisition: direct learning from the first 50 quote conversations before delegating anything
@@ -89,3 +97,4 @@
 | 1 | 780,451 |
 | 2 | 2,254,612 |
 | 3 | 1,479,386 |
+| 4 | 509,800 |
