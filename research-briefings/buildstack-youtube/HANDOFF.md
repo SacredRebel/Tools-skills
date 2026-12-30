@@ -107,6 +107,13 @@
 4. RAPTOR recursion stops before cap: 7 clusters then 1 at level 2 despite n_levels=3 — verify recursion guards before trusting depth claims
 5. The course teaches progressive retrieval architectures: naive → multi-query → RAG-fusion → decomposition → step-back → HyDE → routing → CRAG → adaptive — match technique complexity to failure modes, not fashion
 
+**From 11 — due diligence checklist:**
+1. Due diligence is ordered risk elimination: cheap fatal tests first, expensive expert work only after earlier gates pass
+2. Product-market fit precedes design: bedroom count, configuration, rent and end value must be validated with agents and comparable evidence before drawing anything
+3. Transport, schools and shopping are exit-risk insurance: rentability is the fallback when sale demand weakens
+4. Land price is residual: the market sets end value — overpaying for land cannot be fixed by wishing for a higher sale price (video example: $600k ask vs $480k supportable)
+5. The method outlived the websites: 2015 Australian tool list mostly dead/absorbed — LA execution uses ZIMAS/county GIS/EPIC-LA, Regrid, Census/ACS, OSM/Valhalla instead
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -125,6 +132,7 @@
 | 8 | 894,956 |
 | 9 | 10,301,267 |
 | 10 | 9,963,115 |
+| 11 | 2,043,847 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`
