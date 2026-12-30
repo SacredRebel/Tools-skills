@@ -1,0 +1,106 @@
+# Render Settings  [02:26:05 - 02:30:14]
+[02:26:05] 200% now if you don't have this panel
+[02:26:07] these these figures can be found here so
+[02:26:09] that's 200% here actually for the
+[02:26:11] purpose of this tutorial I'm just going
+[02:26:12] to hide this because some people don't
+[02:26:15] have it right so I'm going to turn make
+[02:26:17] sure D noise is turned off here I'm
+[02:26:19] going to leave it to these values for
+[02:26:21] the samples for light light Puffs I
+[02:26:25] don't think it's necessary for this I
+[02:26:26] think that really helpful if there are
+[02:26:27] really small lights but let's leave that
+[02:26:29] on for now and for light paths I've got
+[02:26:33] these all set to 32 I think that's quite
+[02:26:35] overball but if you watch my tutorials I
+[02:26:37] quite like setting it quite high so
+[02:26:39] there's maximum amount of bounce as
+[02:26:40] possible unless the render time is
+[02:26:42] ridiculous then I will just turn those
+[02:26:44] down a little bit but most of the time
+[02:26:45] is fine clamp in is set to zero because
+[02:26:48] I don't want it to clamp any light and
+[02:26:51] these are all turned on and for I'm
+[02:26:53] going to turn on simplify actually
+[02:26:55] because that will help with the render
+[02:26:57] especially we're really approaching the
+[02:26:59] vram limit so let's turn all subdivision
+[02:27:02] to maximum of
+[02:27:05] zero for both viewport and render and
+[02:27:07] we'll see how that looks cuz we're far
+[02:27:09] enough from the objects I don't think
+[02:27:10] we'll be able to see if something
+[02:27:12] doesn't have subdivision enabled if we
+[02:27:14] do then we can adjust it but I'm going
+[02:27:16] to set max some texture size to be 2K I
+[02:27:19] think that would also be perfectly fine
+[02:27:20] that will help a lot with the vram all
+[02:27:22] right so for film I'm just going to
+[02:27:24] leave that at 1.5 I think that is fine
+[02:27:27] and then I'm going to go down to color
+[02:27:29] management and this is what I'm going to
+[02:27:30] change it this is available in 4.0 I'm
+[02:27:32] going to switch that to
+[02:27:36] agx and I'm going to set this to I
+[02:27:39] believe I will try
+[02:27:43] Punchy so you should all be always be
+[02:27:45] using ax because that has a much better
+[02:27:47] way of dealing with brightness and
+[02:27:49] colors so that's quite dark so let's
+[02:27:51] bring up the exposure a little
+[02:27:55] bit okay I think that is already
+[02:27:57] actually looking a lot better um I'm
+[02:27:59] just going to try to experiment with a
+[02:28:01] few of
+[02:28:02] these okay I what I think is I'm going
+[02:28:04] to set this to base contrast I'm going
+[02:28:06] to set that to 0.5 I think this already
+[02:28:07] looks really nice and very natural so
+[02:28:10] I'm going to leave that as it is and
+[02:28:12] then I think that is the last setting
+[02:28:13] I'm going to change render settings then
+[02:28:16] I'm going to make sure sure it renders
+[02:28:17] out as a
+[02:28:18] [Music]
+[02:28:19] tiff and 16
+[02:28:22] bits all right and then for render for
+[02:28:25] the render passes what we're going to do
+[02:28:26] is set is where maybe want to turn on
+[02:28:31] [Music]
+[02:28:38] mist and then we're going to go
+[02:28:40] to um object index let's turn on object
+[02:28:44] index and material index I'm going to
+[02:28:46] make a few masks that we will
+[02:28:48] [Music]
+[02:28:51] use and then glossy indirect uh this one
+[02:28:55] and let's set transmission
+[02:28:59] direct and cuz we can use that to make
+[02:29:02] the glass Pop Let's actually turn on
+[02:29:05] both because we might need the other
+[02:29:07] one
+[02:29:09] and we can actually use the crypto mat
+[02:29:12] object I think you might use that one
+[02:29:14] actually instead of the masks and as
+[02:29:16] have as we have enabled Mist what I'm
+[02:29:18] going to do is go to the world
+[02:29:20] Tab and I'm just going to search mist
+[02:29:23] and we can set the distances so we want
+[02:29:26] the Mist to cover this whole distance so
+[02:29:29] let's press T and let's just measure
+[02:29:31] just click and drag from here to see how
+[02:29:32] big this is this is about 114 m so let's
+[02:29:37] just let's just uh set this to maybe
+[02:29:41] something like 150
+[02:29:44] M okay cuz that should ENC Compass
+[02:29:46] everything and the start fall off let's
+[02:29:49] set this to 1 M and then we can try to
+[02:29:51] blend that in if we want to into the
+[02:29:53] final
+[02:29:54] render I'm actually going to turn
+[02:29:58] off I'm going to turn
+[02:30:02] off indexes because I'll be using the
+[02:30:04] crypto mat instead so right what we're
+[02:30:07] going to do I think we're ready for a
+[02:30:09] render and we can see how this looks so
+[02:30:13] let's file save and then render all

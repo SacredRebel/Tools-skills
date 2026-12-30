@@ -1,0 +1,123 @@
+# CLOUDS  [01:59:58 - 02:05:06]
+[01:59:59] probably going to add some clouds now
+[02:00:00] and then come back to the plants and
+[02:00:02] stuff a little bit later I think that
+[02:00:04] will be more of a finishing touches
+[02:00:06] section so let's add some clouds okay so
+[02:00:10] clouds are very very very far away from
+[02:00:12] the camera so that's exactly what we're
+[02:00:14] going to do so first we need to make
+[02:00:15] sure that our clip start for our world
+[02:00:19] is very very far away so this is a clip
+[02:00:21] so the viewing is visible so let's set
+[02:00:24] this to something like 100,000 and let's
+[02:00:26] also set that for the camera so let's
+[02:00:28] turn on here let's change that the clip
+[02:00:31] end to be something
+[02:00:35] like okay that's 100,000 already Okay so
+[02:00:38] let's set that to 100,000 and then I'm
+[02:00:40] going to add a big giant box so let's
+[02:00:43] actually turn this off first I'm going
+[02:00:46] to add a a mesh Cube
+[02:00:49] and then let go local view I'm going to
+[02:00:51] set that about 3,000 m in the air I'm
+[02:00:55] going to set this to be about 50,000 m
+[02:00:57] in each D Direction and maybe about
+[02:01:00] 2,000 me oopsie 2,000 m in size like
+[02:01:04] this um I'm going to change the viewing
+[02:01:07] I'm going to add some clip some more
+[02:01:09] like this so 1 M clip
+[02:01:12] start okay and this is going to be our
+[02:01:15] Sky let's move this up just a little bit
+[02:01:16] more this is going to be our clouds and
+[02:01:19] we need to give it a special Shader so
+[02:01:20] first of all what I'm going to do is
+[02:01:22] actually set this to
+[02:01:24] visibility visibil viewport visibility
+[02:01:27] to bounds so that it's not always
+[02:01:29] visible and I'm going to go to object
+[02:01:32] make a new material and call this
+[02:01:35] clouds it's going to be very very quick
+[02:01:37] and
+[02:01:38] easy okay so what I'm going to do is add
+[02:01:40] a volume
+[02:01:43] volume sorry SC oh my gosh volume
+[02:01:46] scatter node plug that into volume I'm
+[02:01:49] going to set the density to something
+[02:01:50] like 06 I actually saw this on another
+[02:01:53] tutorial I'll try to link it in the
+[02:01:54] description um so that you can visit
+[02:01:56] that guy's tutorial it's a very very
+[02:01:58] quick tutorial and I'm incredibly amazed
+[02:01:59] at how quick it actually is so that's
+[02:02:01] going to add some density but we want to
+[02:02:02] break that up a little bit to tell it
+[02:02:04] where Cloud should be and where Cloud
+[02:02:05] should not be so this is looking a
+[02:02:07] little bit like clouds already so let's
+[02:02:09] add a color
+[02:02:11] amp actually let's add a noise
+[02:02:16] texture set that to 4D
+[02:02:20] and set the W to something like
+[02:02:25] 100 I think these are fine this is maybe
+[02:02:27] the details to like
+[02:02:29] 25 and the roughness to I know only.
+[02:02:33] 66 and I think that is fine I'm going to
+[02:02:37] set push that into the color
+[02:02:43] ramp and set that to constant and then
+[02:02:46] we're going to cut this off like this so
+[02:02:49] we can start to see that there are Cloud
+[02:02:50] shapes
+[02:02:52] forming then I'm going to do contrl T to
+[02:02:54] add a mapping and I'm going to set that
+[02:02:56] to texture and I'm going to set the
+[02:02:59] scale to
+[02:03:03] 25,000
+[02:03:05] okay and then I'm going to set that to
+[02:03:08] object so now if we go to here push that
+[02:03:11] into the color and let's see how that
+[02:03:14] looks oops unplug that make sure to
+[02:03:18] apply the scale and then what we can do
+[02:03:19] is just try to bring this down you start
+[02:03:21] to see clouds starting to appear now
+[02:03:24] that looks pretty natural so what I'm
+[02:03:28] going to do it's pretty amazing how
+[02:03:30] natural that immediately looks so let's
+[02:03:33] just go to view camera and just tweak
+[02:03:35] this a little bit just to see how we
+[02:03:37] feel so I'm actually going to go back to
+[02:03:39] the main scene going to select the main
+[02:03:42] building and this so we can see how that
+[02:03:44] looks against each other and try to
+[02:03:48] preview this try to get some some nice
+[02:03:49] clouds if we Shuffle this we get a brand
+[02:03:51] new seed basically and we can just play
+[02:03:54] with that until we get some clouds I
+[02:03:56] quite like if it's mostly blue sky with
+[02:03:59] a few clouds like that these are this is
+[02:04:01] a lovely cloud that's almost like a
+[02:04:02] classic Cloud that you can imagine and
+[02:04:05] it's just that's just
+[02:04:07] 1.1.6 let's just copy that just in case
+[02:04:10] and then let's just keep
+[02:04:12] playing would be something it would be
+[02:04:14] nice if something was like that but
+[02:04:15] maybe a bit bigger so let's see if I can
+[02:04:17] actually bring that a bit closer
+[02:04:21] maybe this
+[02:04:23] [Music]
+[02:04:33] one okay and bring that maybe this
+[02:04:36] way all right I think that looks nice
+[02:04:38] it's pretty amazing cuz it's actually
+[02:04:40] really fast rendering as well because
+[02:04:42] the density is so low so I think that's
+[02:04:44] great um and also if you set this to a
+[02:04:47] sunset of course you better see the
+[02:04:49] clouds and it would look like a real
+[02:04:50] Sunset um but these clouds I just can't
+[02:04:52] once I saw this tutorial and saw how
+[02:04:54] easy it was to make clouds I just
+[02:04:55] thought holy moo uh nishita Sky texture
+[02:04:59] with these clouds is never going to be
+[02:05:01] the same again so that's amazing let's
+[02:05:03] go back to the main render clouds are

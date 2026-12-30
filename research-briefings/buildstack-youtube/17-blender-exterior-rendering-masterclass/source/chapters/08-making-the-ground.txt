@@ -1,0 +1,68 @@
+# Making the ground  [00:57:35 - 01:00:05]
+[00:57:35] the next thing we are going to work on
+[00:57:36] is now we have the windows floors the
+[00:57:38] building itself um I'm going to work I'm
+[00:57:40] going to create the ground and then what
+[00:57:42] we're going to do is try to work on the
+[00:57:44] lighting so I'm just quickly select this
+[00:57:47] whole section let's just see if this is
+[00:57:49] whole if this is all connected okay this
+[00:57:52] is all connected actually so I'm just
+[00:57:53] going to press shift d o shift d p and
+[00:57:57] then select that and press uh right
+[00:57:59] click convert to mesh select everything
+[00:58:03] and press F and there we go we have the
+[00:58:05] ground so what I did was just use the
+[00:58:08] plans cuz that the detail was already
+[00:58:10] there and now what I want to do is cut
+[00:58:13] out uh this this pool area and the
+[00:58:16] building area from that so so let's just
+[00:58:19] select everything here and go into local
+[00:58:21] mode okay so first thing I'm going to do
+[00:58:22] is I'm just going to duplicate this
+[00:58:24] piece cuz then I'm going to use that to
+[00:58:25] boan so I'm just going to remove uh some
+[00:58:28] some edges just we're going to get round
+[00:58:30] to those in a second and then I'm going
+[00:58:32] to go right around the building and and
+[00:58:34] then we use that to make the cutter so
+[00:58:36] it's going to go right around the
+[00:58:37] building remember this is the ground
+[00:58:38] floor section so if you look here I'm
+[00:58:41] going around this floor but I will uh
+[00:58:44] make sure it's all on the same plane in
+[00:58:45] a second
+[00:58:50] [Music]
+[00:58:53] uhhuh
+[00:58:55] and then s dead zero make sure that's on
+[00:58:58] the same plane and then F and then I'm
+[00:59:00] going to just bring that extrude that
+[00:59:02] down then I'm going to join it to this
+[00:59:04] piece and then do click on this one crl
+[00:59:06] L F3 boan there we go so now we have a
+[00:59:10] nice cut out and we have this section as
+[00:59:14] well so this is going to be for the
+[00:59:16] decking this is going to be for the
+[00:59:18] grass and we have nice cutouts for all
+[00:59:19] of them uh for this for this ground it
+[00:59:23] might actually be best that it does have
+[00:59:24] quads cuz this will be warped a little
+[00:59:26] bit so let's
+[00:59:28] just what I'm going to use here is a an
+[00:59:32] add-on which I have and that is called
+[00:59:34] quad remesh if you don't have this all
+[00:59:36] you need to do is just do some Cuts like
+[00:59:39] this and make sure that it's going to be
+[00:59:41] quads
+[00:59:43] um because that's the that's the easiest
+[00:59:45] way to do it but what I'm going to do is
+[00:59:46] just uh use this one cuz it's a little
+[00:59:48] bit easier and it works really well so
+[00:59:51] remesh actually let Set this to 500
+[00:59:54] remesh it
+[00:59:56] there we go that's done so we have a
+[00:59:57] perfect mesh uh but making quads for
+[00:59:59] this is not too difficult so I'm not
+[01:00:01] going to go into that in this tutorial
+[01:00:02] but do check out this remas if you want
+[01:00:04] to because it's incredibly good so we

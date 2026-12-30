@@ -1,0 +1,73 @@
+# Quick bevel  [00:42:35 - 00:46:00]
+[00:42:36] actually if I join everything together I
+[00:42:38] can then add a bevel to everything so
+[00:42:40] let's just make these one object and
+[00:42:43] then turn on the bevel now we might not
+[00:42:45] see anything cuz there are might be some
+[00:42:46] bits which blender is going to be
+[00:42:49] creating the Eng gon with a very strange
+[00:42:50] triangle so that's pretty easy to fix we
+[00:42:52] can just go to a turn off clamp overlap
+[00:42:55] and we're going to turn it right down
+[00:42:56] anyway so 01 for
+[00:42:59] example or
+[00:43:02] 01 and that's looking good if you did
+[00:43:05] want to smooth The Edge you can do Shad
+[00:43:06] shade Auto smooth and then you can just
+[00:43:08] make sure good shading and turn on hard
+[00:43:10] and
+[00:43:12] normals right now that's looking great
+[00:43:15] so there might be some very small
+[00:43:16] sections which might have some uh
+[00:43:19] actually we might need to check the face
+[00:43:21] orientation okay so let's just select
+[00:43:23] everything do shift n and that's
+[00:43:26] actually these ones need to be the other
+[00:43:28] way around cuz they are Interiors so
+[00:43:30] let's just do alt n flip and there we go
+[00:43:34] so this is now looking great so the
+[00:43:36] artifacts from the bevel are now fixed
+[00:43:38] there might be some very small errors
+[00:43:40] where we're doing a clamp overlap but in
+[00:43:43] general that looks great and like I said
+[00:43:45] we can do render preview with this
+[00:43:46] material and it's all just working great
+[00:43:49] we're not having any problems with uh
+[00:43:51] any weird unwrapping we've not even
+[00:43:53] unwrapped the whole object and yet it's
+[00:43:55] working perfectly
+[00:43:58] fine right so now we need to work on the
+[00:44:02] Windows ah there is one piece which we
+[00:44:05] need to actually do first and that is
+[00:44:06] going to be adding this floor so what
+[00:44:09] I'm going to do is going to add a new
+[00:44:15] [Music]
+[00:44:20] vert and then I'm going to work my way
+[00:44:22] around
+[00:44:25] here
+[00:44:32] [Music]
+[00:44:40] [Music]
+[00:44:54] is
+[00:44:56] [Music]
+[00:45:00] okay then then for this next piece which
+[00:45:02] is going to be like uh this whole
+[00:45:04] section
+[00:45:06] which okay I just realized that this
+[00:45:08] whole piece is going to be all connected
+[00:45:09] so let's just do
+[00:45:12] this
+[00:45:14] and I
+[00:45:24] imagine okay and then let's add a cutout
+[00:45:27] for the
+[00:45:29] pool so I imagine this will be the
+[00:45:31] cutout actual part and then the outer
+[00:45:33] bit is going to be the
+[00:45:34] frame okay and let's select
+[00:45:38] everything uh let's
+[00:45:41] actually let's just
+[00:45:46] uh I'm just going to extrude this Center
+[00:45:48] piece out I think there is actually
+[00:45:50] there is actually I think there is
+[00:45:51] actually a way to make that already cut
+[00:45:54] out correctly but I'm just going to type
+[00:45:56] in boen intersect that there we

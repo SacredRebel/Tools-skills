@@ -1,0 +1,239 @@
+# Exterior Lighting  [01:00:05 - 01:09:00]
+[01:00:06] have this ground
+[01:00:07] floor and yeah so now we're going to
+[01:00:10] work on the lighting so the lighting is
+[01:00:12] obviously one of the most important
+[01:00:13] parts and I'm going to use a tool built
+[01:00:16] into blender which people don't
+[01:00:18] necessarily know to use but it's super
+[01:00:21] important when working for clients and
+[01:00:23] that is going to be using the Sun
+[01:00:24] positioner so if you go to edit
+[01:00:26] preferences and type in Sun Sun
+[01:00:30] position you can press just safe
+[01:00:33] preferences and then if you go to the
+[01:00:35] world tab if you scroll
+[01:00:37] down and go to Sun position what you can
+[01:00:40] do is you can tell it exactly the
+[01:00:42] coordinates for the building you're
+[01:00:43] doing it for so let's say you have a
+[01:00:45] building and the customer has it facing
+[01:00:48] a certain direction like North is uh the
+[01:00:50] front of the building and usually the
+[01:00:53] Sun goes around and you you can see it
+[01:00:55] on the south of the building so if it's
+[01:00:56] a south facing room for well at least
+[01:00:59] half of the planet uh we'll be getting
+[01:01:00] Sunshine throughout the day but if it's
+[01:01:03] a North facing room it wouldn't be so
+[01:01:05] good now if you do the render and
+[01:01:07] there's a sun going straight through the
+[01:01:09] north then they might ask some questions
+[01:01:11] like where does that sun come from
+[01:01:13] that's not really how it works so what
+[01:01:15] we can do here is what we can do is just
+[01:01:17] type in anything and coordinates so type
+[01:01:19] in the city that you're in and what
+[01:01:20] we're want to do is just copy this and
+[01:01:22] then we're going to paste them into here
+[01:01:24] so now we have the exact coordinates of
+[01:01:26] London so if I was to add I'm just going
+[01:01:28] to add the Sun for now I'm going to use
+[01:01:35] the let's just choose a sun right and
+[01:01:38] then if we use a sun object select here
+[01:01:40] we can see that the sun is pointing this
+[01:01:42] direction and if as we go through the
+[01:01:45] day so if I change the time it changes
+[01:01:47] the position and orientation of the Sun
+[01:01:50] so it's exactly correct now what I want
+[01:01:52] to do is do uh
+[01:01:56] I want to display North add so once we
+[01:01:58] added North here if the floor plans for
+[01:02:01] example have a direction for the north
+[01:02:03] so North might be another way you can
+[01:02:05] turn it so North is the correct
+[01:02:07] direction to match your project now this
+[01:02:09] is people I've never seen anyone talk
+[01:02:11] about this and I just can't stress how
+[01:02:14] important this is this is so freaking
+[01:02:16] important that the sun is going to be
+[01:02:19] physically accurate and
+[01:02:20] correct right but what we have now in
+[01:02:23] blender is a thing called the nishita
+[01:02:25] sky texture so what I'm going to do is
+[01:02:27] go to the world tab I'm going to go to
+[01:02:29] world I have lots of nonsense here so
+[01:02:31] let's just delete everything and you
+[01:02:33] actually let's just create let's just
+[01:02:34] create a new new world and what I'm
+[01:02:36] going to add is a sky texture I'm going
+[01:02:40] to plug that into
+[01:02:42] here then what we can do is we can
+[01:02:44] choose the sky texture so now if I go to
+[01:02:47] render
+[01:02:48] preview we can see where the sun is
+[01:02:50] let's just do turn that to 0.1 see where
+[01:02:52] the sun is the sun's over here
+[01:02:55] and we can then change the time of day
+[01:02:59] so as this as it goes to like down here
+[01:03:01] it's going to be sun setting because
+[01:03:03] it's like 6:00 p.m. and it's uh an
+[01:03:05] October but if we were to change the
+[01:03:07] month so for example it's um April May
+[01:03:11] June the sun's going to still be quite
+[01:03:13] High because it's in the in 400 p.m. and
+[01:03:16] the sun will probably set about 8:00 or
+[01:03:18] so and that's true about 8:00 the sun
+[01:03:20] has now set
+[01:03:22] so does this make sense why how and how
+[01:03:26] important this is so that's what we'll
+[01:03:28] be using for this uh project um it's not
+[01:03:31] actually super important for this one
+[01:03:33] because it this doesn't actually exist
+[01:03:35] but whoever owns this very lovely house
+[01:03:37] in London um with a with a nice self
+[01:03:40] facing pool as a very lucky person uh
+[01:03:43] but uh let's just work from here so now
+[01:03:46] we have the Sun what I'm going to do is
+[01:03:48] try to find let's just let's just uh
+[01:03:52] let's just change this a little bit
+[01:03:56] okay okay so what I'm going to add now
+[01:03:58] is a camera and I'm going to set the
+[01:04:01] focal length to I'm going to leave the
+[01:04:03] focal length to 50 and then let's just
+[01:04:05] bring this out here I'm going to go into
+[01:04:07] the camera and I'm just going to then oh
+[01:04:10] turn off snapping and then try to find
+[01:04:12] an angle which I like now the aspect
+[01:04:15] ratio or the image size for this project
+[01:04:17] I'm going to uh oh the other way around
+[01:04:20] uh 1920 by
+[01:04:22] 1080 and then I'm going to fly around to
+[01:04:24] try to find a position which I like so I
+[01:04:27] think something like this is good what I
+[01:04:29] have also done now is I've added a shift
+[01:04:32] so this was at zero U but I want the
+[01:04:34] building to take up more to be in the
+[01:04:35] middle of the space so I can shift it up
+[01:04:37] like this and shifting is very important
+[01:04:40] you also want to make sure is that the
+[01:04:41] camera is always 90° you want these
+[01:04:44] edges that go straight down here to be
+[01:04:45] straight they need to be straight if if
+[01:04:47] it's
+[01:04:48] like this is a slightly different camera
+[01:04:52] angle and it just doesn't look quite
+[01:04:53] right it looks very unprofessional if
+[01:04:55] you do any Google searches of any
+[01:04:57] buildings online exterior renders 99.9%
+[01:05:00] of them are going to have straight
+[01:05:01] angles even photographers are going to
+[01:05:03] fix it to be straight in postprocessing
+[01:05:06] so it's very important that we have
+[01:05:08] straight lines so 90° if the count if
+[01:05:11] it's too low then shift it into the
+[01:05:12] right position so that's what we're
+[01:05:13] going to have
+[01:05:15] [Music]
+[01:05:17] here okay so now let's try to find a
+[01:05:19] time of day which we
+[01:05:21] like now as this isn't going to be a
+[01:05:25] project for an actual customer so it
+[01:05:26] doesn't matter 100% what time of day it
+[01:05:28] is I might just actually tweak this
+[01:05:30] myself to be something a little bit
+[01:05:33] different um so I'm just going to
+[01:05:35] disconnect that for now cuz I think
+[01:05:37] something like this will be better we
+[01:05:39] can find this time of day if we wanted
+[01:05:41] to because it will happen at some point
+[01:05:44] but just for quick and ease I'm going to
+[01:05:45] set it to like this but remember that
+[01:05:48] this exists is all I'm trying to say
+[01:05:51] just so it's everything is 100% correct
+[01:05:52] and you might think that it's actually
+[01:05:54] pretty incredible which it is so now we
+[01:05:56] have a time of day which I like it's
+[01:05:58] going to be slight evening so the
+[01:06:00] Shadows are going to be nice and long
+[01:06:02] one thing that I always try to make sure
+[01:06:03] I do is that I try to have one of the
+[01:06:05] faces in sun and the other face in in
+[01:06:08] darkness so that's going to create some
+[01:06:10] contrast so this face is going to be in
+[01:06:12] Shadow whereas this face is going to be
+[01:06:13] lit up now I find this to be one of the
+[01:06:17] things which I find a lot of people
+[01:06:18] don't do for example they might they
+[01:06:20] might make the sun go like this so
+[01:06:23] everything's lit up and it just looks
+[01:06:25] very boring whereas this looks this
+[01:06:27] looks a lot more dramatic also sometimes
+[01:06:30] the sun might be behind behind the
+[01:06:32] building which for this case can work
+[01:06:35] but we're missing half the building we
+[01:06:37] can't see half it's in Shadow so that
+[01:06:39] doesn't work either uh you might put the
+[01:06:41] the sun directly behind which is a
+[01:06:43] different kind of shot it can be
+[01:06:44] artistic but to show off the building I
+[01:06:47] find in most cases can be late afternoon
+[01:06:49] you got nice Long Shadows the main face
+[01:06:52] is lit up and the the secondary faces
+[01:06:55] are
+[01:06:56] not okay so that's kind of all I'm going
+[01:06:58] to talk about for the Sun but I might
+[01:07:00] just tweak a few of these settings
+[01:07:02] because maybe I want a little bit less
+[01:07:03] so this is how blue it is so I might
+[01:07:05] just tweak that a little
+[01:07:06] [Music]
+[01:07:09] bit if you don't want strong Shadows you
+[01:07:11] can turn this up and the shadows will
+[01:07:12] get um smaller but I think maybe
+[01:07:15] something. 1.5 might be quite nice a
+[01:07:18] little bit softer
+[01:07:20] Shadows let's just play with this I
+[01:07:22] think
+[01:07:24] let's turn the sun down a little
+[01:07:28] bit and then turn everything up just a
+[01:07:30] little bit
+[01:07:32] more cuz you can change the intensity
+[01:07:34] because it goes into a background node
+[01:07:36] that's kind of the overall brightness
+[01:07:38] and then this one makes the sun
+[01:07:40] brightness independent so the sun is
+[01:07:41] zero you just get an environmental light
+[01:07:45] so let's put like that I think that's
+[01:07:48] good I think we are making some progress
+[01:07:51] so now I think I'm going to start start
+[01:07:54] adding trees and environment so I can
+[01:07:56] get an idea of how that's going to feel
+[01:07:57] and then we can start doing the
+[01:07:58] finishing touching finishing touches
+[01:08:01] like the interior section and everything
+[01:08:04] like that so let's move on to the trees
+[01:08:08] and environment okay so what we're going
+[01:08:09] to work on now is the trees and
+[01:08:11] environment and we should then start
+[01:08:13] seeing how that's all going to play
+[01:08:14] together with the lighting now in my
+[01:08:16] imaginary scene it's going to be in
+[01:08:18] Woodlands which is also one of the
+[01:08:20] reasons why I wasn't sure how to do this
+[01:08:22] tutorial if it should be building in
+[01:08:24] situ meaning in an a real environment
+[01:08:27] which is going to be a lot of the cases
+[01:08:29] or if I should just make it up and add
+[01:08:31] trees and I think that could also be
+[01:08:33] quite good to learn how to deal with a
+[01:08:35] lot of trees because they are quite
+[01:08:38] taxing on the computer so what I'm going
+[01:08:40] to do is just play with that for now
+[01:08:42] another tutorial I think I'll sa for the
+[01:08:44] insitu adding the actual object to a
+[01:08:46] real environment so it looks like it's
+[01:08:49] part of the real environment so what I'm
+[01:08:50] going to do now is just go to imesh and
+[01:08:53] add some trees so I am going to go
+[01:08:57] to plants and trees and then we have a

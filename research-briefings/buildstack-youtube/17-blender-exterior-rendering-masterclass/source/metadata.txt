@@ -1,0 +1,108 @@
+id: e-Ql-bMa9So
+title: The First Blender 4.0 Exterior Archviz MASTERCLASS! | iMeshh.com Guide
+author: iMeshh 3D Models
+length_seconds: 10054
+publish_date: 20231116
+thumbnail_url: https://i.ytimg.com/vi_webp/e-Ql-bMa9So/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:04:59] iMeshh Sale
+  03. [00:07:15] Try Our Exterior Modeling Method
+  04. [00:18:08] Box Unwrap Intro
+  05. [00:20:00] Exterior Modeling Continues
+  06. [00:42:35] Quick bevel
+  07. [00:46:00] Windows & Doors
+  08. [00:57:35] Making the ground
+  09. [01:00:05] Exterior Lighting
+  10. [01:09:00] Fencing
+  11. [01:11:05] Trees
+  12. [01:14:38] Unique Tree Colours
+  13. [01:20:00] Grass
+  14. [01:20:55] Add Camera Culling to any GeoNodes
+  15. [01:22:48] Grass Continues
+  16. [01:27:28] Indoor Furniture
+  17. [01:57:27] Swimming Pool
+  18. [01:59:58] CLOUDS
+  19. [02:05:06] Plants and GeoNodes
+  20. [02:12:40] Roof Coping/Edging
+  21. [02:18:00] Building Material
+  22. [02:26:05] Render Settings
+  23. [02:30:14] Final Render & Outputs
+  24. [02:32:05] Post Production
+  25. [02:45:45] Final Thoughts
+  26. [02:46:35] DON'T MISS OUT!
+
+description:
+Access 2500 assets for only ONLY $17!  https://shop.imeshh.com/youtube 
+Install iMeshh and get 100+ Freebies here! https://shop.imeshh.com/imeshh-asset-manager-online/
+
+Download Pack for project: https://shop.imeshh.com/?sdm_process_download=1&download_id=87712
+
+PLEASE READ BEFORE STARTING
+🏠Welcome to our concise yet comprehensive tutorial on building visualization. In this first part, we focus on a versatile and unique method of modeling buildings, adaptable to various scales from quaint houses to sprawling apartment complexes. I personally love this method but it has some drawbacks - read below
+
+📏 Efficient Modeling Approach
+This method emphasizes separating the building into manageable components, simplifying the modeling process for very large projects. This technique, particularly beneficial for large projects, allows for easy scaling and adaptability.
+
+⏱️ Time-Saving Techniques
+We employ the 'box unwrap' method for texturing, streamlining the application of textures across different objects in extensive exterior projects. This approach significantly reduces the time spent on unwrapping each element individually, a crucial advantage in large-scale developments.
+
+⚠️One of the trade-offs to note: 
+As parts are not joined, some may lack bevel detailing. In most scenarios, this is negligible since the primary building parts will have bevels, and the buildings are often viewed from a distance where such details are not noticeable. For those preferring detailed window bevels, we suggest extruding the outer wall inwards rather than the inner wall outwards.
+Also, for smaller buildings where you are closer, you may prefer to join everything together to do more specific UV unwrapping too.
+
+Give this method a try and see what you think
+
+🌟 What This Tutorial Offers:
+👨‍🏫 Expert Guidance: Dive into exterior visualization with Blender 4.0, exploring its new layout and updates.
+🎓 Quick Learning: Master key concepts through a comprehensive single video.
+🔍 Essential Insights: Gain expertise in efficient 3D modeling techniques.
+🖌️ Advanced Tools: Utilize the new principled shader and AgX in Blender 4.0.
+
+🛠️ Addons Used:
+Included in Blender:
+Node Wrangler 🧩
+Sun Position ☀️
+Copy Attributes 📋
+Extra Objects ➕
+
+Suggested Addons:
+Quad Remesher 🔄
+Lodify 📊
+
+🎨 Asset Resources:
+All assets are available from iMeshh.com
+Don't miss our free section, packed with assets perfect for this project!
+
+🌥️ Cloud Tutorial:
+Visit the original cloud tutorial: https://youtu.be/NEJ3PKng7Xc?si=nwUBhBTg8yNgI0At
+
+Intro: 00:00
+iMeshh Sale: 4:59
+Try Our Exterior Modeling Method: 7:15
+Box Unwrap Intro: 18:08
+Exterior Modeling Continues: 20:00
+Quick bevel: 42:35
+Windows & Doors: 46:00
+Making the ground: 57:35
+Exterior Lighting: 1:00:05
+Fencing: 1:09:00
+Trees: 1:11:05
+Unique Tree Colours: 1:14:38
+Grass: 1:20:00
+Add Camera Culling to any GeoNodes: 1:20:55
+Grass Continues: 1:22:48
+Indoor Furniture: 1:27:28
+Swimming Pool: 1:57:27
+CLOUDS: 1:59:58
+Plants and GeoNodes: 2:05:06
+Roof Coping/Edging: 2:12:40
+Building Material: 2:18:00
+Render Settings: 2:26:05
+Final Render & Outputs: 2:30:14
+Post Production: 2:32:05
+Final Thoughts: 2:45:45
+DON'T MISS OUT! 2:46:35

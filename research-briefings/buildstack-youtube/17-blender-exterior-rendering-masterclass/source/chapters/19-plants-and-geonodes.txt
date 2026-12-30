@@ -1,0 +1,180 @@
+# Plants and GeoNodes  [02:05:06 - 02:12:40]
+[02:05:06] done let's Now work on the plants right
+[02:05:11] so let's add in a plane and we're going
+[02:05:13] to make a we're going to add some plants
+[02:05:15] and we're going to be using geometry
+[02:05:16] nodes so the this is going to be a very
+[02:05:19] quick introduction to Geometry nodes
+[02:05:21] don't fear but it's a very quick and
+[02:05:23] easy way to add plants to your seam so
+[02:05:25] what I'm going to do is just go to here
+[02:05:28] let's just oh I've set the clipping to
+[02:05:30] be quite high so let's just lower this a
+[02:05:32] little bit so this is going to be where
+[02:05:34] I want the plants to be and I'm just
+[02:05:37] going to go to vertex mode so we can see
+[02:05:39] these and basically what I'm going to
+[02:05:41] tell it is wherever there's a Vertex I
+[02:05:43] want there to be a plant so let's just
+[02:05:45] bring this over and I want this to be
+[02:05:46] quite an organized plant patch so let's
+[02:05:49] just bring that let's do that okay next
+[02:05:52] is that we need some plants so let's
+[02:05:55] just do shift C let's put everything in
+[02:05:57] the center cuz it's a bit easier bit far
+[02:05:59] away from anything
+[02:06:01] now and then I'm just going to add in
+[02:06:03] some plants so if I go to imish Plants
+[02:06:07] exterior of course we have a bunch of
+[02:06:10] plants so I'm going to add this
+[02:06:13] [Music]
+[02:06:15] one and then I'm going to
+[02:06:17] add
+[02:06:21] this
+[02:06:22] one I'm just going to make sure that
+[02:06:24] they're all about the same height
+[02:06:25] because that will look quite nice for
+[02:06:26] this
+[02:06:32] scene as well so select all these and
+[02:06:36] apply the scale and then what I'm going
+[02:06:38] to do is move all of these to outdoor
+[02:06:40] bushes
+[02:06:42] collection right with that done let's go
+[02:06:44] back to our original
+[02:06:47] plane and and then I'm going to go to
+[02:06:50] Geometry nodes and select
+[02:06:53] new and then what we're going to do here
+[02:06:55] is add a few things so what I want to do
+[02:06:57] is make a Make an instance of one of
+[02:07:01] those plants on each vertex so to do
+[02:07:04] that what I'm want to what I'm going to
+[02:07:05] do is add a search mesh mesh to
+[02:07:09] points so on each point there will be a
+[02:07:13] mesh instances oops instances on point
+[02:07:20] then what I'm going to do is Select
+[02:07:21] outdoor bushes drop that in here that is
+[02:07:23] the collection which I created I'm going
+[02:07:24] to drop that into instances so now is
+[02:07:27] create now is adding all of the
+[02:07:29] instances onto each point which is not
+[02:07:31] what we want let's click separate
+[02:07:33] children and click pick instance but
+[02:07:37] this is now going to randomize it
+[02:07:39] between each of them or it's actually
+[02:07:40] going to create a cycle I think it goes
+[02:07:43] uh yellow this bush blue yellow this
+[02:07:45] bush blue yeah it's a sequence so we can
+[02:07:48] random ize this so what we do is add a a
+[02:07:51] search random value we're going to set
+[02:07:54] this to an integer we're going to set
+[02:07:56] this to zero and 0 1 2 3 4 so
+[02:08:01] [Music]
+[02:08:02] four there we go so now this is going to
+[02:08:04] be randomized between all of them we can
+[02:08:07] change the seed if we don't like
+[02:08:09] it pretty sure that's all of them let's
+[02:08:12] try
+[02:08:12] [Music]
+[02:08:16] five all right so now let's go into the
+[02:08:18] camera view we're getting some nice
+[02:08:19] bushes plugged in here and the great
+[02:08:22] Beauty thing with this is that it's
+[02:08:24] they're all going to be instances which
+[02:08:25] means you can add a million of these and
+[02:08:27] blender is only going to need to
+[02:08:28] calculate one and then so it doesn't add
+[02:08:31] to the vram so that is a beauty with
+[02:08:33] this and it's just super super easy to
+[02:08:35] do it so let's just select all these
+[02:08:36] faces bring these all together and now
+[02:08:38] we can have some really nice plants look
+[02:08:41] how easy that was now there is another
+[02:08:43] method that you can do you can randomize
+[02:08:45] it a little bit so if you want to
+[02:08:46] randomize it all you need to do is add a
+[02:08:50] points distribute points on faces and
+[02:08:54] you can set this to mesh and then plug
+[02:08:56] that into here so now this is going to
+[02:09:00] randomize on the faces you can set this
+[02:09:02] to poison disc and set the minimum
+[02:09:05] distance to be about the size of the
+[02:09:06] actual object which is probably about 50
+[02:09:08] cm so they're not overlapping and if you
+[02:09:11] go into edit mode and scale this out you
+[02:09:13] get more and more and more and more so
+[02:09:15] but I quite liked it to be ordered so I
+[02:09:17] will just stick to what I had before and
+[02:09:19] that's this but I think I will add some
+[02:09:22] more to this Edge
+[02:09:27] oopsie all right I think that looks
+[02:09:31] great but I can see that they are not
+[02:09:34] being randomized enough so what I'm
+[02:09:35] going to do now is actually randomize
+[02:09:37] the scale random value again and set
+[02:09:41] this minimum plug this into here and set
+[02:09:44] the minimum to 75 and the max to be one
+[02:09:49] then for the rotation I'm going to we
+[02:09:52] only want to randomize The Zed rotation
+[02:09:54] so what I'm going to do is add a a
+[02:09:56] search random random value again but set
+[02:10:00] that to a vector so this is correct but
+[02:10:03] we want the V this value this is going
+[02:10:05] to be in radians this is in degrees so
+[02:10:08] what I've typed in here is 360° in
+[02:10:10] radians and that's 3.28 so let's just
+[02:10:13] copy this number and plug that into here
+[02:10:16] so now that will be now that will random
+[02:10:18] each one by up to
+[02:10:20] 360° but I want to also turn off these
+[02:10:23] to be zero so now it's only going to
+[02:10:24] randomize them on the Zed axis we can
+[02:10:26] also tilt them a little bit if you
+[02:10:28] wanted to but that's not 100% necessary
+[02:10:32] let's see how that looks all right let's
+[02:10:34] bring that right over to this Edge then
+[02:10:36] I'm going to duplicate this and bring
+[02:10:38] this over
+[02:10:40] here okay then I'm going to go top view
+[02:10:43] and I'm just going to move this over
+[02:10:45] here and something like this I'm going
+[02:10:47] to go to edit mode and delete Del these
+[02:10:49] ones so we immediately have plants which
+[02:10:52] is
+[02:10:54] fantastic I think I might have to scale
+[02:10:57] these out a little bit more and I might
+[02:10:59] scale them up a little bit as well
+[02:11:02] maximum scale like this so they a bit
+[02:11:06] bigger
+[02:11:11] [Music]
+[02:11:14] and okay now it looks like they kind of
+[02:11:16] go around the corner and same for
+[02:11:19] [Music]
+[02:11:20] here great that's plant and that is a
+[02:11:22] quick introduction to Geometry nodes
+[02:11:24] right so what we're going to do now is
+[02:11:26] add the hedges just kind a quick hedge
+[02:11:29] uh maybe want a low hedge maybe this one
+[02:11:32] that's a bit
+[02:11:34] messy and let's just select this one I'm
+[02:11:38] going to go to the top view let's just
+[02:11:42] delete this this
+[02:11:45] one oh we also have this we can probably
+[02:11:48] delete again all right let's bring this
+[02:11:50] over here and we go to render View
+[02:11:55] and bring this over here like
+[02:12:02] that these
+[02:12:06] [Music]
+[02:12:07] ones let's just select these and move
+[02:12:10] this out the way cuz these are the
+[02:12:11] actual ones which are being used to be
+[02:12:13] distributed okay and do we see that
+[02:12:15] fence at the end yes so let's just
+[02:12:17] duplicate that bring that over
+[02:12:19] here again these are available on imesh
+[02:12:23] uh we have maybe more exteror stuff than
+[02:12:27] I realized
+[02:12:31] right
+[02:12:32] fantastic right I think that's looking
+[02:12:34] pretty tasty we have these we have got
+[02:12:37] trees and we have this I'm just trying
+[02:12:39] to think what else there is to do ah the

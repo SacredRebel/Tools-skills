@@ -1,0 +1,4145 @@
+[00:00:00] [Music]
+[00:00:01] hello everybody so I am purple today
+[00:00:03] because I have new lights and I wanted
+[00:00:04] to try them out I have a new camera too
+[00:00:06] so hopefully I'm very clear and today
+[00:00:09] we're going to do a master class it is
+[00:00:11] going to be an exterior tutorial we've
+[00:00:14] only had a few people ask me to do
+[00:00:16] this because as you know if you follow
+[00:00:19] follow imesh we have a lot of interior
+[00:00:20] tutorials and they all do incredibly
+[00:00:22] well and we incredibly well received uh
+[00:00:25] so it's really good to finally do a
+[00:00:27] proper exterior tutorial for you we have
+[00:00:29] done an exterior tutorial before but it
+[00:00:31] is just a cabin in the middle of middle
+[00:00:32] of nowhere and the cabin is already
+[00:00:34] built and it's not really useful for any
+[00:00:37] kind of commercial project so this time
+[00:00:39] we're going to go straight from the
+[00:00:40] floor plans all the way up to a building
+[00:00:42] the scenery the lighting final
+[00:00:45] post-processing until we have a finished
+[00:00:47] piece now you might be wondering why
+[00:00:49] I've put this off for so long and that
+[00:00:51] is because if you're going to do an
+[00:00:53] interior generally there's going to be
+[00:00:54] four walls a floor maybe a balcony or
+[00:00:57] some Garden in the background um but
+[00:00:59] generally is going to be the same the
+[00:01:01] only thing that's going to change is
+[00:01:02] going to be the interior design style
+[00:01:04] but when it comes to an exterior render
+[00:01:06] that is vast it could be anything you
+[00:01:08] could have a skyrise building
+[00:01:11] skyscrapers apartment buildings to a
+[00:01:14] little prefab house to to a house in the
+[00:01:17] countryside a house in the city house on
+[00:01:19] a street it depending on where it is is
+[00:01:22] going to require different skills so I
+[00:01:25] never really knew where to start I just
+[00:01:26] I just put it off and put it off because
+[00:01:28] I just thought well I don't know where
+[00:01:29] to start I don't know what is the right
+[00:01:30] way to start but just doing one and just
+[00:01:33] starting is the best way to start so I
+[00:01:36] am starting so I decided to choose this
+[00:01:39] kind of style and this is a very popular
+[00:01:41] style right now and I thought that could
+[00:01:43] be a great step into starting the
+[00:01:45] exterior tutorials cuz this will be
+[00:01:47] great for a portfolio piece and there's
+[00:01:49] a lot of Concepts that you'll need for a
+[00:01:51] lot of exterior renders which will be
+[00:01:53] covered in this one there will of course
+[00:01:55] be other concepts for other styles of
+[00:01:57] exterior renders and I'm hoping that
+[00:01:59] this one if it's well received I can
+[00:02:01] then do other types of exteriors going
+[00:02:03] forwards but this one I'm super excited
+[00:02:05] for I think the final render is going to
+[00:02:07] look great and I think that you'll be
+[00:02:09] very happy with it I'm going to cover
+[00:02:10] everything from going from floor plans
+[00:02:12] to modeling this building to adding the
+[00:02:16] environment the background the sky
+[00:02:18] clouds and the lighting to
+[00:02:20] postprocessing and the final
+[00:02:22] presentation so there's going to be a
+[00:02:23] lot covered inside this one tutorial and
+[00:02:26] just like my previous Master Class it's
+[00:02:28] going to be two about two 3 hours I
+[00:02:30] imagine it's going to be quite long but
+[00:02:32] for what we're doing is quite short so
+[00:02:35] there will be Concepts which I might
+[00:02:37] Breeze over and there might be ways in
+[00:02:39] which I approach something which you
+[00:02:41] might approach differently but I don't
+[00:02:43] have time to go over every individual
+[00:02:45] way of approaching a certain way of
+[00:02:47] doing things so if I model the building
+[00:02:50] which might be quite unique to a lot of
+[00:02:52] people if you don't like that way I
+[00:02:55] unfortunately don't have enough time to
+[00:02:56] approach it in a different way in the
+[00:02:58] same tutorial so if this video is well
+[00:03:01] received I might actually make this into
+[00:03:02] a full course where it's much longer I
+[00:03:04] can go over every Concept in each module
+[00:03:07] and it just depends if you guys if
+[00:03:10] that's what you guys want but just by
+[00:03:12] that nature I'll expect you to have some
+[00:03:13] basic knowledge in blender I will have
+[00:03:16] my my screencast Keys available so you
+[00:03:19] will be able to see what I am pressing
+[00:03:20] and I will try to explain what I'm doing
+[00:03:22] and why I'm doing it so you can take
+[00:03:25] those Concepts going forwards so what do
+[00:03:27] we need to complete this render so I'll
+[00:03:29] be using blender 4.0 for this this isn't
+[00:03:31] the official final release version just
+[00:03:33] yet I think the latest one is 3.6 but I
+[00:03:36] will be using 4.0 because that will be
+[00:03:39] released in a few months and I want to
+[00:03:41] Future proof this project so if people
+[00:03:43] in a few months pick up this project
+[00:03:46] it'll it'll make more sense to them
+[00:03:47] because the bus and layouts might be a
+[00:03:49] bit different such as the principal
+[00:03:50] Shader is getting a full rework so
+[00:03:52] things might be different so I'm going
+[00:03:54] to use 4.0 for this but do expect that
+[00:03:58] my version because it's not the final
+[00:04:00] release version there might be a few
+[00:04:01] tweaks here and there so buttons might
+[00:04:02] in a slightly different place to where
+[00:04:04] you're expecting them to be so just bear
+[00:04:06] that in mind but in general 4.0 I think
+[00:04:08] is a great place to start because it's
+[00:04:10] it's having such a big rework all over
+[00:04:12] the board so your renders will look more
+[00:04:14] realistic and everything will just look
+[00:04:17] much better so I'm going to use 4.0 the
+[00:04:19] other thing I'll be using is Photoshop
+[00:04:22] now you I believe you can do this in
+[00:04:24] Affinity photo and that one is much
+[00:04:27] cheaper than Photoshop I think it has
+[00:04:28] most of the tools but I am a Photoshop
+[00:04:31] lover I've used Photoshop forever so I
+[00:04:34] will be using Photoshop if you want to
+[00:04:35] use Photoshop I'm sure that there's a
+[00:04:37] free trial you can get or you can just
+[00:04:39] PCH purchase it just for one month which
+[00:04:42] I think if you just get Photoshop it's
+[00:04:43] not too too bad if you just do it uh
+[00:04:46] just to learn some Basics uh it could be
+[00:04:48] worth doing I'll be using that to finish
+[00:04:50] off the project if you're not doing
+[00:04:52] post- production to your renders you're
+[00:04:54] missing out hugely so please get some
+[00:04:57] form of
+[00:04:58] postprocessing the next tool is going to
+[00:05:00] be Imes now we are Imes and we are an
+[00:05:04] architectural visualization library and
+[00:05:07] we have almost approaching 2,000 assets
+[00:05:09] now so we'll be using just that for this
+[00:05:12] project exterior renders usually require
+[00:05:15] quite a lot of assets so you might need
+[00:05:17] a lot of exterior packs such as quickel
+[00:05:19] and mega scans but everything that we
+[00:05:21] need will be available on Imes and right
+[00:05:24] now we have a sale 50% off and we only
+[00:05:28] do a 50% off once a year and that is
+[00:05:30] actually for Black Friday so you'll be
+[00:05:32] able to get almost 2,000 assets for
+[00:05:36] $75 which is actually insane you can't
+[00:05:39] really get better value for that we get
+[00:05:41] so many people telling us that we are
+[00:05:42] the best Library Online uh our quality
+[00:05:45] is incredible we've managed to get so
+[00:05:47] many people into Arvis and they now make
+[00:05:50] money through Arvis check out our
+[00:05:52] Discord there's many people who use Imes
+[00:05:55] um and they have so many clients and
+[00:05:57] they're posting all their projects it's
+[00:05:59] just amazing to see so I if you're
+[00:06:01] looking to get into arvz this is now the
+[00:06:04] time to do it um if you were to buy each
+[00:06:06] individual asset separately like any
+[00:06:08] other Marketplace for about $5 to $7
+[00:06:11] each this will cost you about $122,000
+[00:06:14] so you can get that for now for
+[00:06:16] $75 so I hope you can see the value in
+[00:06:19] this we try to release 30 new assets per
+[00:06:21] month so and we've done that for the
+[00:06:23] last 4 years so if you sign up now and
+[00:06:25] you stay subscribed by the end of the
+[00:06:27] year you'll have an additional 360
+[00:06:29] assets is that right an additional 360
+[00:06:34] assets by the end and every time we try
+[00:06:37] to release more and more and more stuff
+[00:06:39] so we releas recently released an
+[00:06:40] incredible floor generator which is one
+[00:06:42] of the first available for blender and
+[00:06:44] it's incredibly well received as well
+[00:06:46] it's just one of the best floor
+[00:06:47] generators available so happy with it we
+[00:06:50] were so happy when geometry nodes
+[00:06:51] allowed us to do this because this is
+[00:06:52] something which we wanted to do and we
+[00:06:54] didn't want to use it make another
+[00:06:56] add-on for it so this is now built into
+[00:06:58] blender which is incredible release we
+[00:07:00] release some fences we're releasing uh
+[00:07:02] decorative sets everything to help you
+[00:07:04] in your Aris projects uh is what we
+[00:07:06] strive to do to generally to make you
+[00:07:08] money so I think that $75 is probably
+[00:07:12] one of the best investments you'll make
+[00:07:13] all year okay so let's just jump
+[00:07:16] straight in okay so what we have here is
+[00:07:19] going to be the floor plan so we have
+[00:07:21] the the top floor the bottom floor we
+[00:07:23] have the front we have the right we have
+[00:07:26] the left and we have the rear so I going
+[00:07:30] to give you this file and it's going to
+[00:07:31] come with all the flaw um available just
+[00:07:33] like this I've already laid them out
+[00:07:35] when you import the file originally uh
+[00:07:37] it's probably going to be a DWG from the
+[00:07:40] customer and you'll need to convert that
+[00:07:42] there's tons of online converters which
+[00:07:44] will convert it to a dxf then you just
+[00:07:47] need to go to edit
+[00:07:49] preferences and enable a dxf and then
+[00:07:53] you can import the dxfs and usually when
+[00:07:55] they import they're just going to be all
+[00:07:56] flat just like this uh all laid out
+[00:08:00] um flat but what you can do is separate
+[00:08:02] each part uh join all the pieces
+[00:08:04] together and then lay them directly over
+[00:08:06] each other so let's say you have this
+[00:08:08] one over here and you want it to by this
+[00:08:10] corner to be directly overlaid over here
+[00:08:12] turn on snapping with shift Tab and make
+[00:08:15] sure you have active selected go into
+[00:08:17] edit mode select deselect then select
+[00:08:20] the one you want and then you can just
+[00:08:21] move that over directly so now you know
+[00:08:24] that it's going to be directly overlaid
+[00:08:25] over this
+[00:08:27] floor um but I already had that in place
+[00:08:29] so I'm going put that back cuz then once
+[00:08:31] that's in place you want to make sure
+[00:08:33] that it's also then on the correct plane
+[00:08:36] so that's what I've got here so I have
+[00:08:39] laid these all out ready for you um so
+[00:08:41] what we're going to do now is start
+[00:08:43] making the floors now with this is going
+[00:08:46] to be this is the actual PDF and this
+[00:08:48] has a bit more information which blender
+[00:08:50] can't show so these checkered lines show
+[00:08:53] that that is going to be the wall on top
+[00:08:56] and the the black lines are going to be
+[00:08:58] the floor that that we're working on and
+[00:09:00] there's a few bits of other information
+[00:09:01] which is going to be super helpful so
+[00:09:03] we're going to be flicking between the
+[00:09:04] two um to make sure that we've got all
+[00:09:06] the information that we need okay and
+[00:09:08] then the next part we're going to
+[00:09:09] discuss is I'm going to model this in
+[00:09:11] quite a particular way which I find to
+[00:09:13] work best it means it I find it a lot
+[00:09:15] easier to break it down in my head how
+[00:09:17] you're going to model all these
+[00:09:18] intricate bit bits and pieces cuz if you
+[00:09:21] think if you model this bit that goes up
+[00:09:23] then it goes left where would the window
+[00:09:26] go so I'm going to break this out into
+[00:09:28] four separate parts so what we have here
+[00:09:30] is the bottom floor as one part we have
+[00:09:33] this section which is going to be the
+[00:09:34] second part we have this floor which
+[00:09:36] going to be the third part and then the
+[00:09:38] top which is going to be the fourth part
+[00:09:40] so I'm going to lay out each part
+[00:09:42] separately and then we're going to find
+[00:09:44] a way to join them together and then
+[00:09:46] we're going to import the indoor areas
+[00:09:49] and work from there this workflow is a
+[00:09:52] little bit different to what other
+[00:09:54] people do but I really find it quite
+[00:09:56] intuitive once you get the hang of it
+[00:09:58] and I find it easier to to scale to
+[00:10:01] bigger and bigger bigger buildings if
+[00:10:03] you find you would prefer to model this
+[00:10:05] in another way then feel free you have
+[00:10:07] the floor plans so go ahead and just
+[00:10:09] make the floor plan how you prefer but I
+[00:10:12] do recommend giving my way a shot
+[00:10:15] because you might find you actually
+[00:10:16] quite like this right so the first thing
+[00:10:18] I'm going to do is hide the top one and
+[00:10:20] then we're going to work on the bottom
+[00:10:21] floor so the first thing you want to do
+[00:10:23] is go to edit preferences and make sure
+[00:10:25] you have extra objects enabled just take
+[00:10:27] them on and make sure you save
+[00:10:28] preferences
+[00:10:29] and then what I'm going to do is just go
+[00:10:31] into edit mode for this one shift s
+[00:10:33] cursor selected and then just do shift a
+[00:10:36] mesh add single vert add single vert
+[00:10:40] make sure you press one to make sure
+[00:10:41] that you have vertex mode selected and
+[00:10:44] then what we're going to do is just
+[00:10:45] press e and extrude so we get to this
+[00:10:47] point and there are multiple lines here
+[00:10:49] and we don't really know where the wall
+[00:10:51] is going to end so if I go over to here
+[00:10:53] we can try to look at this one to see if
+[00:10:55] it makes more sense and this is that
+[00:10:56] actual edge here and we can see that
+[00:10:58] this bit is actually a dotted line so
+[00:11:00] that's referring to the the the wall
+[00:11:02] above so we only need to care about this
+[00:11:05] gray line which goes across here goes
+[00:11:07] down into the window goes along this
+[00:11:09] window this window and then we get to
+[00:11:11] this door section which again goes up so
+[00:11:14] all this other information we can ignore
+[00:11:16] so what we're going to do is go across
+[00:11:17] here just press e just follow this along
+[00:11:20] and go to here this window I'm actually
+[00:11:23] going to ignore this whole thing because
+[00:11:25] we don't need this window here there's
+[00:11:27] also a mistake from the architect where
+[00:11:28] the thing are not quite aligned so when
+[00:11:30] you're when you're snapping it make sure
+[00:11:32] you snap to the right area but I didn't
+[00:11:34] like that window in general so I'm going
+[00:11:37] to just leave that out um and then what
+[00:11:40] I'm going to do for each for each window
+[00:11:43] and each door section I'm just adding a
+[00:11:45] Vertex so that we that will be useful
+[00:11:47] later actually need to add another one
+[00:11:49] here let's just drop one there okay and
+[00:11:54] one on the outside of the doors and then
+[00:11:56] I'm just going to go across to here and
+[00:11:58] one there's window here and then we get
+[00:12:00] to another section we don't really know
+[00:12:02] what's going on here so let's just check
+[00:12:04] the PDF okay so this is actually a
+[00:12:06] dotted line so that's referring to the
+[00:12:07] wall above and that goes all the way
+[00:12:09] across so we just need to care about
+[00:12:12] going across this window and down and
+[00:12:14] then out so let's do that let's just
+[00:12:16] snap to here now there's a tiny tiny
+[00:12:20] ledge here of
+[00:12:22] 05 M I'm just going to bring this up a
+[00:12:26] little bit further so it's a little bit
+[00:12:28] easier to see where the window should
+[00:12:30] start cuz I don't think that should be
+[00:12:32] there U I'm just going to extrude that
+[00:12:34] out add another Point here Point here
+[00:12:38] and again here this could easily get
+[00:12:40] snapped to the wrong part so just be
+[00:12:42] aware of that this is quite common with
+[00:12:44] Architects not always do the lines quite
+[00:12:46] align so just be sure that it's always
+[00:12:48] snapping to the right place okay now
+[00:12:51] what we have here is this will be
+[00:12:53] covered with wall
+[00:12:54] paneling um and I don't quite like this
+[00:12:57] area here the architect added it but I
+[00:13:00] don't quite like this section so I'm
+[00:13:01] just going to ignore it but so but I'm
+[00:13:03] just going to bring this out a little
+[00:13:05] bit further I do want there to be a
+[00:13:06] little inser cuz then the wall paneling
+[00:13:09] can go in here but I'm just going to go
+[00:13:10] straight to the window just ignore this
+[00:13:12] bit but you can add it in if you really
+[00:13:14] want to and there we go we have the
+[00:13:17] first floor so what I'm going to do is
+[00:13:20] go to the front view select everything
+[00:13:22] and just bring it down to the this part
+[00:13:25] which is probably going to be the bit
+[00:13:26] that goes underground a little bit press
+[00:13:28] e to extrude that on the Zed axis and
+[00:13:31] then that looks good and then I want to
+[00:13:34] extrude that up and if you look at the
+[00:13:37] top left corner it says 3 m and we can
+[00:13:39] check if that's correct over here and we
+[00:13:41] can see here that this is 3 m High here
+[00:13:46] and that is correct so that is going to
+[00:13:49] be the first section the next section is
+[00:13:50] going to be this part so what I'm going
+[00:13:53] to do is just duplicate that and then
+[00:13:56] separate it so this SE section because
+[00:13:59] this is going to be the bit that
+[00:14:00] overhangs that will be referring to the
+[00:14:03] actual dotted line sections here so what
+[00:14:05] we need to do is edit that section so
+[00:14:08] that it fits into this part so let's
+[00:14:10] start over here uh that was the first
+[00:14:12] bit which we saw let's just delete all
+[00:14:14] these vertices and we know that this
+[00:14:17] goes to here cuz this is now a dotted
+[00:14:19] line dotted line goes right along to the
+[00:14:22] end so let's just bring that up here and
+[00:14:24] then just bring this all the way across
+[00:14:25] to here let's delete all these ones
+[00:14:29] and there we go we now have that section
+[00:14:31] which goes across like that and we need
+[00:14:33] to fix this bit two which also goes just
+[00:14:35] straight across here so we don't need
+[00:14:36] any of these
+[00:14:39] vertices and then we could just bring
+[00:14:41] this across like this okay and then that
+[00:14:43] is basically done so what I'm going to
+[00:14:45] do now is actually just scale that s z0
+[00:14:48] to scale that in the Zed axis snap that
+[00:14:50] to the top and then we need to extrude
+[00:14:52] that on the Zed AIS by8 we can check
+[00:14:54] that here this says that that part is
+[00:14:57] specifically
+[00:14:59] 8 so that is that part done the next
+[00:15:02] part is going to be the second floor so
+[00:15:04] if we unhide and go to this part and
+[00:15:07] then we're going to go into local mode
+[00:15:09] and we can just do the same for this one
+[00:15:10] so let's just have a look at the the
+[00:15:13] plan and we have we need to follow this
+[00:15:16] gray bit that goes all the way along and
+[00:15:19] these parts this white part is going to
+[00:15:21] be referring to the bit that's just
+[00:15:23] below uh so we've already created this
+[00:15:25] part so we can ignore that but there
+[00:15:27] might need to be a bit of an inser later
+[00:15:30] if we're going to see it the same for
+[00:15:31] this part we can just ignore that for
+[00:15:33] now we just want to go right across here
+[00:15:35] inser just follow this whole part along
+[00:15:38] so let's add another
+[00:15:42] vertex put that here and then let go to
+[00:15:45] the windows just get the edge of the
+[00:15:47] windows this will make a bit more sense
+[00:15:49] later once I do that right so this is
+[00:15:52] the part which can be ignored cuz that's
+[00:15:54] this piece let's just go straight down
+[00:15:56] to the window and straight to this
+[00:15:58] window
+[00:16:00] and go to this Edge is that SN to the
+[00:16:03] right part yes and then we want to go
+[00:16:06] across here cuz this is this part and go
+[00:16:08] straight down by the windows so let's go
+[00:16:10] across
+[00:16:12] here straight across down to here and to
+[00:16:16] here and then we are oops then we are
+[00:16:20] done so we have this part done now let's
+[00:16:23] if we go out of here and we can go to
+[00:16:25] the front view and we can then see how
+[00:16:28] high this should be so let's just ezed
+[00:16:29] that and it says
+[00:16:32] 2.21 but I think that's actually me to
+[00:16:33] be just 2.2
+[00:16:36] 2.2 2
+[00:16:39] 2.2 M High I think there might be some
+[00:16:42] slight snapping issue there so let's
+[00:16:44] just do that and we can check that here
+[00:16:47] that says that this is going to
+[00:16:52] be 2.2 so that's going from this top
+[00:16:56] ledge to this top ledge which is 2.
+[00:16:59] two and then what we left with is just
+[00:17:01] the top part so let's duplicate that
+[00:17:03] again separate that grab that part and
+[00:17:07] then what we want to do is have a look
+[00:17:09] at at where this needs to go now the
+[00:17:12] only part that's going to overhang on
+[00:17:13] this section is going to be this top
+[00:17:16] part cuz this part
+[00:17:18] is because this part
+[00:17:20] is okay so now we have this top section
+[00:17:22] what we need to do is just check this
+[00:17:25] and we can see that the only cutout in
+[00:17:27] this top section is going to be here
+[00:17:28] here on the back wall it's going to be
+[00:17:30] totally flat totally flat and from here
+[00:17:33] it's totally flat except for this cutout
+[00:17:35] and this piece so everything here is
+[00:17:38] going to be fine except for up until
+[00:17:40] about here so I'm going to delete all of
+[00:17:43] these
+[00:17:44] vertices and then work from here so if I
+[00:17:47] now extrude this out and extrude and
+[00:17:50] then connect these two we then have that
+[00:17:52] section so let's again e z and8 cuz this
+[00:17:57] one is also
+[00:17:59] 8 high and then we can just press F and
+[00:18:02] then we have that face that's filled in
+[00:18:05] actually I'm not going to fill that in
+[00:18:06] just now so we can see inside it while
+[00:18:07] we work on the next sections so you may
+[00:18:10] be thinking that these are not connected
+[00:18:12] and they are not and how can we unwrap
+[00:18:15] this and we don't actually need to
+[00:18:17] connect them if we don't want to we can
+[00:18:19] join them but we don't necessarily need
+[00:18:20] to connect them so the vertices are
+[00:18:23] perfectly overlapping each other which
+[00:18:25] means that even if we had a bevel or
+[00:18:27] anything like like
+[00:18:29] this let's just um do a shift n to make
+[00:18:32] sure that the normals facing the right
+[00:18:34] way we can add any bevel and it will
+[00:18:36] always work perfectly and you won't be
+[00:18:38] able to see that these bits are not
+[00:18:39] connected but you might be thinking that
+[00:18:41] how do you unwrap something like this
+[00:18:43] then well I've done a lot of aravis in
+[00:18:45] 3D Studio Max and in 3D Studio Max which
+[00:18:48] is kind of the industry standard for
+[00:18:49] aravis well maybe not anymore they have
+[00:18:52] a thing called UV box unwrap and that
+[00:18:54] means that you can project a box onto
+[00:18:56] any object in and it will wrap perfectly
+[00:18:59] which is obviously great for Arc viz so
+[00:19:03] I've created another I've created a
+[00:19:05] material here which has a box unwrap
+[00:19:07] which I'll go into a little bit more
+[00:19:08] detail later but we basically have an
+[00:19:10] image texture set to box and then we
+[00:19:12] have it generated so if I go to render
+[00:19:14] preview we can see that it aligns
+[00:19:16] perfectly so if I move this out of the
+[00:19:18] way it's just trying to create a box
+[00:19:19] around the whole object but because
+[00:19:21] these vertices are are perfectly aligned
+[00:19:24] you'll never be able to see that the UVS
+[00:19:26] are not correct so the texture will flow
+[00:19:28] perfectly over the object and you'll
+[00:19:30] never know that these pieces are not
+[00:19:31] connected so for now I'm just going to
+[00:19:33] leave them disconnected I'm not going to
+[00:19:35] join them together because it's not
+[00:19:36] necessary we will also create lots of
+[00:19:38] Eng gons during during this method but
+[00:19:40] this won't be used any in any game
+[00:19:41] engines and in general the object won't
+[00:19:43] be twisted or turned so end gon are not
+[00:19:46] very bad end gon are actually not bad at
+[00:19:49] all in certain use cases hard surface
+[00:19:51] modelers for example they often have Eng
+[00:19:54] gon but it's just a common common
+[00:19:56] misconception that you always need to
+[00:19:57] have quads but that's just not true so
+[00:20:00] we'll be using Eng gon for this project
+[00:20:03] okay so let's move on let's work on the
+[00:20:05] next sections so the next section I'm
+[00:20:07] going to work on is going to be filling
+[00:20:09] in these spaces here so this is going to
+[00:20:12] be the floor this is going to be the
+[00:20:14] ceiling and this is also going to be a
+[00:20:15] ceiling and there's going to be one over
+[00:20:17] here as well so to do that I'm going to
+[00:20:18] work with these Center parts and and to
+[00:20:22] do that what I'm going to do is Select
+[00:20:24] select uh let's go into let's actually
+[00:20:27] just separate these out
+[00:20:29] okay I'm going to select this vertex
+[00:20:31] press e and extrude and then just follow
+[00:20:33] this Edge
+[00:20:34] along it's be hard to see what's going
+[00:20:36] on
+[00:20:38] here okay then I'm going to select all
+[00:20:41] of these edges here oops and deselect
+[00:20:44] these
+[00:20:45] ones and then press F now we have a
+[00:20:47] floor so I'm going to do the same thing
+[00:20:49] here let's
+[00:20:51] just extrude this along
+[00:20:57] here
+[00:21:05] and this will all make sense a little
+[00:21:06] bit later once and it will all just
+[00:21:08] somehow magically all work together so
+[00:21:11] let's just select again select these
+[00:21:13] edges sometimes Edge select just doesn't
+[00:21:17] [Music]
+[00:21:18] work okay there we go and then just
+[00:21:20] deselect these and select this one as
+[00:21:27] well
+[00:21:28] [Music]
+[00:21:29] and fill that in so now we have a
+[00:21:31] ceiling we have a floor and let's do the
+[00:21:33] same thing for over here let's just
+[00:21:35] select these
+[00:21:37] ones F and then do the same thing for
+[00:21:41] this one so I'm just going
+[00:21:43] to um extrude this
+[00:21:51] [Music]
+[00:21:57] along
+[00:22:00] [Music]
+[00:22:02] and fill that in okay there we go I'm
+[00:22:05] just going to do merge by distance just
+[00:22:06] in case I missed any and there we go so
+[00:22:09] actually we can just fill this in while
+[00:22:10] we're here and then we have everything
+[00:22:15] done but I will delete this floor cuz I
+[00:22:17] will want to see inside I
+[00:22:21] think okay great so now we need to work
+[00:22:23] on the interiors and then cut out the
+[00:22:24] windows right then so to make the
+[00:22:26] interior floor I'm just going to select
+[00:22:28] this piece and going to local View and
+[00:22:30] then what I can do is I'm not sure what
+[00:22:32] this media pause play is saying uh so
+[00:22:35] what I'm going to do is actually just
+[00:22:37] add another vertex mesh add vertex go
+[00:22:40] press one and just snap that to here
+[00:22:42] then I'm going to follow the whole
+[00:22:43] interior let's just go to the edge of
+[00:22:46] these doors like this and press F and
+[00:22:49] then just duplicate this piece and then
+[00:22:51] just go around as well we're going to go
+[00:22:53] around all the windows and doors again
+[00:22:55] just snap into the edge of these windows
+[00:22:57] and then to the edges here make sure we
+[00:22:59] leaving a Vertex at the edge of each
+[00:23:02] window and at the edge of each
+[00:23:06] door
+[00:23:07] okay and go all the way
+[00:23:12] around like
+[00:23:16] so okay there's some some double points
+[00:23:19] here again so let's just actually we
+[00:23:21] need to bring that into this
+[00:23:23] one just be careful with the snapping
+[00:23:25] I'm going to ignore this window cuz I
+[00:23:27] don't want to have the window in the
+[00:23:28] final piece uh okay that was a creative
+[00:23:31] decision by the architect which I
+[00:23:35] thought looked nice but then once I
+[00:23:36] finished the actual render you can see
+[00:23:37] straight through the house which I
+[00:23:39] didn't quite like so anyway let's let's
+[00:23:41] keep doing these
+[00:23:44] [Music]
+[00:23:52] rooms okay and then the final
+[00:23:56] one
+[00:23:58] [Music]
+[00:24:02] oh and one more room so let's just uh
+[00:24:04] duplicate that and bring over
+[00:24:09] here
+[00:24:12] [Music]
+[00:24:15] okay there we go so now we need to
+[00:24:18] figure out how high this room is so if
+[00:24:21] we check out this floor plan what we can
+[00:24:23] see here is that the interior is going
+[00:24:26] to be
+[00:24:28] so I believe it's to this line here so I
+[00:24:30] think that's to uh
+[00:24:33] 3.05 M so that'll go from the base floor
+[00:24:36] to this dotted line here which I believe
+[00:24:38] is the ceiling so I'm going to do e z
+[00:24:41] 3.05 M and then we have the interior
+[00:24:47] wall okay now what I'm going to do is
+[00:24:49] add the doors and the windows and then
+[00:24:51] we can merge that into the exterior
+[00:24:53] section okay so let's add a loop cut
+[00:24:55] here we don't actually have a section
+[00:24:57] with these floor plans and a section is
+[00:24:59] where it cuts through straight through
+[00:25:01] the building so you can see where all
+[00:25:02] the doors and windows how high they
+[00:25:04] should be and it's very helpful but we
+[00:25:06] haven't been supplied that by the
+[00:25:07] architect so I'm just going to guess but
+[00:25:11] we won't see the interior anyway so it's
+[00:25:12] not doesn't matter so much as long as it
+[00:25:14] looks about right but that is
+[00:25:16] information that you should ask your
+[00:25:18] architect that is information you should
+[00:25:20] ask your architect if uh if you are
+[00:25:22] missing that information so what I'm
+[00:25:23] doing here is selecting both two doors
+[00:25:25] and then I'm going to do bridge face and
+[00:25:27] then we have the door we're going to do
+[00:25:28] the same for all of the
+[00:25:30] [Music]
+[00:25:36] doors okay there we go and now now what
+[00:25:39] I'm going to do is cut out the
+[00:25:41] windows so let's go top view actually
+[00:25:45] let's uh go bring back this floor plan
+[00:25:46] so we can see what's going
+[00:25:54] on okay so what we have here is a window
+[00:25:58] and we should probably find out how high
+[00:26:00] the window is so if I go to the
+[00:26:03] elevation we can see that this window
+[00:26:06] which is this one sorry I already I've
+[00:26:07] already looked at this plans quite a lot
+[00:26:08] so I know which Windows which but this
+[00:26:10] is this side of the building and it's
+[00:26:11] this one and it starts at 0.5 M off the
+[00:26:15] off the ground so let's just add a loop
+[00:26:17] here actually to keep this clean I'm
+[00:26:20] just going to add a cut across here cuz
+[00:26:22] like I said we're going to going to have
+[00:26:23] Eng gons do s z0 gz and then gz
+[00:26:28] .5 right and then this part is going to
+[00:26:30] be 2.45 M tall so let's use this Loop gz
+[00:26:36] 2.45 and then we have that to be honest
+[00:26:38] we could have done the same for the
+[00:26:39] doors with the cuts but never mind we
+[00:26:41] got that
+[00:26:44] oops so let's select this window and
+[00:26:47] press e to extrude it this long all
+[00:26:51] right now let's do the same for these
+[00:26:54] windows let's extrude these out
+[00:26:58] I'm actually going to bring in this one
+[00:27:00] as
+[00:27:04] well so that I can see when it's
+[00:27:07] overlapping cuz that's quite important
+[00:27:09] just going to hide just going to select
+[00:27:10] these right so now we have the interior
+[00:27:14] section we have the exterior section and
+[00:27:15] the floor plan but what I what I need to
+[00:27:17] happen is that it needs to overlap like
+[00:27:19] this because that will help us a little
+[00:27:21] bit later with making the cuts so let's
+[00:27:23] like this one and just check that we
+[00:27:25] this is going to be overlapping like
+[00:27:27] that
+[00:27:28] right this one is going to be this
+[00:27:31] section and that needs to extrude to
+[00:27:33] here is that right that is right and
+[00:27:36] then this
+[00:27:37] one needs to also extrude to here that
+[00:27:40] should also be overlapping perfect now I
+[00:27:43] know there's a window here as well but
+[00:27:45] this window is a little bit different
+[00:27:46] and that is this one which is 1.35 M off
+[00:27:48] the
+[00:27:49] ground
+[00:27:51] so I I actually forgot to do the loop
+[00:27:54] Cuts here so let's add a couple loops
+[00:27:56] and
+[00:28:03] okay and then let's just do a quick cut
+[00:28:06] across
+[00:28:08] here s s z0 oopsie s z0 and then we want
+[00:28:14] that to be
+[00:28:15] 1.35 gz
+[00:28:18] 1.35 g z and that needs to be
+[00:28:22] 1.65 G said
+[00:28:25] 1.65 okay
+[00:28:28] and then I need to extrude that out and
+[00:28:30] I'm just going to extrude that to here
+[00:28:32] right then that's looking very beautiful
+[00:28:35] and glitchy so that's just what we want
+[00:28:37] now we have the front door which is this
+[00:28:40] one so that will also extrude to here
+[00:28:42] and then we have this side window which
+[00:28:45] actually I need another loop cut let's
+[00:28:49] just move this one up this will actually
+[00:28:51] be also to the height of here so let's
+[00:28:54] just do that and then we can
+[00:28:59] actually need another loop here because
+[00:29:00] the end of the window actually stops
+[00:29:03] here so I forgot to add a loop let's
+[00:29:04] just do the loop here then we can
+[00:29:06] extrude this one out there we go and
+[00:29:09] then we can do the same for this one
+[00:29:11] needs to be extruded out and that is
+[00:29:13] also nice and
+[00:29:15] glitchy okay great so now we have the
+[00:29:18] windows so we can just delete
+[00:29:21] these actually let's keep these let's
+[00:29:23] keep these selected for now and then we
+[00:29:25] go into the exterior and let's delete
+[00:29:27] them together so we need to actually
+[00:29:29] move this one
+[00:29:31] up because then we can work on each face
+[00:29:33] together then we know what's going on
+[00:29:35] this actually this is actually a missing
+[00:29:37] piece so let's just e
+[00:29:39] z cuz this is a very specific window
+[00:29:41] let's just bring that up like that
+[00:29:44] okay okay and then let's select them
+[00:29:47] both again then let's select these
+[00:29:50] faces okay there's another window
+[00:29:52] hole so I was going to do this with Bine
+[00:29:55] and it should work but blenders for some
+[00:29:58] reason I always struggle with it just
+[00:30:00] never seems to work how I want it
+[00:30:02] to okay so that's that
+[00:30:07] [Music]
+[00:30:08] one all
+[00:30:10] right oh this one actually needs to
+[00:30:13] have this actually should stop here as
+[00:30:16] well so let's just delete that face like
+[00:30:17] that there we go and we got some we got
+[00:30:20] some funky faes going on here but it
+[00:30:22] doesn't matter because we won't see it
+[00:30:23] and Eng gons and all this stuff doesn't
+[00:30:25] matter and
+[00:30:28] this is going to be this part let's just
+[00:30:30] bring this
+[00:30:33] [Music]
+[00:30:47] up and if you don't like these edges you
+[00:30:49] can actually just select everything and
+[00:30:51] press X and click limited dissolve then
+[00:30:53] it will remove all these unnecessary
+[00:30:55] faces that look quite ugly but I'm just
+[00:30:57] going to leave them in for now because
+[00:30:58] we might need some of these Loops later
+[00:30:59] to make it a bit easier to cut out some
+[00:31:01] windows so that's looking great you
+[00:31:04] might think this looks like very strange
+[00:31:06] and wrong um but it's actually right
+[00:31:08] because if we come out and then just
+[00:31:10] press this we can see that because we've
+[00:31:13] already added this top level it fits
+[00:31:15] perfectly to here and then we go then it
+[00:31:18] goes up to make these to make these
+[00:31:21] inside sections so we're actually going
+[00:31:23] to fill in these top bits and then we
+[00:31:25] can see if there's any bits we need to
+[00:31:26] fix so let's just uh go into this mode
+[00:31:30] just select all these top faces and so
+[00:31:33] this should be 5 cm higher than the rest
+[00:31:36] okay so that's good and we can see that
+[00:31:39] yeah this this wall maybe needs to come
+[00:31:41] up just a little bit like this to make
+[00:31:43] the edge of this window and this one
+[00:31:48] too okay so that looks good we now have
+[00:31:51] Windows on every side and that's looking
+[00:31:55] great I'm just going to add the floor
+[00:31:56] now
+[00:31:59] and this is quite a fun to do it's quite
+[00:32:03] satisfying there we go we have
+[00:32:05] floor right and we can actually walk
+[00:32:07] around the house if we want to so if we
+[00:32:08] do press shift F or I think I've
+[00:32:10] assigned that myself uh view navigation
+[00:32:13] walk navigation you can press shift F
+[00:32:16] and press Tab and you can actually walk
+[00:32:17] around so we're going to each room see
+[00:32:20] how things look very lovely very lovely
+[00:32:22] and then go around to oops fell out the
+[00:32:24] room okay so that's fine now I'm going
+[00:32:27] work on the flooor
+[00:32:29] [Music]
+[00:32:32] above okay so it's the same process so
+[00:32:35] what I'm going to do here is just add a
+[00:32:37] mesh oops a add mesh add single V and
+[00:32:42] just going to snap that to here and then
+[00:32:44] I'm just going to do the same thing go
+[00:32:46] to each window go around each room go to
+[00:32:49] the edge of each
+[00:32:51] door
+[00:32:54] and go like this so this I imagine
+[00:32:57] should have been a window but it's
+[00:32:58] actually just going to be these
+[00:33:00] panelings here uh so there's only one
+[00:33:02] small window in this whole bedroom which
+[00:33:05] might be a bit sad but never mind so
+[00:33:07] let's just uh do this
+[00:33:10] [Music]
+[00:33:15] oh okie dokie oh that's uh funny there's
+[00:33:19] a something to snap to here okay and I'm
+[00:33:23] going to go down to this one this one
+[00:33:26] and and connect right now I just need to
+[00:33:30] do the same thing for the next few rooms
+[00:33:33] extrude extrude extrude extrude
+[00:33:37] extrude and this is going to be the
+[00:33:40] start of this door which is going to be
+[00:33:41] quite small Edge probably don't even
+[00:33:44] need that cuz actually I'm just going to
+[00:33:46] go to here because this is this whole
+[00:33:48] section is going to be filled in by the
+[00:33:52] window okay and these stairs I'm going
+[00:33:55] to ignore as well cuz I'm not going to
+[00:33:57] add the stairs in this one we're not
+[00:33:58] going to see the inside and I don't
+[00:34:00] really have time to go over that in this
+[00:34:01] tutorial so let's just leave that blank
+[00:34:03] if you wanted to add it then feel free
+[00:34:06] and probably actually can do a tutorial
+[00:34:08] for that let's just go around round
+[00:34:11] [Music]
+[00:34:12] round
+[00:34:15] okay oh that needs to go
+[00:34:18] there and then there is this inside
+[00:34:20] section which I think is meant to be
+[00:34:24] where some light will come in from the
+[00:34:26] roof above so imagine the top part of
+[00:34:27] the roof will have a hole and then
+[00:34:30] that's when this window will be able to
+[00:34:32] look out to that hole we won't see that
+[00:34:34] in any of the renders so I'm just going
+[00:34:35] to leave that
+[00:34:38] [Music]
+[00:34:43] out so this is going to be a step
+[00:34:45] actually um but I'm just going to uh
+[00:34:48] just make sure I leave a Vertex there so
+[00:34:49] there's something to use if we need to
+[00:34:52] but I'm just going to go around and I
+[00:34:53] probably won't add the
+[00:34:55] step okay
+[00:35:00] again we don't have the section that
+[00:35:01] cuts
+[00:35:02] through the plans so we can't see how
+[00:35:05] big the step is I don't think there's
+[00:35:06] any
+[00:35:07] information uh but we'll have a look in
+[00:35:09] a
+[00:35:11] second okay we have all the walls
+[00:35:14] created so let's find out how high this
+[00:35:17] should be so if I actually select if I
+[00:35:20] actually if I go to here let's have a
+[00:35:22] look so I believe so the architect has
+[00:35:26] told me that these lines refer to the
+[00:35:28] top of the floor the top of the ground
+[00:35:30] floor and the bottom of the top floor so
+[00:35:34] this is where the flooring is for this
+[00:35:35] floor but the problem is is that this is
+[00:35:37] the
+[00:35:38] balcony so oh iag so I imagine that the
+[00:35:40] balcony will be inset down
+[00:35:45] here yeah so the balcony will be like
+[00:35:47] will start about here and then go up to
+[00:35:50] the edge of the balcony which might
+[00:35:52] which will be this section so this step
+[00:35:55] might be like 15 CM then this might then
+[00:35:59] this might be another 15 cm so that'll
+[00:36:01] be 30 in total but
+[00:36:05] this I think I'm just going to I think
+[00:36:07] I'm just going to move this down to like
+[00:36:10] this level and then just make this
+[00:36:11] completely flat there'll be about there
+[00:36:13] will be a railing anyway but that is a
+[00:36:16] question to ask the architect and you'll
+[00:36:18] have a section that goes through usually
+[00:36:20] so you better check that but just for
+[00:36:22] this tutorial I'm just going to go just
+[00:36:24] going to go from about here so if I
+[00:36:27] select what I've just
+[00:36:28] created which will be this uh which will
+[00:36:34] be this section I'm going to go to the
+[00:36:36] front
+[00:36:37] view and I'm just going to bring that
+[00:36:39] down gz minus
+[00:36:43] .15 minus so that's 15 cm down but then
+[00:36:48] I can see that there is
+[00:36:50] actually this this floor is actually 2.8
+[00:36:54] M tall until it hits the ceiling so if
+[00:36:56] we do e EZ
+[00:36:59] 2.8 we can put that
+[00:37:02] here and then I think that should be
+[00:37:04] fine and then that will be then there is
+[00:37:06] actually a step here which will be which
+[00:37:09] we can add if we need to but I think
+[00:37:11] that but I think that's fine so that is
+[00:37:13] going to be the
+[00:37:15] interior I've actually forgot to do this
+[00:37:18] wall this ceiling so let's just go into
+[00:37:20] here and just extrude these
+[00:37:25] out
+[00:37:28] [Music]
+[00:37:32] fill that in okay so now we have
+[00:37:35] uh this interior wall so let's grab this
+[00:37:38] one and the outside wall and then we can
+[00:37:40] just try to add the doors and then add
+[00:37:42] the windows and then cut them out just
+[00:37:43] like we did in the bottom one oh I need
+[00:37:48] should probably should probably grab the
+[00:37:50] floor
+[00:37:51] [Music]
+[00:37:55] plan
+[00:37:56] [Music]
+[00:38:02] okay so like
+[00:38:04] before the floor the the doors are
+[00:38:07] probably going to be about 2 m up so
+[00:38:09] let's do gz2 and then we can then do the
+[00:38:13] same for actually do the same for all of
+[00:38:16] [Music]
+[00:38:20] them let's just do uh sz0 to make sure
+[00:38:23] they're on the same level and then and
+[00:38:25] then we can do the same thing
+[00:38:27] gz2 and then we can merge these Bridge
+[00:38:30] faces and we can do shift R to copy the
+[00:38:42] action okay so we have all the doors
+[00:38:44] done so now what we want to do is the
+[00:38:46] window
+[00:38:47] holes so let's go top view and let's
+[00:38:51] have a look here so my understanding is
+[00:38:54] that these windows will be on on the
+[00:38:56] exact top
+[00:38:59] level
+[00:39:00] of so where we where we've done that cut
+[00:39:03] where this section is8 M tall the
+[00:39:06] windows will stop just here so I believe
+[00:39:09] that is the same case here yes so all
+[00:39:11] these windows on the top level will stop
+[00:39:13] just at the top level here so I'm going
+[00:39:16] to add some Loop cuts to all of
+[00:39:21] these we probably can just do these sing
+[00:39:23] Single Cuts like I did before but um I
+[00:39:26] found this might be a little bit quicker
+[00:39:27] just for this tutorial let's bring it
+[00:39:29] down so it's exactly in level with this
+[00:39:31] and then we can start do some cuts for
+[00:39:32] the
+[00:39:33] [Music]
+[00:39:37] windows I also need to probably do the
+[00:39:41] lower levels but
+[00:39:42] [Music]
+[00:39:45] we which we can do here so that will
+[00:39:48] also start right at the bottom so we can
+[00:39:51] just snap that to the bottom
+[00:39:53] here right so let's just do some
+[00:39:55] Extrusion extruding and just do these
+[00:39:58] for these ones and we'll cut those out
+[00:40:00] in a second let's do this
+[00:40:05] one these windows
+[00:40:07] here sorry I have already done this a
+[00:40:10] couple of times so I do know where all
+[00:40:11] the windows are but you just want to you
+[00:40:12] just want to double check against it
+[00:40:14] against the floor plans to make sure
+[00:40:15] that you are doing the right bits okay
+[00:40:17] now we have the windows so I'm going to
+[00:40:19] select this one I believe that is the
+[00:40:23] window and I want to just uh
+[00:40:29] extrude that
+[00:40:31] out okay and the same for this one as
+[00:40:35] well oh I need to do actually add a loop
+[00:40:38] cut
+[00:40:40] here to make sure that this is going to
+[00:40:42] be extruding out there we go and there's
+[00:40:45] not any Windows here so now we can start
+[00:40:46] doing some cutting so let's select both
+[00:40:49] of them at the same time delete the face
+[00:40:52] delete these two
+[00:40:53] faces and same here
+[00:40:57] and we can do the same
+[00:41:03] here oky dokie and a couple
+[00:41:09] more we go there is actually a window
+[00:41:11] here but you won't even see that one
+[00:41:13] that was right in the back of the
+[00:41:14] building so I'm just going to leave that
+[00:41:16] to oh I actually did cut it never mind
+[00:41:18] so let's uh let's just see how this is
+[00:41:20] looking and we have all these outdoor
+[00:41:22] sections so let's just see if that all
+[00:41:24] aligns nicely which it should do there
+[00:41:26] we go so we have this section so this
+[00:41:29] room goes up cuz it actually the room
+[00:41:33] stops a little bit higher actually
+[00:41:35] because that one is
+[00:41:36] 2.8 and I actually made this a little
+[00:41:38] bit higher than it should be because I
+[00:41:40] actually went down by
+[00:41:43] 1.5 I went down by 0.15 instead of this
+[00:41:46] much so that's actually made that a bit
+[00:41:48] taller but that doesn't matter let's
+[00:41:50] just keep that as it is um okay so now
+[00:41:52] I'm just going to quickly fill in these
+[00:41:54] top roof sections
+[00:42:01] and also give it a
+[00:42:09] floor okay and as this
+[00:42:13] is okay there's a little bit of Gap here
+[00:42:15] so let's
+[00:42:17] just I just found that there's these
+[00:42:19] vertices are not actually aligned so
+[00:42:21] let's just scale these on the Zero Z
+[00:42:23] exis and then snap
+[00:42:24] those there
+[00:42:28] okay great so this is now looking pretty
+[00:42:30] good we have the interior for all the
+[00:42:32] walls and and all the windows are now
+[00:42:34] cut out so now what I'm going to do is
+[00:42:36] actually if I join everything together I
+[00:42:38] can then add a bevel to everything so
+[00:42:40] let's just make these one object and
+[00:42:43] then turn on the bevel now we might not
+[00:42:45] see anything cuz there are might be some
+[00:42:46] bits which blender is going to be
+[00:42:49] creating the Eng gon with a very strange
+[00:42:50] triangle so that's pretty easy to fix we
+[00:42:52] can just go to a turn off clamp overlap
+[00:42:55] and we're going to turn it right down
+[00:42:56] anyway so 01 for
+[00:42:59] example or
+[00:43:02] 01 and that's looking good if you did
+[00:43:05] want to smooth The Edge you can do Shad
+[00:43:06] shade Auto smooth and then you can just
+[00:43:08] make sure good shading and turn on hard
+[00:43:10] and
+[00:43:12] normals right now that's looking great
+[00:43:15] so there might be some very small
+[00:43:16] sections which might have some uh
+[00:43:19] actually we might need to check the face
+[00:43:21] orientation okay so let's just select
+[00:43:23] everything do shift n and that's
+[00:43:26] actually these ones need to be the other
+[00:43:28] way around cuz they are Interiors so
+[00:43:30] let's just do alt n flip and there we go
+[00:43:34] so this is now looking great so the
+[00:43:36] artifacts from the bevel are now fixed
+[00:43:38] there might be some very small errors
+[00:43:40] where we're doing a clamp overlap but in
+[00:43:43] general that looks great and like I said
+[00:43:45] we can do render preview with this
+[00:43:46] material and it's all just working great
+[00:43:49] we're not having any problems with uh
+[00:43:51] any weird unwrapping we've not even
+[00:43:53] unwrapped the whole object and yet it's
+[00:43:55] working perfectly
+[00:43:58] fine right so now we need to work on the
+[00:44:02] Windows ah there is one piece which we
+[00:44:05] need to actually do first and that is
+[00:44:06] going to be adding this floor so what
+[00:44:09] I'm going to do is going to add a new
+[00:44:15] [Music]
+[00:44:20] vert and then I'm going to work my way
+[00:44:22] around
+[00:44:25] here
+[00:44:32] [Music]
+[00:44:40] [Music]
+[00:44:54] is
+[00:44:56] [Music]
+[00:45:00] okay then then for this next piece which
+[00:45:02] is going to be like uh this whole
+[00:45:04] section
+[00:45:06] which okay I just realized that this
+[00:45:08] whole piece is going to be all connected
+[00:45:09] so let's just do
+[00:45:12] this
+[00:45:14] and I
+[00:45:24] imagine okay and then let's add a cutout
+[00:45:27] for the
+[00:45:29] pool so I imagine this will be the
+[00:45:31] cutout actual part and then the outer
+[00:45:33] bit is going to be the
+[00:45:34] frame okay and let's select
+[00:45:38] everything uh let's
+[00:45:41] actually let's just
+[00:45:46] uh I'm just going to extrude this Center
+[00:45:48] piece out I think there is actually
+[00:45:50] there is actually I think there is
+[00:45:51] actually a way to make that already cut
+[00:45:54] out correctly but I'm just going to type
+[00:45:56] in boen intersect that there we
+[00:46:00] go okay so now let's add in the windows
+[00:46:02] so what I'm going to do is I'm going to
+[00:46:04] use ones from imesh you can use any
+[00:46:06] Windows you like they also don't need to
+[00:46:07] be as complicated cuz they going be
+[00:46:09] quite far away from the wind quite far
+[00:46:11] away from the camera anyway but for the
+[00:46:15] ease for ease I'm just going to use
+[00:46:16] pre-made ones so I'm going to go to
+[00:46:19] architectural and I'm going to go
+[00:46:21] to uh
+[00:46:24] windows
+[00:46:25] [Music]
+[00:46:31] shoot and I believe that these these
+[00:46:34] windows are actually two pieces so one
+[00:46:35] piece two piece select select this one
+[00:46:38] and then add that
+[00:46:41] in
+[00:46:43] now these are going to be too small so
+[00:46:46] let's just make these
+[00:46:48] bigger select all these top vertices and
+[00:46:51] just drag this up to the
+[00:46:54] top
+[00:46:56] just so just so it overlaps a little bit
+[00:46:59] okay and then let's rotate
+[00:47:02] them and they're also going to be
+[00:47:04] slightly too thick so let's just figure
+[00:47:06] out where these can go so let's put
+[00:47:08] these on this so there's a little lip
+[00:47:11] here which I imagine be the start of the
+[00:47:12] room let's put that there bring this
+[00:47:16] over a little bit okay and then we can
+[00:47:19] extrude this
+[00:47:23] out so if you look on the bottom of this
+[00:47:26] window there are actually some Bol uh
+[00:47:28] some Wheels some Runners which if you
+[00:47:32] really want to spend the time to add
+[00:47:34] them all back in you can but I'm not
+[00:47:36] going to bother let's just bring this
+[00:47:39] over so these windows need to be um
+[00:47:43] exactly the same widths so what I'm
+[00:47:45] going to do
+[00:47:50] [Music]
+[00:47:51] is just bring this one over to this one
+[00:47:57] something like here then I'm going to
+[00:47:59] select both of them and then what I'm
+[00:48:00] going to do is go over to here and just
+[00:48:02] see where let's just hide this
+[00:48:06] one and then if I go to where this is
+[00:48:09] here that should be halfway this one I'm
+[00:48:12] just bring over a little bit
+[00:48:15] more all right let's unhide that then I
+[00:48:19] can move this window open to open it a
+[00:48:20] little bit whichever one you want maybe
+[00:48:22] this
+[00:48:24] one okay then let's copy
+[00:48:30] this and move that to this
+[00:48:34] [Music]
+[00:48:36] window so I think these windows in
+[00:48:38] general are too thick cuz they're
+[00:48:40] overlapping here so let's just select
+[00:48:42] let's just select these windows here and
+[00:48:44] I'm going to go select do shift right
+[00:48:46] click to bring the cursor here then I'm
+[00:48:48] going to scale them in the Y AIS so that
+[00:48:53] they don't completely overlap this bit
+[00:48:56] all
+[00:48:58] right let's do the same for this
+[00:49:03] one now the customer should actually
+[00:49:05] send you which Windows they actually
+[00:49:07] want and then it should be a lot more
+[00:49:09] precise but we won't really see it from
+[00:49:11] this distance so it doesn't really
+[00:49:13] matter let's bring this over here let's
+[00:49:15] bring this frame in all these wheel
+[00:49:18] Runner things are going to be left
+[00:49:20] behind but never
+[00:49:21] [Music]
+[00:49:23] mind you could probably remove them
+[00:49:25] actually uh let's just put that
+[00:49:29] here let's just delete
+[00:49:37] these okay and then I want to do select
+[00:49:40] these windows and do the same again
+[00:49:42] let's bring this over to let's see if we
+[00:49:44] can see where it should be like here and
+[00:49:48] then hide this and bring this one
+[00:49:50] over again you can open one of these
+[00:49:52] windows if you want to let's just bring
+[00:49:54] this like here then we need some the
+[00:49:56] same windows for the ones above so let's
+[00:49:58] select this one and shift
+[00:50:03] [Music]
+[00:50:09] d okay let's bring these
+[00:50:12] [Music]
+[00:50:24] over
+[00:50:27] [Music]
+[00:50:54] oh
+[00:51:03] [Music]
+[00:51:19] [Music]
+[00:51:24] oh
+[00:51:27] [Music]
+[00:51:45] [Music]
+[00:51:47] okay what we what we also have are some
+[00:51:49] single single windows so what we can do
+[00:51:51] is duplicate this this window and just
+[00:51:53] add a single window if you wanted to or
+[00:51:55] or you can just add uh one of these
+[00:51:57] windows here CU there's one up here
+[00:51:59] which is actually having a door as well
+[00:52:01] which swings open so that's the exact
+[00:52:02] same thing we have here so I'm going to
+[00:52:04] add that in here and then see how that
+[00:52:07] goes so let's drop this
+[00:52:09] in okay this is again going to be on a
+[00:52:11] little step let's just bring this up to
+[00:52:13] like
+[00:52:14] here R zus 90 and it's the wrong way cuz
+[00:52:19] the door should be on the other
+[00:52:22] side do doors usually open in Woods when
+[00:52:26] they outside I don't know let's just
+[00:52:28] bring this across uh actually that's
+[00:52:31] object
+[00:52:33] mirror object mirror and Y and then the
+[00:52:37] door will be going in the right place
+[00:52:38] but this door opens inwards and this
+[00:52:40] would actually be a detail which a
+[00:52:42] customer would like to be correct um so
+[00:52:45] just be sure that you ask which way they
+[00:52:47] go but it doesn't matter here let's just
+[00:52:49] bring this
+[00:52:51] across and bring this one up and then
+[00:52:54] let's make sure that the door is in the
+[00:52:56] right place so this is the door and this
+[00:53:00] would swing open like that but this is
+[00:53:01] the wrong way so it'll open this way if
+[00:53:03] you really wanted to you can flip it
+[00:53:04] around the other way uh but I I'm not
+[00:53:07] going to do that for
+[00:53:09] now because they don't have time right
+[00:53:13] then let's bring this here okay now what
+[00:53:16] I have is uh some single Windows like I
+[00:53:19] mentioned earlier so I'm just going to
+[00:53:20] duplicate this piece and I'm going to
+[00:53:21] use this
+[00:53:23] piece and then I'm going to add
+[00:53:28] mirror and I'm going to uh just BCT that
+[00:53:32] on the
+[00:53:33] x-axis flip it and then bring that over
+[00:53:37] like this then we have a single window
+[00:53:41] so I'm going to apply that across like
+[00:53:44] this and then I'm just going to fix
+[00:53:46] these
+[00:53:49] bits okay I'm going to Shifty that
+[00:53:54] across
+[00:53:56] I think that each window should
+[00:53:58] generally be about the same size but
+[00:54:00] these ones are not never mind let's
+[00:54:02] bring this across now as you know this
+[00:54:04] part should have a cutout where the roof
+[00:54:07] goes down a little bit but you're not
+[00:54:10] going to see it anyway and if this is if
+[00:54:12] this is going to be a door going out to
+[00:54:13] here it would be nice if this maybe had
+[00:54:15] a balcony anyway but there isn't one um
+[00:54:19] in the elevation so I'm just going to
+[00:54:21] ignore that for now I'm going to copy
+[00:54:24] this one bring that sound so the these
+[00:54:27] window styles are actually different
+[00:54:29] they are not going to be the same so
+[00:54:31] like for example this has a plastic bit
+[00:54:33] this B doesn't so if you are actually
+[00:54:34] going to see these bits just make sure
+[00:54:36] that everything is just the same but I
+[00:54:39] already had this one ready so let's just
+[00:54:40] keep using this
+[00:54:46] one and it's going to be much
+[00:54:49] taller right we have window oh one more
+[00:54:53] left two more left three more more
+[00:55:15] left all righty and then there's one
+[00:55:18] last one over here so let's just
+[00:55:20] duplicate this
+[00:55:22] [Music]
+[00:55:24] one there's actually some windows across
+[00:55:26] here but I'm just going to leave them
+[00:55:28] off for now because you're not going to
+[00:55:30] see them and I don't really have
+[00:55:33] time which is also something you should
+[00:55:35] also prioritize what are you doing what
+[00:55:37] is the customer asked for and do you
+[00:55:39] have time for that are there some
+[00:55:41] shortcuts you can take so let's just
+[00:55:44] bring this
+[00:55:49] in does that look okay from the inside
+[00:55:52] yes right okay so we have a building uh
+[00:55:55] let's add uh the doors I'm actually just
+[00:55:57] going to add a couple of doors which we
+[00:55:58] will see cuz we won't see them all let's
+[00:56:01] go to doors and let's add this one
+[00:56:07] in let's just drop this over the
+[00:56:11] [Music]
+[00:56:15] top and look at that they're almost
+[00:56:17] perfect size let's just drop this in
+[00:56:20] over here so there's a slight
+[00:56:23] overlap
+[00:56:25] make them a little bit
+[00:56:34] taller okay we have a door Tada right so
+[00:56:38] what I want to do now I think that is
+[00:56:39] probably the only door I'll see maybe
+[00:56:41] you'll see one of these ones up here so
+[00:56:43] let's just bring this over
+[00:56:46] here oh this door is not the same width
+[00:56:49] as the door downstairs which is strange
+[00:56:51] but never mind let's bring this across
+[00:56:54] are they the same
+[00:56:57] he okay let's duplicate this one bring
+[00:56:59] that over there so what you want to do
+[00:57:01] actually here is make sure the doors are
+[00:57:02] going to be opening the right way uh
+[00:57:04] which in this case this one is this one
+[00:57:06] is not but doesn't matter we're not
+[00:57:08] going to see it right
+[00:57:11] then oh there's also going to be a door
+[00:57:13] I think here which we will
+[00:57:15] [Music]
+[00:57:21] see oh I think it was actually me that I
+[00:57:24] didn't do the doors the same width cuz I
+[00:57:25] changed my tactic halfway through so I
+[00:57:28] apologize to the architect for
+[00:57:30] complaining right then what we have here
+[00:57:32] is doors stuff and everything okay so
+[00:57:35] the next thing we are going to work on
+[00:57:36] is now we have the windows floors the
+[00:57:38] building itself um I'm going to work I'm
+[00:57:40] going to create the ground and then what
+[00:57:42] we're going to do is try to work on the
+[00:57:44] lighting so I'm just quickly select this
+[00:57:47] whole section let's just see if this is
+[00:57:49] whole if this is all connected okay this
+[00:57:52] is all connected actually so I'm just
+[00:57:53] going to press shift d o shift d p and
+[00:57:57] then select that and press uh right
+[00:57:59] click convert to mesh select everything
+[00:58:03] and press F and there we go we have the
+[00:58:05] ground so what I did was just use the
+[00:58:08] plans cuz that the detail was already
+[00:58:10] there and now what I want to do is cut
+[00:58:13] out uh this this pool area and the
+[00:58:16] building area from that so so let's just
+[00:58:19] select everything here and go into local
+[00:58:21] mode okay so first thing I'm going to do
+[00:58:22] is I'm just going to duplicate this
+[00:58:24] piece cuz then I'm going to use that to
+[00:58:25] boan so I'm just going to remove uh some
+[00:58:28] some edges just we're going to get round
+[00:58:30] to those in a second and then I'm going
+[00:58:32] to go right around the building and and
+[00:58:34] then we use that to make the cutter so
+[00:58:36] it's going to go right around the
+[00:58:37] building remember this is the ground
+[00:58:38] floor section so if you look here I'm
+[00:58:41] going around this floor but I will uh
+[00:58:44] make sure it's all on the same plane in
+[00:58:45] a second
+[00:58:50] [Music]
+[00:58:53] uhhuh
+[00:58:55] and then s dead zero make sure that's on
+[00:58:58] the same plane and then F and then I'm
+[00:59:00] going to just bring that extrude that
+[00:59:02] down then I'm going to join it to this
+[00:59:04] piece and then do click on this one crl
+[00:59:06] L F3 boan there we go so now we have a
+[00:59:10] nice cut out and we have this section as
+[00:59:14] well so this is going to be for the
+[00:59:16] decking this is going to be for the
+[00:59:18] grass and we have nice cutouts for all
+[00:59:19] of them uh for this for this ground it
+[00:59:23] might actually be best that it does have
+[00:59:24] quads cuz this will be warped a little
+[00:59:26] bit so let's
+[00:59:28] just what I'm going to use here is a an
+[00:59:32] add-on which I have and that is called
+[00:59:34] quad remesh if you don't have this all
+[00:59:36] you need to do is just do some Cuts like
+[00:59:39] this and make sure that it's going to be
+[00:59:41] quads
+[00:59:43] um because that's the that's the easiest
+[00:59:45] way to do it but what I'm going to do is
+[00:59:46] just uh use this one cuz it's a little
+[00:59:48] bit easier and it works really well so
+[00:59:51] remesh actually let Set this to 500
+[00:59:54] remesh it
+[00:59:56] there we go that's done so we have a
+[00:59:57] perfect mesh uh but making quads for
+[00:59:59] this is not too difficult so I'm not
+[01:00:01] going to go into that in this tutorial
+[01:00:02] but do check out this remas if you want
+[01:00:04] to because it's incredibly good so we
+[01:00:06] have this ground
+[01:00:07] floor and yeah so now we're going to
+[01:00:10] work on the lighting so the lighting is
+[01:00:12] obviously one of the most important
+[01:00:13] parts and I'm going to use a tool built
+[01:00:16] into blender which people don't
+[01:00:18] necessarily know to use but it's super
+[01:00:21] important when working for clients and
+[01:00:23] that is going to be using the Sun
+[01:00:24] positioner so if you go to edit
+[01:00:26] preferences and type in Sun Sun
+[01:00:30] position you can press just safe
+[01:00:33] preferences and then if you go to the
+[01:00:35] world tab if you scroll
+[01:00:37] down and go to Sun position what you can
+[01:00:40] do is you can tell it exactly the
+[01:00:42] coordinates for the building you're
+[01:00:43] doing it for so let's say you have a
+[01:00:45] building and the customer has it facing
+[01:00:48] a certain direction like North is uh the
+[01:00:50] front of the building and usually the
+[01:00:53] Sun goes around and you you can see it
+[01:00:55] on the south of the building so if it's
+[01:00:56] a south facing room for well at least
+[01:00:59] half of the planet uh we'll be getting
+[01:01:00] Sunshine throughout the day but if it's
+[01:01:03] a North facing room it wouldn't be so
+[01:01:05] good now if you do the render and
+[01:01:07] there's a sun going straight through the
+[01:01:09] north then they might ask some questions
+[01:01:11] like where does that sun come from
+[01:01:13] that's not really how it works so what
+[01:01:15] we can do here is what we can do is just
+[01:01:17] type in anything and coordinates so type
+[01:01:19] in the city that you're in and what
+[01:01:20] we're want to do is just copy this and
+[01:01:22] then we're going to paste them into here
+[01:01:24] so now we have the exact coordinates of
+[01:01:26] London so if I was to add I'm just going
+[01:01:28] to add the Sun for now I'm going to use
+[01:01:35] the let's just choose a sun right and
+[01:01:38] then if we use a sun object select here
+[01:01:40] we can see that the sun is pointing this
+[01:01:42] direction and if as we go through the
+[01:01:45] day so if I change the time it changes
+[01:01:47] the position and orientation of the Sun
+[01:01:50] so it's exactly correct now what I want
+[01:01:52] to do is do uh
+[01:01:56] I want to display North add so once we
+[01:01:58] added North here if the floor plans for
+[01:02:01] example have a direction for the north
+[01:02:03] so North might be another way you can
+[01:02:05] turn it so North is the correct
+[01:02:07] direction to match your project now this
+[01:02:09] is people I've never seen anyone talk
+[01:02:11] about this and I just can't stress how
+[01:02:14] important this is this is so freaking
+[01:02:16] important that the sun is going to be
+[01:02:19] physically accurate and
+[01:02:20] correct right but what we have now in
+[01:02:23] blender is a thing called the nishita
+[01:02:25] sky texture so what I'm going to do is
+[01:02:27] go to the world tab I'm going to go to
+[01:02:29] world I have lots of nonsense here so
+[01:02:31] let's just delete everything and you
+[01:02:33] actually let's just create let's just
+[01:02:34] create a new new world and what I'm
+[01:02:36] going to add is a sky texture I'm going
+[01:02:40] to plug that into
+[01:02:42] here then what we can do is we can
+[01:02:44] choose the sky texture so now if I go to
+[01:02:47] render
+[01:02:48] preview we can see where the sun is
+[01:02:50] let's just do turn that to 0.1 see where
+[01:02:52] the sun is the sun's over here
+[01:02:55] and we can then change the time of day
+[01:02:59] so as this as it goes to like down here
+[01:03:01] it's going to be sun setting because
+[01:03:03] it's like 6:00 p.m. and it's uh an
+[01:03:05] October but if we were to change the
+[01:03:07] month so for example it's um April May
+[01:03:11] June the sun's going to still be quite
+[01:03:13] High because it's in the in 400 p.m. and
+[01:03:16] the sun will probably set about 8:00 or
+[01:03:18] so and that's true about 8:00 the sun
+[01:03:20] has now set
+[01:03:22] so does this make sense why how and how
+[01:03:26] important this is so that's what we'll
+[01:03:28] be using for this uh project um it's not
+[01:03:31] actually super important for this one
+[01:03:33] because it this doesn't actually exist
+[01:03:35] but whoever owns this very lovely house
+[01:03:37] in London um with a with a nice self
+[01:03:40] facing pool as a very lucky person uh
+[01:03:43] but uh let's just work from here so now
+[01:03:46] we have the Sun what I'm going to do is
+[01:03:48] try to find let's just let's just uh
+[01:03:52] let's just change this a little bit
+[01:03:56] okay okay so what I'm going to add now
+[01:03:58] is a camera and I'm going to set the
+[01:04:01] focal length to I'm going to leave the
+[01:04:03] focal length to 50 and then let's just
+[01:04:05] bring this out here I'm going to go into
+[01:04:07] the camera and I'm just going to then oh
+[01:04:10] turn off snapping and then try to find
+[01:04:12] an angle which I like now the aspect
+[01:04:15] ratio or the image size for this project
+[01:04:17] I'm going to uh oh the other way around
+[01:04:20] uh 1920 by
+[01:04:22] 1080 and then I'm going to fly around to
+[01:04:24] try to find a position which I like so I
+[01:04:27] think something like this is good what I
+[01:04:29] have also done now is I've added a shift
+[01:04:32] so this was at zero U but I want the
+[01:04:34] building to take up more to be in the
+[01:04:35] middle of the space so I can shift it up
+[01:04:37] like this and shifting is very important
+[01:04:40] you also want to make sure is that the
+[01:04:41] camera is always 90° you want these
+[01:04:44] edges that go straight down here to be
+[01:04:45] straight they need to be straight if if
+[01:04:47] it's
+[01:04:48] like this is a slightly different camera
+[01:04:52] angle and it just doesn't look quite
+[01:04:53] right it looks very unprofessional if
+[01:04:55] you do any Google searches of any
+[01:04:57] buildings online exterior renders 99.9%
+[01:05:00] of them are going to have straight
+[01:05:01] angles even photographers are going to
+[01:05:03] fix it to be straight in postprocessing
+[01:05:06] so it's very important that we have
+[01:05:08] straight lines so 90° if the count if
+[01:05:11] it's too low then shift it into the
+[01:05:12] right position so that's what we're
+[01:05:13] going to have
+[01:05:15] [Music]
+[01:05:17] here okay so now let's try to find a
+[01:05:19] time of day which we
+[01:05:21] like now as this isn't going to be a
+[01:05:25] project for an actual customer so it
+[01:05:26] doesn't matter 100% what time of day it
+[01:05:28] is I might just actually tweak this
+[01:05:30] myself to be something a little bit
+[01:05:33] different um so I'm just going to
+[01:05:35] disconnect that for now cuz I think
+[01:05:37] something like this will be better we
+[01:05:39] can find this time of day if we wanted
+[01:05:41] to because it will happen at some point
+[01:05:44] but just for quick and ease I'm going to
+[01:05:45] set it to like this but remember that
+[01:05:48] this exists is all I'm trying to say
+[01:05:51] just so it's everything is 100% correct
+[01:05:52] and you might think that it's actually
+[01:05:54] pretty incredible which it is so now we
+[01:05:56] have a time of day which I like it's
+[01:05:58] going to be slight evening so the
+[01:06:00] Shadows are going to be nice and long
+[01:06:02] one thing that I always try to make sure
+[01:06:03] I do is that I try to have one of the
+[01:06:05] faces in sun and the other face in in
+[01:06:08] darkness so that's going to create some
+[01:06:10] contrast so this face is going to be in
+[01:06:12] Shadow whereas this face is going to be
+[01:06:13] lit up now I find this to be one of the
+[01:06:17] things which I find a lot of people
+[01:06:18] don't do for example they might they
+[01:06:20] might make the sun go like this so
+[01:06:23] everything's lit up and it just looks
+[01:06:25] very boring whereas this looks this
+[01:06:27] looks a lot more dramatic also sometimes
+[01:06:30] the sun might be behind behind the
+[01:06:32] building which for this case can work
+[01:06:35] but we're missing half the building we
+[01:06:37] can't see half it's in Shadow so that
+[01:06:39] doesn't work either uh you might put the
+[01:06:41] the sun directly behind which is a
+[01:06:43] different kind of shot it can be
+[01:06:44] artistic but to show off the building I
+[01:06:47] find in most cases can be late afternoon
+[01:06:49] you got nice Long Shadows the main face
+[01:06:52] is lit up and the the secondary faces
+[01:06:55] are
+[01:06:56] not okay so that's kind of all I'm going
+[01:06:58] to talk about for the Sun but I might
+[01:07:00] just tweak a few of these settings
+[01:07:02] because maybe I want a little bit less
+[01:07:03] so this is how blue it is so I might
+[01:07:05] just tweak that a little
+[01:07:06] [Music]
+[01:07:09] bit if you don't want strong Shadows you
+[01:07:11] can turn this up and the shadows will
+[01:07:12] get um smaller but I think maybe
+[01:07:15] something. 1.5 might be quite nice a
+[01:07:18] little bit softer
+[01:07:20] Shadows let's just play with this I
+[01:07:22] think
+[01:07:24] let's turn the sun down a little
+[01:07:28] bit and then turn everything up just a
+[01:07:30] little bit
+[01:07:32] more cuz you can change the intensity
+[01:07:34] because it goes into a background node
+[01:07:36] that's kind of the overall brightness
+[01:07:38] and then this one makes the sun
+[01:07:40] brightness independent so the sun is
+[01:07:41] zero you just get an environmental light
+[01:07:45] so let's put like that I think that's
+[01:07:48] good I think we are making some progress
+[01:07:51] so now I think I'm going to start start
+[01:07:54] adding trees and environment so I can
+[01:07:56] get an idea of how that's going to feel
+[01:07:57] and then we can start doing the
+[01:07:58] finishing touching finishing touches
+[01:08:01] like the interior section and everything
+[01:08:04] like that so let's move on to the trees
+[01:08:08] and environment okay so what we're going
+[01:08:09] to work on now is the trees and
+[01:08:11] environment and we should then start
+[01:08:13] seeing how that's all going to play
+[01:08:14] together with the lighting now in my
+[01:08:16] imaginary scene it's going to be in
+[01:08:18] Woodlands which is also one of the
+[01:08:20] reasons why I wasn't sure how to do this
+[01:08:22] tutorial if it should be building in
+[01:08:24] situ meaning in an a real environment
+[01:08:27] which is going to be a lot of the cases
+[01:08:29] or if I should just make it up and add
+[01:08:31] trees and I think that could also be
+[01:08:33] quite good to learn how to deal with a
+[01:08:35] lot of trees because they are quite
+[01:08:38] taxing on the computer so what I'm going
+[01:08:40] to do is just play with that for now
+[01:08:42] another tutorial I think I'll sa for the
+[01:08:44] insitu adding the actual object to a
+[01:08:46] real environment so it looks like it's
+[01:08:49] part of the real environment so what I'm
+[01:08:50] going to do now is just go to imesh and
+[01:08:53] add some trees so I am going to go
+[01:08:57] to plants and trees and then we have a
+[01:09:01] plethora of various trees actually first
+[01:09:04] what I'm going to do I'm not going to do
+[01:09:05] that I'm actually going to add the I'm
+[01:09:08] going to add the fencing so the fencing
+[01:09:10] will actually stop us from seeing some
+[01:09:12] some of the environment so that's going
+[01:09:13] to be quite useful to know where to
+[01:09:14] place the trees so I'm just going to
+[01:09:16] find a modern one like this and I'm
+[01:09:18] going to pend that in this is a new
+[01:09:19] product from imesh which we released
+[01:09:21] last month a couple of months ago
+[01:09:23] actually
+[01:09:24] and we found that it's just uh such an
+[01:09:27] incredibly quick way to add fencing to
+[01:09:29] your scene and I think you will
+[01:09:31] appreciate this as well so let's just
+[01:09:33] turn off the bevel actually let's turn
+[01:09:35] off completely cuz we're not going to
+[01:09:36] need that for the final render let's
+[01:09:38] just do shade flat as well because it's
+[01:09:40] going to be quite far from the render
+[01:09:42] camera anyway right so these parts these
+[01:09:45] are always going to be hidden from
+[01:09:46] camera cuz they're not going to see them
+[01:09:47] anyway let's just bring this down and
+[01:09:49] then this is the part we're going to
+[01:09:51] work with now underneath there will be a
+[01:09:53] curve so let's just let's actually
+[01:09:56] select this piece and turn
+[01:09:59] on a bounding box for viewport to speed
+[01:10:02] things up then let's find that curve
+[01:10:05] there we go and then I'm going to go to
+[01:10:07] edit mode and then I'm just going to
+[01:10:09] bring the curve over so it fits nicely
+[01:10:12] into the ground so we can say this is
+[01:10:15] the end of the property that's where the
+[01:10:16] building is going to start and we can
+[01:10:18] bring that over well actually it looks
+[01:10:20] like there's a fence here so we could
+[01:10:22] just put this here and then we know
+[01:10:24] that's where a fence should be but we
+[01:10:26] won't see that I think I'm just going to
+[01:10:27] cover that with some hedges for now I
+[01:10:29] think I would like to do a second part
+[01:10:31] of this tutorial where I do a render
+[01:10:33] from the other side which I might do if
+[01:10:35] you guys are interested cuz I think that
+[01:10:37] could be quite a cool render what I've
+[01:10:38] got in my head anyway so let's bring
+[01:10:40] this over here like this we just need to
+[01:10:43] bring it like that okay now once that's
+[01:10:47] in place we can then turn off uh this
+[01:10:50] one because we're not going to move it
+[01:10:52] anymore which is the slow thing because
+[01:10:53] it is there quite a lot of geometry on
+[01:10:55] this particular fence so it could be
+[01:10:56] quite slow so I'm just going to leave
+[01:10:58] that there for now and I'm also going to
+[01:11:01] turn off that North position
+[01:11:05] thing okay now I can start adding in
+[01:11:07] some trees so if I go to n and plants
+[01:11:11] and let's add in some
+[01:11:13] trees I think one of these was the ones
+[01:11:16] I went for now all of these trees come
+[01:11:19] with a second low poly tree you have a
+[01:11:22] look at it so this one is the low poly
+[01:11:25] version and that is to go with the
+[01:11:27] plug-in called lfy now if you have lfy
+[01:11:31] you can you'll know what to do with this
+[01:11:33] but we're not going to need it
+[01:11:34] specifically for this project so I'm
+[01:11:35] just going to turn that off and we just
+[01:11:37] work with here it's not 100% necessary I
+[01:11:40] have a 3070 with 8 GB of RAM vram and it
+[01:11:44] seems to work pretty fine so this is
+[01:11:47] quite a Tall Tree what I'm going to try
+[01:11:49] to do is create a little bit of a frame
+[01:11:50] here and I'm feeling like it will be
+[01:11:52] nice if trees are going off in off into
+[01:11:54] the distance so they're catching parts
+[01:11:56] of the Sun and then I'm going to add
+[01:11:57] some various trees into the background
+[01:11:59] too just try to find an angle which
+[01:12:01] might look quite
+[01:12:02] [Music]
+[01:12:06] nice okay like that then I'm going to
+[01:12:08] add another
+[01:12:11] tree I think maybe this one here okay I
+[01:12:14] think something like that's fine um and
+[01:12:16] now what I want to do is start adding a
+[01:12:18] lot more trees and this is going to be
+[01:12:21] where it can start getting quite taxi on
+[01:12:23] the computer but not if you do it this
+[01:12:26] way well this way is it makes a lot
+[01:12:28] easier but it still eventually will run
+[01:12:30] out of vram anyway but if I just do
+[01:12:31] shift a and add a collection instance
+[01:12:34] let's search for this tree which is in
+[01:12:37] oh let's let's move this one into a
+[01:12:39] collection which I just
+[01:12:42] [Music]
+[01:12:43] made let's move that to a new collection
+[01:12:45] called imsh tree
+[01:12:48] 2 okay so that's in the collection now
+[01:12:50] so if I was do shift a collection
+[01:12:52] instance and then do tree I missan tree
+[01:12:56] 2 we can see that there's no tree
+[01:12:58] because that's offset from uh the center
+[01:13:00] so for this tree let's do shift s cursor
+[01:13:03] to select it and we want to make sure
+[01:13:05] that the
+[01:13:07] collection
+[01:13:09] is let's go to collections is offset
+[01:13:13] from cursor so now the collection starts
+[01:13:16] here so now we can scale it from this
+[01:13:18] point so now we can basically add as
+[01:13:20] many as we like and generally blender
+[01:13:22] will keep up and render these without
+[01:13:24] any problem it does start getting a bit
+[01:13:26] slow eventually but for the amount of
+[01:13:28] trees we need for this particular
+[01:13:29] project isn't so bad so what I'm going
+[01:13:31] to do is just bring these over here and
+[01:13:34] then just start populating them I'm
+[01:13:36] going to just rotate the same tree you
+[01:13:38] can scale it as well just bring them in
+[01:13:40] and what I'm trying to do is just try to
+[01:13:42] create some sort of meadow here now as
+[01:13:45] the trees go back you can actually bring
+[01:13:47] them down so you can bring them down
+[01:13:49] like this you will never be able to see
+[01:13:51] that so if I just do a few more around
+[01:13:53] here
+[01:13:53] to fill in the
+[01:13:55] background you won't be able to see that
+[01:13:57] that tree is actually sinking into the
+[01:13:59] ground it just looks like it's part of
+[01:14:00] the background there's Hedges there's
+[01:14:02] trees there's all sorts going on you
+[01:14:03] won't be able to quite make out what's
+[01:14:04] going on
+[01:14:05] [Music]
+[01:14:07] there okay there we go so in this
+[01:14:09] preview you can start to see that it's
+[01:14:11] just looking like a bunch of trees in
+[01:14:12] the background you can't actually see
+[01:14:14] that they're sinking into the ground and
+[01:14:16] I do see a lot of people they just go
+[01:14:18] further and further and further and
+[01:14:19] further back and it just looks like you
+[01:14:22] they're really struggling to fill in the
+[01:14:24] background and it's just very easy to do
+[01:14:26] you just move the trees down so it looks
+[01:14:27] like a bush now I'm just going to I'm
+[01:14:28] just going to keep adding more trees
+[01:14:30] here and I'm just going to see what I
+[01:14:31] end up with okay sorry my camera has
+[01:14:33] just died and it's struggling to
+[01:14:35] recharge so I'm just going to go without
+[01:14:36] camera for now so what I have here I've
+[01:14:38] added in some trees which I think look
+[01:14:40] quite nice um around the scene so what
+[01:14:43] I've what I've also added is this node
+[01:14:45] setup here which I'm going to explain
+[01:14:46] now so I've gone into the leaves
+[01:14:48] material I made sure that every tree has
+[01:14:50] the exact same material for the leaves
+[01:14:52] cuz then it's easier to adjust what I've
+[01:14:54] done here is then added an object info
+[01:14:57] if I go down to this one here you can
+[01:14:59] see that each each tree then has a
+[01:15:02] different uh set of colors now I plug
+[01:15:05] that into a noise texture set that to 4D
+[01:15:08] and then if I go like here we can then
+[01:15:10] adjust the W value and then that
+[01:15:13] basically randomizes the seed so if you
+[01:15:16] think that this tree should be more
+[01:15:18] green and the the order of them is just
+[01:15:19] not quite right you can then adjust this
+[01:15:21] so it's more randomized
+[01:15:24] I then plug that into a multiply and add
+[01:15:27] which which I then plug into Hue so what
+[01:15:29] that does is it multiplies this value by
+[01:15:32] a certain value and then adds a certain
+[01:15:34] value to it cuz at 0.5 that is basically
+[01:15:37] the Hue exactly the same if I was to
+[01:15:40] reduce that to. 3 Let's just say
+[01:15:42] multiply this by zero and plug that in
+[01:15:45] here we're saying basically that this
+[01:15:47] value this value here is.3 because
+[01:15:49] whatever is being coming in here is
+[01:15:51] being multiplied by zero which is zero
+[01:15:53] and then we're adding 3 on top so I set
+[01:15:55] that to
+[01:15:57] 0.5 we're going to be getting the exact
+[01:15:59] same value we would from here if this
+[01:16:01] was 0.5 so if plug that back into here
+[01:16:04] nothing will change so what I'm doing
+[01:16:06] here is I'm basically multiplying this
+[01:16:08] by a small value and the higher value I
+[01:16:10] go the more crazy the Hue gets so I can
+[01:16:13] set this to something like this but if I
+[01:16:16] want the trees to be more green I can
+[01:16:18] then lower this value so then I'm
+[01:16:20] basically going closer and closer to uh
+[01:16:23] zero value on here so if I just plug
+[01:16:26] that in like this I could just turn this
+[01:16:27] down CU I think a slightly Greener
+[01:16:29] version is quite
+[01:16:31] nice but I think my original value was
+[01:16:34] uh nicer so let's do that so now if I
+[01:16:37] change the seed we can see all of them
+[01:16:39] changing slightly very slightly um and I
+[01:16:42] think that this value I had was quite
+[01:16:44] nice and then where how I plugged it in
+[01:16:47] so
+[01:16:49] originally the output that was plugging
+[01:16:51] into the base color was this this one
+[01:16:53] all I did was add another Hue saturation
+[01:16:56] value node and I plug that into here and
+[01:16:58] then plug this node that I created into
+[01:17:00] here and then replace that like so so
+[01:17:03] what you could do is just add a hue
+[01:17:04] saturate plug it in so it's separated
+[01:17:06] and then plug this into the
+[01:17:08] Hue and then I just did the same thing
+[01:17:11] for plugging that into the translucent
+[01:17:14] cu the translucent also has a value uh a
+[01:17:19] color value so if I'm breezing over this
+[01:17:22] too quick then please let me know and
+[01:17:23] I'll just explain it a bit further in
+[01:17:24] the comments but all I'm doing is adding
+[01:17:26] a a set of nodes just before the base
+[01:17:29] color just before the base color is
+[01:17:31] going to be hug saturation value and
+[01:17:33] we're going to use this to drive that so
+[01:17:35] that is just my little tweak to this
+[01:17:37] node setup plug that in here and now we
+[01:17:39] have some nice variants to the trees
+[01:17:41] just going to move that over here like
+[01:17:43] so so I think that might look a bit
+[01:17:45] nicer break this up a little bit now
+[01:17:48] what I've also added are are a couple of
+[01:17:51] planes so let's see if we can see this
+[01:17:53] here and I've just brought that in just
+[01:17:55] to make the outs just to make the
+[01:17:57] background even more darker so it's
+[01:18:00] going to cut off like here still looks
+[01:18:02] like there's a lot of trees there but
+[01:18:04] you just can't quite see why you can't
+[01:18:06] see that far into the forest and it
+[01:18:08] looks like it just goes further and
+[01:18:09] further into the trees I've just set the
+[01:18:11] color to be a black now one of the most
+[01:18:15] important trees that you can add to an
+[01:18:16] AR project I believe are the ones that
+[01:18:19] go into the reflections I see so many
+[01:18:21] renders where let's just let's just
+[01:18:23] select all of these
+[01:18:25] trees
+[01:18:26] and so we just have an N Sky texture if
+[01:18:29] we hide these all that's going to be
+[01:18:31] left is the sky the the windows are
+[01:18:34] boring there's nothing in the windows it
+[01:18:36] just looks like white from the sky so
+[01:18:39] what I try to do was Place some trees
+[01:18:42] just high enough that you can see them
+[01:18:44] in the reflection now it might take a
+[01:18:46] little bit of play to try to figure out
+[01:18:48] where they should go exactly when you're
+[01:18:50] looking at the reflection but just play
+[01:18:52] around a little bit until until you get
+[01:18:53] the right place now I did the same thing
+[01:18:55] for here wanted a little bit of trees
+[01:18:57] here now that I believe makes the trees
+[01:18:59] look so much more interesting but we can
+[01:19:02] but now the next thing I quite like in
+[01:19:04] these renders is going to be a really
+[01:19:06] strong reflection in the GL in the glass
+[01:19:09] so I'm going to go to the my
+[01:19:11] um view layer and just make sure that I
+[01:19:14] have enabled um glossy direct and glossy
+[01:19:17] indirect cuz we will use some of those
+[01:19:19] later to really make the windows pop so
+[01:19:22] I think that's enough for the trees um
+[01:19:24] as you can see here the viewport
+[01:19:26] performance is getting a little bit slow
+[01:19:27] so I don't think we actually can see a
+[01:19:29] lot of these trees oh we can actually
+[01:19:31] see some of these but I'm just going to
+[01:19:35] um hide a lot of them maybe add these
+[01:19:38] into a secondary trees folder
+[01:19:41] collection move to new collection trees
+[01:19:47] background and then I'm just going to go
+[01:19:49] to the view layer and I'm just going to
+[01:19:51] hide those to make the viewport a little
+[01:19:53] bit better and all the trees that we can
+[01:19:55] see are the going one are going to be
+[01:19:56] the ones which are going to be most
+[01:19:58] important to the viewport so that's
+[01:20:01] looking good the next thing I want to do
+[01:20:02] is add the grass so if I add so I select
+[01:20:05] the plane so for the grass I'm going to
+[01:20:08] go to uh plants and these are also imish
+[01:20:11] Lawns I'm going to find one which I like
+[01:20:13] I really like this mode lawn look so I'm
+[01:20:16] going to add this one I'm just going to
+[01:20:18] pen that in let's just bring this over
+[01:20:21] here what I'm going to do is
+[01:20:25] firstly this is going to be quite slow
+[01:20:28] so I'm going to turn this off for now
+[01:20:30] I'm also going to turn the grass density
+[01:20:32] to something like
+[01:20:33] 250 and that should be fine maybe
+[01:20:37] viewport as box for now and then I'm
+[01:20:39] going to join this one to this one
+[01:20:41] control J so now I'm now I can turn off
+[01:20:44] this and now what we can see if I turn
+[01:20:47] this on there's going to be an explosion
+[01:20:49] of grass might take a little bit of a
+[01:20:51] minute and now we can see see we have
+[01:20:53] some grass in the scene now in some of
+[01:20:56] our later grasses we do actually have a
+[01:20:59] um camera culling setup now I'm going to
+[01:21:02] show you how to add that to a geomet
+[01:21:04] node setup because it's so incredibly
+[01:21:06] useful um and it's very very simple so
+[01:21:08] I'm just going to grab this one here and
+[01:21:10] I pen that in then I'm going to go to
+[01:21:13] Geometry
+[01:21:14] nodes and just find the make sure I've
+[01:21:18] got that one
+[01:21:20] selected okay then what I'm going to
+[01:21:23] find is the camera culling setup and the
+[01:21:27] delete geometry and this switch so I'm
+[01:21:30] just going to do contrl + C for that one
+[01:21:32] and then I'm going to go to the original
+[01:21:36] one and I'm just going to do crl V so
+[01:21:40] this is everything that we'll need to do
+[01:21:42] camera calling so the original geometry
+[01:21:46] will come in and plug into the delete
+[01:21:48] geometry and this will be deleted if
+[01:21:51] it's being C by the camera so we can
+[01:21:53] preview that by plugging that into this
+[01:21:56] one and turning that on now we need to
+[01:21:59] make sure that we select the right
+[01:22:00] camera so this camera is
+[01:22:03] called uh camera of course so let's just
+[01:22:07] choose
+[01:22:10] camera and there we go we can see what's
+[01:22:13] being called by the camera and it's that
+[01:22:14] easy we also have a switch so we can
+[01:22:16] turn that on and off so if I plug if I
+[01:22:19] put this like here and plug this one
+[01:22:22] into here so this is saying the original
+[01:22:24] geometry node setup which is the final
+[01:22:27] final Final node before it goes into the
+[01:22:29] group output is going to go into switch
+[01:22:32] if this switch is disabled then it's
+[01:22:35] going to be continuing oops then it's
+[01:22:38] going to continue to the group output
+[01:22:41] and it's not going to be affected if the
+[01:22:42] switch is true then it instead it will
+[01:22:45] go through this and be deleted now this
+[01:22:49] is super super super super super helpful
+[01:22:51] because as you can imagine how much
+[01:22:53] geometry is being removed and how much
+[01:22:55] faster your viewport will be simply by
+[01:22:57] using this setup so it's just the three
+[01:22:58] nodes which you can get from any of our
+[01:23:00] later ones we really should go back and
+[01:23:02] update our old ones um but these are
+[01:23:05] there and it's super easy to use and I
+[01:23:07] guarantee that you might need to use
+[01:23:09] this for any setup you create with
+[01:23:11] geometry nodes in the future anyway so
+[01:23:13] let's go into camera preview let's just
+[01:23:15] make sure that the field of view is the
+[01:23:17] same as what we have right
+[01:23:19] now okay and then what I can do is
+[01:23:23] is what I want to play with is this is
+[01:23:26] this setup here so I want to turn off
+[01:23:28] viewport as box so we can actually see
+[01:23:31] the actual grass okay then I'm just
+[01:23:33] going to preview okay and now what we
+[01:23:35] can see is very Lush Lush grass we can't
+[01:23:38] quite see the stripes so what I'm going
+[01:23:40] to do here is just try to increase the
+[01:23:42] size uh I'm just going to I think going
+[01:23:44] lower increases the size so let's do
+[01:23:48] 0.25 and see if we can see
+[01:23:50] that okay we can start start to see the
+[01:23:53] stripes appearing but we might need some
+[01:23:55] more density but as you can see this is
+[01:23:57] quite slow on the
+[01:23:59] performance so I so what I usually do is
+[01:24:02] just get it to the right value then just
+[01:24:03] turn it off for the
+[01:24:05] viewport so I'm going to set that to
+[01:24:07] like 500 okay I'm also going to reduce
+[01:24:10] the subdivision for this ground cuz I've
+[01:24:12] already added quite a lot of faces cuz
+[01:24:15] this subdivision is basically used for
+[01:24:16] the displacement so I think that's a bit
+[01:24:18] too much
+[01:24:20] so okay so I was really struggling to
+[01:24:22] figure out what was happening there
+[01:24:23] because every time I was increasing the
+[01:24:25] displacement the object was flying
+[01:24:27] downwards and going upwards based on the
+[01:24:29] displacement which wasn't happening in
+[01:24:31] the previous version of blender so what
+[01:24:33] I found is that there has been a change
+[01:24:35] into geometry nodes so we might need to
+[01:24:37] fix that so as you can see when I have
+[01:24:39] this enabled it's actually going lower
+[01:24:41] than than it should be and I I remember
+[01:24:43] fixing that so uh if you go to Geometry
+[01:24:45] nodes if you turn off if you go right to
+[01:24:48] the very beginning you find this node
+[01:24:49] and just turn that off and then we can
+[01:24:51] see that if no matter how much we add
+[01:24:53] it's always going to be based on
+[01:24:54] basically zero so let's just let's just
+[01:24:57] put something like here right so that
+[01:25:00] works
+[01:25:01] better now let's just bring this up
+[01:25:04] maybe a little bit more and let's just
+[01:25:06] turn this down
+[01:25:09] slightly something like this now this
+[01:25:12] piece will actually be uh thicker anyway
+[01:25:15] so it doesn't matter if we'll be able to
+[01:25:16] see through it and then right
+[01:25:19] so so now we have the grass I've just
+[01:25:21] turned it down the viewport performance
+[01:25:24] um but let's just do another preview and
+[01:25:25] see how that looks okay it's looking
+[01:25:27] quite nice I think that this can do with
+[01:25:30] uh some more displacement so let's add
+[01:25:32] some more displacement here cuz I think
+[01:25:34] that that kind of makes the ground look
+[01:25:35] a lot more natural okay that's not
+[01:25:37] enough let's do1 see how that
+[01:25:39] [Music]
+[01:25:42] looks okay that's maybe a little bit too
+[01:25:44] much but you can already see that it
+[01:25:45] adds quite a cool effect to the grass
+[01:25:48] [Music]
+[01:25:50] 05 and that might be
+[01:25:55] enough let's actually go
+[01:25:58] 075 halfway between the
+[01:26:01] [Music]
+[01:26:03] two there we go that's I think great so
+[01:26:07] This Grass looks quite Lively looks
+[01:26:08] maybe like it's just been cut badly but
+[01:26:12] one thing I do want to change is these
+[01:26:14] is these uh trees I think they're
+[01:26:17] cutting too much shade into here so
+[01:26:19] let's just let's just remove those let's
+[01:26:22] off the grass for the viewport for
+[01:26:25] now in some of our later ones we do
+[01:26:27] actually have a point Cloud preview
+[01:26:30] which makes it so much faster it's just
+[01:26:31] this is just an old one that we need to
+[01:26:33] update okay so let's grab these trees
+[01:26:35] and let's move these back ever so
+[01:26:37] slightly is it these ones it's not that
+[01:26:41] one
+[01:26:43] ah it's these ones here so let's just
+[01:26:45] grab
+[01:26:45] [Music]
+[01:26:49] these and move these back
+[01:26:54] like this okay so that's better so now
+[01:26:56] we should be able to see a lot more of
+[01:26:57] the lush green grass okay cool now if I
+[01:27:00] turn on the trees background we should
+[01:27:02] be to see that we're starting to get
+[01:27:03] close to a finished product so the
+[01:27:06] things which are missing now are going
+[01:27:07] to be the furniture the interior stuff
+[01:27:11] the um swimming pool and then some more
+[01:27:14] bushes and trees around the building and
+[01:27:16] then we're pretty much there I think the
+[01:27:18] hardest part is always going to be the
+[01:27:19] modeling the actual building itself one
+[01:27:21] that's done once that's done you have a
+[01:27:23] lot more artistic flare on the rest of
+[01:27:25] the stuff so um yeah let's move on to
+[01:27:28] that for the next step let's work on the
+[01:27:31] Interior
+[01:27:32] Furniture all right so let's start the
+[01:27:35] decoration which I think is one of the
+[01:27:37] more fun parts of this I think the
+[01:27:39] modeling is rewarding once it's done but
+[01:27:41] I personally like the more artistic side
+[01:27:43] of things um so let's actually just hide
+[01:27:46] the floor plans for now and then let's
+[01:27:48] get going so I'm actually going to move
+[01:27:50] these other trees to another another
+[01:27:52] layer because they're slowing down my
+[01:27:54] scene let's just uh all of these and do
+[01:27:59] move into new collection and call them
+[01:28:00] trees for
+[01:28:04] ground and let's hide
+[01:28:07] that okay so this is a little bit faster
+[01:28:10] okay so what we're going to do now is
+[01:28:11] I'm going to add start adding some
+[01:28:13] flooring now this whole area I'm going
+[01:28:16] to just make decking so what I'm going
+[01:28:18] to do is add in some imish floors so
+[01:28:21] these are wood floors which we have
+[01:28:23] available for imesh and I think well I
+[01:28:26] don't just think we've been told by a
+[01:28:27] lot of people that these are one of the
+[01:28:29] best floor systems available for blender
+[01:28:32] and we would like to agree so uh I'll
+[01:28:35] show you how these works we have 1K 2K
+[01:28:37] 4K 1K is actually probably more than
+[01:28:40] enough enough for this project because
+[01:28:42] each plank has its own texture so if we
+[01:28:44] go to here each plank that's a 1K
+[01:28:47] texture on its own and you'll only be
+[01:28:48] viewing it from over here so you'll
+[01:28:50] never see that it's not a 1K so if I go
+[01:28:52] to render preview as well it will look
+[01:28:54] perfectly fine from like this distance
+[01:28:56] it looks great unless you're going to go
+[01:28:58] this close you probably need a 4K but
+[01:29:00] from any other distance it's going to be
+[01:29:02] fine so let's just tweak this a little
+[01:29:03] bit let's just add some
+[01:29:07] grout more grout
+[01:29:10] here so we can actually see the
+[01:29:12] individual planks um just going to turn
+[01:29:14] the bevel off for viewport and then I'm
+[01:29:18] going to add some more height to
+[01:29:20] it
+[01:29:23] something like that so we can imagine
+[01:29:25] that's decking I can maybe change the
+[01:29:26] length to maybe 2 m and this to 0.25 M
+[01:29:30] so they are nice planks and usually
+[01:29:33] decking also has um the row offset to be
+[01:29:38] like zero so let's set that to zero or
+[01:29:40] we can also do
+[01:29:41] .5 oops sorry
+[01:29:44] 50% which is also quite nice I think
+[01:29:47] that'll be fine um this actual standard
+[01:29:49] panels has its own parameter just for
+[01:29:51] that cuz the other two um do not need it
+[01:29:55] so these are the other values we can add
+[01:29:58] if you want to know how the floor system
+[01:29:59] works so it's like any immediate wood
+[01:30:01] floor you could ever need just like that
+[01:30:03] so we're going to go back to this floor
+[01:30:05] plane which we have and we're going to
+[01:30:07] attach this one to this one contrl
+[01:30:09] J and then I'm just going to remove this
+[01:30:12] one
+[01:30:15] oops and there we go we have the decking
+[01:30:18] so I'm going to rotate that by 90°
+[01:30:23] and there we go we have perfect decking
+[01:30:25] if I do render preview that will
+[01:30:27] automatically already look great um this
+[01:30:29] might be a little bit too crazy for a
+[01:30:31] texture for some wood decking but I
+[01:30:35] think that will probably be fine for
+[01:30:36] this render so let's just come up here I
+[01:30:37] might tweak that a little bit later so
+[01:30:40] now what I want to do is also make the
+[01:30:43] interior floors have a similar thing so
+[01:30:45] let's
+[01:30:46] just
+[01:30:48] uh let's just select this building
+[01:30:52] then I'm going to select these floors
+[01:30:55] [Music]
+[01:30:57] um and let's actually do this
+[01:31:00] one so what I'm doing is selecting one
+[01:31:03] floor and doing shift G and clicking co-
+[01:31:05] planer then that allows me to select the
+[01:31:07] whole floor then I'm just going to
+[01:31:10] separate it separate and then we have
+[01:31:13] these two floor planes I'm just going to
+[01:31:15] separate this one so we have two then
+[01:31:17] I'm going to look for another wood floor
+[01:31:18] which I like and I quite
+[01:31:20] like uh one of these like this one again
+[01:31:23] I'm just going to add 1K cuz it's not
+[01:31:25] necessary and I'm attach that to this
+[01:31:27] one control
+[01:31:29] J then go into edit mode and delete this
+[01:31:32] one for the interior floor I'm just
+[01:31:34] going to turn off the bevel completely
+[01:31:36] because it can just be a
+[01:31:38] um like a laminate floor for
+[01:31:41] example and sorry let's add that into
+[01:31:45] this one like
+[01:31:47] this I messed that up a little bit sorry
+[01:31:49] so I'm just joining the floor to the
+[01:31:51] actual jump which no setup going to turn
+[01:31:52] off the bevel completely cuz that's
+[01:31:54] quite slow and then I can just delete
+[01:31:56] this
+[01:31:57] [Music]
+[01:31:59] one now you might need to quickly update
+[01:32:01] it by turning off and on again then that
+[01:32:03] should tell it that it there will
+[01:32:05] be geometra nodes on
+[01:32:09] it okay I'm just going to set that to
+[01:32:12] 2.5 M by 2.5 M oh sorry
+[01:32:17] [Music]
+[01:32:19] .25 all right now if we do render
+[01:32:20] preview we should be a to see how that
+[01:32:22] looks and there we go we have all the
+[01:32:24] individual
+[01:32:26] planks which looks pretty good and then
+[01:32:28] what I'm going to do is set do the same
+[01:32:31] again so I'm going to duplicate
+[01:32:34] this I'm going to app join this one to
+[01:32:37] this
+[01:32:37] one then I'm going to delete this bottom
+[01:32:42] one okay let's select this one again and
+[01:32:45] just turn it off and on again to give it
+[01:32:46] a nudge just to tell it that there
+[01:32:48] should be something there there we go
+[01:32:50] and I believe that the pattern should be
+[01:32:53] going this way if it's a wood
+[01:32:56] floor um I think that is how it should
+[01:32:58] go against the window uh but maybe I'm
+[01:33:00] wrong but I think to me this will look
+[01:33:03] better if the wood planks going that way
+[01:33:04] anyway not like we'll see it anyway but
+[01:33:06] we'll just leave that like it is right
+[01:33:09] the next thing I want to do is add a
+[01:33:10] kitchen again with IM mesh like I said
+[01:33:11] we have basically everything you'll need
+[01:33:13] to do any projects like this especially
+[01:33:16] interior projects um I'm just going to
+[01:33:19] add a kitchen let's just find any
+[01:33:23] kitchens uh full kitchens and we just
+[01:33:26] I'm just going to add this one for
+[01:33:28] example and add that in here right let's
+[01:33:32] just bring this up I'm just going to do
+[01:33:33] a really quick and dirty job here but
+[01:33:35] you really should try to make this work
+[01:33:36] a bit better than I am just going to
+[01:33:38] bring that over
+[01:33:40] here okay and then these bits we won't
+[01:33:44] see so I'm just going to delete delete
+[01:33:47] these this is hanging outside the
+[01:33:49] building so I'm just going to bring
+[01:33:50] these across like this and please do
+[01:33:55] this uh more appropriately for your
+[01:33:57] project let's just bring this this is a
+[01:33:59] lamp so let's bring this over here for
+[01:34:01] this lamp I'm going to go
+[01:34:04] to lamp settings use nodes color I'm
+[01:34:08] going to change that to black body I'm
+[01:34:09] going to set that to 3,800
+[01:34:12] Kelvin that will be like a warmer light
+[01:34:14] which is going be quite nice okay so now
+[01:34:16] we should be able to see from the camera
+[01:34:17] view that there's a bit of a kitchen
+[01:34:19] going on there we won't be to see very
+[01:34:20] much but that is going to be that next
+[01:34:23] thing you want to do is add a sofa so
+[01:34:27] seatings sofas we just have a few I'm
+[01:34:31] actually just going to quickly go to my
+[01:34:32] preferences panel and
+[01:34:36] [Music]
+[01:34:41] change thumbnail scale to like six I
+[01:34:44] think
+[01:34:46] okay and then just choose a a sofa
+[01:34:52] [Music]
+[01:34:59] so I think this one is good it just
+[01:35:01] needs to be a really really basic sofa
+[01:35:02] just so you can get the idea that there
+[01:35:03] is a sofa there it should already be on
+[01:35:06] the floor y okay then in the front I'm
+[01:35:09] just going to add some tables and chairs
+[01:35:11] so let's go to
+[01:35:14] tables and dining tables and we're going
+[01:35:16] to select
+[01:35:20] perhaps
+[01:35:26] I'm going to choose this one for now
+[01:35:27] just cuz it's already dressed it's like
+[01:35:28] a table ready to go with all the
+[01:35:31] chairs okay just checking it's actually
+[01:35:33] on the floor move that here for the back
+[01:35:36] wall because if I go to Rend a pre
+[01:35:38] camera view there's going to be a big
+[01:35:39] empty space here so I'm just going to
+[01:35:40] add something to the wall here I'm going
+[01:35:43] to go to
+[01:35:44] decorations and Frames I'm just going to
+[01:35:47] add this one boom there we go let's go
+[01:35:49] to camera view and just see if that's
+[01:35:51] big enough something like that is great
+[01:35:53] and then what I also want to do is add a
+[01:35:56] lamp I hope that you can see the power
+[01:35:58] of imish now cuz uh this is one of my
+[01:36:02] most favorite parts of the whole project
+[01:36:03] of course you should probably spend a
+[01:36:05] bit more time doing this but I've
+[01:36:06] already done this so I do actually know
+[01:36:07] the ones I want to add in I'm going to
+[01:36:09] add in this
+[01:36:10] lamp and just bring this down like this
+[01:36:13] and then I'm going to rotate this cuz it
+[01:36:14] looks better when it's like that again
+[01:36:17] this lamp that comes with
+[01:36:20] it this lamp I'm going to set that to be
+[01:36:23] use nodes color black body a lot of our
+[01:36:27] newer lamps we do actually set this
+[01:36:29] already but this is some for old things
+[01:36:31] and I'm going to change that to be a
+[01:36:32] value like 20 now while I'm at this
+[01:36:34] point so their light might be on inside
+[01:36:37] the building because it's going to be
+[01:36:39] going into evening and if you so there
+[01:36:42] there's an argument where visualizations
+[01:36:46] exterior visualizations shouldn't have
+[01:36:48] interior lights on if the sun's up but
+[01:36:51] how many people turn the light on during
+[01:36:53] the day especially coming into the
+[01:36:55] evening when the sun is still up it
+[01:36:57] still happens and I think sometimes it
+[01:36:59] can add a really nice effect it can be a
+[01:37:01] really nice orange light coming from the
+[01:37:02] building maybe a nice purplish sunsetted
+[01:37:05] light coming from the outside so we'll
+[01:37:07] just leave that on we'll see how that
+[01:37:08] looks maybe I'll change that but I think
+[01:37:11] some light can add some life to it you
+[01:37:13] don't want it to be super super bright
+[01:37:15] where uh the interior is brighter than
+[01:37:16] the sun but I think to some level it
+[01:37:18] does work quite nice so um and then up
+[01:37:21] here into these bedrooms I'm going to
+[01:37:23] add a bed
+[01:37:26] bedrooms bedrooms beds and then I'm
+[01:37:29] going to
+[01:37:32] select I think this
+[01:37:35] one I said 90 and just bring that across
+[01:37:39] I don't know if we'll quite see that
+[01:37:41] okay we'll see the edge of it which is
+[01:37:42] nice so alt D that alt D is very very
+[01:37:46] important because it keeps the geometry
+[01:37:48] um and it doesn't duplicate the whole
+[01:37:50] geometry so especially for something as
+[01:37:52] high poly as this using alt D we have a
+[01:37:56] video about that on imsh about your it's
+[01:37:58] called I think you're duplicating wrong
+[01:38:01] uh it's very very important so alt D
+[01:38:03] bring that down
+[01:38:06] here and bring this in right
+[01:38:11] then I think that's enough for the
+[01:38:13] interior stuff that we will see so if I
+[01:38:15] come out view the camera you can just
+[01:38:18] click this button and we can see here I
+[01:38:20] think that's enough
+[01:38:21] now the one thing I think adds one of
+[01:38:23] the most important interior objects to
+[01:38:25] your scene is going to be curtains and
+[01:38:28] go to curtains and I'm going to choose
+[01:38:31] this one from
+[01:38:32] imish local mode we don't need any of
+[01:38:35] this stuff we're not going to see the
+[01:38:36] interior of the wind of the building
+[01:38:38] anyway I'm just going to even delete one
+[01:38:40] side of it so we just have one side and
+[01:38:42] then I'm going to place them into the
+[01:38:44] window so I'm just going to bring this
+[01:38:47] up and scale it down and rotate it and
+[01:38:51] then bring it up against the window and
+[01:38:54] then scale it in so scaling curtains and
+[01:38:57] fabric items is very easy for it to look
+[01:39:00] natural a lot of other a lot of other
+[01:39:03] objects in blender when you scale them
+[01:39:05] they look stretched but in curtains you
+[01:39:07] can usually get away with it quite well
+[01:39:09] so let's scale this in a little bit I'm
+[01:39:12] going to do alt D again and bring this
+[01:39:14] over here something like
+[01:39:18] this and I'm going to do alt d bring it
+[01:39:21] across to this one I'm going to stretch
+[01:39:23] this one out a little bit more so it
+[01:39:24] looks like a slightly different one
+[01:39:27] maybe bring it slightly closer to the
+[01:39:30] window and I'm going to do altd again
+[01:39:33] and scale it in this
+[01:39:35] time scale it on the y axis so it's a
+[01:39:37] bit
+[01:39:40] [Music]
+[01:39:44] different okay now I'm going to do the
+[01:39:46] same thing again downstairs so I think
+[01:39:48] we just need like a couple of curtains
+[01:39:50] let's just oh I did shift d alt D that
+[01:39:54] and bring that in
+[01:39:56] [Music]
+[01:40:01] here if you were going to see the
+[01:40:03] interior of course you should actually
+[01:40:05] add some curtain rails but we don't see
+[01:40:07] them so we're not going to and let's do
+[01:40:10] alt D across and bring that over
+[01:40:13] here
+[01:40:15] and ALT D and we could actually add a
+[01:40:18] blowing curtain here because the window
+[01:40:20] is actually open so let's just bring
+[01:40:22] that over
+[01:40:26] here something like
+[01:40:30] this okay and the final curtain is going
+[01:40:34] to be this one over
+[01:40:38] here again this could be a blowing
+[01:40:40] curtain if you really wanted it to
+[01:40:46] be of course you can add more curtains
+[01:40:49] for more variation if you really wanted
+[01:40:50] to
+[01:40:52] uh but actually there's some a couple
+[01:40:53] more I might want to add up
+[01:40:56] here I just really think curtains are
+[01:40:59] super super super important so let's
+[01:41:00] just keep adding them
+[01:41:02] in and bring this up okay where will we
+[01:41:06] see
+[01:41:11] this let's scale on the y
+[01:41:14] axis okay
+[01:41:17] let's
+[01:41:19] here quite tool one so let's do that and
+[01:41:22] let's just alt D and bring that in here
+[01:41:24] and altd and bring that over just so
+[01:41:26] it's smidge showing up here right so we
+[01:41:29] have curtains and it have all sorts of
+[01:41:30] other decorations I'm not sure about
+[01:41:32] this one now because it is in the way of
+[01:41:34] the window uh but CU if the door is open
+[01:41:37] then they probably need to walk through
+[01:41:38] there H that' be fine right so let's do
+[01:41:41] a preview okay that's great I'm just
+[01:41:43] going to turn on the trees foreground
+[01:41:45] because I want to see the Shadows that
+[01:41:47] is casting cuz that will help us to see
+[01:41:48] into the building a little bit more and
+[01:41:50] hopefully show off some more
+[01:41:56] curtain okay so I think these curtains
+[01:41:59] need to be maybe a little bit lower to
+[01:42:02] the
+[01:42:03] ground and this one as
+[01:42:06] well so they're just touching the
+[01:42:11] ground
+[01:42:13] and okay I think that's fine right the
+[01:42:16] next thing I want to do is add some
+[01:42:17] railings to the
+[01:42:18] top um so I'm going to go to imish uh
+[01:42:22] geometry nodes and select the glass
+[01:42:25] railing here
+[01:42:27] append and then I'm going to just select
+[01:42:31] this let's just
+[01:42:33] move these pieces out the way we won't
+[01:42:36] see them anyway you should just put into
+[01:42:37] put them into a collection that you
+[01:42:39] won't see but just for this tutorial
+[01:42:41] because it's quite quick we're just
+[01:42:42] going to move that out the way right
+[01:42:44] let's select this curve let bring this
+[01:42:48] up bring this in
+[01:42:51] and bring this across like that
+[01:42:57] [Music]
+[01:43:01] let's let's bring this out a little bit
+[01:43:04] something like this okay let's delete
+[01:43:07] this one and we're going to add this one
+[01:43:10] over
+[01:43:13] here right so now we have a railing um
+[01:43:16] it might you might want to add one here
+[01:43:17] the if you actually wanted to add the
+[01:43:19] floor piece here but I think having it
+[01:43:20] just white is quite nice and now what I
+[01:43:23] want to add is this wood paneling which
+[01:43:25] again we have a piece um I think that
+[01:43:28] one is in
+[01:43:30] architectural decorative there it
+[01:43:34] is and that is simply just wood slats so
+[01:43:39] let's bring this up oh let's sorry grab
+[01:43:43] the grab the curve there we
+[01:43:46] [Music]
+[01:43:49] go soorry let's just select the original
+[01:43:52] object and turn off any bevel the SC
+[01:43:55] seems to be going quite
+[01:43:56] [Music]
+[01:44:06] slow okay and let's go into edit mode
+[01:44:10] and bring this
+[01:44:13] [Music]
+[01:44:16] across and delete this one actually
+[01:44:20] let's bring this one across to here cuz
+[01:44:21] that's where this window is then I'm
+[01:44:24] just going to do contrl L actually this
+[01:44:26] one shift d bring that across and then
+[01:44:29] I'm just going to bring that to here
+[01:44:30] bring this one
+[01:44:32] across and then bring that down just so
+[01:44:36] it's below the
+[01:44:38] window okay and I'm going to select this
+[01:44:40] one as well and I'm just going to bring
+[01:44:41] them in a little bit more like that okay
+[01:44:45] so that looks like some wood paneling
+[01:44:47] next thing I'm going to do is just do
+[01:44:48] the same thing duplicate this bring this
+[01:44:50] up
+[01:44:51] [Music]
+[01:44:55] upstairs shift d bring this up shift d
+[01:44:59] is okay for geometry nodes cuz it's
+[01:45:01] always using collection instances and
+[01:45:04] instan objects so you never have any
+[01:45:06] problem with too much geometry which is
+[01:45:12] great okay there we go so now if we go
+[01:45:16] to preview it's amazing how fast it goes
+[01:45:19] together when you got all the assets
+[01:45:21] that you
+[01:45:22] need okay that's looking great it's
+[01:45:24] everything starting to be filled out so
+[01:45:26] we do need some stuff on the and some
+[01:45:28] stuff on the balcony on the top and then
+[01:45:30] we can work on the materials and then
+[01:45:33] work on the pool and then we're pretty
+[01:45:36] much there so let's keep going okay so
+[01:45:39] I'm going to just add some exterior
+[01:45:41] objects this is quite a big patio this
+[01:45:43] is quite a big area outside so it might
+[01:45:45] be a bit too big for certain things so
+[01:45:47] let's just see how this is looking from
+[01:45:50] this angle it doesn't look so big so
+[01:45:52] that's okay let's add this umbrella then
+[01:45:54] I'm going to add a couple of deck
+[01:45:59] chairs now I'm for all of these objects
+[01:46:01] actually I'm just going to make sure to
+[01:46:02] turn off
+[01:46:03] any any subdivision
+[01:46:06] modifier oh these are old ones I think
+[01:46:08] these ones have been cleaned up a little
+[01:46:09] bit but let's just make sure we don't
+[01:46:11] have any subdivision modifiers on these
+[01:46:14] cuz we don't need them we're at this
+[01:46:15] distance from the from the camera these
+[01:46:18] are already this one I can turn off we
+[01:46:20] could probably also turn off the bevels
+[01:46:22] here because we don't need them either
+[01:46:23] let's just make sure we do just do shade
+[01:46:26] Auto smooth and do the same here cuz we
+[01:46:30] it's so far from the camera you won't
+[01:46:31] see it if you're going to do some
+[01:46:32] close-ups then feel free right let's
+[01:46:36] just rotate these into
+[01:46:39] [Music]
+[01:46:44] place okay let's view from the camera
+[01:46:46] view to get make sure the nice
+[01:46:49] positions okay
+[01:46:50] okay now I think I'm going to add a
+[01:46:53] coffee
+[01:46:57] table just a nice wooden one to go with
+[01:46:59] our wooden aesthetic that we've got
+[01:47:01] going on a little
+[01:47:02] [Music]
+[01:47:04] bit I'm going to turn off the
+[01:47:06] subdivision for this one
+[01:47:08] too and then what we can add here is
+[01:47:10] just some drinks so I'm just going to go
+[01:47:12] to here and go to dining or food and
+[01:47:16] drink yeah I add just a bottle of wine
+[01:47:19] here
+[01:47:21] right nice they like to drink cuz they
+[01:47:23] brought two bottles of wine so if you're
+[01:47:25] in doubt bring two and then over here
+[01:47:28] what I'm going to add is let's just move
+[01:47:30] this one out the way cuz we don't want
+[01:47:31] to see it it's also going to be hidden
+[01:47:33] from camera automatically anyway but
+[01:47:35] what I'm want to add is some outdoor
+[01:47:38] seating and outdoor eating area so let's
+[01:47:41] go to chairs find a chair which can be
+[01:47:43] used outdoors I think this one is quite
+[01:47:45] a nice outdoor chair so outdoor chairs
+[01:47:47] usually have a lot of wires and strings
+[01:47:49] because they don't go moldy if they get
+[01:47:52] if the padded areas were outside okay so
+[01:47:55] we add in this chair and then I'm going
+[01:47:57] to add in a table so we can put the
+[01:47:59] table the chairs to the table so let's
+[01:48:01] go back to
+[01:48:05] tables and select dining tables and I
+[01:48:09] think I'm just going to go for a simple
+[01:48:11] one this one will do actually I think we
+[01:48:13] have one which maybe more suited to
+[01:48:16] exteriors this one here okay let's add
+[01:48:19] that in rotate it 90° and then I'm just
+[01:48:22] going to select this one alt D alt
+[01:48:26] D oopsy rotate it
+[01:48:29] 180° and then again alt D rotate that
+[01:48:33] 90° so I always like adding like a table
+[01:48:36] and chairs if possible to the outside it
+[01:48:38] just adds life to the exteriors you want
+[01:48:40] to try to imagine the kind of life that
+[01:48:42] someone is going to be living here so
+[01:48:44] it's always quite important to add this
+[01:48:47] stuff now what you can also do I think
+[01:48:49] there might be too many legs going on
+[01:48:51] here this is just getting way too
+[01:48:53] complicated so let's remove these and
+[01:48:55] then what I'm going to do is just maybe
+[01:48:57] rotate these ever so
+[01:48:59] [Music]
+[01:49:02] slightly uh so they're not completely
+[01:49:04] even okay then that looks a bit that
+[01:49:06] looks a bit less busy which is nice all
+[01:49:09] righty then so the next thing is uh some
+[01:49:11] life up here now this is a balcony as
+[01:49:13] well so we can add some things as well
+[01:49:15] so I'm going to add a dining
+[01:49:19] chair now this this level I think
+[01:49:21] actually needs some more work but we're
+[01:49:23] not going to see it in this particular
+[01:49:24] render so I'm going to leave it but you
+[01:49:26] might need to cut out this floor and add
+[01:49:27] some tiling but for this I'm just going
+[01:49:30] to leave it as it is so I'm going to go
+[01:49:31] to seating lounge chairs and I think we
+[01:49:33] have one which is quite nice outside
+[01:49:35] this one
+[01:49:36] here it's like a nice outdoor bucket
+[01:49:38] chair if we go to camera view just bring
+[01:49:42] that maybe closer to the
+[01:49:45] window is that like that oh sorry I need
+[01:49:48] to bring this up a little bit
+[01:49:51] [Music]
+[01:49:53] okay and ALT D that and then rotate that
+[01:49:56] as well so it looks like a nice little
+[01:49:58] seating area up
+[01:50:00] there what I'm going to add now is some
+[01:50:02] plants to the upside area because I also
+[01:50:05] like you know balconies imagine what
+[01:50:07] you're going to have up there some
+[01:50:08] people are going to grow some plants you
+[01:50:10] want to have a little bit of a life up
+[01:50:11] there you can sit up there have a drink
+[01:50:12] and you've just woken up it's the
+[01:50:14] morning you want to have some nice time
+[01:50:15] out there so I'm going to go to Plants
+[01:50:17] and see if there are any uh nice potted
+[01:50:20] plants we can quickly
+[01:50:22] add let's just actually let's just go to
+[01:50:25] all
+[01:50:28] [Music]
+[01:50:30] plants now we might actually be able to
+[01:50:32] add some of these plants you might not
+[01:50:34] actually see that they're not in a pot
+[01:50:37] but I'll just have a quick look here
+[01:50:44] first all right I'm just going to add
+[01:50:46] one of these and see how that looks if
+[01:50:48] we see the pot we do actually see the
+[01:50:50] pot okay so let's just add that one in
+[01:50:51] I'm going to add in another one here at
+[01:50:53] this
+[01:50:58] one also just going to make sure we have
+[01:51:00] all the subdivision modifiers just
+[01:51:02] turned off cuz we we're really not going
+[01:51:03] to see it from this
+[01:51:08] distance okay we can scale it down a
+[01:51:10] little bit all right so that's like
+[01:51:14] that and then what I'm going to add is
+[01:51:16] also maybe some bathroom decor s if we
+[01:51:21] have some towels okay so I'm going to
+[01:51:23] add a towel to the outside of this
+[01:51:25] swimming pool cuz that's always going to
+[01:51:27] be nice to have I'm just going to add a
+[01:51:29] couple so let's go into here let's
+[01:51:30] select I want the white one maybe and
+[01:51:33] then maybe I can just select these ones
+[01:51:36] delete them so just a
+[01:51:38] couple and again we could probably get
+[01:51:40] away with turning off the subdivision
+[01:51:45] modifier maybe something like that I
+[01:51:46] think that was fine
+[01:51:48] actually
+[01:51:50] actually let's have a look in the camera
+[01:51:52] preview how that
+[01:51:54] looks uh I think I might actually add I
+[01:51:58] think I might actually add it over here
+[01:51:59] cuz it's a bit more empty space so let's
+[01:52:01] just drop that over here maybe I can add
+[01:52:04] another element over here just to show
+[01:52:06] that someone is probably going to go
+[01:52:07] swimming there what I could add I could
+[01:52:09] add a duffel bag perhaps that might show
+[01:52:12] someone's just arrived maybe they're
+[01:52:14] just going to get all their all their
+[01:52:16] bath their swimming stuff out I think
+[01:52:18] that's nice actually okay I think that I
+[01:52:20] think we're going to go for that I think
+[01:52:21] that looks quite nice someone's just
+[01:52:23] going to go for a little swim over here
+[01:52:25] they got all the stuff
+[01:52:26] prepared and now I'm going to add the
+[01:52:30] swimming pool and see how that goes so
+[01:52:33] what I'm going to do is I'm just going
+[01:52:34] to use this shape let's just go into
+[01:52:35] local view here to speed the viewport up
+[01:52:37] and I'm going to select these edges do
+[01:52:40] shift d enter p and then to separate
+[01:52:43] that and then grab this grab this Edge
+[01:52:47] delete geometry nodes then we have have
+[01:52:50] the pool thing like this now I'm going
+[01:52:52] to scale this up I do think there is a
+[01:52:54] way to scale this uniformly so each Edge
+[01:52:58] gets scaled outwards the same distance
+[01:53:00] but I can't remember what the shortcut
+[01:53:02] is so I'm just going to do this for now
+[01:53:04] just eyeball it like that and then I'm
+[01:53:06] just going to bring this up and then
+[01:53:09] extrude that down so this will be the
+[01:53:11] pool let's maybe bring this down a
+[01:53:13] little bit like here then I'm going to
+[01:53:15] inser
+[01:53:16] it and then oh maybe not that much press
+[01:53:20] I to inser and then extrude this
+[01:53:23] down so that will be the pool I'm then
+[01:53:26] going to do shift d and duplicate that
+[01:53:29] bring that on the Zed axis up to
+[01:53:31] something like here just close to the
+[01:53:33] rim press P to separate so this is going
+[01:53:35] to be the water so what I'm going to do
+[01:53:37] here is just try to make some squares
+[01:53:40] then do w subdivide a few
+[01:53:43] times okay we can then add
+[01:53:46] a subdivision modifier
+[01:53:51] and set that to simple so it's just
+[01:53:54] going to subdivide that
+[01:53:56] shape like quite nicely then what I'm
+[01:53:59] going to do is go and add a
+[01:54:03] displace and set this to new then we're
+[01:54:06] going to do is just press U and unwrap
+[01:54:08] that so it gives us more um ways to work
+[01:54:10] with it if we want to so I'm going to
+[01:54:11] set the displays to UV coordinates then
+[01:54:14] click here to click change the texture
+[01:54:16] and change the texture to clouds so now
+[01:54:18] we can see the clouds
+[01:54:20] now either you can change the scale here
+[01:54:22] or you can go into the UV editor and
+[01:54:24] scale
+[01:54:25] it here uh but it's a bit harder to see
+[01:54:29] what you're doing here but it will get
+[01:54:30] smaller so let's just do it here
+[01:54:32] something like this and we can change
+[01:54:33] the scale down just something like
+[01:54:37] this shade smooth and we have some water
+[01:54:41] now for the Shader I am going to be
+[01:54:43] using the imesh of course the imesh uh
+[01:54:48] Advanced Glass Shader
+[01:54:52] uh this one here import
+[01:54:54] material and then I'm just going to go
+[01:54:57] to Shader
+[01:54:58] editor and if we just go into render
+[01:55:00] preview we can see that it's just a
+[01:55:03] clear glass I'm actually going to give
+[01:55:05] it some
+[01:55:06] [Music]
+[01:55:07] Shadow oh I think that the normal might
+[01:55:10] be facing the wrong way because it looks
+[01:55:11] like
+[01:55:12] glass looks like metal so let's select
+[01:55:14] both of these and do shift n there we go
+[01:55:16] so this should look like this should
+[01:55:18] look like uh water now
+[01:55:21] now okay for this Shader I'm just going
+[01:55:24] to remove that just so it's white for
+[01:55:26] now I will be adding a plast material to
+[01:55:28] it later but this will be working for
+[01:55:29] now let's just turn this up but we want
+[01:55:31] to give this a blue hue now for pools
+[01:55:34] generally the deeper it is the darker it
+[01:55:37] gets so what I'm I'm going to be using
+[01:55:38] the absorption amount here so if I set
+[01:55:40] that something like 50 or sorry five and
+[01:55:43] then change this to a more blue color
+[01:55:46] and then the deeper it goes the darker
+[01:55:48] it gets so we can show show that by
+[01:55:50] adding some steps so what I'm going to
+[01:55:51] do is just select this Edge do shift d
+[01:55:56] and I'm just going to really really
+[01:55:57] quick and dirty just extrude that
+[01:55:59] out and then s these two edges
+[01:56:03] [Music]
+[01:56:06] oopsie please make these steps maybe a
+[01:56:08] little bit straighter if you get the
+[01:56:10] time and actually I think that will be
+[01:56:13] fine but I'm hoping this will show the
+[01:56:15] absorption effect let's scale that out a
+[01:56:16] little bit just nice big steps now if we
+[01:56:19] going to render preview you see that the
+[01:56:22] Step at the top has less blue and the
+[01:56:24] step as it goes down becomes more blue I
+[01:56:26] don't think we'll see it from this
+[01:56:27] particular angle unfortunately maybe a
+[01:56:29] tiny tiny bit there maybe if we turn off
+[01:56:31] the displacement we might see
+[01:56:34] something maybe a little bit but that's
+[01:56:36] just good to know that if you're adding
+[01:56:37] a pool you can do something like this
+[01:56:39] you can also add some core sticks if you
+[01:56:40] wanted to so to add some core sticks for
+[01:56:42] your pool which is also very very lovely
+[01:56:45] what I'm going to do is select the pool
+[01:56:47] go to object properties go to shading go
+[01:56:52] to co sticks and say cast Shadow cor
+[01:56:55] sticks click on the pool itself and say
+[01:56:58] receive Shadow cor sticks then click on
+[01:57:00] the world go to
+[01:57:02] environment go to the world tab sorry
+[01:57:04] click on
+[01:57:06] settings and then click Shadow Co sticks
+[01:57:09] so now this has gone completely black
+[01:57:11] because I don't think it works with
+[01:57:12] absorption for some reason so if I turn
+[01:57:14] that off you should be able to start
+[01:57:15] seeing some cor
+[01:57:16] [Music]
+[01:57:18] sticks
+[01:57:21] we can see some up here might need to
+[01:57:23] turn the shadow up to full
+[01:57:26] amount I'm going to change the
+[01:57:28] displacement strength to a bit lower
+[01:57:29] value maybe that will help show off them
+[01:57:30] more show show them off a bit better cuz
+[01:57:32] I think they're getting scattered too
+[01:57:34] far okay so that's working really nice
+[01:57:36] so it's just a few buttons and we can
+[01:57:37] get some really nice cor sticks in the
+[01:57:39] in the pool so that is using the actual
+[01:57:42] sun to cast the cor sticks because we
+[01:57:44] did that in the world tab now if I want
+[01:57:46] to change the cor sticks a little bit we
+[01:57:48] can go to the the world Tab and if we
+[01:57:50] change the sun size the cor sticks will
+[01:57:53] change slightly so if I set that to 10
+[01:57:55] the cor sticks might be too small too
+[01:57:58] faint to see but if we set it to a
+[01:58:00] really really small value the cor sticks
+[01:58:02] are going to be almost pin perfect which
+[01:58:04] will be which is also very unrealistic
+[01:58:06] so I'm just going to set that back to
+[01:58:07] the value it was 1.5 and I think that's
+[01:58:11] fine but for this render I'm actually
+[01:58:13] going to turn it off because we're not
+[01:58:16] going to see anything
+[01:58:18] anyway
+[01:58:20] so let's just turn these back off but
+[01:58:23] it's just nice for you to know I guess
+[01:58:25] uh let's turn that off as well okay now
+[01:58:28] on this pool I'm just going to add
+[01:58:29] another bit of decoration and I'm just
+[01:58:31] going to do
+[01:58:33] decorations and I think it's under toys
+[01:58:36] one of the most favorite items on imesh
+[01:58:39] and that is our floating
+[01:58:41] Flamingo because it always looks
+[01:58:44] great put it a bit in the water like
+[01:58:46] this that might be too much but let's
+[01:58:48] just see how that look
+[01:58:50] looks move that out to the side that
+[01:58:53] might actually be the decoration we
+[01:58:54] needed for that side maybe we don't even
+[01:58:55] need the duffel
+[01:58:59] bag let's just let's just bring that
+[01:59:02] down for a sec okay and then let's do a
+[01:59:04] render preview see how that looks make
+[01:59:06] sure to save it and then I'm going to
+[01:59:09] just turn on the grass as well so we can
+[01:59:10] get a full idea of the
+[01:59:15] preview all right so this is looking
+[01:59:17] pretty nice I think what need now is
+[01:59:20] some plants to go along here and here
+[01:59:22] maybe add some Hedges to go against the
+[01:59:24] fence I might also add something to be a
+[01:59:26] nice reflection here and here because we
+[01:59:29] also have trees here and this just looks
+[01:59:31] a bit odd kind of looks like you can't
+[01:59:33] really tell what you're looking at here
+[01:59:35] so that would be quite nice um I think
+[01:59:37] this grass is looking incredibly lovely
+[01:59:39] looks like you can just jump in it and
+[01:59:40] wiggle around and I might also change
+[01:59:44] some of these colors because this is
+[01:59:45] getting this is blending in too much you
+[01:59:48] can't really tell um what's going on
+[01:59:51] here and this just looks a bit Bland so
+[01:59:53] I'm probably going to update these and
+[01:59:55] I'm also going to add some clouds so I'm
+[01:59:59] probably going to add some clouds now
+[02:00:00] and then come back to the plants and
+[02:00:02] stuff a little bit later I think that
+[02:00:04] will be more of a finishing touches
+[02:00:06] section so let's add some clouds okay so
+[02:00:10] clouds are very very very far away from
+[02:00:12] the camera so that's exactly what we're
+[02:00:14] going to do so first we need to make
+[02:00:15] sure that our clip start for our world
+[02:00:19] is very very far away so this is a clip
+[02:00:21] so the viewing is visible so let's set
+[02:00:24] this to something like 100,000 and let's
+[02:00:26] also set that for the camera so let's
+[02:00:28] turn on here let's change that the clip
+[02:00:31] end to be something
+[02:00:35] like okay that's 100,000 already Okay so
+[02:00:38] let's set that to 100,000 and then I'm
+[02:00:40] going to add a big giant box so let's
+[02:00:43] actually turn this off first I'm going
+[02:00:46] to add a a mesh Cube
+[02:00:49] and then let go local view I'm going to
+[02:00:51] set that about 3,000 m in the air I'm
+[02:00:55] going to set this to be about 50,000 m
+[02:00:57] in each D Direction and maybe about
+[02:01:00] 2,000 me oopsie 2,000 m in size like
+[02:01:04] this um I'm going to change the viewing
+[02:01:07] I'm going to add some clip some more
+[02:01:09] like this so 1 M clip
+[02:01:12] start okay and this is going to be our
+[02:01:15] Sky let's move this up just a little bit
+[02:01:16] more this is going to be our clouds and
+[02:01:19] we need to give it a special Shader so
+[02:01:20] first of all what I'm going to do is
+[02:01:22] actually set this to
+[02:01:24] visibility visibil viewport visibility
+[02:01:27] to bounds so that it's not always
+[02:01:29] visible and I'm going to go to object
+[02:01:32] make a new material and call this
+[02:01:35] clouds it's going to be very very quick
+[02:01:37] and
+[02:01:38] easy okay so what I'm going to do is add
+[02:01:40] a volume
+[02:01:43] volume sorry SC oh my gosh volume
+[02:01:46] scatter node plug that into volume I'm
+[02:01:49] going to set the density to something
+[02:01:50] like 06 I actually saw this on another
+[02:01:53] tutorial I'll try to link it in the
+[02:01:54] description um so that you can visit
+[02:01:56] that guy's tutorial it's a very very
+[02:01:58] quick tutorial and I'm incredibly amazed
+[02:01:59] at how quick it actually is so that's
+[02:02:01] going to add some density but we want to
+[02:02:02] break that up a little bit to tell it
+[02:02:04] where Cloud should be and where Cloud
+[02:02:05] should not be so this is looking a
+[02:02:07] little bit like clouds already so let's
+[02:02:09] add a color
+[02:02:11] amp actually let's add a noise
+[02:02:16] texture set that to 4D
+[02:02:20] and set the W to something like
+[02:02:25] 100 I think these are fine this is maybe
+[02:02:27] the details to like
+[02:02:29] 25 and the roughness to I know only.
+[02:02:33] 66 and I think that is fine I'm going to
+[02:02:37] set push that into the color
+[02:02:43] ramp and set that to constant and then
+[02:02:46] we're going to cut this off like this so
+[02:02:49] we can start to see that there are Cloud
+[02:02:50] shapes
+[02:02:52] forming then I'm going to do contrl T to
+[02:02:54] add a mapping and I'm going to set that
+[02:02:56] to texture and I'm going to set the
+[02:02:59] scale to
+[02:03:03] 25,000
+[02:03:05] okay and then I'm going to set that to
+[02:03:08] object so now if we go to here push that
+[02:03:11] into the color and let's see how that
+[02:03:14] looks oops unplug that make sure to
+[02:03:18] apply the scale and then what we can do
+[02:03:19] is just try to bring this down you start
+[02:03:21] to see clouds starting to appear now
+[02:03:24] that looks pretty natural so what I'm
+[02:03:28] going to do it's pretty amazing how
+[02:03:30] natural that immediately looks so let's
+[02:03:33] just go to view camera and just tweak
+[02:03:35] this a little bit just to see how we
+[02:03:37] feel so I'm actually going to go back to
+[02:03:39] the main scene going to select the main
+[02:03:42] building and this so we can see how that
+[02:03:44] looks against each other and try to
+[02:03:48] preview this try to get some some nice
+[02:03:49] clouds if we Shuffle this we get a brand
+[02:03:51] new seed basically and we can just play
+[02:03:54] with that until we get some clouds I
+[02:03:56] quite like if it's mostly blue sky with
+[02:03:59] a few clouds like that these are this is
+[02:04:01] a lovely cloud that's almost like a
+[02:04:02] classic Cloud that you can imagine and
+[02:04:05] it's just that's just
+[02:04:07] 1.1.6 let's just copy that just in case
+[02:04:10] and then let's just keep
+[02:04:12] playing would be something it would be
+[02:04:14] nice if something was like that but
+[02:04:15] maybe a bit bigger so let's see if I can
+[02:04:17] actually bring that a bit closer
+[02:04:21] maybe this
+[02:04:23] [Music]
+[02:04:33] one okay and bring that maybe this
+[02:04:36] way all right I think that looks nice
+[02:04:38] it's pretty amazing cuz it's actually
+[02:04:40] really fast rendering as well because
+[02:04:42] the density is so low so I think that's
+[02:04:44] great um and also if you set this to a
+[02:04:47] sunset of course you better see the
+[02:04:49] clouds and it would look like a real
+[02:04:50] Sunset um but these clouds I just can't
+[02:04:52] once I saw this tutorial and saw how
+[02:04:54] easy it was to make clouds I just
+[02:04:55] thought holy moo uh nishita Sky texture
+[02:04:59] with these clouds is never going to be
+[02:05:01] the same again so that's amazing let's
+[02:05:03] go back to the main render clouds are
+[02:05:06] done let's Now work on the plants right
+[02:05:11] so let's add in a plane and we're going
+[02:05:13] to make a we're going to add some plants
+[02:05:15] and we're going to be using geometry
+[02:05:16] nodes so the this is going to be a very
+[02:05:19] quick introduction to Geometry nodes
+[02:05:21] don't fear but it's a very quick and
+[02:05:23] easy way to add plants to your seam so
+[02:05:25] what I'm going to do is just go to here
+[02:05:28] let's just oh I've set the clipping to
+[02:05:30] be quite high so let's just lower this a
+[02:05:32] little bit so this is going to be where
+[02:05:34] I want the plants to be and I'm just
+[02:05:37] going to go to vertex mode so we can see
+[02:05:39] these and basically what I'm going to
+[02:05:41] tell it is wherever there's a Vertex I
+[02:05:43] want there to be a plant so let's just
+[02:05:45] bring this over and I want this to be
+[02:05:46] quite an organized plant patch so let's
+[02:05:49] just bring that let's do that okay next
+[02:05:52] is that we need some plants so let's
+[02:05:55] just do shift C let's put everything in
+[02:05:57] the center cuz it's a bit easier bit far
+[02:05:59] away from anything
+[02:06:01] now and then I'm just going to add in
+[02:06:03] some plants so if I go to imish Plants
+[02:06:07] exterior of course we have a bunch of
+[02:06:10] plants so I'm going to add this
+[02:06:13] [Music]
+[02:06:15] one and then I'm going to
+[02:06:17] add
+[02:06:21] this
+[02:06:22] one I'm just going to make sure that
+[02:06:24] they're all about the same height
+[02:06:25] because that will look quite nice for
+[02:06:26] this
+[02:06:32] scene as well so select all these and
+[02:06:36] apply the scale and then what I'm going
+[02:06:38] to do is move all of these to outdoor
+[02:06:40] bushes
+[02:06:42] collection right with that done let's go
+[02:06:44] back to our original
+[02:06:47] plane and and then I'm going to go to
+[02:06:50] Geometry nodes and select
+[02:06:53] new and then what we're going to do here
+[02:06:55] is add a few things so what I want to do
+[02:06:57] is make a Make an instance of one of
+[02:07:01] those plants on each vertex so to do
+[02:07:04] that what I'm want to what I'm going to
+[02:07:05] do is add a search mesh mesh to
+[02:07:09] points so on each point there will be a
+[02:07:13] mesh instances oops instances on point
+[02:07:20] then what I'm going to do is Select
+[02:07:21] outdoor bushes drop that in here that is
+[02:07:23] the collection which I created I'm going
+[02:07:24] to drop that into instances so now is
+[02:07:27] create now is adding all of the
+[02:07:29] instances onto each point which is not
+[02:07:31] what we want let's click separate
+[02:07:33] children and click pick instance but
+[02:07:37] this is now going to randomize it
+[02:07:39] between each of them or it's actually
+[02:07:40] going to create a cycle I think it goes
+[02:07:43] uh yellow this bush blue yellow this
+[02:07:45] bush blue yeah it's a sequence so we can
+[02:07:48] random ize this so what we do is add a a
+[02:07:51] search random value we're going to set
+[02:07:54] this to an integer we're going to set
+[02:07:56] this to zero and 0 1 2 3 4 so
+[02:08:01] [Music]
+[02:08:02] four there we go so now this is going to
+[02:08:04] be randomized between all of them we can
+[02:08:07] change the seed if we don't like
+[02:08:09] it pretty sure that's all of them let's
+[02:08:12] try
+[02:08:12] [Music]
+[02:08:16] five all right so now let's go into the
+[02:08:18] camera view we're getting some nice
+[02:08:19] bushes plugged in here and the great
+[02:08:22] Beauty thing with this is that it's
+[02:08:24] they're all going to be instances which
+[02:08:25] means you can add a million of these and
+[02:08:27] blender is only going to need to
+[02:08:28] calculate one and then so it doesn't add
+[02:08:31] to the vram so that is a beauty with
+[02:08:33] this and it's just super super easy to
+[02:08:35] do it so let's just select all these
+[02:08:36] faces bring these all together and now
+[02:08:38] we can have some really nice plants look
+[02:08:41] how easy that was now there is another
+[02:08:43] method that you can do you can randomize
+[02:08:45] it a little bit so if you want to
+[02:08:46] randomize it all you need to do is add a
+[02:08:50] points distribute points on faces and
+[02:08:54] you can set this to mesh and then plug
+[02:08:56] that into here so now this is going to
+[02:09:00] randomize on the faces you can set this
+[02:09:02] to poison disc and set the minimum
+[02:09:05] distance to be about the size of the
+[02:09:06] actual object which is probably about 50
+[02:09:08] cm so they're not overlapping and if you
+[02:09:11] go into edit mode and scale this out you
+[02:09:13] get more and more and more and more so
+[02:09:15] but I quite liked it to be ordered so I
+[02:09:17] will just stick to what I had before and
+[02:09:19] that's this but I think I will add some
+[02:09:22] more to this Edge
+[02:09:27] oopsie all right I think that looks
+[02:09:31] great but I can see that they are not
+[02:09:34] being randomized enough so what I'm
+[02:09:35] going to do now is actually randomize
+[02:09:37] the scale random value again and set
+[02:09:41] this minimum plug this into here and set
+[02:09:44] the minimum to 75 and the max to be one
+[02:09:49] then for the rotation I'm going to we
+[02:09:52] only want to randomize The Zed rotation
+[02:09:54] so what I'm going to do is add a a
+[02:09:56] search random random value again but set
+[02:10:00] that to a vector so this is correct but
+[02:10:03] we want the V this value this is going
+[02:10:05] to be in radians this is in degrees so
+[02:10:08] what I've typed in here is 360° in
+[02:10:10] radians and that's 3.28 so let's just
+[02:10:13] copy this number and plug that into here
+[02:10:16] so now that will be now that will random
+[02:10:18] each one by up to
+[02:10:20] 360° but I want to also turn off these
+[02:10:23] to be zero so now it's only going to
+[02:10:24] randomize them on the Zed axis we can
+[02:10:26] also tilt them a little bit if you
+[02:10:28] wanted to but that's not 100% necessary
+[02:10:32] let's see how that looks all right let's
+[02:10:34] bring that right over to this Edge then
+[02:10:36] I'm going to duplicate this and bring
+[02:10:38] this over
+[02:10:40] here okay then I'm going to go top view
+[02:10:43] and I'm just going to move this over
+[02:10:45] here and something like this I'm going
+[02:10:47] to go to edit mode and delete Del these
+[02:10:49] ones so we immediately have plants which
+[02:10:52] is
+[02:10:54] fantastic I think I might have to scale
+[02:10:57] these out a little bit more and I might
+[02:10:59] scale them up a little bit as well
+[02:11:02] maximum scale like this so they a bit
+[02:11:06] bigger
+[02:11:11] [Music]
+[02:11:14] and okay now it looks like they kind of
+[02:11:16] go around the corner and same for
+[02:11:19] [Music]
+[02:11:20] here great that's plant and that is a
+[02:11:22] quick introduction to Geometry nodes
+[02:11:24] right so what we're going to do now is
+[02:11:26] add the hedges just kind a quick hedge
+[02:11:29] uh maybe want a low hedge maybe this one
+[02:11:32] that's a bit
+[02:11:34] messy and let's just select this one I'm
+[02:11:38] going to go to the top view let's just
+[02:11:42] delete this this
+[02:11:45] one oh we also have this we can probably
+[02:11:48] delete again all right let's bring this
+[02:11:50] over here and we go to render View
+[02:11:55] and bring this over here like
+[02:12:02] that these
+[02:12:06] [Music]
+[02:12:07] ones let's just select these and move
+[02:12:10] this out the way cuz these are the
+[02:12:11] actual ones which are being used to be
+[02:12:13] distributed okay and do we see that
+[02:12:15] fence at the end yes so let's just
+[02:12:17] duplicate that bring that over
+[02:12:19] here again these are available on imesh
+[02:12:23] uh we have maybe more exteror stuff than
+[02:12:27] I realized
+[02:12:31] right
+[02:12:32] fantastic right I think that's looking
+[02:12:34] pretty tasty we have these we have got
+[02:12:37] trees and we have this I'm just trying
+[02:12:39] to think what else there is to do ah the
+[02:12:41] edging on the building itself so to do
+[02:12:44] that I'm just going to select these
+[02:12:45] edges and create some curves so let's
+[02:12:46] select these edges
+[02:12:50] and this one here and then this one as
+[02:12:53] well I'm going to do shift d and
+[02:12:56] separate that and then I'm going to
+[02:12:58] select these and go into local mode I'm
+[02:13:00] going to select X and delete only the
+[02:13:02] face then I'm going to convert this to a
+[02:13:06] curve now I'm going to create a custom
+[02:13:08] profile for this um which will be the
+[02:13:11] edging so let's just add a mesh
+[02:13:13] Cube scale that in apply the
+[02:13:16] scale rotate and then I'm just going to
+[02:13:20] make a simple shape like this
+[02:13:26] [Music]
+[02:13:28] oops delete these
+[02:13:32] edges right so we have a custom profile
+[02:13:34] shape and that that now that is going to
+[02:13:36] be sent around the curve which we just
+[02:13:39] created but to do that we need to
+[02:13:41] convert that to a curve as well let's
+[02:13:44] just move it over here so it's probably
+[02:13:45] going to be inside the building so we
+[02:13:47] won't see it
+[02:13:48] and we could probably move that to
+[02:13:49] another layer but uh I'll do that
+[02:13:51] another time so click on the curve go to
+[02:13:54] Geometry click on object and select that
+[02:13:59] object we can see that it's actually
+[02:14:01] backwards this profile is being put into
+[02:14:04] this curve so let's just go into this
+[02:14:05] object and rotate this
+[02:14:08] 180° nice so I'm going to go and add a
+[02:14:12] modifier
+[02:14:13] bevel make this bit
+[02:14:16] smaller okay
+[02:14:18] you can do shade shade Auto smooth as
+[02:14:21] well and set this shading to hard and
+[02:14:24] normals and then if I come out of here
+[02:14:26] we can see how big it is so that's a bit
+[02:14:29] too big so I'm going to go into edit
+[02:14:31] mode select all and do alt s to scale it
+[02:14:34] down I can see it's actually clipping
+[02:14:36] through the building a little bit so
+[02:14:38] what I'm going to do is find the
+[02:14:40] original
+[02:14:41] [Music]
+[02:14:43] profile and go into edit mode and move
+[02:14:46] that on the x axis there we go so now we
+[02:14:50] have a nice Edge on the building this
+[02:14:52] one is wrong so I'm going to do alt T
+[02:14:56] sorry contrl
+[02:14:57] T so I select this one do contrl
+[02:15:00] T and rotate that 180° and then that one
+[02:15:04] is then facing the correct direction
+[02:15:07] too now for this one I want to give it a
+[02:15:09] metal material U so I'm going to go to
+[02:15:12] IM mesh I'm going to go to metals and
+[02:15:15] find one which I
+[02:15:16] like I think this oxidized metal is a
+[02:15:20] nice one what I'm going to do is for
+[02:15:22] this material I'm going to select I'm
+[02:15:25] going to change the image texture type
+[02:15:27] to
+[02:15:29] be box bit like I how I mentioned before
+[02:15:34] so let's just go into
+[02:15:39] [Music]
+[02:15:42] preview and set this to set this to
+[02:15:45] box and set this to
+[02:15:48] [Music]
+[02:15:52] generated okay let's go into camera view
+[02:15:54] so we can see how this is
+[02:15:56] looking okay and if we set the same for
+[02:15:58] these ones as well set this to box set
+[02:16:02] this one to
+[02:16:03] box it's just a very quick way to unwrap
+[02:16:06] and we can keep it as a curve okay and
+[02:16:09] then if we go preview okay so I think
+[02:16:10] this is way too dirty so if I just
+[02:16:12] attach this and see how that looks I
+[02:16:14] think that already looks a bit better
+[02:16:15] but it's still a bit too dirty so I'm
+[02:16:17] going to add a mix Shader sorry a
+[02:16:20] mix a mix
+[02:16:24] color and I'm going to mix that in with
+[02:16:26] this one so the more I go to the right
+[02:16:28] the more it's going to be this one solid
+[02:16:30] color the more I go to the left the more
+[02:16:31] it's going to be this texture so I want
+[02:16:33] this to be about in the middle so I want
+[02:16:35] a little bit of this color but I want
+[02:16:37] this to be whiter cuz the whiter it is
+[02:16:39] the rougher it gets cuz this is
+[02:16:40] roughness so a value of one is 100%
+[02:16:43] rough a value of zero is 100% gloss so
+[02:16:47] if this is is 100% white that's rough
+[02:16:49] and that's gloss so I'm going to set
+[02:16:51] that to White value and I think that
+[02:16:52] looks all right I might actually just
+[02:16:54] make the material color just a little
+[02:16:56] bit darker in
+[02:16:59] general okay fantastic so let's come out
+[02:17:02] of here I'm going to set that uh
+[02:17:04] viewport display under the material to
+[02:17:06] be black just so we can see what's going
+[02:17:08] on here and then I'm also going to
+[02:17:11] change this window color this window
+[02:17:13] plastic also to be like a black color uh
+[02:17:16] don't go 100% black cuz there's nothing
+[02:17:18] in real life that's 100% black unless
+[02:17:20] it's vanta black even then that's 99.99%
+[02:17:23] black so that's done let's do the same
+[02:17:26] for these windows which have a slightly
+[02:17:27] different color base color to be
+[02:17:30] blackish and again just so we can see if
+[02:17:33] those have been updated okay
+[02:17:36] and all right that is looking pretty
+[02:17:40] tasty that's looking pretty good I think
+[02:17:42] we're approaching the Finish um I'm just
+[02:17:45] going to add now the material to the
+[02:17:47] wall
+[02:17:48] we might tweak these colors a little bit
+[02:17:50] but in general that's looking pretty
+[02:17:51] nice that's not even with the trees on
+[02:17:53] there and I can't believe that these are
+[02:17:55] procedural clouds I think that's coming
+[02:17:56] across incredibly nice so I'm going to
+[02:18:00] work on this exterior material and let's
+[02:18:02] see what we get actually first of all
+[02:18:06] let's just make these this chair make
+[02:18:09] the fabric just a more white
+[02:18:13] color make fabric
+[02:18:16] canvas let's just increase this to five
+[02:18:19] is that lighter
+[02:18:21] now okay that's already lighter that
+[02:18:23] might be too bright there might be
+[02:18:25] emitting light at that point but I
+[02:18:27] think having them lighter definitely
+[02:18:29] helps I think that this table maybe
+[02:18:31] should also be like a desaturated color
+[02:18:34] let's try three and then increase the
+[02:18:37] value to maybe one I think that will
+[02:18:40] make it a bit easier to see here right
+[02:18:44] then and then let's add the wall
+[02:18:45] material right so let's let's add the
+[02:18:48] plaster and like I said we're going to
+[02:18:49] be using the Box unwrap method for this
+[02:18:51] so let's just call this plaster actually
+[02:18:53] we have a plaster from imesh which I'm
+[02:18:55] going to use this is the most versatile
+[02:18:57] material and I use it all the time so
+[02:19:00] let's just go plaster it's available
+[02:19:02] it's for free on imish as well actually
+[02:19:03] so let's do 4K import that material and
+[02:19:07] let's see how that looks so this is a
+[02:19:10] indoor material and it's about 1.5 to 2
+[02:19:13] m in size depending on how big you want
+[02:19:15] the bumps but it should work perfect Ely
+[02:19:17] fine for this so let's go to box unwrap
+[02:19:19] for this box and box set this to
+[02:19:25] generated and then let's preview this
+[02:19:28] now you might be thinking that the edges
+[02:19:30] will have a different texture they won't
+[02:19:32] align but this texture is so subtle I
+[02:19:34] don't think you'll really be able to see
+[02:19:37] it so all right so let's change this to
+[02:19:39] maybe 75 to maybe make these bumps a
+[02:19:41] little bit bigger so now what I'm going
+[02:19:43] to do is I'm going to add some ambient
+[02:19:44] occlusion to give it some Edge wear
+[02:19:48] so let's
+[02:19:49] say uh ambient
+[02:19:52] occlusion and I'm going to add a texture
+[02:19:55] um I'm going to try to add this texture
+[02:19:57] to the description so you can all
+[02:19:59] download this one I'm going to plug that
+[02:20:01] in I think this is actually for a
+[02:20:03] leather it's a leather mask let's plug
+[02:20:04] that into the distance and do con and
+[02:20:09] preview this
+[02:20:10] node set this to
+[02:20:13] box and set that to generated as well
+[02:20:18] [Music]
+[02:20:21] all right so we have some Edge wear
+[02:20:23] going on here so the white areas we
+[02:20:26] don't want and where there's black areas
+[02:20:27] we do want so we can blend that in with
+[02:20:30] our base color by using a mix mix
+[02:20:38] color
+[02:20:41] and I'm going to apply this one with a
+[02:20:46] multiply so if I set is to
+[02:20:49] multiply and then plug this one into
+[02:20:53] here we'll be able to see that the edges
+[02:20:56] then get
+[02:20:58] [Music]
+[02:21:00] colored just like this now this whole
+[02:21:05] building has this material so it does
+[02:21:07] mean the inside is going to get this too
+[02:21:09] but we really won't be able to see it
+[02:21:10] from the outside but if you're going to
+[02:21:11] do this project for real please give the
+[02:21:13] inside a different material which isn't
+[02:21:15] going to be dirty so this should add
+[02:21:18] some nice Edge wear here but there's one
+[02:21:20] last thing I will add to this building
+[02:21:22] see something like that it's quite nice
+[02:21:24] but the one thing I will add now is just
+[02:21:26] like some drips so it looks like there's
+[02:21:28] a bit dirt going down the side of the
+[02:21:31] building and this is another texture I
+[02:21:33] think this is available from CCO
+[02:21:35] textures but I will put a link to that
+[02:21:37] in the description and I'll also plug
+[02:21:40] this one in here and preview that and
+[02:21:43] instead of doing this to the ambient
+[02:21:44] occlusion I'm just going to do this to
+[02:21:45] the whole building set that to
+[02:21:49] [Music]
+[02:21:51] box and I'm actually just going to give
+[02:21:53] it his
+[02:21:54] own this own node so I can increase the
+[02:22:05] scale okay and then I'm going to blend
+[02:22:09] that in again I'm going to use a
+[02:22:12] multiply so let's just do shift
+[02:22:16] d and then I'm going to multiply this
+[02:22:18] color in
+[02:22:19] oops multiply this color into here so
+[02:22:23] let's preview how this
+[02:22:26] looks we can actually increase the edge
+[02:22:28] wear as well let's just push this up a
+[02:22:30] little bit more and we can push this one
+[02:22:32] up as well so this is going to be way
+[02:22:34] too much so let's plug this in something
+[02:22:37] like this then I'm going to do color
+[02:22:39] ramp oh if you do shift s it keeps the S
+[02:22:43] I think that's a bug that needs to be
+[02:22:44] fixed in 3 4.0
+[02:22:47] color color
+[02:22:51] ramp plug that in and I think we can
+[02:22:54] probably switch might have to switch
+[02:22:56] these around so where it's going to
+[02:23:00] be black it's going to be white and
+[02:23:02] where it's white it's
+[02:23:03] black okay we start to see streaks
+[02:23:06] starting to appear let's see how this
+[02:23:07] looks on the main
+[02:23:10] material all right this is a really
+[02:23:12] really dirty boy so let's see how this
+[02:23:14] looks in the main render okay this looks
+[02:23:16] like is a really really old building so
+[02:23:18] that's far too much for me if you're
+[02:23:20] going to work for a client please don't
+[02:23:22] add this much dirt because usually they
+[02:23:23] want you to make a new building and new
+[02:23:25] buildings are clean so just add a just
+[02:23:28] add a simage to break up the evenness a
+[02:23:30] little bit something like this where it
+[02:23:32] looks like a real building that might
+[02:23:33] still be too much for some clients but
+[02:23:35] let's leave that there you can't even
+[02:23:36] see it on the front because it's so
+[02:23:38] bright all right so that is what I'm
+[02:23:40] going to do for the main material so
+[02:23:42] that's going to be the plaster and then
+[02:23:44] oh let's turn this off for now
+[02:23:48] and I'm going to give this one the same
+[02:23:53] material this is a that I did that with
+[02:23:55] the copy attributes node so if you go to
+[02:23:58] add-ons copy attributes you can then
+[02:24:01] do select two objects to crl L or contrl
+[02:24:05] C and you can copy all sorts of
+[02:24:08] information let's see how this
+[02:24:11] looks does this have the nice material
+[02:24:14] it does I think this might okay that was
+[02:24:17] looking stretch so I've changed that to
+[02:24:19] be object and now that looks a lot
+[02:24:21] better now for these wood panels I do
+[02:24:24] want a lighter color I'm just going to
+[02:24:25] add a lighter wood to it one that's a
+[02:24:29] bit more
+[02:24:29] interesting perhaps this
+[02:24:33] one but this one does have a randomized
+[02:24:36] UV on it so I'm just going to select
+[02:24:38] these
+[02:24:39] two and contr + C and then I'm going to
+[02:24:42] import material and for this one do the
+[02:24:45] same thing so just select
+[02:24:47] this plug that in instead of this one
+[02:24:49] and then plug this into color then
+[02:24:52] that's going to randomize the color
+[02:24:53] slightly a little bit as well so let's
+[02:24:55] see how that looks okay that's too much
+[02:24:57] so let's just add a hue saturation
+[02:25:00] and oh
+[02:25:02] wow and pull that down a little
+[02:25:08] bit okay okay so I've just added another
+[02:25:11] tree reflection here and I think that's
+[02:25:14] probably fine I think I would actually
+[02:25:16] like to add more light to the interior
+[02:25:18] because this is looking a little bit too
+[02:25:20] dark but I think I might actually start
+[02:25:23] doing a render first and then try to
+[02:25:25] increase the Shadows of the Interior
+[02:25:28] manually uh rather than going through
+[02:25:29] the trouble of adding lights because
+[02:25:31] there might be enough light in there
+[02:25:32] already to to push later
+[02:25:35] on okay so I found it was actually this
+[02:25:37] tree casting some much Shadow into it
+[02:25:39] the one which I created the reflection
+[02:25:41] so what I'm going to do is just leave
+[02:25:42] that where it was but I'm just going to
+[02:25:44] turn off the shadow for that particular
+[02:25:46] tree
+[02:25:47] [Music]
+[02:25:50] so it's not casting any Shadows so we
+[02:25:52] can see in the reflection uh but then we
+[02:25:54] can keep the brightness here okay so
+[02:25:56] that's that's nice okay so the first
+[02:25:57] thing I'm going to do is I'm going to
+[02:25:59] probably set the render to about 250
+[02:26:01] samples and see how that comes out I'm
+[02:26:03] also going to set the render size to
+[02:26:05] 200% now if you don't have this panel
+[02:26:07] these these figures can be found here so
+[02:26:09] that's 200% here actually for the
+[02:26:11] purpose of this tutorial I'm just going
+[02:26:12] to hide this because some people don't
+[02:26:15] have it right so I'm going to turn make
+[02:26:17] sure D noise is turned off here I'm
+[02:26:19] going to leave it to these values for
+[02:26:21] the samples for light light Puffs I
+[02:26:25] don't think it's necessary for this I
+[02:26:26] think that really helpful if there are
+[02:26:27] really small lights but let's leave that
+[02:26:29] on for now and for light paths I've got
+[02:26:33] these all set to 32 I think that's quite
+[02:26:35] overball but if you watch my tutorials I
+[02:26:37] quite like setting it quite high so
+[02:26:39] there's maximum amount of bounce as
+[02:26:40] possible unless the render time is
+[02:26:42] ridiculous then I will just turn those
+[02:26:44] down a little bit but most of the time
+[02:26:45] is fine clamp in is set to zero because
+[02:26:48] I don't want it to clamp any light and
+[02:26:51] these are all turned on and for I'm
+[02:26:53] going to turn on simplify actually
+[02:26:55] because that will help with the render
+[02:26:57] especially we're really approaching the
+[02:26:59] vram limit so let's turn all subdivision
+[02:27:02] to maximum of
+[02:27:05] zero for both viewport and render and
+[02:27:07] we'll see how that looks cuz we're far
+[02:27:09] enough from the objects I don't think
+[02:27:10] we'll be able to see if something
+[02:27:12] doesn't have subdivision enabled if we
+[02:27:14] do then we can adjust it but I'm going
+[02:27:16] to set max some texture size to be 2K I
+[02:27:19] think that would also be perfectly fine
+[02:27:20] that will help a lot with the vram all
+[02:27:22] right so for film I'm just going to
+[02:27:24] leave that at 1.5 I think that is fine
+[02:27:27] and then I'm going to go down to color
+[02:27:29] management and this is what I'm going to
+[02:27:30] change it this is available in 4.0 I'm
+[02:27:32] going to switch that to
+[02:27:36] agx and I'm going to set this to I
+[02:27:39] believe I will try
+[02:27:43] Punchy so you should all be always be
+[02:27:45] using ax because that has a much better
+[02:27:47] way of dealing with brightness and
+[02:27:49] colors so that's quite dark so let's
+[02:27:51] bring up the exposure a little
+[02:27:55] bit okay I think that is already
+[02:27:57] actually looking a lot better um I'm
+[02:27:59] just going to try to experiment with a
+[02:28:01] few of
+[02:28:02] these okay I what I think is I'm going
+[02:28:04] to set this to base contrast I'm going
+[02:28:06] to set that to 0.5 I think this already
+[02:28:07] looks really nice and very natural so
+[02:28:10] I'm going to leave that as it is and
+[02:28:12] then I think that is the last setting
+[02:28:13] I'm going to change render settings then
+[02:28:16] I'm going to make sure sure it renders
+[02:28:17] out as a
+[02:28:18] [Music]
+[02:28:19] tiff and 16
+[02:28:22] bits all right and then for render for
+[02:28:25] the render passes what we're going to do
+[02:28:26] is set is where maybe want to turn on
+[02:28:31] [Music]
+[02:28:38] mist and then we're going to go
+[02:28:40] to um object index let's turn on object
+[02:28:44] index and material index I'm going to
+[02:28:46] make a few masks that we will
+[02:28:48] [Music]
+[02:28:51] use and then glossy indirect uh this one
+[02:28:55] and let's set transmission
+[02:28:59] direct and cuz we can use that to make
+[02:29:02] the glass Pop Let's actually turn on
+[02:29:05] both because we might need the other
+[02:29:07] one
+[02:29:09] and we can actually use the crypto mat
+[02:29:12] object I think you might use that one
+[02:29:14] actually instead of the masks and as
+[02:29:16] have as we have enabled Mist what I'm
+[02:29:18] going to do is go to the world
+[02:29:20] Tab and I'm just going to search mist
+[02:29:23] and we can set the distances so we want
+[02:29:26] the Mist to cover this whole distance so
+[02:29:29] let's press T and let's just measure
+[02:29:31] just click and drag from here to see how
+[02:29:32] big this is this is about 114 m so let's
+[02:29:37] just let's just uh set this to maybe
+[02:29:41] something like 150
+[02:29:44] M okay cuz that should ENC Compass
+[02:29:46] everything and the start fall off let's
+[02:29:49] set this to 1 M and then we can try to
+[02:29:51] blend that in if we want to into the
+[02:29:53] final
+[02:29:54] render I'm actually going to turn
+[02:29:58] off I'm going to turn
+[02:30:02] off indexes because I'll be using the
+[02:30:04] crypto mat instead so right what we're
+[02:30:07] going to do I think we're ready for a
+[02:30:09] render and we can see how this looks so
+[02:30:13] let's file save and then render all
+[02:30:16] right so this is the Finish render and I
+[02:30:18] think this is looking pretty fantastic
+[02:30:20] actually um there is some dirt maybe
+[02:30:23] this dirt could do with being a bit
+[02:30:25] smaller but I think for now it looks
+[02:30:28] okay it's actually that probably needs a
+[02:30:30] tweak actually that's quite looks like a
+[02:30:32] low resolution image um this dirt looks
+[02:30:35] pretty cool this looks quite natural on
+[02:30:36] the side here um these plants look
+[02:30:39] natural same for the trees these clouds
+[02:30:43] just perfect I can't believe that's how
+[02:30:45] they've turned out what I have done is
+[02:30:46] I've saved out all these passes I've
+[02:30:48] just plugged them all into Doo node and
+[02:30:50] exported them in the other tutorial I
+[02:30:53] have done the other master class for the
+[02:30:54] interior I've used a file output
+[02:30:58] node oh a file output node so when the
+[02:31:02] render finishes it automatically saves
+[02:31:05] everything out um but I didn't do it
+[02:31:07] this time so I've just manually gone
+[02:31:08] through and saved them all out I've then
+[02:31:10] also used a crypto mat to specifically
+[02:31:13] choose which objects I want and I've
+[02:31:15] created a mask fit each and they look
+[02:31:18] like this so we have a mask for the
+[02:31:20] glass this is the final render which I
+[02:31:23] think looks very cool um we have a glass
+[02:31:26] this one and we have one for the grass
+[02:31:28] so what I also forgot to do was when I
+[02:31:31] save out a mask I need to make sure that
+[02:31:33] the view transform is set to standard
+[02:31:36] otherwise if it's set to filmic or agx
+[02:31:39] the whites won't be white so if you look
+[02:31:41] at this one the whites are white but in
+[02:31:43] this one they're kind of a gray but for
+[02:31:45] a mask it needs to be black or white so
+[02:31:48] make sure when you are exporting as a
+[02:31:50] mask make sure you export as a standard
+[02:31:53] view transform so I've created various
+[02:31:56] masks I have some gloss directs gloss
+[02:31:58] indirect masks I have the M Mist pass
+[02:32:02] and I have various other masks and
+[02:32:04] things going on so let's move these over
+[02:32:07] into Photoshop okay so I already have
+[02:32:09] done some changes and I will talk you
+[02:32:11] through them in a second but what I've
+[02:32:13] just done here is just drop this first
+[02:32:14] image in and then I right click it and
+[02:32:16] did a convert to Smart
+[02:32:19] object from there you can then add a
+[02:32:22] filter and then add a camera raw filter
+[02:32:25] in in Affinity photo there is a similar
+[02:32:27] tool to that but I can't remember what
+[02:32:28] it's called um but once you add that you
+[02:32:31] can then go into here and you can adjust
+[02:32:33] various settings now these are the
+[02:32:35] settings which I ended up with and I'm
+[02:32:37] going to talk you through them now
+[02:32:38] because I just kind of went through it
+[02:32:40] and tweaking tweaking so it's a lot
+[02:32:42] easier for me to go through it and
+[02:32:43] explain what I've done okay so what I
+[02:32:45] first started was with was the curves
+[02:32:48] and I just created this curve so I I
+[02:32:50] pushed this up just a little bit just to
+[02:32:52] make the Shadows a bit brighter and then
+[02:32:55] I brought this up as well to follow it
+[02:32:56] so there's not too much differences here
+[02:32:59] if you bring this too far down it's like
+[02:33:01] the opposite of contrast I've also
+[02:33:02] brought this level up ever so slightly
+[02:33:05] and that basically makes the black Misty
+[02:33:07] which gives it a film look but I just
+[02:33:09] did that and ever so slightly
+[02:33:11] smidge and here is where I brought in a
+[02:33:13] little bit more contrast again so bring
+[02:33:15] this back to
+[02:33:17] normal this adds a little bit more
+[02:33:19] contrast and a little bit more fine
+[02:33:21] control over the specific areas I think
+[02:33:24] if you're going to use one you only need
+[02:33:25] to use one you don't need use don't need
+[02:33:26] to use both but I do find it a bit
+[02:33:29] easier to work like that anyway for the
+[02:33:31] basic settings I brought the I made it a
+[02:33:34] little bit colder because it was a
+[02:33:36] little bit too warm I felt like but I
+[02:33:37] only brought it down by minus two and in
+[02:33:40] general I increase the brightness and
+[02:33:43] reduce the highlights after I increase
+[02:33:45] the brightness
+[02:33:46] and this is generally I didn't do too
+[02:33:48] much here just try to bring a bit more
+[02:33:50] contrast into certain
+[02:33:52] areas then what I did was decrease the
+[02:33:55] the Vibrance so Vibrance doesn't mean
+[02:33:57] that it's going to be totally black and
+[02:33:59] white when it's zero it kind of changes
+[02:34:00] the tones ever so slightly it kind of
+[02:34:03] reduces the dynamic range of the color
+[02:34:05] is that right but I kind of like
+[02:34:07] bringing that down a little bit and then
+[02:34:09] bringing the saturation up a little bit
+[02:34:12] but I should brought that down I think
+[02:34:13] that might look better so it flattens
+[02:34:15] the color then increases is the
+[02:34:16] brightness the saturation of them but
+[02:34:18] this is what I ended up with I think
+[02:34:20] that actually look a bit
+[02:34:22] better okay we can adjust that a little
+[02:34:24] bit later anyway then I got onto detail
+[02:34:27] of course I wanted to add some
+[02:34:28] sharpening so I added some sharpening
+[02:34:30] here you can only see that slightly in
+[02:34:32] these
+[02:34:33] edges but a little bit sharpening is
+[02:34:35] also very nice let's just come back to
+[02:34:38] color mixer in a second and go to
+[02:34:39] effects I've added some film
+[02:34:42] grain which gives it a nice natural
+[02:34:45] photography graphy look and then I added
+[02:34:48] some vignette to the edges here so if I
+[02:34:50] hide this we can see the edges go a bit
+[02:34:52] darker so it focuses the image a little
+[02:34:53] bit into the middle I always think that
+[02:34:55] always helps Focus the
+[02:34:58] image then I got on to calibration so
+[02:35:02] this is where I'm not too sure how to
+[02:35:05] explain it um there are there's this
+[02:35:07] very good tutorial online on how to use
+[02:35:09] calibration and if you haven't used it
+[02:35:12] please please please check that out
+[02:35:13] because you're can immediately change
+[02:35:15] the whole look of feel of your image it
+[02:35:17] doesn't it doesn't necessarily change it
+[02:35:20] kind of like switches all the colors
+[02:35:21] around um I don't really know what the
+[02:35:24] technical term is for it but I just
+[02:35:25] played with this until I found something
+[02:35:26] I quite liked and I actually think that
+[02:35:30] that looked a bit
+[02:35:31] nicer I feel like you could play with
+[02:35:33] this all day and it immediately changed
+[02:35:34] the whole look and feel of your image
+[02:35:36] doing this makes a crazy orange teal
+[02:35:38] look which you see in a lot of movies um
+[02:35:41] so that's how they get that and I just
+[02:35:43] kind of play with this until I found
+[02:35:44] something I liked
+[02:35:47] but
+[02:35:51] maybe maybe something like that is fine
+[02:35:53] so that's kind of that and then I went
+[02:35:55] to the color mixer after doing that and
+[02:35:57] try to tweak these colors ever so
+[02:35:59] slightly even more so I can then choose
+[02:36:01] the specific colors I want to tweak in
+[02:36:03] certain ways so if the calibration
+[02:36:05] brought one yellow too far green I can
+[02:36:08] then bring that back again so we can do
+[02:36:11] something like
+[02:36:14] this
+[02:36:18] [Music]
+[02:36:20] okay that's basically it that I did for
+[02:36:22] the color for this one this basically
+[02:36:25] you can just work straight the way down
+[02:36:27] and just tweak it tweak it tweak it ever
+[02:36:28] so slightly don't go too crazy just
+[02:36:30] tweak tweak tweak tweak a little bit a
+[02:36:32] little bit and just see if you can get a
+[02:36:34] look that you like I like sometimes
+[02:36:36] going straight to calibration and seeing
+[02:36:38] if it immediately makes a type of theme
+[02:36:41] which I never even thought was possible
+[02:36:43] with the render and if it if it pushes
+[02:36:45] me in a Direction which I wasn't
+[02:36:47] expecting there are also tons of presets
+[02:36:49] available for the camera raw filter
+[02:36:50] online uh so do check out some of those
+[02:36:53] just do a quick Google search and
+[02:36:54] there's tons of freebies and they can
+[02:36:55] always give you the first look into what
+[02:36:58] you could expect so let's click okay for
+[02:37:01] that okay then the next thing I did was
+[02:37:03] add the Mist so if you look here we
+[02:37:06] added mist and the Mist is beautiful so
+[02:37:09] if I hold down alt and click on the I I
+[02:37:11] can see just what that mist does so
+[02:37:14] that's set to 87 so I've push that up
+[02:37:15] like this and then above that I have a
+[02:37:18] levels as well so this levels
+[02:37:22] basically let's just bring that up
+[02:37:27] here sorry
+[02:37:29] properties so what levels does
+[02:37:33] is I can tweak how strong the the Mist
+[02:37:38] is in the front compared to the back so
+[02:37:40] if I leave that like this and then turn
+[02:37:43] this on
+[02:37:46] if I bring this down we can see that the
+[02:37:49] Mist comes closer and closer to the
+[02:37:51] camera if I push it further this way it
+[02:37:53] makes the Mist appear like it's further
+[02:37:55] in the distance which is which is a lot
+[02:37:57] like how it happens in real life you
+[02:37:59] might see the trees in the distance have
+[02:38:00] a slight Haze maybe it's been a very
+[02:38:03] warm day and there's lots of pollen in
+[02:38:05] the air so that's always a very natural
+[02:38:07] look so you can bring in as much as you
+[02:38:09] like uh but something like this is quite
+[02:38:14] nice just an ever so slight
+[02:38:17] touch right then so after all the
+[02:38:19] calibration and everything I felt like
+[02:38:21] the sky was too dark so I made a mask
+[02:38:24] for the sky using the crypto mat I think
+[02:38:27] I basically just selected everything and
+[02:38:30] then what was left was going to be the
+[02:38:31] sky I don't know if it's possible to
+[02:38:34] select the sky um because what I was
+[02:38:36] meant to have done was probably save out
+[02:38:38] another pass for the alpha but that
+[02:38:41] didn't happen so anyway I ended up with
+[02:38:43] a mask for the sky
+[02:38:46] so let's have a look at this that's how
+[02:38:47] it looked and I added that in so if you
+[02:38:50] wanted to add a mask to a certain
+[02:38:52] adjustment layer so let's let's do that
+[02:38:54] together now so let's say that this is
+[02:38:56] the mask that I want I'm going to go
+[02:38:59] into this and press hold down control
+[02:39:01] and click here and do contrl + C then
+[02:39:04] I've copied that then if I add a
+[02:39:07] adjustment layer let's say levels if I
+[02:39:10] hold down alt and click in into the mask
+[02:39:12] and do control +v we have then pasted
+[02:39:15] that mask into here but this is the
+[02:39:18] wrong way round so let's do control I to
+[02:39:20] flip that and we can see where I did a
+[02:39:23] very bad job of making the mask so I
+[02:39:24] just kind of painted in with pressing B
+[02:39:27] and just painted in where the black bit
+[02:39:28] should be and what was left should have
+[02:39:29] been the sky so that's how I made that
+[02:39:32] mask so if I just delete
+[02:39:34] that and delete that and if I paste that
+[02:39:39] in we can see that I think I just ever
+[02:39:42] so slightly brought up I think I made
+[02:39:44] the sky a bit I think something like
+[02:39:47] this is nice then I think I made the sky
+[02:39:49] a bit more saturated so we're losing
+[02:39:51] some information
+[02:39:52] here and I don't think I like this color
+[02:39:56] so let's
+[02:39:59] just select the Reds and bring that
+[02:40:06] down okay so I think that just adds a
+[02:40:09] bit more Dynamic stuff bit more color to
+[02:40:12] the
+[02:40:14] sky I had I also did a mask for this for
+[02:40:17] the grass I think I adjusted the Hue
+[02:40:19] here um but I think I might actually
+[02:40:22] just leave that off cuz I think that
+[02:40:24] looks a bit more natural let's delete
+[02:40:29] that okay so I also added another Hue
+[02:40:32] saturation and that was for this wood so
+[02:40:34] let's do that one together so I go to
+[02:40:36] adjustment layer add did a hue
+[02:40:37] saturation I clicked on this button and
+[02:40:40] then I clicked and dragged on the
+[02:40:42] yellows oh it actually shows as red so
+[02:40:44] if I bring that right down
+[02:40:46] we can make it black and white if I
+[02:40:47] bring this down just a little bit we can
+[02:40:49] make that like
+[02:40:51] this it's ever so slight but I think
+[02:40:53] that it's a bit better all right I think
+[02:40:55] that looks right so if I hold down so if
+[02:40:58] I hold down alt and click here we can
+[02:41:00] see the original and the new
+[02:41:02] one I think that maybe it's looking a
+[02:41:04] little bit too Moody after everything
+[02:41:06] that I've done so let's just see if I
+[02:41:07] can bring that back just at a hug
+[02:41:09] saturation and just see if I can push up
+[02:41:11] the Vibrance
+[02:41:13] or saturation a little bit
+[02:41:16] let's try let's try Vibrance
+[02:41:17] [Music]
+[02:41:21] instead so I do find the Vibrance just
+[02:41:23] to be a bit softer in how it works I
+[02:41:25] think that's good let's try move a
+[02:41:28] little bit more
+[02:41:31] [Music]
+[02:41:39] saturation
+[02:41:43] okay I think maybe maybe as it's going
+[02:41:46] to be a bit more evening shot maybe a
+[02:41:48] bit more warmth could be nice let's see
+[02:41:50] how that
+[02:41:52] looks maybe that is better bit more
+[02:41:54] warmth I think that looks good I think I
+[02:41:57] feel like at this point I probably need
+[02:41:59] to walk away and come back to it uh but
+[02:42:02] I've been working quite a lot of hours
+[02:42:05] on this and I I kind of want it to be
+[02:42:08] finished but if I was you take a step
+[02:42:10] away come back to it and see what you
+[02:42:12] feel like and see if you think that
+[02:42:14] maybe it's just way too saturated maybe
+[02:42:16] it's not I'm probably going to look at
+[02:42:18] this tomorrow morning actually and
+[02:42:20] probably change something but I don't
+[02:42:21] know if I'll include that in the in the
+[02:42:23] recording if I do change it I will add
+[02:42:25] the final image tomorrow but I think for
+[02:42:28] now that's probably fine for me I think
+[02:42:30] the final look is very cool I love how
+[02:42:34] the background is be
+[02:42:36] brighter um I love the the look and the
+[02:42:39] details okay now one thing I one thing I
+[02:42:42] also want to do is I want to make the
+[02:42:43] pool have a bit more color so I'm going
+[02:42:46] to add in this mask which I created I'm
+[02:42:48] going to press W and just click on this
+[02:42:51] going to turn on
+[02:42:52] contiguous and select this just this one
+[02:42:54] and that's going to be for the pool now
+[02:42:56] I'm going to add a solid color and that
+[02:43:01] will be for the pool and then that has
+[02:43:04] with the mask slected already that's
+[02:43:05] created that mask for me so I'm going to
+[02:43:07] change that to be like a blue maybe like
+[02:43:10] this one but bit more like this then I'm
+[02:43:14] going to change that to be a color and
+[02:43:17] bring that right down we just want to
+[02:43:18] add a little bit of blue to the
+[02:43:23] pool maybe I can also make change the
+[02:43:26] levels of the
+[02:43:28] pool so let's
+[02:43:32] just so if I want to copy this mask all
+[02:43:35] I'm going to do is hold down alt click
+[02:43:38] and drag that into here then it then it
+[02:43:39] will create the mask for this one as
+[02:43:41] well so if I can make this whole pool
+[02:43:43] darker or lighter but I think darker
+[02:43:46] could be quite
+[02:43:47] nice I think that fits much better let's
+[02:43:50] try to bring in more Blues
+[02:43:53] perhaps uh maybe make this a bit less
+[02:43:57] saturated let's try to find a blue that
+[02:43:59] maybe fits quite nice okay so that was
+[02:44:01] before and this is after I think that's
+[02:44:03] much better as a bit more Dynamic Color
+[02:44:06] to the pool I'm not sure I think adding
+[02:44:09] some color is better I'm not sure if the
+[02:44:12] blues are working but maybe we can make
+[02:44:14] a bit brighter perhaps
+[02:44:17] no I think dark is better okay so I
+[02:44:19] think that pool is looking good I think
+[02:44:21] I'm going to try to make the glass pop
+[02:44:23] so we've we already have a glass mask
+[02:44:26] selected and we have and we have like a
+[02:44:30] glass Reflections thing going on here so
+[02:44:33] I'm going to select this mask hold down
+[02:44:35] alt uh sorry hold on control click and
+[02:44:38] do contrl c to select the mask I'm going
+[02:44:41] to click on this uh pass click on the
+[02:44:44] mask hold hold down alt click into this
+[02:44:46] mask and do contrl +
+[02:44:48] V right so now we have a mask for this
+[02:44:52] one so what we can do is just see if
+[02:44:54] there's a mask that looks quite nice I
+[02:44:57] think screen could be good but we just
+[02:44:58] need a a little little bit just to make
+[02:45:00] the
+[02:45:02] glass show have a bit more Reflections
+[02:45:04] in
+[02:45:05] [Music]
+[02:45:06] it I think that looks good maybe having
+[02:45:09] them darker is probably better I think
+[02:45:11] in this case I think I'm going to leave
+[02:45:12] this off I think having it darker is
+[02:45:14] probably a bit nicer okay so I'm going
+[02:45:16] to leave this here for now and come back
+[02:45:18] to it tomorrow and see if it's the
+[02:45:20] finished product which I was hoping for
+[02:45:22] um maybe tomorrow after some fresh eyes
+[02:45:24] I want to tweak it but this is what I
+[02:45:26] recommend you do as well just save it
+[02:45:28] how you think that you think it looks
+[02:45:30] good come back to it tomorrow fresh eyes
+[02:45:32] I guarantee there's going to be
+[02:45:33] something that you'll want to tweak or
+[02:45:34] you look at it and think oh my God
+[02:45:36] because I know this one for me I feel
+[02:45:37] like it has some two strong colors going
+[02:45:40] on or something but I just can't see it
+[02:45:42] so I'm going to go away and come back to
+[02:45:44] it tomorrow okay so I've come back to it
+[02:45:46] the next day and I think that I'm
+[02:45:47] probably going to leave it here I'm not
+[02:45:49] going to edit it anymore I do think that
+[02:45:52] if it's requested I know I said this
+[02:45:54] before and I never did it but if it is
+[02:45:56] but if it is requested by people I'm
+[02:45:58] going to do a part two and I think I'm
+[02:46:00] going to cover the Photoshop side more
+[02:46:03] um but I'm also going to do a different
+[02:46:04] lighting setup so I want to try a
+[02:46:06] evening light because that's also very
+[02:46:09] very common for exterior shots and I
+[02:46:11] think this shot would look very very
+[02:46:12] nice as an evening shot so that could be
+[02:46:14] a part two I can do the evening shot and
+[02:46:17] then do Photoshop in a lot more detail I
+[02:46:19] think I just started being very
+[02:46:21] conscious that this is going to be a
+[02:46:22] very very very long tutorial um so I was
+[02:46:26] kind of rushing it towards the end so if
+[02:46:28] that is what something if that's what
+[02:46:29] you guys would like then please let me
+[02:46:30] know and don't forget there is a sale at
+[02:46:33] imesh so if you want to follow along to
+[02:46:35] this tutorial uh completely then please
+[02:46:37] check out imash 50% off so it's only $75
+[02:46:40] for over two almost 2,000 assets which
+[02:46:43] is ridiculous I do think think that it
+[02:46:45] really is an investment I use imesh for
+[02:46:48] my own work uh as as well as a bunch of
+[02:46:50] people from a Discord and and we've now
+[02:46:53] had a million downloads we've had a
+[02:46:54] million individual downloads of all the
+[02:46:56] products so that's all of our customers
+[02:46:58] downloading downloading the entire
+[02:46:59] library and it's now cross a million
+[02:47:01] downloads which is ridiculous so you're
+[02:47:03] being good company and I'm sure that
+[02:47:05] you'll be able to find your place in the
+[02:47:07] AR industry okay so thank you very much
+[02:47:10] for watching I really hope that you've
+[02:47:11] enjoyed this long tutorial if anybody
+[02:47:13] makes it towards the end then please do
+[02:47:15] share your renders on Instagram with #
+[02:47:18] Imes and I'll be sure to share those to
+[02:47:20] our Channel and yeah thank you very much
+[02:47:23] for watching I really appreciate it and
+[02:47:25] have a good day and check out imesh um
+[02:47:28] and have a good day have a good week
+[02:47:30] have a good month whenever it is

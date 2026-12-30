@@ -1,0 +1,68 @@
+# Swimming Pool  [01:57:27 - 01:59:58]
+[01:57:28] displacement strength to a bit lower
+[01:57:29] value maybe that will help show off them
+[01:57:30] more show show them off a bit better cuz
+[01:57:32] I think they're getting scattered too
+[01:57:34] far okay so that's working really nice
+[01:57:36] so it's just a few buttons and we can
+[01:57:37] get some really nice cor sticks in the
+[01:57:39] in the pool so that is using the actual
+[01:57:42] sun to cast the cor sticks because we
+[01:57:44] did that in the world tab now if I want
+[01:57:46] to change the cor sticks a little bit we
+[01:57:48] can go to the the world Tab and if we
+[01:57:50] change the sun size the cor sticks will
+[01:57:53] change slightly so if I set that to 10
+[01:57:55] the cor sticks might be too small too
+[01:57:58] faint to see but if we set it to a
+[01:58:00] really really small value the cor sticks
+[01:58:02] are going to be almost pin perfect which
+[01:58:04] will be which is also very unrealistic
+[01:58:06] so I'm just going to set that back to
+[01:58:07] the value it was 1.5 and I think that's
+[01:58:11] fine but for this render I'm actually
+[01:58:13] going to turn it off because we're not
+[01:58:16] going to see anything
+[01:58:18] anyway
+[01:58:20] so let's just turn these back off but
+[01:58:23] it's just nice for you to know I guess
+[01:58:25] uh let's turn that off as well okay now
+[01:58:28] on this pool I'm just going to add
+[01:58:29] another bit of decoration and I'm just
+[01:58:31] going to do
+[01:58:33] decorations and I think it's under toys
+[01:58:36] one of the most favorite items on imesh
+[01:58:39] and that is our floating
+[01:58:41] Flamingo because it always looks
+[01:58:44] great put it a bit in the water like
+[01:58:46] this that might be too much but let's
+[01:58:48] just see how that look
+[01:58:50] looks move that out to the side that
+[01:58:53] might actually be the decoration we
+[01:58:54] needed for that side maybe we don't even
+[01:58:55] need the duffel
+[01:58:59] bag let's just let's just bring that
+[01:59:02] down for a sec okay and then let's do a
+[01:59:04] render preview see how that looks make
+[01:59:06] sure to save it and then I'm going to
+[01:59:09] just turn on the grass as well so we can
+[01:59:10] get a full idea of the
+[01:59:15] preview all right so this is looking
+[01:59:17] pretty nice I think what need now is
+[01:59:20] some plants to go along here and here
+[01:59:22] maybe add some Hedges to go against the
+[01:59:24] fence I might also add something to be a
+[01:59:26] nice reflection here and here because we
+[01:59:29] also have trees here and this just looks
+[01:59:31] a bit odd kind of looks like you can't
+[01:59:33] really tell what you're looking at here
+[01:59:35] so that would be quite nice um I think
+[01:59:37] this grass is looking incredibly lovely
+[01:59:39] looks like you can just jump in it and
+[01:59:40] wiggle around and I might also change
+[01:59:44] some of these colors because this is
+[01:59:45] getting this is blending in too much you
+[01:59:48] can't really tell um what's going on
+[01:59:51] here and this just looks a bit Bland so
+[01:59:53] I'm probably going to update these and
+[01:59:55] I'm also going to add some clouds so I'm

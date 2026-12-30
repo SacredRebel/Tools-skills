@@ -1,0 +1,143 @@
+# Intro  [00:00:00 - 00:04:59]
+[00:00:00] [Music]
+[00:00:01] hello everybody so I am purple today
+[00:00:03] because I have new lights and I wanted
+[00:00:04] to try them out I have a new camera too
+[00:00:06] so hopefully I'm very clear and today
+[00:00:09] we're going to do a master class it is
+[00:00:11] going to be an exterior tutorial we've
+[00:00:14] only had a few people ask me to do
+[00:00:16] this because as you know if you follow
+[00:00:19] follow imesh we have a lot of interior
+[00:00:20] tutorials and they all do incredibly
+[00:00:22] well and we incredibly well received uh
+[00:00:25] so it's really good to finally do a
+[00:00:27] proper exterior tutorial for you we have
+[00:00:29] done an exterior tutorial before but it
+[00:00:31] is just a cabin in the middle of middle
+[00:00:32] of nowhere and the cabin is already
+[00:00:34] built and it's not really useful for any
+[00:00:37] kind of commercial project so this time
+[00:00:39] we're going to go straight from the
+[00:00:40] floor plans all the way up to a building
+[00:00:42] the scenery the lighting final
+[00:00:45] post-processing until we have a finished
+[00:00:47] piece now you might be wondering why
+[00:00:49] I've put this off for so long and that
+[00:00:51] is because if you're going to do an
+[00:00:53] interior generally there's going to be
+[00:00:54] four walls a floor maybe a balcony or
+[00:00:57] some Garden in the background um but
+[00:00:59] generally is going to be the same the
+[00:01:01] only thing that's going to change is
+[00:01:02] going to be the interior design style
+[00:01:04] but when it comes to an exterior render
+[00:01:06] that is vast it could be anything you
+[00:01:08] could have a skyrise building
+[00:01:11] skyscrapers apartment buildings to a
+[00:01:14] little prefab house to to a house in the
+[00:01:17] countryside a house in the city house on
+[00:01:19] a street it depending on where it is is
+[00:01:22] going to require different skills so I
+[00:01:25] never really knew where to start I just
+[00:01:26] I just put it off and put it off because
+[00:01:28] I just thought well I don't know where
+[00:01:29] to start I don't know what is the right
+[00:01:30] way to start but just doing one and just
+[00:01:33] starting is the best way to start so I
+[00:01:36] am starting so I decided to choose this
+[00:01:39] kind of style and this is a very popular
+[00:01:41] style right now and I thought that could
+[00:01:43] be a great step into starting the
+[00:01:45] exterior tutorials cuz this will be
+[00:01:47] great for a portfolio piece and there's
+[00:01:49] a lot of Concepts that you'll need for a
+[00:01:51] lot of exterior renders which will be
+[00:01:53] covered in this one there will of course
+[00:01:55] be other concepts for other styles of
+[00:01:57] exterior renders and I'm hoping that
+[00:01:59] this one if it's well received I can
+[00:02:01] then do other types of exteriors going
+[00:02:03] forwards but this one I'm super excited
+[00:02:05] for I think the final render is going to
+[00:02:07] look great and I think that you'll be
+[00:02:09] very happy with it I'm going to cover
+[00:02:10] everything from going from floor plans
+[00:02:12] to modeling this building to adding the
+[00:02:16] environment the background the sky
+[00:02:18] clouds and the lighting to
+[00:02:20] postprocessing and the final
+[00:02:22] presentation so there's going to be a
+[00:02:23] lot covered inside this one tutorial and
+[00:02:26] just like my previous Master Class it's
+[00:02:28] going to be two about two 3 hours I
+[00:02:30] imagine it's going to be quite long but
+[00:02:32] for what we're doing is quite short so
+[00:02:35] there will be Concepts which I might
+[00:02:37] Breeze over and there might be ways in
+[00:02:39] which I approach something which you
+[00:02:41] might approach differently but I don't
+[00:02:43] have time to go over every individual
+[00:02:45] way of approaching a certain way of
+[00:02:47] doing things so if I model the building
+[00:02:50] which might be quite unique to a lot of
+[00:02:52] people if you don't like that way I
+[00:02:55] unfortunately don't have enough time to
+[00:02:56] approach it in a different way in the
+[00:02:58] same tutorial so if this video is well
+[00:03:01] received I might actually make this into
+[00:03:02] a full course where it's much longer I
+[00:03:04] can go over every Concept in each module
+[00:03:07] and it just depends if you guys if
+[00:03:10] that's what you guys want but just by
+[00:03:12] that nature I'll expect you to have some
+[00:03:13] basic knowledge in blender I will have
+[00:03:16] my my screencast Keys available so you
+[00:03:19] will be able to see what I am pressing
+[00:03:20] and I will try to explain what I'm doing
+[00:03:22] and why I'm doing it so you can take
+[00:03:25] those Concepts going forwards so what do
+[00:03:27] we need to complete this render so I'll
+[00:03:29] be using blender 4.0 for this this isn't
+[00:03:31] the official final release version just
+[00:03:33] yet I think the latest one is 3.6 but I
+[00:03:36] will be using 4.0 because that will be
+[00:03:39] released in a few months and I want to
+[00:03:41] Future proof this project so if people
+[00:03:43] in a few months pick up this project
+[00:03:46] it'll it'll make more sense to them
+[00:03:47] because the bus and layouts might be a
+[00:03:49] bit different such as the principal
+[00:03:50] Shader is getting a full rework so
+[00:03:52] things might be different so I'm going
+[00:03:54] to use 4.0 for this but do expect that
+[00:03:58] my version because it's not the final
+[00:04:00] release version there might be a few
+[00:04:01] tweaks here and there so buttons might
+[00:04:02] in a slightly different place to where
+[00:04:04] you're expecting them to be so just bear
+[00:04:06] that in mind but in general 4.0 I think
+[00:04:08] is a great place to start because it's
+[00:04:10] it's having such a big rework all over
+[00:04:12] the board so your renders will look more
+[00:04:14] realistic and everything will just look
+[00:04:17] much better so I'm going to use 4.0 the
+[00:04:19] other thing I'll be using is Photoshop
+[00:04:22] now you I believe you can do this in
+[00:04:24] Affinity photo and that one is much
+[00:04:27] cheaper than Photoshop I think it has
+[00:04:28] most of the tools but I am a Photoshop
+[00:04:31] lover I've used Photoshop forever so I
+[00:04:34] will be using Photoshop if you want to
+[00:04:35] use Photoshop I'm sure that there's a
+[00:04:37] free trial you can get or you can just
+[00:04:39] PCH purchase it just for one month which
+[00:04:42] I think if you just get Photoshop it's
+[00:04:43] not too too bad if you just do it uh
+[00:04:46] just to learn some Basics uh it could be
+[00:04:48] worth doing I'll be using that to finish
+[00:04:50] off the project if you're not doing
+[00:04:52] post- production to your renders you're
+[00:04:54] missing out hugely so please get some
+[00:04:57] form of
+[00:04:58] postprocessing the next tool is going to

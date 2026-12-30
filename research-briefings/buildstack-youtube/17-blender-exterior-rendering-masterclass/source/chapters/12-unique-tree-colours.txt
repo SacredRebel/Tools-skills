@@ -1,0 +1,141 @@
+# Unique Tree Colours  [01:14:38 - 01:20:00]
+[01:14:38] added in some trees which I think look
+[01:14:40] quite nice um around the scene so what
+[01:14:43] I've what I've also added is this node
+[01:14:45] setup here which I'm going to explain
+[01:14:46] now so I've gone into the leaves
+[01:14:48] material I made sure that every tree has
+[01:14:50] the exact same material for the leaves
+[01:14:52] cuz then it's easier to adjust what I've
+[01:14:54] done here is then added an object info
+[01:14:57] if I go down to this one here you can
+[01:14:59] see that each each tree then has a
+[01:15:02] different uh set of colors now I plug
+[01:15:05] that into a noise texture set that to 4D
+[01:15:08] and then if I go like here we can then
+[01:15:10] adjust the W value and then that
+[01:15:13] basically randomizes the seed so if you
+[01:15:16] think that this tree should be more
+[01:15:18] green and the the order of them is just
+[01:15:19] not quite right you can then adjust this
+[01:15:21] so it's more randomized
+[01:15:24] I then plug that into a multiply and add
+[01:15:27] which which I then plug into Hue so what
+[01:15:29] that does is it multiplies this value by
+[01:15:32] a certain value and then adds a certain
+[01:15:34] value to it cuz at 0.5 that is basically
+[01:15:37] the Hue exactly the same if I was to
+[01:15:40] reduce that to. 3 Let's just say
+[01:15:42] multiply this by zero and plug that in
+[01:15:45] here we're saying basically that this
+[01:15:47] value this value here is.3 because
+[01:15:49] whatever is being coming in here is
+[01:15:51] being multiplied by zero which is zero
+[01:15:53] and then we're adding 3 on top so I set
+[01:15:55] that to
+[01:15:57] 0.5 we're going to be getting the exact
+[01:15:59] same value we would from here if this
+[01:16:01] was 0.5 so if plug that back into here
+[01:16:04] nothing will change so what I'm doing
+[01:16:06] here is I'm basically multiplying this
+[01:16:08] by a small value and the higher value I
+[01:16:10] go the more crazy the Hue gets so I can
+[01:16:13] set this to something like this but if I
+[01:16:16] want the trees to be more green I can
+[01:16:18] then lower this value so then I'm
+[01:16:20] basically going closer and closer to uh
+[01:16:23] zero value on here so if I just plug
+[01:16:26] that in like this I could just turn this
+[01:16:27] down CU I think a slightly Greener
+[01:16:29] version is quite
+[01:16:31] nice but I think my original value was
+[01:16:34] uh nicer so let's do that so now if I
+[01:16:37] change the seed we can see all of them
+[01:16:39] changing slightly very slightly um and I
+[01:16:42] think that this value I had was quite
+[01:16:44] nice and then where how I plugged it in
+[01:16:47] so
+[01:16:49] originally the output that was plugging
+[01:16:51] into the base color was this this one
+[01:16:53] all I did was add another Hue saturation
+[01:16:56] value node and I plug that into here and
+[01:16:58] then plug this node that I created into
+[01:17:00] here and then replace that like so so
+[01:17:03] what you could do is just add a hue
+[01:17:04] saturate plug it in so it's separated
+[01:17:06] and then plug this into the
+[01:17:08] Hue and then I just did the same thing
+[01:17:11] for plugging that into the translucent
+[01:17:14] cu the translucent also has a value uh a
+[01:17:19] color value so if I'm breezing over this
+[01:17:22] too quick then please let me know and
+[01:17:23] I'll just explain it a bit further in
+[01:17:24] the comments but all I'm doing is adding
+[01:17:26] a a set of nodes just before the base
+[01:17:29] color just before the base color is
+[01:17:31] going to be hug saturation value and
+[01:17:33] we're going to use this to drive that so
+[01:17:35] that is just my little tweak to this
+[01:17:37] node setup plug that in here and now we
+[01:17:39] have some nice variants to the trees
+[01:17:41] just going to move that over here like
+[01:17:43] so so I think that might look a bit
+[01:17:45] nicer break this up a little bit now
+[01:17:48] what I've also added are are a couple of
+[01:17:51] planes so let's see if we can see this
+[01:17:53] here and I've just brought that in just
+[01:17:55] to make the outs just to make the
+[01:17:57] background even more darker so it's
+[01:18:00] going to cut off like here still looks
+[01:18:02] like there's a lot of trees there but
+[01:18:04] you just can't quite see why you can't
+[01:18:06] see that far into the forest and it
+[01:18:08] looks like it just goes further and
+[01:18:09] further into the trees I've just set the
+[01:18:11] color to be a black now one of the most
+[01:18:15] important trees that you can add to an
+[01:18:16] AR project I believe are the ones that
+[01:18:19] go into the reflections I see so many
+[01:18:21] renders where let's just let's just
+[01:18:23] select all of these
+[01:18:25] trees
+[01:18:26] and so we just have an N Sky texture if
+[01:18:29] we hide these all that's going to be
+[01:18:31] left is the sky the the windows are
+[01:18:34] boring there's nothing in the windows it
+[01:18:36] just looks like white from the sky so
+[01:18:39] what I try to do was Place some trees
+[01:18:42] just high enough that you can see them
+[01:18:44] in the reflection now it might take a
+[01:18:46] little bit of play to try to figure out
+[01:18:48] where they should go exactly when you're
+[01:18:50] looking at the reflection but just play
+[01:18:52] around a little bit until until you get
+[01:18:53] the right place now I did the same thing
+[01:18:55] for here wanted a little bit of trees
+[01:18:57] here now that I believe makes the trees
+[01:18:59] look so much more interesting but we can
+[01:19:02] but now the next thing I quite like in
+[01:19:04] these renders is going to be a really
+[01:19:06] strong reflection in the GL in the glass
+[01:19:09] so I'm going to go to the my
+[01:19:11] um view layer and just make sure that I
+[01:19:14] have enabled um glossy direct and glossy
+[01:19:17] indirect cuz we will use some of those
+[01:19:19] later to really make the windows pop so
+[01:19:22] I think that's enough for the trees um
+[01:19:24] as you can see here the viewport
+[01:19:26] performance is getting a little bit slow
+[01:19:27] so I don't think we actually can see a
+[01:19:29] lot of these trees oh we can actually
+[01:19:31] see some of these but I'm just going to
+[01:19:35] um hide a lot of them maybe add these
+[01:19:38] into a secondary trees folder
+[01:19:41] collection move to new collection trees
+[01:19:47] background and then I'm just going to go
+[01:19:49] to the view layer and I'm just going to
+[01:19:51] hide those to make the viewport a little
+[01:19:53] bit better and all the trees that we can
+[01:19:55] see are the going one are going to be
+[01:19:56] the ones which are going to be most
+[01:19:58] important to the viewport so that's

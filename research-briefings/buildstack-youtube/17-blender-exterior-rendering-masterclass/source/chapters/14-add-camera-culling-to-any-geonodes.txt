@@ -1,0 +1,43 @@
+# Add Camera Culling to any GeoNodes  [01:20:55 - 01:22:48]
+[01:20:56] our later grasses we do actually have a
+[01:20:59] um camera culling setup now I'm going to
+[01:21:02] show you how to add that to a geomet
+[01:21:04] node setup because it's so incredibly
+[01:21:06] useful um and it's very very simple so
+[01:21:08] I'm just going to grab this one here and
+[01:21:10] I pen that in then I'm going to go to
+[01:21:13] Geometry
+[01:21:14] nodes and just find the make sure I've
+[01:21:18] got that one
+[01:21:20] selected okay then what I'm going to
+[01:21:23] find is the camera culling setup and the
+[01:21:27] delete geometry and this switch so I'm
+[01:21:30] just going to do contrl + C for that one
+[01:21:32] and then I'm going to go to the original
+[01:21:36] one and I'm just going to do crl V so
+[01:21:40] this is everything that we'll need to do
+[01:21:42] camera calling so the original geometry
+[01:21:46] will come in and plug into the delete
+[01:21:48] geometry and this will be deleted if
+[01:21:51] it's being C by the camera so we can
+[01:21:53] preview that by plugging that into this
+[01:21:56] one and turning that on now we need to
+[01:21:59] make sure that we select the right
+[01:22:00] camera so this camera is
+[01:22:03] called uh camera of course so let's just
+[01:22:07] choose
+[01:22:10] camera and there we go we can see what's
+[01:22:13] being called by the camera and it's that
+[01:22:14] easy we also have a switch so we can
+[01:22:16] turn that on and off so if I plug if I
+[01:22:19] put this like here and plug this one
+[01:22:22] into here so this is saying the original
+[01:22:24] geometry node setup which is the final
+[01:22:27] final Final node before it goes into the
+[01:22:29] group output is going to go into switch
+[01:22:32] if this switch is disabled then it's
+[01:22:35] going to be continuing oops then it's
+[01:22:38] going to continue to the group output
+[01:22:41] and it's not going to be affected if the
+[01:22:42] switch is true then it instead it will
+[01:22:45] go through this and be deleted now this

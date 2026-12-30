@@ -1,0 +1,287 @@
+# Try Our Exterior Modeling Method  [00:07:15 - 00:18:08]
+[00:07:16] straight in okay so what we have here is
+[00:07:19] going to be the floor plan so we have
+[00:07:21] the the top floor the bottom floor we
+[00:07:23] have the front we have the right we have
+[00:07:26] the left and we have the rear so I going
+[00:07:30] to give you this file and it's going to
+[00:07:31] come with all the flaw um available just
+[00:07:33] like this I've already laid them out
+[00:07:35] when you import the file originally uh
+[00:07:37] it's probably going to be a DWG from the
+[00:07:40] customer and you'll need to convert that
+[00:07:42] there's tons of online converters which
+[00:07:44] will convert it to a dxf then you just
+[00:07:47] need to go to edit
+[00:07:49] preferences and enable a dxf and then
+[00:07:53] you can import the dxfs and usually when
+[00:07:55] they import they're just going to be all
+[00:07:56] flat just like this uh all laid out
+[00:08:00] um flat but what you can do is separate
+[00:08:02] each part uh join all the pieces
+[00:08:04] together and then lay them directly over
+[00:08:06] each other so let's say you have this
+[00:08:08] one over here and you want it to by this
+[00:08:10] corner to be directly overlaid over here
+[00:08:12] turn on snapping with shift Tab and make
+[00:08:15] sure you have active selected go into
+[00:08:17] edit mode select deselect then select
+[00:08:20] the one you want and then you can just
+[00:08:21] move that over directly so now you know
+[00:08:24] that it's going to be directly overlaid
+[00:08:25] over this
+[00:08:27] floor um but I already had that in place
+[00:08:29] so I'm going put that back cuz then once
+[00:08:31] that's in place you want to make sure
+[00:08:33] that it's also then on the correct plane
+[00:08:36] so that's what I've got here so I have
+[00:08:39] laid these all out ready for you um so
+[00:08:41] what we're going to do now is start
+[00:08:43] making the floors now with this is going
+[00:08:46] to be this is the actual PDF and this
+[00:08:48] has a bit more information which blender
+[00:08:50] can't show so these checkered lines show
+[00:08:53] that that is going to be the wall on top
+[00:08:56] and the the black lines are going to be
+[00:08:58] the floor that that we're working on and
+[00:09:00] there's a few bits of other information
+[00:09:01] which is going to be super helpful so
+[00:09:03] we're going to be flicking between the
+[00:09:04] two um to make sure that we've got all
+[00:09:06] the information that we need okay and
+[00:09:08] then the next part we're going to
+[00:09:09] discuss is I'm going to model this in
+[00:09:11] quite a particular way which I find to
+[00:09:13] work best it means it I find it a lot
+[00:09:15] easier to break it down in my head how
+[00:09:17] you're going to model all these
+[00:09:18] intricate bit bits and pieces cuz if you
+[00:09:21] think if you model this bit that goes up
+[00:09:23] then it goes left where would the window
+[00:09:26] go so I'm going to break this out into
+[00:09:28] four separate parts so what we have here
+[00:09:30] is the bottom floor as one part we have
+[00:09:33] this section which is going to be the
+[00:09:34] second part we have this floor which
+[00:09:36] going to be the third part and then the
+[00:09:38] top which is going to be the fourth part
+[00:09:40] so I'm going to lay out each part
+[00:09:42] separately and then we're going to find
+[00:09:44] a way to join them together and then
+[00:09:46] we're going to import the indoor areas
+[00:09:49] and work from there this workflow is a
+[00:09:52] little bit different to what other
+[00:09:54] people do but I really find it quite
+[00:09:56] intuitive once you get the hang of it
+[00:09:58] and I find it easier to to scale to
+[00:10:01] bigger and bigger bigger buildings if
+[00:10:03] you find you would prefer to model this
+[00:10:05] in another way then feel free you have
+[00:10:07] the floor plans so go ahead and just
+[00:10:09] make the floor plan how you prefer but I
+[00:10:12] do recommend giving my way a shot
+[00:10:15] because you might find you actually
+[00:10:16] quite like this right so the first thing
+[00:10:18] I'm going to do is hide the top one and
+[00:10:20] then we're going to work on the bottom
+[00:10:21] floor so the first thing you want to do
+[00:10:23] is go to edit preferences and make sure
+[00:10:25] you have extra objects enabled just take
+[00:10:27] them on and make sure you save
+[00:10:28] preferences
+[00:10:29] and then what I'm going to do is just go
+[00:10:31] into edit mode for this one shift s
+[00:10:33] cursor selected and then just do shift a
+[00:10:36] mesh add single vert add single vert
+[00:10:40] make sure you press one to make sure
+[00:10:41] that you have vertex mode selected and
+[00:10:44] then what we're going to do is just
+[00:10:45] press e and extrude so we get to this
+[00:10:47] point and there are multiple lines here
+[00:10:49] and we don't really know where the wall
+[00:10:51] is going to end so if I go over to here
+[00:10:53] we can try to look at this one to see if
+[00:10:55] it makes more sense and this is that
+[00:10:56] actual edge here and we can see that
+[00:10:58] this bit is actually a dotted line so
+[00:11:00] that's referring to the the the wall
+[00:11:02] above so we only need to care about this
+[00:11:05] gray line which goes across here goes
+[00:11:07] down into the window goes along this
+[00:11:09] window this window and then we get to
+[00:11:11] this door section which again goes up so
+[00:11:14] all this other information we can ignore
+[00:11:16] so what we're going to do is go across
+[00:11:17] here just press e just follow this along
+[00:11:20] and go to here this window I'm actually
+[00:11:23] going to ignore this whole thing because
+[00:11:25] we don't need this window here there's
+[00:11:27] also a mistake from the architect where
+[00:11:28] the thing are not quite aligned so when
+[00:11:30] you're when you're snapping it make sure
+[00:11:32] you snap to the right area but I didn't
+[00:11:34] like that window in general so I'm going
+[00:11:37] to just leave that out um and then what
+[00:11:40] I'm going to do for each for each window
+[00:11:43] and each door section I'm just adding a
+[00:11:45] Vertex so that we that will be useful
+[00:11:47] later actually need to add another one
+[00:11:49] here let's just drop one there okay and
+[00:11:54] one on the outside of the doors and then
+[00:11:56] I'm just going to go across to here and
+[00:11:58] one there's window here and then we get
+[00:12:00] to another section we don't really know
+[00:12:02] what's going on here so let's just check
+[00:12:04] the PDF okay so this is actually a
+[00:12:06] dotted line so that's referring to the
+[00:12:07] wall above and that goes all the way
+[00:12:09] across so we just need to care about
+[00:12:12] going across this window and down and
+[00:12:14] then out so let's do that let's just
+[00:12:16] snap to here now there's a tiny tiny
+[00:12:20] ledge here of
+[00:12:22] 05 M I'm just going to bring this up a
+[00:12:26] little bit further so it's a little bit
+[00:12:28] easier to see where the window should
+[00:12:30] start cuz I don't think that should be
+[00:12:32] there U I'm just going to extrude that
+[00:12:34] out add another Point here Point here
+[00:12:38] and again here this could easily get
+[00:12:40] snapped to the wrong part so just be
+[00:12:42] aware of that this is quite common with
+[00:12:44] Architects not always do the lines quite
+[00:12:46] align so just be sure that it's always
+[00:12:48] snapping to the right place okay now
+[00:12:51] what we have here is this will be
+[00:12:53] covered with wall
+[00:12:54] paneling um and I don't quite like this
+[00:12:57] area here the architect added it but I
+[00:13:00] don't quite like this section so I'm
+[00:13:01] just going to ignore it but so but I'm
+[00:13:03] just going to bring this out a little
+[00:13:05] bit further I do want there to be a
+[00:13:06] little inser cuz then the wall paneling
+[00:13:09] can go in here but I'm just going to go
+[00:13:10] straight to the window just ignore this
+[00:13:12] bit but you can add it in if you really
+[00:13:14] want to and there we go we have the
+[00:13:17] first floor so what I'm going to do is
+[00:13:20] go to the front view select everything
+[00:13:22] and just bring it down to the this part
+[00:13:25] which is probably going to be the bit
+[00:13:26] that goes underground a little bit press
+[00:13:28] e to extrude that on the Zed axis and
+[00:13:31] then that looks good and then I want to
+[00:13:34] extrude that up and if you look at the
+[00:13:37] top left corner it says 3 m and we can
+[00:13:39] check if that's correct over here and we
+[00:13:41] can see here that this is 3 m High here
+[00:13:46] and that is correct so that is going to
+[00:13:49] be the first section the next section is
+[00:13:50] going to be this part so what I'm going
+[00:13:53] to do is just duplicate that and then
+[00:13:56] separate it so this SE section because
+[00:13:59] this is going to be the bit that
+[00:14:00] overhangs that will be referring to the
+[00:14:03] actual dotted line sections here so what
+[00:14:05] we need to do is edit that section so
+[00:14:08] that it fits into this part so let's
+[00:14:10] start over here uh that was the first
+[00:14:12] bit which we saw let's just delete all
+[00:14:14] these vertices and we know that this
+[00:14:17] goes to here cuz this is now a dotted
+[00:14:19] line dotted line goes right along to the
+[00:14:22] end so let's just bring that up here and
+[00:14:24] then just bring this all the way across
+[00:14:25] to here let's delete all these ones
+[00:14:29] and there we go we now have that section
+[00:14:31] which goes across like that and we need
+[00:14:33] to fix this bit two which also goes just
+[00:14:35] straight across here so we don't need
+[00:14:36] any of these
+[00:14:39] vertices and then we could just bring
+[00:14:41] this across like this okay and then that
+[00:14:43] is basically done so what I'm going to
+[00:14:45] do now is actually just scale that s z0
+[00:14:48] to scale that in the Zed axis snap that
+[00:14:50] to the top and then we need to extrude
+[00:14:52] that on the Zed AIS by8 we can check
+[00:14:54] that here this says that that part is
+[00:14:57] specifically
+[00:14:59] 8 so that is that part done the next
+[00:15:02] part is going to be the second floor so
+[00:15:04] if we unhide and go to this part and
+[00:15:07] then we're going to go into local mode
+[00:15:09] and we can just do the same for this one
+[00:15:10] so let's just have a look at the the
+[00:15:13] plan and we have we need to follow this
+[00:15:16] gray bit that goes all the way along and
+[00:15:19] these parts this white part is going to
+[00:15:21] be referring to the bit that's just
+[00:15:23] below uh so we've already created this
+[00:15:25] part so we can ignore that but there
+[00:15:27] might need to be a bit of an inser later
+[00:15:30] if we're going to see it the same for
+[00:15:31] this part we can just ignore that for
+[00:15:33] now we just want to go right across here
+[00:15:35] inser just follow this whole part along
+[00:15:38] so let's add another
+[00:15:42] vertex put that here and then let go to
+[00:15:45] the windows just get the edge of the
+[00:15:47] windows this will make a bit more sense
+[00:15:49] later once I do that right so this is
+[00:15:52] the part which can be ignored cuz that's
+[00:15:54] this piece let's just go straight down
+[00:15:56] to the window and straight to this
+[00:15:58] window
+[00:16:00] and go to this Edge is that SN to the
+[00:16:03] right part yes and then we want to go
+[00:16:06] across here cuz this is this part and go
+[00:16:08] straight down by the windows so let's go
+[00:16:10] across
+[00:16:12] here straight across down to here and to
+[00:16:16] here and then we are oops then we are
+[00:16:20] done so we have this part done now let's
+[00:16:23] if we go out of here and we can go to
+[00:16:25] the front view and we can then see how
+[00:16:28] high this should be so let's just ezed
+[00:16:29] that and it says
+[00:16:32] 2.21 but I think that's actually me to
+[00:16:33] be just 2.2
+[00:16:36] 2.2 2
+[00:16:39] 2.2 M High I think there might be some
+[00:16:42] slight snapping issue there so let's
+[00:16:44] just do that and we can check that here
+[00:16:47] that says that this is going to
+[00:16:52] be 2.2 so that's going from this top
+[00:16:56] ledge to this top ledge which is 2.
+[00:16:59] two and then what we left with is just
+[00:17:01] the top part so let's duplicate that
+[00:17:03] again separate that grab that part and
+[00:17:07] then what we want to do is have a look
+[00:17:09] at at where this needs to go now the
+[00:17:12] only part that's going to overhang on
+[00:17:13] this section is going to be this top
+[00:17:16] part cuz this part
+[00:17:18] is because this part
+[00:17:20] is okay so now we have this top section
+[00:17:22] what we need to do is just check this
+[00:17:25] and we can see that the only cutout in
+[00:17:27] this top section is going to be here
+[00:17:28] here on the back wall it's going to be
+[00:17:30] totally flat totally flat and from here
+[00:17:33] it's totally flat except for this cutout
+[00:17:35] and this piece so everything here is
+[00:17:38] going to be fine except for up until
+[00:17:40] about here so I'm going to delete all of
+[00:17:43] these
+[00:17:44] vertices and then work from here so if I
+[00:17:47] now extrude this out and extrude and
+[00:17:50] then connect these two we then have that
+[00:17:52] section so let's again e z and8 cuz this
+[00:17:57] one is also
+[00:17:59] 8 high and then we can just press F and
+[00:18:02] then we have that face that's filled in
+[00:18:05] actually I'm not going to fill that in
+[00:18:06] just now so we can see inside it while
+[00:18:07] we work on the next sections so you may

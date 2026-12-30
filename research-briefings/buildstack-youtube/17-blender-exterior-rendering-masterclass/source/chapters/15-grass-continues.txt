@@ -1,0 +1,125 @@
+# Grass Continues  [01:22:48 - 01:27:28]
+[01:22:49] is super super super super super helpful
+[01:22:51] because as you can imagine how much
+[01:22:53] geometry is being removed and how much
+[01:22:55] faster your viewport will be simply by
+[01:22:57] using this setup so it's just the three
+[01:22:58] nodes which you can get from any of our
+[01:23:00] later ones we really should go back and
+[01:23:02] update our old ones um but these are
+[01:23:05] there and it's super easy to use and I
+[01:23:07] guarantee that you might need to use
+[01:23:09] this for any setup you create with
+[01:23:11] geometry nodes in the future anyway so
+[01:23:13] let's go into camera preview let's just
+[01:23:15] make sure that the field of view is the
+[01:23:17] same as what we have right
+[01:23:19] now okay and then what I can do is
+[01:23:23] is what I want to play with is this is
+[01:23:26] this setup here so I want to turn off
+[01:23:28] viewport as box so we can actually see
+[01:23:31] the actual grass okay then I'm just
+[01:23:33] going to preview okay and now what we
+[01:23:35] can see is very Lush Lush grass we can't
+[01:23:38] quite see the stripes so what I'm going
+[01:23:40] to do here is just try to increase the
+[01:23:42] size uh I'm just going to I think going
+[01:23:44] lower increases the size so let's do
+[01:23:48] 0.25 and see if we can see
+[01:23:50] that okay we can start start to see the
+[01:23:53] stripes appearing but we might need some
+[01:23:55] more density but as you can see this is
+[01:23:57] quite slow on the
+[01:23:59] performance so I so what I usually do is
+[01:24:02] just get it to the right value then just
+[01:24:03] turn it off for the
+[01:24:05] viewport so I'm going to set that to
+[01:24:07] like 500 okay I'm also going to reduce
+[01:24:10] the subdivision for this ground cuz I've
+[01:24:12] already added quite a lot of faces cuz
+[01:24:15] this subdivision is basically used for
+[01:24:16] the displacement so I think that's a bit
+[01:24:18] too much
+[01:24:20] so okay so I was really struggling to
+[01:24:22] figure out what was happening there
+[01:24:23] because every time I was increasing the
+[01:24:25] displacement the object was flying
+[01:24:27] downwards and going upwards based on the
+[01:24:29] displacement which wasn't happening in
+[01:24:31] the previous version of blender so what
+[01:24:33] I found is that there has been a change
+[01:24:35] into geometry nodes so we might need to
+[01:24:37] fix that so as you can see when I have
+[01:24:39] this enabled it's actually going lower
+[01:24:41] than than it should be and I I remember
+[01:24:43] fixing that so uh if you go to Geometry
+[01:24:45] nodes if you turn off if you go right to
+[01:24:48] the very beginning you find this node
+[01:24:49] and just turn that off and then we can
+[01:24:51] see that if no matter how much we add
+[01:24:53] it's always going to be based on
+[01:24:54] basically zero so let's just let's just
+[01:24:57] put something like here right so that
+[01:25:00] works
+[01:25:01] better now let's just bring this up
+[01:25:04] maybe a little bit more and let's just
+[01:25:06] turn this down
+[01:25:09] slightly something like this now this
+[01:25:12] piece will actually be uh thicker anyway
+[01:25:15] so it doesn't matter if we'll be able to
+[01:25:16] see through it and then right
+[01:25:19] so so now we have the grass I've just
+[01:25:21] turned it down the viewport performance
+[01:25:24] um but let's just do another preview and
+[01:25:25] see how that looks okay it's looking
+[01:25:27] quite nice I think that this can do with
+[01:25:30] uh some more displacement so let's add
+[01:25:32] some more displacement here cuz I think
+[01:25:34] that that kind of makes the ground look
+[01:25:35] a lot more natural okay that's not
+[01:25:37] enough let's do1 see how that
+[01:25:39] [Music]
+[01:25:42] looks okay that's maybe a little bit too
+[01:25:44] much but you can already see that it
+[01:25:45] adds quite a cool effect to the grass
+[01:25:48] [Music]
+[01:25:50] 05 and that might be
+[01:25:55] enough let's actually go
+[01:25:58] 075 halfway between the
+[01:26:01] [Music]
+[01:26:03] two there we go that's I think great so
+[01:26:07] This Grass looks quite Lively looks
+[01:26:08] maybe like it's just been cut badly but
+[01:26:12] one thing I do want to change is these
+[01:26:14] is these uh trees I think they're
+[01:26:17] cutting too much shade into here so
+[01:26:19] let's just let's just remove those let's
+[01:26:22] off the grass for the viewport for
+[01:26:25] now in some of our later ones we do
+[01:26:27] actually have a point Cloud preview
+[01:26:30] which makes it so much faster it's just
+[01:26:31] this is just an old one that we need to
+[01:26:33] update okay so let's grab these trees
+[01:26:35] and let's move these back ever so
+[01:26:37] slightly is it these ones it's not that
+[01:26:41] one
+[01:26:43] ah it's these ones here so let's just
+[01:26:45] grab
+[01:26:45] [Music]
+[01:26:49] these and move these back
+[01:26:54] like this okay so that's better so now
+[01:26:56] we should be able to see a lot more of
+[01:26:57] the lush green grass okay cool now if I
+[01:27:00] turn on the trees background we should
+[01:27:02] be to see that we're starting to get
+[01:27:03] close to a finished product so the
+[01:27:06] things which are missing now are going
+[01:27:07] to be the furniture the interior stuff
+[01:27:11] the um swimming pool and then some more
+[01:27:14] bushes and trees around the building and
+[01:27:16] then we're pretty much there I think the
+[01:27:18] hardest part is always going to be the
+[01:27:19] modeling the actual building itself one
+[01:27:21] that's done once that's done you have a
+[01:27:23] lot more artistic flare on the rest of
+[01:27:25] the stuff so um yeah let's move on to

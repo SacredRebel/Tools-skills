@@ -1,0 +1,46 @@
+# Final Render & Outputs  [02:30:14 - 02:32:05]
+[02:30:16] right so this is the Finish render and I
+[02:30:18] think this is looking pretty fantastic
+[02:30:20] actually um there is some dirt maybe
+[02:30:23] this dirt could do with being a bit
+[02:30:25] smaller but I think for now it looks
+[02:30:28] okay it's actually that probably needs a
+[02:30:30] tweak actually that's quite looks like a
+[02:30:32] low resolution image um this dirt looks
+[02:30:35] pretty cool this looks quite natural on
+[02:30:36] the side here um these plants look
+[02:30:39] natural same for the trees these clouds
+[02:30:43] just perfect I can't believe that's how
+[02:30:45] they've turned out what I have done is
+[02:30:46] I've saved out all these passes I've
+[02:30:48] just plugged them all into Doo node and
+[02:30:50] exported them in the other tutorial I
+[02:30:53] have done the other master class for the
+[02:30:54] interior I've used a file output
+[02:30:58] node oh a file output node so when the
+[02:31:02] render finishes it automatically saves
+[02:31:05] everything out um but I didn't do it
+[02:31:07] this time so I've just manually gone
+[02:31:08] through and saved them all out I've then
+[02:31:10] also used a crypto mat to specifically
+[02:31:13] choose which objects I want and I've
+[02:31:15] created a mask fit each and they look
+[02:31:18] like this so we have a mask for the
+[02:31:20] glass this is the final render which I
+[02:31:23] think looks very cool um we have a glass
+[02:31:26] this one and we have one for the grass
+[02:31:28] so what I also forgot to do was when I
+[02:31:31] save out a mask I need to make sure that
+[02:31:33] the view transform is set to standard
+[02:31:36] otherwise if it's set to filmic or agx
+[02:31:39] the whites won't be white so if you look
+[02:31:41] at this one the whites are white but in
+[02:31:43] this one they're kind of a gray but for
+[02:31:45] a mask it needs to be black or white so
+[02:31:48] make sure when you are exporting as a
+[02:31:50] mask make sure you export as a standard
+[02:31:53] view transform so I've created various
+[02:31:56] masks I have some gloss directs gloss
+[02:31:58] indirect masks I have the M Mist pass
+[02:32:02] and I have various other masks and
+[02:32:04] things going on so let's move these over

@@ -30,7 +30,7 @@
 | 14 | Floor plan design tutorial by an architect | 9m | ✅ complete | `14-floor-plan-design-tutorial-30x40/` | ✅ 2888fd5 |
 | 15 | Building on a slope | 21m | ✅ complete | `15-building-on-a-slope/` | ✅ 7cca7db |
 | 16 | Blender for architects, full course | 3h38 | ✅ complete | `16-blender-for-architects-course/` | ✅ d938621 |
-| 17 | Blender exterior rendering masterclass | 2h48 | 🔵 in progress | | |
+| 17 | Blender exterior rendering masterclass | 2h48 | ✅ complete | `17-blender-exterior-rendering-masterclass/` | ✅ this commit |
 | 18 | ComfyUI renders for architects | 10m | ✅ complete | `18-comfyui-renders-for-architects/` | ✅ this commit |
 | 19 | Complete SEO and AI SEO course 2026 | 51m | ⬜ queued | | |
 | 20 | Construction project management, complete guide | 8h58 | ⬜ queued | | |
@@ -156,6 +156,13 @@
 4. Even specialist educators mis-explain their tools: the instructor's central node explanation contradicts documented behavior — verify semantics against docs before re-teaching
 5. Execution realities never mentioned: output ~1.3MP without upscale stage; pin seeds once client picks a direction; dev weights are NON-COMMERCIAL — client-invoiced pitches need BFL license or pro/max API
 
+**From 17 — Blender exterior rendering masterclass:**
+1. Box projection fed by Generated/Object coordinates eliminates most manual UV work for static archviz shells — audit per-object, fall back when stretching appears
+2. Physically accurate GPS/north solar orientation is a client-trust requirement, not cosmetic polish — for investor materials it is the difference between illustration and evidence
+3. Heavy scenes stay workable through continuous economy: collection instances, camera culling, bounds display — performance managed at every step, not fixed once
+4. Glass is a mirror before it is a window: reflection vegetation behind camera plus interior cues make facades read as occupied buildings
+5. Post-production masks must export under Standard view transform — AgX/Filmic silently corrupt whites to gray; grading chain non-destructive because fresh-eyes review is part of the method
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -180,6 +187,7 @@
 | 14 | 414,624 |
 | 15 | 1,741,554 |
 | 16 | 5,853,982 |
+| 17 | 5,583,467 |
 | 18 | 546,693 |
 
 ## Notes for the next agent

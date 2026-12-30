@@ -1,0 +1,231 @@
+# Windows & Doors  [00:46:00 - 00:57:35]
+[00:46:00] go okay so now let's add in the windows
+[00:46:02] so what I'm going to do is I'm going to
+[00:46:04] use ones from imesh you can use any
+[00:46:06] Windows you like they also don't need to
+[00:46:07] be as complicated cuz they going be
+[00:46:09] quite far away from the wind quite far
+[00:46:11] away from the camera anyway but for the
+[00:46:15] ease for ease I'm just going to use
+[00:46:16] pre-made ones so I'm going to go to
+[00:46:19] architectural and I'm going to go
+[00:46:21] to uh
+[00:46:24] windows
+[00:46:25] [Music]
+[00:46:31] shoot and I believe that these these
+[00:46:34] windows are actually two pieces so one
+[00:46:35] piece two piece select select this one
+[00:46:38] and then add that
+[00:46:41] in
+[00:46:43] now these are going to be too small so
+[00:46:46] let's just make these
+[00:46:48] bigger select all these top vertices and
+[00:46:51] just drag this up to the
+[00:46:54] top
+[00:46:56] just so just so it overlaps a little bit
+[00:46:59] okay and then let's rotate
+[00:47:02] them and they're also going to be
+[00:47:04] slightly too thick so let's just figure
+[00:47:06] out where these can go so let's put
+[00:47:08] these on this so there's a little lip
+[00:47:11] here which I imagine be the start of the
+[00:47:12] room let's put that there bring this
+[00:47:16] over a little bit okay and then we can
+[00:47:19] extrude this
+[00:47:23] out so if you look on the bottom of this
+[00:47:26] window there are actually some Bol uh
+[00:47:28] some Wheels some Runners which if you
+[00:47:32] really want to spend the time to add
+[00:47:34] them all back in you can but I'm not
+[00:47:36] going to bother let's just bring this
+[00:47:39] over so these windows need to be um
+[00:47:43] exactly the same widths so what I'm
+[00:47:45] going to do
+[00:47:50] [Music]
+[00:47:51] is just bring this one over to this one
+[00:47:57] something like here then I'm going to
+[00:47:59] select both of them and then what I'm
+[00:48:00] going to do is go over to here and just
+[00:48:02] see where let's just hide this
+[00:48:06] one and then if I go to where this is
+[00:48:09] here that should be halfway this one I'm
+[00:48:12] just bring over a little bit
+[00:48:15] more all right let's unhide that then I
+[00:48:19] can move this window open to open it a
+[00:48:20] little bit whichever one you want maybe
+[00:48:22] this
+[00:48:24] one okay then let's copy
+[00:48:30] this and move that to this
+[00:48:34] [Music]
+[00:48:36] window so I think these windows in
+[00:48:38] general are too thick cuz they're
+[00:48:40] overlapping here so let's just select
+[00:48:42] let's just select these windows here and
+[00:48:44] I'm going to go select do shift right
+[00:48:46] click to bring the cursor here then I'm
+[00:48:48] going to scale them in the Y AIS so that
+[00:48:53] they don't completely overlap this bit
+[00:48:56] all
+[00:48:58] right let's do the same for this
+[00:49:03] one now the customer should actually
+[00:49:05] send you which Windows they actually
+[00:49:07] want and then it should be a lot more
+[00:49:09] precise but we won't really see it from
+[00:49:11] this distance so it doesn't really
+[00:49:13] matter let's bring this over here let's
+[00:49:15] bring this frame in all these wheel
+[00:49:18] Runner things are going to be left
+[00:49:20] behind but never
+[00:49:21] [Music]
+[00:49:23] mind you could probably remove them
+[00:49:25] actually uh let's just put that
+[00:49:29] here let's just delete
+[00:49:37] these okay and then I want to do select
+[00:49:40] these windows and do the same again
+[00:49:42] let's bring this over to let's see if we
+[00:49:44] can see where it should be like here and
+[00:49:48] then hide this and bring this one
+[00:49:50] over again you can open one of these
+[00:49:52] windows if you want to let's just bring
+[00:49:54] this like here then we need some the
+[00:49:56] same windows for the ones above so let's
+[00:49:58] select this one and shift
+[00:50:03] [Music]
+[00:50:09] d okay let's bring these
+[00:50:12] [Music]
+[00:50:24] over
+[00:50:27] [Music]
+[00:50:54] oh
+[00:51:03] [Music]
+[00:51:19] [Music]
+[00:51:24] oh
+[00:51:27] [Music]
+[00:51:45] [Music]
+[00:51:47] okay what we what we also have are some
+[00:51:49] single single windows so what we can do
+[00:51:51] is duplicate this this window and just
+[00:51:53] add a single window if you wanted to or
+[00:51:55] or you can just add uh one of these
+[00:51:57] windows here CU there's one up here
+[00:51:59] which is actually having a door as well
+[00:52:01] which swings open so that's the exact
+[00:52:02] same thing we have here so I'm going to
+[00:52:04] add that in here and then see how that
+[00:52:07] goes so let's drop this
+[00:52:09] in okay this is again going to be on a
+[00:52:11] little step let's just bring this up to
+[00:52:13] like
+[00:52:14] here R zus 90 and it's the wrong way cuz
+[00:52:19] the door should be on the other
+[00:52:22] side do doors usually open in Woods when
+[00:52:26] they outside I don't know let's just
+[00:52:28] bring this across uh actually that's
+[00:52:31] object
+[00:52:33] mirror object mirror and Y and then the
+[00:52:37] door will be going in the right place
+[00:52:38] but this door opens inwards and this
+[00:52:40] would actually be a detail which a
+[00:52:42] customer would like to be correct um so
+[00:52:45] just be sure that you ask which way they
+[00:52:47] go but it doesn't matter here let's just
+[00:52:49] bring this
+[00:52:51] across and bring this one up and then
+[00:52:54] let's make sure that the door is in the
+[00:52:56] right place so this is the door and this
+[00:53:00] would swing open like that but this is
+[00:53:01] the wrong way so it'll open this way if
+[00:53:03] you really wanted to you can flip it
+[00:53:04] around the other way uh but I I'm not
+[00:53:07] going to do that for
+[00:53:09] now because they don't have time right
+[00:53:13] then let's bring this here okay now what
+[00:53:16] I have is uh some single Windows like I
+[00:53:19] mentioned earlier so I'm just going to
+[00:53:20] duplicate this piece and I'm going to
+[00:53:21] use this
+[00:53:23] piece and then I'm going to add
+[00:53:28] mirror and I'm going to uh just BCT that
+[00:53:32] on the
+[00:53:33] x-axis flip it and then bring that over
+[00:53:37] like this then we have a single window
+[00:53:41] so I'm going to apply that across like
+[00:53:44] this and then I'm just going to fix
+[00:53:46] these
+[00:53:49] bits okay I'm going to Shifty that
+[00:53:54] across
+[00:53:56] I think that each window should
+[00:53:58] generally be about the same size but
+[00:54:00] these ones are not never mind let's
+[00:54:02] bring this across now as you know this
+[00:54:04] part should have a cutout where the roof
+[00:54:07] goes down a little bit but you're not
+[00:54:10] going to see it anyway and if this is if
+[00:54:12] this is going to be a door going out to
+[00:54:13] here it would be nice if this maybe had
+[00:54:15] a balcony anyway but there isn't one um
+[00:54:19] in the elevation so I'm just going to
+[00:54:21] ignore that for now I'm going to copy
+[00:54:24] this one bring that sound so the these
+[00:54:27] window styles are actually different
+[00:54:29] they are not going to be the same so
+[00:54:31] like for example this has a plastic bit
+[00:54:33] this B doesn't so if you are actually
+[00:54:34] going to see these bits just make sure
+[00:54:36] that everything is just the same but I
+[00:54:39] already had this one ready so let's just
+[00:54:40] keep using this
+[00:54:46] one and it's going to be much
+[00:54:49] taller right we have window oh one more
+[00:54:53] left two more left three more more
+[00:55:15] left all righty and then there's one
+[00:55:18] last one over here so let's just
+[00:55:20] duplicate this
+[00:55:22] [Music]
+[00:55:24] one there's actually some windows across
+[00:55:26] here but I'm just going to leave them
+[00:55:28] off for now because you're not going to
+[00:55:30] see them and I don't really have
+[00:55:33] time which is also something you should
+[00:55:35] also prioritize what are you doing what
+[00:55:37] is the customer asked for and do you
+[00:55:39] have time for that are there some
+[00:55:41] shortcuts you can take so let's just
+[00:55:44] bring this
+[00:55:49] in does that look okay from the inside
+[00:55:52] yes right okay so we have a building uh
+[00:55:55] let's add uh the doors I'm actually just
+[00:55:57] going to add a couple of doors which we
+[00:55:58] will see cuz we won't see them all let's
+[00:56:01] go to doors and let's add this one
+[00:56:07] in let's just drop this over the
+[00:56:11] [Music]
+[00:56:15] top and look at that they're almost
+[00:56:17] perfect size let's just drop this in
+[00:56:20] over here so there's a slight
+[00:56:23] overlap
+[00:56:25] make them a little bit
+[00:56:34] taller okay we have a door Tada right so
+[00:56:38] what I want to do now I think that is
+[00:56:39] probably the only door I'll see maybe
+[00:56:41] you'll see one of these ones up here so
+[00:56:43] let's just bring this over
+[00:56:46] here oh this door is not the same width
+[00:56:49] as the door downstairs which is strange
+[00:56:51] but never mind let's bring this across
+[00:56:54] are they the same
+[00:56:57] he okay let's duplicate this one bring
+[00:56:59] that over there so what you want to do
+[00:57:01] actually here is make sure the doors are
+[00:57:02] going to be opening the right way uh
+[00:57:04] which in this case this one is this one
+[00:57:06] is not but doesn't matter we're not
+[00:57:08] going to see it right
+[00:57:11] then oh there's also going to be a door
+[00:57:13] I think here which we will
+[00:57:15] [Music]
+[00:57:21] see oh I think it was actually me that I
+[00:57:24] didn't do the doors the same width cuz I
+[00:57:25] changed my tactic halfway through so I
+[00:57:28] apologize to the architect for
+[00:57:30] complaining right then what we have here
+[00:57:32] is doors stuff and everything okay so

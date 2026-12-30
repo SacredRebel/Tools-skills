@@ -1,0 +1,54 @@
+# Box Unwrap Intro  [00:18:08 - 00:20:00]
+[00:18:10] be thinking that these are not connected
+[00:18:12] and they are not and how can we unwrap
+[00:18:15] this and we don't actually need to
+[00:18:17] connect them if we don't want to we can
+[00:18:19] join them but we don't necessarily need
+[00:18:20] to connect them so the vertices are
+[00:18:23] perfectly overlapping each other which
+[00:18:25] means that even if we had a bevel or
+[00:18:27] anything like like
+[00:18:29] this let's just um do a shift n to make
+[00:18:32] sure that the normals facing the right
+[00:18:34] way we can add any bevel and it will
+[00:18:36] always work perfectly and you won't be
+[00:18:38] able to see that these bits are not
+[00:18:39] connected but you might be thinking that
+[00:18:41] how do you unwrap something like this
+[00:18:43] then well I've done a lot of aravis in
+[00:18:45] 3D Studio Max and in 3D Studio Max which
+[00:18:48] is kind of the industry standard for
+[00:18:49] aravis well maybe not anymore they have
+[00:18:52] a thing called UV box unwrap and that
+[00:18:54] means that you can project a box onto
+[00:18:56] any object in and it will wrap perfectly
+[00:18:59] which is obviously great for Arc viz so
+[00:19:03] I've created another I've created a
+[00:19:05] material here which has a box unwrap
+[00:19:07] which I'll go into a little bit more
+[00:19:08] detail later but we basically have an
+[00:19:10] image texture set to box and then we
+[00:19:12] have it generated so if I go to render
+[00:19:14] preview we can see that it aligns
+[00:19:16] perfectly so if I move this out of the
+[00:19:18] way it's just trying to create a box
+[00:19:19] around the whole object but because
+[00:19:21] these vertices are are perfectly aligned
+[00:19:24] you'll never be able to see that the UVS
+[00:19:26] are not correct so the texture will flow
+[00:19:28] perfectly over the object and you'll
+[00:19:30] never know that these pieces are not
+[00:19:31] connected so for now I'm just going to
+[00:19:33] leave them disconnected I'm not going to
+[00:19:35] join them together because it's not
+[00:19:36] necessary we will also create lots of
+[00:19:38] Eng gons during during this method but
+[00:19:40] this won't be used any in any game
+[00:19:41] engines and in general the object won't
+[00:19:43] be twisted or turned so end gon are not
+[00:19:46] very bad end gon are actually not bad at
+[00:19:49] all in certain use cases hard surface
+[00:19:51] modelers for example they often have Eng
+[00:19:54] gon but it's just a common common
+[00:19:56] misconception that you always need to
+[00:19:57] have quads but that's just not true so

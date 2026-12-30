@@ -1,0 +1,525 @@
+# Exterior Modeling Continues  [00:20:00 - 00:42:35]
+[00:20:00] we'll be using Eng gon for this project
+[00:20:03] okay so let's move on let's work on the
+[00:20:05] next sections so the next section I'm
+[00:20:07] going to work on is going to be filling
+[00:20:09] in these spaces here so this is going to
+[00:20:12] be the floor this is going to be the
+[00:20:14] ceiling and this is also going to be a
+[00:20:15] ceiling and there's going to be one over
+[00:20:17] here as well so to do that I'm going to
+[00:20:18] work with these Center parts and and to
+[00:20:22] do that what I'm going to do is Select
+[00:20:24] select uh let's go into let's actually
+[00:20:27] just separate these out
+[00:20:29] okay I'm going to select this vertex
+[00:20:31] press e and extrude and then just follow
+[00:20:33] this Edge
+[00:20:34] along it's be hard to see what's going
+[00:20:36] on
+[00:20:38] here okay then I'm going to select all
+[00:20:41] of these edges here oops and deselect
+[00:20:44] these
+[00:20:45] ones and then press F now we have a
+[00:20:47] floor so I'm going to do the same thing
+[00:20:49] here let's
+[00:20:51] just extrude this along
+[00:20:57] here
+[00:21:05] and this will all make sense a little
+[00:21:06] bit later once and it will all just
+[00:21:08] somehow magically all work together so
+[00:21:11] let's just select again select these
+[00:21:13] edges sometimes Edge select just doesn't
+[00:21:17] [Music]
+[00:21:18] work okay there we go and then just
+[00:21:20] deselect these and select this one as
+[00:21:27] well
+[00:21:28] [Music]
+[00:21:29] and fill that in so now we have a
+[00:21:31] ceiling we have a floor and let's do the
+[00:21:33] same thing for over here let's just
+[00:21:35] select these
+[00:21:37] ones F and then do the same thing for
+[00:21:41] this one so I'm just going
+[00:21:43] to um extrude this
+[00:21:51] [Music]
+[00:21:57] along
+[00:22:00] [Music]
+[00:22:02] and fill that in okay there we go I'm
+[00:22:05] just going to do merge by distance just
+[00:22:06] in case I missed any and there we go so
+[00:22:09] actually we can just fill this in while
+[00:22:10] we're here and then we have everything
+[00:22:15] done but I will delete this floor cuz I
+[00:22:17] will want to see inside I
+[00:22:21] think okay great so now we need to work
+[00:22:23] on the interiors and then cut out the
+[00:22:24] windows right then so to make the
+[00:22:26] interior floor I'm just going to select
+[00:22:28] this piece and going to local View and
+[00:22:30] then what I can do is I'm not sure what
+[00:22:32] this media pause play is saying uh so
+[00:22:35] what I'm going to do is actually just
+[00:22:37] add another vertex mesh add vertex go
+[00:22:40] press one and just snap that to here
+[00:22:42] then I'm going to follow the whole
+[00:22:43] interior let's just go to the edge of
+[00:22:46] these doors like this and press F and
+[00:22:49] then just duplicate this piece and then
+[00:22:51] just go around as well we're going to go
+[00:22:53] around all the windows and doors again
+[00:22:55] just snap into the edge of these windows
+[00:22:57] and then to the edges here make sure we
+[00:22:59] leaving a Vertex at the edge of each
+[00:23:02] window and at the edge of each
+[00:23:06] door
+[00:23:07] okay and go all the way
+[00:23:12] around like
+[00:23:16] so okay there's some some double points
+[00:23:19] here again so let's just actually we
+[00:23:21] need to bring that into this
+[00:23:23] one just be careful with the snapping
+[00:23:25] I'm going to ignore this window cuz I
+[00:23:27] don't want to have the window in the
+[00:23:28] final piece uh okay that was a creative
+[00:23:31] decision by the architect which I
+[00:23:35] thought looked nice but then once I
+[00:23:36] finished the actual render you can see
+[00:23:37] straight through the house which I
+[00:23:39] didn't quite like so anyway let's let's
+[00:23:41] keep doing these
+[00:23:44] [Music]
+[00:23:52] rooms okay and then the final
+[00:23:56] one
+[00:23:58] [Music]
+[00:24:02] oh and one more room so let's just uh
+[00:24:04] duplicate that and bring over
+[00:24:09] here
+[00:24:12] [Music]
+[00:24:15] okay there we go so now we need to
+[00:24:18] figure out how high this room is so if
+[00:24:21] we check out this floor plan what we can
+[00:24:23] see here is that the interior is going
+[00:24:26] to be
+[00:24:28] so I believe it's to this line here so I
+[00:24:30] think that's to uh
+[00:24:33] 3.05 M so that'll go from the base floor
+[00:24:36] to this dotted line here which I believe
+[00:24:38] is the ceiling so I'm going to do e z
+[00:24:41] 3.05 M and then we have the interior
+[00:24:47] wall okay now what I'm going to do is
+[00:24:49] add the doors and the windows and then
+[00:24:51] we can merge that into the exterior
+[00:24:53] section okay so let's add a loop cut
+[00:24:55] here we don't actually have a section
+[00:24:57] with these floor plans and a section is
+[00:24:59] where it cuts through straight through
+[00:25:01] the building so you can see where all
+[00:25:02] the doors and windows how high they
+[00:25:04] should be and it's very helpful but we
+[00:25:06] haven't been supplied that by the
+[00:25:07] architect so I'm just going to guess but
+[00:25:11] we won't see the interior anyway so it's
+[00:25:12] not doesn't matter so much as long as it
+[00:25:14] looks about right but that is
+[00:25:16] information that you should ask your
+[00:25:18] architect that is information you should
+[00:25:20] ask your architect if uh if you are
+[00:25:22] missing that information so what I'm
+[00:25:23] doing here is selecting both two doors
+[00:25:25] and then I'm going to do bridge face and
+[00:25:27] then we have the door we're going to do
+[00:25:28] the same for all of the
+[00:25:30] [Music]
+[00:25:36] doors okay there we go and now now what
+[00:25:39] I'm going to do is cut out the
+[00:25:41] windows so let's go top view actually
+[00:25:45] let's uh go bring back this floor plan
+[00:25:46] so we can see what's going
+[00:25:54] on okay so what we have here is a window
+[00:25:58] and we should probably find out how high
+[00:26:00] the window is so if I go to the
+[00:26:03] elevation we can see that this window
+[00:26:06] which is this one sorry I already I've
+[00:26:07] already looked at this plans quite a lot
+[00:26:08] so I know which Windows which but this
+[00:26:10] is this side of the building and it's
+[00:26:11] this one and it starts at 0.5 M off the
+[00:26:15] off the ground so let's just add a loop
+[00:26:17] here actually to keep this clean I'm
+[00:26:20] just going to add a cut across here cuz
+[00:26:22] like I said we're going to going to have
+[00:26:23] Eng gons do s z0 gz and then gz
+[00:26:28] .5 right and then this part is going to
+[00:26:30] be 2.45 M tall so let's use this Loop gz
+[00:26:36] 2.45 and then we have that to be honest
+[00:26:38] we could have done the same for the
+[00:26:39] doors with the cuts but never mind we
+[00:26:41] got that
+[00:26:44] oops so let's select this window and
+[00:26:47] press e to extrude it this long all
+[00:26:51] right now let's do the same for these
+[00:26:54] windows let's extrude these out
+[00:26:58] I'm actually going to bring in this one
+[00:27:00] as
+[00:27:04] well so that I can see when it's
+[00:27:07] overlapping cuz that's quite important
+[00:27:09] just going to hide just going to select
+[00:27:10] these right so now we have the interior
+[00:27:14] section we have the exterior section and
+[00:27:15] the floor plan but what I what I need to
+[00:27:17] happen is that it needs to overlap like
+[00:27:19] this because that will help us a little
+[00:27:21] bit later with making the cuts so let's
+[00:27:23] like this one and just check that we
+[00:27:25] this is going to be overlapping like
+[00:27:27] that
+[00:27:28] right this one is going to be this
+[00:27:31] section and that needs to extrude to
+[00:27:33] here is that right that is right and
+[00:27:36] then this
+[00:27:37] one needs to also extrude to here that
+[00:27:40] should also be overlapping perfect now I
+[00:27:43] know there's a window here as well but
+[00:27:45] this window is a little bit different
+[00:27:46] and that is this one which is 1.35 M off
+[00:27:48] the
+[00:27:49] ground
+[00:27:51] so I I actually forgot to do the loop
+[00:27:54] Cuts here so let's add a couple loops
+[00:27:56] and
+[00:28:03] okay and then let's just do a quick cut
+[00:28:06] across
+[00:28:08] here s s z0 oopsie s z0 and then we want
+[00:28:14] that to be
+[00:28:15] 1.35 gz
+[00:28:18] 1.35 g z and that needs to be
+[00:28:22] 1.65 G said
+[00:28:25] 1.65 okay
+[00:28:28] and then I need to extrude that out and
+[00:28:30] I'm just going to extrude that to here
+[00:28:32] right then that's looking very beautiful
+[00:28:35] and glitchy so that's just what we want
+[00:28:37] now we have the front door which is this
+[00:28:40] one so that will also extrude to here
+[00:28:42] and then we have this side window which
+[00:28:45] actually I need another loop cut let's
+[00:28:49] just move this one up this will actually
+[00:28:51] be also to the height of here so let's
+[00:28:54] just do that and then we can
+[00:28:59] actually need another loop here because
+[00:29:00] the end of the window actually stops
+[00:29:03] here so I forgot to add a loop let's
+[00:29:04] just do the loop here then we can
+[00:29:06] extrude this one out there we go and
+[00:29:09] then we can do the same for this one
+[00:29:11] needs to be extruded out and that is
+[00:29:13] also nice and
+[00:29:15] glitchy okay great so now we have the
+[00:29:18] windows so we can just delete
+[00:29:21] these actually let's keep these let's
+[00:29:23] keep these selected for now and then we
+[00:29:25] go into the exterior and let's delete
+[00:29:27] them together so we need to actually
+[00:29:29] move this one
+[00:29:31] up because then we can work on each face
+[00:29:33] together then we know what's going on
+[00:29:35] this actually this is actually a missing
+[00:29:37] piece so let's just e
+[00:29:39] z cuz this is a very specific window
+[00:29:41] let's just bring that up like that
+[00:29:44] okay okay and then let's select them
+[00:29:47] both again then let's select these
+[00:29:50] faces okay there's another window
+[00:29:52] hole so I was going to do this with Bine
+[00:29:55] and it should work but blenders for some
+[00:29:58] reason I always struggle with it just
+[00:30:00] never seems to work how I want it
+[00:30:02] to okay so that's that
+[00:30:07] [Music]
+[00:30:08] one all
+[00:30:10] right oh this one actually needs to
+[00:30:13] have this actually should stop here as
+[00:30:16] well so let's just delete that face like
+[00:30:17] that there we go and we got some we got
+[00:30:20] some funky faes going on here but it
+[00:30:22] doesn't matter because we won't see it
+[00:30:23] and Eng gons and all this stuff doesn't
+[00:30:25] matter and
+[00:30:28] this is going to be this part let's just
+[00:30:30] bring this
+[00:30:33] [Music]
+[00:30:47] up and if you don't like these edges you
+[00:30:49] can actually just select everything and
+[00:30:51] press X and click limited dissolve then
+[00:30:53] it will remove all these unnecessary
+[00:30:55] faces that look quite ugly but I'm just
+[00:30:57] going to leave them in for now because
+[00:30:58] we might need some of these Loops later
+[00:30:59] to make it a bit easier to cut out some
+[00:31:01] windows so that's looking great you
+[00:31:04] might think this looks like very strange
+[00:31:06] and wrong um but it's actually right
+[00:31:08] because if we come out and then just
+[00:31:10] press this we can see that because we've
+[00:31:13] already added this top level it fits
+[00:31:15] perfectly to here and then we go then it
+[00:31:18] goes up to make these to make these
+[00:31:21] inside sections so we're actually going
+[00:31:23] to fill in these top bits and then we
+[00:31:25] can see if there's any bits we need to
+[00:31:26] fix so let's just uh go into this mode
+[00:31:30] just select all these top faces and so
+[00:31:33] this should be 5 cm higher than the rest
+[00:31:36] okay so that's good and we can see that
+[00:31:39] yeah this this wall maybe needs to come
+[00:31:41] up just a little bit like this to make
+[00:31:43] the edge of this window and this one
+[00:31:48] too okay so that looks good we now have
+[00:31:51] Windows on every side and that's looking
+[00:31:55] great I'm just going to add the floor
+[00:31:56] now
+[00:31:59] and this is quite a fun to do it's quite
+[00:32:03] satisfying there we go we have
+[00:32:05] floor right and we can actually walk
+[00:32:07] around the house if we want to so if we
+[00:32:08] do press shift F or I think I've
+[00:32:10] assigned that myself uh view navigation
+[00:32:13] walk navigation you can press shift F
+[00:32:16] and press Tab and you can actually walk
+[00:32:17] around so we're going to each room see
+[00:32:20] how things look very lovely very lovely
+[00:32:22] and then go around to oops fell out the
+[00:32:24] room okay so that's fine now I'm going
+[00:32:27] work on the flooor
+[00:32:29] [Music]
+[00:32:32] above okay so it's the same process so
+[00:32:35] what I'm going to do here is just add a
+[00:32:37] mesh oops a add mesh add single V and
+[00:32:42] just going to snap that to here and then
+[00:32:44] I'm just going to do the same thing go
+[00:32:46] to each window go around each room go to
+[00:32:49] the edge of each
+[00:32:51] door
+[00:32:54] and go like this so this I imagine
+[00:32:57] should have been a window but it's
+[00:32:58] actually just going to be these
+[00:33:00] panelings here uh so there's only one
+[00:33:02] small window in this whole bedroom which
+[00:33:05] might be a bit sad but never mind so
+[00:33:07] let's just uh do this
+[00:33:10] [Music]
+[00:33:15] oh okie dokie oh that's uh funny there's
+[00:33:19] a something to snap to here okay and I'm
+[00:33:23] going to go down to this one this one
+[00:33:26] and and connect right now I just need to
+[00:33:30] do the same thing for the next few rooms
+[00:33:33] extrude extrude extrude extrude
+[00:33:37] extrude and this is going to be the
+[00:33:40] start of this door which is going to be
+[00:33:41] quite small Edge probably don't even
+[00:33:44] need that cuz actually I'm just going to
+[00:33:46] go to here because this is this whole
+[00:33:48] section is going to be filled in by the
+[00:33:52] window okay and these stairs I'm going
+[00:33:55] to ignore as well cuz I'm not going to
+[00:33:57] add the stairs in this one we're not
+[00:33:58] going to see the inside and I don't
+[00:34:00] really have time to go over that in this
+[00:34:01] tutorial so let's just leave that blank
+[00:34:03] if you wanted to add it then feel free
+[00:34:06] and probably actually can do a tutorial
+[00:34:08] for that let's just go around round
+[00:34:11] [Music]
+[00:34:12] round
+[00:34:15] okay oh that needs to go
+[00:34:18] there and then there is this inside
+[00:34:20] section which I think is meant to be
+[00:34:24] where some light will come in from the
+[00:34:26] roof above so imagine the top part of
+[00:34:27] the roof will have a hole and then
+[00:34:30] that's when this window will be able to
+[00:34:32] look out to that hole we won't see that
+[00:34:34] in any of the renders so I'm just going
+[00:34:35] to leave that
+[00:34:38] [Music]
+[00:34:43] out so this is going to be a step
+[00:34:45] actually um but I'm just going to uh
+[00:34:48] just make sure I leave a Vertex there so
+[00:34:49] there's something to use if we need to
+[00:34:52] but I'm just going to go around and I
+[00:34:53] probably won't add the
+[00:34:55] step okay
+[00:35:00] again we don't have the section that
+[00:35:01] cuts
+[00:35:02] through the plans so we can't see how
+[00:35:05] big the step is I don't think there's
+[00:35:06] any
+[00:35:07] information uh but we'll have a look in
+[00:35:09] a
+[00:35:11] second okay we have all the walls
+[00:35:14] created so let's find out how high this
+[00:35:17] should be so if I actually select if I
+[00:35:20] actually if I go to here let's have a
+[00:35:22] look so I believe so the architect has
+[00:35:26] told me that these lines refer to the
+[00:35:28] top of the floor the top of the ground
+[00:35:30] floor and the bottom of the top floor so
+[00:35:34] this is where the flooring is for this
+[00:35:35] floor but the problem is is that this is
+[00:35:37] the
+[00:35:38] balcony so oh iag so I imagine that the
+[00:35:40] balcony will be inset down
+[00:35:45] here yeah so the balcony will be like
+[00:35:47] will start about here and then go up to
+[00:35:50] the edge of the balcony which might
+[00:35:52] which will be this section so this step
+[00:35:55] might be like 15 CM then this might then
+[00:35:59] this might be another 15 cm so that'll
+[00:36:01] be 30 in total but
+[00:36:05] this I think I'm just going to I think
+[00:36:07] I'm just going to move this down to like
+[00:36:10] this level and then just make this
+[00:36:11] completely flat there'll be about there
+[00:36:13] will be a railing anyway but that is a
+[00:36:16] question to ask the architect and you'll
+[00:36:18] have a section that goes through usually
+[00:36:20] so you better check that but just for
+[00:36:22] this tutorial I'm just going to go just
+[00:36:24] going to go from about here so if I
+[00:36:27] select what I've just
+[00:36:28] created which will be this uh which will
+[00:36:34] be this section I'm going to go to the
+[00:36:36] front
+[00:36:37] view and I'm just going to bring that
+[00:36:39] down gz minus
+[00:36:43] .15 minus so that's 15 cm down but then
+[00:36:48] I can see that there is
+[00:36:50] actually this this floor is actually 2.8
+[00:36:54] M tall until it hits the ceiling so if
+[00:36:56] we do e EZ
+[00:36:59] 2.8 we can put that
+[00:37:02] here and then I think that should be
+[00:37:04] fine and then that will be then there is
+[00:37:06] actually a step here which will be which
+[00:37:09] we can add if we need to but I think
+[00:37:11] that but I think that's fine so that is
+[00:37:13] going to be the
+[00:37:15] interior I've actually forgot to do this
+[00:37:18] wall this ceiling so let's just go into
+[00:37:20] here and just extrude these
+[00:37:25] out
+[00:37:28] [Music]
+[00:37:32] fill that in okay so now we have
+[00:37:35] uh this interior wall so let's grab this
+[00:37:38] one and the outside wall and then we can
+[00:37:40] just try to add the doors and then add
+[00:37:42] the windows and then cut them out just
+[00:37:43] like we did in the bottom one oh I need
+[00:37:48] should probably should probably grab the
+[00:37:50] floor
+[00:37:51] [Music]
+[00:37:55] plan
+[00:37:56] [Music]
+[00:38:02] okay so like
+[00:38:04] before the floor the the doors are
+[00:38:07] probably going to be about 2 m up so
+[00:38:09] let's do gz2 and then we can then do the
+[00:38:13] same for actually do the same for all of
+[00:38:16] [Music]
+[00:38:20] them let's just do uh sz0 to make sure
+[00:38:23] they're on the same level and then and
+[00:38:25] then we can do the same thing
+[00:38:27] gz2 and then we can merge these Bridge
+[00:38:30] faces and we can do shift R to copy the
+[00:38:42] action okay so we have all the doors
+[00:38:44] done so now what we want to do is the
+[00:38:46] window
+[00:38:47] holes so let's go top view and let's
+[00:38:51] have a look here so my understanding is
+[00:38:54] that these windows will be on on the
+[00:38:56] exact top
+[00:38:59] level
+[00:39:00] of so where we where we've done that cut
+[00:39:03] where this section is8 M tall the
+[00:39:06] windows will stop just here so I believe
+[00:39:09] that is the same case here yes so all
+[00:39:11] these windows on the top level will stop
+[00:39:13] just at the top level here so I'm going
+[00:39:16] to add some Loop cuts to all of
+[00:39:21] these we probably can just do these sing
+[00:39:23] Single Cuts like I did before but um I
+[00:39:26] found this might be a little bit quicker
+[00:39:27] just for this tutorial let's bring it
+[00:39:29] down so it's exactly in level with this
+[00:39:31] and then we can start do some cuts for
+[00:39:32] the
+[00:39:33] [Music]
+[00:39:37] windows I also need to probably do the
+[00:39:41] lower levels but
+[00:39:42] [Music]
+[00:39:45] we which we can do here so that will
+[00:39:48] also start right at the bottom so we can
+[00:39:51] just snap that to the bottom
+[00:39:53] here right so let's just do some
+[00:39:55] Extrusion extruding and just do these
+[00:39:58] for these ones and we'll cut those out
+[00:40:00] in a second let's do this
+[00:40:05] one these windows
+[00:40:07] here sorry I have already done this a
+[00:40:10] couple of times so I do know where all
+[00:40:11] the windows are but you just want to you
+[00:40:12] just want to double check against it
+[00:40:14] against the floor plans to make sure
+[00:40:15] that you are doing the right bits okay
+[00:40:17] now we have the windows so I'm going to
+[00:40:19] select this one I believe that is the
+[00:40:23] window and I want to just uh
+[00:40:29] extrude that
+[00:40:31] out okay and the same for this one as
+[00:40:35] well oh I need to do actually add a loop
+[00:40:38] cut
+[00:40:40] here to make sure that this is going to
+[00:40:42] be extruding out there we go and there's
+[00:40:45] not any Windows here so now we can start
+[00:40:46] doing some cutting so let's select both
+[00:40:49] of them at the same time delete the face
+[00:40:52] delete these two
+[00:40:53] faces and same here
+[00:40:57] and we can do the same
+[00:41:03] here oky dokie and a couple
+[00:41:09] more we go there is actually a window
+[00:41:11] here but you won't even see that one
+[00:41:13] that was right in the back of the
+[00:41:14] building so I'm just going to leave that
+[00:41:16] to oh I actually did cut it never mind
+[00:41:18] so let's uh let's just see how this is
+[00:41:20] looking and we have all these outdoor
+[00:41:22] sections so let's just see if that all
+[00:41:24] aligns nicely which it should do there
+[00:41:26] we go so we have this section so this
+[00:41:29] room goes up cuz it actually the room
+[00:41:33] stops a little bit higher actually
+[00:41:35] because that one is
+[00:41:36] 2.8 and I actually made this a little
+[00:41:38] bit higher than it should be because I
+[00:41:40] actually went down by
+[00:41:43] 1.5 I went down by 0.15 instead of this
+[00:41:46] much so that's actually made that a bit
+[00:41:48] taller but that doesn't matter let's
+[00:41:50] just keep that as it is um okay so now
+[00:41:52] I'm just going to quickly fill in these
+[00:41:54] top roof sections
+[00:42:01] and also give it a
+[00:42:09] floor okay and as this
+[00:42:13] is okay there's a little bit of Gap here
+[00:42:15] so let's
+[00:42:17] just I just found that there's these
+[00:42:19] vertices are not actually aligned so
+[00:42:21] let's just scale these on the Zero Z
+[00:42:23] exis and then snap
+[00:42:24] those there
+[00:42:28] okay great so this is now looking pretty
+[00:42:30] good we have the interior for all the
+[00:42:32] walls and and all the windows are now
+[00:42:34] cut out so now what I'm going to do is

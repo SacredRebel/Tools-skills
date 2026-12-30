@@ -1,0 +1,197 @@
+# Building Material  [02:18:00 - 02:26:05]
+[02:18:00] work on this exterior material and let's
+[02:18:02] see what we get actually first of all
+[02:18:06] let's just make these this chair make
+[02:18:09] the fabric just a more white
+[02:18:13] color make fabric
+[02:18:16] canvas let's just increase this to five
+[02:18:19] is that lighter
+[02:18:21] now okay that's already lighter that
+[02:18:23] might be too bright there might be
+[02:18:25] emitting light at that point but I
+[02:18:27] think having them lighter definitely
+[02:18:29] helps I think that this table maybe
+[02:18:31] should also be like a desaturated color
+[02:18:34] let's try three and then increase the
+[02:18:37] value to maybe one I think that will
+[02:18:40] make it a bit easier to see here right
+[02:18:44] then and then let's add the wall
+[02:18:45] material right so let's let's add the
+[02:18:48] plaster and like I said we're going to
+[02:18:49] be using the Box unwrap method for this
+[02:18:51] so let's just call this plaster actually
+[02:18:53] we have a plaster from imesh which I'm
+[02:18:55] going to use this is the most versatile
+[02:18:57] material and I use it all the time so
+[02:19:00] let's just go plaster it's available
+[02:19:02] it's for free on imish as well actually
+[02:19:03] so let's do 4K import that material and
+[02:19:07] let's see how that looks so this is a
+[02:19:10] indoor material and it's about 1.5 to 2
+[02:19:13] m in size depending on how big you want
+[02:19:15] the bumps but it should work perfect Ely
+[02:19:17] fine for this so let's go to box unwrap
+[02:19:19] for this box and box set this to
+[02:19:25] generated and then let's preview this
+[02:19:28] now you might be thinking that the edges
+[02:19:30] will have a different texture they won't
+[02:19:32] align but this texture is so subtle I
+[02:19:34] don't think you'll really be able to see
+[02:19:37] it so all right so let's change this to
+[02:19:39] maybe 75 to maybe make these bumps a
+[02:19:41] little bit bigger so now what I'm going
+[02:19:43] to do is I'm going to add some ambient
+[02:19:44] occlusion to give it some Edge wear
+[02:19:48] so let's
+[02:19:49] say uh ambient
+[02:19:52] occlusion and I'm going to add a texture
+[02:19:55] um I'm going to try to add this texture
+[02:19:57] to the description so you can all
+[02:19:59] download this one I'm going to plug that
+[02:20:01] in I think this is actually for a
+[02:20:03] leather it's a leather mask let's plug
+[02:20:04] that into the distance and do con and
+[02:20:09] preview this
+[02:20:10] node set this to
+[02:20:13] box and set that to generated as well
+[02:20:18] [Music]
+[02:20:21] all right so we have some Edge wear
+[02:20:23] going on here so the white areas we
+[02:20:26] don't want and where there's black areas
+[02:20:27] we do want so we can blend that in with
+[02:20:30] our base color by using a mix mix
+[02:20:38] color
+[02:20:41] and I'm going to apply this one with a
+[02:20:46] multiply so if I set is to
+[02:20:49] multiply and then plug this one into
+[02:20:53] here we'll be able to see that the edges
+[02:20:56] then get
+[02:20:58] [Music]
+[02:21:00] colored just like this now this whole
+[02:21:05] building has this material so it does
+[02:21:07] mean the inside is going to get this too
+[02:21:09] but we really won't be able to see it
+[02:21:10] from the outside but if you're going to
+[02:21:11] do this project for real please give the
+[02:21:13] inside a different material which isn't
+[02:21:15] going to be dirty so this should add
+[02:21:18] some nice Edge wear here but there's one
+[02:21:20] last thing I will add to this building
+[02:21:22] see something like that it's quite nice
+[02:21:24] but the one thing I will add now is just
+[02:21:26] like some drips so it looks like there's
+[02:21:28] a bit dirt going down the side of the
+[02:21:31] building and this is another texture I
+[02:21:33] think this is available from CCO
+[02:21:35] textures but I will put a link to that
+[02:21:37] in the description and I'll also plug
+[02:21:40] this one in here and preview that and
+[02:21:43] instead of doing this to the ambient
+[02:21:44] occlusion I'm just going to do this to
+[02:21:45] the whole building set that to
+[02:21:49] [Music]
+[02:21:51] box and I'm actually just going to give
+[02:21:53] it his
+[02:21:54] own this own node so I can increase the
+[02:22:05] scale okay and then I'm going to blend
+[02:22:09] that in again I'm going to use a
+[02:22:12] multiply so let's just do shift
+[02:22:16] d and then I'm going to multiply this
+[02:22:18] color in
+[02:22:19] oops multiply this color into here so
+[02:22:23] let's preview how this
+[02:22:26] looks we can actually increase the edge
+[02:22:28] wear as well let's just push this up a
+[02:22:30] little bit more and we can push this one
+[02:22:32] up as well so this is going to be way
+[02:22:34] too much so let's plug this in something
+[02:22:37] like this then I'm going to do color
+[02:22:39] ramp oh if you do shift s it keeps the S
+[02:22:43] I think that's a bug that needs to be
+[02:22:44] fixed in 3 4.0
+[02:22:47] color color
+[02:22:51] ramp plug that in and I think we can
+[02:22:54] probably switch might have to switch
+[02:22:56] these around so where it's going to
+[02:23:00] be black it's going to be white and
+[02:23:02] where it's white it's
+[02:23:03] black okay we start to see streaks
+[02:23:06] starting to appear let's see how this
+[02:23:07] looks on the main
+[02:23:10] material all right this is a really
+[02:23:12] really dirty boy so let's see how this
+[02:23:14] looks in the main render okay this looks
+[02:23:16] like is a really really old building so
+[02:23:18] that's far too much for me if you're
+[02:23:20] going to work for a client please don't
+[02:23:22] add this much dirt because usually they
+[02:23:23] want you to make a new building and new
+[02:23:25] buildings are clean so just add a just
+[02:23:28] add a simage to break up the evenness a
+[02:23:30] little bit something like this where it
+[02:23:32] looks like a real building that might
+[02:23:33] still be too much for some clients but
+[02:23:35] let's leave that there you can't even
+[02:23:36] see it on the front because it's so
+[02:23:38] bright all right so that is what I'm
+[02:23:40] going to do for the main material so
+[02:23:42] that's going to be the plaster and then
+[02:23:44] oh let's turn this off for now
+[02:23:48] and I'm going to give this one the same
+[02:23:53] material this is a that I did that with
+[02:23:55] the copy attributes node so if you go to
+[02:23:58] add-ons copy attributes you can then
+[02:24:01] do select two objects to crl L or contrl
+[02:24:05] C and you can copy all sorts of
+[02:24:08] information let's see how this
+[02:24:11] looks does this have the nice material
+[02:24:14] it does I think this might okay that was
+[02:24:17] looking stretch so I've changed that to
+[02:24:19] be object and now that looks a lot
+[02:24:21] better now for these wood panels I do
+[02:24:24] want a lighter color I'm just going to
+[02:24:25] add a lighter wood to it one that's a
+[02:24:29] bit more
+[02:24:29] interesting perhaps this
+[02:24:33] one but this one does have a randomized
+[02:24:36] UV on it so I'm just going to select
+[02:24:38] these
+[02:24:39] two and contr + C and then I'm going to
+[02:24:42] import material and for this one do the
+[02:24:45] same thing so just select
+[02:24:47] this plug that in instead of this one
+[02:24:49] and then plug this into color then
+[02:24:52] that's going to randomize the color
+[02:24:53] slightly a little bit as well so let's
+[02:24:55] see how that looks okay that's too much
+[02:24:57] so let's just add a hue saturation
+[02:25:00] and oh
+[02:25:02] wow and pull that down a little
+[02:25:08] bit okay okay so I've just added another
+[02:25:11] tree reflection here and I think that's
+[02:25:14] probably fine I think I would actually
+[02:25:16] like to add more light to the interior
+[02:25:18] because this is looking a little bit too
+[02:25:20] dark but I think I might actually start
+[02:25:23] doing a render first and then try to
+[02:25:25] increase the Shadows of the Interior
+[02:25:28] manually uh rather than going through
+[02:25:29] the trouble of adding lights because
+[02:25:31] there might be enough light in there
+[02:25:32] already to to push later
+[02:25:35] on okay so I found it was actually this
+[02:25:37] tree casting some much Shadow into it
+[02:25:39] the one which I created the reflection
+[02:25:41] so what I'm going to do is just leave
+[02:25:42] that where it was but I'm just going to
+[02:25:44] turn off the shadow for that particular
+[02:25:46] tree
+[02:25:47] [Music]
+[02:25:50] so it's not casting any Shadows so we
+[02:25:52] can see in the reflection uh but then we
+[02:25:54] can keep the brightness here okay so
+[02:25:56] that's that's nice okay so the first
+[02:25:57] thing I'm going to do is I'm going to
+[02:25:59] probably set the render to about 250
+[02:26:01] samples and see how that comes out I'm
+[02:26:03] also going to set the render size to

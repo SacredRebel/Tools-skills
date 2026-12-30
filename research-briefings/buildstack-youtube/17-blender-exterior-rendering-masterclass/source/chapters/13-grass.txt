@@ -1,0 +1,23 @@
+# Grass  [01:20:00 - 01:20:55]
+[01:20:01] looking good the next thing I want to do
+[01:20:02] is add the grass so if I add so I select
+[01:20:05] the plane so for the grass I'm going to
+[01:20:08] go to uh plants and these are also imish
+[01:20:11] Lawns I'm going to find one which I like
+[01:20:13] I really like this mode lawn look so I'm
+[01:20:16] going to add this one I'm just going to
+[01:20:18] pen that in let's just bring this over
+[01:20:21] here what I'm going to do is
+[01:20:25] firstly this is going to be quite slow
+[01:20:28] so I'm going to turn this off for now
+[01:20:30] I'm also going to turn the grass density
+[01:20:32] to something like
+[01:20:33] 250 and that should be fine maybe
+[01:20:37] viewport as box for now and then I'm
+[01:20:39] going to join this one to this one
+[01:20:41] control J so now I'm now I can turn off
+[01:20:44] this and now what we can see if I turn
+[01:20:47] this on there's going to be an explosion
+[01:20:49] of grass might take a little bit of a
+[01:20:51] minute and now we can see see we have
+[01:20:53] some grass in the scene now in some of

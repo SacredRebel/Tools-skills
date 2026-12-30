@@ -1,0 +1,102 @@
+# Trees  [01:11:05 - 01:14:38]
+[01:11:05] thing okay now I can start adding in
+[01:11:07] some trees so if I go to n and plants
+[01:11:11] and let's add in some
+[01:11:13] trees I think one of these was the ones
+[01:11:16] I went for now all of these trees come
+[01:11:19] with a second low poly tree you have a
+[01:11:22] look at it so this one is the low poly
+[01:11:25] version and that is to go with the
+[01:11:27] plug-in called lfy now if you have lfy
+[01:11:31] you can you'll know what to do with this
+[01:11:33] but we're not going to need it
+[01:11:34] specifically for this project so I'm
+[01:11:35] just going to turn that off and we just
+[01:11:37] work with here it's not 100% necessary I
+[01:11:40] have a 3070 with 8 GB of RAM vram and it
+[01:11:44] seems to work pretty fine so this is
+[01:11:47] quite a Tall Tree what I'm going to try
+[01:11:49] to do is create a little bit of a frame
+[01:11:50] here and I'm feeling like it will be
+[01:11:52] nice if trees are going off in off into
+[01:11:54] the distance so they're catching parts
+[01:11:56] of the Sun and then I'm going to add
+[01:11:57] some various trees into the background
+[01:11:59] too just try to find an angle which
+[01:12:01] might look quite
+[01:12:02] [Music]
+[01:12:06] nice okay like that then I'm going to
+[01:12:08] add another
+[01:12:11] tree I think maybe this one here okay I
+[01:12:14] think something like that's fine um and
+[01:12:16] now what I want to do is start adding a
+[01:12:18] lot more trees and this is going to be
+[01:12:21] where it can start getting quite taxi on
+[01:12:23] the computer but not if you do it this
+[01:12:26] way well this way is it makes a lot
+[01:12:28] easier but it still eventually will run
+[01:12:30] out of vram anyway but if I just do
+[01:12:31] shift a and add a collection instance
+[01:12:34] let's search for this tree which is in
+[01:12:37] oh let's let's move this one into a
+[01:12:39] collection which I just
+[01:12:42] [Music]
+[01:12:43] made let's move that to a new collection
+[01:12:45] called imsh tree
+[01:12:48] 2 okay so that's in the collection now
+[01:12:50] so if I was do shift a collection
+[01:12:52] instance and then do tree I missan tree
+[01:12:56] 2 we can see that there's no tree
+[01:12:58] because that's offset from uh the center
+[01:13:00] so for this tree let's do shift s cursor
+[01:13:03] to select it and we want to make sure
+[01:13:05] that the
+[01:13:07] collection
+[01:13:09] is let's go to collections is offset
+[01:13:13] from cursor so now the collection starts
+[01:13:16] here so now we can scale it from this
+[01:13:18] point so now we can basically add as
+[01:13:20] many as we like and generally blender
+[01:13:22] will keep up and render these without
+[01:13:24] any problem it does start getting a bit
+[01:13:26] slow eventually but for the amount of
+[01:13:28] trees we need for this particular
+[01:13:29] project isn't so bad so what I'm going
+[01:13:31] to do is just bring these over here and
+[01:13:34] then just start populating them I'm
+[01:13:36] going to just rotate the same tree you
+[01:13:38] can scale it as well just bring them in
+[01:13:40] and what I'm trying to do is just try to
+[01:13:42] create some sort of meadow here now as
+[01:13:45] the trees go back you can actually bring
+[01:13:47] them down so you can bring them down
+[01:13:49] like this you will never be able to see
+[01:13:51] that so if I just do a few more around
+[01:13:53] here
+[01:13:53] to fill in the
+[01:13:55] background you won't be able to see that
+[01:13:57] that tree is actually sinking into the
+[01:13:59] ground it just looks like it's part of
+[01:14:00] the background there's Hedges there's
+[01:14:02] trees there's all sorts going on you
+[01:14:03] won't be able to quite make out what's
+[01:14:04] going on
+[01:14:05] [Music]
+[01:14:07] there okay there we go so in this
+[01:14:09] preview you can start to see that it's
+[01:14:11] just looking like a bunch of trees in
+[01:14:12] the background you can't actually see
+[01:14:14] that they're sinking into the ground and
+[01:14:16] I do see a lot of people they just go
+[01:14:18] further and further and further and
+[01:14:19] further back and it just looks like you
+[01:14:22] they're really struggling to fill in the
+[01:14:24] background and it's just very easy to do
+[01:14:26] you just move the trees down so it looks
+[01:14:27] like a bush now I'm just going to I'm
+[01:14:28] just going to keep adding more trees
+[01:14:30] here and I'm just going to see what I
+[01:14:31] end up with okay sorry my camera has
+[01:14:33] just died and it's struggling to
+[01:14:35] recharge so I'm just going to go without
+[01:14:36] camera for now so what I have here I've

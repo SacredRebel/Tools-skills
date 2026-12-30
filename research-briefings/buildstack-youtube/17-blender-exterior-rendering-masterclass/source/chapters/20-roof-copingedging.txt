@@ -1,0 +1,130 @@
+# Roof Coping/Edging  [02:12:40 - 02:18:00]
+[02:12:41] edging on the building itself so to do
+[02:12:44] that I'm just going to select these
+[02:12:45] edges and create some curves so let's
+[02:12:46] select these edges
+[02:12:50] and this one here and then this one as
+[02:12:53] well I'm going to do shift d and
+[02:12:56] separate that and then I'm going to
+[02:12:58] select these and go into local mode I'm
+[02:13:00] going to select X and delete only the
+[02:13:02] face then I'm going to convert this to a
+[02:13:06] curve now I'm going to create a custom
+[02:13:08] profile for this um which will be the
+[02:13:11] edging so let's just add a mesh
+[02:13:13] Cube scale that in apply the
+[02:13:16] scale rotate and then I'm just going to
+[02:13:20] make a simple shape like this
+[02:13:26] [Music]
+[02:13:28] oops delete these
+[02:13:32] edges right so we have a custom profile
+[02:13:34] shape and that that now that is going to
+[02:13:36] be sent around the curve which we just
+[02:13:39] created but to do that we need to
+[02:13:41] convert that to a curve as well let's
+[02:13:44] just move it over here so it's probably
+[02:13:45] going to be inside the building so we
+[02:13:47] won't see it
+[02:13:48] and we could probably move that to
+[02:13:49] another layer but uh I'll do that
+[02:13:51] another time so click on the curve go to
+[02:13:54] Geometry click on object and select that
+[02:13:59] object we can see that it's actually
+[02:14:01] backwards this profile is being put into
+[02:14:04] this curve so let's just go into this
+[02:14:05] object and rotate this
+[02:14:08] 180° nice so I'm going to go and add a
+[02:14:12] modifier
+[02:14:13] bevel make this bit
+[02:14:16] smaller okay
+[02:14:18] you can do shade shade Auto smooth as
+[02:14:21] well and set this shading to hard and
+[02:14:24] normals and then if I come out of here
+[02:14:26] we can see how big it is so that's a bit
+[02:14:29] too big so I'm going to go into edit
+[02:14:31] mode select all and do alt s to scale it
+[02:14:34] down I can see it's actually clipping
+[02:14:36] through the building a little bit so
+[02:14:38] what I'm going to do is find the
+[02:14:40] original
+[02:14:41] [Music]
+[02:14:43] profile and go into edit mode and move
+[02:14:46] that on the x axis there we go so now we
+[02:14:50] have a nice Edge on the building this
+[02:14:52] one is wrong so I'm going to do alt T
+[02:14:56] sorry contrl
+[02:14:57] T so I select this one do contrl
+[02:15:00] T and rotate that 180° and then that one
+[02:15:04] is then facing the correct direction
+[02:15:07] too now for this one I want to give it a
+[02:15:09] metal material U so I'm going to go to
+[02:15:12] IM mesh I'm going to go to metals and
+[02:15:15] find one which I
+[02:15:16] like I think this oxidized metal is a
+[02:15:20] nice one what I'm going to do is for
+[02:15:22] this material I'm going to select I'm
+[02:15:25] going to change the image texture type
+[02:15:27] to
+[02:15:29] be box bit like I how I mentioned before
+[02:15:34] so let's just go into
+[02:15:39] [Music]
+[02:15:42] preview and set this to set this to
+[02:15:45] box and set this to
+[02:15:48] [Music]
+[02:15:52] generated okay let's go into camera view
+[02:15:54] so we can see how this is
+[02:15:56] looking okay and if we set the same for
+[02:15:58] these ones as well set this to box set
+[02:16:02] this one to
+[02:16:03] box it's just a very quick way to unwrap
+[02:16:06] and we can keep it as a curve okay and
+[02:16:09] then if we go preview okay so I think
+[02:16:10] this is way too dirty so if I just
+[02:16:12] attach this and see how that looks I
+[02:16:14] think that already looks a bit better
+[02:16:15] but it's still a bit too dirty so I'm
+[02:16:17] going to add a mix Shader sorry a
+[02:16:20] mix a mix
+[02:16:24] color and I'm going to mix that in with
+[02:16:26] this one so the more I go to the right
+[02:16:28] the more it's going to be this one solid
+[02:16:30] color the more I go to the left the more
+[02:16:31] it's going to be this texture so I want
+[02:16:33] this to be about in the middle so I want
+[02:16:35] a little bit of this color but I want
+[02:16:37] this to be whiter cuz the whiter it is
+[02:16:39] the rougher it gets cuz this is
+[02:16:40] roughness so a value of one is 100%
+[02:16:43] rough a value of zero is 100% gloss so
+[02:16:47] if this is is 100% white that's rough
+[02:16:49] and that's gloss so I'm going to set
+[02:16:51] that to White value and I think that
+[02:16:52] looks all right I might actually just
+[02:16:54] make the material color just a little
+[02:16:56] bit darker in
+[02:16:59] general okay fantastic so let's come out
+[02:17:02] of here I'm going to set that uh
+[02:17:04] viewport display under the material to
+[02:17:06] be black just so we can see what's going
+[02:17:08] on here and then I'm also going to
+[02:17:11] change this window color this window
+[02:17:13] plastic also to be like a black color uh
+[02:17:16] don't go 100% black cuz there's nothing
+[02:17:18] in real life that's 100% black unless
+[02:17:20] it's vanta black even then that's 99.99%
+[02:17:23] black so that's done let's do the same
+[02:17:26] for these windows which have a slightly
+[02:17:27] different color base color to be
+[02:17:30] blackish and again just so we can see if
+[02:17:33] those have been updated okay
+[02:17:36] and all right that is looking pretty
+[02:17:40] tasty that's looking pretty good I think
+[02:17:42] we're approaching the Finish um I'm just
+[02:17:45] going to add now the material to the
+[02:17:47] wall
+[02:17:48] we might tweak these colors a little bit
+[02:17:50] but in general that's looking pretty
+[02:17:51] nice that's not even with the trees on
+[02:17:53] there and I can't believe that these are
+[02:17:55] procedural clouds I think that's coming
+[02:17:56] across incredibly nice so I'm going to

@@ -1,0 +1,354 @@
+# Post Production  [02:32:05 - 02:45:45]
+[02:32:07] into Photoshop okay so I already have
+[02:32:09] done some changes and I will talk you
+[02:32:11] through them in a second but what I've
+[02:32:13] just done here is just drop this first
+[02:32:14] image in and then I right click it and
+[02:32:16] did a convert to Smart
+[02:32:19] object from there you can then add a
+[02:32:22] filter and then add a camera raw filter
+[02:32:25] in in Affinity photo there is a similar
+[02:32:27] tool to that but I can't remember what
+[02:32:28] it's called um but once you add that you
+[02:32:31] can then go into here and you can adjust
+[02:32:33] various settings now these are the
+[02:32:35] settings which I ended up with and I'm
+[02:32:37] going to talk you through them now
+[02:32:38] because I just kind of went through it
+[02:32:40] and tweaking tweaking so it's a lot
+[02:32:42] easier for me to go through it and
+[02:32:43] explain what I've done okay so what I
+[02:32:45] first started was with was the curves
+[02:32:48] and I just created this curve so I I
+[02:32:50] pushed this up just a little bit just to
+[02:32:52] make the Shadows a bit brighter and then
+[02:32:55] I brought this up as well to follow it
+[02:32:56] so there's not too much differences here
+[02:32:59] if you bring this too far down it's like
+[02:33:01] the opposite of contrast I've also
+[02:33:02] brought this level up ever so slightly
+[02:33:05] and that basically makes the black Misty
+[02:33:07] which gives it a film look but I just
+[02:33:09] did that and ever so slightly
+[02:33:11] smidge and here is where I brought in a
+[02:33:13] little bit more contrast again so bring
+[02:33:15] this back to
+[02:33:17] normal this adds a little bit more
+[02:33:19] contrast and a little bit more fine
+[02:33:21] control over the specific areas I think
+[02:33:24] if you're going to use one you only need
+[02:33:25] to use one you don't need use don't need
+[02:33:26] to use both but I do find it a bit
+[02:33:29] easier to work like that anyway for the
+[02:33:31] basic settings I brought the I made it a
+[02:33:34] little bit colder because it was a
+[02:33:36] little bit too warm I felt like but I
+[02:33:37] only brought it down by minus two and in
+[02:33:40] general I increase the brightness and
+[02:33:43] reduce the highlights after I increase
+[02:33:45] the brightness
+[02:33:46] and this is generally I didn't do too
+[02:33:48] much here just try to bring a bit more
+[02:33:50] contrast into certain
+[02:33:52] areas then what I did was decrease the
+[02:33:55] the Vibrance so Vibrance doesn't mean
+[02:33:57] that it's going to be totally black and
+[02:33:59] white when it's zero it kind of changes
+[02:34:00] the tones ever so slightly it kind of
+[02:34:03] reduces the dynamic range of the color
+[02:34:05] is that right but I kind of like
+[02:34:07] bringing that down a little bit and then
+[02:34:09] bringing the saturation up a little bit
+[02:34:12] but I should brought that down I think
+[02:34:13] that might look better so it flattens
+[02:34:15] the color then increases is the
+[02:34:16] brightness the saturation of them but
+[02:34:18] this is what I ended up with I think
+[02:34:20] that actually look a bit
+[02:34:22] better okay we can adjust that a little
+[02:34:24] bit later anyway then I got onto detail
+[02:34:27] of course I wanted to add some
+[02:34:28] sharpening so I added some sharpening
+[02:34:30] here you can only see that slightly in
+[02:34:32] these
+[02:34:33] edges but a little bit sharpening is
+[02:34:35] also very nice let's just come back to
+[02:34:38] color mixer in a second and go to
+[02:34:39] effects I've added some film
+[02:34:42] grain which gives it a nice natural
+[02:34:45] photography graphy look and then I added
+[02:34:48] some vignette to the edges here so if I
+[02:34:50] hide this we can see the edges go a bit
+[02:34:52] darker so it focuses the image a little
+[02:34:53] bit into the middle I always think that
+[02:34:55] always helps Focus the
+[02:34:58] image then I got on to calibration so
+[02:35:02] this is where I'm not too sure how to
+[02:35:05] explain it um there are there's this
+[02:35:07] very good tutorial online on how to use
+[02:35:09] calibration and if you haven't used it
+[02:35:12] please please please check that out
+[02:35:13] because you're can immediately change
+[02:35:15] the whole look of feel of your image it
+[02:35:17] doesn't it doesn't necessarily change it
+[02:35:20] kind of like switches all the colors
+[02:35:21] around um I don't really know what the
+[02:35:24] technical term is for it but I just
+[02:35:25] played with this until I found something
+[02:35:26] I quite liked and I actually think that
+[02:35:30] that looked a bit
+[02:35:31] nicer I feel like you could play with
+[02:35:33] this all day and it immediately changed
+[02:35:34] the whole look and feel of your image
+[02:35:36] doing this makes a crazy orange teal
+[02:35:38] look which you see in a lot of movies um
+[02:35:41] so that's how they get that and I just
+[02:35:43] kind of play with this until I found
+[02:35:44] something I liked
+[02:35:47] but
+[02:35:51] maybe maybe something like that is fine
+[02:35:53] so that's kind of that and then I went
+[02:35:55] to the color mixer after doing that and
+[02:35:57] try to tweak these colors ever so
+[02:35:59] slightly even more so I can then choose
+[02:36:01] the specific colors I want to tweak in
+[02:36:03] certain ways so if the calibration
+[02:36:05] brought one yellow too far green I can
+[02:36:08] then bring that back again so we can do
+[02:36:11] something like
+[02:36:14] this
+[02:36:18] [Music]
+[02:36:20] okay that's basically it that I did for
+[02:36:22] the color for this one this basically
+[02:36:25] you can just work straight the way down
+[02:36:27] and just tweak it tweak it tweak it ever
+[02:36:28] so slightly don't go too crazy just
+[02:36:30] tweak tweak tweak tweak a little bit a
+[02:36:32] little bit and just see if you can get a
+[02:36:34] look that you like I like sometimes
+[02:36:36] going straight to calibration and seeing
+[02:36:38] if it immediately makes a type of theme
+[02:36:41] which I never even thought was possible
+[02:36:43] with the render and if it if it pushes
+[02:36:45] me in a Direction which I wasn't
+[02:36:47] expecting there are also tons of presets
+[02:36:49] available for the camera raw filter
+[02:36:50] online uh so do check out some of those
+[02:36:53] just do a quick Google search and
+[02:36:54] there's tons of freebies and they can
+[02:36:55] always give you the first look into what
+[02:36:58] you could expect so let's click okay for
+[02:37:01] that okay then the next thing I did was
+[02:37:03] add the Mist so if you look here we
+[02:37:06] added mist and the Mist is beautiful so
+[02:37:09] if I hold down alt and click on the I I
+[02:37:11] can see just what that mist does so
+[02:37:14] that's set to 87 so I've push that up
+[02:37:15] like this and then above that I have a
+[02:37:18] levels as well so this levels
+[02:37:22] basically let's just bring that up
+[02:37:27] here sorry
+[02:37:29] properties so what levels does
+[02:37:33] is I can tweak how strong the the Mist
+[02:37:38] is in the front compared to the back so
+[02:37:40] if I leave that like this and then turn
+[02:37:43] this on
+[02:37:46] if I bring this down we can see that the
+[02:37:49] Mist comes closer and closer to the
+[02:37:51] camera if I push it further this way it
+[02:37:53] makes the Mist appear like it's further
+[02:37:55] in the distance which is which is a lot
+[02:37:57] like how it happens in real life you
+[02:37:59] might see the trees in the distance have
+[02:38:00] a slight Haze maybe it's been a very
+[02:38:03] warm day and there's lots of pollen in
+[02:38:05] the air so that's always a very natural
+[02:38:07] look so you can bring in as much as you
+[02:38:09] like uh but something like this is quite
+[02:38:14] nice just an ever so slight
+[02:38:17] touch right then so after all the
+[02:38:19] calibration and everything I felt like
+[02:38:21] the sky was too dark so I made a mask
+[02:38:24] for the sky using the crypto mat I think
+[02:38:27] I basically just selected everything and
+[02:38:30] then what was left was going to be the
+[02:38:31] sky I don't know if it's possible to
+[02:38:34] select the sky um because what I was
+[02:38:36] meant to have done was probably save out
+[02:38:38] another pass for the alpha but that
+[02:38:41] didn't happen so anyway I ended up with
+[02:38:43] a mask for the sky
+[02:38:46] so let's have a look at this that's how
+[02:38:47] it looked and I added that in so if you
+[02:38:50] wanted to add a mask to a certain
+[02:38:52] adjustment layer so let's let's do that
+[02:38:54] together now so let's say that this is
+[02:38:56] the mask that I want I'm going to go
+[02:38:59] into this and press hold down control
+[02:39:01] and click here and do contrl + C then
+[02:39:04] I've copied that then if I add a
+[02:39:07] adjustment layer let's say levels if I
+[02:39:10] hold down alt and click in into the mask
+[02:39:12] and do control +v we have then pasted
+[02:39:15] that mask into here but this is the
+[02:39:18] wrong way round so let's do control I to
+[02:39:20] flip that and we can see where I did a
+[02:39:23] very bad job of making the mask so I
+[02:39:24] just kind of painted in with pressing B
+[02:39:27] and just painted in where the black bit
+[02:39:28] should be and what was left should have
+[02:39:29] been the sky so that's how I made that
+[02:39:32] mask so if I just delete
+[02:39:34] that and delete that and if I paste that
+[02:39:39] in we can see that I think I just ever
+[02:39:42] so slightly brought up I think I made
+[02:39:44] the sky a bit I think something like
+[02:39:47] this is nice then I think I made the sky
+[02:39:49] a bit more saturated so we're losing
+[02:39:51] some information
+[02:39:52] here and I don't think I like this color
+[02:39:56] so let's
+[02:39:59] just select the Reds and bring that
+[02:40:06] down okay so I think that just adds a
+[02:40:09] bit more Dynamic stuff bit more color to
+[02:40:12] the
+[02:40:14] sky I had I also did a mask for this for
+[02:40:17] the grass I think I adjusted the Hue
+[02:40:19] here um but I think I might actually
+[02:40:22] just leave that off cuz I think that
+[02:40:24] looks a bit more natural let's delete
+[02:40:29] that okay so I also added another Hue
+[02:40:32] saturation and that was for this wood so
+[02:40:34] let's do that one together so I go to
+[02:40:36] adjustment layer add did a hue
+[02:40:37] saturation I clicked on this button and
+[02:40:40] then I clicked and dragged on the
+[02:40:42] yellows oh it actually shows as red so
+[02:40:44] if I bring that right down
+[02:40:46] we can make it black and white if I
+[02:40:47] bring this down just a little bit we can
+[02:40:49] make that like
+[02:40:51] this it's ever so slight but I think
+[02:40:53] that it's a bit better all right I think
+[02:40:55] that looks right so if I hold down so if
+[02:40:58] I hold down alt and click here we can
+[02:41:00] see the original and the new
+[02:41:02] one I think that maybe it's looking a
+[02:41:04] little bit too Moody after everything
+[02:41:06] that I've done so let's just see if I
+[02:41:07] can bring that back just at a hug
+[02:41:09] saturation and just see if I can push up
+[02:41:11] the Vibrance
+[02:41:13] or saturation a little bit
+[02:41:16] let's try let's try Vibrance
+[02:41:17] [Music]
+[02:41:21] instead so I do find the Vibrance just
+[02:41:23] to be a bit softer in how it works I
+[02:41:25] think that's good let's try move a
+[02:41:28] little bit more
+[02:41:31] [Music]
+[02:41:39] saturation
+[02:41:43] okay I think maybe maybe as it's going
+[02:41:46] to be a bit more evening shot maybe a
+[02:41:48] bit more warmth could be nice let's see
+[02:41:50] how that
+[02:41:52] looks maybe that is better bit more
+[02:41:54] warmth I think that looks good I think I
+[02:41:57] feel like at this point I probably need
+[02:41:59] to walk away and come back to it uh but
+[02:42:02] I've been working quite a lot of hours
+[02:42:05] on this and I I kind of want it to be
+[02:42:08] finished but if I was you take a step
+[02:42:10] away come back to it and see what you
+[02:42:12] feel like and see if you think that
+[02:42:14] maybe it's just way too saturated maybe
+[02:42:16] it's not I'm probably going to look at
+[02:42:18] this tomorrow morning actually and
+[02:42:20] probably change something but I don't
+[02:42:21] know if I'll include that in the in the
+[02:42:23] recording if I do change it I will add
+[02:42:25] the final image tomorrow but I think for
+[02:42:28] now that's probably fine for me I think
+[02:42:30] the final look is very cool I love how
+[02:42:34] the background is be
+[02:42:36] brighter um I love the the look and the
+[02:42:39] details okay now one thing I one thing I
+[02:42:42] also want to do is I want to make the
+[02:42:43] pool have a bit more color so I'm going
+[02:42:46] to add in this mask which I created I'm
+[02:42:48] going to press W and just click on this
+[02:42:51] going to turn on
+[02:42:52] contiguous and select this just this one
+[02:42:54] and that's going to be for the pool now
+[02:42:56] I'm going to add a solid color and that
+[02:43:01] will be for the pool and then that has
+[02:43:04] with the mask slected already that's
+[02:43:05] created that mask for me so I'm going to
+[02:43:07] change that to be like a blue maybe like
+[02:43:10] this one but bit more like this then I'm
+[02:43:14] going to change that to be a color and
+[02:43:17] bring that right down we just want to
+[02:43:18] add a little bit of blue to the
+[02:43:23] pool maybe I can also make change the
+[02:43:26] levels of the
+[02:43:28] pool so let's
+[02:43:32] just so if I want to copy this mask all
+[02:43:35] I'm going to do is hold down alt click
+[02:43:38] and drag that into here then it then it
+[02:43:39] will create the mask for this one as
+[02:43:41] well so if I can make this whole pool
+[02:43:43] darker or lighter but I think darker
+[02:43:46] could be quite
+[02:43:47] nice I think that fits much better let's
+[02:43:50] try to bring in more Blues
+[02:43:53] perhaps uh maybe make this a bit less
+[02:43:57] saturated let's try to find a blue that
+[02:43:59] maybe fits quite nice okay so that was
+[02:44:01] before and this is after I think that's
+[02:44:03] much better as a bit more Dynamic Color
+[02:44:06] to the pool I'm not sure I think adding
+[02:44:09] some color is better I'm not sure if the
+[02:44:12] blues are working but maybe we can make
+[02:44:14] a bit brighter perhaps
+[02:44:17] no I think dark is better okay so I
+[02:44:19] think that pool is looking good I think
+[02:44:21] I'm going to try to make the glass pop
+[02:44:23] so we've we already have a glass mask
+[02:44:26] selected and we have and we have like a
+[02:44:30] glass Reflections thing going on here so
+[02:44:33] I'm going to select this mask hold down
+[02:44:35] alt uh sorry hold on control click and
+[02:44:38] do contrl c to select the mask I'm going
+[02:44:41] to click on this uh pass click on the
+[02:44:44] mask hold hold down alt click into this
+[02:44:46] mask and do contrl +
+[02:44:48] V right so now we have a mask for this
+[02:44:52] one so what we can do is just see if
+[02:44:54] there's a mask that looks quite nice I
+[02:44:57] think screen could be good but we just
+[02:44:58] need a a little little bit just to make
+[02:45:00] the
+[02:45:02] glass show have a bit more Reflections
+[02:45:04] in
+[02:45:05] [Music]
+[02:45:06] it I think that looks good maybe having
+[02:45:09] them darker is probably better I think
+[02:45:11] in this case I think I'm going to leave
+[02:45:12] this off I think having it darker is
+[02:45:14] probably a bit nicer okay so I'm going
+[02:45:16] to leave this here for now and come back
+[02:45:18] to it tomorrow and see if it's the
+[02:45:20] finished product which I was hoping for
+[02:45:22] um maybe tomorrow after some fresh eyes
+[02:45:24] I want to tweak it but this is what I
+[02:45:26] recommend you do as well just save it
+[02:45:28] how you think that you think it looks
+[02:45:30] good come back to it tomorrow fresh eyes
+[02:45:32] I guarantee there's going to be
+[02:45:33] something that you'll want to tweak or
+[02:45:34] you look at it and think oh my God
+[02:45:36] because I know this one for me I feel
+[02:45:37] like it has some two strong colors going
+[02:45:40] on or something but I just can't see it
+[02:45:42] so I'm going to go away and come back to
+[02:45:44] it tomorrow okay so I've come back to it
