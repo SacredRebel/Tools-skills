@@ -12,7 +12,7 @@
 
 | # | Video | Length | Group | Status | Folder | Pushed |
 |---|---|---|---|---|---|---|
-| 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ⬜ queued | | |
+| 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ✅ complete | `01-yc-first-10-customers/` | ✅ this commit |
 | 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ✅ complete | `02-moremozi-offers-that-sell/` | ✅ this commit |
 | 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ⬜ queued | | |
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ⬜ queued | | |
@@ -55,6 +55,13 @@
 
 ## Top lessons per video (accumulates as videos land)
 
+**From 01 — YC first 10 customers:**
+1. The staged sequence: customers 1-3 from warm network/one-intro-away trust, 4-10 manual unscalable work, 10-50 automation ONLY after proof and a message worth scaling
+2. The strongest transferable tactic is the value-first artifact, not Apollo automation — our free line-by-line pricing IS the give-before-ask method
+3. Evidence base graded weak: private self-selected YC founder survey, mostly software — not construction-market proof
+4. Buyer-surface audit first: architects, builders, developers and owner-builders do NOT share one attention surface — a single construction-outreach blast is structurally wrong
+5. Delta tools made concrete: forwardable intro text, conference Calendly playbook, sub-75-word copy rule, 20-minutes-before-30-minutes reciprocity
+
 **From 02 — MoreMozi offers:**
 1. When buyers can compare you, win on ONE of faster / less risky / easier — and raise price to fund it. For us: ease first (accept any plan format, all takeoff internal), speed second (48-72h estimates as named promise)
 2. "No one wants to request a quote" — the free line-by-line estimate is already a textbook splinter lead magnet; rewrite pages in dream-outcome language, never process language
@@ -71,4 +78,5 @@
 
 | # | Bytes |
 |---|---|
+| 1 | 780,451 |
 | 2 | 2,254,612 |

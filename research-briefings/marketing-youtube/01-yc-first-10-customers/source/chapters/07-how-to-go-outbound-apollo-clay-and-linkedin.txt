@@ -1,0 +1,38 @@
+# How to go outbound: Apollo, Clay, and LinkedIn  [00:07:30 - 00:08:35]
+[00:07:30] your customers complain. And at some
+[00:07:31] point, you're going to need to go
+[00:07:32] actually outbound the people who you
+[00:07:34] don't know. Your job is to find
+[00:07:36] companies that match your ideal customer
+[00:07:37] profile, find the right person at each
+[00:07:39] one, find their contact info, and reach
+[00:07:41] out. Here, I'll talk about a few tools
+[00:07:43] that are most common and that you might
+[00:07:45] want to try. Apollo was the most common
+[00:07:47] starting point for the founders I talked
+[00:07:48] to. It's basically a lead database with
+[00:07:50] email finding capabilities and a basic
+[00:07:52] sequencer. Their free tier is generous
+[00:07:54] enough for you to build your first list.
+[00:07:56] For most founders at this stage, Apollo
+[00:07:57] alone is enough. Clay is another really
+[00:08:00] popular tool. It lets you build research
+[00:08:02] and enrichment workflows with AI on top
+[00:08:03] of your prospect list. It starts to
+[00:08:05] matter when you want to qualify leads on
+[00:08:07] something very specific like what
+[00:08:09] software your prospects use, who's been
+[00:08:11] hiring, or who posted about a topic
+[00:08:13] recently on LinkedIn. LinkedIn Premium
+[00:08:15] is the richest source of fresh
+[00:08:16] professional data. Often times, you'll
+[00:08:18] want to send a connection request
+[00:08:19] without a message followed by a short DM
+[00:08:22] once they actually accept you. One
+[00:08:23] recent YC founder mentioned that he got
+[00:08:25] his biggest customer this way and that
+[00:08:27] was his highest converting cold outreach
+[00:08:29] channel. Great. Now you have your
+[00:08:30] outbound lead list. It's time to decide
+[00:08:32] how you're actually going to communicate
+[00:08:34] with these prospects. One of the most
