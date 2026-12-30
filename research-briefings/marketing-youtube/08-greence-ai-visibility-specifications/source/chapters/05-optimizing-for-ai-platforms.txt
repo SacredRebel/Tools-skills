@@ -1,0 +1,100 @@
+# Optimizing for AI platforms  [00:12:51 - 00:17:00]
+[00:12:51] LLMs don't simply retrieve information,
+[00:12:54] they synthesize patterns learned from
+[00:12:57] Reddit, YouTube, Wikipedia, LinkedIn,
+[00:13:01] technical forums, academic papers, and
+[00:13:03] manufacturer documentation.
+[00:13:06] Understanding how LLMs develop product
+[00:13:09] recommendations is essential because it
+[00:13:12] tells you exactly where you must
+[00:13:14] establish presence. LLMs train on and
+[00:13:18] reference vast collections of online
+[00:13:20] content. A product recommendation from
+[00:13:23] ChatGPT might combine installation ease
+[00:13:27] discussed on Reddit, thermal performance
+[00:13:29] data from a technical paper, visual
+[00:13:31] confirmation from a YouTube
+[00:13:33] demonstration, and industry authority
+[00:13:35] signals from LinkedIn and Wikipedia.
+[00:13:37] This is why single platform strategies
+[00:13:40] fail. Manufacturers must build
+[00:13:43] authoritative presence across multiple
+[00:13:45] platforms to ensure comprehensive and
+[00:13:48] favorable representation in AI training
+[00:13:51] data.
+[00:13:52] Reddit is one of the highest cited
+[00:13:54] domains for LLMs and for good reason. It
+[00:13:57] provides authentic, unfiltered
+[00:13:59] experiences that AI systems treat as
+[00:14:02] credible evidence. When contractors
+[00:14:04] debate which waterproofing membrane
+[00:14:06] actually performs in harsh climates,
+[00:14:09] when architects share specification
+[00:14:11] successes and failures, when installers
+[00:14:13] compare ease of installation, LLMs
+[00:14:16] absorb these genuine conversations as
+[00:14:18] authoritative testimony. A product
+[00:14:21] consistently praised in Reddit
+[00:14:23] discussions carries significant weight
+[00:14:25] in AI-generated recommendations. The key
+[00:14:28] word here is consistently. One or two
+[00:14:31] mentions means little. A pattern of
+[00:14:34] positive, authentic discussion with
+[00:14:36] technical professionals builds the kind
+[00:14:38] of presence that shapes AI
+[00:14:40] recommendations at scale. If you are not
+[00:14:43] creating optimized content for Reddit on
+[00:14:45] a weekly basis, your products are not
+[00:14:47] part of the conversation. If you don't
+[00:14:49] know what Reddit is, what a subreddit
+[00:14:51] is, or how karma is used on Reddit,
+[00:14:54] you're already 6 months late to the
+[00:14:55] game. Reddit can make or break a
+[00:14:57] manufacturer. The brands winning AI
+[00:14:59] visibility and jobs today are the ones
+[00:15:02] being discussed on Reddit.
+[00:15:05] The architecture subreddit has 2 million
+[00:15:07] followers and 140,000 weekly visitors.
+[00:15:11] The architects subreddit has 67,000
+[00:15:14] followers and 50,000 weekly visitors.
+[00:15:17] These numbers are impressive, but what
+[00:15:20] you will discover today is that a Reddit
+[00:15:22] post with five views can oftentimes
+[00:15:25] outperform a Reddit post with 8,000
+[00:15:27] views. Optimized content is the king
+[00:15:30] here. If your products and brand are not
+[00:15:33] being discussed on Reddit weekly, you
+[00:15:35] are not part of the conversation. If
+[00:15:37] ChatGPT and Google can't find you,
+[00:15:40] recommend you, or explain what you do,
+[00:15:43] you don't exist to the fastest-growing
+[00:15:45] consumer research in human history.
+[00:15:48] YouTube is the world's second-largest
+[00:15:51] search engine, and its combination of
+[00:15:54] visual demonstration and searchable
+[00:15:56] transcripts makes it exceptionally
+[00:15:58] valuable for LLM training. AI systems
+[00:16:01] can reference both what they see
+[00:16:03] described and what they read in
+[00:16:06] transcripts. Building product
+[00:16:07] manufacturers should produce detailed
+[00:16:10] installation tutorials, building science
+[00:16:13] explanations, product comparisons, and
+[00:16:15] documented real-world performance
+[00:16:18] testing. The critical GEO insight for
+[00:16:21] YouTube, uh create accurate text
+[00:16:24] transcript files for every video.
+[00:16:26] YouTube's auto-generated captions
+[00:16:28] contain errors that corrupt LLM training
+[00:16:31] data. Professionally prepared
+[00:16:32] transcripts ensure AI systems accurately
+[00:16:35] understand and reference your content.
+[00:16:38] Your spoken expertise becomes written
+[00:16:40] knowledge that AI sites and
+[00:16:42] recommendations. Without accurate
+[00:16:44] transcripts, your video content remains
+[00:16:46] largely invisible to AI. As of 2026,
+[00:16:50] YouTube is widely considered uh one of
+[00:16:53] the most important platforms for AI
+[00:16:55] visibility and LLM citation presence
+[00:16:58] alongside Reddit.

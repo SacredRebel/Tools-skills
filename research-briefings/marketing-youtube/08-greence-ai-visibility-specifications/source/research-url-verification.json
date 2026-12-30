@@ -1,0 +1,146 @@
+{
+  "aia-report-pdf": {
+    "status": 200,
+    "final_url": "https://www.aia.org/sites/default/files/2025-01/2024-AIA-architects-journey-to-specification.pdf",
+    "content_type": "application/pdf",
+    "content_length": "809265"
+  },
+  "aia-report-landing": {
+    "status": 200,
+    "final_url": "https://www.aia.org/resource-center/ai-practice-strategic-insights-architects-journey-specification",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": "13628"
+  },
+  "chaos-report-landing": {
+    "status": 200,
+    "final_url": "https://www.chaos.com/ai-in-architecture-report-2026",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "chaos-state-blog": {
+    "status": 200,
+    "final_url": "https://blog.chaos.com/the-state-of-ai-in-architecture-survey-insights",
+    "content_type": "text/html;charset=utf-8",
+    "content_length": null
+  },
+  "riba-report": {
+    "status": 200,
+    "final_url": "https://www.riba.org/work/insights-and-resources/ai-report/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "openai-scaling": {
+    "status": 200,
+    "final_url": "https://openai.com/index/scaling-ai-for-everyone/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "google-io-2026": {
+    "status": 200,
+    "final_url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "0"
+  },
+  "openai-chatgpt-search": {
+    "status": 200,
+    "final_url": "https://openai.com/index/introducing-chatgpt-search/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "profound-reddit-citations": {
+    "status": 200,
+    "final_url": "https://www.tryprofound.com/blog/the-data-on-reddit-and-ai-search",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "peec-top-domains": {
+    "status": 200,
+    "final_url": "https://peec.ai/blog/top-domains-cited-by-ai-search-analysis-based-on-30m-sources",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "proofnews-youtube-subtitles": {
+    "status": 200,
+    "final_url": "https://www.proofnews.org/apple-nvidia-anthropic-used-thousands-of-swiped-youtube-videos-to-train-ai/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "18332"
+  },
+  "openai-reddit-partnership": {
+    "status": 200,
+    "final_url": "https://openai.com/index/openai-and-reddit-partnership/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "google-reddit-partnership": {
+    "status": 200,
+    "final_url": "https://blog.google/company-news/inside-google/company-announcements/expanded-reddit-partnership/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "0"
+  },
+  "linkedin-robots": {
+    "status": 200,
+    "final_url": "https://www.linkedin.com/robots.txt",
+    "content_type": "text/plain",
+    "content_length": null
+  },
+  "geo-paper": {
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2311.09735",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "44312"
+  },
+  "aia-masterspec": {
+    "status": 200,
+    "final_url": "https://www.aia.org/masterspec",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": "16610"
+  },
+  "deltek-specpoint-bpm": {
+    "status": 200,
+    "final_url": "https://www.deltek.com/products/delivery-assurance/specpoint/building-product-manufacturers/",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  "constructconnect-ai-specification": {
+    "status": 200,
+    "final_url": "https://www.constructconnect.com/blog/how-building-products-get-cited-in-ai-assisted-specification-research",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  },
+  "schema-specification": {
+    "status": 200,
+    "final_url": "https://schema.org/specification",
+    "content_type": "text/html",
+    "content_length": "3681"
+  },
+  "ahrefs-seo-pricing": {
+    "status": 200,
+    "final_url": "https://ahrefs.com/blog/seo-pricing/",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  },
+  "designproleads-ai-program": {
+    "status": 200,
+    "final_url": "https://www.designproleads.com/ai-visibility-program",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "1"
+  },
+  "designproleads-about": {
+    "status": 200,
+    "final_url": "https://www.designproleads.com/about",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "1"
+  },
+  "dodge-ai-contractors": {
+    "status": 200,
+    "final_url": "https://www.construction.com/resource/ai-for-contractors/",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  },
+  "elixir-article": {
+    "status": 200,
+    "final_url": "https://elixirenvironmental.com/ai-visibility-for-building-product-manufacturers-why-your-products-are-being-specified-out-of-existence-and-how-to-fight-back/",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  }
+}

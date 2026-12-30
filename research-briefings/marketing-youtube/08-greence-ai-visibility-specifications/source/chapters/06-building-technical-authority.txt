@@ -1,0 +1,78 @@
+# Building technical authority  [00:17:00 - 00:20:20]
+[00:17:00] LLMs treat Wikipedia as one of the most
+[00:17:03] authoritative information sources
+[00:17:05] available. It provides the baseline uh
+[00:17:08] factual context that AI systems draw
+[00:17:10] upon when discussing building materials,
+[00:17:13] construction methods, product
+[00:17:15] categories, and industry standards. A
+[00:17:17] manufacturer with a credible Wikipedia
+[00:17:20] entry or whose products are referenced
+[00:17:22] in relevant Wikipedia articles signals
+[00:17:25] legitimacy that amplifies visibility
+[00:17:28] across all AI-generated recommendations.
+[00:17:32] Establishing a Wikipedia page requires
+[00:17:35] meeting strict notability guidelines,
+[00:17:39] citing independent sources extensively,
+[00:17:41] and writing with complete neutrality. It
+[00:17:44] is rigorous. Be warned, fraudulent
+[00:17:47] Wikipedia consultants are widespread.
+[00:17:50] Legitimate firms are rare and do not
+[00:17:53] guarantee publication. A Wikipedia
+[00:17:56] listing can provide authority and
+[00:17:58] occasional AI citations, but for most
+[00:18:00] manufacturers, it is largely a one-time
+[00:18:03] asset with limited opportunities for
+[00:18:05] ongoing visibility growth. Once a page
+[00:18:08] is established, there is relatively
+[00:18:10] little additional content you can create
+[00:18:12] to expand your presence. By contrast,
+[00:18:15] Reddit and YouTube offer scalable
+[00:18:17] visibility. Every new discussion, expert
+[00:18:20] answer, product demonstration, webinar,
+[00:18:23] installation guide, or educational video
+[00:18:26] creates another opportunity to be
+[00:18:28] discovered, cited, and referenced by AI
+[00:18:31] systems.
+[00:18:33] LinkedIn functions as a trusted
+[00:18:35] professional knowledge hub where LLMs
+[00:18:37] look for authoritative industry
+[00:18:39] expertise. When architects ask AI
+[00:18:42] assistants about building products, the
+[00:18:44] systems synthesize information from
+[00:18:47] LinkedIn technical articles, case
+[00:18:49] studies, and industry discussions as
+[00:18:51] evidence of manufacturer authority and
+[00:18:54] thought leadership. The critical
+[00:18:56] requirement, articles must be published
+[00:18:58] publicly on your company page or
+[00:19:01] personal profile. LLMs cannot scrape
+[00:19:04] content within closed groups or private
+[00:19:07] networks. Consistent publishing daily or
+[00:19:10] at a minimum three weekly signals active
+[00:19:13] expertise and ensures continuous
+[00:19:15] presence in LLM training data. Every
+[00:19:18] article becomes permanent reference
+[00:19:20] material that AI systems may cite for
+[00:19:23] years. Beyond social and user platforms,
+[00:19:27] LLMs draw on a broad ecosystem of
+[00:19:30] technical content, industry
+[00:19:32] publications, academic papers, building
+[00:19:35] science websites, sustainability
+[00:19:37] databases, building code resources, and
+[00:19:40] technical forms. Your manufacturer
+[00:19:43] technical documentation on your website,
+[00:19:46] installation guides, performance data
+[00:19:48] sheets, specification sheets, case
+[00:19:50] studies, all contribute to the LLM
+[00:19:53] training corpus. The AI develops its
+[00:19:56] understanding of product quality,
+[00:19:59] appropriate applications, and
+[00:20:01] comparative advantages from patterns
+[00:20:02] across all these sources.
+[00:20:05] Thin, keyword-optimized marketing copy
+[00:20:07] is not sufficient. The depth, accuracy,
+[00:20:11] and cross-referenced nature of your
+[00:20:13] technical content on your website is now
+[00:20:15] a core product attribute that determines
+[00:20:17] specification outcomes.

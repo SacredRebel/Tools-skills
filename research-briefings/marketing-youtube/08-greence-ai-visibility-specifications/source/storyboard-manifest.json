@@ -1,0 +1,373 @@
+{
+ "sprites": 30,
+ "frames": 265,
+ "layout": [
+  {
+   "sprite": 0,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 1,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 2,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 3,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 4,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 5,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 6,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 7,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 8,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 9,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 10,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 11,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 12,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 13,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 14,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 15,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 16,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 17,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 18,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 19,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 20,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 21,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 22,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 23,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 24,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 25,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 26,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 27,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 28,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 29,
+   "size": [
+    960,
+    360
+   ],
+   "grid": [
+    3,
+    2
+   ],
+   "partial": true
+  }
+ ],
+ "timing": {
+  "full_sprite_duration_seconds": 89.424812,
+  "final_sprite_duration_seconds": 49.680451,
+  "nominal_seconds_per_cell": 9.93609,
+  "approximate_frame_start_formula": "(one_based_frame_number - 1) * 9.936",
+  "note": "Individual storyboard cells do not carry exact timestamps; timing is approximate. The final sprite has four real cells plus black padding."
+ }
+}

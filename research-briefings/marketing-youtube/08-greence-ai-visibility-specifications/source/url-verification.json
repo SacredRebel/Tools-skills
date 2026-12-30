@@ -1,0 +1,147 @@
+{
+  "chatgpt": {
+    "status": 200,
+    "final_url": "https://chatgpt.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "openai-chatgpt-search": {
+    "status": 200,
+    "final_url": "https://openai.com/index/introducing-chatgpt-search/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "google-gemini": {
+    "status": 200,
+    "final_url": "https://gemini.google.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "google-ai-overviews-io": {
+    "status": 200,
+    "final_url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "claude": {
+    "status": 403,
+    "final_url": "https://claude.ai/login",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "perplexity": {
+    "status": 200,
+    "final_url": "https://www.perplexity.ai/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "microsoft-copilot": {
+    "status": 200,
+    "final_url": "https://copilot.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "reddit": {
+    "status": 200,
+    "final_url": "https://www.reddit.com/",
+    "content_type": "text/html"
+  },
+  "youtube": {
+    "status": 200,
+    "final_url": "https://www.youtube.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "linkedin": {
+    "status": 200,
+    "final_url": "https://www.linkedin.com/",
+    "content_type": "text/html"
+  },
+  "wikipedia": {
+    "status": 200,
+    "final_url": "https://www.wikipedia.org/",
+    "content_type": "text/html"
+  },
+  "ronblank": {
+    "status": 200,
+    "final_url": "https://www.ronblank.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "designproleads-ai-visibility": {
+    "status": 200,
+    "final_url": "https://www.designproleads.com/ai-visibility-program",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "greence": {
+    "status": 200,
+    "final_url": "https://www.greence.com/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "elixir-article": {
+    "status": 200,
+    "final_url": "https://elixirenvironmental.com/ai-visibility-for-building-product-manufacturers-why-your-products-are-being-specified-out-of-existence-and-how-to-fight-back/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "aia-masterspec": {
+    "status": 200,
+    "final_url": "https://www.aia.org/masterspec",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "deltek-specpoint": {
+    "status": 200,
+    "final_url": "https://www.deltek.com/products/delivery-assurance/specpoint/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "schema-product": {
+    "status": 200,
+    "final_url": "https://schema.org/Product",
+    "content_type": "text/html"
+  },
+  "gbessoni-seobuild-onpage": {
+    "status": 200,
+    "final_url": "https://github.com/gbessoni/seobuild-onpage",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "zubair-geo-seo-claude": {
+    "status": 200,
+    "final_url": "https://github.com/zubair-trabzada/geo-seo-claude",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "open-seo-mcp-skills": {
+    "status": 200,
+    "final_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "seranking-seo-skills": {
+    "status": 200,
+    "final_url": "https://github.com/seranking/seo-skills",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "rich-results-test": {
+    "status": 200,
+    "final_url": "https://search.google.com/test/rich-results",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "screaming-frog": {
+    "status": 403,
+    "final_url": "https://www.screamingfrog.co.uk/seo-spider/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "youtube-transcript-api": {
+    "status": 200,
+    "final_url": "https://github.com/jdepoix/youtube-transcript-api",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "stalkr": {
+    "status": 200,
+    "final_url": "https://www.stalkr.ai/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "construction-spec-assistant": {
+    "status": 200,
+    "final_url": "https://github.com/rafaeltuelho/construction-spec-assistant",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "ifcopenshell": {
+    "status": 200,
+    "final_url": "https://github.com/IfcOpenShell/IfcOpenShell",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "speckle": {
+    "status": 200,
+    "final_url": "https://github.com/specklesystems/speckle-server",
+    "content_type": "text/html; charset=utf-8"
+  }
+}

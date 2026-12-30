@@ -1,0 +1,21 @@
+{
+  "readyState": "complete",
+  "innerWidth": 1384,
+  "scrollWidth": 1384,
+  "scrollHeight": 76393,
+  "bodyScrollWidth": 1368,
+  "imageCount": 20,
+  "brokenImages": [],
+  "wideElements": [],
+  "textLength": 121439,
+  "positions": {
+    "s2": 2342.421875,
+    "s4": 3836.390625,
+    "s5": 14849.1875,
+    "s6": 54815.53125,
+    "s7": 59285.515625,
+    "s8": 62931.171875,
+    "s9": 71081.03125,
+    "blueprint": 74672.796875
+  }
+}

@@ -1,0 +1,62 @@
+id: ezp28fgcrxw
+title: A Building Product Manufacturer's Guide to AI Visibility and Specifications
+uploader: GreenCE Education
+uploader_id: @LEEDEducation
+channel: GreenCE Education
+channel_id: UCXIFY87Mm0tjYELSs1-U1SA
+duration: 2643
+upload_date: 20260609
+view_count: 11229
+like_count: None
+comment_count: None
+categories: ['Education']
+tags: ['LEED', 'AIA', 'Architect', 'Engineer', 'Architecture', 'AIA HSW', 'GBCI', 'IDCEC', 'Interior Designer', 'Contractor', 'Building Products', 'Online Course', 'Podcast', 'USGBC', 'certification']
+language: en
+webpage_url: https://www.youtube.com/watch?v=ezp28fgcrxw
+thumbnail: https://i.ytimg.com/vi/ezp28fgcrxw/maxresdefault.jpg
+via: yt-dlp direct dump-json (fetch_and_chunk probe had a parse failure; direct dump succeeded)
+
+chapters:
+  01. [00:00:00-00:01:28] The new specification reality
+  02. [00:01:28-00:04:44] Defining the AI landscape
+  03. [00:04:44-00:10:14] Understanding GEO vs SEO
+  04. [00:10:14-00:12:51] The role of AI in discovery
+  05. [00:12:51-00:17:00] Optimizing for AI platforms
+  06. [00:17:00-00:20:20] Building technical authority
+  07. [00:20:20-00:24:23] The inference advantage
+  08. [00:24:23-00:29:45] The urgency of early adoption
+  09. [00:29:45-00:36:07] The Ron Blank strategy
+  10. [00:36:07-00:44:03] Actionable partnership for growth
+
+description:
+#buildingproducts 
+#ai 
+#GEO
+#specification
+
+64% of architecture firms are already using AI during the specification process. 43% of specifications now begin with an AI-generated recommendation. If your building product isn't appearing in ChatGPT, Google Gemini, or other AI platforms — you're being eliminated from consideration before a single conversation with your sales team ever happens.
+
+In this course, Ron Blank & Associates breaks down exactly how AI and Large Language Models (LLMs) are reshaping building product specification — and what manufacturers must do right now to stay visible and competitive.
+
+What you'll learn:
+
+• What Generative Engine Optimization (GEO) is and why it is fundamentally different from traditional SEO
+• How LLMs like ChatGPT and Google Gemini develop product recommendations — and what training data they actually trust
+• Why Reddit, YouTube, LinkedIn, and Wikipedia are the highest-priority platforms for AI citation authority
+• How to structure content so AI systems can find, parse, and confidently recommend your products
+• The "Inference Advantage" concept — and how to make your product data easier for LLMs to synthesize than your competitors'
+• Why early GEO investment compounds over time and why the window for first-mover advantage is narrowing fast
+• A month-by-month breakdown of how a professional AI visibility program works — from audit through category authority
+
+Who this is for:
+Building product manufacturers, marketing directors, specification managers, and anyone responsible for driving product recommendations among architects, engineers, contractors, and specifiers in the AEC industry.
+
+Key topics covered:
+Artificial Intelligence (AI) in construction | Large Language Models (LLMs) | Generative Engine Optimization (GEO) | Search Engine Optimization (SEO) vs. GEO | AI product recommendation | building product specification | architect specification workflow | ChatGPT for building products | Google Gemini for AEC | Reddit for building product marketing | YouTube transcript optimization | LinkedIn thought leadership for manufacturers | Wikipedia authority signals | LLM training data strategy | AIA continuing education | LEED specification | CSI MasterFormat | BIM product data | AI share of voice | cross-platform content strategy | specification influence | building materials marketing
+
+About Ron Blank & Associates:
+Ron Blank & Associates has spent decades helping building product manufacturers reach the design and specification community through AIA-accredited continuing education, professional outreach, and platform expertise. This program is the first AI visibility and GEO strategy built specifically for the building products industry.
+
+📩 To learn more or start your AI Visibility program: contact the Ron Blank & Associates team.
+www.RonBlank.com
+800-248-6364

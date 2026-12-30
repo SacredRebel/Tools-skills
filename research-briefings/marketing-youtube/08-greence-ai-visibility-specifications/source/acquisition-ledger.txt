@@ -1,0 +1,15 @@
+Acquisition ledger — video ezp28fgcrxw
+Captured: 2026-12-30 PST
+
+Exact local acquisition artifact bytes (media bytes = 0; no video/audio stream retained):
+metadata.txt: 4,264 bytes
+metadata-compact.json: 5,093 bytes
+transcript.json: 84,250 bytes
+tags.txt: 162 bytes
+thumb.webp: 100,538 bytes
+sb.mhtml: 1,199,969 bytes
+aia-2024-architects-journey-specification.pdf: 809,265 bytes
+rba-ai-visibility-one-pager.pdf: 151,384 bytes
+TOTAL retained acquisition artifacts: 2,354,925 bytes
+
+Notes: transcript.txt, chapter files, chunks, OCR output, contact sheets, cropped frames, JSON verification files and this archive are derived locally and are not double-counted. HTML/HEAD/API validation requests were small but not byte-metered. During validation one Chaos PDF URL was fetched through the web-content tool as raw PDF rather than parsed text; its Content-Length was 7,647,368 bytes. That bytes count is disclosed separately in index.html because it was research overhead, not a retained source artifact.

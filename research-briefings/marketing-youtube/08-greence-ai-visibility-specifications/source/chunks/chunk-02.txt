@@ -1,0 +1,238 @@
+[00:10:00 - 00:20:00]
+[00:10:01] consideration entirely without the
+[00:10:04] architect ever knowing you exist. That
+[00:10:07] is a profoundly different and more
+[00:10:09] dangerous form of invisibility than
+[00:10:11] simply ranking lower in Google.
+[00:10:14] The specification workflow has
+[00:10:16] fundamentally changed. If you're not in
+[00:10:18] the AI's answer, you're not in the
+[00:10:21] conversation.
+[00:10:22] The old specification journey involved
+[00:10:24] architects
+[00:10:26] visiting manufacturer websites,
+[00:10:28] attending lunch and learns, reading
+[00:10:30] trade publications, consulting peers,
+[00:10:33] and working with reps. That journey
+[00:10:35] still exists, but it increasingly starts
+[00:10:38] somewhere else with an AI assistant.
+[00:10:42] Research shows that 43% of product
+[00:10:44] specifications now begin with an
+[00:10:47] AI-generated recommendation rather than
+[00:10:49] a manufacturer website visit. That
+[00:10:52] number is growing. The product rep call,
+[00:10:55] the website visit, the lunch and learn,
+[00:10:58] those still matter, but they now
+[00:11:01] often happen downstream of an AI
+[00:11:03] conversation the manufacturer never knew
+[00:11:06] was happening.
+[00:11:07] Architects are asking AI assistants
+[00:11:09] questions that were once answered by
+[00:11:11] manufacturer literature and rep
+[00:11:13] relationships. Questions like, "Compare
+[00:11:16] fiber cement siding options for
+[00:11:18] commercial applications. What's the best
+[00:11:20] vapor barrier for coastal construction?
+[00:11:23] Which manufacturers make compliant
+[00:11:25] exterior insulation for a LEED v5
+[00:11:27] project in Minnesota?" These are
+[00:11:30] specification level questions. the AI
+[00:11:33] provides specification level answers
+[00:11:36] with product recommendations,
+[00:11:38] technical justifications, and often
+[00:11:41] comparative analysis. If your product
+[00:11:43] doesn't appear in those answers, you
+[00:11:45] have been eliminated from consideration
+[00:11:48] at the very first moment of product
+[00:11:50] research.
+[00:11:52] Let's be direct about ROI. Facebook,
+[00:11:55] Twitter, known as X, and Grok are often
+[00:11:58] poor GEO investments for manufacturers
+[00:12:01] because the dominant LLMs largely
+[00:12:03] distrust or deprioritize their data.
+[00:12:07] Facebook content is engagement-driven
+[00:12:09] and lacks technical depth. X faces even
+[00:12:12] bigger credibility issues due to
+[00:12:14] inconsistent moderation, misinformation,
+[00:12:17] and short-form outrage-focused posts
+[00:12:19] that provide little structured
+[00:12:20] knowledge. Grok compounds the problem by
+[00:12:23] relying heavily on X data, the same data
+[00:12:26] other AI systems treat cautiously. For
+[00:12:29] building product manufacturers targeting
+[00:12:31] architects and specifiers, the priority
+[00:12:33] should be optimizing for the platforms
+[00:12:36] professionals actually use for research
+[00:12:38] and discovery, Google and ChatGPT. If
+[00:12:42] you're investing in Facebook and X ads,
+[00:12:44] you're wasting precious marketing funds
+[00:12:46] that could be used elsewhere to increase
+[00:12:48] your specification opportunities.
+[00:12:51] LLMs don't simply retrieve information,
+[00:12:54] they synthesize patterns learned from
+[00:12:57] Reddit, YouTube, Wikipedia, LinkedIn,
+[00:13:01] technical forums, academic papers, and
+[00:13:03] manufacturer documentation.
+[00:13:06] Understanding how LLMs develop product
+[00:13:09] recommendations is essential because it
+[00:13:12] tells you exactly where you must
+[00:13:14] establish presence. LLMs train on and
+[00:13:18] reference vast collections of online
+[00:13:20] content. A product recommendation from
+[00:13:23] ChatGPT might combine installation ease
+[00:13:27] discussed on Reddit, thermal performance
+[00:13:29] data from a technical paper, visual
+[00:13:31] confirmation from a YouTube
+[00:13:33] demonstration, and industry authority
+[00:13:35] signals from LinkedIn and Wikipedia.
+[00:13:37] This is why single platform strategies
+[00:13:40] fail. Manufacturers must build
+[00:13:43] authoritative presence across multiple
+[00:13:45] platforms to ensure comprehensive and
+[00:13:48] favorable representation in AI training
+[00:13:51] data.
+[00:13:52] Reddit is one of the highest cited
+[00:13:54] domains for LLMs and for good reason. It
+[00:13:57] provides authentic, unfiltered
+[00:13:59] experiences that AI systems treat as
+[00:14:02] credible evidence. When contractors
+[00:14:04] debate which waterproofing membrane
+[00:14:06] actually performs in harsh climates,
+[00:14:09] when architects share specification
+[00:14:11] successes and failures, when installers
+[00:14:13] compare ease of installation, LLMs
+[00:14:16] absorb these genuine conversations as
+[00:14:18] authoritative testimony. A product
+[00:14:21] consistently praised in Reddit
+[00:14:23] discussions carries significant weight
+[00:14:25] in AI-generated recommendations. The key
+[00:14:28] word here is consistently. One or two
+[00:14:31] mentions means little. A pattern of
+[00:14:34] positive, authentic discussion with
+[00:14:36] technical professionals builds the kind
+[00:14:38] of presence that shapes AI
+[00:14:40] recommendations at scale. If you are not
+[00:14:43] creating optimized content for Reddit on
+[00:14:45] a weekly basis, your products are not
+[00:14:47] part of the conversation. If you don't
+[00:14:49] know what Reddit is, what a subreddit
+[00:14:51] is, or how karma is used on Reddit,
+[00:14:54] you're already 6 months late to the
+[00:14:55] game. Reddit can make or break a
+[00:14:57] manufacturer. The brands winning AI
+[00:14:59] visibility and jobs today are the ones
+[00:15:02] being discussed on Reddit.
+[00:15:05] The architecture subreddit has 2 million
+[00:15:07] followers and 140,000 weekly visitors.
+[00:15:11] The architects subreddit has 67,000
+[00:15:14] followers and 50,000 weekly visitors.
+[00:15:17] These numbers are impressive, but what
+[00:15:20] you will discover today is that a Reddit
+[00:15:22] post with five views can oftentimes
+[00:15:25] outperform a Reddit post with 8,000
+[00:15:27] views. Optimized content is the king
+[00:15:30] here. If your products and brand are not
+[00:15:33] being discussed on Reddit weekly, you
+[00:15:35] are not part of the conversation. If
+[00:15:37] ChatGPT and Google can't find you,
+[00:15:40] recommend you, or explain what you do,
+[00:15:43] you don't exist to the fastest-growing
+[00:15:45] consumer research in human history.
+[00:15:48] YouTube is the world's second-largest
+[00:15:51] search engine, and its combination of
+[00:15:54] visual demonstration and searchable
+[00:15:56] transcripts makes it exceptionally
+[00:15:58] valuable for LLM training. AI systems
+[00:16:01] can reference both what they see
+[00:16:03] described and what they read in
+[00:16:06] transcripts. Building product
+[00:16:07] manufacturers should produce detailed
+[00:16:10] installation tutorials, building science
+[00:16:13] explanations, product comparisons, and
+[00:16:15] documented real-world performance
+[00:16:18] testing. The critical GEO insight for
+[00:16:21] YouTube, uh create accurate text
+[00:16:24] transcript files for every video.
+[00:16:26] YouTube's auto-generated captions
+[00:16:28] contain errors that corrupt LLM training
+[00:16:31] data. Professionally prepared
+[00:16:32] transcripts ensure AI systems accurately
+[00:16:35] understand and reference your content.
+[00:16:38] Your spoken expertise becomes written
+[00:16:40] knowledge that AI sites and
+[00:16:42] recommendations. Without accurate
+[00:16:44] transcripts, your video content remains
+[00:16:46] largely invisible to AI. As of 2026,
+[00:16:50] YouTube is widely considered uh one of
+[00:16:53] the most important platforms for AI
+[00:16:55] visibility and LLM citation presence
+[00:16:58] alongside Reddit.
+[00:17:00] LLMs treat Wikipedia as one of the most
+[00:17:03] authoritative information sources
+[00:17:05] available. It provides the baseline uh
+[00:17:08] factual context that AI systems draw
+[00:17:10] upon when discussing building materials,
+[00:17:13] construction methods, product
+[00:17:15] categories, and industry standards. A
+[00:17:17] manufacturer with a credible Wikipedia
+[00:17:20] entry or whose products are referenced
+[00:17:22] in relevant Wikipedia articles signals
+[00:17:25] legitimacy that amplifies visibility
+[00:17:28] across all AI-generated recommendations.
+[00:17:32] Establishing a Wikipedia page requires
+[00:17:35] meeting strict notability guidelines,
+[00:17:39] citing independent sources extensively,
+[00:17:41] and writing with complete neutrality. It
+[00:17:44] is rigorous. Be warned, fraudulent
+[00:17:47] Wikipedia consultants are widespread.
+[00:17:50] Legitimate firms are rare and do not
+[00:17:53] guarantee publication. A Wikipedia
+[00:17:56] listing can provide authority and
+[00:17:58] occasional AI citations, but for most
+[00:18:00] manufacturers, it is largely a one-time
+[00:18:03] asset with limited opportunities for
+[00:18:05] ongoing visibility growth. Once a page
+[00:18:08] is established, there is relatively
+[00:18:10] little additional content you can create
+[00:18:12] to expand your presence. By contrast,
+[00:18:15] Reddit and YouTube offer scalable
+[00:18:17] visibility. Every new discussion, expert
+[00:18:20] answer, product demonstration, webinar,
+[00:18:23] installation guide, or educational video
+[00:18:26] creates another opportunity to be
+[00:18:28] discovered, cited, and referenced by AI
+[00:18:31] systems.
+[00:18:33] LinkedIn functions as a trusted
+[00:18:35] professional knowledge hub where LLMs
+[00:18:37] look for authoritative industry
+[00:18:39] expertise. When architects ask AI
+[00:18:42] assistants about building products, the
+[00:18:44] systems synthesize information from
+[00:18:47] LinkedIn technical articles, case
+[00:18:49] studies, and industry discussions as
+[00:18:51] evidence of manufacturer authority and
+[00:18:54] thought leadership. The critical
+[00:18:56] requirement, articles must be published
+[00:18:58] publicly on your company page or
+[00:19:01] personal profile. LLMs cannot scrape
+[00:19:04] content within closed groups or private
+[00:19:07] networks. Consistent publishing daily or
+[00:19:10] at a minimum three weekly signals active
+[00:19:13] expertise and ensures continuous
+[00:19:15] presence in LLM training data. Every
+[00:19:18] article becomes permanent reference
+[00:19:20] material that AI systems may cite for
+[00:19:23] years. Beyond social and user platforms,
+[00:19:27] LLMs draw on a broad ecosystem of
+[00:19:30] technical content, industry
+[00:19:32] publications, academic papers, building
+[00:19:35] science websites, sustainability
+[00:19:37] databases, building code resources, and
+[00:19:40] technical forms. Your manufacturer
+[00:19:43] technical documentation on your website,
+[00:19:46] installation guides, performance data
+[00:19:48] sheets, specification sheets, case
+[00:19:50] studies, all contribute to the LLM
+[00:19:53] training corpus. The AI develops its
+[00:19:56] understanding of product quality,
+[00:19:59] appropriate applications, and

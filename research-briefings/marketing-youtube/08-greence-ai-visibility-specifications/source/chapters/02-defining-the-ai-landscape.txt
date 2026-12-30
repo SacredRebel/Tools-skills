@@ -1,0 +1,76 @@
+# Defining the AI landscape  [00:01:28 - 00:04:44]
+[00:01:28] While your team's focus on trade shows,
+[00:01:30] print advertising, and website SEO, the
+[00:01:33] actual battle for specifications has
+[00:01:35] moved to a new battlefield. AI training
+[00:01:38] data and the algorithms that synthesize
+[00:01:40] it. The architecture industry is at a
+[00:01:43] inflection point. AI is restructuring
+[00:01:46] how architects discover [music] and
+[00:01:47] specify products. And the manufacturers
+[00:01:51] who don't have a visibility plan for AI
+[00:01:54] aren't just losing ground slowly.
+[00:01:56] They're risking complete erasure from
+[00:01:58] specification conversations potentially
+[00:02:01] within the next 12 to 18 months.
+[00:02:04] Before we go deep on AI and GEO
+[00:02:07] strategy, I want to set the complete
+[00:02:10] picture. Everything we're going to cover
+[00:02:12] today, GEO, AI optimization, LLM
+[00:02:16] training data, platform strategy, is
+[00:02:18] where the specification battle is
+[00:02:19] increasingly won or lost before a single
+[00:02:22] conversation takes place. But digital
+[00:02:25] outreach does not replace the physical
+[00:02:27] world, it just amplifies it. The
+[00:02:30] manufacturers who are winning
+[00:02:31] specifications consistently right now
+[00:02:34] have built strong programs in both
+[00:02:36] worlds. On the digital side, AI
+[00:02:38] optimization and GEO, a website built
+[00:02:42] for LLM ingestion, AIA continuing
+[00:02:45] education courses that signal
+[00:02:47] institutional authority, and SEO as a
+[00:02:50] foundation, not a ceiling. On the
+[00:02:52] physical side, product reps visiting AEC
+[00:02:56] firms, lunch and learns,
+[00:02:58] uh trade shows, the human touch points
+[00:03:00] where relationships are forged and where
+[00:03:03] trust is built in ways that no algorithm
+[00:03:05] can replicate.
+[00:03:07] You cannot win by being strong in only
+[00:03:10] one area. A manufacturer with flawless
+[00:03:13] GEO but no physical presence isn't
+[00:03:16] visible to specifiers who make their
+[00:03:18] final decisions at a lunch and learn. A
+[00:03:20] manufacturer with exceptional reps but
+[00:03:23] no digital footprint is invisible to the
+[00:03:26] architect who asked ChatGPT a
+[00:03:29] specification question at 10:00 on a
+[00:03:31] Tuesday night. Keep that complete
+[00:03:33] picture in mind as we walk through the
+[00:03:35] AI and GEO landscape because Ron Blank &
+[00:03:39] Associates is built to help you win in
+[00:03:41] both of these worlds.
+[00:03:43] 64% of architectural firms are already
+[00:03:46] using AI during the specification
+[00:03:49] process. 43% of specifications now begin
+[00:03:53] with a AI generated recommendation.
+[00:03:56] These are not projections. These are
+[00:03:57] numbers from Dodge Construction Network
+[00:04:00] and active industry research. Among
+[00:04:03] architects under 40, digital first
+[00:04:05] research behavior is nearly universal.
+[00:04:08] The AIA reports that 79% of architects
+[00:04:12] are already using chatbots for
+[00:04:14] professional tasks and a 2026 survey of
+[00:04:18] nearly 800 architects and designers
+[00:04:20] confirms that 74% plan to increase their
+[00:04:24] AI use in the near future. The
+[00:04:27] traditional path of trade publications,
+[00:04:29] manufacturer websites,
+[00:04:31] rep visits, specification
+[00:04:34] has been disrupted at its very first
+[00:04:36] step. Architects are now asking AI for
+[00:04:40] design and product solutions. To
+[00:04:43] navigate this new landscape, there are

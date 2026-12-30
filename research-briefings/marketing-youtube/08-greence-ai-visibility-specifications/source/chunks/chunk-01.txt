@@ -1,0 +1,240 @@
+[00:00:00 - 00:10:00]
+[00:00:00] Welcome to our course, a manufacturer's
+[00:00:02] guide to AI visibility and specification
+[00:00:05] influence.
+[00:00:07] What I'm going to share with you today
+[00:00:09] will fundamentally change how you think
+[00:00:10] about marketing, product visibility, and
+[00:00:13] specification strategy. Some of what you
+[00:00:16] hear will be uncomfortable. Some of it
+[00:00:18] will feel urgent because it is.
+[00:00:21] But all of it is actionable and the
+[00:00:24] manufacturers who move first will have a
+[00:00:26] enormous and compounding advantage over
+[00:00:29] those who wait. Let's start with a story
+[00:00:31] that's already been playing out in your
+[00:00:33] industry right now.
+[00:00:35] Imagine you're a building product
+[00:00:36] manufacturer. Your vapor barrier has
+[00:00:39] superior performance metrics, better
+[00:00:41] sustainability credentials, and
+[00:00:43] competitive pricing. Specifications are
+[00:00:46] declining and you're not sure why. You
+[00:00:48] open chat GPT, which has 900 million
+[00:00:51] users, and type, "What's the best vapor
+[00:00:53] barrier for commercial construction?"
+[00:00:55] Three of your competitors appear with
+[00:00:58] detailed comparisons, specific product
+[00:01:00] recommendations, and technical
+[00:01:02] justifications.
+[00:01:04] Your product isn't mentioned. You try
+[00:01:06] again asking more questions. The same
+[00:01:08] three competitors appear. You Google the
+[00:01:11] question. The same three competitors
+[00:01:13] appear. Your product is still absent.
+[00:01:16] You have been removed from the
+[00:01:17] conversation and it happened silently
+[00:01:20] without anyone deciding to exclude you.
+[00:01:23] This is not a hypothetical. This is
+[00:01:24] happening to manufacturers right now.
+[00:01:28] While your team's focus on trade shows,
+[00:01:30] print advertising, and website SEO, the
+[00:01:33] actual battle for specifications has
+[00:01:35] moved to a new battlefield. AI training
+[00:01:38] data and the algorithms that synthesize
+[00:01:40] it. The architecture industry is at a
+[00:01:43] inflection point. AI is restructuring
+[00:01:46] how architects discover [music] and
+[00:01:47] specify products. And the manufacturers
+[00:01:51] who don't have a visibility plan for AI
+[00:01:54] aren't just losing ground slowly.
+[00:01:56] They're risking complete erasure from
+[00:01:58] specification conversations potentially
+[00:02:01] within the next 12 to 18 months.
+[00:02:04] Before we go deep on AI and GEO
+[00:02:07] strategy, I want to set the complete
+[00:02:10] picture. Everything we're going to cover
+[00:02:12] today, GEO, AI optimization, LLM
+[00:02:16] training data, platform strategy, is
+[00:02:18] where the specification battle is
+[00:02:19] increasingly won or lost before a single
+[00:02:22] conversation takes place. But digital
+[00:02:25] outreach does not replace the physical
+[00:02:27] world, it just amplifies it. The
+[00:02:30] manufacturers who are winning
+[00:02:31] specifications consistently right now
+[00:02:34] have built strong programs in both
+[00:02:36] worlds. On the digital side, AI
+[00:02:38] optimization and GEO, a website built
+[00:02:42] for LLM ingestion, AIA continuing
+[00:02:45] education courses that signal
+[00:02:47] institutional authority, and SEO as a
+[00:02:50] foundation, not a ceiling. On the
+[00:02:52] physical side, product reps visiting AEC
+[00:02:56] firms, lunch and learns,
+[00:02:58] uh trade shows, the human touch points
+[00:03:00] where relationships are forged and where
+[00:03:03] trust is built in ways that no algorithm
+[00:03:05] can replicate.
+[00:03:07] You cannot win by being strong in only
+[00:03:10] one area. A manufacturer with flawless
+[00:03:13] GEO but no physical presence isn't
+[00:03:16] visible to specifiers who make their
+[00:03:18] final decisions at a lunch and learn. A
+[00:03:20] manufacturer with exceptional reps but
+[00:03:23] no digital footprint is invisible to the
+[00:03:26] architect who asked ChatGPT a
+[00:03:29] specification question at 10:00 on a
+[00:03:31] Tuesday night. Keep that complete
+[00:03:33] picture in mind as we walk through the
+[00:03:35] AI and GEO landscape because Ron Blank &
+[00:03:39] Associates is built to help you win in
+[00:03:41] both of these worlds.
+[00:03:43] 64% of architectural firms are already
+[00:03:46] using AI during the specification
+[00:03:49] process. 43% of specifications now begin
+[00:03:53] with a AI generated recommendation.
+[00:03:56] These are not projections. These are
+[00:03:57] numbers from Dodge Construction Network
+[00:04:00] and active industry research. Among
+[00:04:03] architects under 40, digital first
+[00:04:05] research behavior is nearly universal.
+[00:04:08] The AIA reports that 79% of architects
+[00:04:12] are already using chatbots for
+[00:04:14] professional tasks and a 2026 survey of
+[00:04:18] nearly 800 architects and designers
+[00:04:20] confirms that 74% plan to increase their
+[00:04:24] AI use in the near future. The
+[00:04:27] traditional path of trade publications,
+[00:04:29] manufacturer websites,
+[00:04:31] rep visits, specification
+[00:04:34] has been disrupted at its very first
+[00:04:36] step. Architects are now asking AI for
+[00:04:40] design and product solutions. To
+[00:04:43] navigate this new landscape, there are
+[00:04:45] four terms every manufacturer must
+[00:04:47] understand clearly. You will hear these
+[00:04:50] throughout the presentation and the
+[00:04:52] distinctions between them matter
+[00:04:53] enormously, strategically and
+[00:04:55] practically. The terms are artificial
+[00:04:58] intelligence, large language model,
+[00:05:00] search engine optimization, and
+[00:05:02] generative engine optimization. Each one
+[00:05:05] represents a different layer of the
+[00:05:07] competitive reality you now operate in.
+[00:05:10] Let's define them one by one. What is
+[00:05:12] AI? Artificial intelligence is the broad
+[00:05:16] field of computer science in which
+[00:05:18] machines are designed to simulate human
+[00:05:21] cognitive functions, reasoning,
+[00:05:24] learning, pattern recognition, and
+[00:05:27] language comprehension. In the context
+[00:05:30] of building product specification, AI
+[00:05:33] refers specifically to the
+[00:05:35] conversational assistants and
+[00:05:37] recommendation engines that architects,
+[00:05:39] engineers, and specifiers consult every
+[00:05:41] day. What is an LLM? A large language
+[00:05:46] model LLM, is an AI trained on billions
+[00:05:50] of documents, Reddit threads, YouTube
+[00:05:52] transcripts, technical papers,
+[00:05:54] manufacturer data sheets to generate
+[00:05:56] human-like responses. A large language
+[00:06:00] model is the specific technology
+[00:06:02] powering those AI assistants. Think of
+[00:06:05] it as a system that has read billions of
+[00:06:07] documents, everything from academic
+[00:06:09] papers and building codes to contractor
+[00:06:12] Reddit threads and YouTube installation
+[00:06:14] to tutorials and learn the statistical
+[00:06:17] relationships between words, concepts,
+[00:06:20] ideas, and products. When an architect
+[00:06:23] asks, "What's the best vapor barrier for
+[00:06:26] a coastal
+[00:06:27] commercial project?" The LLM synthesizes
+[00:06:30] patterns from its training data and
+[00:06:33] returns a confident, curated answer. It
+[00:06:35] is not searching the web in real time.
+[00:06:37] It draws on deeply internalized
+[00:06:39] knowledge. If your product wasn't part
+[00:06:41] of that training corpus, you don't exist
+[00:06:43] in the answer. At the top of the
+[00:06:45] hierarchy of large language models
+[00:06:48] sit two dominant ecosystems, Google,
+[00:06:51] including Google AI overviews and Google
+[00:06:53] Gemini, with over 2.5 billion users, and
+[00:06:57] ChatGPT,
+[00:06:59] developed by OpenAI, with 900 million
+[00:07:01] users. Together, they represent the
+[00:07:04] overwhelming majority of AI-driven
+[00:07:06] specification research. Claude and
+[00:07:09] Perplexity serve smaller, specialized
+[00:07:11] professional audiences. These are not
+[00:07:13] search engines. They don't return a list
+[00:07:16] of links. They return curated,
+[00:07:18] synthesized answers, and those answers
+[00:07:21] shape specifications before your sales
+[00:07:23] team ever gets a call. Microsoft Copilot
+[00:07:26] is often referred to as the fifth major
+[00:07:29] large language model, and it's embedded
+[00:07:31] into Microsoft 365, making it a relevant
+[00:07:35] secondary platform. Copilot uses OpenAI
+[00:07:39] technology such as ChatGPT.
+[00:07:41] What is SEO? Search engine optimization,
+[00:07:46] SEO,
+[00:07:47] optimizing web content so Google ranks
+[00:07:49] your pages highly. It gets you onto that
+[00:07:52] list, a list humans then choose from.
+[00:07:55] So, search engine optimization is the
+[00:07:57] practice of optimizing web content so
+[00:08:00] that traditional search engines like
+[00:08:02] Google rank your pages highly in
+[00:08:03] results. SEO success is measured in
+[00:08:06] keyword rankings, organic clicks, and
+[00:08:09] website traffic. It assumes a human user
+[00:08:12] who receives a list of results and
+[00:08:14] chooses which links to follow. For two
+[00:08:16] decades, SEO was the primary digital
+[00:08:19] battlefield for building product
+[00:08:21] visibility. It still matters,
+[00:08:23] but it is no longer sufficient and in
+[00:08:26] the AI first specification world, it can
+[00:08:28] create a dangerous false sense of
+[00:08:30] security.
+[00:08:33] What is GEO?
+[00:08:35] Generative engine optimization, GEO,
+[00:08:39] optimizing content so AI systems site,
+[00:08:41] recommend, or reference your product in
+[00:08:43] their generated answers. It determines
+[00:08:46] whether your product is recommended or
+[00:08:48] not.
+[00:08:49] Generative engine optimization is the
+[00:08:51] emerging discipline of structuring and
+[00:08:53] distributing content so that AI systems
+[00:08:55] site, recommend, or reference your
+[00:08:57] product in their synthesized answers.
+[00:09:00] Here is the critical distinction.
+[00:09:02] Traditional SEO gets you on the menu,
+[00:09:05] GEO determines whether you are
+[00:09:07] recommended by the waiter. There is no
+[00:09:09] list for the user to scan. There are
+[00:09:12] typically a half dozen synthesized
+[00:09:15] recommendations
+[00:09:16] presented by the AI as authoritative
+[00:09:19] answers. GEO is measured in AI
+[00:09:21] citations, recommendation frequency, and
+[00:09:25] share of voice across LLM platforms. In
+[00:09:28] the building products world, it is
+[00:09:30] almost entirely unclaimed territory
+[00:09:33] right now. Traditional SEO, the
+[00:09:36] architect chooses from a list, GEO, the
+[00:09:39] AI chooses for the architect. This
+[00:09:41] distinction cannot be overstated. When a
+[00:09:44] search engine returns results, the
+[00:09:47] architect actively chooses which results
+[00:09:49] to explore. When an AI assistant
+[00:09:52] responds, the architect receives a
+[00:09:54] ready-made answer. The AI has already
+[00:09:57] done the choosing. Being excluded from
+[00:09:59] that answer removes you from

@@ -19,7 +19,7 @@
 | 5 | [How to Package Your Service Correctly — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 12m39s | A | ✅ complete | `05-futur-package-your-service/` | ✅ this commit |
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ✅ complete | `07-venveo-getting-specified/` | ✅ this commit |
-| 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ⬜ queued | | |
+| 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ✅ complete | `08-greence-ai-visibility-specifications/` | ✅ this commit |
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ⬜ queued | | |
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ⬜ queued | | |
@@ -94,6 +94,14 @@
 5. Activity is not pipeline: lunch-and-learn attendance and lead spreadsheets are weak unless qualified by project fit and connected to real specification opportunities
 *Cross-ref with 06 mapped: Mitchell = spec defense/CEUs/contractor relationships; Venveo = digital self-service/design-stage timing/substitution risk.*
 
+**From 08 — GreenCE/RBA AI visibility and specifications:**
+1. Treat the video as a vendor funnel, not neutral research: the live RBA/DesignProLeads AI Visibility Program repeats the same elimination/urgency language, and the connected Elixir article anticipates the video's statistics, four-phase program and pitch.
+2. The durable method is a canonical machine-readable product-truth layer: product/system fact tables, crawlable spec sheets, installation/details, certifications, schema.org markup, PDF text hygiene and specification-platform presence — not posting cadence or “permanent training data” magic.
+3. Measure before producing: build a specification-level prompt inventory, run a dated manual answer-engine audit, record mention/citation/context/error states, then run a constrained 30-day pilot instead of buying a 12-month visibility program on fear.
+4. Platform correction: Reddit/YouTube/LinkedIn can matter as retrieval/citation surfaces, but no cadence guarantees training or citation; LinkedIn blocks broad training bots; Facebook is not axiomatically dead (Peec ranked it #8 overall and top-three in Google AI surfaces); architecture-specific evidence remains missing.
+5. AI visibility must plug into the physical specification loop, not replace it: CE/lunch-and-learns, rep trust, spec defense, submittals, BIM/CAD/details, MasterSpec/Specpoint-type infrastructure and human follow-up remain the conversion machinery. For us the strongest fit is product-truth + plan-pricing intake assets; the weakest fit is high-volume platform activity or a generic GEO retainer.
+*Forensic catches: the video's 64% specification-use statistic misrepresents Chaos/Architizer AI experimentation; the 43% “specifications begin with AI” claim has no located source and conflicts with AIA's actual large-firm adoption statistic; the 12–18 month erasure deadline, binary choice, $50k–$1m ROI premise, low-view Reddit causality, exponential-authority language and guaranteed-training/permanence claims are unsupported. The funnel also under-discloses FTC/subreddit risks of orchestrated Reddit and off-domain article placement.*
+
 **From 05 — The Futur package your service:**
 1. Productize the buyer's decision process, not merely the deliverables — for us, productize the estimate rather than the windows, doors or prefab packages themselves
 2. Inventory buyer fears first and answer each with a concrete mechanism: assumptions/exclusions, lead-time ranges, one named decision owner, consolidation windows and clear scope-change rules — not quality adjectives
@@ -116,3 +124,6 @@
 | 4 | 509,800 |
 | 5 | 1,147,472 |
 | 7 | 2,482,993 |
+| 8 | 2,354,925 |
+
+Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation; that overhead is not included in the retained-artifact total above.

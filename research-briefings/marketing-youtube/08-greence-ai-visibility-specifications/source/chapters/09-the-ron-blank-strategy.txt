@@ -1,0 +1,158 @@
+# The Ron Blank strategy  [00:29:45 - 00:36:07]
+[00:29:45] This is where the strategic picture we
+[00:29:47] built together becomes an actionable
+[00:29:49] partnership. Ron Blank & Associates has
+[00:29:51] spent decades helping building product
+[00:29:53] manufacturers reach the design and
+[00:29:56] specification community, developing AIA
+[00:29:59] education courses, professional
+[00:30:01] relationships, and platform expertise
+[00:30:03] that connects manufacturers to
+[00:30:05] architects at the critical moment of
+[00:30:07] product specification.
+[00:30:10] We have now built a comprehensive GEO
+[00:30:12] and AI optimization strategy
+[00:30:15] specifically designed for building
+[00:30:17] product manufacturers. One that
+[00:30:19] addresses the exact challenges and
+[00:30:21] opportunities described in this
+[00:30:23] presentation. Our programs are designed
+[00:30:25] around one core mission, making sure
+[00:30:28] Google and ChatGPT know who you are,
+[00:30:32] trust what you say, and recommend your
+[00:30:34] products when architects and specifiers
+[00:30:36] [music] ask.
+[00:30:39] How it works. Month one, [music]
+[00:30:41] discovery and audit. We start by taking
+[00:30:43] stock of where things stand. We look at
+[00:30:45] how visible you currently are across AI
+[00:30:48] platforms, see what your competitors are
+[00:30:50] doing differently, and map out a clear
+[00:30:52] plan forward. You'll walk away with a
+[00:30:54] concrete report that explains exactly
+[00:30:57] where you show up and where you're
+[00:30:59] missing. We develop several dozen
+[00:31:02] prompts to create your product content,
+[00:31:04] then we launch your custom program.
+[00:31:06] Months two and through three, building
+[00:31:09] the foundation. This is where the real
+[00:31:11] work kicks off. We focus on getting your
+[00:31:13] brand placed on the right platforms,
+[00:31:16] strengthening the signals that AI tools
+[00:31:18] use to evaluate credibility, and
+[00:31:20] producing content that positions you as
+[00:31:23] a genuine expert in your space. You'll
+[00:31:25] start seeing the needle move during this
+[00:31:27] phase and receive citations.
+[00:31:31] Months four through six, early traction.
+[00:31:34] During this phase, citation rates climb
+[00:31:36] and AI platforms begin pulling your
+[00:31:38] brand into recommendations more
+[00:31:40] regularly when people search for what
+[00:31:42] you offer. This is the validation phase.
+[00:31:45] Your content is no longer being
+[00:31:47] discovered, it is being trusted,
+[00:31:49] referenced, and reused by AI systems at
+[00:31:51] scale.
+[00:31:53] Months six through 12, compounding
+[00:31:55] growth. The earlier work starts paying
+[00:31:57] dividends as your credibility signals
+[00:32:00] accumulate, visibility accelerates on
+[00:32:03] its own. The goal here is category
+[00:32:05] authority, being the name AI platforms
+[00:32:08] default to in your market. Reaching that
+[00:32:12] position is a major milestone, but
+[00:32:14] maintaining it requires ongoing
+[00:32:16] investment to ensure competitors don't
+[00:32:18] overtake your visibility, your
+[00:32:20] citations, and authority signals.
+[00:32:23] Discovery and audit. Think of this phase
+[00:32:26] as building your intelligence foundation
+[00:32:29] because you can't fix what you can't
+[00:32:31] see. We start by answering the questions
+[00:32:33] that matter most. Where do you show up
+[00:32:36] when someone asks ChatGPT or Google
+[00:32:39] about your category? Where are your
+[00:32:41] competitors showing up and what's
+[00:32:44] driving those results? We use tools to
+[00:32:46] put real numbers behind those answers,
+[00:32:48] actual share voice data across AI
+[00:32:51] platforms, not assumption or gut
+[00:32:53] feelings. What most manufacturers find
+[00:32:55] in this phase is genuinely surprising.
+[00:32:58] Competitors are getting cited from
+[00:33:00] third-party sources they didn't even
+[00:33:02] know were influential. Their own
+[00:33:04] technical data, specs, installation
+[00:33:06] guides, product documentation is either
+[00:33:09] scattered or completely invisible to AI
+[00:33:12] systems.
+[00:33:14] And when content is fragmented, LLMs
+[00:33:17] simply can't synthesize it into a
+[00:33:20] confident recommendation. Here's the
+[00:33:22] best way I can describe what this phase
+[00:33:24] actually is. Think about going to the
+[00:33:27] doctor. When you walk in, they run the
+[00:33:29] test, they review the results, and give
+[00:33:31] you a clear diagnosis. You're not
+[00:33:34] leaving confused, you're leaving with a
+[00:33:36] complete picture of where things stand
+[00:33:38] and a plan to get healthy. That's
+[00:33:41] exactly what month one delivers. By the
+[00:33:43] end, you'll know precisely where you
+[00:33:45] stand in the AI landscape, what's
+[00:33:47] holding you back, and have a clear
+[00:33:49] strategic roadmap in hand. The diagnosis
+[00:33:52] is done, now it's time to get to work.
+[00:33:56] Building the foundation. This phase is
+[00:33:58] where most manufacturers get it wrong
+[00:34:00] because they think we're talking about
+[00:34:02] content marketing. We're not. What we're
+[00:34:05] actually doing is closer to information
+[00:34:07] architecture. We're engineering your
+[00:34:09] product data so that AI systems can find
+[00:34:12] it, trust it, break it down, compare it,
+[00:34:15] and confidently synthesize it into a
+[00:34:17] recommendation. We create a series or
+[00:34:21] prompts of questions that a user would
+[00:34:23] type into ChatGPT or Google. When
+[00:34:26] someone types those questions, the AI
+[00:34:28] synthesizes information from across the
+[00:34:31] web and delivers a recommendation. GEO
+[00:34:34] is the work of making sure your brand is
+[00:34:36] the one that gets cited in that answer.
+[00:34:39] The goal isn't engagement. This isn't
+[00:34:41] Facebook or Twitter where upvotes
+[00:34:44] matter. It's about retrievability. That
+[00:34:46] means building assets like FAQ driven
+[00:34:49] product pages, comparison pages, spec
+[00:34:52] breakdowns, performance tables,
+[00:34:54] glossaries, and educational content. It
+[00:34:57] also means thinking beyond your website
+[00:34:59] like Reddit post, YouTube videos with
+[00:35:01] transcripts, LinkedIn articles, and
+[00:35:03] third-party websites to build citations.
+[00:35:07] What we're building in the latter phases
+[00:35:10] is citation redundancy across
+[00:35:12] ecosystems. That means your product
+[00:35:14] positioning is showing up consistently
+[00:35:17] across your company website, LinkedIn,
+[00:35:19] Reddit, YouTube, and other industry
+[00:35:21] forums. The mechanic behind this is
+[00:35:24] straightforward. When multiple
+[00:35:26] independent sources repeat similar
+[00:35:28] information about your brand, LLM
+[00:35:31] confidence in recommending you goes up.
+[00:35:33] You're not just a single voice saying
+[00:35:35] you're the best option. The broader
+[00:35:37] information ecosystem is confirming it.
+[00:35:41] Think of it this way. Months 1 through 6
+[00:35:44] were about getting healthy. The later
+[00:35:46] phases are about building the kind of
+[00:35:49] strength that compounds on itself. Every
+[00:35:52] new citation, every new surface,
+[00:35:55] every new source that references your
+[00:35:57] brand makes the next recommendation more
+[00:36:00] likely. By month 12, you're not chasing
+[00:36:03] visibility. You've become the default
+[00:36:05] answer.

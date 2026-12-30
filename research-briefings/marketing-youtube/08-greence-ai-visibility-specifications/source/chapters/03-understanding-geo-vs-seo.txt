@@ -1,0 +1,132 @@
+# Understanding GEO vs SEO  [00:04:44 - 00:10:14]
+[00:04:45] four terms every manufacturer must
+[00:04:47] understand clearly. You will hear these
+[00:04:50] throughout the presentation and the
+[00:04:52] distinctions between them matter
+[00:04:53] enormously, strategically and
+[00:04:55] practically. The terms are artificial
+[00:04:58] intelligence, large language model,
+[00:05:00] search engine optimization, and
+[00:05:02] generative engine optimization. Each one
+[00:05:05] represents a different layer of the
+[00:05:07] competitive reality you now operate in.
+[00:05:10] Let's define them one by one. What is
+[00:05:12] AI? Artificial intelligence is the broad
+[00:05:16] field of computer science in which
+[00:05:18] machines are designed to simulate human
+[00:05:21] cognitive functions, reasoning,
+[00:05:24] learning, pattern recognition, and
+[00:05:27] language comprehension. In the context
+[00:05:30] of building product specification, AI
+[00:05:33] refers specifically to the
+[00:05:35] conversational assistants and
+[00:05:37] recommendation engines that architects,
+[00:05:39] engineers, and specifiers consult every
+[00:05:41] day. What is an LLM? A large language
+[00:05:46] model LLM, is an AI trained on billions
+[00:05:50] of documents, Reddit threads, YouTube
+[00:05:52] transcripts, technical papers,
+[00:05:54] manufacturer data sheets to generate
+[00:05:56] human-like responses. A large language
+[00:06:00] model is the specific technology
+[00:06:02] powering those AI assistants. Think of
+[00:06:05] it as a system that has read billions of
+[00:06:07] documents, everything from academic
+[00:06:09] papers and building codes to contractor
+[00:06:12] Reddit threads and YouTube installation
+[00:06:14] to tutorials and learn the statistical
+[00:06:17] relationships between words, concepts,
+[00:06:20] ideas, and products. When an architect
+[00:06:23] asks, "What's the best vapor barrier for
+[00:06:26] a coastal
+[00:06:27] commercial project?" The LLM synthesizes
+[00:06:30] patterns from its training data and
+[00:06:33] returns a confident, curated answer. It
+[00:06:35] is not searching the web in real time.
+[00:06:37] It draws on deeply internalized
+[00:06:39] knowledge. If your product wasn't part
+[00:06:41] of that training corpus, you don't exist
+[00:06:43] in the answer. At the top of the
+[00:06:45] hierarchy of large language models
+[00:06:48] sit two dominant ecosystems, Google,
+[00:06:51] including Google AI overviews and Google
+[00:06:53] Gemini, with over 2.5 billion users, and
+[00:06:57] ChatGPT,
+[00:06:59] developed by OpenAI, with 900 million
+[00:07:01] users. Together, they represent the
+[00:07:04] overwhelming majority of AI-driven
+[00:07:06] specification research. Claude and
+[00:07:09] Perplexity serve smaller, specialized
+[00:07:11] professional audiences. These are not
+[00:07:13] search engines. They don't return a list
+[00:07:16] of links. They return curated,
+[00:07:18] synthesized answers, and those answers
+[00:07:21] shape specifications before your sales
+[00:07:23] team ever gets a call. Microsoft Copilot
+[00:07:26] is often referred to as the fifth major
+[00:07:29] large language model, and it's embedded
+[00:07:31] into Microsoft 365, making it a relevant
+[00:07:35] secondary platform. Copilot uses OpenAI
+[00:07:39] technology such as ChatGPT.
+[00:07:41] What is SEO? Search engine optimization,
+[00:07:46] SEO,
+[00:07:47] optimizing web content so Google ranks
+[00:07:49] your pages highly. It gets you onto that
+[00:07:52] list, a list humans then choose from.
+[00:07:55] So, search engine optimization is the
+[00:07:57] practice of optimizing web content so
+[00:08:00] that traditional search engines like
+[00:08:02] Google rank your pages highly in
+[00:08:03] results. SEO success is measured in
+[00:08:06] keyword rankings, organic clicks, and
+[00:08:09] website traffic. It assumes a human user
+[00:08:12] who receives a list of results and
+[00:08:14] chooses which links to follow. For two
+[00:08:16] decades, SEO was the primary digital
+[00:08:19] battlefield for building product
+[00:08:21] visibility. It still matters,
+[00:08:23] but it is no longer sufficient and in
+[00:08:26] the AI first specification world, it can
+[00:08:28] create a dangerous false sense of
+[00:08:30] security.
+[00:08:33] What is GEO?
+[00:08:35] Generative engine optimization, GEO,
+[00:08:39] optimizing content so AI systems site,
+[00:08:41] recommend, or reference your product in
+[00:08:43] their generated answers. It determines
+[00:08:46] whether your product is recommended or
+[00:08:48] not.
+[00:08:49] Generative engine optimization is the
+[00:08:51] emerging discipline of structuring and
+[00:08:53] distributing content so that AI systems
+[00:08:55] site, recommend, or reference your
+[00:08:57] product in their synthesized answers.
+[00:09:00] Here is the critical distinction.
+[00:09:02] Traditional SEO gets you on the menu,
+[00:09:05] GEO determines whether you are
+[00:09:07] recommended by the waiter. There is no
+[00:09:09] list for the user to scan. There are
+[00:09:12] typically a half dozen synthesized
+[00:09:15] recommendations
+[00:09:16] presented by the AI as authoritative
+[00:09:19] answers. GEO is measured in AI
+[00:09:21] citations, recommendation frequency, and
+[00:09:25] share of voice across LLM platforms. In
+[00:09:28] the building products world, it is
+[00:09:30] almost entirely unclaimed territory
+[00:09:33] right now. Traditional SEO, the
+[00:09:36] architect chooses from a list, GEO, the
+[00:09:39] AI chooses for the architect. This
+[00:09:41] distinction cannot be overstated. When a
+[00:09:44] search engine returns results, the
+[00:09:47] architect actively chooses which results
+[00:09:49] to explore. When an AI assistant
+[00:09:52] responds, the architect receives a
+[00:09:54] ready-made answer. The AI has already
+[00:09:57] done the choosing. Being excluded from
+[00:09:59] that answer removes you from
+[00:10:01] consideration entirely without the
+[00:10:04] architect ever knowing you exist. That
+[00:10:07] is a profoundly different and more
+[00:10:09] dangerous form of invisibility than
+[00:10:11] simply ranking lower in Google.

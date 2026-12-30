@@ -11,6 +11,7 @@
 - [research-briefings/geometric-astrology/ - evidence collection](geometric-astrology/CONTEXT.md)
 - [research-briefings/instagram-tools-captures/ - evidence collection](instagram-tools-captures/CONTEXT.md)
 - [research-briefings/jarvis-system/ - evidence collection](jarvis-system/CONTEXT.md)
+- [marketing-youtube/ — deep forensic marketing learning documents](marketing-youtube/CONTEXT.md)
 - [research-briefings/property-reels-dec-2026/ - evidence collection](property-reels-dec-2026/CONTEXT.md)
 - [research-briefings/satellite-maps/ - evidence collection](satellite-maps/CONTEXT.md)
 - [research-briefings/session-reels-2026-12-27/ - evidence collection](session-reels-2026-12-27/CONTEXT.md)
