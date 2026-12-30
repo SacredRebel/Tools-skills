@@ -1,0 +1,45 @@
+id: pGm7w-LywO0
+title: Introduction to QGIS (Full Course, Ad-Free)
+author: Spatial Thoughts
+length_seconds: 16531
+publish_date: 20240813
+thumbnail_url: https://i.ytimg.com/vi_webp/pGm7w-LywO0/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] <Untitled Chapter 1>
+  02. [00:00:37] Pre-requisite for the course
+  03. [00:01:11] Introduction and Course Overview
+  04. [00:13:11] Configuration and Setup
+  05. [00:19:08] Module 1: Creating Maps
+  06. [01:44:31] Module 2: Visualizing Spatial Data
+  07. [02:15:44] Data Normalization
+  08. [02:29:58] Assignment
+  09. [02:31:25] Module 3: Georeferencing
+  10. [03:03:00] Module 4: Data Editing
+  11. [03:41:56] Module 5: Geoprocessing
+  12. [04:32:46] Concluding Remarks
+
+description:
+This is an introductory course that covers QGIS from the very basics. You will learn to use QGIS for mapping, spatial data processing, and spatial analysis. This class is ideal for participants with a basic knowledge of GIS and who want to learn how to use QGIS to carry out everyday GIS tasks.
+
+Access the full course material at https://courses.spatialthoughts.com/introduction-to-qgis.html
+
+Note: Certification and Support are only available for participants in our paid instructor-led classes.
+
+Resources:
+- A Practical Introduction to GIS (Pre-requisite for this course): https://www.youtube.com/watch?v=YSuRw6-kVuY
+
+Topics Covered:
+- 00:00:37 Pre-requisite for the course https://www.youtube.com/watch?v=YSuRw6-kVuY
+- 00:01:11 Introduction and Course Overview
+- 00:13:11 Configuration and Setup
+- 00:19:08 Module 1: Creating Maps
+- 01:44:31 Module 2: Visualizing Spatial Data
+- 02:15:44 Data Normalization
+- 02:29:58 Assignment
+- 02:31:25 Module 3: Georeferencing
+- 03:03:00 Module 4: Data Editing
+- 03:41:56 Module 5: Geoprocessing
+- 04:32:46 Concluding Remarks

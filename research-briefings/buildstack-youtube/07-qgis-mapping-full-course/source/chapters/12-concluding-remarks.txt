@@ -1,0 +1,78 @@
+# Concluding Remarks  [04:32:46 - 04:35:33]
+[04:32:48] analysis we have this thing called
+[04:32:50] learning paths this is exactly my answer
+[04:32:53] to a question how do we keep learning I
+[04:32:55] have learning paths for different
+[04:32:56] software so if you click on qis this is
+[04:32:59] the learning path I recommend you taken
+[04:33:01] the introduction to qis course now it's
+[04:33:03] a time to complete the advanced
+[04:33:05] tutorials on the qgs tutorials website
+[04:33:07] so you come here and you can say I have
+[04:33:09] advanced stuff I can do if you can into
+[04:33:12] intermediate stuff some of the stuff you
+[04:33:13] have not covered yet in the basic stuff
+[04:33:15] so you can complete these tutorials
+[04:33:17] you'll learn things like how do I do
+[04:33:20] multiple Maps so I have I want to create
+[04:33:22] a map book one for each region so I want
+[04:33:25] to create know 100 maps in a single
+[04:33:27] operation so I have I can set up your
+[04:33:29] print layout so that I can do map
+[04:33:31] automatically for different regions you
+[04:33:33] can do things like multi criteria
+[04:33:35] analysis I have different layers how do
+[04:33:37] I figure out all the places which are
+[04:33:40] near a river or away from from a river
+[04:33:42] near a road not in this region how do I
+[04:33:44] do this kind of analysis so you have lot
+[04:33:46] of those kind of Advanced Techniques
+[04:33:47] which are covered here we have whole
+[04:33:49] bunch of YouTube videos including the
+[04:33:51] stuff that I mentioned about network
+[04:33:52] analysis and other things I also do a
+[04:33:54] lot of talks in the Curious events I did
+[04:33:58] some recently a podcast where I showed
+[04:34:00] all the stuff that you never knew qjs
+[04:34:02] could do like things like that if you
+[04:34:03] want to watch those you can go and watch
+[04:34:06] the videos and learn something new once
+[04:34:07] you've done this in 3 to four months
+[04:34:09] time you're ready to do our Advanced Qs
+[04:34:11] course that will be a big eye opener for
+[04:34:12] many of you who've been using qgs to now
+[04:34:15] automate stuff and this will be the kind
+[04:34:17] of game changer for many people who now
+[04:34:19] want to scale this analysis use it in
+[04:34:21] production all of this is open source I
+[04:34:23] want to show you one more thing that
+[04:34:24] will help you keep in touch with the qjs
+[04:34:25] community there is a monthly event that
+[04:34:28] is called CIS open day so this CIS open
+[04:34:32] day is a monthly event that happens on
+[04:34:33] the last Friday of every month it's live
+[04:34:36] stream on YouTube where people would
+[04:34:38] come in and they would you can even you
+[04:34:42] as a user can come and propose a talk
+[04:34:45] people show stuff how they're using qgs
+[04:34:47] what's new in qgs and so on there are
+[04:34:50] talks for example earlier this year
+[04:34:51] somebody said how to use qgs with over
+[04:34:53] data there is a new open street map Fork
+[04:34:56] that is coming you can meet people were
+[04:34:58] working in qgs live stream on YouTube
+[04:35:00] you can chat with people the entire
+[04:35:02] archive is also available so past events
+[04:35:04] with all the talks are also recorded and
+[04:35:06] uploaded here so you go and see there
+[04:35:08] are talks that people have given so it's
+[04:35:10] a good way to kind of just you know
+[04:35:12] connect with the qjs community every
+[04:35:14] last Friday of every month just come to
+[04:35:16] this page Log on to YouTube and you
+[04:35:18] should be able to meet people and chat
+[04:35:20] it's generally a lot of fun and I have
+[04:35:22] also given talks I think four or five
+[04:35:24] times in the Curious open day so you can
+[04:35:27] always fun to kind of meet everybody and
+[04:35:29] connect with other qgs users so

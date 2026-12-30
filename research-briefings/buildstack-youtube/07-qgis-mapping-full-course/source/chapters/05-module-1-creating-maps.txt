@@ -1,0 +1,2174 @@
+# Module 1: Creating Maps  [00:19:08 - 01:44:31]
+[00:19:11] today we're going to learn how to use
+[00:19:13] qgs to load some data visualize it and
+[00:19:16] create an infographic like this this is
+[00:19:18] the map that we want to create we're
+[00:19:19] going to create a map of the 10 largest
+[00:19:22] earthquak that happened in two decades
+[00:19:24] between 2 to 2020 we'll start with the
+[00:19:26] blank canvas we'll first get all the
+[00:19:28] data that we need so we'll need a data
+[00:19:30] for the land mass of the world so we can
+[00:19:33] see where everything is we'll get data
+[00:19:35] of all the earthquake fults so these are
+[00:19:37] the active faults active fault lines as
+[00:19:39] a reference earthquakes happen near
+[00:19:41] faults so fault serves as a good
+[00:19:43] Baseline to know where the earthquakes
+[00:19:45] might happen we'll load all major
+[00:19:47] earthquakes that happened in the last 20
+[00:19:48] years all these red dots are all the
+[00:19:50] major earthquakes that have happened so
+[00:19:51] we'll get data for those and then we'll
+[00:19:53] get data for the 10 largest earthquakes
+[00:19:55] and then we'll create infographic where
+[00:19:58] the map is styled so that the circles
+[00:20:00] represent the the how bad the earthquake
+[00:20:03] was and we'll Define size of the
+[00:20:05] earthquakes and number of people that
+[00:20:06] got build in that earthquake so we'll
+[00:20:09] create this proportional circle map
+[00:20:10] we'll learn how to do this in qgs we'll
+[00:20:12] also learn how to label our maps with
+[00:20:14] call outs like this and then we'll
+[00:20:16] create this nice layout where we have a
+[00:20:18] map a title some logos and our data
+[00:20:21] sources and this will be our first
+[00:20:24] module where we'll learn how to create
+[00:20:27] Maps we'll work through two step by step
+[00:20:29] it's divided into four parts at the end
+[00:20:31] of each part we have a checkpoint
+[00:20:33] project that you can load and catch up
+[00:20:35] to the point but if you are able to keep
+[00:20:36] up try out each step as doing this I'm
+[00:20:39] going to explain it give you some time
+[00:20:41] so that you can also follow along at
+[00:20:42] this point all of you should have
+[00:20:43] downloaded this intro to qgs zip file
+[00:20:46] and unzipped it to a folder and you
+[00:20:48] should have all the data here let's load
+[00:20:50] this data one by one and see how we can
+[00:20:52] get this data first we want to load this
+[00:20:55] data of the land mass the first data
+[00:20:58] source that we are going to use comes
+[00:21:00] from this data set called Natural Earth
+[00:21:03] this is an open- source project where
+[00:21:05] you get really good global scale data
+[00:21:07] set so if you're starting on a mapping
+[00:21:09] project you want some data this a really
+[00:21:10] high quality data that you can get from
+[00:21:13] here we have downloaded data of the
+[00:21:16] landmark for the world this a good
+[00:21:17] starting point for global maps that you
+[00:21:19] can use as a base map so let's go and
+[00:21:22] load our data from there to load any
+[00:21:24] data in qgs you can use this button it
+[00:21:29] is next to your you know project button
+[00:21:32] this button is called open data source
+[00:21:34] manager go and find this button it's
+[00:21:36] called this three squares with a plus
+[00:21:38] icon this icon is to load all kinds of
+[00:21:41] data whether you're looking to load data
+[00:21:43] from your computer from the internet
+[00:21:45] from a database this is a single
+[00:21:47] dialogue that'll give you access to all
+[00:21:49] of those functionality go and find this
+[00:21:52] icon on your toolbar this will be in the
+[00:21:54] data source toolbar there data source
+[00:21:56] manager toolbar so make sure you have
+[00:21:57] that enabled
+[00:21:59] once we click on it we'll get a dialog
+[00:22:01] box like this on the left hand side we
+[00:22:03] have a panel that shows all the
+[00:22:05] different types of data that you can
+[00:22:06] load in qgs qgs supports loading Vector
+[00:22:09] data points lines polygons roster data
+[00:22:12] drone data satellite imageries imagery
+[00:22:14] AAL imagery mesh data these are the
+[00:22:17] climate data such as net CDF grip or
+[00:22:20] output of your hydrological model and so
+[00:22:22] on point cloud is guar data delimited
+[00:22:26] text is your CSV files Go package data
+[00:22:29] sets GPS you can connect to a GPS data
+[00:22:32] that you collected on a GPS device bunch
+[00:22:35] of databases you can read data from
+[00:22:37] bunch of Enterprise databases so if you
+[00:22:39] want to connect data to your internal
+[00:22:41] databases you can use this you can also
+[00:22:44] connect to an args server and this is
+[00:22:47] something that you know helps a lot of
+[00:22:48] people migrate from an EDD ecosystem
+[00:22:51] where you have all your data stored in
+[00:22:52] the SD rjs servers and you have want to
+[00:22:55] migrate to qgs maybe you know stop using
+[00:22:58] the desktop
+[00:22:58] version desktop RGS you can use qgs to
+[00:23:01] fetch data from RGS server and that
+[00:23:03] helps set this your desktop users
+[00:23:05] migrate to qgs so you can load very
+[00:23:07] different kind of data set we're going
+[00:23:09] to load some Vector data so go and
+[00:23:10] switch to the vector Tab and click this
+[00:23:12] button the three dot button next to
+[00:23:14] Vector data set to browse to the data
+[00:23:16] package so we're going to click this
+[00:23:18] browse button so we are we open the data
+[00:23:20] source manager click the
+[00:23:23] vector section Vector Tab and click this
+[00:23:26] three dots we locate the folder where we
+[00:23:30] have unzipped the data and from the data
+[00:23:32] package we going to find this file any
+[00:23:36] any for Natural Earth 10 million 1 is 10
+[00:23:38] million scale land so this is the data
+[00:23:41] layer which comes in as a shavee
+[00:23:43] file if you're new to GS you will be
+[00:23:46] surprised to know that the shape file is
+[00:23:47] not a single file it's a collection of
+[00:23:50] files you need at least four files for
+[00:23:53] the file to be called a shave file it's
+[00:23:54] an old data format but still very widely
+[00:23:57] used so if you somebody sends you sh
+[00:23:58] file is not a single file it's at least
+[00:24:00] a collection of a bunch of those files
+[00:24:01] with different extensions you to load
+[00:24:04] this in qgs you just need to point to
+[00:24:05] the main file which is the SHP file so
+[00:24:08] you can go and point to the any 10
+[00:24:11] million L shape file and click open and
+[00:24:13] once you have that here you can click
+[00:24:15] this button add and this is going to
+[00:24:17] load this shave file onto qgs and you'll
+[00:24:21] see this map on your canvas on the left
+[00:24:24] side you have a layers panel which will
+[00:24:25] show the layer that you just added when
+[00:24:28] you Lo it it may appear in blue or
+[00:24:30] purple doesn't matter when qgs loads it
+[00:24:32] the data comes in a specific projection
+[00:24:34] you can see at the bottom right corner
+[00:24:36] that this data is in this projection
+[00:24:38] coordinate system called 4326 this is
+[00:24:41] lat long that means the coordinates are
+[00:24:42] stored as latitude and longitude this is
+[00:24:44] a geographic CRS and we have the data
+[00:24:47] qgs if you add data in different CRS qgs
+[00:24:50] will automatically overl them on top of
+[00:24:52] each other so you can work with data in
+[00:24:53] different crs's together without any
+[00:24:55] issues let's get our second piece of
+[00:24:57] data second piece of data we this is the
+[00:24:59] data set of where the earthquake Falls
+[00:25:01] are geological Falls there's a data set
+[00:25:03] called gems a global earthquake model
+[00:25:06] they produce a lot of Hazard data for
+[00:25:08] data to earthquake they produce this
+[00:25:10] layer of where all the earthquake Falls
+[00:25:13] are and they give you the data in
+[00:25:14] different formats you downloaded the
+[00:25:16] data from here in a geop package format
+[00:25:18] geop package is a modern Vector data
+[00:25:20] format that can hold points L poons as
+[00:25:22] well as other types of data so this is
+[00:25:25] the next L that we want to so let's go
+[00:25:28] and open our data source manager
+[00:25:32] again again we're going to load this
+[00:25:34] Vector data which is a line data so can
+[00:25:38] delete this and click on this three dots
+[00:25:40] again next to the vector
+[00:25:43] layer and go and find this data called
+[00:25:47] gem active fals harmonized this is all
+[00:25:51] the earthquake fals saved as a line
+[00:25:53] layer and saved in a GE package format
+[00:25:59] a GE package file can have multiple
+[00:26:01] layers this one just has one file but it
+[00:26:04] can have multiple files if it's called
+[00:26:05] multiple layers ask you which layer you
+[00:26:07] want to add let's click open here and
+[00:26:10] I'm going to click
+[00:26:13] add once it's done you should see some
+[00:26:16] lines appear here on your screen you'll
+[00:26:19] see where all the current Faults Are and
+[00:26:21] if you live close to a fault you are at
+[00:26:24] higher risk of an earthqu so again this
+[00:26:27] is a great
+[00:26:29] the power of spatial data is that once
+[00:26:30] you visualize this data you have this
+[00:26:33] Rich information in multiple Dimension
+[00:26:35] now you can say I just I know there's a
+[00:26:37] name of the fault but now I can measure
+[00:26:39] and see how close I to that the next
+[00:26:41] data set we want to load is the data set
+[00:26:43] of all the earthquakes that have
+[00:26:44] happened we're going to look at this
+[00:26:46] data from Noah which is a US government
+[00:26:49] agency which collects data on
+[00:26:50] earthquakes they have this amazing
+[00:26:52] database called Global significant
+[00:26:54] earthquake database which they have
+[00:26:55] curated and collected data for all the
+[00:26:58] earthquakes have happened from 2150 BC
+[00:27:01] till today this is amazing data set
+[00:27:05] along with the lat long so you have the
+[00:27:06] information of where the earthquake
+[00:27:08] occurred the epicenter of the earthquake
+[00:27:09] along with you know things like what was
+[00:27:11] the closest town how many people got
+[00:27:12] injured how many people got killed and
+[00:27:14] so on we have downloaded the data for 2
+[00:27:17] to 2020 from this database so we have
+[00:27:19] downloaded the data from this very page
+[00:27:22] and once you download you will get a
+[00:27:23] text file and we'll now see how to get
+[00:27:26] import a text file into qgs
+[00:27:30] in your data package we have this text
+[00:27:33] file significant earthquakes 2000 to
+[00:27:36] 2020. tsv this is a file in a format
+[00:27:40] called tsv which is a tab separated
+[00:27:42] values this is a plain text file where
+[00:27:45] you have different fields and each field
+[00:27:47] is separated by a tab so the first one
+[00:27:50] is here it says here second one is month
+[00:27:53] one and there's a tab in between so this
+[00:27:55] is a kind of data like a CSV plain Text
+[00:27:57] data but it's a structured data we have
+[00:27:59] the information about the latitude and
+[00:28:02] longitude right so this is the
+[00:28:03] geospatial data but it's a text file so
+[00:28:05] let's learn how to get text file as a
+[00:28:07] vector layer in
+[00:28:12] qgs back to our qgs data source manager
+[00:28:17] we're going to switch to the delimited
+[00:28:19] text tab this is the tab that allows you
+[00:28:21] to import CSV tsv or any other tabular
+[00:28:25] data source into qgs
+[00:28:28] switch to the Del limited text browse to
+[00:28:31] this
+[00:28:33] file which is called significant
+[00:28:36] earthquakes 2000 2020. tsv on some
+[00:28:41] Windows machine if you're not able to
+[00:28:43] see this file make sure you change it to
+[00:28:45] all files Windows if you selected just
+[00:28:48] as text file sometimes Windows doesn't
+[00:28:50] show it so make sure you have this all
+[00:28:52] file selected and you should be able to
+[00:28:53] see this tsv
+[00:28:57] file when you open this qjs will try to
+[00:28:59] guess how to read this data as vector
+[00:29:03] layer but sometimes you have to help in
+[00:29:05] configure which is your location column
+[00:29:07] which is your data column and so on so
+[00:29:09] let's open
+[00:29:11] this here qgs is detected that my data
+[00:29:14] is a tab separated so it is like this is
+[00:29:17] a tab separated if you was a CSV file
+[00:29:19] select that here make sure you have
+[00:29:21] selected tab the UI is part of the
+[00:29:23] custom delimited so once if you open it
+[00:29:26] by default it will be CSV if you do c
+[00:29:28] delimers and it is tab geometry
+[00:29:31] definition it has already figured out
+[00:29:32] that we have latitude longitude column
+[00:29:34] which has got the coordinates remember
+[00:29:36] we say latitude and longitude but USS
+[00:29:38] expects the column to be X and Y
+[00:29:40] coordinates longitude is your x
+[00:29:42] coordinates latitude is your y
+[00:29:43] coordinate so sometimes if you load some
+[00:29:46] data and it appears kind of upside down
+[00:29:49] or in a skewed wave you have may have
+[00:29:51] made a mistake of assigning latitude as
+[00:29:53] X and longitude as y so make sure if
+[00:29:55] it's not Auto selected make sure
+[00:29:56] longitude is your X Fe field and
+[00:29:58] latitude is a y
+[00:30:00] field the data that we have by default
+[00:30:04] it's in apsg 4326 it's latitude
+[00:30:06] longitude so this is the CRS of the data
+[00:30:09] so we select epsg 4326 in the drop down
+[00:30:14] and that should be the default
+[00:30:16] one if everything went fine you should
+[00:30:19] see a preview in the table below so if I
+[00:30:22] see this table and I see the tabular
+[00:30:26] data structure here that means my
+[00:30:28] configuration is correct qjs was able to
+[00:30:29] interpret this data and I'm ready to add
+[00:30:31] it to my map click add and you should
+[00:30:34] see a bunch of points these are all the
+[00:30:37] significant earthquakes that have
+[00:30:38] happened between 20 2020 in the world
+[00:30:42] and you can see all earthquakes are
+[00:30:44] centered or close to faults so this is
+[00:30:48] the of visual proof that earthquakes
+[00:30:51] happen here an active fault let's learn
+[00:30:53] how to kind of view this data and do
+[00:30:56] select some subset of the data
+[00:30:58] geospacial data comes in two parts you
+[00:31:00] have the location and then you have the
+[00:31:02] attributes you can and they both are
+[00:31:04] Interlink and that's what gives the
+[00:31:06] power of GIS that you can not only see
+[00:31:08] the data in space but also work with the
+[00:31:11] data as a tabular data let's open the
+[00:31:14] attribute table of this layer so for
+[00:31:17] example we have the layer here we can
+[00:31:20] right click on any layer and click this
+[00:31:22] button called Open attrib Table this is
+[00:31:25] the data table that is linked with this
+[00:31:29] particular layer so every Point has an
+[00:31:32] Associated data that is linked with this
+[00:31:35] and you can see that so let's click on
+[00:31:37] this it's going to open a new window
+[00:31:40] which has got the table with
+[00:31:47] this you can see uh there are 1,200
+[00:31:51] points in your map we have different
+[00:31:53] columns we have the year in which theck
+[00:31:55] happen month day hour minute seconds so
+[00:31:57] exactly time of that it's got some
+[00:32:00] description of the location about you
+[00:32:02] know where the earthquake happened light
+[00:32:04] long magnitude this was the the
+[00:32:07] intensity of the earthquake deaths how
+[00:32:10] many people died how many people injured
+[00:32:13] what was the monetary damage that
+[00:32:15] occurred and so on and you can have
+[00:32:17] bunch of other attributes some of them
+[00:32:19] have null values that means there's no
+[00:32:20] data some of them have the actual values
+[00:32:22] let's use some of these attributes and
+[00:32:24] see how they are interlined with our
+[00:32:26] location data
+[00:32:29] from your toolbar here go and find this
+[00:32:31] toolbar this is the selection toolbar
+[00:32:33] it's got bunch of tools to select some
+[00:32:35] features on the map we have the the
+[00:32:37] second button here we're going to use
+[00:32:40] this option select features by value so
+[00:32:43] this is the button second button on your
+[00:32:45] selection
+[00:32:46] toolbar you can click this drop down and
+[00:32:49] select this tool select features by
+[00:32:52] value this allows you to query the data
+[00:32:55] from your data table and see the results
+[00:32:57] on on your map so good way to explore
+[00:32:59] and understand the data let's open this
+[00:33:03] tool we have this form where you can use
+[00:33:05] this to query let's say we want to know
+[00:33:07] we have the data for 20 years we only
+[00:33:09] want to see the data for earthquakes
+[00:33:10] that happened in 2020 so I can say here
+[00:33:14] and I can enter
+[00:33:16] 2020 it says equal to so that means it's
+[00:33:18] going to search and select all the
+[00:33:21] earthquakes that happened in the year
+[00:33:23] 2020 so we had used in the selection
+[00:33:25] toolbar we had used the select features
+[00:33:27] by value tool in there we just entering
+[00:33:30] 2020 as the year and then you can click
+[00:33:33] this button select
+[00:33:36] features once you features it says 29
+[00:33:39] features selected so it selected 29
+[00:33:42] features that means there were 29
+[00:33:44] earthquakes from this layer where the
+[00:33:47] year was marked as
+[00:33:50] 2020 sometimes when you have large data
+[00:33:52] set you want to just quickly query and
+[00:33:54] see where those points are this is a
+[00:33:55] good way to see this you can see the
+[00:33:57] selected points are turned yellow in
+[00:33:59] your map so those are kind of shown in
+[00:34:02] yellow you can also use this button
+[00:34:04] flash
+[00:34:05] features and they'll just draw your
+[00:34:08] attention to those features if I say
+[00:34:09] flash features it's going to go and
+[00:34:10] Flash that so if you're just doing a
+[00:34:13] query and say where is that feature that
+[00:34:14] I match my query do flash features and
+[00:34:17] it'll just show that in your map you can
+[00:34:19] also enhance this query you can say I
+[00:34:21] want to find all earthquakes in 2020
+[00:34:23] which were large earthquakes so we can
+[00:34:25] say I want to also include the magnitude
+[00:34:28] of the earthquake in my query so I can
+[00:34:30] say changes to greater than seven so any
+[00:34:35] earthquake that occurred in 2020 which
+[00:34:37] had magnitude greater than seven I want
+[00:34:39] to select those so I'm going to click
+[00:34:41] select button here and it's going to
+[00:34:43] match six features so there were six
+[00:34:45] earthquakes in 2020 which were larger
+[00:34:47] than seven magnitude and again if you
+[00:34:50] want to know exactly where they were I
+[00:34:52] can use this flash features and it'll
+[00:34:54] show me where those are and you can see
+[00:34:56] those on the map this a great to kind of
+[00:34:58] query the data see the results on the
+[00:34:59] map and as we learned that g data is
+[00:35:02] both map data and attribute data linked
+[00:35:04] together so the seven features that we
+[00:35:06] selected or six features that we
+[00:35:08] selected those are also selected in your
+[00:35:10] attribute table so let's go and see that
+[00:35:12] data in the attribute table so we can
+[00:35:14] actually see more information about
+[00:35:15] those I can close this window keep my
+[00:35:18] features selected you can see my
+[00:35:19] features are selected and I can open my
+[00:35:22] attribute table again so right click
+[00:35:25] open attribute table
+[00:35:28] you see my features are selected this
+[00:35:30] also shows at the top of the attribute
+[00:35:32] table that I have those six features
+[00:35:34] selected here if I kind of go around the
+[00:35:37] attribute table I might find the row
+[00:35:39] that was selected but it's very hard for
+[00:35:41] me to kind of find those six rows which
+[00:35:43] are selected so there's this handy tool
+[00:35:45] here which says move selection to top go
+[00:35:49] and find this button in your attribute
+[00:35:50] table which is this button with a table
+[00:35:53] and arrow to do this it's going to bring
+[00:35:55] those six selected rows to the top so
+[00:35:57] you can learn more about those rows and
+[00:36:00] you can look at the data I'm going to
+[00:36:02] select this and say now you can see all
+[00:36:04] those selected rows are at the top so
+[00:36:06] these are the the table gets sorted so
+[00:36:08] that all the selected RS are at the top
+[00:36:10] and now you can get more information
+[00:36:12] about those and you can see these are
+[00:36:13] the locations where this large earthqu
+[00:36:16] happened in 2020 and you can learn more
+[00:36:18] about those as well let's deselect all
+[00:36:21] the six points that you selected there's
+[00:36:23] a here on the selection toolbar deselect
+[00:36:26] all the features so we just want to
+[00:36:28] remove our current selection so we can
+[00:36:29] go and click this it's going to remove
+[00:36:31] our selection so we don't have any
+[00:36:36] selected we want to create one more
+[00:36:37] layer remember the map that we are
+[00:36:39] creating this is the map that we want to
+[00:36:40] create so we need a layer of all the fs
+[00:36:43] we have that we have layer of all
+[00:36:45] earthquakes we have that we need one
+[00:36:47] more layer which is showing this 10
+[00:36:48] earthquakes the 10 largest earthquakes
+[00:36:50] and we want to style them differently so
+[00:36:52] we want to create a new layer with just
+[00:36:53] those 10 points which are the largest
+[00:36:55] earthquakes so we going to create that
+[00:36:57] new layer from our existing layer here
+[00:37:00] let's open the attribute table of this
+[00:37:03] layer it should be zero selected and we
+[00:37:06] want to select the 10 largest earthquake
+[00:37:08] by death count so we're going to find
+[00:37:10] the column which is the total death so
+[00:37:13] there's a column here total depths if I
+[00:37:16] click on this column header it's going
+[00:37:17] to sort this table in ascending order
+[00:37:20] you can see they all the nulls are at
+[00:37:22] the top then the lower number will be
+[00:37:24] first and the highest number will at the
+[00:37:26] bottom if I click this column header
+[00:37:28] again it's going to sort it in a
+[00:37:29] descending order so the highest value
+[00:37:31] will be at the top and is sorted in
+[00:37:32] descending order so open the attribute
+[00:37:35] table go and find this column total
+[00:37:39] debts and click twice so it's sorted in
+[00:37:42] the descending order and we're going to
+[00:37:45] just select the first 10 rows so I'm
+[00:37:46] going to select the row number one I can
+[00:37:50] select it and then hold my shift key and
+[00:37:53] select the row number
+[00:37:55] 10 this will select the all the rows in
+[00:37:58] my table so we sorted the table by dep
+[00:38:02] so we have the largest space at the top
+[00:38:05] we clicked on the first row it selects
+[00:38:06] the first row hold the shift key and
+[00:38:09] select click on the row number
+[00:38:12] 10 select the 10 largest earthquake it
+[00:38:16] should say 10 here selected 10 and we
+[00:38:18] want take it out and save it as a
+[00:38:19] separate layer so that we can style it
+[00:38:21] differently so in your main qgs window
+[00:38:25] we have the layer here we have selected
+[00:38:27] 10 Fe features we want to save them as a
+[00:38:29] new layer so I'm going to right click
+[00:38:32] export save selected features as this
+[00:38:35] will allow me to take whatever I've
+[00:38:37] selected either on the map or the
+[00:38:39] attribute table take that and save it as
+[00:38:41] its own new
+[00:38:46] layer right click the layer export make
+[00:38:49] sure you select the save selected
+[00:38:51] features as that's a second option it's
+[00:38:53] going to bring us to this dialogue what
+[00:38:55] format we want to save qgs uses Geo
+[00:38:58] package as the default data storage
+[00:38:59] format it's also a great open-source
+[00:39:02] data formats quite interoperable across
+[00:39:04] many different software and also it's a
+[00:39:07] modern data format that supports all
+[00:39:09] different kinds of data set so it's a
+[00:39:11] preferred data format for data
+[00:39:12] management unless otherwise you have a
+[00:39:14] strong opinion do not use share files
+[00:39:17] for data storage it's a lossy format you
+[00:39:20] lose some data as you save the data
+[00:39:21] shave file store it as Geo package you
+[00:39:23] can always export it to shave files for
+[00:39:26] your clients or for other colleagues but
+[00:39:28] for storing data Geo package is the
+[00:39:30] preferred format let's click this three
+[00:39:32] dot next to the file name you can go to
+[00:39:33] your data
+[00:39:35] package and save the file name is large
+[00:39:44] earthquakes so just name the file as
+[00:39:46] large earthquakes as you save you'll
+[00:39:48] since Geo packages can have multiple
+[00:39:50] layers we going to add the layer name as
+[00:39:52] well large earthquakes you going to keep
+[00:39:54] the same CS you can also do
+[00:39:55] reprojections here if you want to save
+[00:39:56] the data and different projection you
+[00:39:58] can choose that here rest everything
+[00:40:00] will remain as default no changes once
+[00:40:02] you click
+[00:40:03] save just overwrite the
+[00:40:06] file once you save it you'll have a new
+[00:40:09] file and a new layer you can see now
+[00:40:11] there are this 10 points which has the
+[00:40:14] largest earthquake selected as its own
+[00:40:16] layer do not worry if you could not keep
+[00:40:18] up we will show I'll show you how to
+[00:40:20] catch up to this point in just a second
+[00:40:22] once we've done the work we want to save
+[00:40:24] the work so that we can come back to
+[00:40:26] this point later on let's go and save
+[00:40:28] our work you can go to project and save
+[00:40:30] qgs has a concept of a project a project
+[00:40:33] is a collection of data layers and it's
+[00:40:35] configuration that you can store as a
+[00:40:37] file so when you open the file qjs will
+[00:40:39] go and find those layers on your file
+[00:40:42] system load it and style them as you had
+[00:40:45] saved so the project file will save the
+[00:40:47] layers you loaded how you styled it
+[00:40:49] where you are looking at in the map and
+[00:40:51] so on so it'll kind of recreate this
+[00:40:54] what we looking at in the screen by
+[00:40:56] saving that as a file so let's save this
+[00:40:58] it'll save this as qgz file we can just
+[00:41:02] say
+[00:41:04] earthquakes just save the project file
+[00:41:07] as earthquakes and we have this qgz file
+[00:41:10] now this file doesn't have the data it
+[00:41:12] is just a pointer to the data so if you
+[00:41:14] want to send somebody this project send
+[00:41:16] them the project along with the data
+[00:41:18] layers and then only they can see what
+[00:41:20] you done so project is simply the
+[00:41:22] collection and the styles that you
+[00:41:24] configured for your data lers if you
+[00:41:25] want to catch up to this point you can
+[00:41:27] go and load a project that is in the
+[00:41:29] solution folder called earthquake
+[00:41:30] checkpoint one so I'm going to show how
+[00:41:32] to do this in case you have done
+[00:41:34] everything up to this point you can keep
+[00:41:36] your project but if you want to catch up
+[00:41:38] you have a pre-configured project that
+[00:41:40] is this kind of work you can go to
+[00:41:43] Project open go to in your data package
+[00:41:46] there is a Solutions folder inside the
+[00:41:48] solutions folder go and find this
+[00:41:51] project earthquake checkpoint 1.
+[00:41:55] qgz when you open this
+[00:41:59] your screen will look like this this is
+[00:42:00] everything that we've done so far in the
+[00:42:03] course we have our L layer the false
+[00:42:05] layer the significant earthquakes layer
+[00:42:07] and the subset of the 10 largest layers
+[00:42:10] all of them we have saved it and now you
+[00:42:12] can continue and do the challenge based
+[00:42:15] on
+[00:42:16] this the solutions folder is in Project
+[00:42:20] open in the solutions folder earthquake
+[00:42:23] checkpoint one that's a project that you
+[00:42:24] want recommended practice is to put your
+[00:42:27] data and the project file in the same
+[00:42:29] folder that means if you zip it and send
+[00:42:32] it to somebody and they unzip it they
+[00:42:34] can find the file the default structures
+[00:42:35] is relative paths So when you say I have
+[00:42:38] a layer it is relative to where the
+[00:42:40] project file is and that's recommended
+[00:42:42] for most practices if you go to Project
+[00:42:44] settings you can change it to Absolute
+[00:42:46] path but again if you only if you need
+[00:42:48] to the default is relative path so if
+[00:42:50] you have a folder data outside the
+[00:42:52] folder that is a project file and if you
+[00:42:53] replicate the structure elsewhere the
+[00:42:55] project will just say I looking for this
+[00:42:58] layer in the data folder inside of this
+[00:43:00] folder and that's how it finds it we are
+[00:43:02] done with the first section we have a
+[00:43:03] fun challenge for you to navigate and
+[00:43:06] find work with attribute table there's a
+[00:43:08] popular term in GIS called null
+[00:43:12] Island if you heard of it great if not
+[00:43:15] heard of it that's totally fine as well
+[00:43:17] it's a fictional place this term is
+[00:43:18] coined by geographers who have the data
+[00:43:21] lost and ends up at the wrong place so
+[00:43:23] many times when you have data which is
+[00:43:25] has wrong coordinates or null
+[00:43:27] coordinates offet puts them at this
+[00:43:29] coordinate 0 0 where x is 0 Y is 0 it's
+[00:43:31] a intersection of primary equator and
+[00:43:34] some of you sometimes you load the data
+[00:43:36] your data is not there and you say my
+[00:43:38] data is lost it's at some west coast of
+[00:43:40] Africa and that's where the null island
+[00:43:43] is and this is a term that refers to
+[00:43:45] this location where your null
+[00:43:46] coordinates end up it's a bit of a
+[00:43:48] geographic trivia you can look up the
+[00:43:50] the Wikipedia page for null Island this
+[00:43:52] is the location 00 on wjs 84 coordinate
+[00:43:55] system where the L on zero and again you
+[00:43:58] have a bunch of stickers and some
+[00:44:00] articles people design stickers and
+[00:44:01] t-shirts around null Island so now you
+[00:44:03] know what null island is it's also
+[00:44:05] useful thing where sometimes you have
+[00:44:07] working with Geographic data you want to
+[00:44:09] filter out data that falls here because
+[00:44:11] that's are the null coordinates or wrong
+[00:44:12] coordinates and exercise is to find this
+[00:44:15] null Island in your data set VNA let's
+[00:44:18] explain the exercise yeah so for this
+[00:44:20] challenge you have your any 10m land
+[00:44:22] layer so you have the land layer where
+[00:44:25] you have these polygons and you need to
+[00:44:28] find a null Island and zoom to that
+[00:44:31] feature so you can just go to the
+[00:44:34] attribute table of the layer and you
+[00:44:37] will see a feature the attribute null
+[00:44:39] Island and as soon as you find it you
+[00:44:42] can just select it and you can click the
+[00:44:45] icon for Zoom to the map and you will
+[00:44:48] just see that feature highlighted and
+[00:44:50] you will be zoomed to that particular
+[00:44:52] portion and the idea is you have the
+[00:44:53] feature that comes with a data set this
+[00:44:55] helps you find where lost data ends up
+[00:44:58] so go and find the feature on the map
+[00:45:00] and see if you can navigate your
+[00:45:01] attribute table along with your map
+[00:45:03] we're going to now start from the
+[00:45:05] checkpoint one project you have so far
+[00:45:07] learned how to load different kinds of
+[00:45:08] data set we'll now learn how to style
+[00:45:11] the data to create the final infographic
+[00:45:13] that we want this is the the map that we
+[00:45:15] want to create so we'll learn how to
+[00:45:17] style different layers we'll first style
+[00:45:19] our base map into a light gray shade so
+[00:45:21] all the polygons that represent the land
+[00:45:23] masks will be in light gray we style our
+[00:45:26] earthquake default lines in a thin line
+[00:45:28] and then the main thing we want to learn
+[00:45:30] is how to take this layer of 10 large
+[00:45:32] earthquakes and apply a proportional
+[00:45:34] Circle symbology where the circles
+[00:45:37] represent how large the earthquake was
+[00:45:38] so let's go back to qgs and start
+[00:45:40] working on our next section so now we're
+[00:45:43] going to work on Section 1.2 to apply
+[00:45:45] the
+[00:45:47] symbology qgs has many many cartographic
+[00:45:51] options as far as symbology is concerned
+[00:45:53] it is far beyond it's called far beyond
+[00:45:56] what the competition has to offer and
+[00:45:58] you can apply all sorts of symbology and
+[00:46:00] create really beautiful Maps we'll
+[00:46:02] explore some of the symbology options
+[00:46:04] that qgs has to offer all the symbology
+[00:46:06] options are available in a place called
+[00:46:09] layer styling panel if you are a
+[00:46:11] longtime qgs user you might have used
+[00:46:14] this dialogue if you right click
+[00:46:15] properties and go to symbology it allows
+[00:46:19] you to do the same thing but this is an
+[00:46:20] old way of doing things the modern way
+[00:46:22] to apply style in qgs is to use this
+[00:46:25] layer styling panel so let's select this
+[00:46:28] layer first the the Natural Earth layer
+[00:46:31] with the land mask and click this
+[00:46:32] paintbrush icon in the layers panel so
+[00:46:35] here you have this paintbrush icon click
+[00:46:37] on it and open this panel on the right
+[00:46:40] hand side of qgis this is called the
+[00:46:43] layer styling panel it is an interactive
+[00:46:45] panel where you can apply some symbology
+[00:46:48] and see the result of your change in
+[00:46:50] settings immediately on the map and this
+[00:46:52] is the preferred way to do any kind of
+[00:46:54] stying in qgs so first step you want to
+[00:46:56] do is we have this
+[00:46:58] background continents we want to change
+[00:47:00] it to a light gray
+[00:47:03] color we have different kind of
+[00:47:05] symbology options we have you know
+[00:47:07] single symbol categorized gratuated Etc
+[00:47:10] we'll keep that single symbol we want to
+[00:47:11] apply the same style to all the features
+[00:47:14] that's what single symbol means select
+[00:47:15] this option simple fill within each type
+[00:47:18] of symbology you have different symbol
+[00:47:20] types you can have pattern fill hatch
+[00:47:23] fill and so on we'll keep the simple
+[00:47:25] fill we just want the simple solid
+[00:47:28] color let's change the F color we can
+[00:47:31] click this drop down and we'll bring up
+[00:47:33] a color selector go and select a light
+[00:47:36] gray color you can use the color wheel
+[00:47:38] here or the you know color option from
+[00:47:41] here and you can see as I'm changing the
+[00:47:43] color I can see the map change
+[00:47:44] immediately and this is super helpful
+[00:47:46] when you're designing Maps you don't
+[00:47:48] want to go back and forth between your
+[00:47:49] settings and go and see the result so
+[00:47:52] let's select a nice gray color and once
+[00:47:56] you have happy with it you can click
+[00:47:58] somewhere out we have our symbology we
+[00:48:01] also will change the stroke color we'll
+[00:48:03] just remove the stroke color we have we
+[00:48:05] have this black color outline to each
+[00:48:06] polygon let's just remove that outline
+[00:48:08] as well so from the stroke color we can
+[00:48:12] choose this option transparent stroke so
+[00:48:14] we have a color fill and then for stroke
+[00:48:17] click the down arrow and at the top
+[00:48:18] there's an option transparent stroke so
+[00:48:21] we have styled this layer a basic
+[00:48:23] background map just for just to help us
+[00:48:26] Orient where things are let's continue
+[00:48:29] styling we want to now style the blind
+[00:48:32] layer which is the false layer so select
+[00:48:34] that and once you select it the
+[00:48:36] symbology section will update
+[00:48:37] automatically here we want to again use
+[00:48:40] a single symbol all the lines are the
+[00:48:42] same color simple line click on the
+[00:48:44] simple line which will give you more
+[00:48:46] options you can go and choose and pick a
+[00:48:49] color which maybe it's a brown color
+[00:48:52] choose a dark brown color if you want
+[00:48:54] feel free to choose a color that suits
+[00:48:57] your taste map making is part science
+[00:49:00] part art so use your artistic sense and
+[00:49:02] pick color that makes sense to you
+[00:49:04] stroke width is here is how thick the
+[00:49:07] lines are we going to change it to 0.1
+[00:49:10] so we can adjust how thick the lines are
+[00:49:13] and this is just make it a little
+[00:49:15] smaller you all of these are background
+[00:49:17] layers the hero of a map is going to be
+[00:49:19] those 10 largest earthquake that's a
+[00:49:21] theme of the map so rest everything
+[00:49:23] should just be in muted colors and
+[00:49:25] should not distract the the reader of
+[00:49:27] the map they should just help them
+[00:49:28] understand where things are but apart
+[00:49:30] from that we don't want it to be in
+[00:49:32] simple colors and a smaller size next we
+[00:49:35] want to style the point layer so select
+[00:49:37] this point
+[00:49:40] layer here we have the simple marker so
+[00:49:43] click on the simple marker just have a
+[00:49:46] round marker here that's fine we want to
+[00:49:49] adjust the size of it so right now again
+[00:49:52] these are just serve as a background
+[00:49:54] reference layer this is not something
+[00:49:56] that we want to highlight the attention
+[00:49:57] to so we can reduce the size maybe make
+[00:50:00] it 0.5 or 7 and play around with the
+[00:50:03] size and see which makes sense F color a
+[00:50:05] red color should be
+[00:50:06] fine and here the stroke color you can
+[00:50:09] see even though we've chosen red it
+[00:50:11] appears little dark because we have a
+[00:50:13] stroke you can make it a transparent
+[00:50:15] stroke or choose a white color as the
+[00:50:17] stroke so whichever makes sense and here
+[00:50:19] the stroke width you can make it very
+[00:50:21] small so I'm going to make 0.1 as the
+[00:50:23] stroke width so you can see now we have
+[00:50:25] this really small tiny ie
+[00:50:27] which are in red color with a white
+[00:50:28] outline it shows where the earthquakes
+[00:50:30] are but again it shows where the where
+[00:50:32] there are more earthquakes and less
+[00:50:33] earthquakes but again that's the the
+[00:50:36] point of it so here the changes we made
+[00:50:38] was change the size change the stroke
+[00:50:40] color to white and then change the
+[00:50:42] stroke color to next we're going to
+[00:50:44] learn how to symbolize this 10 large
+[00:50:47] earthquake points so that the size of
+[00:50:50] the marker is proportional to the
+[00:50:53] casualty numbers so if earthquake had
+[00:50:57] significant damage or had a huge
+[00:50:59] fatality we want to make it appear in
+[00:51:01] the larger symbol and the one that had
+[00:51:05] lower fatality would be in a smaller
+[00:51:07] Circle this is called a proportion
+[00:51:08] circle map I will learn how to create
+[00:51:10] that Qs let's style this large
+[00:51:12] earthquake layer select that click on
+[00:51:15] simple
+[00:51:16] marker here we have the size of the
+[00:51:19] symbol and we can do you know if you
+[00:51:21] make it 10 everything becomes 10 if you
+[00:51:23] make it five everything becomes five
+[00:51:25] what we instead want to do is have this
+[00:51:27] size be dynamic the size should be
+[00:51:30] proportional to some value from the
+[00:51:32] field whenever you have this kind of
+[00:51:34] need where you want to use the data from
+[00:51:36] your attribute table to to style your
+[00:51:38] layer you will see this option next to
+[00:51:41] most of the options in qgs there's this
+[00:51:43] button which says data defined override
+[00:51:46] that means you can override the value of
+[00:51:49] that particular setting using some data
+[00:51:52] so let's use this so next to the size
+[00:51:55] going to click this down arrow and click
+[00:51:59] assistant the assistant will figure out
+[00:52:01] how you can use the range of values in
+[00:52:04] certain data columns and apply them to
+[00:52:07] create this different size of symbols so
+[00:52:09] we now in large earthqu layer click on
+[00:52:11] simple marker next to size click on the
+[00:52:13] data defined override and click
+[00:52:15] assistant let me explain this dialogue
+[00:52:17] and you can try this out there are two
+[00:52:19] parts of this dialog input and output so
+[00:52:22] where should your values come from what
+[00:52:24] should be the size of circle
+[00:52:27] proportional to we'll say We'll look at
+[00:52:29] some data so we want to use this total
+[00:52:32] death column as our input that's where
+[00:52:35] the size should come from we can click
+[00:52:36] this button to autoload the values so it
+[00:52:39] says this column contains the value from
+[00:52:41] 4,000 all the way up to
+[00:52:44] 316,000 so that's a range of values and
+[00:52:48] we can say depending on this value you
+[00:52:50] can assign some size so right now it is
+[00:52:52] assigned the size 1 to 10 that means if
+[00:52:55] the deaths were 4 3 40 the symbol size
+[00:52:58] is 1 if the that were 316,000 the size
+[00:53:02] is 10 and you can already see the
+[00:53:04] different size of circles here we can
+[00:53:07] adjust this we can say I want to change
+[00:53:08] this from 5,000 to
+[00:53:13] 500,000 so this says 5,000 and Below
+[00:53:16] should be this size 500,000 above should
+[00:53:19] be this size values in between should be
+[00:53:23] created using the method that we specify
+[00:53:25] here so any any data point where the
+[00:53:30] value is 5,000 will be appearing in size
+[00:53:32] one any data point which is 5,000 being
+[00:53:36] size 10 in between we can apply some
+[00:53:39] scaling what method should we use you
+[00:53:42] might say size of the circle the area of
+[00:53:44] the circle should be proportional to the
+[00:53:47] the number of deths so if you want that
+[00:53:50] you can use this method surface where if
+[00:53:54] the one point had had a value of 100
+[00:53:57] another Point had value 200 the area of
+[00:54:00] those two circles would be double so if
+[00:54:03] you had a point with 100 deaths and area
+[00:54:06] a the one with 200 value will be twice
+[00:54:10] of a so twice the size of an area what
+[00:54:12] research has found is when you have a
+[00:54:15] map like this humans are terrible at
+[00:54:17] interpreting areas so when you show this
+[00:54:19] map to somebody and say tell me you know
+[00:54:23] if this circle was 100,000 how much is
+[00:54:26] this
+[00:54:27] and humans often will say oh this is
+[00:54:31] 150,000 where in reality is actually
+[00:54:33] 2,00 200,000 so humans are very bad at
+[00:54:36] interpreting scale in terms of area so
+[00:54:40] the default method that qgs uses is this
+[00:54:43] method called
+[00:54:45] Flanery Flanery is a method that was
+[00:54:49] invented by researcher named James
+[00:54:51] flener who did this research on human
+[00:54:53] perception of symbols and he found that
+[00:54:56] humans underestimate lot of the symbol
+[00:54:59] sizes so you adjusted the the the
+[00:55:01] proportion so that the sizes are more in
+[00:55:04] line with what humans perceive in a
+[00:55:05] course material we have linked to an
+[00:55:07] article which explains this method a bit
+[00:55:09] more and the the idea is on the left
+[00:55:13] hand side is your regular scaling if you
+[00:55:15] just use the area based scaling if you
+[00:55:18] use plany you have symbols appear little
+[00:55:21] larger than the actual scale and this is
+[00:55:25] in line with how humans
+[00:55:26] so that's a default method that qgs uses
+[00:55:29] to assign proportional circles if you
+[00:55:31] want to use absolute scaling use the
+[00:55:34] surface method which is proportional to
+[00:55:36] the area read this article and see if
+[00:55:39] this symbology is appropriate for the
+[00:55:40] map that you're creating there are
+[00:55:42] obviously critics to this method and
+[00:55:44] there are obviously supporters of this
+[00:55:46] method again you have a choice on which
+[00:55:47] one to use we'll stick with flry for
+[00:55:50] here which is a default the important
+[00:55:52] thing wise for me is whenever you use
+[00:55:54] this kind of symbology always give a
+[00:55:55] legend to people on the map so they can
+[00:55:58] interpret visually here we right now we
+[00:56:00] don't have a legend we're going to add
+[00:56:01] it shortly where we don't know what the
+[00:56:03] size is been give a way for people to
+[00:56:05] interpret it that's more important how
+[00:56:07] you scale your values is secondary you
+[00:56:09] can also play around with this and say
+[00:56:11] some values are small so I'm going to go
+[00:56:13] from minimum size three for 5,000 all
+[00:56:16] the way to 5,000 for size 10 so we done
+[00:56:19] our configuration click back to go back
+[00:56:21] to the previous dialog there's a next to
+[00:56:23] symbol size there's this Arrow go back
+[00:56:27] when you come back here you can see this
+[00:56:28] data defined override has turned yellow
+[00:56:30] that means for this particular field
+[00:56:32] there's an override that is in place so
+[00:56:35] the size is not five it's been actively
+[00:56:37] Changed by this data defined override
+[00:56:40] let's change some of the styling options
+[00:56:42] here we're going to change the fill
+[00:56:44] color to some shade of red so I can
+[00:56:47] change this to a red
+[00:56:49] color you notice that when we change
+[00:56:51] this to a red color all the stuff that
+[00:56:54] is behind this all the other earthquakes
+[00:56:56] that occurred in the same region they
+[00:56:58] are getting hidden we don't see where
+[00:57:00] they are so it'll be useful to not have
+[00:57:02] a solid color but a semi transparent
+[00:57:05] color so in your color wheel here you
+[00:57:07] can drag this value somewhere in the
+[00:57:10] middle this arej just the transparency
+[00:57:11] for the layer so as I come here you can
+[00:57:13] see my fill is become transparent so I
+[00:57:16] can see the points behind it this is a
+[00:57:18] really nice visually way to say here is
+[00:57:20] a circle but there's something behind it
+[00:57:22] so you can change the transparency a bit
+[00:57:24] so that you're not fully transparent
+[00:57:26] fully opaque there and we'll change the
+[00:57:28] stroke color from black to white so now
+[00:57:30] we have styled this 10 earthquake points
+[00:57:32] in a proportional Circle symbology using
+[00:57:34] the data defined override the size of
+[00:57:36] circle now represents the fatality at
+[00:57:38] each earthquake cost when we create a
+[00:57:40] print layout from this and have a map it
+[00:57:44] look like this but there's no way for
+[00:57:45] the user to know what does this
+[00:57:47] different sizes mean what are you
+[00:57:48] showing on the map so be important to
+[00:57:50] show a legend so let's show the legend
+[00:57:53] for our map here to add a L into this
+[00:57:57] going to click on the
+[00:57:58] marker option here so you already here
+[00:58:01] click on the
+[00:58:04] marker and here at the top at the bottom
+[00:58:07] we have the Advan
+[00:58:09] section and we have this option data
+[00:58:11] defin size Legend This is will create a
+[00:58:16] legend that will use the data defined
+[00:58:18] symbology that we have used here it's a
+[00:58:20] bit hard to find so if we were in simple
+[00:58:21] marker we did all the configuration go
+[00:58:23] up one level to the marker
+[00:58:26] and under the advanced section select
+[00:58:28] the data defined size Legend here we can
+[00:58:31] have a legend like this so it will give
+[00:58:33] us the size of different circles along
+[00:58:35] with the numbers or you can have this
+[00:58:37] collapse Legend This is a much nicer way
+[00:58:40] to represent this where you have the
+[00:58:41] circles which are kind of collapsed and
+[00:58:43] you have the different levels that are
+[00:58:45] displayed there so let's use a legend
+[00:58:47] and instead of it choosing the values
+[00:58:49] from 100,000 to 500,000 let's choose our
+[00:58:52] own range of values based on the
+[00:58:54] knowledge of our data set so I'm going
+[00:58:55] to simp select this box manual size
+[00:58:58] classes and we going to have three
+[00:58:59] circles 500 5,000 50,000 and 500,000 so
+[00:59:04] these are three ranges of values we want
+[00:59:05] to show that you know if the value was
+[00:59:07] 5,000 this is the size of circle 50,000
+[00:59:09] this is the size of circle and lastly
+[00:59:11] the 500,000 this would be C so I'm going
+[00:59:13] to click and add 5,000 plus another one
+[00:59:18] 50,000 and lastly
+[00:59:22] 500,000 and you can see I have this nice
+[00:59:25] Legend now which shows me that the
+[00:59:29] different sizes of the circles have this
+[00:59:32] value attached to them and you'll see
+[00:59:34] the legend change on our map here this
+[00:59:37] Legend will also be added to the final
+[00:59:39] map when we create a layout so that
+[00:59:41] people can know that when they're
+[00:59:42] looking at the size and say okay this
+[00:59:44] must be it's a very large this must be
+[00:59:46] close to 5,000 this is kind of a smaller
+[00:59:48] size this must be around 100,000 and so
+[00:59:51] on so it gives people way to interpret
+[00:59:53] the data on the map then go and save
+[00:59:55] your work you're done done with the part
+[00:59:56] two of symbology and we'll do a
+[00:59:59] challenge before we do the challenge if
+[01:00:00] you want to catch up to this point you
+[01:00:02] can open the earthquake checkpoint 2
+[01:00:06] project this will have all the work that
+[01:00:08] we've done so far of styling for the
+[01:00:11] challenge we want to explore a new kind
+[01:00:14] of symbology where we can apply some
+[01:00:17] effects to your symbols a very popular
+[01:00:19] effect of V applies do a drop shadow or
+[01:00:22] have a glowing effect to each other
+[01:00:24] symbol these are called live layer
+[01:00:26] effects and you can now use this in qgs
+[01:00:28] to apply a different kind of effects to
+[01:00:31] each of your symbol let's explore how to
+[01:00:32] do this in qgs yeah so for the challenge
+[01:00:35] we want to have some effects on the
+[01:00:39] marker that we have the circles are the
+[01:00:41] markers and we want to have some more
+[01:00:43] effects for that and you can just
+[01:00:45] explore this under aay rendering and
+[01:00:48] enable draw effects and you will see
+[01:00:51] that that the star button will be
+[01:00:53] enabled you can go there and try some
+[01:00:55] effect or your marker after that you can
+[01:00:58] take a screenshot and share it with me
+[01:01:00] so try to follow the instruction we have
+[01:01:02] the you know tools highlighted here one
+[01:01:04] thing to try is a drop shadow when you
+[01:01:06] have certain feature that you want to
+[01:01:08] highlight and you know and they want you
+[01:01:10] want to pop them pop it out of the map
+[01:01:12] gives this really nice effect where it
+[01:01:14] shows that this are the featur they want
+[01:01:16] to highlight you can add a drop shadow
+[01:01:18] to it so drop shadow works really well
+[01:01:20] but do explore the features each setting
+[01:01:22] also has each style also has multiple
+[01:01:24] settings see which one works best for
+[01:01:26] you we're going to continue we'll now
+[01:01:28] learn how to apply the labels to this
+[01:01:30] map and create a map that is ready for
+[01:01:33] publication we're going to start from
+[01:01:35] the last place if you want to catch up
+[01:01:36] to this point and continue with the
+[01:01:38] class please load the earthquakes
+[01:01:40] checkpoint 2 and go to Project open in
+[01:01:44] the solutions folder you have the
+[01:01:46] earthquake checkpoint to and we going to
+[01:01:48] continue the work from here
+[01:01:59] We Now work on the next section 1.3
+[01:02:01] where we'll learn how to apply the
+[01:02:03] labels and with the call out to show
+[01:02:05] more information about those 10 large
+[01:02:07] earthquakes before we start and you know
+[01:02:10] apply with our labels we are creating a
+[01:02:13] global map you need to figure out what's
+[01:02:15] the right projection to display this
+[01:02:17] data by default the data comes in the
+[01:02:19] CRS 4326 which is latitude longitude
+[01:02:23] this is a projection that is not suited
+[01:02:25] for for visualization it's a good format
+[01:02:28] good projection to store the data but
+[01:02:30] when you're visualizing the data it
+[01:02:32] loses it doesn't display any of the
+[01:02:34] factors correctly all the content is
+[01:02:36] appearing wrong size the distances are
+[01:02:38] incorrect and so on so this is not a
+[01:02:40] good map when you want to show the the
+[01:02:42] globe in for data on a globe here the
+[01:02:45] main problem is all the continents do
+[01:02:47] not appear in the correct sizes Africa
+[01:02:50] is you know is much larger than for
+[01:02:53] example us but doesn't appear so
+[01:02:55] everything is dist started so if you are
+[01:02:57] doing global maps you should choose an
+[01:02:59] equal area projection equal area
+[01:03:01] projection preserves area relative area
+[01:03:03] of the continents so that the ideally
+[01:03:06] would display something on a globe but
+[01:03:08] we cannot do this on a globe so that we
+[01:03:10] want to do it on a flat surface the
+[01:03:11] closest you could represent the actual
+[01:03:14] sizes is by using an equal repr
+[01:03:16] projection now till recently we didn't
+[01:03:18] have a good choice of global equal
+[01:03:20] projection that both preserve the areas
+[01:03:23] plus it looked good recently there's
+[01:03:24] been a development of of a new
+[01:03:26] projection called equal Earth you see
+[01:03:28] the map behind me that map is a global
+[01:03:31] map in an equal Earth projection this is
+[01:03:34] a modern projection that was recently
+[01:03:36] released you can learn more about this
+[01:03:39] projection on this website equal
+[01:03:40] earth.com this projection was kind of an
+[01:03:44] adaptation of the very popular Robinson
+[01:03:46] projection which was used by National
+[01:03:48] Geographic and it's a projection that is
+[01:03:51] an equal area projection that means the
+[01:03:53] relative sizes of different continents
+[01:03:55] are are correct so you can have a true
+[01:03:58] depiction of the sizes of the continents
+[01:04:01] plus it has got this look it is looks
+[01:04:04] fairly nice it has got this curved edges
+[01:04:06] which gives a feeling that this Earth is
+[01:04:08] actually fical map it's not a flat map
+[01:04:10] and it's a really nice map to be
+[01:04:12] projection to be used for global maps
+[01:04:14] NASA has adopted this as their official
+[01:04:17] projection if you see any map from NASA
+[01:04:19] you'll see that it will be in equal
+[01:04:21] projection also for you if you're
+[01:04:23] creating any sort of global map make
+[01:04:25] sure you use this map this is much
+[01:04:27] better than just sticking to the default
+[01:04:29] 4326 or even worse using a market
+[01:04:32] projection which heavily distorts areas
+[01:04:34] as you go away from the equator also you
+[01:04:36] can come here and download a nice map if
+[01:04:39] you want to have a nice wall map for you
+[01:04:41] they have a free map that you can
+[01:04:42] download as a high quality graphic and
+[01:04:44] print it that's what I did for the map
+[01:04:46] that you see behind me this projection
+[01:04:48] is available in qgs and many other
+[01:04:50] software as well so let's change our map
+[01:04:53] to show this data in an equal projection
+[01:04:56] so we can go to the project menu and
+[01:04:58] from the project menu we'll to go to the
+[01:05:01] CRS go to the properties so go to
+[01:05:04] project and properties we're going to
+[01:05:06] change the CRS of the project that means
+[01:05:09] every data that we add to the project or
+[01:05:11] has been added to the project will be
+[01:05:13] reprojected on the Fly for visualization
+[01:05:15] to that particular CRS you go to the
+[01:05:19] properties here we have different
+[01:05:21] sections we go to the CRS
+[01:05:24] section and from the C selector we'll go
+[01:05:27] and find the equal Earth projection
+[01:05:28] search for the code
+[01:05:32] 8857 different projections have
+[01:05:34] different code there are epsd code this
+[01:05:36] are the most popular way to assign some
+[01:05:39] numbers to a projection so you can
+[01:05:40] quickly find them 8857 is the epsg code
+[01:05:44] for equal
+[01:05:45] Earth there are different versions of
+[01:05:47] equal Earth where you have the central
+[01:05:49] Meridian at different places but we're
+[01:05:51] going to keep it at the grinage so that
+[01:05:53] is the Zero longitude is our center of
+[01:05:56] the map so go and find this projection
+[01:05:59] 8857 if you do not see it here it may be
+[01:06:02] collapsed here so you may have to expand
+[01:06:03] this projected equal Earth and then
+[01:06:05] you'll find this here so go and pick
+[01:06:07] this one as the CRS for a project as you
+[01:06:10] do this you'll see your curious canvas
+[01:06:12] update and all your layers are now
+[01:06:15] reprojected on the fly to this
+[01:06:17] projection they've not changed the cord
+[01:06:19] system the data layers just they loaded
+[01:06:22] and shown in this equal Earth projection
+[01:06:27] now you can see the continents in the
+[01:06:29] true sizes and you can see the
+[01:06:31] distribution of the earthquakes on the
+[01:06:33] global level after you take this class I
+[01:06:36] do not want to see any global maps from
+[01:06:38] you in 4326 or Market projection if you
+[01:06:42] don't have another option please choose
+[01:06:44] equal Earth that's a really great choice
+[01:06:46] for global maps and you'll always have a
+[01:06:49] map that looks good also displays the
+[01:06:51] correct information let's add some
+[01:06:52] labels going back to our course we want
+[01:06:55] to create create some labels on the map
+[01:06:57] that show some more information about
+[01:06:59] those 10 largest earthquakes we want to
+[01:07:01] display the name of the place where the
+[01:07:03] earthquake happened so it says China
+[01:07:04] sich One Province we also want to
+[01:07:06] display the actual count of fatalities
+[01:07:09] on the map so that we can have this we
+[01:07:11] want to have those labels placed so that
+[01:07:13] they don't interfere with the map so
+[01:07:15] we'll arrange them in a way that's
+[01:07:16] outside of our map area and we also have
+[01:07:19] this call out so you can kind of see
+[01:07:21] what which label is linked to which data
+[01:07:23] point so let's go and step by step learn
+[01:07:26] how to create this
+[01:07:29] labels labels are also part of the layer
+[01:07:32] styling panel so let's open the layer
+[01:07:33] styling panel here we've been doing
+[01:07:36] symbology using this paintbrush tab
+[01:07:38] switch to the second tab which says ABC
+[01:07:41] this is your label stab let's change it
+[01:07:42] to single
+[01:07:46] labels so we apply one label and the
+[01:07:48] label value comes from some
+[01:07:51] column we have different columns we can
+[01:07:53] use let's change it to location name
+[01:07:56] and now you'll see the labels next to
+[01:07:58] each of the point which says the
+[01:08:01] location name that is in your data table
+[01:08:03] which is now used to display the label
+[01:08:05] few problems with this one it's very
+[01:08:08] long text not very nice to look at you
+[01:08:11] also want to display some other
+[01:08:12] information so we don't have a field
+[01:08:14] that has all the information so we can
+[01:08:16] now learn how to use something called
+[01:08:19] expressions in qgs which are similar to
+[01:08:21] functions that you may have used in
+[01:08:23] Excel to create some new data based on
+[01:08:26] other values we can apply some functions
+[01:08:28] change the format of the data combine
+[01:08:30] with other column values and create a
+[01:08:33] text that we can use that as labels in
+[01:08:36] many places in qgs you'll see this
+[01:08:37] symbol this is your expression symbol
+[01:08:40] that means instead of using the location
+[01:08:44] the label from this field we can
+[01:08:46] construct a new value that can be used
+[01:08:49] for each of the field let's click on
+[01:08:51] this expression button this brings up
+[01:08:52] the Expression Builder we be using this
+[01:08:55] quite a bit so let me just give you a
+[01:08:57] brief overview of what this dialog looks
+[01:08:59] like here is where you write your
+[01:09:01] formula this is similar to your Excel
+[01:09:03] formula here we have all the different
+[01:09:06] functions that you can use so if I
+[01:09:08] expand this these are the different
+[01:09:09] functions that you can run on different
+[01:09:12] data set you also have access to the
+[01:09:14] fields all the field values that are
+[01:09:17] there for your attribute table in the
+[01:09:19] expression engine whenever you have any
+[01:09:22] text with the two double quotes the
+[01:09:25] double quotes means the value of this
+[01:09:27] should be replaced with the value from
+[01:09:29] the column named location name so double
+[01:09:32] quotes refer to
+[01:09:33] columns so if I want to say my name
+[01:09:36] should come I want to have a label with
+[01:09:37] the magnitude so if I click this from
+[01:09:40] the fields and values double click it'll
+[01:09:43] be added with double codes magnitude
+[01:09:45] that means whatever the value from the
+[01:09:47] magnitude column that'll be used here we
+[01:09:49] have the location name you can do a few
+[01:09:51] things one is you can run some functions
+[01:09:53] to change the text here
+[01:09:56] let's say we have this text in all
+[01:09:59] caps and we want to change it so if I
+[01:10:02] want to change the case to it so we have
+[01:10:05] functions say lower converts a string to
+[01:10:08] lowercase letters you can say I want
+[01:10:10] lowercase letters or we have a title
+[01:10:11] case this is more appropriate for a
+[01:10:13] label like this so this is like a
+[01:10:16] function so we have function open
+[01:10:18] parenthesis close parenthesis and the
+[01:10:20] value that we want to use so we can run
+[01:10:22] the function on this column and say I
+[01:10:23] want to change it to title case title
+[01:10:27] and then we have the value and you can
+[01:10:28] see the preview of the output at the
+[01:10:30] bottom you can see I have the text in a
+[01:10:33] kind title case appears at the bottom so
+[01:10:36] I was able to change the value
+[01:10:38] dynamically it didn't go and change in
+[01:10:39] the data table just taking the value and
+[01:10:42] constructing this new value based on the
+[01:10:45] the function that we done an example of
+[01:10:47] how to use the function we can also
+[01:10:48] combine different fields so I can say I
+[01:10:50] have want to display both location name
+[01:10:53] and the total depth I want to have two
+[01:10:55] two different values here so I have want
+[01:10:58] to have two different values I have the
+[01:11:00] total death which is the number of
+[01:11:02] fatalities and I have location I want to
+[01:11:04] construct and combine them together into
+[01:11:06] a single field to combine two values we
+[01:11:10] can use this
+[01:11:12] operator string concatenation at the
+[01:11:15] bottom you see this two pipes if I put
+[01:11:17] two pipes in the middle of this you can
+[01:11:19] see it has got the
+[01:11:21] location along with the second value the
+[01:11:24] number of that combine both of this into
+[01:11:26] a single value we can also add a static
+[01:11:28] text to it I say I want to add some text
+[01:11:32] to it so I can say combine this but also
+[01:11:36] add this text
+[01:11:38] that'ss so now this ISS location name
+[01:11:43] add this text called deaths anything in
+[01:11:46] single code is just the text as it is so
+[01:11:48] you can see now I have the location a
+[01:11:51] text called debts and then the value of
+[01:11:53] the Debs I can also see what the other
+[01:11:55] features look like I can preview other
+[01:11:57] features you can see now I have the
+[01:11:59] location space the value the text de and
+[01:12:04] then the actual value of the de from
+[01:12:05] here we can do a nice formatting I want
+[01:12:08] to construct this kind of text I want to
+[01:12:10] say whatever location name semicolon
+[01:12:13] that'ss and the actual value of that
+[01:12:15] this is the final expression that we
+[01:12:16] want to use this expression is given in
+[01:12:19] your course material
+[01:12:23] here so you can go in use this
+[01:12:26] expression and put it here I'm going to
+[01:12:28] also share it in the chat so you can
+[01:12:30] just copy that and paste it there if you
+[01:12:31] want
+[01:12:32] to I'll explain the reason for adding a
+[01:12:35] semicolon here but for now we just
+[01:12:37] constructing a label which has got both
+[01:12:39] the location name and the total that in
+[01:12:42] a single label and we'll see how that
+[01:12:44] helps us let's format it better first
+[01:12:46] thing I want to do is I want to not have
+[01:12:48] the label so long I want to make them
+[01:12:49] shorter break it down over multiple
+[01:12:52] lines to do this I'm going to use a the
+[01:12:55] labeling panel I have this second tab
+[01:12:59] called format so go and find this second
+[01:13:02] tab it says plus AB L then C this like a
+[01:13:05] formatting tab here we're going to make
+[01:13:07] a few changes at the end we have this
+[01:13:10] option wrap on character that means
+[01:13:12] whenever you encounter this character
+[01:13:14] break the line since we want our tables
+[01:13:16] to appear the name and in the new line
+[01:13:18] the de value so I'm going to use
+[01:13:20] semicolon here and you can see as I
+[01:13:23] enter semicolon as a wrapping character
+[01:13:25] my label gets broken down into multiple
+[01:13:28] lines the second line has the value in
+[01:13:31] the depth since we had constructed this
+[01:13:32] line which has called a semicolon so you
+[01:13:35] put a semicolon where you want to break
+[01:13:36] the label into multiple lines and here
+[01:13:37] we specify where you want to do this you
+[01:13:40] also have very long lines so we can also
+[01:13:43] break it down in and limit the size in
+[01:13:45] the next option wrap lines we say 20
+[01:13:51] characters so you can see now my labels
+[01:13:54] are
+[01:13:55] much more readable they are maximum 20
+[01:13:58] characters whenever it Encounters this
+[01:13:59] semicolon it breaks it down so now we
+[01:14:01] have the name location one or more lines
+[01:14:04] and then the next line which is got the
+[01:14:06] death count let's make the labels nicer
+[01:14:08] I'm going to switch back to the ABC
+[01:14:10] section this is the first tab in your
+[01:14:13] labeling
+[01:14:14] panel you can change the font whatever
+[01:14:17] font you want your
+[01:14:19] choice size you can adjust the size I'm
+[01:14:22] going to make them slightly smaller so
+[01:14:25] I'm going to use eight
+[01:14:27] points and looking at the final map that
+[01:14:29] we are aiming to
+[01:14:31] construct we want this labels to have a
+[01:14:33] black background and the text will be
+[01:14:35] white so to replicate this we want the
+[01:14:40] label color to be
+[01:14:42] white We'll add the background
+[01:14:46] shortly but right now we just change the
+[01:14:48] font size to be eight the color to be
+[01:14:51] white so the labels are now white and
+[01:14:54] change the font to whatever you want and
+[01:14:56] then we're going to go to this tab with
+[01:14:57] a shield the highway Shield the blue and
+[01:15:00] red color that allows us to add a
+[01:15:02] background so once we're done you can
+[01:15:04] switch to the background
+[01:15:08] Tab and add a background to it so this
+[01:15:11] is the fifth tab with a Blue Shield draw
+[01:15:15] background and the background can make
+[01:15:18] it black you can also add a little bit
+[01:15:19] of buffer so that there's more space
+[01:15:21] between the edges so we can increase the
+[01:15:23] buffer size maybe two pixels two pixels
+[01:15:25] you can see it has got added bit of
+[01:15:29] buffer to it bunch of options again feel
+[01:15:31] free to explore all the options qgs has
+[01:15:33] literally hundreds and thousands of
+[01:15:36] configuration options for labels and
+[01:15:37] styling just going to show you a few of
+[01:15:40] here we have the boxes which are all
+[01:15:43] complete rectangle we can make the edges
+[01:15:45] a little rounder there's a radius here
+[01:15:47] I'm going to
+[01:15:48] add 5 five as radius you can see my
+[01:15:51] boxes get this round edges so skes it
+[01:15:54] little bit nicer effect to this so after
+[01:15:56] that we after changing the text to White
+[01:15:58] we switch to the shield tab which is
+[01:16:00] your background tab click draw
+[01:16:02] background change the background to
+[01:16:04] Black add a buffer one or two points
+[01:16:07] buffer so it's a little larger and then
+[01:16:09] add a radius to it Five Points radius
+[01:16:12] finally we switch to this tab and enable
+[01:16:15] the call outs call outs are this lines
+[01:16:17] connecting the label to the point where
+[01:16:19] it's labeling it and you can see now we
+[01:16:21] have this label which is connected to
+[01:16:24] the center of the point point you
+[01:16:25] canjust where the line appears labeling
+[01:16:27] is a very hard problem in cartography
+[01:16:29] you have to decide where to place labels
+[01:16:31] if you have lots of features you to
+[01:16:33] decide which labels are more important
+[01:16:35] what to display on the map qgs has a
+[01:16:38] very powerful labeling engine which
+[01:16:40] decides where to place the labels
+[01:16:42] automatically so if I'm zoomed out it
+[01:16:43] says I don't have much space I will try
+[01:16:46] to best Orient the labels so they don't
+[01:16:48] you know conflict with each other as I
+[01:16:51] zoom in my labels will move and say I'll
+[01:16:53] put it at the right place even though
+[01:16:55] sometimes you may not have enough space
+[01:16:57] for all the labels so you just decide to
+[01:16:59] hide certain labels if you want there
+[01:17:00] are many other options here to say this
+[01:17:03] labels are more important this ones are
+[01:17:05] less important so on when you have just
+[01:17:07] a few labels it is useful to just Orient
+[01:17:10] them manually so let's not decide let
+[01:17:12] qgs decide I will place the labels
+[01:17:14] manually arrange them in exactly the way
+[01:17:17] I want you also if you have lots of
+[01:17:20] labels and you say my map almost looks
+[01:17:23] almost perfect except this one lab that
+[01:17:25] is at the wrong place you can also move
+[01:17:27] that aside so you can use both automatic
+[01:17:28] labeling in combination with manual
+[01:17:30] labeling here we want to create a map
+[01:17:33] that looks like this we just have 10
+[01:17:34] labels we can arrange them outside of
+[01:17:36] the map regions that doesn't conflict
+[01:17:38] with any of the data plus we can arrange
+[01:17:40] them so that it appears nicely so let's
+[01:17:43] learn how to manually move the labels
+[01:17:45] and put them in the correct Place let's
+[01:17:47] save the project first if you've been
+[01:17:48] working on the project so far it's a
+[01:17:50] good time to save your
+[01:17:52] work the next step is a bit fiddly
+[01:17:55] sometimes you'll do something and you'll
+[01:17:56] say my map got completely screwed up so
+[01:17:59] you can go back to the sav version map
+[01:18:01] if you need to let me show you the
+[01:18:02] process first then you can try this out
+[01:18:04] we're going to take this labels and
+[01:18:07] arrange them manually to do this we need
+[01:18:09] the labeling toolbar so I'm going to go
+[01:18:12] to view
+[01:18:14] toolbars and make sure my label toolbar
+[01:18:17] is open if you already have it enabled
+[01:18:19] that's great but this is what the
+[01:18:21] toolbar looks like so this is my
+[01:18:23] labeling toolbar it's called bunch of
+[01:18:24] options
+[01:18:25] we have this option here with the arrow
+[01:18:28] next to ABC move a label this allows us
+[01:18:30] to move the label manually and the
+[01:18:33] position let me use this again first let
+[01:18:36] me demonstrate then you can try this
+[01:18:42] out to click this button the way this
+[01:18:45] works is first you click select a label
+[01:18:47] that you want to move and then click the
+[01:18:49] place you want to send it to so first
+[01:18:51] time I click it it's going to give me a
+[01:18:53] popup saying that I want to save this
+[01:18:56] label positions along with the Qs
+[01:18:58] project and I want to make sure that I
+[01:19:00] save it with a unique ID that has all
+[01:19:03] the label positions separately so say
+[01:19:05] show me which field in your data has a
+[01:19:07] unique ID if your data is saved as a Geo
+[01:19:10] package FID is a unique ID it's an
+[01:19:13] internal ID that go package creates so
+[01:19:15] FID is always a good choice or any other
+[01:19:18] feed which has got unique values so this
+[01:19:20] will be used to save the label positions
+[01:19:22] along with your hes project so we'll
+[01:19:23] keep FID as the the default choice and
+[01:19:26] now we can say click on this Arrow icon
+[01:19:29] click on the label we want to move and
+[01:19:31] then place it where we want to do it so
+[01:19:33] now you can see I have moved the label
+[01:19:35] it has moved and connected the label
+[01:19:38] when you're doing this do it one by one
+[01:19:42] sometimes when you place something very
+[01:19:44] much away from the map qts will say it's
+[01:19:46] not visible and it's going to go away so
+[01:19:49] if I do something and you say my label
+[01:19:51] disappeared you can bring it back but if
+[01:19:54] I do something and many times if I put
+[01:19:56] it somewhere outside you can see by one
+[01:19:58] of the labels
+[01:19:59] disappeared if it's conflicting it will
+[01:20:02] move around so do it one by one you can
+[01:20:04] arrange them so that you know the lines
+[01:20:06] are not conflicting with each other if
+[01:20:08] you lose any of the the the labels and
+[01:20:11] say I have lost a label there's a button
+[01:20:14] here toggle display of unplaced labels
+[01:20:18] so if you lose a label you have moved it
+[01:20:20] outside the map or you done something to
+[01:20:22] do it you can toggle this and theb will
+[01:20:25] appear and you can go and place that
+[01:20:27] let's try this out let's try doing the
+[01:20:29] manual placement of the
+[01:20:31] labels enable the label toolbar choose
+[01:20:33] the move label icon the first time you
+[01:20:35] click on a feature you'll be asked to
+[01:20:37] choose a unique field choose FID and
+[01:20:40] then select the label show it where to
+[01:20:42] go it'll be useful if you zoomed out and
+[01:20:45] show the full map so that you know this
+[01:20:47] will be the final layout that you want
+[01:20:49] to
+[01:20:49] create if you zoom out further it says I
+[01:20:52] don't have space to put the labels where
+[01:20:54] you had so it'll hide certain labels but
+[01:20:56] you know you should always do this at
+[01:20:58] the level that you want your final map
+[01:21:00] to appear so that the placement of the
+[01:21:02] label is correct as I mentioned before
+[01:21:04] this is a bit fiddly first time you do
+[01:21:05] it you you may make mistakes but try
+[01:21:09] this out if you want to catch up to this
+[01:21:12] point you can load the checkpoint 3
+[01:21:14] project from your data package the
+[01:21:16] earthquake checkpoint 3 project will
+[01:21:17] have our labeling formatting applied and
+[01:21:20] you would have them bed correctly Let's
+[01:21:23] do an exercise to practice some of the
+[01:21:25] expressions and the functions to change
+[01:21:27] our labels slightly we now you can
+[01:21:29] explain the exercise so you see that in
+[01:21:31] this labels we have numbers and these
+[01:21:34] are just long numbers and we want to
+[01:21:36] format it in a way so that it is easier
+[01:21:39] to read and here you see that you can
+[01:21:42] format these numbers like this you can
+[01:21:44] put comma here and you will have to
+[01:21:46] modify the expression for the labels and
+[01:21:49] you will just use this function format
+[01:21:52] number wherever you are using the number
+[01:21:55] which is total depth use this function
+[01:21:57] around that total depth column and you
+[01:22:00] will see that after applying that
+[01:22:02] expression your format of this number
+[01:22:04] will change and you will see the updated
+[01:22:07] output so try this update your
+[01:22:09] expression for labels and use this
+[01:22:12] function there and you should see the
+[01:22:14] change in your label what we want to do
+[01:22:16] here is we have this location name we
+[01:22:18] want to apply the function on this
+[01:22:20] column so the format number you search
+[01:22:23] for the function here
+[01:22:25] it has got some options here you can see
+[01:22:27] the different arguments that this
+[01:22:29] function takes can give it a number and
+[01:22:33] it'll just change the number how many
+[01:22:35] places to format to the language the
+[01:22:37] formatting is specific to the different
+[01:22:38] language or the domain that you have so
+[01:22:41] you can specify the the local that you
+[01:22:45] have your qgs configured and whatever
+[01:22:47] system you use so for example in us they
+[01:22:49] use thousand separator in other places
+[01:22:51] they'll have B separator and so on so
+[01:22:54] you can configure this the only thing
+[01:22:56] that you need to give is the first
+[01:22:57] option so you just say format number of
+[01:23:00] this value and your label will change
+[01:23:03] and you'll see the formed output there
+[01:23:05] this is what we've done so far we have
+[01:23:07] learned how to load data visualize the
+[01:23:09] data add labels and we had this map
+[01:23:12] we'll now learn how to take the map that
+[01:23:14] we've created and create a layout from
+[01:23:16] it this is the final map that we want to
+[01:23:18] create we have created the basic
+[01:23:20] visualization with the labels but to
+[01:23:23] publish this map we need to add some
+[01:23:24] other elements to it we need to learn
+[01:23:26] how to add a title add a legend to it
+[01:23:29] now right now the legend is not on the
+[01:23:30] map we need to add it on the map we also
+[01:23:32] want to credit the data sources add some
+[01:23:35] logos Etc so how do we create a layout
+[01:23:37] from the map and get it ready for
+[01:23:40] publication so that's our next section
+[01:23:42] we're going to start working on the
+[01:23:44] section 1.4 where we'll create a print
+[01:23:46] layout from this if you have been saving
+[01:23:49] your work you can start from there or
+[01:23:51] you can start from the checkpoint 3
+[01:23:53] project which is everything that we've
+[01:23:54] done so far qgs comes with a very
+[01:23:56] powerful tool called print layout which
+[01:23:58] allows you to do different kinds of map
+[01:24:01] compositions you can have a single map
+[01:24:03] you can have multiple maps you can have
+[01:24:05] one map with an locator map and so on
+[01:24:08] all kinds of layouts are can be created
+[01:24:10] using this very powerful tool to create
+[01:24:12] a layout you can go to Project new print
+[01:24:20] layout so let's go to Project new print
+[01:24:23] layout
+[01:24:25] it's going to ask you for the name of
+[01:24:26] the layout your each qgs project can
+[01:24:28] have multiple layouts for example you
+[01:24:30] can have a map and you can say I want a
+[01:24:32] portrait layout I also want a landscape
+[01:24:35] layout or I want a layout where I zoom
+[01:24:37] in on a particular region I have another
+[01:24:39] layout where I'm showing a different
+[01:24:41] region if you just want a single layout
+[01:24:43] you can just leave the name empty it'll
+[01:24:45] be named layout one so well let just
+[01:24:48] leave it empty and click okay it's going
+[01:24:50] to open up a new window going to
+[01:24:52] maximize it this the Center of your
+[01:24:55] screen is a canvas where you have
+[01:24:57] essentially a paper and you have to
+[01:25:00] compose your map on top of this by
+[01:25:02] adding different elements to it first
+[01:25:04] let's decide what size of map that we
+[01:25:06] want to create once you have the print
+[01:25:08] layout open you can right click on the
+[01:25:10] map and select page properties this will
+[01:25:12] open up configuration for the page you
+[01:25:16] can choose the page size on orientation
+[01:25:19] right now our map is it'sit nicely in a
+[01:25:21] landscape layout so let's just keep it
+[01:25:23] A4 landscape but if you wish to change
+[01:25:25] it you can change it later on you can
+[01:25:27] also change the background color if you
+[01:25:29] want it to once you have the the layout
+[01:25:31] you can use the tools here to zoom in
+[01:25:33] and out or you can use your scroll wheel
+[01:25:35] to change it the way the layout tool
+[01:25:38] works is you are able to add and
+[01:25:40] configure different map elements if I
+[01:25:43] look at the add item you can see the
+[01:25:45] different elements that I'm able to add
+[01:25:46] I can add a map a 3D map pictures Legend
+[01:25:50] North arrow and so on you can add
+[01:25:52] multiple maps to it or the same map with
+[01:25:54] a different views let's go and select
+[01:25:57] this add map and you need to hold your
+[01:25:59] left Mouse button and draw a rectangle
+[01:26:02] let's draw a rectangle from the top left
+[01:26:04] corner up to some place leave some space
+[01:26:08] at the bottom for our bottom panel but
+[01:26:10] you can just draw a rectangle that
+[01:26:11] expans most of the page and as you do
+[01:26:13] this the map that we have in the main
+[01:26:16] qgs window will get rendered here I you
+[01:26:19] would first set the extent of the map to
+[01:26:21] the one you want from the main qjs
+[01:26:23] window and you can then do this but you
+[01:26:26] can this map view is independent of the
+[01:26:28] main view you can change it the way you
+[01:26:30] want you can also resize the layout
+[01:26:32] later if you want it to if I click on
+[01:26:34] this map and we want to change anything
+[01:26:37] about this we need to have certain
+[01:26:39] panels available here the one that we
+[01:26:42] want is the item properties if you do
+[01:26:43] not see it you can go to view panels and
+[01:26:46] item properties that'll bring up this
+[01:26:49] dialogue where you can select any item
+[01:26:51] from your layout and configure these
+[01:26:53] properties
+[01:26:57] so this is our map and we have some
+[01:27:01] properties one of the stuff that you may
+[01:27:03] want to do is you may want to adjust the
+[01:27:05] zoom level or move the map around
+[01:27:07] slightly there are some controls
+[01:27:09] available at the top of this map layout
+[01:27:12] you can see there is this button with a
+[01:27:14] paper and four arrows it says
+[01:27:16] interactively edit interactively edit
+[01:27:19] map extend I select this I'm able to
+[01:27:21] move the map around and adjust it extent
+[01:27:25] in the place that I have
+[01:27:30] chosen you can also adjust the scale
+[01:27:32] here and to make the map more zoomed in
+[01:27:35] or zoom out I'm just going to make it
+[01:27:39] slightly more zoomed in so again
+[01:27:43] increase the value if you want to be
+[01:27:44] zoomed out increase the value if you
+[01:27:46] want to zoomed in if you want to you
+[01:27:48] have larger scale it'll be more zoomed
+[01:27:50] out so you can adjust the the position
+[01:27:52] of this map within this frame that you
+[01:27:54] chosen using this button and move it
+[01:27:57] around you can adjust the scale if you
+[01:27:58] wanted to adjust the zoom level most of
+[01:28:00] the time though it's just easiest to
+[01:28:02] First adjust the zoom level here and
+[01:28:05] then use the map layout for if I
+[01:28:08] adjusted something here so for example I
+[01:28:10] adjusted something here and I say okay
+[01:28:11] now I want this view in my print layout
+[01:28:14] I can first adjust qgs and then click
+[01:28:16] this button set map extent to match the
+[01:28:19] main canvas extent and then this map
+[01:28:21] will change so instead of adjusting this
+[01:28:23] independent you can go to main qgs
+[01:28:25] adjust it and then use one of those
+[01:28:27] buttons to get the map extended from
+[01:28:30] here for now my map looks fine here so
+[01:28:32] I'm going to leave it the way it is
+[01:28:33] let's add some more map elements to it
+[01:28:36] we're going to first go and add a title
+[01:28:38] once you have a map let's go to add
+[01:28:41] items and there's an option to add a
+[01:28:46] label the concept is similar you select
+[01:28:48] the item draw a box where you want the
+[01:28:51] item to appear with your holding your
+[01:28:53] left Mouse button and the label will be
+[01:28:55] added there so I'm going to select this
+[01:28:56] and I want my label at the top so I'm
+[01:28:58] going to draw a box at the top where I
+[01:29:00] want my label to appear and you can see
+[01:29:02] right now it just has some placeholder
+[01:29:03] text I can change my text to more
+[01:29:06] informative so I'm going to name this
+[01:29:09] map title as 10 largest earthquakes so
+[01:29:13] I'm going to change my title to 10
+[01:29:15] largest
+[01:29:21] earthquakes again you will see there is
+[01:29:23] an exp button you can also take the
+[01:29:26] title from some element from your main
+[01:29:29] qjs or some variable or some expression
+[01:29:32] but our title is static so we can just
+[01:29:33] leave it like
+[01:29:35] this we can adjust the font and the
+[01:29:38] alignment to adjust the font under the
+[01:29:40] appearance tab you can click on this
+[01:29:42] button font open up all the font changes
+[01:29:46] you have bunch of options here what
+[01:29:48] style of font you want just going to
+[01:29:50] change
+[01:29:52] it and change the
+[01:29:55] size make it
+[01:30:00] 24 and you can change the alignment
+[01:30:02] there is a center and middle alignment
+[01:30:04] we've done two things we've added a map
+[01:30:06] here and we've added a label here so we
+[01:30:08] had come to add item label added title
+[01:30:12] 10 largest earthquakes 2 to 2020 and
+[01:30:15] adjusted the fonts and Alignment there
+[01:30:18] are hundreds of options here if you want
+[01:30:20] to configure and do something different
+[01:30:22] see what options are available you have
+[01:30:25] again you can rotate add a rotation add
+[01:30:27] a frame so you want to add a frame
+[01:30:29] around that you can do that so again
+[01:30:30] this has got so many options you can
+[01:30:33] design the layout and customize it to
+[01:30:34] your heart's content one very important
+[01:30:37] element we want to add here is the
+[01:30:38] legend we want to explain people who are
+[01:30:41] reading this map what do this different
+[01:30:43] Circle sizes mean and what are the other
+[01:30:45] things that we've added to the map so
+[01:30:47] let's add a legend you can go to add
+[01:30:49] item and add Legend we can draw a
+[01:30:52] rectangle where we want leg to appear
+[01:30:54] this is a nice place it's empty there's
+[01:30:56] not much going on here so we can place
+[01:30:58] our Legend here and as you finish
+[01:30:59] drawing the rectangle as you draw the
+[01:31:01] rectangle you'll see the legend that we
+[01:31:03] have in the main qes window will get
+[01:31:05] updated here so everything that we see
+[01:31:07] in the main qes window the same Legend
+[01:31:09] appears here this is okay but it's not
+[01:31:12] very pretty we have the layer names
+[01:31:14] which doesn't look very good and we
+[01:31:17] don't want certain items in our Legend
+[01:31:19] so we can customize the legend First
+[01:31:21] Step once you have the legend is I want
+[01:31:23] turn off this auto update in the legend
+[01:31:26] items if I turn off auto update that
+[01:31:27] means it will not copy stuff I have in
+[01:31:29] qgs I can add remove stuff to it I can
+[01:31:32] change the layer names and so on so
+[01:31:34] first add your Legend turn off auto
+[01:31:40] update now we have some layers and some
+[01:31:43] layer control here first I have this
+[01:31:45] base layer for the land mask it's pretty
+[01:31:48] obvious what is it so I don't want a
+[01:31:49] legend item representing that so I can
+[01:31:51] select that any 10 million l CER click
+[01:31:55] the minus button and remove it and it's
+[01:31:59] gone this controls will be only enabled
+[01:32:01] Once you turn off auto update otherwise
+[01:32:03] auto update means whatever I have in my
+[01:32:05] qgs layers panel the same Legend will be
+[01:32:08] copied here you can also rename the
+[01:32:09] layers you can see the the this false
+[01:32:12] layer is named J active false harmonize
+[01:32:15] not a very good name to appear in our
+[01:32:17] Legend so we can just select this and
+[01:32:20] next to this minus button we have this
+[01:32:22] button with a pencil it says edit
+[01:32:25] selected item
+[01:32:28] properties so I can select the gem
+[01:32:31] active Falls harmonized layer click this
+[01:32:34] button to edit the name and I can just
+[01:32:36] name it
+[01:32:40] fals you can see my now Legend item
+[01:32:42] updates it to say this is all the faults
+[01:32:45] this just to show that The Legend here
+[01:32:47] is fully customizable you can update the
+[01:32:49] layer names you can remove certain items
+[01:32:51] that you don't want on your map
+[01:32:55] similarly we can rename this layer
+[01:32:56] significant earthquakes
+[01:32:59] 202020 I'm going to rename it to be all
+[01:33:03] significant
+[01:33:06] breaks take this layer and once you
+[01:33:10] right click this item you can just set
+[01:33:12] it to
+[01:33:14] Hidden so I have this large earthquake
+[01:33:16] and just say hidden and you can see it
+[01:33:18] just hides that so I I already have the
+[01:33:21] nice Legend title total depths with the
+[01:33:23] circles so I can just right click this
+[01:33:25] large earthquake L and set it to hiden
+[01:33:26] one more thing we can do with the legend
+[01:33:28] is we can add a border around it if you
+[01:33:30] scroll down on the legend side there is
+[01:33:32] an option to add a frame so you can just
+[01:33:35] take the frame box and now you can see
+[01:33:38] there's a nice frame around it so if you
+[01:33:40] scroll down there is an option to turn
+[01:33:43] on the free you have an option to add
+[01:33:44] North Arrow if you want the kind of
+[01:33:47] traditional GIS thinking is that every
+[01:33:49] map must have a North Arrow a more
+[01:33:52] modern cartographic thinking is
+[01:33:54] all maps or most maps are North up so if
+[01:33:57] your map is North up which is the
+[01:33:59] standard you do not really need a North
+[01:34:01] Arrow if you're creating a non-standard
+[01:34:03] map where maybe the north is not exactly
+[01:34:05] up maybe it's you know off by 30° or
+[01:34:08] you're creating a South up map that's
+[01:34:10] where you need to put a North Arrow
+[01:34:11] saying that this is where North is so if
+[01:34:13] you just have a regular map the more
+[01:34:15] modern thinking is you don't really need
+[01:34:17] a North Arrow so you can skip that if
+[01:34:19] you wish to add North arrow in your map
+[01:34:20] you can do that scale bar again scale
+[01:34:22] bar at this global map you can add it in
+[01:34:25] our case we our map is more of an
+[01:34:28] infographic people not going to use this
+[01:34:30] to measure distances so I don't think we
+[01:34:32] need a scale bar but if you wanted a
+[01:34:34] scale bar you can go and add that we
+[01:34:36] have an assignment where you can explore
+[01:34:38] how to add different elements like a
+[01:34:40] North arrow and a scale bar to a map so
+[01:34:42] we can practice that in this map we're
+[01:34:44] not going to go and add those two
+[01:34:45] elements what I want to show however is
+[01:34:48] how to add certain images and logos to
+[01:34:49] your map so let's go and add our next
+[01:34:52] item which is a pi so go to add item and
+[01:34:55] add picture I'm going to draw a
+[01:34:58] rectangle at the bottom right corner
+[01:35:00] where I want to add some logos once you
+[01:35:03] create this you have an option to add
+[01:35:06] some logo you can there are some
+[01:35:08] built-in icons that come in if you want
+[01:35:10] to add those one of the stuff that I
+[01:35:12] like to do is if I create a map using
+[01:35:14] qgs I want to tell people that I've used
+[01:35:16] qgs if you also want to share that you
+[01:35:19] have used qgs it qgs comes with a bunch
+[01:35:22] of logos here that you can use so if I
+[01:35:25] see once I draw the rectangle for add
+[01:35:27] images you can see there bunch of logos
+[01:35:29] one says made with qgs so if you want to
+[01:35:32] add this made with qgs badge on your map
+[01:35:35] you can go and add that so we added go
+[01:35:37] to add item add picture under the SVG
+[01:35:40] browser there's a folder for Logos can
+[01:35:43] add a bunch of Qs logos here you can add
+[01:35:46] that
+[01:35:48] here and you can also change the
+[01:35:50] alignment
+[01:35:54] so the logo appear is nicely here you
+[01:35:56] can also add your own custom images so
+[01:35:58] let's go to add another picture add one
+[01:36:03] more rectangle here here I want to add
+[01:36:07] logo of my company maybe you want to add
+[01:36:08] your University logo your organization
+[01:36:10] logo here so you can click raster image
+[01:36:13] here at the top and then browse to a
+[01:36:17] file on your computer so I'm going to
+[01:36:19] browse in your data package I have a
+[01:36:21] logo.png which is the the logo of my
+[01:36:24] company so I want to add it here if you
+[01:36:26] have your own organization logo feel
+[01:36:28] free to add it here if you don't have
+[01:36:30] any handy logo you can feel free to add
+[01:36:33] this logo as well you're almost done we
+[01:36:34] can add some information about the the
+[01:36:38] map itself and some data sources one
+[01:36:41] good practice is always to credit your
+[01:36:43] data sources where you got the data from
+[01:36:45] many of the data sets also come with the
+[01:36:47] requirement that when you use the data
+[01:36:48] you have to credit it so you create a
+[01:36:50] map using some data set the license may
+[01:36:52] say you have to credit the data where
+[01:36:54] you C it from so we can add bunch of
+[01:36:57] those elements as well I'm not going to
+[01:36:58] spend too much time I'm just going to
+[01:36:59] show you how to add some label so let's
+[01:37:02] say I want to add a label here we can
+[01:37:04] just go and say add a label here where
+[01:37:07] we can
+[01:37:08] say say introduction to qgs
+[01:37:13] course can add it here we can also add
+[01:37:17] another
+[01:37:20] label and we can add our data source
+[01:37:24] here and you can go and credit the data
+[01:37:27] sources that we had so we use natural
+[01:37:29] Earth we use gems
+[01:37:33] false
+[01:37:36] database and then use the ncii
+[01:37:41] earthquake again this is just to show
+[01:37:43] you that you can add something like this
+[01:37:45] you the actual citation is given in your
+[01:37:47] final map you can follow that once you
+[01:37:50] have this be nice to just you know add a
+[01:37:53] nice footer section where all of the
+[01:37:55] stuff is there you can also add
+[01:37:57] different shapes to it so if you want to
+[01:37:59] have a nice container items where you
+[01:38:01] can place all this items you can go to
+[01:38:03] add item add shape and add
+[01:38:08] rectangle so I can add a rectangle and
+[01:38:12] draw it around the different
+[01:38:15] elements and can just make it a
+[01:38:18] transparent fill with some solid stroke
+[01:38:21] style so this is a rectangle that I've
+[01:38:24] added I can also copy paste those so I
+[01:38:26] can copy it and put it around different
+[01:38:29] elements here this is a way to create
+[01:38:33] some nice frame and border around
+[01:38:36] different elements some of them have an
+[01:38:38] option to create a frame by itself but
+[01:38:40] it might be just easier to have a
+[01:38:41] unified frame once you create a style
+[01:38:43] that you like can just add those as
+[01:38:45] shapes and of course you can snap and
+[01:38:48] create those easily here you can spend
+[01:38:50] as much time as you like configuring
+[01:38:51] this but this looks like a good basic
+[01:38:54] layout that we have created and once
+[01:38:56] you're happy with this we can now go and
+[01:38:58] Export
+[01:38:59] that once your layout is done you can
+[01:39:02] also save it so you can say I'm going to
+[01:39:04] save this once I save it this layout is
+[01:39:06] now saved within my project that means
+[01:39:09] if I close this and I want to go back to
+[01:39:12] the layout I can say go to my project
+[01:39:14] menu layouts and now I have a layout
+[01:39:17] that I saved previously so I can open
+[01:39:18] the layout again and it'll be created
+[01:39:21] exactly the way I've created so you can
+[01:39:22] have your layout saved within a project
+[01:39:24] whoever gets a project also gets a map
+[01:39:27] along with the layout that you've
+[01:39:28] created I want to show you the final
+[01:39:30] layout for this section we going to load
+[01:39:32] the last checkpoint
+[01:39:35] project the earthquake checkpoints four
+[01:39:38] project this comes with the layout that
+[01:39:40] we have created for the final map so I'm
+[01:39:42] going to open project layouts and layout
+[01:39:45] one and this has the the layout that we
+[01:39:48] have configured again we learned how to
+[01:39:51] add IND individual items and configure
+[01:39:53] it has got the data citations and Frames
+[01:39:56] done in a little nicer way so this is
+[01:39:58] the the print layout we' have created
+[01:39:59] and you said this is great I want to
+[01:40:00] share it with somebody you have three
+[01:40:02] options for sharing if you go to layout
+[01:40:04] you have an option to export this as an
+[01:40:06] image so this will export it as a PNG
+[01:40:08] image or jpeg image this is great if you
+[01:40:10] want to put it in a report a paper or in
+[01:40:13] a presentation or maybe post about it on
+[01:40:15] social media the second option is SVG
+[01:40:18] SVG export is cre if you want to take
+[01:40:21] the map you created and take it to into
+[01:40:23] a graphic software like Adobe
+[01:40:25] Illustrator or inkscape and finish off
+[01:40:27] the map many times most cartographers
+[01:40:30] use qgs as the starting point so you'll
+[01:40:32] use a GIS environment as a starting
+[01:40:34] point to get all your layers get all
+[01:40:35] your labels and then take the output of
+[01:40:38] this into an illustrator software like
+[01:40:40] arobi illustrator or inscape and then do
+[01:40:43] the final map processing there so if you
+[01:40:46] want to do that you can do this many qgs
+[01:40:47] users also use the open source program
+[01:40:49] called inkscape to design their maps you
+[01:40:52] can use that if you're working with a
+[01:40:53] graphics designer and say I've created
+[01:40:55] this map say okay send me a SVG file and
+[01:40:58] I'll finish it up this is what how you
+[01:41:00] can export the SVG so you can export it
+[01:41:03] as SVG and then they'll have all the
+[01:41:06] actual shapes as vectors that can be
+[01:41:08] edited or style differently in a
+[01:41:10] different
+[01:41:11] software the third option is a PDF PDF
+[01:41:13] is a great option where it's much more
+[01:41:15] portable you can share the file they
+[01:41:17] will have the the map that is created
+[01:41:20] PDF also preserves the data as vectors
+[01:41:23] so many Graphics designers will also use
+[01:41:25] PDF to extract the data they need for
+[01:41:27] their work let's first try exporting
+[01:41:30] this as an
+[01:41:32] image so I select export as an image I
+[01:41:36] select the the name I'm just going to
+[01:41:38] keep it as layout one and click save we
+[01:41:41] have some options what resolution you
+[01:41:43] want to export width Etc and I'm going
+[01:41:46] to click
+[01:41:49] save so it now will take this and render
+[01:41:53] this out to a PNG file let's take a look
+[01:41:55] at the exported results we have this we
+[01:41:57] have this layout. one.png and you have
+[01:41:59] this image that we created and now I can
+[01:42:02] send this image file and show people the
+[01:42:04] map I've
+[01:42:07] created another option that you may want
+[01:42:09] to try out is export as
+[01:42:14] PDF if I'm saving it as a PDF I have
+[01:42:17] some options the one option I want to
+[01:42:20] share with you is this option called
+[01:42:22] create geospacial PDF a go PDF is an
+[01:42:25] extension of the commonly Ed PDF format
+[01:42:28] where it preserves all the geospace
+[01:42:30] information and this is actually a
+[01:42:31] vector format that means if you save it
+[01:42:34] the PDF file will have the coordinates
+[01:42:36] and the data layers saved as
+[01:42:38] vectors also save it and drag and drop
+[01:42:41] it into qgs and it'll just load all the
+[01:42:44] data layers so if somebody says I cannot
+[01:42:46] share my data I want to create a PDF at
+[01:42:49] least encourage them to create a
+[01:42:51] geospatial PDF which will work in any
+[01:42:53] PDF software people can view it but if
+[01:42:55] you have software that understands your
+[01:42:57] PDF like qgs you can actually drag and
+[01:43:00] drop your PDF file inside of qgs and
+[01:43:03] it'll have all the data lay by
+[01:43:05] itself let's explore how to export our
+[01:43:08] final layout as PDF that's our exercise
+[01:43:11] wna you can explain the next exercise so
+[01:43:13] for your
+[01:43:16] layout you can have export your map in
+[01:43:20] the PDF format and while doing this
+[01:43:23] this you will see that you have this
+[01:43:26] default checkbox checked which says
+[01:43:29] simplify geometry to reduce the output
+[01:43:31] file size this is useful to reduce the
+[01:43:34] file size but it sometimes create
+[01:43:36] unexpected effects in your final output
+[01:43:39] so just export your output like the map
+[01:43:42] in the PDF format and uncheck this
+[01:43:44] before exporting it to see the clear map
+[01:43:48] and try this exercise and try checking
+[01:43:51] the Box create your special PDFs as well
+[01:43:53] most modern version of qgs comes with
+[01:43:55] the gopdf support so you'll also see
+[01:43:57] that once you create the PDF it's
+[01:43:59] interoperable any software like adob
+[01:44:01] acrobate we'll be able to see it but you
+[01:44:03] can actually go go back and you know use
+[01:44:05] that PDF file to have access to the
+[01:44:07] underlying data layers as well so this
+[01:44:09] is something that I always encourage
+[01:44:11] people who say we want to share data in
+[01:44:14] a portable format do spal PDF is a good
+[01:44:16] format PDF is simply just an image this
+[01:44:19] will have get people access to the raw
+[01:44:20] data lers as well you're done with this
+[01:44:23] section we're going to move on to the
+[01:44:25] next part of our course on data
+[01:44:28] processing and data

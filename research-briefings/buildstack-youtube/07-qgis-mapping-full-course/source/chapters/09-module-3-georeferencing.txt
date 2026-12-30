@@ -1,0 +1,828 @@
+# Module 3: Georeferencing  [02:31:25 - 03:03:00]
+[02:31:27] file we're going to learn GE referencing
+[02:31:30] and digitizing this is also going to
+[02:31:32] show you how powerful maps are and how
+[02:31:34] you can use them to detect changes to
+[02:31:37] identify and you know do some really
+[02:31:39] interesting analysis let me give you a
+[02:31:41] bit of background on why we need to do
+[02:31:42] geo referencing GE referencing is a
+[02:31:44] process of assigning coordinates to
+[02:31:46] images and even Vector data so so we
+[02:31:50] have an image and we want to place it on
+[02:31:52] Earth on the surface of the Earth so we
+[02:31:54] can locate every pixel of the image
+[02:31:56] typically the way you do this is you
+[02:31:58] have certain points where you know the
+[02:32:00] coordinates of so you have an image
+[02:32:02] let's say you took a photo from
+[02:32:04] satellite or you took a aial imagery and
+[02:32:06] you want to locate it where it is on
+[02:32:08] Earth you have a few points which are
+[02:32:10] called tie points where you say I know
+[02:32:12] the coordinates of certain points and by
+[02:32:15] knowing the coordinates of a few points
+[02:32:16] on that image you can place it on the
+[02:32:19] the correct location and that's a
+[02:32:21] process called Geor referencing there
+[02:32:23] are some automated processes there are
+[02:32:25] some semi-automated processes there also
+[02:32:27] manual processes that you know we have
+[02:32:28] available in qgs where you manually
+[02:32:31] identify those die points and say I know
+[02:32:33] that this is the same point in both of
+[02:32:35] those Maps where one is an unreferenced
+[02:32:38] map or an image another is a reference
+[02:32:40] map and you can show a pair of few of
+[02:32:43] those points you can tie them around to
+[02:32:44] see how this can be useful we'll take a
+[02:32:47] problem where we'll take the map for
+[02:32:50] city of Bangalore so let me just set up
+[02:32:52] the problem this is the city of
+[02:32:53] Bangalore in India it's a fast growing
+[02:32:56] Metropolis this city used to be called
+[02:32:58] the city of lakes where there were
+[02:33:00] literally hundreds of lakes around the
+[02:33:02] city and as the adorations happened over
+[02:33:05] the years most of the Lakes have been
+[02:33:07] lost and many activists many nonprofits
+[02:33:10] many people who are trying to stop the
+[02:33:12] effects of urbanization and climate
+[02:33:14] change are now trying to preserve those
+[02:33:16] Lakes one of the things they want to
+[02:33:18] understand is how
+[02:33:20] the Lakes which lakes have been lost
+[02:33:21] what happened to all those Lakes if you
+[02:33:23] see the current map this is the open
+[02:33:25] street map you see there are a few water
+[02:33:26] bodies in the city but many of the city
+[02:33:29] areas were built on Lake beds but we
+[02:33:32] don't know where those are we have to go
+[02:33:33] back in time so one option we can do we
+[02:33:36] can find a historic map here's a page I
+[02:33:40] found on Wikipedia which had a lot of
+[02:33:42] historic maps that people had scanned
+[02:33:44] and uploaded so there are old maps of
+[02:33:46] Bangalore and you know these are maps
+[02:33:49] that are what paper maps and then people
+[02:33:51] at data Scan they are not GIS maps but
+[02:33:53] you have an image that looks like this
+[02:33:56] that showed the city how it existed
+[02:33:58] maybe 100 years ago and you can see this
+[02:34:00] is image shows there are so many
+[02:34:02] different lakes that were there so we
+[02:34:04] can pick one of those Maps let's say
+[02:34:07] this is a map of 1924 exactly 100 years
+[02:34:10] ago and this is a map that shows all the
+[02:34:13] different water bodies that existed in
+[02:34:15] the city and we want to now overlay this
+[02:34:17] map on the current map to identify which
+[02:34:20] laks have been lost so that's the
+[02:34:22] exercise that we're going to do we're
+[02:34:23] going to first figure out how to Geor
+[02:34:25] reference this map so it overlays
+[02:34:27] exactly on the map the current map and
+[02:34:29] then we're going to go digitize each of
+[02:34:32] those water polygons compare it with the
+[02:34:35] current base map and create a map of all
+[02:34:37] the water bodies that have been lost it
+[02:34:39] really helps you understand the the
+[02:34:41] history of the place and identify what
+[02:34:43] happened in the course of the 100 years
+[02:34:46] after the class after you do learn how
+[02:34:49] to do this I encourage you to find a map
+[02:34:51] of your own City an old map and try to
+[02:34:53] replicate the process you'll understand
+[02:34:55] how qgs works and also you'll get to
+[02:34:57] know how the place changed over multiple
+[02:34:59] years so let's go and get started this
+[02:35:02] is a plain jpeg image there's no GE
+[02:35:04] referencing information the first step I
+[02:35:06] want to now overlay this on the current
+[02:35:09] map of Bangalore let's get started with
+[02:35:11] our section three we want to get the
+[02:35:14] current map of mangor we want to get the
+[02:35:16] currently GE reference map the best map
+[02:35:20] that exists which is free and open is
+[02:35:22] the open street map so let's get the
+[02:35:23] current open street map map in loaded
+[02:35:25] into
+[02:35:26] qgs we're going to switch to qgs I'm
+[02:35:29] starting our exercise on GE referencing
+[02:35:33] first thing we want to do you want to
+[02:35:34] get some base map we're going to use a
+[02:35:35] plugin called quick map Services we've
+[02:35:37] already installed this plugin when the
+[02:35:39] course started if you haven't done so
+[02:35:40] you can go and install it right now we
+[02:35:42] need to go to
+[02:35:44] plugins manage install plugins and we
+[02:35:48] need to search for a plug-in called
+[02:35:50] quick map Services if you haven't
+[02:35:52] installed it I'm going to give some time
+[02:35:54] for you to go and install this most of
+[02:35:57] you should have it already installed so
+[02:35:58] we're going to use this plugin to load
+[02:36:00] some Bas
+[02:36:01] map single word quick map Services once
+[02:36:05] you install the plug-in the quickmap
+[02:36:06] services plugin adds a menu item to your
+[02:36:09] qgs under the web menu so you should all
+[02:36:11] have a web
+[02:36:12] menu and when you go to Quick map
+[02:36:15] Services you'll see a different base
+[02:36:17] maps that you can load to qgs the very
+[02:36:20] first time you install it and use it you
+[02:36:22] will see a very short list you may not
+[02:36:24] see all the base maps that are available
+[02:36:27] so the very first time you use it you'll
+[02:36:29] need to go and configure and add some
+[02:36:31] additional base map so let's do that
+[02:36:32] first let's go to web quick map Services
+[02:36:36] settings so click on this settings
+[02:36:38] button this would be under web quick map
+[02:36:40] Services settings this will bring up the
+[02:36:44] quick map Services settings the are
+[02:36:45] multiple tabs let's switch to the last
+[02:36:48] tab which says more Services the plug-in
+[02:36:51] does shift with many base Maps which you
+[02:36:53] may want to load to qgs but there's a
+[02:36:56] warning that says you need to be aware
+[02:36:59] of the terms of service of different
+[02:37:01] base map and abide by those the plug-in
+[02:37:03] Distributors are not liable for that so
+[02:37:05] if you agree with that you can click
+[02:37:07] this button called get contributed
+[02:37:11] back the the plugins ships with the base
+[02:37:14] Maps which are completely free and open
+[02:37:16] such as the ones based on open street
+[02:37:17] map there are other base Maps which are
+[02:37:19] Ship by companies like Google Microsoft
+[02:37:21] e they may have different terms of
+[02:37:23] services and restrictions on what you
+[02:37:25] can do with those so that's why this
+[02:37:27] warning that you need to bre those terum
+[02:37:29] of services and use them in accordance
+[02:37:31] with those click this button get
+[02:37:33] contributed pack and once you do this
+[02:37:36] you'll have a lot more services in your
+[02:37:39] open street map quick map Services
+[02:37:41] folder let's go to the web menu again
+[02:37:44] quick map Services you should now have
+[02:37:45] all the different Bas Maps the one that
+[02:37:47] you can use with no restrictions on
+[02:37:50] licenses and can do essentially
+[02:37:52] everything that you want to do in a GIS
+[02:37:53] environment is the osm based Maps so
+[02:37:56] this is the one that I always use when
+[02:37:58] I'm working in a project I need a map as
+[02:38:01] my base map I need to digitize on top of
+[02:38:04] it I need to use that as a reference
+[02:38:05] these are good base maps to start with
+[02:38:08] so let's go and get the osm standard
+[02:38:10] base map osm is the open street map and
+[02:38:13] these are the web map tiles based on the
+[02:38:16] open street map data this is the open
+[02:38:17] street map rendering of the the basem
+[02:38:20] map data that they have it's a fairly
+[02:38:21] detailed really nice basem map later in
+[02:38:24] the course we'll learn how to extract
+[02:38:26] the data as Vector layers and do
+[02:38:28] analysis with this all of this data is
+[02:38:30] also available for analysis right now
+[02:38:32] this base map is just image layer that
+[02:38:34] is added as a reference but these have
+[02:38:36] real coordinates that means you can now
+[02:38:38] extract the coordinates and reference
+[02:38:41] information from this and use them to
+[02:38:43] Geor reference any map that we want to
+[02:38:45] use it for qgs has a built-in Duo holder
+[02:38:47] that means if I want to hold go to a
+[02:38:49] place and I don't want to zoom and find
+[02:38:52] the place I can use the search bar at
+[02:38:54] the bottom left so go to the bottom left
+[02:38:56] of your qgs where it says type to
+[02:39:00] locate here you can type you can search
+[02:39:02] for variety of things if you want to
+[02:39:03] search for a place the the key for this
+[02:39:07] is this greater than symbol so if you
+[02:39:09] type greater than and then space and
+[02:39:12] then type a city name so let's say I'm
+[02:39:13] going to search for New York City so if
+[02:39:15] I say greater than space NYC it's going
+[02:39:18] to search for NYC and once I search and
+[02:39:22] click for it I go and find the place so
+[02:39:25] this is way a place search that is built
+[02:39:27] into qgs you can try this out and search
+[02:39:30] for your own city name in the search bar
+[02:39:32] you need to go and search created then
+[02:39:37] space and then the city name so let's
+[02:39:40] say I want to go to Bangalore I can
+[02:39:41] search for Bangalore and it's going to
+[02:39:43] pull up all the results you can double
+[02:39:45] click on it and I'll zoom in the city of
+[02:39:47] bang quite handy if you are working on a
+[02:39:50] map service if you're working a project
+[02:39:52] and you want to zoom between different
+[02:39:53] places you don't need to manually do it
+[02:39:55] if you want to catch up to this point it
+[02:39:57] should be the GE referencing checkpoint
+[02:39:59] one project in your Solutions folder so
+[02:40:02] in your Solutions folder if you load the
+[02:40:04] the GE referencing checkpoint one you
+[02:40:07] should be at the same place so this has
+[02:40:09] the the base map and we are now centered
+[02:40:12] around the city of Bangalore in India
+[02:40:14] where we are doing the G refen let's do
+[02:40:16] a quick exercise and see how we can load
+[02:40:18] different kind of basement Maps B now
+[02:40:20] you can explain the exercise so you can
+[02:40:22] try this one uh you can just try another
+[02:40:24] base map which is that matter Bas map by
+[02:40:28] CB so this one is one of my favorite
+[02:40:30] base maps to use it's a dark theme map
+[02:40:33] and it's also a minimal map so if you
+[02:40:34] want to have a base map which just shows
+[02:40:36] minimal labels and if you want a base
+[02:40:39] map which is minimal and has a dark
+[02:40:41] theme which serves as a nice reference
+[02:40:43] for your data you can use some of those
+[02:40:45] Maps so CB has a couple of good maps you
+[02:40:47] can also check out other base Maps many
+[02:40:49] people like to use the Google Maps as
+[02:40:51] the base Maps it's a good reference map
+[02:40:53] for locating things also there are many
+[02:40:55] base maps by ezri and other providers so
+[02:40:58] check out different base Maps load your
+[02:41:01] favorite base map from the quick map
+[02:41:02] Services zoom into your city and see how
+[02:41:05] it looks let's start GE referencing our
+[02:41:07] map now we have loed a base map this
+[02:41:10] base map is Geo reference so that means
+[02:41:12] we have the coordinates as I zoom and
+[02:41:14] pan around the map you can see as I'm
+[02:41:16] hovering I can see the coordinates the
+[02:41:19] CS of this base map is epsg 3857 this is
+[02:41:23] the the web marketer projection almost
+[02:41:25] all the base maps are come in this
+[02:41:27] particular CRS since they are on the web
+[02:41:30] and all the web maps are in this
+[02:41:31] particular projection so the w84 pseudo
+[02:41:34] markor EP 3857 is the CRS of those
+[02:41:37] coordinates so what we want to do is we
+[02:41:40] want to Overlay our unreferenced scanned
+[02:41:43] map image on top of this so we can
+[02:41:45] compare them and say how the city was
+[02:41:47] 100 years ago are in your data package
+[02:41:50] we have this PNG file Bangalore 1924 PNG
+[02:41:54] I will just open and show you so this is
+[02:41:56] our PNG file and we want to now overlay
+[02:41:59] this on top of our BAS map the way we do
+[02:42:02] this will say the image and the map they
+[02:42:05] have some common elements I can even
+[02:42:08] though 100 years have passed there are
+[02:42:09] certain Elements which remain the same
+[02:42:11] for example you can see this Lake you
+[02:42:13] can see the shape of the lake is quite
+[02:42:14] easily identifiable so I can say oh the
+[02:42:17] corner of this Lake I know the
+[02:42:19] coordinates of that because it's I can
+[02:42:20] see it from the open street map base map
+[02:42:23] and I'll assign that coordinate to this
+[02:42:25] point in the image and if I assign a few
+[02:42:28] of those then there are transformation
+[02:42:30] algorithms that qgs applies and then
+[02:42:33] sits make sure this image is rotated
+[02:42:36] skewed and fit on top of that so we
+[02:42:39] don't need to find coordinates of every
+[02:42:41] pixel we just need to find coordinates
+[02:42:43] of a few pixels let's see how we can do
+[02:42:45] this this is our section 3.2 from a
+[02:42:48] course material on using the GE
+[02:42:49] referencer we're going to use a tool
+[02:42:51] called GE referencer go and open the
+[02:42:53] tool from the layer menu layer GE
+[02:42:57] referencer in the older versions of qgs
+[02:42:59] this duen only supported images so you
+[02:43:02] can only assign coded information to
+[02:43:05] images in the current version it
+[02:43:07] supports both vector and raster that
+[02:43:10] means if you have some autocade files or
+[02:43:12] unreferenced vector data and you want to
+[02:43:15] assign projection to that you can also
+[02:43:17] use this so you can do reference both
+[02:43:18] vector VOR and raster data using this ge
+[02:43:21] referen the process Remains the Same
+[02:43:22] you're going to learn how to GE
+[02:43:24] reference our image using that but if
+[02:43:26] you have some unreferenced Vector data
+[02:43:28] typically those come in as like dxf
+[02:43:30] files or DWG files you can open this and
+[02:43:33] then use the same tool to assign
+[02:43:35] coordinates to that let's open the GE
+[02:43:37] referencer this is the the GE referencer
+[02:43:40] window we have a canvas here and we have
+[02:43:42] a table where you'll see points if you
+[02:43:45] do not see the table you can go to view
+[02:43:48] panels and GC table some for some folks
+[02:43:51] sometimes it may be disabled so make
+[02:43:52] sure you see a table of coordinates at
+[02:43:55] the bottom do not see it you can enable
+[02:43:58] it from view panels and gcp
+[02:44:07] table okay let's load our image in the
+[02:44:10] Geor
+[02:44:11] referencer menu there's a toolbar here
+[02:44:14] you have the first button here which
+[02:44:16] says open raster so if you want GE
+[02:44:18] reference an image you would do this is
+[02:44:20] also open Vector so if you have a vector
+[02:44:23] data which is not g reference or it's
+[02:44:26] completely wrong G reference you want to
+[02:44:27] transform it you can also use this tool
+[02:44:30] let's click the first button which is
+[02:44:32] the open
+[02:44:34] roster from your data package Go and
+[02:44:37] show this file Bangalore 1924
+[02:44:40] PNG and open this up you see the image
+[02:44:43] loaded here and now we want to have a
+[02:44:45] few points from this image where we need
+[02:44:48] to assign code here we need to find
+[02:44:50] common features between those two areas
+[02:44:52] if you do not live here or not familiar
+[02:44:54] with the city I don't expect any of you
+[02:44:56] to be able to do this very soon but if
+[02:44:58] you use it with your own City you can do
+[02:45:00] this I'm going to show you a few points
+[02:45:01] which are noticeable so you can practice
+[02:45:03] and try we also have the the pre-saved
+[02:45:06] ti points that you can use to complete
+[02:45:08] this exercise but let's go through the
+[02:45:10] process good TI point is you can see
+[02:45:12] there's a lake this is a pecul shape of
+[02:45:15] the lake which still exists today so
+[02:45:17] this is the the shape of the lake so
+[02:45:20] what we want to do is we can say I know
+[02:45:22] the shape of the lake and even I can
+[02:45:25] identify a corner and say this corner is
+[02:45:28] the same as this corner on the map so
+[02:45:30] the coordinates of this corner can be
+[02:45:32] assigned to this pixel on the image so
+[02:45:35] first step you're going to do is there's
+[02:45:37] a tool here which says add point I'm
+[02:45:40] going to add a point here and first I'm
+[02:45:42] going to click on this corner of this
+[02:45:44] lake so this is the lake that exists
+[02:45:47] here it's called alur
+[02:45:49] and I'm going to find this corner of
+[02:45:51] this two streets it's a fairly low
+[02:45:53] resolution image so we need to kind of
+[02:45:55] zoom in and approximately locate the
+[02:45:57] corner for this kind of GE referenc
+[02:45:59] exercise building Corners Road
+[02:46:01] intersections make good tie points
+[02:46:03] because they don't change as often over
+[02:46:05] time so you know do not use something
+[02:46:08] that is can be changed over time Street
+[02:46:10] intersections building Corners are a
+[02:46:11] good reference once you click on a point
+[02:46:13] it gives you a popup saying enter the X
+[02:46:15] and Y coordinates now we don't know the
+[02:46:18] X and Y coordinates but our map does our
+[02:46:21] qgs map knows exactly what the
+[02:46:22] coordinates are so I'm going to click
+[02:46:25] this button at the bottom saying from
+[02:46:27] map
+[02:46:28] canvas once I get the popup can click
+[02:46:31] this button from map
+[02:46:33] canvas and you'll be put back into the
+[02:46:35] main qes canvas you can now use the open
+[02:46:38] street map data and say I want to now
+[02:46:40] click on the same corner of that L which
+[02:46:44] is where the two streets intersect and
+[02:46:45] if I click on it you can see it has put
+[02:46:49] in the coordinate of that particular P
+[02:46:52] pixel from the map in the CRS epsg 3857
+[02:46:57] and this was done by the by clicking on
+[02:47:00] the
+[02:47:02] map I'm going to show the process once
+[02:47:05] again first step we select this tool
+[02:47:09] this is a add Point tool which is like a
+[02:47:11] globe with a star on it and I'm going to
+[02:47:14] find a corner of this Lake to click a
+[02:47:18] point here and then click from map
+[02:47:22] canvas go and find the same point on the
+[02:47:25] open street map base map that we
+[02:47:27] loaded and put it it's going to add the
+[02:47:30] coordinates make sure the CRS selector
+[02:47:32] is EP 3857 since the coordinates we CAU
+[02:47:35] are in the same CRS so you can have that
+[02:47:37] so we have some editing tools available
+[02:47:39] here this is ADD Point delete point and
+[02:47:41] move Point you'll see the reference of
+[02:47:43] this thing called gcp point gcp stands
+[02:47:45] for Ground Control Point since they were
+[02:47:48] in the olden times where we didn't have
+[02:47:50] a base map imagine even 10 15 20 years
+[02:47:53] back we didn't have open street map base
+[02:47:54] map we didn't have any base map where we
+[02:47:56] knew what are the coordinates so what
+[02:47:58] you would do you would go and collect
+[02:48:00] those coordinates from your ground
+[02:48:01] survey so you go to the field and say
+[02:48:03] what is the coordinate of this CER and
+[02:48:05] that's why the name of this process uses
+[02:48:08] this term called gcp Ground Control
+[02:48:10] points but again we can use the the gcp
+[02:48:13] for this I'm just going to do one more
+[02:48:15] and then we just load the the pre-saved
+[02:48:17] points from there
+[02:48:19] so what makes other good points well you
+[02:48:22] can use some and this is a park to the
+[02:48:25] south of the city one of the things we
+[02:48:28] want to do is we want to take points all
+[02:48:30] across the map if all our tie points are
+[02:48:32] here we don't know how to geens so a
+[02:48:35] good practice in Geor referencing is to
+[02:48:37] collect points at different corners of
+[02:48:38] the map so I'm going to go towards the
+[02:48:40] south of the city and you can see this
+[02:48:42] distinct pattern this is the the botal
+[02:48:45] garden in the city sub to the South and
+[02:48:47] you can see if I zoom in here you can
+[02:48:49] see the same pattern here so here is the
+[02:48:52] pattern here so you can click add point
+[02:48:54] I'm going to collect a point at this
+[02:48:57] street corner
+[02:48:59] here pick from map canvas and I'm going
+[02:49:01] to pick the corner of the map from here
+[02:49:05] and if you made a mistake you can use
+[02:49:07] this move point to move this particular
+[02:49:09] point so these are the two common points
+[02:49:12] that you identified do not worry too
+[02:49:14] much about the accuracy since this is a
+[02:49:15] pretty old map pretty low resolution if
+[02:49:18] you get in the vicinity it should be
+[02:49:20] good enough what we have done is we had
+[02:49:22] taken similar points maybe 8 to 10
+[02:49:24] points and we have an option of saving
+[02:49:26] the points you can see there are buttons
+[02:49:27] here it says load gcp points and save
+[02:49:30] gcp points you can load this table of
+[02:49:34] points that we collected and save it as
+[02:49:36] a file we already have the file saved so
+[02:49:38] let's load those from a file that is in
+[02:49:40] your data package so I'm going to click
+[02:49:42] this button it says load gcp points so
+[02:49:46] find this button it is a fifth button in
+[02:49:48] the toolbar which says load gcp points
+[02:49:50] in your data package if you go under
+[02:49:52] solutions folder you'll find this file
+[02:49:55] called Bangalore under code gcp do
+[02:49:58] points this is the file which contains
+[02:50:01] all the the pre-saved
+[02:50:04] gcps and try this out click the load gcp
+[02:50:07] points button browse to your data
+[02:50:10] package under the solutions folder
+[02:50:12] you'll find this file called Bangalore
+[02:50:15] gcp do points and you should once you
+[02:50:17] load this file this is your pre-saved
+[02:50:20] gcp that we had collected you'll see
+[02:50:22] some of the tie points that we have
+[02:50:23] taken do not worry about where those
+[02:50:26] points are what those are few things to
+[02:50:28] remember one is you should have gcbs
+[02:50:30] which are well distributed across the
+[02:50:32] image do not collect all your tie points
+[02:50:34] in a single region your geeny won't be
+[02:50:36] that accurate so ideally one point in
+[02:50:38] each corner will be there how many
+[02:50:40] points to collect well that depends on
+[02:50:42] what transformation do you want to use
+[02:50:44] let's see what are the different options
+[02:50:45] that are available to us we're going to
+[02:50:47] open up the documentation
+[02:50:49] from here I link to this documentation
+[02:50:52] from the course material this is the GE
+[02:50:54] refence documentation there are
+[02:50:56] different kinds of transformation that
+[02:50:57] are available so remember we are trying
+[02:51:00] to assign coordinates to all pixels of
+[02:51:02] our image we can't collect coordinates
+[02:51:04] of every pixel we have just had some
+[02:51:06] representative points we say I have 10
+[02:51:08] points now how do I use those 10 points
+[02:51:10] to assign coordinates to every pixel
+[02:51:12] there are different methods you can see
+[02:51:14] there are methods such as linear and
+[02:51:16] helmet which says give me two points and
+[02:51:18] and I'll shift your image these are
+[02:51:22] useful only for they can only do scaling
+[02:51:24] so if you can have a big map you can
+[02:51:26] make it small it can't apply any other
+[02:51:27] transformation for any kind of useful
+[02:51:30] map transformation you need to use at
+[02:51:32] least polinomial one algorithm where it
+[02:51:34] says I need three gcps so if I have
+[02:51:37] three points I'm able to rotate the map
+[02:51:39] scale it shift it and then put it at the
+[02:51:41] right place so if you again it says
+[02:51:45] which Transformations are useful for
+[02:51:47] what kind of Maps typically if you have
+[02:51:51] a digitally created map a polinomial one
+[02:51:53] algorithm might be able to fit it nicely
+[02:51:55] but if you have kind of handrawn map or
+[02:51:57] map that has been skewed you need to go
+[02:51:59] to a higher level transformation so
+[02:52:02] we're going to try using the third
+[02:52:04] second and third degree polinomial which
+[02:52:06] is can apply some skewing to a map that
+[02:52:08] means if there's a straight line in a
+[02:52:10] map it can get curved it can apply
+[02:52:13] transformation to fit the map exactly so
+[02:52:16] let's try this polinomial algorithm and
+[02:52:18] see how how it uh ge references are ma
+[02:52:21] back in the GE
+[02:52:23] referencer I need to go to the settings
+[02:52:25] so click this settings button it says
+[02:52:28] transformation settings you can see we
+[02:52:30] have different options for
+[02:52:31] Transformations we're going to select
+[02:52:32] polinomial
+[02:52:33] 2 we'll try a few and see how the
+[02:52:36] results change for now let's just use
+[02:52:38] polinomial 2 as your transformation
+[02:52:42] type the target CRS is 3857 so that's
+[02:52:45] where all our coordinates are so make
+[02:52:47] sure you select 385 save it to an output
+[02:52:49] file so click this three dot button
+[02:52:51] browse to a location on your system I'm
+[02:52:54] going to just name this file as a do
+[02:52:56] Tiff file it'll save it as geot file so
+[02:52:58] can use that there is some compression
+[02:53:01] typically these are all lossless
+[02:53:03] compression so don't change the data but
+[02:53:04] at least choose one of these
+[02:53:06] unreferenced rasters can be very large
+[02:53:09] so you need to apply at least some some
+[02:53:11] compression to it deflate is a good
+[02:53:13] choice when you are transforming the map
+[02:53:15] and you're creating new pixels it uses
+[02:53:17] some resampling method in this case we
+[02:53:19] have a very low resolution image doesn't
+[02:53:20] matter if you are working with a high
+[02:53:22] resolution map and high resolution image
+[02:53:25] you should use by linear or cubic and
+[02:53:27] that will give you a little smoother
+[02:53:29] output image but for now nearest
+[02:53:31] neighbor is a good choice so we've done
+[02:53:34] the transformation settings chose poly 2
+[02:53:36] as a transformation type 3857 as a
+[02:53:39] Target CRS we assigned the output file
+[02:53:42] name and chose nearest nebor as a
+[02:53:44] resampling reflate as a compression
+[02:53:46] click okay
+[02:53:49] once you choose transformation methods
+[02:53:51] you will see stuff here let me just go
+[02:53:54] and explain how to interpret this
+[02:53:56] table what this says is we have a gcp
+[02:53:59] this is the pixel this is at The X pixel
+[02:54:02] 220 so the pixels are counted from here
+[02:54:05] so you can see the pixel at the 22 222nd
+[02:54:09] column and 43 first row is this pixel
+[02:54:14] and this is the destination X and Y so
+[02:54:16] this is the coordinate in the 385
+[02:54:18] 7 once we apply the transformation it
+[02:54:21] says we are trying to fit a polinomial
+[02:54:23] transformation once we apply the
+[02:54:25] transformation this is the residual that
+[02:54:27] means when I fit the image and adjust
+[02:54:32] everything I have a residual of 0.04
+[02:54:35] pixels that means I try to fit the point
+[02:54:37] exactly where you asked me to but I
+[02:54:40] could not fit it exactly because you
+[02:54:41] know I have a restriction I can only use
+[02:54:43] the second order polinomial there are
+[02:54:45] other pixels for example this one is two
+[02:54:47] pixels error I can right click and
+[02:54:49] recenter to see where that is if I see
+[02:54:52] this one you can see this one has moved
+[02:54:54] so it says you asked me to put this
+[02:54:57] assign this coordinate to this pixel
+[02:54:59] after applying the transform this one
+[02:55:00] moved slightly that means the image
+[02:55:03] after GE reference it it will shift
+[02:55:04] slightly was it's not exactly very
+[02:55:07] specified and this happens Because
+[02:55:08] unless you have a perfect tcps and you
+[02:55:10] know a one to one transform you'll have
+[02:55:12] some residual errors this is useful to
+[02:55:14] identify outliers maybe you get CAU some
+[02:55:17] point really wrong you put a point and
+[02:55:19] you made a mistake if you see a residual
+[02:55:21] to be very high 10 15 20 pixels then you
+[02:55:24] might think oh this is probably a wrong
+[02:55:26] error so either you can shift adjust
+[02:55:28] your GCB or just remove it and that'll
+[02:55:30] give you an idea of what is there a few
+[02:55:32] pixels error here just should be okay
+[02:55:34] it's acceptable but again this is what h
+[02:55:36] means your Source pixel coordinate that
+[02:55:38] you asked me to do and then once you
+[02:55:40] apply the transformation it's going to
+[02:55:41] adjust all the pixels after adjustment
+[02:55:43] so we have configured our trans
+[02:55:45] transformation settings we know where
+[02:55:47] the file is going and if you're happy
+[02:55:49] with this let's go and run the GE
+[02:55:50] referencing click the play button
+[02:55:52] there's a play button here which says
+[02:55:53] start GE referencing once you run this
+[02:55:55] it's going to go through and assign the
+[02:55:57] coordinate to each pixel of the image
+[02:55:59] and create a Geo TI file after
+[02:56:01] transforming your original image and
+[02:56:03] load it on top of qgs we'll run this and
+[02:56:08] now if I switch back to qgs you'll see
+[02:56:10] your map overlaid on top of the open
+[02:56:13] streate B map and if I turn this off and
+[02:56:16] see you'll see can compare the the map
+[02:56:20] the GS map with the base map again just
+[02:56:22] by the fact of that we could overlay
+[02:56:25] this we can now get so many insights out
+[02:56:27] of this you can now go to a place which
+[02:56:29] you live and say how did this place look
+[02:56:31] 100 years back and you can see what was
+[02:56:33] there before and you can see this is a
+[02:56:36] stadium and I have passed by the stadium
+[02:56:38] many times and I didn't know till I did
+[02:56:40] this exercise that this was a lake
+[02:56:42] before so the lake bed and then you know
+[02:56:44] the lake was lost and now there's a
+[02:56:45] stadium here and so again you can see
+[02:56:48] see how your city looked 100 years back
+[02:56:51] by GE referencing data and there are
+[02:56:53] many such Maps available for search
+[02:56:55] archives you'll find many people have
+[02:56:57] scanned this and you can find a map for
+[02:56:59] your own region and try to Che refence
+[02:57:01] it you can see the map overlays well we
+[02:57:03] have a there's a slight Distortion to
+[02:57:06] the map that we could you know we had a
+[02:57:09] nice rectangular image once we
+[02:57:11] transformed it it has to Warped it a bit
+[02:57:13] to make it fit within the gcps that we
+[02:57:14] had chosen you may get a a more warped
+[02:57:17] image or something if it doesn't look
+[02:57:19] good few things to check one check your
+[02:57:21] gcps you may have made a mistake there
+[02:57:23] may not be one to one correspondence you
+[02:57:25] may need to use a different
+[02:57:26] transformation settings there are
+[02:57:27] different settings available depending
+[02:57:29] on what you choose you'll have more or
+[02:57:31] less Distortion in your final image
+[02:57:33] let's try an exercise where you get to
+[02:57:36] try different transformation on this
+[02:57:38] data and see how the result changes if
+[02:57:40] you want to catch up to this point you
+[02:57:41] can load the
+[02:57:43] project GE referencing checkpoint 2 so
+[02:57:45] you to go to GE referencing open the
+[02:57:47] 1920 for
+[02:57:49] image load the gcps which is also in the
+[02:57:52] solutions folder the gcp points and now
+[02:57:55] you have you are ready to do the
+[02:57:57] exercise we have the image we have the
+[02:57:59] tie points that we loaded and we'll try
+[02:58:01] different Transformations one
+[02:58:03] transformation that we want to try is
+[02:58:06] something called DPS thin plate spline
+[02:58:09] remember when we had chosen this Ty
+[02:58:11] points we said use this as a reference
+[02:58:14] and try to adjust and fit the map on the
+[02:58:16] the base map but but here we are saying
+[02:58:20] that apply some transformation and try
+[02:58:22] the best fit we still end up with some
+[02:58:23] errors so for example if you see here
+[02:58:26] each pixel may not be fit exactly where
+[02:58:28] we referenced it there's a
+[02:58:30] transformation called thin plate spine
+[02:58:32] which says use this as anchor points
+[02:58:34] imagine a rubber sheet and you say I
+[02:58:36] have a rubber sheet and I have this pegs
+[02:58:38] I'll try to fit my map exactly at those
+[02:58:41] pegs so I can do transformation I can
+[02:58:44] stretch and warp the image in any
+[02:58:46] direction I want and I'll fit the map
+[02:58:49] exactly at those gcps that you are
+[02:58:51] specified this is useful where your maps
+[02:58:53] have very high Distortion it's useful
+[02:58:55] for maps which are or images which are
+[02:58:57] non orthorectified which have terrain
+[02:58:59] effects and so on and you want to just
+[02:59:01] fit them exactly with non-linear
+[02:59:03] transformation The Thin plate spine is a
+[02:59:05] good transformation you can try this out
+[02:59:07] so let's do the exercise where you can
+[02:59:10] try this algorithm on the same data and
+[02:59:12] compare with the base map now you can
+[02:59:14] explain the exercise so you may have the
+[02:59:17] gcps and and we have the image and we
+[02:59:20] tried polinomial 2 transformation and
+[02:59:23] now you can just go to the setting and
+[02:59:25] change this to
+[02:59:27] DPS and just run the GE referencer and
+[02:59:30] see what it gives I have both the maps
+[02:59:33] you can save it as different image so
+[02:59:35] you can have both the image and
+[02:59:40] visualize and you'll see there'll be
+[02:59:42] higher Distortion but again you can
+[02:59:43] compare how rubber sheeting
+[02:59:46] transformation Works versus a polinomial
+[02:59:48] one and G has people had to do a lot of
+[02:59:50] GE referencing and then you know we had
+[02:59:52] good data available like open street map
+[02:59:54] and good base Maps people stopped GE
+[02:59:55] referencing nowadays people have started
+[02:59:57] GE referencing again the reason being
+[03:00:00] everybody wants to do machine learning
+[03:00:02] if you want to do machine learning you
+[03:00:03] need historic data if you want to study
+[03:00:06] if let's say I want to build a machine
+[03:00:07] learning model to predict Urban growth
+[03:00:09] well I need to know how the city looked
+[03:00:11] every you know 10 years ago 15 years ago
+[03:00:13] 20 years ago and that's why GS people
+[03:00:15] now need to learn how to do GE
+[03:00:16] referencing I meet many people who are
+[03:00:19] now doing GS work and say you know now
+[03:00:21] you know we are spending time sourcing
+[03:00:23] historic maps and GE referencing them
+[03:00:26] we're finding old reports and you know
+[03:00:28] scanning those getting those Maps do
+[03:00:30] refin so that we can build our machine
+[03:00:32] learning models so again this is a skill
+[03:00:34] that will come in handy regardless of
+[03:00:36] you know whether you want to use a
+[03:00:38] historic map sometimes if you're working
+[03:00:39] in a country or the official data will
+[03:00:41] come as reports PDFs you would not have
+[03:00:45] the GE referenced data set available
+[03:00:47] directly so you would do your go to load
+[03:00:50] a PDF and GE reference it so that's a
+[03:00:52] life cycle of GIS you create a map
+[03:00:55] export it as PDF and then somebody will
+[03:00:56] import this in GF and hopefully we are
+[03:00:58] out of this in many countries but in
+[03:01:00] still some countries especially with
+[03:01:02] historic data we still have to do this
+[03:01:03] and extract the data if you had a map
+[03:01:06] like this let's say I this is a GE
+[03:01:08] reference sorry it is a topographic map
+[03:01:11] so you can have historic topographic map
+[03:01:13] many CIT agencies published this this
+[03:01:16] will also come as images they not GE
+[03:01:18] referenced map but you can use this to
+[03:01:20] extract coordinates how would you do
+[03:01:22] this well most of them will have this
+[03:01:24] coordinates marked on the map so you can
+[03:01:26] see there's map grid
+[03:01:28] here and this map grid has those
+[03:01:31] coordinate so you can say I have this
+[03:01:33] grid intersection here and I know the
+[03:01:36] coordinate of this grid intersection I
+[03:01:38] can read them from the
+[03:01:40] map and you can also use this to assign
+[03:01:43] coordinates for a map I have a tutorial
+[03:01:46] that shows how to do G ing by reading
+[03:01:48] the map coordinates of a scan map so for
+[03:01:51] example here we are GE referencing a map
+[03:01:53] that looks like this this is an old map
+[03:01:55] which has got grid lines and you can see
+[03:01:57] the grid lines this is 70° latitude 75°
+[03:02:00] latitude 80° latitude 15° longitude 20°
+[03:02:04] longitude and so on so I can say if I
+[03:02:06] want to Geor reference this I know the
+[03:02:08] exact coordinate of this intersection it
+[03:02:11] is 15° latitude 70° longitude so instead
+[03:02:15] of picking it from the map I can say I
+[03:02:17] will put a gcp here and enter the
+[03:02:19] cordinates manually reading it off from
+[03:02:22] the math grid and this is a very easy
+[03:02:25] way to do G refen where you can just put
+[03:02:26] a point and then enter that manually so
+[03:02:29] if I put it at a point I can just enter
+[03:02:32] the coordinates manually because I can
+[03:02:33] read them off from the scan map and once
+[03:02:36] I have that map GE reference I know the
+[03:02:38] coordinates of every pixel and I can go
+[03:02:40] use the photo and say I can now see the
+[03:02:42] same features as the photo and I can GE
+[03:02:44] reference that so two techniques of GE
+[03:02:46] referencing one is if you have a map
+[03:02:47] appap which has called grid lines follow
+[03:02:49] this technique or if you have a
+[03:02:51] reference map like open street map or
+[03:02:53] Google Maps and you can use some common
+[03:02:55] features you can go and share with the
+[03:02:57] coordinates for the

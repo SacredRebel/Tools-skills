@@ -1,0 +1,36 @@
+# Assignment  [02:29:58 - 02:31:25]
+[02:30:01] layer we've learned how to create maps
+[02:30:04] and we've learned how to create some
+[02:30:06] analysis we've not explored the full
+[02:30:09] capability of the print layout so your
+[02:30:11] assignment is to take the data that we
+[02:30:14] just created in the second part of the
+[02:30:17] exercise and we want to create a map map
+[02:30:20] with all the different map elements so
+[02:30:22] your assignment is to create a map that
+[02:30:24] may look like this feel free to use your
+[02:30:27] creativity and your you know styles to
+[02:30:29] create map in your own style what we
+[02:30:32] want to create is a print layout which
+[02:30:34] shows the nework population density we
+[02:30:36] want to add stuff like a legend so you
+[02:30:38] can add a legend a North Arrow a scale
+[02:30:42] bar attribution logos along with some
+[02:30:45] information and you can create a layout
+[02:30:48] based on your liking so so here is just
+[02:30:50] an example of what you know one of the
+[02:30:52] ways you can do the assignment you can
+[02:30:54] also create a totally different map idea
+[02:30:56] is to explore the capabilities of print
+[02:30:58] layout and see what is capable of so
+[02:31:01] you'll take the data from the previous
+[02:31:04] section so you can load a checkpoint
+[02:31:05] project or if you have done your work
+[02:31:07] you can have your population ND map feel
+[02:31:09] free to use a different color ramp style
+[02:31:10] it differently use some layer effects
+[02:31:13] and so on if you wish to and create a
+[02:31:15] print layout map with this different
+[02:31:17] elements on once you're happy with the
+[02:31:20] map you can export it and save this as a
+[02:31:22] PNG

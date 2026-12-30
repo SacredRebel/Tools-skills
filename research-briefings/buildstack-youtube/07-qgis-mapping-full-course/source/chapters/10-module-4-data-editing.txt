@@ -1,0 +1,969 @@
+# Module 4: Data Editing  [03:03:00 - 03:41:56]
+[03:03:02] map we're going to start working on
+[03:03:05] learning how to edit data so many times
+[03:03:08] when you're working in a GIS environment
+[03:03:10] you are working with the data that
+[03:03:11] somebody created so you download the
+[03:03:13] data you load it and you will start
+[03:03:14] working on it what if the data is wrong
+[03:03:17] or in complete let's say you got data
+[03:03:19] about rway stations and or streets and
+[03:03:22] maybe one street is missing how do you
+[03:03:24] edit the data how do you add that street
+[03:03:26] what if the name is wrong how do you
+[03:03:28] added the attribute what if you don't
+[03:03:30] have any data and you want to create it
+[03:03:31] from scratch so that are all the the
+[03:03:34] things you need to do and learn how to
+[03:03:36] do data editing so we'll learn how qjs
+[03:03:39] can be used for creating and editing new
+[03:03:41] data set qjs has got really powerful
+[03:03:44] functionality and not very well known so
+[03:03:46] we'll get a good preview of what qts is
+[03:03:48] capable of what we want to do is we have
+[03:03:51] our GE reference map we want to extract
+[03:03:54] and create a layer a polygon layer of
+[03:03:57] all the legs and we'll see how to do
+[03:03:59] this to start working on it we're going
+[03:04:01] to open up a project not from the
+[03:04:03] solutions folder but from your data
+[03:04:04] package so we are now starting our
+[03:04:07] digitizing exercise where we learn how
+[03:04:08] to create new data using a reference map
+[03:04:11] let's go to Project
+[03:04:14] open and in your main data package
+[03:04:17] introdu to qjs folder you have this
+[03:04:19] project called digitizing do qgc this is
+[03:04:21] the starting point for this exercise it
+[03:04:24] is B map with the GF map that we loaded
+[03:04:26] and we'll start digitizing uh data on
+[03:04:29] top of this once you load this you will
+[03:04:31] have you'll see that we have an osm
+[03:04:32] based map and our 100 year old GE
+[03:04:36] reference map loaded on top of this what
+[03:04:38] we want to do is we want to now create a
+[03:04:41] vector layer of polygons which represent
+[03:04:43] each of these LS and we'll assign some
+[03:04:45] attributes and we'll use this to create
+[03:04:47] a map of all the lakes that have been
+[03:04:49] lost between these two era so what were
+[03:04:52] the healthy legs 100 years back and what
+[03:04:55] were lost between this
+[03:04:58] period to create the data we need to
+[03:05:00] create layer that we can add features to
+[03:05:02] it so first let's go and create a new
+[03:05:05] layer we're going to go to the layer
+[03:05:07] menu so go to layer create
+[03:05:11] layer and you have different options you
+[03:05:14] can create different kinds of layers we
+[03:05:16] want to create a Geo package layer when
+[03:05:18] you're working in qgs a GE package is
+[03:05:21] always a good choice it's a lossless
+[03:05:23] data format a modern data format that
+[03:05:25] can hold multiple layers so unless you
+[03:05:28] really need a sha file do not use it as
+[03:05:30] your data storage format as your
+[03:05:32] archival format to package is great you
+[03:05:34] can always export it as shave file when
+[03:05:36] you want to send it to somebody if they
+[03:05:37] demand a shave file but for data storage
+[03:05:39] a Geo package is a really good option so
+[03:05:41] let's create a new Geo package layer
+[03:05:43] this is going to bring up a dialogue
+[03:05:44] where it's going to ask you to create a
+[03:05:46] new Geo package package let's browse to
+[03:05:49] click this three dots browse to a
+[03:05:51] directory it's going to name our layer
+[03:05:54] as Bangalore lakes. geopackage so you
+[03:05:58] can locate this file inside your data
+[03:06:00] folder or anywhere on the computer that
+[03:06:02] you need remember a Geo package file can
+[03:06:04] have multiple layers so it says what's
+[03:06:06] the layer name so we'll just still name
+[03:06:07] it as bang
+[03:06:09] Lees geometry type we going to draw
+[03:06:13] polygons representing leaks we could do
+[03:06:16] polygon but in general when you're
+[03:06:19] creating data set multi polyon is a good
+[03:06:21] idea a multi polyon is a type of
+[03:06:23] geometry where each feature can have
+[03:06:25] polygons which can have holes or which
+[03:06:28] can have multiple parts and many
+[03:06:30] features or may need to be digitized as
+[03:06:33] bti polygons so it's a good idea to
+[03:06:35] always use multi polygon as a data
+[03:06:36] source so in case you need to have a
+[03:06:39] lake which is maybe separated by you
+[03:06:41] know a bridge in between and you want to
+[03:06:43] digitize those two as separate parts but
+[03:06:45] as a same feature you could do that so
+[03:06:47] choose bti polygon as your
+[03:06:51] option we're going to keep the The
+[03:06:54] Source trss 4326 4326 is okay CRS for
+[03:06:58] storing data it's not a good CRS for
+[03:07:01] creating Maps but for data storage it's
+[03:07:03] perfectly fine so we'll keep that as the
+[03:07:05] CRS we have a layer we want to create
+[03:07:08] layer of polygons for the leaks let's
+[03:07:11] add some attributes so when we create a
+[03:07:12] layer we can assign some attributes to
+[03:07:14] it the first attribute I want to add is
+[03:07:16] called a name so we'll add name of the
+[03:07:19] lake and say it's a type text and
+[03:07:23] maximum length 50 so up to 50 characters
+[03:07:25] of name it can
+[03:07:28] hold so let's enter this so each feature
+[03:07:31] in the layer should have a name that's
+[03:07:33] why we creating a name column once you
+[03:07:36] enter this click this button add to
+[03:07:38] field list so click it you should see
+[03:07:40] that option added on the bottom here
+[03:07:43] that this is a layer has one Field named
+[03:07:47] called name with the type text and
+[03:07:50] length
+[03:07:53] 50 we also want to add one more
+[03:07:57] feature where we want to name it status
+[03:08:00] so when we are drawing a link we have to
+[03:08:03] we want to store whether this lake is
+[03:08:05] healthy or it's lost between this two
+[03:08:07] era or it's partially lost so we want to
+[03:08:09] add some status information so let's
+[03:08:11] just add a new column which can hold the
+[03:08:13] status and we'll use some code we'll say
+[03:08:16] status is one two or three one is
+[03:08:18] healthy two is partially healthy
+[03:08:20] partially lost three is lost and so on
+[03:08:22] so let's just assign that as integer 32
+[03:08:26] bit so this column will just hold values
+[03:08:28] like 1 2 three so we can just use an
+[03:08:31] integer value and after that also click
+[03:08:35] add field to list so now your field
+[03:08:37] should have two values so one is name
+[03:08:40] and status and once you click okay you
+[03:08:42] should see a new layer added to your
+[03:08:44] layers panel called Bangalore Lakes
+[03:08:46] let's right click and open the attribute
+[03:08:48] table you can see that this is a layer
+[03:08:50] it's an empty layer that we created it's
+[03:08:52] called three columns FID name and
+[03:08:55] Status we don't have any features
+[03:08:57] because we not added it so now we have
+[03:08:59] an empty layer empty Geo package layer
+[03:09:01] which has this two columns we created
+[03:09:04] all Geo packages have an FID field by
+[03:09:07] default which is an auto incrementing ID
+[03:09:10] field which is an integer 1 to three
+[03:09:12] that gets assigned automatically so we
+[03:09:14] have our empty layer and we want to some
+[03:09:17] configuration but before that let me
+[03:09:19] just show you what happens when you
+[03:09:21] digitize a ler I'm going to teach you
+[03:09:23] digitizing step by step so do not try
+[03:09:25] digitizing yet because I'm going to show
+[03:09:26] you some configuration that we need to
+[03:09:28] do before we start digitizing let's say
+[03:09:29] we are drawing a polygon let's say I'm
+[03:09:31] drawing a polygon for the L just going
+[03:09:35] just draw this very roughly to
+[03:09:37] demonstrate once I finish it says enter
+[03:09:39] some attribute and I would enter some
+[03:09:42] attribute say I'm going to just say l a
+[03:09:47] stat I need to enter one two or three
+[03:09:49] that's how I'm designing my data schema
+[03:09:51] one means it's healthy Lake it was there
+[03:09:54] 100 years back it's still there two
+[03:09:56] means partially lost three means is lost
+[03:09:58] so if I enter two it'll indicate it's
+[03:10:01] partially lost now this is kind of
+[03:10:03] cumbersome for the user I might also
+[03:10:05] make a mistake I would remember this
+[03:10:06] schema in my head and I might make a
+[03:10:08] mistake so what I want to do is I want
+[03:10:10] to change this form that pops up once I
+[03:10:13] for entering the attribute this comes up
+[03:10:15] every time you draw a new feature let's
+[03:10:17] say I'm drawing a new feature and I want
+[03:10:20] to enter the attribute this thing comes
+[03:10:21] up this is called an attribute form and
+[03:10:24] I can change the appearance of this and
+[03:10:26] make it more user friendly how do we do
+[03:10:29] this well we need to go to the layer
+[03:10:31] properties so first let's before we
+[03:10:34] actually start drawing the features we
+[03:10:35] can go to the layer and configure our
+[03:10:39] attribute form right click the bang L
+[03:10:41] there go to properties in the properties
+[03:10:44] on the left hand side we have this tab
+[03:10:46] called attribute form go and find that
+[03:10:49] and here we want to change the one for
+[03:10:51] status so select the one for status
+[03:10:54] right now the the widget that comes up
+[03:10:56] is a range that means you can enter
+[03:10:58] value like 1 2 3 four whatever it's a
+[03:10:59] free form what I want to do is instead
+[03:11:01] of giving the user a choice or you know
+[03:11:03] myself the choice to enter anything and
+[03:11:05] potentially make a mistake I just want
+[03:11:07] to add a nice drop down which allows me
+[03:11:09] to pick the status without remembering
+[03:11:12] my data schema a good way to do this is
+[03:11:15] to change the widget type to be uh value
+[03:11:18] map so go and change the
+[03:11:20] widget for status so we are in the
+[03:11:23] properties of the bangal Lakes layer go
+[03:11:26] to the status change the visit type to
+[03:11:29] be a value
+[03:11:32] map a value map allows you to create a
+[03:11:35] drop- down value where you can say the
+[03:11:38] user will get to see some value and when
+[03:11:40] they select the value it'll correspond
+[03:11:43] to a value in a data schema so I'm going
+[03:11:47] to fill this value here and say I expect
+[03:11:50] the the data to have values like 1 2 and
+[03:11:52] three for the status the value is one
+[03:11:55] that should be
+[03:11:57] Healy the value is two that is partially
+[03:12:01] lost and Status three that means it's
+[03:12:05] lost and this is what I thought of how I
+[03:12:08] want my data to be stored once I
+[03:12:11] configure this the user never sees one 2
+[03:12:13] three they only see this description and
+[03:12:15] they can pick the one that makes sense
+[03:12:17] and in the database it gets stored as
+[03:12:19] one to three so it's a nice way for the
+[03:12:21] user to pick a value without remembering
+[03:12:24] the codes for different things but your
+[03:12:26] data schema Still Remains intact so
+[03:12:27] enter value one healthy two partially
+[03:12:30] lost three has lost we have some
+[03:12:32] constraints so when you are adding a new
+[03:12:34] feature to our layer we want all
+[03:12:37] features to have a status it may not
+[03:12:40] have a name may we don't know the name
+[03:12:42] of the lake but we really want to enter
+[03:12:44] the status so we can say at the bottom
+[03:12:46] there's constraint section in the
+[03:12:48] constraint which says not null means
+[03:12:52] user has to pick a value it cannot be
+[03:12:53] null and enforce not null constraint
+[03:12:57] that means do not allow addition of any
+[03:12:59] new data if this value of the status is
+[03:13:03] null and this is a good thing to enforce
+[03:13:07] for data Integrity if you have a
+[03:13:09] database you want to make sure that
+[03:13:10] people do not enter invalid values so
+[03:13:12] qgs has many ways to enforce this this
+[03:13:15] is just a simple way to say do not leave
+[03:13:17] null pick one of those values from here
+[03:13:19] make sure you've done this configuration
+[03:13:20] and click okay we're done with this part
+[03:13:22] I'm going to show you what happens now
+[03:13:24] after this configuration what was the
+[03:13:25] effect of this configuration now when I
+[03:13:29] draw a new feature you can see my my
+[03:13:33] attribute form gives me a nice drop down
+[03:13:35] and say I can choose whether it's
+[03:13:37] healthy par lost or lost right it's a
+[03:13:40] nice option instead of just a value that
+[03:13:43] I need to remember to enter and now I
+[03:13:45] have a drop down and this was conf
+[03:13:47] configured By Us by changing the widget
+[03:13:49] type to be a value map now you can pick
+[03:13:51] healthy partial loss Etc and then you
+[03:13:53] can enter
+[03:13:55] that if you want to catch up to this
+[03:13:57] point you can now load the digitizing
+[03:13:59] checkpoint one project which has CAU the
+[03:14:02] configuration that we've done so far so
+[03:14:04] if you want to catch up go to Project
+[03:14:06] open go to the solutions folder and load
+[03:14:09] the digitizing checkpoint one project
+[03:14:11] this will have our the empty layer with
+[03:14:14] the correct columns and correct
+[03:14:17] configuration for our status column I
+[03:14:20] highly recommend is when you have a Geo
+[03:14:23] package layer the fids are very
+[03:14:26] important to Geo package every feature
+[03:14:28] must have a unique integer assigned to
+[03:14:31] it as FID geop package maintains the
+[03:14:33] fids by itself so ideally you the user
+[03:14:37] should not be able to edit fids right
+[03:14:40] now if I'm adding a new feature to it
+[03:14:43] you'll see that the FID field it says
+[03:14:45] autogenerate that's fine I want it to to
+[03:14:47] be autogenerated Geo package will
+[03:14:48] maintain that but right now I also have
+[03:14:50] an option I can say I'll delete and I
+[03:14:52] enter some
+[03:14:53] value if I enter a duplicate value or
+[03:14:56] something that doesn't make sense my Geo
+[03:14:58] package might get corrupted so this is a
+[03:15:00] very bad thing so one of the things that
+[03:15:02] you always want to do is you want to
+[03:15:04] make sure that users cannot change your
+[03:15:06] FID feed it should be autogenerated and
+[03:15:09] we'll learn how to do this as part of
+[03:15:11] our next challenge so let's see how we
+[03:15:13] can set up our attribute form so that
+[03:15:16] our fid are not editable by the users
+[03:15:18] let's do the next exercise where we
+[03:15:20] learn how to prevent IDs from being
+[03:15:22] editable by the user so you just saw how
+[03:15:26] is giving user the privilege to you know
+[03:15:29] edit the ID and we don't want that so
+[03:15:31] you can just go to your form attribute
+[03:15:36] form and for your
+[03:15:40] FID you can find option so that user
+[03:15:43] cannot edit this particular field this
+[03:15:46] for me are exercise challenge
+[03:15:50] 4.1.1 try this out it's a simple setting
+[03:15:52] but very useful one it's going to save
+[03:15:54] you lot of pain whenever you have a data
+[03:15:56] that you are editing or somebody else is
+[03:15:58] editing make sure you prevent you lock
+[03:16:00] this up and fids should be autogenerated
+[03:16:03] Geo package is a great format the only
+[03:16:05] downside is the fids can be quite tricky
+[03:16:09] sometimes when you do data merging or
+[03:16:10] somebody changes FID to something it
+[03:16:12] causes all sort of complexities so we
+[03:16:15] should not be editing those manually at
+[03:16:17] all even if you are doing some editing
+[03:16:18] with Geo packages do not go and change
+[03:16:21] the fids even if you feel that's a good
+[03:16:23] choice let the Geo package format handle
+[03:16:25] that FID for you we'll start the next
+[03:16:27] section on digitizing
+[03:16:31] polygons we have a leak here we have
+[03:16:34] configured it it's a multi polyon there
+[03:16:36] we have added the two attributes in
+[03:16:38] status and we want to now add draw
+[03:16:41] polygons before we draw it we want to
+[03:16:43] make sure we have our toolbar enabled
+[03:16:46] one of the toolbar we need for any kind
+[03:16:48] of digitizing is the snapping toolbar so
+[03:16:51] we can go to view
+[03:16:54] toolbars and make sure we have enabled
+[03:16:56] the snapping toolbar if you see a
+[03:16:59] toolbar with the magnet icon you all set
+[03:17:01] but if you don't see it make sure you
+[03:17:03] have that enabled so for view panels and
+[03:17:06] snapping toolbar has to be enabled let's
+[03:17:08] turn on the snapping settings turn on
+[03:17:10] the click on the magnet
+[03:17:13] icon snapping is when you are drawing
+[03:17:16] something you want to if you're trying
+[03:17:18] to draw a polygon you want to close the
+[03:17:20] polygon you want to snap to the first
+[03:17:23] vertex you want to go and you know that
+[03:17:25] qgs allow to drop a point exactly on the
+[03:17:28] existing features versus somewhere close
+[03:17:30] by if this setting is not enabled you
+[03:17:32] might get open polygons or invalid
+[03:17:34] polygons or overlapping polygons and so
+[03:17:36] on so make sure the snapping settings
+[03:17:38] are enabled there are some options the
+[03:17:39] default options are good enough so just
+[03:17:42] make sure the snapping is on whenever
+[03:17:44] you are doing some digitizing I explain
+[03:17:46] the process of digitizing first we'll
+[03:17:48] see which lake we want to
+[03:17:51] digitize so we have this tool this is
+[03:17:55] the current map this is a 100 year old
+[03:17:57] map let's say we are drawing polygon for
+[03:17:59] this Lake we want to find out is this
+[03:18:02] Lake healthy partially lost or
+[03:18:04] completely lost so in this case this
+[03:18:07] lake is looks healthy it was there 100
+[03:18:09] years ago it still exists so this
+[03:18:11] current map shows the Leake as it is it
+[03:18:13] was there so when we digitize this we'll
+[03:18:16] say the state is healthy if you're
+[03:18:19] digitizing this Lake for example this is
+[03:18:21] a water body
+[03:18:22] here it doesn't exist currently there's
+[03:18:25] nothing here so that means the attribute
+[03:18:27] for status would be lost so first before
+[03:18:30] digitizing we'll just check the status
+[03:18:32] of each Lake and then we can start
+[03:18:33] drawing let's draw this Lake first
+[03:18:36] select the Bangalore layer leges and
+[03:18:38] click the pencil icon on the digitizing
+[03:18:41] toolbar you should have a toolbar on qgs
+[03:18:44] with a pencil icon there's click on that
+[03:18:47] to say toggle editing by default the
+[03:18:50] layers are not editable you need to turn
+[03:18:52] on the editing so click find the pencil
+[03:18:56] icon and click on
+[03:19:01] that once you click the pencil icon the
+[03:19:04] rest of the tools from the toolbars will
+[03:19:05] get enabled go and find this tool it
+[03:19:08] says add polygon feature once you select
+[03:19:11] this tool your icon will change to be
+[03:19:15] this a different icon
+[03:19:17] and we can now hold your left Mouse
+[03:19:19] button click a
+[03:19:21] point and find the next vertex you want
+[03:19:24] to add click with the left Mouse button
+[03:19:27] and keep clicking and drawing stuff if
+[03:19:29] you make a mistake for example I added
+[03:19:31] wrong vertex the backspace key on your
+[03:19:33] keyboard will delete the vertex so
+[03:19:35] backspace will delete each vertex if you
+[03:19:38] made a
+[03:19:39] mistake you can then go and click
+[03:19:41] different
+[03:19:43] vertex at each Edge that you want to
+[03:19:46] digitize once you're done right click
+[03:19:48] will close the polygon so you can see
+[03:19:50] I'm almost there I just want to enter
+[03:19:52] the vertex at the last location I can
+[03:19:54] right click and it'll close the polygon
+[03:19:57] it'll give me a popup to fill the
+[03:19:59] attributes so the name I can enter the
+[03:20:01] name if I can read from the map if you
+[03:20:04] can if you can't read it it's fine you
+[03:20:06] can skip
+[03:20:07] it status we have to give a status this
+[03:20:10] was a hey one so I'll just select hey
+[03:20:12] and now I can click okay and you can see
+[03:20:14] now I have digitized this polyon
+[03:20:18] try this process I'm going to
+[03:20:19] demonstrate this again with a different
+[03:20:20] feature if I look at my attribute table
+[03:20:22] right now you can see it shows like this
+[03:20:25] the edits are not saved to the file yet
+[03:20:27] they are still in memory if I want to
+[03:20:29] save my edits next to the pencil icon
+[03:20:31] there is a button save layer edits so
+[03:20:34] keep saving your work that means now
+[03:20:35] it's return to disk next I want to
+[03:20:38] digitize this
+[03:20:39] one see this is a lost late there was
+[03:20:43] lost so I'm going to remember that and
+[03:20:45] then in the pencil icon enable that and
+[03:20:48] then I'll add polygon feature left click
+[03:20:52] to start the polygon keep clicking your
+[03:20:55] left Mouse button and drawing the
+[03:20:57] polygon backspace to delete the last
+[03:21:01] vtex and keep digitizing it right click
+[03:21:05] to finish the polygon name I'll leave it
+[03:21:08] blank and this one would be lost can
+[03:21:11] enter the attribute according to the
+[03:21:13] status of the
+[03:21:15] lake try this out practice adding a
+[03:21:18] feature try at least a couple of them
+[03:21:19] you don't need to be very precise for
+[03:21:21] this this is for you know learning how
+[03:21:23] to do this when you are doing this for
+[03:21:26] real you may want to zoom in use your
+[03:21:28] scroll wheel to make sure you are you
+[03:21:30] know drawing it exactly if you made a
+[03:21:32] mistake for example if I've done
+[03:21:34] digitizing and I want to edit the
+[03:21:36] polygon I can use there's a Vertex tool
+[03:21:39] here I can select a Vertex tool if I
+[03:21:41] hover over a feature you can see I have
+[03:21:43] different vertices I can go click on a
+[03:21:47] and move it so this allows you to adjust
+[03:21:49] the polygon after the fact this is super
+[03:21:51] helpful when you caught some data it
+[03:21:53] maybe one or two features are wrong and
+[03:21:54] you want to reshape them this is the
+[03:21:56] tool that you would use to move certain
+[03:21:58] vertices that you need we know how to
+[03:22:00] digitize all the laks we don't have few
+[03:22:02] hours to do this we already done this
+[03:22:04] but I want to demonstrate a few Advanced
+[03:22:06] things for digitizing one thing about
+[03:22:09] multi
+[03:22:10] polygons let's say we have a a lake like
+[03:22:14] this let's say we want to digitize a
+[03:22:16] lake like this we have a road passing
+[03:22:18] through this so the lake feature has to
+[03:22:21] it's a two-part feature I can't digitize
+[03:22:23] a single feature because it's in two
+[03:22:25] parts there's no Lake here in between so
+[03:22:28] I want to digitize this as a multi
+[03:22:29] polyon let's see how to do this again
+[03:22:32] look at this I want you to understand
+[03:22:34] the concept and what are the tools
+[03:22:36] available you can practice it later on
+[03:22:38] we'll start digitizing we'll digitize
+[03:22:40] the first Parts I'm going to say this is
+[03:22:42] the first part of that same feature I'm
+[03:22:44] going to digitize this
+[03:22:58] okay so now what I want to do is I want
+[03:23:00] to I don't want to create a new feature
+[03:23:02] it's a same L but it's called polygon is
+[03:23:04] split into two parts so I want to add a
+[03:23:07] new part to this particular polygon that
+[03:23:09] can be done by the advanced digitizing
+[03:23:12] toolbar so I'm going to enable one more
+[03:23:13] toolbar view toolbar and Advanced
+[03:23:17] digitizing
+[03:23:18] toolbar this got some Advanced features
+[03:23:21] I'm going to show some of them so you
+[03:23:22] understand what it does and you can see
+[03:23:25] this pops up so many new tools
+[03:23:28] here want to select this feature and
+[03:23:33] then I want to add this to add part so
+[03:23:37] add part is I have a polygon feature
+[03:23:39] it's a multi- polygon geometry so I have
+[03:23:41] one part I want to add second part to it
+[03:23:44] so I'm going to draw this and now I'm
+[03:23:46] going to digitize the second
+[03:23:55] part we save
+[03:23:57] this and now an important thing to
+[03:24:00] understand if I select this feature you
+[03:24:02] can see it selects both the
+[03:24:04] parts if I look at the attribute table
+[03:24:06] there's only one feature it's not two
+[03:24:09] features it's just one feature but the
+[03:24:11] polygon has two parts to it and this
+[03:24:14] kind of data can be rep present only by
+[03:24:17] a multi polyon this is what we mean by
+[03:24:19] multi polyon a polygon can have multiple
+[03:24:21] parts to it let's say we want to
+[03:24:23] digitize this Lake which is called
+[03:24:25] Islands I want the have water but I need
+[03:24:28] to have holes in it how do you digitize
+[03:24:31] that okay this is a demo you don't need
+[03:24:32] to do this just to show how one can
+[03:24:35] digitize features like this so first
+[03:24:37] I'll digitize the the outer polygons
+[03:24:46] now I want to have the hole in between
+[03:24:49] so I can
+[03:24:50] say there is an option add ring a
+[03:24:53] multipolygon can have a ring a ring is a
+[03:24:57] polygon can have at least one ring you
+[03:24:59] can as you add a ring the inside ring
+[03:25:01] will be considered as hold so I can now
+[03:25:03] say I have this ring I want to select
+[03:25:07] this and then say add ring and then as I
+[03:25:11] add a ring you'll see that now this
+[03:25:13] polygon is digitized with a hole so you
+[03:25:17] can have multi polygons where it's a
+[03:25:20] polygon with a whole polygon with
+[03:25:22] multiple parts or both and this is what
+[03:25:25] the multi polyon geometry allows it I'm
+[03:25:26] going to load the checkpoint project if
+[03:25:28] you practiced a few polygons got used to
+[03:25:30] the process that's good enough let's see
+[03:25:33] what the final layer for this exercise
+[03:25:36] looks like I'm going to go to my project
+[03:25:40] and the solutions
+[03:25:42] folder and going load the digitizing
+[03:25:44] checkpoint 2 project this has all the
+[03:25:47] legs been digitized if I open the
+[03:25:50] attribute table you can see we have
+[03:25:52] added the attribute of all the legs some
+[03:25:55] of them have names which we have added
+[03:25:57] some of the names are not known so you
+[03:25:59] have it this as null you added the
+[03:26:01] different status to it and now we have
+[03:26:03] created a data set from scratch remember
+[03:26:05] we didn't have any data we just found
+[03:26:07] some map GE referenced it extracted the
+[03:26:10] features created this and now we have
+[03:26:12] some really useful data set which we can
+[03:26:14] use to figure out which leg will lost
+[03:26:16] how many square meters of you know
+[03:26:19] surface water was lost and so on so
+[03:26:22] let's load this checkpoint to and then
+[03:26:23] we have an exercise to create a map from
+[03:26:26] this data
+[03:26:31] set now you can explain the next
+[03:26:34] exercise this exercise is best done
+[03:26:36] using the checkpoint project so if you
+[03:26:38] want to use your project make sure you
+[03:26:39] can save it but then load the checkpoint
+[03:26:41] project so you can do the exercise
+[03:26:43] unless you were super fast and could
+[03:26:44] digitize all the polygons in the short
+[03:26:46] time C then use your stuff otherwise use
+[03:26:48] the one from checkpoint so for this
+[03:26:50] challenge we want to see this legs based
+[03:26:54] on its status you see the healthy ones
+[03:26:57] are dark blue partially lost are light
+[03:26:59] blue and the ones which are lost are in
+[03:27:02] the red colors so here you see that we
+[03:27:05] can do this using the categorized
+[03:27:07] symbology so you can try the in the
+[03:27:10] symbology panel by categorized option
+[03:27:13] and then you can have these three
+[03:27:15] categories using the column that we have
+[03:27:18] which is status so use this categorized
+[03:27:20] option select the column status and you
+[03:27:23] will see that you have three categories
+[03:27:25] you can change colors according to your
+[03:27:28] choice but it should have these three
+[03:27:30] categories and it should look like this
+[03:27:32] so we'll explore the new symbology which
+[03:27:35] we haven't tried yet we have tried
+[03:27:36] single symbols we have tried graduated
+[03:27:39] this time let's try the categorize
+[03:27:41] symbology where you can assign color
+[03:27:42] based on the category of the value so
+[03:27:45] let's try the exercise for Section
+[03:27:48] 4.2.1 and create a map like this one of
+[03:27:50] the most important data set that emerged
+[03:27:52] in the last decade and it's a must have
+[03:27:55] for all the geospatial data scientists
+[03:27:57] is open street map it's an amazing
+[03:28:00] database it's a free and open map of the
+[03:28:02] world created by volunteers and many
+[03:28:04] companies who are contributing this data
+[03:28:06] to this amazing map which is not only
+[03:28:09] gives you this base map that you can use
+[03:28:11] as a reference but also it has got data
+[03:28:14] on almost all roads
+[03:28:16] all the buildings and all the different
+[03:28:18] points of interest across the world and
+[03:28:20] you can use this data in your project
+[03:28:22] can download that as Vector data so
+[03:28:24] it'll be really important to understand
+[03:28:25] some Concepts around open street map if
+[03:28:27] I go to open Street map.org this is the
+[03:28:29] map that you see it it's a global map it
+[03:28:33] started out as a project in the UK where
+[03:28:36] they just wanted to create a free and
+[03:28:37] open data set that anybody can use and
+[03:28:39] build upon it is now spread across the
+[03:28:41] world where you have detailed street
+[03:28:43] level maps for many places in the world
+[03:28:45] and if I zoom in here you can see if I
+[03:28:48] zoom in there's so much detail here I
+[03:28:50] have all the streets you can see there's
+[03:28:52] a name of each Street there's a
+[03:28:54] direction I have each building footprint
+[03:28:57] I have names of the building I have all
+[03:28:58] the pois you can see I can see all the
+[03:29:00] restaurants here and a bunch of
+[03:29:02] different things everything I see on
+[03:29:04] this map can be downloaded as Point
+[03:29:07] lines and polygons along with all the
+[03:29:09] attributes I can use this in my data
+[03:29:12] this map has this database has so much
+[03:29:14] information only I would say half of it
+[03:29:17] is shown on the map there's so much
+[03:29:19] other information that consists of this
+[03:29:21] database and all of that can be
+[03:29:22] downloaded and extracted let's say I'm
+[03:29:24] working in a project I want to say I
+[03:29:27] want all the EV charging stations in my
+[03:29:30] city I want to point database of that I
+[03:29:32] can download it from here I want all the
+[03:29:35] restaurants SPI I can download that I
+[03:29:38] want all the building polygons in my
+[03:29:41] city I can download that so first let's
+[03:29:43] understand how does open streate map
+[03:29:44] store this data and then then we'll
+[03:29:46] learn some of the tools in qgs that
+[03:29:48] allow you to download and use the data
+[03:29:50] in your GIS project we go through a
+[03:29:52] short presentation here you can kind of
+[03:29:54] think of open street map as Wikipedia
+[03:29:57] for map it's a collaborative project
+[03:29:59] where volunteers come in and they add
+[03:30:02] features they edit features they have a
+[03:30:04] strong review system where you you do an
+[03:30:08] edit you're a new user your edit gets
+[03:30:10] reviewed by somebody else you can review
+[03:30:12] somebody else's edit and it's a kind of
+[03:30:14] peer review kind of system which allows
+[03:30:16] you to have this high quality database
+[03:30:19] the open streate map is known to be a
+[03:30:21] very big project also it is many times
+[03:30:24] it's often updates are faster than
+[03:30:26] competitors because competitors have to
+[03:30:28] go through it's a centralized project so
+[03:30:31] somebody in a company needs to know that
+[03:30:32] something changed in the world versus on
+[03:30:35] open street map as a user you can say oh
+[03:30:38] my the street became a oneway street I
+[03:30:40] can go and update open street map and
+[03:30:41] then every user of open street map has
+[03:30:44] this information where you can use that
+[03:30:45] it is mostly created by volunteer
+[03:30:48] mappers there are multiple teams across
+[03:30:50] the world there are local osm teams
+[03:30:53] which have hackathons mapathon they
+[03:30:56] create maps for the regions they have
+[03:30:59] specific teams that get activated when
+[03:31:01] there's a disaster so if there's a
+[03:31:02] cyclone or there's a natural disaster
+[03:31:04] the teams go and map those regions as
+[03:31:06] well in recent times there are many
+[03:31:08] companies who have join forces with osm
+[03:31:11] and they contribute data back these are
+[03:31:13] the companies that are interested in
+[03:31:16] having a mapping product but they
+[03:31:17] realized that owning and maintaining a
+[03:31:20] mapping product is very hard it's very
+[03:31:22] expensive it's very hard only a couple
+[03:31:24] of people in the world have their own
+[03:31:26] map data Google being one apple has
+[03:31:29] their own map data other people it cost
+[03:31:32] them billions of dollars to create that
+[03:31:33] instead they say we'll use osm we'll
+[03:31:36] contribute whatever we can whatever our
+[03:31:38] data back to osm and we'll use the data
+[03:31:41] open statement data to have a mapping
+[03:31:42] product some of the main partners that
+[03:31:44] osm has are compies like Facebook
+[03:31:47] Facebook if you go to facebook.com use
+[03:31:49] any of the map they are all osm maps
+[03:31:52] Facebook is really interested in knowing
+[03:31:53] where people are and they have a lot of
+[03:31:55] data about people they contribute our
+[03:31:57] data back to osm Microsoft is also
+[03:31:59] another partner Amazon Amazon is
+[03:32:01] interested in delivering packages they
+[03:32:03] want to know where all the the the
+[03:32:05] pathways are where all the houses are
+[03:32:07] they map and contribute a lot of data
+[03:32:10] many gu sharing companies Uber is a big
+[03:32:13] partner of osm they have Fleet on the
+[03:32:15] street which are driving they get the
+[03:32:17] data they contribute it back to osm tab
+[03:32:20] is another partner of osm that they can
+[03:32:22] do
+[03:32:24] this in a single day in open State
+[03:32:28] database there are many many changes
+[03:32:31] hundreds of thousands of edits that
+[03:32:33] happen and that means there are new edit
+[03:32:36] new features being added plus existing
+[03:32:38] feature being updated there was a new
+[03:32:40] road it got detected either by an
+[03:32:42] automated algorithm or by a human that
+[03:32:45] got changed
+[03:32:46] the new restaurant got added and they
+[03:32:48] get added there are automated systems
+[03:32:50] that Facebook has which can detect roads
+[03:32:52] from satellite imagery they create those
+[03:32:55] then human reviewers review those and
+[03:32:56] add it back Microsoft has a pipeline for
+[03:33:00] generating building Footprints and those
+[03:33:02] can be added to osm as well just want to
+[03:33:05] open up this page to show you how active
+[03:33:09] the project is and how rich the database
+[03:33:12] is says in the last last 60
+[03:33:16] Minutes there were 100 more than 125,000
+[03:33:20] edits to this
+[03:33:21] map can you just imagine the scale of
+[03:33:24] the project and you know there are
+[03:33:27] dashboard version where you can see in
+[03:33:28] real time what people are editing so I
+[03:33:30] highly encourage you to participate if
+[03:33:32] you have a local osm chapter go to the
+[03:33:34] Meetup they usually organize some
+[03:33:36] mapathon where you can meet other users
+[03:33:38] and participate in
+[03:33:44] that as a GIS user we are also
+[03:33:47] interested in using the osm data but
+[03:33:49] open street map uses a database to store
+[03:33:52] the data and as GS people we understand
+[03:33:55] points lines and polygons the osm data
+[03:33:58] model is very different the terminology
+[03:34:00] is very different than what GIS people
+[03:34:02] use so if you want to get data from osm
+[03:34:04] you need to understand how osm stores
+[03:34:06] and processes the
+[03:34:08] data if you go to USM you might see
+[03:34:10] certain
+[03:34:12] nodes so points of interest shops
+[03:34:15] restaurants
+[03:34:16] stations bus stops all of those are
+[03:34:18] represented as nodes so if you want to
+[03:34:21] download a point cayer of all the bus
+[03:34:24] stops you'll say give me all the nodes
+[03:34:26] which are tagged as bus
+[03:34:29] stops OS also has something called w v
+[03:34:32] is like line segment so roads Rivers
+[03:34:36] they are all vs so if you want to
+[03:34:38] download all roads you'll say k me all
+[03:34:40] the ways which are of type you know
+[03:34:43] Highway interestingly
+[03:34:46] buildings are also ways so if you want
+[03:34:49] to download all buildings OS says oh
+[03:34:52] buildings are nothing but closed ways so
+[03:34:55] line which is closed is a way so this is
+[03:34:57] a big difference o in polygons it's h
+[03:35:01] ways and the third thing that it has is
+[03:35:04] something called a
+[03:35:06] relation a relation can be thought of as
+[03:35:08] a virtual data type which can collect
+[03:35:10] different things so for example a bus
+[03:35:13] route a bus route is not a physical
+[03:35:15] thing right but it's can say a bus route
+[03:35:17] route 12 goes through this many bus
+[03:35:19] stops which are nodes so a bus route
+[03:35:21] could be a relation between different
+[03:35:23] nodes of bus stops and you they are
+[03:35:27] represented as vations if you have multi
+[03:35:30] polygon multi polygon we just saw that
+[03:35:32] we can have a polygon with a hole what
+[03:35:35] is a multi polygon it's a polygon with
+[03:35:37] two rings an outer ring and an inner
+[03:35:39] ring so in osm it says this is a
+[03:35:42] relation with an outer way and inner way
+[03:35:46] and that creates a relation which is
+[03:35:48] multi polygon so polygons are ways multi
+[03:35:51] polygons are relations in
+[03:35:54] osm other things like I have a bridge
+[03:35:57] which is on a highway so I have a bridge
+[03:35:59] segment I have a highway segment there's
+[03:36:01] a relation saying that this bridge is on
+[03:36:03] this highway so again those are stored
+[03:36:06] as different things so depending on what
+[03:36:08] you want you may have to restrict your
+[03:36:10] query and saying I want only nodes or I
+[03:36:13] want only relations or I want relations
+[03:36:15] of this type to extract from o so this
+[03:36:17] is the geometry so Point signes polygons
+[03:36:19] are nodes based in
+[03:36:22] relations what about attributes GS data
+[03:36:24] also has attributes in those are stored
+[03:36:27] as
+[03:36:28] tags so your attribute table will be
+[03:36:31] stored as tags so you can have a road
+[03:36:34] segment and say this is a segment where
+[03:36:36] the highway equals Motorway so that
+[03:36:40] means this is of type Highway and the
+[03:36:42] value is Motorway these are different
+[03:36:44] kinds of Road types in osm so if you see
+[03:36:48] a road segment this is Highway secondary
+[03:36:50] that's a secondary road which is drawn
+[03:36:53] in osm some of this terminology May
+[03:36:55] seems odd to people in the US or rest of
+[03:36:57] the world because osm evolved in the UK
+[03:36:59] so they use all the UK
+[03:37:01] terminology so you you might say what is
+[03:37:05] interstate highway tagged as like in the
+[03:37:07] osm documentation it would say
+[03:37:09] interstate highway would be tagged as a
+[03:37:10] trunk way or a motor for example we're
+[03:37:12] going to learn about tags there's a uh
+[03:37:15] really nice documentation which says
+[03:37:17] what are the tags for different type of
+[03:37:19] commonly used data set let's say I want
+[03:37:22] to download all hospitals what is a tag
+[03:37:24] for a hospital and you can go and find
+[03:37:26] those tags and download the data for the
+[03:37:28] specific tag how do I get osm data
+[03:37:31] there's a plugin in qgs called quick osm
+[03:37:34] one of my favorite plugins which allows
+[03:37:36] you to download data directly into qgs
+[03:37:39] we going to use this in this course
+[03:37:40] where we'll specify what data we want
+[03:37:42] what region data we want click a button
+[03:37:44] downloads everything as a vector layer
+[03:37:47] in qgs with attributes and geometries it
+[03:37:50] autoc converts all the nodes lines nodes
+[03:37:52] ways and relations into Point signs
+[03:37:54] polygons converts all the taxs to a nice
+[03:37:56] attribute table and you can just start
+[03:37:58] using your data this is useful where you
+[03:38:00] want to download data for entire city or
+[03:38:03] maybe for a country but for a specific
+[03:38:05] theme if you want to download large
+[03:38:07] amounts of data this is not suitable let
+[03:38:09] say I want download all roads in Germany
+[03:38:11] well you don't use this because it's
+[03:38:13] going to take a long time it's a very
+[03:38:15] large query it may fail so for small
+[03:38:18] mediumsized data set you can use this
+[03:38:21] there's a website called
+[03:38:24] geofabric which does daily exports of os
+[03:38:27] it takes whole open database converts it
+[03:38:29] to shave files every day and you can
+[03:38:32] download the latest shave file for each
+[03:38:34] country from this website so you can say
+[03:38:36] I want to download everything in Germany
+[03:38:38] you go download you will get a few
+[03:38:40] gigabytes of file which has got all osm
+[03:38:42] features in Germany downloaded as a shap
+[03:38:45] file
+[03:38:46] so if you want country level data you
+[03:38:48] can go and download here there are many
+[03:38:50] other osm exporters there's also
+[03:38:52] Interline which allows you to extract
+[03:38:54] City level data as geojson I mostly end
+[03:38:57] up using either of these two if I'm
+[03:38:59] doing some country level analysis I'll
+[03:39:01] use this website I'm doing City or
+[03:39:03] Regional LEL analysis or even
+[03:39:05] Countrywide I can say I want all EV
+[03:39:07] charging stations in UK which was a
+[03:39:08] query I ran recently and it works fine
+[03:39:11] so you can use this as a starting point
+[03:39:13] and use this if you want all the data
+[03:39:15] I'm to quickly show you this website
+[03:39:16] this is the geofabric
+[03:39:19] data you can go and find the data for
+[03:39:21] your country let's go to say I'm going
+[03:39:24] to download stuff for
+[03:39:27] India again India is quite big so they
+[03:39:30] spit this into different regions you can
+[03:39:32] go say I want all the data in the
+[03:39:34] central zone I can download this as a
+[03:39:37] shape file and I'll get sh file for
+[03:39:40] roads pois water bodies Rivers
+[03:39:43] everything all the things are again osm
+[03:39:46] has so many things that this will give
+[03:39:48] you most of the primary things like
+[03:39:49] building Footprints roads Rivers Etc but
+[03:39:52] if you want a very specific thing which
+[03:39:54] I want all bus routs just won't have bus
+[03:39:56] routs you will still have to query using
+[03:39:58] the quick osm quick osm allows you just
+[03:40:00] to query for any specific tag or
+[03:40:03] specific relation that you want you can
+[03:40:05] use this so for generic mapping data you
+[03:40:07] can use the shave files for quiring a
+[03:40:09] specific data you can use the quick osm
+[03:40:11] plugin which we learn about shortly if
+[03:40:13] you're working with open stream map do
+[03:40:14] bookmark mark this page this is one of
+[03:40:17] the most useful pages in
+[03:40:20] osm this has got listing of what are the
+[03:40:23] different things called inm it's a very
+[03:40:25] big page let's search for I always
+[03:40:28] search for stuff here so let's say I
+[03:40:31] want to download
+[03:40:33] hospitals says Amun equals Hospital
+[03:40:38] would give you all the hospitals it's
+[03:40:39] got some representative images and say
+[03:40:42] if it is a hospital it is tagged in osm
+[03:40:45] and imunity equals hospital and I can
+[03:40:48] get all the hospitals there are
+[03:40:49] different kinds of things there's
+[03:40:50] nursing home I want nursing home you can
+[03:40:52] say imunity nursing home M Pharmacy will
+[03:40:55] give you all the pharmacies and so
+[03:40:57] on if I want
+[03:41:01] airport let's say I want to download
+[03:41:03] polygons of all the airfields locations
+[03:41:05] of all the airports in a country the tag
+[03:41:08] is arway equals aerot Dr you can see
+[03:41:10] this one can be a point or a polygon so
+[03:41:14] an airport could be just the polygon for
+[03:41:16] the entire airport region or just the
+[03:41:19] point at the center of the airport so we
+[03:41:21] can download either of
+[03:41:23] those very useful for example if you
+[03:41:25] want just the all the the taxi ways of
+[03:41:29] the airport all the terminals you can
+[03:41:30] just get runways if you just want
+[03:41:32] polygons for all the runways of all the
+[03:41:34] airports in your country the single
+[03:41:35] query you will get those polygons along
+[03:41:38] with those attribute so super helpful so
+[03:41:41] whatever data set you want which is
+[03:41:42] listed here can go and download it from
+[03:41:44] Osa so think about what data you need
+[03:41:46] for a project and find it on this page
+[03:41:49] here then in the next section we'll
+[03:41:51] learn how to query and download that
+[03:41:53] direct into

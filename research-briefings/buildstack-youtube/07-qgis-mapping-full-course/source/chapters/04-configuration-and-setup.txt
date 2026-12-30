@@ -1,0 +1,165 @@
+# Configuration and Setup  [00:13:11 - 00:19:08]
+[00:13:12] city okay let's get the data package and
+[00:13:15] get your system set up this is the
+[00:13:17] course homepage which has got everything
+[00:13:19] you need for this course this is on our
+[00:13:22] open course weite and the full link is
+[00:13:24] also linked in the video description on
+[00:13:26] this page you can find the link to get
+[00:13:28] the data package page and download this
+[00:13:30] file introduction to qgs doz uh this ZIP
+[00:13:33] file contains all the data sets that
+[00:13:35] we'll be using in the class so go ahead
+[00:13:37] and download this
+[00:13:39] data once you download it you'll have
+[00:13:41] the zip file on your computer here I
+[00:13:44] have saved it on my downloads folder I'm
+[00:13:46] going to go and unzip it so we have
+[00:13:49] unzipped it to a folder make sure you
+[00:13:51] unzip the file and have all the files in
+[00:13:53] the folder once you unzip it you will
+[00:13:54] have this folder called introduction to
+[00:13:56] qis with all the data sets and and
+[00:13:59] throughout the course we'll be using
+[00:14:00] these data sets your data package also
+[00:14:03] has a Solutions folder this solutions
+[00:14:06] folder contain variety of checkpoint
+[00:14:08] projects the entire course is divided
+[00:14:10] into smaller sections at the end of each
+[00:14:11] section we'll give you a short challenge
+[00:14:13] where you can practice the skills you
+[00:14:15] just learned and solve a problem you can
+[00:14:18] use this checkpoint projects to catch up
+[00:14:20] to that point in the workshop and then
+[00:14:22] do the challenges let's open qgs can go
+[00:14:25] ahead and start your qgs we are using
+[00:14:27] qgs LTR version 3.34 I'm on a Mac so my
+[00:14:31] Mac version of qgs will look slightly
+[00:14:33] different if you are on Windows or Linux
+[00:14:35] but once you start qgs code and do
+[00:14:38] project and new it'll just clear your
+[00:14:40] canvas and you'll have a blank canvas
+[00:14:42] that you can start with everybody may
+[00:14:44] have a slightly different interface you
+[00:14:45] can customize your qgs interface you can
+[00:14:47] turn off certain toolbars install
+[00:14:49] different plugins Etc you want to make
+[00:14:51] sure that all of you have certain
+[00:14:52] toolbars and plugins that you need for
+[00:14:54] this course so first let's do the
+[00:14:56] configuration from our course material
+[00:14:58] we have two configur ation things that
+[00:14:59] we need to do first we'll be using
+[00:15:01] several toolbars from several tools from
+[00:15:03] the toolbar in qgs you want to make sure
+[00:15:05] that all of you have these enabled so
+[00:15:07] you can go to
+[00:15:09] view toolbars and make sure at least
+[00:15:13] these toolbars are visible you can have
+[00:15:15] more than this but at least make sure
+[00:15:17] that you have the attributes toolbar
+[00:15:20] data source manager toolbar digitizing
+[00:15:22] toolbar map navigation toolbar plugins
+[00:15:26] toolbar project toolbar selection
+[00:15:28] toolbar available quick osm you don't
+[00:15:30] need you can turn it off if you want so
+[00:15:32] you can use this view toolbars section
+[00:15:35] to turn on and off certain toolbars you
+[00:15:38] want we have this available as a
+[00:15:40] screenshot here so make sure you have
+[00:15:41] these toolbars enabled you also have a
+[00:15:44] toolbar management tool available by
+[00:15:46] right clicking anywhere in the toolbar
+[00:15:47] so if you have this toolbar area you
+[00:15:49] right click you get this panels and
+[00:15:51] toolbars and you can use this to turn
+[00:15:52] something on and off so instead of going
+[00:15:54] to the menu you can also just right
+[00:15:56] click anywhere on this toolbar area and
+[00:15:58] pop po up this toolbars and panels you
+[00:16:00] can go and turn on the toolbars that you
+[00:16:02] need so make sure you have this toolbars
+[00:16:05] enabled on Pro tip if you're using qgs a
+[00:16:08] lot all of your configuration like we
+[00:16:10] enable certain toolbars that
+[00:16:12] configuration is saved in something
+[00:16:14] called a profile so your current profile
+[00:16:17] has this information that this user now
+[00:16:19] has enabled this toolbar if you say I
+[00:16:22] when I'm doing certain kind of work I'm
+[00:16:24] doing digitizing work I want all my tool
+[00:16:25] bars when I'm doing just some map map
+[00:16:28] making I want to the fewest toolbars you
+[00:16:30] can actually create different profiles
+[00:16:32] you can go to settings user profiles
+[00:16:35] everybody should have a default profile
+[00:16:37] you can always create a new profile
+[00:16:38] change your qgs layout and switch
+[00:16:40] between those profiles so now if you
+[00:16:42] switch to maybe a simple profile where
+[00:16:44] you just have no toolbars you can use
+[00:16:46] qgs with that and you can have those Sav
+[00:16:48] so either you are use multiple people
+[00:16:50] are using same computer or you want qgs
+[00:16:52] to be configured differently for
+[00:16:54] different use cases you can have
+[00:16:55] different profiles second we want to
+[00:16:57] install some plugins plugins are this
+[00:17:00] third party software that people have
+[00:17:02] published that adds some functionality
+[00:17:04] to qgs we'll be using these two plugins
+[00:17:06] in this course one is called quick map
+[00:17:09] Services which allow to get access to
+[00:17:10] base map data from different providers
+[00:17:12] such as open street map and use them in
+[00:17:14] your Maps we'll also use Quick osm which
+[00:17:16] allows you to download data for spatial
+[00:17:18] analysis so let's go and install this
+[00:17:19] plugin the way you install the plugins
+[00:17:22] is to go to the plugins menu manage and
+[00:17:24] install plugins from there you can go
+[00:17:28] and Sear search for this two plugins I'm
+[00:17:30] going to show this on my qgs go to
+[00:17:33] plugin manage and install plugins select
+[00:17:36] the all tab you can say quick map
+[00:17:37] Services no space in between it's called
+[00:17:40] quick map services so once you find this
+[00:17:42] plugin first one is a quick map Services
+[00:17:45] go ahead and install this will take a
+[00:17:47] minute or so and the second one we want
+[00:17:49] to install is called quick osm osm
+[00:17:53] stands for open street
+[00:17:54] map these are two really useful plugins
+[00:17:57] almost all my qgs is installs at least
+[00:17:59] have those two plugins installed because
+[00:18:01] I use them a lot in my work so you can
+[00:18:04] install it and have it ready another tip
+[00:18:07] for qgs users one of the top complaints
+[00:18:09] that you you may hear from other people
+[00:18:11] or your students or your colleagues is
+[00:18:13] when I start qgs takes a long time to
+[00:18:16] start it takes maybe a minute or
+[00:18:18] sometimes five minutes to start and I
+[00:18:19] hate waiting for qgs to start up the
+[00:18:21] reason it takes qgs long to load
+[00:18:24] sometimes is when qjs starts it's going
+[00:18:26] through all the plugins you installed
+[00:18:28] and loading them one by one so if you
+[00:18:30] are frustrated with your slow QJ start
+[00:18:33] time one tip is you can have as many
+[00:18:35] plugins that you want so I have
+[00:18:37] literally you know 50 plugins installed
+[00:18:39] but do not enable them so for example
+[00:18:41] you install this quick osm plugin you're
+[00:18:44] not using it right now turn it off it's
+[00:18:46] there but it's not being loaded so next
+[00:18:48] time QJ starts it's going start very
+[00:18:50] fast it's going to be brazing fast when
+[00:18:52] it starts because it doesn't have to
+[00:18:53] load the plugins whenever you need it Go
+[00:18:55] and enable this plugin you don't have to
+[00:18:57] download just enable that so keep the
+[00:18:58] plugins disabled the ones you're not
+[00:19:00] using actively they'll really improve
+[00:19:02] your qgs start time with that we'll get
+[00:19:03] started with our first exercise for

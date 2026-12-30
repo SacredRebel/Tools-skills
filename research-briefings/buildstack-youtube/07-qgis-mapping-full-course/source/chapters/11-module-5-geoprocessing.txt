@@ -1,0 +1,1275 @@
+# Module 5: Geoprocessing  [03:41:56 - 04:32:46]
+[03:41:58] qjs we'll start on our final module of
+[03:42:03] the course Geo processing Geo processing
+[03:42:05] refers to doing analysis taking your
+[03:42:08] data and working with the data combining
+[03:42:10] different data layers to analyze them
+[03:42:12] and do some spatial operations on them
+[03:42:15] where the question that we want to
+[03:42:16] answer is in a given City we have a
+[03:42:20] global data set of open street map we
+[03:42:22] have also global data set of population
+[03:42:24] so we can do this for any City or region
+[03:42:26] that we want for this we're going to
+[03:42:28] pick one city where we have already
+[03:42:30] downloaded data for in this city how
+[03:42:32] many people have Equitable access to
+[03:42:35] public transport that's a question we
+[03:42:37] want to answer so we say this city has a
+[03:42:40] Metro System how many people live within
+[03:42:43] 1 kilometer of a metro station in the
+[03:42:45] city and this is quite helpful when as
+[03:42:47] an urban planner you want to design
+[03:42:49] maybe plan a new station or want to
+[03:42:51] understand whether this Metro System
+[03:42:53] really serves people or not so for that
+[03:42:56] we need First Data on where are the
+[03:42:58] Metro stations in given City once we
+[03:43:00] have the metro station we need to figure
+[03:43:01] out what is a region around 1 kilometer
+[03:43:04] for that we can Define this multiple
+[03:43:07] ways first do it in a simple way we say
+[03:43:09] we'll take a region and they will do a
+[03:43:12] buffer around 1 kilm and that's a region
+[03:43:14] around around a metro station so if you
+[03:43:16] live within that buffer zone you have a
+[03:43:18] good access to your Metro station we can
+[03:43:20] also do a little more smarter analysis
+[03:43:22] where we can say how many people live
+[03:43:25] within 1 kilometer of a walking distance
+[03:43:27] so we can take the road network data and
+[03:43:30] compute real isocon and say how many
+[03:43:33] people can walk to a metro station
+[03:43:35] within 1 kilometer once we have that we
+[03:43:37] want to know in that buffer zone how
+[03:43:39] many people actually live there so we
+[03:43:40] need some population data and we'll have
+[03:43:43] an overview of all the different
+[03:43:44] population data set you can use and once
+[03:43:46] we have that we need to count how many
+[03:43:48] people live in the buffer zone and then
+[03:43:50] we can determine how many people have
+[03:43:52] good access to Metro station and again
+[03:43:54] you can extend this analysis to bus
+[03:43:56] routes and other transport system as
+[03:43:58] well so let's get started first we need
+[03:43:59] to get open street map data so we're
+[03:44:02] going to switch back to qgs and we're
+[03:44:05] going to start loading some data let's
+[03:44:06] go to our data source
+[03:44:09] manager we going to load VOR data of the
+[03:44:13] boundary of the city so switch to the
+[03:44:16] vector tab in the data source
+[03:44:18] manager click the browse button and in
+[03:44:21] the introduction to qgs folder we have
+[03:44:23] this file called bangalore.
+[03:44:25] Json this is a file in the geojson
+[03:44:28] format this is a very popular Vector
+[03:44:30] data format that is useful for doing web
+[03:44:34] Maps so many times if you go and
+[03:44:36] download some data it might come as a
+[03:44:37] geojson file and qjs can just load it
+[03:44:40] directly you don't need any extension or
+[03:44:41] plug-in it's just a vector format that
+[03:44:43] qjs supports you can direct direct L
+[03:44:45] load that so let's open
+[03:44:47] this and click add this is a single
+[03:44:50] polygon showing the municipal boundary
+[03:44:53] of the city we're just going to use this
+[03:44:54] as a reference to say this is the city
+[03:44:57] boundary we'll count how many people
+[03:44:59] live within that and then once we get
+[03:45:00] our Metro Network we'll say how many
+[03:45:02] people live within 1 kilometer of a
+[03:45:04] metro station and what is the percentage
+[03:45:06] do 10% people live within 1 kilometer of
+[03:45:09] a metro station is it 20% or so on we
+[03:45:11] can compute
+[03:45:12] that this also serves as a boundary for
+[03:45:15] us to get the data we can Define to say
+[03:45:17] I want to download data within this
+[03:45:19] boundary if you're doing this for your
+[03:45:21] own City you can load a polygon boundary
+[03:45:23] or you can just you know use zoom into
+[03:45:26] the region and download data for that
+[03:45:28] I'm also going to add a base map layer
+[03:45:30] just for me to know again this boundary
+[03:45:32] is optional it's just for us to
+[03:45:33] visualize the city boundary to download
+[03:45:35] data for any region from open stap you
+[03:45:38] don't need this you just need to know
+[03:45:40] where you are so to know where you are
+[03:45:41] you can just add a base map I'm just
+[03:45:43] going to go ahead and add the osm basem
+[03:45:45] map so go to your quick map services osm
+[03:45:50] and add osm standard Bas map we're going
+[03:45:52] to use the plugin called quick osm to
+[03:45:54] download data from open street map let's
+[03:45:57] go and install the plugin if you have
+[03:45:59] already installed it it should be good
+[03:46:00] to go if not you can search for the
+[03:46:03] plug-in called quick
+[03:46:07] osm and make sure you install it we will
+[03:46:10] get some data for our analysis we need
+[03:46:12] the data on the Metro stations in the
+[03:46:15] City and then we can do the analysis
+[03:46:16] before we download that we're going to
+[03:46:17] spend some time learning how to use this
+[03:46:19] plugin and download all kinds of data
+[03:46:21] from osm so we're going to learn how to
+[03:46:23] refer to that wiki page with the all the
+[03:46:25] tags and then how to use the osm plug-in
+[03:46:28] to download the data that we need
+[03:46:30] install the quick osm plugin you will
+[03:46:32] find this under the vector menu quick
+[03:46:35] osm quick osm so this is the the main
+[03:46:39] entry point for quick osm it'll be under
+[03:46:41] Vector quick osm quick osm once we start
+[03:46:45] the plugin you'll see a window like
+[03:46:50] this and this is the main window quick
+[03:46:53] twery where we can Define what we want
+[03:46:55] and we can download data from
+[03:46:58] it open the quick OIP from Vector quick
+[03:47:02] osm quick osm and you'll see this window
+[03:47:04] before we get our Metro station data
+[03:47:07] let's try and understand how this works
+[03:47:09] and I'll do a demo of downloading
+[03:47:10] different kinds of data so again you
+[03:47:12] don't need to do anything just take a
+[03:47:13] look understand how this plugin Works
+[03:47:15] how osm works and then we'll goad with
+[03:47:17] our exercise so a bit of detour to
+[03:47:20] understand this quick osm
+[03:47:23] plugin all of the tags in osm where each
+[03:47:27] feature is tagged with a specific
+[03:47:29] information those are available here on
+[03:47:31] this wikip page it's a very big page you
+[03:47:33] can search for different things let's
+[03:47:34] say I'm doing some analysis for
+[03:47:36] healthcare in the city and I want to
+[03:47:38] download all the healthcare facility in
+[03:47:40] the city it's a painful task if I want
+[03:47:43] to go and manually collect it but since
+[03:47:44] osm already has it I can just use osm
+[03:47:47] Quick osm to download data from that
+[03:47:49] first I need to find out what is the
+[03:47:52] hospitals Tagged so I can just search
+[03:47:54] for hospital and it says all the
+[03:47:58] hospitals are tagged with this tag
+[03:48:01] imunity equals
+[03:48:03] hospitals so if I search osm for imunity
+[03:48:06] equals hospital I'll get all
+[03:48:08] hospitals let's try this out so in quick
+[03:48:11] osm I'm going to come and say what's a
+[03:48:12] key I'll search for the key and is
+[03:48:15] imunity and the value is hospital so now
+[03:48:19] it says I want query for all features
+[03:48:22] where the they are tagged as Amity
+[03:48:24] equals Hospital
+[03:48:25] in I can search for the city
+[03:48:29] name the city name has to be the one how
+[03:48:32] it has osm should know that city name so
+[03:48:35] in Bangalore is a city that osm knows
+[03:48:38] about can do this or if I don't know the
+[03:48:40] city name I can just say in canvas
+[03:48:42] extent so Zoom to the region and just
+[03:48:45] say whatever is in this viewport
+[03:48:48] download all
+[03:48:49] hospitals for now I'm just going to just
+[03:48:51] say in Bangalore and now I can just say
+[03:48:53] run query it's going to send you the osm
+[03:48:56] server it's going to extract the feature
+[03:48:58] that we want convert it to a vector
+[03:49:00] there and send it to us you can see my
+[03:49:02] query finished I get points and polygons
+[03:49:06] in qjs these are all the hospitals that
+[03:49:09] open Street knows about and it's just
+[03:49:11] not points I can open the attribute
+[03:49:13] table and
+[03:49:15] you can see they are all nodes so this
+[03:49:17] is how osm represents
+[03:49:19] points I have all the names so I know
+[03:49:23] that this is the name of the hospital
+[03:49:24] what's the type the local name and so on
+[03:49:26] address and all the things that osm
+[03:49:28] knows about I could download that and
+[03:49:30] suddenly I have all the hospitals in the
+[03:49:33] city I have 800 plus hospital locations
+[03:49:36] in my city as Vector data I can start
+[03:49:37] analyzing it and this works in any City
+[03:49:39] I can go to any City and say give me the
+[03:49:43] data I can do this what are other things
+[03:49:44] we can get well let me just zoom into
+[03:49:46] some
+[03:49:49] region you can see the osm match map is
+[03:49:51] so quite Rich it's got so many
+[03:49:53] information there I I would like to get
+[03:49:55] all the building polygons maybe I'm
+[03:49:57] doing some analysis I want to know which
+[03:49:58] are the more dense regions and I'm doing
+[03:50:00] some analysis I want to get those
+[03:50:02] building polygons building Footprints so
+[03:50:05] maybe I just want to get everything in
+[03:50:07] this viewport so I'll go back to my
+[03:50:10] quick
+[03:50:12] osm and I'll just say
+[03:50:16] building you can get specific type of
+[03:50:18] building can say I want Apartments I
+[03:50:19] want church I want Farm Etc you can
+[03:50:21] leave it blank to say query on all
+[03:50:23] values so I want all
+[03:50:25] buildings I could also do in Bangalore
+[03:50:27] it'll get me all building footprints in
+[03:50:29] the city it might take a few minutes
+[03:50:31] instead I would just say in my canvas
+[03:50:34] extent so wherever my canvas is I want
+[03:50:37] all building within that region and I
+[03:50:40] can just click run ready
+[03:50:47] and now I have all polygons all building
+[03:50:51] polygons as polygons along with all the
+[03:50:53] attributes of that building so if the
+[03:50:55] building has name type all of those are
+[03:50:58] there and I have those available to me
+[03:51:01] and this works again globally anywhere
+[03:51:03] in the world you can go and you have the
+[03:51:05] starting point pretty amazing if you
+[03:51:07] think about it just a few years back we
+[03:51:08] didn't have access to such data now you
+[03:51:11] can when working on a project go and
+[03:51:13] download all possible data sets and then
+[03:51:15] you can start using this finally maybe
+[03:51:18] we'll do one more let's
+[03:51:20] say bus stop I want all the bus stops in
+[03:51:23] the city it says Highway equals bus stop
+[03:51:25] are all bus stops so now I can say I
+[03:51:27] want to get all the bus stops in this
+[03:51:30] city so I can go back to quick
+[03:51:36] osm and say my key is
+[03:51:39] highway is bus stop
+[03:51:44] and in I would say
+[03:51:54] back and now I have all the bu stops in
+[03:51:57] the city open street is quite rich in
+[03:52:01] many parts of the city even if it's not
+[03:52:03] complete in your city this is a great
+[03:52:05] starting point for a project so once we
+[03:52:07] have our quick osm installed let's now
+[03:52:09] go and download data for analysis we
+[03:52:12] want to get the data for all the Metro
+[03:52:14] stations in the city so let's go to
+[03:52:16] Vector quick osm quick osm you can now
+[03:52:19] open the dialogue so we can run the
+[03:52:24] query in the quick osm dialogue you
+[03:52:28] should be in the quick query Tab and
+[03:52:31] we're going to search for all the metro
+[03:52:32] station they are tagged as railway
+[03:52:36] station so go in enter this key value
+[03:52:40] pair all the Metro stations on also the
+[03:52:43] inter city rail Etc all of those are
+[03:52:45] tagged as rway station you can find what
+[03:52:47] are the tags in the osm VII page that we
+[03:52:50] mentioned but for Metro station they are
+[03:52:52] all tagged as railway
+[03:52:55] station for the region we can say the
+[03:52:58] map canvas so if you zoomed into the
+[03:53:00] region that we want to download for we
+[03:53:02] can use this or in this case we're just
+[03:53:03] going to type Bangalore it's b a a n g a
+[03:53:07] l o r e
+[03:53:11] Bangalore many of the Metro stations are
+[03:53:14] drawn as both points and polygons so you
+[03:53:17] have a metro station station you'll have
+[03:53:19] actually a station geometry for our
+[03:53:21] analysis we just looking for points so
+[03:53:23] we'll restrict the query to be only
+[03:53:24] points so once we done this don't click
+[03:53:27] run yet expand the advanced
+[03:53:30] section in the advanc section you'll
+[03:53:33] have certain types of data so what kind
+[03:53:35] of data you want to query we'll uncheck
+[03:53:38] everything except node so we don't want
+[03:53:39] any ways or relations we don't want
+[03:53:41] polygons we only want points for the
+[03:53:44] state stations and similarly for the
+[03:53:46] geometry type we only want points so in
+[03:53:48] your configuration make sure you have
+[03:53:51] put key is Railway value is station in
+[03:53:55] Bangalore the spelling of Bangalore is b
+[03:53:57] a n g a l o r
+[03:54:00] e in the advanced
+[03:54:03] section uncheck everything except node
+[03:54:05] and points once you've done this
+[03:54:07] configuration you can click run query
+[03:54:09] says query successful one layer has been
+[03:54:11] loaded
+[03:54:15] can change the order I'm going make it
+[03:54:17] on the top and you can see I have a
+[03:54:18] points layer which got loaded this is
+[03:54:20] the result of my query from open streate
+[03:54:22] map these are all the railway stations
+[03:54:25] in the city it's not yet only Metro
+[03:54:26] stations it's all the railway stations
+[03:54:28] in the city the city also has some inter
+[03:54:31] city rway systems so this includes
+[03:54:33] stations for that so we're going to make
+[03:54:34] sure we get only that but this is a good
+[03:54:36] starting point for getting all our raway
+[03:54:38] stations let's open the attribute table
+[03:54:40] so I'm going to select the raway station
+[03:54:41] bang here right click and open attribute
+[03:54:44] table this shows all the attributes that
+[03:54:47] are there in the osm we have the name of
+[03:54:50] each railway station both in English and
+[03:54:52] the local language we also have the
+[03:54:54] network so the network is the the
+[03:54:58] operator who operates this raway so the
+[03:55:00] Metro
+[03:55:02] operator is called Bangalore Metro Rail
+[03:55:05] Corporation limited this is the operator
+[03:55:07] who operates a Metro there are other
+[03:55:08] inter city trains which are operated by
+[03:55:11] Southwestern Railways so there are two
+[03:55:13] different systems here
+[03:55:15] for our analysis we are only interested
+[03:55:16] in the metro line so we want to say show
+[03:55:19] me the stations which are part of the
+[03:55:21] Metro which are operated by this
+[03:55:23] particular provider this particular
+[03:55:26] operator we can apply a filter to see
+[03:55:29] only the points where the operator is
+[03:55:31] equal to this particular operator let's
+[03:55:34] close this attribute table I can apply a
+[03:55:36] filter so right click and select filter
+[03:55:39] the filter dialogue we only want to
+[03:55:41] select Railway stations which are
+[03:55:42] operated by the metro operator so I'm
+[03:55:45] going to say the field would
+[03:55:47] be
+[03:55:49] operator so I'm going to select double
+[03:55:52] click operator is the operator I can get
+[03:55:55] all the values here if I select operator
+[03:55:57] and click all so these are the different
+[03:55:59] operators so I can say operator
+[03:56:02] equals this operator Bangalore Metro
+[03:56:04] real Corporation limited can just pick
+[03:56:06] the string from here so this will be our
+[03:56:08] query wherever the operator field value
+[03:56:11] is equal to this string then only those
+[03:56:13] features will be selected so from the
+[03:56:16] field you can scroll down select the
+[03:56:17] operator double click it to add it to
+[03:56:19] the query here click all to get all the
+[03:56:22] values of that in the data set double
+[03:56:25] click this to enter this here and you
+[03:56:27] can add an equal to sign in between now
+[03:56:29] you should see a subset of the Railway
+[03:56:32] stations and for me it looks like this
+[03:56:35] and if you're familiar with the city you
+[03:56:36] can see this looks like the metro line
+[03:56:38] This is the north south line and this is
+[03:56:40] the East West line so these are the
+[03:56:41] currently two operational Metro lines so
+[03:56:44] now we've selected only the Metro
+[03:56:46] stations which are there in the city you
+[03:56:48] can also see there's an active filter
+[03:56:49] being applied here the metro line is
+[03:56:52] actively in the construction in the city
+[03:56:54] so at a later point when you run this
+[03:56:56] query you might see more Metro stations
+[03:56:59] and every month they're opening a new
+[03:57:01] Metro station so you might see a
+[03:57:02] different map when you do the query at a
+[03:57:04] later stage but again at this point this
+[03:57:06] is the current Metro Network when we add
+[03:57:10] query and add data to osm it assigns
+[03:57:13] some colors to it here it is figured out
+[03:57:15] it is assign two different colors we
+[03:57:16] don't want that we just want everything
+[03:57:18] to be in a single color this is just a
+[03:57:20] styling that osm quick osm plugin
+[03:57:22] applies let's just change it to a single
+[03:57:24] symbol style so I'm going to click this
+[03:57:26] paintbrush icon to open the layer
+[03:57:28] starting
+[03:57:31] panel and we're going to change it from
+[03:57:33] categorized to single symbols and now
+[03:57:35] you should see all the stations in the
+[03:57:39] same color so this is the data set we
+[03:57:41] now going to use this and analyze how
+[03:57:43] many people live with 1 kilm of this
+[03:57:45] Metro Network you can see that this
+[03:57:48] layer is currently still a temporary
+[03:57:50] layer we applied some filter we have
+[03:57:52] changed the styling let's save it to
+[03:57:55] disk whenever you have a layer which is
+[03:57:56] temporary layer it means that when you
+[03:57:58] close qgs the layer will go away so we
+[03:58:01] want to save it to disk we'll save it as
+[03:58:03] a Geo package the easiest way to save it
+[03:58:05] when you have a temporary layer is to
+[03:58:07] right click and say make permanent so
+[03:58:10] right click the raway station
+[03:58:12] there and select this option make
+[03:58:17] permanent it's going to give you an
+[03:58:19] option make sure the format is Geo
+[03:58:21] package you're going to save it as
+[03:58:25] Bangalore uncore raore stations or raway
+[03:58:30] stations bang and once you have it click
+[03:58:32] okay this will go ahead and save the
+[03:58:34] layer on your disk as a GE package this
+[03:58:38] layer now exist on my file system it
+[03:58:39] won't go away when I save it and and we
+[03:58:43] are done with first part of exercise
+[03:58:45] downloading and cleaning up the data
+[03:58:47] from open street map you can go ahead
+[03:58:49] and save your project if you want to
+[03:58:51] catch up to this point you can load the
+[03:58:53] checkpoint one project so I'm going to
+[03:58:55] go and load the checkpoint one project
+[03:58:57] remember the checkpoint one project was
+[03:58:59] saved a few months earlier than current
+[03:59:01] so there are fewer Metro stations in the
+[03:59:04] checkpoint project so do not worry if
+[03:59:06] your map and my map looks different you
+[03:59:08] can continue using your data set but I'm
+[03:59:11] going to load the checkpoint one project
+[03:59:12] so I'll show you what that looks like in
+[03:59:14] case people want to catch up to that
+[03:59:16] this is going to be the geoprocessing
+[03:59:17] checkpoint one
+[03:59:19] project and this is what the current
+[03:59:22] checkpoint project looks like as I
+[03:59:23] mentioned the checkpoint project was
+[03:59:24] saved a few months ago that has Q Metro
+[03:59:26] session doesn't matter for the purpose
+[03:59:28] of this exercise if you have saved your
+[03:59:30] project you can continue working on your
+[03:59:32] project let's do the next
+[03:59:35] challenge so now you're ready to do your
+[03:59:37] next challenge which is the challenge
+[03:59:41] 5.1.1 we have this
+[03:59:44] osm data layer that we have downloaded
+[03:59:46] you can see that we have so many
+[03:59:48] attributes here and you know it's not we
+[03:59:52] don't need all of that all we need is
+[03:59:54] the ID of the feature since we just
+[03:59:58] going do an buffer analysis we don't
+[04:00:00] even need to know the name Etc so let's
+[04:00:02] learn how to clean up our attribute
+[04:00:04] table so the challenge is we want to
+[04:00:08] take an attribute table and delete all
+[04:00:10] columns except the ones that are named
+[04:00:13] fid and osid you can go and delete all
+[04:00:16] of the other columns you can see there
+[04:00:18] are some HS given here you can try this
+[04:00:20] out and see if you can clean up your
+[04:00:22] attribute table to have only these two
+[04:00:24] columns delete everything
+[04:00:26] else we're going to do the next part of
+[04:00:28] our analysis where we need to now
+[04:00:31] compute how many people live within 1
+[04:00:34] kilometer of metro station we know where
+[04:00:36] the Metro stations are we need to now
+[04:00:38] know figure out what is the buffer zone
+[04:00:40] of 1 km around that so we're going to
+[04:00:42] start on the next section section 5.2
+[04:00:45] from the course material where we'll
+[04:00:47] compute the 1 km buffer I'll explain
+[04:00:49] some of the concepts here and then you
+[04:00:50] can start doing this on your side first
+[04:00:54] how do we compute a zone of 1 kilm
+[04:00:57] buffer we have a tool called buffer in
+[04:00:59] qgs I'm going to go to processing and
+[04:01:02] toolbox search for the buffer tool and I
+[04:01:06] found this tool here in under Vector
+[04:01:08] geometry buffer open
+[04:01:11] that I want to compute a 1 km buff offer
+[04:01:14] if I try to do it here it says how much
+[04:01:16] distance you need and what do I specify
+[04:01:19] here I need 1 kilm but my unit of the
+[04:01:23] CRS my data is in 4326 it's in lat long
+[04:01:26] so the only option I have is degrees so
+[04:01:28] what do I specify here I can't compute
+[04:01:30] buffer in degrees there's also a big
+[04:01:32] warning here saying that distance is in
+[04:01:34] Geographic degrees that's not right you
+[04:01:36] cannot compute distance in
+[04:01:39] degrees you have to change your
+[04:01:42] projection to be in a projected CRS so
+[04:01:44] again before even we can do buffer we
+[04:01:46] have to reproject the data to a
+[04:01:48] projected CRS so we can't do buffer yet
+[04:01:50] we need to change our CRS to something
+[04:01:53] that has distance unit in feet or meters
+[04:01:56] what CRS to choose well it depends on
+[04:01:58] your region if you are in a region which
+[04:02:00] is called official CRS that is used in
+[04:02:02] your region use that if you're in a
+[04:02:05] region that doesn't have CRS if your
+[04:02:06] city or region doesn't have a CRS a UTM
+[04:02:09] is good CRS so UTM is a coordinate
+[04:02:13] system where you you have a 6° Zone the
+[04:02:15] whole world is divided into 6° zones and
+[04:02:18] you can pick a UTM Zone where your city
+[04:02:20] Falls and that will give you the highest
+[04:02:22] accuracy within that region how do I
+[04:02:24] find out what's the UTM
+[04:02:26] Zone there is a handy tool that you can
+[04:02:29] use this one is a tool that says which
+[04:02:32] UTM zone am I in so you can see these
+[04:02:34] are the UTM zones of the world if I
+[04:02:36] click on a polygon it'll show me that
+[04:02:38] this is the UTM Zone 53 I need to find
+[04:02:40] out where my city is and I can find out
+[04:02:43] the UTM Zone so for here the city of
+[04:02:45] Bangalore is here so I can click here
+[04:02:48] and say what UTM Zone does Bangalore in
+[04:02:50] and is this is UTM Zone 43 each tin Zone
+[04:02:54] also has North and South if you are
+[04:02:55] above equator you'll be in North Zone if
+[04:02:58] you are below equator you'll be in South
+[04:02:59] zone so pick a UTM zone for whichever
+[04:03:03] city that you want to do analysis on
+[04:03:05] let's say if you want to analyze some
+[04:03:06] City you are doing this analysis with
+[04:03:08] Legos then you'll come here and say
+[04:03:10] what's the UTM zone for Legos it's UTM
+[04:03:13] Zone 31 North and you'll pick a CRS for
+[04:03:16] that so we're going to reproject the
+[04:03:19] data to that CRS so I can now use meters
+[04:03:21] as units so we're going to go to
+[04:03:24] reproject layer you can do this now
+[04:03:26] along with me select your Railway
+[04:03:27] stations Bank door layer
+[04:03:29] select the reproject layer tool and
+[04:03:33] double click to open it here a Target
+[04:03:35] CRS mean to specify the UTM Zone 43
+[04:03:38] North here's a CRS selector button so in
+[04:03:41] the Target CRS click this globe button
+[04:03:44] it says select
+[04:03:46] CRS we need to pick the CRS that we want
+[04:03:49] to reproject
+[04:03:51] to and we're going to filter it for UTM
+[04:03:54] zone
+[04:03:56] 43n so I'm going to search for this
+[04:03:58] keyword UTM Zone 43
+[04:04:01] North and here if I expand this this is
+[04:04:05] going to show me all the matches that I
+[04:04:07] found for UTM Zone 43 North as we
+[04:04:09] learned in the introduction to GIS
+[04:04:11] presentation earlier that there are
+[04:04:14] different dams on which you can create
+[04:04:16] this UTM grid the datm that we want to
+[04:04:18] use is wj4 this is the mo most modern
+[04:04:21] data that is globally applicable so
+[04:04:24] we're going to pick the CRS which is the
+[04:04:26] UTM Zone 43 nor CRS based on the wgs84
+[04:04:29] data you can also if you know the epsg
+[04:04:32] code you can search for epsg code 32643
+[04:04:35] and you'll hit this CRS so make sure we
+[04:04:38] have chosen this CRS 32643 and click
+[04:04:42] okay
+[04:04:48] so our Target CRS is
+[04:04:51] 32643 and finally for the output clear
+[04:04:54] we're going to save to a
+[04:04:58] file we're going to name this file Metro
+[04:05:01] stations
+[04:05:03] reprojected once You' done click right
+[04:05:05] and you should have another layer on
+[04:05:07] your qgs named Metro stations
+[04:05:09] reprojected this is the layer that you
+[04:05:11] want to use it from now on this is the
+[04:05:13] one that is in the CRS 3264 once we have
+[04:05:16] this reprojected here we can try the
+[04:05:18] buffer so let's do a buffer of 1 kilm
+[04:05:21] once we have the representative let's
+[04:05:22] try buffering now so I'm going to open
+[04:05:24] the buffer
+[04:05:26] tool now you can see we have an option
+[04:05:28] to select a distance unit because we
+[04:05:30] have projected layer in a projected CRS
+[04:05:32] we can now compute distance in linear
+[04:05:34] measurement unit and this is a very
+[04:05:36] important do not use degrees for a
+[04:05:38] buffers you need to have a projected CRS
+[04:05:41] let's do a distance of one kilometer so
+[04:05:44] make sure you change both the distance
+[04:05:47] to be one the unit to be kilometer I'm
+[04:05:50] just going to show you what happens if
+[04:05:51] you just run the buffer like this right
+[04:05:53] now do not click run yet even if you
+[04:05:55] configure just hold it like this I'm
+[04:05:56] going to run this and you can see you
+[04:05:58] get buffers so you now get a buffer 1
+[04:06:01] kilm buffer around each point that's
+[04:06:03] great but we get individual buffers we
+[04:06:05] get this overlapping circles which we
+[04:06:08] don't want we only want to know all the
+[04:06:10] region around a metro station which is 1
+[04:06:13] km so what we want to do we want to
+[04:06:14] merge all this different polygons and
+[04:06:16] create a single polygon of this so for
+[04:06:20] that we have an option in the buffer
+[04:06:22] tool going to go back to the buffer tool
+[04:06:24] and say I want a 1 kilm
+[04:06:28] buffer but now there's an option
+[04:06:30] dissolve result a dissolve result will
+[04:06:32] just merge all of those resulting
+[04:06:34] buffers give you a single polygon so
+[04:06:35] make sure you click the dissolve result
+[04:06:38] and save our output as Metro station
+[04:06:41] buffer so now we have configured our
+[04:06:43] tool make sure you configure it like
+[04:06:44] this once you're done you can click
+[04:06:46] around so now we know where people live
+[04:06:49] where you can live in the city and be
+[04:06:51] within 1 kilm of a metro station so we
+[04:06:53] have a buffer zone we ready to count the
+[04:06:55] population we just have one problem
+[04:06:57] though we going to use some population
+[04:06:59] data set the population data set we're
+[04:07:00] going to use comes in the coordinate
+[04:07:02] system 4326 this comes in epsg 4326 so
+[04:07:06] if we are trying to extract population
+[04:07:08] within this buffer zone there's a
+[04:07:10] mismatch in the CRS this one is right
+[04:07:13] now in UTM that one is in latl we have
+[04:07:16] to match one of them so either we can
+[04:07:18] take the roster reproject it to UTM or
+[04:07:21] take this buffer zone and turn it back
+[04:07:23] into lat long since we have to match the
+[04:07:26] projection of different days before we
+[04:07:27] can extract the data so for many
+[04:07:30] projects you should be working in a
+[04:07:31] project CRS from very beginning so we'll
+[04:07:33] just get all the data reprojected there
+[04:07:36] for this project since we had to use the
+[04:07:39] project CS only for buffer we can switch
+[04:07:41] back to 4326 so we have a buffer now
+[04:07:44] let's just reproject it back to 4326 so
+[04:07:47] we can now use other data sets which
+[04:07:49] come in 4326 and we can combine them
+[04:07:52] either it's fine you can keep this CRS
+[04:07:54] and reproject your raser in the next
+[04:07:56] section or we can keep reproject this to
+[04:07:59] match the rter CRS it's easiest to just
+[04:08:02] take this and turn it back into 4326 so
+[04:08:04] we can do this now so I'm going to do a
+[04:08:06] reproject layer
+[04:08:07] again so I'm going to click reproject
+[04:08:10] layer we have a metro station buffer
+[04:08:12] which is in 326 43 we're going to turn
+[04:08:15] it back into
+[04:08:16] 4326 and we're going to save the output
+[04:08:19] as Metro station
+[04:08:26] buffer repr
+[04:08:29] projected this is a additional step
+[04:08:32] because we have different layers in
+[04:08:34] different CRS if you want to merge them
+[04:08:37] or do some analysis with them we have to
+[04:08:38] match the CRS so again your choice if
+[04:08:42] you're doing an analysis that doesn't
+[04:08:43] involve distance units you can turn it
+[04:08:46] back to 4326 and then
+[04:08:48] continue you want to do more buffers or
+[04:08:50] other distance base analysis make sure
+[04:08:52] you project everything into a UTM and
+[04:08:55] then you can use that let's do this and
+[04:08:58] I'm going run this this will be the
+[04:08:59] final layer for this so make sure you
+[04:09:01] save it and you have to have this dis on
+[04:09:04] your layer on your dis once you have
+[04:09:06] this let's click
+[04:09:08] run and now we have our final layer that
+[04:09:11] we computed which is our layer in epsd
+[04:09:14] 4326 which is the buffer zone around a
+[04:09:17] metro station within 1 kilometer and we
+[04:09:19] don't need other layers at this point so
+[04:09:21] I'm going to select those I can hold the
+[04:09:23] shift key select all layers I don't need
+[04:09:26] right click and remove them so I only
+[04:09:28] need the the city boundary layer and
+[04:09:31] this Metro station buffer reprojected
+[04:09:34] which now both in 43 if you want to
+[04:09:36] catch up to this point you can load the
+[04:09:38] checkpoint project project
+[04:09:41] open Geo processing checkpoint two which
+[04:09:44] should look exactly like this where we
+[04:09:47] have our boundary and we have the buffer
+[04:09:51] zone around Metro station by 1 kilometer
+[04:09:53] and we are ready to do our final part of
+[04:09:56] the analysis where we can take this and
+[04:09:58] compute the population that lives within
+[04:10:00] this Zone and compare it against the
+[04:10:02] population that lives in the city it's
+[04:10:03] time for us to do our next
+[04:10:08] challenge so let's do our challenge
+[04:10:11] 5.2.1 we now you can explain the
+[04:10:13] challenge so for the for the challenge
+[04:10:16] we want to find all the pubs which are
+[04:10:19] within 1 kilm of the metro station in
+[04:10:21] the Bangalore City here we have this Geo
+[04:10:24] package which you can load in your qgis
+[04:10:27] and after that you can look for the
+[04:10:29] processing tool called select by
+[04:10:31] location and it will give you the option
+[04:10:34] to select all the pubs within this
+[04:10:37] buffer oon that we have so just you can
+[04:10:40] use the data manager to data source
+[04:10:42] manager to add the layer and you can go
+[04:10:46] to processing
+[04:10:47] toolbox and say
+[04:10:51] select by
+[04:10:53] location and use this tool or your inut
+[04:10:57] and you have to choose the intersect so
+[04:11:00] whever the pub intersects the buffer
+[04:11:02] layer it will be selected so try this
+[04:11:06] configure it correctly add the layer
+[04:11:08] using this let's move on we have created
+[04:11:10] this buffer zone what all that is left
+[04:11:12] for us to finish our analysis is to find
+[04:11:15] out the population that lives within
+[04:11:18] each of the zones what is the population
+[04:11:20] that lives in the city what is the
+[04:11:21] population that lives in this Zone that
+[04:11:23] we have
+[04:11:25] created how do you get data for
+[04:11:27] population well we need to get the data
+[04:11:30] for population there are many different
+[04:11:31] sources many different types let's learn
+[04:11:34] a bit more about the options that we
+[04:11:35] have how do we create get population
+[04:11:37] data well population data is typically
+[04:11:39] derived from sensus data sensus data is
+[04:11:42] collected and
+[04:11:43] aggregated at say sensus blocks levels
+[04:11:46] so you have some polygon that was
+[04:11:48] designed for sensus and then you know
+[04:11:51] the number of people that live there and
+[04:11:54] this is what you get now this kind of
+[04:11:56] vector-based population is useful if you
+[04:12:00] just say I want to get the population
+[04:12:02] for the sensus blocks but what if you
+[04:12:04] have an arbitrary polygon you say I have
+[04:12:06] this region I want to count number of
+[04:12:09] people I can't use the sensus blocks
+[04:12:11] starting point because I want to know
+[04:12:13] exactly my zone might be only covering
+[04:12:16] half of the sensor block I don't want to
+[04:12:18] know how many people live within that
+[04:12:20] region that of the sensus block so for
+[04:12:22] Vector based population data set you
+[04:12:25] can't really know on an arbitrary region
+[04:12:27] how many people live because we don't
+[04:12:29] know the distribution of people within
+[04:12:30] that polygon so that's why for analysis
+[04:12:33] you typically use a raster based
+[04:12:35] population data set these are grided
+[04:12:36] population data sets where you take your
+[04:12:40] data that typically comes from census
+[04:12:43] disaggregated on a grid so you say I
+[04:12:46] will have a grid of 1 kilm by 1 kilm I
+[04:12:49] will take the sensus block data and
+[04:12:51] disaggregate the data and assign some
+[04:12:53] population to each grid of some regular
+[04:12:56] size and then we'll rasterize it and we
+[04:12:59] distribute the data as
+[04:13:01] roster how the the difference in all the
+[04:13:05] data set that we going to see is what is
+[04:13:07] the algorithm for
+[04:13:08] disaggregation you say I have this
+[04:13:11] region I know thousand people live there
+[04:13:13] but within this large polygon where do
+[04:13:15] they live how do we assign people to
+[04:13:17] different parts of that polygon that is
+[04:13:20] the key technique that differentiates
+[04:13:21] most of the data sets people use things
+[04:13:23] like building counts satellite imagery
+[04:13:25] to say I know in this region half of the
+[04:13:28] polygon that we have is all water body
+[04:13:31] obviously nobody can live there so I'll
+[04:13:32] assign more population to where is land
+[04:13:35] or people say I will have building
+[04:13:36] Footprints I'll I'll figure out what
+[04:13:39] type of building it is if it's a high
+[04:13:40] density living I'll assign some people
+[04:13:42] there and so on so this is kind of
+[04:13:43] active area of research people spend the
+[04:13:47] the research groups they spent entire of
+[04:13:49] the entirety of the time just figuring
+[04:13:51] out techniques for doing this and this
+[04:13:53] forms the basis for many analysis so
+[04:13:55] getting accurate population count at
+[04:13:57] grid level is a very important research
+[04:13:59] topic so once you do this you'll get a
+[04:14:03] grid a raster grid where you have a
+[04:14:05] pixel of 100 met 1 kilometer whatever
+[04:14:07] size they've chosen and then you know
+[04:14:09] the population count for that and now we
+[04:14:11] have the data we can now say I want to
+[04:14:13] compute population in any given polygon
+[04:14:15] I can just count the number of pixels in
+[04:14:17] that and I can get the
+[04:14:20] data what other good data set that you
+[04:14:22] can use you have few options NASA has a
+[04:14:25] data called gpw gred population of the
+[04:14:27] world they have done this at 1 kilm grid
+[04:14:30] cell level so you have 1 kilm by 1 kilm
+[04:14:32] grid and you have data available for
+[04:14:34] this many years so good data set to
+[04:14:36] start
+[04:14:38] with there's another data set called
+[04:14:40] ghsl this is one of the most widely used
+[04:14:42] very high quality population data set
+[04:14:44] they have 250 M grid so pretty high
+[04:14:46] resolution especially at Urban scales 1
+[04:14:49] kilm grid is 2 course because if your
+[04:14:52] buffer zone is 1 kilometer and you miss
+[04:14:54] a pixel your population count will be
+[04:14:55] off so 1 kilm pixel is twoo course for
+[04:14:58] many of the urban scale analysis so ghsl
+[04:15:00] is a good choice they also have data for
+[04:15:03] historic data as well as future data so
+[04:15:05] they have some projections as well as
+[04:15:06] historic data so till now the ghsl is
+[04:15:10] kind of the go to choice for most
+[04:15:12] reachers if this fits your requirement
+[04:15:14] you should also consider using ghsl then
+[04:15:16] there's World pop this is Bill and
+[04:15:18] Belinda Gates Foundation sponsored
+[04:15:20] project really high quality data set
+[04:15:22] they have 100 meter good cells and then
+[04:15:24] they have yearly data so goes from 2000
+[04:15:27] all the way till 2020 I think they have
+[04:15:29] a newer one as well now so worldpop is
+[04:15:31] also very good fine resolution and
+[04:15:34] yearly data so this is also a good
+[04:15:35] choice in my experience for many regions
+[04:15:38] that I evaluated ghsl actually does a
+[04:15:41] much better job even though it's a
+[04:15:42] little course than worldpop all of this
+[04:15:45] really depends on the region that you're
+[04:15:47] looking at in some region worldpop is
+[04:15:48] excellent because they have really good
+[04:15:50] secondary data in other regions is
+[04:15:52] really bad so since we have many choices
+[04:15:55] I urge you to get data from different
+[04:15:57] providers check visually check do some
+[04:16:00] aggregation and validate whether this
+[04:16:02] population count makes sense for the
+[04:16:04] region that you're trying to analyze
+[04:16:05] there's a project by Facebook that took
+[04:16:07] the world pop data and say we will even
+[04:16:10] refine it further based on satellite IM
+[04:16:13] they got highest satellite imy for the
+[04:16:14] entire world and they took this 100 m
+[04:16:17] grid cell data disaggregated it to a 30
+[04:16:19] m grid cell so the highest resolution of
+[04:16:23] population data is available to us at 30
+[04:16:25] m grid cells a really good data but the
+[04:16:29] quality varies widely across the world
+[04:16:31] in for Africa this is really good if
+[04:16:33] you're doing any population analysis for
+[04:16:35] Africa I highly recommend this I
+[04:16:37] personally used it for a project where
+[04:16:40] we used it for some analysis we had
+[04:16:42] fields on teams on the field who
+[04:16:44] validated our analysis and it really
+[04:16:46] matched really well so again the idea is
+[04:16:49] you have this data freely available
+[04:16:51] please make sure you evaluate it before
+[04:16:52] you choose the one to use for a lot of
+[04:16:55] the research work ghsl was the goto data
+[04:16:58] set for commercial use the the data set
+[04:17:01] that was widely used for a long time was
+[04:17:03] lcan lcan was a commercial data set and
+[04:17:07] many people who needed high quality
+[04:17:09] commercial data they would go and buy
+[04:17:11] landscan data was really high quality in
+[04:17:14] independent evaluation it always showed
+[04:17:16] up as the best data set but it was a
+[04:17:19] very expensive data set to buy in recent
+[04:17:21] times some versions of lcan have now
+[04:17:23] become open source so you have landscan
+[04:17:25] data also available to download for free
+[04:17:27] especially the landscan global which is
+[04:17:29] a 1 km resolution data which is
+[04:17:30] available yearly from 2000 to
+[04:17:33] 2022 if you are okay with the 1 km git
+[04:17:36] scale I would highly recommend using
+[04:17:38] dancan if you want fin a green data do
+[04:17:40] evaluate ghsl and worldpop for your
+[04:17:42] region and pick the one that makes sense
+[04:17:44] for you so for the next step we want to
+[04:17:46] count the total population using this
+[04:17:48] graded population data sets so in when
+[04:17:51] we load the data you'll see a raster
+[04:17:53] data it look like an image where each
+[04:17:55] pixel will be having the count of people
+[04:17:58] that are assigned to that pixel so you
+[04:18:00] say in this grid of 100 meter by 100
+[04:18:02] meter we have 10 people or 50 people and
+[04:18:05] so on so we have the population count we
+[04:18:09] have the polygon of all the buffer zone
+[04:18:11] and we want know how many people live
+[04:18:12] there we can overlay both and say just
+[04:18:14] give me the total pixels that are there
+[04:18:17] so all the pixels that fall within the
+[04:18:19] polygon we just sum up the values and
+[04:18:21] that be the number of people that live
+[04:18:23] within the polygon this analysis also
+[04:18:25] known as zonal stats remember in our
+[04:18:27] earlier presentation of join if we have
+[04:18:29] a polygon layer we want to join it with
+[04:18:30] a rasal layer the analysis that we want
+[04:18:32] to do is zonal stats so we have Vector
+[04:18:35] zones and we can compute the sum of
+[04:18:38] values from a raster using this tool so
+[04:18:41] let's go and implement the in qgis we
+[04:18:44] starting from our checkpoint 2 project
+[04:18:46] we want to load our R data for next so
+[04:18:50] let's go to our data source
+[04:18:52] manager switch to the roster Tab and
+[04:18:55] browse to the data package and locate
+[04:18:57] this file Bangalore PPP 2020
+[04:19:02] constraint this is the world pop
+[04:19:05] population data for India that I had
+[04:19:07] downloaded and then clipped it to the
+[04:19:10] city of Bangalore the entire data for
+[04:19:11] India is very large so so I just clipped
+[04:19:13] it to the polygon when you download the
+[04:19:15] data you have two options to download
+[04:19:17] one is a constraint and unconstrained a
+[04:19:20] constraint an constraint data set means
+[04:19:22] once you do the distribution of the data
+[04:19:25] your analysis says in this they'll take
+[04:19:27] some region let's say City where they
+[04:19:30] know the population count and they say
+[04:19:33] the population count say there are
+[04:19:34] thousand people here from our
+[04:19:35] disaggregation in this city it Anis say
+[04:19:39] is no 1100 people so unconstraint will
+[04:19:42] allow the population count to exceed the
+[04:19:44] official population
+[04:19:46] estimates a constraint we say no no we
+[04:19:48] have to match our disaggregation to
+[04:19:51] match the published population counts
+[04:19:53] for different administrative region so
+[04:19:55] they will now adjust all of this
+[04:19:56] accordingly so this one is constraint
+[04:19:58] that means to take the whole city and
+[04:20:00] count the sum of the pixels is going to
+[04:20:02] match whatever is published as a
+[04:20:04] official statistic depending on what you
+[04:20:06] need you can either take the constraint
+[04:20:07] or unconstraint one this one we had
+[04:20:09] downloaded the constraint one clipped it
+[04:20:11] to the city of Bangalore so let's open
+[04:20:13] that and I'm going to click add you see
+[04:20:15] the the roster data added into
+[04:20:21] qgs this Ras data is a grade of pixels I
+[04:20:25] can use the identify tool so there's a
+[04:20:28] tool in your toolbar called identify you
+[04:20:31] can use this and click on a pixel
+[04:20:33] here so if I click on a pixel it's going
+[04:20:36] to give me this value it says in this
+[04:20:39] pixel the data set says there are 41 .3
+[04:20:43] people that's a population count so the
+[04:20:46] value of each pixel is the count number
+[04:20:48] of people there are some pixels with
+[04:20:50] very high population some pixels with
+[04:20:52] very low
+[04:20:55] population so identify tool to query and
+[04:20:59] look at the different
+[04:21:05] regions what we want to do is we have
+[04:21:08] this different region we can say I have
+[04:21:11] this buffer Zone I want to know how many
+[04:21:14] people live in the buffer zone so I can
+[04:21:16] go and count all the values of all the
+[04:21:19] pixels that fall within this buffer zone
+[04:21:21] and that'll give me all the people that
+[04:21:23] live within 1 kilometer of a metro
+[04:21:25] station so let's do this analysis we'll
+[04:21:27] open the tool box and we want to run the
+[04:21:29] zonal stats by calculating the stats for
+[04:21:34] this particular polygon so once we have
+[04:21:36] the the Bangor PPP P loaded let's search
+[04:21:40] for the tool called zonal
+[04:21:53] Statics double click to open
+[04:21:56] it we need to choose one vector layer
+[04:21:59] and one raster layer so the vector layer
+[04:22:01] would be the buffer reprojected the
+[04:22:03] raster layer is the one we loaded and
+[04:22:07] this both have to match so if they are
+[04:22:09] in different projection you will get
+[04:22:10] null values and that's the reason
+[04:22:12] remember in in the last section we had
+[04:22:14] to reproject our final output to 4326
+[04:22:16] since our as data was in 4326 to be able
+[04:22:19] to do this analysis we had to reproject
+[04:22:21] it you could have kept it to 32643 and
+[04:22:24] reprojected this R ler and that also
+[04:22:26] could have worked but remember in when
+[04:22:29] you do analysis both the projections
+[04:22:31] have to match a very common thing people
+[04:22:34] often write to me or add a comment on my
+[04:22:36] blog saying that I did Z stats and I get
+[04:22:38] null values and again the reason would
+[04:22:41] be objection mismatch and that's why zal
+[04:22:43] stats won't work we say the output
+[04:22:45] column prefix we're going to name it
+[04:22:47] population so change the prefix to be
+[04:22:49] population underscore so click this
+[04:22:51] three dots these are the different
+[04:22:53] statistics that you can compute so you
+[04:22:56] have different pixels and you have
+[04:22:57] different values we want to compute
+[04:22:59] different statistics if you choose three
+[04:23:02] for example count sum and mean you'll
+[04:23:04] get three new columns count mean sum and
+[04:23:07] mean in your vector layer if you have a
+[04:23:10] prefix the column will be named pop
+[04:23:12] underscore count population underscore
+[04:23:14] sum population underscore mean if you
+[04:23:16] don't have underscore it be just
+[04:23:17] population mean population sum Etc so
+[04:23:20] just easy it's just better to have an
+[04:23:22] underscore so we can separate out
+[04:23:23] different statistics we just need the
+[04:23:25] sum so we can uncheck everything else
+[04:23:27] Let's us keep the sum and we'll save our
+[04:23:29] output to a file named Metro
+[04:23:34] station buffer pop once you configure
+[04:23:36] this go ahead and run this this will
+[04:23:37] take each polygon in our layer compute
+[04:23:40] the sum of pixels from this layer and
+[04:23:42] add a new column with the an attribute
+[04:23:45] named population uncore sum with the sum
+[04:23:48] value get this new layer Metro station
+[04:23:50] buffer
+[04:23:51] pop and now I can open the attribute
+[04:23:56] table and it shows me this
+[04:24:00] count this is the number of people that
+[04:24:02] live in the buffer zone if you're doing
+[04:24:04] this analysis with the currently
+[04:24:07] downloaded Metro station data or at a
+[04:24:09] later stage you'll see a higher
+[04:24:11] population because there are newer Metro
+[04:24:12] station in the line if you want to catch
+[04:24:14] up to this point you can load the
+[04:24:16] checkpoint 3 project this will be
+[04:24:18] geoprocessing checkpoint 3 which now has
+[04:24:21] this buffer pop player with our answer
+[04:24:24] on how many people live within the
+[04:24:26] buffer zone let's do our next challenge
+[04:24:29] where we know how many people live in
+[04:24:30] the buffer zone let's compute how many
+[04:24:32] people live in the whole city what's the
+[04:24:34] population count for the city and then
+[04:24:35] we can find out the percentage of people
+[04:24:38] who live within 1 kilometer buffer zone
+[04:24:40] wa now you can explain the exercise so
+[04:24:41] the challenge is to repeat the zonal
+[04:24:44] statistic for Bangalore layer so your
+[04:24:47] input would be Bangalore you were using
+[04:24:50] the buffer layer earlier so that would
+[04:24:53] be your input and you will use the same
+[04:24:55] thumb operator to get the population
+[04:24:58] within the city now you have a count of
+[04:25:01] people living within the city also you
+[04:25:03] have count for living people living
+[04:25:05] within 1 kilometer of the metro station
+[04:25:07] so you can use both these counts to get
+[04:25:10] the percentage of people who are you
+[04:25:12] know living within 1 kilm of metro
+[04:25:14] station so try this exercise you can
+[04:25:17] repeat the same zonal statistic process
+[04:25:20] with the different layers and get the
+[04:25:21] count once you had the new run the
+[04:25:24] analis you'll get a new column bang door
+[04:25:27] or bang door pop and then you can
+[04:25:29] compare the two number and compute how
+[04:25:31] many what's the percentage of people who
+[04:25:33] live in the city who have access to the
+[04:25:36] metro station within 1 kilometer of
+[04:25:38] where they live so we've done this
+[04:25:39] analysis population analysis where we
+[04:25:41] computed the buffer from Metro station
+[04:25:44] in a 1 km Zone let me load the Metro
+[04:25:47] stations so for RN we assume that if
+[04:25:50] there's a metro station here the people
+[04:25:53] who live within a circular buffer
+[04:25:55] distance of 1 kilometer can reach the
+[04:25:58] metro station in 1 kilm that's not often
+[04:26:01] true you know that if you live for
+[04:26:04] example here you can't walk in the
+[04:26:06] straight line to a metro station what if
+[04:26:08] there is no Road and you to take a
+[04:26:11] longer route so an actual analysis if
+[04:26:14] you want to do this needs to take into
+[04:26:16] account the road Network into
+[04:26:18] consideration and say how many people
+[04:26:19] can reach a metro station by a walk or
+[04:26:22] by a car in 1
+[04:26:24] kilometer or even better within some
+[04:26:28] time frame and that gives us a better
+[04:26:30] analysis so to do this we can do
+[04:26:33] something called network analysis so I'm
+[04:26:35] going to show you how we can improve
+[04:26:36] this analysis by now accounting for the
+[04:26:39] road Network so let's say you want to
+[04:26:41] account for how many people can reach
+[04:26:43] this Metro station along Road Network
+[04:26:47] within 1 kilometer and we have some
+[04:26:50] really good data set available now
+[04:26:52] globally which is open street map which
+[04:26:54] has got turn restrictions speed limits
+[04:26:56] and all of those information available
+[04:26:58] we can use the open Street M network
+[04:27:00] data to compute the actual buffers of
+[04:27:03] certain distance and these are known as
+[04:27:05] isochrones isocon are the regions where
+[04:27:07] you can travel a certain distance and
+[04:27:09] reach the Z so we want to compute
+[04:27:12] isochrone and say I want to use that as
+[04:27:15] buffer Zs to do this in qgs we can use
+[04:27:18] this plugin called open CL service this
+[04:27:19] is just a demo you can do step by step
+[04:27:22] later on if you need to there's which is
+[04:27:23] a free service it's a university project
+[04:27:25] which takes the open street map data and
+[04:27:28] they have a server which computes all
+[04:27:30] the different analysis based on open
+[04:27:31] street map they have a plugin which you
+[04:27:33] can install once you install the plugin
+[04:27:37] you are to sign up on the website it's a
+[04:27:39] free service but you can you to go and
+[04:27:40] obtain an API key once you obtain an API
+[04:27:43] key you'll have to go and enter the API
+[04:27:45] key here this will just to help abuse of
+[04:27:48] the server because it's an open server
+[04:27:49] you can overload the server with lot of
+[04:27:51] queries that limit the amount of traffic
+[04:27:53] we can send to the server based on the
+[04:27:55] API once you have the API key we can you
+[04:27:59] will have a tool here once you install
+[04:28:00] the plugin and we can use this tool we
+[04:28:03] can do various types of network analysis
+[04:28:05] we're going to use this analysis isocon
+[04:28:07] from point layer just to demonstrate how
+[04:28:10] this works first I'm going to run this
+[04:28:11] tool isocon from point this will say we
+[04:28:15] using the open out service provider how
+[04:28:18] we want to use the service so we can say
+[04:28:21] I want driving distance walking distance
+[04:28:22] Etc if I say walk distance it's going to
+[04:28:25] respect the road restrictions if there's
+[04:28:28] a freeway and it says no pedestrians
+[04:28:30] allowed it won't keep you on that route
+[04:28:32] so again depending on the network you
+[04:28:34] can use this let's just do for example
+[04:28:36] driving distance we'll pick an input
+[04:28:38] point right now we're doing for one
+[04:28:40] point like this one
+[04:28:43] and we can either do time how how far
+[04:28:46] you can drive for 10 Kil 10 10 minutes
+[04:28:49] or we can do a distance base let's do a
+[04:28:51] distance base one we'll say I want to
+[04:28:53] know the buffer zone for 1 kilm 2 kilm
+[04:28:57] and 5 kilm okay I'm going to do three
+[04:29:00] zones let's run this you don't need to
+[04:29:03] download any data the request goes to
+[04:29:04] the server the server computes those
+[04:29:06] polygons along the network how far you
+[04:29:09] can drive for 1 km 2 km
+[04:29:13] km let's see the result you can see this
+[04:29:15] is the 1 kilm Zone around this Metro
+[04:29:18] station you can see it's not circular if
+[04:29:21] I compare this with my circular buffer I
+[04:29:23] can't live within Lake right this is
+[04:29:25] Lake here I can't live in the lake and
+[04:29:27] still reach the Metro sh I need to go
+[04:29:29] around a route similarly if there are
+[04:29:31] turn restrictions I can't reach there so
+[04:29:33] again this is a much better
+[04:29:34] representation of where you need to be
+[04:29:36] to reach a metro station in that and you
+[04:29:38] can kind of go around as you go further
+[04:29:40] you'll see there are irregular poly not
+[04:29:42] circular buffers this will give you much
+[04:29:44] better indicator so if you're doing any
+[04:29:46] analysis don't use circular buffers use
+[04:29:49] isocon which are more realistic
+[04:29:51] especially in an urban setting I want to
+[04:29:54] do this for all the points I have
+[04:29:56] multiple points I'm going to now do
+[04:29:58] walking distance I'll say I want to know
+[04:30:01] how far you can walk with 1 kilm from
+[04:30:04] the metro
+[04:30:05] station we can select some unique ID for
+[04:30:09] just creating our output and I'm going
+[04:30:11] to do a 1 km buffer but this time a
+[04:30:14] longer
+[04:30:15] Network let's run
+[04:30:18] this as I'm running this this service
+[04:30:21] puts a restriction that you can only
+[04:30:23] query 20 points per minute just to make
+[04:30:26] sure the server doesn't get overwhelmed
+[04:30:28] so after it does 20 points it's going to
+[04:30:30] stop and say query limit reach please
+[04:30:33] wait don't do anything you can keep your
+[04:30:35] tool running you'll keep running for a
+[04:30:37] few more minutes every minute you'll
+[04:30:39] compute 20 isocon and then in you know
+[04:30:42] five minutes you'll get your answer so
+[04:30:44] this doesn't cannot compute it just said
+[04:30:46] there is a restriction around that I
+[04:30:48] want to show you where those are listed
+[04:30:50] this is the the website for the open
+[04:30:51] rout service they have different plans
+[04:30:54] everything is free but if you are using
+[04:30:56] your standard plan it just says
+[04:30:58] isochrons every day you can compute 500
+[04:31:02] isochrons in a minute you can only do 20
+[04:31:05] so if you have lot of points you have to
+[04:31:06] wait for that again this is without you
+[04:31:10] doing any setup you get a server free
+[04:31:11] free to use and you get your data in qgs
+[04:31:14] if you are doing this a lot you can also
+[04:31:16] install the software on your machine and
+[04:31:19] run it with your open Street data so
+[04:31:22] again you can do this unlimited stuff if
+[04:31:23] you say I want to do this a lot I want
+[04:31:25] to do for thousands of image thousands
+[04:31:27] of points you can install open out
+[04:31:29] service using Docker on the machine and
+[04:31:32] then run it the same tool unlimited
+[04:31:34] amount of time for many people this will
+[04:31:36] be good enough you can also download
+[04:31:38] open stream data and then qgs has
+[04:31:40] built-in network analysis tools that you
+[04:31:42] can do use to compute that no download
+[04:31:44] nothing just use the tool and you'll be
+[04:31:46] able to do this I'm going to cancel this
+[04:31:48] for now I have done this earlier today
+[04:31:50] I'm going to show you what the result of
+[04:31:51] that looks like so let me go and find
+[04:31:55] this data so these are the isochrons
+[04:31:58] that were computed 1 kilometer walking
+[04:32:00] isotron from each distance and you can
+[04:32:03] see this makes sense for example if you
+[04:32:05] are here this is the Metro
+[04:32:10] station here and and there's a river in
+[04:32:13] between you can't cross the river you to
+[04:32:15] cross it at the road you can't cross the
+[04:32:17] river anyway that's why you can see if I
+[04:32:19] live here I cannot reach the metro
+[04:32:21] station in 1 kilometer because I have to
+[04:32:23] walk all the way here cross this bridge
+[04:32:25] and then walk here so this counts for
+[04:32:28] all the restrictions around the road
+[04:32:29] Network and comparing with our buffer
+[04:32:32] zone you can see our circular buffer
+[04:32:34] always overestimates the population that
+[04:32:37] lives there so a right way to do this
+[04:32:39] would be to use isocon as best fit for
+[04:32:43] this kind of

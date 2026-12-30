@@ -1,0 +1,18 @@
+# Pre-requisite for the course  [00:00:37 - 00:01:11]
+[00:00:37] you do not have formal GIS training I
+[00:00:39] strongly recommend that you watch my
+[00:00:41] practical introduction to GIS video
+[00:00:43] which I have Linked In the description
+[00:00:45] that will help you understand some of
+[00:00:46] the core GIS Concepts around the spatial
+[00:00:49] data model and coordinate reference
+[00:00:50] system this course is meant to be
+[00:00:52] Hands-On that means as you're watching
+[00:00:53] the video have qgs open and try to
+[00:00:56] follow along and replicate what you're
+[00:00:57] seeing on the screen I've been using qgs
+[00:00:59] for almost 20 years and it is a very
+[00:01:01] capable and mature piece of software I'm
+[00:01:04] glad you chosen to learn qgs and excited
+[00:01:06] to part of your qgs journey I wish you
+[00:01:08] all the best and let's get

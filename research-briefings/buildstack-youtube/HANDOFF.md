@@ -20,7 +20,7 @@
 | 4 | Claude runs a full architecture project in Revit | 21m | ✅ complete | `04-claude-revit-architecture-project/` | ✅ this commit |
 | 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ✅ complete | `05-bonsai-bim-full-house/` | ✅ this commit |
 | 6 | Real estate development financial model in Excel | 2h29 | 🔵 in progress | | |
-| 7 | QGIS mapping full course | 4h36 | ⬜ queued | | |
+| 7 | QGIS mapping full course | 4h36 | ✅ complete | `07-qgis-mapping-full-course/` | ✅ this commit |
 | 8 | 3D product configurator, React Three Fiber | 51m | ⬜ queued | | |
 | 9 | High ticket dropshipping with AI, full course | 6h19 | ⬜ queued | | |
 | 10 | Learn RAG from scratch | 2h33 | ⬜ queued | | |
@@ -72,6 +72,13 @@
 4. Excavations and openings should remain editable IFC void/feature subtractions — insertion ghosts and visual gaps are not proof
 5. Quantity output is not evidence by itself — gross/net anomalies require independent calculation before estimating
 
+**From 07 — QGIS full course:**
+1. Project CRS is display-only — reproject layers into a metric CRS (UTM zone of the longitude) before buffering or measuring anything; degree-based buffers are silently garbage
+2. Never choropleth raw counts — normalize per area/capita first; an unnormalized choropleth is mostly a map of polygon size
+3. Design attribute forms before digitizing — Value Map dropdowns + not-null constraints make bad data structurally impossible
+4. Small queries in QuickOSM/Overpass, bulk in extracts (GeoFabrik daily shapefiles) — large ad-hoc Overpass queries throttle/fail
+5. Circular buffers overestimate access; dissolve before sampling — network isochrones (ORS/Valhalla) are the defensible catchment
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -85,6 +92,7 @@
 | 3 | 762,570 |
 | 4 | 569,469 |
 | 5 | 2,721,707 |
+| 7 | 9,648,431 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

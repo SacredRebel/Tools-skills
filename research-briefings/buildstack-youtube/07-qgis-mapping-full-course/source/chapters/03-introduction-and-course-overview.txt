@@ -1,0 +1,326 @@
+# Introduction and Course Overview  [00:01:11 - 00:13:11]
+[00:01:13] started this is the introduction to qgs
+[00:01:15] course we are going to learn how to use
+[00:01:17] qgs for your GIS workflows my background
+[00:01:21] I come from a traditional GIS and remote
+[00:01:23] sensing background I learned GIS in the
+[00:01:25] year 2000 that was my first introduction
+[00:01:28] to spatial data and remote sensing and I
+[00:01:31] learned gs on AR view AR GS was my
+[00:01:35] commercial software that I used for
+[00:01:37] doing all my work and around 2004 five
+[00:01:41] this is where I was finished my Master's
+[00:01:42] Degree I was in the US and I was looking
+[00:01:44] for a job I got hired at this startup
+[00:01:48] called Keyhole which was doing this
+[00:01:51] globe viewer of satellite imagery and as
+[00:01:53] I was about to join them they got
+[00:01:55] acquired by Google and that's how I
+[00:01:57] ended up at Google I spent most of my
+[00:01:59] career at Google working on satellite
+[00:02:01] imagery and GIS team one of the things I
+[00:02:04] had to do at some point was we started
+[00:02:06] building the maps team there were
+[00:02:07] literally hundreds and thousands of
+[00:02:09] users of qgis across the organization
+[00:02:11] users of GIS and you know spatial data
+[00:02:13] across the organization and it was not
+[00:02:16] sustainable or even feasible to have
+[00:02:18] maintain those commercial licenses
+[00:02:20] across the organization so I was
+[00:02:21] responsible to migrate all our internal
+[00:02:24] users to qgs and that's where I started
+[00:02:26] working very closely with the qgs team
+[00:02:28] started working and developing learning
+[00:02:30] contents for my team whom I was
+[00:02:32] migrating and also for the general
+[00:02:34] public at this time and since then I've
+[00:02:36] been very closely associated with the
+[00:02:38] the qgs community and also worked on
+[00:02:41] enhancing and helping people learn qgs
+[00:02:44] now you can introduce
+[00:02:46] yourself yeah so I have eared my
+[00:02:48] Master's GE informatics and after that I
+[00:02:51] have started working with several and
+[00:02:54] private organizations I have experience
+[00:02:56] in developing plugins in qgis and and
+[00:03:00] now as a part of special thoughts team I
+[00:03:02] am working on all the different aspects
+[00:03:04] where we are using know different
+[00:03:06] applications or and different softwares
+[00:03:09] of
+[00:03:10] bis just want to tell you a bit about
+[00:03:12] how I've used qgs over the many years
+[00:03:15] that I've used it just to give you a
+[00:03:17] glimpse of what is possible and how the
+[00:03:19] software is evolved this was a
+[00:03:21] screenshot that Gary Sherman he's the
+[00:03:23] founder of the Qs project he had posted
+[00:03:25] on Twitter this was this kind of first
+[00:03:27] version of Qs that he had released in
+[00:03:30] 2002 so it's 22 years that the software
+[00:03:33] has been around and he designed qgs as a
+[00:03:36] way to view the data that was stored in
+[00:03:38] the postgis database there's this really
+[00:03:40] capable database that could store
+[00:03:42] spatial data but there's no way to view
+[00:03:43] it so it designed this simple viewer
+[00:03:45] that can view the data from pogs so the
+[00:03:47] root of qgs is actually as a database
+[00:03:49] viewer and even today the strength of
+[00:03:52] qgs is that it works really nicely with
+[00:03:54] postgis in lot of Enterprise deployments
+[00:03:57] people use postgis as the data and qgs
+[00:04:00] as the viewer over time the project has
+[00:04:03] evolved and mature significantly the
+[00:04:05] first time I learned about qgs was in
+[00:04:07] 2006 that's where I had to find an
+[00:04:10] alternative to commercial software that
+[00:04:12] we're using and we wanted to have a way
+[00:04:14] for people to view data do some simple
+[00:04:16] analysis edit data and then you know
+[00:04:19] push the data to our database and I
+[00:04:22] discovered that qgs was quite capable
+[00:04:23] that there was some missing pieces and
+[00:04:25] there was literally no documentation and
+[00:04:28] learning material so that's where I
+[00:04:29] started started creating the some
+[00:04:31] learning content around that I designed
+[00:04:33] a course and tutorials for my team later
+[00:04:35] I asked my boss can I just make it
+[00:04:37] public so others can also use it and
+[00:04:39] they allowed it so that's where my site
+[00:04:41] qgs tutorial was born I've been
+[00:04:44] publishing tutorials and maintaining
+[00:04:45] this ever since then and it's grown to
+[00:04:48] have many tutorials it's now also
+[00:04:50] translated into many languages so if
+[00:04:53] you're teaching qgs and you want Q qgs
+[00:04:55] Learning Materials in Spanish or Italian
+[00:04:58] you can go and use this and these are
+[00:04:59] designed as labs to be taught at
+[00:05:01] University because one of the
+[00:05:03] bottlenecks that people face is they
+[00:05:05] want to migrate to qgs but then there
+[00:05:07] are no ready to use labs they have to
+[00:05:09] design the labs for the students so this
+[00:05:10] each tutorial is designed as a lab that
+[00:05:13] you can use in your class so also create
+[00:05:15] structured learning material that you
+[00:05:17] can use to develop your skills I also
+[00:05:19] started developing stuff for qgs
+[00:05:21] enhancing qgs functionality by
+[00:05:22] developing plugins using python I worked
+[00:05:25] and published some plugins for Google
+[00:05:27] for their Enterprise mapping platform
+[00:05:29] towards the end of my career at Google I
+[00:05:31] was really interested in teaching and
+[00:05:33] wanted to do something on my own so I
+[00:05:34] became a certified qgs trainer and once
+[00:05:37] I left Google in 2020 I started
+[00:05:40] developing a lot more training content
+[00:05:42] more focused on different domains we
+[00:05:44] already have content for urban planning
+[00:05:46] and hydrology that is available I'm
+[00:05:48] currently working on developing some
+[00:05:49] content for public health and we'll see
+[00:05:52] those available as well all the content
+[00:05:54] is open source and free to access my
+[00:05:56] current interest with qgs is to use qgs
+[00:05:59] for lot of the remote sensing workflows
+[00:06:01] which were not possible so far but now
+[00:06:03] with an advent of new technologies like
+[00:06:05] Cloud optimized Geo and this new way of
+[00:06:08] working with large data set called Cloud
+[00:06:10] native geospatial which is now allowing
+[00:06:12] you to use qgis to do really powerful
+[00:06:14] analysis without the downloading data so
+[00:06:17] that's my current I'm developing some
+[00:06:19] content all that as well and look for
+[00:06:21] that content soon a bit about qgs qgs is
+[00:06:25] currently the world's most popular
+[00:06:28] open-source GIS software
+[00:06:30] it's a very capable very widely used
+[00:06:32] software any guesses how many people use
+[00:06:35] qgs let's say any guesses how many
+[00:06:38] people use qgs last
+[00:06:40] month think of a number how many users
+[00:06:44] do you think use qgs in a month for the
+[00:06:46] longest time there was no way of knowing
+[00:06:47] the qgs team in the early days decided
+[00:06:49] that they didn't want any sort of
+[00:06:51] tracking on the user side and they were
+[00:06:53] very against any kind of user tracking
+[00:06:55] so you know you could download the
+[00:06:56] software and use it and the qjs team not
+[00:06:59] know that you using it recent years
+[00:07:01] though there were people really wanted
+[00:07:02] to know there were a lot of kind of
+[00:07:04] interest in knowing how big is the qj's
+[00:07:06] community so they added a privacy safe
+[00:07:08] tracking to qgs again it doesn't track
+[00:07:10] any personal information what it does is
+[00:07:12] when you open
+[00:07:14] qgs once per day when you open qgs it
+[00:07:16] just sends a ping to a server and say
+[00:07:18] hey somebody open qgs from this location
+[00:07:21] and it just sends once per day if you
+[00:07:22] close it and open it again it doesn't
+[00:07:24] send that ping and now we have data on
+[00:07:27] who's using qgs where and you know how
+[00:07:29] many users we
+[00:07:31] have here are the current numbers about
+[00:07:33] 15 million monthly users who open qgs in
+[00:07:38] a month about 700,000 users open qgs on
+[00:07:41] a daily basis and this is probably an
+[00:07:43] undercount because if you are in a
+[00:07:45] company and you have 10 users you are
+[00:07:47] behind a single IP it just counts as one
+[00:07:49] user so again the real number is
+[00:07:51] probably a little larger but again you
+[00:07:52] get a good estimate of how many people
+[00:07:55] use qgs this is again great to get an
+[00:07:57] Insight in qgs if somebody says oh qgs
+[00:08:01] is not good or not popular you can just
+[00:08:03] show them these numbers there's a nice
+[00:08:05] dashboard that's available here
+[00:08:06] analytics dogs.org and this shows the
+[00:08:09] the numbers and it's got a lot of data
+[00:08:11] on you know maps and about how the qgs
+[00:08:14] usage happens you can see about 700,000
+[00:08:16] people use it every day and on the
+[00:08:18] weekend it's a bit lesser you can see
+[00:08:20] where are the users from and so on it's
+[00:08:22] also useful for the development team to
+[00:08:23] say what version people are using what
+[00:08:25] operating system they're using and again
+[00:08:27] majority of people use it on Windows and
+[00:08:30] again many of the people are running
+[00:08:32] fairly recent version of qgs so again
+[00:08:34] really interesting data set about usage
+[00:08:36] of qgs you have the raw data also
+[00:08:38] available around this if you want to do
+[00:08:39] your own analysis and slice and dice it
+[00:08:41] you can get access to the database as
+[00:08:43] well so fairly large user base it's also
+[00:08:46] very mature and very stable contrary to
+[00:08:48] a lot of Open Source software which your
+[00:08:49] personal hobby projects or you know
+[00:08:51] people are not very active this is very
+[00:08:53] actively developed software there's a
+[00:08:55] mature organization behind it there's a
+[00:08:56] nonprofit registered nonprofit that
+[00:08:58] manages the whole qgs project they
+[00:09:00] receive a lot of funding in terms of
+[00:09:02] Grants and donations and they manage and
+[00:09:05] use that money to improve qgs qgs itself
+[00:09:07] is a full Suite of software so many of
+[00:09:10] you would have just used the qgs desktop
+[00:09:12] which is the most popular application
+[00:09:14] but qgs also has ecosystem of
+[00:09:16] applications that allow you to take the
+[00:09:18] maps that you created and publish them
+[00:09:20] online so you have software called qgs
+[00:09:23] server and qgs web client this is also
+[00:09:26] part of the qgs open source project
+[00:09:28] where you have you design your map in
+[00:09:30] qjs press a button the map that you
+[00:09:33] created goes and gets hosted on a web
+[00:09:36] server and people can interact with the
+[00:09:38] map and see the map on a browser just
+[00:09:41] the way you were designed it so it's a
+[00:09:43] great way to use qgs as authoring
+[00:09:45] platform and push the map out on the web
+[00:09:48] the as a user you would not install and
+[00:09:51] configure the server there are providers
+[00:09:53] who run servers which are qjs servers
+[00:09:56] you can sign up they have a plan that
+[00:09:58] you can choose and then you can connect
+[00:10:00] your qgis to their server and publish
+[00:10:02] data so as an organization you can use
+[00:10:05] one of those hosted mappings providers
+[00:10:07] who provide services for those software
+[00:10:09] this is a great way for you to integrate
+[00:10:11] qgs not just your analytical workflow
+[00:10:14] but also your map publishing
+[00:10:16] workflows qgs is also available on
+[00:10:18] mobile phones this are mainly designed
+[00:10:20] as data collection apps there are two
+[00:10:22] open source apps one is called mergin
+[00:10:24] maps and another one is qfield both work
+[00:10:27] on Android and iOS designed to help you
+[00:10:29] collect data in the field and then the
+[00:10:31] data streams into your qgs desktop so
+[00:10:34] you can have multiple people online or
+[00:10:35] offline collecting data as a save and
+[00:10:38] sync data the data flows into your qgs
+[00:10:40] desktop environment you can analyze it
+[00:10:43] design maps and then you can push a
+[00:10:44] button and the data goes to the web so
+[00:10:46] you have a full Suite that takes the
+[00:10:48] data from the field all the way to
+[00:10:50] cartography to web so qjs has all of
+[00:10:53] those components available to you for
+[00:10:55] the course we're going to focus on the
+[00:10:57] qjs desktop application which is the gis
+[00:11:00] application that allows you to do
+[00:11:02] cartography data analysis and data
+[00:11:04] management our course is designed in the
+[00:11:06] course is divided into four modules the
+[00:11:08] first module will learn how to create
+[00:11:10] Maps so we'll start learning qgs by
+[00:11:13] loading different kind of data qgs can
+[00:11:15] load all sorts of spatial data we'll
+[00:11:17] load different kinds of data and see how
+[00:11:19] can import data how do we apply some
+[00:11:20] style how to create different kind of
+[00:11:22] symbology around that how do we add
+[00:11:24] labels to it and then finally how to
+[00:11:26] design nice print layout and create high
+[00:11:28] quality app that you can publish it as a
+[00:11:31] PDF or as a PNG image in the second
+[00:11:34] module we'll start doing some analysis
+[00:11:36] where we'll learn about joints and data
+[00:11:39] nomination techniques this is an
+[00:11:40] important concept that you need to be
+[00:11:41] aware of when you are creating any sort
+[00:11:43] of maps or doing data analysis we'll
+[00:11:46] learn about that and then we'll create a
+[00:11:48] population density map and we'll take
+[00:11:50] some data do some table joints and
+[00:11:52] create a map and you learn how that
+[00:11:54] workflow happens in
+[00:11:57] qgis in module 3 we will focus on the
+[00:12:00] two concepts around Geo referencing and
+[00:12:02] data editing when you have old Maps as
+[00:12:05] scan Maps don't have coordinate systems
+[00:12:06] you want to get them into a GIS
+[00:12:08] environment or you want to you have some
+[00:12:10] existing data you want to edit enhance
+[00:12:13] or modify it those are the skills that
+[00:12:15] you typically do not learn when you just
+[00:12:17] start exploring qgs on so we're going to
+[00:12:19] cover this in depth so you can now get
+[00:12:22] access to data which is otherwise not
+[00:12:23] accessible so you can get access to Old
+[00:12:25] Maps PDF Maps or existing data sources
+[00:12:28] that you can enhance take learn those
+[00:12:30] skills and we'll solve some really
+[00:12:31] interesting problems using these
+[00:12:33] techniques in the last module we'll
+[00:12:35] start doing some real world analysis we
+[00:12:37] going to take a problem and say I want
+[00:12:39] to figure out how many what's a
+[00:12:40] population that lives around a certain
+[00:12:42] distance from a public transport station
+[00:12:45] and we want to do this analysis for any
+[00:12:47] city of the world so we'll learn about
+[00:12:49] this really amazing data set called open
+[00:12:51] street map that you can catch this open
+[00:12:54] source freely accessible mapping data
+[00:12:56] which will use in qgs to do some Geo
+[00:12:59] processing and learn about how to do
+[00:13:02] some analysis and we'll get some
+[00:13:03] statistics on how many people live
+[00:13:05] within one kilometer of a public
+[00:13:07] transport station in your

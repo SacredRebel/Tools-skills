@@ -1,0 +1,374 @@
+# Data Normalization  [02:15:44 - 02:29:58]
+[02:15:44] and you're showing some data on the map
+[02:15:47] and you want to communicate the the
+[02:15:50] magnitude of those vales based on color
+[02:15:52] you need to be aware that there are
+[02:15:53] certain unless you normalize your data
+[02:15:55] you can miscommunicate the information
+[02:15:57] that is present in your data there are
+[02:15:59] different kinds of maps you can create a
+[02:16:00] reference Maps so reference maps are
+[02:16:02] like topographic maps or like Google
+[02:16:04] Maps you can use them as represent the
+[02:16:06] world and all the information is there
+[02:16:08] people use it to navigate and to find
+[02:16:10] places thematic map it presents
+[02:16:12] information about this particular theme
+[02:16:14] the earthquake map that we created it
+[02:16:16] doesn't contain every information on the
+[02:16:18] region just says we'll focus on
+[02:16:19] earthquake and we'll add information
+[02:16:21] relevant to that the most common type of
+[02:16:23] thematic map that people create are
+[02:16:26] something called choropleth map it's not
+[02:16:28] chlorop map it's corop this word comes
+[02:16:31] from the Greek term choros which is
+[02:16:33] region and plethos which is magnitude
+[02:16:35] where you assign colors to different
+[02:16:38] regions based on the intensity or
+[02:16:40] magnitude of the values there and you
+[02:16:42] can color this and you have this colored
+[02:16:44] map which shows how the distrib how the
+[02:16:47] values are distributed across the region
+[02:16:49] this kind of maps are ideal to display
+[02:16:51] things like density or percentages or
+[02:16:54] rates they are not suitable for absolute
+[02:16:56] values so whenever you are presented
+[02:16:58] with a polygon there and you want to
+[02:16:59] color those polygons you have to make
+[02:17:01] sure that the values that you are using
+[02:17:03] are not absolute values they are
+[02:17:05] normalized values now what do you mean
+[02:17:07] that what do you mean by that let's take
+[02:17:09] a look if you do not normalize it your
+[02:17:11] map will end up emphasizing features
+[02:17:13] which are larger in size typically
+[02:17:15] larger regions will have more people
+[02:17:17] more occurrence of all the different
+[02:17:19] kind of phenomena that trying to map so
+[02:17:21] unless you normalize it by the size of
+[02:17:23] the population you'll always say my big
+[02:17:25] regions will always be in darker color
+[02:17:28] small regions will be in lighter color
+[02:17:30] and you know that doesn't convey the
+[02:17:31] right information let's see an example
+[02:17:34] to learn what happens when you don't
+[02:17:37] normalize the data let's say we want to
+[02:17:39] create a map with some demographic data
+[02:17:42] we want to create a map showing the
+[02:17:44] literacy in a region let's say we have
+[02:17:46] data and we want to understand literacy
+[02:17:49] and we maybe are task with you know
+[02:17:51] understanding and improving the literacy
+[02:17:53] in the region this is what our data is
+[02:17:54] we have four polygons different values
+[02:17:57] this is there are 15 people literate in
+[02:17:59] this region there are 10 literate people
+[02:18:02] in this region 10 literate people in
+[02:18:04] this region and five literate people in
+[02:18:06] this region if you want to create a map
+[02:18:08] a more common Temptation would be to
+[02:18:10] just say let's assign some colors 0 to
+[02:18:14] five will be red 5 to 10 will be yellow
+[02:18:16] greater than 10 will be green and you
+[02:18:18] can create a map and you can say here
+[02:18:21] here's a map of literacy in this region
+[02:18:24] what do you see when you see this map
+[02:18:25] what do you understand say okay this
+[02:18:27] region must be really good they're doing
+[02:18:29] well on literacy this region is doing
+[02:18:32] pretty bad it could be that this region
+[02:18:33] is doing well this is bad but typically
+[02:18:37] larger regions will have more people
+[02:18:38] maybe there are just more people here
+[02:18:40] and there are less people here it is
+[02:18:42] like comparing Finland to us there so
+[02:18:45] many less people in Finland you can't
+[02:18:47] compare to US unless you take into
+[02:18:49] account the population so let's look at
+[02:18:52] this map remember what it looks like
+[02:18:54] let's create a correct visualization out
+[02:18:56] this we have number of little people
+[02:18:58] let's get the population so say in each
+[02:19:00] of these region these are the number of
+[02:19:01] people who live there so in this large
+[02:19:03] polygon there are 45 people who live
+[02:19:05] there in the small region there are five
+[02:19:07] people who live there so now we compute
+[02:19:09] the literacy rate number of L people
+[02:19:11] divided by the total people we get
+[02:19:13] values like this where in this region
+[02:19:17] there are only five people everybody's
+[02:19:18] lit so you have 100% late
+[02:19:21] in this region there are 15 people who
+[02:19:23] are LED but there are 45 people who live
+[02:19:25] there so there is a 33% literacy rate
+[02:19:27] and now if you color this poons by Led
+[02:19:30] we get the correct picture now we know
+[02:19:33] which region is doing well which is
+[02:19:34] doing bad you get a very different
+[02:19:36] picture if you don't normalize the data
+[02:19:38] and when you want to create a map make
+[02:19:40] sure you always normalize data it's not
+[02:19:42] a very intuitive thing to that happens
+[02:19:45] many people many beginners even very
+[02:19:47] experienced gr folks make this mistake
+[02:19:50] where you're trying to display some
+[02:19:51] information using colors you have to
+[02:19:53] normalize the data there are many
+[02:19:56] cartographers who critique Maps openly
+[02:19:59] there are some examples of cartographers
+[02:20:01] saying you should never display absolute
+[02:20:04] values during covid people used to
+[02:20:06] publish Maps like this number of covid
+[02:20:07] cases in this region well of course if
+[02:20:10] you have a region which is called
+[02:20:12] 100,000 people you have more covid cases
+[02:20:14] versus the region with thousand people
+[02:20:16] so you want to say the covid positivity
+[02:20:20] rate so number of covid cases divided by
+[02:20:22] the total population that gives you the
+[02:20:23] true picture of how people are managing
+[02:20:25] covid just displaying absolute values on
+[02:20:27] the map is gives the wrong information
+[02:20:30] other thing number of data centers in
+[02:20:31] each country and you say where are the
+[02:20:34] more if you see the map you say oh in US
+[02:20:37] India and Australia maybe there are more
+[02:20:38] data centers obviously there are more
+[02:20:40] people you need more data centers to
+[02:20:41] connect them but if you normalize by the
+[02:20:45] area of the country number of people
+[02:20:46] you'll see that a lot of people plac in
+[02:20:48] Europe are doing much better they have
+[02:20:50] much more data Cent per capita or per
+[02:20:52] internet user and that will give you the
+[02:20:55] correct picture so again when you're
+[02:20:56] creating Maps like this and colorizing
+[02:20:58] them make sure you normalize the data
+[02:21:01] how do you normalize the data population
+[02:21:02] or area is the most common attribute to
+[02:21:05] normalize so you never create a map of
+[02:21:07] population you always map population
+[02:21:09] density so divide by the area of the
+[02:21:11] polygon that'll normalize
+[02:21:13] it rate so divide by population and you
+[02:21:16] say lit people divide by total
+[02:21:18] population literacy rate covid cases
+[02:21:22] divided by total po covid positivity
+[02:21:25] case if you want a map of unemployment
+[02:21:28] again don't just create unemployment map
+[02:21:31] just say unemployment people divided by
+[02:21:33] total working age population find the
+[02:21:35] parameter where you can once you
+[02:21:37] normalize you can compare apples to
+[02:21:38] apples if you want to have Urban map of
+[02:21:41] urban population divided by total
+[02:21:43] population calc the percentage based on
+[02:21:45] that if you want to map let's say covid
+[02:21:47] Delta variant divided by all total new
+[02:21:51] Co cases and say this is where there's
+[02:21:53] more Delta value not just absolute value
+[02:21:55] divided by some variable where helps you
+[02:21:58] normalize the data we want to now create
+[02:22:00] a corop map for mapping the population
+[02:22:02] density we have the data for New York
+[02:22:04] City that we have computed in the
+[02:22:06] previous section let's we want to map
+[02:22:08] and visualize which are the regions with
+[02:22:10] high population density which are the
+[02:22:12] regions with low population density
+[02:22:14] let's Swit to qgs switch back to qgs
+[02:22:16] we're starting with our checkpoint one
+[02:22:17] project we have the nyta population
+[02:22:20] density layer we have computed the
+[02:22:23] density we have this density and we want
+[02:22:25] to use this density in colorize polygons
+[02:22:28] where the low density regions will be in
+[02:22:30] a lighter shade the high density will be
+[02:22:32] in Darker shade and we can now visually
+[02:22:34] see which are the regions in your which
+[02:22:36] are highly populated let's open the
+[02:22:38] layer styling panel so go ahead and
+[02:22:40] select this painbrush from the layers
+[02:22:42] panel to open the layer styling pen
+[02:22:45] currently we have applied a single
+[02:22:46] symbol to all the features that means
+[02:22:48] all the features have the same polygon
+[02:22:50] in same color we want to change the
+[02:22:53] symbology to be graduated this symbology
+[02:22:56] is useful where you want to use an
+[02:22:57] attribute and say I have a continuous
+[02:22:59] values from low to high I want to assign
+[02:23:02] some color based on those values so
+[02:23:04] let's select the graduat symbology when
+[02:23:07] you do this the map will disappear don't
+[02:23:08] worry we'll get it back once you
+[02:23:10] configure it your map will come back so
+[02:23:12] we have a single symbol go back to
+[02:23:16] graduated in the value column says what
+[02:23:19] value do you want to used to map and
+[02:23:21] this is a variable that we want to use
+[02:23:22] to map select density this is the range
+[02:23:26] of values that we want to visualize next
+[02:23:28] we have a color ramp we have values
+[02:23:31] default is white to Red if you click the
+[02:23:34] drop down you have choice to select many
+[02:23:37] different color ramps you can go to all
+[02:23:40] color ramps and you can see different
+[02:23:41] ones for this one let's use this color
+[02:23:43] ramp yellow orange brown it says y l o r
+[02:23:47] v
+[02:23:48] r from the main main window you click
+[02:23:51] the drop down next to the color ramp go
+[02:23:53] to all color ramps and select yellow
+[02:23:56] orange brown that means our low values
+[02:23:58] will be yellow high values will be BR
+[02:23:59] number of classes how many buckets of
+[02:24:02] values you want to have from low to high
+[02:24:04] change it to six well I I explain why
+[02:24:07] six but for now let just do six change
+[02:24:10] the number of classes to six and then
+[02:24:12] click classify to see the results of
+[02:24:14] your configuration so once you change
+[02:24:17] the values to six and click classify you
+[02:24:19] should see a map like this you can use
+[02:24:21] any color amp you want just for this
+[02:24:24] exercise you're using this one feel free
+[02:24:26] to use a different color amp that
+[02:24:28] explains your data or looks better to
+[02:24:30] you so we now have a visualization you
+[02:24:32] can now see which regions of New York
+[02:24:34] are dense this is Manhattan very dense
+[02:24:37] region this is Central Park nobody lives
+[02:24:40] in Central Park so it's a less
+[02:24:41] population density we have Stanton
+[02:24:43] Island Again less population density so
+[02:24:46] now we have this visualization we have
+[02:24:47] created where each polygon is colored
+[02:24:49] based on the value it has by default qgs
+[02:24:53] chose some range of values for each
+[02:24:55] bucket the default way it chooses this
+[02:24:58] bucket is we want to divide the data
+[02:25:00] into six buckets it says I'll put equal
+[02:25:03] number of features in each count let's
+[02:25:06] if there are 100 polygons and we have or
+[02:25:09] let's say we have 100 polygons and we
+[02:25:11] want divide into five classes each
+[02:25:13] bucket will get 20 features and it tries
+[02:25:16] to divide the data so that each of these
+[02:25:18] regions have approximately equal number
+[02:25:20] of features and it chooses those inter
+[02:25:23] values if I right click and say show
+[02:25:27] feature account you'll see that all the
+[02:25:30] buckets have now about 32 features and
+[02:25:33] this is what QJ has chose saying that
+[02:25:35] I'll choose the bucket so that each
+[02:25:36] bucket has approximately the same number
+[02:25:38] of features that's your quantile mode of
+[02:25:41] classification this is good but I
+[02:25:43] personally do not like automatically
+[02:25:46] decided bucket ranges because if you
+[02:25:47] create a legend you'll say what is this
+[02:25:50] brown color and you say a brown color is
+[02:25:52] 53,3 69 to 7,588 it doesn't really mean
+[02:25:56] anything to the reader it helps if our
+[02:26:00] bucket values are more interpretable so
+[02:26:03] if you're creating a map like this you
+[02:26:04] can have your ranges in design so that
+[02:26:08] they are more easy to interpret let's
+[02:26:10] change those values so that we don't
+[02:26:12] want this automatically detered vales
+[02:26:14] we'll just create our own we'll create a
+[02:26:16] classification where we say density 0 to
+[02:26:19] 20,000 20 to 40,000 40 to 60,000 and so
+[02:26:22] on we'll change those buckets let's see
+[02:26:25] how to do this I I'll show you and then
+[02:26:27] you can try this on your own this values
+[02:26:30] each row is clickable if I click on the
+[02:26:32] value column here if I double click on
+[02:26:34] it it opens up saying configure this say
+[02:26:36] lower and upper say 0 to 20,000 that's a
+[02:26:40] first bucket so this color will be
+[02:26:43] assigned to all polygons where the
+[02:26:44] density is between 0 to 20,000 people
+[02:26:46] per square mile you can keep clicking
+[02:26:49] and keep doing this in the 20,000
+[02:26:51] increment so we do this 40 to
+[02:26:55] 60,000 60 to
+[02:27:01] 80,000
+[02:27:02] and
+[02:27:04] 8
+[02:27:07] 100,000 and last one is 100,000 to the
+[02:27:09] highest value that we have and now my
+[02:27:12] ranges makes a lot of sense if I see a
+[02:27:14] color I can say okay this must be
+[02:27:15] between 60 to 80,000 people per square
+[02:27:17] mile go and try this out go and change
+[02:27:19] those values we can double click on the
+[02:27:22] values column and change the range of
+[02:27:25] values so they are much more
+[02:27:27] interpretable can do 0 to 20 20 to 40 40
+[02:27:31] to 60 60 to 80 80 to 100,000 last one
+[02:27:35] will let it be like this we'll fix that
+[02:27:38] these are the actual data ranges that
+[02:27:40] are used to assign a color this is the
+[02:27:43] value that appears in a legend here it's
+[02:27:45] the same your Legend you can see you
+[02:27:47] will people when you create a map you'll
+[02:27:49] see this Legend we can also change the
+[02:27:52] item that appears in Legend So for here
+[02:27:54] it's okay for the last one this is not a
+[02:27:57] really good value what we want to do is
+[02:27:59] you want to double click and say the
+[02:28:01] legend can just say greater than 100,000
+[02:28:04] so this is what this bucket represents
+[02:28:06] any value that is greater than 100,000
+[02:28:07] is assigned this dark brown color so you
+[02:28:10] can see in my Legend now changes where
+[02:28:12] the label for this bucket has been
+[02:28:13] changed to greater than
+[02:28:15] 100,000 and this is all text you can
+[02:28:17] change it to whatever you want if you
+[02:28:19] want to catch up to this point you can
+[02:28:21] go to your Solutions folder and load the
+[02:28:24] project
+[02:28:25] NYC population density checkpoint to
+[02:28:29] this will help you catch up to this
+[02:28:31] point where we have created this
+[02:28:33] symbology and we have this population
+[02:28:35] density map of the New York City let's
+[02:28:38] do the exercise now you can explain the
+[02:28:40] next challenge so here we want to get or
+[02:28:43] we can say we want to create a new layer
+[02:28:45] with features where we have population
+[02:28:48] density greater than 100,000 so you see
+[02:28:51] all these you know dark areas are the
+[02:28:53] counties with density greater than
+[02:28:55] 100,000 so we want to extract those we
+[02:28:58] have a tool called strict by attribute
+[02:29:01] so you can just go to this toolbox
+[02:29:04] processing toolbox search for extract by
+[02:29:08] attribute and here you will see that you
+[02:29:12] can just choose the attribute and you
+[02:29:14] can just get the give the value use the
+[02:29:17] greater than operator and extract the
+[02:29:19] layer out of this so just try to do this
+[02:29:22] search for the tool configure all the
+[02:29:24] parameters and then you will see the
+[02:29:27] extracted layer so we've done the
+[02:29:29] visualization and it's great to see this
+[02:29:31] on the map but let's say we want to
+[02:29:33] extract those features in the new layer
+[02:29:35] maybe we want to style them differently
+[02:29:36] or we want to send to somebody and say
+[02:29:38] hey here are the regions that are more
+[02:29:40] than 100,000 population density so I
+[02:29:43] want to save those regions out as
+[02:29:45] separate layer how do we do this and
+[02:29:47] this is an analytical operation so we
+[02:29:49] need to use the processing toolbox go
+[02:29:51] and find the tool from the processing
+[02:29:52] toolbox that will allow you to do a
+[02:29:54] query and extract those features as a
+[02:29:56] new
