@@ -1,0 +1,29 @@
+Validation report — 2026-12-30T22:38Z
+PASS — proper </html>
+PASS — zero {{ placeholders
+PASS — balanced markup
+PASS — sections s1-s11 + blueprint
+PASS — JSON-LD parses
+PASS — 401 transcript lines
+PASS — transcript exact after stripping correction highlights
+PASS — 13 transcript chapters
+PASS — 15 base64 JPEGs decode
+PASS — image dimensions
+PASS — all images have alt
+PASS — no missing internal anchors
+PASS — evidence grading labels present
+PASS — explicit dedupe delta present
+PASS — fitness flags present
+PASS — reject-and-name audit present
+PASS — final blueprint present
+PASS — discovery/kickoff overclaim guarded
+PASS — SKILL embedded exact
+PASS — SKILL required sections
+PASS — no media files in output
+PASS — 320px mobile viewport renders at scrollWidth/clientWidth 320 with zero overflowing sections and zero broken images (headless Chrome CDP, final HTML)
+index.html bytes (filesystem): 678591
+SKILL.md bytes (filesystem): 24405
+SKILL sha256: 36c951edc41b5374333a0497cebd786d6291891b640a3a6a756f57317dbc4eab
+transcript words/snippets: 2423/401
+image inventory: montage 840x630/87972B; thumbnail/keyframes 14 images at 560x315
+evidence label counts in s8a claim rows: speaker=13, source=5, notverified=7 (25 graded claims)

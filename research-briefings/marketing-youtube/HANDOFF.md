@@ -16,7 +16,7 @@
 | 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ✅ complete | `02-moremozi-offers-that-sell/` | ✅ this commit |
 | 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ✅ complete | `03-hormozi-customers-fast/` | ✅ this commit |
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ✅ complete | `04-carly-meyers-lead-magnets/` | ✅ this commit |
-| 5 | [How to Package Your Service — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 13m | A | ⬜ queued | | |
+| 5 | [How to Package Your Service Correctly — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 12m39s | A | ✅ complete | `05-futur-package-your-service/` | ✅ this commit |
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ⬜ queued | | |
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ⬜ queued | | |
@@ -86,6 +86,14 @@
 5. The three questions as standing hygiene: What does it mean? / How do you know that? / Who cares? — vague market fear never survives the drill
 *Forensic catch: the 75m compilation is 4 stitched recordings; minutes 29:02-42:20 are a verbatim replay of 0:00-13:18 (unique content ~61m). Zero scarcity/urgency teaching — a win for our constraints.*
 
+**From 05 — The Futur package your service:**
+1. Productize the buyer's decision process, not merely the deliverables — for us, productize the estimate rather than the windows, doors or prefab packages themselves
+2. Inventory buyer fears first and answer each with a concrete mechanism: assumptions/exclusions, lead-time ranges, one named decision owner, consolidation windows and clear scope-change rules — not quality adjectives
+3. Rename milestones truthfully around buyer outcomes: "Plan Price Check", "pricing-alignment call" and "project pricing roadmap" are clearer than free estimate/intro call/takeoff checklist; never use euphemism to hide reality
+4. Compress elapsed time by redesigning approval friction: exactly three meaningful configuration directions, one consolidated decision owner, agreed response windows and no production before direction choice
+5. Use first-milestone risk reversal and conditional speed lanes with pre-agreed boundaries; never hidden penalties, surprise surcharges, fake urgency or promises to compress factory/freight time without confirmation
+*Forensic catches: the method has zero outcome evidence inside the video; even Chris says the live result is "not an irresistible offer yet"; the four whiteboard lanes exist visually but their labels are illegible, so the fourth effort/sacrifice lane is inference; the video does NOT explicitly teach that kickoff is post-sale; "build another 2K" is likely a caption error for "bill another 2K".*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -98,3 +106,4 @@
 | 2 | 2,254,612 |
 | 3 | 1,479,386 |
 | 4 | 509,800 |
+| 5 | 1,147,472 |
