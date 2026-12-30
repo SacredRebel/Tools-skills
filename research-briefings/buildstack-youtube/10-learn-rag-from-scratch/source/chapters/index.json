@@ -1,0 +1,24 @@
+{
+  "video_id": "sVcwVQRHIc8",
+  "generated_utc": "2026-12-30",
+  "chapter_files": [
+    "01-overview.txt",
+    "02-indexing.txt",
+    "03-retrieval.txt",
+    "04-generation.txt",
+    "05-query-translation-multi-query.txt",
+    "06-query-translation-rag-fusion.txt",
+    "07-query-translation-decomposition.txt",
+    "08-query-translation-step-back.txt",
+    "09-query-translation-hyde.txt",
+    "10-routing.txt",
+    "11-query-construction.txt",
+    "12-indexing-multi-representation.txt",
+    "13-indexing-raptor.txt",
+    "14-indexing-colbert.txt",
+    "15-crag.txt",
+    "16-adaptive-rag.txt",
+    "17-the-future-of-rag.txt"
+  ],
+  "note": "Timestamped auto-caption transcript split according to metadata chapter boundaries; caption text is verbatim and uncorrected."
+}

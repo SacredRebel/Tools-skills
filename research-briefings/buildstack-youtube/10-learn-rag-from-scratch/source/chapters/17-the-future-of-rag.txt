@@ -1,0 +1,570 @@
+# The future of RAG  [02:12:02 - 02:33:12]
+[02:12:06] thanks hi this is Lance from Lang chain
+[02:12:09] this is a talk I gave at two recent
+[02:12:10] meetups in San Francisco called is rag
+[02:12:13] really dead um and I figured since you
+[02:12:16] know a lot of people actually weren't
+[02:12:17] able to make those meetups uh I just
+[02:12:19] record this and put this on YouTube and
+[02:12:21] see if this is of interest to folks um
+[02:12:24] so we all kind of recognize that Contex
+[02:12:26] windows are getting larger for llms so
+[02:12:29] on the x-axis you can see the tokens
+[02:12:31] used in pre-training that's of course
+[02:12:33] you know getting larger as well um
+[02:12:35] proprietary models are somewhere over
+[02:12:37] the two trillion token regime we don't
+[02:12:39] quite know where they sit uh and we've
+[02:12:41] all the way down to smaller models like
+[02:12:43] 52 trained on far fewer tokens um but
+[02:12:46] what's really notable is on the y axis
+[02:12:49] you can see about a year ago da the art
+[02:12:52] models were on the order of 4,000 to
+[02:12:54] 8,000 tokens and that's you know dozens
+[02:12:56] of pages um we saw Claude 2 come out
+[02:12:59] with the 200,000 token model earlier I
+[02:13:02] think it was last year um gbd4 128,000
+[02:13:06] tokens now that's hundreds of pages and
+[02:13:09] now we're seeing Claud 3 and Gemini come
+[02:13:11] out with million token models so this is
+[02:13:13] hundreds to thousands of pages so
+[02:13:16] because of this phenomenon people have
+[02:13:17] been kind of wondering is rag dead if
+[02:13:19] you can stuff you know many thousands of
+[02:13:22] pages into the context window llm why do
+[02:13:24] you need a reteval system um it's a good
+[02:13:27] question spoke sparked a lot of
+[02:13:29] interesting debate on Twitter um and
+[02:13:32] it's maybe first just kind of grounding
+[02:13:33] on what is rag so rag is really the
+[02:13:35] process of reasoning and retrieval over
+[02:13:37] chunks of of information that have been
+[02:13:40] retrieved um it's starting with you know
+[02:13:42] documents that are indexed um they're
+[02:13:45] retrievable through some mechanism
+[02:13:47] typically some kind of semantic
+[02:13:48] similarity search or keyword search
+[02:13:50] other mechanisms
+[02:13:51] retriev docs should then pass to an llm
+[02:13:54] and the llm reasons about them to ground
+[02:13:56] response to the question in the retrieve
+[02:13:58] document so that's kind of the overall
+[02:14:00] flow but the important point to make is
+[02:14:02] that typically it's multiple documents
+[02:14:04] and involve some form of
+[02:14:06] reasoning so one of the questions I
+[02:14:08] asked recently is you know if long
+[02:14:10] condex llms can replace rag it should be
+[02:14:12] able to perform you know multia
+[02:14:15] retrieval and reasoning from its own
+[02:14:16] context really effectively so I teamed
+[02:14:19] up with Greg Cameron uh to kind of
+[02:14:21] pressure test this and he had done some
+[02:14:23] really nice needle the Haack analyses
+[02:14:25] already focused on kind of single facts
+[02:14:28] called needles placed in a Hy stack of
+[02:14:31] Paul Graham essays um so I kind of
+[02:14:33] extended that to kind of mirror the rag
+[02:14:36] use case or kind of the rag context uh
+[02:14:39] where I took multiple facts so I call it
+[02:14:41] multi needle um I buil on a funny needle
+[02:14:45] in the HTO challenge published by
+[02:14:46] anthropic where they add they basically
+[02:14:48] placed Pizza ingredients in the context
+[02:14:51] uh and asked the LM to retrieve this
+[02:14:53] combination of pizza ingredients I did I
+[02:14:56] kind of Rift on that and I basically
+[02:14:58] split the pizza ingredients up into
+[02:14:59] three different needles and place those
+[02:15:01] three ingredients in different places in
+[02:15:03] the context and then ask the um to
+[02:15:06] recover those three ingredients um from
+[02:15:09] the context so again the setup is the
+[02:15:12] question is what the secret ingredients
+[02:15:13] need to build a perfect Pizza the
+[02:15:15] needles are the ingredients figs Pudo
+[02:15:17] goat cheese um I place them in the
+[02:15:21] context at some specified intervals the
+[02:15:23] way this test works is you can basically
+[02:15:25] set the percent of context you want to
+[02:15:28] place the first needle and the remaining
+[02:15:30] two are placed at roughly equal
+[02:15:31] intervals in the remaining context after
+[02:15:33] the first so that's kind of the way the
+[02:15:35] test is set up now it's all open source
+[02:15:36] by the way the link is below so needs
+[02:15:39] are placed um you ask a question you
+[02:15:42] promp L them with with kind of um with
+[02:15:45] this context and the question and then
+[02:15:47] produces the answer and now the the
+[02:15:48] framework will grade the response
+[02:15:51] both one are you know all are all the
+[02:15:55] the specified ingredients present in the
+[02:15:56] answer and two if not which ones are
+[02:16:00] missing so I ran a bunch of analysis on
+[02:16:03] this with GPD 4 and came kind of came up
+[02:16:05] with some with some fun results um so
+[02:16:07] you can see on the left here what this
+[02:16:09] is looking at is different numbers of
+[02:16:11] needles placed in 120,000 token context
+[02:16:14] window for
+[02:16:15] gbd4 and I'm asking um gbd4 to retrieve
+[02:16:20] either one three or 10 needles now I'm
+[02:16:24] also asking it to do reasoning on those
+[02:16:26] needles that's what you can see in those
+[02:16:28] red bars so green is just retrieve the
+[02:16:30] ingredients red is reasoning and the
+[02:16:32] reasoning challenge here is just return
+[02:16:34] the first letter of each ingredient so
+[02:16:37] we find is basically two things the
+[02:16:39] performance or the percentage of needles
+[02:16:42] retrieved drops with respect to the
+[02:16:44] number of needles that's kind of
+[02:16:45] intuitive you place more facts
+[02:16:48] performance gets worse but also it gets
+[02:16:50] worse if you ask it to reason so if you
+[02:16:53] say um just return the needles it does a
+[02:16:56] little bit better than if you say return
+[02:16:58] the needles and tell me the first letter
+[02:17:00] so you overlay reasoning so this is the
+[02:17:02] first observation more facts is harder
+[02:17:06] uh and reasoning is harder uh than just
+[02:17:09] retrieval now the second question we ask
+[02:17:11] is where are these needles actually
+[02:17:12] present in the context that we're
+[02:17:14] missing right so we know for example um
+[02:17:18] retrieval of um 10 needles is around 60%
+[02:17:23] so where are the missing needles in the
+[02:17:26] context so on the right you can see
+[02:17:28] results telling us actually which
+[02:17:30] specific needles uh are are the model
+[02:17:33] fails to retrieve so what we can see is
+[02:17:36] as you go from a th000 tokens up to
+[02:17:39] 120,000 tokens on the X here and you
+[02:17:42] look at needle one place at the start of
+[02:17:44] the document to needle 10 placed at the
+[02:17:46] end at a th000 token context link you
+[02:17:49] can retrieve them all so again kind of
+[02:17:52] match what we see over here small well
+[02:17:54] actually sorry over here everything I'm
+[02:17:56] looking at is 120,000 tokens so that's
+[02:17:59] really not the point uh the point is
+[02:18:01] actually smaller context uh better
+[02:18:04] retrieval so that's kind of point one um
+[02:18:08] as I increase the context window I
+[02:18:10] actually see that uh there is increased
+[02:18:14] failure to retrieve needles which you
+[02:18:15] see can see in red here towards the
+[02:18:18] start of the
+[02:18:19] document um and so this is an
+[02:18:21] interesting result um and it actually
+[02:18:23] matches what Greg saw with single needle
+[02:18:25] case as well so the way to think about
+[02:18:27] it is it appears that um you know if you
+[02:18:31] for example read a book and I asked you
+[02:18:33] a question about the first chapter you
+[02:18:34] might have forgotten it same kind of
+[02:18:36] phenomenon appears to happen here with
+[02:18:38] retrieval where needles towards the
+[02:18:40] start of the context are are kind of
+[02:18:42] Forgotten or are not well retrieved
+[02:18:45] relative to those of the end so this is
+[02:18:47] an effect we see with gbd4 it's been
+[02:18:49] reproduced quite a bit so ran nine
+[02:18:51] different trials here Greg's also seen
+[02:18:53] this repeatedly with single needle so it
+[02:18:55] seems like a pretty consistent
+[02:18:57] result and there's an interesting point
+[02:18:59] I put this on Twitter and a number of
+[02:19:00] folks um you know replied and someone
+[02:19:03] sent me this paper which is pretty
+[02:19:04] interesting and it mentions recency bias
+[02:19:07] is one possible reason so the most
+[02:19:09] informative tokens for predicting the
+[02:19:10] next token uh you know are are are
+[02:19:14] present close to or recent to kind of
+[02:19:17] where you're doing your generation and
+[02:19:18] so there's a bias to attend to recent
+[02:19:20] tokens which is obviously not great for
+[02:19:23] the retrieval problem as we saw here so
+[02:19:26] again the results show us that um
+[02:19:30] reasoning is a bit harder than retrieval
+[02:19:32] more needles is more difficult and
+[02:19:34] needles towards the start of your
+[02:19:36] context are harder to retrieve than
+[02:19:38] towards the end those are three main
+[02:19:40] observations from this and it maybe
+[02:19:42] indeed due to this recency bias so
+[02:19:45] overall what this kind of tells you is
+[02:19:47] be wary of just context stuffing in
+[02:19:49] large long context
+[02:19:51] there are no retrieval
+[02:19:52] guarantees and also there's some recent
+[02:19:55] results that came out actually just
+[02:19:56] today suggesting that single needle may
+[02:19:58] be misleadingly easy um you know there's
+[02:20:02] no reasoning it's retrieving a single
+[02:20:04] needle um and also these guys I'm I
+[02:20:08] showed this tweet here show that um the
+[02:20:12] in a lot of these needle and Haack
+[02:20:13] challenges including mine the facts that
+[02:20:16] we look for are very different than um
+[02:20:20] the background kind of Hy stack of Paul
+[02:20:21] Graham essays and so that may be kind of
+[02:20:23] an interesting artifact they note that
+[02:20:25] indeed if the needle is more subtle
+[02:20:28] retrievals is worse so I think basically
+[02:20:31] when you see these really strong
+[02:20:33] performing needle and hyack analyses put
+[02:20:35] up by model providers you should be
+[02:20:37] skeptical um you shouldn't necessarily
+[02:20:39] assume that you're going to get high
+[02:20:40] quality retrieval from these long
+[02:20:41] contact LMS uh for numerous reasons you
+[02:20:45] need to think about retrieval of
+[02:20:46] multiple facts um you need to think
+[02:20:48] about reasoning on top of retrieval you
+[02:20:50] need need to think about the subtlety of
+[02:20:52] the retrieval relative to the background
+[02:20:54] context because for many of these needle
+[02:20:56] and the Haack challenges it's a single
+[02:20:57] needle no reasoning and the needle
+[02:21:00] itself is very different from the
+[02:21:01] background so anyway those may all make
+[02:21:03] the challenge a bit easier than a real
+[02:21:05] world scenario of fact retrieval so I
+[02:21:07] just want to like kind of lay out that
+[02:21:09] those cautionary notes but you know I
+[02:21:13] think it is fair to say this will
+[02:21:14] certainly get better and I think it's
+[02:21:17] also fair to say that rag will change
+[02:21:19] and this is just like a nearly not a
+[02:21:21] great joke but Frank zap a musician made
+[02:21:24] the point Jazz isn't dead it just smells
+[02:21:26] funny you know I think same for rag rag
+[02:21:28] is not dead but it will change I think
+[02:21:30] that's like kind of the key Point here
+[02:21:32] um so just as a followup on that rag
+[02:21:35] today's focus on precise retrieval of
+[02:21:37] relevant doc chunks so it's very focused
+[02:21:39] on typically taking documents chunking
+[02:21:42] them in some particular way often using
+[02:21:44] very OS syncratic chunking methods
+[02:21:46] things like chunk size are kind of
+[02:21:48] picked almost arbitrarily embeding them
+[02:21:50] storing them in an index taking a
+[02:21:52] question embedding it doing K&N uh
+[02:21:55] similarity search to retrieve relevant
+[02:21:57] chunks you're often setting a k
+[02:21:59] parameter which is the number of chunks
+[02:22:00] you retrieve you often will do some kind
+[02:22:02] of filtering or Pro processing on the
+[02:22:04] retrieve chunks and then ground your
+[02:22:06] answer in those retrieved chunks so it's
+[02:22:08] very focused on precise retrieval of
+[02:22:10] just the right chunks now in a world
+[02:22:14] where you have very long context models
+[02:22:16] I think there's a fair question to ask
+[02:22:18] is is this really kind of the most most
+[02:22:20] reasonable approach so kind of on the
+[02:22:22] left here you can kind of see this
+[02:22:25] notion closer to today of I need the
+[02:22:27] exact relevant chunk you can risk over
+[02:22:29] engineering you can have you know higher
+[02:22:31] complexity sensitivity to these odd
+[02:22:33] parameters like chunk size k um and you
+[02:22:36] can indeed suffer lower recall because
+[02:22:38] you're really only picking very precise
+[02:22:40] chunks you're beholden to very
+[02:22:41] particular embedding models so you know
+[02:22:44] I think going forward as long context
+[02:22:46] models get better and better there are
+[02:22:48] definitely question you should certainly
+[02:22:50] question the current kind of very
+[02:22:52] precise chunking rag Paradigm but on the
+[02:22:54] flip side I think just throwing all your
+[02:22:56] docs into context probably will also not
+[02:22:59] be the preferred approach you'll suffer
+[02:23:01] higher latency higher token usage I
+[02:23:03] should note that today 100,000 token GPD
+[02:23:06] 4 is like $1 per generation I spent a
+[02:23:09] lot of money on Lang Chain's account uh
+[02:23:11] on that multile analysis I don't want to
+[02:23:13] tell Harrison how much I spent uh so
+[02:23:16] it's it's you know it's not good right
+[02:23:18] um You Can't audit retrieve
+[02:23:21] um and security and and authentication
+[02:23:23] are issues if for example you need
+[02:23:25] different users different different
+[02:23:26] access to certain kind of retriev
+[02:23:28] documents or chunks in the Contex
+[02:23:30] stuffing case you you kind of can't
+[02:23:32] manage security as easily so there's
+[02:23:33] probably some predo optimal regime kind
+[02:23:35] of here in the middle and um you know I
+[02:23:39] I put this out on Twitter I think
+[02:23:40] there's some reasonable points raised I
+[02:23:42] think you know this inclusion at the
+[02:23:44] document level is probably pretty sane
+[02:23:46] documents are self-contained chunks of
+[02:23:48] context um so you know what about
+[02:23:51] document Centric rag so no chunking uh
+[02:23:54] but just like operate on the context of
+[02:23:56] full documents so you know if you think
+[02:23:59] forward to the rag Paradigm that's
+[02:24:01] document Centric you still have the
+[02:24:03] problem of taking an input question
+[02:24:05] routing it to the right document um this
+[02:24:07] doesn't change so I think a lot of
+[02:24:09] methods that we think about for kind of
+[02:24:11] query analysis um taking an input
+[02:24:14] question rewriting it in a certain way
+[02:24:16] to optimize retrieval things like
+[02:24:18] routing taking a question routing to the
+[02:24:20] right database be it a relational
+[02:24:22] database graph database Vector store um
+[02:24:25] and quer construction methods so for
+[02:24:27] example text to SQL text to Cipher for
+[02:24:30] graphs um or text to even like metadata
+[02:24:32] filters for for Vector stores those are
+[02:24:35] all still relevant in the world that you
+[02:24:37] have long Contex llms um you're probably
+[02:24:40] not going to dump your entire SQL DB and
+[02:24:42] feed that to the llm you're still going
+[02:24:43] to have SQL queries you're still going
+[02:24:45] to have graph queries um you may be more
+[02:24:48] permissive with what you extract but it
+[02:24:50] still is very reasonable to store the
+[02:24:52] majority of your structured data in
+[02:24:53] these in these forms likewise with
+[02:24:55] unstructured data like documents like we
+[02:24:58] said before it still probably makes
+[02:25:00] sense to ENC to you know store documents
+[02:25:02] independently but just simply aim to
+[02:25:04] retrieve full documents rather than
+[02:25:05] worrying about these idiosyncratic
+[02:25:07] parameters like like chunk size um and
+[02:25:10] along those lines there's a lot of
+[02:25:12] methods out there we've we've done a few
+[02:25:14] of these that are kind of well optimized
+[02:25:16] for document retrieval so one I want a
+[02:25:18] flag is what we call multi repesent
+[02:25:20] presentation indexing and there's
+[02:25:21] actually a really nice paper on this
+[02:25:23] called dense X retriever or proposition
+[02:25:25] indexing but the main point is simply
+[02:25:27] this would you do is you take your OD
+[02:25:29] document you produce a representation
+[02:25:31] like a summary of that document you
+[02:25:33] index that summary right and then um at
+[02:25:37] retrieval time you ask your question you
+[02:25:39] embed your question and you simply use a
+[02:25:41] highle summary to just retrieve the
+[02:25:43] right document you pass the full
+[02:25:45] document to the LM for a kind of final
+[02:25:48] generation so it's kind of a trick where
+[02:25:51] you don't have to worry about embedding
+[02:25:52] full documents in this particular case
+[02:25:54] you can use kind of very nice
+[02:25:56] descriptive summarization prompts to
+[02:25:58] build descriptive summaries and the
+[02:26:00] problem you're solving here is just get
+[02:26:02] me the right document it's an easier
+[02:26:04] problem than get me the right chunk so
+[02:26:06] this is kind of a nice approach it
+[02:26:08] there's also different variants of it
+[02:26:10] which I share below one is called parent
+[02:26:11] document retriever where you could use
+[02:26:13] in principle if you wanted smaller
+[02:26:15] chunks but then just return full
+[02:26:17] documents but anyway the point is
+[02:26:19] preserving full documents for Generation
+[02:26:21] but using representations like summaries
+[02:26:23] or chunks for retrieval so that's kind
+[02:26:25] of like approach one that I think is
+[02:26:27] really interesting approach two is this
+[02:26:30] idea of raptor is a cool paper came out
+[02:26:32] of Stamper somewhat recently and this
+[02:26:34] solves the problem of what if for
+[02:26:36] certain questions I need to integrate
+[02:26:38] information across many documents so
+[02:26:41] what this approach does is it takes
+[02:26:42] documents and it it embeds them and
+[02:26:45] clusters them and then it summarizes
+[02:26:47] each cluster um and it does this
+[02:26:49] recursively in up with only one very
+[02:26:51] high level summary for the entire Corpus
+[02:26:53] of documents and what they do is they
+[02:26:55] take this kind of this abstraction
+[02:26:57] hierarchy so to speak of different
+[02:26:59] document summarizations and they just
+[02:27:01] index all of it and they use this in
+[02:27:03] retrieval and so basically if you have a
+[02:27:05] question that draws an information
+[02:27:07] across numerous documents you probably
+[02:27:09] have a summary present and and indexed
+[02:27:12] that kind of has that answer captured so
+[02:27:15] it's a nice trick to consolidate
+[02:27:16] information across documents um they
+[02:27:19] they paper actually reports you know
+[02:27:22] these documents in their case or the
+[02:27:23] leavs are actually document chunks or
+[02:27:25] slices but I actually showed I have a
+[02:27:28] video on it and a notebook that this
+[02:27:29] works across full documents as well um
+[02:27:33] and this and I segue into to do this you
+[02:27:36] do need to think about long context
+[02:27:37] embedding models because you're
+[02:27:38] embedding full documents and that's a
+[02:27:40] really interesting thing to track um the
+[02:27:43] you know hazy research uh put out a
+[02:27:45] really nice um uh blog post on this
+[02:27:48] using uh what the Monch mixer so it's
+[02:27:50] kind of a new architecture that tends to
+[02:27:53] longer context they have a 32,000 token
+[02:27:56] embedding model that's pres that's
+[02:27:58] available on together AI absolutely
+[02:27:59] worth experimenting with I think this is
+[02:28:01] really interesting Trend so long long
+[02:28:03] Contex and beddings kind of play really
+[02:28:05] well with this kind of idea you take
+[02:28:07] full documents embed them using for
+[02:28:09] example long Contex embedding models and
+[02:28:11] you can kind of build these document
+[02:28:12] summarization trees um really
+[02:28:14] effectively so I think this another nice
+[02:28:16] trick for working with full documents in
+[02:28:19] the long context kind of llm regime um
+[02:28:23] one other thing I'll note I think
+[02:28:25] there's also going to Mo be move away
+[02:28:27] from kind of single shot rag well
+[02:28:29] today's rag we typically you know we
+[02:28:31] chunk documents uh uh embed them store
+[02:28:34] them in an index you know do retrieval
+[02:28:36] and then do generation but there's no
+[02:28:38] reason why you shouldn't kind of do
+[02:28:40] reasoning on top of the generation or
+[02:28:42] reasoning on top of the retrieval and
+[02:28:44] feedback if there are errors so there's
+[02:28:46] a really nice paper called selfrag um
+[02:28:49] that kind of reports this we implemented
+[02:28:50] this using Lang graph works really well
+[02:28:53] and the simp the idea is simply to you
+[02:28:55] know grade the relevance of your
+[02:28:57] documents relative to your question
+[02:28:59] first if they're not relevant you
+[02:29:01] rewrite the question you can do you can
+[02:29:02] do many things in this case we do
+[02:29:04] question rewriting and try again um we
+[02:29:06] also grade for hallucinations we grade
+[02:29:09] for answer relevance but anyway it kind
+[02:29:11] of moves rag from like a single shot
+[02:29:12] Paradigm to a kind of a cyclic flow uh
+[02:29:16] in which you actually do various
+[02:29:17] gradings Downstream and this is all
+[02:29:19] relev in the long context llm regime as
+[02:29:22] well in fact you know it you you
+[02:29:24] absolutely should take advantage of of
+[02:29:27] for example increasingly fast and
+[02:29:30] Performing LMS to do this grading um
+[02:29:33] Frameworks like langra allow you to
+[02:29:35] build these kind of these flows which
+[02:29:37] build which allows you to kind of have a
+[02:29:38] more performant uh kind of kind of
+[02:29:42] self-reflective rag pipeline now I did
+[02:29:44] get a lot of questions about latency
+[02:29:46] here and I completely agree there's a
+[02:29:47] trade-off between kind of performance
+[02:29:49] accuracy and latency that's present here
+[02:29:51] I think the real answer is you can opt
+[02:29:54] to use very fast uh for example models
+[02:29:57] like grock where seeing um you know gp35
+[02:30:00] turbos very fast these are fairly easy
+[02:30:03] grading challenges so you can use very
+[02:30:05] very fast LMS to do the grading and for
+[02:30:07] example um you you can also restrict
+[02:30:11] this to only do one turn of of kind of
+[02:30:13] cyclic iteration so you can kind of
+[02:30:14] restrict the latency in that way as well
+[02:30:16] so anyway I think it's a really cool
+[02:30:18] approach still relevant in the world as
+[02:30:20] we move towards longer context so it's
+[02:30:22] kind of like building reasoning on top
+[02:30:23] of rag um in the uh generation and
+[02:30:28] retrieval stages and a related point one
+[02:30:30] of the challenges with rag is that your
+[02:30:33] index for example you you may have a
+[02:30:36] question that is that asks something
+[02:30:38] that's outside the scope of your index
+[02:30:39] and this is kind of always a problem so
+[02:30:41] a really cool paper called c c rag or
+[02:30:44] corrective rag came out you know a
+[02:30:45] couple months ago that basically does
+[02:30:47] grading just like we talked about before
+[02:30:50] and then if the documents are not
+[02:30:51] relevant you kick off and do a web
+[02:30:53] search and basically return the search
+[02:30:55] results to the LM for final generation
+[02:30:57] so it's a nice fallback in cases where
+[02:31:00] um your you the questions out of the
+[02:31:02] domain of your retriever so you know
+[02:31:04] again nice trick overlaying reasoning on
+[02:31:07] top of rag I think this trend you know
+[02:31:09] continues um because you know it it just
+[02:31:12] it makes rag systems you know more
+[02:31:14] performant uh and less brittle to
+[02:31:18] questions that are out of domain so you
+[02:31:19] know you know that's another kind of
+[02:31:21] nice idea this particular approach also
+[02:31:23] we showed works really well with with uh
+[02:31:25] with open source models so I ran this
+[02:31:27] with mraw 7B it can run locally on my
+[02:31:29] laptop using a llama so again really
+[02:31:32] nice approach I encourage you to look
+[02:31:33] into this um and this is all kind of
+[02:31:35] independent of the llm kind of context
+[02:31:37] length these are reasoning you can add
+[02:31:40] on top of the retrieval stage that that
+[02:31:42] can kind of improve overall performance
+[02:31:45] and so the overall picture kind of looks
+[02:31:47] like this where you know I think that
+[02:31:49] the the the the problem of routing your
+[02:31:52] question to the right database Andor to
+[02:31:54] the right document kind of remains in
+[02:31:56] place query analysis is still quite
+[02:31:58] relevant routing is still relevant query
+[02:32:00] construction is still relevant um in the
+[02:32:02] long Contex regime I think there is less
+[02:32:04] of an emphasis on document chunking
+[02:32:07] working with full documents is probably
+[02:32:08] kind of more parto optimal so to speak
+[02:32:11] um there's some some clever tricks for
+[02:32:13] IND indexing of documents like the
+[02:32:15] multi-representation indexing we talked
+[02:32:16] about the hierarchical indexing using
+[02:32:19] Raptor that we talked about as well are
+[02:32:20] two interesting ideas for document
+[02:32:22] Centric indexing um and then kind of
+[02:32:25] reasoning in generation post retrieval
+[02:32:28] on retrieval itself tog grade on the
+[02:32:30] generations themselves checking for
+[02:32:32] hallucinations those are all kind of
+[02:32:34] interesting and relevant parts of a rag
+[02:32:36] system that I think we'll probably will
+[02:32:38] see more and more of as we move more
+[02:32:40] away from like a more naive prompt
+[02:32:42] response Paradigm more to like a flow
+[02:32:44] Paradigm we're seeing that actually
+[02:32:45] already in codenation it's probably
+[02:32:47] going to carry over to rag as well where
+[02:32:49] we kind of build rag systems that have
+[02:32:51] kind of a cyclic flow to them operate on
+[02:32:53] documents use longc Comics llms um and
+[02:32:55] still use kind of routing and query
+[02:32:57] analysis so reasoning pre- retrieval
+[02:32:59] reasoning post- retrieval so anyway that
+[02:33:01] was kind of my talk um and yeah feel
+[02:33:04] free to leave any comments on the video
+[02:33:05] and I'll try to answer any questions but
+[02:33:07] um yeah that's that's probably about it
+[02:33:09] thank you

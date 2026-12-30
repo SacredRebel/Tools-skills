@@ -1,0 +1,196 @@
+# Indexing (ColBERT)  [01:19:19 - 01:26:32]
+[01:19:20] thanks hi this is Lance from Lang chain
+[01:19:22] this is the 14th part of our rag from
+[01:19:24] scratch series we're going to I'm going
+[01:19:26] to be talking about an approach called
+[01:19:28] cold
+[01:19:29] bear um so we've talked about a few
+[01:19:34] different approaches for indexing and
+[01:19:37] just as kind of a refresher indexing
+[01:19:38] Falls uh kind of right down here in our
+[01:19:41] flow we started initially with career
+[01:19:43] translation taking a question
+[01:19:45] translating it in some way to optimize
+[01:19:47] retrieval we talked about routing it to
+[01:19:49] a particular database we then talked
+[01:19:51] about query construction so going from
+[01:19:53] natural language to the DSL or domain
+[01:19:56] specific language for E any of the
+[01:19:59] databases that you want to work with
+[01:20:01] those are you know metadata filters for
+[01:20:02] Vector stores or Cipher
+[01:20:05] for graph DB or SQL for relational DB so
+[01:20:09] that's kind of the flow we talked about
+[01:20:10] today we talked about some indexing
+[01:20:12] approaches like multi-representation
+[01:20:14] indexing we gave a small shout out to
+[01:20:16] greet camer in the series on chunking uh
+[01:20:19] we talked about hierarchical indexing
+[01:20:22] and I want to include one Advanced kind
+[01:20:24] embedding approach so we talked a lot
+[01:20:26] about embeddings are obviously very
+[01:20:28] Central to semantic similarity search um
+[01:20:31] and
+[01:20:32] retrieval so one of the interesting
+[01:20:35] points that's been brought up is that
+[01:20:38] embedding models of course take a
+[01:20:39] document you can see here on the top and
+[01:20:42] embed it basically compress it to a
+[01:20:45] vector so it's kind of a compression
+[01:20:48] process you representing all the
+[01:20:49] semantics of that document in a single
+[01:20:51] Vector you're doing the same to your
+[01:20:53] question you're doing similarity search
+[01:20:55] between the question embedding and the
+[01:20:57] document embedding um in order to
+[01:20:59] perform retrieval you're typically
+[01:21:01] taking the you know K most similar um
+[01:21:05] document abetting is given a question
+[01:21:07] and that's really how you're doing it
+[01:21:10] now a lot of people said well hey the
+[01:21:12] compressing a full document with all
+[01:21:13] this Nuance to single Vector seems a
+[01:21:15] little bit um overly restrictive right
+[01:21:18] and this is a fair question to ask um
+[01:21:21] there's been some interesting approaches
+[01:21:22] to try to address that and one is this
+[01:21:24] this this approach method called Co bear
+[01:21:28] so the intuition is actually pretty
+[01:21:30] straightforward there's a bunch of good
+[01:21:31] articles I link down here this is my
+[01:21:33] little cartoon to explain it which I
+[01:21:35] think is hopefully kind of helpful but
+[01:21:37] here's the main idea instead of just
+[01:21:39] taking a document and compressing it
+[01:21:41] down to a single Vector basically single
+[01:21:44] uh what we might call embedding Vector
+[01:21:46] we take the document we break it up into
+[01:21:49] tokens so tokens are just like you know
+[01:21:51] units of of content it depends on the
+[01:21:54] token areas you use we talked about this
+[01:21:56] earlier so you basically tokenize it and
+[01:21:59] you produce basically an embedding or
+[01:22:01] vector for every token and there's some
+[01:22:03] kind of positional uh waiting that
+[01:22:05] occurs when you do this process so you
+[01:22:08] obviously you look to look at the
+[01:22:09] implementation understand the details
+[01:22:10] but the intuition is that you're
+[01:22:12] producing some kind of representation
+[01:22:14] for every token okay and you're doing
+[01:22:17] the same thing for your question so
+[01:22:19] you're taking your question you're
+[01:22:20] breaking into a tokens and you have some
+[01:22:22] representation or vector per token
+[01:22:25] and then what you're doing is for every
+[01:22:27] token in the question you're Computing
+[01:22:29] the similarity across all the tokens in
+[01:22:33] the document and you're finding the max
+[01:22:36] you're taking the max you're storing
+[01:22:38] that and you're doing that process for
+[01:22:42] all the tokens in the question so again
+[01:22:45] token two you compare it to every token
+[01:22:48] in the in the document compute the
+[01:22:51] Max and then the final score is in this
+[01:22:54] case the sum of the max similarities uh
+[01:22:57] between every question token and any
+[01:23:00] document token so it's an interesting
+[01:23:03] approach uh it reports very strong
+[01:23:06] performance latency is definitely a
+[01:23:08] question um so kind of production
+[01:23:11] Readiness is something you should look
+[01:23:12] into but it's a it's an approach that's
+[01:23:14] worth mentioning here uh because it's
+[01:23:16] pretty
+[01:23:18] interesting um and let's walk through
+[01:23:20] the
+[01:23:21] code
+[01:23:22] so there's actually nice Library called
+[01:23:25] rouille which makes it very easy to play
+[01:23:27] with Co bear um she's pip install it
+[01:23:30] here I've already done that and we can
+[01:23:33] use one of their pre-train models to
+[01:23:35] mediate this process so I'm basically
+[01:23:36] following their documentation this is
+[01:23:38] kind of what they recommended um so I'm
+[01:23:40] running this
+[01:23:41] now hopefully this runs somewhat quickly
+[01:23:43] I'm not sure I I previously have loaded
+[01:23:45] this model so hopefully it won't take
+[01:23:47] too long and yeah you can see it's
+[01:23:48] pretty quick uh I'm on a Mac M2 with 32
+[01:23:51] gigs um so just as like a context in
+[01:23:54] terms of my my system um this is from
+[01:23:56] their documentation we're just grabbing
+[01:23:57] a Wikipedia page this is getting a full
+[01:23:59] document on Miyazaki so that's cool
+[01:24:03] we're going to grab that now this is
+[01:24:05] just from their docs this is basically
+[01:24:06] how we create an index so we provide the
+[01:24:09] you know some index name the collection
+[01:24:11] um the max document length and yeah you
+[01:24:13] should look at their documentation for
+[01:24:15] these flags these are just the defaults
+[01:24:16] so I'm going to create my index um so I
+[01:24:19] get some logging here so it it's working
+[01:24:21] under the hood um and by the way I
+[01:24:24] actually have their documentation open
+[01:24:26] so you can kind of follow along um
+[01:24:30] so
+[01:24:31] um let's see yeah right about here so
+[01:24:35] you can kind of follow this indexing
+[01:24:36] process to create an index you need to
+[01:24:37] load a train uh a trained model this can
+[01:24:41] be either your own pre-train model or
+[01:24:42] one of ours from The Hub um and this is
+[01:24:44] kind of the process we're doing right
+[01:24:45] now create index is just a few lines of
+[01:24:48] code and this is exactly what we're
+[01:24:49] doing um so this is the you know my
+[01:24:52] documents and this is the indexing step
+[01:24:54] that we just we just kind of walk
+[01:24:56] through and it looks like it's done um
+[01:24:58] so you get a bunch of logging here
+[01:25:00] that's fine um now let's actually see if
+[01:25:02] this works so we're going to run drag
+[01:25:04] search what an emotion Studio did Miaki
+[01:25:06] found set our K parameter and we get
+[01:25:09] some results okay so it's running and
+[01:25:13] cool we get some documents out so you
+[01:25:15] know it seems to work now what's nice is
+[01:25:17] you can run this within lighting chain
+[01:25:18] as a liting chain retriever so that
+[01:25:20] basically wraps this as a lighting chain
+[01:25:22] Retriever and then you can use it freely
+[01:25:24] as a retriever within Lang chain it
+[01:25:25] works with all the other different LMS
+[01:25:27] and all the other components like
+[01:25:28] rankers and so forth that we talk
+[01:25:30] through so you can use this directly as
+[01:25:32] a retriever let's try this out and boom
+[01:25:35] nice and fast um and we get our
+[01:25:38] documents again this is a super simple
+[01:25:40] test example you should run this maybe
+[01:25:42] on more complex cases but it's pretty
+[01:25:44] pretty easy spin up it's a really
+[01:25:45] interesting alternative indexing
+[01:25:47] approach um using again like we talked
+[01:25:49] through um a very different algorithm
+[01:25:53] for computing do similarity that may
+[01:25:55] work better I think an interesting
+[01:25:57] regime to consider this would be longer
+[01:25:59] documents so if you want like longer um
+[01:26:02] yeah if if you basically want kind of
+[01:26:04] long context embedding I think you
+[01:26:06] should look into for example the uh Max
+[01:26:09] token limits for this approach because
+[01:26:11] it partitions the document into into
+[01:26:13] each token um I would be curious to dig
+[01:26:16] into kind of what the overall context
+[01:26:18] limits are for this approach of coar but
+[01:26:21] it's really interesting to consider and
+[01:26:22] it reports very strong performance so
+[01:26:24] again I encourage you to play with it
+[01:26:26] and this is just kind of an intro to how
+[01:26:27] to get set up and to start experimenting
+[01:26:29] with it really quickly

@@ -1,0 +1,158 @@
+# Query Translation (Multi-Query)  [00:22:14 - 00:28:20]
+[00:22:14] thanks hi my from Lang chain over the
+[00:22:17] next few videos we're going to be
+[00:22:18] talking about career
+[00:22:20] translation um and in this first video
+[00:22:23] we're going to cover the topic of
+[00:22:24] multi-query
+[00:22:26] so query translation sits kind of at the
+[00:22:29] first stage of an advanced rag Pipeline
+[00:22:34] and the goal of career translation is
+[00:22:36] really to take an input user question
+[00:22:39] and to translate in some way in order to
+[00:22:42] improve
+[00:22:44] retrieval so the problem statement is
+[00:22:47] pretty intuitive user queries um can be
+[00:22:51] ambiguous and if the query is poorly
+[00:22:53] written because we're typically doing
+[00:22:56] some kind of semantic similarity search
+[00:22:57] between the query and our documents if
+[00:23:01] the query is poorly written or ill
+[00:23:02] opposed we won't retrieve the proper
+[00:23:05] documents from our
+[00:23:07] index so there's a few approaches to
+[00:23:10] attack this problem and you can kind of
+[00:23:13] group them in a few different ways so
+[00:23:15] here's one way I like to think about it
+[00:23:17] a few approaches has involveed query
+[00:23:19] rewriting so taking a query and
+[00:23:22] reframing it like writing from a
+[00:23:23] different perspective um and that's what
+[00:23:26] we're going to talk about a little bit
+[00:23:27] here in depth using approaches like
+[00:23:29] multi-query or rag Fusion which we'll
+[00:23:32] talk about in the next video you can
+[00:23:34] also do things like take a question and
+[00:23:36] break it down to make it less abstract
+[00:23:38] like into sub questions and there's a
+[00:23:40] bunch of interesting papers focused on
+[00:23:42] that like least to most from
+[00:23:44] Google you can also take the opposite
+[00:23:46] approach of take a question to make it
+[00:23:48] more abstract uh and there's actually
+[00:23:50] approach we're going to talk about later
+[00:23:51] in a future video called stepback
+[00:23:53] prompting that focuses on like kind of
+[00:23:56] higher a higher level question from the
+[00:23:59] input so the intuition though for this
+[00:24:03] multier approach is we're taking a
+[00:24:05] question and we're going to break it
+[00:24:06] down into a few differently worded
+[00:24:08] questions uh from different
+[00:24:10] perspectives and the intuition here is
+[00:24:13] simply that um it is possible that the
+[00:24:17] way a question is initially worded once
+[00:24:21] embedded it is not well aligned or in
+[00:24:24] close proximity in this High dimensional
+[00:24:26] embedding space to a document that we
+[00:24:27] want to R that's actually related so the
+[00:24:30] thinking is that by kind of rewriting it
+[00:24:32] in a few different ways you actually
+[00:24:34] increase the likel of actually
+[00:24:36] retrieving the document that you really
+[00:24:37] want to um because of nuances in the way
+[00:24:41] that documents and questions are
+[00:24:43] embedded this kind of more shotgun
+[00:24:46] approach of taking a question Fanning it
+[00:24:47] out into a few different perspectives
+[00:24:50] May improve and increase the reliability
+[00:24:51] of retrieval that's like the intuition
+[00:24:54] really um and of course we can com
+[00:24:56] combine this with retrieval so we can
+[00:24:59] take our our kind of fan out questions
+[00:25:01] do retrieval on each one and combine
+[00:25:03] them in some way and perform rag so
+[00:25:06] that's kind of the overview and now
+[00:25:07] let's what let's go over to um our code
+[00:25:11] so this is a notebook and we're going to
+[00:25:13] share all
+[00:25:14] this um we're just installing a few
+[00:25:18] packages we're setting a lsmith API Keys
+[00:25:21] which we'll see why that's quite useful
+[00:25:22] here shortly there's our diagram now
+[00:25:25] first I'm going to Index this blog post
+[00:25:27] on agents I'm going to split it um well
+[00:25:31] I'm going to load it I'm going to split
+[00:25:32] it and then I'm going to index it in
+[00:25:34] chroma locally so this is a vector store
+[00:25:37] we've done this previously so now I have
+[00:25:38] my index defined so here is where I'm
+[00:25:41] defining my prompt for multiquery which
+[00:25:44] is your your assistant your task is to
+[00:25:47] basically reframe this question into a
+[00:25:48] few different sub
+[00:25:50] questions um so there's our
+[00:25:53] prompt um right here we'll pass that to
+[00:25:56] an llm part it um into a string and then
+[00:26:01] split the string by new lines and so
+[00:26:02] we'll get a list of questions out of
+[00:26:04] this chain that's really all we're doing
+[00:26:06] here now all we're doing is here's a
+[00:26:09] sample input question there's our
+[00:26:11] generate queries chain which we defined
+[00:26:13] we're going to take that list and then
+[00:26:15] simply apply each question to retriever
+[00:26:19] so we'll do retrieval per question and
+[00:26:21] this little function here is just going
+[00:26:22] to take the unique Union of documents uh
+[00:26:25] across all those retrievals so let's run
+[00:26:27] this and see what happens so we're going
+[00:26:29] to run this and we're going to get some
+[00:26:32] set of questions uh or documents back so
+[00:26:36] let's go to Langs Smith now we can
+[00:26:37] actually see what happened under the
+[00:26:39] hood so here's the key
+[00:26:42] point we ran our initial chain to
+[00:26:44] generate a set of of reframed questions
+[00:26:48] from our input and here was that prompt
+[00:26:51] and here is that set of questions that
+[00:26:52] we generated now what happened is for
+[00:26:55] every one of those questions we did an
+[00:26:57] independent retrieval that's what we're
+[00:26:58] showing here so that's kind of the first
+[00:27:00] step which is great now I can go back to
+[00:27:03] the notebook and we can show this
+[00:27:05] working end to end so now we're going to
+[00:27:07] take that retrieval chain we'll pass it
+[00:27:09] into context of our final rag prompt
+[00:27:12] we'll also pass through the question
+[00:27:14] we'll pass that to our rag prompt here
+[00:27:16] pass it to an LM and then Pary output
+[00:27:19] now let's let's kind of see how that
+[00:27:21] works so again that's okay there it is
+[00:27:24] so let's actually go into langth and see
+[00:27:26] what happened under the hood so this was
+[00:27:28] our final chain so this is great we took
+[00:27:31] our input question we broke it out to
+[00:27:33] these like five rephrase questions for
+[00:27:36] every one of those we did a retrieval
+[00:27:38] that's all great we then took the unique
+[00:27:41] Union of documents and you can see in
+[00:27:42] our final llm prompt answer the
+[00:27:45] following cont following question based
+[00:27:46] on the context this is the final set of
+[00:27:50] unique documents that we retrieved from
+[00:27:52] all of our sub
+[00:27:54] questions um here's our initial question
+[00:27:57] there's our answer so that kind of shows
+[00:27:59] you how you can set this up really
+[00:28:00] easily how you can use l Smith to kind
+[00:28:02] of investigate what's going on and in
+[00:28:04] particular use l Smith to investigate
+[00:28:06] those intermediate questions that you
+[00:28:08] generate in that like kind of question
+[00:28:11] generation phase and in a future talks
+[00:28:13] we're going to go through um some of
+[00:28:15] these other methods that we kind of
+[00:28:17] introduced at the start of this one
+[00:28:18] thank

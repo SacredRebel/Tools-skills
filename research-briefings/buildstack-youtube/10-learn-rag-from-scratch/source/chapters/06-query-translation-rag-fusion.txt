@@ -1,0 +1,131 @@
+# Query Translation (RAG Fusion)  [00:28:20 - 00:33:57]
+[00:28:20] you last L chain this is the second
+[00:28:23] video of our Deep dive on query
+[00:28:25] translation in our rag from scratch
+[00:28:27] series focused on a method called rag
+[00:28:30] Fusion so as we kind of showed before
+[00:28:33] career translation you can think of as
+[00:28:35] the first stage in an advanced rag
+[00:28:38] pipeline we're taking an input user
+[00:28:40] question and We're translating it some
+[00:28:42] way in order to improve
+[00:28:44] retrievable now we showed this General
+[00:28:48] mapping of approaches previously so
+[00:28:50] again you have kind of like rewriting so
+[00:28:52] you can take a question and like kind of
+[00:28:54] break it down into uh differently worded
+[00:28:58] are different different perspectives of
+[00:29:00] the same question so that's kind of
+[00:29:02] rewriting there's sub questions where
+[00:29:04] you take a question break it down into
+[00:29:06] smaller problems solve each one
+[00:29:08] independently and then there step back
+[00:29:10] where you take a question and kind of go
+[00:29:11] more abstract where you kind of ask a
+[00:29:14] higher level question as a precondition
+[00:29:16] to answer the user question so those are
+[00:29:18] the approaches and we're going to dig
+[00:29:20] into one of the particular approaches
+[00:29:22] for rewriting called rat Fusion now this
+[00:29:25] is really similar to what we just saw
+[00:29:27] with multiquery
+[00:29:28] the difference being we actually apply a
+[00:29:31] a kind of a clever rank ranking step of
+[00:29:33] our retriev documents um which you call
+[00:29:36] reciprocal rank Fusion that's really the
+[00:29:38] only difference the the input stage of
+[00:29:41] taking a question breaking it out into a
+[00:29:44] few kind of differently worded questions
+[00:29:47] retrieval on each one is all the same
+[00:29:50] and we're going to see that in the code
+[00:29:51] here shortly so let's just hop over
+[00:29:54] there and then look at this so again
+[00:29:56] here is a notebook that we introduced
+[00:29:59] previously here's the packages we've
+[00:30:01] installed we've set a few API keys for
+[00:30:04] lsmith which we see why is quite
+[00:30:07] useful um and you can kind of go down
+[00:30:11] here to a rag Fusion
+[00:30:13] section and the first thing you'll note
+[00:30:16] is what our prompt is so it looks really
+[00:30:18] similar to The Prompt we just saw with
+[00:30:19] multiquery and simply your helpful
+[00:30:22] assistant that generates multiple search
+[00:30:23] queries based upon user input and here's
+[00:30:26] the question output for queries so let's
+[00:30:30] define our prompt and here was our query
+[00:30:33] Generation chain again this looks a lot
+[00:30:34] like we just saw we take our prompt Plum
+[00:30:37] that into an llm and then basically
+[00:30:39] parse by new lines and that'll basically
+[00:30:42] split out these questions into a list
+[00:30:46] that's all it's going to happen here so
+[00:30:47] that's cool now here's where the novelty
+[00:30:51] comes
+[00:30:52] in each time we do retrieval from one of
+[00:30:56] those questions we're going to get back
+[00:30:58] a list of documents from our Retriever
+[00:31:01] and so we do it over that we generate
+[00:31:03] four questions here based on our prompt
+[00:31:06] we do the over four questions well like
+[00:31:07] a list of lists
+[00:31:09] basically now reciprocal rank Fusion is
+[00:31:12] really well suited for this exact
+[00:31:13] problem we want to take this list to
+[00:31:15] list and build a single Consolidated
+[00:31:17] list and really all that's going on is
+[00:31:20] it's looking at the documents in each
+[00:31:22] list and kind of aggregating them into a
+[00:31:24] final output ranking um and that's
+[00:31:28] really the intuition around what's
+[00:31:29] happening
+[00:31:33] here um so let's go ahead
+[00:31:39] and so
+[00:31:46] let's so let's go ahead and look at that
+[00:31:49] in some detail so we can see we
+[00:31:53] run
+[00:31:55] retrieval that's great now let's go over
+[00:31:57] to Lang Smith and have a look at what's
+[00:32:00] going on here so we can see that here
+[00:32:05] was our prompt to your helpful assistant
+[00:32:06] that generates multiple search queries
+[00:32:08] based on a single input and here is our
+[00:32:10] search queries and then here are our
+[00:32:14] four retrievals so that's that's really
+[00:32:16] good so we know that all is
+[00:32:19] working um and then those retrievals
+[00:32:23] simply went into this rank
+[00:32:25] function and our correspondingly ranked
+[00:32:29] to a final list of six unique rank
+[00:32:31] documents that's really all we
+[00:32:34] did so let's actually put that all
+[00:32:37] together into an a full rag chain that's
+[00:32:41] going to run
+[00:32:43] retrieval return that final list of rank
+[00:32:47] documents and pass it to our context
+[00:32:50] pass through our question send that to a
+[00:32:53] rag prompt pass it to an LM parse it to
+[00:32:56] an output and let's run all that
+[00:32:58] together and see that
+[00:33:01] working cool so there's our final
+[00:33:07] answer now let's have a look in lsmith
+[00:33:10] we can see here was our four questions
+[00:33:13] here's our retrievals and then our final
+[00:33:15] rag prompt plumed through the final list
+[00:33:18] of ranked six questions which we can see
+[00:33:22] laid out here and our final answer so
+[00:33:25] this can be really convenient
+[00:33:26] particularly if we're operating across
+[00:33:29] like maybe different Vector stores uh or
+[00:33:32] we want to do like retrieval across a
+[00:33:34] large number of of kind of differently
+[00:33:36] worded questions this reciprocal rank
+[00:33:38] Fusion step is really nice um for
+[00:33:41] example if we wanted to only take the
+[00:33:43] top three documents or something um it
+[00:33:46] can be really nice to build that
+[00:33:47] Consolidated ranking across all these
+[00:33:49] independent retrievals then pass that to
+[00:33:52] for the final generation so that's
+[00:33:54] really the intuition about what's
+[00:33:55] happening here thanks

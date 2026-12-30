@@ -1,0 +1,156 @@
+# Query Construction  [00:59:08 - 01:05:05]
+[00:59:10] this is the 11th part of our rag from
+[00:59:12] scratch video series focused on query
+[00:59:15] construction so we previously talked
+[00:59:17] through uh query translation which is
+[00:59:19] the process of taking a question and
+[00:59:21] converting it or translating it into a
+[00:59:24] question that's better optimized for
+[00:59:25] retrieval then we talked about routing
+[00:59:27] which is the process of going taking
+[00:59:29] that question routing it to the right
+[00:59:30] Source be it a given Vector store graph
+[00:59:33] DB um or SQL DB for example now we're
+[00:59:37] going to talk about the process of query
+[00:59:38] construction which is basically taking
+[00:59:40] natural language and converting it into
+[00:59:42] particular domain specific language uh
+[00:59:45] for one of these sources now we're going
+[00:59:47] to talk specifically about the process
+[00:59:49] of going from natural language to uh
+[00:59:52] meditated filters for Vector
+[00:59:54] Stores um the problem statement is
+[00:59:56] basically this let's imagine we had an
+[00:59:58] index of Lang Chain video transcripts um
+[01:00:01] you might want to ask a question give me
+[01:00:04] you know or find find me videos on chat
+[01:00:06] Lang chain published after 2024 for
+[01:00:09] example um the the process of query
+[01:00:13] structuring basically converts this
+[01:00:15] natural language question into a
+[01:00:17] structured query that can be applied to
+[01:00:19] the metadata uh filters on your vector
+[01:00:22] store so most Vector stores will have
+[01:00:24] some kind of meditative filters that can
+[01:00:26] do kind of structur querying on top of
+[01:00:29] uh the chunks that are indexed um so for
+[01:00:32] example this type of query will retrieve
+[01:00:34] all chunks uh that talk about the topic
+[01:00:36] of chat Lang chain uh published after
+[01:00:39] the date 2024 that's kind of the problem
+[01:00:41] statement and to do this we're going to
+[01:00:43] use function calling um in this case you
+[01:00:46] can use for example open AI or other
+[01:00:48] providers to do that and we're going to
+[01:00:50] do is at a high level take the metadata
+[01:00:53] fields that are present in our Vector
+[01:00:55] store and divide them to the model as
+[01:00:57] kind of information and the model then
+[01:01:00] can take those and produce queries that
+[01:01:03] adhere to the schema provided um and
+[01:01:06] then we can parse those out to a
+[01:01:07] structured object like a identic object
+[01:01:10] which again which can then be used in
+[01:01:12] search so that's kind of the problem
+[01:01:14] statement and let's actually walk
+[01:01:15] through
+[01:01:17] code um so here's our notebook which
+[01:01:20] we've kind of gone through previously
+[01:01:22] and I'll just show you as an example
+[01:01:24] let's take a example YouTube video and
+[01:01:26] let's look at the metadata that you get
+[01:01:28] with the transcript so you can see you
+[01:01:30] get stuff like description uh URL um
+[01:01:34] yeah publish date length things like
+[01:01:36] that now let's say we had an index that
+[01:01:39] had um basically a that had a number of
+[01:01:42] different metadata fields and filters uh
+[01:01:46] that allowed us to do range filtering on
+[01:01:47] like view count publication date the
+[01:01:49] video length um or unstructured search
+[01:01:52] on contents and title so those are kind
+[01:01:54] of like the imagine we had an index that
+[01:01:56] had uh those kind of filters available
+[01:02:00] to us what we can do is capture that
+[01:02:03] information about the available filters
+[01:02:05] in an object so we're calling that this
+[01:02:06] tutorial search object kind of
+[01:02:08] encapsulates that information about the
+[01:02:10] available searches that we can do and so
+[01:02:12] we basically enumerate it here content
+[01:02:14] search and title search or semantic
+[01:02:15] searches that can be done over those
+[01:02:19] fields um and then these filters then
+[01:02:22] are various types of structure searches
+[01:02:24] we can do on like the length um The View
+[01:02:28] count and so forth and so we can just
+[01:02:30] kind of build that object now we can set
+[01:02:33] this up really easily with a basic
+[01:02:35] simple prompt that says you know you're
+[01:02:36] an expert can bring natural language
+[01:02:38] into database queries you have access to
+[01:02:40] the database tutorial videos um given a
+[01:02:43] question return a database query
+[01:02:44] optimize retrieval so that's kind of it
+[01:02:47] now here's the key point though when you
+[01:02:49] call this LM with structured output
+[01:02:51] you're binding this pantic object which
+[01:02:53] contains all the information about our
+[01:02:55] index to the llm which is exactly what
+[01:02:58] we talked about previously it's really
+[01:03:00] this process right here you're taking
+[01:03:02] this object you're converting it to a
+[01:03:04] function schema for example open AI
+[01:03:05] you're binding that to your model and
+[01:03:07] then you're going to be able to get um
+[01:03:10] structured object out versus a Json
+[01:03:13] string from a natural language question
+[01:03:15] which can then be parsed into a pantic
+[01:03:18] object which you get out so that's
+[01:03:19] really the flow and it's taking
+[01:03:21] advantage of function calling as we said
+[01:03:23] so if we go back down we set up our
+[01:03:26] query analyzer chain right here now
+[01:03:28] let's try to run that just on a on a
+[01:03:30] purely semantic input so rag from
+[01:03:32] scratch let's run that and you can see
+[01:03:35] this just does like a Content search and
+[01:03:36] a title search that's exactly what you
+[01:03:38] would expect now if we pass a question
+[01:03:41] that includes like a date filter let's
+[01:03:43] just see if that would work
+[01:03:45] and there we go so you kind of still get
+[01:03:48] that semantic search um but you also get
+[01:03:52] um search over for example publish date
+[01:03:54] earliest and latest publish date kind of
+[01:03:56] as as you would expect let's try another
+[01:03:58] one here so videos focus on the topic of
+[01:04:01] chat Lang chain they're published before
+[01:04:02] 2024 this is just kind of a rewrite of
+[01:04:04] this question in slightly different way
+[01:04:06] using a different date filter and then
+[01:04:08] you can see we can get we get content
+[01:04:10] search title search and then we can get
+[01:04:12] kind of a date search so this is a very
+[01:04:14] general strategy that can be applied
+[01:04:16] kind of broadly to um different kinds of
+[01:04:19] querying you want to do it's really the
+[01:04:21] process of going from an unstructured
+[01:04:23] input to a structured query object out
+[01:04:26] following an arbitrary schema that you
+[01:04:29] provide and so as noted really this
+[01:04:32] whole thing we created here this
+[01:04:33] tutorial search is based upon the
+[01:04:35] specifics of our Vector store of
+[01:04:37] interest and if you want to learn more
+[01:04:39] about this I link to some documentation
+[01:04:41] here that talks a lot about different uh
+[01:04:44] types of of Integrations we have with
+[01:04:46] different Vector store providers to do
+[01:04:47] exactly this so it's a very useful trick
+[01:04:50] um it allows you to do kind of query uh
+[01:04:54] uh say metadata filter filtering on the
+[01:04:56] fly from a natural language question
+[01:04:58] it's a very convenient trick uh that
+[01:05:01] works with many different Vector DBS so
+[01:05:03] encourage you to play with it

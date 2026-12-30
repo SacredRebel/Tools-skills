@@ -1,0 +1,151 @@
+# Overview  [00:00:00 - 00:05:53]
+[00:00:00] in this course Lance Martin will teach
+[00:00:02] you how to implement rag from scratch
+[00:00:06] Lance is a software engineer at Lang
+[00:00:08] chain and Lang chain is one of the most
+[00:00:10] common ways to implement rag Lance will
+[00:00:14] help you understand how to use rag to
+[00:00:16] combine custom data with llms hi this is
+[00:00:19] Lance Martin I'm a software engineer at
+[00:00:21] Lang chain I'm going to be giving a
+[00:00:23] short course focused on rag or retrieval
+[00:00:26] augmented generation which is one of the
+[00:00:28] most popular kind of ideas and
+[00:00:30] in llms
+[00:00:32] today so really the motivation for this
+[00:00:34] is that most of the world's data is
+[00:00:37] private um whereas llms are trained on
+[00:00:41] publicly available data so you can kind
+[00:00:43] of see on the bottom on the x-axis the
+[00:00:45] number of tokens using pre-training
+[00:00:47] various llms so it kind of varies from
+[00:00:50] say 1.5 trillion tokens in the case of
+[00:00:52] smaller models like
+[00:00:54] 52 out to some very large number that we
+[00:00:56] actually don't know for proprietary
+[00:00:58] models like GPT 4 CLA
+[00:01:00] three but what's really interesting is
+[00:01:03] that the context window or the ability
+[00:01:06] to feed external information into these
+[00:01:08] LMS is actually getting larger so about
+[00:01:11] a year ago context windows were between
+[00:01:13] 4 and 8,000 tokens you know that's like
+[00:01:16] maybe a dozen pages of text we've
+[00:01:18] recently seen models all the way out to
+[00:01:20] a million tokens which is thousands of
+[00:01:22] pages of text so while these llms are
+[00:01:24] trained on large scale public data it's
+[00:01:28] increasingly feasible to feed them
+[00:01:30] this huge mass of private data that
+[00:01:33] they've never seen that private data can
+[00:01:35] be your kind of personal data it can be
+[00:01:37] corporate data or you know other
+[00:01:40] information that you want to pass to an
+[00:01:42] LM that's not natively in his training
+[00:01:45] set and so this is kind of the main
+[00:01:48] motivation for rag it's really the idea
+[00:01:52] that llms one are kind of the the center
+[00:01:54] of a new kind of operating
+[00:01:56] system and two it's increasingly
+[00:01:59] critical to be able to feed information
+[00:02:01] from external sources such as private
+[00:02:04] data into llms for processing so that's
+[00:02:07] kind of the overarching motivation for
+[00:02:10] Rag and now rag refers to retrieval
+[00:02:13] augmented generation and you can think
+[00:02:14] of it in three very general steps
+[00:02:17] there's a process of indexing of
+[00:02:19] external data so you can think about
+[00:02:22] this as you know building a database for
+[00:02:24] example um many companies already have
+[00:02:27] large scale databases in different forms
+[00:02:29] they could be SQL DBS relational DBS um
+[00:02:32] they could be Vector Stores um or
+[00:02:35] otherwise but the point is that
+[00:02:38] documents are indexed such that they can
+[00:02:40] be retrieved based upon some heuristics
+[00:02:43] relative to an input like a question and
+[00:02:45] those relevant documents can be passed
+[00:02:47] to an llm and the llm can produce
+[00:02:50] answers that are grounded in that
+[00:02:52] retrieved information so that's kind of
+[00:02:54] the centerpiece or central idea behind
+[00:02:56] Rag and why it's really powerful
+[00:02:58] technology because it's really uniting
+[00:03:01] the the knowledge and processing
+[00:03:03] capacity of llms with large scale
+[00:03:06] private external data source for which
+[00:03:09] most of the important data in the world
+[00:03:11] still
+[00:03:13] lives and in the following short videos
+[00:03:16] we're going to kind of build up a
+[00:03:17] complete understanding of the rag
+[00:03:20] landscape and we're going to be covering
+[00:03:22] a bunch of interesting papers and
+[00:03:24] techniques that explain kind of how to
+[00:03:25] do rag and I've really broken it down
+[00:03:28] into a few different sections
+[00:03:30] so starting with a question on the left
+[00:03:32] the first kind of section is what I call
+[00:03:35] query trans translation so this captures
+[00:03:37] a bunch of different methods to take a
+[00:03:39] question from a user and modify it in
+[00:03:42] some way to make it better suited for
+[00:03:44] retrieval from you know one of these
+[00:03:45] indexes we've talked
+[00:03:47] about that can use methods like query
+[00:03:50] writing it can be decomposing the query
+[00:03:52] into you know constituent sub
+[00:03:55] questions then there's a question of
+[00:03:57] routing so taking that decomposed a
+[00:04:00] Rewritten question and routing it to the
+[00:04:02] right place you might have multiple
+[00:04:03] Vector stores a relational DB graph DB
+[00:04:06] and a vector store so it's the challenge
+[00:04:08] of getting a question to the right
+[00:04:10] Source then there's a there's kind of
+[00:04:12] the challenge of query construction
+[00:04:15] which is basically taking natural
+[00:04:16] language and converting it into the DSL
+[00:04:19] necessary for whatever data source you
+[00:04:21] want to work with a classic example here
+[00:04:23] is text a SQL which is kind of a very
+[00:04:25] kind of well studied process but text a
+[00:04:28] cipher for graph DV is very interesting
+[00:04:31] text to metadata filters for Vector DBS
+[00:04:34] is also a very big area of
+[00:04:36] study um then there's indexing so that's
+[00:04:40] the process of taking your documents and
+[00:04:42] processing them in some way so they can
+[00:04:44] be easily retrieved and there's a bunch
+[00:04:46] of techniques for that we'll talk
+[00:04:47] through we'll talk through different
+[00:04:48] embedding methods we'll talk about
+[00:04:50] different indexing
+[00:04:51] strategies after
+[00:04:53] retrieval there are different techniques
+[00:04:56] to rerank or filter retrieve documents
+[00:04:59] um and then finally we'll talk about
+[00:05:00] generation and kind of an interesting
+[00:05:02] new set of methods to do what we might
+[00:05:05] call as active rag so in that retrieval
+[00:05:08] or generation stage grade documents
+[00:05:12] grade answers um grade for relevance to
+[00:05:15] the question grade for faithfulness to
+[00:05:18] the documents I.E check for
+[00:05:19] hallucinations and if either fail
+[00:05:22] feedback uh re- retrieve or rewrite the
+[00:05:25] question uh regenerate the qu regenerate
+[00:05:28] the answer and so forth so there's a
+[00:05:30] really interesting set of methods we're
+[00:05:31] going to talk through that cover that
+[00:05:33] like retrieval and generation with
+[00:05:37] feedback and you know in terms of
+[00:05:39] General outline we'll cover the basics
+[00:05:41] first it'll go through indexing
+[00:05:43] retrieval and generation kind of in the
+[00:05:44] Bare Bones and then we'll talk through
+[00:05:47] more advanced techniques that we just
+[00:05:48] saw on the prior slide career
+[00:05:50] Transformations routing uh construction
+[00:05:52] and so forth hi this is Lance from Lang

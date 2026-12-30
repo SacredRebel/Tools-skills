@@ -1,0 +1,135 @@
+# Retrieval  [00:10:40 - 00:15:52]
+[00:10:41] this is Lance from Lang chain and this
+[00:10:43] is the third video in our series rag
+[00:10:45] from scratch building up a lot of the
+[00:10:47] motivations for rag uh from the very
+[00:10:50] basic
+[00:10:51] components um so we're going to be
+[00:10:54] talking about retrieval today in the
+[00:10:56] last two uh short videos I outlined
+[00:10:59] indexing and gave kind of an overview of
+[00:11:01] this flow which starts with indexing of
+[00:11:04] our documents retrieval of documents
+[00:11:06] relevant to our question and then
+[00:11:07] generation of answers based on the
+[00:11:09] retriev
+[00:11:11] documents and so we saw that the
+[00:11:13] indexing process basically makes
+[00:11:15] documents easy to retrieve and it goes
+[00:11:18] through a flow that basically looks like
+[00:11:20] you take our documents you split them in
+[00:11:22] some way into these smaller chunks that
+[00:11:25] can be easily embedded um those
+[00:11:28] embeddings are then numerical
+[00:11:30] representations of those documents that
+[00:11:31] are easily
+[00:11:32] searchable and they're stored in an
+[00:11:35] index when given a question that's also
+[00:11:38] embedded the index performs a similarity
+[00:11:41] search and returns splits that are
+[00:11:43] relevant to the
+[00:11:45] question now if we dig a little bit more
+[00:11:47] under the hood we can think about it
+[00:11:49] like this if we take a document and
+[00:11:52] embed it let's imagine that embedding
+[00:11:54] just had three dimensions so you know
+[00:11:56] each document is projected into some
+[00:11:58] point in this 3D
+[00:12:00] space now the point is that the location
+[00:12:03] in space is determined by the semantic
+[00:12:06] meaning or content in that document so
+[00:12:09] to follow that then documents in similar
+[00:12:12] locations in space contain similar
+[00:12:15] semantic information and this very
+[00:12:17] simple idea is really the Cornerstone
+[00:12:19] for a lot of search and retrieval
+[00:12:21] methods that you'll see with modern
+[00:12:22] Vector stores so in particular we take
+[00:12:25] our documents we embed them into this in
+[00:12:27] this case a toy 3D space
+[00:12:30] we take our question do the
+[00:12:32] same we can then do a search like a
+[00:12:35] local neighborhood search you can think
+[00:12:37] about in this 3D space around our
+[00:12:39] question to say hey what documents are
+[00:12:42] nearby and these nearby neighbors are
+[00:12:45] then retrieved because they can they
+[00:12:47] have similar semantics relative to our
+[00:12:50] question and that's really what's going
+[00:12:53] on here so again we took our documents
+[00:12:56] we split them we embed them and now they
+[00:12:58] exist in this high dimensional space
+[00:13:00] we've taken our question embedded it
+[00:13:02] projected in that same space and we just
+[00:13:04] do a search around the question from
+[00:13:07] nearby documents and grab ones that are
+[00:13:09] close and we can pick some number we can
+[00:13:12] say we want one or two or three or n
+[00:13:14] documents close to my question in this
+[00:13:17] embedding space and there's a lot of
+[00:13:19] really interesting methods that
+[00:13:20] implement this very effectively I I link
+[00:13:22] one
+[00:13:24] here um and we have a lot of really nice
+[00:13:28] uh Integrations to play with this
+[00:13:30] general idea so many different embedding
+[00:13:32] models many different indexes lots of
+[00:13:35] document loaders um and lots of
+[00:13:37] Splitters that can be kind of recombined
+[00:13:39] to test different ways of doing this
+[00:13:41] kind of indexing or
+[00:13:43] retrieval um so now I'll show a bit of a
+[00:13:45] code walkth through so here we defined
+[00:13:50] um we kind of had walked through this
+[00:13:52] previously this is our notebook we've
+[00:13:54] installed a few packages we've set a few
+[00:13:57] environment variables using lsmith
+[00:14:00] and we showed this previously this is
+[00:14:02] just an overview showing how to run rag
+[00:14:04] like kind of end to end in the last uh
+[00:14:07] short talk we went through
+[00:14:09] indexing um and what I'm going to do
+[00:14:11] very simply is I'm just going to reload
+[00:14:14] our
+[00:14:15] documents so now I have our documents
+[00:14:19] I'm going to resplit
+[00:14:21] them and we saw before how we can build
+[00:14:23] our
+[00:14:24] index now here let's actually do the
+[00:14:27] same thing but in the slide we actually
+[00:14:29] showed kind of that notion of search in
+[00:14:31] that 3D
+[00:14:33] space and a nice parameter to think
+[00:14:35] about in building your your retriever is
+[00:14:38] K so K tells you the number of nearby
+[00:14:41] neighbors to fetch when you do that
+[00:14:42] retrieval process and we talked about
+[00:14:44] you know in that 3D space do I want one
+[00:14:47] nearby neighbor or two or three so here
+[00:14:49] we can specify k equals 1 for example
+[00:14:53] now we're building our index so we're
+[00:14:54] taking every split embedding it storing
+[00:14:57] it now what's nice is I asked a a
+[00:14:59] question what is Task decomposition this
+[00:15:01] is related to the blog post and I'm
+[00:15:03] going to run get relevant documents so I
+[00:15:05] run that and now how many documents do I
+[00:15:08] get back I get one as expected based
+[00:15:10] upon k equals 1 so this retrieve
+[00:15:12] document should be related to my
+[00:15:14] question now I can go to lsmith and we
+[00:15:17] can open it up and we can look at our
+[00:15:19] Retriever and we can see here was our
+[00:15:21] question here's the one document we got
+[00:15:23] back and okay so that makes sense this
+[00:15:27] document pertains to task ke
+[00:15:29] decomposition in particular and it kind
+[00:15:31] of lays out a number of different
+[00:15:33] approaches that can be used to do that
+[00:15:35] this all kind of makes sense and this
+[00:15:37] shows kind of in practice how you can
+[00:15:38] implement this this NE this kind of KNN
+[00:15:42] or k nearest neighbor search uh really
+[00:15:45] easily uh just using a few lines of code
+[00:15:48] and next we're going to talk about
+[00:15:50] generation

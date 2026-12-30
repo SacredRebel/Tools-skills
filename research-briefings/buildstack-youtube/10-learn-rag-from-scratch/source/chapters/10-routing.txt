@@ -1,0 +1,183 @@
+# Routing  [00:52:07 - 00:59:08]
+[00:52:08] Lance from Lang chain this is the 10th
+[00:52:10] video in our rack from scratch series
+[00:52:12] focused on
+[00:52:13] routing so we talk through query
+[00:52:16] translation which is the process of
+[00:52:17] taking a question and translating in
+[00:52:19] some way it could be decomposing it
+[00:52:21] using stepback prompting or otherwise
+[00:52:24] but the idea here was take our question
+[00:52:26] change it into a form that's better
+[00:52:27] suited for retrieval now routing is the
+[00:52:30] next step which is basically routing
+[00:52:32] that potentially decomposed question to
+[00:52:35] the right source and in many cases that
+[00:52:37] could be a different database so let's
+[00:52:38] say in this toy example we have a vector
+[00:52:40] store a relational DB and a graph DB the
+[00:52:43] what we redo with routing is we simply
+[00:52:45] route the question based upon the cont
+[00:52:47] of the question to the relevant data
+[00:52:50] source so there's a few different ways
+[00:52:52] to do that one is what we call logical
+[00:52:54] routing in this case we basically give
+[00:52:56] an llm knowledge of the various data
+[00:52:59] sources that we have at our disposal and
+[00:53:02] we let the llm kind of Reason about
+[00:53:04] which one to apply the question to so
+[00:53:07] it's kind of like the the LM is applying
+[00:53:09] some logic to determine you which which
+[00:53:11] data sour for example to to use
+[00:53:13] alternatively you can use semantic
+[00:53:15] routing which is where we take a
+[00:53:17] question we embed it and for example we
+[00:53:19] embed prompts we then compute the
+[00:53:22] similarity between our question and
+[00:53:24] those prompts and then we choose a
+[00:53:27] prompt based upon the similarity so the
+[00:53:29] general idea is in our diagram we talk
+[00:53:31] about routing to for example a different
+[00:53:33] database but it can be very general can
+[00:53:35] be routing to different prompt it can be
+[00:53:37] you know really arbitrarily taking this
+[00:53:40] question and sending it at different
+[00:53:41] places be at different prompts be at
+[00:53:43] different Vector
+[00:53:44] stores so let's walk through the code a
+[00:53:46] little bit so you can see just like
+[00:53:48] before we've done a few pip installs we
+[00:53:51] set up lsmith and let's talk through uh
+[00:53:54] logical routing first so so in this toy
+[00:53:57] example let's say we had for example uh
+[00:54:00] three different docs like we had python
+[00:54:02] docs we had JS docs we had goang docs
+[00:54:05] what we want to do is take a question
+[00:54:07] route it to one of those three so what
+[00:54:10] we're actually doing is we're setting up
+[00:54:11] a data model which is basically going to
+[00:54:15] U be bound to our llm and allow the llm
+[00:54:19] to Output one of these three options as
+[00:54:23] a structured object so you really think
+[00:54:26] about this as like
+[00:54:27] classification classification plus
+[00:54:29] function calling to produce a structured
+[00:54:31] output which is constrained to these
+[00:54:33] three
+[00:54:34] possibilities so the way we do that is
+[00:54:37] let's just zoom in here a little bit we
+[00:54:39] can Define like a structured object that
+[00:54:41] we want to get out from our llm like in
+[00:54:44] this case we want for example you know
+[00:54:46] one of these three data sources to be
+[00:54:49] output we can take this and we can
+[00:54:52] actually convert it into open like open
+[00:54:54] for example function schema
+[00:54:57] and then we actually pass that in and
+[00:54:58] bind it to our llm so what happens is we
+[00:55:01] ask a question our llm invokes this
+[00:55:04] function on the output to produce an
+[00:55:07] output that adheres to the schema that
+[00:55:09] we specify so in this case for example
+[00:55:12] um we output like you know in this toy
+[00:55:15] example let's say we wanted like you
+[00:55:17] know an output to be data source Vector
+[00:55:19] store or SQL database the output will
+[00:55:22] contain a data source object and it'll
+[00:55:23] be you know one of the options we
+[00:55:25] specify as a Json string we also
+[00:55:28] instantiate a parser from this object to
+[00:55:32] parse that Json string to an output like
+[00:55:35] a pantic object for example so that's
+[00:55:37] just one toy example and let's show one
+[00:55:39] up here so in this case again we had our
+[00:55:41] three doc sources um we bind that to our
+[00:55:46] llm so you can see we do with structured
+[00:55:49] output basically under the hood that's
+[00:55:51] taking that object definition turning
+[00:55:54] into function schema and binding that
+[00:55:55] function schema to our llm and we call
+[00:55:58] our prompt you're an expert at routing a
+[00:56:00] user question based on you know
+[00:56:03] programming language um that user
+[00:56:05] referring to so let's define our router
+[00:56:08] here now what we're going to do is we'll
+[00:56:10] ask a question that is python code so
+[00:56:14] we'll call that and now it's done and
+[00:56:16] you see the object we get out is indeed
+[00:56:18] it's a route query object so it's
+[00:56:20] exactly it aderes to this data model
+[00:56:22] we've set up and in this case it's it's
+[00:56:26] it's correct so it's calling this python
+[00:56:27] doc so you can we can extract that right
+[00:56:29] here as a string now once we have this
+[00:56:33] you can really easily set up like a
+[00:56:35] route so this could be like our full
+[00:56:37] chain where we take this router we
+[00:56:39] should defined here and then this choose
+[00:56:41] route function can basically take that
+[00:56:44] output and do something with it so for
+[00:56:46] example if python docs this could then
+[00:56:49] apply the question to like a retriever
+[00:56:51] full of python information uh or JS same
+[00:56:55] thing so this is where you would hook
+[00:56:57] basically that question up to different
+[00:56:59] chains that are like you know retriever
+[00:57:02] chain one for python retriever chain two
+[00:57:04] for JS and so forth so this is kind of
+[00:57:06] like the routing mechanism but this is
+[00:57:08] really doing the heavy lifting of taking
+[00:57:10] an input question and turning into a
+[00:57:12] structured object that restricts the
+[00:57:14] output to one of a few output types that
+[00:57:18] we care about in our like routing
+[00:57:20] problem so that's really kind of the way
+[00:57:22] this all hooks
+[00:57:23] together now semantic outing is actually
+[00:57:26] maybe even a little bit more
+[00:57:27] straightforward based on what we've seen
+[00:57:29] previously so in that case let's say we
+[00:57:32] have two prompts we have a physics
+[00:57:33] prompt we have a math
+[00:57:35] prompt we can embed those prompts no
+[00:57:38] problem we do that here now let's say we
+[00:57:41] have an input question from a user like
+[00:57:43] in this case what is a black hole we
+[00:57:45] pass that through we then apply this
+[00:57:47] runnable Lambda function which is
+[00:57:49] defined right here what we're doing here
+[00:57:51] is we're embedding the question we're
+[00:57:53] Computing similarity between the
+[00:57:54] question and the prompts uh we're taking
+[00:57:57] the most similar and then we're
+[00:58:00] basically choosing the prompt based on
+[00:58:02] that similarity and you can see let's
+[00:58:03] run that and try it
+[00:58:05] out and we're using the physics prompt
+[00:58:07] and there we go black holes region and
+[00:58:09] space so that just shows you kind of how
+[00:58:11] you can use semantic routing uh to
+[00:58:15] basically embed a question embed for
+[00:58:17] example various prompts pick the prompt
+[00:58:19] based on sematic similarity so that
+[00:58:22] really gives you just two ways to do
+[00:58:23] routing one is logical routing with
+[00:58:25] function in uh can be used very
+[00:58:27] generally in this case we applied it to
+[00:58:29] like different coding languages but
+[00:58:31] imagine these could be swapped out for
+[00:58:33] like you know my python uh my like
+[00:58:36] vector store versus My Graph DB versus
+[00:58:38] my relational DB and you could just very
+[00:58:42] simply have some description of what
+[00:58:43] each is and you know then not only will
+[00:58:46] the llm do reasoning but it'll also
+[00:58:49] return an object uh that can be parsed
+[00:58:52] very cleanly to produce like one of a
+[00:58:54] few very specific types which then you
+[00:58:56] can reason over like we did here in your
+[00:58:59] routing function so that kind of gives
+[00:59:01] you the general idea and these are
+[00:59:02] really very useful tools and I encourage
+[00:59:05] you to experiment with them
+[00:59:07] thanks hi this is Lance from Lang chain

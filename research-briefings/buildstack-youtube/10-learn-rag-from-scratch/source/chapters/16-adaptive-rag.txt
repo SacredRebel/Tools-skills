@@ -1,0 +1,738 @@
+# Adaptive RAG  [01:44:09 - 02:12:02]
+[01:44:09] you hey this is Lance from Lang chain I
+[01:44:12] want to talk to a recent paper that I
+[01:44:14] saw called adaptive rag which brings
+[01:44:16] together some interesting ideas that
+[01:44:17] have kind of been covered in other
+[01:44:18] videos but this actually ties them all
+[01:44:21] together in kind of a fun way so the the
+[01:44:23] two big ideas to talk about here are one
+[01:44:27] of query analysis so we've actually done
+[01:44:30] kind of a whole rag from scratch series
+[01:44:31] that walks through each of these things
+[01:44:32] in detail but this is a very nice
+[01:44:35] example of how this comes together um
+[01:44:37] with some other ideas we've been talking
+[01:44:39] about so query analysis is typically the
+[01:44:41] process of taking an input question and
+[01:44:44] modifying in some way uh to better
+[01:44:46] optimize retrieval there's a bunch of
+[01:44:48] different methods for this it could be
+[01:44:50] decomposing it into sub questions it
+[01:44:52] could be using some clever techniques
+[01:44:54] like stepb back prompting um but that's
+[01:44:57] kind of like the first stage of query
+[01:44:59] analysis then typically you can do
+[01:45:01] routing so you route a question to one
+[01:45:03] of multiple potential sources it could
+[01:45:05] be one or two different Vector stores it
+[01:45:08] could be relational DB versus Vector
+[01:45:10] store it could be web search it could
+[01:45:12] just be like an llm fallback right so
+[01:45:15] this is like one kind of big idea query
+[01:45:17] analysis right it's kind of like the
+[01:45:18] front end of your rag pipeline it's
+[01:45:20] taking your question it's modifying it
+[01:45:22] in some way it's sending it to the right
+[01:45:24] place be it a web search be it a vector
+[01:45:26] store be it a relational DB so that's
+[01:45:29] kind of topic one now topic two is
+[01:45:32] something that's been brought up in a
+[01:45:34] few other videos um of what I kind of
+[01:45:36] call Flow engineering or adaptive rag
+[01:45:40] which is the idea of doing tests in your
+[01:45:43] rag pipeline or in your rag inference
+[01:45:45] flow uh to do things like check
+[01:45:47] relevance documents um check whether or
+[01:45:51] not the answer contains hallucinations
+[01:45:53] so this recent blog post from Hamil
+[01:45:55] Hussein actually covers evaluation in in
+[01:45:58] some really nice detail and one of the
+[01:46:00] things he highlighted
+[01:46:01] explicitly is actually this topic so he
+[01:46:04] talks about unit tests and in particular
+[01:46:06] he says something really interesting
+[01:46:08] here he says you know unlike typical
+[01:46:09] unit tests you want to organize these
+[01:46:11] assertions in places Beyond typical unit
+[01:46:14] testing such as data cleaning and here's
+[01:46:17] the key Point automatic retries during
+[01:46:19] model inference that's the key thing I
+[01:46:21] want to like draw your attention to to
+[01:46:23] it's a really nice approach we've talked
+[01:46:25] about some other papers that do that
+[01:46:26] like corrective rag self rag but it's
+[01:46:28] also cool to see it here and kind of
+[01:46:30] encapsulated in this way the main idea
+[01:46:33] is that you're using kind of unit tests
+[01:46:34] in your flow to make Corrections like if
+[01:46:38] your retrieval is bad you can correct
+[01:46:39] from that if your generation has
+[01:46:41] hallucinations you can correct from that
+[01:46:43] so I'm going to kind of draw out like a
+[01:46:45] cartoon diagram of what we're going to
+[01:46:47] do here and you can kind of see it here
+[01:46:50] we're starting with a question we talked
+[01:46:52] about query analysis we're going to take
+[01:46:53] our question and we're going to decide
+[01:46:55] where it needs to go and for this
+[01:46:57] particular toy example I'm going to say
+[01:46:59] either send it to a vector store send it
+[01:47:01] to web search or just have the llm
+[01:47:03] answer it right so that's like kind of
+[01:47:05] my fallback
+[01:47:06] Behavior then we're going to bring in
+[01:47:08] that idea of kind of online flow
+[01:47:10] engineering or unit testing where I'm
+[01:47:13] going to have my retrieval either from
+[01:47:15] the VOR store or web search I'm then
+[01:47:17] going to ask is this actually relevant
+[01:47:19] to the question if it isn't I'm actually
+[01:47:21] going to kick back to web sech so this
+[01:47:23] is a little bit more relevant in the
+[01:47:24] case if I've routed to to the vector
+[01:47:27] store done retrieval documents aren't
+[01:47:29] relevant I'll have a fallback
+[01:47:32] mechanism um then I'm going to generate
+[01:47:34] I check for hallucinations in my
+[01:47:36] generation and then I check for um for
+[01:47:39] whether or not the the generation
+[01:47:41] actually answers the question then I
+[01:47:42] return my answer so again we're tying
+[01:47:44] together two ideas one is query analysis
+[01:47:47] like basically taking a question routing
+[01:47:49] it to the right place modifying it as
+[01:47:51] needed and then kind of online unit
+[01:47:54] testing and iterative flow
+[01:47:56] feedback so to do this I've actually
+[01:48:00] heard a lot of people talk online about
+[01:48:02] command r a new model release from gooh
+[01:48:04] here it has some pretty nice properties
+[01:48:07] that I was kind of reading about
+[01:48:08] recently so one it has nice support for
+[01:48:11] Tool use and it does support query
+[01:48:14] writing in the context of tool use uh so
+[01:48:18] this all rolls up in really nice
+[01:48:20] capabilities for routing it's kind of
+[01:48:22] one now two it's small it's 35 billion
+[01:48:26] parameter uh it's actually open weight
+[01:48:28] so you can actually run this locally and
+[01:48:30] I've tried that we can we can talk about
+[01:48:31] that later uh so and it's also fast
+[01:48:34] served via the API so it's kind of a
+[01:48:36] small model and it's well tuned for rag
+[01:48:39] so I heard a lot of people talking about
+[01:48:40] using coher for Rag and it has a large
+[01:48:43] context 120,000 tokens so this like a
+[01:48:45] nice combination of properties it
+[01:48:47] supports to and routing it's small and
+[01:48:49] fast so it's like quick for grading and
+[01:48:51] it's well tuned for rag so it's actually
+[01:48:54] a really nice fit for this particular
+[01:48:55] workflow where I want to do query
+[01:48:57] analysis and routing and I want to do
+[01:48:59] kind of online checking uh and rag so
+[01:49:02] kind of there you go now let's just get
+[01:49:05] to the coding bit so I have a notebook
+[01:49:07] kind of like usual I've done a few pip
+[01:49:09] installs you can see it's nothing exotic
+[01:49:11] I'm bringing Lang chain coh here I set
+[01:49:13] my coher API key now I'm just going to
+[01:49:16] set this Lang chain project within
+[01:49:18] lsmith so all my traces for this go to
+[01:49:20] that project and I have enabled tracing
+[01:49:23] so I'm using Langs Smith here so we're
+[01:49:25] going to walk through this flow and
+[01:49:27] let's do the first thing let's just
+[01:49:28] build a vector store so I'm going to
+[01:49:30] build a vector store using coherent
+[01:49:32] beddings with chroma open source Vector
+[01:49:34] DB runs locally from three different web
+[01:49:37] pages on blog post that I like so it
+[01:49:39] pertains to agents prompt engineering
+[01:49:41] and adversarial attacks so now I have a
+[01:49:43] retriever I can run retriever invoke and
+[01:49:46] I can ask a question about you know
+[01:49:48] agent
+[01:49:50] memory agent
+[01:49:53] memory and there we go so we get
+[01:49:56] documents back so there we go we have a
+[01:49:58] retriever now now here's where I'm going
+[01:50:01] to bring in coh here I also want a
+[01:50:03] router so you look at our flow the first
+[01:50:06] step is this routing stage right so what
+[01:50:08] I'm going to do is I'm guess we going to
+[01:50:10] find two tools a web search tool and a
+[01:50:14] vector store tool okay in my Preamble is
+[01:50:17] just going to say you're an expert
+[01:50:18] routing user questions to Vector store
+[01:50:20] web search now here's the key I tell it
+[01:50:23] what the vector store has so again my
+[01:50:25] index my Vector store has agents prompt
+[01:50:28] engineering adial tax I just repeat that
+[01:50:30] here agents prompt adversarial tax so it
+[01:50:32] knows what's in the vector store um so
+[01:50:35] use it for questions on these topics
+[01:50:36] otherwise use web search so that's it I
+[01:50:40] use command R here now I'm going to bind
+[01:50:42] these tools to the model and attach the
+[01:50:44] Preamble and I have a structured LM
+[01:50:47] router so let's give it a let's give
+[01:50:49] this a few tests just to like kind of
+[01:50:51] sandbox this a little bit
+[01:50:53] so I can inval here's my chain I have a
+[01:50:55] router prompt I pass that to the
+[01:50:56] structured LM router which I defined
+[01:50:58] right here and um let's ask a few
+[01:51:01] different questions like who will the
+[01:51:02] Bears draft in the NFL draft with types
+[01:51:05] of agent memory and Hi how are you so
+[01:51:08] I'm going to kick that off and you can
+[01:51:10] see you know it does web search it does
+[01:51:13] it goes to Vector store and then
+[01:51:14] actually returns this false so that's
+[01:51:16] kind of interesting um this is actually
+[01:51:19] just
+[01:51:20] saying if it does not use either tool so
+[01:51:23] for that particular query web search or
+[01:51:26] the vector store was inappropriate it'll
+[01:51:28] just say hey I didn't call one of those
+[01:51:30] tools so that's interesting we'll use
+[01:51:31] that later so that's my router tool now
+[01:51:35] the second thing is my grader and here's
+[01:51:38] where I want to show you something
+[01:51:40] really nice that is generally useful uh
+[01:51:43] for many different problems you might
+[01:51:45] encounter so here's what I'm doing I'm
+[01:51:48] defining a data model uh for My Grade so
+[01:51:51] basically grade documents it's going to
+[01:51:54] have this is a pantic object it is just
+[01:51:57] basically a binary score here um field
+[01:52:00] specified here uh documents are relevant
+[01:52:03] to the question yes no I have a preamble
+[01:52:05] your grer assessing relevance of
+[01:52:06] retrieve documents to a user question um
+[01:52:09] blah blah blah so you know and then
+[01:52:11] basically give it a b score yes no I'm
+[01:52:13] using command R but here's the catch I'm
+[01:52:16] using this wi structured outputs thing
+[01:52:18] and I'm passing my grade documents uh
+[01:52:21] data model to that that so this is the
+[01:52:23] key thing we can test this right now as
+[01:52:26] well it's going to return an object
+[01:52:29] based on the schema I give it which is
+[01:52:31] extremely useful for all sorts of use
+[01:52:33] cases and let's actually Zoom back up so
+[01:52:36] we're actually right here so this
+[01:52:39] greater stage right I want to constrain
+[01:52:41] the output to yes no I don't want any
+[01:52:43] preambles I want anything because the
+[01:52:45] logic I'm going to build in this graph
+[01:52:48] is going to require a yes no binary
+[01:52:50] response from this particular Edge in
+[01:52:52] our graph
+[01:52:53] so that's why this greater tool is
+[01:52:55] really
+[01:52:56] useful and I'm asking like a mock
+[01:52:59] question types of agent memory I do a
+[01:53:01] retriever I do a retrieval from our
+[01:53:03] Vector store I get the tuck and I test
+[01:53:05] it um I invoke our greater retrieval
+[01:53:08] grater chain with the question the doc
+[01:53:11] text and it's relevant as we would
+[01:53:13] expect so that's good but again let's
+[01:53:16] just kind of look at that a little bit
+[01:53:17] more closely what's actually happening
+[01:53:19] under the hood here here's the pantic
+[01:53:21] object we passed
+[01:53:23] here's the document in question I'm
+[01:53:24] providing basically it's converting this
+[01:53:26] object into coher function schema it's
+[01:53:29] binding that to the
+[01:53:31] llm we pass in the document question it
+[01:53:34] returns an object basic a Json string
+[01:53:37] per our pantic schema that's it and then
+[01:53:41] it's just going to like parse that into
+[01:53:42] a pantic object which we get at the end
+[01:53:44] of the day so that's what's happening
+[01:53:45] under the hood with this with structured
+[01:53:47] output thing but it's extremely useful
+[01:53:49] and you'll see we're going to use that a
+[01:53:50] few different places um um because we
+[01:53:53] want to ensure that in our in our flow
+[01:53:57] here we have three different grading
+[01:53:58] steps and each time we want to constrain
+[01:54:00] the output to yes no we're going to use
+[01:54:02] that structured output more than
+[01:54:04] once um this is just my generation so
+[01:54:07] this is good Old Rag let's just make
+[01:54:09] sure that works um I'm using rag chain
+[01:54:12] typical rag prompt again I'm using
+[01:54:15] cohere for rag pretty easy and yeah so
+[01:54:19] the rag piece works that's totally fine
+[01:54:21] nothing to it crazy there um I'm going
+[01:54:24] to find this llm fallback so this is
+[01:54:27] basically if you saw a router chain if
+[01:54:31] it doesn't use a tool I want to fall
+[01:54:33] back and just fall back to the llm so
+[01:54:35] I'm going to kind of build that as a
+[01:54:37] little chain here so okay this is just a
+[01:54:39] fallback I have my Preamble just you're
+[01:54:42] you're an assistant answer the question
+[01:54:43] based upon your internal knowledge so
+[01:54:46] again that fallback behavior is what we
+[01:54:48] have here so what we've done already is
+[01:54:51] we defined our router piece we've
+[01:54:53] defined our our basic retrieval our
+[01:54:56] Vector store we already have here um
+[01:54:58] we've defined our first logic or like
+[01:55:01] grade check and we defined our fallback
+[01:55:04] and we're just kind of roll through the
+[01:55:05] parts of our graph and Define each piece
+[01:55:08] um so I'm going to have two other
+[01:55:10] graders and they're going to use the
+[01:55:11] same thing we just talked about slightly
+[01:55:14] different data model I mean same output
+[01:55:16] but actually just slightly different uh
+[01:55:19] prompt um and you know descript destion
+[01:55:22] this in this case is the aners grounded
+[01:55:24] the facts yes no this is my
+[01:55:25] hallucination
+[01:55:26] grater uh and then I have an answer
+[01:55:28] grader as well and I've also run a test
+[01:55:31] on each one and you can see I'm getting
+[01:55:32] binary this this these objects out have
+[01:55:35] a binary score so this a pantic object
+[01:55:38] with a binary score uh and that's
+[01:55:39] exactly what we want cool
+[01:55:43] and I have a Search tool so that's
+[01:55:46] really nice we've actually gone through
+[01:55:48] and we've kind of laid out I have like a
+[01:55:50] router I've tested it we have a vector
+[01:55:51] story tested we've tested each of our
+[01:55:54] graders here we've also tested
+[01:55:55] generation of just doing rag so we have
+[01:55:58] a bunch of pieces built here we have a
+[01:56:00] fallback piece we have web search now
+[01:56:02] the question is how do I Stitch these
+[01:56:04] together into this kind of flow and for
+[01:56:06] that I I like to use Lang graph we'll
+[01:56:09] talk a little about Lang graph versus
+[01:56:10] agents a bit later but I want to show
+[01:56:12] you why this is really easy to do using
+[01:56:14] Lang graph so what's kind of nice is
+[01:56:17] I've kind of laid out all my logic here
+[01:56:19] we've tested individually and now all
+[01:56:21] I'm going to do
+[01:56:22] is I'm going to first lay out uh the
+[01:56:25] parts of my graph so what you're going
+[01:56:27] to notice here is first there's a graph
+[01:56:30] state so this state represents kind of
+[01:56:32] the key parts of the graph or the key
+[01:56:35] kind of objects within the graph that
+[01:56:36] we're going to be modifying so this is
+[01:56:38] basically a graph centered around rag
+[01:56:40] we're going to have question generation
+[01:56:42] and documents that's really kind of the
+[01:56:44] main things we're going to be working
+[01:56:45] with in our
+[01:56:46] graph so then you're going to see
+[01:56:49] something that's pretty intuitive I
+[01:56:51] think what you're going to see is we're
+[01:56:53] going to basically walk through this
+[01:56:55] flow and for each of these little
+[01:56:57] circles we're just going to find a
+[01:56:58] function and these uh little squares or
+[01:57:02] these these you can think about every
+[01:57:04] Circle as a node and every kind of
+[01:57:06] diamond here as as an edge or
+[01:57:08] conditional Edge so that's actually what
+[01:57:10] we're going to do right now we're going
+[01:57:11] to lay out all of our nodes and edges
+[01:57:14] and each one of them are just going to
+[01:57:15] be a function and you're going to see
+[01:57:16] how we do that right now so I'm going to
+[01:57:20] go down here I def find my graph state
+[01:57:22] so this is what's going to be kind of
+[01:57:23] modified and propagated throughout my
+[01:57:24] graph now all I'm going to do is I'm
+[01:57:27] just going to find a function uh for
+[01:57:29] each of those nodes so let me kind of go
+[01:57:32] side by side and show you the diagram
+[01:57:33] and then like kind of show the nodes
+[01:57:35] next to it so here's the
+[01:57:38] diagram so we have uh a retrieve node so
+[01:57:42] that kind of represents our Vector store
+[01:57:43] we have a fallback node that's this
+[01:57:46] piece we have a generate node so that's
+[01:57:49] basically going to do our rag you can
+[01:57:51] see there we have a grade documents node
+[01:57:54] kind of right
+[01:57:55] here um and we have a web search node so
+[01:57:58] that's right here cool now here's where
+[01:58:02] we're actually to find the edges so you
+[01:58:04] can see our edges are the pieces of the
+[01:58:05] graph that are kind of making different
+[01:58:06] decisions so this route question Edge
+[01:58:09] basic conditional Edge is basically
+[01:58:12] going to take an input question and
+[01:58:14] decide where it needs to go and that's
+[01:58:15] all we're doing down here it kind of
+[01:58:18] follows what we did up at the top where
+[01:58:20] we tested this individually so recall we
+[01:58:23] basically just invoke that question
+[01:58:24] router returns our source now remember
+[01:58:27] if tool calls were not in the source we
+[01:58:30] do our fall back so we show actually
+[01:58:32] showed that all the way up here remember
+[01:58:34] this if tool calls is not in the
+[01:58:36] response this thing will just be false
+[01:58:38] so that means we didn't either we didn't
+[01:58:39] call web search and we didn't call uh
+[01:58:43] our retriever tool so then we're just
+[01:58:45] going to fall
+[01:58:46] back
+[01:58:48] um yep right here and this is just like
+[01:58:53] uh you know a catch just in case a tool
+[01:58:54] could make a decision but most
+[01:58:57] interestingly here's where we choose a
+[01:58:59] data source basically so um this is the
+[01:59:02] output of our tool call we're just going
+[01:59:05] to fish out the name of the tool so
+[01:59:08] that's data source and then here we go
+[01:59:10] if the data source is web search I'm
+[01:59:12] returning web search as basically the
+[01:59:14] next node to go to um otherwise if it's
+[01:59:18] Vector store we return Vector store as
+[01:59:19] the next node to go to so what's this
+[01:59:22] search thing well remember we right up
+[01:59:24] here Define this node web search that's
+[01:59:27] it we're just going to go to that node
+[01:59:30] um what's this Vector store um you'll
+[01:59:32] see below how we can kind of tie these
+[01:59:35] strings that we returned from the
+[01:59:36] conditional Edge to the node we want to
+[01:59:38] go to that's really it um same kind of
+[01:59:42] thing here decide to generate that's
+[01:59:44] going to roll in these two conditional
+[01:59:46] edges into one um and basically it's
+[01:59:49] going to do if there's no documents so
+[01:59:51] basic basically if we filtered out all
+[01:59:54] of our documents from this first test
+[01:59:56] here um then what we're going to do is
+[02:00:01] we've decided all documents are not
+[02:00:02] relevant to the question and we're going
+[02:00:04] to kick back to web search exactly as we
+[02:00:06] show here so that's this piece um
+[02:00:09] otherwise we're going to go to generate
+[02:00:11] so that's this piece so again in these
+[02:00:14] conditional edges you're basically
+[02:00:15] implementing the logic that you see in
+[02:00:17] our diagram right here that's all that's
+[02:00:19] going on um and again this is just
+[02:00:23] implementing the final two checks uh for
+[02:00:25] hallucinations and and answer
+[02:00:27] relevance um
+[02:00:30] and um yep so here's our hallucination
+[02:00:34] grader we then extract the grade if the
+[02:00:38] if basically there are
+[02:00:39] hallucinations um oh sorry in this case
+[02:00:42] the grade actually yes means that the
+[02:00:45] answer is grounded so we say answer is
+[02:00:48] actually grounded and then we go to the
+[02:00:50] next step we go to the next test that's
+[02:00:52] all this is doing it's just basically
+[02:00:53] wrapping this logic that we're
+[02:00:55] implementing here in our graph so that's
+[02:00:57] all that's going on and let's go ahead
+[02:00:59] and Define all those things so nice we
+[02:01:02] have all that um now we can actually go
+[02:01:05] down a little bit and we can pull
+[02:01:09] um this is actually where we stitch
+[02:01:12] together everything so all it's
+[02:01:13] happening here is you see we defined all
+[02:01:16] these functions up here we just add them
+[02:01:18] as nodes in our graph here and then we
+[02:01:21] build our graph here basically by by
+[02:01:24] basically laying out the flow or the
+[02:01:26] connectivity between our nodes and edges
+[02:01:29] so you know you can look at this
+[02:01:30] notebook to kind of study in a bit of
+[02:01:31] detail what's going on but frankly what
+[02:01:33] I like to do here typically just draw
+[02:01:36] out a graph kind of like we did up
+[02:01:38] here and then Implement uh the Lo
+[02:01:42] logical flow here in your graph as nodes
+[02:01:45] and edges just like we're doing here
+[02:01:47] that's all that's happening uh so again
+[02:01:49] we have like our entry point is the
+[02:01:51] router
+[02:01:52] um this is like the output is this is
+[02:01:55] basically directing like here's what the
+[02:01:57] router is outputting and here's the next
+[02:02:00] node to go to so that's it um and then
+[02:02:03] for each node we're kind of applying
+[02:02:05] like we're saying like what's what's the
+[02:02:06] flow so web search goes to generate
+[02:02:09] after um and retrieve goes to grade
+[02:02:12] documents grade documents um kind of is
+[02:02:16] is like is a conditional Edge um
+[02:02:18] depending on the results we either do
+[02:02:19] web search or generate and then our
+[02:02:21] second one we go from generate to uh
+[02:02:25] basically this grade uh generation
+[02:02:27] versus documents in question based on
+[02:02:29] the output of that we either have
+[02:02:31] hallucinations we regenerate uh we found
+[02:02:34] that the answer is not useful we kick
+[02:02:36] back to web search or we end um finally
+[02:02:39] we have that llm fallback and that's
+[02:02:41] also if we go to the fallback we end so
+[02:02:44] what you're seeing here is actually the
+[02:02:46] the logic flow we're laying out in this
+[02:02:49] graph matches the diagram
+[02:02:52] that we laid out up top I'm just going
+[02:02:54] to copy these over and I'll actually go
+[02:02:56] then back to the diagram and and kind of
+[02:02:57] underscore that a little bit more so
+[02:03:01] here is the flow we've laid out again
+[02:03:03] here is our diagram and you can kind of
+[02:03:05] look at them side by side and see how
+[02:03:07] they basically match up so here's kind
+[02:03:10] of our flow diagram going from basically
+[02:03:12] query analysis that's this thing this
+[02:03:15] route question and you can see web
+[02:03:18] search Vector store LM fallback LM
+[02:03:20] fallback web search vector store so
+[02:03:22] those are like the three options that
+[02:03:23] can come out of this conditional Edge
+[02:03:26] and then here's where we connect so if
+[02:03:27] we go to web search then basically we
+[02:03:30] next go to
+[02:03:31] generate so that's kind of this whole
+[02:03:34] flow um now if we go to
+[02:03:38] retrieve um then we're going to grade so
+[02:03:41] that's
+[02:03:42] it um and you know it follows kind of as
+[02:03:46] you can see here that's really it uh so
+[02:03:49] it's just nice to draw the these
+[02:03:51] diagrams out first and then it's pretty
+[02:03:54] quick to implement each node and each
+[02:03:56] Edge just as a function and then stitch
+[02:03:59] them together in a graph just like I
+[02:04:00] show here and of course we'll make sure
+[02:04:01] this code's publ so you can use it as a
+[02:04:03] reference um so there we go now let's
+[02:04:07] try a few a few different test questions
+[02:04:10] so like what player the Bears to draft
+[02:04:12] and NFL draft right let's have a look at
+[02:04:14] that and they should print everything
+[02:04:16] it's doing as we go so okay this is
+[02:04:19] important route question it just decides
+[02:04:21] to route to web search that's good it
+[02:04:23] doesn't go to our Vector store this is a
+[02:04:24] current event not related to our Vector
+[02:04:26] store at all it goes to web search um
+[02:04:29] and then it goes to generate so that's
+[02:04:30] what we'd expect so basically web search
+[02:04:32] goes through to generate
+[02:04:35] um and we check hallucinations
+[02:04:38] Generations ground the documents we
+[02:04:40] check generation versus question the
+[02:04:42] generation addresses the question the
+[02:04:43] Chicago Bears expected to draft Caleb
+[02:04:45] Williams that's right that's that's the
+[02:04:48] consensus so cool that works now let's
+[02:04:50] ask a question related to our Vector
+[02:04:52] store what are the types of agent memory
+[02:04:54] we'll kick this off so we're routing
+[02:04:56] okay we're routing to rag now look how
+[02:04:58] fast this is that's really fast so we
+[02:05:01] basically whip through that document
+[02:05:03] grading determine they're all relevant
+[02:05:06] uh we go to decision to
+[02:05:07] generate um we check hallucinations we
+[02:05:10] check answer versus question and there
+[02:05:13] are several types of memory stored in
+[02:05:15] the human brain memory can also be
+[02:05:16] stored in G of Agents you have LM agents
+[02:05:19] memory stream retrieval model and and
+[02:05:20] reflection mechanism so it's
+[02:05:22] representing what's captured on the blog
+[02:05:23] post pretty reasonably now let me show
+[02:05:25] you something else is kind of nice I can
+[02:05:27] go to Langs Smith and I can go to my
+[02:05:29] projects we create this new project
+[02:05:31] coher adaptive rag at the start and
+[02:05:33] everything is actually logged there
+[02:05:35] everything we just did so I can open
+[02:05:37] this up and I can actually just kind of
+[02:05:40] look through all the stages of my Lang
+[02:05:42] graph to here's my retrieval stage um
+[02:05:45] here's my grade document stage and we
+[02:05:47] can kind of audit the grading itself we
+[02:05:49] kind of looked at this one by one
+[02:05:51] previously but it's actually pretty nice
+[02:05:53] we can actually audit every single
+[02:05:54] individual document grade to see what's
+[02:05:56] happening um we can basically go through
+[02:06:00] um to this is going to be one of the
+[02:06:02] other graders here
+[02:06:05] um yep so this is actually going to be
+[02:06:09] the hallucination grading right here uh
+[02:06:12] and then this is going to be the answer
+[02:06:13] grading right here so that's really it
+[02:06:15] you can kind of walk through the entire
+[02:06:16] graph you can you can kind of study
+[02:06:18] what's going on um which is actually
+[02:06:20] very useful so it looks like this worked
+[02:06:23] pretty well um and finally let's just
+[02:06:25] ask a question that should go to that
+[02:06:27] fallback uh path down at the bottom like
+[02:06:30] not related at all to our Vector store
+[02:06:32] current events and yeah hello I'm doing
+[02:06:34] well so it's pretty neat we've seen in
+[02:06:36] maybe 15 minutes we've from scratch
+[02:06:38] built basically a semi- sophisticated
+[02:06:40] rag system that has agentic properties
+[02:06:42] we've done in Lang graph we've done with
+[02:06:44] coher uh command R you can see it's
+[02:06:46] pretty darn fast in fact we can go to
+[02:06:48] Langs Smith and look at so this whole
+[02:06:50] thing took 7 seconds uh that is not bad
+[02:06:54] let's look at the most recent one so
+[02:06:56] this takes one second so the fallback
+[02:06:58] mechanism to the LM is like 1 second um
+[02:07:01] the let's just look here so 6 seconds
+[02:07:04] for the initial uh land graph so this is
+[02:07:08] not bad at all it's quite fast it done
+[02:07:10] it does quite a few different checks we
+[02:07:12] do routing uh and then we have kind of a
+[02:07:15] bunch of nice fallback behavior and
+[02:07:17] inline checking uh for both relevance
+[02:07:20] hallucinations and and answer uh kind of
+[02:07:23] groundedness or answer usefulness so you
+[02:07:27] know this is pretty nice I definitely
+[02:07:28] encourage you to play with a notebook
+[02:07:30] command R is a really nice option for
+[02:07:31] this due to the fact that is tool use
+[02:07:33] routing uh small and quite fast and it's
+[02:07:36] really good for Rags it's a very nice
+[02:07:38] kind of uh a very nice option for
+[02:07:41] workflows like this and I think you're
+[02:07:43] going to see more and more of this kind
+[02:07:44] of like uh adaptive or self-reflective
+[02:07:47] rag um just because this is something
+[02:07:50] that a lot systems can benefit from like
+[02:07:53] a a lot of production rack systems kind
+[02:07:55] of don't necessarily have
+[02:07:57] fallbacks uh depending on for example
+[02:08:00] like um you know if the documents
+[02:08:03] retrieved are not relevant uh if the
+[02:08:05] answer contains hallucinations and so
+[02:08:07] forth so this opportunity to apply
+[02:08:09] inline checking along with rag is like a
+[02:08:11] really nice theme I think we're going to
+[02:08:13] see more and more of especially as model
+[02:08:15] inference gets faster and faster and
+[02:08:17] these checks get cheaper and cheaper to
+[02:08:18] do kind of in the inference Loop
+[02:08:22] now as a final thing I do want to bring
+[02:08:23] up the a point about you know we've
+[02:08:25] shown this Lang graph stuff what about
+[02:08:27] agents you know how do you think about
+[02:08:28] agents versus Lang graph right and and I
+[02:08:30] think the way I like to frame this is
+[02:08:33] that um Lang graph is really good
+[02:08:37] for um flows that you have kind of very
+[02:08:41] clearly defined that don't have like
+[02:08:43] kind of open-endedness but like in this
+[02:08:45] case we know the steps we want to take
+[02:08:47] every time we want to do um basically
+[02:08:49] query analysis routing and then we want
+[02:08:51] to do a three grading steps and that's
+[02:08:53] it um Lang graph is really good for
+[02:08:56] building very reliable flows uh it's
+[02:08:58] kind of like putting an agent on guard
+[02:09:00] rails and it's really nice uh it's less
+[02:09:04] flexible but highly reliable and so you
+[02:09:07] can actually use smaller faster models
+[02:09:08] with langra so that's the thing I like
+[02:09:10] about we saw here command R 35 billion
+[02:09:12] parameter model works really well with
+[02:09:14] langra quite quick we' were able to
+[02:09:16] implement a pretty sophisticated rag
+[02:09:18] flow really quickly 15 minutes um in
+[02:09:21] time is on the order of like less than
+[02:09:23] you know around 5 to 6 seconds so so
+[02:09:25] pretty good right now what about agents
+[02:09:28] right so I think Agents come into play
+[02:09:30] when you want more flexible workflows
+[02:09:32] you don't want to necessarily follow a
+[02:09:34] defined pattern a priori you want an
+[02:09:36] agent to be able to kind of reason and
+[02:09:38] make of open-end decisions which is
+[02:09:40] interesting for certain like long
+[02:09:41] Horizon planning problems you know
+[02:09:43] agents are really
+[02:09:44] interesting the catch is that
+[02:09:46] reliability is a bit worse with agents
+[02:09:48] and so you know that's a big question a
+[02:09:50] lot of people bring up and that's kind
+[02:09:52] of where larger LMS kind of come into
+[02:09:53] play with a you know there's been a lot
+[02:09:55] of questions about using small LMS even
+[02:09:57] open source models with agents and
+[02:09:59] reliabilities kind of continuously being
+[02:10:01] an issue whereas I've been able to run
+[02:10:03] these types of land graphs with um with
+[02:10:06] uh like mraw or you know command R
+[02:10:09] actually is open weights you can run it
+[02:10:10] locally um I've been able to run them
+[02:10:12] very reproducibly with open source
+[02:10:14] models on my laptop um so you know I
+[02:10:17] think there's a tradeoff and Comm
+[02:10:20] actually there's a new coher model
+[02:10:21] coming out uh believe command R plus
+[02:10:25] which uh is a larger model so it's
+[02:10:27] probably more suitable for kind of more
+[02:10:29] open-ended agentic use cases and there's
+[02:10:32] actually a new integration with Lang
+[02:10:33] chain that support uh coher agents um
+[02:10:36] which is quite nice so I think it's it's
+[02:10:38] worth experimenting for certain problems
+[02:10:40] in workflows you may need more
+[02:10:42] open-ended reasoning in which case use
+[02:10:43] an agent with a larger model otherwise
+[02:10:46] you can use like Lang graph for more uh
+[02:10:49] a more reliable potential
+[02:10:51] but con strain flow and it can also use
+[02:10:53] smaller models faster LMS so those are
+[02:10:56] some of the trade-offs to keep in mind
+[02:10:57] but anyway encourage you play with a
+[02:10:59] notebook explore for yourself I think
+[02:11:01] command R is a really nice model um I've
+[02:11:03] also been experimenting with running it
+[02:11:04] locally with AMA uh currently the
+[02:11:07] quantise model is like uh two bit
+[02:11:09] quantise is like 13 billion uh or so uh
+[02:11:14] yeah 13 gigs it's it's a little bit too
+[02:11:17] large to run quickly locally for me
+[02:11:22] um inference for things like rag we're
+[02:11:25] on the order of 30 seconds so again it's
+[02:11:27] not great for a live demo but it does
+[02:11:29] work it is available on a llama so I
+[02:11:30] encourage you to play with that I have a
+[02:11:32] Mac M2 32 gig um so you know if I if
+[02:11:35] you're a larger machine then it
+[02:11:36] absolutely could be worth working with
+[02:11:38] locally so encourage you to play with
+[02:11:40] that anyway hopefully this was useful
+[02:11:41] and interesting I think this is a cool
+[02:11:43] paper cool flow um coher command R is a
+[02:11:46] nice option for these types of like
+[02:11:48] routing uh it's quick good with Lang
+[02:11:52] graph good for rag good for Tool use so
+[02:11:55] you know have a have a look and uh you
+[02:11:57] know reply anything uh any feedback in
+[02:12:00] the comments

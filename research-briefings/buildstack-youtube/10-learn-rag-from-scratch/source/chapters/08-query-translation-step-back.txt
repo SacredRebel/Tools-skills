@@ -1,0 +1,167 @@
+# Query Translation (Step Back)  [00:40:31 - 00:47:24]
+[00:40:32] this is Lance from Lang chain this is
+[00:40:34] the fourth video uh in our Deep dive on
+[00:40:37] queer translation in the rag from
+[00:40:39] scratch series and we're going to be
+[00:40:40] focused on step back
+[00:40:42] prompting so queer translation as we
+[00:40:45] said in some of the prior videos kind of
+[00:40:48] sits at the the kind of first stage of
+[00:40:51] kind of a a a rag pipeline or flow and
+[00:40:56] the main aim is to take an question and
+[00:40:58] to translate it or modify in such a way
+[00:41:00] that it improves
+[00:41:02] retrieval now we talked through a few
+[00:41:04] different ways to approach this problem
+[00:41:07] so one General approach involves
+[00:41:08] rewriting a question and we talk about
+[00:41:10] two ways to do that rag fusion
+[00:41:12] multiquery and again this is this is
+[00:41:14] really about taking a question and
+[00:41:16] modifying it to capture a few different
+[00:41:19] perspectives um which may improve the
+[00:41:21] retrieval
+[00:41:22] process now another approach is to take
+[00:41:25] a question and kind of make it less
+[00:41:26] abstract like break it down into sub
+[00:41:29] questions um and then solve each of
+[00:41:31] those independently so that's what we
+[00:41:32] saw with like least to most prompting um
+[00:41:35] and a bunch of other variants kind of in
+[00:41:37] that in that vein of sub problem solving
+[00:41:42] and then consolidating those Solutions
+[00:41:44] into a final
+[00:41:45] answer now a different approach
+[00:41:48] presented um by again Google as well is
+[00:41:52] stepback prompting so stepback prompting
+[00:41:55] kind of takes the the the opposite
+[00:41:57] approach where it tries to ask a more
+[00:42:00] abstract question so the paper talks a
+[00:42:04] lot
+[00:42:05] about um using F shot
+[00:42:09] prompting to produce what they call the
+[00:42:12] stepback or more abstract questions and
+[00:42:15] the way it does it is it provides a
+[00:42:17] number of
+[00:42:19] examples of stepb back questions given
+[00:42:22] your original question so like this is
+[00:42:24] like this is for example they like for
+[00:42:26] prompt temp
+[00:42:27] you're an expert World Knowledge I asked
+[00:42:29] you a question your response should be
+[00:42:30] comprehensive not contradict with the
+[00:42:32] following um and this is kind of where
+[00:42:35] you provide your like original and then
+[00:42:38] step back so here's like some example um
+[00:42:43] questions so like um
+[00:42:46] like uh at year saw the creation of the
+[00:42:50] region where the country is located
+[00:42:53] which region of the
+[00:42:54] country um is the county of of herir
+[00:42:58] related um Janell was born in what
+[00:43:01] country what is janell's personal
+[00:43:04] history so that that's maybe a more
+[00:43:05] intuitive example so it's like you ask a
+[00:43:07] very specific question about like the
+[00:43:09] country someone's born the more abstract
+[00:43:11] question is like just give me the
+[00:43:12] general history of this individual
+[00:43:14] without worrying about that particular
+[00:43:16] um more specific question um so let's
+[00:43:21] actually just walk through how this can
+[00:43:22] be done in practice um so again here's
+[00:43:25] kind of like a a diagram of uh the
+[00:43:28] various approaches um from less
+[00:43:31] abstraction to more
+[00:43:32] abstraction now here is where we're
+[00:43:35] formulating our prompt using a few of
+[00:43:38] the few shot examples from the
+[00:43:40] paper um so again like input um yeah
+[00:43:45] something about like the police perform
+[00:43:46] wful arrests and what what camp members
+[00:43:48] of the police do so like it it basically
+[00:43:51] gives the model a few examples um we
+[00:43:54] basically formulate this into a prompt
+[00:43:56] that's really all going on here again we
+[00:43:58] we repeat um this overall prompt which
+[00:44:02] we saw from the paper your expert World
+[00:44:04] Knowledge your test is to step back and
+[00:44:06] paraphrase a question generate more a
+[00:44:08] generic step back question which is
+[00:44:10] easier to answer here are some examples
+[00:44:12] so it's like a very intuitive prompt so
+[00:44:16] okay let's start with the question what
+[00:44:18] is Task composition for llm agents and
+[00:44:21] we're going to say generate stack
+[00:44:23] question okay so this is pretty
+[00:44:24] intuitive right what is a process of
+[00:44:26] task compos I so like not worrying as
+[00:44:28] much about agents but what is that
+[00:44:30] process of task composition in general
+[00:44:33] and then hopefully that can be
+[00:44:36] independently um retrieved we we can
+[00:44:39] independently retrieve documents related
+[00:44:41] to the stepb back question and in
+[00:44:43] addition retrieve documents related to
+[00:44:45] the the actual question and combine
+[00:44:47] those to produce kind of final answer so
+[00:44:49] that's really all that's going on um and
+[00:44:52] here's the response template where we're
+[00:44:53] Plumbing in the stepback context and our
+[00:44:57] question context and so what we're going
+[00:45:00] to do here is we're going to take our
+[00:45:01] input question and perform retrieval on
+[00:45:04] that we're also going to generate our
+[00:45:06] stepb back question and perform
+[00:45:07] retrieval on that we're going to plumb
+[00:45:10] those into the prompt as here's our very
+[00:45:13] here's our basically uh our prompt Keys
+[00:45:15] normal question step back question um
+[00:45:19] and our overall question again we
+[00:45:21] formulate those as a dict we Plum those
+[00:45:23] into our response prompt um and then we
+[00:45:29] go ahead and attempt to answer our
+[00:45:31] overall question so we're going to run
+[00:45:33] that that's
+[00:45:35] running and okay we have our answer now
+[00:45:38] I want to hop over to Langs Smith and
+[00:45:41] attempt to show you um kind of what that
+[00:45:45] looked like under the hood so let's see
+[00:45:48] let's like go into each of these steps
+[00:45:51] so here was our prompt right you're an
+[00:45:53] expert World Knowledge your test to to
+[00:45:55] step back and paraph as a question
+[00:45:58] um so um here were our few shot prompts
+[00:46:03] and this was our this was our uh stepb
+[00:46:06] question so what is the process of task
+[00:46:08] composition um good from the input what
+[00:46:12] is Tas composition for LM agents we
+[00:46:14] perform retrieval on both what is
+[00:46:16] process
+[00:46:17] composition uh and what is for LM agents
+[00:46:20] we perform both retrievals we then
+[00:46:23] populate our prompt with both
+[00:46:27] uh original question answer and then
+[00:46:29] here's the context retrieve from both
+[00:46:31] the question and the stepb back question
+[00:46:33] here was our final answer so again this
+[00:46:35] is kind of a nice technique um probably
+[00:46:38] depends on a lot of the types of like
+[00:46:41] the type of domain you want to perform
+[00:46:43] retrieval on um but in some domains
+[00:46:47] where for example there's a lot of kind
+[00:46:48] of conceptual knowledge that underpins
+[00:46:52] questions you expect users to ask this
+[00:46:54] stepback approach could be really
+[00:46:55] convenient to automatically formulate a
+[00:46:59] higher level question um to for example
+[00:47:02] try to improve retrieval I can imagine
+[00:47:04] if you're working with like kind of
+[00:47:05] textbooks or like technical
+[00:47:07] documentation where you make independent
+[00:47:10] chapters focused on more highlevel kind
+[00:47:12] of like Concepts and then other chapters
+[00:47:15] on like more detailed uh like
+[00:47:18] implementations this kind of like stepb
+[00:47:19] back approach and independent retrieval
+[00:47:22] could be really helpful thanks hi this

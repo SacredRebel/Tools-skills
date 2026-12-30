@@ -100,6 +100,13 @@
 4. Color swatches conflict with diffuse texture maps — disable `map` or design around texture×color multiplication
 5. Version-locked tutorials: use exact commit/lockfile for learning, then consciously port to the modern line for production (video stack is React 18/fiber 8; current is React 19/fiber 9)
 
+**From 10 — RAG from scratch:**
+1. Structured-output extraction failures are silent and deadly: the course's own inverted date filter (before-2024) is the most valuable accidental lesson — always validate structured outputs against ground truth
+2. CRAG logging inaccuracy proven from captured outputs: docs graded relevant yet forced down web-search path — log statements are not ground truth, captured outputs are
+3. Dead code in tutorial notebooks is common (RAPTOR splitting cell never executes — tree built on whole documents) — read execution traces, not just code
+4. RAPTOR recursion stops before cap: 7 clusters then 1 at level 2 despite n_levels=3 — verify recursion guards before trusting depth claims
+5. The course teaches progressive retrieval architectures: naive → multi-query → RAG-fusion → decomposition → step-back → HyDE → routing → CRAG → adaptive — match technique complexity to failure modes, not fashion
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -117,6 +124,7 @@
 | 7 | 9,648,431 |
 | 8 | 894,956 |
 | 9 | 10,301,267 |
+| 10 | 9,963,115 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

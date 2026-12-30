@@ -1,0 +1,410 @@
+# CRAG  [01:26:32 - 01:44:09]
+[01:26:32] thanks hi this is Lance from Lang chain
+[01:26:35] I'm going to be talking about using
+[01:26:36] langra to build a diverse and
+[01:26:39] sophisticated rag
+[01:26:40] flows so just to set the stage the basic
+[01:26:44] rag flow you can see here starts with a
+[01:26:47] question retrieval of relevant documents
+[01:26:49] from an index which are passed into the
+[01:26:52] context window of an llm for generation
+[01:26:54] of an answer ground in your documents
+[01:26:57] that's kind of the basic
+[01:26:59] outline and we can see it's like a very
+[01:27:01] linear
+[01:27:02] path um in practice though you often
+[01:27:06] encounter a few different types of
+[01:27:08] questions like when do we actually want
+[01:27:10] to
+[01:27:11] retrieve based upon the context of the
+[01:27:13] question um are the retrieve documents
+[01:27:16] actually good or not and if they're not
+[01:27:18] good should we discard them and then how
+[01:27:21] do we loot back and retry retrieval with
+[01:27:23] for example and improved
+[01:27:25] question so these types of questions
+[01:27:29] motivate an idea of active rag which is
+[01:27:32] a process where an llm actually decides
+[01:27:34] when and where to retrieve based upon
+[01:27:36] like existing
+[01:27:37] retrievals or existing
+[01:27:40] Generations now when you think about
+[01:27:43] this there's a few different levels of
+[01:27:45] control that you have over an llm in a
+[01:27:48] rag
+[01:27:49] application the base case like we saw
+[01:27:52] with our chain is just use an llm to
+[01:27:55] choose a single steps output so for
+[01:27:58] example in traditional rag you feed it
+[01:28:00] documents and it decides to generation
+[01:28:04] so it's just kind of one step now a lot
+[01:28:07] of rag workflows will use the idea of
+[01:28:09] routing so like given a question should
+[01:28:12] I route it to a vector store or a graph
+[01:28:16] DB um and we have seen this quite a
+[01:28:20] bit now this newer idea that I want to
+[01:28:23] introduce
+[01:28:24] is how do we build more sophisticated
+[01:28:28] logical
+[01:28:29] flows um in a rag
+[01:28:32] pipeline um that you let the llm choose
+[01:28:36] between different steps but specify all
+[01:28:41] the transitions that are
+[01:28:43] available and this is known as we call a
+[01:28:45] state
+[01:28:46] machine now there's a few different
+[01:28:50] architectures that have emerged uh to
+[01:28:53] build different types of rag
+[01:28:54] chains and of course chains are
+[01:28:58] traditionally used just for like very
+[01:28:59] basic rag but this notion of State
+[01:29:02] machine is a bit newer and Lang graph
+[01:29:06] which we recently released provides a
+[01:29:07] really nice way to build State machines
+[01:29:10] for Rag and for other
+[01:29:13] things and the general idea here is that
+[01:29:16] you can lay out more diverse and
+[01:29:18] complicated rag
+[01:29:20] flows and then Implement them as graphs
+[01:29:24] and it kind of motivates this more broad
+[01:29:26] idea of of like flow engineering and
+[01:29:28] thinking through the actual like
+[01:29:30] workflow that you want and then
+[01:29:32] implementing it um and we're gonna
+[01:29:35] actually do that right now so I'm GNA Pi
+[01:29:39] a recent paper called CAG corrective rag
+[01:29:42] which is really a nice method um for
+[01:29:46] active rag that incorporates a few
+[01:29:48] different
+[01:29:50] ideas um so first you retrieve documents
+[01:29:54] and then you grade
+[01:29:55] them now if at least one document
+[01:29:59] exceeds the threshold for
+[01:30:01] relevance you go to generation you
+[01:30:04] generate your
+[01:30:06] answer um and it does this knowledge
+[01:30:10] refinement stage after that but let's
+[01:30:13] not worry about that for right now it's
+[01:30:15] kind of not essential for understanding
+[01:30:16] the basic flow here so again you do a
+[01:30:20] grade for relevance for every document
+[01:30:23] if any is relevant you
+[01:30:25] generate now if they're all ambiguous or
+[01:30:29] incorrect based upon your
+[01:30:31] grader you retrieve from an external
+[01:30:34] Source they use web
+[01:30:36] search and then they pass that as their
+[01:30:39] context for answer
+[01:30:42] generation so it's a really neat
+[01:30:44] workflow where you're doing retrieval
+[01:30:46] just like with basic rag but then you're
+[01:30:48] reasoning about the documents if they're
+[01:30:50] relevant go ahead and at least one is
+[01:30:53] relevant go ahead and generate if
+[01:30:54] they're not retrieve from alternative
+[01:30:57] source and then pack that into the
+[01:30:59] context and generate your
+[01:31:02] answer so let's see how we would
+[01:31:04] implement this as a estate machine using
+[01:31:09] Lang
+[01:31:10] graph um we'll make a few
+[01:31:13] simplifications
+[01:31:15] um we're going to first decide if any
+[01:31:19] documents are relevant we'll go ahead
+[01:31:22] and do the the web search
+[01:31:25] um to supplement the output so that's
+[01:31:28] just like kind of one minor
+[01:31:29] modification um we'll use tab search for
+[01:31:32] web search um we use Query writing to
+[01:31:35] optimize the search for uh to optimize
+[01:31:38] the web search but it follows a lot of
+[01:31:40] the the intuitions of the main paper uh
+[01:31:44] small note here we set the Tav API key
+[01:31:48] and another small mode I've already set
+[01:31:50] my lsmith API key um with which we'll
+[01:31:54] see is useful a bit later for observing
+[01:31:57] the resulting
+[01:31:59] traces now I'm going to index three blog
+[01:32:02] posts that I
+[01:32:03] like um I'm going to use chroma DB I'm G
+[01:32:06] use open ey embeddings I'm going to run
+[01:32:09] this right now this will create a vector
+[01:32:11] store for me from these three blog
+[01:32:15] posts and then what I'm going to do is
+[01:32:19] Define
+[01:32:20] State now this is kind of the core
+[01:32:23] object that going to be passed around my
+[01:32:25] graph that I'm going to
+[01:32:27] modify and right here is where I Define
+[01:32:29] it and the key point to note right now
+[01:32:32] is it's just a dictionary and it can
+[01:32:35] contain things that are relevant for rag
+[01:32:37] like question documents generation and
+[01:32:40] we'll see how we update that in in in a
+[01:32:42] little bit but the first thing to note
+[01:32:44] is we Define our state and this is
+[01:32:47] what's going to be modified in every Noe
+[01:32:49] of our
+[01:32:50] graph now here's really the Crux of it
+[01:32:53] and this is the thing I want to zoom in
+[01:32:54] on a little bit um
+[01:32:58] so when you kind of move from just
+[01:33:00] thinking about promps to thinking about
+[01:33:02] overall flows it it's like kind of a fun
+[01:33:05] and interesting exercise I kind of think
+[01:33:07] about this as it's been mentioned on
+[01:33:09] Twitter a little bit more like flow
+[01:33:12] engineering so let's think through what
+[01:33:15] was actually done in the paper and what
+[01:33:19] modifications to our state are going to
+[01:33:21] happen in each stage so we start with a
+[01:33:24] question you can see that on the far
+[01:33:25] left and this kind of state is represent
+[01:33:28] as a dictionary like we have we start
+[01:33:29] with a question we perform retrieval
+[01:33:31] from our Vector store which we just
+[01:33:33] created that's going to give us
+[01:33:35] documents so that's one node we made an
+[01:33:38] an adjustment to our state by adding
+[01:33:41] documents that's step
+[01:33:43] one now we have a second node where
+[01:33:45] we're going to grade the documents and
+[01:33:48] in this node we might filter some out so
+[01:33:50] we are making a modification to state
+[01:33:52] which is why it's a node so we're going
+[01:33:54] to have a
+[01:33:55] greater then we're going to have what
+[01:33:58] we're going to call a conditional Edge
+[01:34:00] so we saw we went from question to
+[01:34:02] retrieval retrieval always goes to
+[01:34:05] grading and now we have a
+[01:34:07] decision if any document is
+[01:34:10] irrelevant we're going to go ahead and
+[01:34:14] do web search to
+[01:34:15] supplement and if they're all relevant
+[01:34:17] will go to generation it's a minor kind
+[01:34:20] of a minor kind of logical uh decision
+[01:34:23] ision that we're going to
+[01:34:25] make um if any are not relevant we'll
+[01:34:28] transform the query and we'll do web
+[01:34:31] search and we'll use that for Generation
+[01:34:33] so that's really it and that's how we
+[01:34:35] can kind of think about our flow and how
+[01:34:37] our States can be modified throughout
+[01:34:39] this
+[01:34:40] flow now all we then need to do and I I
+[01:34:44] kind of found
+[01:34:46] spending 10 minutes thinking carefully
+[01:34:48] through your flow
+[01:34:50] engineering is really valuable because
+[01:34:52] from here it's really implementation
+[01:34:55] details um and it's pretty easy as
+[01:34:58] you'll see so basically I'm going to run
+[01:35:02] this code block but then we can like
+[01:35:03] walk through some of it I won't show you
+[01:35:04] everything so it'll get a little bit
+[01:35:06] boring but really all we're doing is
+[01:35:09] we're finding functions for every node
+[01:35:12] that take in the state and modify in
+[01:35:15] some way that's all it's going on so
+[01:35:17] think about retrieval we run retrieval
+[01:35:19] we take in state remember it's a dict we
+[01:35:22] get our state dick like this
+[01:35:24] we extract one keyy question from our
+[01:35:26] dick we pass that to a retriever we get
+[01:35:29] documents and we write back out State
+[01:35:32] now with documents key added that's
+[01:35:36] all generate going to be similar we take
+[01:35:39] in state now we have our question and
+[01:35:41] documents we pull in a prompt we Define
+[01:35:44] an llm we do minor post processing on
+[01:35:47] documents we set up a chain for
+[01:35:49] retrieval uh or sorry for Generation
+[01:35:51] which is just going to be take our
+[01:35:52] prompt pump Plum that to an llm
+[01:35:55] partially output a string and we run it
+[01:35:57] right here invoking our documents in our
+[01:36:01] question to get our answer we write that
+[01:36:04] back to State that's
+[01:36:06] it and you can kind of follow here for
+[01:36:09] every node we just Define a function
+[01:36:12] that performs the state modification
+[01:36:13] that we want to do on that
+[01:36:15] node grading documents is going to be
+[01:36:17] the same um in this case I do a little
+[01:36:21] thing extra here because I actually
+[01:36:23] Define a identic data model for my
+[01:36:25] grader so that the output of that
+[01:36:28] particular grading chain is a binary yes
+[01:36:31] or no you can look at the code make sure
+[01:36:33] it's all shared um and that just makes
+[01:36:36] sure that our output is is very
+[01:36:38] deterministic so that we then can down
+[01:36:41] here perform logical filtering so what
+[01:36:45] you can see here is um we Define this
+[01:36:49] search value no and we iterate through
+[01:36:53] our documents we grade them if any
+[01:36:56] document uh is graded as not relevant we
+[01:37:00] flag this search thing to yes that means
+[01:37:04] we're going to perform web search we
+[01:37:06] then add that to our state dict at the
+[01:37:08] end so run web search now that value is
+[01:37:10] true that's
+[01:37:12] it and you can kind of see we go through
+[01:37:14] some other nodes here there's web search
+[01:37:16] node um now here is where our one
+[01:37:20] conditional Edge we Define right here
+[01:37:23] this is where where we decide to
+[01:37:24] generate or not based on that search key
+[01:37:27] so we again get our state let's extract
+[01:37:30] the various values so we have this
+[01:37:32] search value now if search is yes we
+[01:37:37] return the next no that we want to go to
+[01:37:40] so in this case it'll be transform query
+[01:37:42] which will then go to web search else we
+[01:37:46] go to
+[01:37:47] generate so what we can see is we laid
+[01:37:51] out our graph which you can kind of see
+[01:37:53] up
+[01:37:55] here and now we Define functions for all
+[01:37:57] those nodes as well as the conditional
+[01:38:01] Edge and now we scroll down all we have
+[01:38:05] to do is just lay that out here again as
+[01:38:08] our flow and this is kind of what you
+[01:38:10] might think of as like kind of flow
+[01:38:11] engineering where you're just laying out
+[01:38:13] the graph as you drew it where we have
+[01:38:17] set our entry point as retrieve we're
+[01:38:19] adding an edge between retrieve and
+[01:38:21] grade documents so we went retrieval
+[01:38:23] grade documents we add our conditional
+[01:38:25] Edge depending on the grade either
+[01:38:28] transform the query go to web search or
+[01:38:31] just go to generate we create an edge
+[01:38:34] between transform the query and web
+[01:38:35] search then web search to generate and
+[01:38:38] then we also have an edge generate to
+[01:38:40] end and that's our whole graph that's it
+[01:38:42] so we can just run
+[01:38:44] this and now I'm going to ask a question
+[01:38:47] so let's just say um how does agent
+[01:38:51] memory work for example let's just try
+[01:38:53] that and what this is going to do is
+[01:38:55] going to print out what's going on as we
+[01:38:58] run through this graph so um first we
+[01:39:01] going to see output from
+[01:39:03] retrieve this is going to be all of our
+[01:39:05] documents that we retrieved so that's
+[01:39:07] that's fine this just from our our
+[01:39:08] retriever then you can see that we're
+[01:39:11] doing a relevance check across our
+[01:39:13] documents and this is kind of
+[01:39:15] interesting right you can see we grading
+[01:39:17] them here one is grade as not
+[01:39:20] relevant um and okay you can see the
+[01:39:23] documents are now filtered because we
+[01:39:24] removed the one that's not relevant and
+[01:39:26] because one is not relevant we decide
+[01:39:29] okay we're going to just transform the
+[01:39:31] query and run web
+[01:39:33] search and um you can see after query
+[01:39:37] transformation we rewrite the question
+[01:39:39] slightly we then run web
+[01:39:42] search um and you can see from web
+[01:39:44] search it searched from some additional
+[01:39:47] sources um which you can actually see
+[01:39:50] here it's
+[01:39:51] appended as a so here it is so here it's
+[01:39:55] a new document appended from web search
+[01:39:57] which is from memory knowledge
+[01:39:59] requirements so it it basically looked
+[01:40:01] up some AI architecture related to
+[01:40:03] memory uh web results so that's fine
+[01:40:06] that's exactly what we want to
+[01:40:08] do and then um we generate a
+[01:40:11] response so that's great and this is
+[01:40:14] just showing you everything in kind of
+[01:40:15] gory detail but I'm going to show you
+[01:40:18] one other thing that's that's really
+[01:40:19] nice about this if I go to lsmith
+[01:40:24] I have my AP I ke set so all my
+[01:40:26] Generations are just logged to to lsmith
+[01:40:29] and I can see my Lang graph run here now
+[01:40:33] what's really cool is this shows me all
+[01:40:36] of my nodes so remember we had retrieve
+[01:40:42] grade we evaluated the grade because one
+[01:40:45] was irrelevant we then went ahead and
+[01:40:47] transformed the query we did a web
+[01:40:50] search we pended that to our context you
+[01:40:52] can see all those steps are laid out
+[01:40:54] here in fact you can even look at every
+[01:40:56] single uh grader and its output I will
+[01:40:59] move this up
+[01:41:01] slightly um so you can see the the
+[01:41:04] different scores for grades okay so this
+[01:41:06] particular retrieval was graded as as
+[01:41:09] not relevant so that's fine that that
+[01:41:11] can happen in some cases and because of
+[01:41:15] that um we did a query transformation so
+[01:41:18] we modified the question slightly how
+[01:41:21] does memory how does the memory system
+[01:41:23] an artificial agents function so it's
+[01:41:25] just a minor rephrasing of the question
+[01:41:27] we did this Tav web search this is where
+[01:41:30] it queried from this particular blog
+[01:41:33] post from medium so it's like a sing web
+[01:41:35] query we can like sanity check it and
+[01:41:37] then what's need is we can go to our
+[01:41:39] generate step look at open Ai and here's
+[01:41:41] our full prompt how does the memory
+[01:41:43] system in our official agents function
+[01:41:46] and then here's all of our documents so
+[01:41:49] this is the this is the web search as
+[01:41:51] well as we still have the Rel chunks
+[01:41:54] that were retrieved from our blog posts
+[01:41:57] um and then here's our answer so that's
+[01:42:01] really it you can see how um really
+[01:42:05] moving from the notion of just like I'll
+[01:42:09] actually go back to the original um
+[01:42:12] moving
+[01:42:14] from uh I will try to open this up a
+[01:42:17] little
+[01:42:18] bit um
+[01:42:24] yeah I can see my face
+[01:42:26] still um the transition from laying out
+[01:42:33] simple
+[01:42:35] chains to
+[01:42:38] flows is a really interesting and
+[01:42:40] helpful way of thinking about why graphs
+[01:42:42] are really interesting because you can
+[01:42:45] encode more sophisticated logical
+[01:42:48] reasoning
+[01:42:49] workflows but in a
+[01:42:51] very like clean and well-engineered way
+[01:42:56] where you can specify all the
+[01:42:58] transitions that you actually want to
+[01:43:00] have
+[01:43:01] executed um and I actually find this way
+[01:43:05] of thinking and building kind of logical
+[01:43:08] uh like workflows really
+[01:43:10] intuitive um we have a blog post coming
+[01:43:13] out uh tomorrow that discusses both
+[01:43:17] implementing self rag as well as C rag
+[01:43:20] for two different active rag approaches
+[01:43:22] using using uh this idea of of State
+[01:43:25] machines and Lang graph um so I
+[01:43:28] encourage you to play with it uh I found
+[01:43:31] it really uh intuitive to work with um I
+[01:43:35] also found uh inspection of traces to be
+[01:43:38] quite intuitive using Lang graph because
+[01:43:43] every node is enumerated pretty clearly
+[01:43:46] for you which is not always the case
+[01:43:48] when you're using other types of of more
+[01:43:50] complex reasoning approaches for example
+[01:43:52] like agents so in any case um I hope
+[01:43:56] this was helpful and I definitely
+[01:43:58] encourage you to check out um kind of
+[01:44:00] this notion of like flow engineering
+[01:44:02] using Lang graph and in the context of
+[01:44:04] rag it can be really powerful hopefully
+[01:44:06] as you've seen here thank

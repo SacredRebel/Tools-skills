@@ -1,0 +1,198 @@
+# Indexing (RAPTOR)  [01:11:39 - 01:19:19]
+[01:11:40] you hi this is Lance from Lang chain
+[01:11:43] this is the 13th part of our rag from
+[01:11:45] scratch series focused on a technique
+[01:11:47] called
+[01:11:48] Raptor so Raptor sits within kind of an
+[01:11:51] array of different indexing techniques
+[01:11:54] that can be applied on Vector Stores um
+[01:11:57] we just talked about
+[01:11:58] multi-representation indexing um we I
+[01:12:01] priv a link to a video that's very good
+[01:12:04] talking about the different means of
+[01:12:05] chunking so I encourage you to look at
+[01:12:06] that and we're going to talk today about
+[01:12:09] a technique called Raptor which you can
+[01:12:10] kind of think of it as a technique for
+[01:12:12] hierarchical
+[01:12:14] indexing so the highle intuition is
+[01:12:17] this some questions require very
+[01:12:20] detailed information from a corpus to
+[01:12:23] answer like pertain to a single document
+[01:12:25] or single chunk so like we can call
+[01:12:28] those low-level
+[01:12:29] questions some questions require
+[01:12:31] consolidation across kind broad swast of
+[01:12:34] a document so across like many documents
+[01:12:37] or many chunks within a document and you
+[01:12:39] can call those like higher level
+[01:12:41] questions and so there's kind of this
+[01:12:44] challenge in retrieval and that
+[01:12:46] typically we do like K nearest neighbors
+[01:12:48] retrieval like we've been talking about
+[01:12:50] you're fishing out some number of chunks
+[01:12:53] but what if you have a question that
+[01:12:55] requires information across like five
+[01:12:57] six you know or a number of different
+[01:12:59] chunks which may exceed you know the K
+[01:13:02] parameter in your retrieval so again
+[01:13:04] when you typically do retrieval you
+[01:13:06] might set a k parameter of three which
+[01:13:08] means you're retrieving three chunks
+[01:13:10] from your vector store um and maybe you
+[01:13:12] have a high very high level question
+[01:13:14] that could benefit from infation across
+[01:13:16] more than three so this technique called
+[01:13:18] raptor is basically a way to build a
+[01:13:21] hierarchical index of document summaries
+[01:13:25] and the intuition is this you start with
+[01:13:27] a set of documents as your Leafs here on
+[01:13:30] the left you cluster them and then you
+[01:13:33] Summarize each cluster so each cluster
+[01:13:36] of similar documents um will consult
+[01:13:39] information from across your context
+[01:13:42] which is you know your context could be
+[01:13:44] a bunch of different splits or could
+[01:13:45] even be across a bunch of different
+[01:13:47] documents you're basically capturing
+[01:13:49] similar ones and you're consolidating
+[01:13:51] the information across them in a summary
+[01:13:53] and here's the interesting thing you do
+[01:13:54] that
+[01:13:55] recursively until either you hit like a
+[01:13:57] limit or you end up with one single
+[01:13:59] cluster that's a kind of very high level
+[01:14:01] summary of all of your
+[01:14:03] documents and what the paper shows is
+[01:14:05] that if you basically just collapse all
+[01:14:08] these and index them together as a big
+[01:14:10] pool you end up with a really nice array
+[01:14:12] of chunks that span the abstraction
+[01:14:15] hierarchy like you have a bunch of
+[01:14:17] chunks from Individual documents that
+[01:14:19] are just like more detailed chunks
+[01:14:21] pertaining to that you know single
+[01:14:23] document but you also have chunks from
+[01:14:25] these summaries or I would say like you
+[01:14:27] know maybe not chunks but in this case
+[01:14:29] the summary is like a distillation so
+[01:14:31] you know raw chunks on the left that
+[01:14:33] represent your leavs are kind of like
+[01:14:35] the rawest form of information either
+[01:14:37] raw chunks or raw documents and then you
+[01:14:40] have these higher level summaries which
+[01:14:42] are all indexed together so if you have
+[01:14:44] higher level questions they should
+[01:14:46] basically be more similar uh in sematic
+[01:14:49] search for example to these higher level
+[01:14:50] summary chunks if you have lower level
+[01:14:53] questions then they'll retrieve these
+[01:14:55] more lower level chunks and so you have
+[01:14:56] better semantic coverage across like the
+[01:14:59] abstraction hierarchy of question types
+[01:15:01] that's the intuition they do a bunch of
+[01:15:02] nice studies to show that this works
+[01:15:04] pretty well um I actually did a deep
+[01:15:07] dive video just on this which I link
+[01:15:09] below um I did want to cover it briefly
+[01:15:12] just at a very high level um so let's
+[01:15:15] actually just do kind of a code walkr
+[01:15:17] and I've added it to this rack from
+[01:15:19] scratch course notebook but I link over
+[01:15:21] to my deep dive video as well as the
+[01:15:23] paper and the the full code notebook
+[01:15:27] which is already checked in is discussed
+[01:15:28] at more length in the Deep dive the
+[01:15:31] technique is a little bit detailed so I
+[01:15:33] only want to give you very high levels
+[01:15:35] kind of overview here and you can look
+[01:15:37] at the Deep dive video if you want to go
+[01:15:39] in more depth again we talked through
+[01:15:41] this abstraction
+[01:15:43] hierarchy um I applied this to a large
+[01:15:46] set of Lang chain documents um so this
+[01:15:49] is me loading basically all of our Lang
+[01:15:51] chain expression language docs so this
+[01:15:53] is on the order of 30 documents you can
+[01:15:55] see I do a histogram here of the token
+[01:15:57] counts per document some are pretty big
+[01:16:00] most are fairly small less than you know
+[01:16:02] 4,000 tokens um and what I did is I
+[01:16:05] indexed all of them um individually so
+[01:16:09] the all those raw documents you can kind
+[01:16:11] of Imagine are here on the left and then
+[01:16:14] I do um I do embedding I do clustering
+[01:16:18] summarization and I do that recursively
+[01:16:21] um until I end up with in this case I
+[01:16:24] believe I only set like three levels of
+[01:16:27] recursion and then I save them all my
+[01:16:29] Vector store so that's like the highle
+[01:16:31] idea I'm applying this Raptor technique
+[01:16:33] to a whole bunch of Lang chain documents
+[01:16:36] um that have fairly large number of
+[01:16:38] tokens um so I do that um and yeah I use
+[01:16:45] actually use both CLA as well as open AI
+[01:16:48] here um this talks through the
+[01:16:50] clustering method which they that they
+[01:16:52] use which is pretty interesting you can
+[01:16:54] kind of dig into that on your own if if
+[01:16:55] you're really um interested this is a
+[01:16:58] lot of their code um which I cite
+[01:17:00] accordingly um this is basically
+[01:17:02] implementing the clustering method that
+[01:17:03] they use um and this is just simply the
+[01:17:08] document embedding stage um this is like
+[01:17:12] basically embedding uh and clustering
+[01:17:15] that's really it uh some text formatting
+[01:17:19] um summarizing of the clusters right
+[01:17:22] here um and then this is just running
+[01:17:24] that whole process recursively that's
+[01:17:26] really it um this is tree building so
+[01:17:30] basically I have the RO the rod docs
+[01:17:33] let's just go back and look at Doc texts
+[01:17:35] so this should be all my raw documents
+[01:17:37] uh so that's right you can see it here
+[01:17:39] doc text is basically just the text in
+[01:17:41] all those Lang chain documents that I
+[01:17:43] pulled
+[01:17:45] um and so I run this process on them
+[01:17:49] right
+[01:17:50] here uh so this is that recursive
+[01:17:52] embedding cluster basically runs and
+[01:17:54] produces is that tree here's the results
+[01:17:57] um this is me just going through the
+[01:17:59] results and basically adding the result
+[01:18:02] text to this list of uh texts um oh okay
+[01:18:07] so here's what I do this Leaf text is
+[01:18:09] all the raw documents and I'm appending
+[01:18:12] to that all the summaries that's all
+[01:18:14] it's going on and then I'm indexing them
+[01:18:16] all together that's the key Point rag
+[01:18:19] chain and there you have it that's
+[01:18:21] really all you do um so anyway I
+[01:18:23] encourage you to look at this in depth
+[01:18:24] it's a pretty interesting technique it
+[01:18:26] works well long with long contexts so
+[01:18:29] for example one of the arguments I made
+[01:18:30] is that it's kind of a nice approach to
+[01:18:32] consult information across like a span
+[01:18:35] of large
+[01:18:36] documents like in this particular case
+[01:18:38] my individual documents were lch
+[01:18:40] expression language docs uh each each
+[01:18:42] being somewhere in the order of you know
+[01:18:44] in this case like you know most of them
+[01:18:46] are less than 4,000 tokens some pretty
+[01:18:48] big but I index them all I cluster them
+[01:18:51] without any splits uh embed them cluster
+[01:18:54] them build this tree um and go from
+[01:18:56] there and it all works because we now
+[01:18:58] have llms that can go out to you know
+[01:19:01] 100 or 200,000 up to million tokens and
+[01:19:03] Contex so you can actually just do this
+[01:19:05] process for big swats of documents in
+[01:19:08] place without any without any splitting
+[01:19:10] uh it's a pretty nice approach so I
+[01:19:12] encourage you to think about it look at
+[01:19:13] it watch the deep that video If you
+[01:19:14] really want to go deeper on this um

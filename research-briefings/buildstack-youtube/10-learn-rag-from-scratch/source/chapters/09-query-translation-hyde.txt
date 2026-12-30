@@ -1,0 +1,117 @@
+# Query Translation (HyDE)  [00:47:24 - 00:52:07]
+[00:47:25] is Lance from Lang chain
+[00:47:27] this is the fifth video focused on queer
+[00:47:29] translation in our rack from scratch
+[00:47:31] series we're going to be talking about a
+[00:47:33] technique called
+[00:47:34] hide so again queer translation sits
+[00:47:37] kind of at the front of the overall rag
+[00:47:39] flow um and the objective is to take an
+[00:47:41] input question and translate it in some
+[00:47:43] way that improves
+[00:47:46] retrieval now hide is an interesting
+[00:47:49] approach that takes advantage of a very
+[00:47:51] simple idea the basic rag flow takes a
+[00:47:55] question and embeds it takes a document
+[00:47:57] and embeds it and looks for similarity
+[00:48:00] between an embedded document and
+[00:48:02] embedded question but questions and
+[00:48:04] documents are very different text
+[00:48:06] objects so documents can be like very
+[00:48:08] large chunks taken from dense um
+[00:48:11] Publications or other sources whereas
+[00:48:14] questions are short kind of tur
+[00:48:16] potentially ill worded from users and
+[00:48:19] the intuition behind hide is take
+[00:48:22] questions and map them into document
+[00:48:25] space using a hypothetical document or
+[00:48:28] by generating a hypothetical document um
+[00:48:31] that's the basic intuition and the idea
+[00:48:34] kind of shown here visually is that in
+[00:48:36] principle for certain cases a
+[00:48:38] hypothetical document is closer to a
+[00:48:41] desired document you actually want to
+[00:48:42] retrieve in this you know High
+[00:48:45] dimensional embedding space than the
+[00:48:47] sparse raw input question itself so
+[00:48:50] again it's just kind of means of trans
+[00:48:52] translating raw questions into these
+[00:48:54] hypothetical documents that are better
+[00:48:57] suited for
+[00:48:58] retrieval so let's actually do a Code
+[00:49:00] walkthrough to see how this works and
+[00:49:02] it's actually pretty easy to implement
+[00:49:04] which is really nice so first we're just
+[00:49:06] starting with a prompt and we're using
+[00:49:08] the same notebook that we've used for
+[00:49:09] prior videos we have a blog post on
+[00:49:12] agents r index um so what we're going to
+[00:49:15] do is Define a prompt to generate a
+[00:49:17] hypothetical documents in this case
+[00:49:19] we'll say write a write a paper passage
+[00:49:22] uh to answer a given question so let's
+[00:49:25] just run this and see what happens again
+[00:49:26] we're taking our prompt piping it to to
+[00:49:29] open Ai chck gpte and then using string
+[00:49:32] Opa parer and so here's a hypothetical
+[00:49:34] document section related to our question
+[00:49:38] okay and this is derived of course lm's
+[00:49:40] kind of embedded uh kind of World
+[00:49:43] Knowledge which is you know a sane place
+[00:49:45] to generate hypothetical documents now
+[00:49:48] let's now take that hypothetical
+[00:49:50] document and basically we're going to
+[00:49:52] pipe that into a retriever so this means
+[00:49:54] we're going to fetch documents from our
+[00:49:56] index related to this hypothetical
+[00:49:59] document that's been embedded and you
+[00:50:01] can see we get a few qu a few retrieved
+[00:50:04] uh chunks that are related to uh this
+[00:50:08] hypothetical document that's all we've
+[00:50:11] done um and then let's take the final
+[00:50:15] step where we take those retrieve
+[00:50:17] documents here which we
+[00:50:19] defined and our question we're going to
+[00:50:22] pipe that into this rag prompt and then
+[00:50:25] we're going to run our kind of rag chain
+[00:50:27] right here which you've seen before and
+[00:50:29] we get our answer so that's really it we
+[00:50:32] can go to lsmith and we can actually
+[00:50:33] look at what happened um so here for
+[00:50:37] example this was our final um rag prompt
+[00:50:43] answer the following question based on
+[00:50:44] this context and here is the retrieve
+[00:50:47] documents that we passed in so that
+[00:50:48] part's kind of straightforward we can
+[00:50:50] also look at um okay this is our
+[00:50:55] retrieval okay now this is this is
+[00:50:57] actually what we we generated a
+[00:51:01] hypothetical document here um okay so
+[00:51:05] this is our hypothetical document so
+[00:51:08] we've run chat open AI we generated this
+[00:51:10] passage with our hypothetical document
+[00:51:12] and then we've run
+[00:51:13] retrieval here so this is basically
+[00:51:15] showing hypothetical document generation
+[00:51:17] followed by retrieval um so again here
+[00:51:21] was our passage which we passed in and
+[00:51:24] then here's our retrieve documents from
+[00:51:25] the retriever which are related to the
+[00:51:27] passage content so again in this
+[00:51:30] particular index case it's possible that
+[00:51:32] the input question was sufficient to
+[00:51:34] retrieve these documents in fact given
+[00:51:36] prior examples uh I know that some of
+[00:51:38] these same documents are indeed
+[00:51:39] retrieved just from the raw question but
+[00:51:42] in other context it may not be the case
+[00:51:44] so folks have reported nice performance
+[00:51:46] using Hyde uh for certain domains and
+[00:51:49] the Really convenient thing is that you
+[00:51:52] can take this this document generation
+[00:51:55] prompt you can tune this arbitrarily for
+[00:51:57] your domain of Interest so it's
+[00:51:59] absolutely worth experimenting with it's
+[00:52:01] a it's a need approach uh that can
+[00:52:03] overcome some of the challenges with
+[00:52:04] retrieval uh thanks very much hi this is

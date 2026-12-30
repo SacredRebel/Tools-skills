@@ -1,0 +1,163 @@
+# Generation  [00:15:52 - 00:22:14]
+[00:15:52] thanks hey this is Lance from Lang chain
+[00:15:55] this is the fourth uh short video in our
+[00:15:57] rack from scratch series
+[00:15:59] that's going to be focused on
+[00:16:01] generation now in the past few videos we
+[00:16:04] walked through the general flow uh for
+[00:16:07] kind of basic rag starting with indexing
+[00:16:10] Fall by
+[00:16:11] retrieval then
+[00:16:13] generation of an answer based upon the
+[00:16:15] documents that we retrieved that are
+[00:16:17] relevant to our question this is kind of
+[00:16:19] the the very basic
+[00:16:21] flow now an important consideration in
+[00:16:25] generation is really what's happening is
+[00:16:28] we're taking the documents you retrieve
+[00:16:30] and we're stuffing them into the llm
+[00:16:32] context window so if we kind of walk
+[00:16:34] back through the process we take
+[00:16:37] documents we split them for convenience
+[00:16:39] or embedding we then embed each split
+[00:16:43] and we store that in a vector store as
+[00:16:45] this kind of easily searchable numerical
+[00:16:47] representation or vector and we take a
+[00:16:50] question embed it to produce a similar
+[00:16:52] kind of numerical representation we can
+[00:16:55] then search for example using something
+[00:16:57] like KN andn in this kind of dimensional
+[00:17:00] space for documents that are similar to
+[00:17:02] our question based on their proximity or
+[00:17:05] location in this space in this case you
+[00:17:07] can see 3D is a toy kind of toy
+[00:17:10] example now we've recovered relevant
+[00:17:12] splits to our question we pack those
+[00:17:15] into the context window and we produce
+[00:17:17] our
+[00:17:19] answer now this introduces the notion of
+[00:17:22] a prompt so the prompt is kind of a you
+[00:17:25] can think have a placeholder that has
+[00:17:27] for example you know in our case B keys
+[00:17:30] so those keys can be like context and
+[00:17:33] question so they basically are like
+[00:17:35] buckets that we're going to take those
+[00:17:37] retrieve documents and Slot them in
+[00:17:40] we're going to take our question and
+[00:17:41] also slot it in and if you kind of walk
+[00:17:44] through this flow you can kind of see
+[00:17:45] that we can build like a dictionary from
+[00:17:48] our retrieve documents and from our
+[00:17:50] question and then we can basically
+[00:17:52] populate our prompt template with the
+[00:17:54] values from the dict and then becomes a
+[00:17:57] prompt value which can be passed to llm
+[00:17:59] like a chat model resulting in chat
+[00:18:01] messages which we then parse into a
+[00:18:03] string and get our answer so that's like
+[00:18:06] the basic workflow that we're going to
+[00:18:07] see and let's just walk through that in
+[00:18:09] code very quickly to kind of give you
+[00:18:11] like a Hands-On intuition so we had our
+[00:18:14] notebook we walk through previously
+[00:18:16] install a few packages I'm setting a few
+[00:18:19] lsmith environment variables we'll see
+[00:18:21] it's it's nice for uh kind of observing
+[00:18:23] and debugging our
+[00:18:25] traces um previously we did this quick
+[00:18:27] start we're going to skip that over
+[00:18:30] um and what I will do is I'm going to
+[00:18:33] build our retriever so again I'm going
+[00:18:36] to take documents and load them uh and
+[00:18:38] then I'm going to split them here we've
+[00:18:40] kind of done this previously so I'll go
+[00:18:42] through this kind of quickly and then
+[00:18:43] we're going to embed them and store them
+[00:18:45] in our index so now we have this
+[00:18:47] retriever object here now I'm going to
+[00:18:50] jump down here now here's where it's
+[00:18:51] kind of fun this is the generation bit
+[00:18:54] and you can see here I'm defining
+[00:18:55] something new this is a prompt template
+[00:18:58] and what my prompt template is something
+[00:18:59] really simple it's just going to say
+[00:19:00] answer the following question based on
+[00:19:02] this context it's going to have this
+[00:19:04] context variable and a question so now
+[00:19:06] I'm building my prompt so great now I
+[00:19:08] have this prompt let's define an llm
+[00:19:11] I'll choose
+[00:19:12] 35 now this introdu the notion of a
+[00:19:15] chain so in Lang chain we have an
+[00:19:17] expression language called L Cel Lang
+[00:19:20] chain expression language which lets you
+[00:19:22] really easily compose things like
+[00:19:24] prompts LMS parsers retrievers and other
+[00:19:27] things but the very simple kind of you
+[00:19:30] know example here is just let's just
+[00:19:32] take our prompt which you defined right
+[00:19:33] here and connect it to an LM which you
+[00:19:35] defined right here into this chain so
+[00:19:37] there's our chain now all we're doing is
+[00:19:39] we're invoking that chain so every L
+[00:19:42] expression language chain has a few
+[00:19:44] common methods like invoke bat stream in
+[00:19:47] this case we just invoke it with a dict
+[00:19:50] so context and question that maps to the
+[00:19:54] expected Keys here in our template
+[00:19:58] and so if we run invoke what we see is
+[00:20:01] it's just going to execute that chain
+[00:20:02] and we get our answer now if we zoom
+[00:20:05] over to Langs Smith we should see that
+[00:20:07] it's been populated so yeah we see a
+[00:20:09] very simple runable
+[00:20:11] sequence here was our
+[00:20:14] document um and here's our output and
+[00:20:18] here is our prompt answer the following
+[00:20:21] question based on the context here's the
+[00:20:24] document we passed in here is the
+[00:20:26] question and then we get our answer so
+[00:20:28] that's pretty nice um now there's a lot
+[00:20:32] of other options for rag prompts I'll
+[00:20:34] pull one in from our prompt tub this
+[00:20:36] one's like kind of a popular prompt so
+[00:20:39] it just like has a little bit more
+[00:20:41] detail but you know it's the main the
+[00:20:43] main intuition is the same um you're
+[00:20:47] passing in documents you're asking them
+[00:20:48] to reason about the documents given a
+[00:20:50] question produce an answer and now here
+[00:20:53] I'm going to find a rag chain which will
+[00:20:55] automatically do the retrieval for us
+[00:20:57] and all I have to do is specify here's
+[00:20:59] my retriever which we defined
+[00:21:01] before here's our question we which we
+[00:21:03] invoke with the question gets passed
+[00:21:06] through to the key question in our dict
+[00:21:10] and it automatically will trigger the
+[00:21:12] retriever which will return documents
+[00:21:14] which get passed into our context so
+[00:21:16] it's exactly what we did up here except
+[00:21:18] before we did this
+[00:21:20] manually and
+[00:21:22] now um this is all kind of automated for
+[00:21:25] us we pass that dick which is autop
+[00:21:28] populated
+[00:21:29] into our prompt llm out to parser now
+[00:21:31] let invoke it and that should all just
+[00:21:34] run and great we get an answer and we
+[00:21:37] can look at the
+[00:21:39] trace and we can see everything that
+[00:21:41] happened so we can see our retriever was
+[00:21:44] run these documents were
+[00:21:46] retrieved they get passed into our
+[00:21:49] LM and we get our final answer so this
+[00:21:53] kind of the end of our overview um where
+[00:21:56] we talked about I'll go back to the
+[00:21:58] slide here quickly we talked about
+[00:22:00] indexing retrieval and now
+[00:22:02] generation and follow-up short videos
+[00:22:04] we'll kind of dig into some of the more
+[00:22:06] com complex or detailed themes that
+[00:22:09] address some limitations that can arise
+[00:22:11] in this very simple pipeline

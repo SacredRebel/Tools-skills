@@ -1,0 +1,168 @@
+# Query Translation (Decomposition)  [00:33:57 - 00:40:31]
+[00:33:58] hi this is Lance from Lang chain this is
+[00:34:00] our third video focused on query
+[00:34:02] translation in the rag from scratch
+[00:34:04] series and we're going to be talking
+[00:34:06] about
+[00:34:07] decomposition so query translation in
+[00:34:09] general is a set of approaches that sits
+[00:34:11] kind of towards the front of this
+[00:34:13] overall rag Pipeline and the objective
+[00:34:16] is to modify or rewrite or otherwise
+[00:34:18] decompose an input question from a user
+[00:34:21] in order improve
+[00:34:24] retrieval so we can talk through some of
+[00:34:26] these approaches previously in
+[00:34:28] particular various ways to do query
+[00:34:30] writing like rag fusion and multiquery
+[00:34:32] there's a separate set of techniques
+[00:34:34] that become pretty popular and are
+[00:34:35] really interesting for certain problems
+[00:34:37] which we might call like kind of
+[00:34:39] breaking down or decomposing an input
+[00:34:41] question into a set of sub
+[00:34:43] questions um so some of the papers here
+[00:34:46] that are are pretty cool are for example
+[00:34:49] this work from
+[00:34:50] Google um and the objective really is
+[00:34:54] first to take an input question and
+[00:34:57] decompose it into a set of sub problems
+[00:35:00] so this particular example from the
+[00:35:02] paper was the problem of um last letter
+[00:35:07] concatenation and so it took the inut
+[00:35:10] question of three words think machine
+[00:35:13] learning and broke it down into three
+[00:35:15] sub problems think think machine think
+[00:35:17] machine learning as the third sub
+[00:35:19] problem and then you can see in this
+[00:35:20] bottom panel it solves each one
+[00:35:23] individually so it shows for example in
+[00:35:25] green solving the problem think machine
+[00:35:28] where you can catenate the last letter
+[00:35:30] of k with the last letter of machine or
+[00:35:32] last letter think K less machine e can
+[00:35:36] concatenate those to K and then for the
+[00:35:39] overall problem taking that solution and
+[00:35:43] then and basically building on it to get
+[00:35:45] the overall solution of keg so that's
+[00:35:47] kind of one concept of decomposing into
+[00:35:50] sub problems solving them
+[00:35:52] sequentially now a related work called
+[00:35:55] IRC or in leap retrieval combines
+[00:35:58] retrieval with Chain of Thought
+[00:36:01] reasoning and so you can kind of put
+[00:36:03] these together into one approach which
+[00:36:05] you can think of as kind of dynamically
+[00:36:08] retrieval um to solve a set of sub
+[00:36:11] problems kind of that retrieval kind of
+[00:36:13] interleaving with Chain of Thought as
+[00:36:15] noted in the second paper and a set of
+[00:36:19] decomposed questions based on your
+[00:36:21] initial question from the first work
+[00:36:23] from Google so really the idea here is
+[00:36:25] we're taking one sub question we're
+[00:36:28] answering it we're taking that answer
+[00:36:29] and using it to help answer the second
+[00:36:31] sub question and so forth so let's
+[00:36:34] actually just walk through this in code
+[00:36:35] to show how this might
+[00:36:37] work so this is The Notebook we've been
+[00:36:40] working with from some of the other uh
+[00:36:42] videos you can see we already have a
+[00:36:43] retriever to find uh up here at the top
+[00:36:47] and what we're going to do
+[00:36:49] is we're first going to find a prompt
+[00:36:52] that's basically going to say given an
+[00:36:54] input question let's break it down to
+[00:36:57] set of sub problems or sub question
+[00:36:59] which can be solved individually so we
+[00:37:01] can do that and this blog post is
+[00:37:03] focused on agents so let's ask a
+[00:37:05] question about what are the main
+[00:37:06] components of an LM powerered autonomous
+[00:37:08] agent system so let's run this and
+[00:37:13] see what the decomposed questions are so
+[00:37:16] you can see the decomposed questions are
+[00:37:18] what is LM technology how does it work
+[00:37:21] um what are components and then how the
+[00:37:23] components interact so it's kind of a
+[00:37:25] sane way to kind of break down this
+[00:37:27] problem into a few sub problems which
+[00:37:28] you might attack individually now here's
+[00:37:32] where um we Define a prompt that very
+[00:37:35] simply is going to take our question
+[00:37:38] we'll take any prior questions we've
+[00:37:40] answered and we'll take our retrieval
+[00:37:42] and basically just combine them and we
+[00:37:45] can Define this very simple
+[00:37:47] chain um actually let's go back and make
+[00:37:49] sure retriever is defined up at the
+[00:37:52] top so now we are building our
+[00:37:56] retriever good we have that now so we
+[00:37:59] can go back down here and let's run this
+[00:38:02] so
+[00:38:03] now we are
+[00:38:06] running and what's happening is we're
+[00:38:10] trying to solve each of these questions
+[00:38:12] individually using retrieval and using
+[00:38:15] any prior question answers so okay very
+[00:38:18] good looks like that's been done and we
+[00:38:20] can see here's our answer now let's go
+[00:38:23] over to langth and actually see what
+[00:38:25] happened under the hood so here's what's
+[00:38:27] kind of of interesting and helpful to
+[00:38:28] see for the first question so here's our
+[00:38:31] first one it looks like it just does
+[00:38:33] retrieval which is we expect and then it
+[00:38:36] uses that to answer this initial
+[00:38:37] question now for the second question
+[00:38:40] should be a little bit more interesting
+[00:38:42] because if you look at our prompt here's
+[00:38:44] our question now here is our background
+[00:38:47] available question answer pair so this
+[00:38:49] was the answer question answer pair from
+[00:38:51] the first question which we add to our
+[00:38:52] prompt and then here's the retrieval for
+[00:38:55] this particular question so we're kind
+[00:38:56] of building up up the solution because
+[00:38:58] we're pending the question answer pair
+[00:39:00] from question one and then likewise with
+[00:39:03] question three it should combine all of
+[00:39:05] that so we can look at here here's our
+[00:39:08] question here's question one here's
+[00:39:10] question two great now here's additional
+[00:39:14] retrieval related to this particular
+[00:39:16] question and we get our final answer so
+[00:39:18] that's like a really nice way you can
+[00:39:20] kind of build up Solutions um using this
+[00:39:23] kind of
+[00:39:24] interleaved uh retrieval and
+[00:39:26] concatenating question answer pairs I do
+[00:39:29] want to mention very briefly that we can
+[00:39:31] also take a different approach where we
+[00:39:33] can just answer these all individually
+[00:39:36] and then just concatenate all those
+[00:39:37] answers to produce a final answer and
+[00:39:39] I'll show that really quickly here um
+[00:39:43] it's like a little bit less interesting
+[00:39:44] maybe because you're not using answers
+[00:39:46] from each uh question to inform the next
+[00:39:50] one you're just answering them all in
+[00:39:51] parallel this might be better for cases
+[00:39:53] where it's not really like a sub
+[00:39:55] question decomposition but maybe it's
+[00:39:57] like like a set of set of several in
+[00:40:00] independent questions whose answers
+[00:40:02] don't depend on each other that might be
+[00:40:04] relevant for some
+[00:40:05] problems um and we can go ahead and run
+[00:40:08] okay so this ran as well we can look at
+[00:40:11] our
+[00:40:12] trace and in this
+[00:40:14] case um yeah we can see that this
+[00:40:16] actually just kind of concatenates all
+[00:40:19] of our QA pairs to produce the final
+[00:40:22] answer so this gives you a sense for how
+[00:40:24] you can use quer decomposition employ
+[00:40:27] IDE IDE from uh from two different
+[00:40:28] papers that are pretty cool thanks hi

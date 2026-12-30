@@ -1,0 +1,169 @@
+# Indexing (Multi Representation)  [01:05:05 - 01:11:39]
+[01:05:06] thanks this is Lance from Lang chain I'm
+[01:05:09] going to talk about indexing uh and
+[01:05:11] mulation indexing in particular for the
+[01:05:14] 12th part of our rag from scratch series
+[01:05:17] here so we previously talked about a few
+[01:05:20] different major areas we talk about
+[01:05:22] query translation which takes a question
+[01:05:24] and translates it in some way to
+[01:05:26] optimize for retrieval we talk about
+[01:05:28] routing which is the process of taking a
+[01:05:30] question routing it to the right data
+[01:05:32] source be it a vector store graph DB uh
+[01:05:35] SQL DB we talked about queer
+[01:05:37] construction we dug into uh basically
+[01:05:39] queer construction for Vector stores but
+[01:05:41] of course there's also text SQL text to
+[01:05:44] Cipher um so now we're going to talk
+[01:05:46] about indexing a bit in particular we're
+[01:05:48] going to talk about indexing indexing
+[01:05:50] techniques for Vector Stores um and I
+[01:05:53] want to highlight one particular method
+[01:05:54] today called multi-representation
+[01:05:57] indexing so the high LEL idea here is
+[01:06:01] derived a bit from a paper called
+[01:06:03] proposition indexing which kind of makes
+[01:06:05] a simple
+[01:06:06] observation you can think about
+[01:06:10] decoupling raw documents and the unit
+[01:06:13] you use for
+[01:06:15] retrieval so in the typical case you
+[01:06:18] take a document you split it up in some
+[01:06:21] way to index it and then you embed the
+[01:06:24] split directly
+[01:06:26] um this paper talks about actually
+[01:06:29] taking a document splitting it in some
+[01:06:32] way but then using an llm to produce
+[01:06:35] what they call a proposition which you
+[01:06:37] can think of as like kind of a
+[01:06:38] distillation of that split so it's kind
+[01:06:41] of like using an llm to modify that
+[01:06:43] split in some way to distill it or make
+[01:06:45] it like a crisper uh like summary so to
+[01:06:49] speak that's better optimized for
+[01:06:51] retrieval so that's kind of one
+[01:06:52] highlight one piece of intuition so we
+[01:06:55] actually taken that idea and we've kind
+[01:06:57] of built on it a bit in kind of a really
+[01:06:59] nice way that I think is very well
+[01:07:01] suited actually for long context llms so
+[01:07:04] the idea is pretty simple you take a
+[01:07:07] document and you you actually distill it
+[01:07:10] or create a proposition like they show
+[01:07:11] in the prior paper I kind of typically
+[01:07:14] think of this as just produce a summary
+[01:07:16] of the document and you embed that
+[01:07:18] summary so that summary is meant to be
+[01:07:21] optimized for retrieval so might contain
+[01:07:23] a bunch of keywords from the document or
+[01:07:25] like the big
+[01:07:26] ideas such that when you embed the
+[01:07:29] summary you embed a question you do
+[01:07:31] search you basically can find that
+[01:07:34] document based upon this highly
+[01:07:35] optimized summary for retrieval so
+[01:07:38] that's kind of represented here in your
+[01:07:39] vector store but here's the catch you
+[01:07:42] independently store the raw document in
+[01:07:44] a dock store and when you when you
+[01:07:47] basically retrieve the summary in the
+[01:07:50] vector store you return the full
+[01:07:52] document for the llm to perform
+[01:07:54] generation and this is a nice trick
+[01:07:56] because at generation time now with long
+[01:07:59] condex LMS for example the LM can handle
+[01:08:02] that entire document you don't need to
+[01:08:03] worry about splitting it or anything you
+[01:08:05] just simply use the summary to prod like
+[01:08:08] to create a really nice representation
+[01:08:10] for fishing out that full dock use that
+[01:08:13] full dock in generation there might be a
+[01:08:14] lot of reasons you want to do that you
+[01:08:16] want to make sure the LM has the full
+[01:08:17] context to actually answer the question
+[01:08:19] so that's the big idea it's a nice trick
+[01:08:22] and let's walk through some code
+[01:08:23] here we have a notebook all set up uh
+[01:08:26] just like before we done some pip
+[01:08:28] installs um set to maybe I Keys here for
+[01:08:32] lsmith um kind of here's a diagram now
+[01:08:35] let me show an example let's just load
+[01:08:37] two different uh blog posts uh one is
+[01:08:39] about agents one is about uh you know
+[01:08:41] human data quality um and what we're
+[01:08:45] going to do is let's create a summary of
+[01:08:46] each of those so this is kind of the
+[01:08:48] first step of that process where we're
+[01:08:50] going from like the raw documents to
+[01:08:51] summaries let's just have a look and
+[01:08:53] make sure those ran So Okay cool so the
+[01:08:57] first DOC discusses you know building
+[01:08:58] autonomous agents the second doc
+[01:09:00] contains the importance of high quality
+[01:09:01] human data and training okay so that's
+[01:09:03] pretty nice we have our summaries now
+[01:09:06] we're going to go through a process
+[01:09:07] that's pretty
+[01:09:08] simple first we Define a vector store
+[01:09:10] that's going to index those
+[01:09:12] summaries now we're going to Define what
+[01:09:14] we call like our our document storage is
+[01:09:16] going to store the full documents okay
+[01:09:19] so this multiv Vector retriever kind of
+[01:09:21] just pulls those two things together we
+[01:09:23] basically add our Dock Store we had this
+[01:09:25] bite store is basically the the the full
+[01:09:28] document store uh the vector store is
+[01:09:30] our Vector store um and now this ID is
+[01:09:32] what we're going to use to reference
+[01:09:34] between the chunks or the summaries and
+[01:09:37] the full documents that's really it so
+[01:09:40] now for every document we'll Define a
+[01:09:42] new Doc ID um and then we're basically
+[01:09:44] going to like take our summary documents
+[01:09:47] um and we're going to extract um for
+[01:09:51] each of our summaries we're going to get
+[01:09:53] the associated doc ID so we go um so
+[01:09:58] let's go ahead and do that so we have
+[01:10:01] our summary docs which we add to the
+[01:10:03] vector store we have our full documents
+[01:10:06] uh our doc IDs and the full raw
+[01:10:08] documents which are added to our doc
+[01:10:10] store and then let's just do a query
+[01:10:12] Vector store like a similarity search on
+[01:10:14] our Vector store so memory and agents
+[01:10:16] and we can see okay so we can extract
+[01:10:19] you know from the summaries we can get
+[01:10:22] for example the summary that pertains to
+[01:10:24] um a agents so that's a good thing now
+[01:10:27] let's go ahead and run a query get
+[01:10:30] relevant documents on our retriever
+[01:10:32] which basically combines the summaries
+[01:10:35] uh which we use for retrieval then the
+[01:10:38] doc store which we use to get the full
+[01:10:40] doc back so we're going to apply our
+[01:10:42] query we're going to basically run this
+[01:10:45] and here's the key Point we've gotten
+[01:10:48] back the entire
+[01:10:49] article um and we can actually if you
+[01:10:53] want to look at the whole thing we we
+[01:10:55] can just go ahead and do this here we go
+[01:10:58] so this is the entire article that we
+[01:10:59] get back from that search so it's a
+[01:11:02] pretty nice trick again we query with
+[01:11:04] just memory and agents um and we can
+[01:11:07] kind of go back to our diagram here we
+[01:11:09] quered for memory and agents it started
+[01:11:11] our summaries it found the summary
+[01:11:13] related to memory and agents it uses
+[01:11:15] that doc ID to reference between the
+[01:11:17] vector store and the doc store it fishes
+[01:11:19] out the right full doc returns us the
+[01:11:21] full document in this case the full web
+[01:11:23] page that's really it simple idea nice
+[01:11:27] way to go from basically like nice
+[01:11:30] simple proposition style or summary
+[01:11:32] style indexing to full document
+[01:11:34] retrieval which is very useful
+[01:11:36] especially with long contact LMS thank

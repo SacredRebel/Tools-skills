@@ -1,0 +1,117 @@
+# Indexing  [00:05:53 - 00:10:40]
+[00:05:55] chain this the second video in our
+[00:05:57] series rack from scratch focused on
+[00:05:59] indexing
+[00:06:01] so in the past video you saw the main
+[00:06:04] kind of overall components of rag
+[00:06:06] pipelines indexing retrieval and
+[00:06:09] generation and here we're going to kind
+[00:06:10] of Deep dive on indexing and give like
+[00:06:13] just a quick overview of it so the first
+[00:06:16] aspect of indexing is we have some
+[00:06:18] external documents that we actually want
+[00:06:20] to load and put into what we're trying
+[00:06:22] to call Retriever and the goal of this
+[00:06:25] retriever is simply given an input
+[00:06:27] question I want to fish out doents that
+[00:06:30] are related to my question in some
+[00:06:32] way now the way to establish that
+[00:06:35] relationship or relevance or similarity
+[00:06:37] is typically done using some kind of
+[00:06:39] numerical representation of documents
+[00:06:42] and the reason is that it's very easy to
+[00:06:44] compare vectors for example of numbers
+[00:06:47] uh relative to you know just free form
+[00:06:50] text and so a lot of approaches have
+[00:06:53] been a developed over the years to take
+[00:06:56] text documents and compress them down
+[00:06:58] into a numerical rep presentation that
+[00:07:01] then can be very easily
+[00:07:03] searched now there's a few ways to do
+[00:07:06] that so Google and others came up with
+[00:07:08] many interesting statistical methods
+[00:07:11] where you take a document you look at
+[00:07:13] the frequency of words and you build
+[00:07:15] what they call sparse vectors such that
+[00:07:18] the vector locations are you know a
+[00:07:20] large vocabulary of possible words each
+[00:07:23] value represents the number of
+[00:07:24] occurrences of that particular word and
+[00:07:27] it's sparse because there's of course
+[00:07:28] many zeros it's a very large vocabulary
+[00:07:31] relative to what's present in the
+[00:07:32] document and there's very good search
+[00:07:34] methods over this this type of numerical
+[00:07:37] representation now a bit more recently
+[00:07:40] uh embedding methods that are machine
+[00:07:41] learned so you take a document and you
+[00:07:43] build a compressed fixed length
+[00:07:45] representation of that
+[00:07:47] document um have been developed with
+[00:07:51] correspondingly very strong search
+[00:07:53] methods over
+[00:07:54] embeddings um so the intuition here is
+[00:07:59] that we take documents and we typically
+[00:08:01] split them because embedding models
+[00:08:04] actually have limited context windows so
+[00:08:07] you know on the order of maybe 512
+[00:08:09] tokens up to 8,000 tokens or Beyond but
+[00:08:12] they're not infinitely large so
+[00:08:14] documents are split and each document is
+[00:08:16] compressed into a vector and that Vector
+[00:08:20] captures a semantic meaning of the
+[00:08:22] document itself the vectors are indexed
+[00:08:25] questions can be embedded in the exactly
+[00:08:27] same way and then numerical kind of
+[00:08:30] comparison in some form you know using
+[00:08:33] very different types of methods can be
+[00:08:34] performed on these vectors to fish out
+[00:08:37] relevant documents relative to my
+[00:08:41] question um and let's just do a quick
+[00:08:43] code walk through on some of these
+[00:08:46] points so I have my notebook here I've
+[00:08:51] installed here um now I've set a few API
+[00:08:55] keys for lsmith which are very useful
+[00:08:58] for tracing which we'll see
+[00:09:00] shortly um previously I walked through
+[00:09:03] this this kind of quick start that just
+[00:09:04] showed overall how to lay out these rag
+[00:09:07] pipelines and here what I'll do is I'll
+[00:09:09] Deep dive a little bit more on indexing
+[00:09:11] and I'm going to take a question and a
+[00:09:13] document and first I'm just going to
+[00:09:16] compute the number of tokens in for
+[00:09:18] example the question and this is
+[00:09:19] interesting because embedding models in
+[00:09:22] llms more generally operate on tokens
+[00:09:24] and so it's kind of nice to understand
+[00:09:27] how large the documents are that I'm
+[00:09:28] trying to feed in in this case it's
+[00:09:30] obviously a very small in this case
+[00:09:33] question now I'm going to specify open
+[00:09:35] eye embeddings I specify an embedding
+[00:09:38] model here and I just say embed embed
+[00:09:40] query I can pass my question my document
+[00:09:43] and what you can see here is that runs
+[00:09:47] and this is mapped to now a vector of
+[00:09:49] length 1536 and that fixed length Vector
+[00:09:53] representation will be computed for both
+[00:09:56] documents and really for any document so
+[00:09:58] you're always is kind of computing this
+[00:10:00] fix length Vector that encodes the
+[00:10:02] semantics of the text that you've passed
+[00:10:05] now I can do things like cosine
+[00:10:06] similarity to compare
+[00:10:08] them and as we'll see here I can load
+[00:10:13] some documents this is just like we saw
+[00:10:16] previously I can split
+[00:10:18] them and I can index them here just like
+[00:10:22] we did before but we can see under the
+[00:10:23] hood really what we're doing is we're
+[00:10:25] taking each split we're embedding it
+[00:10:27] using open eye embeddings into this this
+[00:10:29] kind of this Vector representation and
+[00:10:31] that's stored with a link to the rod
+[00:10:33] document itself in our Vector store and
+[00:10:36] next we'll see how to actually do
+[00:10:38] retrieval using this Vector store hi
