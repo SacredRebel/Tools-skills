@@ -84537,5 +84537,77 @@
       "threejs"
     ],
     "verification_note": "README read and licence file checked 2026-12-29; LICENSES.md excludes models, artwork and media from the MIT grant; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-30",
+    "last_reviewed": "2026-12-30",
+    "featured": false,
+    "access": "cost: free",
+    "id": "andrewtdiz-anime-pilot",
+    "name": "Anime Pilot",
+    "url": "https://github.com/andrewtdiz/anime-pilot",
+    "kind": "agent-skill",
+    "license": "MIT (reference pictures excluded)",
+    "language": "TypeScript",
+    "description": "An anime character computed entirely from code, with a skill that teaches the measure, render and compare method in any engine.",
+    "use_when": "Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop.",
+    "tags": [
+      "procedural",
+      "characters",
+      "toon-shading",
+      "agent-skill"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-30; runs on Clay Engine 0.5.8; not installed or run."
+  },
+  {
+    "category": "3D & Immersive",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-30",
+    "last_reviewed": "2026-12-30",
+    "featured": false,
+    "access": "cost: free",
+    "id": "realtaki-animake",
+    "name": "Animake",
+    "url": "https://github.com/realTaki/animake",
+    "kind": "agent-tool",
+    "license": "MIT",
+    "language": "unknown",
+    "description": "Procedural character modelling with multi-view reconstruction and fitting, derived in part from Anime Pilot.",
+    "use_when": "Use to study how to fit an editable character to reference views.",
+    "tags": [
+      "procedural",
+      "characters",
+      "anime",
+      "modelling"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-30; not installed or run."
+  },
+  {
+    "category": "Developer Tools",
+    "source": "github",
+    "status": "unverified-active",
+    "added_at": "2026-12-30",
+    "last_reviewed": "2026-12-30",
+    "featured": false,
+    "access": "cost: free",
+    "id": "anomalyco-blood",
+    "name": "Blood",
+    "url": "https://github.com/anomalyco/blood",
+    "kind": "framework",
+    "license": "MIT",
+    "language": "Blood",
+    "description": "Early pre-alpha programming language from Anomaly that compiles to native code and WebAssembly.",
+    "use_when": "Watch or experiment with it; do not build a product on it yet.",
+    "tags": [
+      "programming-language",
+      "webassembly",
+      "pre-alpha",
+      "compiler"
+    ],
+    "verification_note": "README read and licence file checked 2026-12-30; the README says it will change without backward compatibility; not installed or run."
   }
 ]

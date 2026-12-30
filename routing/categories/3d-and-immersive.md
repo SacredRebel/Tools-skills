@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 587 | Featured: 39
+- Entries: 589 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,9 +60,9 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (587 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (589 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (25) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (26) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
@@ -73,6 +73,7 @@ Large list (587 entries): every entry is listed below in brief. Open the group f
 - **100 Avatars** (collection): you need stylised crowd avatars fast. `id:madjin-100avatars`
 - **3d-tiles-samples** (collection): you want sample tilesets to learn and test 3D Tiles loading. `id:cesiumgs-3d-tiles-samples`
 - **animation-library** (collection): you want a ready animation library for humanoid avatars. `id:readyplayerme-animation-library`
+- **Anime Pilot** (agent-skill): Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop. `id:andrewtdiz-anime-pilot`
 - **awesome 3DReconstruction list** (collection): you want a reading list of papers and resources on 3D reconstruction from images. `id:openmvg-awesome-3dreconstruction-list`
 - **Awesome Text to 3D** (collection): you want a reading list of text-to-3D and diffusion-to-3D research. `id:yyeboah-awesome-text-to-3d`
 - **awesome-3D-gaussian-splatting** (collection): you want a curated list of 3D Gaussian Splatting papers and tools. `id:mrnerf-awesome-3d-gaussian-splatting`
@@ -90,7 +91,7 @@ Large list (587 entries): every entry is listed below in brief. Open the group f
 - **spine-animation-ai** (agent-skill): you want an agent skill that auto-rigs and animates in Spine. `id:genielabsopensource-spine-animation-ai`
 - **Spline Agent Skill (MCP)** (agent-skill): someone else will maintain the 3D result and you want an editable Spline document, not code, such as an interactive 3D hero. `id:spline-agent-skill`
 
-### MCP servers and agent tools (40) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (41) - full detail: [3d-and-immersive/mcp-servers-and-agent-tools.md](3d-and-immersive/mcp-servers-and-agent-tools.md)
 
 - **Blender glTF exporter (Khronos)** (agent-tool): exporting a Blender garment to GLB for Shopify and the web. `id:khronosgroup-gltf-blender-io`
 - **Blender Lab MCP Server (official)** (agent-tool): you want the Blender-maintained route to drive Blender from an LLM; it runs generated code unguarded, so isolate it. `id:blender-lab-blender-mcp`
@@ -99,6 +100,7 @@ Large list (587 entries): every entry is listed below in brief. Open the group f
 - **opensew-2 (Blender clothing add-on)** (agent-tool): you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. `id:marcellomorettoni-opensew-2`
 - **agentcad** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:jdilla1277-agentcad`
 - **AnalyzeTool** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:nikola1davydov-analyzetool`
+- **Animake** (agent-tool): Use to study how to fit an editable character to reference views. `id:realtaki-animake`
 - **ArcGIS-Pro-Bridge-MCP-Server** (agent-tool): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:sangwxx-arcgis-pro-bridge-mcp-server`
 - **AutoCAD-MCP** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:beiming183-cloud-autocad-mcp`
 - **autodesk-fusion-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:frankhommers-autodesk-fusion-mcp`

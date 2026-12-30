@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: MCP servers and agent tools
 
-Full detail for 15 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 16 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **godot-mcp** (agent-tool) MCP server that lets Claude and other assistants launch the Godot editor, run projects, capture debug output and manage scenes. _Use when:_ you want an agent to drive Godot directly while building a game. <https://github.com/Coding-Solo/godot-mcp> `id:coding-solo-godot-mcp`
 - **3d-asset-server** (agent-tool, unknown) HTTP API, MCP, web UI and CLI that search several 3D asset sources. _Use when:_ a tool needs one search endpoint across asset sites. <https://github.com/arielshad/3d-asset-server> `id:arielshad-3d-asset-server`
 - **After Effects MCP** (agent-tool, MIT) MCP server for Adobe After Effects: remote control of compositions, text, shapes and more. Needs a licensed After Effects install. _Use when:_ an agent should script After Effects projects. <https://github.com/Dakkshin/after-effects-mcp> `id:dakkshin-after-effects-mcp`
+- **Animake** (agent-tool, MIT) Procedural character modelling with multi-view reconstruction and fitting, derived in part from Anime Pilot. _Use when:_ Use to study how to fit an editable character to reference views. <https://github.com/realTaki/animake> `id:realtaki-animake`
 - **blender-assets-mcp** (agent-tool, unknown) Finds free models, materials and HDRIs for Blender and builds the materials. _Use when:_ dressing a Blender scene with free assets. <https://github.com/TimotheFCN/blender-assets-mcp> `id:timothefcn-blender-assets-mcp`
 - **cc0-mcp** (agent-tool, MIT) Searches 32k+ CC0 models, PBR textures and HDRIs (Poly Haven, ambientCG and others). _Use when:_ you need CC0-only asset search from an agent or script. <https://github.com/3dcghub/cc0-mcp> `id:3dcghub-cc0-mcp`
 - **Cesium ion MCP server** (agent-tool) Cesium's hosted MCP server (OAuth sign-in): an agent can search your ion assets, upload data for tiling, label assets and check tiling status, then wire assets into a CesiumJS viewer. _Use when:_ an agent builds a CesiumJS globe and should find, upload and check 3D Tiles and terrain assets in your Cesium ion account itself. <https://cesium.com/learn/ion/mcp> `id:cesium-ion-mcp-server`

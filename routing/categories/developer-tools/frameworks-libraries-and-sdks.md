@@ -1,6 +1,6 @@
 # Developer Tools: Frameworks, libraries and SDKs
 
-Full detail for 90 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
+Full detail for 91 entries. Back to the index: [../developer-tools.md](../developer-tools.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -24,6 +24,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **BackstopJS** (framework, MIT) Visual regression testing tool that compares screenshots of web pages across changes; aimed at catching CSS layout regressions. _Use when:_ regression-testing web page layouts by screenshots; aimed at CSS, so likely more than a 3D pipeline needs. <https://github.com/garris/BackstopJS> `id:garris-backstopjs`
 - **bin-pack-with-constraints** (library) 2D bin packing algorithm used by FreeSewing to lay out pattern pieces on fabric. _Use when:_ you need to nest pattern pieces on a fabric width to save material. <https://github.com/freesewing/bin-pack-with-constraints> `id:freesewing-bin-pack-with-constraints`
 - **bloggrify** (framework, MIT) Run a blog from Markdown files. Themes, SEO, analytics, newsletter and comments preconfigured. Like Docus, but for blogging. _Use when:_ you want to run a blog from Markdown files with themes, SEO and a newsletter. <https://github.com/bloggrify/bloggrify> `id:bloggrify-bloggrify`
+- **Blood** (framework, MIT) Early pre-alpha programming language from Anomaly that compiles to native code and WebAssembly. _Use when:_ Watch or experiment with it; do not build a product on it yet. <https://github.com/anomalyco/blood> `id:anomalyco-blood`
 - **canvg** (library, MIT) JavaScript SVG parser and renderer that draws SVG onto a canvas. _Use when:_ you must rasterize SVG on a canvas in JavaScript. <https://github.com/canvg/canvg> `id:canvg-canvg`
 - **Compose-Cropper** (library) Jetpack Compose image-cropping library with static and dynamic crop behavior and custom shapes, vectors or PNGs as crop masks. _Use when:_ an Android app needs a customizable image cropper. <https://github.com/SmartToolFactory/Compose-Cropper> `id:smarttoolfactory-compose-cropper`
 - **Craft Extensions** (library, MIT OR Apache-2.0) Shared contract and on-disk store for themes, plug-ins and resources of the Craft App Suite, browsed from ArtCraft Launcher. Provisional. _Use when:_ you want to build themes or plug-ins for the Craft apps. <https://github.com/storytold/craft-extensions> `id:storytold-craft-extensions`

@@ -1,6 +1,6 @@
 # 3D & Immersive: Agent skills and collections
 
-Full detail for 25 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 26 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,6 +13,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **100 Avatars** (collection, CC0 (as listed)) Free CC0 avatar set hosted on GitHub. _Use when:_ you need stylised crowd avatars fast. <https://github.com/madjin/100avatars> `id:madjin-100avatars`
 - **3d-tiles-samples** (collection) Sample tilesets for learning how to use 3D Tiles :books: _Use when:_ you want sample tilesets to learn and test 3D Tiles loading. <https://github.com/CesiumGS/3d-tiles-samples> `id:cesiumgs-3d-tiles-samples`
 - **animation-library** (collection) Ready Player Me Animation Library _Use when:_ you want a ready animation library for humanoid avatars. <https://github.com/readyplayerme/animation-library> `id:readyplayerme-animation-library`
+- **Anime Pilot** (agent-skill, MIT (reference pictures excluded)) An anime character computed entirely from code, with a skill that teaches the measure, render and compare method in any engine. _Use when:_ Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop. <https://github.com/andrewtdiz/anime-pilot> `id:andrewtdiz-anime-pilot`
 - **awesome 3DReconstruction list** (collection, unknown) A curated list of papers & resources linked to 3D reconstruction from images. _Use when:_ you want a reading list of papers and resources on 3D reconstruction from images. <https://github.com/openMVG/awesome_3DReconstruction_list> `id:openmvg-awesome-3dreconstruction-list`
 - **Awesome Text to 3D** (collection, unknown) A growing curation of Text-to-3D, Diffusion-to-3D works. _Use when:_ you want a reading list of text-to-3D and diffusion-to-3D research. <https://github.com/yyeboah/Awesome-Text-to-3D> `id:yyeboah-awesome-text-to-3d`
 - **awesome-3D-gaussian-splatting** (collection, MIT) Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. _Use when:_ you want a curated list of 3D Gaussian Splatting papers and tools. <https://github.com/MrNeRF/awesome-3D-gaussian-splatting> `id:mrnerf-awesome-3d-gaussian-splatting`

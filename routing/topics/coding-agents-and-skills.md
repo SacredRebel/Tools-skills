@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 403 across 28 categories
+- Entries: 404 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (403 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (404 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (271) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (272) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -78,6 +78,7 @@ Large list (403 entries): every entry is listed below in brief. Open the group f
 - **andrej karpathy skills** (agent-skill): Agent coding guidance based on Andrej Karpathy's public observations; not an official Karpathy repository. `id:github-multica-ai-andrej-karpathy-skills`
 - **Andrej Karpathy Skills** (agent-skill): you want a short drop-in CLAUDE.md that steers an agent away from typical over-engineering and sloppy edits. `id:forrestchang-andrej-karpathy-skills`
 - **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
+- **Anime Pilot** (agent-skill): Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop. `id:andrewtdiz-anime-pilot`
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Archify** (agent-skill): you want an agent to explain a system or plan as an interactive page rather than plain text. `id:tt-a1i-archify`
 - **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`

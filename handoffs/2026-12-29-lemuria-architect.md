@@ -27,6 +27,7 @@ water). See the table in [the realism handoff](2026-12-28-realism-guide.md) befo
 | 5 | Story characters' mouths and moods | [face handoff](2026-12-28-face-animation.md) | what the game has, before any library |
 | 6 | Powers: one energy bar and one ability as data, then telekinesis | [elemental-and-spirit-powers](../playbooks/notes/elemental-and-spirit-powers.md) | `achrefelouafi-avatarcastingabilitiesthreejs` |
 | 7 | More character variety | licence notes below | `azakhary-humanoit` (check each exported asset) |
+| 8 | Added 2026-12-30: a character built from code, and pace targets for step 1 | [character from code](../playbooks/notes/character-built-from-code.md) | `andrewtdiz-anime-pilot` |
 
 Step 1 is research before code: the movement brief says to stop with a plan and wait for the owner's yes.
 

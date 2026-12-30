@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Agent skills and collections
 
-Full detail for 49 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 50 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **shader-skills** (agent-skill, MIT) Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker. _Use when:_ you want agent skills with 197 procedural GLSL functions across 21 modules and interactive Shadertoy-style examples to generate shaders. <https://github.com/gokayfem/shader-skills> `id:gokayfem-shader-skills`
 - **Three.js Claude Skill Package** (agent-skill, MIT) 24 skills for Three.js 3D web development with Claude Code: scene graph, materials, shaders, lighting, animation, post-processing, physics, React Three Fiber, Drei, WebGPU and XR, plus scene-builder and model-optimizer agents. _Use when:_ Claude should write correct Three.js scenes and animation. <https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package> `id:impertio-studio-threejs-claude-skill-package`
 - **anidoodle** (agent-skill, Apache-2.0) Art and animation written as code: illustrations, doodles, loops, interactive web art and launch videos for coding agents. _Use when:_ an agent should draw illustrations and looping animations in code. <https://github.com/alexgreensh/anidoodle> `id:alexgreensh-anidoodle`
+- **Anime Pilot** (agent-skill, MIT (reference pictures excluded)) An anime character computed entirely from code, with a skill that teaches the measure, render and compare method in any engine. _Use when:_ Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop. <https://github.com/andrewtdiz/anime-pilot> `id:andrewtdiz-anime-pilot`
 - **Awesome Code Animation** (collection, CC0-1.0) List of open-source projects for making animation with code, grouped by visual style. _Use when:_ Use to find a project that already produces a look you want. <https://github.com/syydaniel/awesome-code-animation> `id:syydaniel-awesome-code-animation`
 - **awesome-3D-gaussian-splatting** (collection, MIT) Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. _Use when:_ you want a curated list of 3D Gaussian Splatting papers and tools. <https://github.com/MrNeRF/awesome-3D-gaussian-splatting> `id:mrnerf-awesome-3d-gaussian-splatting`
 - **Awesome-3D-Scene-Generation** (collection) A curated list of awesome 3D scene generation papers. (IJCV 2026) _Use when:_ you want a curated list of 3D scene generation research. <https://github.com/hzxie/Awesome-3D-Scene-Generation> `id:hzxie-awesome-3d-scene-generation`

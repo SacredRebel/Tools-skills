@@ -1,6 +1,6 @@
 # 3D & Immersive: MCP servers and agent tools
 
-Full detail for 40 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 41 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **opensew-2 (Blender clothing add-on)** (agent-tool, GPL-3.0) Free open-source Blender add-on for clothing design: draft flat pattern pieces from a character's measurements, sew them, drape them with Blender's cloth solver and bind the finished garment to the rig. _Use when:_ you want a Blender add-on that drafts flat pattern pieces from a character's measurements, sews them and drapes them on the body. <https://github.com/MarcelloMorettoni/opensew-2> `id:marcellomorettoni-opensew-2`
 - **agentcad** (agent-tool, unknown) CAD CLI and MCP server for AI agents _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/jdilla1277/agentcad> `id:jdilla1277-agentcad`
 - **AnalyzeTool** (agent-tool, unknown) Free Revit 2025–2027 add-in: let Claude Code, Codex or any MCP client work in Revit, and build your own ribbon buttons in C# — compiled live, with a version history each. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/Nikola1Davydov/AnalyzeTool> `id:nikola1davydov-analyzetool`
+- **Animake** (agent-tool, MIT) Procedural character modelling with multi-view reconstruction and fitting, derived in part from Anime Pilot. _Use when:_ Use to study how to fit an editable character to reference views. <https://github.com/realTaki/animake> `id:realtaki-animake`
 - **ArcGIS-Pro-Bridge-MCP-Server** (agent-tool, unknown) ArcGIS Pro Bridge MCP Server 是一个让 AI 客户端连接本机 ArcGIS Pro 的 MCP Server。 _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://github.com/Sangwxx/ArcGIS-Pro-Bridge-MCP-Server> `id:sangwxx-arcgis-pro-bridge-mcp-server`
 - **AutoCAD-MCP** (agent-tool, unknown) Client-neutral MCP server for AutoCAD automation, checked 2D/3D geometry, native previews, and headless DXF delivery. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/beiming183-cloud/AutoCAD-MCP> `id:beiming183-cloud-autocad-mcp`
 - **autodesk-fusion-mcp** (agent-tool, unknown) MCP server that runs inside Autodesk Fusion (formerly Autodesk Fusion 360) as an add-in, letting AI agents drive your CAD session over Streamable HTTP. Zero external dependencies. _Use when:_ Use for CAD, BIM and building analysis; check it against the property's own country and city. <https://github.com/frankhommers/autodesk-fusion-mcp> `id:frankhommers-autodesk-fusion-mcp`
