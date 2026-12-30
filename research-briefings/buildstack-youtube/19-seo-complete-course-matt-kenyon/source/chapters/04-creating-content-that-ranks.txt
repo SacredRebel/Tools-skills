@@ -1,0 +1,158 @@
+# Creating content that ranks  [00:23:43 - 00:30:06]
+[00:23:44] creating content that ranks. You've got
+[00:23:47] your keywords, your clusters, and a plan
+[00:23:50] for which funnel to target first. Now
+[00:23:53] you need to create content that actually
+[00:23:55] ranks. But before we go pen to paper,
+[00:23:58] or hands to keyboard, we need to do some
+[00:24:01] groundwork. I usually tackle content
+[00:24:04] creation in four phases. The first is
+[00:24:07] research. What already exists? What's
+[00:24:10] ranking for this keyword? And more
+[00:24:11] importantly, what are the competitors
+[00:24:13] missing that you could provide to make
+[00:24:15] your content as valuable as possible?
+[00:24:18] Next, structure. Build an outline that
+[00:24:21] matches the intent and covers the topic
+[00:24:24] thoroughly.
+[00:24:25] Third, we write. We draft content that
+[00:24:28] combines real expertise with
+[00:24:29] optimization, and lastly, we optimize.
+[00:24:32] We refine based on data, not guesswork.
+[00:24:36] Let's start with research.
+[00:24:37] Now before you write a single word, I
+[00:24:39] want you to open the top five results
+[00:24:41] for your target keyword. Read them.
+[00:24:43] All of them. I know that sounds tedious,
+[00:24:46] do it anyway.
+[00:24:47] You're looking for four things. Number
+[00:24:50] one is what topics do they cover? Those
+[00:24:53] are the table stakes. You have to cover
+[00:24:55] those, too.
+[00:24:56] But secondly, you want to look for what
+[00:24:58] they missed, cuz that's going to be your
+[00:25:00] opportunity, the gap that nobody's
+[00:25:02] filling.
+[00:25:03] Thirdly, you want to look at the average
+[00:25:05] length. This gives you a benchmark. You
+[00:25:07] don't need to match it exactly, but if
+[00:25:10] every top result for this keyword is
+[00:25:12] 3,000 words, a big ultimate guide, and
+[00:25:15] you're writing 500, you're probably not
+[00:25:18] being comprehensive enough.
+[00:25:19] Also, what unique angles does anyone
+[00:25:22] take? This tells you where there's room
+[00:25:24] to differentiate. Now, there are ways to
+[00:25:26] automate this, but honestly, if I'm
+[00:25:28] teaching someone SEO, I recommend you do
+[00:25:31] this manually for your first few pieces
+[00:25:32] of content just to understand what it is
+[00:25:35] you're actually automating. After a
+[00:25:37] couple times, you will see just how
+[00:25:39] tedious this is, and
+[00:25:41] honestly, this was our life doing SEO in
+[00:25:44] the 2010s until Surfer came along. Now,
+[00:25:48] Surfer's content editor completely
+[00:25:50] automates this research. You enter your
+[00:25:52] keyword and it analyzes the top ranking
+[00:25:55] pages for you with topics they cover,
+[00:25:57] which terms appear most often, how
+[00:26:00] comprehensive the content needs to be.
+[00:26:02] It does in 60 seconds what would
+[00:26:04] manually take 20 minutes or more. Once
+[00:26:07] your research is done, it's time to
+[00:26:09] build an outline before you write. Do
+[00:26:12] not skip this step. Trust me, you will
+[00:26:14] save yourself so much grief. So, you can
+[00:26:17] feed research notes into Claude or
+[00:26:19] ChatGPT and ask it to draft an outline
+[00:26:21] structure. It usually gives me a solid
+[00:26:24] starting point, or you can create a
+[00:26:26] search-optimized outline straight from
+[00:26:28] Surfer with just a click, saving you
+[00:26:31] even more time and effort. All right, so
+[00:26:34] let's just get this out of the way now.
+[00:26:37] AI can write, like actually write really
+[00:26:41] well now. So, I found the most effective
+[00:26:44] way to use AI in your content writing
+[00:26:46] process is to let it handle the
+[00:26:49] structure, the scaffolding, the basic
+[00:26:52] definitions, research, and sentence flow
+[00:26:55] when things start to feel a little
+[00:26:57] clunky. Now, Surfer AI does this really,
+[00:27:00] really well because it's already
+[00:27:02] optimized against the top ranking pages
+[00:27:05] for your keyword. So, you're not
+[00:27:06] starting from a blank page. You're
+[00:27:08] starting from a search-informed draft.
+[00:27:11] But then you add what AI can't because
+[00:27:15] in a sea of AI slop, that's what's going
+[00:27:17] to stand out. I'm talking about things
+[00:27:19] like your experience. [music]
+[00:27:21] What actually happened when you try to
+[00:27:23] think. Your opinion. What you think is
+[00:27:26] overrated, underrated, or just plain
+[00:27:28] wrong. Original data. Your results. Your
+[00:27:32] experiments. Your case studies or your
+[00:27:34] conversations with customers.
+[00:27:36] Expert insights. This could be
+[00:27:38] interviews, quotes, proprietary
+[00:27:40] knowledge. And by the way, these don't
+[00:27:42] need to be from you. Like there's
+[00:27:44] nothing saying you can't source quotes
+[00:27:47] from experts on podcasts or YouTube
+[00:27:50] videos or books or scholarly journals.
+[00:27:53] Next, specific examples. So, real
+[00:27:56] businesses, real numbers, real case
+[00:27:58] studies, and real outcomes. [music]
+[00:28:01] Now, when it comes to making sure your
+[00:28:02] writing is both valuable to humans and
+[00:28:05] optimized for robots, the content editor
+[00:28:08] gives you a real-time content score from
+[00:28:10] zero to 100. It's tracking whether
+[00:28:13] you've covered the right topics, used
+[00:28:15] the right terms, and hit the right depth
+[00:28:18] for your keyword. This includes topical
+[00:28:21] coverage for both traditional search and
+[00:28:23] AI search. Now, I always aim to beat the
+[00:28:26] highest score on the dashboard. From
+[00:28:29] what I've seen, and Surfer's own data
+[00:28:31] backs this up, pages that clear that
+[00:28:33] threshold tend to rank better than pages
+[00:28:36] that don't. It turns the vague question
+[00:28:38] of is this comprehensive enough into a
+[00:28:41] number that you can actually chase. Now,
+[00:28:44] I can't overemphasize the role of a
+[00:28:46] thorough human touch in SEO content.
+[00:28:49] According to Ahrefs study of 14 billion
+[00:28:52] web pages, over 96%
+[00:28:55] get zero traffic from Google. I'm like,
+[00:28:58] 96%?
+[00:29:00] Where are all these pages living?
+[00:29:02] The point is most content fails, not
+[00:29:05] because it's terrible, but because it's
+[00:29:07] the same as everything else. The bar
+[00:29:10] isn't just good. The bar is at least
+[00:29:13] five times better than what already
+[00:29:15] exists for this specific search. The
+[00:29:18] human-added layer looks different for
+[00:29:20] every business. For PandaDoc, it's
+[00:29:23] customer stories, workflow screenshots,
+[00:29:25] and free downloadable assets. For
+[00:29:28] Counter Culture, it's roasting
+[00:29:29] expertise, likely a lot of video
+[00:29:32] content, which is a great idea for
+[00:29:34] differentiation, by the way. Every
+[00:29:35] business has unique knowledge locked in
+[00:29:38] the heads of their people. And if for
+[00:29:40] some reason you don't, then find
+[00:29:43] expertise. Interview subject matter
+[00:29:45] experts. Find and comb through paper
+[00:29:47] books and scholarly journals. Go places
+[00:29:50] that AI spun content mills can't or
+[00:29:53] won't go to truly differentiate
+[00:29:55] yourself. That will be your SEO content
+[00:29:58] moat.
+[00:30:00] Now that your content exists, let's make
+[00:30:02] sure Google can read it.
+[00:30:05] Chapter five, on-page SEO.

@@ -1,0 +1,145 @@
+# On-Page SEO  [00:30:06 - 00:35:24]
+[00:30:08] Now on-page SEO is the technical stuff
+[00:30:11] that you do on each individual page to
+[00:30:13] help Google understand what it's about.
+[00:30:16] It's time to kind of shift from our
+[00:30:18] creative content writing mindset to a
+[00:30:20] detail-oriented
+[00:30:22] checklist mindset. I'll demonstrate this
+[00:30:24] with two real pages from Huntress, their
+[00:30:27] ransomware recovery guide and their
+[00:30:29] managed EDR product page. One's an
+[00:30:32] educational page and the other's a money
+[00:30:35] page. Same checklist, different
+[00:30:37] execution. The first and most important
+[00:30:40] element is your title tag. Include your
+[00:30:42] target keyword, keep it under 60
+[00:30:44] characters, and make it compelling
+[00:30:46] enough to click.
+[00:30:48] Huntress's recovery guide has the title
+[00:30:50] ransomware recovery guide for
+[00:30:52] businesses.
+[00:30:53] >> [music]
+[00:30:53] >> The keyword is front-loaded and it tells
+[00:30:55] you exactly what you're getting. Their
+[00:30:57] managed EDR page takes a different
+[00:30:59] approach.
+[00:31:00] >> [music]
+[00:31:00] >> End point detection and response built
+[00:31:02] for every business. It's still very
+[00:31:04] keyword rich, but also benefit-driven
+[00:31:07] because it's not just teaching, it's
+[00:31:09] [music] selling.
+[00:31:10] Next, your header tags. So, H1 is your
+[00:31:13] page title. You should have one per page
+[00:31:15] and I usually recommend it exactly
+[00:31:17] mirrors the title tag. [music]
+[00:31:19] H2s are your main sections and H3s are
+[00:31:22] subsections. Use your keywords naturally
+[00:31:25] in these. So, Huntress's ransomware
+[00:31:27] guide uses H1 for the title, then H2s
+[00:31:30] for each major section like what is
+[00:31:32] ransomware, first steps after a
+[00:31:33] ransomware attack, and building an
+[00:31:35] effective ransomware recovery strategy.
+[00:31:38] Now, under those H2s, they nest H3s like
+[00:31:41] why a ransomware recovery plan is
+[00:31:42] non-negotiable. Google and large
+[00:31:45] language models for that matter read
+[00:31:46] this hierarchy to understand the
+[00:31:48] structure [music] and depth of the page.
+[00:31:50] And not to mention, it also makes it a
+[00:31:52] whole lot easier for human readers to
+[00:31:54] skim the content and stay engaged. And I
+[00:31:56] mean, that's kind of the whole point,
+[00:31:58] right? I mean, at the end of the day, we
+[00:31:59] are writing for other human beings.
+[00:32:02] Right?
+[00:32:04] Right? Next, your URL structure. This
+[00:32:07] should be short, descriptive, and
+[00:32:09] include the keyword. Huntress uses
+[00:32:12] cybersecurity 101/topic/ransomware
+[00:32:18] recovery guide for the guide. It's
+[00:32:20] clean,
+[00:32:21] categorized, keyword rich. For the
+[00:32:24] product page, it's
+[00:32:26] Short and descriptive, it's all you
+[00:32:27] need. Compare either of those to a
+[00:32:29] string of random letters and numbers
+[00:32:31] that some CMSs have the bad habit of
+[00:32:33] outputting when you publish a page,
+[00:32:35] which tells Google and the searcher
+[00:32:37] absolutely nothing.
+[00:32:38] Next, your meta description. Now, this
+[00:32:41] is the snippet that appears under your
+[00:32:43] title in search results. 150 to 160
+[00:32:46] characters. It's not a direct ranking
+[00:32:48] factor, but it can affect whether or not
+[00:32:50] people click. Huntress's recovery guide
+[00:32:53] uses learn how to effectively recover
+[00:32:55] from ransomware attacks with our
+[00:32:57] comprehensive guide. Understand the
+[00:32:59] importance of a ransomware recovery
+[00:33:00] strategy and essential steps to minimize
+[00:33:03] impact. It's action-oriented, includes
+[00:33:06] the keyword, and tells the searcher
+[00:33:08] exactly what they'll get. Write it like
+[00:33:10] ad copy. Now, we get to one of the most
+[00:33:12] important aspects of on-page SEO, and
+[00:33:15] that is internal [music] linking. This
+[00:33:18] involves adding contextual links inside
+[00:33:20] the body copy of your content to other
+[00:33:23] relevant pages.
+[00:33:25] Remember those content clusters we
+[00:33:26] talked about? Internal links are how you
+[00:33:28] connect them. Huntress's ransomware
+[00:33:31] guide links to their ransomware
+[00:33:32] handbook, a blog post about Cowa Locker
+[00:33:35] ransomware, their cybersecurity
+[00:33:37] compliance solutions page, their managed
+[00:33:39] EDR product page, and their security
+[00:33:42] awareness training page. Every piece of
+[00:33:44] content links back to related content
+[00:33:47] and to the money pages. This is how
+[00:33:49] Google discovers your content and
+[00:33:51] understands how your pages relate to
+[00:33:53] each other.
+[00:33:54] Now, Surfer's content editor has an auto
+[00:33:56] internal links feature that handles this
+[00:33:58] for you. It scans your site and it
+[00:34:00] inserts the right internal links
+[00:34:02] automatically. I beg you, do not skip
+[00:34:05] this step. It can be super tempting to
+[00:34:08] just publish the page and get it out
+[00:34:10] there and then move on to the next
+[00:34:12] topic. But, internal linking has one of
+[00:34:15] the best effort-to-value ratios of any
+[00:34:18] SEO tactic.
+[00:34:20] Finally, we have image optimization.
+[00:34:23] Nothing crazy here. Descriptive file
+[00:34:25] names, alt text that describes what the
+[00:34:27] image shows, and compressed file sizes.
+[00:34:30] I really like the WebP format for this.
+[00:34:32] Huntress's managed EDR page uses alt
+[00:34:35] text like malicious process behavior and
+[00:34:38] ransomware canaries. Those are
+[00:34:41] decent alt tags, but I'd be a bit more
+[00:34:43] specific. Like you're describing the
+[00:34:45] image to a person who can't see it
+[00:34:47] because after all, people who use screen
+[00:34:49] readers, they depend on these alt tags.
+[00:34:52] Their ransomware guide, on the other
+[00:34:54] hand, repeats glitch effect for most
+[00:34:56] images. A missed opportunity. This goes
+[00:34:59] to show that even well-optimized sites
+[00:35:01] leave SEO on the table sometimes. Every
+[00:35:04] image is an opportunity to tell Google
+[00:35:06] what your page is about and to show up
+[00:35:09] in image search. So far, everything
+[00:35:11] we've covered is within your control.
+[00:35:14] Your keywords, your content, your
+[00:35:16] on-page optimization.
+[00:35:18] The next part isn't. And that's what
+[00:35:20] makes it hard.
+[00:35:22] Chapter six,
+[00:35:23] link building. Backlinks are links from

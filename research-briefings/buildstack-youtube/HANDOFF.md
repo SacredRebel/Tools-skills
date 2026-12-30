@@ -32,7 +32,7 @@
 | 16 | Blender for architects, full course | 3h38 | ✅ complete | `16-blender-for-architects-course/` | ✅ d938621 |
 | 17 | Blender exterior rendering masterclass | 2h48 | ✅ complete | `17-blender-exterior-rendering-masterclass/` | ✅ this commit |
 | 18 | ComfyUI renders for architects | 10m | ✅ complete | `18-comfyui-renders-for-architects/` | ✅ this commit |
-| 19 | Complete SEO and AI SEO course 2026 | 51m | ⬜ queued | | |
+| 19 | Complete SEO and AI SEO course 2026 | 51m | ✅ complete | `19-seo-complete-course-matt-kenyon/` | ✅ this commit |
 | 20 | Construction project management, complete guide | 8h58 | ✅ complete | `20-construction-project-management-guide/` | ✅ this commit |
 
 ## Top lessons across the series
@@ -170,6 +170,13 @@
 4. Back-to-back risk transfer before signing the head contract; never do additional work without a written approved variation — once work is done, negotiating power is gone
 5. Schedule implementation is the step everybody ignores: the Gantt only has value when decomposed into look-aheads and weekly to-do lists — schedule as guide, not bible
 
+**From 19 — SEO + AI SEO course:**
+1. Google dwarfs AI search 190x on referrals — AI SEO is additive, not a replacement; fundamentals first
+2. Content Score is a coverage diagnostic, not causal proof: Surfer's own correlation is ~0.28, cross-tool correlations weak
+3. The write-your-own-listicle tactic backfires: instructor's own later study shows 24.7% wins / 38% overshadowed / 37.3% backfires — anti-played in the doc
+4. Schema aids machine readability but is not a proven AI-citation hack: controlled Ahrefs evidence weak/null
+5. GSC now has a generative-AI report for AI Overviews but still no ChatGPT/Perplexity referrer data — measurement nuance matters
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -196,6 +203,7 @@
 | 16 | 5,853,982 |
 | 17 | 5,583,467 |
 | 18 | 546,693 |
+| 19 | 1,271,116 |
 | 20 | 14,708,757 |
 
 ## Notes for the next agent

@@ -1,0 +1,117 @@
+# Mastering Search Intent  [00:05:33 - 00:10:00]
+[00:05:35] Before we get into keyword research,
+[00:05:36] tools, or any tactics, you need to
+[00:05:39] understand the single most important
+[00:05:41] concept in SEO, and it's called search
+[00:05:43] intent. So, every time someone types
+[00:05:46] something into Google, they're looking
+[00:05:48] for something specific, and your job is
+[00:05:51] to figure out what that is and give it
+[00:05:53] to them.
+[00:05:54] Broadly speaking, there are four types
+[00:05:57] of intent. Let's look at a few example
+[00:05:59] keywords.
+[00:06:00] "How to train your puppy." This is
+[00:06:02] informational. They want to learn
+[00:06:04] something.
+[00:06:05] "Best dog training classes." This is
+[00:06:08] commercial. They're willing to spend
+[00:06:09] money to solve their problem, but
+[00:06:11] they're not quite sure what they want to
+[00:06:13] buy. They're comparing options. Next,
+[00:06:16] "dog training class near me sign up."
+[00:06:20] This is transactional. They're willing
+[00:06:22] to spend their money, they know the
+[00:06:23] broad category of the thing they want to
+[00:06:25] spend their money on, and they're ready
+[00:06:28] to buy.
+[00:06:29] Lastly, "PetSmart dog training." This is
+[00:06:32] navigational or branded intent, either
+[00:06:35] one works. The sale is as good as one.
+[00:06:38] They're basically just using Google as a
+[00:06:39] digital Uber driver to take them to the
+[00:06:42] brand's website. So, how do you figure
+[00:06:44] out search intent? It's actually super
+[00:06:46] simple. You just Google your keyword,
+[00:06:49] and you look at what's ranking. That's
+[00:06:50] what Google thinks the intent is. Now,
+[00:06:53] Google has already done the research for
+[00:06:55] you. The top 10 results are Google
+[00:06:57] telling you exactly what this searcher
+[00:06:59] wants, and your job is to match that
+[00:07:02] intent and do [music] it better than
+[00:07:04] anyone else. By the way, SERP is just an
+[00:07:07] acronym for search engine results page.
+[00:07:09] Every keyword has their own, and due to
+[00:07:12] a variety of factors, they change quite
+[00:07:14] a bit.
+[00:07:15] Now, quick rule of thumb. The shorter
+[00:07:17] the keyword, usually the more
+[00:07:19] competitive, higher volume, and less
+[00:07:22] useful it is. For example, take the
+[00:07:24] keyword coffee. Over 650,000 searches in
+[00:07:28] a month in the US alone. It sounds
+[00:07:30] awesome. But Google doesn't know what
+[00:07:33] the heck you want. The SERP is a mess,
+[00:07:35] shops, definitions, news, brands, every
+[00:07:39] major site on the internet is competing
+[00:07:41] for it.
+[00:07:42] What do you want?
+[00:07:44] What do you want? It's not that simple.
+[00:07:47] >> What do you want? Now, try "best dark
+[00:07:51] roast coffee beans for espresso."
+[00:07:52] [music]
+[00:07:53] It's a lower volume, maybe a few hundred
+[00:07:55] searches a month, but man, look at that
+[00:07:57] SERP. All comparison posts and buying
+[00:07:59] guides, the intent is crystal clear. The
+[00:08:03] competition, it's a fraction of what
+[00:08:05] coffee attracts. Now, SEOs call these
+[00:08:07] long-tail keywords, longer, more
+[00:08:10] specific phrases. They've got lower
+[00:08:12] volume individually, but the intent is
+[00:08:15] focused. The competition is very
+[00:08:17] manageable. And taken together, they can
+[00:08:19] send your site a respectable amount of
+[00:08:21] traffic. Now, if your site is newer,
+[00:08:23] this is where you start. You build
+[00:08:25] authority on the long-tail keywords, and
+[00:08:28] then you work your way up to the big
+[00:08:30] ones as the business requires. But, I'm
+[00:08:33] getting ahead of myself, we're going to
+[00:08:34] talk a lot about keyword research and
+[00:08:36] prioritization later in the video. For
+[00:08:39] now, I want you to do something. I want
+[00:08:41] you to pause this video, or just open
+[00:08:43] another tab while you're watching, and
+[00:08:45] Google your main keyword, the thing that
+[00:08:47] you want your customers to know you the
+[00:08:50] most for, and look at the top results.
+[00:08:53] What type of content is ranking? Blog
+[00:08:55] posts, product pages, tools, YouTube
+[00:08:58] videos? That's the intent. Now, remember
+[00:09:01] that, it'll come in handy later in the
+[00:09:03] video. Now, let's talk about intent in
+[00:09:05] the AI era. So, AI overviews aren't just
+[00:09:08] showing up for informational queries
+[00:09:10] anymore. Google's AI now summarizes
+[00:09:13] results across all types of searches,
+[00:09:15] including commercial and transactional.
+[00:09:18] That means even when someone is
+[00:09:19] comparing products or ready to buy,
+[00:09:22] Google might answer them before they
+[00:09:24] click a single link. This is called
+[00:09:26] zero-click marketing, and it's got
+[00:09:29] consumers making entire buying decisions
+[00:09:31] completely outside of your brand's
+[00:09:33] ecosystem. So, your content needs to go
+[00:09:36] deeper than whatever that summary covers
+[00:09:39] to earn the click. Surface-level content
+[00:09:42] will not cut it anymore, and we'll talk
+[00:09:44] way more about how to create content
+[00:09:46] like that in the chapter on content
+[00:09:49] creation and on-page optimization. So,
+[00:09:51] now that you understand intent, let's
+[00:09:53] move on to the lifeblood of any SEO
+[00:09:56] strategy, keywords.
+[00:09:59] Chapter three, finding the right

@@ -1,0 +1,141 @@
+# What is SEO?  [00:00:00 - 00:05:33]
+[00:00:00] In the next 60 minutes or so, I'm going
+[00:00:02] to teach you everything you need to know
+[00:00:04] about getting your website ranking on
+[00:00:06] Google and [music] showing up in AI
+[00:00:08] search results, even if you're a
+[00:00:10] complete beginner. [music]
+[00:00:12] And at the end, I'll give you a 30-day
+[00:00:14] action plan, so you know exactly what to
+[00:00:17] do when this video ends. This video will
+[00:00:20] be very comprehensive, so feel free to
+[00:00:23] watch in multiple settings or go
+[00:00:25] straight to the sections most relevant
+[00:00:27] to you via the timestamps in the
+[00:00:29] description. Okay, so first we have to
+[00:00:32] address the elephant in the room. AI
+[00:00:34] chatbots are answering questions, AI
+[00:00:36] overviews are taking over Google, and
+[00:00:38] everywhere you look, someone is claiming
+[00:00:41] SEO is dead, for real this time. So, if
+[00:00:44] you're wondering whether SEO is still
+[00:00:45] worth your time, I mean, that's a fair
+[00:00:47] question, but here are the facts. Google
+[00:00:50] still processes billions of searches
+[00:00:53] every single day. That number grew 20%
+[00:00:56] last year, and Google sends 190 times
+[00:00:59] more traffic to websites than ChatGPT.
+[00:01:02] Google is not shrinking, but the way
+[00:01:04] people find information is changing.
+[00:01:09] There are now two places your business
+[00:01:11] needs to show up, traditional search and
+[00:01:14] AI-powered search. This video covers
+[00:01:17] both. And here's something the folks
+[00:01:19] selling expensive GEO services don't
+[00:01:21] want you to know. Those AI assistants,
+[00:01:24] they're built on top of traditional
+[00:01:26] search infrastructure. ChatGPT uses
+[00:01:29] Bing's index when it searches the web.
+[00:01:32] Perplexity runs its own crawler, but
+[00:01:34] still leans heavily on Bing's index
+[00:01:36] underneath. Even the ones building their
+[00:01:38] own indexes, like Perplexity, are
+[00:01:41] crawling the same pages that already
+[00:01:43] rank in traditional search. So, if your
+[00:01:46] site doesn't show up in Google or Bing,
+[00:01:49] there's a good chance it's invisible to
+[00:01:51] AI assistants, too. SEO is not competing
+[00:01:54] with AI search, it's the foundation AI
+[00:01:57] search is built on. Learning SEO means
+[00:02:00] learning to show up everywhere, and by
+[00:02:02] the end of this video, you'll have
+[00:02:04] everything you need to do just that.
+[00:02:07] Chapter one, what SEO actually is. SEO
+[00:02:11] has historically stood for search engine
+[00:02:13] optimization, but as of late, I'm much
+[00:02:16] more inclined to Ashley Laddell's
+[00:02:18] definition, search everywhere
+[00:02:20] optimization. In a sentence, SEO is
+[00:02:23] getting your website to show up wherever
+[00:02:25] people search for things related to your
+[00:02:27] business or the solutions you provide.
+[00:02:30] That's it. Everything else is details.
+[00:02:33] Uh admittedly, there are a lot of
+[00:02:35] details. Google search works in three
+[00:02:38] steps. Crawl, index, and rank.
+[00:02:41] Crawling is when Google sends automated
+[00:02:44] bots to read every page on the internet,
+[00:02:46] or at least the vast majority of them.
+[00:02:49] They follow links from page to page,
+[00:02:51] reading everything they find in code.
+[00:02:54] Indexing is the process of Google
+[00:02:56] storing what those bots find in a
+[00:02:58] massive library, its index. If your page
+[00:03:01] isn't in the index, it can't show up in
+[00:03:03] search results, simple as that.
+[00:03:06] And lastly, ranking. When someone
+[00:03:08] searches, Google looks through its index
+[00:03:10] and picks the results it thinks are the
+[00:03:12] most relevant, most trustworthy, and
+[00:03:14] most useful. The order that it puts them
+[00:03:17] in, that's the ranking, and that is what
+[00:03:19] we're trying to influence. Now, let me
+[00:03:21] show you what a search results page
+[00:03:23] actually looks like right now. At the
+[00:03:25] top, you might see an AI overview. This
+[00:03:28] is relatively new in Google's history,
+[00:03:31] Google's AI summarizing an answer
+[00:03:33] directly in the results. Below that,
+[00:03:36] sponsored ads, then the organic results,
+[00:03:39] the ones you can earn through SEO. Over
+[00:03:42] here, people also ask boxes, sometimes
+[00:03:45] you'll see video carousels, a local map
+[00:03:47] pack if the search has a location angle,
+[00:03:50] or knowledge panels. Basically, we've
+[00:03:53] come a long way from 10 blue links,
+[00:03:56] and our SEO strategy needs to reflect
+[00:03:59] that. So, how does SEO directly impact
+[00:04:02] your business? Well, I think it's
+[00:04:03] important to clarify, you shouldn't
+[00:04:05] ultimately have an SEO goal. You should
+[00:04:08] have a business goal, more customers,
+[00:04:10] more revenue, more leads. SEO is one of
+[00:04:13] the most reliable ways to get there,
+[00:04:15] because you're reaching people at the
+[00:04:16] exact moment they're looking for what
+[00:04:19] you sell. I mean, think about it, when
+[00:04:20] you're on your phone, scrolling
+[00:04:22] Instagram, and you see an ad, you're
+[00:04:24] interrupted. You were in the middle of
+[00:04:26] doing something, and someone showed you
+[00:04:27] their ad. Someone who Googles "best
+[00:04:30] proposal software for agencies" is
+[00:04:32] actively looking for a solution. They
+[00:04:34] have a problem, they want answers. Now,
+[00:04:37] SEO puts your business in front of them
+[00:04:39] at that moment. Hopefully.
+[00:04:42] The difference is intent, and that's
+[00:04:44] what makes SEO so valuable. Now, to make
+[00:04:47] this real, I'm going to look at three
+[00:04:48] different businesses throughout the
+[00:04:50] course of this video, a SaaS company
+[00:04:52] that sells proposal software, an
+[00:04:54] e-commerce brand that sells specialty
+[00:04:55] coffee, and a managed cybersecurity
+[00:04:58] platform that protects small and
+[00:05:00] mid-size businesses. Because, despite
+[00:05:02] what you may have heard, SEO is not a
+[00:05:04] one-size-fits-all strategy. The mindset,
+[00:05:07] workflows, and principles are the same,
+[00:05:09] but the decisions you make change
+[00:05:11] completely depending on your business.
+[00:05:13] I'll show you what I mean throughout the
+[00:05:14] video. So, I've run dozens and dozens of
+[00:05:16] SEO campaigns for clients, and before I
+[00:05:18] make a single change on the website, I
+[00:05:20] always ask one key question. What are
+[00:05:23] people actually searching for, and what
+[00:05:25] do they want when they search it? That
+[00:05:28] second part is so important that it gets
+[00:05:30] its own chapter.
+[00:05:32] Chapter two, mastering search intent.

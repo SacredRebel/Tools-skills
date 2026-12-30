@@ -1,0 +1,171 @@
+# AI SEO  [00:41:34 - 00:48:02]
+[00:41:37] Google alone processes over 5 trillion
+[00:41:40] searches a year, but there's a second
+[00:41:42] search engine now.
+[00:41:44] And no, I'm sorry, Bing.
+[00:41:47] It's not you.
+[00:41:49] I'm sorry, man.
+[00:41:51] I'm sorry, Bing.
+[00:41:53] Actually, there are several new search
+[00:41:56] engines,
+[00:41:57] and none of them are Bing. ChatGPT,
+[00:42:00] Gemini, Perplexity, Copilot, Claude,
+[00:42:02] Grok, Google AI mode, and who knows
+[00:42:05] whatever else is coming next. Maybe Bing
+[00:42:07] will release an AI and then I'll eat my
+[00:42:09] words. So, as I was editing, I
+[00:42:11] remembered that technically Copilot is
+[00:42:13] owned by Microsoft, which is also part
+[00:42:16] of Bing. But the fact that I didn't even
+[00:42:19] remember that tells you everything you
+[00:42:20] need to know about Bing's position in
+[00:42:22] the marketplace.
+[00:42:23] Seriously, Bing, I'm sorry. I was
+[00:42:26] rooting for you, man. People are asking
+[00:42:27] AI assistants for recommendations, like
+[00:42:29] what's the best CRM for small businesses
+[00:42:32] or recommend a project management tool.
+[00:42:34] What's the best way to learn SEO? And
+[00:42:37] these AI assistants are answering.
+[00:42:39] They're having a conversation. They're
+[00:42:40] recommending specific brands and
+[00:42:42] products and websites.
+[00:42:44] >> [music]
+[00:42:44] >> And if your business isn't showing up in
+[00:42:45] those answers, you're invisible in an
+[00:42:48] explosive new discovery channel. Watch
+[00:42:50] this. I'll ask ChatGPT, what's the best
+[00:42:53] proposal software for agencies? There's
+[00:42:56] PandaDoc. Best specialty coffee beans?
+[00:42:59] There's Counter Culture. What companies
+[00:43:01] can help me protect my network from
+[00:43:02] ransomware?
+[00:43:04] >> [music]
+[00:43:04] >> There's Huntress. Pause this video and
+[00:43:06] try this yourself. Open a fresh ChatGPT
+[00:43:09] window and ask a question your target
+[00:43:12] audience might ask during their buying
+[00:43:14] journey. Something that's likely to
+[00:43:15] trigger a brand name, and make sure
+[00:43:17] you're in an incognito browser, cuz
+[00:43:19] ChatGPT can be a little sneaky about
+[00:43:22] recognizing your preferences and feeding
+[00:43:24] you what it thinks you want to hear.
+[00:43:25] Now, whatever you see there, that is
+[00:43:27] your AI competition. Now, as you've
+[00:43:29] likely experienced in your personal
+[00:43:31] life, AI assistants don't present
+[00:43:33] information like Google, like a
+[00:43:35] hierarchical buffet of choices. Just
+[00:43:38] about all AI assistants are structured
+[00:43:40] to be more conversational. They
+[00:43:43] synthesize information from across the
+[00:43:44] web, and they generate an answer. They
+[00:43:47] cite sources, but they choose which
+[00:43:49] sources to cite based on authority,
+[00:43:51] >> [music]
+[00:43:51] >> relevance, and how clearly your content
+[00:43:54] answers the question. Now, here's the
+[00:43:56] good news. The same things that make you
+[00:43:58] rank well in Google, authoritative
+[00:44:00] content, clear structure, schema markup,
+[00:44:03] being cited by other sites, also help
+[00:44:06] your AI visibility. Good SEO [music]
+[00:44:08] is the foundation for both. Now, here's
+[00:44:11] a problem most people don't realize they
+[00:44:13] have. Google Search Console cannot see
+[00:44:15] traffic from ChatGPT or [music]
+[00:44:18] Perplexity. If someone finds your site
+[00:44:20] through an AI assistant, Search Console
+[00:44:22] doesn't register the visit. And frankly,
+[00:44:25] right now, nobody [music] has access to
+[00:44:27] what people are actually typing into AI
+[00:44:29] assistants. That data lives inside
+[00:44:31] OpenAI and Perplexity, and they're
+[00:44:33] certainly not sharing it. So, you can't
+[00:44:36] really track AI the same way you would
+[00:44:38] track Google searches. What you can do
+[00:44:41] is monitor whether your brand shows up
+[00:44:44] when those AI assistants answer
+[00:44:46] questions in your space. Surfer's AI
+[00:44:49] tracker does this. It runs queries
+[00:44:52] across ChatGPT, Gemini, and Perplexity,
+[00:44:55] and tracks which brands get recommended,
+[00:44:57] how that shifts over time, and where
+[00:45:00] your competitors are showing up and
+[00:45:01] you're not. It won't tell you how many
+[00:45:04] people found you through AI, but it will
+[00:45:06] tell you whether you're visible in those
+[00:45:08] channels at all. So, what can you
+[00:45:10] actually do to show up in AI search? If
+[00:45:14] you've been paying attention, you might
+[00:45:15] already see where this is going. First,
+[00:45:18] create comprehensive authoritative
+[00:45:20] content with clear subheadings and
+[00:45:23] direct answers to specific questions.
+[00:45:25] Large language models pull from content
+[00:45:27] they can parse easily, and that's
+[00:45:29] exactly what we built in chapter four.
+[00:45:32] Well-structured content with real
+[00:45:34] expertise isn't just good for Google,
+[00:45:36] it's what AI assistants site. Surfer's
+[00:45:38] Content Editor now includes an AI search
+[00:45:41] score alongside your regular content
+[00:45:43] score, so you can see whether your
+[00:45:45] content has the depth and structure that
+[00:45:48] AI assistants look for when deciding
+[00:45:50] what to site. Next, build topical
+[00:45:52] authority through clusters. When your
+[00:45:55] site covers a topic from every angle,
+[00:45:58] the definition, the how-to, the
+[00:45:59] comparison, the deep dive, AI models are
+[00:46:02] more likely to recognize your brand as
+[00:46:04] an authority on the subject. That's the
+[00:46:07] cluster strategy from chapter three.
+[00:46:09] Third, earn citations from other
+[00:46:12] authoritative sources. AI models weight
+[00:46:15] sources that other trusted sites
+[00:46:17] reference. Every backlink from a
+[00:46:19] reputable site signals to AI systems
+[00:46:22] that your content is worth citing. AI
+[00:46:25] assistants especially favor best-of
+[00:46:27] roundup articles, so getting your brand
+[00:46:30] placed in those or better yet, writing
+[00:46:32] them yourself, increases your chances of
+[00:46:34] getting surfaced in AI queries. Here's
+[00:46:37] how to find those opportunities. Surfer
+[00:46:39] has a mention gap report that shows you
+[00:46:42] which queries your competitors get cited
+[00:46:44] in, but you don't. Sort by highest
+[00:46:46] mentions, filter for the gaps, and
+[00:46:49] there's your outreach list. The specific
+[00:46:51] queries and articles where you need to
+[00:46:53] earn visibility. Combine that with the
+[00:46:56] outreach basics from chapter six, and
+[00:46:58] you've got a prioritized list of
+[00:47:00] citations to go earn. Check your AI
+[00:47:02] visibility regularly, manually or with a
+[00:47:05] tool like Surfer's AI tracker. AI
+[00:47:08] recommendations shift dramatically over
+[00:47:10] time. The brands that track it will
+[00:47:13] adapt. The ones that don't will wonder
+[00:47:15] why their competitors keep showing up
+[00:47:17] and they don't. If you haven't caught on
+[00:47:19] yet, all of these things are basically
+[00:47:22] just doing good SEO. AI search
+[00:47:24] optimization isn't a separate
+[00:47:26] discipline. It's what happens when you
+[00:47:28] do the fundamentals well and pay
+[00:47:30] attention to where the channels are
+[00:47:32] heading.
+[00:47:33] Okay. So, you just sat through a lot of
+[00:47:37] SEO strategy. That alone puts you ahead
+[00:47:40] of the people who skimmed a blog post
+[00:47:42] and called it a day. But knowing isn't
+[00:47:44] the same as doing. So, let's turn this
+[00:47:47] into action. This is going to be a
+[00:47:49] rapid-fire 30-day plan. Here we go. Week
+[00:47:52] one, foundation. Set up Google Search
+[00:47:55] Console. It's free and it's essential.
+[00:47:57] Set up Surfer or choose your tools and
+[00:47:59] do some keyword research. Find 10 to 15

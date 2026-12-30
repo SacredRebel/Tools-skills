@@ -1,0 +1,68 @@
+id: 7DRO4rEIHDk
+title: The Complete SEO & AI SEO Course for 2026 (Full Beginner’s Guide)
+author: Surfer Academy
+length_seconds: 3046
+publish_date: 20260416
+thumbnail_url: https://i.ytimg.com/vi_webp/7DRO4rEIHDk/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] What is SEO?
+  02. [00:05:33] Mastering Search Intent
+  03. [00:10:00] Finding the right keywords
+  04. [00:23:43] Creating content that ranks
+  05. [00:30:06] On-Page SEO
+  06. [00:35:24] Backlinks
+  07. [00:39:37] Technical SEO
+  08. [00:41:34] AI SEO
+  09. [00:48:02] 30-day Plan
+  10. [00:50:02] What's next?
+
+description:
+Learn SEO in 2026 and rank on Google + AI search (ChatGPT, AI Overviews, and more). Full step-by-step tutorial + 30-day action plan.
+
+Want to learn SEO in 2026 and start ranking in Google Search, AI Overviews, ChatGPT, and other AI search engines?
+
+In this complete SEO tutorial for beginners and marketers, you’ll learn how search engine optimization really works today — from keyword research and search intent to on-page SEO, technical SEO, link building, content creation, and AI search optimization.
+
+This video breaks down how to rank your website on Google, how to build content that matches search intent, how to create topic clusters and money pages, and how to improve your visibility in the age of AI-powered search. If you’re a business owner, marketer, content creator, or SEO beginner, this guide will help you build a practical SEO strategy that works in both traditional search and AI search.
+
+Whether you're trying to learn SEO for beginners, improve your content marketing strategy, grow your organic traffic, or understand the future of AI search, this video will walk you through the full process step by step.
+
+If you found this helpful, subscribe to Surfer Academy for more videos on SEO, content strategy, AI SEO, and organic growth.
+______________________________
+
+🎓 Get access to FREE AI Search Optimization Masterclass & learn everything about AI Search Optimization: https://surferseo.com/academy/ai-search-optimization-masterclass
+
+🎓 Watch this next:
+- How to Show Up in AI Search in 2027 (Complete Guide): https://youtu.be/XeDaz94mT6A?si=DfQudiVmAEiPoWZg
+
+- ChatGPT vs Claude vs Gemini: Which AI Is Best for SEO?: https://youtu.be/APKFGK85-oE
+
+- How to Get ChatGPT to Recommend Your Brand Over Competitors: https://youtu.be/TsjS69LLKOk
+
+- How to Rank #1 in Google in 2026: The 3-Step SEO Playbook: https://youtu.be/RyM81wyJS7c 
+
+- Optimize your content strategy: https://www.youtube.com/playlist?list=PLIFsF79cQFAJ4kCsjxF4pbV1BRaShAb_A
+
+🔗 Check out Surfer: surfer.ai
+👉 Subscribe to Matt's channel: https://www.youtube.com/@mattkenyonSEO
+
+Have questions or feedback? Drop a comment-we'd love to hear from you!
+
+______________________________
+⏱️ Chapters:
+
+00:00 What is SEO?
+05:33 Mastering Search Intent 
+10:00 Finding the right keywords
+23:43 Creating content that ranks
+30:06 On-Page SEO
+35:24 Backlinks 
+39:37 Technical SEO 
+41:34 AI SEO
+48:02 30-day Plan
+50:02 What's next?
+
+#SEO #SearchEngineOptimization #AISearch #ContentMarketing #GoogleSEO

@@ -1,0 +1,49 @@
+# Technical SEO  [00:39:37 - 00:41:34]
+[00:39:38] technical SEO. Now, technical SEO sounds
+[00:39:42] intimidating and it can be in some
+[00:39:44] cases. For large enterprise sites, it
+[00:39:47] can genuinely become a mess. But, if
+[00:39:50] you're running a small to medium
+[00:39:51] business on Webflow or WordPress or
+[00:39:54] Shopify or even a custom CMS, you're
+[00:39:57] probably 90% of the way there already.
+[00:40:01] Now, I could give you a long list of all
+[00:40:04] the technical things that you need to
+[00:40:06] do, but I'm just going to save both of
+[00:40:07] us a lot of time. I want you to download
+[00:40:09] Screaming Frog SEO Spider. It's free for
+[00:40:13] up to 500 URLs. You point it at your
+[00:40:16] site, it crawls every page, and it hands
+[00:40:18] you a prioritized list of technical
+[00:40:21] issues, broken links, missing title
+[00:40:23] tags, duplicate content, redirect
+[00:40:26] chains, images without alt text. Instead
+[00:40:29] of manually checking each page,
+[00:40:30] Screaming Frog does the audit for you in
+[00:40:32] minutes, tells you what to fix, and how
+[00:40:35] to fix it. One more thing, if you have a
+[00:40:37] physical location, like a store and
+[00:40:40] office, a restaurant, there's a whole
+[00:40:41] extra dimension called local SEO.
+[00:40:45] That's a huge topic that I can't get
+[00:40:47] into in this video, but I will say this,
+[00:40:50] if that's you, the most important thing
+[00:40:52] that you can do is claim your Google
+[00:40:53] Business Profile, fill out every field,
+[00:40:56] and get as many reviews as possible, as
+[00:40:59] well as respond to every review. That
+[00:41:01] alone can put you in the map results
+[00:41:03] when people search your category near
+[00:41:05] me. Maybe an idea for a future video.
+[00:41:08] The bottom line is if you're just
+[00:41:10] getting started, you probably don't need
+[00:41:12] to go down a technical SEO rabbit hole.
+[00:41:14] The technical stuff definitely matters,
+[00:41:16] but it's not what's holding most
+[00:41:19] beginners back. What's holding them back
+[00:41:21] is they simply haven't published
+[00:41:23] anything yet. Okay, everything I've
+[00:41:25] taught you so far, that's SEO as it's
+[00:41:27] existed for 20 years. What I'm about to
+[00:41:30] show you is what's changed.
+[00:41:33] Chapter 6, AI search, the new frontier.

@@ -1,0 +1,351 @@
+# Finding the right keywords  [00:10:00 - 00:23:43]
+[00:10:02] keywords. So, as we've covered, a
+[00:10:04] keyword is the phrase someone types into
+[00:10:07] Google. Doesn't matter how many words it
+[00:10:09] is, by the way. Keyword can be one word,
+[00:10:11] five words, 10 words, 20 words. In fact,
+[00:10:14] I don't even really think there's a
+[00:10:15] limit. I think you could probably paste
+[00:10:17] a whole essay into Google.
+[00:10:18] But, that's beside the point. Your job
+[00:10:20] is to figure out which phrases matter
+[00:10:23] for your business, and then build pages
+[00:10:26] that rank for them. But, not all
+[00:10:28] keywords are created equal. I use a
+[00:10:31] framework I call the keyword sweet spot.
+[00:10:34] Four attributes that make a keyword
+[00:10:37] worth targeting. The first is demand.
+[00:10:40] Are people actually searching for this?
+[00:10:42] If nobody's Googling it, ranking number
+[00:10:44] one has little benefit. See, I've worked
+[00:10:47] with many clients who have ideas that
+[00:10:51] they feel are important to their
+[00:10:53] audience, which is certainly valuable
+[00:10:55] from a thought leadership perspective.
+[00:10:57] Just don't expect to get a ton of
+[00:10:59] organic traffic to those topics. The
+[00:11:01] second is fit. Where does the keyword
+[00:11:05] sit in your funnel? Is it someone just
+[00:11:08] learning about the topic or someone
+[00:11:10] ready to buy? Is it relevant enough to
+[00:11:13] the products or services you're offering
+[00:11:15] or the audience you're reaching? Each of
+[00:11:17] these can be valuable, but you need to
+[00:11:18] know which one you're dealing with. The
+[00:11:20] next attribute is intent. You already
+[00:11:23] understand this from the last chapter.
+[00:11:26] What does the searcher actually want,
+[00:11:28] and can you satisfy that want? If that's
+[00:11:31] a YouTube video, which are very common
+[00:11:33] appearances in the modern SERP, well,
+[00:11:36] you better get your Tarantino on because
+[00:11:38] you're going to need to film a YouTube
+[00:11:39] video if you want to rank. Lastly, we
+[00:11:41] have keyword difficulty. Can you
+[00:11:44] realistically rank for this given your
+[00:11:46] site's current authority? A brand new
+[00:11:48] website is not going to outrank Amazon
+[00:11:50] for running shoes, but it might have a
+[00:11:53] fighting chance for a less competitive
+[00:11:55] keyword like best running shoes for flat
+[00:11:58] feet in winter. You won't always find
+[00:12:01] keywords that score highly on all four
+[00:12:03] metrics. In fact, sometimes they can be
+[00:12:05] unicorns, but if you do find those
+[00:12:07] keywords, you should absolutely
+[00:12:09] prioritize ranking for them. So, let me
+[00:12:11] show you how this works in practice with
+[00:12:14] two real companies.
+[00:12:16] PandaDoc sells proposal software. The
+[00:12:19] keyword contract template gets
+[00:12:21] approximately 300,000 searches a month.
+[00:12:25] Now, nobody who's searching that is
+[00:12:26] buying proposal software today, at least
+[00:12:28] not likely. Conventional wisdom would
+[00:12:30] say, "Skip it." But, PandaDoc
+[00:12:32] consistently ranks highly for contract
+[00:12:34] template. Their template directory
+[00:12:36] drives hundreds of thousands of visits
+[00:12:38] every month, and here's the play. Watch
+[00:12:41] this. Free template download, email
+[00:12:43] capture, nurture sequence, product
+[00:12:46] sign-up. That top of funnel keyword
+[00:12:48] feeds their entire pipeline. Now,
+[00:12:51] contract template is not a bad keyword.
+[00:12:54] It's just a top of funnel keyword, and
+[00:12:55] it's brilliant if you have a plan for
+[00:12:57] what happens after someone lands on the
+[00:13:00] page.
+[00:13:01] And by the way, if you ever need a dog
+[00:13:04] breeding contract template, apparently,
+[00:13:06] PandaDoc's got you covered. Now, look at
+[00:13:08] Counter Culture Coffee. The keyword pour
+[00:13:12] over coffee has around 34,000 searches a
+[00:13:15] month. Now, does Counter Culture get a
+[00:13:17] lot of immediate purchases from that
+[00:13:20] keyword?
+[00:13:21] Maybe. Probably not, though.
+[00:13:23] Those people could be looking for pour
+[00:13:25] over coffee near them or trying to
+[00:13:27] understand what it is or how to do it.
+[00:13:30] Counter Culture gets this, and they
+[00:13:32] don't try to target that keyword with a
+[00:13:34] conversion focused page. Instead, they
+[00:13:37] rank high for that keyword with a brew
+[00:13:39] guide on their blog. They also rank
+[00:13:43] highly for pour over coffee ratio at
+[00:13:46] 10,000 searches, as well as cold brew
+[00:13:49] ratio at 6,800 and coffee brewing
+[00:13:52] methods at 5,200.
+[00:13:55] All educational content. They became an
+[00:13:58] authority in specialty coffee through
+[00:14:00] tutorials, thus building trust, and the
+[00:14:03] product sales followed.
+[00:14:04] >> [music]
+[00:14:06] >> And the important thing to know is where
+[00:14:07] each keyword sits in your funnel, and to
+[00:14:10] have a strategy for that particular
+[00:14:12] stage. A keyword without a conversion
+[00:14:14] path is just wasted traffic. It's vanity
+[00:14:17] metrics. A keyword with a conversion
+[00:14:19] path could be an automated pipeline for
+[00:14:21] your business. Okay, so how do we,
+[00:14:24] number one, identify the terms our
+[00:14:26] target customers are searching for, and
+[00:14:28] number two, evaluate them against the
+[00:14:31] keyword sweet spot framework? So, I like
+[00:14:34] to break up the keyword research process
+[00:14:36] into three separate disciplines to keep
+[00:14:38] things nice and organized. Number one,
+[00:14:41] keyword ideation. Number two, keyword
+[00:14:44] validation. And number three, keyword
+[00:14:47] clustering. Now, there are so many ways
+[00:14:49] to find keyword ideas. If I explained
+[00:14:52] all of them, this video would be three
+[00:14:53] hours long. So, I'm going to rapid-fire
+[00:14:56] through some techniques, and you should
+[00:14:57] feel free to pause or rewind the video
+[00:14:59] as you try them yourself. Now, if you
+[00:15:02] already have it set up, Google Search
+[00:15:03] Console is by far your single best
+[00:15:06] source of keyword ideas. It shows you
+[00:15:08] exactly what people are searching for to
+[00:15:11] find your site straight from Google's
+[00:15:13] own data. You simply cannot get more
+[00:15:16] [clears throat] accurate than this.
+[00:15:17] Start typing your topic into Google and
+[00:15:19] watch what it suggests. Those are real
+[00:15:22] searches real people are making right
+[00:15:25] now. Every people also ask box on Google
+[00:15:28] is a keyword goldmine. Click one, more
+[00:15:31] appear, and you can mine a dozen content
+[00:15:34] ideas in minutes.
+[00:15:36] Scroll to the bottom of any Google
+[00:15:37] results page, and you'll find a section
+[00:15:39] called people also search for. This is
+[00:15:42] Google literally telling you what else
+[00:15:44] people search for around your topic. You
+[00:15:47] can find the subreddits where your
+[00:15:48] customers hang out and read how they
+[00:15:50] describe their problems. That language
+[00:15:53] is often the exact phrasing they type
+[00:15:55] into Google. You can paste your sitemap
+[00:15:57] URL into ChatGPT and ask it to identify
+[00:16:01] content gaps. [music]
+[00:16:02] It'll cross-reference your existing
+[00:16:04] pages against what a site like yours
+[00:16:06] should cover. You can also paste a
+[00:16:08] competitor sitemap in and see what
+[00:16:10] they're covering that you are not. You
+[00:16:12] can ask an AI assistant, "Give me 30
+[00:16:14] questions someone would ask before
+[00:16:16] buying your [music] product category."
+[00:16:18] You'll get a seed list in 15 seconds
+[00:16:20] that would have taken 20 minutes to
+[00:16:22] brainstorm alone. Now, Surfer also has a
+[00:16:24] completely free Chrome extension called
+[00:16:27] Keyword Surfer. Install it, and you'll
+[00:16:29] see search volume, CPC, and related
+[00:16:32] keyword ideas right inside Google every
+[00:16:35] time you search. I don't leave home
+[00:16:36] without it. Now, any of these methods
+[00:16:38] will give you tons of ideas. But, ideas
+[00:16:42] are cheap, and they may not even be a
+[00:16:44] good fit for your business, which is
+[00:16:46] where step two, keyword validation,
+[00:16:49] comes into play. So, keyword validation
+[00:16:51] is the process of taking all these
+[00:16:53] keyword ideas that we've curated,
+[00:16:55] assessing their search volume,
+[00:16:57] difficulty, business fit, and intent,
+[00:17:00] and figuring out which to target first
+[00:17:03] to best benefit your business.
+[00:17:05] If this is the first you're hearing
+[00:17:07] about this process, I have very good
+[00:17:09] news for you, dear reader. You have
+[00:17:10] entered SEO at the perfect time. The
+[00:17:13] same AI technology that people think is
+[00:17:15] killing SEO has made keyword validation
+[00:17:18] and clustering and research, for that
+[00:17:20] matter, dramatically faster and easier.
+[00:17:24] What used to take days now takes
+[00:17:26] minutes.
+[00:17:27] So, there are two ways to do this. The
+[00:17:29] DIY route is to connect an SEO data API
+[00:17:33] to an AI coding tool and have it pull
+[00:17:36] search volumes, difficulty scores, and
+[00:17:39] intent classifications for you. It takes
+[00:17:41] some technical setup, but it's the
+[00:17:42] cheapest option if you're comfortable
+[00:17:44] tinkering. Now, if you'd rather skip the
+[00:17:47] setup entirely, Surfer handles keyword
+[00:17:49] validation in one screen. You simply
+[00:17:52] paste your keywords in, you get search
+[00:17:54] volume, difficulty, and intent without
+[00:17:57] touching an API. Now, either way, once
+[00:17:59] you've validated your keywords, the next
+[00:18:01] step is organizing them. Because a giant
+[00:18:03] spreadsheet of keywords, even validated
+[00:18:06] keywords, really doesn't do you much
+[00:18:08] good if they're not organized or
+[00:18:10] prioritized. Now, keyword clustering,
+[00:18:13] step three, is the process of taking
+[00:18:15] keywords that naturally belong together,
+[00:18:18] either because they're topically related
+[00:18:20] or because Google regards them as
+[00:18:22] meaning the same thing, and grouping
+[00:18:25] them. Surfer's keyword research
+[00:18:27] automates this for your entire website.
+[00:18:29] You just enter a seed topic, and it maps
+[00:18:31] out every cluster you should be covering
+[00:18:34] with pre-grouped keywords you can start
+[00:18:36] writing about straight in the content
+[00:18:39] editor. While keyword targets for
+[00:18:41] Counter Culture, PandaDoc, and Huntress
+[00:18:43] will likely all have very different
+[00:18:45] intent ratios, the next step is the
+[00:18:48] same, no matter what kind of business
+[00:18:50] you're in. Because honestly, this is
+[00:18:52] where things can get very overwhelming.
+[00:18:59] Speaking from experience, it's very easy
+[00:19:02] to get paralyzed here. Even after
+[00:19:05] clustering, we have an abundance of
+[00:19:07] keyword ideas, but finite resources and
+[00:19:09] finite time. So, where do we begin?
+[00:19:12] Well, I've spent many a night banging my
+[00:19:14] head against the keyboard asking myself
+[00:19:16] this same question, and I've come out
+[00:19:18] the other side with this dead simple,
+[00:19:21] but proven framework. We start at the
+[00:19:23] bottom of the funnel, and we work
+[00:19:25] [music] our way upward. Here's the
+[00:19:27] three-step prioritization plan.
+[00:19:30] Step one, money pages
+[00:19:32] >> [music]
+[00:19:32] >> first. Now, these are the pages that
+[00:19:35] directly convert. Think product pages,
+[00:19:37] service pages, pricing pages, feature
+[00:19:39] [music] pages. The keywords behind them
+[00:19:41] are almost always transactional or
+[00:19:44] commercial. Proposal software for
+[00:19:46] agencies, buy espresso beans online,
+[00:19:49] cybersecurity assessment services. Now,
+[00:19:52] these pages are the foundation your
+[00:19:54] entire [music] site is built on. They're
+[00:19:56] what pay the bills. Without them, all
+[00:19:58] the traffic in the world really doesn't
+[00:20:00] matter.
+[00:20:00] See, a lot of brands go wrong by
+[00:20:02] starting with high-level blog posts
+[00:20:04] because they see that they get a lot of
+[00:20:06] search volume or maybe they're not very
+[00:20:08] competitive, so they write 10
+[00:20:10] informational articles and then they
+[00:20:11] wonder why nobody's buying. It's because
+[00:20:14] they neglected their money pages.
+[00:20:15] There's nowhere compelling for the
+[00:20:17] traffic to convert.
+[00:20:20] Step two is to pick a topical cluster
+[00:20:22] and to build it out. So, once your money
+[00:20:24] pages exist, you don't scatter your
+[00:20:26] content across 10 different topics. You
+[00:20:29] pick one cluster that connects to a
+[00:20:31] money page and you build the full funnel
+[00:20:33] for it. So, let me be crystal clear
+[00:20:36] here. In our money page stage, we go
+[00:20:39] wide. Oops, I just hit my mic. We build
+[00:20:41] a foundation across all topics, but now
+[00:20:45] we're narrowing in on one funnel and
+[00:20:48] building that up extensively. So, let me
+[00:20:51] give you an example. If our money page
+[00:20:52] is Counter Culture's subscription page,
+[00:20:55] which already ranks for coffee
+[00:20:57] subscription at 15,000 searches a month,
+[00:20:59] we'd build the funnel from bottom to top
+[00:21:02] like this. The money page is obviously
+[00:21:04] the subscription page itself. That's
+[00:21:06] transactional. That's what converts.
+[00:21:08] Someone searching coffee subscription is
+[00:21:11] ready to buy. One step up, we'd target
+[00:21:13] commercial intent keywords like best
+[00:21:16] coffee subscription or coffee
+[00:21:18] subscription box. Comparison content
+[00:21:20] where someone is weighing their options.
+[00:21:23] Now, Counter Culture writes a piece
+[00:21:25] showing why their subscription stands
+[00:21:27] out and links it back to the
+[00:21:29] subscription page. Then, at the top of
+[00:21:31] the funnel, we go educational. Counter
+[00:21:34] Culture already has a coffee basic
+[00:21:36] series covering brewing ratios, brewing
+[00:21:39] methods, grind size, tasting notes, and
+[00:21:42] single origin coffee. Every piece feeds
+[00:21:45] the one below it as well as internally
+[00:21:47] links to [music] other related posts
+[00:21:49] forming a traffic-generating web-like
+[00:21:52] powerhouse [music] we call a topic
+[00:21:55] cluster.
+[00:21:56] Now step three is to repeat cluster by
+[00:21:59] cluster. Finish one before starting the
+[00:22:03] next. I know it's tempting. So, one of
+[00:22:05] the early ways I learned to do SEO was
+[00:22:07] to get all your keywords in one big
+[00:22:10] list, sort them by lowest competition
+[00:22:12] and highest search volume, and then plug
+[00:22:14] away one by one down the list. So, for
+[00:22:18] PandaDoc, for example, that might mean
+[00:22:20] writing two blog posts on contract
+[00:22:22] management, then a comparison page on
+[00:22:25] e-signature tools, then you jump to an
+[00:22:27] unrelated guide on sales forecasting.
+[00:22:29] Now, that can work fine, but what you're
+[00:22:32] essentially doing is spreading yourself
+[00:22:34] thin across a bunch of topical clusters,
+[00:22:37] which could really prolong your ability
+[00:22:40] to see results in search. Here's the
+[00:22:42] thing, Google doesn't evaluate your page
+[00:22:45] in isolation. See, when someone searches
+[00:22:48] how to prevent ransomware attacks,
+[00:22:50] Google checks whether your site also
+[00:22:52] covers things like what is ransomware,
+[00:22:54] signs that your network has been
+[00:22:56] compromised, ransomware incident
+[00:22:58] response checklist. All of those live in
+[00:23:01] the same funnel. They're the same person
+[00:23:04] at different stages of the same problem.
+[00:23:07] So, if your site covers that full
+[00:23:08] journey, Google trusts you more on the
+[00:23:12] whole subject. Now, this is what SEOs
+[00:23:14] call topical authority. The more
+[00:23:17] comprehensively you cover a topic
+[00:23:18] cluster, the easier it becomes to rank
+[00:23:21] for every keyword in that cluster,
+[00:23:24] including the very competitive ones. So,
+[00:23:27] to review, the money pages come first
+[00:23:29] because they're the reason that the
+[00:23:30] content exists. They're the reason that
+[00:23:32] the whole business exists, really. Then,
+[00:23:34] you build out one cluster at a time.
+[00:23:37] Okay.
+[00:23:38] Now you know what to create, let's talk
+[00:23:41] about how to create it. Chapter four,
