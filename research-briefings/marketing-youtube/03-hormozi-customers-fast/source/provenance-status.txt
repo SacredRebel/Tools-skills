@@ -1,0 +1,15 @@
+2026-12-30 pipeline start
+video: FMzKk73iUhw
+phase: mandatory reads complete; founder-playbook/100m-leads baseline fully read
+phase: probe complete (metadata.txt written)
+phase: transcript complete (1166 snippets auto-en); tags extraction complete
+phase: thumbnail fetched
+phase: storyboard sprites fetched and split
+phase: transcript.txt + 12 editorial chapter files generated (no official chapters in metadata)
+phase: visual keyframes selected/processed (thumbnail + 17 storyboard captures + montage)
+phase: external claim research + arithmetic complete; initial dedupe note used a wrong path and was superseded by corrective-audit lines below
+phase: initial index.html + SKILL.md generated; lean source archive staged
+corrective-audit: wrong-path dedupe caveat removed; actual 100m-leads/100m-offers baseline read; sibling videos 01 and 02 checked
+corrective-audit: bandwidth normalized to collection convention = 1,479,386 artifact bytes (metadata.txt 3,602 + transcript.json 95,255 + tags.txt 6 + thumb.webp 117,098 + sb.mhtml 1,263,425); media bytes 0
+corrective-audit: s6 expanded to 9 timestamped method procedures; blueprint mapped explicitly across all 10 company funnel stages; SKILL.md full text embedded in section#skill; source/thumb.webp restored
+validation-final: index.html 774,255 bytes; sections s1-s11+blueprint+skill present; 19/19 images decode and load; 12 transcript details; transcript exact normalized match 43,922 chars / 8,549 words / 1,166 rows; 35 correction rules / 37 .corr spans incl legend (36 tooltip correction spans); 35 graded claim rows; zero placeholders/unreplaced tokens; no external media; no horizontal overflow in 335px browser probe

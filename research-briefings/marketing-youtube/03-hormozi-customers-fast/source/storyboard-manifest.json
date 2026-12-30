@@ -1,0 +1,14 @@
+{
+  "video_id": "FMzKk73iUhw",
+  "duration_seconds": 2503,
+  "sprite_count": 28,
+  "frame_count": 252,
+  "sprite_grid": "3x3",
+  "sprite_px": "960x540",
+  "cell_px": "320x180",
+  "timestamp_model": "uniform cells; each 3x3 sprite spans 89.392857 seconds, so one cell interval is ~9.93254s; frame n represents approximately start time (n-1)*9.93254s",
+  "keyframe_policy": "17 storyboard frames selected for claims, overlays, arithmetic, demonstrations and transitions; embedded at 560x315 JPEG q65 in index.html. Thumbnail and 12-frame montage embedded separately.",
+  "media_bytes": 0,
+  "note": "Frames and sprites themselves remain in working cache only; lean archive retains this manifest, not derived image bulk.",
+  "cell_interval_seconds": 9.932539682539682
+}

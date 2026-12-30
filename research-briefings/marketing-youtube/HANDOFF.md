@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|
 | 1 | [How to Get Your First 10 Customers — Y Combinator](https://www.youtube.com/watch?v=_FBivfgOvuE) | 14m | A | ✅ complete | `01-yc-first-10-customers/` | ✅ this commit |
 | 2 | [How to Create Offers That Sell — MoreMozi](https://www.youtube.com/watch?v=Ah4NzivyFaY) | 75m | A | ✅ complete | `02-moremozi-offers-that-sell/` | ✅ this commit |
-| 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ⬜ queued | | |
+| 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ✅ complete | `03-hormozi-customers-fast/` | ✅ this commit |
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ⬜ queued | | |
 | 5 | [How to Package Your Service — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 13m | A | ⬜ queued | | |
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
@@ -62,6 +62,14 @@
 4. Buyer-surface audit first: architects, builders, developers and owner-builders do NOT share one attention surface — a single construction-outreach blast is structurally wrong
 5. Delta tools made concrete: forwardable intro text, conference Calendly playbook, sub-75-word copy rule, 20-minutes-before-30-minutes reciprocity
 
+**From 03 — Hormozi customers fast:**
+1. Costed, capped free plan pricing as a lead asset — know what each free estimate costs us, cap the volume, treat it as the primary lead magnet
+2. Founder-led acquisition: direct learning from the first 50 quote conversations before delegating anything
+3. Pre-produced proof assets BEFORE content volume or paid traffic — proof first, distribution second
+4. Reduce the buyer's need-to-believes before asking for the first conversion — sequence the asks
+5. Many-small professional partner nodes with genuinely behavior-changing, disclosed economics — never hidden compensation
+*Forensic catches: 14,400/day lead-rate hook not verified; team-arithmetic corrected (headcount fell to 29.4%, not "3.4x fewer"); Physics Wallah subscriber count overstated in-video; broad automated-contact consent design explicitly rejected.*
+
 **From 02 — MoreMozi offers:**
 1. When buyers can compare you, win on ONE of faster / less risky / easier — and raise price to fund it. For us: ease first (accept any plan format, all takeoff internal), speed second (48-72h estimates as named promise)
 2. "No one wants to request a quote" — the free line-by-line estimate is already a textbook splinter lead magnet; rewrite pages in dream-outcome language, never process language
@@ -80,3 +88,4 @@
 |---|---|
 | 1 | 780,451 |
 | 2 | 2,254,612 |
+| 3 | 1,479,386 |
