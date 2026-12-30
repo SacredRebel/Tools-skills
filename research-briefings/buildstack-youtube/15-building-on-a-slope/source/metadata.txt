@@ -1,0 +1,74 @@
+id: Gs4D5pAHjo0
+title: Building on a Slope? Watch this first!!
+author: Josh Chapman // NZ Builder
+length_seconds: 1263
+publish_date: 20250816
+thumbnail_url: https://i.ytimg.com/vi/Gs4D5pAHjo0/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:00:57] Previously
+  03. [00:03:05] Tip 10
+  04. [00:04:23] Tip 9
+  05. [00:07:28] Tip 8
+  06. [00:08:45] Tip 7
+  07. [00:10:59] Tip 6
+  08. [00:13:12] Tip 5
+  09. [00:14:41] Tip 4
+  10. [00:15:49] Tip 3
+  11. [00:17:49] Tip 3
+  12. [00:19:11] Tip 1
+  13. [00:20:30] Sign off squad
+
+description:
+10 Hard Lessons Every Builder Needs to Know - Building on a Slope
+
+Just a heads-up — some of the materials in this build are being supplied by partners we already use on most of our jobs. They're backing us on this project, which means we get to show you the process without cutting corners
+— appreciate the support.
+
+If you're interested in bonus building content, check out the link below
+https://nzbuilder.co.nz//Building-Info
+
+00:00 - Intro
+00:57 - Previously
+03:05 - Tip 10
+04:23 - Tip 9
+07:28 - Tip 8
+08:45 - Tip 7
+10:59 - Tip 6
+13:12 - Tip 5
+14:41 - Tip 4
+15:49 - Tip 3
+17:49 - Tip 3
+19:11 - Tip 1
+20:30 - Sign off squad
+
+Building on a sloping site? It’s slow, tricky, and full of surprises — but it doesn’t have to break your budget (or your spirit).
+
+In this episode of That Build Up There, I share 10 lessons I learned the hard way while building on a steep hill — from battling weather delays and access nightmares to nailing your retaining wall budget and working with water (not against it).
+
+Whether you’re a builder, designer, or future homeowner, these slope-building tips will help you:
+✅ Avoid costly mistakes
+✅ Plan smarter with your team
+✅ Save time and stress on-site
+
+🔔 Subscribe for more real-world building insights
+
+extended_metadata_at_extraction:
+  channel_id: UCpL8picdADjevLq7os5AGQQ
+  uploader_id: '@nzbuilder'
+  view_count: 39738
+  like_count: 1057
+  comment_count: 62
+  categories: Education
+  language: en
+  availability: public
+  live_status: not_live
+  age_limit: 0
+  extraction_date: 2026-12-30
+  captions: automatic English via youtube-transcript-api; 472 snippets
+  tags_source: YoutubeTags package; matched yt-dlp metadata tags
+  media_downloaded: none (no video/audio bytes)
+  channel_subscriber_note: public web-search snapshot reported approximately 125000 subscribers; subscriber count was not present in yt-dlp metadata

@@ -128,6 +128,13 @@
 4. RCP is not electrical: ceiling, mechanical and electrical coordination are separate interacting layers
 5. Scale is the missing gate: the video omits it entirely — no modeling, measuring or estimating should proceed until scale/revision evidence is frozen and proven
 
+**From 15 — building on a slope:**
+1. Sloping sites are slow end-to-end — planning, design, consent/permitting, engineering and construction — not merely during earthworks
+2. Hillside due diligence before purchase or design lock-in: walk/mark the site, obtain topo + geotech, involve builder/designer/engineer early
+3. Cut/fill balance is the central hillside economic tradeoff: excessive cut creates retaining cost, excessive fill creates impractical elevated structures
+4. Water and access control determine whether slope construction proceeds at all: drainage, silt control, staged pours, delivery zones, cranage
+5. LA overlay (external, not from video): hillside trigger at 33.3% slope, LADBS grading/geotech regime, seismic load-path questions — never extend NZ practice into unsupported seismic claims
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -149,6 +156,7 @@
 | 11 | 2,043,847 |
 | 12 | 1,318,337 |
 | 13 | 454,835 |
+| 15 | 1,741,554 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`
