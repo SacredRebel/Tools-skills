@@ -1,0 +1,328 @@
+# Contract structure  [03:30:13 - 03:42:20]
+[03:30:13] finishing a project late. Helps you to
+[03:30:15] effectively transfer risks you're
+[03:30:17] responsible to in head contract to your
+[03:30:20] subcontractors. And it helps you to
+[03:30:22] comply with legislation. Result is fewer
+[03:30:25] surprises, stronger protection and more
+[03:30:28] control of your obligations. And
+[03:30:30] finally, it helps you to improve your
+[03:30:32] cash position. As contractors know, cash
+[03:30:35] isn't always an issue on construction
+[03:30:38] projects. So contract management
+[03:30:39] actually helps you to improve your cash
+[03:30:41] flow. helps you to negotiate favorable
+[03:30:43] contract terms, favorable payment terms
+[03:30:46] in contract formation. Helps you to
+[03:30:48] ensure that you make your payment claims
+[03:30:50] on time and you get paid for the work
+[03:30:53] you've done. Helps you to use notice
+[03:30:55] procedures to trigger payment claim
+[03:30:58] variations and delays. And it helps you
+[03:31:00] to track and follow up on unpaid
+[03:31:03] invoices using only contract mechanisms.
+[03:31:06] The result is to get money in your bank
+[03:31:09] before you incur costs. So, I know we've
+[03:31:12] already briefly touched on what a
+[03:31:14] contract is, but in this section, I want
+[03:31:15] to dive a little deeper into
+[03:31:18] specifically what is a contract. We know
+[03:31:20] it's a legally enforcable agreement, but
+[03:31:22] let's break that down. Let's look at the
+[03:31:24] specific characteristics that have to be
+[03:31:26] in place for a contract to exist. So a
+[03:31:29] contract in terms of legal speak terms
+[03:31:32] of what the courts refer to it as it's a
+[03:31:34] legally binding agreement between two
+[03:31:37] parties and it creates enforcable rights
+[03:31:39] and obligations. So the terms and
+[03:31:42] conditions in a contract what we're
+[03:31:43] signing up to do and what we're signing
+[03:31:45] up to receive become enforcable by the
+[03:31:48] courts. Contracts are governed by common
+[03:31:51] law principles. This means judgments by
+[03:31:53] the courts around how contracts will be
+[03:31:55] enforced and interpreted are governed by
+[03:31:58] historic cases. And then based on this,
+[03:32:01] the courts can either award damages or
+[03:32:03] enforce penalties if you go to court.
+[03:32:06] Okay. So the legal foundations of what a
+[03:32:08] contract are means to be legally
+[03:32:10] enforcable. A contract has to meet
+[03:32:12] certain criteria. There needs to be an
+[03:32:15] offer. There needs to be acceptance.
+[03:32:17] There needs to be consideration. So
+[03:32:19] something of value moving between
+[03:32:21] parties. There needs to be an intention
+[03:32:23] to create legal relations. There needs
+[03:32:26] to be a capacity to contract. And there
+[03:32:28] needs to be certainty of the terms. So
+[03:32:29] I'll break down what all these mean so
+[03:32:31] you understand exactly what's involved
+[03:32:33] for a contract to be in place between
+[03:32:35] two parties. Okay. So the first
+[03:32:37] foundation of a contract is the offer.
+[03:32:39] One party must make a clear proposal to
+[03:32:43] enter into a contract. So for in
+[03:32:45] construction, this would typically
+[03:32:46] happen during a tender submission where
+[03:32:49] a client provides a scope of works and a
+[03:32:52] contractor provides a quote and
+[03:32:54] methodology to deliver this work. Offer
+[03:32:57] must be definite and intended to be
+[03:32:59] accepted accepted. For example,
+[03:33:02] contractor say we will construct the
+[03:33:04] payment works for $1.2 million as per
+[03:33:06] the attached scope of works drawing. So
+[03:33:08] that's an offer that is the first basis
+[03:33:11] of a contract. The next part is
+[03:33:13] acceptance. So the offer creates is the
+[03:33:17] first step. Then that offer must be
+[03:33:19] accepted by the client. So the other
+[03:33:20] party agrees to the terms of the offer
+[03:33:23] without change. So the client comes back
+[03:33:25] and says no, we want your price to
+[03:33:27] increase reduce by $300,000. Then
+[03:33:30] obviously that is a counter offer and
+[03:33:33] needs to be accepted by the other party.
+[03:33:35] They just can't automatically
+[03:33:36] unilaterally deduct the price. must be
+[03:33:39] clear, unconditional, and communicated.
+[03:33:42] And if the response includes changes, it
+[03:33:45] becomes a counter offer, not acceptance
+[03:33:47] of the offer. For example, if the with
+[03:33:49] the payment example, the client then
+[03:33:51] says, "We accept your tender for the
+[03:33:53] payment works in full." Now, for a
+[03:33:56] contract to exist, there must be
+[03:33:58] consideration, which means something of
+[03:34:00] value must move between the two parties.
+[03:34:02] So, in construction, this is work in
+[03:34:06] exchange for payment. Without
+[03:34:08] consideration, the contract is not
+[03:34:10] enforcable except in deeds, but they're
+[03:34:13] separate. So, the contractor is offered
+[03:34:16] to build the pavement for $1.2 million.
+[03:34:18] The client is then agreeing to pay them
+[03:34:21] $1.2 million. So, there's mutual
+[03:34:23] consideration in that example. There's
+[03:34:25] services from the contractor to the
+[03:34:27] client, and there's the payment from the
+[03:34:29] client to the contractor. Now, for a
+[03:34:31] contract to exist, there also needs to
+[03:34:33] be intention to create legal relations.
+[03:34:36] Both parties must clearly intend to
+[03:34:38] enter into a legal legal binding
+[03:34:41] agreement in commercial and business
+[03:34:42] negotiations. This is presumed by
+[03:34:44] default. For example, if someone sent
+[03:34:46] you a scope of works with a draft form
+[03:34:48] of contract drawing specifications and
+[03:34:50] you're saying you're willing to do it
+[03:34:52] for $1.2 million, there's clear
+[03:34:54] intention to create a legal arrangement.
+[03:34:56] If you offer to mow your brother's lawn
+[03:34:59] and for $20, then there's no intention
+[03:35:02] to create a contract. Just dealing
+[03:35:04] between friends. So intention to create
+[03:35:06] legal relations is another fundamental
+[03:35:09] thing that has to exist for a contract
+[03:35:10] to exist. There must also be capacity to
+[03:35:14] contract. So both parties must have the
+[03:35:16] legal capacity to enter into a contract.
+[03:35:18] This means they're of legal age and
+[03:35:20] sound mind and have the authority to
+[03:35:23] sign, which will be the biggest one you
+[03:35:24] see in construction companies. For
+[03:35:27] example, a junior graduate engineer on a
+[03:35:30] project isn't going to be able to sign
+[03:35:32] off on a $20 million project and they
+[03:35:34] would clearly not have the capacity to
+[03:35:36] contract that. So even if they did sign
+[03:35:38] it, it probably wouldn't count for
+[03:35:40] anything because clearly that person
+[03:35:41] would not have the authority. So it
+[03:35:43] would not be enforceable. There must
+[03:35:45] also be certainty of terms. So the
+[03:35:47] contract must be clear enough for a
+[03:35:49] court to interpret and enforce. Vague or
+[03:35:53] ambiguous clauses can make a contract
+[03:35:55] uninforceable or open to dispute. Good
+[03:35:59] contracts will clearly define scope,
+[03:36:01] time, payments, and obligations. And if
+[03:36:03] things are not defined clearly, the
+[03:36:05] courts may not enforce them. Next, I
+[03:36:08] want to move on to talking about some
+[03:36:10] core concepts of construction contract
+[03:36:12] management. So, I want to start by
+[03:36:14] talking about the two key roles in any
+[03:36:17] construction contract. We've got the
+[03:36:19] buyer and we've got the seller. The
+[03:36:22] buyer is also referred to as the
+[03:36:23] principal. They're the one acquiring the
+[03:36:25] goods and services. They're paying for
+[03:36:27] something to be done. So, for example,
+[03:36:29] of a road construction project, the
+[03:36:31] buyer is the state government, the
+[03:36:33] project developer. They are the ones
+[03:36:35] that want a road to be built, and
+[03:36:37] they're the ones who are going to be
+[03:36:38] paying for it. Seller is also referred
+[03:36:41] to as the contractor. They're the ones
+[03:36:43] providing the goods and services, and
+[03:36:45] they're the ones receiving the payment.
+[03:36:47] So in the example, the road project,
+[03:36:49] they're the general contractor who's
+[03:36:51] going to get paid $30 million to build
+[03:36:52] the bridge. So they're going to be the
+[03:36:54] ones organizing all the labor, plant,
+[03:36:56] materials, subcontractors to do that,
+[03:36:58] and they'll complete the works and
+[03:37:00] receive payment from the buyer. So
+[03:37:02] breaking down these roles and some of
+[03:37:04] the other roles that we typically see in
+[03:37:06] construction contracts. So the principal
+[03:37:08] is the client and the owner. They're the
+[03:37:10] party who commissions the work, pays for
+[03:37:12] it, they set the project objectives,
+[03:37:14] they provide access to the works, and
+[03:37:16] they review any claims to the
+[03:37:18] contractor. The contractor referred to
+[03:37:20] as the head contractor or general
+[03:37:22] contractor specifically is the one
+[03:37:24] managing the overall project, and they
+[03:37:26] deliver the work as per the contractor.
+[03:37:29] They manage the program, typically the
+[03:37:32] cost, subcontractors, and their
+[03:37:35] obligations.
+[03:37:36] Some instances you have a superintendent
+[03:37:39] or a contract administrator. So this is
+[03:37:41] an agent employed by the principal to
+[03:37:44] manage the contract, but they're meant
+[03:37:45] to be impartial and assess any claims
+[03:37:48] from the contractor. You then also have
+[03:37:51] subcontractors. So these are specialist
+[03:37:53] contractors engaged by the contractor to
+[03:37:56] complete specific portions of the
+[03:37:58] project scope. For example, on the road
+[03:38:00] project, the general contractor may
+[03:38:02] engage an electrical subcontractor to
+[03:38:05] complete the street lighting. Then the
+[03:38:07] last party that we have on construction
+[03:38:09] projects is the architect or engineer.
+[03:38:11] They're the professional services
+[03:38:13] provider who prepared the drawings and
+[03:38:15] specifications and the detailed design.
+[03:38:18] Depending on the contract model, they
+[03:38:19] may be working for the contractor or
+[03:38:21] they may be working for the principal.
+[03:38:23] So this leads into the contract model
+[03:38:26] which is the structure that governs the
+[03:38:28] relationship between all of these
+[03:38:30] different parties. You might have a
+[03:38:32] design and construct contract, a
+[03:38:33] construct only contract and ECI or early
+[03:38:36] contractor involvement APC. There's tons
+[03:38:39] of different models that are suited to
+[03:38:41] different projects. And in the early
+[03:38:43] stage feasibility stage, the principal
+[03:38:45] needs to decide on the best structure
+[03:38:47] for all these parties to work together
+[03:38:50] depending on the specifics of the
+[03:38:52] project. We're going to go through all
+[03:38:53] of these models, but to start with,
+[03:38:55] here's an example of a design and
+[03:38:57] construct contract so you can understand
+[03:38:59] what I'm referring to when I'm talking
+[03:39:00] about the contract model. You have a
+[03:39:02] project owner, the one who's deciding
+[03:39:04] what to build and financing it. They're
+[03:39:06] paying a general contractor to deliver
+[03:39:09] the project or a head contractor to
+[03:39:11] deliver the project. Head contractor is
+[03:39:13] providing them the service, a building,
+[03:39:15] whatever they're doing. Under a design
+[03:39:17] and construct model, the head contractor
+[03:39:20] engages the designer for the detailed
+[03:39:22] design and engineering and also engages
+[03:39:25] all of the subcontractors. So the
+[03:39:28] project owner has no commercial
+[03:39:30] relationship with subcontractors or the
+[03:39:33] designer. They engage directly the head
+[03:39:36] contractor. The head contractor then
+[03:39:38] engages the architect, the engineer and
+[03:39:40] the subcontractors. In the same way that
+[03:39:43] the project owner is the buyer and the
+[03:39:46] contractor is the seller, in the head
+[03:39:48] contract arrangement, in the subcontract
+[03:39:50] arrangements
+[03:39:51] the head contractor becomes the buyer,
+[03:39:54] the subcontractor and the designer
+[03:39:56] become the seller. So they're the ones
+[03:39:58] providing the services and the head
+[03:40:00] contractor will pay them for it. When we
+[03:40:02] talk about construction contracts and
+[03:40:04] the relationships between all these
+[03:40:05] different parties, an important concept
+[03:40:07] to understand is the flowown effect. So
+[03:40:10] the flow down effect is basically how
+[03:40:13] requirements move from the principal to
+[03:40:15] the head contractor to subcontractors.
+[03:40:18] The principal originally specifies what
+[03:40:20] they want. They want a bridge that meets
+[03:40:22] these certain requirements. They want it
+[03:40:24] built within 6 months. They have 20-day
+[03:40:26] payment terms, all these different
+[03:40:28] things. They pass these requirements on
+[03:40:30] to the head contractor. Head contractor
+[03:40:32] will typically pass these on to
+[03:40:34] subcontractors. For example, the design
+[03:40:36] drawings might say an 150 mil thick
+[03:40:39] concrete slab in accordance with blah
+[03:40:41] blah blah blah blah. There's a 24-month
+[03:40:44] defect liability period. What good
+[03:40:47] contractors do is they take the
+[03:40:49] requirements from the head contractor
+[03:40:50] and they pass these on to their
+[03:40:52] subcontractors. They transfer
+[03:40:54] responsibility and risk through this
+[03:40:56] process. Now, there's two core stages of
+[03:40:58] contract management. There's the
+[03:41:00] formation stage, the process through
+[03:41:02] which a contract is created between two
+[03:41:04] parties. And there's the administration
+[03:41:06] stage. The administration stage is the
+[03:41:08] process of monitoring and facilitating
+[03:41:11] the smooth performance of the works. We
+[03:41:14] form a contract. We agree to terms and
+[03:41:16] conditions. Then we deliver the works in
+[03:41:18] accordance with these terms and
+[03:41:20] conditions. Now, we can break this
+[03:41:22] process down into four steps. We've got
+[03:41:25] upstream and downstream contract
+[03:41:27] management. So if we're the head
+[03:41:28] contractor, our upstream contractor is
+[03:41:30] with principal. Our downstream contract
+[03:41:33] is with our subcontractors. And then
+[03:41:35] there's two stages to this process.
+[03:41:36] There's contract formation where we
+[03:41:38] negotiate and sign a contract. There's
+[03:41:40] contract administration. So forming the
+[03:41:43] contract with our client. Upstream
+[03:41:45] contract formation we refer to as
+[03:41:47] tendering or quoting. Tendering, quoting
+[03:41:50] or bidding, whatever the specific term
+[03:41:52] you use. Then there's procurement which
+[03:41:54] is downstream contract formation which
+[03:41:56] is finding subcontractors and suppliers
+[03:41:58] to deliver the works on our behalf. Then
+[03:42:01] once we sign a contract we move into
+[03:42:02] contract administration. We've got
+[03:42:04] upstream contract formation which is
+[03:42:07] head contract administration managing
+[03:42:08] the contract with our client. And we
+[03:42:11] also have subcontractor administration
+[03:42:13] managing the contract with our
+[03:42:14] subcontractors. Again so upstream
+[03:42:17] contract formation or tendering is where
+[03:42:19] we negotiate and sign a contract with

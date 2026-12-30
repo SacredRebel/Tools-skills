@@ -1,0 +1,319 @@
+# Project risk case study  [06:18:15 - 06:30:15]
+[06:18:16] to build something. What we're being
+[06:18:17] paid to build is defined by the
+[06:18:19] requirements. Therefore, the
+[06:18:21] requirements define the baseline against
+[06:18:24] which we measure quality. The purpose of
+[06:18:26] quality is to measure we've delivered
+[06:18:28] the project in accordance with the
+[06:18:30] requirements. Okay. This then helps us
+[06:18:34] to actually define what quality is. So,
+[06:18:37] what is quality management? It's the
+[06:18:39] system to verify and validate that the
+[06:18:42] constructed product meets the original
+[06:18:44] requirements. For example, the design
+[06:18:47] drawings show us that we have to build a
+[06:18:50] 3 m by 2 m tall concrete footing using
+[06:18:53] 32MPA concrete. The quality system is
+[06:18:56] then going to verify that we're using
+[06:18:59] 32MPPA concrete, that we including test
+[06:19:02] results to show that it's measured
+[06:19:04] strength, that there's been a survey
+[06:19:06] check to correct check it's in the
+[06:19:07] correct position, that there's been a
+[06:19:09] pre-pour inspection. Then the quality of
+[06:19:12] strong documentations is the documented
+[06:19:15] proof that what we've built matches the
+[06:19:17] requirements. Now I'm going to introduce
+[06:19:19] you to another incredibly important
+[06:19:22] concept when talking about quality
+[06:19:25] incomp completions and this is systems
+[06:19:27] engineering. So systems engineering is a
+[06:19:30] model that illustrates how requirements
+[06:19:33] are defined and validated throughout the
+[06:19:36] life cycle of a project. So this is
+[06:19:39] comes from software engineering
+[06:19:41] commissioning a broad different range of
+[06:19:44] types of projects but the principle is
+[06:19:46] very similar. You start with a project
+[06:19:48] definition phase where you go from
+[06:19:50] requirements. You progressively
+[06:19:52] elaborate these through establishing the
+[06:19:55] requirements, defining them better,
+[06:19:57] producing a concept design, checking
+[06:19:59] this concept design meets the objectives
+[06:20:02] of the project, doing the detailed
+[06:20:04] design, getting to an IFC stage, then
+[06:20:06] constructing this design, and then we go
+[06:20:09] through a series of testing and
+[06:20:11] integration to always verify and
+[06:20:13] validate that these requirements have
+[06:20:16] been met. So you start on the left side
+[06:20:18] starts with general project goals. They
+[06:20:20] progressively turn into design
+[06:20:22] specifications. And on the right side of
+[06:20:24] the V, you can see that as we move from
+[06:20:27] something being built, we're testing and
+[06:20:29] commissioning to check these
+[06:20:30] requirements have been met. The systems
+[06:20:32] engineering model is the easiest way to
+[06:20:34] think about how design quality and
+[06:20:37] completions all relate. I'm going to
+[06:20:39] talk about this a little bit more, but
+[06:20:40] it's basically this understanding that a
+[06:20:42] requirement gets turned into a design,
+[06:20:45] gets constructed, then goes through a
+[06:20:47] series of testing. Basically, that we
+[06:20:50] prove that the original requirement has
+[06:20:52] been built in accordance with the
+[06:20:55] original requirements. Now, this relates
+[06:20:57] to the next important point, which is
+[06:20:59] the relationship between quality and
+[06:21:02] design. Design is the process where we
+[06:21:05] define the technical solution that meets
+[06:21:08] the requirements. Quality management is
+[06:21:10] then ensuring that what we have
+[06:21:12] constructed conforms to the design. Now
+[06:21:15] this is a very construction specific
+[06:21:17] definition of quality and design. For
+[06:21:19] example in software other types of
+[06:21:21] projects they speak about quality more
+[06:21:23] holistically but in other words when
+[06:21:25] we're talking about construction project
+[06:21:27] the design is telling us what we need to
+[06:21:29] build. Then quality is really ensuring
+[06:21:32] that what we have built complies with
+[06:21:34] the design. That's why design
+[06:21:37] development is a critical part of
+[06:21:39] overall project quality management and
+[06:21:41] is essential to a proper functioning
+[06:21:44] quality assurance system. Okay. So
+[06:21:46] building on this definition we come to
+[06:21:49] construction quality assurance. So our
+[06:21:52] definition of quality assurance and a
+[06:21:53] quality assurance system on construction
+[06:21:55] project in construction quality
+[06:21:57] assurance we focus on compliance with
+[06:22:00] the design documentation the drawings
+[06:22:03] and specifications. Well holistic
+[06:22:05] project quality management focuses on
+[06:22:08] this entire systems engineering v which
+[06:22:11] includes defining the original
+[06:22:12] requirements turning these into an IFC
+[06:22:15] set of drawings. When we talk about
+[06:22:17] construction quality management, we're
+[06:22:19] talking just about this. We're talking
+[06:22:22] about compliance with the design
+[06:22:25] documentation. So, while quality
+[06:22:28] theoretically covers the overall
+[06:22:30] process, when we're talking about
+[06:22:32] construction quality management and a
+[06:22:34] construction quality management system,
+[06:22:35] we're talking about inspections,
+[06:22:37] materials testing, conformance
+[06:22:39] checklists, and basically everything
+[06:22:41] that we do to verify that what we've
+[06:22:43] built matches the drawings. The
+[06:22:45] essential point here is we're not
+[06:22:47] checking the drawings are correct. Okay.
+[06:22:50] The next concept, this is a term you've
+[06:22:52] probably heard about and it's opening a
+[06:22:54] bit of account when we're speaking about
+[06:22:55] it, but commissioning. Commissioning
+[06:22:58] something that applies more to
+[06:23:00] mechanical, electrical, process systems,
+[06:23:02] but basically commissioning is this part
+[06:23:05] of the V. It's how we prove that what
+[06:23:08] we've built meets the original
+[06:23:10] requirements as opposed to just testing
+[06:23:12] something meets the design. So, for
+[06:23:14] example, we install an electrical cable.
+[06:23:17] As part of our construction quality
+[06:23:19] assurance checks, we'll check that the
+[06:23:21] cable's correct, that it's labeled, that
+[06:23:24] it hasn't been damaged during
+[06:23:26] installation, but we're not checking is
+[06:23:28] the cable the right size. Is it is it
+[06:23:30] measuring the correct voltage?
+[06:23:32] Commissioning system will actually check
+[06:23:34] that stuff. So, you're checking that the
+[06:23:36] load on the cable is correct, that the
+[06:23:37] actual because you're also validating
+[06:23:39] that the cable's been designed
+[06:23:41] correctly. Commissioning moves through a
+[06:23:43] series of stages where you test higher
+[06:23:45] level and higher level requirements to
+[06:23:47] effectively you're checking the overall
+[06:23:49] system functions correctly. Okay, what
+[06:23:52] is completions? Well, completions is us
+[06:23:56] wrapping up the project. If you
+[06:23:58] remember, we had two different types of
+[06:24:00] requirements. We had our product
+[06:24:02] requirements which were the physical
+[06:24:04] things we're building. That's what the
+[06:24:05] construction quality assurance system
+[06:24:07] checks checks that we're building things
+[06:24:09] correctly.
+[06:24:11] Completions is about ensuring all our
+[06:24:13] process requirements have been met. Have
+[06:24:15] we done completed all our quality
+[06:24:17] assurance? Have we packed it all
+[06:24:18] together? Have we done our owner
+[06:24:20] training? Have we got our spare parts?
+[06:24:22] Completions is really about how we
+[06:24:24] document, wrap up the project, and then
+[06:24:26] submit it back to our client. It's the
+[06:24:29] entire process of doing our final
+[06:24:32] quality assurance close out, getting our
+[06:24:34] asbuilt drawings, our operations manual,
+[06:24:36] training handovers, all our statutory
+[06:24:39] signoffs, and filling out all our client
+[06:24:41] documentation. If we talk about the
+[06:24:43] differences between quality and
+[06:24:44] completions, quality ensures that the
+[06:24:46] work is correct and compliant.
+[06:24:48] Completions ensures that everything is
+[06:24:51] delivered and documented so the project
+[06:24:53] can be closed off.
+[06:24:56] In this video, I want to give you the
+[06:24:59] ultimate guide to construction quality
+[06:25:01] management. If you're getting confused
+[06:25:03] by all the different terms like
+[06:25:05] inspection and test plan, inspection and
+[06:25:07] test check sheet, punch list, defect
+[06:25:10] list, category A defect, all these
+[06:25:12] different terminologies. Don't worry, in
+[06:25:14] this video, I'm going to spill out
+[06:25:16] exactly what a construction quality
+[06:25:18] management system does from start to end
+[06:25:21] to achieve the project objectives. By
+[06:25:24] the end of this video, you're going to
+[06:25:26] understand the role of all these
+[06:25:28] different components of a quality
+[06:25:29] management system and importantly, how
+[06:25:31] to set up and manage a construction
+[06:25:33] quality management system on your
+[06:25:35] project. Implementing formal quality
+[06:25:37] management systems has been proven by
+[06:25:40] studies time and time again to lead to
+[06:25:42] more successful project outcomes. So, if
+[06:25:44] you're wondering if there's something
+[06:25:46] you can do to improve your job
+[06:25:47] performance, accelerate your career, the
+[06:25:50] mastering construction quality
+[06:25:52] management is without a doubt should be
+[06:25:56] the top of that list. Everybody talks
+[06:25:59] about quality management. It's so
+[06:26:00] important. It does this, it does that,
+[06:26:02] it does whatever. However, people in my
+[06:26:06] experience, in my experience in
+[06:26:07] industry, tend to miss the point. That's
+[06:26:09] why I wanted to make this video and I
+[06:26:11] wanted to step through what are the
+[06:26:13] components of quality management system,
+[06:26:16] how do you use them, how do they relate
+[06:26:18] to project success and how do you set up
+[06:26:20] and manage one. So that's what I really
+[06:26:22] want to break down as simple as
+[06:26:24] possible. So in this video I'll go
+[06:26:26] through what is a quality assurance and
+[06:26:29] quality management system. The
+[06:26:30] difference between project quality
+[06:26:32] assurance and construction quality
+[06:26:34] assurance, the link between design and
+[06:26:37] quality. what commissioning is and how
+[06:26:39] it falls into the overall system, the
+[06:26:42] components of quality management system,
+[06:26:44] and then finally, the biggest mistake I
+[06:26:47] see people making time and time again
+[06:26:50] when they're managing construction
+[06:26:52] quality. To understand what a
+[06:26:54] construction quality assurance system
+[06:26:55] is, we really have to think about the
+[06:26:58] life cycle of a construction project. It
+[06:27:00] starts with a set of drawings and
+[06:27:02] specifications.
+[06:27:04] We build the project according to these
+[06:27:06] drawings and specifications. Then we
+[06:27:08] create a finished product. The role of
+[06:27:11] the quality assurance system on the
+[06:27:14] construction project is to ensure that
+[06:27:16] the finished product, what we built,
+[06:27:19] complies with the drawings and
+[06:27:21] specifications. So the construction
+[06:27:23] quality assurance system is what relates
+[06:27:25] the finished product to the original
+[06:27:27] drawings and specifications. It's the
+[06:27:29] processes we follow to ensure that what
+[06:27:32] we've built matches what we intended to.
+[06:27:35] There's a very important distinction
+[06:27:39] between project quality management and
+[06:27:41] construction quality management. So
+[06:27:43] project quality management is about
+[06:27:45] ensuring the project meets the original
+[06:27:49] requirement. So it's about the original
+[06:27:51] requirements and ensuring what we've
+[06:27:54] built matches it. Construction quality
+[06:27:57] insurance is about checking what we
+[06:27:59] built matches the drawings and
+[06:28:02] specifications. So these might sound
+[06:28:04] exactly the same to you. However, there
+[06:28:06] is an important difference. The
+[06:28:08] difference is the construction quality
+[06:28:10] assurance system assumes that the
+[06:28:13] drawings and specifications capture the
+[06:28:15] project requirements. So then it's about
+[06:28:18] ensuring that what we build complies
+[06:28:20] with the drawings and specification.
+[06:28:21] Construction quality assurance is a
+[06:28:23] subset of project quality assurance
+[06:28:26] because project quality assurance also
+[06:28:28] has to check that the drawings and
+[06:28:31] specifications cover all of the project
+[06:28:33] requirements. That checking that the
+[06:28:36] drawings and specifications capture the
+[06:28:38] project requirements isn't a part of
+[06:28:41] construction quality assurance.
+[06:28:42] Construction quality assurance is simply
+[06:28:44] checking and verifying that the drawing
+[06:28:47] and specifications match the finished
+[06:28:50] product. Now this process of
+[06:28:52] transferring the stakeholder
+[06:28:54] requirements into a set of drawings and
+[06:28:56] specifications is design development. So
+[06:28:59] design transfers all the different
+[06:29:01] stakeholder project requirements and
+[06:29:03] turns them into a set of issue for
+[06:29:05] construction drawings that the
+[06:29:07] construction team then take and then
+[06:29:09] build according to these plans. For
+[06:29:11] example, a stakeholder requirement might
+[06:29:13] be we want a 10-story building or we
+[06:29:16] want the building to have an external
+[06:29:17] facade that looks like this or the
+[06:29:20] building code requires us to have two
+[06:29:22] fire extinguishers on every floor. So
+[06:29:24] these are the stakeholder requirements
+[06:29:27] that get integrated into the drawings
+[06:29:29] and specifications. The assumption
+[06:29:31] behind construction quality assurance
+[06:29:33] system is that the design captures the
+[06:29:36] stakeholder requirements and somebody's
+[06:29:38] checked the design to ensure that what's
+[06:29:40] captured on the drawings meets the
+[06:29:42] original project requirements. And
+[06:29:44] therefore, the role of the construction
+[06:29:46] quality assurance is simply to check
+[06:29:48] that what we're building matches the
+[06:29:50] drawings and specifications. And I
+[06:29:51] understand if anyone's worked on
+[06:29:53] projects that involve both design and
+[06:29:56] construction, this is never true. design
+[06:29:58] always has mistakes. It always has
+[06:30:00] issues and errors. However, that's not
+[06:30:04] the purpose of the construction quality
+[06:30:06] assurance system. Purpose of the
+[06:30:08] construction quality assurance system is
+[06:30:09] simply to check that what we're building
+[06:30:12] matches the drawings and specifications.
+[06:30:14] Checking that the design correctly

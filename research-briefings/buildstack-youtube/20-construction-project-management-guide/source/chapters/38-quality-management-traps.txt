@@ -1,0 +1,195 @@
+# Quality management traps  [05:24:03 - 05:31:30]
+[05:24:04] to happen and how big will the impact be
+[05:24:07] if it does occur. We can do this
+[05:24:08] qualitatively using categories like low,
+[05:24:11] medium, or high like the risk register,
+[05:24:13] the risk matrix I showed you in the last
+[05:24:15] section. Quantitatively, if we've got
+[05:24:18] good data, we could actually calculate
+[05:24:20] these numbers specifically. For example,
+[05:24:22] we could do look at how much it's rained
+[05:24:24] over the last 10 years, how variable
+[05:24:26] that is, how accurate our assumptions
+[05:24:28] can be, and then we rank our risk. So
+[05:24:31] basically, the high impact, the high
+[05:24:34] probability risks are the ones we focus
+[05:24:36] on. For example, the risk rain delays,
+[05:24:39] the likelihood's high and the impact is
+[05:24:42] medium to high. It could push our
+[05:24:43] schedule up 5 days. We prioritize this
+[05:24:46] as high. Our steel supply delay, the
+[05:24:49] likelihood is medium, the impact is
+[05:24:51] high. So then we rank the risk high. And
+[05:24:54] dry weather that speeds up the pores.
+[05:24:56] Let's say the likelihood's poor because
+[05:24:58] we've looked at 10 years of historic
+[05:25:00] weather data and it never rains less
+[05:25:02] than what they think it's going to rain.
+[05:25:04] The impact is medium. you only get minor
+[05:25:06] cost savings. So the priority is
+[05:25:08] therefore low. Okay. So then step three
+[05:25:12] is to plan our responses.
+[05:25:15] What this means is we decide what action
+[05:25:18] to take for each of our risks. So for
+[05:25:20] our threat, our options are to avoid the
+[05:25:22] threat, mitigate the threat, transfer it
+[05:25:24] to another party or just accept it. For
+[05:25:27] opportunities, we can exploit them,
+[05:25:29] enhance them, share them, or accept
+[05:25:32] them. How do we do this? Again, we use
+[05:25:34] brainstorming, looking at all the
+[05:25:36] different practical applications. We
+[05:25:37] assign an owner to each. Again, this is
+[05:25:40] critical because we have to treat risks
+[05:25:42] and risk responses in the same way that
+[05:25:44] we would treat any task in the project.
+[05:25:46] Someone needs to be responsible for it
+[05:25:48] happening. And then we update our plans,
+[05:25:52] budgets or contracts if required. So,
+[05:25:55] for example, rain delay, we've
+[05:25:57] categorized as a high risk. So, we're
+[05:25:59] choosing to mitigate it using faster
+[05:26:01] concrete curing concrete mix, installing
+[05:26:04] temporary weather shelters where it's
+[05:26:05] possible, and sequencing the pores to
+[05:26:08] allow flexibility. The owner of this
+[05:26:10] risk is the site manager. The steel
+[05:26:12] supply delay, we want to transfer and
+[05:26:14] mitigate this. We want to add in a
+[05:26:16] backup steel supply to the contract and
+[05:26:19] order the critical sections of steel
+[05:26:21] earlier. So, we're both mitigating the
+[05:26:23] risk and then transferring it to a
+[05:26:25] supplier. The owner will be the
+[05:26:27] procurement manager to ensure that's how
+[05:26:28] the supply contract with the with the
+[05:26:31] steel supply is written. Then for the
+[05:26:33] dry weather opportunity, we want to
+[05:26:35] enhance it basically by just having a
+[05:26:37] contingency crew available that if we
+[05:26:40] get particularly good weather, we can
+[05:26:41] bring in extra resources and we can
+[05:26:43] finish the works as quickly as possible.
+[05:26:46] The owner is going to be the project
+[05:26:48] scheduler.
+[05:26:49] Then step four, we've got our continuous
+[05:26:52] iterative process. basically just
+[05:26:54] monitoring and reviewing the risks and
+[05:26:56] keeping them up to date. What this means
+[05:26:58] is we kept keep track of the risks
+[05:27:00] throughout the project. We ask ourselves
+[05:27:02] our treatments working has a risk
+[05:27:04] changed and a new risks appearing that
+[05:27:07] we need to assess and identify and plan
+[05:27:10] responses to. Basically, how we do it is
+[05:27:13] we'd set a weekly or monthly catchup
+[05:27:15] meeting depending on the duration of the
+[05:27:17] project and how important the risks are.
+[05:27:18] And we just go through the risk
+[05:27:20] register. We go through every risk and
+[05:27:22] look at all the information in it and
+[05:27:24] ask ourselves if it's still relevant. We
+[05:27:26] also want to hold regular meetings to
+[05:27:28] brainstorm and identify any new risks
+[05:27:31] that are cropping up. So, for example,
+[05:27:33] our construction manager monitors the
+[05:27:36] weekly weather forecast and plans the
+[05:27:38] concrete pores around when it's likely
+[05:27:40] not to rain. The procurement manager
+[05:27:43] tracks the steel supply deliveries to
+[05:27:45] ensure the supplier is on track and if
+[05:27:48] there's delays the main steel supplier
+[05:27:51] they get their backup supply ready. So
+[05:27:52] it's basically just the process of
+[05:27:54] checking our response is working things
+[05:27:57] changing can we close off risks and so
+[05:27:59] on and so forth. Okay. So why does this
+[05:28:02] four-step approach work? Well, it
+[05:28:04] ensures we start early. The earlier we
+[05:28:06] identify the risks, the cheaper and
+[05:28:08] easier it is to manage them. It's a
+[05:28:10] consistent concept in construction
+[05:28:12] management that the earlier we address
+[05:28:14] an issue, it's generally much cheaper to
+[05:28:17] fix. We assign clear owners. We treat
+[05:28:20] risks like any other task in the project
+[05:28:22] and we assign someone to manage them. We
+[05:28:25] keep it live because this is an
+[05:28:26] iterative approach and we're going
+[05:28:28] through it and continually updating it.
+[05:28:30] We track it and manage it as the project
+[05:28:32] progresses and we also communicate
+[05:28:35] effectively. We share our risk updates
+[05:28:37] with our client and key stakeholders. So
+[05:28:39] we ensure there's no surprises and we
+[05:28:41] keep them on board and supportive of the
+[05:28:43] project. If something changes outside of
+[05:28:45] our control, least we can say we had a
+[05:28:48] plan and did our very best.
+[05:28:51] How do you manage risk on a construction
+[05:28:53] project? Working on a project, it's not
+[05:28:56] a question of if risks will eventuate.
+[05:28:58] It's a question of when they'll
+[05:29:00] eventuate and how prepared we are to
+[05:29:03] deal with the projects that implement
+[05:29:05] risk response strategies are 58% more
+[05:29:09] likely to finish on time and 43% more
+[05:29:12] likely to finish under budget. As a
+[05:29:15] construction project manager, if you can
+[05:29:17] master project risk management, it is an
+[05:29:20] undisputable fact that your projects
+[05:29:22] will be more successfully and ultimately
+[05:29:25] your career will be more successful.
+[05:29:28] That's why in this video, we're going to
+[05:29:29] look specifically at risks on
+[05:29:31] construction projects, how to manage
+[05:29:33] risk, the process to follow, how to use
+[05:29:36] risk management to become a better
+[05:29:38] construction manager. Risk is the
+[05:29:41] uncertainty that matters to the
+[05:29:43] projects. It's the things we don't know
+[05:29:44] about, the uncertainty in our plan, and
+[05:29:47] the uncertainty that can impact the
+[05:29:50] outcomes of the project. So when we say
+[05:29:53] risk matters, we're saying risk has an
+[05:29:55] impact on the objectives of the project.
+[05:29:58] What are these? So it could impact the
+[05:29:59] health and safety of anybody working on
+[05:30:02] the project, the impact to the
+[05:30:04] environment, could have an impact on our
+[05:30:06] cost, our budget, could have an impact
+[05:30:08] on the time it takes to complete
+[05:30:10] project. And could it also have an
+[05:30:12] impact on the perception of the project
+[05:30:15] from our stakeholders? When talking
+[05:30:17] about risk on construction projects, we
+[05:30:19] can group these impacts into two
+[05:30:22] separate categories. We've got our zero
+[05:30:24] harm goal and we've got our project
+[05:30:26] success goal. So, when we're talking
+[05:30:28] about zero harm, we're talking about
+[05:30:30] eliminating any harm to people or the
+[05:30:34] environment. Now, this is an ethical
+[05:30:37] responsibility. It's not about making
+[05:30:39] more money. It's not about making people
+[05:30:42] happy with delivering the project. It's
+[05:30:43] about keeping people safe and avoiding
+[05:30:46] any sort of environmental harm. So this
+[05:30:48] is an ethical responsibility that we
+[05:30:50] have as construction project managers.
+[05:30:53] The other side we've got our project
+[05:30:55] success factors. So we want to make sure
+[05:30:57] the project is a success financially and
+[05:31:00] also finishes on time. So when we're
+[05:31:03] talking about project risk management,
+[05:31:05] talking about the process of conducting
+[05:31:07] risk management, planning,
+[05:31:09] identification, analysis, response
+[05:31:11] planning, and control on a project. What
+[05:31:14] does this mean in practice? Well, it
+[05:31:16] means we're increasing the likelihood
+[05:31:18] positive events by exploiting
+[05:31:21] opportunities and decreasing the
+[05:31:23] likelihood of negative events by
+[05:31:25] eliminating the rates. Okay, so now
+[05:31:28] we've established what project risk

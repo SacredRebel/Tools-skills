@@ -1,0 +1,87 @@
+# Top-down estimation  [01:02:39 - 01:05:51]
+[01:02:40] for preparing an order of magnitude or a
+[01:02:43] top down estimate? The first thing is we
+[01:02:45] need to identify a relevant or reference
+[01:02:47] project. Now, this could be multiple
+[01:02:49] projects. This could be one project. Or
+[01:02:51] this could even be if we don't had an
+[01:02:53] exact replica, an accurate estimate
+[01:02:55] we've previously prepared. That would be
+[01:02:57] the worst form of budget comparison.
+[01:02:59] You're much better going off actual cost
+[01:03:01] data. Next, we want to calculate the
+[01:03:04] relevant unit rate. So, what is the key
+[01:03:06] quantity that describes the project?
+[01:03:08] Building a solar farm, it'll be dollar
+[01:03:11] per megawatt. For building a railroad,
+[01:03:13] it'll be dollar per meter. If we're
+[01:03:15] doing drainage, it will be dollar per
+[01:03:16] meter. If we're doing an earth words
+[01:03:18] project, it might be dollar per meter
+[01:03:20] cube. We then want to scale that rate to
+[01:03:23] the quantity of the new project. So we
+[01:03:25] multiply the unit rate by the no known
+[01:03:27] quantity for this new project. We adjust
+[01:03:30] for known scope differences. If there's
+[01:03:32] specific changes to the scope, we can
+[01:03:34] use more of a bottomup approach to
+[01:03:35] adjust the cost by these. Then we
+[01:03:38] finalize our estimate and document our
+[01:03:40] assumptions clearly and how we've
+[01:03:42] repaired this so it's traceable and
+[01:03:43] understandable if anybody wants to
+[01:03:45] review it. Okay. Okay, so I'm going to
+[01:03:46] give you a quick example of estimating
+[01:03:48] the cost of a solar farm based on
+[01:03:51] historical data from a 25 megawatt solar
+[01:03:53] farm. So step one, we're using our
+[01:03:55] historical data to get a benchmark rate.
+[01:03:58] So this 25 megawatt solar farm we
+[01:04:00] previously delivered for $30 million. So
+[01:04:03] we divide $30 million by 25 megawatt to
+[01:04:06] give us a unit rate of $120 per watt.
+[01:04:09] Step two is then to scale the cost to
+[01:04:12] the new project. So the new project will
+[01:04:14] be 20 megawatt. we apply the same unit
+[01:04:16] rates. So we take a $120 per watt
+[01:04:19] multiplied by 20 megawatt gives us a
+[01:04:21] cost of $24 million. Okay, so on this
+[01:04:24] project we need to adjust for some known
+[01:04:26] scope differences. The key one being
+[01:04:28] that on this project the client is going
+[01:04:30] to free issue the inverters to us. So we
+[01:04:33] know the inverters cost around 10 cents
+[01:04:35] per watt. So we change our unit rate. We
+[01:04:37] take a $120 per watt. We adjust for the
+[01:04:39] known scope differences which is the
+[01:04:41] client free issuing inverters. we get a
+[01:04:43] new rate of $110 per watt which gives us
+[01:04:45] a new total cost for the project of $22
+[01:04:48] million.
+[01:04:49] Then we document our key assumptions. So
+[01:04:52] based on similar project scope, scale
+[01:04:54] and site conditions, we document that
+[01:04:56] we've excluded the inverter supply and
+[01:04:58] we've made no allowance for escalation
+[01:05:00] design variation or sight specific
+[01:05:03] challenges. So anyone who reviews
+[01:05:05] estimate knows clearly how it was
+[01:05:07] prepared and what key qualifications and
+[01:05:10] assumptions associate the price. As you
+[01:05:13] can see, rough order magnitude pricing
+[01:05:16] is quick and easy. Simple and
+[01:05:18] straightforward. The key thing is it
+[01:05:20] relies on historically accurate past
+[01:05:23] project data. If you don't have good
+[01:05:25] cost data on a previous project makes
+[01:05:28] doing a rough order of bank price almost
+[01:05:30] impossible. Now, in this section, what
+[01:05:32] we're going to move on to talking about
+[01:05:34] is first principles estimating. So,
+[01:05:36] taking the opposite approach, rather
+[01:05:38] than just simply copying another project
+[01:05:40] and adjusting it as needed, we're going
+[01:05:42] to build up our estimate from the bottom
+[01:05:45] up. We're going to break the project
+[01:05:46] scope into pieces, price each individual
+[01:05:50] activity in detail. Okay. So, what's the

@@ -1,0 +1,268 @@
+# ITP management  [05:04:30 - 05:14:41]
+[05:04:30] think of it like this. Planning develops
+[05:04:32] a road map for how we're going to
+[05:04:34] deliver the project and risk management
+[05:04:36] protects this road map. It involves
+[05:04:38] several key actions, including
+[05:04:40] identifying possible risks, possible
+[05:04:42] sources of uncertainty that matter,
+[05:04:44] assessing their impact and likelihood,
+[05:04:47] developing response plans such as
+[05:04:49] avoiding, reducing, transferring, or
+[05:04:51] accepting, and monitoring and updating
+[05:04:54] this risk management plan continuously.
+[05:04:56] Fundamentally, effective risk management
+[05:04:58] is about resilience, not prediction. You
+[05:05:00] can't predict everything that's going to
+[05:05:02] go wrong, but you can be ready for it.
+[05:05:05] Study by the PMI found that effective
+[05:05:07] risk management can reduce the impact of
+[05:05:10] unpredictable delays by up to 20%. Risk
+[05:05:14] management protects your profit margins,
+[05:05:16] keeps your schedule realistic, reduces
+[05:05:19] costly disputes with subcontractors and
+[05:05:21] suppliers, and enhances safety and
+[05:05:24] compliance. Without it, we'll blow our
+[05:05:25] budgets, miss deadlines, suffer quality
+[05:05:28] issues, and damage the relationship we
+[05:05:31] have with our key clients. Planning
+[05:05:33] tells you what should happen. Risk
+[05:05:35] management prepares you for what might
+[05:05:37] happen.
+[05:05:39] So now we understand why risk management
+[05:05:41] matters and why you need to be able to
+[05:05:43] deal with uncertainty to be an effective
+[05:05:45] construction project management. Let's
+[05:05:46] get into the nuts and bolts of the topic
+[05:05:48] and start by talking about what is risk
+[05:05:51] management. So put simply risk
+[05:05:53] management. What is it? Well, it's the
+[05:05:55] process of how we take uncertainty and
+[05:05:58] turn it into manageable action. Risk
+[05:06:01] management is the structured approach of
+[05:06:04] identifying, assessing, treating and
+[05:06:06] monitoring uncertainty that may affect
+[05:06:08] our project goals. Project goals could
+[05:06:11] be anything like cost, time, quality,
+[05:06:13] scope, safety, reputation with the
+[05:06:16] client. So risk management is the way we
+[05:06:18] address the sources of uncertainty and
+[05:06:21] how they impact these goals. It allows
+[05:06:24] us to turn uncertainty into manageable
+[05:06:26] action.
+[05:06:28] Okay. Intrinsic to this definition of
+[05:06:31] risk is this term uncertainty.
+[05:06:35] So it's important to distinguish between
+[05:06:38] what's a risk and what's uncertainty.
+[05:06:41] So all risks are uncertainty, but not
+[05:06:44] all uncertainty a risk. What do I mean
+[05:06:46] by this? There's uncertainty in
+[05:06:49] everything and everywhere and what we
+[05:06:51] do. Who will win the lotto tomorrow?
+[05:06:53] What is the weather going to be like in
+[05:06:55] Greenland? and what will our production
+[05:06:57] rate for trenching be? These are all
+[05:06:59] sources of uncertainty. The difference
+[05:07:02] is that what our production rate for
+[05:07:04] trenching is a risk for the project. A
+[05:07:08] risk is a source of uncertainty that
+[05:07:11] matters. So any risk has to have two
+[05:07:12] components. It needs to be uncertain and
+[05:07:15] it needs to matter. Meaning needs to
+[05:07:17] impact the project goals. So risks are
+[05:07:20] specific uncertain events or conditions
+[05:07:23] that could impact the problem project
+[05:07:25] objectives. Importantly as well is that
+[05:07:28] if something has happened, it's not a
+[05:07:30] risk. If we know our production rate is
+[05:07:33] lower than what we plan for, it's not a
+[05:07:35] risk because it's not uncertainty. It's
+[05:07:37] a known it's a known issue we need to
+[05:07:40] deal with.
+[05:07:42] Okay. So next up, we've got this idea of
+[05:07:44] a threat verse an opportunity. So it's
+[05:07:48] important to understand that risks are
+[05:07:50] not always bad. How much is it going to
+[05:07:53] rain tomorrow is a risk. It's a source
+[05:07:55] of uncertainty that it matter matters
+[05:07:57] and it will impact the project
+[05:07:59] objectives but it could be both a threat
+[05:08:02] meaning it has a negative impact on the
+[05:08:04] objectives or it could be an
+[05:08:06] opportunity. If we have a contract
+[05:08:09] signed where we're allowed to claim
+[05:08:11] additional cost and time for any
+[05:08:13] inclement weather then it would be an
+[05:08:15] opportunity. we're going to get paid
+[05:08:16] extra to deliver the same project scope
+[05:08:19] because we're delayed by poor weather.
+[05:08:21] If however, we've got a fixed budget for
+[05:08:24] inclement weather. And if we go over
+[05:08:25] that, we have to wear the cost of that,
+[05:08:27] then by definition, it's a threat
+[05:08:29] because it's going to negatively impact
+[05:08:31] our project objectives.
+[05:08:34] Okay? So, the goal of risk management
+[05:08:37] isn't just to deal with the negative
+[05:08:39] consequences. It's also to increase the
+[05:08:42] chance of our opportunities happening.
+[05:08:44] So on one side, we're trying to
+[05:08:45] eliminate or reduce the impact of our
+[05:08:47] threats, but we also want to increase
+[05:08:49] the chances of our opportunities
+[05:08:51] happening.
+[05:08:53] Okay, the next thing I want to talk
+[05:08:55] about is basically defining some of
+[05:08:58] these key terms around risk. So we've
+[05:09:00] got a cause, a risk event, and
+[05:09:03] consequence. A cause is a condition or
+[05:09:06] trigger that makes the risk possible.
+[05:09:08] For example, extended heavy rain could
+[05:09:11] be a cause of our inclement weather
+[05:09:13] risk. The risk event is the uncertain
+[05:09:17] event itself. For example, the concrete
+[05:09:19] pour being delayed because of the poor
+[05:09:21] weather. And the consequence is the
+[05:09:23] impact on project objectives if it
+[05:09:25] happens. So for example, if excess heavy
+[05:09:29] rain, the cause delays our concrete pour
+[05:09:32] the event, then the consequence would be
+[05:09:34] the project timeline extended by 3 days.
+[05:09:37] Clarifying and understanding his
+[05:09:39] definition definitions helps you
+[05:09:41] understand a bit more about risk
+[05:09:43] management. Okay, let's look at another
+[05:09:47] example. So, we've got a key
+[05:09:49] subcontractor is in financial stress due
+[05:09:52] to under bidding multiple projects.
+[05:09:53] That's the cause. The risk event is the
+[05:09:56] subcontractor going into default in the
+[05:09:58] middle of the project and not being able
+[05:10:00] to finish the work. The consequence is
+[05:10:02] then the immediate need to find a
+[05:10:04] replacement resulting in increased cost
+[05:10:07] because we were to quickly procure
+[05:10:08] someone from the market delayed because
+[05:10:10] there'll be a period of time where we
+[05:10:12] need to find the additional
+[05:10:12] subcontractor and potential legal
+[05:10:15] dispute. That's an another example of a
+[05:10:17] risk where we've got the cause. So the
+[05:10:19] subcontractor being in financial stress,
+[05:10:21] the consequence or the risk sorry the
+[05:10:23] risk event which is the subcontractor
+[05:10:25] going into default and then the
+[05:10:26] consequence which is the impact of the
+[05:10:29] additional costs and time to find
+[05:10:30] another subcontractor.
+[05:10:33] Looking at another one we've got design
+[05:10:35] changes. So the cause the client's
+[05:10:38] approval was pending with lastm minute
+[05:10:40] conditions and we didn't get it properly
+[05:10:42] signed off before we needed to start
+[05:10:43] work. The risk event is the approved
+[05:10:46] design may need some sort of redesign
+[05:10:49] due to clashes with the facade layout
+[05:10:51] and the mech and plumbing. Consequence
+[05:10:54] would be redesign work, additional
+[05:10:57] procurement, additional rework on site,
+[05:11:00] cost overruns and so on and so forth. So
+[05:11:02] that's another example where we've got
+[05:11:04] the cause was poorly coordinated design
+[05:11:06] where the client didn't sign off in
+[05:11:08] time. The risk event with was the
+[05:11:10] approved design may require some sort of
+[05:11:13] changes post IFC and then the
+[05:11:16] consequence would be additional cost due
+[05:11:18] to the rework. Okay. So now we
+[05:11:21] understand a risk event, a cause and a
+[05:11:23] consequence. Let's actually talk about
+[05:11:25] the risk management process. What is the
+[05:11:27] process that we follow to increase the
+[05:11:30] chances of our opportunities happening
+[05:11:31] and reduce the chances of our threats?
+[05:11:33] So it's a four-step process which starts
+[05:11:35] with identifying our risk. We need to
+[05:11:38] systematically find the threats and
+[05:11:40] opportunities to the project. And we can
+[05:11:42] do this using brainstorming. So group
+[05:11:44] brainstorming sessions, lessons learned
+[05:11:46] or expert impact. So the best source of
+[05:11:49] risks I've always found is people who've
+[05:11:51] delivered similar projects. They have a
+[05:11:53] good understanding of what can go wrong.
+[05:11:56] Once we've identified our risks, the
+[05:11:57] next thing is we need to assess our
+[05:11:59] risk. We need to analyze the likelihood
+[05:12:01] of them occurring and the impact if they
+[05:12:04] do occur. Basically this is going to
+[05:12:06] help us prioritize what risks actually
+[05:12:09] matter. Where should we be putting our
+[05:12:10] limited time and attention? Step three
+[05:12:13] is then we need to plan. So we need to
+[05:12:15] prepare for our responses. So basically
+[05:12:18] what are we going to do to address each
+[05:12:20] risk? So for our threats, the negative
+[05:12:22] risks, we can avoid them. We could
+[05:12:24] change the plan to remove the risk. We
+[05:12:26] can mitigate them. We could take steps
+[05:12:28] to reduce either the likelihood of the
+[05:12:30] risk occurring or the impact if it does
+[05:12:32] occur. We could transfer this risk to a
+[05:12:35] third party through a subcontract or
+[05:12:37] through insuranceances. And if they're
+[05:12:39] not significant or not a big impact, we
+[05:12:42] could just accept them and choose to do
+[05:12:43] nothing. For opportunities, we want to
+[05:12:46] exploit them. So take steps to ensure
+[05:12:47] that they happen, enhance them, increase
+[05:12:50] the chance that they're happening or the
+[05:12:51] impact if they do. share them, partner
+[05:12:54] with someone to increase the chances of
+[05:12:56] it them happening and accept them that
+[05:12:59] take advantage of it happens but not
+[05:13:01] take any steps to increase the
+[05:13:02] likelihood. Then step four is the
+[05:13:05] iterative nature of it where we as we go
+[05:13:07] through the project some risks will
+[05:13:08] eventuate some will be closed off. We
+[05:13:10] basically want to continually monitor,
+[05:13:12] review and update our risk register, add
+[05:13:14] new risks if they occur and update the
+[05:13:17] plan if things change.
+[05:13:20] Okay, next important concept is a risk
+[05:13:23] register. So the risk register is the
+[05:13:25] principal tool that we'll be using
+[05:13:27] throughout the project to track, monitor
+[05:13:30] and update our risk. This is the source
+[05:13:32] of truth for uncertainty for the
+[05:13:33] project. So a risk register is basically
+[05:13:36] a live log of the identified risks, the
+[05:13:39] causes and consequences, the assessment,
+[05:13:42] so both the the assessment of the
+[05:13:44] likelihood and the impact, the treatment
+[05:13:46] actions, what we've decided to do about
+[05:13:48] it, the owner, who on the project team's
+[05:13:50] responsible for the risk, and the status
+[05:13:52] and updates. And basically, it ensures
+[05:13:54] none of our risks are forgotten. We're
+[05:13:57] keeping track of them, and it's clear
+[05:13:58] who's responsible for what.
+[05:14:01] Okay, the final concept around risk
+[05:14:04] management are risk tolerances. Okay, so
+[05:14:07] a risk appetite is how much overall risk
+[05:14:11] the organization is willing to accept in
+[05:14:13] pursuit of their goals. It's going to
+[05:14:16] depend on a lot of different factors
+[05:14:17] such as the size of the project, the
+[05:14:20] dollar size, particularly if it's a huge
+[05:14:22] project and it goes bad, that's going to
+[05:14:23] have a much bigger impact on your
+[05:14:25] organization than if a small project
+[05:14:27] goes bad.
+[05:14:29] But also the risk tolerance. So how much
+[05:14:31] variation from the plan is acceptable
+[05:14:33] before action is needed. These help
+[05:14:36] decide which risk to treat and which to
+[05:14:38] accept. So for example, we could see
+[05:14:40] that a company that's willing to pursue

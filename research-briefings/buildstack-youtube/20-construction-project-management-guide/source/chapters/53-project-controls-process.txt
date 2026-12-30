@@ -1,0 +1,264 @@
+# Project controls process  [07:53:55 - 08:04:11]
+[07:53:57] problem. Bad news delivered late is a
+[07:54:00] problem. Without controls, you only know
+[07:54:03] you've overspent when you can't do
+[07:54:05] anything about it. With controls, you
+[07:54:07] can spot a cost or schedule blowout when
+[07:54:10] you've only done 5 to 10% of the work.
+[07:54:13] Without it, you only know when you've
+[07:54:15] hit your budget. Project controls give
+[07:54:17] you the power to see problems before
+[07:54:20] they arise, change behavior, and do
+[07:54:22] something about it. They focus attention
+[07:54:25] on busy projects. Managers drown in
+[07:54:28] paperwork and data. Through project
+[07:54:30] controls, we distill these raw data into
+[07:54:33] useful insights that people can act on.
+[07:54:36] We know we're behind, we're burning cash
+[07:54:38] too fast, or we need to resequence the
+[07:54:40] works. We take the data and the project
+[07:54:43] controls process tells us what we need
+[07:54:46] to do. Good project controls directs
+[07:54:48] attention to the right problem at the
+[07:54:50] right time. On top of that, project
+[07:54:52] controls supports claims and disputes.
+[07:54:55] When variations happen, project controls
+[07:54:57] provide evidence of what's happened and
+[07:55:00] what the true impact is. They turn he
+[07:55:02] said, she said situations into here's
+[07:55:05] the data. So what if we don't use
+[07:55:07] controls? What happens? Well, we do
+[07:55:09] extra work without ever knowing. We
+[07:55:10] waste money we don't have. Plans become
+[07:55:13] meaningless. And surprises become claims
+[07:55:16] and disputes. And there's a ton of
+[07:55:18] evidence to back this up. Multiple
+[07:55:21] studies have proven beyond a doubt that
+[07:55:23] better project controls lead to better
+[07:55:26] project outcomes. So why do controls
+[07:55:28] matter? Well, fundamentally, project
+[07:55:31] controls change the way people behave.
+[07:55:33] They make you proactive not reactive and
+[07:55:36] they protect your profit, your time and
+[07:55:39] your reputation.
+[07:55:42] Let's move on to talking about what
+[07:55:43] actually is project controls. So project
+[07:55:46] controls to best understand the
+[07:55:49] definition we first need to talk about
+[07:55:52] the two stages of a project. Any project
+[07:55:54] can really be broken down into two main
+[07:55:56] stages. The planning phase and the
+[07:55:58] execution phase. Planning is where we
+[07:56:01] decide what we're going to do, how to do
+[07:56:03] it, how much it's going to cost, and
+[07:56:05] when it's going to be done. Execution is
+[07:56:08] actually doing the work. Planning is
+[07:56:11] characterized by assumptions, estimates,
+[07:56:15] and guesswork. No plan ever exactly
+[07:56:18] matches reality. When the execution
+[07:56:20] phase of the project is the reality,
+[07:56:23] it's what actually happens. The best and
+[07:56:26] most useful way to think about project
+[07:56:28] controls if particularly if you've done
+[07:56:30] any sort of systems engineering is the
+[07:56:33] feedback loop between the planning and
+[07:56:36] the execution. The goal of project
+[07:56:38] controls is to ensure we follow the plan
+[07:56:40] we agreed to. We measure what's actually
+[07:56:43] happening, not what we thought would
+[07:56:45] happen, what's actually happening. You
+[07:56:47] know when and why you're drifting off
+[07:56:49] the plan and you take action to correct
+[07:56:52] course before it's too late. It's the
+[07:56:55] feedback loop that links the planning
+[07:56:57] phase with the execution phase. Without
+[07:57:00] project controls, you have a plan and a
+[07:57:02] project but no clear feedback loop
+[07:57:05] between the two. So if we want to give
+[07:57:07] it more specific proper definition, the
+[07:57:10] project controls is the system for
+[07:57:12] planning, measuring, analyzing and
+[07:57:15] correcting project performance in terms
+[07:57:17] of cost, time and scope. Now some people
+[07:57:21] include quality, some people don't. But
+[07:57:23] for simplicity and because I've spoken
+[07:57:25] about quality in other courses, I'm just
+[07:57:27] defining project controls as correcting
+[07:57:29] and managing project performance in
+[07:57:31] terms of cost, time, and scope. It
+[07:57:32] answers, are we doing what we plan to
+[07:57:35] do? If not, how far off are we? And what
+[07:57:39] can we do about it to get back on track?
+[07:57:42] And fundamentally, I keep coming back to
+[07:57:43] this point that project controls is all
+[07:57:46] about changing behavior by enabling
+[07:57:49] smarter decisions. Okay, next up I'm
+[07:57:51] going to fly through some core concepts
+[07:57:54] around project controls. So, we said
+[07:57:58] project controls was about scope,
+[07:58:00] schedule, and cost. Well, scope control
+[07:58:02] is about what's in and out of scope.
+[07:58:05] Schedule control is about ensuring we
+[07:58:08] finish on time. We stick to the original
+[07:58:10] plan finish date. Cost control is about
+[07:58:13] tracking how we're spending money
+[07:58:14] against our budget. So, they're the
+[07:58:16] three elements of the project we're
+[07:58:18] controlling. Now, in the planning phase,
+[07:58:21] we determined what we were going to do,
+[07:58:23] how much we're going to spend, and how
+[07:58:24] long it was going to take. These plans
+[07:58:27] are captured in documents referred to as
+[07:58:30] baselines. These are the approved
+[07:58:32] reference points for what we're going to
+[07:58:33] deliver, how much we're going to spend,
+[07:58:35] and how long we're going to take. The
+[07:58:37] key baselines are the cost baselines,
+[07:58:39] which is the total approved budget
+[07:58:41] broken down by scope or or cost code.
+[07:58:44] the schedule baseline which is the
+[07:58:46] planned timeline showing when each
+[07:58:48] activity would happen and the scope
+[07:58:50] baseline which is the agreed
+[07:58:52] deliverables and the work breakdown
+[07:58:55] structure. Basically the baselines are
+[07:58:58] the benchmark. They're the ruler against
+[07:59:00] which we're going to measure
+[07:59:01] performance. Are we going over our
+[07:59:02] baseline or are we not? The core concept
+[07:59:05] around baselines or the core tool we use
+[07:59:07] to develop our baselines is the work
+[07:59:10] breakdown structure. So work breakdown
+[07:59:12] structure is a deliverable orientated
+[07:59:14] breakdown project scope into manageable
+[07:59:17] chunks. It connects scope to cost to
+[07:59:20] schedule in an ideal world. It ensures
+[07:59:23] you know what to track and where
+[07:59:25] problems are happening. Basically it's
+[07:59:26] just breaking down the project scope
+[07:59:28] into pieces and the gold standard of
+[07:59:31] project controls is having an integrated
+[07:59:34] work breakdown structure. So, we break
+[07:59:36] the project scope down into pieces and
+[07:59:38] against each piece, we know what work
+[07:59:40] we're doing, how long we have to do it,
+[07:59:43] and how much it's going to cost. If I
+[07:59:45] show you an example of a work breakdown
+[07:59:47] structure, let's imagine on a road
+[07:59:49] project, we break it down into
+[07:59:51] earthworks, structures and bridges,
+[07:59:53] utilities, and road works. That would be
+[07:59:56] level one. Then we could have WBS level
+[07:59:58] two where we take each of these core
+[08:00:00] domains, we break them down further. So
+[08:00:02] for earthworks, we break it down into
+[08:00:04] scrub and clear, bulk earthworks,
+[08:00:06] drainage, and subgrade. For our
+[08:00:08] structures, we've got piling, columns,
+[08:00:11] abutments, the deck slab. So basically,
+[08:00:14] we're breaking down the project scope
+[08:00:16] into smaller and smaller pieces. The
+[08:00:19] fully decomposed project scope is
+[08:00:22] referred to as the work breakdown
+[08:00:24] dictionary, which is where we have all
+[08:00:26] our individual work packages. Again, the
+[08:00:28] gold standard is that we use the same,
+[08:00:31] and this is surprisingly hard. It's much
+[08:00:33] harder than you think it would actually
+[08:00:34] be, but you have the same work breakdown
+[08:00:37] structure for your scope, your schedule,
+[08:00:40] and your cost. So, the same activity,
+[08:00:42] you can look at how long you you'll be
+[08:00:44] able to see it in the schedule, how
+[08:00:45] long's allowed for it, when's it planned
+[08:00:46] to start and finish, and what our budget
+[08:00:49] for it is. So, for example, we have a
+[08:00:52] switchboard foundation. We've got the
+[08:00:54] task which is the construction of the
+[08:00:56] foundation for switchboard 112 including
+[08:00:59] all earthworks and concrete. We have a
+[08:01:01] budget of $25,000 and we have a duration
+[08:01:04] of 3 weeks. Okay. So the next allimp
+[08:01:06] important concept is after establishing
+[08:01:09] our baselines are is measuring
+[08:01:12] performance. That's the next core
+[08:01:13] concept of project controls. The idea is
+[08:01:15] that we measure what we're actually
+[08:01:17] doing. How much work we said we were
+[08:01:19] going to do is our baseline. How much
+[08:01:21] work we're actually doing. we get
+[08:01:23] through performance measurement. So
+[08:01:25] there's different tools we can use to do
+[08:01:27] this. We could use earn value management
+[08:01:29] which combines scope, cost and schedule
+[08:01:32] into clear performance metrics like CPI,
+[08:01:35] cost performance index and schedule
+[08:01:37] performance index. Now we're going to
+[08:01:38] talk about these much more detail later
+[08:01:41] on. And then we can also have progress
+[08:01:44] measurement tools like rules of credit
+[08:01:46] systems, quantity tracking and site
+[08:01:48] reports. So, for example, our plan might
+[08:01:50] tell us for our trenching, we were meant
+[08:01:52] to do 500 m over 2 weeks. We're tracking
+[08:01:55] our progress. We might know that we've
+[08:01:57] only done 100 m in week one. Clearly, we
+[08:02:00] have a problem because we've done 20% of
+[08:02:01] the work in 50% of the time. Now, how
+[08:02:04] can we track progress? Well, we've got
+[08:02:06] productionbased tasks. So, these are
+[08:02:08] basically tasks that can be expressed in
+[08:02:11] terms of a single core quantity. For
+[08:02:13] examping example trenching or cable
+[08:02:15] installation where we can measure it ba
+[08:02:17] based on how many meters we trench or
+[08:02:19] how many meters of cable we can install.
+[08:02:22] Then we have progressbased tasks. These
+[08:02:24] are tasks that can't be expressed in
+[08:02:27] terms of a single quantity. For example,
+[08:02:29] procurement is classic example of this
+[08:02:31] where we're not going to measure
+[08:02:32] procurement based on how many words of a
+[08:02:34] scope of works we write out. No, we're
+[08:02:36] going to measure it based on some sort
+[08:02:38] of rules of credit system. Okay. So
+[08:02:40] performance measurement is all about
+[08:02:42] measuring what's actually happening.
+[08:02:45] Forecasting is where we use the data
+[08:02:48] from the present to predict what's
+[08:02:50] likely to happen in the future with more
+[08:02:53] accuracy than when we originally planned
+[08:02:55] the project and established our
+[08:02:57] baseline. So it's using today's
+[08:02:59] performance to predict our final cost
+[08:03:01] and completion dates. Forecasting
+[08:03:03] basically gives us earning warn early
+[08:03:06] warning signals of when we're going to
+[08:03:07] blow our budget or delay our schedule.
+[08:03:10] So for example, where we tracked we done
+[08:03:12] 100 meters of trenching in one week, we
+[08:03:14] can clearly see that we're not going to
+[08:03:16] finish the trenching activity by week
+[08:03:19] two unless we fundamentally change the
+[08:03:21] way we're doing something. Reporting is
+[08:03:23] then the process where we turn these raw
+[08:03:26] d this raw data into actionable reports.
+[08:03:30] It's how we keep our stakeholders
+[08:03:31] informed. It's how we get agreement on
+[08:03:33] key issues. It's basically how we get
+[08:03:36] agreement of what we're going to do
+[08:03:38] about issues. example 100 meters in week
+[08:03:41] one. We can express this as we're 20%
+[08:03:44] complete when we should be 50% complete
+[08:03:46] which is giving us a forecast completion
+[08:03:48] date of five of week five rather than
+[08:03:50] week two. We put this in context. So we
+[08:03:53] say that this is a critical path
+[08:03:55] activity. It's if it's delayed it's
+[08:03:57] going to push out our overall completion
+[08:03:58] date and we need to do something about
+[08:03:59] it or maybe it's not a critical path
+[08:04:01] activity. So we're happy to take longer
+[08:04:03] than we originally planned and it's not
+[08:04:05] a big deal. A treatment is then when we
+[08:04:09] decide to do something to correct

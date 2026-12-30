@@ -1,0 +1,194 @@
+# Estimating task durations  [02:29:00 - 02:35:55]
+[02:29:00] for it to cure. So, we have to wait. We
+[02:29:03] have to introduce a lag. So, we got four
+[02:29:05] strip and we're going to introduce a
+[02:29:07] 5day lag to allow for the concrete
+[02:29:09] curing. I think I've done that wrong.
+[02:29:11] Ah, sorry. It's that wrong task. So, I
+[02:29:14] make that concrete pour with a 5-day
+[02:29:16] lag. And that 5-day lag, you can see
+[02:29:19] here that is the concrete curing time.
+[02:29:21] Once that's done, the tasks are good.
+[02:29:24] Okay. So, we know the tasks, we know the
+[02:29:26] order. The next thing we need to know is
+[02:29:28] the duration of each task. We have to
+[02:29:30] estimate from start to finish how long
+[02:29:32] each task will take. Now this is going
+[02:29:34] to be a function of the activity itself,
+[02:29:37] the nature of it and the resources we
+[02:29:38] apply to. Remember at the start we spoke
+[02:29:40] about the difference between a
+[02:29:42] productionbased task which is purely
+[02:29:45] driven by resources and their
+[02:29:46] productivity and a programbased task
+[02:29:48] which has some sort of fixed set
+[02:29:50] duration. We also need to consider
+[02:29:52] whether we're self-performing a task or
+[02:29:54] whether we're subcontracting a task. So
+[02:29:56] that's going to impact how we go through
+[02:29:57] the process and estimate the durations.
+[02:29:59] We also need to consider the calendar.
+[02:30:02] So the calendar is the days available to
+[02:30:05] work. Are we working a 24-hour shift?
+[02:30:07] We're doing night shift. Are we working
+[02:30:09] Monday to Saturday or only working
+[02:30:11] Monday to Friday? Are there a ton of
+[02:30:12] public holidays coming up? So on and so
+[02:30:14] forth. So we need to consider available
+[02:30:16] working days. Okay. So when we're
+[02:30:18] estimating the duration of an activity
+[02:30:21] and it's a productionbased task, it
+[02:30:24] depends on a quantum of work. So say we
+[02:30:26] have 1,200 m of trenching to do. We then
+[02:30:28] need to know a productivity per So
+[02:30:30] for example, 40 m per shift which is
+[02:30:33] going to be driven by the resourcing we
+[02:30:35] allocate to the task and the task
+[02:30:37] itself. So whether we're going to have
+[02:30:40] 100,000 or one crew that's going to give
+[02:30:43] us the total number of shift that task
+[02:30:45] going to take. So if we have 1200 m of
+[02:30:47] trenching, 40 m per shift, we're going
+[02:30:49] to take 30 shifts to finish the task.
+[02:30:52] Now, if we're self-performing a task, so
+[02:30:54] using our own labor plan materials, we
+[02:30:57] need to do a bottom up estimate to
+[02:31:00] determine how long the task will take or
+[02:31:02] we can use benchmark information from
+[02:31:04] other projects. The key is we're using
+[02:31:06] our own labor plan and resources. So, we
+[02:31:08] need to come up with the productivity
+[02:31:10] rates. Now, on the other hand, we might
+[02:31:12] be subcontracting out a task, which
+[02:31:14] means engaging an external contractor to
+[02:31:17] complete it for us. Subcontractors will
+[02:31:19] have agreed upon programs in their
+[02:31:21] contracts which we can use activity
+[02:31:23] durations in the agreed upon programs to
+[02:31:26] estimate. Then we can independently
+[02:31:28] check and verify this using a bottomup
+[02:31:31] estimate or a parametric estimate. But
+[02:31:34] when we're subcontracting a task, we'll
+[02:31:36] need to take the subcontractor's program
+[02:31:38] of works and integrate it into our own.
+[02:31:40] Now when we did that calculation of 1200
+[02:31:42] m of trenching, 40 m per shift gives us
+[02:31:46] 30 shifts. That's not the actual
+[02:31:47] duration of the task. That's the number
+[02:31:49] of shifts it will take. The schedule
+[02:31:51] calendar is going to help us determine
+[02:31:53] the start and finish date of the task.
+[02:31:55] Are we working 6 days a week? Are we
+[02:31:57] working 5 days a week? Public holidays,
+[02:32:00] night shift, all these sorts of things
+[02:32:02] captured by our schedule calendar. Okay,
+[02:32:04] going back to our street lighting
+[02:32:05] example. Say we have civil self-perform
+[02:32:08] work. So, we're managing work ourselves,
+[02:32:10] an electrical subcontractor doing the
+[02:32:12] light poles, installing the distribution
+[02:32:14] boards, and doing the cabling. Let's
+[02:32:16] work out how we work out how long this
+[02:32:18] task will take. Okay, so for our civil
+[02:32:20] selfperform works, because we're
+[02:32:21] self-performing the works, we need to do
+[02:32:23] a bottomup estimate. So we're looking at
+[02:32:25] the working hours for the day. Say it's
+[02:32:27] a 10-hour day, and we're allowing for 3
+[02:32:30] hours of non-productive time. We've got
+[02:32:31] pre-start, we've got lunch breaks, we've
+[02:32:33] got setup, packup, these sorts of
+[02:32:35] things. So we get really 7 hours a day
+[02:32:37] when we're working. AU know a crew from
+[02:32:40] past project data can install 20 m of
+[02:32:43] condute per hour. This equates because
+[02:32:46] we've got seven productive hours per
+[02:32:47] shift. This equates to 140 mters per
+[02:32:50] shift. For our pit installation, a crew
+[02:32:53] can do half a pit per hour. So, it takes
+[02:32:55] them 2 hours to install a pit. And for
+[02:32:57] our foundations, again, they can do half
+[02:33:00] a foundation per hour. Takes them 2
+[02:33:02] hours through a foundation. So, we can
+[02:33:04] do 3 and 1/2 foundations per shift and
+[02:33:06] three and a half pits per shift. Now, we
+[02:33:08] also know the total volumes of work. So,
+[02:33:10] based on these total volumes of work, we
+[02:33:12] can come up with a total number of
+[02:33:14] shifts. So we've got 25 shifts for the
+[02:33:15] condute installation based on 140 m per
+[02:33:18] shift, 40 shifts for the foundations and
+[02:33:21] 10 shifts for the pit. So this is just
+[02:33:22] based on total quantity of pits and
+[02:33:24] foundations. And this gives us a total
+[02:33:26] number of shifts for all these tasks. So
+[02:33:28] we need 75 shifts of work to complete
+[02:33:32] the civil works in zone 8. Okay, let's
+[02:33:35] go back to our example. Schedule the
+[02:33:38] concrete foundation. So I'm not going to
+[02:33:39] do quantity takeoffs and work this out,
+[02:33:41] but this is how you'd have to do it.
+[02:33:42] You'd have to say detail excavation
+[02:33:45] there's 100 m cubed of soil to move. We
+[02:33:48] can move 20 m cubed per shift. So it'll
+[02:33:50] take five ship. That's the type of
+[02:33:51] calculation you have to do. You do these
+[02:33:54] calculations and then you enter the
+[02:33:56] durations into the schedule. And since
+[02:33:58] we've already put in the linkages, it'll
+[02:34:00] fix the task. So formwork, we say say
+[02:34:02] there's like 100 m squared of of
+[02:34:04] formwork and then we're going to put
+[02:34:06] four guys on it and it'll take three
+[02:34:08] shifts to do the edgeboards. Steel
+[02:34:10] fixing, there's 20 tons of steel. It's
+[02:34:12] going to be two guys on it. It's going
+[02:34:13] to take um four shits. So, as we put in
+[02:34:15] these numbers, you can start to see that
+[02:34:17] our schedule's actually coming to life.
+[02:34:19] So, we got the concrete paw, which
+[02:34:20] concrete paw will take one day, and then
+[02:34:22] the former trip will take 2 days. Based
+[02:34:25] on this, we've actually created our
+[02:34:27] schedule model. So, we know the work's
+[02:34:29] going to start on the 13th of May, and
+[02:34:31] it's going to finish on the 4th of June.
+[02:34:35] So once we've got our tasks, our
+[02:34:38] sequence, our durations, we put all this
+[02:34:40] together. We get our schedule model, our
+[02:34:42] Gant chart. These are our activities
+[02:34:45] displayed against time represented by a
+[02:34:47] bar chart. They show the activities, the
+[02:34:49] plan start and end dates, the activity
+[02:34:51] durations, and the start and end dates
+[02:34:53] of your overall project. So you can use
+[02:34:55] the traditional way of doing it by hand.
+[02:34:58] But the reality is in 2025, you're not
+[02:35:00] going to be doing that. you're going to
+[02:35:01] be using some sort of software tool to
+[02:35:03] create your schedule model. It's really
+[02:35:05] a couple of different tools we've got at
+[02:35:07] our disposal. I'll categorize these
+[02:35:09] based on what typically project
+[02:35:11] engineers or construction people would
+[02:35:13] use. Then you've got specialist software
+[02:35:16] that planners and project scheduling
+[02:35:18] professionals tend to use. So for
+[02:35:20] project engineers a lot we'd use Excel
+[02:35:22] to do something like this. This might
+[02:35:24] just be listing out your tasks and
+[02:35:26] shading them to represent the bar chart
+[02:35:28] to the GAN chart. And we use this a lot
+[02:35:30] for things like a 3we look ahead or
+[02:35:32] short range programs. Slightly more
+[02:35:34] concept like a six week look ahead or a
+[02:35:36] mid-range program. You might use
+[02:35:37] something like Microsoft Project. I use
+[02:35:40] Smart Sheet because I just find it way
+[02:35:41] easier to use the Microsoft Project. As
+[02:35:44] a project scheduling professional
+[02:35:45] though, you're probably going to be use
+[02:35:46] something like Primma Vera P6 which
+[02:35:49] would have your master project schedule
+[02:35:50] might have thousands of lines on it for
+[02:35:53] a big project or the same with inate as

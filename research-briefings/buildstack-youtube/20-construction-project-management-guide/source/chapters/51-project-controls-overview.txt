@@ -1,0 +1,344 @@
+# Project controls overview  [07:32:33 - 07:44:45]
+[07:32:33] come to the end of the project. What we
+[07:32:36] need to do here is we need to take the
+[07:32:38] finished product we've built. We need to
+[07:32:41] hand it over to our client. So we need
+[07:32:43] to get them to accept it. We need to
+[07:32:45] finish the project and we need to hand
+[07:32:47] it over successfully to our client and
+[07:32:50] finish our responsibilities. The client
+[07:32:53] ultimately wants to make sure they're
+[07:32:56] getting what they paid for and they want
+[07:32:59] to make sure there's a smooth transition
+[07:33:01] to the next phase of the assets life
+[07:33:03] cycle which is the operation maintenance
+[07:33:05] and usage phase of the asset. So the
+[07:33:07] project completions management process
+[07:33:09] is how we as the builder as the
+[07:33:11] contractor we facilitate this process
+[07:33:14] for them. So project completions if we
+[07:33:16] want to give it a more professional
+[07:33:18] concrete definition. So project
+[07:33:20] completions is the process through which
+[07:33:22] deliverables are finished, inspected and
+[07:33:24] handed over to the client, ensuring the
+[07:33:26] project meets the contract requirements
+[07:33:28] and quality standards. So now that we
+[07:33:31] understand what completions is, the next
+[07:33:33] question I want to answer is why does
+[07:33:35] completions matter? So the first reason
+[07:33:38] completions matter is cost. Poorly
+[07:33:41] managed project completions leads to
+[07:33:43] increased defects and reworks for us the
+[07:33:46] contractor to incur. An extended
+[07:33:49] allocation of project resources to
+[07:33:51] closing out the project. So these are
+[07:33:53] things like management staff and
+[07:33:55] supervisors that need to stay on the
+[07:33:56] project for an extended period of time.
+[07:33:59] And the final one is we'll incur
+[07:34:01] liquidated damages and contractual
+[07:34:04] penalties if we fail to hand the project
+[07:34:06] over on time to our client. So a client
+[07:34:09] will hit us with contractual cities
+[07:34:11] which will also hurt the project's
+[07:34:13] bottom line. The second reason project
+[07:34:15] completions matter is because of
+[07:34:17] contract. So directly related to cost is
+[07:34:21] contracts. So there's contractual
+[07:34:22] requirements around project completions.
+[07:34:24] Contracts will specify a certain date we
+[07:34:27] need to finish the project. The
+[07:34:29] practical completion date of the project
+[07:34:31] and the completions management process
+[07:34:33] is there to ensure we finish the project
+[07:34:36] on time. We're contractually obliged to
+[07:34:39] meet these dates. And as I just said
+[07:34:40] before when I was talking about costs,
+[07:34:42] if we fail to meet these dates, our
+[07:34:44] client is justified in hitting us with
+[07:34:48] liquidated damages and delayed penalty
+[07:34:50] costs. The reasons completions matter is
+[07:34:53] it matters to the client. So the on-time
+[07:34:55] completion as per the requirements is
+[07:34:57] one of the key metrics the client will
+[07:35:00] look at in terms of justifying project
+[07:35:03] success. The client wants to be able to
+[07:35:05] use the asset by the date in the
+[07:35:08] contract. So incomplete project work
+[07:35:11] will also damage our reputation in the
+[07:35:14] eyes of the client and it will damage
+[07:35:16] the perceived value of the project. So
+[07:35:19] now that we understand why project
+[07:35:21] completions is critically important the
+[07:35:23] client in terms of securing new work the
+[07:35:25] cost of the project and we're
+[07:35:27] contractually obliged to ensure we
+[07:35:29] achieve it. And now I want to talk about
+[07:35:31] the relationship between project
+[07:35:33] completions and project quality
+[07:35:35] management because quite often I see
+[07:35:37] people blur the two into one broader
+[07:35:40] topic. However, quality management
+[07:35:42] completions management are related but
+[07:35:45] different. So project quality management
+[07:35:47] as we know is the verification and
+[07:35:49] validation that what we built matches
+[07:35:51] project requirements.
+[07:35:54] Completions requires that the quality
+[07:35:56] activities have been completed
+[07:35:58] correctly. That's the core requirement
+[07:36:01] of project completion. So project
+[07:36:03] completion is to hand over the project
+[07:36:05] successfully. We need to have completed
+[07:36:07] all the quality activities. So we need
+[07:36:09] to have checked that everything we've
+[07:36:11] built matches with the project
+[07:36:12] requirements and we can provide evidence
+[07:36:15] of this to our clients. So now we
+[07:36:18] understand why completions matter and
+[07:36:20] how it fits into project quality
+[07:36:22] management. Let's talk about the
+[07:36:23] different types of project completion.
+[07:36:26] There are several different types and
+[07:36:28] definitions of project completions that
+[07:36:30] exist and they vary depending on the
+[07:36:32] degree of outstanding works and how the
+[07:36:35] finished asset is accepted for use. So
+[07:36:38] what are the different types of project
+[07:36:40] completion? Well, the first one we've
+[07:36:41] got is substantial completion. So
+[07:36:43] substantial completion is where we get
+[07:36:45] operational use of the asset and the
+[07:36:48] client can use whatever we've built
+[07:36:50] except for some minor aesthetic defects.
+[07:36:53] Second type is final completion. So
+[07:36:55] final completion is where the project is
+[07:36:57] fully complete with no punch list and
+[07:37:00] we've accepted and can take final
+[07:37:03] payment from the client. Third type is
+[07:37:05] conditional completion. So this is where
+[07:37:07] completion occurs under certain
+[07:37:10] conditions. For example, if it's a
+[07:37:11] building, we might get a temporary
+[07:37:13] certificate of occupancy contingent on
+[07:37:16] us fixing some important outstanding
+[07:37:18] works or we might get partial completion
+[07:37:21] where this is certain parts of the asset
+[07:37:23] get accepted and finished for use.
+[07:37:26] However, we still need to finish other
+[07:37:27] parts. So, the the piece of
+[07:37:29] infrastructure we've developed is
+[07:37:31] partially usable. So now that we
+[07:37:33] understand what completions is, the
+[07:37:34] different types of ways we can achieve
+[07:37:36] project completion, let's talk about
+[07:37:38] what's required for project completions.
+[07:37:41] What do we need to do to successfully
+[07:37:43] hand over the project to the client? And
+[07:37:46] we'll talk about the sources of these
+[07:37:48] requirements and the types of different
+[07:37:50] requirements. What are the different
+[07:37:52] completions requirements? Well, the
+[07:37:53] first one is dependent on the contract
+[07:37:56] model. There might be a contract model
+[07:37:58] where we're designing, building
+[07:37:59] something, and maintaining it for 2
+[07:38:01] years. So then our completions
+[07:38:02] requirements come in after 2 years of
+[07:38:05] maintenance. It will depend on the
+[07:38:07] project specific. So the type and nature
+[07:38:08] of the project. If we're building a
+[07:38:10] power plant, our completions
+[07:38:12] requirements will depend on being able
+[07:38:14] to export electricity. If we're building
+[07:38:15] a train station, it will depend on
+[07:38:18] opening that train station to the
+[07:38:19] public. It will depend on specific
+[07:38:21] client requirements. So this client
+[07:38:23] might have specific requirements or
+[07:38:25] systems that we need to use to achieve
+[07:38:27] completions. For example, they might
+[07:38:29] have an asset management system. And as
+[07:38:30] part of our project completions, we need
+[07:38:32] to upload all the different assets we
+[07:38:34] built for the system. Then finally,
+[07:38:37] there'll be internal processes that
+[07:38:39] govern completions requirements. For
+[07:38:41] example, to close off a project, our
+[07:38:43] company might require that the
+[07:38:45] electrical license holder has done an
+[07:38:48] inspection of the project and is happy
+[07:38:49] with it. So these are all the different
+[07:38:52] sources of completions requirements.
+[07:38:54] Now, let's look at what are the
+[07:38:57] deliverables we need to complete to hand
+[07:38:59] over a finished product. And to me, this
+[07:39:02] is the crux of where the topic is. So,
+[07:39:04] I'm going to go through all of these
+[07:39:05] different ones and look at what specific
+[07:39:08] requirements exist around achieving. The
+[07:39:10] first one is construction complete. So,
+[07:39:13] this is the physical completion of the
+[07:39:15] construction works and making the asset
+[07:39:17] ready to use. So if we're talking about
+[07:39:19] a building that will come down to a
+[07:39:21] certificate of occupancy, talking about
+[07:39:23] a solar farm, this will be exporting
+[07:39:26] power to the grid. As part of finishing
+[07:39:28] the construction works, we also need to
+[07:39:30] complete our quality assurance. So these
+[07:39:32] are the checks and verifications we make
+[07:39:35] to make sure what we've built is
+[07:39:37] correct. So that's how we prove that we
+[07:39:39] have in fact finished the construction
+[07:39:40] works. This will come down to inspection
+[07:39:42] and testing, documentation, recording
+[07:39:45] everything, getting our client to sign
+[07:39:47] off any hold of witness points, and
+[07:39:49] compiling and submitting all of this
+[07:39:51] documentation. We'll also need to
+[07:39:53] complete handover walkthroughs. So,
+[07:39:55] these are joint inspections with the
+[07:39:57] client to show them what we've built and
+[07:39:59] get them to sign off and accept that
+[07:40:01] they're happy with it. These
+[07:40:02] walkthroughs, we give the client an
+[07:40:04] opportunity to inspect the works and
+[07:40:06] raise any defects that they've picked up
+[07:40:08] so we can add them to our punch list.
+[07:40:10] And as I was saying when I spoke about
+[07:40:12] handover walkthroughs in project quality
+[07:40:14] management that design issues often
+[07:40:17] arise. So it's important to have a
+[07:40:18] member of the design team present on
+[07:40:20] these walkthroughs. Commissioning is
+[07:40:22] also an important part of project
+[07:40:24] completions depending on the nature of
+[07:40:26] the project. Now for a bridge project,
+[07:40:28] you're not going to have a commissioning
+[07:40:29] process. However, for any mechanical or
+[07:40:32] electrical projects, you'll
+[07:40:33] commissioning will be a large part of
+[07:40:35] the project. So, this will be function
+[07:40:36] testing the installed systems to ensure
+[07:40:39] they operate as project requirements.
+[07:40:42] Commissioning will contribute to the
+[07:40:44] punch list. So, any defects picked up
+[07:40:46] through the commissioning process will
+[07:40:47] also need to be closed out. And there
+[07:40:49] may be some weakness testing. So, some
+[07:40:51] testing that the client needs to
+[07:40:52] witness. We also need to close out all
+[07:40:55] of our defects. So these will be
+[07:40:57] identified during a quality management
+[07:40:59] process, commissioning or handover
+[07:41:00] walkthroughs. We need to close out all
+[07:41:02] the different punch list activities so
+[07:41:04] that a client accepts to finish work and
+[07:41:07] any outstanding minor cosmetic defects
+[07:41:10] we might be able to close out after
+[07:41:12] practical completion. But that would
+[07:41:13] require acceptance from the client. To
+[07:41:15] get completions, we'll also need to
+[07:41:17] prepare and submit our asbuilt drawings
+[07:41:20] to the client. So these are the set of
+[07:41:21] drawings and specifications we maintain
+[07:41:24] during construction. we documented any
+[07:41:26] changes on. We send these back to the
+[07:41:28] design team. They'll draft a new
+[07:41:30] revision of the asbuilt drawing set
+[07:41:32] which we'll also need to submit to our
+[07:41:33] client. In certain circumstances,
+[07:41:36] depending on the completion
+[07:41:37] requirements, but I've seen it on quite
+[07:41:38] a few projects, clients will want an
+[07:41:40] asset register. So, they'll want a list
+[07:41:42] of everything we've installed documented
+[07:41:45] and recorded so we can submit to them
+[07:41:47] showing serial numbers, manufacturing,
+[07:41:50] lead time, supplier, contacts, all these
+[07:41:52] sorts of things. We may also need to
+[07:41:54] hand over spare parts. So, say we've
+[07:41:56] procured a certain type of light
+[07:41:58] fitting. We've ordered 100 of these
+[07:41:59] light fittings. The contract may specify
+[07:42:01] we need to hand over 5% of the installed
+[07:42:04] spare parts. So, we'd have to hand over
+[07:42:06] five light fittings. And this just helps
+[07:42:08] the client when they're going into
+[07:42:10] maintenance that if they have a fault
+[07:42:12] that they've got spares available to
+[07:42:14] change them out. In addition to spare
+[07:42:15] parts to replace, the client may also
+[07:42:17] require us to provide any special tools
+[07:42:19] or maintenance equipment to run the
+[07:42:21] asset. And we may also need to prepare
+[07:42:23] and submit an operations maintenance
+[07:42:25] manual. So this would be detailed
+[07:42:27] maintenance instructions for how to run
+[07:42:29] the asset, how to manage whatever we've
+[07:42:31] built. So this will document things like
+[07:42:33] the frequency, the need to perform
+[07:42:36] inspections, the different types of
+[07:42:37] inspections and tests, corrective and
+[07:42:40] preventative maintenance, how to do
+[07:42:42] fault fighting or certain supplier
+[07:42:44] context. So this is basically a big
+[07:42:45] document that shows clients how to run
+[07:42:49] the asset, how to maintain it, and how
+[07:42:50] to use it. documents all the supplier
+[07:42:52] contacts and basically just makes the
+[07:42:55] way for them to go from the construction
+[07:42:57] phase to the operations maintenance
+[07:42:59] phase much easier and smoother. In
+[07:43:01] addition to the operations and
+[07:43:03] maintenance manual, they might also want
+[07:43:05] us to conduct a series of training
+[07:43:07] sessions. So these will be training
+[07:43:08] sessions to familiarize the operations
+[07:43:10] and maintenance team, the usage team
+[07:43:13] with the plant. So we'll have to show
+[07:43:14] them how to use it, how to operate it,
+[07:43:16] the different types of faults. We might
+[07:43:18] have to give them a list of loginins and
+[07:43:20] passwords, if we've created any software
+[07:43:22] that they'll have to use. Basically,
+[07:43:24] just all these sorts of types of things.
+[07:43:26] So, it's really again about making the
+[07:43:28] process for the client from moving to
+[07:43:31] the construction phase, the operations
+[07:43:33] and maintenance phase as easy, simple,
+[07:43:35] straightforward as possible. Depending
+[07:43:37] on the contract requirements, we might
+[07:43:39] have maintenance or a defect liability
+[07:43:42] period we need to work through. So this
+[07:43:43] is where us as the contractor for a
+[07:43:45] certain period of time are responsible
+[07:43:48] for providing continued maintenance and
+[07:43:50] defects rectification. This might be a
+[07:43:52] 2-year period where we need to come to
+[07:43:55] site and come back to rectify any
+[07:43:57] defects or faults arising from the
+[07:43:59] construction activities. And while this
+[07:44:01] won't impact our initial project
+[07:44:03] completion at the expiration of the
+[07:44:05] maintenance period, we'll need to
+[07:44:07] perform another completions process to
+[07:44:09] show that we've completed this
+[07:44:10] maintenance correctly. So again, this
+[07:44:12] will depend heavily on the specific
+[07:44:15] requirements in the contract. Depending
+[07:44:17] on the specific project requirements,
+[07:44:19] there could be a whole range of other
+[07:44:21] completions requirements like
+[07:44:23] sustainability requirements, green star
+[07:44:26] requirements. We need might be some
+[07:44:28] building or plant tuning where we're
+[07:44:30] helping with figuring the commissioning
+[07:44:32] and the operations to maximize the plant
+[07:44:34] output. You might have to give them
+[07:44:36] certain permits, licenses, certificates
+[07:44:38] of occupation or hand over a pack of the
+[07:44:42] different warranty information for all
+[07:44:44] the different spots. Any of these things

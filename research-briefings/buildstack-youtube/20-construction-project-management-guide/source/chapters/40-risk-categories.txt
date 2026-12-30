@@ -1,0 +1,244 @@
+# Risk categories  [05:40:36 - 05:50:08]
+[05:40:36] much it will cost if it eventuates, how
+[05:40:38] much it will delay us or what sort of
+[05:40:40] health and safety consequence we'll get.
+[05:40:42] Across these two dimensions, we'll
+[05:40:44] categorize these into our risk
+[05:40:46] thresholds and then give it a risk
+[05:40:48] rating. So the risk rating is the
+[05:40:50] product of the probability and the
+[05:40:53] impact. This means high probability,
+[05:40:56] high impact risks will be given the
+[05:40:58] greatest score with low probability and
+[05:41:00] low impact risks given a lower score.
+[05:41:03] Then each of our risks we can score
+[05:41:06] based on these two underlying
+[05:41:08] characteristics. How likely they are to
+[05:41:10] occur and what happens if they do occur.
+[05:41:13] So a risk that's almost certain to
+[05:41:15] happen and catastrophic if it does occur
+[05:41:18] would be an extreme risk. A risk that is
+[05:41:21] unlikely to occur and low impact if it
+[05:41:23] does occur would be a low risk. Now,
+[05:41:28] this is an important exercise to do
+[05:41:29] because it allows us to get a holistic
+[05:41:31] view of which are the most important
+[05:41:34] risks to the project. Where should we be
+[05:41:36] putting our time and attention? We're
+[05:41:38] going to summarize all of this
+[05:41:40] information in our risk register. So,
+[05:41:42] against each of the individual risks for
+[05:41:44] the project, we've given it an impact
+[05:41:46] level, a prob probability level, and
+[05:41:48] then we can give it an overall risk
+[05:41:50] rating. Okay. So we've spoken about how
+[05:41:52] to do a qualitative risk assessment
+[05:41:54] which ultimately comes down to some sort
+[05:41:56] of subjective judgment as to the impact
+[05:42:00] and likelihood of each of the risk. The
+[05:42:02] other way we can do this is with a
+[05:42:04] quantitative risk analysis. So we can
+[05:42:07] look at all the risks in our schedule
+[05:42:09] and we can assign a numerical value to
+[05:42:11] each of them using data to support us.
+[05:42:14] So we can do this at the micro level
+[05:42:16] where we look at an individual risk and
+[05:42:18] score that risk based on an underlying
+[05:42:20] calculation or we can look at a macro
+[05:42:23] level where we look at the overall
+[05:42:25] impact of risk on the project outcome.
+[05:42:27] So we do this in terms of schedule
+[05:42:30] calculation or a budget calculation. So
+[05:42:33] the benefits of a quantitative risk
+[05:42:36] analysis is it actually gives us a
+[05:42:39] specific probability of achieving each
+[05:42:41] of the specific project objectives. So
+[05:42:43] we can develop what's referred to as a
+[05:42:45] P50 schedule. So an anticipated finish
+[05:42:49] date based on a 50% likelihood.
+[05:42:53] It also allows us to identify realistic
+[05:42:55] project ts and give us exact values for
+[05:42:59] different project risks and to also help
+[05:43:01] us analyze the cost of risk responses
+[05:43:04] versus the benefits. Okay, so now we've
+[05:43:07] analyzed our risks. What do we have to
+[05:43:09] do next? We need to evaluate which are
+[05:43:12] the most significant and important risks
+[05:43:14] on the project and then we need to do
+[05:43:16] something about them. So the important
+[05:43:18] risks will choose to develop a treatment
+[05:43:20] in response to a risk. There's several
+[05:43:23] different things we can do. We can do
+[05:43:25] nothing. We can ignore it. It's small.
+[05:43:28] It's insignificant. We choose to do
+[05:43:30] nothing. We can treat the risk. So we
+[05:43:32] can come up with some sort of plan to
+[05:43:35] mitigate the risk. So this means
+[05:43:37] reducing its likelihood or reducing its
+[05:43:40] impact if it does occur. We can
+[05:43:42] undertake further analysis and
+[05:43:44] investigation. Maybe we decide we don't
+[05:43:46] have enough information to perform a
+[05:43:49] proper judgment or proper significance
+[05:43:51] analysis. If we've already got some
+[05:43:53] controls in place, we can simply
+[05:43:55] maintain the existing controls or in
+[05:43:58] certain circumstances, we can actually
+[05:44:00] reconsider the objectives of the
+[05:44:02] project. So we can change what we're
+[05:44:04] choosing to focus on and how we're
+[05:44:06] defining project success. So a risk
+[05:44:08] treatment is taking some form of action
+[05:44:11] in response to the risk to reduce the
+[05:44:14] threat or maximize the opportunity. This
+[05:44:16] is the essence of project risk
+[05:44:18] management. If we're not treating our
+[05:44:19] risk, if we're not doing anything about
+[05:44:21] them, none of what we've done so far
+[05:44:23] matters. Okay. So what treatments do we
+[05:44:25] have available for any risk or we can
+[05:44:28] avoid or exploit the risk? This means
+[05:44:30] eliminate the risk or make the
+[05:44:33] opportunity definitely happen. We can
+[05:44:35] transfer it or share it with another
+[05:44:37] party. So we can involve another person
+[05:44:39] or party in the risk. For example, if
+[05:44:41] we're exposed to inclement weather, we
+[05:44:43] could transfer this to our
+[05:44:45] subcontractor.
+[05:44:46] We can reduce or enhance the risk. So
+[05:44:48] reduce the threat or enhance the
+[05:44:50] opportunity or we can accept the risk.
+[05:44:53] We can just accept the risk as it is and
+[05:44:56] choose to do nothing about it. So what's
+[05:44:58] the optimal strategy? The optimal
+[05:44:59] strategy is going to depend on the
+[05:45:01] specific risk, its likelihood and
+[05:45:04] impact, its risk rating, its urgency, so
+[05:45:07] how quickly we need to do something
+[05:45:09] about it, its manageability, how what
+[05:45:12] can we actually do about it, and its
+[05:45:14] propquity, which is a fancy way of
+[05:45:16] saying how in control are we of the risk
+[05:45:20] and also the cost of the risk response.
+[05:45:23] Okay, there's a continual problem that
+[05:45:25] project managers have where they make
+[05:45:27] plans, they work out what to do, and
+[05:45:29] they never do it. And it's highlighted
+[05:45:31] by this age-old riddle. If there's five
+[05:45:33] frogs on a log, and one of them decides
+[05:45:36] to get off, how many are left on the
+[05:45:39] log? Well, the answer is five. One of
+[05:45:42] them decided to get off, but they didn't
+[05:45:44] get off. Project risk management is
+[05:45:49] worthless if we don't do anything about
+[05:45:50] it. If we don't implement the risk
+[05:45:52] response strategies we've come up with,
+[05:45:54] this goes for any project management
+[05:45:57] process where we develop a plan, we
+[05:45:59] decide what to do. If we don't actually
+[05:46:01] do it, then all the planning we've done
+[05:46:04] has no value. To get anything out of
+[05:46:06] this process, we need to implement our
+[05:46:08] risk responses. Best way to do this is
+[05:46:10] just to treat them as project task.
+[05:46:13] Define the scope of the task, the
+[05:46:15] duration, the budget, the completion
+[05:46:17] criteria, and give them an action on it.
+[05:46:20] allocate the responsibility of
+[05:46:22] implementing the risk response to an
+[05:46:24] individual on the project team and
+[05:46:26] follow up to make sure they do it. Okay,
+[05:46:30] let's talk about our contaminated soil
+[05:46:32] risk. So, we're responsible for dealing
+[05:46:35] with contaminated soil in our project,
+[05:46:37] but we don't know how much contaminated
+[05:46:39] soil there is. So, what do we decide to
+[05:46:42] do? We decide to manage the risk. We
+[05:46:44] want to transfer this responsibility to
+[05:46:46] a subcontractor.
+[05:46:48] The timeline for implementing this risk
+[05:46:50] response is the procurement phase. By
+[05:46:52] the time we sign a contract with our
+[05:46:54] subcontractor, we need to have agreed on
+[05:46:57] a way of transferring this risk to them
+[05:46:59] for the budget of $30,000. So, we've got
+[05:47:02] contingency funds of $30,000 set aside.
+[05:47:05] And the responsible person for ensuring
+[05:47:08] this happens is the Earthworks package
+[05:47:10] late. to the one preparing and managing
+[05:47:12] the procurement of the earthworks
+[05:47:14] contractor. To successfully implement
+[05:47:18] any project risk response, it's all
+[05:47:20] about having a controlled response. We
+[05:47:22] just need to treat the risk response
+[05:47:25] strategy as any other project task. This
+[05:47:28] means we need a clear plan of how it
+[05:47:30] will be implemented. We need a known
+[05:47:32] deadline for implementing it. We need to
+[05:47:35] reassess the plan if it's not being
+[05:47:37] followed to understand why. We need a
+[05:47:39] budget and a duration. We need a
+[05:47:42] responsible person. And then if we're
+[05:47:44] not successfully implementing the plan,
+[05:47:46] we need to go through a change
+[05:47:48] management process. The essence of risk
+[05:47:50] response implementation is just treating
+[05:47:53] it like any other project task.
+[05:47:56] Throughout this entire process, we want
+[05:47:58] to be man monitoring and controlling the
+[05:48:00] process to making sure everything's
+[05:48:03] being followed correctly. We're
+[05:48:04] following up and we're identifying any
+[05:48:07] new risks as they arise. Risk management
+[05:48:09] is an iterative process. We're going to
+[05:48:11] be cycling continually through this
+[05:48:13] process throughout the duration of the
+[05:48:15] project. There's lots of different ways
+[05:48:17] we can do this. We can do process
+[05:48:19] reviews. We can make sure we're
+[05:48:21] regularly iterating through the process.
+[05:48:23] We're following through meetings. We can
+[05:48:25] audit our policies and procedures. We
+[05:48:28] can deal with changes as they arise and
+[05:48:31] assess these in terms of their risk. We
+[05:48:33] can look at outcomes of the project and
+[05:48:35] identify certain trends like areas where
+[05:48:37] we're overspending the budget. We can
+[05:48:39] look at specific incidents and we can
+[05:48:42] also communicate and engage with our
+[05:48:44] stakeholders. The key is when we're
+[05:48:46] talking about monitoring, controlling
+[05:48:47] risk management is just to iterate
+[05:48:50] through the risk process. Iterate
+[05:48:52] through the entire risk management
+[05:48:53] process. You constantly want to be
+[05:48:55] cycling through identifying, analyzing,
+[05:48:58] evaluating, treating, and then assessing
+[05:49:00] how effectively these treatments are
+[05:49:02] working. Simplest way is to set a
+[05:49:05] regular meeting in your calendar,
+[05:49:07] whether it's weekly, fortnightly,
+[05:49:09] monthly, and identify and treat any
+[05:49:12] emerging risks and look at the current
+[05:49:14] status of our existing risks. In
+[05:49:17] summary, risk is the uncertainty that
+[05:49:20] matters to the project. Risk management
+[05:49:22] is the process we go through to
+[05:49:24] eliminate threats and exploit
+[05:49:26] opportunities. It's a series of steps we
+[05:49:28] follow both at the beginning of the
+[05:49:30] project and iteratively throughout the
+[05:49:32] project. And risk is a reality of
+[05:49:34] projects. It's not a question of if a
+[05:49:36] risk will eventuate, it's when and how
+[05:49:39] prepared we are to deal with it.
+[05:49:43] As construction project managers, we
+[05:49:46] have an ethical responsibility to ensure
+[05:49:49] the safety of everybody working on our
+[05:49:52] projects. Other project outcomes like
+[05:49:54] cost or time are an important part of
+[05:49:57] our jobs, but safety is different.
+[05:49:59] Making sure nobody gets hurt will always
+[05:50:02] be our number one priority. If we can't
+[05:50:06] do it safely, we don't do it. It's as

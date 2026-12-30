@@ -33,7 +33,7 @@
 | 17 | Blender exterior rendering masterclass | 2h48 | ✅ complete | `17-blender-exterior-rendering-masterclass/` | ✅ this commit |
 | 18 | ComfyUI renders for architects | 10m | ✅ complete | `18-comfyui-renders-for-architects/` | ✅ this commit |
 | 19 | Complete SEO and AI SEO course 2026 | 51m | ⬜ queued | | |
-| 20 | Construction project management, complete guide | 8h58 | ⬜ queued | | |
+| 20 | Construction project management, complete guide | 8h58 | ✅ complete | `20-construction-project-management-guide/` | ✅ this commit |
 
 ## Top lessons across the series
 
@@ -163,6 +163,13 @@
 4. Glass is a mirror before it is a window: reflection vegetation behind camera plus interior cues make facades read as occupied buildings
 5. Post-production masks must export under Standard view transform — AgX/Filmic silently corrupt whites to gray; grading chain non-destructive because fresh-eyes review is part of the method
 
+**From 20 — construction project management:**
+1. Every risk response, variation and quality task is just a project task — owner, deadline, budget, completion criteria — or it is worthless planning theatre
+2. The feedback loop is the product: baselines mean nothing without measuring actuals — "bad news isn't always a problem; bad news delivered late is"; catch the blowout at 5-10% of work, not 80%
+3. Align price to contract terms; qualify rather than price risk: exclusions cost nothing, contingencies cost you the job
+4. Back-to-back risk transfer before signing the head contract; never do additional work without a written approved variation — once work is done, negotiating power is gone
+5. Schedule implementation is the step everybody ignores: the Gantt only has value when decomposed into look-aheads and weekly to-do lists — schedule as guide, not bible
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -189,6 +196,7 @@
 | 16 | 5,853,982 |
 | 17 | 5,583,467 |
 | 18 | 546,693 |
+| 20 | 14,708,757 |
 
 ## Notes for the next agent
 - Worker spec: `C:\AI-Work\Sacred-Rebel Ai\scripts\briefing\buildstack-worker-instructions.md`

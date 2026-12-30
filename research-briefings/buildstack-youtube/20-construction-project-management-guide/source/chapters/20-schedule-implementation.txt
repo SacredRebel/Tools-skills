@@ -1,0 +1,381 @@
+# Schedule implementation  [02:41:53 - 02:55:24]
+[02:41:55] understand the schedule. Now remember on
+[02:41:57] most projects say we're in the
+[02:41:58] construction team or the delivery team
+[02:42:00] we probably didn't deliver or develop
+[02:42:02] the schedule. Sure if we were lucky
+[02:42:03] enough to work on tender and then move
+[02:42:05] into construction we would have but a
+[02:42:07] lot of the times we'll be thrown into a
+[02:42:09] project and the first thing we need to
+[02:42:10] actually do is to understand the
+[02:42:12] schedule. So this will be reading
+[02:42:14] analyzing and interpreting the schedule.
+[02:42:16] When we do this we want to be hyper
+[02:42:18] critical. We want to understand
+[02:42:19] everything in detail and we also want to
+[02:42:21] pick up all the mistakes and gaps. We'll
+[02:42:24] typically get something like this. A
+[02:42:27] whole lot of tasks with start and finish
+[02:42:29] dates red to represent the critical
+[02:42:31] path. When we're onboarding ourselves
+[02:42:33] onto a project, we need to understand
+[02:42:34] the drawings. Need to understand
+[02:42:36] actually what we're building. Then the
+[02:42:37] next step will be to look at how the
+[02:42:39] drawings are mapped to the schedule,
+[02:42:41] what we're building and how it relates
+[02:42:43] to the plan. What's the methodology?
+[02:42:45] What's the proposed resourcing? And we
+[02:42:47] do that by analyzing the schedule. So
+[02:42:49] the reason I said originally is that we
+[02:42:51] want to be hyperritical when we do this
+[02:42:53] is because schedules are always wrong.
+[02:42:55] There's always things missing. There's
+[02:42:57] always activity and linkages that are
+[02:42:59] wrong. There's constraints or
+[02:43:00] circumstances that have evolved that
+[02:43:02] weren't there when the schedule was
+[02:43:03] originally developed. There'll be detail
+[02:43:05] missing and have been changed. So when
+[02:43:07] we're going through the schedule, we
+[02:43:10] want to understand that this was the
+[02:43:12] plan, but it won't exactly match
+[02:43:13] reality. We need to be hyperritical and
+[02:43:16] to understand what is potentially
+[02:43:18] changing. Your job is to question
+[02:43:21] everything. Be hyperritical. Understand
+[02:43:23] the logic. Again, at the end of the day,
+[02:43:26] your job is to achieve the project
+[02:43:28] outcomes, the finish date in the
+[02:43:30] contract, the time the project needs to
+[02:43:32] be completed by, not to follow the
+[02:43:35] schedule. Your job isn't to blindly
+[02:43:36] follow the schedule. It's to understand
+[02:43:38] it, understand the logic, and pick up
+[02:43:40] any errors in it. The next step is that
+[02:43:42] we want to decompose the schedule. We
+[02:43:44] first understand it, then we decompose
+[02:43:47] it. We want to the master schedule
+[02:43:48] that's developed will generally be
+[02:43:50] relatively high level. It'll have a
+[02:43:51] start and finish date for trenching, an
+[02:43:54] access date, and a completion date based
+[02:43:56] on highle productivities. When we're
+[02:43:59] talking about implementing a schedule,
+[02:44:00] we need to break it down into specific
+[02:44:02] activities and tasks. These tasks will
+[02:44:05] be more detailed than what was in the
+[02:44:06] master schedule and we're breaking it
+[02:44:09] down into more detailed schedule levels.
+[02:44:11] We capture this in a short range
+[02:44:13] program. So a short-range program is a
+[02:44:16] highly detailed short-term schedule that
+[02:44:18] we use to plan and coordinate all the
+[02:44:20] minor activities that needed to
+[02:44:22] facilitate the works. We could use
+[02:44:24] something like like an Excel document, a
+[02:44:26] whiteboard, or even markups and staging
+[02:44:29] plans. We use some sort of time slice
+[02:44:31] method to do this. So we'll have a
+[02:44:33] window of focus might be 3 6 9 weeks
+[02:44:36] depending on the project and I'll talk
+[02:44:38] about how exactly to determine this time
+[02:44:40] slice you need to choose and then we
+[02:44:42] take the t the task and the master
+[02:44:45] schedule and we need to break them down
+[02:44:46] into extensive detail into every minor
+[02:44:49] thing that needs to happen to ensure
+[02:44:52] that finish date for the task is
+[02:44:54] achieved. Let me give you a quick
+[02:44:55] example of what I'm talking about. Say
+[02:44:56] in the master schedule we have basement
+[02:44:59] excavation. That's a task with a start
+[02:45:01] and finish date that probably won't
+[02:45:03] capture any more information than that.
+[02:45:05] We know the start date of the excavation
+[02:45:06] and we know a planned finish date that
+[02:45:08] the planner developed probably based on
+[02:45:11] quantities and assumed productivity
+[02:45:13] rates. The 3we look ahead 6 week look
+[02:45:15] ahead depending on the time slice we
+[02:45:17] choose needs to capture every single
+[02:45:19] activity that has to happen to ensure
+[02:45:22] the basement excavation is completed by
+[02:45:24] the state. So this means floating the
+[02:45:25] machine to site, getting the surveyor to
+[02:45:27] mark out all the depths of the
+[02:45:29] excavation, setting up barricaded and
+[02:45:31] temporary fencing around the excavation,
+[02:45:33] excavating to the first design RL, then
+[02:45:36] setting up shoring. So every task that
+[02:45:38] has to happen will be captured in our
+[02:45:41] 3WE or short range program. Now when
+[02:45:44] you're doing this, you're going to add a
+[02:45:45] significant amount of detail. The only
+[02:45:47] way you're going to know exactly what
+[02:45:49] this detail is is if you have a really
+[02:45:51] solid understanding of the construction
+[02:45:52] methodology or more likely you have
+[02:45:55] access to people who understand what's
+[02:45:57] involved in the works. You need to
+[02:45:59] understand the methodology in detail.
+[02:46:01] List turn the tasks into subtasks that
+[02:46:04] will all have their own dependencies and
+[02:46:06] linkages. Now you might not capture this
+[02:46:08] in a formal Gant chart or schedule might
+[02:46:10] just be an Excel list. You need to
+[02:46:12] understand the overall task is going to
+[02:46:14] be broken down into 20 or 30 subtasks
+[02:46:17] and all these tasks relate to each other
+[02:46:19] as well. Now, let me give you a really
+[02:46:21] simple threeear heads for some street
+[02:46:23] lighting, civil work. So, we've got
+[02:46:25] trenching and pit install for a certain
+[02:46:28] range of the road. And then there's
+[02:46:29] tasks allocated to this. For example,
+[02:46:32] they need an excavation permit. They
+[02:46:34] need service proving to identify
+[02:46:37] ingground services. And there's a
+[02:46:38] planned start and finish date. We're
+[02:46:40] also going to have quality assurance and
+[02:46:42] testing. So, testing the conduites,
+[02:46:44] checking they're all installed
+[02:46:45] correctly. We have another crew doing
+[02:46:47] that. We have a crew doing the road the
+[02:46:49] road crossing at John Street. Again,
+[02:46:51] they need an excavation permit and
+[02:46:53] there's a planned start and finish date.
+[02:46:55] And we're also going to be installing
+[02:46:57] light poles on the bridge where they
+[02:46:59] need a lifting permit. So, we've mapped
+[02:47:01] out the task, the permits we need, who's
+[02:47:03] doing it, whether they need traffic
+[02:47:05] management or a road closure, and the
+[02:47:07] plan start and finish date. Now in our
+[02:47:09] master schedule there might only be one
+[02:47:11] line item in the schedule which says
+[02:47:13] street lighting civil works in zone 2.
+[02:47:16] Now through look ahead has broken this
+[02:47:18] all down into detail. Now the obvious
+[02:47:20] question when we're doing this is how do
+[02:47:23] we work out what all of our subtasks
+[02:47:25] are? Well that comes down to pull
+[02:47:28] planning. So pull planning is a tool
+[02:47:30] where we ask ourselves before any task
+[02:47:32] that's coming up, what is everything
+[02:47:34] that needs to be in place to facilitate
+[02:47:36] this task and it helps us to transform
+[02:47:39] our schedule into a to-do list. So let
+[02:47:43] me give you an example. If we're talking
+[02:47:45] about the master project schedule
+[02:47:47] showing a certain concrete structure, so
+[02:47:49] a planned concrete p, let's think about
+[02:47:51] everything that needs to be in place to
+[02:47:53] facilitate this concrete p. We need the
+[02:47:55] excavation complete. We need the survey
+[02:47:57] set out. We need any service
+[02:47:59] penetrations within the slab installed.
+[02:48:01] We need the materials to do the work.
+[02:48:02] So, we need temporary materials like
+[02:48:04] formwork and consumables. We'll need the
+[02:48:06] steel reinforcement. We'll need the
+[02:48:08] concrete supply booked in. We'll need a
+[02:48:11] subcontractor to complete the works or
+[02:48:13] our own internal labor if we're
+[02:48:15] self-erforming the task. We need safety
+[02:48:17] documentation and we'll need quality
+[02:48:18] documentation. That is a list of things
+[02:48:21] we need to get ready to complete the
+[02:48:23] concrete pour on the fixed date. None of
+[02:48:25] this will be in the master schedule. The
+[02:48:27] master schedule will just show the
+[02:48:29] concrete pore. Now, so before I
+[02:48:32] mentioned a 3we look ahead is an example
+[02:48:34] of a short range program, but I also
+[02:48:36] made the comment that the time slice you
+[02:48:38] choose for your short-range programs
+[02:48:40] depends a lot on the task. Now, all
+[02:48:43] these different activities, ordering the
+[02:48:45] materials, getting the subcontractor on
+[02:48:47] boarded, all these things take time. So,
+[02:48:50] this leads to the point of how long
+[02:48:52] should your short range program or your
+[02:48:54] detailed to-do list be? And it really
+[02:48:56] depends on how long this stuff takes to
+[02:48:59] get ready. Depending on the type of
+[02:49:00] project, it might be really quick. If
+[02:49:02] it's a more complicated project where
+[02:49:04] you've got longer lead times for
+[02:49:05] materials, you might have to be looking
+[02:49:07] 3 or 4 months ahead to ensure things
+[02:49:10] stay on track. So, this is the idea of
+[02:49:12] activity lead times. So activity lead
+[02:49:14] times are basically just the time it
+[02:49:17] takes to organize everything before we
+[02:49:19] do the work. We need to consider for
+[02:49:20] example the concrete the materials we
+[02:49:22] need for the concrete foundation. We'll
+[02:49:24] need steel reinforcement. So we need to
+[02:49:26] allow for time to get it fabricated. We
+[02:49:28] need to allow for time for the Rio
+[02:49:31] supplier to get shop drawings and steel
+[02:49:33] reinforcement. We need to get those
+[02:49:35] reviewed and approved. we need to
+[02:49:36] actually award a contract to them to
+[02:49:38] supply the materials, which means we
+[02:49:40] need multiple quotes and to go through
+[02:49:42] some form of procurement process. Okay,
+[02:49:45] so let's imagine we have a concrete pour
+[02:49:47] on the 28th of June. For this concrete
+[02:49:50] pour, amongst the 20 other things we're
+[02:49:52] going to need ready, we also need the
+[02:49:54] steel reinforcement on site, which means
+[02:49:57] if there's a 3we lead time for the steel
+[02:49:59] reinforcement, we need to award the
+[02:50:02] contract and place the order by the 7th
+[02:50:04] of June. If we need to allow four weeks
+[02:50:07] to get quotes, to negotiate rates, to
+[02:50:10] get internals approvals, to sign off the
+[02:50:12] contract, we need our quotes back by the
+[02:50:15] 7th of May. So, 1 month before that. If
+[02:50:18] we need 4 weeks to review drawings, do
+[02:50:20] our quantity takeoffs, prepare our
+[02:50:22] tender packages. That means we need IFC
+[02:50:25] drawings that tell us what still
+[02:50:27] reinforcement we need on the 7th. So,
+[02:50:29] that's just one example of one chain,
+[02:50:31] which is to procure it. So you can begin
+[02:50:33] to see how far ahead you need to be
+[02:50:35] planning to ensure a concrete pour on
+[02:50:38] the 28th of June isn't delayed. Now
+[02:50:41] depending on the project, these dates
+[02:50:43] will change, but the example of the
+[02:50:44] concrete pour, you need to be thinking
+[02:50:46] about a June concrete pour as far back
+[02:50:49] in April. Now I've worked on solar farms
+[02:50:51] where we've been ordering transformers
+[02:50:53] that have a 70we lead time. So the core
+[02:50:56] message I'm trying to give you here, you
+[02:50:58] need to be really planning far ahead to
+[02:51:01] be allowing enough time for all this
+[02:51:03] stuff to happen. Again, the core
+[02:51:05] message, think about what needs to be in
+[02:51:07] place for the activity to happen and how
+[02:51:10] far in advance you need to be getting
+[02:51:12] that stuff ready. So the core process
+[02:51:14] I've spoken about here is to decompose
+[02:51:17] the master schedule into a series of
+[02:51:19] subtasks. You do this by identifying all
+[02:51:23] of the tasks that need to be completed
+[02:51:25] for the activity in the master project
+[02:51:27] schedule to be completed. And to do this
+[02:51:29] effectively, to make sure the master
+[02:51:31] schedule isn't delayed, you need to
+[02:51:33] understand how long this stuff takes to
+[02:51:35] get ready by understanding activity lead
+[02:51:37] times. So at the end of the day,
+[02:51:39] schedule implementation is where
+[02:51:41] scheduling meets time management. So
+[02:51:43] much of scheduling implementation is
+[02:51:45] just being organized, preventing
+[02:51:48] roadblocks before they occur. Thinking
+[02:51:50] through what has to be in place for this
+[02:51:51] to happen. Constantly asking yourself
+[02:51:53] the question, have I identified
+[02:51:54] everything? Is it ready? Is it going to
+[02:51:56] be ready on time? Effectively, what
+[02:51:58] you're doing in this step is you're
+[02:52:00] taking your schedule, you're
+[02:52:02] transforming it into a to-do list. This
+[02:52:04] might be done in Microsoft Planner, but
+[02:52:07] I've always found with schedule
+[02:52:08] implementation, you don't really want a
+[02:52:10] complicated GAN chart. You just want an
+[02:52:12] Excel document, a to-do list, a
+[02:52:15] whiteboard, something really simple that
+[02:52:17] the team can see and everyone can be
+[02:52:19] working back from. Okay, so we've taken
+[02:52:21] the plan and we've worked out how to put
+[02:52:23] it into action. Next question comes up
+[02:52:26] is how do we know we're sticking to the
+[02:52:28] plan? So that's why this next section
+[02:52:30] we're going to talk about monitoring and
+[02:52:32] controlling the schedule. How do you
+[02:52:34] ensure you're staying on track? Now,
+[02:52:36] there's a lot of different ways people
+[02:52:38] express the monitoring control process.
+[02:52:40] I like to think it of asking a question.
+[02:52:43] How do we ensure we are following the
+[02:52:45] plan? Schedule development. We built a
+[02:52:47] plan. Schedule implementation. We took
+[02:52:49] that plan. We turned it into a to-do
+[02:52:51] list. We started working through all the
+[02:52:53] actions to put the plan into action.
+[02:52:55] Monitoring and controlling is then the
+[02:52:58] process of checking that what we're
+[02:53:01] doing matches the original plan. And if
+[02:53:03] it doesn't, updating the schedule and
+[02:53:05] addressing variances. Now, when we built
+[02:53:08] the schedule, there were assumptions.
+[02:53:10] There were guesses. There were unknown
+[02:53:12] and unknowable things. And that's just
+[02:53:14] the reality of construction projects.
+[02:53:16] Every single construction project is
+[02:53:18] different. Every project is unique. When
+[02:53:20] we're planning the projects, there are
+[02:53:21] things we cannot foresee. There's
+[02:53:24] changes that will happen. There's
+[02:53:25] unknown and unknowable things that will
+[02:53:27] happen. So, by monitoring, controlling
+[02:53:29] the schedule, progress tracking, we need
+[02:53:32] to keep the plan relevant and useful.
+[02:53:35] It'll help with managing our
+[02:53:36] stakeholders and it helps us to identify
+[02:53:39] issues and deviances early. So
+[02:53:41] fundamentally monitoring and controlling
+[02:53:43] the schedule means tracking progress
+[02:53:45] comparing how much work we're doing
+[02:53:48] versus what our baseline plan is
+[02:53:50] understanding deviations from this plan.
+[02:53:52] So understanding delays and then when
+[02:53:54] there are are delays applying treatments
+[02:53:57] to them effectively monitoring
+[02:53:59] controlling the schedule helps us to
+[02:54:00] ensure the plan is still useful and
+[02:54:02] relevant. It helps to ensure it still
+[02:54:05] remains a useful planning and
+[02:54:06] coordination tool. It helps us to then
+[02:54:09] plan activities, book resources, and
+[02:54:11] make informed decisions about cost,
+[02:54:13] time, and scope. And if the information
+[02:54:16] in the schedule's wrong, if it's not
+[02:54:18] updated, then it can't be a useful tool
+[02:54:21] that helps us do this. Now, let me work
+[02:54:23] through an overly simple example, but
+[02:54:26] it's here to illustrate the point of why
+[02:54:27] you want to keep the schedule relevant
+[02:54:29] and useful. Say cable installation
+[02:54:32] begins after the conduit are complete.
+[02:54:34] The condute installation is currently at
+[02:54:36] 10% complete, but it should be at 90%
+[02:54:39] complete. Looking at our schedule, our
+[02:54:41] cable install is planned to start next
+[02:54:43] week, but cable procurement has been
+[02:54:46] delayed and everyone's stressed because
+[02:54:48] the cable's not going to be here in time
+[02:54:50] to start installing it. We've got an
+[02:54:52] option to pay for an expedited delivery.
+[02:54:55] The question is, should we do it? Well,
+[02:54:57] looking at these numbers, obviously not
+[02:54:59] because you can see the condute install
+[02:55:01] is only at 10% complete, even if it was
+[02:55:05] meant to be at 90% complete. If we're
+[02:55:07] updating our progress, tracking our
+[02:55:09] numbers, we can clearly see the cable
+[02:55:12] installation activity that's planned to
+[02:55:13] start next week isn't going to happen
+[02:55:15] because the conduit installation is so
+[02:55:17] far behind. The question, should we pay
+[02:55:19] for an expedited delivery? Obviously
+[02:55:22] not. Okay. So schedule helps us to make

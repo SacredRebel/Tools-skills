@@ -1,0 +1,282 @@
+# Project controls integration  [08:04:11 - 08:14:25]
+[08:04:11] performance. For example, with our issue
+[08:04:14] with our trenching, we've identified a
+[08:04:16] devian a deviation and we need to come
+[08:04:19] up with a solution to fix the problem.
+[08:04:21] How can we fix our issue? We can add an
+[08:04:23] additional crew which will ensure we
+[08:04:25] finish on time but increase our cost. We
+[08:04:27] could change the finish state if it's
+[08:04:29] not a critical path activity. Treatments
+[08:04:32] typically require a trade-off. we either
+[08:04:35] increase our cost to finish faster or
+[08:04:37] reduce the cost but take more time. So
+[08:04:39] treatments always have to be taken
+[08:04:41] within context. And again, I'm going to
+[08:04:42] explain all these more and what to do in
+[08:04:44] specific situations later on. Then
+[08:04:48] finally, we've got change control, which
+[08:04:51] is a system we use to manage scope
+[08:04:54] changes and variations. So why it
+[08:04:56] matters? It's basically going to help us
+[08:04:59] prevent uncontrolled increases to the
+[08:05:01] project scope referred to as scope creep
+[08:05:04] without cost and time blowouts. Okay. So
+[08:05:07] in summary, the core concepts of project
+[08:05:10] controls. Project controls keeps the
+[08:05:13] plan and the execution of the project
+[08:05:15] link. It's our feedback loop to ensure
+[08:05:18] that we stick to our original baseline
+[08:05:20] and change things as required. The
+[08:05:23] baseline defines the plan. The scope,
+[08:05:25] schedule, and cost baseline defines what
+[08:05:27] we said we were going to do in the start
+[08:05:28] of the project. The work breakdown
+[08:05:30] structure is the core way we do this by
+[08:05:33] breaking down the project into component
+[08:05:35] pieces. Performance measurement is how
+[08:05:38] we measure what we're actually doing.
+[08:05:40] Forecasting is how we predict the
+[08:05:43] future. Reporting is how we express and
+[08:05:45] explain this to management and key
+[08:05:47] stakeholders. Treatments are what we do.
+[08:05:50] We've got a deviation from the plan. And
+[08:05:53] change control is how we manage
+[08:05:54] uncontrolled changes to project scope.
+[08:05:57] Mastering these building blocks and
+[08:05:59] we'll develop a simple repeatable system
+[08:06:02] to deliver projects with fewer surprises
+[08:06:04] and more profit.
+[08:06:07] Next up, I want to talk about where
+[08:06:09] project controls fits in amongst all the
+[08:06:11] other domains of construction project
+[08:06:13] management like estimating, scheduling,
+[08:06:15] design management, and quality. It's
+[08:06:18] really essential that you understand
+[08:06:20] where project controls fits in because
+[08:06:21] it's not a standalone function. It ties
+[08:06:24] heavily into other domains like
+[08:06:26] estimating, scheduling, design
+[08:06:28] management, contract management, quality
+[08:06:30] management, and procurement. So, we're
+[08:06:31] going to go through each of these
+[08:06:32] different knowledge areas, the main
+[08:06:34] domains of project management. We're
+[08:06:36] going to talk about exactly how project
+[08:06:38] controls ties into these. Okay. So,
+[08:06:41] first up, we've got estimating. So
+[08:06:43] estimating is building the cost plan,
+[08:06:46] developing the budget. It is how we
+[08:06:49] forecast what we're going to spend to
+[08:06:51] deliver the project. So then the control
+[08:06:53] side of it would be then tracking our
+[08:06:55] actual expenditure against this budget,
+[08:06:58] forecasting the final cost and
+[08:07:00] identifying cost overrun. So the key
+[08:07:02] point here is estimating is the function
+[08:07:04] sets the budget. Project controls is how
+[08:07:07] we check whether we're staying within
+[08:07:09] it. Okay. Similarly with scheduling,
+[08:07:12] we've got the same relationship between
+[08:07:14] the two of them. The schedule builds the
+[08:07:16] plan of how we're going to deliver the
+[08:07:18] project, when everything's going to
+[08:07:19] happen, and then the project controls
+[08:07:21] function is checking that we're
+[08:07:23] following this plan and adjusting it as
+[08:07:25] needed. So, it's tracking our actual
+[08:07:28] progress versus our plan progress.
+[08:07:30] Again, scheduling sets the timeline.
+[08:07:32] Project controls checks that we're
+[08:07:35] sticking to it. Okay. The next one we've
+[08:07:37] got is design management, which we could
+[08:07:39] also think of as scope, definition, and
+[08:07:41] control. The design defines what we're
+[08:07:44] going to build. So, what we're going to
+[08:07:46] build, the scope of the project is going
+[08:07:48] to drive the cost and the schedule.
+[08:07:50] Fundamentally what we're doing through
+[08:07:52] project controls is we're monitoring
+[08:07:54] whether both the actual design
+[08:07:56] deliverables are on time and completed
+[08:07:58] in accordance with the schedule but then
+[08:08:00] we're also tracking changes to the
+[08:08:02] design. So changes to the scope and how
+[08:08:05] they impact the cost and the schedule.
+[08:08:07] The key thing we're trying to avoid here
+[08:08:09] is scope creep. So scope creep is doing
+[08:08:11] extra work without an adjustment to our
+[08:08:14] schedule or budget. And design
+[08:08:17] management is defining the scope in
+[08:08:19] detail. Project controls ensures that
+[08:08:22] we're managing changes to the design.
+[08:08:24] Okay, next up we've got contract
+[08:08:26] management. So contract management sets
+[08:08:28] the way you can think about contract
+[08:08:30] management is it sets the legal and
+[08:08:32] commercial boundaries of the framework.
+[08:08:34] The contract tells us who's doing what
+[08:08:36] and how much they're getting paid, how
+[08:08:38] long they have to do it, under what
+[08:08:39] terms. Project controls tracks whether
+[08:08:42] contractors are delivering as per their
+[08:08:45] contract verifying progress claims
+[08:08:47] monitoring the contract cost and
+[08:08:49] schedule impact. So again very related
+[08:08:52] when we're considering that the contract
+[08:08:54] is fun the source of truth with defining
+[08:08:57] what we have to do. Again contracts ties
+[08:08:59] very closely with design management and
+[08:09:01] scope control. Project controls is
+[08:09:04] monitoring the performance. So how we're
+[08:09:05] performing against the contract
+[08:09:07] requirements. Okay. Next up, we've got
+[08:09:10] quality management. So quality
+[08:09:11] management is the process of how we
+[08:09:13] verify and validate that we're building
+[08:09:16] in accordance with the design and
+[08:09:17] specification. So the work we're doing
+[08:09:19] meets the agreed upon standards, the
+[08:09:21] inspection and testing process. Now some
+[08:09:24] people include quality control within
+[08:09:26] the broader topic of project controls. I
+[08:09:28] believe there are distinct and different
+[08:09:30] topics where quality is about the
+[08:09:31] physical inspection and testing when the
+[08:09:33] impact on project controls. It's going
+[08:09:35] to track cost and time impacts, defects,
+[08:09:38] rework. It's going to report whether our
+[08:09:41] quality trends and how they're impacting
+[08:09:44] project performance. For example, how
+[08:09:45] much we're spending fixing defects. So
+[08:09:47] quality management is about validating
+[08:09:49] the deliverables. Project controls is
+[08:09:52] going to assess the impact of the
+[08:09:53] quality control activities on time and
+[08:09:56] cost. Okay, next up we've got risk
+[08:09:59] management. So risk management is the
+[08:10:01] process through which we plan for
+[08:10:03] uncertainty and develop mitigation
+[08:10:05] plans. It's really how we consider
+[08:10:07] uncertainty in the planning and delivery
+[08:10:09] of the project. Project controls is
+[08:10:11] going to track how actual risks that
+[08:10:14] eventuate or what we're spending to
+[08:10:16] mitigate risks impacts our budget and
+[08:10:19] schedule and it's going to adjust and
+[08:10:20] we're also going to need to adjust our
+[08:10:22] forecast
+[08:10:24] based on emerging risks. So as we
+[08:10:26] identify new risks, we have to hold
+[08:10:27] specific contingency for them that's
+[08:10:29] going to impact our forecast. So risk
+[08:10:31] management is about looking ahead,
+[08:10:33] trying to identify uncertainty, plan for
+[08:10:36] it and manage it. Project controls is
+[08:10:38] about dealing with what's actually
+[08:10:40] happening. And the next one we've got is
+[08:10:42] procurement management. So procurement
+[08:10:44] is the process through which we acquire
+[08:10:46] the external goods and services and
+[08:10:48] subcontractors we need to deliver the
+[08:10:49] project. And within the broader topic of
+[08:10:51] procurement, we typically also talk
+[08:10:53] about subcontract administration. So
+[08:10:56] managing these vendors. Now considering
+[08:10:59] around 70% of typical project costs.
+[08:11:02] Obviously it's going to vary hugely
+[08:11:03] depending on the scope and type of
+[08:11:05] project you're doing is going to be
+[08:11:08] sourced to external vendors. So a lot of
+[08:11:10] the money we're spending, a lot of the
+[08:11:11] actual duration to complete the project,
+[08:11:13] the work that's being done is going to
+[08:11:14] be done by external vendors. Subcontract
+[08:11:17] administration managing these vendors
+[08:11:20] ties very closely into the broader topic
+[08:11:22] of project controls. So project controls
+[08:11:24] is really going to be assessing and
+[08:11:26] forecasting how effectively we're
+[08:11:28] managing our external vendors, tracking
+[08:11:31] the expenditure, the duration versus the
+[08:11:33] budget and then it's going to ensure
+[08:11:36] timely completion of the work. So
+[08:11:37] procurement is about buying the work.
+[08:11:40] The project controls tracks if our
+[08:11:42] vendors are delivering on time and on
+[08:11:44] budget. Okay. So the key point I wanted
+[08:11:47] to make is in reality there is huge
+[08:11:50] overlap between all these topics.
+[08:11:52] Scheduling control and project controls
+[08:11:53] are effectively the same thing. Cost
+[08:11:55] control whether you say it fits under
+[08:11:58] estimating and cost management or you
+[08:11:59] say whether it fits into project
+[08:12:01] controls is really irrelevant. The idea
+[08:12:03] is you really need an integrated
+[08:12:05] approach to manage this. You need to
+[08:12:06] understand how estimating relates to
+[08:12:08] project controls. We're also going to
+[08:12:10] use estimating in our forecasting of our
+[08:12:12] cost to complete. how all these domains
+[08:12:14] tie together and whether you call it
+[08:12:16] cost control, schedule control or
+[08:12:18] project controls, fundamentally what
+[08:12:20] we're trying to do through project
+[08:12:22] controls is link our plan to reality.
+[08:12:26] Project controls is our feedback system
+[08:12:28] to ensure that we're managing the work
+[08:12:30] in accordance with the plan and if
+[08:12:31] things are changing, we're dealing with
+[08:12:33] them.
+[08:12:36] So now we understand broadly how project
+[08:12:38] controls fits in with the other domains
+[08:12:40] of construction project management.
+[08:12:41] Let's move on to giving you a
+[08:12:43] step-by-step framework to implement and
+[08:12:45] administer project controls on a
+[08:12:48] project. So, the first step of project
+[08:12:50] controls and the most overlooked one is
+[08:12:53] feasibility. What is feasibility? Well,
+[08:12:55] it's the tender team handing over the
+[08:12:58] project to the delivery team and the
+[08:13:00] delivery team saying they accept it.
+[08:13:02] What it means by accepting it, it means
+[08:13:04] they're saying they're willing to do it
+[08:13:07] for that budget and that duration. So
+[08:13:10] first step is the tender tender team
+[08:13:13] give the project to the delivery team.
+[08:13:15] The delivery team review the estimate,
+[08:13:17] the schedule and the scope and they say
+[08:13:19] they're happy to do it for that price.
+[08:13:21] If they can't, they need to come up with
+[08:13:23] a plan of how they're going to recover
+[08:13:25] the profit. At this stage, the
+[08:13:27] contract's signed. It's awarded. There's
+[08:13:29] no going back to the client and asking
+[08:13:31] for extra money. It's a fixed lump sum
+[08:13:32] contract. The delivery team need to
+[08:13:34] review the estimate and the schedule and
+[08:13:37] the scope. They need to understand
+[08:13:38] exactly how to deliver the project and
+[08:13:40] if they think there are shortfalls in
+[08:13:42] the budget and the schedule, they need
+[08:13:44] to come up with a plan of how to recover
+[08:13:47] the cost. Now, it's important point to
+[08:13:49] note here is that not all projects are
+[08:13:52] going to be able to do this. There are
+[08:13:53] mistakes people make in estimates.
+[08:13:55] People under quote jobs, but you
+[08:13:58] shouldn't accept that from the outset.
+[08:13:59] You should always have a profitability
+[08:14:01] plan. So, the t the delivery team take
+[08:14:04] ownership of the project. They they do
+[08:14:06] their own checks. They say we can do it
+[08:14:08] at this cost and this budget. We're
+[08:14:10] flagging a shortfall of 50 grand and
+[08:14:12] we're going to recover that extra money
+[08:14:14] through these planned variations or
+[08:14:17] these value engineering opportunities.
+[08:14:20] It's about basically them taking
+[08:14:22] accountability for the project. They
+[08:14:24] feasibility check the estimate and the

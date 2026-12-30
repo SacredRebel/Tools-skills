@@ -1,0 +1,236 @@
+# Downstream contract formation  [04:10:24 - 04:19:15]
+[04:10:26] The contractor is bearing all the risk.
+[04:10:29] The contractor in this contract model is
+[04:10:31] also bearing the design risk. So any
+[04:10:34] issues with the detailed design IFC
+[04:10:37] drawings, any emissions, any lost
+[04:10:40] opportunities, the contractor is bearing
+[04:10:42] that risk. The only exception to this
+[04:10:44] would be when the the principal is
+[04:10:46] requesting a change to the initial
+[04:10:48] specifications or concept design. This
+[04:10:52] model is best used when you want a
+[04:10:53] single point of accountability in the
+[04:10:55] contractor. However, the project owner
+[04:10:58] does not have the expertise to manage
+[04:11:01] the design themselves. So they want the
+[04:11:02] contractor to identify the value
+[04:11:04] engineering opportunities and factor
+[04:11:06] this into their pricing. Now so
+[04:11:07] construct only design and construct
+[04:11:09] they're both lumpsum contracts. The
+[04:11:11] contractor is paid a fixed fee for
+[04:11:13] delivering the work. A cost plus
+[04:11:16] contract is a cost reimburseable
+[04:11:17] contractor where the contractor is paid
+[04:11:20] for the actual cost of doing the work
+[04:11:22] plus a fee. So the client chooses a
+[04:11:24] contractor based on their experience or
+[04:11:26] capability. The design is done by the
+[04:11:29] client. It's given to the contractor and
+[04:11:31] they deliver the project as per the
+[04:11:33] client's directions. The contractor is
+[04:11:36] paid the actual cost of the works plus a
+[04:11:39] fixed fee or percentage markup. might be
+[04:11:41] 7%, might be 15% depending on the
+[04:11:43] contract type. In this situation, the
+[04:11:46] client is bearing all the financial risk
+[04:11:48] and because of this the contractor has
+[04:11:50] less of an incentive to be efficient and
+[04:11:53] cost effective. These types of cost plus
+[04:11:56] contracts are used when for time
+[04:11:57] critical work or what scope is hard to
+[04:12:00] define or messy. So, for example, if
+[04:12:02] you're doing a brownfield upgrade to
+[04:12:04] rail infrastructure where it's not clear
+[04:12:06] what's already installed, what has to be
+[04:12:08] replaced, this would be an example of a
+[04:12:10] cost plus contract. A target cost
+[04:12:12] contract is similar to a cost plus.
+[04:12:15] However, the contractor and the client
+[04:12:17] agree to a budget for the project and
+[04:12:19] they share underruns and overruns. So in
+[04:12:22] this situation, the contractor isn't
+[04:12:24] bearing all of the cost risk like a a
+[04:12:27] construct only or a design and construct
+[04:12:28] contract, but they're agreeing to a
+[04:12:31] maximum cost and then they're going to
+[04:12:33] share any overruns or underrun. So the
+[04:12:35] contractor is incentive incentivized to
+[04:12:38] be more efficient with their spending.
+[04:12:41] Then the contractor delivers the
+[04:12:43] project. The payment for the contractor
+[04:12:45] will be the actual cost of doing the
+[04:12:47] work plus their markup plus their pain
+[04:12:50] or gain share. This is used on complex
+[04:12:52] high-risk projects where you can't find
+[04:12:54] it. Typically, a project owner would
+[04:12:56] want to get engage a contractor under a
+[04:12:59] construct only contract, but a lot of
+[04:13:00] contractors might not accept that. There
+[04:13:02] might be huge risks or there might be
+[04:13:04] situations where the clo the contractor
+[04:13:07] will almost certainly be able to claim
+[04:13:09] for variations or additional scope.
+[04:13:11] Using a target cost contract, you don't
+[04:13:12] have that same adversarial relationship
+[04:13:15] when change happens with construct only
+[04:13:17] and designing construct contracts. Now
+[04:13:19] the final contract model we'll talk
+[04:13:22] about is a construction management
+[04:13:23] agreement. This is where the client
+[04:13:25] hires the constru the contractor to
+[04:13:28] manage the project on their behalf. So
+[04:13:30] the contractor is engaged almost as a
+[04:13:32] professional service provider in the
+[04:13:34] same way as a design engineer or an
+[04:13:36] architect's engaged. So the client would
+[04:13:38] select the contractor based on their
+[04:13:40] experience and their capability to
+[04:13:42] manage the project. The contractor would
+[04:13:44] manage the trades, the engineers, the
+[04:13:47] architects, the third parties, they
+[04:13:49] basically managed the project on behalf
+[04:13:51] of the client as opposed to doing it
+[04:13:54] under a fixed fee. So the co in terms of
+[04:13:57] how payments worked, the the contractor
+[04:14:00] would quote to deliver the construction
+[04:14:02] management services. So they paid a
+[04:14:04] fixed fee for the services they provide,
+[04:14:06] but the sub subcontractors are all
+[04:14:09] engaged directly by the project owner.
+[04:14:11] The project owner is paying the actual
+[04:14:13] cost of delivering the project. In this
+[04:14:16] situation, the client is bearing all of
+[04:14:19] the financial risk, all of the errors
+[04:14:20] with any issues with the design, any
+[04:14:22] issues with construction works on site.
+[04:14:25] The client is bearing all of those. The
+[04:14:27] contractor is purely acting as a
+[04:14:30] coordinator. These construction
+[04:14:32] management projects are typically used
+[04:14:33] for fasttracked or complex projects, but
+[04:14:36] they're also used for mega projects. Say
+[04:14:38] there's some $40 billion oil and gas
+[04:14:41] facility upgrade where the project is
+[04:14:43] just too big of a financial risk for a
+[04:14:45] contractor to take on as a design and
+[04:14:48] constructor as an APC. It's very typical
+[04:14:51] that the project owner still needs the
+[04:14:54] expertise of a competent contractor. So
+[04:14:56] they'll engage them under a construction
+[04:14:58] management agreement and they'll help to
+[04:15:00] manage large subcontractors. So that was
+[04:15:03] a really brief simple overview of some
+[04:15:06] of the typical contract models we see.
+[04:15:08] Now we're going to talk move on to
+[04:15:10] talking about contract management. So so
+[04:15:13] far we've spoken about the different
+[04:15:14] types of contracts, what contracts are,
+[04:15:17] the different parties involved in a
+[04:15:18] contract. Now it's time to talk about
+[04:15:20] how to actually manage contracts to
+[04:15:23] boost your profit, reduce your risk, and
+[04:15:26] optimize your cash flow. So had we
+[04:15:29] introduced the idea of contracts, we use
+[04:15:31] the analogy of the rules of a game.
+[04:15:33] Contracts aren't just a legal legal
+[04:15:36] document. It's a rule book for how the
+[04:15:38] project should be delivered. Tells you
+[04:15:40] what to do in different situations. But
+[04:15:44] knowing the rules isn't enough. You need
+[04:15:46] to be able to play the game, which is
+[04:15:48] where contract management comes in.
+[04:15:50] Contracts are the rules. Contract
+[04:15:52] management is how you play the game.
+[04:15:54] It's about understanding your
+[04:15:56] obligations, managing risk, securing
+[04:15:59] your entitlements, and navigating
+[04:16:01] challenges that come up throughout the
+[04:16:02] project. All by playing by the rules,
+[04:16:05] but knowing how to play to win. So, what
+[04:16:09] is the goal of effective contract
+[04:16:11] management? Well, the first one is to
+[04:16:13] get paid for the work you do, but also
+[04:16:16] to get what you paid for with your
+[04:16:17] subcontractors and suppliers. It's about
+[04:16:19] minimizing disputes as they come up,
+[04:16:23] handling delays, claims, and risks to
+[04:16:26] ensure you get your entitlements and
+[04:16:27] you're getting your obligations, but
+[04:16:30] also ensuring that you're not exposed to
+[04:16:32] unnecessary liabilities. So, there's two
+[04:16:35] stages to contract management. There's
+[04:16:37] contract formation and contract
+[04:16:38] administration. Contract formation is
+[04:16:40] the stage when we set up and negotiate
+[04:16:43] the agreement. We set up an agreement
+[04:16:44] with our client that ensures we've got
+[04:16:46] reasonable terms and conditions and the
+[04:16:48] opportunity to make money on the project
+[04:16:50] and we negotiate agreements with our
+[04:16:53] subcontractors to ensure we're getting
+[04:16:55] the best value for money from the
+[04:16:56] market. Contract administration is then
+[04:16:59] executing the project, ensuring we're
+[04:17:01] fulfilling our obligations but also
+[04:17:04] receiving our entitlement. So contract
+[04:17:06] administration we can break down into
+[04:17:09] two key sets of tasks. We've got
+[04:17:11] business as usual activities. So this
+[04:17:13] covers the sets of activities that are
+[04:17:15] undertaken when everything is going as
+[04:17:17] planned. This means the project scope is
+[04:17:20] unfolding as expected. We're not dealing
+[04:17:22] with any major changes and both parties
+[04:17:24] are complying with their rights and
+[04:17:26] obligations. Then the second set of
+[04:17:29] contract administration tasks, we've got
+[04:17:31] change and issue management. This is the
+[04:17:33] management of exceptional circumstances
+[04:17:35] and issues as they they arise. These
+[04:17:38] processes arise as a result result from
+[04:17:40] changing circumstances, changes to the
+[04:17:42] scopes, changes to the conditions or
+[04:17:45] poor performance by one of the parties.
+[04:17:47] So we can break down formation
+[04:17:50] administration into the downstream and
+[04:17:53] upstream contracts. The upstream
+[04:17:54] contract being the contract with our
+[04:17:56] client, the downstream contracts being
+[04:17:58] the contracts with our supply chain, our
+[04:18:00] subcontractors and suppliers. we've
+[04:18:02] already spoken about but these are the
+[04:18:03] four different groups of tasks we'll go
+[04:18:06] through during contract manager.
+[04:18:08] Tendering is us quoting and negotiating
+[04:18:10] contract and signing a contract with our
+[04:18:12] client. That's upstream contract
+[04:18:14] formation. Then once we sign that
+[04:18:17] contract, the head contract, we've got
+[04:18:19] head contract administration.
+[04:18:22] Downstream dealing with our
+[04:18:23] subcontractors, we've got procurement,
+[04:18:25] which is finding and signing agreements
+[04:18:27] with our supply chain. Then once these
+[04:18:29] agreements are executed, we've got
+[04:18:32] subcontractor administration. So making
+[04:18:34] sure we get what we paid for. We're
+[04:18:36] going to cover each of these in a lot
+[04:18:38] more detail, but these different domains
+[04:18:41] all have tools, techniques, and
+[04:18:43] processes we follow. Tendering, head
+[04:18:46] contract formation, it's about
+[04:18:47] understanding the client's contract,
+[04:18:49] preparing your bid, and negotiating the
+[04:18:51] terms so you can secure a project that
+[04:18:53] you make money on. procurement. It's
+[04:18:56] about finding the best value for money
+[04:18:58] subcontractors in the market. So,
+[04:19:00] engaging subcontractors, suppliers that
+[04:19:03] match our terms, our conditions, and
+[04:19:05] take on our head contract risks. Head
+[04:19:08] contract administration, it's about
+[04:19:10] managing your obligations with the
+[04:19:12] client, getting your entitlements, and
+[04:19:14] getting extra time and money if the

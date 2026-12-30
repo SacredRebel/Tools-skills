@@ -1,0 +1,296 @@
+# Profit, risk, and cash flow  [03:19:16 - 03:30:13]
+[03:19:16] coordinate the project.
+[03:19:19] Whether you like it or not, making money
+[03:19:21] in construction is more than just
+[03:19:23] building stuff. It's more than just
+[03:19:24] building stuff on time and budget. Yes,
+[03:19:27] obviously that plays a huge part, but to
+[03:19:30] make money in construction, you need to
+[03:19:32] build something and then get paid for
+[03:19:34] it. That's where contracts come in.
+[03:19:36] Unless you are a commercial person, most
+[03:19:38] people I know in the construction
+[03:19:40] industry hate contracts. Construction
+[03:19:42] contracts contain hundreds of pages with
+[03:19:45] multiple attachments. They all reference
+[03:19:48] different parts of the documents, and we
+[03:19:50] can all agree they're not written to be
+[03:19:52] userfriendly. But as I'm going to show
+[03:19:54] you in this course, contracts are
+[03:19:55] actually unbelievably simple. You just
+[03:19:58] need a framework to understand them, and
+[03:20:00] to learn how to use them to your
+[03:20:02] advantage. In this course, I'm going to
+[03:20:04] show you everything you need to know and
+[03:20:06] understand about construction contracts
+[03:20:08] and procurement so you can boost your
+[03:20:10] margins, boost your cash flow, and
+[03:20:12] reduce your risk. We're going to be
+[03:20:13] covering why contracts matter and how
+[03:20:16] they're used. What actually is a
+[03:20:18] contract, the structure and contents of
+[03:20:21] a contract, and then we'll jump into
+[03:20:23] contract management, and go through the
+[03:20:25] four domains of construction contract
+[03:20:27] management. We're going to talk about
+[03:20:29] both upstream contract management,
+[03:20:31] downstream contract management across
+[03:20:33] the formation and administration phases.
+[03:20:36] So that's the four domains of contract
+[03:20:37] management. We've got tendering, which
+[03:20:39] is upstream contract formation. We've
+[03:20:41] got procurement, which is downstream
+[03:20:43] contract formation. Then we've got both
+[03:20:46] head contract administration and
+[03:20:48] subcontract administration. Each of
+[03:20:50] these domains, we'll talk about the
+[03:20:52] tools and techniques you can use to
+[03:20:54] boost your margins, reduce your risk,
+[03:20:57] and increase your cash flow.
+[03:21:00] So, let's start with the big important
+[03:21:02] question. Why do contracts matter in
+[03:21:05] construction? So, I want to answer this
+[03:21:08] question by first setting the scene. So
+[03:21:10] imagine we're building a new road road
+[03:21:12] construction project and I first want to
+[03:21:15] understand what's involved in the
+[03:21:17] process. Well, we need to start with
+[03:21:19] feasibility and planning. We have to
+[03:21:20] decide whether the road is worthwhile to
+[03:21:22] build. We'll need a concept design.
+[03:21:25] We'll need some cost estimates. We then
+[03:21:27] go on to our design development and
+[03:21:29] design approvals. We need detailed
+[03:21:31] drawings and specifications that tell us
+[03:21:33] exactly what to build. They have to
+[03:21:35] comply with the feasibility approvals,
+[03:21:37] our budget constraints and also our
+[03:21:40] development approvals. We then need to
+[03:21:42] start with the bulk earthworks. We'll
+[03:21:44] need to move soil, move a huge amount of
+[03:21:46] cubic meters of dirt to make way for the
+[03:21:48] road formation. We can then install
+[03:21:50] underground utilities, electricity,
+[03:21:52] lighting. Maybe we'll have to relocate
+[03:21:54] some services like gas or
+[03:21:55] telecommunications.
+[03:21:57] We'll then need to actually construct
+[03:21:59] the road formation, the ashevelt paving,
+[03:22:01] put in any sort of landscaping and
+[03:22:03] roadside furnitureures. On top of that,
+[03:22:05] we'll need a team of people planning,
+[03:22:07] coordinating all these things, managing
+[03:22:09] the impact to the community, managing
+[03:22:11] all the separate traffic diversions. Now
+[03:22:13] when we map out all these steps from the
+[03:22:16] initial conception and feasibility to
+[03:22:18] the end opening of the road, all the
+[03:22:20] different construction activities, all
+[03:22:22] the different approvals, design
+[03:22:24] processes, all the different expert
+[03:22:26] expertise that are needed, we can very
+[03:22:29] quickly establish that no single company
+[03:22:32] or public government department could
+[03:22:35] complete all of these works in house.
+[03:22:37] It's just not feasible considering how
+[03:22:38] many different sorts of expertise and
+[03:22:41] skills needed to construct a road. There
+[03:22:45] needs to be a way for separate companies
+[03:22:47] to come together and all work towards
+[03:22:50] this same objective of building a road.
+[03:22:53] Now this comes the idea of an agreement.
+[03:22:56] For any two companies to collaborate and
+[03:22:59] work together the need they need to have
+[03:23:01] some sort of agreement. One party needs
+[03:23:03] to agree to do something. the other
+[03:23:06] party needs to agree to compensate for
+[03:23:08] them. For example, say the project owner
+[03:23:11] who's done the early stage design and
+[03:23:13] feasibility studies for the road decides
+[03:23:15] that they do in fact want to build this
+[03:23:17] road. First thing they're going to do is
+[03:23:19] they're going to go to a general
+[03:23:20] contractor, a head contractor, and
+[03:23:22] engage them to do this. They want a
+[03:23:24] single person they can pay to deliver
+[03:23:26] this project. So, the project owner will
+[03:23:28] say, "I'll pay you $30 million." And the
+[03:23:31] contractor is saying, "I'll build this
+[03:23:33] bridge for you." They're making an
+[03:23:34] agreement. One person's offering a
+[03:23:36] service, the other person's offering to
+[03:23:38] pay them for it. A contract, therefore,
+[03:23:41] is just a legal tool used to formalize
+[03:23:44] this agreement. So, fundamentally,
+[03:23:46] that's why contracts matter in
+[03:23:48] construction because we need all these
+[03:23:50] different parties to work together. We
+[03:23:52] need them to form agreements and the
+[03:23:54] contract is the legal tool that
+[03:23:56] formalizes this agreement. When we say
+[03:23:58] they formalize it, it means it's legally
+[03:24:01] binding, which fundamentally means the
+[03:24:03] courts will enforce it. The contract
+[03:24:06] defines who is responsible for what.
+[03:24:09] This means what and how they're going to
+[03:24:11] get paid, when will the work get done,
+[03:24:14] what risks are they responsible for, how
+[03:24:17] does changes to the scope to the project
+[03:24:19] get managed, what happens if arguments
+[03:24:21] or disputes arise, and any other
+[03:24:23] relevant terms and conditions. The
+[03:24:25] contract is the legal mechanism. the way
+[03:24:28] we formalized this agreement. Now, the
+[03:24:30] attitude of a lot of people in the
+[03:24:32] construction industry is that contracts
+[03:24:35] are paperwork and once you sign the
+[03:24:37] contract, it pretty much sits in a
+[03:24:38] folder and never gets referenced for the
+[03:24:41] entirety of the job. So, we've
+[03:24:43] established why contracts need to exist.
+[03:24:45] But then there's this other prevailing
+[03:24:47] belief that I see time and time again in
+[03:24:49] the construction industry is that people
+[03:24:52] think contracts just get signed, they
+[03:24:53] sit in a folder, then nothing ever
+[03:24:55] happens with them. So now I want to talk
+[03:24:57] about specifically for contractors why
+[03:25:00] effective contract management isn't just
+[03:25:03] a formal process that is used to capture
+[03:25:06] an agreement. It's actually a tool at
+[03:25:08] your disposal that you can use to boost
+[03:25:10] your profit margins, reduce your risk,
+[03:25:13] and improve your cash flow. So I want to
+[03:25:15] give you one really simple example from
+[03:25:16] my own career why I know contracts don't
+[03:25:19] just sit in folders. So I was working as
+[03:25:22] a contractor on a major electrical
+[03:25:24] construction project and the procurement
+[03:25:26] of the package from our client was
+[03:25:28] rushed. They really pushed us to sign
+[03:25:29] the contract to get onto the site to
+[03:25:31] start working because they had deadlines
+[03:25:33] that they had to meet. We agreed to a
+[03:25:36] whole lot of things with our client
+[03:25:37] verbally or in meetings and we had the
+[03:25:39] shared understanding of how the scope
+[03:25:42] was going to work. things like we'd
+[03:25:44] priced over a bill of quantities and
+[03:25:46] then the client agreed that the bill of
+[03:25:49] quantities was a source of truth over
+[03:25:51] the drawings and if there was a change
+[03:25:52] in the quantities there'd be a change
+[03:25:54] the contract price. None of this stuff
+[03:25:56] was it was documented to to an extent in
+[03:25:59] the scope but it wasn't clearly spelled
+[03:26:00] out in the scope. What happened about a
+[03:26:03] month into the project? The client
+[03:26:05] changed their project manager. And so
+[03:26:08] all these issues we were having with the
+[03:26:10] quantities being wrong, not matching the
+[03:26:12] drawings, we thought we were entitled
+[03:26:14] for additional money for because it
+[03:26:16] wasn't written in the contract. The new
+[03:26:17] project manager disputed everything. So
+[03:26:21] it's an example where we thought we were
+[03:26:22] relying on a relationship, but we soon
+[03:26:24] realized that if it wasn't documented in
+[03:26:26] the contract, pretty much everything was
+[03:26:28] at our own risk. So using the principle
+[03:26:32] of inversion, let's ask ourselves a
+[03:26:34] question. What happens if you don't
+[03:26:36] manage your contract? Well, you do work,
+[03:26:38] you don't need to, and you don't get
+[03:26:40] paid for it. So you're incurring costs
+[03:26:42] and not getting a corresponding increase
+[03:26:44] in revenue. A delay happens, but you
+[03:26:47] don't notify your client in time and you
+[03:26:50] wear the cost of this delay and
+[03:26:52] potentially incur liquidated damages at
+[03:26:54] the tail end of the contract because
+[03:26:55] you're late in finishing. your
+[03:26:57] subcontractor underperforms and you
+[03:27:00] can't have any way to recover the cost
+[03:27:03] of their poor performance. Your client
+[03:27:05] stops paying you paying you and you have
+[03:27:07] no idea what to do. So these are all
+[03:27:09] situations that can happen if you don't
+[03:27:11] manage the contract effectively. So
+[03:27:13] there's two sides of construction
+[03:27:15] management. There's the side that most
+[03:27:17] construction people intuitively focus on
+[03:27:20] and are in the part they like, the part
+[03:27:22] they're good at, which is doing a good
+[03:27:23] job delivering the work on time and on
+[03:27:26] budget to the standards in the
+[03:27:28] specifications. Building the correct
+[03:27:30] thing and building it under budget and
+[03:27:32] ahead of schedule. We all know we need
+[03:27:34] to do this. Then there comes the
+[03:27:36] contract side of things, which is doing
+[03:27:38] the work, but also getting paid for it.
+[03:27:41] We need to manage the works, but we also
+[03:27:44] need to manage the contract to have a
+[03:27:46] successful project outcome. So, I have
+[03:27:48] some stats to back up the claim on
+[03:27:51] making the contracts matter. There's a
+[03:27:53] couple of big studies that have showed
+[03:27:54] that improving contract management
+[03:27:57] drastically improves your project
+[03:27:59] performance. McKenzie in 2017 found that
+[03:28:02] poor contract management is responsible
+[03:28:05] for a loss of 5 to 15% in project value.
+[03:28:09] Considering the average margins people
+[03:28:11] operate on are like 10 to 15%. That's a
+[03:28:13] huge amount of money. The World Commerce
+[03:28:16] and Contracting Association found that
+[03:28:18] ineffective contract management leads to
+[03:28:20] an average 11 revenue leakage of 9.2%
+[03:28:23] per project. Again, very similar
+[03:28:26] statistic, very similar result. You can
+[03:28:28] basically wipe out your profit margin by
+[03:28:31] not managing a contract properly. And a
+[03:28:33] KPMG construction survey found that only
+[03:28:35] 31% of contractors say they consistently
+[03:28:39] deliver projects on budget. Contract
+[03:28:43] controls are a key reason why. One of
+[03:28:45] the key reasons I listed was not having
+[03:28:47] effective contract management. Okay. So
+[03:28:49] when I talk about why contract
+[03:28:51] management matters, I always break it
+[03:28:52] down into these three buckets. We've got
+[03:28:55] profit, which is getting a higher
+[03:28:57] revenue than your cost base. We've got
+[03:28:59] risk that is preventing the preventing
+[03:29:03] bad things from happening. And then
+[03:29:04] we've got cash flow getting paid before
+[03:29:06] you incur cost. Contract management
+[03:29:09] helps you to do all of these things. So
+[03:29:12] increasing your profit. Contract
+[03:29:14] management helps you make claims and
+[03:29:16] then get paid for variations and scrup
+[03:29:18] change. So if you do more work, you get
+[03:29:20] paid for more work. It avoids doing
+[03:29:22] unapproved or unnecessary work. So not
+[03:29:25] incurring costs that you shouldn't have.
+[03:29:27] helps you to justify any extension of
+[03:29:29] times and recover any delay related
+[03:29:31] cost. So if you're delayed in doing the
+[03:29:33] work, you'll get a corresponding
+[03:29:35] increase in your contract ma contract
+[03:29:37] value if you manage the contract
+[03:29:39] effectively and it h helps you to
+[03:29:41] capture any back charges, day works and
+[03:29:43] entitlements to your subcontractors. So
+[03:29:46] if your subcontractors have
+[03:29:47] underperformed it helps you avoid paying
+[03:29:50] them additional money or incurring
+[03:29:52] additional costs. Contract management
+[03:29:54] also helps you to lower risk. So to
+[03:29:56] lower the uncertainty that matters to
+[03:29:58] the project does this by clarifying who
+[03:30:01] is responsible for what and when. It
+[03:30:04] helps to protect against liability creep
+[03:30:06] and unfair instructions from your
+[03:30:08] client. Helps you to avoid liquidated
+[03:30:11] damages. So risks associated with

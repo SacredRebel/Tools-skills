@@ -1,0 +1,246 @@
+# Calculating indirect costs  [01:19:30 - 01:28:33]
+[01:19:30] components and let's look at where we're
+[01:19:32] up to. So, we've done our direct costs.
+[01:19:34] We've worked out for the construction
+[01:19:36] activities we're needing to deliver the
+[01:19:37] project. We worked out our labor,
+[01:19:39] material, plant, the subcontract costs.
+[01:19:41] We've done this for every activity in
+[01:19:43] our work breakdown structure. We sum all
+[01:19:46] these together. We get our total project
+[01:19:48] direct cost. Now, we need to move on to
+[01:19:50] calculating our indirect costs. Let's
+[01:19:53] move on to doing our indirect cost. So
+[01:19:55] indirect costs are the cost of
+[01:19:57] supervising, managing and facilitating
+[01:20:00] the work. Now remember our direct cost
+[01:20:02] we can calculate by looking at the
+[01:20:04] drawings, going through all the
+[01:20:06] different drawings and working out
+[01:20:07] everything that needs to be done to
+[01:20:08] complete the project. Indirect cost is a
+[01:20:11] bit more challenging because we need to
+[01:20:14] come up with what are the costs as the
+[01:20:16] contractor we're going to incur to
+[01:20:18] manage the work. It's not going to be
+[01:20:19] shown on any drawings. We're not going
+[01:20:21] to see the crib facilities, the toilets,
+[01:20:24] whether we need a security guard at
+[01:20:26] night. That's why the challenge with
+[01:20:27] indirect cost is making sure we've
+[01:20:29] covered everything. So indirect costs
+[01:20:32] are expenses necessary to run the
+[01:20:35] project, but cannot be directly linked
+[01:20:37] to a specific construction activity or
+[01:20:39] work packages. They support the overall
+[01:20:42] project delivery, covering site
+[01:20:44] operations and compliance, but they're
+[01:20:46] not going to be shown on any drawing.
+[01:20:48] also known or referred to as preliminary
+[01:20:51] prelims or site overhead and running
+[01:20:53] costs. So, why are indirect costs so
+[01:20:57] important? First off, they are often
+[01:20:59] underestimated eating into profit
+[01:21:01] margins when you're delivering the work.
+[01:21:03] They're also driven by the project
+[01:21:05] duration, which is an incredibly hard
+[01:21:08] figure to calculate. So, there's a lot
+[01:21:10] of risk in estimating the duration of
+[01:21:12] the project, which will ultimately drive
+[01:21:14] the total indirect costs. Finally,
+[01:21:17] they're hard to quantify. Unlike direct
+[01:21:19] costs where we can look at a drawing to
+[01:21:21] identify them, indirect costs are much
+[01:21:24] more subjective and project dependent.
+[01:21:27] So now we've got to go through a key
+[01:21:29] categories of indirect costs. First one
+[01:21:31] are our site supervision and management
+[01:21:33] costs. It is costs like project
+[01:21:35] managers, site engineers, foremen or
+[01:21:38] even some salary or wages workers that
+[01:21:41] are working to help supervise and manage
+[01:21:43] the work such as logistics people. We've
+[01:21:45] also got support staff such as document
+[01:21:47] controllers and safety officers. And
+[01:21:50] these costs are going to be like with
+[01:21:52] our labor costs. These are going to be a
+[01:21:54] combination of their salaries and any on
+[01:21:57] costing that applies. Salaries are going
+[01:21:59] to be duration based. They're going to
+[01:22:01] be recurring costs that are driven by
+[01:22:03] the overall project duration and length.
+[01:22:06] Next category are our site establishment
+[01:22:08] and facilities. This would be the setup
+[01:22:10] and removal of our site compound,
+[01:22:13] purchasing or renting a site office and
+[01:22:15] the fit out and setup, any amenities we
+[01:22:17] need such as toilets, lunchrooms, first
+[01:22:20] aid stations or site fencing, signage
+[01:22:24] and security systems or security guard
+[01:22:26] at night to prevent people breaking in.
+[01:22:28] Then we've got any temporary works we
+[01:22:31] need to perform to facilitate the works.
+[01:22:33] These would be things like access roads,
+[01:22:35] scaffolding, shoring, formwork not part
+[01:22:38] of the permanent structure. If we had to
+[01:22:41] do like a working platform for a crane,
+[01:22:44] hoardings, traffic management setups,
+[01:22:47] these are all necessary to carry out the
+[01:22:49] work safely and efficiently, but they're
+[01:22:52] not going to be shown in any drawings.
+[01:22:54] So, these are temporary works that we
+[01:22:55] have to install and then reinstate at
+[01:22:58] the end of the project. Now in a lot of
+[01:23:00] situations you would cover these within
+[01:23:02] the direct cost of the task. For
+[01:23:04] example, if you're doing a concrete
+[01:23:06] structure and you need false work on
+[01:23:08] scaffolding for that, I would recommend
+[01:23:10] including that as it's associated with
+[01:23:12] one specific task in the direct cost.
+[01:23:15] However, if you're erecting a scaffold
+[01:23:17] tower to get access to a roof where
+[01:23:20] three or four different trades need to
+[01:23:22] work, then that would be covered as a
+[01:23:24] separate indirect cost because it's
+[01:23:26] related to multiple different costs. the
+[01:23:28] line is a little bit gray and blurry and
+[01:23:30] particularly around temporary works is
+[01:23:32] where it's incredibly easy to miss
+[01:23:34] things. So just make sure you've thought
+[01:23:36] through the actual construction
+[01:23:37] methodology and what temporary works
+[01:23:39] need to be in place to facilitate the
+[01:23:42] works. And we've also got utilities and
+[01:23:45] consumables. So these are things that be
+[01:23:47] like power, water, fuel for generators,
+[01:23:50] consumables like PPE, office supplies,
+[01:23:53] cleaning materials, waste disposal,
+[01:23:56] environmental compliance. So waste
+[01:23:58] disposal can be quite a significant cost
+[01:24:00] on projects. The logistics of how you
+[01:24:02] manage the bins, how much waste you
+[01:24:04] produce, whether subcontractors are
+[01:24:06] taking away their own waste. All these
+[01:24:08] things need to be considered and covered
+[01:24:10] in your indirect costs. Next, we've got
+[01:24:13] costs by permits, insuranceances, and
+[01:24:15] compliance. So local council permits,
+[01:24:17] road closures, environmental fees,
+[01:24:20] project specific insuranceances like
+[01:24:22] contract works insurance, public
+[01:24:24] liability, bank guarantees, retention,
+[01:24:27] financing costs, and safety compliance.
+[01:24:30] So training cost, audits, documentation,
+[01:24:32] all sorts of costs that we need to
+[01:24:34] comply with laws, regulations, and
+[01:24:37] contract requirements. Now the next cost
+[01:24:39] which might be huge if you're working in
+[01:24:42] a remote area of Australia or might not
+[01:24:44] really be that significant if you're
+[01:24:46] working in the middle of the city and
+[01:24:47] mobilization and demobilization cost. So
+[01:24:49] this is transportation of equipment and
+[01:24:52] personnel to and from site including the
+[01:24:54] mobilization of plant cranes and heavy
+[01:24:57] machinery. Setup costs for
+[01:24:59] subcontractors.
+[01:25:01] All these sorts of things will need to
+[01:25:02] be covered in your preliminary costs.
+[01:25:05] Okay. So broadly speaking, those are all
+[01:25:07] the buckets of indirect costs you incur
+[01:25:10] to deliver the project. They will be
+[01:25:11] specific to the project you're working
+[01:25:13] on, where you're working, the country
+[01:25:15] you're working in, all these sorts of
+[01:25:16] things. So how do you calculate these
+[01:25:18] costs? The first step is you need to
+[01:25:20] understand how long your project will
+[01:25:22] take. Most of these costs will be driven
+[01:25:25] by time, which means the longer the
+[01:25:27] project is, the more of these costs will
+[01:25:29] acrue. The shorter the cheaper the
+[01:25:32] project will drive the staffing, the
+[01:25:34] site facility needs, the utility costs,
+[01:25:36] all of these timebased costs. The next
+[01:25:39] thing you need to do is you need to
+[01:25:40] quantify and identify all the applicable
+[01:25:43] indirect costs. So how many people do
+[01:25:45] you need for how long? What sort of
+[01:25:47] people do you need project managers? Do
+[01:25:49] you need site engineers? What facilities
+[01:25:51] do you need? Do you need an office
+[01:25:52] building? Is the client for issue that?
+[01:25:54] All these sorts of things you need to
+[01:25:56] work through and identify every single
+[01:25:58] applicable indirect cost. Now, as I
+[01:26:01] said, because these aren't going to be
+[01:26:02] shown on the drawings. This is where you
+[01:26:04] need experienced people who've delivered
+[01:26:06] the exact type of project you're working
+[01:26:08] on to help you identify the specific
+[01:26:11] indirect costs you're going to incur.
+[01:26:13] Then, depending on whether they're a
+[01:26:15] recurring or reoccurring cost, you need
+[01:26:17] to apply unit rates to salaries, higher
+[01:26:20] rates, and utilities. For example, a
+[01:26:22] site engineer, they cost $100,000 a
+[01:26:24] year. 12 months, that might be like
+[01:26:27] $8,000 a month. For an office rental,
+[01:26:29] that would be $2,000 a month. And then
+[01:26:31] you multiply these by the durations of
+[01:26:33] the project. Then for your nonrecurring
+[01:26:36] indirect cost, you'll simply add these
+[01:26:38] on and calculate them in the same way as
+[01:26:41] you would any direct cost. So these are
+[01:26:43] things like mobilization, permits,
+[01:26:46] one-off compliance fees, insurance
+[01:26:48] premiums based on the contract value.
+[01:26:50] these sorts of things. You add these on
+[01:26:52] and these are your non-recurring
+[01:26:54] indirect costs. Okay? So, when you're
+[01:26:56] talking about indirect costs, time is
+[01:26:58] such an important driver of these costs.
+[01:27:01] If you have a 40week program as opposed
+[01:27:03] to a 30week program, you've increased
+[01:27:05] your indirect costs by 33%. So, it's
+[01:27:08] really important to understand the
+[01:27:10] duration of the project. Now, I'm going
+[01:27:12] to dive more into the realms of contract
+[01:27:14] management, but it's why it's so
+[01:27:16] important to have a program that you've
+[01:27:18] based your price on. And that program
+[01:27:20] forms part of the contract with the
+[01:27:22] client because for whatever reason the
+[01:27:24] client delays access the site, delays
+[01:27:26] free issuing you materials, holds you up
+[01:27:29] in any way, you need some mechanism to
+[01:27:32] cover the additional indirect costs
+[01:27:35] you'll incur by them extending the
+[01:27:38] duration of the project. The other
+[01:27:40] important thing to note is that even if
+[01:27:41] you remove direct costs, whatever the
+[01:27:44] client descopes you, reduces the amount
+[01:27:46] of work you need to do, often your
+[01:27:47] indirect costs will still be incurred.
+[01:27:50] So, it's really important to understand
+[01:27:51] what these are and to also show them to
+[01:27:54] your client in a way that makes
+[01:27:56] negotiations much more easier and
+[01:27:58] they're not necessarily built into the
+[01:27:59] direct cost items into the pricing
+[01:28:02] schedule. But also understand the
+[01:28:04] contract specifics and because some
+[01:28:06] indirect costs may be reimburseable or
+[01:28:08] they may be covered by your client if
+[01:28:10] they're free issuing you site
+[01:28:12] facilities, office rooms, toilets, first
+[01:28:15] aid, these sorts of things. Okay, going
+[01:28:17] back to our breakdown of the total
+[01:28:19] project costs, where are we up to? Well,
+[01:28:20] we've done our direct costs, we've done
+[01:28:22] our indirect costs, we've calculated our
+[01:28:24] total project costs, we know how much
+[01:28:26] money we will need to spend to deliver
+[01:28:29] the project. Now I need to move on to
+[01:28:31] working out our markups, our risk and

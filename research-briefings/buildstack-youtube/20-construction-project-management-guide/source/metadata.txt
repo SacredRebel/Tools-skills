@@ -1,0 +1,77 @@
+id: wFGouP9ubcg
+title: The COMPLETE Guide to Construction Project Management
+author: Tim Fairley
+length_seconds: 32261
+publish_date: 20250730
+thumbnail_url: https://i.ytimg.com/vi_webp/wFGouP9ubcg/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction to course
+  02. [00:03:55] Construction management skills
+  03. [00:15:30] Securing a contract
+  04. [00:22:03] Delivering projects profitably
+  05. [00:30:36] Construction estimating basics
+  06. [00:41:52] Types of construction costs
+  07. [00:50:20] Estimating methodologies
+  08. [00:54:21] When to estimate
+  09. [01:02:39] Top-down estimation
+  10. [01:05:51] Bottom-up estimation
+  11. [01:09:15] Calculating direct costs
+  12. [01:19:30] Calculating indirect costs
+  13. [01:28:33] Risk, profit, and markup
+  14. [01:37:04] Submitting estimates
+  15. [01:45:59] Introduction to scheduling
+  16. [01:58:42] Developing a schedule
+  17. [02:17:26] Activity linkages and sequences
+  18. [02:29:00] Estimating task durations
+  19. [02:35:55] Schedule model optimization
+  20. [02:41:53] Schedule implementation
+  21. [02:55:24] Monitoring and controlling
+  22. [03:05:30] Schedule traps to avoid
+  23. [03:11:07] Contract management overview
+  24. [03:19:16] Profit, risk, and cash flow
+  25. [03:30:13] Contract structure
+  26. [03:42:20] Contract models and roles
+  27. [03:51:55] Contract management stages
+  28. [03:57:27] Upstream contract formation
+  29. [04:10:24] Downstream contract formation
+  30. [04:19:15] Head contract administration
+  31. [04:27:24] Subcontract administration
+  32. [04:33:29] Contract management mistakes
+  33. [04:38:43] Quality and completions overview
+  34. [04:48:10] Completions management process
+  35. [04:57:35] Quality management steps
+  36. [05:04:30] ITP management
+  37. [05:14:41] Closeout and final inspections
+  38. [05:24:03] Quality management traps
+  39. [05:31:30] Risk management importance
+  40. [05:40:36] Risk categories
+  41. [05:50:08] Risk management process
+  42. [05:58:37] Risk treatment and responses
+  43. [06:09:36] Risk register and tolerance
+  44. [06:18:15] Project risk case study
+  45. [06:30:15] Safety risk management
+  46. [06:37:15] Hierarchy of controls
+  47. [06:43:29] Safety tools and processes
+  48. [06:51:55] Example ITP
+  49. [06:59:24] Non-conformance management
+  50. [07:20:09] Defect management process
+  51. [07:32:33] Project controls overview
+  52. [07:44:45] Why project controls matter
+  53. [07:53:55] Project controls process
+  54. [08:04:11] Project controls integration
+  55. [08:14:25] Cost tracking and forecasting
+  56. [08:23:27] Earned Value Management
+  57. [08:32:10] Site diary and conclusion
+
+description:
+Take the free Construction Project Management course
+https://contractoros.build/courses/construction-project-management?video=wFGouP9ubcg
+
+Join the ContractorOS AI Program
+https://www.skool.com/contractor-os
+
+Work with us
+https://contractoros.build/work-with-us?video=wFGouP9ubcg

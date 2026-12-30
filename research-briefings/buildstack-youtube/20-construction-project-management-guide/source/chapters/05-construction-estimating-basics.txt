@@ -1,0 +1,307 @@
+# Construction estimating basics  [00:30:36 - 00:41:52]
+[00:30:36] Estimating is the make or break skill of
+[00:30:38] any construction business. It will
+[00:30:40] determine whether you win work and keep
+[00:30:42] your business alive. And if you do win
+[00:30:45] work, whether you make money on those
+[00:30:47] projects, whether you like it or not,
+[00:30:49] and regardless of what anybody says, the
+[00:30:51] construction industry is largely
+[00:30:53] commoditized. Nine times out of 10,
+[00:30:55] clients go for the lowest price. As a
+[00:30:58] contractor, we need to be able to bid
+[00:31:00] competitively, but also to manage our
+[00:31:03] risk so we make sure we make money on
+[00:31:05] our projects. That's why any contracting
+[00:31:08] business needs to be able to estimate
+[00:31:10] both accurately and strategically. So
+[00:31:13] whether you're an employee or a business
+[00:31:15] owner, if you work in the construction
+[00:31:17] industry, you need to be able to
+[00:31:19] estimate. So, in this video, we're going
+[00:31:20] to teach you everything you need to know
+[00:31:22] about construction estimating. We're
+[00:31:25] going to teach you what is estimating,
+[00:31:27] when estimating matters, and why
+[00:31:29] estimating is really a game more than a
+[00:31:31] process. When and how to estimate, the
+[00:31:34] components of a construction estimate,
+[00:31:36] the two main estimating methodologies,
+[00:31:39] how to prepare top-down budget
+[00:31:41] estimates, and how to prepare detailed
+[00:31:43] bottom-up estimates, then how to
+[00:31:45] properly calculate and applied risk,
+[00:31:48] profit, and overheads. And finally, how
+[00:31:50] to review and submit your estimates to
+[00:31:52] your clients to eliminate risk.
+[00:31:54] Throughout this, we'll do a couple of
+[00:31:56] examples and we'll be using our
+[00:31:57] specialist estimating spreadsheet that
+[00:31:59] I'll attach a link to in the description
+[00:32:02] below. Okay. To start with, what is
+[00:32:05] estimating? So, estimating put simply is
+[00:32:08] the process of forecasting the cost
+[00:32:11] required to complete a construction
+[00:32:13] project. It's about quantifying the
+[00:32:15] resources we need, materials, labor,
+[00:32:18] equipment, subcontractors, working out
+[00:32:20] how much we need, and then assigning
+[00:32:22] cost to these. So we get a total project
+[00:32:24] cost. A simpler way to think about it
+[00:32:26] was we take a set of drawings and
+[00:32:28] specifications and we turn these into a
+[00:32:31] dollar value it would take to construct
+[00:32:33] them. It's the goal is to accurately
+[00:32:36] calculate the costs to complete a
+[00:32:38] project. So there's three broad
+[00:32:41] categories when we need to use
+[00:32:43] estimates. We use them during the
+[00:32:44] feasibility stage of a project. So this
+[00:32:46] would be if we're working for a project
+[00:32:48] developer and we need to work out
+[00:32:49] whether it's feasible to build a
+[00:32:51] project. So, we need to determine how
+[00:32:53] much the project will cost before we
+[00:32:55] make a financial investment into it. Say
+[00:32:57] you want to build a new apartment
+[00:32:59] complex. You need to work out the total
+[00:33:01] cost of building the apartment complex.
+[00:33:03] Then work out how much you could sell
+[00:33:04] the apartments for. If you can sell the
+[00:33:06] apartments for more than what you can
+[00:33:08] build it for, it would be feasible. But
+[00:33:10] the key bit of information here to know
+[00:33:11] is how much it costs to build the
+[00:33:13] building. We also use it as contractors
+[00:33:16] for bidding in Qua. So this is when we
+[00:33:18] prepare competitive tender submissions
+[00:33:20] for our clients. And finally, we use it
+[00:33:22] in cost control. So this is when we're
+[00:33:24] managing the project costs during
+[00:33:27] delivery and we need to forecast out our
+[00:33:29] cost to complete so we can manage the
+[00:33:31] total expenditure. So who needs
+[00:33:34] estimates and estimators? Well, first
+[00:33:36] one would be project developers when
+[00:33:38] they're preparing feasibility studies,
+[00:33:40] working out whether it's worth building
+[00:33:42] a project. head contractors or general
+[00:33:44] contractors need them as part of their
+[00:33:46] quoting process and same subcontractors
+[00:33:49] need them. Finally, the other school or
+[00:33:52] group of companies that need estimators
+[00:33:54] tend to be banks. So banks use them a
+[00:33:56] lot to audit the viability of projects
+[00:33:59] if they're lending to developers and
+[00:34:01] these sorts of things. So what about the
+[00:34:03] different types of estimates? So
+[00:34:05] basically we can group estimates based
+[00:34:08] on how accurate they are. We've got
+[00:34:10] rough order of magnitude estimates which
+[00:34:12] would be like plus or minus 30% costs
+[00:34:15] based on minimal design and concept. Got
+[00:34:18] budget estimates. So these would be on
+[00:34:19] schematic or early design drawings which
+[00:34:22] would give you a plus or minus 20% to
+[00:34:24] the actual price. Got detailed
+[00:34:26] estimates. So these are based on full
+[00:34:28] construction drawings which will give
+[00:34:29] you plus or minus 10%. And then finally
+[00:34:31] we've got definitive or tender
+[00:34:33] estimates. This is when we're actually
+[00:34:35] quoting to complete a project. We're
+[00:34:37] putting money on the line. We need to
+[00:34:38] know exactly how much something will
+[00:34:41] cost. So, we've established what
+[00:34:43] estimating is, when it's used, and who
+[00:34:46] needs estimates. Now, let's talk about
+[00:34:48] why estimating matters specifically. Why
+[00:34:52] is estimating a skill that can make or
+[00:34:54] break a business? So, I want to start by
+[00:34:56] talking about some unfortunate realities
+[00:34:59] of the construction industry. Now
+[00:35:01] whether you say these are unfortunate or
+[00:35:02] not depends on your perspective but the
+[00:35:04] reality is these factors make it harder
+[00:35:07] for contractors to make money. The first
+[00:35:10] one is the construction industry is a
+[00:35:13] relatively commoditized industry. That
+[00:35:15] means clients choose contractors based
+[00:35:18] on price rather than other
+[00:35:20] characteristics. You look at a
+[00:35:22] non-commoditized industry maybe
+[00:35:24] something like a clothing brand like you
+[00:35:25] would choose a shirt based on the fact
+[00:35:28] that you like a brand. You're not
+[00:35:29] looking exclusively at the cost.
+[00:35:32] Construction industry though is a highly
+[00:35:34] commoditized industry. Clients will
+[00:35:36] choose a contractor based on a price
+[00:35:39] they're submit. What this does is it
+[00:35:42] drives down profit margins for
+[00:35:44] contractors because they need to sharpen
+[00:35:46] their pencil, lower their cost to give
+[00:35:48] themselves the best chance of winning
+[00:35:50] the work. Second factor is the amount of
+[00:35:53] risk there is in projects. So over 30%
+[00:35:56] of business insolvencies occur in the
+[00:35:59] construction industry. That's going to
+[00:36:00] be a factor of the fact that it's
+[00:36:02] commoditized as well. But also there's
+[00:36:04] just a huge amount of risk in projects.
+[00:36:06] They're technically complicated. There's
+[00:36:08] a lot of uncertainty. There's a lot of
+[00:36:10] unknowns. You don't know how much it's
+[00:36:12] going to rain for the duration of your
+[00:36:13] project. It might rain a lot which case
+[00:36:15] you have a lot of downtime. You spend a
+[00:36:17] lot on delays from inclement weather
+[00:36:19] which eats into your profit margins.
+[00:36:21] There's huge amount of uncertainty that
+[00:36:23] impacts our ability to deliver our
+[00:36:25] projects for less than what we forecast
+[00:36:27] them to cost. Next factor is that the
+[00:36:30] construction industry is highly
+[00:36:32] contractual. There's a lot of contracts
+[00:36:35] with huge risk transfers from owners to
+[00:36:38] contractors to subcontractors and
+[00:36:41] there's strict terms and conditions that
+[00:36:42] surround us. There's penalties if people
+[00:36:44] are late. All these factors impact the
+[00:36:48] ability of a contractor to deliver a
+[00:36:50] project profitably. And finally, which
+[00:36:52] also feeds into how contractual things
+[00:36:54] are, is that scope tends to be complex
+[00:36:57] and technical. It's hard to understand
+[00:36:59] as low factors. Every project is
+[00:37:01] different and unique. So, the key
+[00:37:04] takeaway for a contracting business
+[00:37:06] would be that the lowest bidder
+[00:37:08] typically wins the project. One bad
+[00:37:11] project can send your business broke
+[00:37:13] because of how much risk there is in
+[00:37:14] these contracts. And finally, this is an
+[00:37:17] important part to draw attention to now.
+[00:37:19] I want to talk about it consistently as
+[00:37:21] we go through the estimating course. But
+[00:37:23] the offer and your estimate isn't just
+[00:37:26] your price. It's also the terms and
+[00:37:28] conditions that surround the price. What
+[00:37:31] this means is that if you say it's going
+[00:37:33] to cost $100,000 for you to deliver this
+[00:37:36] project, an important part of that
+[00:37:39] $100,000 figure is what are your
+[00:37:41] inclusions and exclusions? Now, that is
+[00:37:44] something that people often don't pay
+[00:37:45] attention to, particularly the very
+[00:37:47] detailed estimators who just love
+[00:37:48] crunching numbers. So, if you can
+[00:37:50] understand the commercial framework that
+[00:37:52] surrounds your estimate, then you're
+[00:37:54] going to drastically improve your
+[00:37:56] performance as an estimator. If you
+[00:37:58] understand that estimating is as much
+[00:37:59] about the business side of construction
+[00:38:02] as it is about the raw number crunching,
+[00:38:04] you'll do much better. So this leads in
+[00:38:06] to the role of the estimator in a
+[00:38:09] contracting business and why they
+[00:38:11] fundamentally matter. How they help
+[00:38:13] drive profits for a business. Role of an
+[00:38:15] estimator is to secure work at a price
+[00:38:18] we can deliver a project. Now this is an
+[00:38:21] uphill battle because of all these
+[00:38:23] factors I've spoken about with the
+[00:38:24] commoditized industry, the amount of
+[00:38:26] risk and contracts. But the core goal of
+[00:38:28] an estimator is to secure work at a
+[00:38:32] price that the business can reliably
+[00:38:34] deliver the project. It's much more than
+[00:38:36] just plugging numbers into a
+[00:38:38] spreadsheet. So I want to draw attention
+[00:38:40] to another point that estimating is an
+[00:38:44] art, not a science. Two estimators can
+[00:38:47] price the same job with the same
+[00:38:49] drawings and come up with completely
+[00:38:51] different prices and both be 100%
+[00:38:54] correct. That's because estimating isn't
+[00:38:56] just the science of take doing quantity
+[00:38:59] takeoffs, plugging numbers, taking
+[00:39:01] resources. It's a business decision.
+[00:39:04] It's based on assumptions, productivity
+[00:39:06] rates, programs, procurement strategies,
+[00:39:08] your relationship with your client, your
+[00:39:10] relationship with your subcontractors,
+[00:39:12] what risks you're willing to take, all
+[00:39:14] these factors. There's no correct price
+[00:39:16] for any job. only a price that makes
+[00:39:19] sense for your business that maximizes
+[00:39:22] your chances of securing profitable
+[00:39:24] work. Estimating is fundamentally a
+[00:39:27] business decision. Your estimate is a
+[00:39:29] function of how much your company wants
+[00:39:31] to win the project, how much risk you're
+[00:39:34] willing to carry, what profit margin
+[00:39:36] you're targeting, how you can spread
+[00:39:38] your overheads, whether you've got 10
+[00:39:39] projects or you need to allocate all
+[00:39:41] your business overheads to two or three
+[00:39:43] projects, what terms and conditions
+[00:39:45] you're willing to accept, and accurately
+[00:39:48] pricing the project isn't the goal. It's
+[00:39:51] a step in the process. So what I mean by
+[00:39:53] this is accurately doing the quantity
+[00:39:55] takeoffs, preparing the rates, the
+[00:39:57] resources, calculating the total cost is
+[00:40:00] a step in the process, but the goal is
+[00:40:03] to secure the project at a price you can
+[00:40:05] deliver the project. That's the end
+[00:40:07] goal. The process of accurately pricing
+[00:40:09] it is simply a step in that process.
+[00:40:12] Now, I know I keep going over and over
+[00:40:14] the same point, but it's really
+[00:40:15] important. Estimating is the basis of a
+[00:40:18] contract you're going to sign with your
+[00:40:20] client. So you prepare a quote
+[00:40:22] associated with this quote, your terms
+[00:40:23] and conditions. You negotiate these
+[00:40:25] terms and conditions. Eventually you'll
+[00:40:27] sign a contract with your client that
+[00:40:29] has your quoted price in it. You'll sign
+[00:40:32] up to their terms and conditions or
+[00:40:33] whatever the terms and conditions you
+[00:40:34] negotiate and associated this will be
+[00:40:37] the contract price which you've prepared
+[00:40:39] through your estimate. So when you
+[00:40:40] submit an estimate, you're not just
+[00:40:42] calculating the cost. It's not just an
+[00:40:43] academic exercise. You're preparing to
+[00:40:46] make a contractual commitment. This
+[00:40:48] means any estimate has two core
+[00:40:51] components. The price you prepare and
+[00:40:54] the terms and conditions. The exclusions
+[00:40:56] and inclusions. What scope you're
+[00:40:58] willing to price, what you're excluding.
+[00:41:01] I'm going to keep stressing this as we
+[00:41:02] go throughout this, but your terms and
+[00:41:03] conditions are just as important as your
+[00:41:06] price. This means the scope of work, the
+[00:41:08] exclusions, and your qualified
+[00:41:10] assumptions. And the more you understand
+[00:41:13] that it's as much about the terms and
+[00:41:15] conditions as it is the price, you'll
+[00:41:17] drastically improve the quality of your
+[00:41:20] estimates and their usefulness in how
+[00:41:22] they help you achieve the overall goal
+[00:41:24] of securing profitable work. So to
+[00:41:26] summarize the key points, the
+[00:41:28] construction industry makes decisions on
+[00:41:31] price. It's a commoditized industry. If
+[00:41:33] you price too high, you're never going
+[00:41:35] to win work. If you price too low, you
+[00:41:37] win work, but you'll lose money on the
+[00:41:39] project, which is a much worse result
+[00:41:42] and sends construction businesses broke
+[00:41:44] all the time. Estimating is how you find
+[00:41:46] the right balance between the two to win
+[00:41:50] profitable work.

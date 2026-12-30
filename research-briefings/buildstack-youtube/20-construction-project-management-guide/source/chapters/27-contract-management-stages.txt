@@ -1,0 +1,147 @@
+# Contract management stages  [03:51:55 - 03:57:27]
+[03:51:55] a topic most people love but it's a term
+[03:51:57] people throw around without fully
+[03:51:58] understanding what it means are
+[03:52:00] extension of time claims. Extension of
+[03:52:03] time claims is when we adjust the finish
+[03:52:05] state in the contract. To do this we
+[03:52:08] need to maintain a construction program.
+[03:52:10] So we need to have a program that shows
+[03:52:13] a sequence of tasks the order they need
+[03:52:14] to be completed in and what date we need
+[03:52:17] access from our client. To claim an
+[03:52:19] extension of time, we need to just
+[03:52:21] demonstrate that a critical path
+[03:52:22] activity has been delayed. For example,
+[03:52:25] if we're doing a constructs
+[03:52:28] project and the date in our program that
+[03:52:31] we need the IFC or the issue for
+[03:52:32] construction design is the 15th of
+[03:52:34] February. If that date elapses and we
+[03:52:37] don't have the IFC design, we can claim
+[03:52:39] a critical path activity has been
+[03:52:41] delayed. So, we need to adjust the
+[03:52:43] finish date in the contract. When we're
+[03:52:46] claiming, we can claim just time, which
+[03:52:49] is adjusting the completion date of the
+[03:52:50] contract, or we can also claim cost. For
+[03:52:53] example, because the finish date in the
+[03:52:56] contract is pushed out, we're going to
+[03:52:57] need our project manager and sidesheds
+[03:52:59] on site for another month, which is
+[03:53:01] going to cost an extra $20,000 or
+[03:53:04] whatever it is. So, that's why you can
+[03:53:06] see that time is such an important
+[03:53:08] concept of any project because it has
+[03:53:10] such an impact on both risk through
+[03:53:12] liquidated damages, but also cost. The
+[03:53:15] next core concept in contracts is
+[03:53:18] payment. How and when do we receive
+[03:53:20] payment for the works completed or how
+[03:53:22] and when do we have to pay our
+[03:53:24] subcontractors the works they've
+[03:53:26] completed. Payment when it's defined in
+[03:53:28] the contract will include the payment
+[03:53:30] mechanism whether it's lumpsum schedule
+[03:53:32] of rates or cost reimbursible. The
+[03:53:35] pricing schedule so how our clients or
+[03:53:38] how our subcontractors will bill us. the
+[03:53:40] claim cycle whether it's monthly or we
+[03:53:43] get paid based on milestones any
+[03:53:46] security we have to give so whether we
+[03:53:47] have to give whether client will hold
+[03:53:49] retention or they'll hold a bank
+[03:53:51] guarantee again when I spoke about why
+[03:53:53] contract management matters so much it's
+[03:53:55] because cash is key in construction
+[03:53:58] construction operates on thin margins
+[03:54:00] and if you get delayed in getting paid
+[03:54:03] you can very quickly be cash negative on
+[03:54:05] a project managing a contract is how we
+[03:54:07] manage our cash cycle okay so what are
+[03:54:10] different payment mechanisms in the
+[03:54:11] contract. We've got fixed cost. This is
+[03:54:14] where there's a fixed fee paid to the
+[03:54:16] contractor for the delivery of a fixed
+[03:54:18] scope of works. We've got schedule of
+[03:54:20] rates. So, this is where there's a fixed
+[03:54:22] amount paid per unit of work complete.
+[03:54:24] For example, contractor might get paid
+[03:54:27] $128 per linear meter of subsurface
+[03:54:30] drap. If they do a,000 mters, they'll
+[03:54:32] get paid 128,000. They do 2,000, they'll
+[03:54:36] get paid whatever double that is. I
+[03:54:37] can't do the maths that fast in my head.
+[03:54:39] Cost reimbursible is where there's
+[03:54:41] payment to the contractor for the actual
+[03:54:44] works completed plus an agreed upon
+[03:54:46] margin. So in this situation, the
+[03:54:48] contract has to has to provide evidence
+[03:54:50] of the actual costs incurred or finally
+[03:54:54] less common on subcontracts but common
+[03:54:56] on bigger projects now is a target cost
+[03:54:59] contract where the project costs are
+[03:55:01] agreed between the client and the
+[03:55:04] contractor and then they share any
+[03:55:07] overruns between the parties. Now as a
+[03:55:10] contractor you need to be able to
+[03:55:12] effectively make payment claims. That's
+[03:55:15] the process through which the principal
+[03:55:17] pays the contractor. So, how does this
+[03:55:19] process happen? Well, each month or on a
+[03:55:22] regular cycle throughout the project,
+[03:55:24] the contractor will submit a payment
+[03:55:26] claim to the client. They'll provide
+[03:55:28] evidence of the work they've completed
+[03:55:31] and what items in the payment schedule
+[03:55:33] they're claiming against. What happens
+[03:55:35] then is that the principal will then
+[03:55:37] review this payment claim. Maybe the
+[03:55:39] contractor is claiming to say they've
+[03:55:40] done 1,000 m of drainage, but the
+[03:55:42] principal thinks they've only done 950
+[03:55:45] m. They will negotiate this and agree on
+[03:55:47] the value of the of the of the claim,
+[03:55:50] then issue an invoice or a payment
+[03:55:53] certificate. Once project completion,
+[03:55:56] once the contractor has completed the
+[03:55:58] work, they'll submit a final payment
+[03:56:00] claim, which will start the defects
+[03:56:01] liability period. And at the completion
+[03:56:03] of the defects liability period, the
+[03:56:06] principal will return the contractor's
+[03:56:08] security and they'll finish the
+[03:56:10] contract. Okay. So, how are payment
+[03:56:12] claims typically structured? Well, you
+[03:56:14] typically structure your payment claim
+[03:56:16] in an Excel workbook and each month the
+[03:56:18] contractor makes a payment claim to the
+[03:56:21] principal. For example, for street
+[03:56:23] lighting civil works, we've got here
+[03:56:25] there's a rate in the contract for each
+[03:56:27] of the different types of trenches which
+[03:56:29] probably correspond to different widths
+[03:56:30] and depths. a rate for light pole
+[03:56:32] foundations, a rate for pit
+[03:56:34] installations, a rate for distribution
+[03:56:36] board foundations. There's a quantity
+[03:56:38] and a rate against each of these. And
+[03:56:40] each month, the contractor submits a
+[03:56:43] claim to the principal that says, "I've
+[03:56:46] done 193 m of trench type A at unit rate
+[03:56:50] $1,200 per meter or sorry, $400 per
+[03:56:53] meter. This equates to a claim of
+[03:56:55] $200,000 or whatever it is." The
+[03:56:58] principal then assesses this. They then
+[03:57:00] say, "Nope, you've only done 200 m. We
+[03:57:03] value this claim at X and negotiate
+[03:57:05] this." They agree on a claim value and
+[03:57:08] that becomes the claim. The contractor
+[03:57:10] submits the principle. Okay. Partly tied
+[03:57:13] into payment and I mentioned it briefly
+[03:57:15] when I spoke about retention and bait
+[03:57:16] guarantees. But we also need to
+[03:57:19] understand security. Security is
+[03:57:21] fundamental to any construction contract
+[03:57:22] and it's basically financial guarantees
+[03:57:25] that one party gives the other.

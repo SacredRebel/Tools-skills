@@ -1,0 +1,262 @@
+# Calculating direct costs  [01:09:15 - 01:19:30]
+[01:09:16] construction works. So, direct cost is a
+[01:09:19] cost that can be directly traced to
+[01:09:21] specific construction activities such as
+[01:09:23] earthworth, concrete foundations,
+[01:09:26] installing electrical cables and
+[01:09:27] services. the cost of physically doing
+[01:09:30] the project, the cost of physically
+[01:09:32] doing the work. They vary based on the
+[01:09:34] size, complexity, and scope of the
+[01:09:38] project. There's four core types of
+[01:09:40] direct costs. We've got our labor costs,
+[01:09:43] our plant and equipment costs, our
+[01:09:45] material costs, and our subcontract
+[01:09:47] costs. So, the first type of these
+[01:09:49] costs, and most likely depending on
+[01:09:51] specific type of your business, the
+[01:09:53] labor costs. The labor cost will be the
+[01:09:55] wages, allowances and on costs
+[01:09:57] applicable to the people doing the work.
+[01:09:59] So this is going to the total labor
+[01:10:01] costs will be dependent on your
+[01:10:04] productivity factor. So your task
+[01:10:06] productivity such as manh hours per
+[01:10:08] meter squared and formwork your overall
+[01:10:10] productivity factor. So what percentage
+[01:10:13] of the time that somebody's at work are
+[01:10:15] they working? So typically this will be
+[01:10:16] something like 85% once you factor in
+[01:10:19] the setting up in the morning, lunch
+[01:10:21] breaks, smoker, these sorts of things.
+[01:10:24] And your daily productivity per crew. So
+[01:10:27] if instead of working as an individual
+[01:10:29] such as someone doing formwork, you
+[01:10:30] might have a daily productivity. So a
+[01:10:32] crew of three people can trench 50 m per
+[01:10:35] day. This will depend on crew size and
+[01:10:38] composition. So whether you're using
+[01:10:40] form workers, steel fixes, electricians,
+[01:10:42] all these different types of labor will
+[01:10:44] have different labor rates. Now most of
+[01:10:47] that is pretty obvious. One key
+[01:10:51] consideration I'd like to draw your
+[01:10:52] attention to is that when people think
+[01:10:55] of labor costs, they think of salary
+[01:10:57] times time. But they miss an important
+[01:10:59] component of this, which is the on cost.
+[01:11:01] So on costs contribute significantly to
+[01:11:04] overall labor cost. So on cost to cost
+[01:11:06] like superanuation, workers compensation
+[01:11:09] insurance, payroll tax, leave
+[01:11:11] entitlements. So if you're employing
+[01:11:13] someone, you still need to pay them sick
+[01:11:15] leave, annual leave, public holidays,
+[01:11:18] and any sight specific allowances. So
+[01:11:20] within the EBA, they might have travel
+[01:11:22] allowances, site allowances, and tooling
+[01:11:24] allowances. So to calculate labor cost,
+[01:11:27] we take the base hourly rate that
+[01:11:29] someone's paid. Say someone's paid $50
+[01:11:31] an hour. We then apply our on costing to
+[01:11:34] this. So this will be typically in the
+[01:11:36] order of 25% to 40% the total cost. So
+[01:11:39] we take someone who makes $50 an hour.
+[01:11:42] We apply 30% on cost. The cost rate the
+[01:11:46] cost of them working 1 hour is $65 per
+[01:11:50] hour. We then take the productivity
+[01:11:52] factor. So for example, if we're using a
+[01:11:54] crew can trench 50 m per day, we then
+[01:11:57] get a labor cost per meter. So, if we
+[01:12:00] take 30 hours of work by $65 per hour
+[01:12:04] divided by 50 m, our co our labor cost
+[01:12:08] per meter of trenching is $39 per meter.
+[01:12:11] We can then apply this to the total
+[01:12:13] volume of trenching to get a total labor
+[01:12:15] cost that activity. An important point
+[01:12:18] I'm going to draw your attention to is I
+[01:12:19] use the daily productivity there. If
+[01:12:22] you're using an hourly productivity, you
+[01:12:25] have to adjust by the productive time.
+[01:12:28] what percentage of the time that
+[01:12:30] somebody's at work and they're working
+[01:12:32] as opposed to being on lunch breaks
+[01:12:34] setting up for the task and these sorts
+[01:12:36] of things. That's why in my mind it's
+[01:12:38] easier to use daily productivities when
+[01:12:40] you're doing this. The next bucket of
+[01:12:42] direct costs are our plant and equipment
+[01:12:44] costs. So plant equipment costs include
+[01:12:46] things like machinery and equipment used
+[01:12:48] for the construction work. These might
+[01:12:49] be cranes, excavators, concrete pumps,
+[01:12:52] scaffolding,
+[01:12:53] tooling, these sorts of things. We have
+[01:12:55] to factor in the actual usage of a plant
+[01:12:58] and equipment as well as mobilization
+[01:13:00] and demobilization costs, fuel,
+[01:13:03] servicing and maintenance. With our
+[01:13:05] plant and equipment costs, we can either
+[01:13:07] have hired plants or owned plant. We can
+[01:13:11] own a piece of equipment or we can hire
+[01:13:12] it from someone else. With our hired
+[01:13:15] plant, much easier to calculate is we
+[01:13:17] just charge the daily or hourly rate
+[01:13:19] that we use. This can include the
+[01:13:20] operator, so being wet, hire, and basic
+[01:13:23] servicing. We need to look at the
+[01:13:24] specific terms and conditions of the
+[01:13:26] hire. For example, we might for a
+[01:13:28] concrete pump, we might get charged
+[01:13:29] $1,200 a day. With owned plant, we still
+[01:13:33] need to charge the plant to the project
+[01:13:36] we're working on or the business won't
+[01:13:38] recover the cost of owning the plant.
+[01:13:40] The costs of own plant include
+[01:13:43] depreciation, so the original capital
+[01:13:46] investment minus the final sale price
+[01:13:49] spread over the lifetime of the asset.
+[01:13:52] any financing, so interest or lease
+[01:13:55] payment costs were incurring, servicing
+[01:13:57] and maintenance on the plant, and fuel
+[01:13:59] and consumables. So, own plant rates are
+[01:14:01] a bit more complicated to calculate.
+[01:14:04] Some key considerations with plant costs
+[01:14:07] are utilization rates, so not factoring
+[01:14:10] in idle time for plant. The easiest way
+[01:14:13] to do that is simply use the same
+[01:14:15] productivity and hours for your labor
+[01:14:18] for your plant. So, for example, you're
+[01:14:20] trenching 50 m per day. That excavator
+[01:14:23] that's being used for the trenching is
+[01:14:24] allocated for the full shift to the
+[01:14:27] trenching activity, even if it's only
+[01:14:29] used half the time. Overestimating plan
+[01:14:32] costs is also a problem when we're
+[01:14:33] overallocating cost to the project and
+[01:14:36] missing mobilization and demobilization
+[01:14:39] costs, which depending on where your
+[01:14:41] project is, are often significant. Okay.
+[01:14:43] The next bucket of costs are our
+[01:14:45] subcontractor costs. So these are costs
+[01:14:47] we pay to external subcontractors and
+[01:14:50] suppliers. This can be on a lump sum
+[01:14:52] basis where we get a full quote to
+[01:14:54] deliver a package of works as per the
+[01:14:56] drawings or it can be on unit rate cost.
+[01:14:59] For example, we get a rate per lineal
+[01:15:00] meter of saw cutting. Typical
+[01:15:02] subcontractors that might be used on a
+[01:15:04] project could be electrical, plumbing,
+[01:15:06] structural steel, roofing. Within the
+[01:15:08] subcontractor's lumpsum price, they'll
+[01:15:10] provide all labor, plant, materials in
+[01:15:13] their fixed cost. Okay. So, how do we
+[01:15:16] handle subcontractor costs? Well, the
+[01:15:17] first thing is we need to develop a
+[01:15:19] detailed scope of works with clear
+[01:15:21] inclusions and exclusions and then with
+[01:15:24] verified quantities. It's always better,
+[01:15:26] particularly when you're tendering work
+[01:15:28] and you're not necessarily in a position
+[01:15:30] where you're ready to sign a contract
+[01:15:32] with your subcontractor. It's always
+[01:15:34] better to do your own quantity takeoffs
+[01:15:36] of their work so you understand
+[01:15:37] everything and you ensure that they
+[01:15:39] don't just give you some quick dirty
+[01:15:41] price and a miskeeping. So perform your
+[01:15:44] own quantity takeoffs the
+[01:15:45] subcontractor's work. Give them scope of
+[01:15:48] works with clear inclusions and
+[01:15:50] exclusions. What are they providing?
+[01:15:51] What are you providing? And get three to
+[01:15:54] six quotes for the work. Don't rely on
+[01:15:56] the cheapest price. Take the average
+[01:15:58] price. Perform a detailed gap analysis
+[01:16:01] and make sure you adjust their prices
+[01:16:03] accordingly for any scope they've
+[01:16:05] excluded that you're not aware of.
+[01:16:06] Perform a high for big important
+[01:16:09] subcontracts. perform a highle first
+[01:16:11] principles check and include the middle
+[01:16:14] price in your estimate but not the
+[01:16:15] cheapest one. The final cost bucket are
+[01:16:18] material cost. So the cost of the raw
+[01:16:20] materials, concrete, steel,
+[01:16:22] reinforcement, electrical cables,
+[01:16:24] plumbing materials, these sorts of
+[01:16:25] things. It's going to depend on our
+[01:16:27] quantities and our unit rates. We need
+[01:16:29] to factor in freight and wastage. When
+[01:16:31] we're doing this, the actual process to
+[01:16:33] counter the material cost is incredibly
+[01:16:35] similar to subcontractor cost. Unless we
+[01:16:37] have some sort of unique business model
+[01:16:39] where we also make our own materials.
+[01:16:42] Most in 99% of cases, we'll be getting
+[01:16:44] quotes from external suppliers. So, we
+[01:16:46] can use the process of getting
+[01:16:48] subcontractor pricing to get our
+[01:16:50] material pricing. Okay. So, where are we
+[01:16:53] at? At direct cost, the cost of
+[01:16:55] completing the physical construction
+[01:16:56] works for each activity. We need to
+[01:16:59] calculate the labor cost associated with
+[01:17:01] it, the plant and equipment cost, the
+[01:17:04] materials and the subract subcontract
+[01:17:06] cost. We sum those together. We get the
+[01:17:08] direct cost for a specific construction
+[01:17:11] activity. As an example, let's do direct
+[01:17:14] cost estimate of building a concrete
+[01:17:16] slab. Now, all we're going to be doing
+[01:17:18] is supplying, installing the concrete,
+[01:17:19] the reinforcement, and formwork. We're
+[01:17:21] not going to worry about excavation or
+[01:17:22] any preparation work such as survey set
+[01:17:24] out. The scope of the project is to
+[01:17:27] construct a 100 m squared 150 mil thick
+[01:17:30] concrete slab. So first thing we need to
+[01:17:33] do is we need to get our key quantities
+[01:17:35] by doing our quantity takeoff. So our
+[01:17:37] concrete volume is 100 m squared by 150
+[01:17:40] mil thick. We need 15 m cubes of
+[01:17:42] concrete. A formwork which we need
+[01:17:45] around the perimeter of the slab is 40
+[01:17:48] linear meters by 0.15 m deep and we so
+[01:17:53] we require 6 m square of formwork and we
+[01:17:57] need the reinforcement. We're going to
+[01:17:58] use a ratio method to calculate this. So
+[01:18:00] we need we're going to assume there's
+[01:18:01] 100 kg per me cubed of reinforcement for
+[01:18:05] the 15 m cubed gives us 1,500 kg of
+[01:18:09] reinforcement. Then each of these tasks
+[01:18:12] we can take the quantity and the rate to
+[01:18:15] calculate the cost. The concrete supply
+[01:18:17] we need 15 m cubed of concrete. Our rate
+[01:18:21] is $250 per me cubed which gives us
+[01:18:25] $3,750
+[01:18:26] for the supply. For our reinforcement
+[01:18:29] supply, we need 1,500 kg at $1.50 per
+[01:18:33] kilogram gives us $2,250 for
+[01:18:36] reinforcement supply. For labor, we're
+[01:18:38] assuming to install the formwork, to
+[01:18:41] place the reinforcement, and then to
+[01:18:42] pour the concrete, we need three workers
+[01:18:45] for 8 hours to do the entire slab. Our
+[01:18:48] cost rate, so our uncosted rate of labor
+[01:18:51] is $60 per hour, which is $1,40
+[01:18:55] for labor. And we're going to need a
+[01:18:57] concrete pump for one day at $1,200 a
+[01:18:59] day. This gives us the total cost of
+[01:19:02] performing a slab of $8,940.
+[01:19:07] Now, these numbers are just made up.
+[01:19:09] They don't mean anything. If I look at
+[01:19:11] those labor numbers, that looks very
+[01:19:13] lean to construct that slab. You get the
+[01:19:15] general point. You go through each of
+[01:19:17] the items. We take the quantity, the
+[01:19:20] rate to get total. We sum those
+[01:19:22] together. We get our total direct cost
+[01:19:25] for constructing the concrete slab.
+[01:19:27] Okay. So, let's go back to our estimate

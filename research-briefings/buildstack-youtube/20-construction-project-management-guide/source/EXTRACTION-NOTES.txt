@@ -1,0 +1,6 @@
+Extraction cache: crv-out/yt-wFGouP9ubcg
+Video id: wFGouP9ubcg
+Caption rows: 14475
+Media streams downloaded: 0
+sb.mhtml intentionally omitted from this lean archive because it is a 13.4 MB storyboard web archive.
+Official chapter files are copied verbatim even where the video's chapter labels are editorially wrong; see index.html section 3.

@@ -1,0 +1,270 @@
+# Monitoring and controlling  [02:55:24 - 03:05:30]
+[02:55:24] informed decisions around our progress
+[02:55:27] and planning and coordinating the works,
+[02:55:28] but it also helps us to manage our
+[02:55:30] stakeholders. The schedule's used to
+[02:55:32] inform our stakeholders of progress
+[02:55:34] becomes the source of truth they can
+[02:55:35] look at to see where everything's up to.
+[02:55:38] Often it's also a contractual
+[02:55:40] requirement to maintain a schedule
+[02:55:42] written into the contract we have with
+[02:55:43] our client that we'll need to provide
+[02:55:45] them fortnightly or monthly progress
+[02:55:47] updates. The schedule is how we capture
+[02:55:50] realistic information. How far we're
+[02:55:52] through different tasks like procurement
+[02:55:54] or what percentage we're complete we're
+[02:55:56] on piling. Now the final reason we
+[02:55:58] should monitor and control our schedule
+[02:56:00] and keep it relevant is it gives us a
+[02:56:02] way to look into the future. It's a lead
+[02:56:05] indicator helps us to know if
+[02:56:07] something's going to go wrong before it
+[02:56:08] goes wrong. This is the opposite to a
+[02:56:10] lag indicator where something goes wrong
+[02:56:12] and retrospectively we can look at it.
+[02:56:15] So, a lead indicator is a way of seeing
+[02:56:17] into the future and preventing mistakes
+[02:56:19] before they happen. As an example, say
+[02:56:22] we know our piling is 10% complete at
+[02:56:24] the end of week one and our schedule has
+[02:56:26] a 4-week program for piling. It's a
+[02:56:29] critical path activity. So, any delays
+[02:56:31] to the piling will delay project
+[02:56:32] completion. What should we do? Well,
+[02:56:35] clearly we're going to delay project
+[02:56:37] completion because we're 10% complete
+[02:56:38] and we should be around 25% complete. We
+[02:56:41] could look at options to do weekend
+[02:56:43] work. We could look at options to do
+[02:56:45] night shift. We could look at options to
+[02:56:46] bring in another piling rig. The only
+[02:56:48] reason we know that is because we
+[02:56:50] understand the schedule. We know it's a
+[02:56:52] critical path task. We know it's 10%
+[02:56:54] complete at the end of week one rather
+[02:56:56] than 25% complete because we've tracked
+[02:56:59] progress and we've maintained our
+[02:57:00] schedule. Okay. So, the first part of
+[02:57:02] scheduling, monitoring, and controlling
+[02:57:04] is progress tracking. Progress tracking
+[02:57:06] is basically just determining the
+[02:57:08] percentage complete of each task in our
+[02:57:10] schedule. And it's a really simple
+[02:57:11] process. We first need to understand the
+[02:57:14] activity we're tracking. We need to set
+[02:57:16] up a progress tracker. And then we need
+[02:57:18] to monitor the activity and record the
+[02:57:21] actual quantities of work complete.
+[02:57:23] Okay. So first when I say we need to
+[02:57:25] understand the activity we're tracking,
+[02:57:27] we really want to understand whether
+[02:57:28] it's a production driven task or a
+[02:57:30] milestone driven task. Production driven
+[02:57:33] task means the activity can be
+[02:57:35] represented by a baseline quantity. The
+[02:57:38] progress for the task is the quantity of
+[02:57:41] work complete. For example, if we know
+[02:57:43] we need to do 10 km of trenching and
+[02:57:45] we've done 500 m of trenching, we've
+[02:57:48] done 5% of the work. For examples
+[02:57:58] completed verse the total numbers of
+[02:58:00] piles. A milestone-driven task on the
+[02:58:03] other hand is an activity that is a
+[02:58:06] group of different sub activities where
+[02:58:08] there's no consistent metric we can use
+[02:58:10] to track them. Classic example of this
+[02:58:12] would be procurement. You're not going
+[02:58:14] to track the number of words of a scope
+[02:58:16] of works that someone's written. It's
+[02:58:18] just a series of different tasks grouped
+[02:58:20] together. So you might have writing a
+[02:58:22] scope of works, issuing the tender,
+[02:58:24] getting quotes, contract award. You
+[02:58:26] track these by giving fair
+[02:58:28] representations of the work to each of
+[02:58:30] the sub activities and tracking whether
+[02:58:33] that sub activity is completed. Okay. So
+[02:58:35] if we want to set up a progress tracker
+[02:58:37] for a production driven task, we want to
+[02:58:39] determine the activity to be tracked. We
+[02:58:41] want to determine the total quantity of
+[02:58:43] that work from the design. So for
+[02:58:45] example, we've got we're tracking
+[02:58:46] trenching. We've got 10 km of trenching.
+[02:58:48] Then we want to determine the start and
+[02:58:50] finish date for the activity to give us
+[02:58:52] a daily quantity or weekly quantity we
+[02:58:55] need to be completing. Okay, let's do an
+[02:58:57] example for street lighting civil works.
+[02:58:59] We want to track the percentage complete
+[02:59:02] of the street lighting civil works in an
+[02:59:04] area. However, we run into the challenge
+[02:59:06] where we've got three different tasks
+[02:59:07] for tracking. We've got pit
+[02:59:09] installation, condute installation, and
+[02:59:11] foundations. The metrical we want to
+[02:59:13] track is linear meters of condute
+[02:59:15] installed because that's the biggest
+[02:59:16] task. We could say for example we could
+[02:59:19] have tracked the overall task by the
+[02:59:20] number of pits or the number of
+[02:59:21] foundations but in this sense made the
+[02:59:24] most sense to track by linear meters of
+[02:59:26] conduit which means we have to represent
+[02:59:28] pit installation as equivalent to 20 m
+[02:59:32] of conduit. This would be done based on
+[02:59:34] say if a pit takes 4 hours to install
+[02:59:37] and 20 m of condute also takes 4 hours.
+[02:59:40] We could just baseline it like this.
+[02:59:41] Again we're saying a foundation is the
+[02:59:43] equivalent of 60 m of condute. Okay. So
+[02:59:46] let's come up with a total quantity of
+[02:59:48] work we need to track in zone A for the
+[02:59:51] pits condutes and foundation. So condute
+[02:59:53] install we've got 3500 lineal meters
+[02:59:56] pits we're saying we've got 35 pits was
+[02:59:59] the which is the equivalent to 1,50 m of
+[03:00:03] condute and we've got 140 foundations
+[03:00:06] which is the equivalent to 2,800 m of
+[03:00:09] condute using that equivalence we came
+[03:00:12] up with in the previous section. Okay,
+[03:00:14] the next thing we need to do is we need
+[03:00:15] to come up with our daily targets. How
+[03:00:17] much work do we have to do per shift per
+[03:00:19] day? Or you could do this weekly or
+[03:00:21] monthly depending on the project. For
+[03:00:23] example, pits, conduits, and foundations
+[03:00:24] in zone A. We've got a design quantity
+[03:00:27] of 7,350 m with 75 shifts which come we
+[03:00:32] come up with a daily target of 98 m per
+[03:00:35] day. We can do this for all the
+[03:00:36] activities in our schedule. We come up
+[03:00:38] with a planned daily target. Then all we
+[03:00:41] do to track progress is we set up an
+[03:00:44] Excel template similar to this where
+[03:00:46] we've got for the activity we've got our
+[03:00:48] planned target each day, our planned
+[03:00:51] total, so our cumulative total, our
+[03:00:54] actual t what we actually got each day,
+[03:00:57] our cumulative actual, and then the
+[03:00:59] quantity remaining. So for example, on
+[03:01:01] the 1st of October, we plan to do 100 m.
+[03:01:04] Our cumulative total is 100 meters
+[03:01:06] because we've only done one day of work,
+[03:01:08] but we actually got 98 mters. The next
+[03:01:11] day, we planned to do 100 meters. Our
+[03:01:14] planned total is now 200 m because we
+[03:01:16] should have done 2 days of work. Our
+[03:01:19] actual quantity was 121 m. So, our
+[03:01:22] cumulative total is 219 m. So, you can
+[03:01:25] see that each day we track how much work
+[03:01:27] we did versus how much we planned, which
+[03:01:29] gives us the cumulative total and also a
+[03:01:32] quantity remaining. Okay, so if we want
+[03:01:34] to track a milestone-driven task, now
+[03:01:37] remember this is an activity which is a
+[03:01:38] set of sub activities with no consistent
+[03:01:41] quantity or metric we can track, we need
+[03:01:43] to determine the milestones that break
+[03:01:45] down the task. We need to set up some
+[03:01:46] sort of credit system and then we need
+[03:01:48] to monitor against this credit system.
+[03:01:51] Again, this isn't going to be as
+[03:01:52] objective and scientific as a
+[03:01:54] productionbased task, but it's still a
+[03:01:56] useful way of tracking activities that
+[03:01:59] can't be represented as a single
+[03:02:01] quantity of work. So for example, if
+[03:02:03] we're talking about procurement, we
+[03:02:05] might have the following milestones to
+[03:02:07] represent a task. The tender package is
+[03:02:09] ready and prepared by a team. The tender
+[03:02:11] has been issued to the market. We've
+[03:02:13] received quotes back. We've awarded a
+[03:02:15] contract and then they've mobilized the
+[03:02:17] site. So the activity of procuring a
+[03:02:19] subcontractor is broken down into five
+[03:02:22] different tasks. We then apply a
+[03:02:25] percentage to each of these tasks that
+[03:02:27] would in best match the reality of how
+[03:02:30] much effort or time that task would plan
+[03:02:32] to take as a representation of the
+[03:02:34] overall task. For example, the tender
+[03:02:36] package being ready, we represent as 10%
+[03:02:38] complete. The tender issued and sent out
+[03:02:41] to subcontractors, we represent as 20%
+[03:02:43] complete. The quotes received back from
+[03:02:46] subcontractors, we say we're 50%
+[03:02:48] complete on that task. The contract has
+[03:02:50] then been awarded, signed, and
+[03:02:52] negotiated. We say we're 75% complete.
+[03:02:55] The subcontractor on site, mobilized,
+[03:02:58] ready to begin works is the 100%
+[03:03:00] complete milestone. Basically, when
+[03:03:02] we're setting up a credit system, we
+[03:03:04] just want to come up with some
+[03:03:05] realistic, logical waiting of tasks that
+[03:03:08] represent the real level of effort or
+[03:03:11] duration. It takes one week to prepare a
+[03:03:13] tender, two weeks to get the quotes. The
+[03:03:15] activity of getting the quotes should be
+[03:03:17] worth two times the preparation of the
+[03:03:20] tender. It's really simple. It's just
+[03:03:22] how long that task we're planning for it
+[03:03:24] to take, how much effort does it take,
+[03:03:26] and just waiting the sub activities
+[03:03:29] appropriately. Then simply based on what
+[03:03:31] step we're up to in the overall process,
+[03:03:34] we can make a pretty accurate estimate
+[03:03:36] of the overall task completion. Again,
+[03:03:39] it's more subjective, less scientific
+[03:03:41] than a productionbased task, but it's
+[03:03:43] the best way we have to do it. The
+[03:03:45] better the metric we have, the better or
+[03:03:47] more accurately we've broken down the
+[03:03:49] tasks, the better the actual information
+[03:03:51] in our project schedule is going to be.
+[03:03:53] Just to summarize, where are we up to
+[03:03:56] terms of tracking progress? We've
+[03:03:57] understood the task. We understand if
+[03:03:59] it's production driven or milestone
+[03:04:01] driven. We've set up a progress tracker,
+[03:04:03] a way of capturing the raw work
+[03:04:05] performance data. And we're monitoring
+[03:04:08] our task every day. We're we're
+[03:04:10] recording how much work is getting done.
+[03:04:12] We're comparing this to our planned
+[03:04:14] targets. So what we've tracked so far is
+[03:04:17] our raw work performance data simply how
+[03:04:20] much work we're getting done. We can
+[03:04:22] then calculate a series of metrics with
+[03:04:24] this that help us to better understand
+[03:04:27] how we're tracking. So the first one is
+[03:04:29] percentage complete which is simply the
+[03:04:31] work we've completed divided by the
+[03:04:33] total quantity of work we need to do. We
+[03:04:35] can also calculate our production which
+[03:04:38] is the quantity we've completed divided
+[03:04:40] by the time elapsed which allows us to
+[03:04:43] calculate a daily or weekly production
+[03:04:45] what we're actually hitting. We can
+[03:04:47] calculate our schedule variance. So
+[03:04:49] schedule variance is the difference
+[03:04:52] between how much work we've done minus
+[03:04:55] how much work we plan to do. If we get a
+[03:04:57] positive schedule variance it means
+[03:04:58] we're ahead of schedule. We get a
+[03:05:00] negative schedule variance it means
+[03:05:01] we're behind schedule. Similarly, we can
+[03:05:04] calculate our schedule performance
+[03:05:06] index. So, schedule performance index is
+[03:05:08] the ratio of earned value, how much work
+[03:05:11] we've actually done divided by planned
+[03:05:13] value, how much work we plan to get
+[03:05:15] done. We can also calculate our
+[03:05:18] estimated completion date. So, estimated
+[03:05:20] completion date is elapse time. So, how
+[03:05:23] far we in are the task currently plus
+[03:05:27] the ratio of the work remaining divided

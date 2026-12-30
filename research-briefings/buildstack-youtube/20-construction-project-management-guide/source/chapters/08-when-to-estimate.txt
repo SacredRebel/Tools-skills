@@ -1,0 +1,228 @@
+# When to estimate  [00:54:21 - 01:02:39]
+[00:54:21] Okay, so so far we've covered what
+[00:54:23] estimating is, the different types of
+[00:54:25] construction costs, how and why
+[00:54:28] estimating is used, and the two main
+[00:54:31] estimating approaches. Now, let's talk
+[00:54:33] about when to estimate. When during the
+[00:54:36] typical life cycle of a construction
+[00:54:38] project do you need to prepare
+[00:54:41] construction cost estimates? Okay, so if
+[00:54:43] we look at the four main phases of a
+[00:54:45] construction project life cycle, we've
+[00:54:47] got feasibility, tendering,
+[00:54:48] construction, and close app. ing
+[00:54:50] feasibility. We use estimating to help
+[00:54:52] us determine the initial feasibility of
+[00:54:54] a project. Say we're working for a
+[00:54:56] project developer. We then use
+[00:54:58] estimating during the tendering phase to
+[00:54:59] secure new work from clients to quote
+[00:55:02] jobs. This is the main use of the
+[00:55:03] estimating what people traditionally
+[00:55:05] think of. We then use estimating a lot
+[00:55:08] during the construction phase of the
+[00:55:09] project. This is when we're pricing
+[00:55:11] variations and change. We also use it as
+[00:55:13] a forecasting and cost control tool.
+[00:55:16] Then finally, we use estimating a little
+[00:55:18] bit in the closeout phase to help us do
+[00:55:20] retrospective analysis, look at our
+[00:55:22] actual costs versus our plan costs.
+[00:55:24] Basically to review the project and
+[00:55:26] improve our estimating processes going
+[00:55:28] forward. So estimating during the
+[00:55:30] feasibility phase. This is where we use
+[00:55:33] estimating to help us make the business
+[00:55:35] case for a project. Say we're working
+[00:55:36] for a renewable energy project
+[00:55:38] developer. We want to decide whether
+[00:55:40] it's worthwhile to build a solar farm.
+[00:55:42] Part of this equation is working out how
+[00:55:44] much electricity will produce by the
+[00:55:46] solar farm, our revenue, but also part
+[00:55:48] of it is working our anticipated capital
+[00:55:51] cost to build the solar farm, which we
+[00:55:53] use estimating for to calculate the cost
+[00:55:55] of building the project. During the
+[00:55:57] feasibility phase, we typically won't do
+[00:55:59] detailed bottom up estimates for the
+[00:56:01] sole purpose that we don't have any
+[00:56:03] design drawings or concept
+[00:56:04] documentation. So in the physibility
+[00:56:07] stage, we tend to use top- down
+[00:56:08] estimating to prepare rough order of
+[00:56:10] magnitude prices. We compare these to
+[00:56:13] benchmark projects. For example, dollar
+[00:56:15] per square meter rate for earthworks or
+[00:56:18] buildings or we might use dollar per
+[00:56:20] watt for a solar farm. We factor in
+[00:56:22] highle risks such as site conditions,
+[00:56:25] escalations, inclement weather. And we
+[00:56:28] use this information to provide input
+[00:56:30] for our business case approvals,
+[00:56:32] investor board presentations, and
+[00:56:34] preliminary funding estimates. The
+[00:56:36] feasibility stage is characterized by
+[00:56:39] rough order of magnitude estimates. So
+[00:56:41] design is usually low, incomplete or
+[00:56:44] conceptual at best. This results in low
+[00:56:46] accuracy estimates and it's ultimately
+[00:56:49] used as a basis for key decision-
+[00:56:51] making. We don't have to be plus or
+[00:56:53] minus 1%. We're not signing a contract
+[00:56:55] to deliver the project for this cost.
+[00:56:57] but more or less using estimating as a
+[00:56:59] tool to make informed decisions that
+[00:57:02] feasibility and viability of building a
+[00:57:04] project. Okay. Next, the tendering and
+[00:57:07] procurement phase of a project. The
+[00:57:08] developer has decided to proceed with
+[00:57:11] building the project. They now need a
+[00:57:13] contractor to deliver the project and
+[00:57:15] then that contractor will eventually
+[00:57:17] need subcontractors. This is typically
+[00:57:19] when we think of estimating being used
+[00:57:21] when we think of estimating. So we use
+[00:57:23] it to submit competitive accurate offers
+[00:57:26] that win projects at a price we can
+[00:57:28] deliver them for. So estimating in this
+[00:57:31] phase is used by the contractor or the
+[00:57:33] general contractor quoting to the
+[00:57:35] developer or the subcontractors quoting
+[00:57:38] to the general contractor. Instead of
+[00:57:40] using top- down order of magnitude
+[00:57:41] estimating because we're getting ready
+[00:57:43] to sign a fixed lump sum contract, we
+[00:57:46] use bottom up estimating based on a
+[00:57:48] detailed scope of works and design
+[00:57:50] drawings. We'll conduct quantity
+[00:57:52] takeoffs, calculate direct and indirect
+[00:57:54] cost, obtain our own subcontractor and
+[00:57:57] supplier pricing so we have a very
+[00:57:59] accurate understanding how much the
+[00:58:01] project will cost to deliver. We review
+[00:58:04] contract terms, identify risk, apply
+[00:58:06] contingencies, set our profit margins,
+[00:58:09] and as the contractor, we will produce a
+[00:58:12] submission with clarifications,
+[00:58:15] assumptions, value engineering
+[00:58:17] opportunities that ultimately a
+[00:58:19] finalized price that we're willing to
+[00:58:21] sign a contract to deliver the project
+[00:58:24] for. So during the tenering procurement
+[00:58:27] phase, estimating is used as a tool to
+[00:58:31] sign a contract. the value we estimate
+[00:58:34] the project to cost. We will eventually
+[00:58:36] sign a contract to say we can deliver
+[00:58:39] the project for that value. So it's
+[00:58:40] essential that our estimating here is
+[00:58:43] incredibly accurate. This is where
+[00:58:45] contractual commitments are made around
+[00:58:47] scope inclusions exclusions and
+[00:58:49] ultimately price. Poor estimates here
+[00:58:52] lead to loss losses for contractors,
+[00:58:55] disputes and delivery issues and
+[00:58:58] strategic pricing decisions need to be
+[00:59:00] made. So whether we want to get more
+[00:59:02] work, so we opt to go in with a lower
+[00:59:05] profit margin and more risk, or whether
+[00:59:07] we've got a big pipeline of work, so
+[00:59:09] we're not particularly keen to win the
+[00:59:11] project, unless we can do it at a very
+[00:59:13] healthy profit margin. So while
+[00:59:15] estimates must be grounded in real
+[00:59:17] costs, ultimately here is where a lot of
+[00:59:19] the strategic pricing decisions around
+[00:59:21] the project are made as well. So we sign
+[00:59:23] a contract and we begin completing work.
+[00:59:26] Estimating is also used in the
+[00:59:28] construction phase to help us manage
+[00:59:30] costs to track performance keep delivery
+[00:59:33] aligned with the budget and also
+[00:59:35] importantly to help us prepare and
+[00:59:38] submit and get variations approved. So
+[00:59:41] how is estimating used in this phase of
+[00:59:43] the project? Well tender estimate what
+[00:59:45] we prepare to tender our price to
+[00:59:47] deliver the worked will eventually
+[00:59:49] become our budget to complete project.
+[00:59:51] It's used to set our package budgets,
+[00:59:54] our procurement targets, our cash flow
+[00:59:56] forecast. So ultimately to set up this
+[00:59:57] budget, we need to understand how the
+[00:59:59] estimate was put together. As conditions
+[01:00:02] change during construction, what we also
+[01:00:04] use estimating to reestimate our costs
+[01:00:06] to complete the project. In addition to
+[01:00:09] using estimating to price variation, so
+[01:00:11] when the client changes a contract work,
+[01:00:13] we'll need to prepare estimates and get
+[01:00:15] them approved. We use estimating through
+[01:00:18] subcontractor negotiations. So to
+[01:00:20] understand their own price buildups to
+[01:00:22] negotiate efficiencies and identify
+[01:00:24] value engineering opportunities to
+[01:00:26] review and approve progress claims and
+[01:00:29] for forecasting our cost to complete to
+[01:00:32] manage our own budgets. Okay. So, while
+[01:00:35] we're not going to be doing the heavy
+[01:00:37] intensive estimating like we did in the
+[01:00:39] pre-construction procurement and
+[01:00:41] negotiation phase, we're still going to
+[01:00:43] be using estimating here a lot as a
+[01:00:45] tool, but more of a tool to understand
+[01:00:47] our own cost builds and to prepare and
+[01:00:50] submit variations. So, we still need to
+[01:00:52] have a really good firm understanding of
+[01:00:54] construction estimating to manage this
+[01:00:56] phase of the project properly. Okay.
+[01:00:58] Finally, during the closeout phase of
+[01:01:00] the project, we use estimating to
+[01:01:01] compare our actual performance, our
+[01:01:03] estimated performance and refine future
+[01:01:06] estimating accuracy. So, we're not
+[01:01:08] necessarily using estimating to improve
+[01:01:10] the performance of the current project
+[01:01:12] we're on. We're going to use estimating
+[01:01:13] to improve the performance of our
+[01:01:16] business processes going forward. How's
+[01:01:18] estimating used in this phase of the
+[01:01:20] project? We're going to conduct cost
+[01:01:21] reconciliation exercises. So looking at
+[01:01:24] our estimated cost versus our actual
+[01:01:25] cost to understand what the difference
+[01:01:27] is. We want to identify the key
+[01:01:30] differences and the root causes. Did we
+[01:01:32] have poor productivity assumptions? Did
+[01:01:34] we have scope crit? Did we actually do
+[01:01:36] additional work that we didn't get paid
+[01:01:38] for? Or did we miss tasks when we were
+[01:01:40] preparing our estimates originally? This
+[01:01:43] feedback is going to help build our
+[01:01:45] historical cost database for our
+[01:01:47] project, our productivity benchmarks,
+[01:01:49] and our risk and pricing assumptions
+[01:01:51] going forward. This whole purpose is to
+[01:01:54] help us improve future tenders,
+[01:01:56] understand how we can price more
+[01:01:58] strategically, but also help us to
+[01:02:00] improve construction going forward. So
+[01:02:02] the key considerations here is a robust
+[01:02:06] closeout review can improve your
+[01:02:08] tendering going forward because you
+[01:02:10] actually better understand how much
+[01:02:12] things cost, where you're making
+[01:02:13] mistakes, where you're missing things,
+[01:02:15] and how to improve this. So you can be
+[01:02:16] leaner and sharper with your pricing,
+[01:02:18] but have a better understanding of
+[01:02:20] project risk.
+[01:02:22] Okay, so now we've spoken about how
+[01:02:24] estimating is used in the different
+[01:02:26] phases of project delivery. Now we're
+[01:02:29] going to do a deep dive into top down or
+[01:02:31] budget estimate. This is where we
+[01:02:33] prepare our rough order of magnitude
+[01:02:36] prices using comparison data from other
+[01:02:38] projects. Okay, so what's the process

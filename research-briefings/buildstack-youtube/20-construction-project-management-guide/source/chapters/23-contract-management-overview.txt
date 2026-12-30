@@ -1,0 +1,219 @@
+# Contract management overview  [03:11:07 - 03:19:16]
+[03:11:07] and to get ahead of 90% of project
+[03:11:10] schedulers. I'm going to break these 10
+[03:11:12] traps into four sections: planning
+[03:11:15] mistakes, logic mistakes, communication
+[03:11:17] issues, and monitoring and adaption
+[03:11:20] issues. Planning mistakes are mistakes
+[03:11:22] you make while you're setting up the
+[03:11:24] initial schedule. And the first one is
+[03:11:26] being precisely wrong rather than
+[03:11:29] roughly correct. It's trying to build a
+[03:11:32] highly detailed schedule in week one
+[03:11:34] when you don't have any information
+[03:11:36] about how the job will be built. It
+[03:11:38] wastes tons of time on task that will
+[03:11:40] change and it creates a false sense of
+[03:11:42] precision that just is not based in
+[03:11:45] reality. So when you're first creating
+[03:11:46] your schedule, start high level and then
+[03:11:48] progressively add detail as you get
+[03:11:51] better information. Start high level.
+[03:11:53] Get the job duration and overall
+[03:11:56] methodology roughly correct and then add
+[03:11:58] detail when it becomes available.
+[03:12:00] Mistake number two is blindly copying
+[03:12:03] other projects. Every project is
+[03:12:05] different. Every project is unique. Yes,
+[03:12:08] templates can be recycled, but other
+[03:12:10] projects should only be relied on with
+[03:12:13] caution. I was working on a solar farm
+[03:12:15] and I remember looking at the schedule
+[03:12:17] and trying to understand why specific
+[03:12:20] activity was being rushed. so
+[03:12:22] aggressively and why it was coming up as
+[03:12:24] holding up the entire schedule. And it
+[03:12:26] was because we'd copied the template
+[03:12:29] from another project that had a specific
+[03:12:31] requirement in it for our development
+[03:12:33] approval. We needed to put up the
+[03:12:35] external fencing and landscaping, which
+[03:12:37] wasn't applicable on the project we're
+[03:12:39] working on. So, we could see that the
+[03:12:41] landscaping was holding up the entire
+[03:12:44] construction of the panel system. It
+[03:12:46] made no sense until we realized that the
+[03:12:48] planner had simply copied a template
+[03:12:51] from another project. So yes, you can
+[03:12:53] recycle templates, you can use other
+[03:12:55] projects, but you need to fundamentally
+[03:12:58] understand how the project's going to be
+[03:12:59] built and the project specifics and
+[03:13:01] constraints because if you're just
+[03:13:02] copying other projects, they might have
+[03:13:05] unique requirements that aren't
+[03:13:06] reflected in our project. The next
+[03:13:08] mistake which always confuses and over
+[03:13:11] complicates things is adding
+[03:13:13] discretionary linkages too early in the
+[03:13:16] planning process. This is when we're
+[03:13:18] creating our first cut of the schedule
+[03:13:20] during the planning phase and we add in
+[03:13:22] a ton of non-contractual or
+[03:13:24] preference-based linkages that don't
+[03:13:27] match the hard logic of how the project
+[03:13:29] has to be delivered. It extends the
+[03:13:31] duration artificially. It adds confusion
+[03:13:34] and it'll make optimizing the schedule
+[03:13:36] much more challenging. So when you're
+[03:13:38] first building your schedule, focus on
+[03:13:40] the hard physical dependencies, the
+[03:13:43] actual construction methodology, what
+[03:13:44] you have to do to build the job. Then
+[03:13:46] add in things like resourcing or other
+[03:13:49] issues you want to capture in the
+[03:13:50] schedule, preferences on how to build
+[03:13:52] it, how to optimize for cost. Add this
+[03:13:54] in as a later optimizing stage of
+[03:13:56] building the schedule. And the final
+[03:13:58] planning mistake is not properly linking
+[03:14:01] procurement and design. People focus way
+[03:14:04] too much on construction. They get into
+[03:14:05] the details, but to build anything, you
+[03:14:07] need drawings and you need materials and
+[03:14:10] subcontractors. So failing to properly
+[03:14:13] capture the durations of these tasks,
+[03:14:15] the dependencies of these tasks will
+[03:14:17] lead to a schedule that is a very
+[03:14:19] detailed construction phase, but
+[03:14:21] everything that happens before it being
+[03:14:23] completely wrong. Okay, so those are the
+[03:14:25] mistakes people make during the planning
+[03:14:27] phase. What about logic and data issues?
+[03:14:30] These are issues with how the schedule
+[03:14:32] is fundamentally structured and set up
+[03:14:35] to track progress during construction.
+[03:14:37] So the biggest logic mistake I see is
+[03:14:40] people ignoring the logic and the
+[03:14:42] methodology of the project. The schedule
+[03:14:44] has to reflect reality. It has to
+[03:14:46] reflect how the project is actually
+[03:14:49] going to be built. If for whatever
+[03:14:51] reason an activity can't start before
+[03:14:54] your client's not giving you access,
+[03:14:56] that has to be in the schedule. That is
+[03:14:58] the thing that's driving the start date
+[03:15:00] to that task. The schedule has to
+[03:15:03] reflect reality. So many times you look
+[03:15:05] at a schedule and it just doesn't
+[03:15:07] actually reflect the way the work is
+[03:15:09] being done. So you always have to be
+[03:15:11] asking yourself the question, is this
+[03:15:13] what's actually holding up the task? Is
+[03:15:14] this what the task is actually dependent
+[03:15:16] on? Again, it's all about being critical
+[03:15:19] of the schedule and ensuring that the
+[03:15:21] plan reflects reality. The next mistake
+[03:15:24] I see people make is similar to the
+[03:15:26] earlier one I had, which was about being
+[03:15:27] precisely wrong rather than roughly
+[03:15:29] correct, which is obsessing too much
+[03:15:31] over the numbers rather than what they
+[03:15:34] mean. People get way too fixated on
+[03:15:36] percentages, complete, dates, floats,
+[03:15:39] the critical part without really
+[03:15:41] understanding what they represent and
+[03:15:44] the sequence of the overall project and
+[03:15:46] how they all fit together. It's being
+[03:15:48] again too precise rather than roughly
+[03:15:51] correct. It gives you a false sense of
+[03:15:53] control. For example, a task might be
+[03:15:55] marked as 90% complete, but that final
+[03:15:58] 10% complete of the task might be some
+[03:16:01] sort of defect that has a 6-month lead
+[03:16:04] time on the materials we need to fix it.
+[03:16:06] If you looked at the schedule and you
+[03:16:08] didn't understand how that 90% complete
+[03:16:10] was made up of and that we were actually
+[03:16:12] looking at a 6-month delay to rectifying
+[03:16:14] a defect, we need to have closed out
+[03:16:16] before practical completion, then you're
+[03:16:19] completely missing the point.
+[03:16:21] Fundamentally, you still need to have a
+[03:16:23] firm grasp of how the job's actually
+[03:16:25] being built, the methodology, how the
+[03:16:28] data is being captured, and what it
+[03:16:29] actually means. You have to understand
+[03:16:31] the methodology. The next mistakes I
+[03:16:34] want to talk about are communication
+[03:16:35] issues. These are mistakes that happen
+[03:16:38] when planners and the construction teams
+[03:16:40] are out of sync. The big one I see here
+[03:16:43] is a disconnection between planners and
+[03:16:46] construction. This happens when the
+[03:16:47] schedules are created in isolation
+[03:16:50] without input from the people managing
+[03:16:52] and delivering the project. The sequence
+[03:16:55] doesn't match the real world site
+[03:16:57] conditions and the team therefore don't
+[03:16:59] look at the schedule. They don't use it
+[03:17:01] as a planning tool and they don't see it
+[03:17:03] as their plan. So they don't have
+[03:17:04] ownership over the outcomes. Fix to this
+[03:17:06] is really simple. If you're the planner,
+[03:17:08] you need to involve the people doing the
+[03:17:10] work. They understand it better than you
+[03:17:12] and you want them to have ownership over
+[03:17:15] it. need to get them involved in the
+[03:17:17] planning process. You need to work out a
+[03:17:18] way to make it their schedule. The next
+[03:17:21] mistake I see is people focus on
+[03:17:24] schedule development and schedule
+[03:17:26] tracking, monitoring, and controlling,
+[03:17:28] but they ignore the fundamental step of
+[03:17:30] implementation. If you create a schedule
+[03:17:33] and don't implement it, as I've said
+[03:17:35] before, it's a waste of time. You need
+[03:17:36] to work out a way to take the plan that
+[03:17:39] exists in paper and turn it into a to-do
+[03:17:43] list. need to work out how to bridge the
+[03:17:45] gap between scheduling as a project
+[03:17:48] management tool and time management and
+[03:17:51] to-do list. You need to work out a way
+[03:17:52] that people can take the schedule, turn
+[03:17:54] it into a set of actions, and then
+[03:17:56] follow up on these actions. This is
+[03:17:59] where scheduling and time management and
+[03:18:02] organization are highly interrelated.
+[03:18:04] And the final category of mistakes I see
+[03:18:06] people making all the time is monitoring
+[03:18:09] and adaptation. You need to adjust the
+[03:18:12] plan when conditions change. A big
+[03:18:14] mistake I see people making here is they
+[03:18:16] treat the schedule as a Bible rather
+[03:18:19] than a guide. Again, they follow the
+[03:18:21] schedule blindly even when the
+[03:18:23] conditions on site change. Becomes a
+[03:18:26] tool that people use to blame when
+[03:18:28] things go wrong rather than seeing it as
+[03:18:31] a guide and understanding it might be
+[03:18:33] incorrect. There might be issues with
+[03:18:34] it, but you need to take ownership of
+[03:18:37] it. Understand what mistakes are in the
+[03:18:39] schedule. Understand the way the job
+[03:18:41] actually has to be built because
+[03:18:43] fundamentally you're there to meet the
+[03:18:45] finished dates not to follow the
+[03:18:47] schedule. And finally, people fail to
+[03:18:50] update and maintain and reforcast the
+[03:18:52] schedule. They treat the schedule. They
+[03:18:54] develop it as a set and forget strategy.
+[03:18:56] They build the schedule. They save it on
+[03:18:58] their desktop. They never look at it
+[03:19:00] again. and then they go and make all the
+[03:19:02] mistakes that they identified in the
+[03:19:05] schedule as issues that were going to
+[03:19:06] come up on the project. Again, you need
+[03:19:08] to constantly be referring to
+[03:19:10] maintaining and updating the schedule so
+[03:19:13] it remains a useful tool to plan and

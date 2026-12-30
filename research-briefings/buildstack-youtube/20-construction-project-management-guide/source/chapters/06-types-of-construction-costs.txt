@@ -1,0 +1,234 @@
+# Types of construction costs  [00:41:52 - 00:50:20]
+[00:41:52] Okay, so we've established the role of
+[00:41:54] the estimator and the goal of the
+[00:41:56] estimating process. Let's now talk about
+[00:41:59] construction costs. What are all the
+[00:42:01] different types of construction costs
+[00:42:04] and how do you put them together to
+[00:42:06] prepare a cost estimate? So before we
+[00:42:08] can talk about how to prepare an
+[00:42:10] estimate, you need to understand
+[00:42:12] construction costs. This is the
+[00:42:13] foundation to understanding estimating
+[00:42:15] the different types and where and how we
+[00:42:18] spend money on construction projects. So
+[00:42:21] this diagram I love because it
+[00:42:23] simplifies all the different components
+[00:42:25] of construction costs. We go through
+[00:42:27] each of these in more detail, but
+[00:42:29] broadly we can break down all the
+[00:42:31] different costs we incur to deliver a
+[00:42:33] construction project into the following
+[00:42:35] categories. We've got our direct cost,
+[00:42:37] the costs of doing the physical
+[00:42:38] construction work. It consists of labor,
+[00:42:41] materials, plant, and subcontract costs.
+[00:42:44] Then we've got our indirect cost. So
+[00:42:46] these are the costs to supervise,
+[00:42:48] manage, and facilitate the work. So
+[00:42:50] we've got recurring costs, so ongoing
+[00:42:52] costs we incur throughout the duration
+[00:42:54] of the project. and we've got
+[00:42:55] non-recurring cost. So, oneoff indirect
+[00:42:58] cost. Sum our indirect and direct cost
+[00:43:00] together. We've got our total project
+[00:43:02] costs. And then on top of this, we need
+[00:43:04] to provide our markup. So, we've got our
+[00:43:07] margin, our corporate overhead, and our
+[00:43:09] risk and opportunity. Okay. So, direct
+[00:43:12] costs are directly tied to completing
+[00:43:15] the physical works on site. So, these
+[00:43:17] are costs we incur to complete what's
+[00:43:19] shown on the drawers and specifications.
+[00:43:21] pouring concrete, excavating, installing
+[00:43:23] electrical cables, procuring plant that
+[00:43:26] we need for the project. These are all
+[00:43:28] direct costs. They're measurable and
+[00:43:30] vary based on the scope of the project.
+[00:43:32] For example, if we need bigger concrete
+[00:43:34] foundations, we'll incur more cost to
+[00:43:37] build these. Four main types of direct
+[00:43:39] costs. We've got labor, materials,
+[00:43:42] plants and equipment, and subcontract
+[00:43:44] costs. The first type of direct costs
+[00:43:46] are labor costs. So labor costs include
+[00:43:49] wages, allowances on costs such as super
+[00:43:52] or workers compensation that are paid to
+[00:43:55] the people completing the physical works
+[00:43:57] on site. These are always going to be a
+[00:43:59] function of the labor rate we have and
+[00:44:02] the labor productivity. So for example,
+[00:44:04] how many meters squared per day of
+[00:44:07] formwork can a form worker install? How
+[00:44:09] many tons of steel can a steel fixer
+[00:44:12] install? These productivity rates would
+[00:44:14] drive the total project cost. Labor
+[00:44:17] costs are going to vary depending on the
+[00:44:19] skill level or type of labor we need.
+[00:44:21] So, for example, do we need an
+[00:44:22] electrician or do we need an unskilled
+[00:44:24] laborer, the work type they're doing,
+[00:44:27] and the project location. The next
+[00:44:29] bucket of direct costs we've got are our
+[00:44:31] material costs. So, these are the raw
+[00:44:33] inputs to delivering the project. The
+[00:44:35] concrete, the reinforcement, the
+[00:44:37] electrical cables, maybe we have to buy
+[00:44:39] air conditioning units if we're building
+[00:44:41] a building. These are our material
+[00:44:43] costs. And included in these we need to
+[00:44:45] allow for the actual supply of the
+[00:44:47] materials, the freight to site and
+[00:44:49] delivery and any wastage impacting this.
+[00:44:53] These are prices are often going to be
+[00:44:55] the most volatile and subject to
+[00:44:57] escalation. So for example, if copper
+[00:44:59] prices go up significantly, then the
+[00:45:02] cost of buying electrical cables is
+[00:45:03] going to also increase. Then we've got
+[00:45:06] our plant and equipment cost. So we've
+[00:45:08] got hide or owned equipment needed for
+[00:45:10] construction. So for example, cranes,
+[00:45:12] excavators, concrete pumps, tooling,
+[00:45:16] specialist equipment like that. Within
+[00:45:17] these costs, we need to include the
+[00:45:19] mobilization and demobilization cost. So
+[00:45:22] for example, getting the piece of
+[00:45:23] equipment to and from site, any fuel
+[00:45:26] servicing, and operating costs, but they
+[00:45:29] will typically be included under labor
+[00:45:32] costs unless we have some sort of wet
+[00:45:34] hire supply agreement. These will need
+[00:45:36] to align with the productivity
+[00:45:37] assumptions we're using for the labor as
+[00:45:39] well. So for example, we have an
+[00:45:40] excavator operator and an excavator will
+[00:45:43] typically combine these rates together
+[00:45:45] to get our builtup excavation rate based
+[00:45:49] on the expected productivity per day.
+[00:45:51] But again, I'm going to cover all this
+[00:45:53] when we go through how to actually build
+[00:45:54] up our direct cost. For now, we're just
+[00:45:56] talking about understanding these
+[00:45:58] different types of costs. The final type
+[00:46:00] of costs we've got are our subcontracted
+[00:46:02] costs. These are quoted prices for
+[00:46:05] packages of work such as electrical,
+[00:46:07] plumbing, formwork. If we package up a
+[00:46:10] section of work, we get a lump sum price
+[00:46:12] from a subcontractor to complete all the
+[00:46:14] electrical work on our project.
+[00:46:16] Typically, we'll get lumpsum pricing.
+[00:46:18] It's also a good practice when we're
+[00:46:19] going through this to understand and
+[00:46:21] validate the cost build up the
+[00:46:23] subcontractor has given us in case
+[00:46:25] they've made some big mistake or error
+[00:46:27] and how they're doing it. We could get
+[00:46:28] more complex in our contractual
+[00:46:30] relationships with how we engage the
+[00:46:32] subcontractors. We could do certain risk
+[00:46:35] sharing agreements with them or we could
+[00:46:37] have or they could have certain
+[00:46:39] exclusions that we'll need to account
+[00:46:40] for. So subcontractor costs not as
+[00:46:43] simple as just letting and forgetting.
+[00:46:45] We really need to understand their cost
+[00:46:47] build up and how they price the work and
+[00:46:49] what they're excluding and including. So
+[00:46:51] those are our direct costs. The cost of
+[00:46:53] completing the physical construction
+[00:46:55] works. Let's now talk about our indirect
+[00:46:57] costs. And again there's two main
+[00:46:59] categories of these. We've got our
+[00:47:00] recurring indirect costs. So, you're
+[00:47:02] going to be driven by the duration of
+[00:47:04] the project. And we've got our
+[00:47:05] non-recurring one-off costs. So, our
+[00:47:08] indirect costs are costs required to run
+[00:47:10] the project, but they're not tied to
+[00:47:13] individual work items. So, these are big
+[00:47:16] costs like site supervision, site office
+[00:47:18] setup and operation. temporary work. So
+[00:47:21] if we need to put in a temporary access
+[00:47:22] road, site utilities, so getting power,
+[00:47:26] water, gas to site as required, safety
+[00:47:29] compliance, permits and approvals, and
+[00:47:32] they typically form a very large portion
+[00:47:34] of the overall project cost for maybe
+[00:47:36] around 30% would be a standard industry
+[00:47:39] figure, but it will vary a lot based on
+[00:47:42] the specific type of the project. So
+[00:47:44] recurring costs are ongoing costs
+[00:47:46] incurred throughout the project life
+[00:47:48] cycle such as staff salaries and the key
+[00:47:50] point here is they're driven by the
+[00:47:53] overall duration of the project which
+[00:47:55] means to accurately calculate them we
+[00:47:58] need a schedule. The other type are the
+[00:47:59] one-off costs. So these are incurred at
+[00:48:01] a single point in time during the life
+[00:48:03] cycle of the project such as mobilizing
+[00:48:05] to site or maybe freight costs. To get
+[00:48:08] our total project cost, we sum our
+[00:48:11] direct costs and our indirect costs. Now
+[00:48:13] the total project cost is what it would
+[00:48:16] cost us to complete the project based on
+[00:48:19] our assumptions and understanding of the
+[00:48:22] scope. So that's what we would need to
+[00:48:24] spend to deliver the project. Okay. So
+[00:48:27] total project cost is an estimate of the
+[00:48:30] total project cost and it's missing an
+[00:48:32] important number of elements. The first
+[00:48:33] one is contingency and risk. So these
+[00:48:36] are used to covers unknowns and
+[00:48:37] uncertainties certain events and
+[00:48:40] conditions. We don't know how much it's
+[00:48:41] going to rain. We don't know exactly
+[00:48:42] what the ground conditions are like.
+[00:48:44] Maybe the design is only a concept
+[00:48:46] design. There's going to be further
+[00:48:47] design revisions which might cause us to
+[00:48:49] incur additional cost. All these factors
+[00:48:52] will contribute to the amount of
+[00:48:53] uncertainty in the project. More
+[00:48:55] uncertainty, the more contingency we
+[00:48:57] need to allow. The less uncertainty, the
+[00:49:00] less contingency we need to allow.
+[00:49:02] Ideally, we'd have some sort of risk
+[00:49:03] register with estimated dollar values
+[00:49:06] against all of these. But the other way
+[00:49:07] to do it is simply have a percentage
+[00:49:09] marker on the total project cost. Now,
+[00:49:12] so far we haven't actually applied any
+[00:49:15] profit margin to our project. So if we
+[00:49:17] submitted the price we' prepared to the
+[00:49:19] client, we'd be doing the job free. We
+[00:49:21] need to apply some sort of profit margin
+[00:49:23] or markup to the cost to ensure that
+[00:49:25] it's worth doing the project. That's our
+[00:49:27] profit margin. This is going to be
+[00:49:29] business decision, not a cost. It's
+[00:49:32] based on the market, what we can get
+[00:49:34] away with. Some projects if we're
+[00:49:36] contendering them, there's no
+[00:49:37] competition. We could have a much higher
+[00:49:38] margin. There's lots and lots of
+[00:49:40] competition and we need to have a very
+[00:49:42] competitive price to win. We'd have to
+[00:49:44] have a very low profit margin. Profit
+[00:49:45] margin should reflect the overall risk.
+[00:49:48] So any unknown unknowns, the level of
+[00:49:51] competition, the desired profit and our
+[00:49:54] corporate overhead. So in competitive
+[00:49:57] markets, this is going to be squeezed
+[00:49:58] down. So that's why it's essential to
+[00:50:00] understand our true costs. So now we
+[00:50:03] understand all the different components
+[00:50:05] of construction cost. We understand
+[00:50:07] direct cost, indirect cost, risk and
+[00:50:10] opportunity and our markup margin and
+[00:50:12] corporate overheads. Now I'm going to
+[00:50:14] start talking about how you actually go
+[00:50:16] about calculating these costs. We're
+[00:50:18] going to start talking about different

@@ -1,0 +1,232 @@
+# Risk register and tolerance  [06:09:36 - 06:18:15]
+[06:09:38] So before we dive into talking about how
+[06:09:40] to manage quality, let's answer an
+[06:09:42] important question. Why should we care?
+[06:09:44] Why does quality matter? and more
+[06:09:46] specifically, how does it help
+[06:09:48] construction companies make money? Well,
+[06:09:50] the first point I want to make is
+[06:09:52] quality is your ticket to play. It's not
+[06:09:54] optional. It's mandated by law and it's
+[06:09:58] specified in contracts. As an example,
+[06:10:00] in most countries, you can't get a
+[06:10:02] certificate of occupancy for a building
+[06:10:05] unless certain checks and inspections
+[06:10:07] have been completed. That's quality. If
+[06:10:09] you don't show compliance building code,
+[06:10:11] you can't hand over your project. You
+[06:10:13] can't get paid. And this applies in all
+[06:10:15] industries, not just residential or
+[06:10:17] commercial construction. Try connecting
+[06:10:19] a solar fund to the grid and see how
+[06:10:22] much paperwork you have to fill out. On
+[06:10:24] top of that, it's almost always
+[06:10:26] specified in construction contracts. In
+[06:10:29] most construction contracts, there are
+[06:10:30] certain quality assurance requirements
+[06:10:32] that the contractor has to meet. If the
+[06:10:34] contractor is not meeting them, they're
+[06:10:36] in default of the contract. Your client
+[06:10:38] can effectively stop paying you or show
+[06:10:40] that you've breached the contract and
+[06:10:42] terminate the contract. Take for example
+[06:10:44] the Australian industry standard form of
+[06:10:46] contract AS-4100. It mandates that
+[06:10:49] contractors need to maintain and update
+[06:10:52] quality assurance system. Clients have
+[06:10:54] the right to audit the system and also
+[06:10:57] perform their own independent checks of
+[06:11:00] the work being completed. And if they
+[06:11:02] can prove the contractor is not
+[06:11:03] complying, they can backcharge them. And
+[06:11:06] it can even become a form of contract
+[06:11:09] default. If you can't prove that what
+[06:11:11] you're building complies with the
+[06:11:13] project requirements, clients can and
+[06:11:16] will stop paying you. On top of that,
+[06:11:18] more and more clients are expecting
+[06:11:20] contractors to hold certain licenses and
+[06:11:23] accreditations like ISO 901, the quality
+[06:11:26] assurance system. To get certified and
+[06:11:29] maintain the certification, your systems
+[06:11:32] must be documented, audited regularly,
+[06:11:35] and followed. So quality is your ticket
+[06:11:38] to plate. As a contractor working for
+[06:11:40] construction companies, you need to be
+[06:11:42] able to manage quality as a baseline for
+[06:11:44] your job to continue delivering
+[06:11:46] projects. The real question then
+[06:11:48] becomes, should you just do the bare
+[06:11:50] minimum or is there benefit in going
+[06:11:53] above and beyond? So next I want to give
+[06:11:55] you some reasons why you should maintain
+[06:11:57] not only the barebones quality assurance
+[06:12:00] system you need to meet the contract
+[06:12:02] requirements to continue getting and
+[06:12:04] delivering projects but why you should
+[06:12:06] go above and beyond and treat quality as
+[06:12:09] importantly as any other discipline in
+[06:12:11] the project. So reason number one is
+[06:12:13] your clients will notice. A clear
+[06:12:16] professional quality management system
+[06:12:18] will build your reputation fast. Studies
+[06:12:21] have found that one of the core things
+[06:12:24] clients look at and judge the reputation
+[06:12:27] of a contractor is how professional
+[06:12:29] their quality management system is and
+[06:12:31] how effectively they help them to close
+[06:12:33] out the project and hand it over.
+[06:12:35] Basically, if you make life easy for
+[06:12:38] your clients, they'll want you to come
+[06:12:40] back and do more projects for them. It's
+[06:12:42] an easy and simple way to differentiate
+[06:12:45] yourself as a contractor in a highly
+[06:12:47] commoditized industry. Reason number two
+[06:12:49] is commercial protection. So quality
+[06:12:51] assurance records are more than just
+[06:12:53] paperwork. They're evidence. I've seen
+[06:12:55] this time and time again on project.
+[06:12:57] Recently, we were installing specialist
+[06:12:59] electrical equipment. We had strong
+[06:13:01] quality assurance records. And when
+[06:13:03] certain bits of equipment started to
+[06:13:05] fail, we could very easily prove that we
+[06:13:08] had installed them correctly. It wasn't
+[06:13:09] an installation issue. It was a supply
+[06:13:12] issue and we could claim the warranty.
+[06:13:14] Detailed quality assurance records
+[06:13:16] become proof of who did what, when, and
+[06:13:18] where. And these will save you money in
+[06:13:21] the long run. The third big reason
+[06:13:23] quality can save you money is that it
+[06:13:25] prevents delays between trades. Through
+[06:13:27] your quality assurance system, you can
+[06:13:29] check the work has been completed
+[06:13:31] correctly and fully and will prevent
+[06:13:33] delays between subsequent trades. For
+[06:13:36] example, if you've got a civil team
+[06:13:38] installing pits and then an electrical
+[06:13:40] team coming in after, if the pits aren't
+[06:13:43] labeled, the electrical team don't know
+[06:13:44] where they go. They're going to get much
+[06:13:46] worse productivities. But if you've got
+[06:13:48] to check within the civil installation
+[06:13:50] that all the pits are labeled correctly,
+[06:13:52] they've all been checked, they're all
+[06:13:53] roped and mandled, you're not going to
+[06:13:54] get delays when the electricians come to
+[06:13:56] site. QA checkpoints allow you to have
+[06:13:59] fixed handovers between trades that
+[06:14:01] prevent you bringing electricians, other
+[06:14:04] trades to site and causing delays.
+[06:14:06] Reason number four, and the big one, is
+[06:14:09] just avoiding defects and rework. As
+[06:14:12] I've mentioned before, defects and
+[06:14:13] rework typically cost between 5 to 10%
+[06:14:16] of a project's value. I can't count the
+[06:14:19] number of times I've seen simple things
+[06:14:21] like pre- poor inspections save tens of
+[06:14:25] thousands of dollars. Just think QA as
+[06:14:28] mistake prevention. Reason number five
+[06:14:31] is closing out the project faster.
+[06:14:34] Projects always fail during completions
+[06:14:36] and close out. No matter how effectively
+[06:14:38] construction was managed, the schedule
+[06:14:40] was adhered to. It's so common to see
+[06:14:43] teams spend just as long finishing the
+[06:14:46] last 5% of the project as they did doing
+[06:14:49] 95% of the work. Why does this happen?
+[06:14:52] Well, I call it kicking the can down the
+[06:14:54] road. Get all these little jobs piling
+[06:14:57] up, all these tiny little tasks that
+[06:14:59] were too hard to do during the main
+[06:15:01] construction. Maybe you needed special
+[06:15:02] materials. Maybe you needed labels to
+[06:15:04] get reprinted. Everyone gets demobed and
+[06:15:07] then suddenly you end up with this 5% of
+[06:15:10] the work that's the most challenging
+[06:15:11] tedious little tasks. They all pile up
+[06:15:14] and they end up taking months and months
+[06:15:16] more than anyone could have ever
+[06:15:18] expected. A proactive quality assurance
+[06:15:21] system where you're proactively
+[06:15:23] identifying and closing out defects as
+[06:15:25] you do the work will save you so much
+[06:15:28] time during the last 5% of the work. So
+[06:15:30] in summary, while most contractors treat
+[06:15:33] quality assurance as a box ticking
+[06:15:35] exercise, it can and will save you money
+[06:15:38] if you implement an effective quality
+[06:15:40] assurance system. Smart contractors use
+[06:15:42] quality to prevent mistakes, protect
+[06:15:44] their business, impress their clients,
+[06:15:47] and finish projects faster.
+[06:15:51] So next up, I want to talk about some
+[06:15:53] core principles of construction quality
+[06:15:55] and completion strategy. I want to
+[06:15:57] define the core terms you need to
+[06:15:59] understand. These concepts are just
+[06:16:01] going to help you understand the broad
+[06:16:02] picture of quality management
+[06:16:04] completions and how it relates to the
+[06:16:06] objectives of the project. The first one
+[06:16:08] I want to talk about are requirements.
+[06:16:11] So what is a requirement? It's just what
+[06:16:13] we're getting paid to deliver. What our
+[06:16:15] clients, what our stakeholders actually
+[06:16:17] want us to build. So there's two core
+[06:16:20] types of requirements. And understanding
+[06:16:22] these is going to help you understand
+[06:16:25] the overall terminology around a quality
+[06:16:28] management and quality assurance system.
+[06:16:30] So the first one are product
+[06:16:32] requirements. These are the physical
+[06:16:34] deliverables that the client wants us to
+[06:16:37] build. They want a threelane bridge with
+[06:16:39] guardrails, lighting, landscaping, so on
+[06:16:42] so forth. This is the finished
+[06:16:44] construction project. The deliverables.
+[06:16:46] Second type of requirements we have on
+[06:16:48] project are process requirements. So
+[06:16:51] these are non-product deliverables,
+[06:16:54] things we have to do, but they're not
+[06:16:55] part of the finished construction
+[06:16:57] project. For example, certain
+[06:16:59] requirements about how the work has to
+[06:17:00] be done. For example, we might only be
+[06:17:02] allowed to work during certain hours.
+[06:17:04] There might be quality assurance
+[06:17:06] requirements we have to meet. We might
+[06:17:08] have to provide evidence of how things
+[06:17:09] have been built. We might have to give
+[06:17:10] them concrete testing. We might have to
+[06:17:12] give them like certain electrical
+[06:17:13] testings and signoffs. There might be
+[06:17:15] completions requirements. So things we
+[06:17:17] have to hand over at the end of the job
+[06:17:18] to help the client with handing over to
+[06:17:21] their maintenance team. So we might have
+[06:17:23] to do a training session. We might have
+[06:17:24] to hand over spare parts. So we've got
+[06:17:26] the product requirements, what we're
+[06:17:27] physically building. Then we've got the
+[06:17:29] process requirements. So things outside
+[06:17:32] of the finished product, but we still
+[06:17:34] have to do them as part of our contract.
+[06:17:36] Okay. So where do requirements come
+[06:17:39] from? Well, basically requirements come
+[06:17:42] from contracts. We sign a contract to
+[06:17:44] deliver a project. Attached to this will
+[06:17:46] be supporting documentation that defines
+[06:17:48] what we have to deliver. So we can have
+[06:17:51] drawings and design documents attached
+[06:17:52] to that. We can have project
+[06:17:54] specifications,
+[06:17:55] contract clauses, code and statutory
+[06:17:59] obligations, standards, international
+[06:18:01] standards or we might have third party
+[06:18:04] or client standards. So why do
+[06:18:06] requirements matter in the context of
+[06:18:08] quality? Well, requirements define the
+[06:18:11] baseline against which we measure
+[06:18:13] quality. Effectively, we're being paid

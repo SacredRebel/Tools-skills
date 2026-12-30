@@ -1,0 +1,238 @@
+# Earned Value Management  [08:23:27 - 08:32:10]
+[08:23:27] and straightforward, but it's about
+[08:23:29] having a system where you're capturing
+[08:23:31] all this information, then making the
+[08:23:33] very simple comparison.
+[08:23:36] So principle with self-perform is you
+[08:23:38] need to measure and manage everything
+[08:23:40] that's happening when subcontracts the
+[08:23:42] cost risk and hopefully the time risk is
+[08:23:45] also outsourced through a contract. So
+[08:23:47] you're really just tr you're trusting
+[08:23:48] them to do your work but you're checking
+[08:23:50] everything they're doing now. So if
+[08:23:52] you're tracking your cost, you're
+[08:23:54] tracking your performance. Fundamental
+[08:23:56] to this is measuring your quantities. So
+[08:23:59] quantities are just an objective way of
+[08:24:02] tracking how much work is getting done.
+[08:24:04] Did we do 100 meters of trenching? Did
+[08:24:06] we do 200 m? Did we do 100 m cubes of
+[08:24:10] concrete? Or did we do 500 m cubes of
+[08:24:12] concrete? It's just an objective way of
+[08:24:14] measuring how much work is actually
+[08:24:17] getting done versus what we plan. They
+[08:24:19] provide an objective record for our
+[08:24:21] cost, whether we got value for money
+[08:24:23] from what we've spent for our schedule.
+[08:24:25] Are we physically meeting the planned
+[08:24:27] output? For example, if we've spent 50%
+[08:24:30] of our concrete budget but only poured
+[08:24:32] 10% of the plan structures, then
+[08:24:35] obviously we're going to blow our budget
+[08:24:37] without having an objective way of
+[08:24:39] tracking the quantity of work done. It
+[08:24:41] fundamentally is subjective and it
+[08:24:44] relies on guesswork. So it might not be
+[08:24:46] accurate. Practically, how do you want
+[08:24:47] to do this? At a regular period of time,
+[08:24:50] a regular interval, you just want to do
+[08:24:52] a physical count or check of how much
+[08:24:54] work's been done. How many meters cubed
+[08:24:55] of concrete we did? How many lineal
+[08:24:57] meters of trenching? How many tons of
+[08:24:59] steel did we install? Now, not all tasks
+[08:25:02] can be represented by a quantity.
+[08:25:05] Particularly, these are non-physical
+[08:25:06] tasks or tasks that involve a complex
+[08:25:09] series of steps. For example,
+[08:25:11] procurement. Procurement isn't a task we
+[08:25:14] can measure with some single metric. It
+[08:25:16] might be it might have defined stages.
+[08:25:18] For example, for buying a building
+[08:25:20] that's getting prefabricated, there
+[08:25:22] might be a 12week fabrication period, 2
+[08:25:25] weeks for FAT testing, 2 weeks for
+[08:25:27] delivery. That 12-week fabrication
+[08:25:30] period, we might break down into four
+[08:25:31] milestones. And against all the
+[08:25:33] milestones in the process, we put a
+[08:25:35] percentage complete. And then we're just
+[08:25:37] tracking are they meeting the
+[08:25:38] milestones. But again, it's the same
+[08:25:40] principle. We're just using a percentage
+[08:25:42] here rather than a physical quantity to
+[08:25:46] track it. So we've measured our
+[08:25:47] quantities. The next thing we need to do
+[08:25:49] is we need to maintain our schedule. Now
+[08:25:52] this is probably one of the biggest
+[08:25:54] issues I see on projects regularly that
+[08:25:57] a good schedule is developed during the
+[08:26:00] planning phase. Yes, it has some issues
+[08:26:02] but because it doesn't perfectly reflect
+[08:26:04] reality, people just ignore it. No one
+[08:26:06] continues to update it and it slowly
+[08:26:08] becomes worse and worse and worse until
+[08:26:10] what the schedule's showing doesn't
+[08:26:12] reflect what's actually happening in the
+[08:26:14] work. So the core principle here is at
+[08:26:16] regular intervals you want to be giving
+[08:26:19] feedback to the planner or updating it
+[08:26:21] yourself and keeping the schedule rather
+[08:26:23] than a static document that a live tool
+[08:26:26] that's used to plan and manage the work.
+[08:26:28] You want to be using actual start and
+[08:26:30] finish dates keeping percentage complete
+[08:26:32] accurate checking for impacts of the
+[08:26:35] critical path reevaluating the critical
+[08:26:37] path and using current data in the
+[08:26:39] schedule to free forecast the finish
+[08:26:41] dates and adjusting the sequence if
+[08:26:43] needed. The finish date, the actual
+[08:26:46] finish date of the project should be the
+[08:26:48] finish date in the schedule. And it's
+[08:26:50] important to note why this is so
+[08:26:51] important is that the schedule is a
+[08:26:54] critical input to cost control. A large
+[08:26:56] proportion of total project costs will
+[08:26:58] be driven by the duration of the
+[08:27:00] project. For example, staff salaries. If
+[08:27:02] you've got a project manager, they're
+[08:27:04] getting paid monthly. The project goes
+[08:27:06] from 6 months to 9 months, then you're
+[08:27:08] paying an extra 3 months of their
+[08:27:09] salary. These indirect costs are going
+[08:27:11] to form a significant portion of the
+[08:27:13] overall project cost. So the only way
+[08:27:16] you're going to accurately know how much
+[08:27:18] it costs to finish the project is if you
+[08:27:20] have an accurate schedule and you're
+[08:27:22] accurately forecasting the duration of
+[08:27:24] the works. Okay. Next up with all this
+[08:27:26] data we need to do something with it
+[08:27:29] which is fundamentally where we're going
+[08:27:31] to analyze and treat variances. All
+[08:27:34] we're doing is we're collecting all this
+[08:27:35] data. We've got our baselines. We
+[08:27:38] compare what's actually happening to our
+[08:27:40] baseline and then we analyze it and we
+[08:27:43] need to do something about it. So
+[08:27:44] fundamentally to analyze it the core
+[08:27:46] principle of how we do it whether we use
+[08:27:48] the entire system or just components of
+[08:27:51] it is using earned value management. So
+[08:27:53] earned value management is really a
+[08:27:55] fundamental project management concept
+[08:27:57] where you compare cost and time. There
+[08:28:02] three core principles to it. There's our
+[08:28:04] actual costs, which is how much we're
+[08:28:07] actually spending. There's our planned
+[08:28:09] value, which is how much we plan to
+[08:28:12] spend at that point in time. And then
+[08:28:14] there's our earned value. So earned
+[08:28:16] value is the budgeted cost of work
+[08:28:19] completed. Our plan value is how much we
+[08:28:23] plan to spend up to that certain point
+[08:28:25] of time. And our actual cost, as the
+[08:28:26] name suggests, is how much we're
+[08:28:28] actually spending. The comparisons that
+[08:28:31] we do is we look at schedule variance,
+[08:28:34] which is the difference between our
+[08:28:36] planned value and our earned value. If
+[08:28:38] we plan to have done more work than we
+[08:28:40] have up to this certain period of time,
+[08:28:42] then we're behind schedule. We also
+[08:28:45] compare our actual cost with our earned
+[08:28:47] value. What's the budgeted cost of the
+[08:28:49] work we've completed? How much have we
+[08:28:51] actually spent? If we spent more than
+[08:28:54] the budget for doing that same amount of
+[08:28:56] work, then we're over budget. basically
+[08:28:58] tells us where we have issues. Do we
+[08:29:00] have issues with schedule performance or
+[08:29:01] do we have issues with cost performance?
+[08:29:03] We can then analyze this further and
+[08:29:06] basically what we want to do is identify
+[08:29:08] the root causes. Is it productivity
+[08:29:10] issues? Are there a lot of quality
+[08:29:11] defects? Are we wasting a lot of
+[08:29:13] materials? Is our subcontractor
+[08:29:14] performing badly? Are they overclaiming
+[08:29:16] on variations? Now, you always want to
+[08:29:19] look to improve no matter what. Whether
+[08:29:21] even if you're under budget, you can
+[08:29:23] always do better even or even if you're
+[08:29:26] ahead of schedule. The principal way
+[08:29:28] that we look to improve performance is
+[08:29:31] by always asking ourselves the question,
+[08:29:33] how can we do it faster and cheaper?
+[08:29:36] There's 100 ways to build any same
+[08:29:38] project. We want to come up with the
+[08:29:40] best possible way to do it. We want to
+[08:29:42] do it safely obviously, but we also want
+[08:29:44] to come up with the fastest and cheapest
+[08:29:46] way of doing that. The principle we use
+[08:29:49] to do that is divergent thinking. So
+[08:29:51] divergent thinking is understanding that
+[08:29:53] there's 50 problems to a solution. We
+[08:29:55] need to brainstorm what all those
+[08:29:56] problems are, assess them, and then come
+[08:29:58] up with the optimal way to do it. If we
+[08:30:01] are over budget or behind schedule, we
+[08:30:04] need to apply treatment. So treatment is
+[08:30:06] basically addressing a variance. Now
+[08:30:09] whether it's subcontracted or
+[08:30:10] self-performed, the level of control we
+[08:30:13] have over the problem will be different.
+[08:30:15] But the principles behind it will remain
+[08:30:18] the same. Obviously, if we've signed a
+[08:30:20] contract with a subcontractor and their
+[08:30:22] practical completion date is behind the
+[08:30:25] date that we need to finish the work,
+[08:30:27] we're limited with what we can do. We've
+[08:30:29] outsourced that to someone else and
+[08:30:30] we've signed a bad contract. But again,
+[08:30:32] the principles I'm going to talk about
+[08:30:33] are the same. So, if a task is behind
+[08:30:36] schedule, the question is always, is it
+[08:30:39] on the critical path or near the
+[08:30:41] critical path? Is it part of the chain
+[08:30:42] of events that if delayed delay project
+[08:30:45] completion? If it is, we should spend
+[08:30:48] more money or take on more risk to
+[08:30:51] finish it faster. The way we do this is
+[08:30:53] with there's really two principles to
+[08:30:54] doing this, which is crashing or
+[08:30:57] fasttracking. So crashing is where we
+[08:31:00] add additional resources, spend more
+[08:31:03] money on it over time to get the work
+[08:31:05] done faster, and it results in an
+[08:31:07] increase in cost to complete the
+[08:31:09] activity. Fast tracking as you can see
+[08:31:11] in the diagram is where we overlap
+[08:31:13] tasks. So say we had the original plan
+[08:31:17] was we finish all the trenching before
+[08:31:19] we start the conduit installation. Fast
+[08:31:21] tracking is where we overlap the task.
+[08:31:23] Now doesn't necessarily increase cost
+[08:31:26] but it increases the risk of delays. Say
+[08:31:28] the condute installation crew catches up
+[08:31:30] to the trenching crew and then we have
+[08:31:32] standown due to that. So that's
+[08:31:35] increasing risk but it's not necessarily
+[08:31:36] increasing cost. If an activity has
+[08:31:40] float, meaning it's not on the critical
+[08:31:41] path, we don't have to spend more money
+[08:31:43] or take more risk to finish it faster.
+[08:31:45] That's why it's so essential you
+[08:31:47] understand the critical path of the
+[08:31:48] project because it influences how you
+[08:31:51] deal with variances to the schedule.
+[08:31:52] Now, if a task now in terms of cost, if
+[08:31:57] a task is self-performed, we have a lot
+[08:32:00] more control over it. We can look at its
+[08:32:02] specific root cause about it and we can
+[08:32:04] try to address it. But again,
+[08:32:06] potentially if it's an underestimated
+[08:32:08] task, there's not much we can do about
+[08:32:09] it. We might just have to cop it. When

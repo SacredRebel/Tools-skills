@@ -1,0 +1,92 @@
+# Bottom-up estimation  [01:05:51 - 01:09:15]
+[01:05:52] process to build a bottom-up estimate?
+[01:05:54] Well, first off, we need to calculate
+[01:05:56] our direct cost. We determine the cost
+[01:05:58] of physical deliverables. We then
+[01:06:00] calculate our indirect costs, the cost
+[01:06:02] of supervising and managing and
+[01:06:04] facilitating works. We then apply our
+[01:06:07] risk and opportunity and markup. So our
+[01:06:10] profit markup and our corporate
+[01:06:11] overheads. We then need to review this,
+[01:06:14] check it for errors, make sure we're
+[01:06:15] confident in it, draft it into a letter
+[01:06:18] of offer, and submit it to our client.
+[01:06:20] Okay, so step one is calculating direct
+[01:06:22] cost. The cost of completing physical
+[01:06:25] construction works. This is four steps.
+[01:06:27] So step one is to create a work
+[01:06:29] breakdown structure where we decompose
+[01:06:31] the project scope into deliverables.
+[01:06:34] Step two is to form a quantity takeoff
+[01:06:36] where we measure each of the key
+[01:06:38] quantities. Step three is to estimate
+[01:06:42] the direct costs. So we've got our
+[01:06:44] activities, our quantities. Then against
+[01:06:46] each of these activities, we calculate
+[01:06:48] the labor plant material and subcontract
+[01:06:51] costs to complete that activity. Step
+[01:06:53] four is to summarize these group the
+[01:06:56] costs to calculate our total direct
+[01:06:58] costs. Next step is to calculate our
+[01:07:01] indirect cost. So the process of
+[01:07:03] calculating the cost to supervise and
+[01:07:05] manage the work. First step and this is
+[01:07:07] critically important when calculating
+[01:07:09] indirect costs is we need to identify
+[01:07:12] what they are. So unlike direct costs
+[01:07:13] where we can look at a drawing that
+[01:07:15] shows we have to excavate, we have to
+[01:07:17] pour concrete, we have to install
+[01:07:18] electrical conduits, indirect costs are
+[01:07:21] costs that we will have to identify what
+[01:07:23] they are. What are the costs we need to
+[01:07:25] supervise and manage the work. So step
+[01:07:27] one is to identify the applicable
+[01:07:30] indirect costs. We then need to
+[01:07:32] determine what our recurring indirect
+[01:07:34] costs are. So we need to determine how
+[01:07:36] long the project will take us to
+[01:07:37] complete. So we need to calculate a
+[01:07:39] schedule. Then we calculate the cost per
+[01:07:42] unit of time for each of these indirect
+[01:07:44] costs. The recurring indirect costs we
+[01:07:46] need multiply them by the project
+[01:07:47] duration and then we need to calculate
+[01:07:50] our non-recurring indirect cost. So
+[01:07:52] these are costs we calculate in the same
+[01:07:54] way using the same process as our direct
+[01:07:57] costs. We then combine our direct our
+[01:07:59] indirect costs and we need to add our
+[01:08:02] marker. So our risk and opportunity an
+[01:08:04] estimate is uncertain. It's a prediction
+[01:08:07] of what we think it's going to cost. So
+[01:08:08] we need to adjust for the uncertain
+[01:08:11] events and conditions that can impact
+[01:08:13] our price. We can either make allowances
+[01:08:15] on a percentage basis or we can do a
+[01:08:16] full risk and opportunity register and
+[01:08:18] apply costs and probabilities to each
+[01:08:20] items. Once that's done, we need to
+[01:08:22] apply our margin. So this will be our
+[01:08:25] profit margin, what money we want to
+[01:08:27] make for the business from the project
+[01:08:29] and also our corporate overheads. What
+[01:08:31] non-specific project costs do we need to
+[01:08:34] recover a portion of? You don't need to
+[01:08:36] submit our estimate. We've prepared our
+[01:08:39] cost, our markup, we've got our sell
+[01:08:41] price. We need to then review this. We
+[01:08:43] need to check it for errors, emissions,
+[01:08:46] and accuracy. Then we need to draft up a
+[01:08:49] letter of offer where we clearly
+[01:08:51] detailed the scope. We've priced, our
+[01:08:53] inclusions, our exclusions, our
+[01:08:55] allowances, and then put in our pricing
+[01:08:58] schedule and submit this to the client.
+[01:09:00] So, that's the overall process we use to
+[01:09:04] prepare a bottomup estimate. Now, we're
+[01:09:06] going to dive deeper into each of the
+[01:09:08] stages of this process, and we're going
+[01:09:10] to start by talking about preparing our
+[01:09:13] direct cost, the cost to do physical

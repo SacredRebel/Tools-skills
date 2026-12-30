@@ -1,0 +1,192 @@
+# Example ITP  [06:51:55 - 06:59:24]
+[06:51:56] and I can guarantee your projects will
+[06:51:58] become more successful.
+[06:52:02] Inspection and test plans are an
+[06:52:04] essential construction management tool.
+[06:52:07] However, the reality is most people
+[06:52:10] write and use them incorrectly. That's
+[06:52:13] why in this video, I'm going to explain
+[06:52:15] to you everything you need to know about
+[06:52:18] construction, inspection, and test
+[06:52:20] plans. So, in this video, I'm going to
+[06:52:22] go through what is an inspection and
+[06:52:25] test plan, how they're used, what they
+[06:52:27] contain, the structure of one, how to
+[06:52:30] write one to use them effectively to
+[06:52:33] make sure you're using them to minimize
+[06:52:35] defects and avoid errors, and finally,
+[06:52:38] we'll go through an example ITP. So an
+[06:52:42] inspection and test plan or ITP for
+[06:52:44] short is a document that outlines the
+[06:52:46] procedures, tests and inspections
+[06:52:49] required to ensure that a construction
+[06:52:52] activity meets the specific quality
+[06:52:56] standards and requirements. So if we
+[06:52:58] think about pouring the concrete
+[06:53:00] foundations for a building, there's a
+[06:53:03] series of activities involved in this
+[06:53:06] process. We need to order the concrete.
+[06:53:08] We need to set up a concrete pump. We
+[06:53:10] need to place the concrete. We need to
+[06:53:12] finish the concrete. And then we need to
+[06:53:14] check that it's all been installed
+[06:53:16] correctly. The inspection and test plan
+[06:53:19] documents all the steps in this process
+[06:53:22] and checks against each of these steps
+[06:53:25] what could possibly go wrong and how do
+[06:53:28] we check it's done correctly. So it'll
+[06:53:30] check the concrete mix correct, is the
+[06:53:32] placement method correct, is the
+[06:53:35] formwork being stripped after a certain
+[06:53:37] amount of time. All these things are
+[06:53:39] documented in the inspection and test
+[06:53:41] plan. The ITP contains every single step
+[06:53:44] in this process and ensures they're each
+[06:53:48] done correctly and provides evidence and
+[06:53:50] records that the works have been
+[06:53:53] completed correctly. So inspection and
+[06:53:55] test plans are required for all
+[06:53:57] significant construction works. Things
+[06:53:59] like piling, condute installation,
+[06:54:01] concrete pores and any permanent
+[06:54:04] construction works. But what about
+[06:54:06] temporary things? What about things like
+[06:54:08] traffic management or establishing site
+[06:54:10] facilities? Well, typically you wouldn't
+[06:54:13] do an ITP for these sorts of activities
+[06:54:15] because they're non-permanent and
+[06:54:17] they're not getting handed over to the
+[06:54:18] client. Sure, you might have a checklist
+[06:54:20] you follow to ensure things are done
+[06:54:22] correctly, but it wouldn't follow the
+[06:54:24] same strict and stringent ITP process.
+[06:54:28] All ITPS need to be prepared before the
+[06:54:31] construction works begin. And
+[06:54:33] importantly, they need to be approved by
+[06:54:36] your client or relevant stakeholders
+[06:54:38] before the works begin. So that's a
+[06:54:40] critical point to note. We write an ITP,
+[06:54:42] we document how we're going to check
+[06:54:44] everything's been done correctly, and we
+[06:54:47] need to get our client to review these
+[06:54:49] to ensure that they're happy with them.
+[06:54:52] Okay, so now we understand what an
+[06:54:54] inspection and test plan is. Let's look
+[06:54:56] at an actual ITP. So, ITPS follow very
+[06:55:03] specific structures. You'll have a
+[06:55:05] heading with the project details. So,
+[06:55:07] some background, the project name, the
+[06:55:09] scope of the inspection and test plan,
+[06:55:11] what work packages it refers to, what
+[06:55:13] drawings it refers to, any applicable
+[06:55:15] standards, who wrote it, the date it was
+[06:55:17] prepared, that sort of information. Then
+[06:55:19] you'll have say some definitions. So the
+[06:55:22] symbols, who is doing the inspections,
+[06:55:25] the different inspection activities and
+[06:55:28] don't worry, I'll attach a copy of this
+[06:55:29] to the course not so you can refer to it
+[06:55:31] yourself. Then ITPs
+[06:55:34] follow a specific structure where you
+[06:55:36] have the test activity which will be the
+[06:55:38] series of steps to complete the
+[06:55:40] construction work. So you might have
+[06:55:42] pre-works where it's checking the
+[06:55:43] drawings are correct, making sure
+[06:55:45] permits are in place, checking that the
+[06:55:47] works have been surveyed, the
+[06:55:49] procurement of materials, so buying all
+[06:55:51] the equipment we need. So for example,
+[06:55:53] for this activity, we need to buy
+[06:55:55] conduites, what applicable standards
+[06:55:57] refer to the conduites, and how we going
+[06:55:59] to check with purchase to correct
+[06:56:00] conduites, construction activities, and
+[06:56:03] against each of these activities, we've
+[06:56:05] got the specifications that apply to it.
+[06:56:08] So what specifications relate to
+[06:56:10] checking this work's done correctly?
+[06:56:12] What test method are we going to use?
+[06:56:14] How often are we going to do the
+[06:56:15] testing? What are the acceptance
+[06:56:17] criteria? And who is responsible for
+[06:56:20] this? So that's how ITPs are structured.
+[06:56:23] They step go through all the steps in
+[06:56:24] the process, the different construction
+[06:56:27] activities, then the specifications that
+[06:56:30] apply to that activity, the test method
+[06:56:32] that's going to be used, the timing and
+[06:56:35] frequency of the testing, the acceptance
+[06:56:37] criteria, and who's responsible for for
+[06:56:41] performing those checks. So now we
+[06:56:43] understand what an ITP document is, what
+[06:56:46] they look like. The next thing we need
+[06:56:47] to understand is how to write an
+[06:56:50] inspection and test plan as a
+[06:56:51] construction project. engineer or
+[06:56:53] manager, you're certainly going to have
+[06:56:56] to produce some of these. So, it's
+[06:56:57] important to understand how to actually
+[06:57:00] write one. The steps in writing an
+[06:57:02] inspection and test fad will be number
+[06:57:04] one to review the drawings and
+[06:57:06] specifications of the scope you're
+[06:57:08] writing the ITP for. Develop the
+[06:57:10] construction methodology. So, understand
+[06:57:13] the steps in the process building one.
+[06:57:15] List out all of these steps. Identify
+[06:57:19] which detail and information does the
+[06:57:21] drawing show for each of these steps and
+[06:57:23] understand what can go wrong. If you
+[06:57:26] understand what can go wrong, you
+[06:57:27] understand what needs to be checked to
+[06:57:29] ensure it's done correctly. Fill out all
+[06:57:32] the relevant sporting information. So,
+[06:57:34] the relevant drawing and specifications,
+[06:57:36] the frequency, these sorts of things,
+[06:57:38] and then submit it to the client for
+[06:57:40] approval and get them to provide some
+[06:57:43] feedback and comments. So ultimately
+[06:57:46] when you're preparing an inspection and
+[06:57:48] test plan, what you really want to be
+[06:57:51] documenting are the checks we do around
+[06:57:55] the things that can go wrong. That's the
+[06:57:57] ultimate goal of why we're preparing the
+[06:57:59] document. We want to create a big list
+[06:58:01] of everything that could possibly go
+[06:58:03] wrong for that specific construction
+[06:58:05] activity and then check that we're not
+[06:58:07] not going to make those mistakes. So for
+[06:58:09] example with concrete works we could
+[06:58:12] incorrectly get the survey set out. So
+[06:58:15] we might the surveyor might be working
+[06:58:17] off the wrong set of drawings or the
+[06:58:18] drawings might have a wrong height on
+[06:58:20] them. Could use the wrong concrete
+[06:58:23] material. We might procure a type
+[06:58:25] concrete that's not applicable to that
+[06:58:27] scope. We could use the wrong placement
+[06:58:29] method. There might be some standard
+[06:58:31] where we can't allow concrete to drop
+[06:58:33] more than 2 m. It might not be compacted
+[06:58:36] or vibrated properly and get air
+[06:58:38] pockets. We could use the wrong type of
+[06:58:40] formwork or the formwork might not be
+[06:58:42] correctly braced so the concrete
+[06:58:44] collapses. We could have the
+[06:58:45] reinforcement move during the pour so we
+[06:58:47] no longer get the correct cover on the
+[06:58:49] reinforcement. We might miss installing
+[06:58:52] casting items. Maybe there's a service
+[06:58:54] penetration because we haven't checked
+[06:58:56] those are installed before we called the
+[06:58:58] concrete. We missed doing them or we
+[06:59:00] missed installing casting items like
+[06:59:03] bolts. When you think about it, for any
+[06:59:05] construction activity, there's a lot of
+[06:59:07] things that can be done incorrectly. So,
+[06:59:09] our job when we're writing the ITP is to
+[06:59:13] come up with a list of all the things we
+[06:59:15] need to check to ensure that we're not
+[06:59:18] going to be making these mistakes. Each
+[06:59:21] of these mistakes we could possibly make

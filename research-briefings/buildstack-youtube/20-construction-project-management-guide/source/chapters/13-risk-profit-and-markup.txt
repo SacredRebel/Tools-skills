@@ -1,0 +1,235 @@
+# Risk, profit, and markup  [01:28:33 - 01:37:04]
+[01:28:34] opportunity, our profit margin, our
+[01:28:35] corporate overheads. Okay, so the first
+[01:28:37] of these we're going to talk about is
+[01:28:39] risk and opportunity. Our estimate is an
+[01:28:42] estimate. It's based on uncertainty.
+[01:28:44] It's based on uncertain events and
+[01:28:46] conditions. We don't know exactly how
+[01:28:49] much it's going to rain throughout the
+[01:28:51] execution of the project. If it rains a
+[01:28:53] lot, we have a lot of standown. We have
+[01:28:55] a lot of people sitting in cryptions
+[01:28:57] that we're still paying while they're
+[01:28:58] delivering the project. We have to do a
+[01:29:01] lot of rework to our earthworks because
+[01:29:03] it's ran so much. Then we're going to
+[01:29:04] incur a lot of additional costs. On the
+[01:29:06] other hand, if it doesn't rate at all,
+[01:29:08] we're going to have saved a lot of money
+[01:29:10] if we've made allowances. Our estimate
+[01:29:12] is based on uncertainty. So, we need to
+[01:29:14] understand how to properly manage risk
+[01:29:17] and opportunity. Okay. So, put simply,
+[01:29:20] what is risk? So risk is the chance your
+[01:29:22] project will cost more or take longer
+[01:29:25] than you estimated due to unknown or
+[01:29:28] uncertainties. An opportunity is the
+[01:29:31] opposite. It's the chance of reducing
+[01:29:33] your cost, increasing your margins,
+[01:29:35] getting additional revenue that all add
+[01:29:37] value to your project again based on
+[01:29:40] unknown and uncertainty. Process of
+[01:29:42] estimating properly is the process of
+[01:29:45] controlling uncertainty. Every estimate
+[01:29:47] contains assumptions. things we believe
+[01:29:50] to be true but can't fully guarantee.
+[01:29:54] Risk and opportunity management is how
+[01:29:56] we stay realistic and competitive in the
+[01:29:59] face of uncertainty. So now I'm just
+[01:30:01] quickly going to go through the major
+[01:30:03] sources of risk in any typical
+[01:30:05] construction project depending on the
+[01:30:07] specifics of your project. Some of these
+[01:30:08] might be very applicable, some of them
+[01:30:10] might not be applicable at all or there
+[01:30:12] might be completely other categories
+[01:30:14] that you need to think about and
+[01:30:15] consider. The first one which happens on
+[01:30:17] most projects is unclear or incomplete
+[01:30:21] scope. There might be inadequate design
+[01:30:23] or design details as you're pricing the
+[01:30:25] job on a 30% or even a 15% design. There
+[01:30:28] might be poor client expectations being
+[01:30:31] defined poorly in the scope of works or
+[01:30:33] the contract. And the risk is that you
+[01:30:36] underpric the job because you don't
+[01:30:38] fully understand what's involved in
+[01:30:41] delivering it. Okay. The second type of
+[01:30:43] estimating risk would be material and
+[01:30:45] supplier price increases. So typically
+[01:30:48] around 70% of a project's total cost
+[01:30:50] will be outsourced to subcontractors and
+[01:30:53] suppliers. Of this there's always a
+[01:30:56] chance that when you're getting quotes
+[01:30:57] when preparing your estimate from
+[01:30:59] suppliers and subcontractors, but by the
+[01:31:01] time you go to then sign a contract and
+[01:31:03] deliver the works, their prices may have
+[01:31:05] increased substantially. So there's
+[01:31:06] always a risk what you're allowing in
+[01:31:09] your tender isn't going to be enough to
+[01:31:12] cover yourself when they're delivering
+[01:31:13] the works. The next source of
+[01:31:15] uncertainty is productivity assumption.
+[01:31:17] So this would be overestimating how fast
+[01:31:20] crews can work. Then when it comes to
+[01:31:22] actually doing the work, their
+[01:31:23] productivities are less than what you
+[01:31:24] anticipated for. Meaning your budgets
+[01:31:27] for labor and plant are going to be
+[01:31:29] insufficient. This might be because you
+[01:31:31] haven't taken into account site access
+[01:31:33] issues, weather, or the complexity of
+[01:31:36] the task. The next one is subcontractor
+[01:31:39] risk. So, this tends to be a bit of a
+[01:31:41] problem in more building and commercial
+[01:31:43] construction projects where you have a
+[01:31:45] lot of really small contractors that go
+[01:31:48] out of business and have high insolveny
+[01:31:50] rates. So, that means you get prices
+[01:31:52] from a certain subcontractor either
+[01:31:55] before they sign the contract or as
+[01:31:56] they're even delivering the work, they
+[01:31:58] go broke. This leads to incomplete work.
+[01:32:01] You having to take on other
+[01:32:02] subcontractors at higher rates. The next
+[01:32:05] one is specific site conditions. Now
+[01:32:07] this is a bigger challenge in earth
+[01:32:09] works and any sort of excavation
+[01:32:11] activities where you have unknown ground
+[01:32:13] conditions. You might have a lot of rock
+[01:32:15] making digging much harder or you might
+[01:32:17] have a lot of groundwater where you have
+[01:32:18] to procure expensive pumps and
+[01:32:20] dewatering systems. You might even have
+[01:32:22] contaminated soil and have to pay a high
+[01:32:25] cost to dispose of it. So this could be
+[01:32:27] higher excavation, earthworks, disposal
+[01:32:30] or compliance costs. The next source of
+[01:32:32] risk are unfavorable contract terms. Now
+[01:32:35] you can say this isn't a risk. This is
+[01:32:37] something you can just manage by
+[01:32:38] reviewing the contract. But in my
+[01:32:40] experience, the contracts construction
+[01:32:42] contractors sign always very ownorous
+[01:32:45] and you can't negotiate away every
+[01:32:47] single ownerous term. Really comes down
+[01:32:49] to your relationship with the client and
+[01:32:52] how they enforce the terms of the
+[01:32:53] contract. For example, liquidated
+[01:32:55] damages in a lot of cases will never be
+[01:32:58] enforced by a client. But if you have a
+[01:33:01] really poor relationship with them or an
+[01:33:02] incredibly aggressive client, they may
+[01:33:05] choose to enforce these. They can
+[01:33:07] enforce things like delayed payments,
+[01:33:09] retention clauses, cashing your
+[01:33:11] security. The risk is you're going to
+[01:33:13] face cash flow issues and penalties that
+[01:33:15] eat into your margin. So now the major
+[01:33:18] sources of opportunity in any typical
+[01:33:21] construction project. First one is value
+[01:33:23] engineering is opportunity you have when
+[01:33:26] you start to get into the detail of
+[01:33:28] planning your works that you can propose
+[01:33:29] alternative materials and methods that
+[01:33:32] help you reduce your cost. For example,
+[01:33:35] there's a beam that you're going to have
+[01:33:36] to do with expensive propping and
+[01:33:38] temporary works. You could offer to do
+[01:33:40] it as a pre-cast beam. Your client
+[01:33:42] accepts it. You might be able to save a
+[01:33:44] ton of money. So, there's always going
+[01:33:46] to be value engineering opportunities if
+[01:33:48] you put in the time and attention to
+[01:33:50] exploring them. The next opportunity is
+[01:33:53] bulk procurement or supplier agreement.
+[01:33:56] So this is where your business will be
+[01:33:58] taking on multiple projects will be
+[01:34:00] procuring a large volume of a certain
+[01:34:03] good and across all their projects they
+[01:34:06] might be able to get discounted rates
+[01:34:08] because they commit to working with one
+[01:34:09] supplier. For example, your project
+[01:34:11] might need 200 me cubed of concrete but
+[01:34:14] the business might be procuring 10,000
+[01:34:17] meters cubed of concrete in the next 6
+[01:34:19] months. they could package this all up,
+[01:34:21] go to a series of vendors and get the
+[01:34:23] best possible rates because of the big
+[01:34:25] volume of work. There's always an
+[01:34:27] opportunity to make buying gains with
+[01:34:29] strategies like this. Now, the next
+[01:34:31] opportunity is going to be the opposite
+[01:34:34] of the risk we spoke about before, which
+[01:34:36] is higher productivity. Before we spoke
+[01:34:38] about lower productivities, we'll talk
+[01:34:40] about higher productivities and
+[01:34:41] efficient execution. This is when we get
+[01:34:43] optimized sequencing, experienced crews,
+[01:34:46] and we can really smash out the work. We
+[01:34:48] might get favorable weather, minimal
+[01:34:50] delays, and basically save a lot on our
+[01:34:52] labor and plant costs. Now, again,
+[01:34:55] client relationships is a huge
+[01:34:56] opportunity because it's the opposite of
+[01:34:58] the risk I spoke about before with
+[01:35:00] contractual relationships. This is where
+[01:35:02] you get build a good relationship with
+[01:35:04] your client. You manage the contract not
+[01:35:06] so much with letters and EOTS, but
+[01:35:08] you're managing it as a personal
+[01:35:09] relationship and you get repeat business
+[01:35:13] and lower risk of poor negotiations. Now
+[01:35:17] the final one which is very contract
+[01:35:19] dependent. Some contracts actually have
+[01:35:21] within them an early completion bonus to
+[01:35:23] incentivize contractors to finish early.
+[01:35:25] So if you have something like that and
+[01:35:27] you can deliver the works faster, you'll
+[01:35:29] be able to capitalize on it. Okay. So
+[01:35:30] how do you include risk and opportunity
+[01:35:32] in your estimates? Well, there's a
+[01:35:34] couple of different ways you could do
+[01:35:35] this. The first one is a percentagebased
+[01:35:37] risk allowance. So this is where you add
+[01:35:39] a flat percentage on top of the
+[01:35:42] estimate. You could add 5 to 10%. It's
+[01:35:44] simple, but it's broad. And it's better
+[01:35:46] to use this when you're dealing with
+[01:35:47] unknown unknown. So these are things you
+[01:35:50] couldn't possibly foresee. So you just
+[01:35:51] want some broad project level
+[01:35:54] contingency that you can draw down on as
+[01:35:56] you complete the works. The second one
+[01:35:58] is performing a proper risk buildup. So
+[01:36:00] a bottomup analysis where you go through
+[01:36:02] every single risk in the project. You
+[01:36:04] give it both a consequence if it occurs
+[01:36:06] and a likelihood of occurring. And you
+[01:36:08] actually calculate your risk contingency
+[01:36:11] bucket. This is much more detailed, but
+[01:36:14] what it's not going to cover is the
+[01:36:15] unknowns unknown. So, you're still going
+[01:36:17] to need some sort of percentage based
+[01:36:18] risk allowance, but on top of that, you
+[01:36:20] can have a detailed bottom-up analysis.
+[01:36:23] The final thing, which is my favorite
+[01:36:24] strategy, and I think by far the best,
+[01:36:26] is rather than focusing on pricing in
+[01:36:29] risk, you focus on the terms of the
+[01:36:32] contract. So, you exclude certain items
+[01:36:35] from scope or qualify your offer or make
+[01:36:38] it clear what your assumptions are based
+[01:36:40] on. So instead of pricing these items
+[01:36:42] and bidding yourself out of a job, you
+[01:36:45] can qualify your offer and focus more on
+[01:36:47] the specific terms and conditions. Okay.
+[01:36:50] So, so far we've calculated our cost.
+[01:36:53] We've worked out uncertainty around this
+[01:36:54] cost and we've got a reasonable figure
+[01:36:56] of what we think we're going to need to
+[01:36:58] spend to deliver the project. Final
+[01:37:01] thing we need to do is we need to mark
+[01:37:02] up our cost to get our sell price. What

@@ -1,0 +1,146 @@
+# Contract management mistakes  [04:33:29 - 04:38:43]
+[04:33:30] project that everyone rushes through to
+[04:33:32] basically go from an IFC design to
+[04:33:35] starting on site as fast as possible.
+[04:33:37] Okay. So how does the procurement
+[04:33:39] process work? Well, step number one is
+[04:33:41] we need to define the packages. We need
+[04:33:43] to break the job into clear packages of
+[04:33:45] works. For example, for a building we
+[04:33:48] might have earthworks, concrete, the
+[04:33:51] building, the structural steel, the
+[04:33:52] electrical. There'll be all these
+[04:33:54] defined packages of work. we need to
+[04:33:56] complete. These packages are captured in
+[04:33:59] our work breakdown structure and then
+[04:34:01] within each package there'll be a set of
+[04:34:04] documents that define the work we're
+[04:34:06] going to be procuring. The drawings,
+[04:34:08] specifications, the project
+[04:34:09] requirements, the tools we use to break
+[04:34:12] the project down and create all our
+[04:34:13] different packages are the work
+[04:34:15] breakdown structure and scope of works
+[04:34:18] documents. Okay, so once the job is
+[04:34:20] broken down and we've got our work
+[04:34:22] breakdown structure and all the
+[04:34:24] different packages we need to procure
+[04:34:25] from the market, we need to create our
+[04:34:28] tender packages, our detailed sets of
+[04:34:30] drawings and specifications and scope of
+[04:34:32] works documents that define exactly what
+[04:34:35] we want to procure from the market. The
+[04:34:37] litmus test I always use is to put
+[04:34:40] myself in the subcontractor's position.
+[04:34:43] There needs to be enough information in
+[04:34:45] the tender package that if you were the
+[04:34:48] estimator, you could price it. So, for
+[04:34:50] example, if you're procuring concrete
+[04:34:52] construction works, what do they need?
+[04:34:54] They need the structural engineering
+[04:34:56] drawings. They need any concrete
+[04:34:57] specifications. They need the date that
+[04:35:00] they're going to work on site. They need
+[04:35:02] the sequence of the build, what sequence
+[04:35:04] they're getting access to the slabs. Are
+[04:35:06] they doing the detailed excavation? Are
+[04:35:08] they doing the piling? Are they doing
+[04:35:09] the piling breakback? All these things
+[04:35:12] need to be captured in the tender
+[04:35:15] package we send them. We then send this
+[04:35:17] package of information to three to six
+[04:35:20] subcontractors per tender package. We
+[04:35:23] want to get multiple quotes. So we're
+[04:35:25] we're leveraging market competition.
+[04:35:27] When I spoke about head contract for
+[04:35:28] formation, spoke about how construction
+[04:35:30] was a commoditized industry. For head
+[04:35:33] contractor formation, that's a negative
+[04:35:35] for us. For procurement, that's an
+[04:35:37] that's our advantage. It's our
+[04:35:39] opportunity to get multiple quotes for a
+[04:35:41] package and to get the best value for
+[04:35:43] money from the market. Then we want to
+[04:35:46] provide them a tender submission date, a
+[04:35:49] date we need their response by. And then
+[04:35:51] we want to we want to leers with the
+[04:35:54] subcontractors to make sure they
+[04:35:55] understand the information what we've
+[04:35:56] sent them and what exactly what we're
+[04:35:59] asking for. Now once we get our quotes
+[04:36:02] back from our subcontractors, the next
+[04:36:05] step is we want to review and adjust the
+[04:36:07] quotes as needed. When I spoke about
+[04:36:09] head contractor formation, I spoke about
+[04:36:11] departures and exclusions. When we get
+[04:36:13] quotes back from subcontractors, we need
+[04:36:15] to identify these same departures. If
+[04:36:18] we're getting quotes for concrete
+[04:36:19] construction and one subcontractor has
+[04:36:21] excluded concrete pumping, but another
+[04:36:24] has included, we would need to adjust
+[04:36:26] their quotes and level them. So, we're
+[04:36:28] comparing apples to apples. We use a
+[04:36:31] quote comparison matrix or a tender
+[04:36:33] clarification register to do this. But
+[04:36:36] basically, for the three to six quotes
+[04:36:38] we get, we want to make sure that
+[04:36:40] they're all pricing the same thing. We
+[04:36:42] can either adjust the quotes ourselves
+[04:36:43] or we can send them back to the
+[04:36:45] subcontractors and ask them to adjust
+[04:36:48] them. Now, once we've got our 3 to six
+[04:36:51] quotes, we've leveled them, we're
+[04:36:52] comparing apples to apples, we want to
+[04:36:54] select our preferred subcontractor. This
+[04:36:57] isn't going to be just based on price.
+[04:37:00] We're so reliant on our subcontractors
+[04:37:02] to deliver the project that the small
+[04:37:04] savings we'd get by going to the
+[04:37:05] cheapest subcontractor if we know that
+[04:37:07] they don't have the cap capability to
+[04:37:09] deliver it can quickly wipe out the
+[04:37:12] entire project. So, we want to choose a
+[04:37:13] subcontractor based on the value they
+[04:37:16] offer, the capability, whether they can
+[04:37:18] meet the program, what risks they're
+[04:37:20] happy to take on, and also the price.
+[04:37:23] Ultimately, at the end of the day, we
+[04:37:25] want to maximize the value to money
+[04:37:27] ratio. We need a subcontractor who can
+[04:37:30] perform the work safely to program
+[04:37:33] taking on certain risks. And we also
+[04:37:36] want to make sure we're getting the best
+[04:37:38] value for money. So, we're also going to
+[04:37:40] negotiate on their price. In the same
+[04:37:42] way we negotiated our head contract, now
+[04:37:44] we need to negotiate our sub
+[04:37:46] subcontracts. We need to make sure
+[04:37:47] they're taking on all the scope we want
+[04:37:49] them to. They're taking on the terms and
+[04:37:51] conditions and we've negotiated their
+[04:37:53] price. Tools we're going to use to do
+[04:37:55] this are the subcontract agreement. So,
+[04:37:57] the actual form of contract that they
+[04:37:59] sign and any internal approvals we need
+[04:38:02] from our own management to sign off on
+[04:38:04] the agreement. Once both parties are
+[04:38:06] happy, we've agreed on the price, the
+[04:38:09] scope, the program, and terms and
+[04:38:11] conditions of the contract, we can sign
+[04:38:13] the contract. Tools we're going to use
+[04:38:14] to do this will be the actual contract
+[04:38:16] form and the agreement checklist. We
+[04:38:18] want to make sure that all of the
+[04:38:21] obligations we're under for the head
+[04:38:22] contractor relevant to their scope of
+[04:38:24] works they're signing up to. For
+[04:38:26] example, if it's a subcontract on the
+[04:38:28] critical path and they impact our
+[04:38:30] completion date and we have liquidated
+[04:38:32] damages, we should have liquidated
+[04:38:34] damages in our subcontract.
+[04:38:36] Once we do that, we can start the
+[04:38:38] process of onboarding the subcontractor
+[04:38:40] and getting ready to deliver the
+[04:38:42] project. Okay, so that's the procurement

@@ -1,0 +1,320 @@
+# Defect management process  [07:20:09 - 07:32:33]
+[07:20:09] the definition, put simply, a defect is
+[07:20:12] any failure to meet specified
+[07:20:15] requirements and standards for the
+[07:20:17] project. A defect is as simple as that.
+[07:20:19] It's any failure to meet the specified
+[07:20:22] standards or requirements. So some
+[07:20:24] examples of typical defects on
+[07:20:26] construction projects. On a road
+[07:20:28] project, we might have poor line
+[07:20:29] marking. On electrical cables, we could
+[07:20:31] have missing labels. In a concrete
+[07:20:34] structure, we could have cracking. In
+[07:20:36] the basement of a building, we could
+[07:20:38] have water ingress. Or on structural
+[07:20:40] steel, we could have missing torque
+[07:20:42] marks on the bolt. So these are just all
+[07:20:45] small typical examples of the types of
+[07:20:47] defects you come across on different
+[07:20:49] construction projects. So all of these
+[07:20:52] different items have the same
+[07:20:54] characteristic. They're failure to meet
+[07:20:56] specified standards of the project. So
+[07:20:58] we go out, we deliver a construction
+[07:21:00] project. As part of the quality
+[07:21:02] management process, we're checking and
+[07:21:04] verifying that what we're delivering
+[07:21:06] meets the standards that a defect is any
+[07:21:10] failure to meet these specified
+[07:21:12] standards. The ultimate goal of a
+[07:21:15] quality management system is to
+[07:21:17] eliminate defects, to have zero defects,
+[07:21:19] to hand over a finished project that
+[07:21:23] complies with all the specifications and
+[07:21:25] standards, and there's no deviations
+[07:21:27] from these requirements. So, why do
+[07:21:29] defects matter so much on construction
+[07:21:32] projects? Well, to answer this question,
+[07:21:34] you need to understand the 8020 rule. If
+[07:21:37] you've ever worked on a construction
+[07:21:38] project, you'll find that managing the
+[07:21:41] works, 80% of the works take 20% of the
+[07:21:44] effort and then the final 20% takes 80%
+[07:21:47] of the effort. There is always a ton of
+[07:21:51] small items at the end of the project
+[07:21:53] that just consume so much time,
+[07:21:55] attention, and resources to close out.
+[07:21:58] And closing these out successfully is
+[07:22:00] critical to getting paid on time, to
+[07:22:02] finishing the project successfully,
+[07:22:04] handing over to our client. And time and
+[07:22:07] time again, you see construction
+[07:22:09] projects fail, even though for the
+[07:22:11] majority of the work, they've been
+[07:22:12] delivered successfully. However, through
+[07:22:15] the closeout phase, there's all these
+[07:22:17] legacy defects that quickly chew through
+[07:22:20] the project's profit margin. Extending
+[07:22:22] on this, we can categorize the reasons
+[07:22:25] defects matter. And I'm going to explore
+[07:22:27] each of these in more detail down to
+[07:22:29] safety, value delivered, the customer
+[07:22:32] and stakeholder satisfaction, contracts,
+[07:22:35] cost, and time. So the first reason
+[07:22:38] managing defects is critical to managing
+[07:22:41] construction projects successfully comes
+[07:22:42] down to safety. The origination of any
+[07:22:45] design requirements or specifications
+[07:22:47] that go into the project documents often
+[07:22:50] come from safety standards. For example,
+[07:22:53] the strength of concrete on a bridge is
+[07:22:55] critical to holding up all the cars
+[07:22:58] traffic that will go across it. If we
+[07:23:00] don't meet those concrete strength
+[07:23:02] requirements, we can't prove that the
+[07:23:04] bridge is actually safe for all those
+[07:23:07] different people to use. If we think of
+[07:23:08] another example, insulation on
+[07:23:11] electrical cables. If we don't have
+[07:23:12] proper insulation on our cables, we
+[07:23:15] could have an electrical fault that
+[07:23:16] could start a fire. So ultimately
+[07:23:18] through the quality management process,
+[07:23:20] we ensure that what we deliver complies
+[07:23:22] with the specifications and standards,
+[07:23:24] which directly ensures that what we're
+[07:23:27] building is safe for people to operate
+[07:23:30] and to use. A real world example of this
+[07:23:33] was the Surfside condominium collapse in
+[07:23:36] Florida and the US. So failed
+[07:23:38] waterproofing on the construction of a
+[07:23:40] 12story building led to corrosion in the
+[07:23:43] steel reinforcement with the structure
+[07:23:45] ultimately collapsed and killed 98
+[07:23:48] people. So you can see deviations from
+[07:23:51] the original standard which was
+[07:23:53] waterproofing of the concrete led to a
+[07:23:55] legacy issue that caused corrosion to
+[07:23:57] steel reinforcement and ultimately the
+[07:23:59] integrity of the structure of the
+[07:24:01] building leading to a collapse that
+[07:24:03] killed 98 people. So when we're talking
+[07:24:05] about defects, we're not just talking
+[07:24:08] about money. We're also talking about an
+[07:24:11] ethical responsibility to ensure that
+[07:24:14] what we're building is safe for use. The
+[07:24:17] next reason defects matter is that the
+[07:24:20] elimination of defects directly leads to
+[07:24:23] additional customer value. Let's think
+[07:24:25] about this. The project specifications
+[07:24:27] and standards document what we're
+[07:24:30] getting paid to build. Ultimately, each
+[07:24:32] of these standards, each of these
+[07:24:33] specifications directly relates to the
+[07:24:36] value we're creating for the customer.
+[07:24:39] So, if we have defects in the product
+[07:24:42] we're producing, we're ultimately
+[07:24:44] producing something that isn't as
+[07:24:46] valuable. So, eliminating defects
+[07:24:49] ultimately increases the amount of value
+[07:24:51] delivered by the project. This then
+[07:24:54] relates to my next point, which is the
+[07:24:56] less defects we have, the more
+[07:24:58] stakeholder satisfaction we have. So
+[07:25:00] defects will ultimately impact the
+[07:25:03] perception of the project by the client.
+[07:25:05] So even if they're aesthetic and minor
+[07:25:08] defects, we could build something that's
+[07:25:09] perfectly fit for use, perfectly safe to
+[07:25:11] use. However, if it's got a whole lot of
+[07:25:13] cracking in the concrete, scratches on
+[07:25:15] the walls, ultimately the way our client
+[07:25:17] sees it, the way our client perceives it
+[07:25:19] is that we ultimately haven't delivered
+[07:25:21] something valuable, they've got a poor
+[07:25:23] quality product. So they go to
+[07:25:26] satisfaction and defects are also
+[07:25:28] directly related. Next, defects have
+[07:25:31] important commercial implications. So
+[07:25:34] when we're talking about the contractor
+[07:25:36] building the project and they're
+[07:25:38] ultimately responsible for delivering
+[07:25:41] the project in line with the
+[07:25:42] requirements and specifications, this
+[07:25:45] requires them to produce product that is
+[07:25:48] free of defects because ultimately
+[07:25:50] they're getting paid to deliver what the
+[07:25:52] project specifications and requirements
+[07:25:55] say they need to do. So ultimately
+[07:25:57] there's significant contractual
+[07:25:59] implications through contracts. Defects
+[07:26:02] can impact payment and they can also
+[07:26:04] impact contract completion. So getting
+[07:26:06] your security back, closing out the
+[07:26:09] project at the end of the job. You see
+[07:26:11] this a lot typically around payment on
+[07:26:15] construction projects. So payment is
+[07:26:17] always an issue on construction
+[07:26:19] projects. Cash flow is the lifeblood of
+[07:26:22] the construction industry and payment is
+[07:26:25] a powerful motivator. So regularly on
+[07:26:28] projects you see contractors make
+[07:26:30] payment claims and principles reject the
+[07:26:33] claims not because they haven't
+[07:26:35] necessarily done the work but because
+[07:26:36] they haven't done the work to the
+[07:26:39] required standards and they can't prove
+[07:26:41] that they have done so. The principal is
+[07:26:43] meant to pay the contractor based on the
+[07:26:45] value of work they've completed and
+[07:26:47] often there's a dispute around valuing
+[07:26:50] this work based on what both parties see
+[07:26:53] as outstanding work or outstanding
+[07:26:55] defect. So defects will always relate to
+[07:26:58] payment on construction projects. This
+[07:27:01] then directly leads on to the next issue
+[07:27:04] which is cost. So rework ultimately
+[07:27:08] costs money. Cheapest way to deliver a
+[07:27:11] project is to do it once. Do it right
+[07:27:13] the first time, not to come back and do
+[07:27:15] the same task again because you messed
+[07:27:18] it up the first time. So the less
+[07:27:20] defects we have, the less money we're
+[07:27:23] going to spend. Defects can consist of
+[07:27:26] both incomplete work, so work we didn't
+[07:27:28] do the first time because we didn't have
+[07:27:29] the materials, because we didn't have
+[07:27:31] the access for whatever reason, but also
+[07:27:33] defects can consist of rework where we
+[07:27:36] haven't done the work correctly, so
+[07:27:38] we're coming back and doing it again.
+[07:27:40] Finally, defects matter because they
+[07:27:43] impact the duration of the project. So,
+[07:27:45] quickest way to deliver a project in the
+[07:27:47] same way that the cheapest way to
+[07:27:49] deliver a project is to do everything
+[07:27:51] correctly and completely the first time.
+[07:27:53] If we have defects, if we have
+[07:27:54] incomplete work, if we're coming back
+[07:27:56] and doing things twice, it's going to
+[07:27:57] suck up our resources and it's going to
+[07:27:59] push out the duration of the schedule.
+[07:28:01] So, the quickest way to complete a
+[07:28:04] project is to do it without defects,
+[07:28:07] without rework. Okay, let's now talk
+[07:28:10] about all the different categories of
+[07:28:12] defects. So, what are all of the
+[07:28:14] different types of defects that exist on
+[07:28:17] construction projects? So the first one,
+[07:28:18] we can categorize defects based on their
+[07:28:21] cause. Whether they're caused by
+[07:28:23] incorrect design, incorrect construction
+[07:28:26] methodology, the wrong materials being
+[07:28:28] used, missing equipment, these sorts of
+[07:28:31] things. So defects can be broken down
+[07:28:32] based on their cause. We can break down
+[07:28:35] defects based on their significant. So
+[07:28:37] are they aesthetic only? Is it paint
+[07:28:39] markings on a wall or is it a
+[07:28:42] significant defect that impacts the
+[07:28:45] operation of the asset? Is it a missing
+[07:28:47] electrical switchboard? So, we can break
+[07:28:49] them down based on the significance. We
+[07:28:51] can also break them down based on who's
+[07:28:53] responsible. Is it the responsibility of
+[07:28:56] a subcontractor who's done something
+[07:28:58] wrong? Is it because it's an incorrect
+[07:29:00] design? Is it the responsibility of the
+[07:29:02] designers to fix and get an answer to?
+[07:29:04] Then finally, we can break them down by
+[07:29:06] the type. Are they due to incomplete
+[07:29:08] work which we're waiting on materials to
+[07:29:11] do, or is it because of an incorrect
+[07:29:14] installation? So some these are some of
+[07:29:16] the different ways we can categorize and
+[07:29:17] break down defects on a project. So how
+[07:29:20] do we manage defects? We know defects
+[07:29:23] are a problem. We know they cause
+[07:29:25] significant
+[07:29:26] harm to a project success. What can we
+[07:29:29] do to manage them more effectively?
+[07:29:31] Well, the quality management process
+[07:29:34] ultimately exists to eliminate defects.
+[07:29:37] So through the quality management
+[07:29:38] process, we're directly addressing the
+[07:29:41] presence of defects on a project. Our
+[07:29:43] goal is to deliver a product that
+[07:29:46] fulfills the project requirements. So
+[07:29:48] the quality management process is there
+[07:29:50] to identify and then close out and
+[07:29:53] ultimately try to eliminate defects. So
+[07:29:56] let's look at the quality management
+[07:29:58] process and where defects are addressed
+[07:30:00] and managed through this process. So it
+[07:30:02] starts off with as inputs the quality
+[07:30:04] management process. We get the project
+[07:30:06] requirements, the design drawings and
+[07:30:08] any contract requirements. We then
+[07:30:10] develop a quality lot structure. So this
+[07:30:13] will be a list of all the work we have
+[07:30:15] to do on the project. The same as a work
+[07:30:17] breakdown structure. And against each of
+[07:30:19] the individual construction
+[07:30:20] requirements, we develop inspection and
+[07:30:23] test plans. So an inspection and test
+[07:30:25] plan is a document we use to check and
+[07:30:27] verify that the work has been done
+[07:30:29] correctly. Once we've developed our
+[07:30:31] inspection and test plans, we'll go out
+[07:30:33] and we'll complete the construction
+[07:30:35] works. Against each of the activities,
+[07:30:37] we do our inspection testing. where we
+[07:30:39] fail inspection and testing, we record
+[07:30:42] that as a defect, a non-conformance, a
+[07:30:45] failure to meet the project
+[07:30:47] specifications. These go into our punch
+[07:30:50] list. We then work through our punch
+[07:30:52] list, closing out all of the individual
+[07:30:54] defects. And then when we've
+[07:30:56] successfully completed the inspection
+[07:30:58] and testing for some work, we've closed
+[07:31:00] out the defects relevant, we can
+[07:31:02] successfully close out project work for
+[07:31:05] that portion of the project. So that's
+[07:31:07] the quality management system. we use to
+[07:31:09] ensure we're identifying defects,
+[07:31:12] recording them, and closing them out,
+[07:31:14] and then handing over a product that's
+[07:31:17] free from defects.
+[07:31:20] What's involved in completing and
+[07:31:23] handing over a construction project so
+[07:31:25] you finish successfully, make your
+[07:31:27] client happy, and get paid on time? In
+[07:31:30] this video, I'm going to explore the
+[07:31:32] completions management process on
+[07:31:34] construction projects. A study by KPMG
+[07:31:38] found that 69% of construction projects
+[07:31:41] fail to be completed on time, often
+[07:31:44] caused by defects and rework. So project
+[07:31:47] completions management is a critical
+[07:31:49] part of construction project management
+[07:31:52] and understanding the completions
+[07:31:54] management process is going to help you
+[07:31:56] more successfully deliver projects and
+[07:31:59] accelerate and grow your career in
+[07:32:01] construction project management. So in
+[07:32:03] this video I want to talk about what is
+[07:32:05] project completions, why it matters, the
+[07:32:08] difference between quality management
+[07:32:09] and completions management, the
+[07:32:11] different types of project completions,
+[07:32:13] the requirements to complete a
+[07:32:15] construction project, and some tips on
+[07:32:18] how to achieve project completions on
+[07:32:20] time. So what is project completions?
+[07:32:24] Well, throughout the course of a
+[07:32:25] construction project, we take a set of
+[07:32:27] drawings and specifications. We build
+[07:32:30] the project according with these
+[07:32:31] drawings and specifications and then we

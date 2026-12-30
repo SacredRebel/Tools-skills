@@ -1,0 +1,541 @@
+# Non-conformance management  [06:59:24 - 07:20:09]
+[06:59:24] are going to relate to a step in the
+[06:59:26] construction process. So the basis of
+[06:59:28] our ITP is all the steps in the process
+[06:59:32] we follow to deliver the works. Now
+[06:59:35] regardless of the specific construction
+[06:59:37] activity, there's some broad steps that
+[06:59:40] any construction works we're going to
+[06:59:41] follow. So these I like to think of as
+[06:59:44] pre-works. The stuff we do before we
+[06:59:46] start the construction activity, the
+[06:59:48] actual construction activity, and then
+[06:59:50] the close out activity. So the pre-works
+[06:59:52] will be things like design. So checking
+[06:59:54] the drawings and specifications
+[06:59:56] correctly. If we're procuring materials
+[06:59:59] from a supplier, they might have given
+[07:00:00] us shop drawings. We might need our
+[07:00:02] designers to approve these shop
+[07:00:04] drawings. So they're all the design
+[07:00:05] activities. We'll need to buy materials.
+[07:00:08] So basically, we want to check we bought
+[07:00:10] the correct materials and they match the
+[07:00:11] specifications. And we also had any
+[07:00:15] handover from previous tread. So for
+[07:00:17] example, if we're installing underground
+[07:00:19] electrical cables and civil contractor
+[07:00:21] has put in the conduites, has the civil
+[07:00:24] contractor checked that all the
+[07:00:26] conduites are free from debris and
+[07:00:27] they've been roped correctly. So they're
+[07:00:29] all the handover activities. Then we
+[07:00:31] move into the construction. So this is
+[07:00:33] really step by step the construction
+[07:00:36] activities involved in that task and
+[07:00:38] checking against each of those what
+[07:00:40] could go wrong and then the closeout
+[07:00:42] activities. So any final testing we do.
+[07:00:44] For example, for concrete, we might get
+[07:00:45] concrete testing done, documentation of
+[07:00:48] any asbuilt drawings or changes to
+[07:00:50] design and then hand over to subsequent
+[07:00:53] trades or final acceptance by the
+[07:00:55] client. So those are the steps we want
+[07:00:56] to document for every single activity.
+[07:00:59] Next to each of the steps in the
+[07:01:01] construction work, we document the
+[07:01:03] relevant specifications. So for each of
+[07:01:05] these steps, there'll be a specification
+[07:01:07] that governs whether it's done
+[07:01:09] correctly. So these specifications might
+[07:01:11] be from project specifications,
+[07:01:14] notes on drawings or relevant standards.
+[07:01:16] For example, if we're installing
+[07:01:18] concrete reinforcement, there'll be a
+[07:01:20] specification that says the cover we're
+[07:01:23] allowed on the reinforcement and then
+[07:01:25] that's what we need to check. So we're
+[07:01:27] allowed 50 mil of cover in the
+[07:01:29] specifications. We check that we've got
+[07:01:31] 50 mil of cover. We allowed 100 mil. We
+[07:01:33] check we've got 100 mil. So once we've
+[07:01:35] documented the steps in the construction
+[07:01:37] work, the relevant governing
+[07:01:39] specification, the next thing we need to
+[07:01:41] document test method. So what is the
+[07:01:43] test or check we're doing to ensure the
+[07:01:47] works are done correctly. So these could
+[07:01:48] be specific to a discipline. So be
+[07:01:51] concrete testing or compaction testing
+[07:01:53] for earthworks or they could be generic.
+[07:01:56] So visual inspections, recording photos
+[07:01:58] or getting material dockets. Next, we
+[07:02:01] need to define the timing and the
+[07:02:03] frequency of these checks. So, how often
+[07:02:06] will this testing be undertaken? So, it
+[07:02:09] could be time based. We might do the
+[07:02:11] checks every day or every week or it
+[07:02:13] could be activity based. More common for
+[07:02:15] construction works, there'll be activity
+[07:02:18] based checks. For example, every lot of
+[07:02:21] earth work. So, if we're installing
+[07:02:22] underground conduites, it could be every
+[07:02:24] 20 m of trenching. Or we might do it per
+[07:02:27] concrete pore. So every concrete pour
+[07:02:29] we'll do a pre-pour inspection. We'll do
+[07:02:32] an inspection while they're placing the
+[07:02:34] concrete and then we'll do a series of
+[07:02:35] postpour checks. So more likely your
+[07:02:38] timing and frequency is going to be
+[07:02:40] activity based. And then we need to
+[07:02:42] define our acceptance criteria. So what
+[07:02:45] is the standard the testing has to be?
+[07:02:48] For example, for our concrete testing it
+[07:02:50] might need to achieve a strength of 32
+[07:02:53] MPa within 28 days. for our if we have
+[07:02:56] installed an electrical cable and we're
+[07:02:58] doing an insulation resistance test
+[07:03:00] might need to achieve greater than 50
+[07:03:02] megga ohms when we do the test. So these
+[07:03:04] could be test results, they could be
+[07:03:06] subjective verification by an expert.
+[07:03:09] They could be records like photos or
+[07:03:11] they could be certain desirable
+[07:03:13] criteria. Really depends on the specific
+[07:03:15] check we're doing or the specific test
+[07:03:17] as to the acceptance criteria. The final
+[07:03:20] thing for each of these different steps
+[07:03:22] in the construction process, we need to
+[07:03:24] define who is responsible for approving
+[07:03:27] it. So these could be internal to our
+[07:03:30] company or these could be external
+[07:03:32] experts we engage or it could even be
+[07:03:34] the client who has to check. So it might
+[07:03:37] be subcontractors doing it for us. It
+[07:03:39] might be an engineer or a project
+[07:03:41] engineer, could be a supervisor, could
+[07:03:43] be the client or their owner's engineer
+[07:03:46] or it could be another relevant
+[07:03:48] stakeholder. So it's important to define
+[07:03:50] for that specific activity who is
+[07:03:52] responsible for checking and approving
+[07:03:55] the checks. Now when we're defining who
+[07:03:58] is responsible, we also define what
+[07:04:02] level of oversight they give the step.
+[07:04:04] So there's three different types of
+[07:04:07] responsibility. Could be a hold point
+[07:04:10] where works cannot proceed past this
+[07:04:12] point until that person's approved it.
+[07:04:14] So, for example, on a concrete paw for a
+[07:04:16] pretty poor inspection, it might be a
+[07:04:18] hold point for the client's structural
+[07:04:21] engineer. So, the client might need to
+[07:04:23] go out, inspect the reinforcement before
+[07:04:26] they give approval to Paul Congre. It
+[07:04:29] could be a witness point where they just
+[07:04:31] have to be told about it, but they don't
+[07:04:32] necessarily need to inspect it. Or it
+[07:04:35] could be a review point where they
+[07:04:37] review it after the fact. So it really
+[07:04:39] depends on defining what level of
+[07:04:42] inspection the responsible party needs
+[07:04:45] to undertake. Okay. To make this all a
+[07:04:47] bit more realistic, let's go through and
+[07:04:50] do an example of a conduit installation
+[07:04:53] or a technique. So if you don't know
+[07:04:54] what condute installation is, it's
+[07:04:56] installation of underground pipes that
+[07:04:59] people use to install and pull
+[07:05:01] electrical cables through. So it
+[07:05:03] involves trenching, laying the condute,
+[07:05:06] and then back filling and compacting. So
+[07:05:08] we're going to go through and do an
+[07:05:09] example inspection test plan of condute
+[07:05:13] installation. So you can see people
+[07:05:15] practically what's involved in an ITP.
+[07:05:19] Okay, let's start with what would be the
+[07:05:22] input to this document. So we've got the
+[07:05:24] design, the drawings and specifications
+[07:05:26] that show where the trench is going and
+[07:05:28] the details of the trench. So, I've got
+[07:05:30] simplified example here that shows a
+[07:05:33] cross-sectional view of the trench which
+[07:05:35] shows the conduites in orange. There's
+[07:05:37] three 100 mil electrical conduites.
+[07:05:39] They've got 600 mil cover and there's
+[07:05:42] bedding sand around the conduites. And
+[07:05:44] then we also need to install a marker
+[07:05:46] tape which shows where the conduites
+[07:05:49] are. The methodology is they're going to
+[07:05:52] excavate. They're going to lay the
+[07:05:53] conduit and then back fill. There's
+[07:05:55] specifications around the materials
+[07:05:57] we're allowed to use. We need to have an
+[07:05:59] excavation permit in place before we do
+[07:06:01] any works. And we need to do compaction
+[07:06:03] testing and mandrel testing. So mandrel
+[07:06:06] testing is when you pull a sort of like
+[07:06:08] a plastic ball through the conduites to
+[07:06:11] ensure they're clear of debris and that
+[07:06:14] there's space in them to pull cables
+[07:06:16] through. So we need to do compaction
+[07:06:17] testing and mandle testing. Okay, let's
+[07:06:20] start with our table from our ITP. So
+[07:06:23] this is the structure we're going to
+[07:06:24] have to populate. We're going to have
+[07:06:25] our pre-work. So these will be checking
+[07:06:27] the drawings are correct, ordering the
+[07:06:29] materials, our construction works which
+[07:06:31] will involve those steps I went through,
+[07:06:33] excavating, installing the conduit to
+[07:06:35] back filling and then any closeout
+[07:06:38] activities. So now we go through and
+[07:06:41] populate this table with every step in
+[07:06:43] the process and then all the other
+[07:06:46] relevant information against each of
+[07:06:48] these steps. So for the design check,
+[07:06:51] we've got the issue for construction
+[07:06:52] drawing set. We need to check that this
+[07:06:54] is prior to performing works and the
+[07:06:58] acceptance criteria is before starting
+[07:07:00] works we have an issue for construction
+[07:07:02] set of drawings and approved RFIs
+[07:07:05] requirements around the procurement of
+[07:07:07] materials. So we need to procure the
+[07:07:09] conduit the conduites we procure have to
+[07:07:11] comply with AS3000 the design
+[07:07:13] requirements and the project
+[07:07:14] specifications. We're going to check
+[07:07:16] this each delivery and the acceptance
+[07:07:19] criteria is we're going to collect every
+[07:07:21] single delivery docket we get conduites
+[07:07:23] and attach these to our ITP and the site
+[07:07:27] engineer is responsible for this. Then
+[07:07:29] we've got our construction activity. So
+[07:07:32] the trench excavation will be the
+[07:07:34] activity is excavating the trench to the
+[07:07:36] correct design depths the relevant
+[07:07:38] specifications
+[07:07:40] and we're going to every 20 m we're
+[07:07:43] going to check this is done prior to
+[07:07:46] condute insulation and we're going to
+[07:07:48] get the surveyor to check the depth of
+[07:07:50] the trench against finished service
+[07:07:52] level. So every 20 m the surveyor is
+[07:07:55] going to check that the depth is correct
+[07:07:57] against the finished service level. So
+[07:07:58] as you can see relevant specifications,
+[07:08:00] the testing we're doing, how frequently
+[07:08:03] we're doing the testing, what the
+[07:08:04] acceptance criteria is, and who's
+[07:08:06] responsible for the checks. But yeah, so
+[07:08:09] once we've written our ITP and prepared
+[07:08:11] it, who has to approve it? So
+[07:08:14] internally, the project quality team or
+[07:08:16] any managers we have would typically
+[07:08:18] approve it. Then we need to send it
+[07:08:21] externally to the client to approve.
+[07:08:22] This is critically important because we
+[07:08:25] want the client to review how we've
+[07:08:28] written the ITP and make sure they're
+[07:08:30] happy with the checks we're doing
+[07:08:31] because at the end of the day, at the
+[07:08:33] end of the job, we're going to submit
+[07:08:34] all the ITPS for them with their
+[07:08:36] acceptance and that's how we're going to
+[07:08:38] prove to them we've correctly delivered
+[07:08:40] the project. So, it's important that
+[07:08:42] they are allowed to make any comments
+[07:08:44] that they're happy with the level of
+[07:08:46] testing we're doing, that they believe
+[07:08:48] it also complies with the standards, but
+[07:08:49] it's going to make closing out the job
+[07:08:52] at the end of the project a million
+[07:08:53] times easier. And then once we move into
+[07:08:56] construction, all we have to do is
+[07:08:58] complete the ITPs as we're completing
+[07:09:01] the construction works. Simple as that.
+[07:09:03] The effort we put into managing process
+[07:09:05] is in correctly writing the ITPS
+[07:09:08] documenting all the checks correctly and
+[07:09:10] then all we're doing as we move into
+[07:09:12] construction is going through step by
+[07:09:15] step ticking off doing all the checks
+[07:09:17] getting all our delivery dockets
+[07:09:19] organizing all our testing getting
+[07:09:21] photos and records. It's easy as that.
+[07:09:23] Then when we're done at the end of the
+[07:09:24] job we submit them to our client and we
+[07:09:26] can prove we've correctly completed the
+[07:09:28] works. We're going to minimize the
+[07:09:30] number of defects we have. Any defects
+[07:09:32] we do get, we'll easily be able to
+[07:09:34] address and we'll have records of where
+[07:09:35] those defects start.
+[07:09:38] In this video, I want to teach you how
+[07:09:40] you can become a better construction
+[07:09:42] project manager by more effectively
+[07:09:45] managing non-conformances.
+[07:09:47] Non-conformances can increase project
+[07:09:50] costs by 10% and delay the schedule by
+[07:09:53] around 7% based on a study by the
+[07:09:56] construction industry institute. So, in
+[07:09:59] an industry with razor minimum profit
+[07:10:01] margins, non-conformances are a good
+[07:10:04] place to put your time and attention and
+[07:10:06] focus on effectively managing them to
+[07:10:09] ensure your projects are a success.
+[07:10:12] Okay, so in this video, we're going to
+[07:10:13] be covering what a non-conformance
+[07:10:15] report is, the difference between a
+[07:10:17] non-conformance and a defect, the
+[07:10:20] components of an NCR, how to prepare an
+[07:10:24] NCR, and then finally go through an
+[07:10:25] example NCR. Okay, so an NCR is a formal
+[07:10:29] document used to identify, track, and
+[07:10:32] resolve instances where a project does
+[07:10:34] not conform the specified standards,
+[07:10:37] requirements, or plans. So we've already
+[07:10:40] defined a defect as any failure to meet
+[07:10:43] the project requirements. An NCR is just
+[07:10:47] a significant defect. So if a defect is
+[07:10:50] significant to the operation of the
+[07:10:52] plant, to the functioning of what we're
+[07:10:54] building, or even commercially
+[07:10:56] significant, so if it's a large dollar
+[07:10:58] value item, we would turn that into a
+[07:11:01] non-conformance report. So a defect is
+[07:11:04] any failure to meet the project
+[07:11:05] requirements. And defects can be both
+[07:11:08] minor and major. Minor defects might be
+[07:11:10] something like missing labeling or
+[07:11:12] electrical cabling. While a major defect
+[07:11:14] could be an incorrect cable installed
+[07:11:17] that needs to be cut out and replaced
+[07:11:20] and it has a significant cost and
+[07:11:22] prevents operation of the plant. So it's
+[07:11:24] significant also to the operation. NCRs
+[07:11:27] are a formal process we go through to
+[07:11:29] capture significant defects. Depends a
+[07:11:32] bit on the company and project specifics
+[07:11:35] of how they choose to manage them.
+[07:11:36] However, NCRs have the characteristic
+[07:11:39] that they're significant. So, going into
+[07:11:41] more detail on this, you should raise an
+[07:11:43] NCR when a defect is commercially
+[07:11:46] significant. So, it could have
+[07:11:47] implications with the contract we have
+[07:11:49] with our clients or the contract we have
+[07:11:51] with our subcontractors. It's going to
+[07:11:53] take some time to fix or it's going to
+[07:11:55] have a significant cost. Additionally,
+[07:11:58] we should raise a defect when we want to
+[07:12:01] proceed with some sort of investigation
+[07:12:04] root cause analysis to work out why this
+[07:12:07] defect has come up or we should raise an
+[07:12:10] NCR when we want to change the project
+[07:12:12] standard. So, because of we can't put
+[07:12:15] over raising close out a defect the
+[07:12:17] normal ways by just rectifying it to
+[07:12:19] meet the original standard. If we want
+[07:12:21] to raise an RFI to the design, change
+[07:12:24] the original standards, then we should
+[07:12:26] also create an NCR. NCRs have several
+[07:12:29] different components. So, first off,
+[07:12:32] we'll need to identify and define the
+[07:12:34] NCR. So, talk about what the scope is
+[07:12:36] and what happened. We then need to
+[07:12:38] analyze the root cause. So, work out
+[07:12:41] what happened and what the underlying
+[07:12:44] cause of the defect was. We'll need to
+[07:12:46] work out how we're going to resolve the
+[07:12:48] defect. and then we'll need to work out
+[07:12:50] how we're going to prevent the same
+[07:12:52] thing happening again. So, first off,
+[07:12:54] when we identify an NCR, so NCRs like
+[07:12:57] defects will be identified during
+[07:12:59] inspection and testing. So, as we go
+[07:13:01] through and complete our ITPS, if
+[07:13:03] there's any failures to meet the project
+[07:13:05] specifications that will create a
+[07:13:07] defect, the significant defects become
+[07:13:09] MCRS. Or we could identify them through
+[07:13:12] an audit. So, we might go out and do
+[07:13:14] systematic audits and checks of
+[07:13:16] processes or products. And we could also
+[07:13:18] identify in sales like this. They can be
+[07:13:21] identified by a client, by the
+[07:13:24] contractor or by subcontractors. So
+[07:13:26] really anybody involved with or working
+[07:13:29] on the project can identify NCRs. So the
+[07:13:32] next component of the NCR is the
+[07:13:34] analysis. We need to analyze what
+[07:13:36] happened, why it happened, and what we
+[07:13:39] can do to fix it. So we identify the
+[07:13:40] cause of the NCR. We identify who's
+[07:13:43] responsible. Now this is important
+[07:13:45] commercially. Correct. identifying the
+[07:13:47] responsibility of rectifying the defect
+[07:13:49] cuz remember we said NCRs with
+[07:13:52] significant defects. So the significant
+[07:13:54] cost and time associated with them. So
+[07:13:56] appropriately identifying who is
+[07:13:59] commercially responsible for fixing it
+[07:14:01] is important. And we also want to
+[07:14:03] identify why did the NCR happen. Could
+[07:14:05] it was it due to incorrect design
+[07:14:08] drawings? Was it due to incorrect
+[07:14:10] procurement of materials? Or was it due
+[07:14:12] to incorrect workmanship? We then need
+[07:14:15] to come up with a resolution for the
+[07:14:17] NCR. So there's a couple of different
+[07:14:19] things we could do and depending on what
+[07:14:22] we choose to do about the NCR will
+[07:14:24] require different approvals from
+[07:14:26] different parties. The first one,
+[07:14:28] easiest way to fix it would be to rework
+[07:14:31] the defect to meet the original
+[07:14:33] standard. We simply redo the activity to
+[07:14:36] meet the original project specification.
+[07:14:38] The second thing we could do is we could
+[07:14:41] accept the defect as it is without
+[07:14:43] repair or we could repair it with
+[07:14:46] concession. So we could repair it to
+[07:14:48] meet a new different standard. These are
+[07:14:50] different because number one reworking
+[07:14:52] to meet the original standard. We would
+[07:14:54] need no change to the project
+[07:14:56] requirements which means we need no
+[07:14:58] approval from the design or no approval
+[07:15:00] from the client because all we're doing
+[07:15:02] at our own cost. We're fixing the defect
+[07:15:05] to meet the original project
+[07:15:07] specifications. Options two or three
+[07:15:09] where we accept the defect as it is or
+[07:15:12] we repair it to meet a new standard will
+[07:15:15] require some level of rework to meet a
+[07:15:18] new standard. In that case, we need to
+[07:15:20] get approval from the client and
+[07:15:23] approval from the designers to change
+[07:15:25] the project specifications to ensure
+[07:15:27] they're happy with it and to ensure they
+[07:15:29] accept it. Okay, let's wrap up with
+[07:15:32] going through an example of a
+[07:15:34] non-conformance report. So, this is the
+[07:15:37] type of form you'd fill out when raising
+[07:15:39] an NCR. We'll go through the different
+[07:15:41] structure of the form and talk about the
+[07:15:43] specific example NCR we're talking
+[07:15:45] about. So, this NCR was part of an
+[07:15:47] imaginary project called the Western
+[07:15:49] Road project and it occurred on 27th of
+[07:15:52] May, 2021. So at the top we're just
+[07:15:54] filling out the details of the NCR the
+[07:15:58] facts what happened the relevant
+[07:16:00] documents all these sorts of things. So
+[07:16:02] the NCR name was underbore missing
+[07:16:05] tracer wire and the engineer responsible
+[07:16:08] the work package was the combined
+[07:16:10] services trench so installation of
+[07:16:12] underground conduites and the
+[07:16:13] subcontractor was under boring solution.
+[07:16:16] the design package and reference. So the
+[07:16:18] drawings that documented the work that
+[07:16:20] was being undertaken and any relevant
+[07:16:22] standards and specifications. There's a
+[07:16:25] relevant quality lot. So what quality
+[07:16:27] lot was the work being undertaken under?
+[07:16:29] And then there's a description of the
+[07:16:31] NCR. So let's look at the description.
+[07:16:32] So the standard design details for the
+[07:16:34] underbore as detailed in the drawing
+[07:16:37] show 300 mil electrical conduites and
+[07:16:39] one 100 mil communications condute.
+[07:16:42] Additionally, a 5 mm steel tracer wire
+[07:16:45] was meant to be installed as part of the
+[07:16:48] bore. However, under boring solutions,
+[07:16:51] the contractor drilled the bore, pulled
+[07:16:53] through the electrical conduits.
+[07:16:55] However, they failed to install the
+[07:16:57] tracer wire. The bore was sealed. They
+[07:17:00] finished the work and only after did
+[07:17:03] they realize the tracer wire was
+[07:17:05] missing. We've also got it as a product
+[07:17:07] NCR. So, you can have a product NCR or a
+[07:17:09] process NCR. Product NCR is a failure to
+[07:17:12] meet specifications relating to the
+[07:17:14] product we're delivering. Process NCR is
+[07:17:18] a failure to follow process. So this is
+[07:17:21] related to the product. So the product
+[07:17:23] is the finished underbore. The design
+[07:17:26] showed steel trace a wall and we failed
+[07:17:28] to install this. So what are we
+[07:17:31] proposing to do about it? So we're
+[07:17:33] proposing to repair with concession. So
+[07:17:35] we're not reworking to meet the original
+[07:17:37] standard. We're reworking to meet a new
+[07:17:39] standard and so this is something that
+[07:17:42] would have to get appro approved by our
+[07:17:44] client and the design team. So we're
+[07:17:46] asking to install a 5 mil tracer wire
+[07:17:49] within one of the spare 100 mil conduit.
+[07:17:51] So the original design showed that the
+[07:17:53] steel tracer wire was installed
+[07:17:55] separately to the conduites. However,
+[07:17:57] we're asking to install it within the
+[07:17:59] electrical conduites and we're giving an
+[07:18:02] explanation for why this is okay to do
+[07:18:06] and how we're going to install labeling
+[07:18:08] as well to show why it's been done like
+[07:18:10] this. We've got a cause of the NCR which
+[07:18:12] was people. The subcontractor failed to
+[07:18:15] review the drawings properly and the
+[07:18:17] contributing cause was the contractor
+[07:18:19] did not properly understand the design.
+[07:18:22] The process improvements is that we're
+[07:18:24] going to update our inspection and test
+[07:18:26] plans to ensure that future underbs we
+[07:18:31] have a representative from our own team
+[07:18:33] on site checking that this is done
+[07:18:35] correctly. So we've got corrective
+[07:18:38] action what we're proposing to do about
+[07:18:39] the defect. We've got gone through the
+[07:18:42] cause the contributing causes and how
+[07:18:44] we're going to improve processes in the
+[07:18:46] future. We then take this NCR. We then
+[07:18:50] submit it to the design team and the
+[07:18:51] client to get their approval to ensure
+[07:18:54] they're happy with doing it. Once
+[07:18:55] they're happy with the proposed
+[07:18:57] corrective actions, we then go out
+[07:18:59] physically do the works, close it off,
+[07:19:02] and then we could successfully close the
+[07:19:04] NCR. So through this process, you can
+[07:19:06] see how we've encountered an issue with
+[07:19:09] the installation and we're going through
+[07:19:12] a process to resolve this to ensure
+[07:19:15] ultimately our client is happy with the
+[07:19:18] product we're producing.
+[07:19:21] This video is going to be all about how
+[07:19:23] to more effectively manage construction
+[07:19:26] project defects. The goal of this video
+[07:19:28] is to teach you about the defect
+[07:19:30] management process on construction
+[07:19:32] projects so you can reduce the number of
+[07:19:34] defects on your projects and
+[07:19:36] significantly reduce the overall cost
+[07:19:38] and the time it takes for you to deliver
+[07:19:40] the project. According to research by
+[07:19:42] the construction industry institute
+[07:19:44] rework due to defects can cost between 4
+[07:19:48] to 6% of the total project budget.
+[07:19:51] That's why in this video we'll define
+[07:19:53] defects or talk about what they are.
+[07:19:54] We'll talk about why they matter, why
+[07:19:56] they're critical to manage as part of
+[07:19:58] achieving project success, talk about
+[07:20:00] the different types of defects, and then
+[07:20:02] talk about the process to manage,
+[07:20:05] eliminate, and reduce construction
+[07:20:07] project defect. So, starting off with

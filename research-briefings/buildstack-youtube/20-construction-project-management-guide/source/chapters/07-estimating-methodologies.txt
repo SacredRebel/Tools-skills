@@ -1,0 +1,111 @@
+# Estimating methodologies  [00:50:20 - 00:54:21]
+[00:50:20] estimating methods and the two main
+[00:50:23] types of estimating methods you need to
+[00:50:24] understand. So there are two main
+[00:50:27] estimating methods we use. There's the
+[00:50:29] top down budget estimating approach and
+[00:50:32] there's the bottom up first principles
+[00:50:34] approach. They vary based on the level
+[00:50:36] of accuracy and the level of effort.
+[00:50:40] More effort you put in, you'll get a
+[00:50:41] more accurate price. The less effort,
+[00:50:43] the less accurate. Pretty obvious. The
+[00:50:45] top down approach is a quick highle
+[00:50:47] method of estimating based on cost from
+[00:50:50] similar past projects or even past
+[00:50:52] estimates you prepared that you're very
+[00:50:54] confident in. Rather than breaking down
+[00:50:56] the project into every single activity
+[00:50:58] and calculating costs associated with
+[00:51:00] it, we simply apply unit rents or
+[00:51:03] multipliers to the overall project
+[00:51:04] scope. For example, if project A cost
+[00:51:07] $10 million and project B is 50%
+[00:51:10] smaller, we assume that project B will
+[00:51:12] cost $5 million subject to any
+[00:51:15] adjustments to the scope. Remember back
+[00:51:18] to the types of estimating when we spoke
+[00:51:20] about different types of estimating and
+[00:51:21] the percentage range of accuracy with
+[00:51:23] these. The top down approach is where we
+[00:51:26] would be we would use when we've got
+[00:51:28] higher variabilities in the accuracy and
+[00:51:30] getting a finalized price isn't
+[00:51:32] particularly important. So we use it
+[00:51:33] with early feasibility studies, early
+[00:51:36] stage client discussions, rough order of
+[00:51:39] magnitude pricings when the design isn't
+[00:51:41] finalized and when you're scoping out
+[00:51:44] whether to pursue a project or not.
+[00:51:45] Basically, you use it whenever there's
+[00:51:47] not money on the line and you're not
+[00:51:48] signing a contract to commit to a price.
+[00:51:51] The top down approach is good when you
+[00:51:53] want fast and easy pricing, when you're
+[00:51:56] just making highle decision making. It's
+[00:51:58] also a really good way to verify a
+[00:52:00] bottom up estimate. So, a good way to
+[00:52:02] check a bottom-up estimate is to first
+[00:52:05] prepared a top- down estimate so you
+[00:52:06] know roughly how much the total project
+[00:52:08] should cost. When you're doing a
+[00:52:10] detailed estimate, the two should align.
+[00:52:12] So the limitations of a top- down
+[00:52:14] estimate is they lack the detail and
+[00:52:16] miss unique scope differences. They rely
+[00:52:18] heavily on historical accuracy and
+[00:52:21] similarity and they're not suitable for
+[00:52:24] formal bids or signing contracts. Bottom
+[00:52:26] up estimating on the other hand is where
+[00:52:29] instead of taking an estimate from the
+[00:52:30] top down, you build the estimate from
+[00:52:32] the bottom up. So this is where you
+[00:52:34] build the project costs by individually
+[00:52:37] breaking the project scope down into
+[00:52:39] component pieces and against each piece
+[00:52:41] calculating the cost of doing that
+[00:52:43] scope. The process would be you create a
+[00:52:45] work breakdown structure of the overall
+[00:52:47] project. You price all of the individual
+[00:52:49] activities. You sum the direct cost
+[00:52:52] together. You estimate the indirect cost
+[00:52:54] and you'll need to prepare a proper
+[00:52:56] project schedule to do this. Then apply
+[00:52:58] profit and overheads. You should use the
+[00:53:00] bottom up approach when you're preparing
+[00:53:02] detailed tender submissions. You're
+[00:53:04] using detailed cost planning. You're
+[00:53:07] preparing pricing to sign a contract.
+[00:53:10] And basically anytime you need accuracy,
+[00:53:13] traceability, and defensibility. You're
+[00:53:15] putting money on the line. If you're
+[00:53:16] preparing to sign a contract, you need
+[00:53:18] to do a bottomup estimate. So the
+[00:53:20] advantage of a bottom-up estimate is you
+[00:53:22] get a high level of accuracy and
+[00:53:24] control. You get transparent and
+[00:53:26] traceable pricing. It allows better
+[00:53:28] analysis and change management and it
+[00:53:30] supports confidence in your pricing. So
+[00:53:33] limitations of a bottomup estimate is
+[00:53:36] it's time consuming and resource
+[00:53:38] intensive to do it properly. It requires
+[00:53:40] detailed design and scope clarity. You
+[00:53:42] actually need detailed drawings and
+[00:53:44] specifications to prepare it and it
+[00:53:46] demands more skill and expertise. And
+[00:53:48] add to that final point that is easier
+[00:53:50] to make mistakes in a bottom-up estimate
+[00:53:52] than there's in a top down estimate.
+[00:53:53] It's very easy to miss scope, use the
+[00:53:56] wrong rates, misquantify things. It's
+[00:53:58] much more errorprone. It needs to be
+[00:54:00] checked more thoroughly. The approach I
+[00:54:02] like to use is always to combine the
+[00:54:05] two. So for example, if you're preparing
+[00:54:08] bottom up estimate, you'd start with the
+[00:54:10] top down estimate, prepare a rough order
+[00:54:12] of magnitude approach based on the
+[00:54:14] budget estimating approach, and then you
+[00:54:16] could do a detailed bottom-up price to
+[00:54:18] check and validate these two prices.

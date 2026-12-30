@@ -1,0 +1,244 @@
+# Closeout and final inspections  [05:14:41 - 05:24:03]
+[05:14:43] a solar farm engineer procure and
+[05:14:45] construct contract where they're taking
+[05:14:47] all the risk of changing material
+[05:14:48] prices, the installation costs, the
+[05:14:51] performance of the plant is a very
+[05:14:54] different risk profile to a small ash
+[05:14:57] ashfelting job. It's done on square
+[05:14:59] meter rates where they where the
+[05:15:01] organization is not even taking the
+[05:15:03] quantity risk. So you can see different
+[05:15:05] organizations have significantly
+[05:15:07] different risk appetites and tolerances.
+[05:15:10] Okay. To summarize, risk management is
+[05:15:13] about seeing uncertainty clearly,
+[05:15:15] understanding what could help or hurt
+[05:15:16] your project, and having a plan to
+[05:15:19] handle it so you stay in control,
+[05:15:21] protect profit, and deliver the project
+[05:15:22] successfully regardless of the uncertain
+[05:15:26] events and conditions that can impact
+[05:15:28] the outcomes.
+[05:15:31] So now we understand some of the core
+[05:15:32] concepts around construction project
+[05:15:34] risk management. Let's talk about the
+[05:15:36] different types of uncertainty. In this
+[05:15:39] section, I really want to broaden your
+[05:15:41] understanding of what a risk is and all
+[05:15:43] the different sources of uncertainty on
+[05:15:45] a project. So, let's explore the
+[05:15:47] different types of risks and how to
+[05:15:49] group them. Really want to give you a
+[05:15:51] framework for thinking about all the
+[05:15:53] different types and forms of risks that
+[05:15:55] exist on projects.
+[05:15:58] Okay, so the first groupings is event
+[05:16:02] versus non-event risk. So an event risk
+[05:16:05] is a discrete identifiable event that
+[05:16:08] might happen. For example, a
+[05:16:10] subcontractor going broke. These are
+[05:16:12] typically what we think of when we think
+[05:16:14] of a risk. A discrete identifiable
+[05:16:17] event. However, it's not the only source
+[05:16:19] of or type of risk on a project.
+[05:16:22] Non-event ris risk is variability from
+[05:16:25] our assumptions when no single trigger
+[05:16:29] triggers happen. And these are critical
+[05:16:31] to understand on construction projects
+[05:16:32] because they exist everywhere. Our, for
+[05:16:35] example, our actual concrete placement
+[05:16:38] productivity is lower than expected. Our
+[05:16:40] actual rainfall is much higher than what
+[05:16:42] we thought it would be or our production
+[05:16:45] rate for trenching is different to what
+[05:16:47] we planned. That these sources exist
+[05:16:49] everywhere and they describe all the
+[05:16:51] different assumptions we need to make.
+[05:16:53] Now we try to improve the accuracy of
+[05:16:55] our assumptions but at the end of the
+[05:16:57] day through our estimate through our
+[05:16:58] schedule there are assumptions built
+[05:17:01] into these and these sorts of non-event
+[05:17:03] risks exist everywhere
+[05:17:06] in the pinach these are called
+[05:17:08] variability risks.
+[05:17:12] So the key takeaway here is to
+[05:17:15] effectively manage our risk, we need to
+[05:17:17] consider what could happen. So a
+[05:17:18] specific event, but we also need to
+[05:17:21] consider what could be different to what
+[05:17:23] we assumed. A non-event risk.
+[05:17:27] Okay. So the next distinction I want to
+[05:17:29] make are between
+[05:17:31] known risks and unknown risks referred
+[05:17:35] to as black swan events. So a known risk
+[05:17:37] is a risk we could reasonably foresee
+[05:17:39] based on our past project experience.
+[05:17:42] the experts in our team. These are
+[05:17:44] things we can identify and then plan
+[05:17:46] for. If someone's working at heights, we
+[05:17:48] know that there's a potential that they
+[05:17:50] could fall. So that is a risk we need to
+[05:17:53] address.
+[05:17:54] A black swan event, also referred to as
+[05:17:57] an unknown or unknowable risk, are risks
+[05:18:00] that are unexpected, highly unlikely,
+[05:18:03] and beyond normal prediction. For
+[05:18:05] example, the classic that everyone talks
+[05:18:07] about now is CO 19 shutdowns where there
+[05:18:09] was this sudden huge pandemic. It was
+[05:18:12] unpreped. There was nothing like it
+[05:18:14] before. You can't plan for specific
+[05:18:17] black swan events. But, and this is the
+[05:18:21] important point is that you can develop
+[05:18:23] project resilience. For example, having
+[05:18:25] contingency funds set aside, having
+[05:18:27] flexible contracts, good communication
+[05:18:30] between our subcontractors, suppliers,
+[05:18:31] and stakeholders, and strong
+[05:18:33] relationships all help to this idea of
+[05:18:35] project resilience. But we're not
+[05:18:37] planning for a specific risk because
+[05:18:39] it's by definition, we can't know it's
+[05:18:42] going to occur. Rather, we have a
+[05:18:44] resilient and flexible approach that we
+[05:18:47] can adapt if some sort of uncertain
+[05:18:49] event or condition occurs.
+[05:18:53] Okay, next let's talk about some common
+[05:18:56] ways to group risks and the different
+[05:18:58] categories. So these are typically what
+[05:19:00] we think of when we think of different
+[05:19:01] categories of sources of risk. So first
+[05:19:03] up we've got technical risks. So
+[05:19:06] technical risks are things like
+[05:19:08] incomplete designs, design errors or
+[05:19:10] incorrect specifications that impact
+[05:19:13] more of the engineering side of the
+[05:19:14] construction. We've got project
+[05:19:16] management risks, so poor planning,
+[05:19:18] unrealistic schedules, scope creep.
+[05:19:20] We've got contractual or commercial
+[05:19:22] risks such as unclear terms, the
+[05:19:25] potential for claims and disputes. Got
+[05:19:27] financial risks. So these are budget
+[05:19:29] overruns, funding delays or cash flow
+[05:19:31] issues. Supply chain risk. So this is
+[05:19:33] where we get late materials. We get
+[05:19:35] subcontractors going broke or price
+[05:19:39] fluctuations between when we negotiated
+[05:19:41] contract when we signed it and when we
+[05:19:43] needed to order the materials. Got
+[05:19:45] construction risks such as productivity
+[05:19:47] shortfalls, equipment breakdowns, and
+[05:19:49] rework. Got external risks such as poor
+[05:19:51] weather, environmental conditions or
+[05:19:54] regulatory changes. Got stakeholder
+[05:19:56] risks such as client disagreements or
+[05:19:59] community objections. And then we've got
+[05:20:02] health, safety, and environmental risks
+[05:20:03] such as accidents,
+[05:20:05] pollution, or non-compliance fines.
+[05:20:10] We can also group our risks by
+[05:20:13] consequence. So we could have cost risk
+[05:20:15] which is a budget overrun, unexpected
+[05:20:18] reworks, claims from subcontractors. You
+[05:20:20] could have schedule risks, so delays,
+[05:20:23] waiting on approvals that delays the
+[05:20:24] schedule, productivity shortfalls. Could
+[05:20:26] have quality risks such as defects or
+[05:20:28] non-conerformances. We could have safety
+[05:20:30] risks such as injuries or lost time
+[05:20:32] incidents. We could have environmental
+[05:20:34] risks such as spills, erosions or
+[05:20:37] regulatory fines. We could have
+[05:20:39] reputation risk. So this is where the
+[05:20:40] client is dissatisfied or we get
+[05:20:42] negative publicity.
+[05:20:45] And then the final way we can categorize
+[05:20:48] our risks is by ranking them in terms of
+[05:20:52] their impact on the project. So the
+[05:20:54] impact on the project or the potential
+[05:20:56] impact on the project is going to be
+[05:20:59] combination of the likelihood, the
+[05:21:01] probability of the risk happening and
+[05:21:03] the impact if it does occur. This sort
+[05:21:06] of matrix you'll see everywhere on
+[05:21:08] construction projects and it's two it's
+[05:21:10] a ex two-dimensional matri matrix that
+[05:21:13] is where we classify a risks qu qu qu qu
+[05:21:16] qu qu qu qu qu qu qu qu qu qu qu qu qu
+[05:21:16] qu qu qu qu qu qu qu qu qu qu qu qu qu
+[05:21:16] qu qu qu qu qu qu qu qu qu qu
+[05:21:16] qualitatively based on their impact. So
+[05:21:18] whether they're negligible, minor,
+[05:21:20] moderate, significant or severe and the
+[05:21:23] likelihood of where they occur. So very
+[05:21:26] unlikely to very likely. We can see if
+[05:21:28] something's very likely to occur and
+[05:21:30] very severe if it severe if it does
+[05:21:32] occur. And that's where we need to be
+[05:21:34] putting our time and attention when if
+[05:21:36] something is negligible, if it does
+[05:21:38] occur, and very unlikely, then it's not
+[05:21:40] worth our time and effort.
+[05:21:43] So, now we've got a good understanding
+[05:21:45] of the different types and categories of
+[05:21:47] risks that exist on construction
+[05:21:48] projects. Let's dive deeper into how to
+[05:21:51] specifically manage risk on a project.
+[05:21:54] So, the risk management process is a
+[05:21:56] structured systematic method for dealing
+[05:21:58] with uncertainty on a project. It
+[05:22:00] ensures you spot risks early, understand
+[05:22:03] their importance, have a plan to deal
+[05:22:05] with the important risks, and then
+[05:22:07] monitor and update your risk register
+[05:22:09] continuously. So as the project
+[05:22:11] progresses and things change, you stay
+[05:22:13] on top of the uncertainty that matters.
+[05:22:15] So most international standards, project
+[05:22:18] management bodies break it down into
+[05:22:20] four main steps. Step one is to identify
+[05:22:23] risks. Step two is to assess the risks.
+[05:22:26] Step three is to plan our responses. And
+[05:22:28] then step four is to monitor and review
+[05:22:31] and iterate on the risk management
+[05:22:33] process.
+[05:22:36] Okay. So step one is to identify risk.
+[05:22:40] What it means basically it's to
+[05:22:42] systematically find and record all the
+[05:22:45] sources of uncertainty both threats and
+[05:22:48] the opportunities that can impact your
+[05:22:50] project. How do we do this? We
+[05:22:51] brainstorm with the project team. We use
+[05:22:54] checklists and reviews from last
+[05:22:56] projects and lessons learned. We talk to
+[05:22:58] our stakeholders. We review the contract
+[05:23:00] conditions, the design drawings, site
+[05:23:02] reports. We engage with experts who know
+[05:23:05] what they're doing and have worked on
+[05:23:06] this exact type of project. For example,
+[05:23:09] during planning, the team identifies
+[05:23:12] that the schedule concrete pores are
+[05:23:15] planned during the region's peak rainy
+[05:23:17] season. They also notice that the supply
+[05:23:19] contract depends on a single steel
+[05:23:21] supply. So, they've identified two main
+[05:23:23] risks for their project. heavy rain that
+[05:23:26] may delay the concrete works, which is a
+[05:23:28] threat. A sole steel supplier that may
+[05:23:31] cause delivery bottlenecks, again, a
+[05:23:34] threat. And if potentially an
+[05:23:36] opportunity where the weather is
+[05:23:38] unusually dry, pores could progress
+[05:23:40] faster than planned. Now, this is broken
+[05:23:43] down into event risk, but you could also
+[05:23:45] categorize this as a variability risk
+[05:23:47] where we've got a set assumption of how
+[05:23:49] much inclement weather we think there's
+[05:23:51] going to be and that assumption may be
+[05:23:53] lower or higher than what we predicted.
+[05:23:57] Step two is we then need to assess the
+[05:23:59] risk. What this means is we need to
+[05:24:01] analyze for each risk how likely is it

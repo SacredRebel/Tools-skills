@@ -1,0 +1,683 @@
+# Site diary and conclusion  [08:32:10 - 08:57:42]
+[08:32:11] we have a subcontracted task that's over
+[08:32:15] budget, it's because of variation. So
+[08:32:17] the subcontractor is claiming for
+[08:32:19] additional work. Might be because it was
+[08:32:21] procured badly and there are a whole lot
+[08:32:23] of variations. Then it comes down to
+[08:32:25] contract management and how can we
+[08:32:26] manage these variations in a way that we
+[08:32:28] spend the least possible money to get
+[08:32:30] the most work done. or it might be the
+[08:32:33] subcontractor is over over claiming and
+[08:32:35] being unreasonable and we just have to
+[08:32:37] administer the contract better. So over
+[08:32:39] overbudget subcontracted packages it's
+[08:32:41] going to come down to contract
+[08:32:42] administration and contract negotiation
+[08:32:44] to how we manage that. Now the final
+[08:32:46] part in this step-by-step system is
+[08:32:50] reporting and forecasting. Similar to
+[08:32:52] what I was saying at the start of this
+[08:32:53] course that anyone can dump a whole lot
+[08:32:55] of data and information and cost codes
+[08:32:58] and percentages into a table and show a
+[08:33:00] ton of information. The core thing you
+[08:33:03] need to get good at as a project
+[08:33:05] controller is how do you turn the raw
+[08:33:07] data into a story that clearly,
+[08:33:10] succinctly, and easily explains what's
+[08:33:13] happening right now, why it's happening,
+[08:33:15] what's going to happen next if nothing
+[08:33:17] changes, and what you plan to do about
+[08:33:19] it. You need to find a way to turn this
+[08:33:21] into a dashboard that clearly explains
+[08:33:24] the key metrics, the key messages.
+[08:33:26] Because at the end of the day, if you
+[08:33:28] present someone too much data, they
+[08:33:29] don't do anything about it. All the
+[08:33:31] previous steps, tracking quantities,
+[08:33:33] tracking cost, all that stuff is wasted
+[08:33:36] effort. Data without action is wasted
+[08:33:38] effort. So the core thing we want to get
+[08:33:40] out of all this data, all this
+[08:33:41] information is some change to behavior.
+[08:33:44] We want management to agree with our
+[08:33:46] plan to o to to add additional resources
+[08:33:50] to finish that task faster. So the
+[08:33:53] questions you should be asking yourself
+[08:33:54] is what insights actually matter? What
+[08:33:57] can we do something about? What do we
+[08:33:59] have control over? What's changed? What
+[08:34:01] corrective actions are we taking? And
+[08:34:03] what levels of details matter? You
+[08:34:06] should never present someone with a
+[08:34:08] problem. You should always present
+[08:34:09] someone with solutions. So the data the
+[08:34:12] analyst analysis you do identifies the
+[08:34:15] problems. Your job is to come up with
+[08:34:17] the solutions and present it in a way to
+[08:34:19] come up with the best possible solution
+[08:34:21] to the challenge. The end of the day
+[08:34:22] it's not about data. It's about decision
+[08:34:24] making and fundamentally what action are
+[08:34:28] you taking to improve project
+[08:34:29] performance.
+[08:34:32] So now we broadly understand the steps
+[08:34:33] in the process to monitor and control a
+[08:34:36] project again to implement this feedback
+[08:34:38] loop so our plan matches reality. Let's
+[08:34:41] now explore the specific tools and
+[08:34:43] techniques you can use to put this into
+[08:34:45] action. Previous step we spoke broadly
+[08:34:47] about the steps. We spoke about cost
+[08:34:49] tracking updating your schedule and so
+[08:34:50] on so forth. This section we're going to
+[08:34:52] get into the specific mechanisms of how
+[08:34:55] you do that. So the first tool we're
+[08:34:58] going to talk about is a cost tracking
+[08:35:00] sheet or a cost forecasting sheet. Now
+[08:35:03] this is how we know exactly where our
+[08:35:07] money is going and where you're heading
+[08:35:09] financially. Generally you want one
+[08:35:11] spreadsheet or one tool. There's
+[08:35:12] softwares that do this as well where you
+[08:35:14] track every dollar you're spending. You
+[08:35:17] capture those in your cost codes and
+[08:35:19] against each cost code you have a
+[08:35:22] forecast cost to complete the project.
+[08:35:24] Again, like we spoke about in the
+[08:35:25] previous step, we're going to break our
+[08:35:27] scope into cost codes or work packages.
+[08:35:30] We then track the budgeted cost. So, the
+[08:35:33] original cost, any adjustments to that
+[08:35:37] from variations, say we get in a
+[08:35:38] variation to extra work, we need to
+[08:35:40] adjust our budget accordingly. We then
+[08:35:42] track our committed costs, so any
+[08:35:44] purchase orders or subcontracts.
+[08:35:47] and in addition to that our actual cost
+[08:35:50] through invoices, payroll, material
+[08:35:52] purchases. Using this information we can
+[08:35:55] forecast our final cost which will also
+[08:35:58] rely on quantities of work complete and
+[08:36:00] production rates which gives us our
+[08:36:02] total cost to complete the work. In
+[08:36:04] addition to this, we can use this
+[08:36:06] information to prepare cash flow
+[08:36:08] forecast and basically predict at the
+[08:36:11] point in time when these costs are going
+[08:36:12] to hit. So I'm now going to show you an
+[08:36:14] example cost tracking sheet that you can
+[08:36:17] use. Okay. So this is an example cost
+[08:36:19] tracking sheet where you can see on the
+[08:36:21] left hand side there are a series of
+[08:36:24] cost codes where all the project scope
+[08:36:26] is broken down into buckets of money. So
+[08:36:28] we've got project management and
+[08:36:29] supervision, site setup and amenities,
+[08:36:32] inductions, safety briefings, temporary
+[08:36:35] works, fencing. We've got the concrete
+[08:36:37] works, the formwork for the footings
+[08:36:39] which has a budget of 600 hours and a
+[08:36:42] rate of $100. And adding these all
+[08:36:44] together, we've got the total cost to
+[08:36:46] deliver the project. Importantly, this
+[08:36:49] is cost. So profit and corporate
+[08:36:51] overheads have been pulled out of this.
+[08:36:53] So what we build a client would be more
+[08:36:55] than that because we'd also have our
+[08:36:57] profit and our margin or whatever our
+[08:36:58] lump sum fixed fee is. So, we've got our
+[08:37:01] cost codes with our budgets, which are
+[08:37:03] broken down by quantity and a unit of
+[08:37:05] measure and a rate. So, for example,
+[08:37:07] steel fabrication, we've got 75 tons at
+[08:37:09] $2,800 a ton, which gives us a budget of
+[08:37:12] $210,000. This is what is in a bucket of
+[08:37:15] money. On top of that, these buckets of
+[08:37:19] money will be adjusted through
+[08:37:21] variation. So, say for example, the
+[08:37:23] client has delayed us and we got a
+[08:37:25] variation or an extension of time for
+[08:37:27] four additional weeks at a rate of
+[08:37:29] $10,000. We've got a variation amount of
+[08:37:31] $40,000 of costs allocated to that. So,
+[08:37:34] our new budget for project management
+[08:37:36] supervision is $160,000. Our original
+[08:37:39] budget plus the variation amount. Now,
+[08:37:43] against each of these costs, we want to
+[08:37:45] track. So, the cost code, we want to
+[08:37:48] track our cost to date. So everything
+[08:37:51] we've spent so far. The way we do this
+[08:37:54] is with a cost tracker. Cost track is
+[08:37:57] super simple. Basically every
+[08:37:59] expenditure we have gets tracked in
+[08:38:02] this. Say we have a subcontractor
+[08:38:04] construct IQ that has done a week of
+[08:38:06] work and we've paid them $6,200 and
+[08:38:09] they're providing project management and
+[08:38:11] supervision support. At $6,200 gets
+[08:38:14] allocated to cost code 101. You can see
+[08:38:17] the cost to date on cost code 101, which
+[08:38:19] is our project management supervisions,
+[08:38:21] is $6,200.
+[08:38:24] Now, you could put anything in here. You
+[08:38:25] can put, say, for example, we buy
+[08:38:28] formwork materials and we've got our
+[08:38:30] budget for formwork materials. Then we'd
+[08:38:33] put in the invoice for formwork and then
+[08:38:36] it would get allocated to the cost code.
+[08:38:38] Now we can then also in the same sheet
+[08:38:41] against each of our cost codes we want
+[08:38:43] to forecast our cost to complete.
+[08:38:46] Typically we would do this based on two
+[08:38:49] things. A quantity to complete and a
+[08:38:51] rate to complete. Say for example our
+[08:38:53] project management supervision code.
+[08:38:55] We've got a quantity to complete of 22
+[08:38:58] and a rate to complete of 13,225.
+[08:39:02] So, say we're actually spending $13,225
+[08:39:05] a week on our overheads and we've got 22
+[08:39:07] weeks left to do. That gives us a
+[08:39:10] forecast cost to complete of the
+[08:39:13] quantity to complete multiplied by the
+[08:39:15] rate to complete. So, that is how much
+[08:39:17] money we need left to do the work. And
+[08:39:20] then our cost at completion is the sum
+[08:39:23] of our actual cost, what we've spent to
+[08:39:25] date, plus the cost to complete, which
+[08:39:28] gives us then our cost at completion and
+[08:39:32] then our gain and loss. So why is this
+[08:39:35] in the red? Well, because we're saying
+[08:39:36] we need to spend $297,000 across the
+[08:39:40] project to do this work, but our budget,
+[08:39:42] including the variation, is only
+[08:39:44] $200,000. So we're going to spend
+[08:39:46] $97,000 and $97,150
+[08:39:50] more than our budget and we've got an
+[08:39:52] explanation there. So we need an
+[08:39:53] additional project engineer and the
+[08:39:55] supervisor rate we had in the estimate
+[08:39:57] was too low too too low and there's
+[08:39:59] project durations also increased. So
+[08:40:01] basically to forecast we want to do that
+[08:40:04] for every single one of our cost codes.
+[08:40:06] We needed to know the quantity to
+[08:40:07] complete and the rate at completion. So
+[08:40:10] you can see some of these other cost
+[08:40:11] codes are showing again. For example,
+[08:40:14] I'll use this one as an example. That is
+[08:40:17] the formwork for the slabs. Our budget
+[08:40:19] was8 850 hours at $100 an hour. Our
+[08:40:22] quantity to complete, say we
+[08:40:24] subcontracted it out to a subcontractor.
+[08:40:27] The quantity to complete is one lump sum
+[08:40:30] subcontract fee at $64,974.
+[08:40:33] Now, it's just an example, might be
+[08:40:35] something different. Then that would
+[08:40:37] show a gain on that cost code. You sum
+[08:40:40] all your gains and losses together and
+[08:40:42] you get an overall financial position.
+[08:40:44] So for this project, as an example,
+[08:40:46] we're $240,000
+[08:40:49] over our cost. That doesn't necessarily
+[08:40:51] mean we're going to lose money on the
+[08:40:52] project, but our profit margin might be
+[08:40:54] 50% in which case that gain or loss,
+[08:40:58] which is about 12%, we could we would
+[08:41:00] still make money on the project. They're
+[08:41:02] just showing us where we are against our
+[08:41:04] baseline cost. That's cost tracking and
+[08:41:07] forecasting. Cost tracking forecasting.
+[08:41:09] It's generally at a static point of
+[08:41:12] time. We might use the schedule to
+[08:41:13] forecast cost. For example, that project
+[08:41:15] management supervision cost code. We
+[08:41:17] said there were 22 weeks left on the
+[08:41:18] project. That would come from schedule.
+[08:41:22] But we can enhance our cost management
+[08:41:24] using time phase costing and cash flow
+[08:41:27] forecasting. Basically, this is taking
+[08:41:30] our cost forecast and adding the
+[08:41:32] dimension of time to it. So, not only do
+[08:41:34] we know how much we're spending, we know
+[08:41:36] when we're planning to spend it. And
+[08:41:39] basically, this helps us manage our cash
+[08:41:42] flow. Now, most construction companies
+[08:41:44] go broke because of cash flow issues,
+[08:41:47] not necessarily profitability issues.
+[08:41:49] You might be starting a project, you
+[08:41:52] might have to put down security, then
+[08:41:53] you might have to pay a month a month's
+[08:41:56] work for the first month's work. Then,
+[08:41:58] you put in a bill to your client for
+[08:41:59] that. Then, you get paid 30 days after
+[08:42:01] that. You've actually put up two months
+[08:42:03] of work before you've got any money in
+[08:42:05] your bank account. So, managing cash
+[08:42:06] flow on construction projects is
+[08:42:08] essential. How can we track costs and
+[08:42:12] schedule work together? Well, your
+[08:42:14] schedule defines when the work will
+[08:42:15] happen. Your budget defines how much
+[08:42:18] work
+[08:42:20] how much this work will cost. When you
+[08:42:22] combine these, you get a timephase cost
+[08:42:24] plan showing how money will be spent
+[08:42:26] over time. On a construction project,
+[08:42:28] this is referred to as an S-curve. An S
+[08:42:32] curve is a visual representation of when
+[08:42:35] we're spending, our cumulative total
+[08:42:38] spend across time. So you can see they t
+[08:42:40] generally take the shape of an S because
+[08:42:42] when the project starts, you're ramping
+[08:42:43] up. You're not doing a lot of work. You
+[08:42:45] might not have many people on site.
+[08:42:46] You're just getting the site sheds
+[08:42:48] delivered. These sorts of things. You're
+[08:42:49] not spending much money. Then you hit
+[08:42:51] your bulk construction period where you
+[08:42:53] have lots of people on site. You're
+[08:42:54] spending a lot of money. And then you
+[08:42:56] phase out as people demobilize. You tidy
+[08:42:59] up, finish defects, and dem. So that's
+[08:43:00] why you generally get the S the S shape.
+[08:43:03] What this represents and we could talk
+[08:43:05] about this a bit more when we talk about
+[08:43:06] earn value management in more detail but
+[08:43:08] you're basically showing your actual
+[08:43:09] costs your planned progress and then
+[08:43:12] your actual progress which is your
+[08:43:13] earned value. So how much work you've
+[08:43:15] actually gotten done. Ideally you want
+[08:43:18] the budgeted cost of your work you've
+[08:43:20] completed to be higher than your actual
+[08:43:21] cost and that to also be higher than
+[08:43:24] your plan progress because that means
+[08:43:25] you're ahead of schedule and ahead of
+[08:43:26] budget. So how do you develop an S
+[08:43:28] curve? Well, now we're going to look at
+[08:43:29] a cash flow forecasting spreadsheet that
+[08:43:33] will show you how to do it. Okay, so how
+[08:43:34] do we do a cash flow forecast? Super
+[08:43:37] simple. It's basically we need to track
+[08:43:40] when we're getting paid and when we're
+[08:43:42] spending money. That's all it is. The
+[08:43:44] point here is that you might have
+[08:43:46] multiple clients, you might have
+[08:43:48] multiple projects, you might have
+[08:43:49] multiple different payment terms. So the
+[08:43:51] challenge here is getting the structure
+[08:43:52] right and the right information. So, for
+[08:43:55] example, if you have client one that
+[08:43:59] you're doing
+[08:44:01] $72,000 of work in April and you have
+[08:44:03] 30-day payment terms. So, day zero, you
+[08:44:06] do months worth of work in that first
+[08:44:09] month. Let's imagine you've spent
+[08:44:10] $72,000 on labor at $72,000 out of your
+[08:44:14] bank account in April. But you can only
+[08:44:17] build a client for that at the end of
+[08:44:19] April and they only pay you at the end
+[08:44:21] of May. So that $72,000 of work you did
+[08:44:24] in April, you're getting paid for it in
+[08:44:27] May. Now, you might have a profit
+[08:44:28] margin, so it might be less. You might
+[08:44:30] have might only do $65,000 worth of work
+[08:44:33] and then get paid $72,000 the next
+[08:44:36] month. But the key there is that you
+[08:44:37] fronted up that $65,000 in April and
+[08:44:40] it's only gone back into your bank
+[08:44:43] account in May. So basically, all you
+[08:44:45] have to do is to set up a table like
+[08:44:46] this. You have to put in when you're
+[08:44:48] likely to receive payment based on the
+[08:44:51] work you're completing and the payment
+[08:44:53] terms with the client. Then you
+[08:44:54] basically put in when and how much money
+[08:44:57] you're spending and then it'll give you
+[08:44:59] your net cash position. Okay, so that's
+[08:45:01] cash flow forecasting and cost tracking
+[08:45:04] all about money. Let's talk about how
+[08:45:06] you practically monitor and control
+[08:45:08] schedules. Well, in reality, you don't
+[08:45:11] need to be able to do it by hand in
+[08:45:13] 2025. If you're going to be using some
+[08:45:15] sort of scheduling software, whether
+[08:45:17] it's Microsoft Project or Primma Vera
+[08:45:19] P6, when you develop your schedule, this
+[08:45:21] is where you build develop the plan. And
+[08:45:23] then as you deliver the project, this is
+[08:45:25] where you track percentage complete
+[08:45:27] against each activity and put in the
+[08:45:29] actual start and finish dates. Again,
+[08:45:32] it's the core thing you want to do when
+[08:45:34] you're using a schedule is you want to
+[08:45:36] make sure the schedule stays an accurate
+[08:45:38] plan that reflects reality. So now I'm
+[08:45:41] going to show you Smart Sheet, the tool
+[08:45:43] I use, which is way easier to use in
+[08:45:45] Microsoft Project. I'll just show you
+[08:45:46] the types of facilities and functions
+[08:45:49] you'd be using. Okay, so here's Smart
+[08:45:51] Sheet. It's all the scheduling softwares
+[08:45:54] are the same. Doesn't matter which one
+[08:45:55] you use. Basically, you're going to have
+[08:45:58] a Gant chart where you're going to have
+[08:45:59] your tasks, your durations, your start
+[08:46:03] and finish dates, and then it's going to
+[08:46:05] express itself in a bunch of lines
+[08:46:07] showing when these activities occur. So
+[08:46:09] to monitor and control the schedule,
+[08:46:12] super easy. All you have to do is add in
+[08:46:15] new tasks as they come up, adjust the
+[08:46:17] linkages as they come up, and then enter
+[08:46:20] your percentage complete. If I say that
+[08:46:23] task is 100% complete, then it gets
+[08:46:25] marked off as 100% complete. And then
+[08:46:28] it's giving me some sort of overall
+[08:46:30] project performance metric, which I'm
+[08:46:32] sure you can adjust by putting in
+[08:46:34] appropriate budget or manhour
+[08:46:35] allocations to get a proper percentage
+[08:46:37] complete. So that is pretty much as
+[08:46:40] challenging as it gets. You're just
+[08:46:41] updating that and then as required you
+[08:46:44] need to update the actual start and
+[08:46:46] finish date. So if this activity isn't
+[08:46:48] actually starting till the 12th of June,
+[08:46:50] you can see it throws out the entire
+[08:46:52] schedule. Now the other thing you want
+[08:46:54] to pay attention to which is a very
+[08:46:55] powerful tool these scheduling softwares
+[08:46:57] have is they help you understand the
+[08:46:59] critical path. Critical path is the
+[08:47:01] series of activities that if delayed
+[08:47:03] delay project completions. It's
+[08:47:04] basically the tasks with zero float. Now
+[08:47:08] all you have to do to do this is well
+[08:47:10] because this is a manually set date
+[08:47:12] that's why that's showing that. So I
+[08:47:13] actually put that back. Basically it's
+[08:47:16] now highlighted. This sequence of tasks
+[08:47:18] are pushing out the finish date of the
+[08:47:21] project. Mobilization bulk earthworks
+[08:47:23] detailed excavation concrete pour. These
+[08:47:26] are the activities that we have to pay
+[08:47:28] attention to. These are the activities
+[08:47:29] that if for whatever reason they're
+[08:47:32] going to take longer than planned, it's
+[08:47:33] worth us spending more money taking on
+[08:47:36] more risk. because they're what's
+[08:47:37] actually driving the overall completion
+[08:47:39] of the project. So, primarily using
+[08:47:41] scheduling software for project
+[08:47:42] controls, all you're really doing is
+[08:47:44] maintaining, keeping the schedule up to
+[08:47:45] date, updating with the percentage
+[08:47:48] completes, which should come from your
+[08:47:49] quantity tracking and monitoring the
+[08:47:52] critical path. A little bit more detail
+[08:47:54] on the critical path. It's basically
+[08:47:56] identifying which activities control the
+[08:47:59] finished state of the project. And
+[08:48:00] critical path analysis is a fundamental
+[08:48:02] project controls tool you need to
+[08:48:04] understand because it tells you what
+[08:48:06] activities matter in your schedule. You
+[08:48:08] can use scheduling software to do it. An
+[08:48:10] important point to note is critical path
+[08:48:13] changes during the project. And if
+[08:48:15] something is near the critical path, it
+[08:48:17] has a float depending on the length of
+[08:48:18] your project. If it has a float 5 to 10
+[08:48:20] days or less, for all intents and
+[08:48:23] purposes, it's on the critical path. No
+[08:48:25] schedule is 100% accurate. So if
+[08:48:27] something has next to no float, it's on
+[08:48:30] the critical path. The other thing you
+[08:48:32] need to always pay attention to is when
+[08:48:33] you're talking about the critical path
+[08:48:34] is you need to understand whether an
+[08:48:37] activity on the critical path is on the
+[08:48:38] critical path because of resourcing or
+[08:48:41] because it's got a fixed duration. For
+[08:48:44] example, procurement of a building that
+[08:48:46] has a 20we lead time that's on the
+[08:48:48] critical path. That's different to a
+[08:48:50] trenching activity that's taken 20 weeks
+[08:48:53] because we've only got one crew on it.
+[08:48:55] That same trenching activity, we could
+[08:48:57] put four crews on it and finish it in
+[08:48:59] five weeks. That same building, we can't
+[08:49:01] go to four building manufacturers and
+[08:49:03] get it done in 5 weeks. It takes 20
+[08:49:05] weeks to build. So, it's also important
+[08:49:07] when you're talking about the critical
+[08:49:08] path, you need to be crystal clear on
+[08:49:10] what's a resource-driven activity, which
+[08:49:13] means you can always easily add more
+[08:49:15] resources. What's the proper fixed
+[08:49:17] duration? Because if something has a
+[08:49:19] fixed duration, it's got much more risk
+[08:49:21] associated with it. Okay. So the next
+[08:49:23] tool and technique is quantity tracking
+[08:49:25] which I've already spoken about at
+[08:49:27] length but basically it's just measuring
+[08:49:29] quantities. You can use survey data. You
+[08:49:31] can go to physical counts yourself. You
+[08:49:33] can get input from supervisors or
+[08:49:35] workers. Really depends on the nature of
+[08:49:37] the project. It's not rocket science.
+[08:49:40] It's super simple. But it's basically
+[08:49:42] having a point in time setting up a
+[08:49:44] system and every week, every month or
+[08:49:46] whatever it is, you simply record the
+[08:49:49] quantity of work complete and you
+[08:49:51] cross-check that with your subcontractor
+[08:49:53] claims and any other information you
+[08:49:55] have. But basically, you have to track
+[08:49:58] your quantities for this any of this
+[08:50:00] system to work at all. The next, and
+[08:50:03] I've spoken about this a couple of times
+[08:50:04] already, that subcontractor management,
+[08:50:06] considering 70% of project costs
+[08:50:08] typically outsourced, is essential to
+[08:50:11] effective project controls. Project
+[08:50:13] controls without subcontractor
+[08:50:15] management is pointless. You need to be
+[08:50:17] able to control the costs of your
+[08:50:19] subcontracted work through variations,
+[08:50:21] risk, and the duration of their works.
+[08:50:25] In practice, that's done through the
+[08:50:27] process of contract administration. How
+[08:50:29] do you do it? Well, it starts in the
+[08:50:30] procurement phase where you set up a
+[08:50:32] clear subcontractor scope. It's crystal
+[08:50:34] clear what their pricing, what their
+[08:50:35] deliverables are, when they need to
+[08:50:37] finish, and that aligns with our finish
+[08:50:39] dates. You need regular progress
+[08:50:41] reports, regular progress meetings. You
+[08:50:43] need to give them access to the site,
+[08:50:44] manage it, coordinate it with them
+[08:50:46] effectively, verify the percentage
+[08:50:48] completes they're giving you with
+[08:50:50] regular site checks, validate any
+[08:50:52] payment claims, and track variations,
+[08:50:54] and manage the scope tightly. Again,
+[08:50:56] core principle is don't let and forget.
+[08:50:59] trust but verify. So all of these
+[08:51:02] different tools and techniques, cost
+[08:51:04] tracking, updating your schedule, they
+[08:51:06] really tie in to a broader project
+[08:51:09] management concept called earn value
+[08:51:10] management, which a lot of people over
+[08:51:12] complicate but is super simple. Earn
+[08:51:15] value management is a project controls
+[08:51:18] method that combines schedule, cost, and
+[08:51:21] progress into a single system
+[08:51:23] measurement. You use all of it, you can
+[08:51:25] use parts of it. Basically, if you
+[08:51:27] understand the fundamentals, you
+[08:51:28] understand 95% of project controls. So,
+[08:51:31] earn value management at its core
+[08:51:33] compares what you plan to spend verse
+[08:51:36] what you should have spent for the work
+[08:51:38] done and what you've actually spent.
+[08:51:40] Helps answer the questions of are we on
+[08:51:42] budget? Are we on schedule? If not, by
+[08:51:44] how much? And what does that mean for
+[08:51:46] our final cost and completion dates?
+[08:51:48] There's tons of formulas derived from
+[08:51:50] these core inputs, but again, most of
+[08:51:53] them are common sense and you can Google
+[08:51:55] them in 10 seconds. But if you
+[08:51:56] understand broadly what these three
+[08:51:58] things are, the planned value, the
+[08:52:01] actual cost, and the earned value, you
+[08:52:03] understand 95% of project controls. So
+[08:52:06] important principles about earn value
+[08:52:07] management is earn value management only
+[08:52:09] works if you have a clear cost baseline
+[08:52:12] linked to each schedule activity or work
+[08:52:14] package because you're using a baseline
+[08:52:16] of cost to compare between different
+[08:52:18] activities. If you have different units
+[08:52:20] of measurement, different activities,
+[08:52:23] different ways of measuring things. You
+[08:52:25] need some sort of baseline to do this
+[08:52:28] which is where we use the baseline of
+[08:52:29] cost which is the set project budget for
+[08:52:32] the task. Each activity has a planned
+[08:52:35] quantity and a unit cost resulting in a
+[08:52:37] planned cost. These planned costs are
+[08:52:40] spread over the project timeline. The
+[08:52:41] time phase them similar to an S-curve.
+[08:52:43] You see they got the same shape and they
+[08:52:45] create a planned value for each point in
+[08:52:48] time. So if we look at this
+[08:52:49] diagrammatically, you can see our earned
+[08:52:53] value is the budgeted
+[08:52:56] value of the work we're completing. So
+[08:52:57] what is the say we've spent 50% of our
+[08:53:00] say we say we've done 50% of the work
+[08:53:03] the earned value would be 50% of the
+[08:53:05] budget our planned value which is our
+[08:53:09] schedule baseline and our cost baseline
+[08:53:11] plotted over the full duration of the
+[08:53:12] project and at any point in time so
+[08:53:14] today in the graph that tells us how
+[08:53:17] much work we should have done the
+[08:53:18] difference between our planned value how
+[08:53:20] much work we should have done how much
+[08:53:22] work we've actually done is our schedule
+[08:53:24] variance a cost variance is the
+[08:53:27] difference between our actual cost
+[08:53:29] remember in our cost tracker that would
+[08:53:30] be the sum of all our dockets, invoices
+[08:53:32] and so on verse what our earned value
+[08:53:36] is. So the difference between the green
+[08:53:37] line and the yellow line. If we use this
+[08:53:40] information to forecast our completion,
+[08:53:43] our schedule slip is going to be the
+[08:53:45] difference between our forecast
+[08:53:47] completion date and our plan completion
+[08:53:49] date. our cost slip or our variance in
+[08:53:52] cost is going to be the difference
+[08:53:54] between our forecast cost to complete
+[08:53:57] and our baseline cost. So if I give you
+[08:54:00] some more better definitions than me
+[08:54:03] just ranting about earn value management
+[08:54:05] then planned value also called the
+[08:54:08] budgeted cost of work scheduled. This is
+[08:54:11] the approved budget for the work
+[08:54:13] scheduled to be done by today. Remember
+[08:54:15] earn value management it's always about
+[08:54:16] taking a point in time and comparing
+[08:54:18] these three metrics. For example, you
+[08:54:21] plan to for pour 500 m cubed of concrete
+[08:54:24] by this week at $400 per meter cubed.
+[08:54:28] Our planned value at this point in time
+[08:54:30] is $200,000. So we should have spent
+[08:54:33] $200,000 and we should have done 500 me
+[08:54:36] cubed of concrete. Remember, we're
+[08:54:38] taking the metric of concrete measures
+[08:54:40] cubes and we're converting it to a
+[08:54:42] dollar value, our plan value, which
+[08:54:44] helps us to compare it to other
+[08:54:45] activities and to get an overall project
+[08:54:48] picture. Our earned value is the
+[08:54:51] budgeted cost of work performed. How
+[08:54:53] much of what based on how much work
+[08:54:56] we've done, how much of our budget
+[08:54:58] should we have spent? So, we actually
+[08:55:00] poured 400 m cubed of concrete using
+[08:55:02] that same unit as the previous example,
+[08:55:04] $400 a me cubed. Our earned value is
+[08:55:07] $160,000. So what does this mean? We've
+[08:55:10] earned less than our budget than we
+[08:55:12] should. So this is representative of
+[08:55:14] this. We're here. We've only done
+[08:55:16] $160,000 worth of work. We should have
+[08:55:18] done $200,000. So we're behind schedule.
+[08:55:21] Actual cost. The actual cost is just
+[08:55:23] tracking everything we spent so far to
+[08:55:25] do that work. So this is what you
+[08:55:27] actually spent so far on the work. So,
+[08:55:28] for example, if the total cost to pour
+[08:55:32] 400 m cubed so far is $180,000,
+[08:55:36] our actual cost is $180,000. So, we've
+[08:55:39] spent $180,000. We should have spent
+[08:55:41] $160,000,000.
+[08:55:43] Again, this is similar to this
+[08:55:44] representation. Our actual costs are
+[08:55:47] higher than our earned value.
+[08:55:49] Particularly from this, we can calculate
+[08:55:51] two key metrics. Schedule performance
+[08:55:54] index and cost performance index. So
+[08:55:56] schedule performance index is the ratio
+[08:55:58] of our earned value how much work we
+[08:56:00] should have done and how much work sorry
+[08:56:03] our earned value the budgeted cost of
+[08:56:04] the work we've completed over our plan
+[08:56:06] value done less work than we should have
+[08:56:08] it's less than one we've done more work
+[08:56:10] than we should have it's greater than
+[08:56:11] one so we're using that example above
+[08:56:13] our earned value was $160,000 our plan
+[08:56:16] value is $200,000 so our schedule
+[08:56:18] performance index is8 we're behind
+[08:56:21] schedule our cost performance index our
+[08:56:24] the budget budgeted cost of the work
+[08:56:26] we've completed is higher than our
+[08:56:27] actual cost then our cost performance
+[08:56:29] index is going to be greater than one.
+[08:56:31] So using the numbers we calculated if
+[08:56:34] our cost performance index is $160,000
+[08:56:38] divided by $180,000 we get a CPR of89
+[08:56:41] which means we're spending more money
+[08:56:43] than we originally planned to. So these
+[08:56:45] two metrics just give you an overall
+[08:56:48] position in terms of schedule and cost.
+[08:56:50] Last tool which is essential for any
+[08:56:53] smooth running construction project is a
+[08:56:55] site diary. So a site diary is a daily
+[08:56:58] daily record of what's happening on
+[08:57:00] site. Good site diary should track all
+[08:57:03] the hours for the crews they're working
+[08:57:06] the materials the plant what every
+[08:57:09] resource on the project is doing and it
+[08:57:11] should allocate them to a Costco. So our
+[08:57:14] excavator is being used for trenching in
+[08:57:16] zone A. Those 10 hours of excavator
+[08:57:18] usage get allocated to the cost code for
+[08:57:21] trenching in zone A. You also want to
+[08:57:23] track any materials delivered, any
+[08:57:26] invoices, the key activities done, any
+[08:57:29] issues with subcontractors as well, and
+[08:57:32] any issues such as weather or access,
+[08:57:34] which can be vital for substantiating
+[08:57:37] pay which can be vital for
+[08:57:39] substantiating variation claims to

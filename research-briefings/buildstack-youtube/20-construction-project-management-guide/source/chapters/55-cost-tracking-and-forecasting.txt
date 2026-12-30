@@ -1,0 +1,253 @@
+# Cost tracking and forecasting  [08:14:25 - 08:23:27]
+[08:14:26] schedule. They develop a winning price.
+[08:14:28] They turn it into a workable delivery
+[08:14:30] plan and give you a fighting chance of
+[08:14:33] making money. Now in parallel with this
+[08:14:36] process the teams need to develop their
+[08:14:39] baselines. Now a baseline it's important
+[08:14:42] to point out that a baseline is
+[08:14:44] different to the tendered deliverables.
+[08:14:48] So a budget is not the same as an
+[08:14:51] estimate. An estimate is a forecast cost
+[08:14:54] to deliver the work. It's structured
+[08:14:57] around how much It's structured around
+[08:14:59] the calculation, filling out the client
+[08:15:01] pricing schedule, presenting it to the
+[08:15:03] client, working out how much your costs
+[08:15:05] are going to be, and it's fundamentally
+[08:15:08] used to win the job. It's presented as a
+[08:15:10] calculation. Budget is how you track and
+[08:15:14] allocate expenditure to manage your cost
+[08:15:16] during the project. It's the approved
+[08:15:19] baseline that you're going to use for
+[08:15:21] cost control. If you look at this
+[08:15:23] diagram on the left, the total payment
+[08:15:25] from the client is fixed. That's your
+[08:15:27] revenue. That's the price we've agreed
+[08:15:29] to the client. If we said we're going to
+[08:15:30] do it for $10 million, that's how much
+[08:15:32] they're going to pay us. Of this,
+[08:15:34] there's margin. So, profit margin and
+[08:15:36] corporate overheads. And then also cost
+[08:15:38] baseline, our cost to do the work. Of
+[08:15:41] these costs, we can break them out into
+[08:15:43] direct and indirect. So, what we're
+[08:15:45] actually going to spend as well as risk
+[08:15:48] and opportunity. We then break out our
+[08:15:50] direct and indirect into cost codes.
+[08:15:53] Now, hopefully the budget that goes into
+[08:15:55] a cost code is what we think we're going
+[08:15:56] to need to spend to do the work.
+[08:15:58] Hopefully, that's less less than our
+[08:16:00] actual direct and indirect cost from the
+[08:16:02] estimate. And then within that, we would
+[08:16:04] have procured scope. So, within procure,
+[08:16:07] so say for example, we have a budget for
+[08:16:09] procuring formwork. It's $20,000, but we
+[08:16:11] get a quote from a supplier for $17,000
+[08:16:14] to buy all the formwork. That's the
+[08:16:16] procured scope. So the estimate is the
+[08:16:18] calculation of the cost to do the work.
+[08:16:20] It's how we come up with our total
+[08:16:22] payment from the client. Our budget is
+[08:16:24] our controlled plan of how we're going
+[08:16:26] to spend money. And the cost codes is
+[08:16:28] the breakdown of the budget into all the
+[08:16:30] buckets of how we're going to spend
+[08:16:32] money. To give you an example, you might
+[08:16:33] have a concrete structure in the
+[08:16:35] estimate that's made up of plant, labor,
+[08:16:38] materials,
+[08:16:39] and subcontract costs. Within this,
+[08:16:42] there's going to be an allocation for
+[08:16:44] formwork. There's going to be an
+[08:16:45] allocation for steel fixing. there's
+[08:16:47] going to be an allocation for concrete
+[08:16:49] pump and concrete placement. Your budget
+[08:16:52] wouldn't have a cost code for materials
+[08:16:54] for every single structure because you
+[08:16:55] don't buy the materials per structure.
+[08:16:58] You buy the materials for the site as
+[08:17:01] needed. You might buy all the formwork
+[08:17:02] at once. So you should have a sitewide
+[08:17:04] material code, but you might have a
+[08:17:05] labor specific cost for that structure.
+[08:17:08] So the point here is fundamentally how
+[08:17:10] you spend and track money is different
+[08:17:12] to how you calculate the costs of
+[08:17:14] something. Now similar to this is the
+[08:17:18] tender schedule. So the schedule we
+[08:17:20] developed during the tender will be
+[08:17:22] different to the delivery schedule. So
+[08:17:25] tender schedules are generally high
+[08:17:26] level. They show that you can meet the
+[08:17:28] client deadlines. They're usually broad
+[08:17:30] and optimistic. The delivery schedule
+[08:17:32] will be developed post award during the
+[08:17:34] feasibility stage by the delivery team.
+[08:17:37] Needs to be more detailed showing your
+[08:17:39] real resource needs. And the fundamental
+[08:17:41] purpose of these two schedules are
+[08:17:42] different. Tender schedule is to verify
+[08:17:44] that we can meet the client dates and
+[08:17:46] present them with a plan that shows we
+[08:17:48] know what they're doing. Delivery
+[08:17:49] schedule is a detailed plan of how we're
+[08:17:53] going to do the work that's used for
+[08:17:55] planning the project. Typically, you
+[08:17:56] also remove contingencies. So, a net
+[08:17:59] schedule would be the schedule, your
+[08:18:02] plan of how you're actually doing the
+[08:18:03] work. The wet schedule is the one the
+[08:18:04] client sees that might have additional
+[08:18:06] contingencies shown in it. The delivery
+[08:18:09] schedule then becomes the schedule
+[08:18:11] baseline for tracking time. Now a
+[08:18:14] critical point here is your budgets and
+[08:18:17] your schedules should align. For
+[08:18:18] example, if your budget for the formwork
+[08:18:21] for structure has 600 man hours, your
+[08:18:24] schedule should show something like six
+[08:18:26] guys for 2 weeks which equates to around
+[08:18:27] 600 man hours. So the two should align
+[08:18:30] and again this is why you need a a
+[08:18:32] consistent work breakdown structure. You
+[08:18:34] need the same cost codes as activities
+[08:18:36] in your schedule and it will make
+[08:18:37] tracking, managing, controlling the
+[08:18:40] project a thousand times easier. Okay.
+[08:18:42] So once your baselines are established,
+[08:18:45] you've done your feasibility, you've
+[08:18:47] worked out your cost to deliver the
+[08:18:49] project, you got your budget and your
+[08:18:50] delivery schedule, you can develop your
+[08:18:53] control system. So the control systems
+[08:18:55] are these feedback loops that link the
+[08:18:58] plan, the baselines to reality. So we
+[08:19:01] need to work out and finalize how to
+[08:19:03] track costs. We need everything broken
+[08:19:05] into cost codes, buckets of money. And
+[08:19:08] then against each of these cost codes,
+[08:19:10] we want baseline quantities and units of
+[08:19:12] measurement. For example, steel fixing,
+[08:19:14] we might track per ton of steel.
+[08:19:16] Earthworks, we might track per meter
+[08:19:18] cubed. Again, we want the same thing for
+[08:19:20] our schedule. Our baseline schedule, our
+[08:19:22] activities, and baseline quantities and
+[08:19:24] unit of measure. Again, ideally your
+[08:19:26] schedule and your budget should be
+[08:19:28] showing the same activities with the
+[08:19:29] same units of measurement. It's going to
+[08:19:31] make your life a lot easier. Then you
+[08:19:34] want a way to measure performance. The
+[08:19:36] key metrics, the reporting format that
+[08:19:38] you're going to use to summarize and
+[08:19:40] present this in. You want to have
+[08:19:42] identified particularly with the
+[08:19:43] schedule, the critical path, so the
+[08:19:45] series of activities that if delayed
+[08:19:47] will delay project completion and your
+[08:19:49] risk in opportunity and contingency. And
+[08:19:52] these are the things you're going to
+[08:19:53] report against. Then you need to set up
+[08:19:55] a system for recording data. So labor
+[08:19:58] you might track with time sheets. Then
+[08:20:01] you need a system for recording data. So
+[08:20:05] this might be with time sheets that
+[08:20:07] you're using to track labor hours
+[08:20:08] against cost codes. You might have a
+[08:20:10] daily site diary. You might do weekly
+[08:20:12] progress work walks to inspect it.
+[08:20:15] Basically you need some consistent and
+[08:20:17] repeatable way to collect data from the
+[08:20:20] field. And then all you're doing is
+[08:20:22] comparing the data you're collecting to
+[08:20:24] your baselines and addressing variances.
+[08:20:27] Basically, you want a clear breakdown of
+[08:20:30] the project scope that makes sense,
+[08:20:32] realistic, and there's agreed
+[08:20:34] measurement rules. Now, fundamentally,
+[08:20:36] how we put this into practice is going
+[08:20:38] to vary slightly depending on whether
+[08:20:41] it's subcontracted work or
+[08:20:43] self-performed work. So, subcontracted
+[08:20:45] work is where we engage an external
+[08:20:47] vendor or supplier to do the work on our
+[08:20:50] behalf. The key here is their taking on
+[08:20:53] the cost and productivity risk. So, we
+[08:20:56] engage someone on a lump sum to dig a
+[08:20:58] 1,000 meter trench and they budgeted to
+[08:21:01] do 20 m a day, but they're only doing 5
+[08:21:03] m a day. That's not our problem. They've
+[08:21:05] signed a lump sum contract to do the
+[08:21:07] work. Where it is our problem though is
+[08:21:10] if in terms of the schedule performance,
+[08:21:13] they're not meeting their schedule and
+[08:21:15] we don't have any sort of recourse like
+[08:21:17] liquidated damages. So, what are the
+[08:21:19] subcontract management? It's really
+[08:21:21] going to be how well you set up the
+[08:21:22] subcontract and you align the objectives
+[08:21:24] of the subcontract with the objectives
+[08:21:27] of the project. Meaning that they've
+[08:21:28] agreed to a finish date that matches
+[08:21:30] your finish date or betters it and their
+[08:21:33] budget or the cost what you have to pay
+[08:21:35] them to do the work is less than your
+[08:21:36] budget. So, when you subcontract, you're
+[08:21:38] passing on the cost risk to the
+[08:21:40] subcontractor and they're car carrying
+[08:21:42] the full financial exposure for doing
+[08:21:44] the work. You still have to track their
+[08:21:47] performance. You want to particularly
+[08:21:48] track their schedule performance with
+[08:21:49] subcontractors, requiring regular
+[08:21:51] progress meetings, checking what they're
+[08:21:54] claiming on their payment claims versus
+[08:21:55] how much work they're actually doing.
+[08:21:57] You then need to administer the
+[08:21:59] contract. So, manage variations and
+[08:22:00] changes to scope. That's how you
+[08:22:02] primarily control your costs with a
+[08:22:04] subcontractor by basically not paying
+[08:22:06] them extra to do the same amount of
+[08:22:07] work. Control their payments. You make
+[08:22:09] sure you're only paying them for the
+[08:22:11] work they're doing that they've
+[08:22:12] completed correctly. And you're also
+[08:22:15] analyzing their performance.
+[08:22:16] Particularly with a schedule, you always
+[08:22:17] want to be paying attention to how much
+[08:22:19] work they're actually doing, the
+[08:22:20] quantities they're giving you. Are they
+[08:22:22] correct? Are they accurate? And the
+[08:22:24] core, the fundamental principle with
+[08:22:26] managing a subcontractor is to trust,
+[08:22:28] but verify. Yes, you want to trust them,
+[08:22:30] but you want to check everything they're
+[08:22:32] doing as well. Now, self-perform works
+[08:22:35] where we're engaging our own laborers,
+[08:22:38] plant, materials. We're taking on the
+[08:22:40] production risk, full cost risk for the
+[08:22:42] work. Obviously, we have to track it
+[08:22:44] much carefully. Primarily the way we do
+[08:22:46] this is we need to track every dollar
+[08:22:49] we're spending and compare it to how
+[08:22:51] much work we're getting done. So we're
+[08:22:53] tracking every labor hour we're
+[08:22:54] spending, all the hire and idle time for
+[08:22:57] the plant and equipment, what materials
+[08:23:00] we're buying, what wastage we're
+[08:23:01] getting. Basically, we're tracking every
+[08:23:04] single dollar we're spending in a cost
+[08:23:05] tracker and comparing it to how much
+[08:23:08] work we're getting done. So, if our
+[08:23:10] budget rolled up was $50 a meter per
+[08:23:13] trenching and we're spending $75 a meter
+[08:23:16] to do this to do our trenching, then
+[08:23:18] we're obviously going to blow our
+[08:23:19] budget. Again, we also want to be
+[08:23:22] tracking our schedule performance, how
+[08:23:23] much work we're getting done versus how
+[08:23:25] much we plan. This stuff is super simple

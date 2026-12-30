@@ -1,0 +1,345 @@
+# Upstream contract formation  [03:57:27 - 04:10:24]
+[03:57:27] Typically the contractor gives it to the
+[03:57:29] principal and it can come in the form of
+[03:57:32] retention where the client holds a
+[03:57:35] portion of every payment claim bank
+[03:57:38] guarantee where the contractor gives a
+[03:57:41] sheet of paper to the principal saying
+[03:57:43] there's a million dollars in this bank
+[03:57:45] account and if I fail to complete the
+[03:57:48] works you can take this to the bank and
+[03:57:50] take the money or the third form of
+[03:57:53] security which isn't written into the
+[03:57:55] contract but works the same is value of
+[03:57:57] the work completed by the contractor
+[03:57:59] that they have not been paid for. So the
+[03:58:02] contract specifies the form of security
+[03:58:05] the the principal will hold, the amount
+[03:58:08] of security, the timing when it will be
+[03:58:10] returned, a practical completion and at
+[03:58:12] the end of the defect liability period
+[03:58:14] and the process the principal can use to
+[03:58:17] draw down the security. So if they going
+[03:58:19] to take money off the contractor from
+[03:58:22] their security, what is the process they
+[03:58:24] need to follow? So the principal can
+[03:58:26] access this security and this is what
+[03:58:28] most contracts say. Whenever the
+[03:58:30] contractor is in default and failing to
+[03:58:32] complete the work under the contract.
+[03:58:35] This means any additional costs incurred
+[03:58:37] by the principal can be recovered from
+[03:58:39] the security. For example, the
+[03:58:41] contractor is failing to rectify their
+[03:58:44] defects. The principal's given them
+[03:58:45] notice asked them to come back and fix
+[03:58:47] their defects and they're refusing. The
+[03:58:50] principal can then access this security.
+[03:58:52] They can take this money and use it to
+[03:58:54] pay another contractor to come back and
+[03:58:56] fix their defect. If the contractor has
+[03:58:59] left the site dangerous, maybe they left
+[03:59:01] a huge open excavation in the road,
+[03:59:03] they're not coming back to fix it, the
+[03:59:05] principal can access the security to get
+[03:59:08] them to fix it. Or basically whenever
+[03:59:12] there's a reason, the principal can take
+[03:59:14] work off the contractor and engage
+[03:59:16] another contractor to rectify any
+[03:59:19] shortfall. Insurance and risk are
+[03:59:22] another core concept in any construction
+[03:59:24] contract and it's this idea of who
+[03:59:26] covers what when things go wrong. So
+[03:59:28] insurance as you know the same as you
+[03:59:30] get home or car insurance. Construction
+[03:59:32] contracts also nominate requirements for
+[03:59:35] contractors to hold insurance. So
+[03:59:37] insurance provides compensation for a
+[03:59:39] specified loss and is a riskmanagement
+[03:59:42] tool. It's mandated in construction
+[03:59:44] contracts to protect the principal or
+[03:59:46] third party if a risk plays out and the
+[03:59:49] contractor is unable to cover the cost.
+[03:59:52] The types needed depend on the work
+[03:59:54] being completed by the contractor. The
+[03:59:57] contract nominates the type of
+[03:59:59] insuranceances the contractor needs to
+[04:00:00] hold and the level of cover whether it's
+[04:00:02] $20 million or whatever. Okay. So the
+[04:00:05] main types of insuranceances you see in
+[04:00:07] construction contracts a contractor's
+[04:00:09] all risk insurance which covers loss or
+[04:00:11] damage to the works for the project
+[04:00:13] duration and is taken out by the head
+[04:00:15] contractor. Got public liability
+[04:00:17] insurance which covers damage to people
+[04:00:19] and property outside of the work and is
+[04:00:21] required for all parties involved in a
+[04:00:23] construction contract. We've got workers
+[04:00:26] compensation insurance which covers the
+[04:00:28] costs associated with injuries and
+[04:00:31] rehabilitation to construction workers.
+[04:00:34] is generally mandated by law. And then
+[04:00:36] we've got professional indemnity
+[04:00:38] insurance, which is when you're
+[04:00:39] providing any sort of professional
+[04:00:40] service or technical expertise, which
+[04:00:43] covers any breach in duty. So if you're
+[04:00:45] a civil engineer designing a foundation,
+[04:00:48] you design a foundation the wrong depth,
+[04:00:50] you're covered by professional indemnity
+[04:00:52] insurance. Now, depending on the project
+[04:00:54] specifics, other types of insuranceances
+[04:00:56] may be required. For example, if you're
+[04:00:59] buying expensive plant overseas and
+[04:01:01] you're shipping it, the contract may say
+[04:01:03] that you need maritime transit
+[04:01:05] insurance. Now the next topic, the one
+[04:01:08] everyone loves variations. How do we
+[04:01:10] manage change of the contract sum? When
+[04:01:12] we were talking about payment mechanism
+[04:01:14] and we spoke about fixed fee contracts,
+[04:01:16] we said contractor is paid fixed fee for
+[04:01:20] completing a scope of works in
+[04:01:22] accordance with the contract. Variations
+[04:01:24] are how we manage changed scope, time,
+[04:01:28] quality, project requirements and how
+[04:01:30] the corresponding fixed fee is adjusted.
+[04:01:33] So basically the principal changes the
+[04:01:35] requirements then the fixed fee needs to
+[04:01:38] be adjusted to reflect this and that is
+[04:01:41] managed through variations. There's two
+[04:01:43] core types of variations. There's
+[04:01:44] variations instructed or requested by
+[04:01:47] the principles and there's variations
+[04:01:50] claimed by the contractor. So a
+[04:01:52] variation proposed is when the principal
+[04:01:56] acknowledges before the fact that
+[04:01:58] there's been a change. For example,
+[04:02:00] they're building a building and the
+[04:02:01] principal says, "Oh no, I actually want
+[04:02:03] this new architectural feature outside
+[04:02:06] the building was never in the scope to
+[04:02:08] begin with." The process for a variation
+[04:02:11] proposed is that the principal proposes
+[04:02:14] the additional scope to the contractor.
+[04:02:16] The key here again is that it's agreed
+[04:02:19] before the proposal. Everyone agrees
+[04:02:22] there's a change to the project scope.
+[04:02:24] The contractor will then review this
+[04:02:26] requirement and then advises the
+[04:02:28] feasibility of it and the cost or
+[04:02:31] schedule impacts to the project. For
+[04:02:33] example, they say to add this new
+[04:02:35] architectural fe feature, it's going to
+[04:02:36] take us a month longer to finish the
+[04:02:38] project and it's going to cost $100,000.
+[04:02:41] The principal will then review and
+[04:02:43] assess this and they'll negotiate it to
+[04:02:46] determine whether they agree to this
+[04:02:48] cost impact or whether they actually
+[04:02:50] want to proceed with the change. They
+[04:02:52] then decide whether to proceed with it
+[04:02:54] as either an approved variation or they
+[04:02:56] decline it. They decline it. There's no
+[04:02:58] change to project code. They approve it.
+[04:03:00] Then there's adjustment by the time and
+[04:03:03] cost agreed to in the variation. Now on
+[04:03:06] the other hand, we've got variations
+[04:03:08] claimed. So these are everyone's least
+[04:03:11] favorite topic. It's where all the
+[04:03:13] arguments occur on projects and it's
+[04:03:15] where the contractor believes something
+[04:03:18] has changed and they present this to the
+[04:03:21] principal and say hey you've delayed us
+[04:03:24] by accessing site by one month because
+[04:03:27] of this we need an extra month to finish
+[04:03:28] the project and you need to pay for our
+[04:03:30] indirect cost for another month which is
+[04:03:32] going to be $100,000. They become aware
+[04:03:35] of the grounds for a claim. So the key
+[04:03:38] here which is different to a variation
+[04:03:40] proposed is with a variation proposed
+[04:03:42] everybody agrees there's been a change
+[04:03:44] the scope with a variation claimed there
+[04:03:47] is no implied agreement that there's
+[04:03:50] been a change. So which means the
+[04:03:52] principal will argue one that the change
+[04:03:55] exists in the first place and then two
+[04:03:58] the cost impact of the change. So in
+[04:04:02] this situation the contractor becomes
+[04:04:04] aware of the grounds for a claim. Hey,
+[04:04:06] you've delayed us accessing the site.
+[04:04:08] They'll present this justification.
+[04:04:10] They'll sub submit a notice of the claim
+[04:04:13] and details of the claim. Now, contracts
+[04:04:16] have in them time bars. A time bar just
+[04:04:19] means that once you become aware of a
+[04:04:21] change, you might only have 48 hours
+[04:04:23] within which you have to notify your
+[04:04:26] client. If you're late in notifying them
+[04:04:28] of the change, you may get bu you may
+[04:04:31] not actually be entitled to claim for
+[04:04:33] the change. So you have to submit any
+[04:04:34] notices within a time bar. The claim is
+[04:04:37] then assessed by the principal
+[04:04:40] superintendent. You might have extra
+[04:04:42] time to prepare your cost estimate. How
+[04:04:44] they assess the claim will be the cause.
+[04:04:48] So who has actually caused it? Obviously
+[04:04:50] if the contractor is late in ordering
+[04:04:52] materials, they can't build the
+[04:04:53] principal for that. There's no grounds
+[04:04:55] for a claim. But if the principal or
+[04:04:57] they're both at fault, then there will
+[04:04:59] be grounds for a claim. They will assess
+[04:05:02] the impact of the claim. So they will
+[04:05:04] have agreed the claim exists. Then they
+[04:05:06] assess the cost and time impact. They
+[04:05:09] negotiate it. They review the impact of
+[04:05:11] the schedule. Has a critical path
+[04:05:13] activity been delayed? And then they
+[04:05:15] determine what compensation or change
+[04:05:17] the contract there is. Now once we talk
+[04:05:20] about variations in claims, it only
+[04:05:22] makes sense to then talk about disputes
+[04:05:24] because all disputes start with
+[04:05:27] arguments over variations in scope. In
+[04:05:29] the contract are specific mechanisms for
+[04:05:31] how to resolve disputes. What happens
+[04:05:34] when things go wrong? What happens when
+[04:05:35] the principal and the contractor aren't
+[04:05:37] getting along? Typically, what causes
+[04:05:39] disputes are payment issues, delays to
+[04:05:41] payment, arguing over payment claims,
+[04:05:44] variation, disagreements, and EOT
+[04:05:46] disagreements. The contract will have
+[04:05:49] specific resolution mechanisms within
+[04:05:51] it. So the contract might specify that
+[04:05:53] first you have to have a site meeting
+[04:05:55] then it has to get escal escalated to
+[04:05:57] senior representatives from the company
+[04:06:00] then you have to go to mediation and
+[04:06:01] then if none of that can be resolved you
+[04:06:04] go to arbitration in courts in Australia
+[04:06:06] because payment is such a big issue and
+[04:06:09] in most countries where contractors use
+[04:06:11] it as a bullying tactic for
+[04:06:13] subcontractors is very strict laws
+[04:06:16] around payment in the security of
+[04:06:18] payment act to manage disputes
+[04:06:19] effectively you need really good
+[04:06:22] records, site diaries, records,
+[04:06:24] drawings, exactly what's happened and
+[04:06:26] why it's happened. And at all costs, you
+[04:06:28] should avoid escalation. It's always
+[04:06:30] better to manage things as a project
+[04:06:32] team at the site level rather than going
+[04:06:34] to senior management. And finally, last
+[04:06:37] but not least, we've got termination.
+[04:06:39] How the contract can be ended. The
+[04:06:41] contract within it will specify when and
+[04:06:44] how the contract can be terminated. So
+[04:06:46] for cause when there's a serious breach
+[04:06:48] by one party for another for example if
+[04:06:50] the principal has stopped paying the
+[04:06:52] contractor or the contractor has walked
+[04:06:54] off site and is not doing the work. You
+[04:06:57] can some contracts will have it so the
+[04:06:59] principal can terminate the contract for
+[04:07:01] convenience or there can be mutual
+[04:07:03] termination. Both parties agree not to
+[04:07:06] do the work. The procedure around
+[04:07:08] termination will pretty much be there'll
+[04:07:10] be some sort of notice period. The
+[04:07:12] contractor will have to make the site
+[04:07:13] safe and demobilization and there'll
+[04:07:16] need to be financial settlements. So the
+[04:07:18] contractor will need to get paid for the
+[04:07:20] work they've completed. And there's also
+[04:07:22] risk protection. So termination clauses
+[04:07:24] when the principal can terminate the
+[04:07:26] contract or if the subcontractor or
+[04:07:29] contractor goes insolvent, how to manage
+[04:07:32] the insolveny process. Next, let's talk
+[04:07:35] about the different types of
+[04:07:37] construction contracts. In the previous
+[04:07:38] section, we spoke about all the
+[04:07:40] different parties involved in delivering
+[04:07:42] a project. The project model or the
+[04:07:45] contract type specifies how all these
+[04:07:48] different parties are going to work
+[04:07:49] together and the project owner needs to
+[04:07:52] choose the optimal contract model to
+[04:07:55] best suit the type of project and their
+[04:07:57] objectives.
+[04:07:58] >> So, talking about the contract model,
+[04:08:01] we're really talking about answering a
+[04:08:03] couple of quick key questions. Things
+[04:08:05] like who does what? Who's responsible
+[04:08:07] for the design? Who's responsible for
+[04:08:09] the construction? How is payment
+[04:08:11] structured? Is it going to be cost
+[04:08:12] reimbursible or is it going to be a lump
+[04:08:14] sum? Who bears the different risks for
+[04:08:17] the project delivery? The cost risk, the
+[04:08:19] time risk, risk for design errors and
+[04:08:22] then also how is the project model going
+[04:08:25] to be used. So all these questions need
+[04:08:26] to be answered to come up with the
+[04:08:28] optimal contract model. So the first
+[04:08:31] most common construction model we see is
+[04:08:33] the constru model. So the constructor
+[04:08:36] model is where the client completes the
+[04:08:38] design themselves. So the project owner
+[04:08:40] directly engages the engineer or
+[04:08:42] architect to complete the detailed
+[04:08:44] design. All the contractor is doing is
+[04:08:46] getting given this IFC set of drawings
+[04:08:49] and building to the drawings. It is also
+[04:08:51] referred to as traditional procurement.
+[04:08:53] The contractor quotes off the design to
+[04:08:55] build the design. The contractor builds
+[04:08:57] the design and any issues with the
+[04:09:00] design become a variation to the
+[04:09:02] contract. If there's an error or an
+[04:09:04] omission in the design, the contractor
+[04:09:05] will get paid for the rework associated
+[04:09:07] with that. Payment is fixed and lump
+[04:09:10] sum. The contractor bears all the risk
+[04:09:12] for the construction cost but does not
+[04:09:14] bear any of the design risk. So these
+[04:09:16] are used in traditional projects and you
+[04:09:19] need to have a client or a project owner
+[04:09:21] who knows what they're doing. They need
+[04:09:22] to be able to manage the design
+[04:09:23] themselves, pick up constructibility
+[04:09:25] issues, pick up value engineering
+[04:09:27] opportunities. So it's typically done on
+[04:09:29] more traditional building projects.
+[04:09:31] Design and construct is where the
+[04:09:33] contractor is engaged for both the
+[04:09:36] detailed design and the construction of
+[04:09:38] the project. So the client prepares an
+[04:09:40] initial concept design and
+[04:09:42] specification. The contractor quotes to
+[04:09:45] complete the detailed design and
+[04:09:46] construction. So they based off this
+[04:09:48] concept design and the specifications.
+[04:09:50] They'll need to take the design to IFC
+[04:09:52] and then build in accordance with this
+[04:09:54] design. The client selects their
+[04:09:57] preferred contractor which is going to
+[04:09:58] be a combination of their price to
+[04:10:00] deliver the works but also the technical
+[04:10:02] solution they're proposing. So when the
+[04:10:04] contractor is tendering for the works
+[04:10:06] typically they'll complete a 15% or
+[04:10:08] tender design revision which the client
+[04:10:11] will review and they'll make the
+[04:10:12] decision based off both the design and
+[04:10:14] the construction solution. The
+[04:10:17] contractor then manages the architect
+[04:10:19] and the engineer to take the design to
+[04:10:20] IFC and then they construct this IFC
+[04:10:23] design. Again payment is fixed lump sum.

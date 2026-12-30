@@ -1,0 +1,233 @@
+# Head contract administration  [04:19:15 - 04:27:24]
+[04:19:17] scope changes. Subcontract
+[04:19:19] administration. It's about managing your
+[04:19:21] subcontractors so that they perform and
+[04:19:23] you don't incur additional costs. As
+[04:19:26] we're going to cover in each of the next
+[04:19:27] four sections, the tools and techniques
+[04:19:30] we're going to be learning with
+[04:19:31] tendering, it's contract reviews, how to
+[04:19:34] identify risks, and how to identify
+[04:19:36] qualifications with your bids.
+[04:19:38] procurement. It's about establishing and
+[04:19:40] writing a good scope of works, taking
+[04:19:42] your head contract obligations and
+[04:19:44] passing them on to your subcontracts,
+[04:19:46] and negotiating and signing subcontract
+[04:19:48] agreements. Head contract
+[04:19:50] administration, it's about maintaining a
+[04:19:52] program, maintaining a variation
+[04:19:54] register, submitting variations, getting
+[04:19:56] variations approved, and keeping good
+[04:19:58] records in a site diary. subcontract
+[04:20:01] administration. It's about maintaining a
+[04:20:03] program for your subcontractors,
+[04:20:04] coordinating their works, managing any
+[04:20:07] variations in claims from them, and
+[04:20:08] again, documenting and keeping strong
+[04:20:11] records. So, the first of the four
+[04:20:13] domains of contract management we're
+[04:20:14] going to dive into is tendering, head
+[04:20:17] contract formation. How do we secure the
+[04:20:20] best possible contract with our client?
+[04:20:22] How do we secure a pro a contract at our
+[04:20:25] price with our terms and conditions
+[04:20:27] where we can guarantee we make money
+[04:20:29] during execution? So, head contract
+[04:20:31] formation or tendering, it's about
+[04:20:33] signing a contract that gives us the
+[04:20:35] best possible chance of making money.
+[04:20:37] This is going to be a function of the
+[04:20:39] price and the terms and conditions. The
+[04:20:41] price is what we quote to do the work,
+[04:20:43] what we're going to get paid to deliver
+[04:20:45] the project, but also the terms and
+[04:20:47] conditions, who's responsible for what,
+[04:20:49] how we get paid, the payment mechanisms,
+[04:20:52] whether we're responsible for liquidated
+[04:20:54] damages, what type of security we have
+[04:20:56] to get. We want to basically negotiate
+[04:20:57] and sign a contract that gives us the
+[04:21:00] best possible chance to generate profit.
+[04:21:02] And that's a function of the price and
+[04:21:04] terms and conditions but also how we
+[04:21:06] strategize and identify opportunities
+[04:21:09] for profit during execution. Okay. So
+[04:21:12] why is this challenging? Well, first one
+[04:21:14] is that the construction industry is
+[04:21:16] largely commoditized which means clients
+[04:21:19] are going to three to six contractors to
+[04:21:21] deliver a project. Everyone's trying to
+[04:21:23] give the lowest possible price and the
+[04:21:25] client is going to choose the cheapest
+[04:21:27] price most likely. Top of that, the
+[04:21:31] client is going to be passing on to us
+[04:21:34] obligations to do the work. There'll be
+[04:21:36] design obligations. There'll be
+[04:21:37] technical obligations. There'll be
+[04:21:38] commercial obligations. And with these
+[04:21:41] obligations comes a large amount of risk
+[04:21:43] if we don't perform. It's going to be a
+[04:21:45] complicated scope. There's going to be
+[04:21:47] lots of different ways, lots of
+[04:21:49] different ways to get caught out.
+[04:21:51] There's a lot of different things we
+[04:21:52] could potentially miss. There'll be
+[04:21:54] complex technical requirements. There'll
+[04:21:56] be requirements to deal with
+[04:21:57] stakeholders. There'll be requirements
+[04:21:59] to get certain approvals to do the work.
+[04:22:02] All of these things make the scope of
+[04:22:04] what we have to do complicated and
+[04:22:05] increased. And when you factor in the
+[04:22:08] fact that it's a quantitized industry
+[04:22:09] and the client's going to be going for
+[04:22:11] the cheapest price, basically we're
+[04:22:13] going to be caught in a situation where
+[04:22:14] it's a race to the bottom on a
+[04:22:16] complicated scope and it's increasingly
+[04:22:18] likely that we're going to miss things.
+[04:22:21] And on top of that, clients always want
+[04:22:23] you to sign up to unfair terms and
+[04:22:25] conditions. They're always going to be
+[04:22:26] pushing their most aggressive, most
+[04:22:29] unfair contract onto you with heavy
+[04:22:31] liquidated damages, long payment terms,
+[04:22:34] and it's our job to basically work
+[04:22:37] against the forces of the industry and
+[04:22:39] to negotiate the best possible agreement
+[04:22:42] at the best possible price. Okay. So,
+[04:22:44] the first step in the head contract for
+[04:22:46] contract formation process is actually
+[04:22:49] going to be receiving the tender
+[04:22:50] documentation. A client contacts us,
+[04:22:53] they want us to quote on a project for
+[04:22:55] them. This is going to they're going to
+[04:22:56] send us a package of documentation that
+[04:22:58] includes the drawings, the
+[04:23:00] specifications, the scope of works,
+[04:23:02] contract conditions, schedule, all these
+[04:23:05] things. And this might come from an
+[04:23:07] email or it might come from some sort of
+[04:23:09] tender portal like a connects or Felix.
+[04:23:12] First question in contract formation is
+[04:23:16] really going to be, is this a project we
+[04:23:18] want to do? Should we tender for this
+[04:23:20] project? How much competition is there?
+[04:23:22] Is this competition going to drive the
+[04:23:23] price down and force us to take on
+[04:23:25] unfair risks? Do we have a ton of other
+[04:23:28] work going on and we don't have the
+[04:23:29] capacity to manage it carefully? So the
+[04:23:32] first part of contract formation, it's
+[04:23:34] always going to be asking the question,
+[04:23:35] should we tender for this project? The
+[04:23:37] second part of this process is then
+[04:23:39] reviewing the documentation. We want to
+[04:23:41] perform a highle review of all the
+[04:23:43] documents they've been provided. The
+[04:23:45] scope of works, is the scope clear?
+[04:23:48] What's included? What's excluded? the
+[04:23:50] program. Can we meet the time frames?
+[04:23:52] Are they very aggressive? Are there
+[04:23:53] major liquidated damages on multiple
+[04:23:56] severable portions? And what are the
+[04:23:58] contract terms like? Are they major
+[04:24:00] risks? Are they the liquidated damages?
+[04:24:02] Do they want huge amounts of security?
+[04:24:04] Do they want to be able to draw down on
+[04:24:06] security without notifying us? When
+[04:24:08] we're doing this, we want to the key
+[04:24:10] tools we want to create is an RFI or a
+[04:24:13] big clarification register. So any
+[04:24:15] questions or issues we have, we want to
+[04:24:18] quickly ask them so we can get time
+[04:24:20] frames and responses back in time to
+[04:24:22] support our tender. We also want to
+[04:24:24] start preparing a qualification register
+[04:24:26] or also known as a departures register.
+[04:24:28] So we want to start listing out all the
+[04:24:31] parts of the contract, the scope of
+[04:24:32] work, tender documentation where we are
+[04:24:35] not going to comply with. The next part
+[04:24:37] of this process is preparing the
+[04:24:39] estimate. So we need to build up our
+[04:24:42] cost to complete the project. This is
+[04:24:43] going to be based on the scope,
+[04:24:45] quantities, production rates, and any
+[04:24:47] market pricing we've got for from our
+[04:24:49] supply chain. There's going to be
+[04:24:51] provisional items. There's going to be
+[04:24:53] items that are excluded. And there's
+[04:24:55] going to be areas of uncertainty and
+[04:24:56] risk that we need to factor in. There's
+[04:24:58] also going to be ways we transfer risk
+[04:25:01] to our subcontracted. So, if we're
+[04:25:02] getting we have major subcontracts
+[04:25:04] during the tenoring phase, we want to
+[04:25:06] basically get our subcontracts in a
+[04:25:09] position where we can sign them as soon
+[04:25:10] as we execute the head contract. So the
+[04:25:14] tools we're going to use to do this will
+[04:25:16] be our qualification and assumption
+[04:25:17] register. This is a really important
+[04:25:19] document because this is going to be the
+[04:25:21] basis of our letter of offer. Any
+[04:25:23] exclusions we're making, any assumptions
+[04:25:25] that we want to document and clarify
+[04:25:27] with our submission. It's going to be
+[04:25:29] our estimate. So our bottom up direct
+[04:25:31] cost estimate of how much we how much
+[04:25:33] we're estimating it's going to cost us
+[04:25:35] to deliver the project and also our
+[04:25:37] subcontractor to procurement. I can't
+[04:25:40] stress this enough. If there are major
+[04:25:42] subcontracts that we're procuring that
+[04:25:44] we're going to rely on to deliver the
+[04:25:45] project, we want those in a position
+[04:25:48] where we can sign them as soon as the
+[04:25:50] head contract is executed. We have a
+[04:25:52] subcontractor that that makes up 40% of
+[04:25:54] the contract value. We rely on them.
+[04:25:56] They've got activities on the critical
+[04:25:58] path. Then basically we want if we're
+[04:26:01] signing up to a separable portion or
+[04:26:03] completion date in the contract with
+[04:26:04] heavy liquidated damages, we want to
+[04:26:06] also and we're relying on a
+[04:26:08] subcontractor to deliver that. We
+[04:26:10] basically want to be signing a
+[04:26:11] subcontract with that same risk
+[04:26:14] transfer, the same completion date, the
+[04:26:16] same liquidated damages associated with
+[04:26:18] it. Now, once we've prepared our
+[04:26:21] estimate, we want to create our
+[04:26:23] assumptions and qualifications, our
+[04:26:25] departures from the scope of works.
+[04:26:27] What's included in our offer and what's
+[04:26:29] excluded? This is not going to match the
+[04:26:32] scope of works and requirements the
+[04:26:33] client have sent us. We will always have
+[04:26:35] departures and we need to clearly
+[04:26:38] document what these are. What are we not
+[04:26:40] offering to do? Does the client want us
+[04:26:42] to supply all the permanent materials,
+[04:26:44] but our pricing is based on them free
+[04:26:46] issuing them to us? All of these have to
+[04:26:48] be captured in our departures register.
+[04:26:51] Any key assumptions we've got, are we
+[04:26:53] going to be able to work 7 days a week
+[04:26:54] to meet their program? It has to be made
+[04:26:57] crystal clear to them when we do this.
+[04:26:59] Anything unusual or unclear, any key
+[04:27:01] assumptions we've had to make has to go
+[04:27:04] into our qualification register. Now in
+[04:27:07] line with this so when we've prepared
+[04:27:09] our estimate based on their
+[04:27:10] documentation we may or may not have
+[04:27:12] reviewed the contract so far but if we
+[04:27:14] haven't we need to review the contract
+[04:27:16] terms. We need to do a detailed review
+[04:27:18] of the contract and come up with any
+[04:27:21] terms and conditions that we want to
+[04:27:23] negotiate or departure. These might be

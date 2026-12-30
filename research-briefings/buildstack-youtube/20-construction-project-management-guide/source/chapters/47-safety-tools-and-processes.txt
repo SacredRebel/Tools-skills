@@ -1,0 +1,231 @@
+# Safety tools and processes  [06:43:29 - 06:51:55]
+[06:43:31] step. But what we need to do need to
+[06:43:32] take the scope of what we're building,
+[06:43:34] what we're delivering. We need to break
+[06:43:36] it down into component pieces. So we
+[06:43:38] need to break it solar farm down into
+[06:43:40] earthworks, mechanical installation,
+[06:43:42] electrical or procurement, however you
+[06:43:44] choose to do it. The idea is you break
+[06:43:46] the project down into individual
+[06:43:48] activities and then the individual
+[06:43:51] activities we've broken down the scope
+[06:43:52] into. We then perform inspections and
+[06:43:55] testing against each of these individual
+[06:43:57] activities. So all we want to do is
+[06:43:59] ensure the entire project scope is
+[06:44:01] covered and no testing activities are
+[06:44:04] missed. Once we've broken down the
+[06:44:06] project scope into component pieces,
+[06:44:09] each of the items of scope we identify,
+[06:44:11] we need to prepare an inspection and
+[06:44:14] test plan. So an inspection and test
+[06:44:15] plan identifies every step in the
+[06:44:18] construction activity. And against each
+[06:44:20] of these steps, we document what checks
+[06:44:23] we're going to do to ensure that
+[06:44:25] activity is completed correctly. We want
+[06:44:28] to pick up what could go wrong and what
+[06:44:30] we're doing to ensure that we either
+[06:44:32] prevent something going wrong or if it
+[06:44:34] goes wrong, identify it and correct it.
+[06:44:36] So the ITP, the structure of an ITP
+[06:44:38] would consist of a pre-work section
+[06:44:40] where we talk about procuring the
+[06:44:42] materials, checking the drawings are
+[06:44:44] correct, making sure everyone doing the
+[06:44:46] work is appropriately qualified, a
+[06:44:48] construction part where we go through
+[06:44:51] all the different steps of the
+[06:44:52] construction process, and against each
+[06:44:54] of these we might do an inspection and
+[06:44:56] test check sheet, and then a close outer
+[06:44:58] where at the end of the work, we do any
+[06:45:00] final testing, close out any defects and
+[06:45:03] NCRs, and complete any redline markups
+[06:45:06] to the drawings to document changes.
+[06:45:09] Once we've completed an ITP, we've
+[06:45:11] written how we're going to perform the
+[06:45:12] checks for each construction activity.
+[06:45:14] We need to submit this to our client to
+[06:45:16] get their approval. As part of our ITP,
+[06:45:19] we'll reference a subdocument referred
+[06:45:21] to as an inspection and test check
+[06:45:23] sheet. Now again, people call these a
+[06:45:25] whole lot of different things, but
+[06:45:26] basically what it is, it's a really
+[06:45:28] simple, short checklist we complete
+[06:45:30] during construction in the field to
+[06:45:33] check something's been built correctly.
+[06:45:36] So an ITP you wouldn't complete in the
+[06:45:39] field inspecting the work. That's what a
+[06:45:41] check sheet is for. So check sheets, one
+[06:45:43] page, very simple, should come at things
+[06:45:46] like a pre-pro inspection. So before
+[06:45:48] you're pouring concrete, you do a
+[06:45:50] pre-pro inspection checklist or if
+[06:45:54] you're testing an electrical cable, if
+[06:45:55] it's installed, you might have an
+[06:45:57] electrical cable test sheet. So it just
+[06:45:59] documents every step in the construction
+[06:46:01] process and at a predefined point, we'll
+[06:46:03] complete an ITC and check that
+[06:46:05] everything's done correctly. So our ITP
+[06:46:08] will reference multiple ITC's. Once
+[06:46:11] we've prepared all our ITPS and ITC's,
+[06:46:14] they've been submitted to our client.
+[06:46:15] Our clients reviewed them, accepted
+[06:46:17] them, proved them. We then go out,
+[06:46:20] complete the construction works, and
+[06:46:23] complete our inspection and test plans.
+[06:46:26] As we're doing our testing, as we're
+[06:46:28] doing our checks, we'll identify
+[06:46:30] failures to comply with the project
+[06:46:32] requirements. We'll identify issues. So,
+[06:46:35] we might be missing cables for an
+[06:46:37] electrical cable or we might be about to
+[06:46:40] do a concrete pour and notice that the
+[06:46:42] formwork hasn't been braced and
+[06:46:44] supported correctly. that's the case.
+[06:46:46] All these failures to comply with the
+[06:46:48] project requirements get documented in a
+[06:46:51] punch list. So a punch list is a record
+[06:46:54] of all defects and any minor outstanding
+[06:46:56] works that are categorized appropriately
+[06:47:00] and given a responsibility to close out.
+[06:47:02] We need to work our way through the
+[06:47:04] punch list, close all the defects to
+[06:47:06] prove that we've correctly completed the
+[06:47:08] construction works. through this
+[06:47:10] construction process, there will almost
+[06:47:12] certainly be changes to the design. So
+[06:47:15] that's where the RFI or request for
+[06:47:17] information process enters into the
+[06:47:19] construction quality management system.
+[06:47:21] So through construction, there's going
+[06:47:23] to be changes to design. We manage these
+[06:47:25] through the RFI process, which is
+[06:47:28] basically a formal change management
+[06:47:30] process that when we're changing the
+[06:47:31] design, we get this approved by our
+[06:47:33] clients. We get it checked and we get
+[06:47:35] direction and approval from the client
+[06:47:37] and the design team before proceeding
+[06:47:39] with any changes. Importantly, if an RFI
+[06:47:43] changes a drawing, it needs to go into
+[06:47:45] the documentation management system. It
+[06:47:47] needs to go get uploaded the
+[06:47:49] documentation system so that everyone is
+[06:47:52] working off the same set of drawings.
+[06:47:53] There's nothing worse than getting sent
+[06:47:55] an RFI response, not updating the
+[06:47:58] drawings in the documentation management
+[06:48:01] system and someone going out and doing
+[06:48:02] the work incorrectly because the design
+[06:48:05] change hasn't been passed on to them.
+[06:48:06] So, it's critically important that when
+[06:48:09] there's any changes to the design, these
+[06:48:11] are getting uprev.
+[06:48:14] All these changes to the design need to
+[06:48:17] be captured on a set of drawings
+[06:48:19] referred to as the red line markup. So
+[06:48:21] the construction team as they build the
+[06:48:23] project document any changes in red pen
+[06:48:27] on a set of drawings called the red line
+[06:48:29] markups and at the end of the job these
+[06:48:31] get resubmitted to the design team who
+[06:48:33] then create an asbuilt drawing set
+[06:48:36] capturing all of these changes. After
+[06:48:38] we've completed all our construction
+[06:48:39] works, finished all our ITPS, closed off
+[06:48:42] all of our defects, we can then complete
+[06:48:45] a handover walk with the client. So this
+[06:48:47] is a joint inspection we complete with
+[06:48:49] our client or we inspect the work. We
+[06:48:51] show you what we've done. We show them
+[06:48:53] our completed ITPs and ITPS. We give
+[06:48:57] them confidence that what we've built
+[06:48:58] matches the drawing and specifications.
+[06:49:00] Purpose of this walkthrough is it gives
+[06:49:02] them an opportunity to add to the punch
+[06:49:04] list. So the client might identify
+[06:49:06] something that they're unhappy with that
+[06:49:09] they want changed. This is their
+[06:49:10] opportunity to add to the punch list.
+[06:49:12] And if it is a reasonable request, so if
+[06:49:14] it is a failure to comply with the
+[06:49:16] project requirements, we'll need to go
+[06:49:18] and fix it. In a lot of circumstances,
+[06:49:20] what I found in my own experience doing
+[06:49:22] these sorts of walkthroughs is the
+[06:49:24] client basically picks up a whole lot of
+[06:49:26] things they're unhappy with about the
+[06:49:29] original design. So that's why I find
+[06:49:31] when you're doing these joint
+[06:49:32] inspections, it's incredibly valuable to
+[06:49:34] have a member of the design team that's
+[06:49:36] somebody like the design manager who you
+[06:49:38] can complete these inspections with and
+[06:49:40] they can comment on why the design was
+[06:49:43] done a certain way. often on these
+[06:49:45] walkthroughs, yes, they pick up some
+[06:49:47] construction defects, but a lot of the
+[06:49:48] time what they're identifying is
+[06:49:50] problems with the design and it's
+[06:49:52] endlessly frustrating that then you then
+[06:49:55] have to go and check all these things
+[06:49:56] with the design team and you become a
+[06:49:58] line of communication between the client
+[06:50:00] and the design team. So that's why I
+[06:50:01] think it's incredibly valuable to have a
+[06:50:03] member of the design team there. In
+[06:50:05] terms of the construction, if they do
+[06:50:07] add things to the punch list, then the
+[06:50:09] same with any failed inspection testing,
+[06:50:11] we simply have to close out these punch
+[06:50:13] list activities, provide evidence to the
+[06:50:15] client, so we can then show them that
+[06:50:17] what we've built complies with the
+[06:50:20] requirements. Okay. So what we just
+[06:50:22] discussed then we went through all the
+[06:50:23] individual components of this system and
+[06:50:26] how they function to ensure that the
+[06:50:28] initial project requirements and design
+[06:50:31] drawings get checked verified and that
+[06:50:33] what we've built, what we've finished
+[06:50:35] off creating matches these original
+[06:50:38] requirements. So what is the biggest
+[06:50:41] mistake I see people making when they're
+[06:50:44] setting up, managing, and using a
+[06:50:46] quality management system on
+[06:50:47] construction projects? Biggest mistake I
+[06:50:50] see people making is they fail to
+[06:50:52] integrate quality management with
+[06:50:56] contract management. Purpose of the
+[06:50:58] quality management system is to check
+[06:50:59] and verify what we've built meets the
+[06:51:02] original requirements. The original
+[06:51:03] requirements come from the contract.
+[06:51:05] That's how the client bases whether they
+[06:51:07] pay us, whether they don't pay us,
+[06:51:09] whether we get into disputes is
+[06:51:10] ultimately comes down to us providing
+[06:51:13] evidence that what we've built matches
+[06:51:15] the original project requirement. So
+[06:51:17] quality has significant contractual
+[06:51:20] implications both in terms of the
+[06:51:23] payment process. So whether we get paid
+[06:51:25] when we get paid and it should be
+[06:51:27] integrated into the payment milestones
+[06:51:30] and integrated into the contract. And
+[06:51:32] this is going to benefit the overall
+[06:51:33] project because it gives the client the
+[06:51:35] opportunity to ensure works have been
+[06:51:37] satisfactorily completed and gives the
+[06:51:40] contractor an opportunity to justify
+[06:51:43] getting paid and showing that they've
+[06:51:45] done the work correctly. So in
+[06:51:47] conclusion, integrate quality management
+[06:51:50] with contract management. Follow these
+[06:51:52] steps. Follow this process to set up and
+[06:51:54] manage your quality assurance process

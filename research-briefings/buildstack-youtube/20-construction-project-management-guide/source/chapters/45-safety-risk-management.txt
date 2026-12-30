@@ -1,0 +1,190 @@
+# Safety risk management  [06:30:15 - 06:37:15]
+[06:30:16] captures all the stakeholder
+[06:30:18] requirements falls under design quality
+[06:30:20] management. So the design quality
+[06:30:23] process is there to ensure the design
+[06:30:26] fills stakeholder requirements. We can
+[06:30:28] break this down into three subprocesses.
+[06:30:31] First one is quality assurance during
+[06:30:34] the design phase. So while we're
+[06:30:36] preparing the drawings and
+[06:30:36] specifications, we're checking are they
+[06:30:39] correct? Do they meet all of the
+[06:30:40] requirements? Once our stakeholders
+[06:30:43] satisfied with them, we've checked them.
+[06:30:45] they get an issue for construction
+[06:30:47] drawing set which means as the
+[06:30:49] constructor we can then begin
+[06:30:51] constructing of the drawings. This moves
+[06:30:53] into the construction phase which is all
+[06:30:55] about identification of errors and
+[06:30:58] issues during the construction phase
+[06:31:00] through the RFI process where if we want
+[06:31:03] to change the drawings or we identify
+[06:31:06] any issues with the drawings, things
+[06:31:07] that don't work during construction, we
+[06:31:09] go through a formal change control
+[06:31:11] process. Now I call this an RFI, a
+[06:31:14] request for information. Other people
+[06:31:16] call them TQ technical queries. They all
+[06:31:19] mean the same thing. that checking with
+[06:31:21] the designers during the construction
+[06:31:22] phase if we want to make changes. The
+[06:31:25] final part of the design quality
+[06:31:27] assurance process is the commissioning
+[06:31:30] process. Now, if you've heard the term
+[06:31:32] commissioning, you might tend to think
+[06:31:33] of it as something different. However,
+[06:31:36] when you look fundamentally at what
+[06:31:37] commissioning is, it's checking that
+[06:31:40] what we've built functions as per the
+[06:31:43] original requirement. So, it's going a
+[06:31:45] step beyond checking that it functions
+[06:31:47] as per the design. It's about checking
+[06:31:49] that what we've built functions as per
+[06:31:52] the intended requirement. So
+[06:31:54] commissioning is also an important part
+[06:31:56] of the design quality management
+[06:31:58] process. So now I'm going to go into a
+[06:32:00] little bit more detail breaking down
+[06:32:02] these three subprocesses of design
+[06:32:05] quality management. And I know they
+[06:32:06] don't directly form part of the
+[06:32:08] construction quality management process.
+[06:32:10] However, understanding how we check that
+[06:32:13] the design meets stakeholder
+[06:32:15] requirements is an important part that
+[06:32:17] will feed into the construction quality
+[06:32:19] management process. The first one is
+[06:32:21] quality assurance during the design
+[06:32:23] development process, which is the
+[06:32:25] process we follow to ensure the drawings
+[06:32:27] and specifications are correct. When we
+[06:32:30] say correct, we really mean three
+[06:32:33] different things. First one is that they
+[06:32:36] capture and fulfill the stakeholder
+[06:32:38] quote. So they produced a technical
+[06:32:40] solution that fulfills the intended
+[06:32:43] stakeholder requirements. Second one is
+[06:32:46] they're free from errors that they're
+[06:32:49] actually correct. And the final part of
+[06:32:51] this is that they're constructible. So
+[06:32:53] within the realms of what's possible in
+[06:32:56] terms of the construction that we can
+[06:32:57] actually build what the drawing say to
+[06:32:59] do the design core process has to check
+[06:33:02] these three things. Then it's check
+[06:33:03] stakeholder requirements. they're free
+[06:33:05] from errors and that we can actually
+[06:33:08] build it. The tools that are used to
+[06:33:10] ensure this is done correctly would be
+[06:33:11] regular and independent checks of the
+[06:33:14] design and validation of the original
+[06:33:16] project requirements against the design.
+[06:33:19] Once we move into the construction
+[06:33:21] phase, the drawings get an issue for
+[06:33:23] construction stamp which means they're
+[06:33:25] ready to be built. We then go have a
+[06:33:27] design management process during the
+[06:33:28] construction phase. So this is the
+[06:33:30] process to ensure we manage changes to
+[06:33:33] the design during construction and this
+[06:33:35] will ensure the design remains correct.
+[06:33:38] So any times the drawings are changed it
+[06:33:40] needs to get approved by the design
+[06:33:42] team. Once the design team check that
+[06:33:44] the change is okay that it's technically
+[06:33:47] feasible that it still complies with the
+[06:33:49] project requirements. The change gets
+[06:33:51] approved and reissued to the
+[06:33:52] construction team and then they're able
+[06:33:54] to build this. So the tools we use to do
+[06:33:56] this would be RFI. So this is a request
+[06:33:59] before the fact to change the design.
+[06:34:01] NCRs where we have some sort of error or
+[06:34:04] issue during construction and when we're
+[06:34:06] not able to build what the drawing
+[06:34:08] specified. And then the final type would
+[06:34:10] be a direction from the design team to
+[06:34:13] change the design that's not prompted
+[06:34:15] through construction. So for whatever
+[06:34:17] reason the client has required
+[06:34:19] additional scope, they've required
+[06:34:22] something additional added to the
+[06:34:23] design, the designers will integrate
+[06:34:25] this into the drawings and issue a
+[06:34:27] design change notice. And so the final
+[06:34:29] part of our design quality management
+[06:34:31] system and it's not strictly a part of
+[06:34:34] design management. However, it's useful
+[06:34:36] to think of it as part of the same
+[06:34:38] process is where we take what's finally
+[06:34:41] been built and rather than checking this
+[06:34:43] just complies with the drawings, we
+[06:34:45] actually check it complies with the
+[06:34:47] requirements. So, this is the role of
+[06:34:49] the commissioning process where we're
+[06:34:52] checking that what's been built
+[06:34:53] functions as intended, not just as
+[06:34:56] what's been built. To understand
+[06:34:58] commissioning, we need to understand
+[06:35:00] systems engineering. So systems
+[06:35:02] engineering is where we're designing,
+[06:35:04] integrating, and managing complex
+[06:35:06] systems throughout their life cycle and
+[06:35:08] ultimately relating a system as it's
+[06:35:11] built back to how it functions. So we
+[06:35:13] can relate a project's initial
+[06:35:15] objectives and requirements to the
+[06:35:18] design, the development of the detailed
+[06:35:20] design, the construction, and then the
+[06:35:24] testing. So we start with an investment
+[06:35:27] decision or a decision to proceed with a
+[06:35:29] project based on the requirements it
+[06:35:31] fulfills. We then develop a concept
+[06:35:33] design that fulfills these requirements.
+[06:35:35] We then move into a detailed design
+[06:35:37] where we add detail, work out the finer
+[06:35:39] details, work out exactly what we need
+[06:35:41] to build. We then go build this and then
+[06:35:45] commissioning is the other side of this
+[06:35:47] V. We go from low levels of detail. We
+[06:35:50] test something at the unit level and
+[06:35:52] then we continually go through a process
+[06:35:54] of testing bigger and bigger portions of
+[06:35:56] the system to where ultimately checking
+[06:35:58] the entire system functions as
+[06:36:01] originally intended. So construction
+[06:36:03] quality assurance checks that what's
+[06:36:05] been built matches the drawings.
+[06:36:07] Commissioning is where we're checking
+[06:36:08] that what has been built functions in
+[06:36:10] accordance with the project
+[06:36:11] requirements. So this starts at a unit
+[06:36:13] or device level. We move up to a
+[06:36:15] subsystem and then we're checking and
+[06:36:17] verifying the overall system. So if we
+[06:36:19] think about this in terms of the solar
+[06:36:21] farm. So the original project
+[06:36:23] requirements, the investment decision to
+[06:36:25] build the solar farm was based on
+[06:36:27] building a 50 megawatt solar farm. The
+[06:36:29] design says we need to install 45,000
+[06:36:32] panels. Construction quality assurance
+[06:36:35] then checks that all of these 45,000
+[06:36:37] panels have been installed correctly.
+[06:36:40] Commissioning through the commissioning
+[06:36:42] process will then check that the solar
+[06:36:45] farm correctly exports 50 megawatt. So
+[06:36:48] if you understand construction quality
+[06:36:50] assurance is about checking all the 45
+[06:36:52] 45,000 panels were installed correctly.
+[06:36:55] Commissioning will then energize the
+[06:36:57] system and slowly check that each set of
+[06:37:00] panels is exporting the anticipated
+[06:37:02] amount of power at a certain radiance.
+[06:37:05] Then was it bringing on more and more
+[06:37:06] power? Are we reaching the 50 megawatt
+[06:37:09] export threshold? Okay. So I've spent a
+[06:37:12] ton of time talking about design quality
+[06:37:14] management and commissioning. Purpose of

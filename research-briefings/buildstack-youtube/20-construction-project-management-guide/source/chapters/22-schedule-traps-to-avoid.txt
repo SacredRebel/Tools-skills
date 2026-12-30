@@ -1,0 +1,150 @@
+# Schedule traps to avoid  [03:05:30 - 03:11:07]
+[03:05:30] by our actual production rate. So
+[03:05:32] basically, we've done we're 5 days into
+[03:05:35] the task. We've got 100 m left to do and
+[03:05:39] we're doing 20 m a day. Then we're going
+[03:05:41] to need another 5 days to finish. That
+[03:05:44] gives us our estimated completion date.
+[03:05:46] Let's work through an example. Say we're
+[03:05:49] installing inverters on a solar farm.
+[03:05:51] We've got 100 inverters to install. Our
+[03:05:53] plan is to hit four per day, which gives
+[03:05:56] us an estimated duration of 25 days. As
+[03:05:59] an example, we're at day 10 and so far
+[03:06:02] we've installed 25 inverters. So at day
+[03:06:05] 10 of the task, let's calculate all our
+[03:06:07] key metrics. So percentage complete.
+[03:06:09] Well, we've done 25 inverters. We've got
+[03:06:11] 100. So we're 25% complete. Our actual
+[03:06:15] production, we've done 25 inverters over
+[03:06:17] 10 days. So our actual production is 2
+[03:06:20] and a half inverters per day. Our
+[03:06:22] schedule variance, well, we've done 25.
+[03:06:26] We should have done 40 which after 10
+[03:06:30] days at four per day that's our plan
+[03:06:32] value if we'd planned to do four per
+[03:06:34] day. So we're 15 inverters behind
+[03:06:37] schedule. Our schedule performance index
+[03:06:39] is the ratio of what we done versus
+[03:06:43] where we should be. So we're at 625
+[03:06:45] which means we're doing 62.5% of the
+[03:06:48] work we should have been doing. And our
+[03:06:51] estimated completion date is day 10
+[03:06:54] where we're up to now. our elapse time
+[03:06:57] plus the ratio of the remaining work we
+[03:07:00] have to do by our actual production
+[03:07:01] rate. So we've got 75 inverters left and
+[03:07:03] we're doing two and a half per day. It's
+[03:07:05] going to give us 30 which means our
+[03:07:07] forecast completion date is day 40. As
+[03:07:10] you can see by calculating these metrics
+[03:07:13] we've given context to our raw data. The
+[03:07:16] next thing we need to understand is that
+[03:07:17] this information is only useful if we
+[03:07:21] act on it. So, it's great we've
+[03:07:22] calculated these metrics, but what are
+[03:07:24] we actually going to do about them? So,
+[03:07:27] this leads us to the idea of a
+[03:07:29] treatment. The only value information
+[03:07:31] has if we act on it. If not, it's a
+[03:07:34] waste of time. Same with planning
+[03:07:35] without action, it's just a form of
+[03:07:37] procrastination. So, what do we do if
+[03:07:40] the works are delayed? What do we do if
+[03:07:42] we calculate our metrics and we see that
+[03:07:44] we're behind schedule when we need to
+[03:07:46] apply a treatment? Treatments is all
+[03:07:48] about understanding what can we do about
+[03:07:50] the delay and choosing the optimal
+[03:07:53] solution to the problem. So when we're
+[03:07:55] choosing a treatment, we need to
+[03:07:57] understand first. So what type of
+[03:07:59] activity is being delayed? We need to
+[03:08:01] then identify the root cause of delay
+[03:08:04] and explore options we have and
+[03:08:07] correctly implement them. Okay. So
+[03:08:09] there's fundamentally two types of
+[03:08:11] activities that can be delayed. a
+[03:08:12] critical path activity which is an
+[03:08:14] activity that will delay project
+[03:08:16] completion and importantly we also want
+[03:08:19] to talk about near critical path
+[03:08:20] activity. So these would be activities
+[03:08:22] that have less than 10 days float or
+[03:08:24] whatever a reasonable reference point is
+[03:08:27] depending on the type of project you
+[03:08:28] have. It's short project it'll be plus
+[03:08:30] or minus one or two days of float. It's
+[03:08:32] a really really long project it might be
+[03:08:34] activities that have within 30 or 40
+[03:08:36] days of float. Idea here is your
+[03:08:38] critical path is a calculation. And so
+[03:08:41] it's never going to be 100% accurate.
+[03:08:43] The other type of activity that can be
+[03:08:45] delayed is a non-critical path task.
+[03:08:47] These are activities that have a
+[03:08:49] significant amount of float that we can
+[03:08:51] delay without impacting the project
+[03:08:54] finish date. Then we need to understand
+[03:08:56] the specific root cause of the delay. Is
+[03:08:59] it a resource constraints? Can we not
+[03:09:01] get enough people or machines to do the
+[03:09:03] task? Is it planning or scheduling
+[03:09:05] issues? Are we have we poorly planned?
+[03:09:07] Is our initial plan wrong? Do we have
+[03:09:09] project management issues? is we're not
+[03:09:10] managing or coordinating the works
+[03:09:12] properly. So we have technical
+[03:09:13] challenges. There's complex design or
+[03:09:16] construction methodologies or design
+[03:09:18] constraints that we need to address. Are
+[03:09:19] there external factors or stakeholder
+[03:09:22] approvers holding us up? Really need to
+[03:09:24] dig deep to understand what actually is
+[03:09:27] holding the activity back. What is
+[03:09:29] changed from when we prepared our
+[03:09:31] baseline schedule. So, we've understood
+[03:09:34] whether it's a critical or non-critical
+[03:09:36] task that's being delayed, and we
+[03:09:37] understand the root cause of the delay.
+[03:09:40] What can we then do about this delay?
+[03:09:42] Well, there's fundamentally two things
+[03:09:44] we can do about a delay. We can optimize
+[03:09:46] and improve, which is improving the
+[03:09:48] systems and performance, how we're
+[03:09:50] organizing the works, coming up with
+[03:09:51] better design solutions, all these sorts
+[03:09:53] of things. Or we can do both. Or we can
+[03:09:55] add cost and risk to make sure it's done
+[03:09:58] faster. This means crashing where we add
+[03:10:00] additional resources. we go from two
+[03:10:02] crews to three crews or we fast track
+[03:10:05] tasks. So originally we might have
+[03:10:07] planned to finish one task and then
+[03:10:09] start the next one. Maybe we can start
+[03:10:11] the following task with a 50% overlap.
+[03:10:14] Now for optimizing and improving the
+[03:10:17] task, we should do this for all
+[03:10:18] activities. We should constantly be
+[03:10:20] asking how do we do a better, faster,
+[03:10:22] cheaper with a better design. We should
+[03:10:24] always be doing that. That would apply
+[03:10:25] to both critical and non-critical task.
+[03:10:28] But if we're talking about crashing or
+[03:10:30] fasttracking activity, adding cost and
+[03:10:32] risk, we should only do that with
+[03:10:34] critical path or near critical path
+[03:10:37] task. But at the end of the day, going
+[03:10:38] to spend more money and add additional
+[03:10:41] risk. And the only reason we would
+[03:10:43] benefit from doing that is if it's a
+[03:10:46] critical path task. If we can delay an
+[03:10:48] activity and it doesn't impact the
+[03:10:49] finish date, then we shouldn't be
+[03:10:51] spending money or adding risk to do it
+[03:10:53] faster. Should only be doing that for
+[03:10:54] critical tasks. The fundamental reason
+[03:10:57] most schedules fail is because they're
+[03:10:59] disconnected from the way projects are
+[03:11:02] actually delivered. Here are 10 traps to
+[03:11:05] avoid so your schedules reflect reality,

@@ -1,0 +1,238 @@
+# Risk management importance  [05:31:30 - 05:40:36]
+[05:31:30] management is in the context of
+[05:31:32] construction projects. Let's go on to
+[05:31:34] talking about the different categories
+[05:31:36] of project risks. So when we're talking
+[05:31:38] about risk categories, we're talking
+[05:31:40] about the categories or the groupings of
+[05:31:42] uncertainty that impact objectives. On
+[05:31:46] construction projects, we've got the
+[05:31:47] following categories of risks. We've got
+[05:31:49] technical risks, construction risks,
+[05:31:52] health and safety risks, environmental
+[05:31:54] risks, commercial risks, and external
+[05:31:57] risks. Okay, so the first one are our
+[05:31:59] technical risks. What are these? These
+[05:32:01] are risks to do with the development of
+[05:32:04] the project technical solution. So
+[05:32:06] making sure that what we build can work
+[05:32:09] and operate correctly. So for example,
+[05:32:11] these would this might be something like
+[05:32:14] this designing the strength of a
+[05:32:16] building foundation to meet the
+[05:32:17] earthquake requirements or designing a
+[05:32:20] HVAC system to ensure it meets the
+[05:32:23] climate control objectives of the
+[05:32:25] building. Okay. Once we develop the
+[05:32:27] technical solution to the project,
+[05:32:29] construction is the process we go
+[05:32:31] through to create the design to deliver
+[05:32:33] the project in accordance with the
+[05:32:35] drawings and specifications. There's a
+[05:32:37] lot of uncertainty in this process. We
+[05:32:39] can have issues with coordinating
+[05:32:40] subcontractors. We can have delays in
+[05:32:43] materials or we can have poor
+[05:32:46] workmanship resulting in defects and
+[05:32:48] rework. So construction risks are
+[05:32:50] uncertainties in the construction
+[05:32:52] process that can impact the objectives
+[05:32:54] of the of the project. Throughout the
+[05:32:56] construction process, we have the risk
+[05:32:59] of harming workers or members of the
+[05:33:02] public while completing the construction
+[05:33:04] activities. Construction projects are
+[05:33:06] dangerous. We might have to work at
+[05:33:07] heights. We'll be completing crane
+[05:33:10] lifts. We could drop things. We could
+[05:33:12] strike inground services while
+[05:33:14] excavating. There's a lot of
+[05:33:16] uncertainties throughout the
+[05:33:17] construction process that can have a
+[05:33:19] significant impact on people's health
+[05:33:21] and safety. And in the same way that we
+[05:33:24] can have health and safety risks, we can
+[05:33:26] also have environmental risks. So we
+[05:33:28] could have an oil spill. We could have
+[05:33:30] polluted water running off into a
+[05:33:32] waterway. We could remove native
+[05:33:35] protected vegetation without the
+[05:33:37] appropriate approvals. So we could have
+[05:33:39] all sorts of environmental risks while
+[05:33:42] we're completing the construction
+[05:33:44] project. Now tied into all of these
+[05:33:46] other risks, we can also have commercial
+[05:33:48] risks. So these are risks arising from
+[05:33:50] our contractual rights and obligations.
+[05:33:52] So we could have a dispute with our
+[05:33:55] client. We could have a dispute with our
+[05:33:56] subcontractors.
+[05:33:58] Our client could be delayed in paying us
+[05:34:00] resulting in cash flow issues or we
+[05:34:03] could be late in finishing the project
+[05:34:04] and incur liquidated damages. In the
+[05:34:07] final category, we've got external risk.
+[05:34:09] So we could have risks arising from our
+[05:34:11] stakeholders or impacted third parties.
+[05:34:14] So we could be prevented in accessing
+[05:34:16] the work site because we have to go
+[05:34:18] through private property or we could
+[05:34:20] have a utility not giving us approval to
+[05:34:23] complete construction excavation near
+[05:34:25] their underground service. So we can
+[05:34:27] have our works impacted by the actions
+[05:34:29] of third parties. Okay. So we've
+[05:34:31] established
+[05:34:33] what project risk management is and how
+[05:34:35] it relates to construction projects and
+[05:34:37] we've also spoken about the different
+[05:34:39] categories of risks on construction
+[05:34:41] projects. Let's now talk about the risk
+[05:34:44] management process in construction.
+[05:34:46] Okay. So here we've got an overview of
+[05:34:49] the risk management process. The high
+[05:34:51] level the risk management process we
+[05:34:52] follow is we establish the context. We
+[05:34:54] understand what's important to the
+[05:34:56] project. We identify our risk and
+[05:34:58] opportunities. Then we analyze, evaluate
+[05:35:02] and treat them. And then throughout this
+[05:35:03] entire process we're continually
+[05:35:05] monitoring and controlling to ensure the
+[05:35:07] risk management process is working as
+[05:35:10] planned. Then we're also communicating
+[05:35:12] with our stakeholders, those impacted by
+[05:35:15] the project, so they're aware of the
+[05:35:17] uncertainty that matters to the project.
+[05:35:19] Okay, so first off, we need to establish
+[05:35:22] the context. Okay, so first off, we need
+[05:35:25] to establish the context. What do we
+[05:35:27] mean by saying establish the context?
+[05:35:29] Well, we want to tailor the depth and
+[05:35:32] complexity of the risk responses to the
+[05:35:35] specific characteristics of the project
+[05:35:38] we're working on. There's a cost
+[05:35:40] associated with the risk management
+[05:35:42] process. It takes people's time, takes
+[05:35:44] resources, that costs money. On top of
+[05:35:46] this, there's a law of diminishing
+[05:35:48] returns. The more effort we put in
+[05:35:51] doesn't won't necessarily result in
+[05:35:52] better outcomes. We want to tailor the
+[05:35:55] risk management process to the
+[05:35:57] specifics, project risk, the project
+[05:35:59] specifics. On top of that, we want to
+[05:36:01] understand our specific project risk
+[05:36:04] thresholds. If we're working on a $10
+[05:36:07] billion project, a $2,000 cost blowout
+[05:36:10] on a material order isn't a big deal. If
+[05:36:13] we're working on a $20,000
+[05:36:16] minor home renovation, then a $2,000
+[05:36:19] cost blowout is a pretty big deal.
+[05:36:21] That's why for any specific project
+[05:36:24] we're working on, we need to understand
+[05:36:26] our risk thresholds. What are considered
+[05:36:29] important risks? What are considered
+[05:36:31] unimportant risk? These are going to
+[05:36:32] come, we can group these into three
+[05:36:34] categories, safety, schedule and cost.
+[05:36:37] And for our specific project, depending
+[05:36:39] on the size, nature of the project, we
+[05:36:42] want to come up with a scale of low,
+[05:36:44] medium, and high for the specific
+[05:36:46] project risks. Okay, so we're talking
+[05:36:50] schedule. We could say for our project,
+[05:36:52] a delay of 0 to 5 days is considered
+[05:36:54] below risk. A delay of greater than 20
+[05:36:57] days is high risk. can do the same with
+[05:36:59] our cost to come up with different
+[05:37:02] categories of impacts. Okay. So once
+[05:37:06] we've established the context, we
+[05:37:08] understand the specific project
+[05:37:10] thresholds, the context with which we're
+[05:37:12] going to apply the risk management
+[05:37:14] process, the next thing we need to do is
+[05:37:16] we need to identify the risk. We need to
+[05:37:18] identify the sources of uncertainty that
+[05:37:21] matter to the project. It's critically
+[05:37:23] important when we're identifying risks
+[05:37:25] that we're identifying risks. We're not
+[05:37:28] identifying causes. We're not
+[05:37:30] identifying impacts. And we're not
+[05:37:33] identifying problems or issues. When we
+[05:37:35] define a risk, for any risk, we should
+[05:37:38] be able to express it in the following
+[05:37:40] sentence. As a result of a specific
+[05:37:42] cause, an uncertain event may occur
+[05:37:46] which would lead to an effect on
+[05:37:49] objectives. As an example of this, we've
+[05:37:51] got as a result of latent site
+[05:37:54] conditions, excess contaminated soil
+[05:37:56] disposal may occur, which would lead to
+[05:37:59] increased disposal costs. So, we've got
+[05:38:02] the cause, which is latent site
+[05:38:04] conditions. We've got the risk, which is
+[05:38:06] excess disposal of contaminated soil.
+[05:38:09] And we've got the impact, additional
+[05:38:11] disposal costs. So, how do we identify
+[05:38:14] these sources of uncertainty amount?
+[05:38:17] Well, there's three ways we can do this.
+[05:38:19] We can look at the past, so what has
+[05:38:21] happened on previous projects to give us
+[05:38:23] an indication of what risks may
+[05:38:25] eventuate in our project. We can look at
+[05:38:28] present. We can talk about what we're
+[05:38:30] currently exposed to. We can talk about
+[05:38:32] the future. What could go wrong? We
+[05:38:34] could use brainstorming. So using these
+[05:38:37] three broad buckets of past, present,
+[05:38:40] and future, some techniques we can use
+[05:38:42] that integrate these. So we can look at
+[05:38:44] lessons learned from previous projects.
+[05:38:46] We can talk to subject matter experts.
+[05:38:48] So people who've got experience
+[05:38:50] delivering the type of projects we're
+[05:38:52] working on. We can use checklists. So a
+[05:38:54] checklist would capture a supererset
+[05:38:57] possible risks we're exposed to on the
+[05:38:59] project. We can look at contract
+[05:39:01] analysis. So we can look at the specific
+[05:39:03] contract we've signed and look at what
+[05:39:05] risks we're exposed to in the contract.
+[05:39:07] We can look at other sources of
+[05:39:09] documents that might give us an
+[05:39:11] indication as to potential sources of
+[05:39:13] uncertainty. And we can use
+[05:39:15] brainstorming. the the output of the
+[05:39:18] identify risk process is going to be the
+[05:39:20] risk register. This is where we document
+[05:39:22] all of the different types of project
+[05:39:24] risks we're exposed to. So for example,
+[05:39:26] the excess contaminated soil, the design
+[05:39:29] solution failing to meet the client
+[05:39:31] requirements or additional scope that we
+[05:39:35] haven't budgeted for. We'll categorize
+[05:39:37] these risks. We'll describe these risks
+[05:39:38] and we'll talk about the effect. Then we
+[05:39:42] need to analyze these risks. So we've
+[05:39:44] identified all the sources of
+[05:39:45] uncertainty that matter. Now we need to
+[05:39:48] analyze them. We need to work out which
+[05:39:50] of these risks matter. Now there's two
+[05:39:53] ways we can do this. We can use a
+[05:39:55] qualitative risk assessment or we can
+[05:39:57] use a quantitative risk assessment. So a
+[05:40:00] qualitative risk assessment is a
+[05:40:02] subjective risk assessment where
+[05:40:03] likelihood and impact are categorized
+[05:40:06] using our risk threshold. So low, medium
+[05:40:09] or high. Quantitative risk assessment is
+[05:40:12] where we use verifiable data to assign a
+[05:40:15] specific numer numerical cost or delay
+[05:40:19] to each of the risks. Okay. To complete
+[05:40:22] a qualitative risk assessment, we go
+[05:40:24] through each risk in our risk register
+[05:40:26] and we give it a probability and an
+[05:40:28] impact. So a probability is a chance of
+[05:40:30] occurring. An impact is the result if it
+[05:40:33] does occur. This can be in terms of how

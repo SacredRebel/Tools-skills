@@ -1,0 +1,172 @@
+# Schedule model optimization  [02:35:55 - 02:41:53]
+[02:35:56] another proper project scheduling tool.
+[02:35:59] Okay. So once we've developed the model,
+[02:36:01] once we've put that information into
+[02:36:03] project or a similar tool, we've got our
+[02:36:04] GAN chart. The next thing we need to do
+[02:36:06] is we need to optimize and analyze it.
+[02:36:08] Need to look at the critical path. We
+[02:36:09] need to work out if it's violating any
+[02:36:11] constraints. So the key question we need
+[02:36:14] to ask here is the schedule going to
+[02:36:16] meet the objectives of the project does
+[02:36:19] it fulfill our requirements. So we need
+[02:36:21] to ask questions like are we going to
+[02:36:22] meet the finish date? Are there any
+[02:36:24] interim milestones we need to consider?
+[02:36:26] What is the critical path? Which
+[02:36:28] activities have float? Can we optimize
+[02:36:30] resources? Are there ways to minimize
+[02:36:33] and reduce risk? And overall we kind of
+[02:36:35] come to the conclusion is the schedule
+[02:36:38] correct for our project? When we do this
+[02:36:41] analysis, we're really going to be
+[02:36:43] looking at the critical path and asking
+[02:36:45] the question, is the critical path
+[02:36:47] correct? Because at the end of the day,
+[02:36:49] that is what is determining the duration
+[02:36:51] of the project. That is what has to make
+[02:36:53] sense and be correct. You can be wrong
+[02:36:55] about some activities that have more
+[02:36:57] float. Ultimately, it's not going to
+[02:36:59] have much of an impact on the contract
+[02:37:01] you sign with your client. The critical
+[02:37:02] part's wrong. If you have incorrectly
+[02:37:05] calculated how long the project will
+[02:37:06] take, it can have big consequences.
+[02:37:09] That's why when you're doing this
+[02:37:10] analysis, you always want to first look
+[02:37:12] at the critical path and ask yourself,
+[02:37:15] does it make sense? Is it correct? Are
+[02:37:18] the activity durations correct? So often
+[02:37:19] when you look at a critical path, the
+[02:37:21] project, there's something the schedule
+[02:37:23] model is telling you, but you just know
+[02:37:25] that the information it's giving you,
+[02:37:27] the result it's giving you is wrong. It
+[02:37:29] just doesn't make sense that in reality,
+[02:37:30] this would be the critical part. The
+[02:37:32] biggest issue tends to be that resource
+[02:37:37] estimates are either conservative or too
+[02:37:40] aggressive. That's what tends to be
+[02:37:41] wrong. When you look at the critical
+[02:37:42] path, you see it and you realize like
+[02:37:45] this isn't actually what would delay the
+[02:37:47] project. We'd add more crews to this
+[02:37:48] task. So then when we're coming to the
+[02:37:50] question of how do we optimize the
+[02:37:52] schedule, there's really two principal
+[02:37:55] things we can do. We can come up with a
+[02:37:57] smarter way to do things or we can spend
+[02:37:59] more money and have risk. When we're
+[02:38:01] talking about coming up with a smarter
+[02:38:02] way to do things, we should do this for
+[02:38:04] all activities. We should always be
+[02:38:05] questioning ourselves and asking, is
+[02:38:07] there a better way to perform the works?
+[02:38:09] The other hand, if we're talking about
+[02:38:11] introducing risk and spending more
+[02:38:13] money, we should only be applying that
+[02:38:15] to critical path or near critical path
+[02:38:18] task. Remember, the critical path is a
+[02:38:20] calculation on a year-long project. If a
+[02:38:23] task has 10 days float, less than 10
+[02:38:25] days float, for all intents and
+[02:38:28] purposes, it is on the critical path.
+[02:38:29] your schedule isn't going to be accurate
+[02:38:31] to the day where so you can confidently
+[02:38:33] say that this isn't on the critical
+[02:38:35] path. If it has less than 10 days float
+[02:38:37] and it's like a year-long project again
+[02:38:39] it depends on the overall duration
+[02:38:40] proportionate to the level of float.
+[02:38:42] Critical path near critical path in my
+[02:38:45] opinion the exact same thing. So as we
+[02:38:47] spoke about when we were defining these
+[02:38:49] scheduling terms for these critical path
+[02:38:51] or near critical path tasks, we can
+[02:38:54] crash them. We can add resources to them
+[02:38:56] that's going to increase our cost or we
+[02:38:59] can fasttrack them. We can overlap them
+[02:39:01] which introduces risk. Okay. So the
+[02:39:04] important final step in developing a
+[02:39:06] schedule is to get our stakeholders to
+[02:39:09] review it. This is going to really tie
+[02:39:11] into when we talk about implementing
+[02:39:12] this schedule, but we don't want to just
+[02:39:14] build a schedule in isolation. And we
+[02:39:16] want people to give us feedback. We want
+[02:39:17] them to tell us what's wrong, what's
+[02:39:19] right, review it, pick up errors we've
+[02:39:21] made. Basically, get the whole team on
+[02:39:24] board to get everyone to say, "Yes, this
+[02:39:26] is the plan. We're going to follow to
+[02:39:28] deliver the project." The other way to
+[02:39:30] think of a stakeholder review is just
+[02:39:32] getting their buy into the plan. You
+[02:39:34] want people to say, "This is my plan.
+[02:39:36] Yes, we can achieve it. Yes, we are
+[02:39:38] happy with those dates. We're happy to
+[02:39:40] meet them." A schedule is completely
+[02:39:42] useless if nobody follows it. You need
+[02:39:44] to ensure the plan is realistic, people
+[02:39:47] understand it, and that people own it.
+[02:39:50] They've given it their ticket of
+[02:39:51] approval, they've given their feedback
+[02:39:53] into it, and they say they're willing to
+[02:39:55] help achieve it. So, up next, my
+[02:39:57] favorite topic in project scheduling,
+[02:39:58] and the one everybody ignores, schedule
+[02:40:01] implementation. Schedule implementation,
+[02:40:04] put simply, is the process of turning
+[02:40:07] our plans into action. We've spent
+[02:40:09] schedule development building a
+[02:40:11] schedule, creating it. Next thing we
+[02:40:13] need to do is we need to turn that into
+[02:40:15] a series of tasks that we perform to
+[02:40:17] complete the project. Time and time
+[02:40:19] again in my career, I've seen people put
+[02:40:21] all this effort into building fancy
+[02:40:23] schedules. They've spent hours working
+[02:40:25] on them. They workshop them. They've
+[02:40:27] done all this stuff. And then when it
+[02:40:28] comes to actually delivering the
+[02:40:30] project, as soon as it starts to get a
+[02:40:31] little bit chaotic, they throw the
+[02:40:33] schedule out. They put it in the drawer.
+[02:40:35] They never look at it again. And then
+[02:40:36] the project becomes a disaster. All that
+[02:40:39] time they spent building the schedule,
+[02:40:41] thinking through everything suddenly
+[02:40:43] becomes wasted. The core message is that
+[02:40:46] planning without action is a form of
+[02:40:49] procrastination. It's a complete waste
+[02:40:51] of time. So if you're not even going to
+[02:40:52] bother following the schedule, why did
+[02:40:54] you spend all the time building it to
+[02:40:56] begin with? So when we really dig deep
+[02:40:58] and think about it, the only value a
+[02:41:00] schedule has is when we follow it. Sure,
+[02:41:03] it helps us to assess feasibility and
+[02:41:05] cost, but the real value in a schedule
+[02:41:07] is to help us deliver the project. It's
+[02:41:10] pointless to develop a schedule if we're
+[02:41:12] never going to implement it. So schedule
+[02:41:14] implementation is all about putting the
+[02:41:17] plan into action. It's about planning,
+[02:41:20] coordinating, and delivering the works
+[02:41:22] in accordance with the original plan.
+[02:41:24] It's the process of executing the plan
+[02:41:27] laid out in the master schedule. So
+[02:41:29] we're going to take the highle project
+[02:41:31] schedule we developed the master
+[02:41:32] schedule to implement it. We're going to
+[02:41:34] break it down into clear detailed
+[02:41:37] actions. We're going to take the
+[02:41:38] schedule and turn it into a list of
+[02:41:40] tasks we need to complete a to-do list.
+[02:41:43] The goal is to make the schedule usable
+[02:41:46] on site and turn it into a real world
+[02:41:48] setup of actions. A to-do list that we
+[02:41:50] simply follow to put the plan into
+[02:41:52] action. Step one in this process is to

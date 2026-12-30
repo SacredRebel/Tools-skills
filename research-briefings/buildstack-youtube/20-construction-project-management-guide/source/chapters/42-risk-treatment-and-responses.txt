@@ -1,0 +1,286 @@
+# Risk treatment and responses  [05:58:37 - 06:09:36]
+[05:58:38] control measure will be implemented. So
+[05:58:40] scaffolding guard rail and access to the
+[05:58:42] roof and then who is responsible for it
+[05:58:45] the roof tiling supervisor. Okay. So the
+[05:58:48] next tool we have available a safety in
+[05:58:50] design workshop. So safety in design is
+[05:58:53] a series of workshops held during the
+[05:58:56] planning and design phase of a project
+[05:58:58] where different team members throughout
+[05:59:01] the entire life cycle of the project. So
+[05:59:03] during construction, commissioning,
+[05:59:05] operations and maintenance all come
+[05:59:07] together and we run these workshops to
+[05:59:09] identify all of the potential hazards
+[05:59:11] across the different phases of the life
+[05:59:14] cycle. These comments are recorded in a
+[05:59:16] register called the safety and design
+[05:59:18] register. And these comments need to be
+[05:59:20] closed out during the design phase. So
+[05:59:23] all of these potential hazards need to
+[05:59:25] be addressed. Now safety and design is
+[05:59:28] so effective because of an underlying
+[05:59:30] principle. Principle is that the earlier
+[05:59:33] on you identify and control a hazard,
+[05:59:36] the more effective it is to implement
+[05:59:39] the control. So during the concept and
+[05:59:42] the design phase, if we identify hazard,
+[05:59:45] we can design out the hazard. We can
+[05:59:47] completely eliminate it. If we identify
+[05:59:50] during the procurement phase, we can
+[05:59:51] make some changes, but we've lost some
+[05:59:54] abilities to influence the design. If we
+[05:59:56] only identify the hazard during
+[05:59:58] construction, we're limited in what we
+[06:00:00] can do. So the earlier we identify
+[06:00:02] hazards, the more control, the more
+[06:00:05] options, the better options we have to
+[06:00:08] control them. Okay. So let's look at a
+[06:00:10] safety in design example. So we've got a
+[06:00:14] hazard that's been identified which is
+[06:00:16] working at heights which is roof access
+[06:00:18] for services during maintenance. There's
+[06:00:21] no existing controls in place. The phase
+[06:00:23] of the project is the operations phase.
+[06:00:25] And then we also put in the likelihood
+[06:00:28] and consequences
+[06:00:29] and the control method. So a control
+[06:00:31] method is to include safe maintenance
+[06:00:33] access points and facilities for
+[06:00:36] harnesses in the design. And then we've
+[06:00:38] got our control the level of risk after
+[06:00:42] the control is put in place. We do this
+[06:00:44] all the potential hazards identified
+[06:00:47] during the safety and design. Next
+[06:00:49] option we have available is competency
+[06:00:52] and training. So we can train the people
+[06:00:54] completing the task of the skills and
+[06:00:56] capabilities to complete them safely. So
+[06:00:58] there's two parts of this. There's
+[06:00:59] verifying competencies. For example, if
+[06:01:01] we're getting someone to do electrical
+[06:01:02] work, we need to check they're an
+[06:01:04] electrician. The other way we can do
+[06:01:07] this is we can actually train people and
+[06:01:09] equip them with the skills to complete
+[06:01:11] the task safely. For example, we can do
+[06:01:13] a site induction so the workers are
+[06:01:16] aware of the specific hazards to our
+[06:01:18] site. Now I've stressed the importance
+[06:01:20] of safety as an ethical responsibility.
+[06:01:23] I want to highlight another important
+[06:01:26] consideration that safety is a
+[06:01:29] legislative requirement. It's an ethical
+[06:01:31] responsibility, but it's also a legal
+[06:01:34] responsibility.
+[06:01:36] It's a criminal offense to have people
+[06:01:39] working in unsafe conditions. As a
+[06:01:41] construction manager, you can go to jail
+[06:01:44] if you don't properly manage and control
+[06:01:47] safety on projects. And ultimately, one
+[06:01:51] of the most important things with safety
+[06:01:54] is to develop a culture of awareness to
+[06:01:56] make sure safety is at the forefront of
+[06:01:59] everybody's mind, that we're regularly
+[06:02:01] discussing it in pre-arts, toolbox, and
+[06:02:04] site inspections, and people feel they
+[06:02:07] have the authority and capability to
+[06:02:09] stop work if they feel unsafe. Okay, so
+[06:02:13] what are the key takeaways? Well, safety
+[06:02:16] is an ethical responsibility. It's not a
+[06:02:18] bureaucratic activity. It's an ethical
+[06:02:20] responsibility we have to make sure the
+[06:02:23] people doing the work can go home
+[06:02:25] safely. We can't do something safely. We
+[06:02:28] don't do it at all.
+[06:02:30] What is safe enough? Well, safe enough
+[06:02:33] means that based on our hierarchy of
+[06:02:35] controls, we have as a minimum an
+[06:02:37] engineering control in place for any
+[06:02:40] hazards. And there's a variety of tools
+[06:02:43] we've discussed available to us
+[06:02:45] including safe work method statements,
+[06:02:48] safety and design toolbox talks to
+[06:02:50] ensure these controllers are in place
+[06:02:53] and we can fulfill our ethical
+[06:02:55] responsibilities.
+[06:02:57] In this video, we're going to go through
+[06:02:59] a case study of effective project risk
+[06:03:02] management. Often the best way to learn
+[06:03:04] is through examples. We're going to
+[06:03:06] cover everything we've spoken about so
+[06:03:08] far in this section. We're going to go
+[06:03:10] through and we're going to apply it to a
+[06:03:12] wind farm. Okay. So, the project we're
+[06:03:14] working on is the construction of a new
+[06:03:16] wind farm. It's in a coastal area with
+[06:03:19] high wind potential and the objective of
+[06:03:21] the project is to generate electricity
+[06:03:23] and connect to the local power grid.
+[06:03:26] Okay. So, let's recap our risk
+[06:03:27] management process and how we going to
+[06:03:30] control the uncertainty that matters on
+[06:03:32] our project. Need to establish the
+[06:03:34] context. We need to identify the risks
+[06:03:36] and the opportunities. We need to
+[06:03:38] analyze these risks. We need to evaluate
+[06:03:40] them and then we need to treat them.
+[06:03:42] Okay. So step one, we need to establish
+[06:03:44] the context. So the over so we've got an
+[06:03:46] overview of the project. The
+[06:03:47] construction of a wind farm in a remote
+[06:03:49] coastal area to generate renewable
+[06:03:51] energy. Goal of the project is the
+[06:03:53] timely installation and activation of
+[06:03:55] turbines to meet energy production
+[06:03:57] targets and capitalize on favorable
+[06:04:00] weather conditions. Stakeholders. We've
+[06:04:02] got we've got the project owner, the
+[06:04:04] contractor, logistics providers, local
+[06:04:07] authorities and environmental agencies
+[06:04:10] and the constraints. So we've got
+[06:04:12] challenges include complex logistical
+[06:04:14] issues, weather variability and
+[06:04:17] environmental compliance. Okay. So as
+[06:04:20] part of properly establishing a context,
+[06:04:22] we need to go through and determine the
+[06:04:24] impact and likelihood of different risks
+[06:04:27] and categorize them into low, medium and
+[06:04:30] high. Next step is we need to identify
+[06:04:32] our risk. So we can do this through
+[06:04:34] stakeholder engagement. So conduct
+[06:04:36] interviews with key project workers,
+[06:04:38] stakeholders such as the logistics
+[06:04:40] providers and the regulatory
+[06:04:42] authorities, host risk workshops and
+[06:04:45] then review our existing documentation
+[06:04:47] such as the EPC contract, the project
+[06:04:50] specifications, the grid connection
+[06:04:52] requirements and any specific
+[06:04:54] environmental approvals. Okay. So the
+[06:04:56] risks we've identified weather
+[06:04:58] interruptions, so high winds can cause
+[06:05:00] disruptions to things like crane lifts.
+[06:05:03] We've got supply chain delays, so delays
+[06:05:05] in having the turbines delivered.
+[06:05:07] Transportation challenges, so
+[06:05:09] difficulties in moving the oversized
+[06:05:11] turbines to site, technical failures, so
+[06:05:15] risk of malfunction and underperformance
+[06:05:17] of the turbines, and environmental
+[06:05:19] compliance, so challenges in adhering to
+[06:05:22] wildlife and environmental regulation.
+[06:05:25] Okay, so now we're going to analyze and
+[06:05:27] focus on one specific risk, the
+[06:05:29] transportation challenges. So delays or
+[06:05:31] issues to transporting the large
+[06:05:33] turbines to site challenge on any wind
+[06:05:35] farm because of how big the turbines
+[06:05:38] are. And it's such a challenge to an
+[06:05:40] extent that you have to upgrade roads
+[06:05:42] often to the likelihood this is high due
+[06:05:45] to the remote location and the
+[06:05:47] complexity of the route. The impact
+[06:05:49] could significantly disrupt the critical
+[06:05:51] path task like delivering the turbines
+[06:05:53] at site and we're rating the risk as
+[06:05:56] critical. So it's highly likely to
+[06:05:58] happen and it has a huge impact if it
+[06:06:00] does happen. Okay. So now we need to
+[06:06:03] evaluate the risk. So we assess each
+[06:06:05] risk based on the impact the schedule,
+[06:06:08] budget, stakeholder expectations and
+[06:06:10] safety. And we want to prioritize the
+[06:06:13] key most important risks. So these ones
+[06:06:16] we've identified are transportation
+[06:06:18] challenges, weather interruptions and
+[06:06:21] supply chain delays. These are our
+[06:06:23] critical risks that we need to focus on
+[06:06:24] and that we need to do something to
+[06:06:26] address. Okay, so for the transportation
+[06:06:29] challenges, what are we going to do
+[06:06:31] about? Okay, so we need to get root
+[06:06:33] planning and permanent approval. So we
+[06:06:36] create this as a project task and we
+[06:06:38] allocate that responsibility to someone.
+[06:06:40] We should engage specialist transport
+[06:06:42] providers. We want to engage a company
+[06:06:44] that has done this exact type of work
+[06:06:46] before and can coach us through the
+[06:06:49] entire process. We want to set up a
+[06:06:51] local staging area to make the trip as
+[06:06:54] easy as possible. We want to consider
+[06:06:56] weather when we're doing this. So all of
+[06:06:59] these possible risk response responses
+[06:07:02] are risk and opportunity treatments we
+[06:07:04] need to treat as project tasks. We need
+[06:07:06] to make them the responsibility of
+[06:07:08] somebody to implement. Once we've
+[06:07:10] decided to implement these specific risk
+[06:07:12] response strategies, we then need to
+[06:07:15] monitor how effectively we're managing
+[06:07:18] the project risk. So, we're going to use
+[06:07:20] real-time tracking. We're going to use
+[06:07:21] GPS and regular check-ins on each of our
+[06:07:24] deliveries to make sure that they're
+[06:07:26] progressing as planned. We're going to
+[06:07:28] have regular risk review meetings, so
+[06:07:30] once a week, once a month. We're going
+[06:07:32] to have a workshop to re-evaluate the
+[06:07:34] risks and we'll determine how effective
+[06:07:37] our response strategies are. and we're
+[06:07:39] going to maintain our contingency and
+[06:07:42] adjust it as we proceed through the
+[06:07:44] project. So in summary, we worked
+[06:07:46] through a simple case study of a wind
+[06:07:48] farm construction project to look at the
+[06:07:50] types of risks and what we could do
+[06:07:52] about it. As you can see, proactive
+[06:07:54] planning is a form of effective risk
+[06:07:56] management. If we put in the upfront
+[06:07:59] effort to think about everything can go
+[06:08:01] wrong, what is the uncertainty that
+[06:08:03] matters? What can we do about it? and
+[06:08:05] then treat the risk management as
+[06:08:08] project task as specific activities
+[06:08:10] allocated to someone. We put them into
+[06:08:12] place and we focus on what we can
+[06:08:15] control. We'll do a lot to deal with the
+[06:08:18] inherent uncertainty of any project.
+[06:08:22] Here's the complete guide to
+[06:08:24] construction quality and completions
+[06:08:25] management. We're going to talk about
+[06:08:27] everything from inspections and test
+[06:08:28] plans, punch list and close out. and
+[06:08:30] we're going to give you strategies that
+[06:08:32] are simple, effective, and you can apply
+[06:08:34] to any type of construction project.
+[06:08:36] Let's be honest, quality isn't the most
+[06:08:38] exciting part of a project. I've heard
+[06:08:40] people say they love estimating,
+[06:08:41] scheduling, but I'm yet to hear someone
+[06:08:43] who says they're obsessed with quality.
+[06:08:45] Quality is all about discipline. It's
+[06:08:47] about dotting your eyes and crossing
+[06:08:49] your tees. In an industry where profit
+[06:08:51] margins are typically around 7 to 10%,
+[06:08:55] considering that the average project
+[06:08:56] spends around 5 to 10% of the project
+[06:08:59] budget on defects and rework, it is an
+[06:09:02] essential part of construction project
+[06:09:05] management. Quality management is an
+[06:09:06] optional. It's the difference between
+[06:09:08] making money and losing money on a
+[06:09:10] project. So, in this video, we're going
+[06:09:12] to be covering why quality and
+[06:09:14] completions matters, why it's essential
+[06:09:16] to any type of project. What is quality
+[06:09:18] and completions? Construction quality
+[06:09:20] management system, inspections and test
+[06:09:23] plans, non-conformances,
+[06:09:25] punch lists and defects, and effective
+[06:09:28] completions management before finishing
+[06:09:30] off with talking about some of the
+[06:09:32] biggest mistakes people make in running
+[06:09:34] a quality management system.

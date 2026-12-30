@@ -1,0 +1,507 @@
+# Developing a schedule  [01:58:42 - 02:17:26]
+[01:58:43] better to your clients to actually get
+[01:58:44] you more work in the future because it
+[01:58:47] demonstrates your professionalism. And
+[01:58:49] it's also going to give you confidence
+[01:58:51] to scale. Okay, so to answer this
+[01:58:54] question, how does scheduling made
+[01:58:56] contractors more money? How does it
+[01:58:58] maximize their profits? On the revenue
+[01:59:00] side, it's going to help you to deliver
+[01:59:02] faster and to get paid what you're owed
+[01:59:05] if your client delays you and avoid
+[01:59:07] penalties and lost income by being able
+[01:59:09] to claim for delays. It's also going to
+[01:59:12] help you to limit your cost. It's going
+[01:59:14] to help you to plan more efficiently,
+[01:59:16] reduce waste, come up with the optional
+[01:59:18] methodology, optimize your resources,
+[01:59:20] but also reduce your indirect cost. So
+[01:59:23] if you finish the project faster, you're
+[01:59:25] going to be paying less staff salaries,
+[01:59:27] higher of equipment, higher of temporary
+[01:59:29] office building. So you can see on both
+[01:59:31] sides, revenue and cost side. Scheduling
+[01:59:33] has a range of benefits. So now we
+[01:59:36] understand why we should schedule. Let's
+[01:59:38] get into the guts of the technical side
+[01:59:40] of the topic and begin by answering the
+[01:59:43] question, what actually is construction
+[01:59:45] scheduling? Okay, so put simply,
+[01:59:47] scheduling is just planning and managing
+[01:59:49] when each part of the project happens.
+[01:59:52] It's taking all the tasks and saying
+[01:59:55] when each task needs to happen, what
+[01:59:57] needs to happen before and what can
+[01:59:59] happen after. It's the process and tools
+[02:00:02] we use to manage time. So there's two
+[02:00:05] key things the schedule captures. It
+[02:00:07] captures how the work's going to be
+[02:00:09] delivered and when it's going to be
+[02:00:11] delivered. So how is the methodology
+[02:00:14] we're using to deliver our project. So
+[02:00:15] it captures both mandatory linkages. For
+[02:00:18] example, we need to order materials
+[02:00:20] before we install them. But also
+[02:00:22] discretionary linkages. So for example,
+[02:00:25] do we want to use 10 crews to do this or
+[02:00:27] do we want to use one crew and do it
+[02:00:28] soil? So that's the how our methodology.
+[02:00:31] And based on this, it captures the when.
+[02:00:33] So for every task we need to do to
+[02:00:36] complete our project, when is this
+[02:00:38] activity going to happen? What's the
+[02:00:39] plan start and finish date? What are the
+[02:00:41] linkages? What needs to happen before?
+[02:00:43] What can happen after? And what is the
+[02:00:46] duration? The output of this is the
+[02:00:49] schedule. Nine times out of 10, it's
+[02:00:51] going to be a GAN chart. A GAN chart is
+[02:00:53] simply, as you can see on the screen, a
+[02:00:55] list of activities, their duration,
+[02:00:57] their plan start and finish dates, and
+[02:01:00] then each activity is represented as a
+[02:01:03] bar. So the bar shows when the activity
+[02:01:05] starts, when it finishes. Then there's
+[02:01:07] lines drawn between the activities which
+[02:01:10] show the relationships to the following
+[02:01:12] activity. So the Gant chart is the
+[02:01:14] document that captures our schedule. The
+[02:01:17] construction schedule lists all of the
+[02:01:19] tasks, the activities we need to
+[02:01:20] complete to complete our project. It
+[02:01:22] shows the start and finish date of each
+[02:01:23] task. It maps the dependencies between
+[02:01:26] the tasks. So, what has to happen
+[02:01:27] before, what can happen after. It
+[02:01:29] highlights milestones, any critical
+[02:01:32] deadlines, for example, our contract
+[02:01:34] commencement date, our contract
+[02:01:35] completion date, any milestones we have
+[02:01:37] along the way, and it also identifies
+[02:01:41] the critical path. So, that is the
+[02:01:43] series of activities within our
+[02:01:45] schedule. We'll explain this more later,
+[02:01:47] but that if get delayed delay project
+[02:01:50] completion. These are the series of
+[02:01:52] tasks that determine our project's
+[02:01:54] finish date. The schedule is then the
+[02:01:56] plan that's followed during
+[02:01:58] construction. So, we develop it during
+[02:02:00] the planning phase. It's then our
+[02:02:02] baseline for what we follow as we
+[02:02:04] deliver the project. We refer to this as
+[02:02:06] the baseline schedule. We update it
+[02:02:08] during delivery and we also derive from
+[02:02:10] it a whole lot of subscription.
+[02:02:13] For example, construction teams usually
+[02:02:15] have some sort of 3 to six week look
+[02:02:17] ahead that they use to plan and
+[02:02:18] coordinate the day-to-day construction
+[02:02:20] activities. The procurement team might
+[02:02:22] have a separate procurement schedule
+[02:02:24] that shows all the packages when they
+[02:02:26] need to be awarded, when the materials
+[02:02:27] are needed on site and will have some
+[02:02:29] sort of daily plan. So all these are
+[02:02:31] subscules that get derived from the
+[02:02:33] master project schedule the baseline
+[02:02:35] schedule. Okay. So now you understand
+[02:02:38] the idea of a schedule and the baseline
+[02:02:41] schedule. Let's talk about some core
+[02:02:42] scheduling concepts you need to
+[02:02:44] understand. So the first one is an
+[02:02:46] activity or a task which is the base
+[02:02:49] unit in the schedule. We have a list of
+[02:02:52] tasks, a list of activities like placing
+[02:02:54] form work, steel fixing, pouring
+[02:02:56] concrete that we need to complete to
+[02:02:58] complete the construction work. Each
+[02:03:00] task needs to have the following
+[02:03:02] attributes. It needs to have a start
+[02:03:04] date and finish date. It needs to have a
+[02:03:06] duration and it needs to have
+[02:03:08] dependencies. So every task will have
+[02:03:11] work that needs to be done before and
+[02:03:13] work that needs to be done after. We
+[02:03:15] also have milestones. So milestones is
+[02:03:18] zero duration events that mark key
+[02:03:21] achievements. For example, you might
+[02:03:23] have one for contract award, foundations
+[02:03:26] complete, handover of the entire
+[02:03:28] project. These are the deadlines that
+[02:03:30] drive progress. These are the fixed
+[02:03:32] dates that our stakeholders, our
+[02:03:34] clients, these are the dates everybody
+[02:03:36] cares about and the dates that
+[02:03:38] everybody's working towards. So people
+[02:03:39] usually don't focus too much on task.
+[02:03:41] They set the finish dates and these are
+[02:03:43] the dates that actually drive progress.
+[02:03:45] The duration of an activity is the time
+[02:03:48] an activity takes to complete. This is
+[02:03:50] going to be based on things like the
+[02:03:52] quantity of work you have to do. For
+[02:03:54] example, if you do have to do 100 m of
+[02:03:56] trenching versus,000 m of trenching. The
+[02:03:58] productivity. So whether you can do 50 m
+[02:04:01] a day or whether you can only do 20 m a
+[02:04:03] day. And the number of resources,
+[02:04:05] whether you're going to use 10 crews or
+[02:04:07] whether you're going to use two crews.
+[02:04:09] Key concept with an activity duration is
+[02:04:12] whether you have a productionbased
+[02:04:14] duration which means it's purely based
+[02:04:17] on the number of resources you apply to
+[02:04:19] it or a programbased duration. So some
+[02:04:22] activities have fixed durations no
+[02:04:24] matter what. For example, if you order
+[02:04:26] steel reinforcement might have a 4-we
+[02:04:28] lead time or if you order an electrical
+[02:04:31] transformer might have a 70we lead time.
+[02:04:33] These are referred to as programbased
+[02:04:35] durations. Now resources are always a
+[02:04:39] contentious issue when we talk about
+[02:04:40] scheduling because it can add a lot of
+[02:04:43] confusion to a schedule. But a proper
+[02:04:46] construction project schedule is
+[02:04:48] resourced. What this means is that
+[02:04:50] there's the assignment of labor plant
+[02:04:53] and materials to a task. For example, a
+[02:04:56] trenching activity might have an
+[02:04:59] excavator, an operator, and a spotter
+[02:05:01] assigned to it. What this does, it helps
+[02:05:03] to align the estimate with the schedule,
+[02:05:05] but it also helps you to understand the
+[02:05:07] relationship between tasks based on your
+[02:05:11] available resources. This is a really
+[02:05:13] core concept in scheduling and something
+[02:05:14] that makes scheduling very complicated.
+[02:05:17] You can level resources or you can
+[02:05:19] smooth resources. So leveling resources
+[02:05:22] means you're avoiding overloading
+[02:05:24] resources depending on the number of
+[02:05:27] crews you have. For example, if you only
+[02:05:29] have one crew and you've got all these
+[02:05:31] tasks occurring at the same period of
+[02:05:32] time, you would need to level your
+[02:05:35] resources because you've only got
+[02:05:36] availability of one crew. It's going to
+[02:05:37] push out the durations of these
+[02:05:39] activities. Smoothing, on the other
+[02:05:41] hand, is where you spread work without
+[02:05:43] extending project time. So, you optimize
+[02:05:46] the usage of your resources to avoid
+[02:05:48] delays. Okay? So you can see an easy
+[02:05:51] visual explaining this. But say for
+[02:05:53] example, you can only work 45 hours a
+[02:05:56] week and there's all these tasks that
+[02:05:58] come out of the schedule. In the first
+[02:05:59] week, there's 60 hours of work, but in
+[02:06:02] the sixth week, there's only 10 hours of
+[02:06:04] work. Resource leveling is saying that
+[02:06:06] we can only work a maximum of 45 hours a
+[02:06:09] week. So we have to take some of these
+[02:06:11] tasks where we've got more than 45 hours
+[02:06:13] per week. We need to move them from week
+[02:06:15] one into week two, from week two into
+[02:06:17] week three. What this does is it pushes
+[02:06:18] the duration of the project from week
+[02:06:20] seven to week 9. Resource smoothing on
+[02:06:23] the other hand is without violating that
+[02:06:26] constraint of 45 hours of work per week.
+[02:06:28] It's taking the ups and the downs and
+[02:06:30] it's turning in into a consistent 38
+[02:06:33] hours per week. Next, the critical path.
+[02:06:36] And I would say this is one of the most
+[02:06:38] misunderstood terms in construction
+[02:06:41] project scheduling. Critical path is the
+[02:06:44] series of tasks that if delayed delay
+[02:06:47] project completion. It's the longest
+[02:06:49] path of dependent task. Controls the
+[02:06:52] earliest possible finish date of the
+[02:06:54] schedule. And if you can delay the task
+[02:06:57] without impacting the finish date by
+[02:06:59] definition, it's not on the critical
+[02:07:02] path. And the other thing you need to
+[02:07:04] understand is this isn't a scientific
+[02:07:07] set in stone term. Often when we look at
+[02:07:09] a schedule and something has say you're
+[02:07:12] talking about a 12-month project and it
+[02:07:13] has two days float. Yes, theoretically
+[02:07:16] it's not on the critical path but
+[02:07:18] practically it is. No schedule is
+[02:07:20] accurate down to the day. So the idea
+[02:07:22] that something has two days float means
+[02:07:24] it's on the critical path. The other
+[02:07:26] really important thing you need to
+[02:07:28] understand is the critical path is
+[02:07:30] dependent on resourcing. You can have
+[02:07:33] critical path activities that are
+[02:07:34] programmed driven. So there's nothing
+[02:07:36] you can do about the duration of the
+[02:07:38] task. That's different to a critical
+[02:07:39] path activity where we can adjust the
+[02:07:42] resourcing and do it faster. So these
+[02:07:45] are some of the things you have to keep
+[02:07:46] in mind and it's some of the things you
+[02:07:47] have to understand when you're looking
+[02:07:48] at a schedule and it's where it really
+[02:07:50] scheduling becomes as much as an art as
+[02:07:53] a science to understand the actual the
+[02:07:56] data that's driving these program
+[02:07:57] durations. When we talk about optimizing
+[02:08:00] the schedule, trying to bring forward
+[02:08:01] the completion date, the only way to do
+[02:08:03] this is by reducing the critical path,
+[02:08:06] working out how we can take tasks on the
+[02:08:08] critical path and make them shorter.
+[02:08:10] Okay. So, if you look at a really simple
+[02:08:12] GAN chart, you can quite easily
+[02:08:14] visualize on this what is a critical
+[02:08:16] path task and what's not. For example,
+[02:08:18] site preparation. If site preparation
+[02:08:20] gets delayed, it pushes all the inground
+[02:08:23] services back. Therefore, it's on the
+[02:08:26] critical path. If we delay site
+[02:08:27] preparation by a week, it's pushing out
+[02:08:29] our finish date. Look at the next set of
+[02:08:31] tasks, the ingground services, you can
+[02:08:34] see that the power inground services, if
+[02:08:36] they get pushed back, they're going to
+[02:08:38] push back excavation. But water services
+[02:08:41] on the other hand or the data services,
+[02:08:43] we could push those back a week or two.
+[02:08:45] It's not going to push back the
+[02:08:46] excavation activity. So those activities
+[02:08:49] are not on the critical path. They have
+[02:08:51] some float associated with them. But if
+[02:08:53] you do delay them enough, they will
+[02:08:55] start pushing back the next activity,
+[02:08:58] which is where we're going to talk about
+[02:08:59] float. Okay. So float is basically how
+[02:09:03] much you can delay an activity before it
+[02:09:05] impacts your critical path. Total float
+[02:09:08] is your impact, how much you can delay
+[02:09:10] an activity before it impacts the
+[02:09:12] critical path. Free float is how much
+[02:09:14] you can delay an activity without it
+[02:09:16] affecting the next task. The difference
+[02:09:19] between these two is if your next
+[02:09:21] activity is on the critical path, your
+[02:09:24] total float will be equal to your free
+[02:09:26] float. If you delay the next activity,
+[02:09:28] you're delaying a critical path
+[02:09:29] activity. But if you delay an activity
+[02:09:32] that's not on the critical path, then
+[02:09:34] you have some free float. Okay. Next, we
+[02:09:38] have constraints. A constraint is any
+[02:09:40] limit or restriction that affects how
+[02:09:43] and when activities can be carried out
+[02:09:46] in a project schedule. You can have a
+[02:09:48] time constraint, for example, a
+[02:09:50] deadline, a fixed start or a fixed
+[02:09:52] finish date that you have to work
+[02:09:54] around. You can have resource
+[02:09:55] constraints, for example, you might have
+[02:09:57] limited access to labor, plant or
+[02:10:00] materials. You might have a physical
+[02:10:02] constraint, for example, due to site
+[02:10:04] access, you can only have one entry in
+[02:10:07] and out, which might impact how your
+[02:10:09] deliveries go. Or you might have a
+[02:10:11] certain number of days that it's raining
+[02:10:13] where you can't work. Or you could have
+[02:10:15] a contractual constraint which might be
+[02:10:17] some fixed contract completion date. So
+[02:10:19] all of these are restrictions of how and
+[02:10:22] when activities can be performed. Okay.
+[02:10:25] Next we've got the idea of schedule
+[02:10:28] optimization which I brought up when we
+[02:10:29] were talking about the critical path.
+[02:10:30] But this is how we reduce the duration
+[02:10:33] of the project by optimizing the
+[02:10:35] schedule. By definition the only way we
+[02:10:39] can do this is by reducing the critical
+[02:10:41] path. critical path the longest series
+[02:10:43] of activities that we need to complete
+[02:10:45] to complete the project. We have to
+[02:10:46] reduce the length of the critical path
+[02:10:48] to reduce the length of the project.
+[02:10:50] There's two ways we can do this. We can
+[02:10:52] fast track activities which is if you
+[02:10:54] look at the diagram that's where we
+[02:10:55] overlap tasks. This adds risk because
+[02:10:58] you introduce the risk that if task one
+[02:11:01] has to be completed before task two can
+[02:11:03] start but you want to bring them
+[02:11:05] forward. So you overlap the activities.
+[02:11:07] there's more of a risk that task two
+[02:11:09] will get delayed because they'll run out
+[02:11:11] of work to do because task one's not
+[02:11:13] complete. The other way we can
+[02:11:15] accelerate the schedule is with
+[02:11:17] crashing. So this is adding resources to
+[02:11:20] accelerate progress which adds cost to
+[02:11:23] the project because you're adding more
+[02:11:25] people. They're going to be working less
+[02:11:27] effectively. You have to pay for more
+[02:11:29] inductions. You have to pay for more
+[02:11:31] onboarding. Generally adding resources
+[02:11:33] will increase the cost of the project.
+[02:11:35] Okay. Next, we've got activity linkages.
+[02:11:38] The linkages between tasks define the
+[02:11:42] workflow or the methodology. For
+[02:11:44] example, we need to do the excavation.
+[02:11:46] Then we can start the concrete works. We
+[02:11:48] need to install the underground
+[02:11:50] conduites before we can start pulling
+[02:11:51] cables. The task linkages capture the
+[02:11:54] methodology how we're going to build the
+[02:11:56] job. Key types of task linkages are
+[02:11:59] mandatory. So, things that have to be
+[02:12:01] done in sequence. For example, you need
+[02:12:03] to order materials before you install
+[02:12:05] them. Or you can have discretionary
+[02:12:08] linkages. So these are choices in the
+[02:12:10] way we do the work. Classic example is
+[02:12:12] resourcing. We can have 10 crews or we
+[02:12:15] can have one crew. That's a choice we're
+[02:12:17] making that captures our methodology and
+[02:12:20] how we're proposing to build the
+[02:12:21] project. Okay. So there's four main
+[02:12:23] types of activity linkages we can have.
+[02:12:26] The classic is the finish to start
+[02:12:29] relationship. Activity A has to finish
+[02:12:31] before activity B can start. We can have
+[02:12:34] a start to start relationship. Activity
+[02:12:37] A and activity B need to start together.
+[02:12:39] Or we can have a finish to finish
+[02:12:41] relationship. For activity B to finish,
+[02:12:44] activity A must finish. Or we can have
+[02:12:47] the least common, which always confuses
+[02:12:48] me and every time I see an example of I
+[02:12:51] get slightly confused, but it's a start
+[02:12:54] to finish relationship. For activity B
+[02:12:57] to finish, activity A must start. Okay.
+[02:13:00] So, let me give you some more concrete
+[02:13:02] examples of these to help you better
+[02:13:03] understand. So, the finish to start
+[02:13:05] relationship is the most common one,
+[02:13:06] which is task B cannot start until task
+[02:13:09] A finishes. For example, task A might be
+[02:13:12] pouring concrete. Task B might be
+[02:13:14] structural framing. You need to finish
+[02:13:16] the concrete foundations before you can
+[02:13:18] stand the frames on them. That's a
+[02:13:20] classic example. And that'll be 95% of
+[02:13:23] the activities in our schedule. The next
+[02:13:25] type is a start to start relationship.
+[02:13:27] Task B cannot start until task A starts.
+[02:13:31] For example, when you start excavating,
+[02:13:33] so say you're digging like quite deep
+[02:13:36] foundations, you can start the shoring
+[02:13:38] at the same time. So as you dig down,
+[02:13:40] you put the shoring around the walls. So
+[02:13:42] as soon as excavation starts, shoring
+[02:13:44] can begin in parallel. So these
+[02:13:46] activities would typically have a lag
+[02:13:48] between them. They wouldn't start
+[02:13:49] exactly the same time. You might start
+[02:13:51] with 2 or 3 days lag. The next type is a
+[02:13:54] finish to finish. So task B cannot
+[02:13:56] finish until task A finishes. For
+[02:13:58] example, if task A is installing a
+[02:14:00] ceiling grid and task B is installing
+[02:14:02] the tiles for the ceiling to be
+[02:14:05] complete, both both tasks must finish at
+[02:14:08] the same time. And by far the most
+[02:14:10] confusing one is start to finish
+[02:14:13] relationship. So task B cannot finish
+[02:14:15] until task A starts. So say the only
+[02:14:19] good example of this I've seen is that
+[02:14:21] say you're decommissioning an old power
+[02:14:23] system. So task A is to start your new
+[02:14:25] switchboard. Task B is to decommission
+[02:14:28] your existing switchboard. You can't
+[02:14:30] turn off the old system until the new
+[02:14:32] one comes online. Again, there's this
+[02:14:35] key concept of mandatory verse
+[02:14:38] discretionary linkages. And this is
+[02:14:39] really important to understand when
+[02:14:41] you're creating your schedule because
+[02:14:42] one of the biggest mistakes I see people
+[02:14:44] make is they put in a whole lot of
+[02:14:45] discretionary linkages and their
+[02:14:47] schedule becomes too complicated too
+[02:14:50] fast. A mandatory link is something that
+[02:14:53] must be carried out in order. For
+[02:14:55] example, you can only complete the
+[02:14:58] concrete pore once the foundation is
+[02:15:00] excavated. It is physically impossible
+[02:15:02] to do it any other way. Discretionary
+[02:15:05] linkage is where tasks are sequenced to
+[02:15:07] save money, optimize resources or other
+[02:15:09] benefits. For example, you might choose
+[02:15:11] to use less resources and extend the
+[02:15:13] duration of the project because you want
+[02:15:16] to use less supervision. So that's an
+[02:15:18] example of a discretionary linkage. Now
+[02:15:20] you can have activities just finish and
+[02:15:23] start as they come or you can have the
+[02:15:25] leads and lags between activity. A lead
+[02:15:28] time is starting a task before the
+[02:15:31] previous task is fully finished. A lag
+[02:15:34] time is delaying the start of the next
+[02:15:36] task before the next one starts. Another
+[02:15:39] important term to understand is the
+[02:15:41] baseline schedule. The baseline schedule
+[02:15:43] is the approved plan. It's the contract
+[02:15:46] schedule. It's what we said we were
+[02:15:47] going to build at tender. It's what we
+[02:15:49] signed a contract to deliver. This is
+[02:15:51] the basis of how we're going to deliver
+[02:15:53] the project and it's going to be used to
+[02:15:55] assess and track progress. So, we're
+[02:15:56] going to report on progress against our
+[02:15:58] baseline and it's going to be used to
+[02:16:00] assess variation. So if there's a change
+[02:16:03] the way we're working change the
+[02:16:04] completion date always going to refer to
+[02:16:06] the baseline schedule versus what we
+[02:16:09] have currently. Another important
+[02:16:10] concept to understand is schedule
+[02:16:12] levels. So schedule levels refer to
+[02:16:14] level of detail in the schedule. We have
+[02:16:16] level one which is the highle master
+[02:16:19] schedule which is what the client will
+[02:16:21] be seeing. It's just very high level
+[02:16:23] showing key things like design,
+[02:16:25] construction, commissioning, handover.
+[02:16:27] Level two would be a package or area
+[02:16:29] schedule where you've broken out say
+[02:16:31] construction, you've got it broken into
+[02:16:34] earth works, concrete works, structural
+[02:16:37] works and it's broken out into more
+[02:16:39] detail. Level three is a target schedule
+[02:16:42] where you break down again say
+[02:16:44] excavation into a couple of key
+[02:16:46] activities with milestones and this is
+[02:16:48] where you sort of capture the interfaces
+[02:16:50] between the different areas. Then below
+[02:16:53] that, your level four to six schedules
+[02:16:55] is the schedules the construction teams
+[02:16:57] or the relevant disciplines use to plan
+[02:16:59] out their work in detail. They might
+[02:17:01] have a two to six month program, a 3we
+[02:17:04] look ahead, and then a daily plan. So a
+[02:17:06] daily plan of exactly what's going to be
+[02:17:07] done each day, which will roll up into
+[02:17:09] your 3-week plan. So what are we getting
+[02:17:11] done in the next 3 weeks? What's every
+[02:17:13] single task we need to do? And this will
+[02:17:15] be captured in your midterm program. But
+[02:17:18] these all need to align with the level
+[02:17:20] three schedule, the level two schedule,
+[02:17:22] the level one schedule. So I like to
+[02:17:24] think of scheduling into two broad

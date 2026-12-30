@@ -1,0 +1,265 @@
+# Contract models and roles  [03:42:20 - 03:51:55]
+[03:42:21] our client. This means we need to review
+[03:42:23] the project requirements, submit a quote
+[03:42:26] and conditions of offer that align with
+[03:42:28] the project, negotiate and sign a
+[03:42:30] contract. The goal here is to win a
+[03:42:33] project at a price and terms that we can
+[03:42:37] then ensure we deliver profitably.
+[03:42:40] We always want to be focusing on the
+[03:42:42] terms and conditions of the contract,
+[03:42:43] not just the price we sign up to. Then
+[03:42:46] we've got downstream contract formation
+[03:42:48] or procurement where we need to identify
+[03:42:50] the packages we need to procure from the
+[03:42:52] market, prepare and issue RFQ documents,
+[03:42:56] review and negotiate contracts with our
+[03:42:57] suppliers. The goal here is to find the
+[03:43:00] best possible suppliers and
+[03:43:02] subcontractors at the best possible
+[03:43:05] price. We want to align scope, schedule,
+[03:43:08] and risk responsibilities and transfer
+[03:43:10] these obligations to our subcontractors
+[03:43:13] so we're not caught between the
+[03:43:15] requirements in the head contracts and
+[03:43:16] the requirements in the subcontracts.
+[03:43:18] Then we've got our upstream and
+[03:43:20] downstream contract administration. So
+[03:43:22] upstream, the focus is getting paid for
+[03:43:24] the work we do and fulfilling our
+[03:43:26] contract obligation. So complying with
+[03:43:29] all the rules the contract specifies to
+[03:43:31] follow. Downstream contract
+[03:43:32] administration is about providing access
+[03:43:35] on time to our subcontractors so they
+[03:43:38] can complete the works. If we're free
+[03:43:39] issuing materials, getting them the
+[03:43:41] materials on time, managing them
+[03:43:43] closely. At the end of the day, we're
+[03:43:45] accountable for the work we do. The
+[03:43:46] worst thing we can do is let and forget
+[03:43:50] and maintaining an alignment with the
+[03:43:52] head contract. We want to get paid for
+[03:43:54] the work we've done. We want to ensure
+[03:43:56] safety, quality, and performance
+[03:43:57] subcontractors and we want to manage
+[03:43:59] risk. So now we understand the core
+[03:44:02] concepts around contract management. We
+[03:44:04] understand all the different parties,
+[03:44:06] the relationship between these parties
+[03:44:08] defined in the contract model and also
+[03:44:10] the different stages of the four stages
+[03:44:12] of contract management. Let's now talk
+[03:44:14] about the structure and contents of a
+[03:44:17] construction contract.
+[03:44:19] >> So head to the section by giving you a
+[03:44:21] framework of how to think about
+[03:44:23] contracts because the vast majority of
+[03:44:25] people drastically over complicate them.
+[03:44:28] You need to think about a contract as a
+[03:44:30] rule book. They tell you what to do and
+[03:44:33] when. They tell you what work you need
+[03:44:35] to do, exactly what work you need to do,
+[03:44:37] how to get paid for the work you've
+[03:44:39] completed, what to do when things
+[03:44:41] change, what you have to do to finish
+[03:44:43] and sign off the contract, and so on and
+[03:44:45] so forth. They're basically just rule
+[03:44:47] books for the game you're playing. You
+[03:44:49] can think of them as like the rules of a
+[03:44:51] game of chess. If you think about
+[03:44:52] contracts like that, they're going to
+[03:44:54] become way simpler. So, let me give you
+[03:44:56] some examples of how you can think of
+[03:44:59] contracts as rule books. Say, for
+[03:45:00] example, you're the contractor managing
+[03:45:02] a project and the materials you plan to
+[03:45:06] order are going to arrive late. Does
+[03:45:09] that matter? Is that important? Well, if
+[03:45:11] you look at what the contract says, the
+[03:45:13] contract says, so these are clauses from
+[03:45:15] a real contract progress. The contractor
+[03:45:17] shall ensure that WU the work under the
+[03:45:20] contract reaches practical completion by
+[03:45:23] the date for practical completion. So
+[03:45:25] what that tells you is you need to
+[03:45:27] finish the work by the date for the
+[03:45:29] contract. If the contractor does not
+[03:45:32] achieve practical completion by this
+[03:45:34] date, they will be they will have to pay
+[03:45:37] liquidated damages. So you will get a
+[03:45:39] fine for not completing the project on
+[03:45:41] time. What does that mean? If your
+[03:45:43] materials are going to come late and
+[03:45:44] they're going to delay completion of
+[03:45:46] project, it means you're going to get
+[03:45:47] penalized for doing it. So you have to
+[03:45:49] come up with some sort of solution to
+[03:45:51] this problem. It is a problem that does
+[03:45:54] in fact matter. Let me give you another
+[03:45:55] example. Say you're managing a
+[03:45:57] subcontractor and they have a whole lot
+[03:45:59] of defects and issues with the work
+[03:46:01] they've completed and you keep telling
+[03:46:02] them you have to come back to site and
+[03:46:04] fix your defects. You have to come to
+[03:46:06] back to site fix your defects but
+[03:46:08] they're ignoring you and they're not
+[03:46:09] doing it. What can you do about this?
+[03:46:12] will refer to the contract the section
+[03:46:14] where it says defected work and it says
+[03:46:16] if the contractor has fa has failed to
+[03:46:19] come back to site and fix their defects
+[03:46:21] and you've provided them written notice
+[03:46:23] given the set period of time you've got
+[03:46:26] to allow them to come back and fix their
+[03:46:27] defects if they haven't come back and
+[03:46:30] fix their defects referring to this
+[03:46:32] clause in the contract you are allowed
+[03:46:34] to take out money from their security or
+[03:46:37] money you owe them to go and rectify the
+[03:46:40] defective work so the contract is given
+[03:46:42] giving you a specific process to follow
+[03:46:45] in this exact situation. That's what I
+[03:46:46] mean when I talk about contracts as rule
+[03:46:48] books. You think about contract
+[03:46:50] management as a game. The contract is
+[03:46:53] the rules for how to play. Your
+[03:46:54] subcontractor is failing to fix their
+[03:46:56] defects. There's a process in the
+[03:46:58] contract you can follow to rectify this.
+[03:47:01] Okay. So now we understand this
+[03:47:03] framework of how to think about
+[03:47:04] contracts. There just a set of rules.
+[03:47:06] Let's talk about the structure of a
+[03:47:09] contract. So contracts typically broken
+[03:47:11] down into three sections. We've got the
+[03:47:13] general conditions of contracts. So
+[03:47:14] these are standard terms used across
+[03:47:16] many projects. In Australia we have the
+[03:47:19] AS4000 series. But in Europe, the UK,
+[03:47:22] America, there's the FID and NEC
+[03:47:25] contracts. They cover general rights and
+[03:47:28] responsibilities such as payment time
+[03:47:30] variations. The extracts I had in the
+[03:47:33] last two slides, they were from general
+[03:47:35] conditions of contracts. We've then got
+[03:47:37] special conditions. For example, project
+[03:47:39] specific specific amendments to the
+[03:47:42] general conditions. So these general
+[03:47:43] conditions might be adjusted and these
+[03:47:45] override or modify the standard rules
+[03:47:48] and often contain bigger risks. Then
+[03:47:51] we've got this attachments and
+[03:47:53] supporting documentations. For example,
+[03:47:55] to the general condition of contract,
+[03:47:57] you might attach a scope of works,
+[03:47:58] technical specifications, drawings, a
+[03:48:01] bill of quantities and so on. Now I'm
+[03:48:03] going to touch on some core concepts
+[03:48:05] around the contract and the specific
+[03:48:08] terms and conditions you need to
+[03:48:09] understand. First one which is always
+[03:48:12] the most important one is the scope of
+[03:48:14] works which defines the work you need to
+[03:48:16] do. Scope is what you're contracted to
+[03:48:19] complete. It typically contains
+[03:48:22] deliverables. So, what you're required
+[03:48:24] to build, boundaries, where the work
+[03:48:26] stops, where your interfaces are, any
+[03:48:29] exclusions, what's specifically not
+[03:48:31] included in your scope of works, and any
+[03:48:34] interfaces or dependencies you'll have
+[03:48:36] on other contractors or the clients.
+[03:48:39] Scope is always an issue on construction
+[03:48:41] projects, and it's always the biggest
+[03:48:43] source of disputes. Why is this? Well,
+[03:48:45] because construction projects often
+[03:48:48] technically complicated and difficult to
+[03:48:51] understand. There's a lot of different
+[03:48:52] tasks involved. There's a lot of
+[03:48:53] different steps and the scope is open to
+[03:48:56] misinterpretation. There's always
+[03:48:58] misalignments and misinterpretations.
+[03:49:00] Fundamentally, what drives the cost of
+[03:49:03] the project. The cost is the work you
+[03:49:05] need to complete. There's always going
+[03:49:06] to be disputes around scope because if
+[03:49:08] you do less work, you save money. The
+[03:49:10] principal has contracted work and
+[03:49:13] they've got you to do it. They don't
+[03:49:15] have to pay extra for the for another
+[03:49:17] contractor to complete the work. So
+[03:49:18] scope is probably where the biggest
+[03:49:19] disputes around cost are going to be and
+[03:49:22] there's always documents that conflict
+[03:49:25] each other. The drawings might say one
+[03:49:26] thing, the specifications might say
+[03:49:28] another and the bill of quantities might
+[03:49:30] suggest something else. So you need to
+[03:49:31] understand the order of precedence, what
+[03:49:33] order these documents need to be read
+[03:49:35] and understood in. So what are the tools
+[03:49:37] we use in contract management to manage
+[03:49:39] scope? There might be things like scope
+[03:49:41] checklist. We use a work breakdown
+[03:49:43] structure. We might have scope briefings
+[03:49:45] with subcontractors.
+[03:49:47] Fundamentally though, what we want to do
+[03:49:49] is if we're the head contractor, we want
+[03:49:51] to take the requirements in head
+[03:49:52] contractor and make our subcontractors
+[03:49:55] responsible for these same portions of
+[03:49:58] the work. So, it's always back to back
+[03:50:00] with our subcontractors.
+[03:50:02] This is fundamentally going to help us
+[03:50:03] avoid scope creep and undocumented
+[03:50:06] changes. So, basically where we do
+[03:50:08] additional work and don't get paid for
+[03:50:10] it. The next fundamental concept is time
+[03:50:13] when we need to have completed the work
+[03:50:15] by. So these are things like the key key
+[03:50:17] dates like the date we meant to start
+[03:50:19] the work any specific milestones we need
+[03:50:21] to meet when we need to complete the
+[03:50:23] work the defect liability period whether
+[03:50:25] there's any sectional completions but
+[03:50:28] also we might have specific
+[03:50:29] responsibilities to maintain a program
+[03:50:31] we might have to issue an updated
+[03:50:33] program every 2 weeks or every month. In
+[03:50:35] addition to this contracts typically
+[03:50:38] have liquidated damages. So, liquidated
+[03:50:40] damages are a penalty that's enforced if
+[03:50:43] we're late in completing the works. They
+[03:50:45] might be $1,000 a day, there might be
+[03:50:47] $10,000 a day, they might be a million
+[03:50:49] dollars a day depending on the size of
+[03:50:51] the project. But basically, as there's
+[03:50:54] the scope defines what we need to do,
+[03:50:56] time defines when we need to do it, and
+[03:50:59] because time matters so much in
+[03:51:01] construction, we'll get penalized if
+[03:51:02] we're late. The construction program is
+[03:51:05] how we communicate the progress of the
+[03:51:07] project to our client and to our
+[03:51:09] subcontractors. It will show the
+[03:51:12] critical path series of activities that
+[03:51:14] if delayed delay project completion
+[03:51:16] float and any access states to the site.
+[03:51:19] So we need access to site on this date
+[03:51:21] to complete our work. This is the
+[03:51:23] critical path. This is the series of
+[03:51:24] tasks that if delayed will delay our
+[03:51:26] finish date and any activities that
+[03:51:29] aren't on the critical path will be will
+[03:51:31] have some float associated with them.
+[03:51:33] The contract program is the basis of any
+[03:51:36] claims we can make. If our if our client
+[03:51:38] is late in giving us access to the site,
+[03:51:40] we can claim for delays. If a client
+[03:51:44] disrupts a non-critical path activity
+[03:51:46] but changes the way we're working but
+[03:51:48] doesn't impact our finish date, we can
+[03:51:50] prove and justify claiming costs for
+[03:51:52] disruption. core concept around time and

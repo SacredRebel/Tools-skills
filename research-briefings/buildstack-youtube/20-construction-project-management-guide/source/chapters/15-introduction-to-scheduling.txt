@@ -1,0 +1,346 @@
+# Introduction to scheduling  [01:45:59 - 01:58:42]
+[01:45:59] estimates you've created in the past.
+[01:46:01] And you just want to get an idea of does
+[01:46:04] the total price feel right? Are the
+[01:46:06] buckets of money correct? And if not, to
+[01:46:08] dig deeper and explore why. The next
+[01:46:10] thing I always like to check is review
+[01:46:13] the scope. So, not putting the estimate
+[01:46:14] aside, just looking at the work packages
+[01:46:17] you've come up with, the work breakdown
+[01:46:18] structure. Does it cover the entire
+[01:46:20] project scope? Often what happens is
+[01:46:23] people tend to price things correctly.
+[01:46:25] The issue they have is that they miss
+[01:46:26] scope. So, it's much easier to check, is
+[01:46:28] all the scope covered as opposed to,
+[01:46:31] have I priced everything perfectly? And
+[01:46:33] then you can do mathematical checks. But
+[01:46:36] again, this would be error checking the
+[01:46:38] big cost items of your estimate. It's
+[01:46:40] probably going to take too long to go
+[01:46:41] through every line in your cost estimate
+[01:46:43] to check the formulas are correct. For
+[01:46:46] labor and plant costs, a useful check
+[01:46:48] you can do is to check that your costs
+[01:46:52] are aligned with your program. If it's a
+[01:46:54] big tender and you are preparing a
+[01:46:55] construction program and you know you
+[01:46:57] have a 20we construction program and
+[01:46:59] that you're planning on having six
+[01:47:01] full-time workers on it, you can easily
+[01:47:04] calculate from that your total manh
+[01:47:06] hours which should align with your
+[01:47:08] bottomup estimates. That's one of the
+[01:47:09] easiest ways to check your labor and
+[01:47:11] plant costs. And the final one, which to
+[01:47:14] me is a non-negotiable, is to get
+[01:47:17] somebody else to go through and check
+[01:47:19] your work. not so much explain it to
+[01:47:21] them, but to just get them send them the
+[01:47:24] estimate and get them to review it in as
+[01:47:26] much detail as they want. That's why,
+[01:47:29] this is a comment I probably should have
+[01:47:30] made earlier, but that's why when you're
+[01:47:31] actually preparing your estimate, it's
+[01:47:33] really important to write notes and to
+[01:47:35] set it out in a very clear and
+[01:47:37] repeatable fashion. for example, your
+[01:47:39] direct cost to have a template where you
+[01:47:42] put all your quantities into it and then
+[01:47:44] have a structured line by line estimate
+[01:47:46] that anyone in your business can pick up
+[01:47:49] and critically assess. Now, once you've
+[01:47:52] checked your estimate, you're happy with
+[01:47:54] your terms and qualification, the final
+[01:47:56] step is to submit it. Your final
+[01:47:58] submission should include your summary
+[01:48:01] of your estimate. So, this would be the
+[01:48:02] client's pricing schedule, bill of
+[01:48:04] quantities filled out. Your letter of
+[01:48:07] offer detailing your assumptions, your
+[01:48:09] exclusions, and your key terms and
+[01:48:11] conditions. Any supporting documentation
+[01:48:13] such as a bill of quantities, schedule,
+[01:48:16] a program, and also any contact details
+[01:48:19] for clarifications.
+[01:48:21] Okay, awesome work. That's it. That's
+[01:48:24] estimating 101. We took you from
+[01:48:27] understanding the fundamental principles
+[01:48:29] of what is an estimate, what are they
+[01:48:30] used for. Then we went through the
+[01:48:32] process of calculating a detailed
+[01:48:34] bottom-up estimate,
+[01:48:37] calculating your indirect costs, putting
+[01:48:38] on your profit margins, your risk, and
+[01:48:40] then how to finally summarize and submit
+[01:48:43] this to a client. Estimating, as I said
+[01:48:45] in the beginning, is the make or break
+[01:48:47] skill of construction businesses and is
+[01:48:50] fundamental to the success of any
+[01:48:52] business. Now, I said a couple times in
+[01:48:55] there that one of the key things I think
+[01:48:57] a lot of people overlook in estimating
+[01:49:00] is terms and conditions. So, if you are
+[01:49:03] keen to learn more, then check out this
+[01:49:05] video next on construction contract
+[01:49:08] administration. If you understand
+[01:49:09] contracts, you're going to be a way
+[01:49:12] better estimator.
+[01:49:18] A study by McKenzie found that eight out
+[01:49:21] of 10 construction projects finished
+[01:49:23] late. These were all major construction
+[01:49:25] projects with experienced project
+[01:49:27] managers and planners. So given this,
+[01:49:29] why do so many construction projects get
+[01:49:31] delayed? The clients set unrealistic
+[01:49:34] finish dates? The planners get the
+[01:49:36] methodology wrong? And do the
+[01:49:38] construction teams ignore the plan as
+[01:49:40] soon as they start building? Well, yes.
+[01:49:42] All these factors probably contribute.
+[01:49:44] But the reality is project scheduling is
+[01:49:46] super difficult. To build a good project
+[01:49:49] schedule, you need to understand the
+[01:49:51] project scope and the quantities of
+[01:49:52] work. You need to plan the construction
+[01:49:54] methodology and sequence it logically.
+[01:49:57] You need to define task dependencies
+[01:49:59] correctly and you need to factor in
+[01:50:01] resourcing across different tasks. Then
+[01:50:04] to manage the schedule during the
+[01:50:06] construction phase, you need to
+[01:50:07] communicate and constantly refine the
+[01:50:09] plan. You need to track progress against
+[01:50:11] the baseline correctly. You need to
+[01:50:13] predict issues before they become
+[01:50:16] problems, and you need to adjust for
+[01:50:17] delays, clashes, and resourcing issues.
+[01:50:20] So, in this video, we're going to teach
+[01:50:22] you exactly how to do that. We're going
+[01:50:24] to teach you construction project
+[01:50:25] scheduling. We'll cover what is
+[01:50:27] scheduling and how it's actually used on
+[01:50:30] projects, why scheduling matters, and
+[01:50:32] how it makes contractors more money, the
+[01:50:35] core scheduling concepts. Then we're
+[01:50:37] going to cover in detail the core stages
+[01:50:39] of construction scheduling and the one
+[01:50:41] that everybody ignores. And then we're
+[01:50:44] going to finish with some pro tips and
+[01:50:46] mistakes to avoid. This is the exact
+[01:50:49] scheduling system I use. It's a blend of
+[01:50:51] boring critical parts scheduling, but
+[01:50:53] also the best parts of lean construction
+[01:50:56] and agile scheduling. Whether you're a
+[01:50:58] business owner, project manager, project
+[01:51:00] engineer, these techniques will work for
+[01:51:02] you. And if you want to get the slides,
+[01:51:03] I'll put a link to download them in the
+[01:51:05] video description. Before we dive too
+[01:51:07] much into the content, we need to
+[01:51:09] address the important question of how is
+[01:51:11] scheduling actually used on projects. If
+[01:51:14] you take any project management course
+[01:51:16] or go through any project management
+[01:51:17] textbook, they're going to tell you that
+[01:51:19] scheduling is the most important skill.
+[01:51:21] You need a 10,000line GAN chart to
+[01:51:23] deliver a project. But the reality is
+[01:51:25] that's just not how things happen on
+[01:51:27] real world construction projects. This
+[01:51:29] is what we actually see happen. Starts
+[01:51:32] with a client setting some unrealistic
+[01:51:35] finish date. They say they want the
+[01:51:36] project completed in the next 12 months.
+[01:51:38] They then go to market. Three to six
+[01:51:41] contractors quote to deliver the
+[01:51:42] project. The most aggressive contractor,
+[01:51:45] the one who's desperate to win the job,
+[01:51:47] will say, "Yep, we can meet that." They
+[01:51:49] reverse engineer the schedule and they
+[01:51:51] come up with some completely unrealistic
+[01:51:54] baseline schedule. They submit this
+[01:51:55] schedule. They sign a contract saying
+[01:51:58] that they'll meet the client's finish
+[01:51:59] date. As soon as construction starts,
+[01:52:01] the schedule becomes a reporting tool
+[01:52:04] only. It's a tick and flick exercise,
+[01:52:06] and it doesn't reflect how the job's
+[01:52:08] actually being built. The actual
+[01:52:10] decisions on site are driven by
+[01:52:12] instinct, deadlines, and chaos. That
+[01:52:15] finish date remains fixed, so the team
+[01:52:17] throws money and resources at it to meet
+[01:52:20] their contract completion date.
+[01:52:22] Extensions of time claims are made and
+[01:52:24] argued with pretty poor substantiation.
+[01:52:27] Now, I'm not saying that this happens on
+[01:52:29] every single projects. Sure, some
+[01:52:31] projects implement scheduling
+[01:52:32] beautifully, but most projects I've
+[01:52:34] worked on, this tends to be the pattern
+[01:52:37] you see, which leads me into the dirty
+[01:52:40] secret of scheduling. You don't actually
+[01:52:43] need a schedule to deliver a project.
+[01:52:46] You need a contract. You need an
+[01:52:48] estimate. You need quality assurance and
+[01:52:50] compliance certifications, but the
+[01:52:52] reality is you can deliver a project
+[01:52:54] without a schedule. Lots of experienced
+[01:52:56] construction project managers
+[01:52:58] effectively run the job in their head.
+[01:53:00] They know the methodology, they know the
+[01:53:02] constraints, they know the resources,
+[01:53:04] and they work backwards almost from
+[01:53:06] their gut feel. And the reality is a lot
+[01:53:09] of experienced construction managers
+[01:53:11] actually do a fantastic job of this. I
+[01:53:14] call it scheduling without schedules.
+[01:53:18] Experienced project managers can
+[01:53:19] visualize the full build sequence, the
+[01:53:22] key constraints for risks and the
+[01:53:24] resourcings they need week to week. They
+[01:53:26] don't need prima vera or Microsoft
+[01:53:28] project to tell them this. But the
+[01:53:30] problem is this tends to only work from
+[01:53:33] there. So what's wrong with this
+[01:53:35] approach? Well, it tends to fall over
+[01:53:37] with scale. Does not scale with
+[01:53:39] complexity, team size, and it's hard to
+[01:53:42] delegate to other team members. leads to
+[01:53:44] missed tasks and clashes, mistakes, the
+[01:53:48] inability to substantiate claims like
+[01:53:51] EOT claims, frustrated stakeholders, and
+[01:53:54] poor forecasting. So yes, experienced
+[01:53:57] construction managers can run a lot of
+[01:53:59] things in their head or using their own
+[01:54:02] methodology, but the best project
+[01:54:04] managers know how to use scheduling
+[01:54:07] effectively. Okay, this leads on to my
+[01:54:09] next point which is why scheduling
+[01:54:12] matters and how does it make contractors
+[01:54:15] more money. So the number one reason is
+[01:54:17] that it just gives you planning clarity.
+[01:54:19] The best schedules take gut feel,
+[01:54:21] experience, the knowledge of the most
+[01:54:23] experienced construction managers and
+[01:54:25] turn it into a plan that everyone
+[01:54:27] understands and can follow. It's a
+[01:54:29] famous quote by Dwight D's. Eisenhower
+[01:54:32] that plans are useless but planning is
+[01:54:34] essential. And it captures this idea
+[01:54:36] that a plan that everyone can see,
+[01:54:38] everyone agrees on helps to identify
+[01:54:41] clashes, identify constraints, optimize
+[01:54:44] the sequence of the build, and gives you
+[01:54:47] smoother delivery. Better plans mean
+[01:54:49] fewer mistakes, rework, and changes. As
+[01:54:52] an extension to this, it helps with
+[01:54:54] communication and delegation. The
+[01:54:56] schedule becomes the source of truth.
+[01:54:57] There's a clear plan that shows who
+[01:55:00] needs to be where and when. It aligns
+[01:55:02] the project team, subcontractors, and
+[01:55:05] suppliers with the baseline. The
+[01:55:07] schedule is the source of truth. It
+[01:55:09] helps answer questions like when do I
+[01:55:11] need to be on site? How long do I need
+[01:55:13] to allow for material procurement and
+[01:55:16] that this is all captured in the project
+[01:55:18] methodology and it helps to communicate
+[01:55:20] this to everyone who needs to work. So,
+[01:55:23] scheduling helps with coordinating
+[01:55:25] delivering the project. It's also a
+[01:55:27] fundamental part of construction
+[01:55:29] contract management, particularly with
+[01:55:31] negotiating and getting claims approved.
+[01:55:34] Contracts typically require contractors
+[01:55:36] to maintain a program. So you have your
+[01:55:38] tender baseline program you initially
+[01:55:40] created, then weekly, fortnightly,
+[01:55:43] monthly, whatever the contract says,
+[01:55:45] you'll need to report on your progress
+[01:55:47] against this program. Doing so will help
+[01:55:50] you keep your client happy, but it will
+[01:55:52] also help you be protected from
+[01:55:54] liquidated damages by helping you to
+[01:55:56] substantiate any EOT and delay claims.
+[01:56:00] If you've got a program, it shows
+[01:56:02] everything your client was meant to
+[01:56:04] provide you. Maybe they were meant to
+[01:56:05] approve the design by a certain date. if
+[01:56:07] they're missing these dates. It's
+[01:56:09] incredibly easy to claim delays and
+[01:56:12] protect yourself from liquidated
+[01:56:14] damages, but also easier to claim
+[01:56:17] additional costs if you've been fairly
+[01:56:19] delayed. Without a program, it's almost
+[01:56:22] impossible to claim these things. Now, a
+[01:56:25] good schedule also helps you to manage
+[01:56:27] the project stakeholders. I've already
+[01:56:28] talked about the benefits of
+[01:56:30] communication by having a source of
+[01:56:32] truth in the schedule, but it also keeps
+[01:56:34] your client and other key stakeholders
+[01:56:36] happy. makes you look professional,
+[01:56:38] makes you look like you know what you're
+[01:56:39] doing, and it also helps to set
+[01:56:41] realistic expectations and timelines for
+[01:56:45] when the project will be completed. It's
+[01:56:46] an easy way to report on progress. It's
+[01:56:49] an easy as a basis for progress meetings
+[01:56:52] and it's going to help reduce disputes
+[01:56:54] because everyone can see the plan.
+[01:56:56] Everyone can see the methodology. Again,
+[01:56:58] there's a source of truth for everyone
+[01:56:59] to agree on. Next, scheduling helps you
+[01:57:02] save money. So helps you to optimize
+[01:57:06] with smart resourcing such as avoiding
+[01:57:08] downtime having multiple mobilizations
+[01:57:11] from subcontractors clashes between
+[01:57:13] workg groups. Also helps you to better
+[01:57:15] plan your methodology. It helps to
+[01:57:18] inform decisions like whether to
+[01:57:19] self-perform works or subcontract them.
+[01:57:21] For example, if you have a long
+[01:57:23] continuous run of work, it might be
+[01:57:25] better to set up your own self-perform
+[01:57:26] team. But if you have big pet peeves
+[01:57:28] where you need a lot of work done and
+[01:57:30] then downtime, it's going to be better
+[01:57:31] to subcontract. You can use that same
+[01:57:33] principle for whether you hire in plant
+[01:57:36] or whether you've got consistent use of
+[01:57:38] plant throughout the duration of the
+[01:57:40] project. So you might choose to buy it
+[01:57:41] and then sell it at the end of the job.
+[01:57:43] Scheduling helps you really optimize
+[01:57:46] your cost and come up with the best
+[01:57:47] methodology and also just leads to less
+[01:57:50] chaos and fewer cost blowouts. Okay. So
+[01:57:53] instead of just boosting your
+[01:57:55] profitability by reducing your cost,
+[01:57:57] scheduling also helps a lot with
+[01:57:58] managing your cash flow. helps you to
+[01:58:00] align your payment claims with progress.
+[01:58:03] It can be used to actually substantiate
+[01:58:04] payment claims. Can also be used to
+[01:58:07] forecast material and labor costs more
+[01:58:10] accurately so you know when you're going
+[01:58:12] to be spending money in the future so
+[01:58:13] you can manage your cash in your bank.
+[01:58:15] And it also helps you to avoid
+[01:58:17] overordering materials or delayed
+[01:58:20] deliveries which can again impact your
+[01:58:22] cash flow. More predictable cash flow as
+[01:58:25] any contractor knows is essential to
+[01:58:27] keeping a business running. Look, in a
+[01:58:29] lot of ways, scheduling can be a
+[01:58:30] competitive advantage for your business
+[01:58:33] because a lot of contractors just don't
+[01:58:34] do a very good job at it. It's going to
+[01:58:36] help you finish early, which is going to
+[01:58:37] help you save money with higher margins.
+[01:58:39] It's going to help you to consistently
+[01:58:41] deliver, which is going to make you look
