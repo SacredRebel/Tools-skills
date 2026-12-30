@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 130 across 22 categories
+- Entries: 132 across 22 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -51,7 +51,7 @@ Large list (130 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
-### Frameworks, libraries and SDKs (24) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (26) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
 
 - **qlib** (framework): doing AI-oriented quantitative research and backtests. `id:microsoft-qlib`
 - **tonal** (library): you need a JavaScript music theory engine for notes, intervals, scales, chords, keys and chord-scale relationships in the browser or Node, ideal for r `id:tonaljs-tonal`
@@ -69,6 +69,7 @@ Large list (130 entries): every entry is listed below in brief. Open the group f
 - **KAIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:cszn-kair`
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **music-fns** (library): you want small JavaScript helpers for music maths such as note names and frequencies. `id:madewithlove-music-fns`
+- **Neighborly** (library): Use to prototype town histories offline. `id:shijbey-neighborly`
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
 - **rust-music-theory** (library): you want a Rust music theory crate. `id:ozankasikci-rust-music-theory`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
@@ -76,6 +77,7 @@ Large list (130 entries): every entry is listed below in brief. Open the group f
 - **SWE-agent** (framework): you want an agent that fixes GitHub issues and a research baseline. `id:swe-agent-swe-agent`
 - **swin2sr** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:mv-lab-swin2sr`
 - **SwinIR** (library): you want research-grade image restoration and super-resolution models you can run in your own pipeline. `id:jingyunliang-swinir`
+- **Talk of the Town** (library): Use as a design reference for town histories and what each person knows. `id:james-owen-ryan-talktown`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 
 ### Apps, platforms, APIs and websites (40) - full detail: [research-and-knowledge/apps-platforms-apis-and-websites.md](research-and-knowledge/apps-platforms-apis-and-websites.md)

@@ -1,6 +1,6 @@
 # Game Development & Engines: Apps, platforms, APIs and websites
 
-Full detail for 34 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 35 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,6 +27,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Rojo** (utility, MPL-2.0) Syncs files on disk into Roblox Studio and builds place and model files from a project file. _Use when:_ the whole project should live in Git or be built in CI, beyond what Script Sync covers. <https://github.com/rojo-rbx/rojo> `id:rojo-rbx-rojo`
 - **Rokit** (utility, MIT) Toolchain manager that installs and pins Roblox command-line tools per project. _Use when:_ Use so every machine and agent runs the same Rojo, selene and Wally versions. <https://github.com/rojo-rbx/rokit> `id:rojo-rbx-rokit`
 - **selene** (utility, MPL-2.0) Linter for Lua and Luau code. _Use when:_ Use to catch code mistakes before running a Roblox or Lua game. <https://github.com/Kampfkarren/selene> `id:kampfkarren-selene`
+- **Simulations (economy designer)** (utility, AGPL-3.0) Browser tool for drawing resource economies and feedback loops and stepping through them. _Use when:_ Use to test an economy's balance before writing it; check AGPL terms before putting its code in a game. <https://github.com/zntznt/simulations> `id:zntznt-simulations`
 - **Sketchbook** (app, MIT) Archived three.js playground with third-person character states, vehicles and follow camera. _Use when:_ Use as a reading reference for character state design and vehicle enter and exit; it is archived. <https://github.com/swift502/Sketchbook> `id:swift502-sketchbook`
 - **Source Multiplayer Networking** (website, unknown) Valve documentation of interpolation, prediction and lag compensation in the Source engine. _Use when:_ Read when tuning hit registration and interpolation delay. <https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking> `id:valve-source-multiplayer-networking`
 - **SpacetimeDB** (platform, BUSL-1.1) Database that runs server logic as modules and syncs state to clients, shipping agent skills for server and client languages; source-available, not open source. _Use when:_ game state should live in one database-server; read the license first. <https://github.com/clockworklabs/SpacetimeDB> `id:spacetimedb`

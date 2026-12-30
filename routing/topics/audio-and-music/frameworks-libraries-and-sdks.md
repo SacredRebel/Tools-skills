@@ -1,6 +1,6 @@
 # Audio, music and sound effects: Frameworks, libraries and SDKs
 
-Full detail for 51 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 53 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,6 +8,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **audiocraft** (library, MIT) Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. _Use when:_ generating music or sound from text with open models. <https://github.com/facebookresearch/audiocraft> `id:facebookresearch-audiocraft`
 - **librosa** (library) Python library for audio and music analysis, including beat tracking for music-synced motion. _Use when:_ animation must sync to a song's beats. <https://github.com/librosa/librosa> `id:librosa-librosa`
 - **pedalboard** (library, GPL-3.0) Spotify's Python library for audio: apply studio effects, load VST plugins and process files fast. _Use when:_ applying studio effects and VST plugins in Python. <https://github.com/spotify/pedalboard> `id:spotify-pedalboard`
+- **@webgamedevkit/audio-engine** (library, MIT) Small typed Web Audio layer that plays sounds by event id with optional positioning and category volumes. _Use when:_ Use as a reference for organising game sound events. <https://github.com/webgamedevkit/audio-engine> `id:webgamedevkit-audio-engine`
 - **AllWeatherJS** (library, MIT) Weather library for three.js with volumetric clouds, rain, snow, lightning and synthesized storm audio. _Use when:_ you want one weather system with sky and sound; find the repo first. <https://tympanus.net/codrops/discover/allweatherjs/> `id:allweatherjs`
 - **audio.cpp** (library) An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. _Use when:_ running audio models in a single C++ engine. <https://github.com/0xShug0/audio.cpp> `id:0xshug0-audio-cpp`
 - **audioFlux** (library, MIT) A library for audio and music analysis, feature extraction. _Use when:_ you want fast audio and music analysis and feature extraction. <https://github.com/libAudioFlux/audioFlux> `id:libaudioflux-audioflux`
@@ -46,6 +47,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SoundManager 2** (library) Cross-browser JavaScript sound playback and control. _Use when:_ a legacy web page needs a simple sound-playback API that works across older browsers. <https://github.com/scottschiller/SoundManager2> `id:soundmanager-2`
 - **strauss** (library, Apache-2.0) Sonification Tools and Resources for Analysis Using Sound Synthesis _Use when:_ you want sonification tools that map data onto sound synthesis. <https://github.com/james-trayford/strauss> `id:james-trayford-strauss`
 - **supercollider** (framework, GPL-3.0) An audio server, programming language, and IDE for sound synthesis and algorithmic composition. _Use when:_ you need a powerful audio synthesis programming environment. <https://github.com/supercollider/supercollider> `id:supercollider-supercollider`
+- **syngen** (library, Unlicense) Spatial audio and synthesis toolkit for browser games. _Use when:_ Use to study synthesised, positioned game sound. <https://github.com/nicross/syngen> `id:nicross-syngen`
 - **TarsosDSP** (library, GPL-3.0) Java framework for real-time audio analysis such as pitch detection, onset detection and effects. _Use when:_ you need real-time audio analysis in Java. <https://github.com/JorenSix/TarsosDSP> `id:jorensix-tarsosdsp`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
 - **ui** (component-library) Audio UI components for React, built the shadcn way. _Use when:_ you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. <https://github.com/audiocn/ui> `id:audiocn-ui`

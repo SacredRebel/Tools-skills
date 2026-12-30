@@ -2,7 +2,7 @@
 
 Web Audio and DSP libraries, pitch, chord and key detection, music theory engines, MIDI and piano-roll editors, notation and guitar tab, waveform editing, recording and USB mic tools, stem separation, audio-to-MIDI, AI music models and MCP, plus React audio UI, holographic and glass design.
 
-- Entries: 192 across 7 categories
+- Entries: 194 across 8 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,7 +37,7 @@ Step-by-step guide: [`workflows/sound-wave-music-studio-app.md`](../../workflows
 
 ## Everything tagged for this topic
 
-Large list (192 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (194 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (14) - full detail: [sound-wave-music-studio-app/agent-skills-and-collections.md](sound-wave-music-studio-app/agent-skills-and-collections.md)
 
@@ -61,7 +61,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **mcp** (agent-tool): you want an agent to search and install Magic UI components from the editor through MCP. `id:magicuidesign-mcp`
 
-### Frameworks, libraries and SDKs (96) - full detail: [sound-wave-music-studio-app/frameworks-libraries-and-sdks.md](sound-wave-music-studio-app/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (98) - full detail: [sound-wave-music-studio-app/frameworks-libraries-and-sdks.md](sound-wave-music-studio-app/frameworks-libraries-and-sdks.md)
 
 - **alphaTab** (library): you want to render and play notation and guitar tablature (including Guitar Pro files) in the browser. `id:coderline-alphatab`
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
@@ -84,6 +84,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **tsParticles** (library): a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. `id:tsparticles-tsparticles`
 - **ui** (library): you want ready musical UI widgets (dials, sliders, sequencers, piano) for Web Audio apps. `id:nexus-js-ui`
 - **wavesurfer.js** (library): you want an interactive audio waveform with regions, spectrogram and recording plugins. `id:katspaugh-wavesurfer-js`
+- **@webgamedevkit/audio-engine** (library): Use as a reference for organising game sound events. `id:webgamedevkit-audio-engine`
 - **abcjs** (library): you want to render and play ABC notation in a web app. `id:paulrosen-abcjs`
 - **amplitudejs** (library): you want a design-it-yourself HTML5 audio player library. `id:serversideup-amplitudejs`
 - **aubio** (library): you need onsets, beats and pitch from one mature native library; GPL licence. `id:aubio`
@@ -144,6 +145,7 @@ Large list (192 entries): every entry is listed below in brief. Open the group f
 - **standardized-audio-context** (library): a web audio app misbehaves in Safari or Firefox and you want one consistent API. `id:standardized-audio-context`
 - **Sticker** (library): your app is SwiftUI and you want holographic sticker effects. `id:bpisano-sticker`
 - **supercollider** (framework): you need a powerful audio synthesis programming environment. `id:supercollider-supercollider`
+- **syngen** (library): Use to study synthesised, positioned game sound. `id:nicross-syngen`
 - **TarsosDSP** (library): you need real-time audio analysis in Java. `id:jorensix-tarsosdsp`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 - **tracktion_engine** (library): you want an engine for building a DAW with recording and editing. `id:tracktion-tracktion-engine`

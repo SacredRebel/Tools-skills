@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 47 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 48 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SmoothUI** (component-library) Animated React components built with Tailwind, Motion and GSAP. _Use when:_ building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. <https://smoothui.dev/> `id:smoothui`
 - **ai4animationpy** (framework) A Python framework for AI-driven character animation using neural networks. _Use when:_ you want a Python framework for AI-driven character animation. <https://github.com/facebookresearch/ai4animationpy> `id:facebookresearch-ai4animationpy`
 - **AIEV** (framework, MIT) Automatic AI video editing where Claude directs HyperFrames (HTML plus GSAP motion graphics) and Remotion. _Use when:_ you want Claude to direct a full motion-graphics edit. <https://github.com/notivn/AIEV> `id:notivn-aiev`
+- **animaJS** (library, MIT) Library of animated animals for Three.js with an optional simulation where they hunt, flee and raise young. _Use when:_ Use to study or add animals with richer motion than simple code-drawn shapes. <https://github.com/maxliebscher/animaJS> `id:maxliebscher-animajs`
 - **Animate.css** (library) Ready-to-use cross-browser CSS animations library. _Use when:_ you need quick CSS animation classes. <https://github.com/animate-css/animate.css> `id:animate-css-animate-css`
 - **Anime.js** (library, MIT) Lightweight JavaScript animation library that works with CSS properties, SVG, DOM attributes and JavaScript objects, with staggers and timelines. _Use when:_ you want a small animation library for choreographed web animation with timelines and staggers. <https://github.com/juliangarnier/anime> `id:juliangarnier-anime`
 - **AnimXYZ** (library, MIT) Composable CSS animation library for Vue, React, SCSS and CSS. _Use when:_ you want composable CSS animations. <https://github.com/ingram-projects/animxyz> `id:ingram-projects-animxyz`

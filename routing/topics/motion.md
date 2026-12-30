@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 172 across 11 categories
+- Entries: 173 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,7 +29,7 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motio
 
 ## Everything tagged for this topic
 
-Large list (172 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (53) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
@@ -95,7 +95,7 @@ Large list (172 entries): every entry is listed below in brief. Open the group f
 - **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
 - **ReelMimic** (agent-tool): a series look should be derived from a reference you are allowed to learn from. `id:edenfunf-reelmimic`
 
-### Frameworks, libraries and SDKs (47) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (48) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -107,6 +107,7 @@ Large list (172 entries): every entry is listed below in brief. Open the group f
 - **SmoothUI** (component-library): building a React/Tailwind interface that needs ready-made animated components driven by Motion or GSAP. `id:smoothui`
 - **ai4animationpy** (framework): you want a Python framework for AI-driven character animation. `id:facebookresearch-ai4animationpy`
 - **AIEV** (framework): you want Claude to direct a full motion-graphics edit. `id:notivn-aiev`
+- **animaJS** (library): Use to study or add animals with richer motion than simple code-drawn shapes. `id:maxliebscher-animajs`
 - **Animate.css** (library): you need quick CSS animation classes. `id:animate-css-animate-css`
 - **Anime.js** (library): you want a small animation library for choreographed web animation with timelines and staggers. `id:juliangarnier-anime`
 - **AnimXYZ** (library): you want composable CSS animations. `id:ingram-projects-animxyz`

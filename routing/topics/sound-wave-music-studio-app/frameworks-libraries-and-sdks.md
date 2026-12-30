@@ -1,6 +1,6 @@
 # Music studio app: compose, record, analyse and recommend: Frameworks, libraries and SDKs
 
-Full detail for 96 entries. Back to the index: [../sound-wave-music-studio-app.md](../sound-wave-music-studio-app.md)
+Full detail for 98 entries. Back to the index: [../sound-wave-music-studio-app.md](../sound-wave-music-studio-app.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tsParticles** (library, MIT) Lightweight, dependency-free TypeScript library for creating particles and emitters, ready for the browser and for React, Vue, Angular, Svelte and more. _Use when:_ a web page needs confetti, fireworks, snow or ambient particle effects with a framework wrapper. <https://github.com/tsparticles/tsparticles> `id:tsparticles-tsparticles`
 - **ui** (library) NexusUI: Web Audio Interfaces _Use when:_ you want ready musical UI widgets (dials, sliders, sequencers, piano) for Web Audio apps. <https://github.com/nexus-js/ui> `id:nexus-js-ui`
 - **wavesurfer.js** (library, BSD-3-Clause) Audio waveform player _Use when:_ you want an interactive audio waveform with regions, spectrogram and recording plugins. <https://github.com/katspaugh/wavesurfer.js> `id:katspaugh-wavesurfer-js`
+- **@webgamedevkit/audio-engine** (library, MIT) Small typed Web Audio layer that plays sounds by event id with optional positioning and category volumes. _Use when:_ Use as a reference for organising game sound events. <https://github.com/webgamedevkit/audio-engine> `id:webgamedevkit-audio-engine`
 - **abcjs** (library) javascript for rendering abc music notation _Use when:_ you want to render and play ABC notation in a web app. <https://github.com/paulrosen/abcjs> `id:paulrosen-abcjs`
 - **amplitudejs** (library, MIT) AmplitudeJS: Open Source HTML5 Web Audio Library. Design your web audio player, the way you want. No dependencies required. _Use when:_ you want a design-it-yourself HTML5 audio player library. <https://github.com/serversideup/amplitudejs> `id:serversideup-amplitudejs`
 - **aubio** (library, GPL-3.0) C library with Python bindings for pitch, onset, beat and tempo detection in audio. _Use when:_ you need onsets, beats and pitch from one mature native library; GPL licence. <https://github.com/aubio/aubio> `id:aubio`
@@ -85,6 +86,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **standardized-audio-context** (library, MIT) Cross-browser wrapper that makes the Web Audio API behave as the standard says in every browser. _Use when:_ a web audio app misbehaves in Safari or Firefox and you want one consistent API. <https://github.com/chrisguttandin/standardized-audio-context> `id:standardized-audio-context`
 - **Sticker** (library, MIT) Holographic sticker effects for SwiftUI views. _Use when:_ your app is SwiftUI and you want holographic sticker effects. <https://github.com/bpisano/Sticker> `id:bpisano-sticker`
 - **supercollider** (framework, GPL-3.0) An audio server, programming language, and IDE for sound synthesis and algorithmic composition. _Use when:_ you need a powerful audio synthesis programming environment. <https://github.com/supercollider/supercollider> `id:supercollider-supercollider`
+- **syngen** (library, Unlicense) Spatial audio and synthesis toolkit for browser games. _Use when:_ Use to study synthesised, positioned game sound. <https://github.com/nicross/syngen> `id:nicross-syngen`
 - **TarsosDSP** (library, GPL-3.0) Java framework for real-time audio analysis such as pitch detection, onset detection and effects. _Use when:_ you need real-time audio analysis in Java. <https://github.com/JorenSix/TarsosDSP> `id:jorensix-tarsosdsp`
 - **Tone.js** (library, MIT) A Web Audio framework for making interactive music in the browser. _Use when:_ building interactive music and sound in the browser. <https://github.com/Tonejs/Tone.js> `id:tonejs-tone-js`
 - **tracktion_engine** (library) Tracktion Engine module _Use when:_ you want an engine for building a DAW with recording and editing. <https://github.com/Tracktion/tracktion_engine> `id:tracktion-tracktion-engine`

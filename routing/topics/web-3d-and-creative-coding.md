@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 377 across 16 categories
+- Entries: 380 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (377 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (380 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (40) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -89,7 +89,7 @@ Large list (377 entries): every entry is listed below in brief. Open the group f
 - **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (111) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (113) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -108,6 +108,7 @@ Large list (377 entries): every entry is listed below in brief. Open the group f
 - **@pmndrs/upscaler** (library): Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. `id:pmndrs-upscaler`
 - **AllWeatherJS** (library): Use to give an outdoor game one weather system that drives sky, rain, wind and sound. `id:maxliebscher-allweatherjs`
 - **Aniface** (library): Use as a starting point for optional webcam expressions on a player's avatar. `id:alysachan830-aniface`
+- **animaJS** (library): Use to study or add animals with richer motion than simple code-drawn shapes. `id:maxliebscher-animajs`
 - **Babylon.js** (framework): building interactive 3D motion for the web beyond three.js. `id:babylonjs-babylon-js`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
@@ -186,6 +187,7 @@ Large list (377 entries): every entry is listed below in brief. Open the group f
 - **three-nebula** (library): you want data-driven particle effects. `id:creativelifeform-three-nebula`
 - **three-pathfinding** (library): Use for simple pathfinding over a prepared navmesh. `id:donmccurdy-three-pathfinding`
 - **three-player-controller** (library): a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. `id:hh-hang-three-player-controller`
+- **three.js Procedural Animals** (library): Use for larger animals seen close up, after testing their frame cost on a phone. `id:majidmanzarpour-threejs-procedural-animals`
 - **Three.js Water Free** (library): Use as a second ocean option when you want a small TSL implementation. `id:baditaflorin-threejs-water-free`
 - **threejs-water** (library): a browser 3D scene needs this effect. `id:martinrenou-threejs-water`
 - **threejs-weather** (library): checking for a small ready-made weather package; inspect before use. `id:threejs-weather-npm`
@@ -329,7 +331,7 @@ Large list (377 entries): every entry is listed below in brief. Open the group f
 - **Wael Yasmina: ultra-realistic scenes in Three.js** (research): setting up image-based lighting for the first time. `id:waelyasmina-ultra-realistic-threejs`
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 
-### Learning, examples and other (91) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
+### Learning, examples and other (92) - full detail: [web-3d-and-creative-coding/learning-examples-and-other.md](web-3d-and-creative-coding/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
@@ -420,6 +422,7 @@ Large list (377 entries): every entry is listed below in brief. Open the group f
 - **webgpu_volume_cloud** (example): you need working source for a raymarched 3D cloud. `id:threejs-example-webgpu-volume-cloud`
 - **webgpu_volume_lighting** (example): you need working source for volumetric light shafts. `id:threejs-example-webgpu-volume-lighting`
 - **WebGPU-Ocean** (example): you need splashy 3D liquid as a showpiece. `id:matsuoka-601-webgpu-ocean`
+- **Wings** (example): Use as reference code for birds that flock and land. `id:dannygelman1-wings`
 - **World of ClaudeCraft** (repository): Use to study how to share one rules core between client, server and tests. `id:levy-street-world-of-claudecraft`
 - **woscope** (example): you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. `id:woscope`
 

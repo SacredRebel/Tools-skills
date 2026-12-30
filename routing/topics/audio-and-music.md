@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 100 across 13 categories
+- Entries: 102 across 13 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (100 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -42,12 +42,13 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **ableton-mcp** (agent-tool): you want an LLM to control Ableton Live: create tracks, clips and arrangements. `id:ahujasid-ableton-mcp`
 - **earshot** (agent-tool): a coding agent should generate sound effects from plain-language requests, for video or UI sound. `id:leonxlnx-earshot`
 
-### Frameworks, libraries and SDKs (51) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (53) - full detail: [audio-and-music/frameworks-libraries-and-sdks.md](audio-and-music/frameworks-libraries-and-sdks.md)
 
 - **audio-ui** (component-library): you want React audio controls: knobs, faders, meters, waveforms and timelines for a music-studio interface. `id:ouestlabs-audio-ui`
 - **audiocraft** (library): generating music or sound from text with open models. `id:facebookresearch-audiocraft`
 - **librosa** (library): animation must sync to a song's beats. `id:librosa-librosa`
 - **pedalboard** (library): applying studio effects and VST plugins in Python. `id:spotify-pedalboard`
+- **@webgamedevkit/audio-engine** (library): Use as a reference for organising game sound events. `id:webgamedevkit-audio-engine`
 - **AllWeatherJS** (library): you want one weather system with sky and sound; find the repo first. `id:allweatherjs`
 - **audio.cpp** (library): running audio models in a single C++ engine. `id:0xshug0-audio-cpp`
 - **audioFlux** (library): you want fast audio and music analysis and feature extraction. `id:libaudioflux-audioflux`
@@ -86,6 +87,7 @@ Large list (100 entries): every entry is listed below in brief. Open the group f
 - **SoundManager 2** (library): a legacy web page needs a simple sound-playback API that works across older browsers. `id:soundmanager-2`
 - **strauss** (library): you want sonification tools that map data onto sound synthesis. `id:james-trayford-strauss`
 - **supercollider** (framework): you need a powerful audio synthesis programming environment. `id:supercollider-supercollider`
+- **syngen** (library): Use to study synthesised, positioned game sound. `id:nicross-syngen`
 - **TarsosDSP** (library): you need real-time audio analysis in Java. `id:jorensix-tarsosdsp`
 - **Tone.js** (library): building interactive music and sound in the browser. `id:tonejs-tone-js`
 - **ui** (component-library): you are building a React music or podcast interface and want shadcn-style audio players and controls you own and can restyle. `id:audiocn-ui`

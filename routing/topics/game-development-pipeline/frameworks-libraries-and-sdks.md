@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 118 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 120 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -17,6 +17,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **React Three Fiber** (library, MIT) React renderer for three.js: build 3D scenes as declarative React components. _Use when:_ you want three.js scenes inside a React app, structured as components. <https://github.com/pmndrs/react-three-fiber> `id:pmndrs-react-three-fiber`
 - **shaders** (library, Apache-2.0) Zero-dependency canvas shaders that can be installed from npm or designed in Paper _Use when:_ you want ready-made GPU shader backgrounds (mesh gradients, swirls, warps, grain, dithering, voronoi) as drop-in React or vanilla components for hero sections. <https://github.com/paper-design/shaders> `id:paper-design-shaders`
 - **three.js** (library, MIT) Lightweight, cross-browser JavaScript 3D library with WebGL and WebGPU renderers plus SVG and CSS3D add-ons. _Use when:_ you need to put interactive 3D graphics on a web page. <https://github.com/mrdoob/three.js> `id:mrdoob-three-js`
+- **animaJS** (library, MIT) Library of animated animals for Three.js with an optional simulation where they hunt, flee and raise young. _Use when:_ Use to study or add animals with richer motion than simple code-drawn shapes. <https://github.com/maxliebscher/animaJS> `id:maxliebscher-animajs`
 - **Animate.css** (library) Ready-to-use cross-browser CSS animations library. _Use when:_ you need quick CSS animation classes. <https://github.com/animate-css/animate.css> `id:animate-css-animate-css`
 - **Anime.js** (library, MIT) Lightweight JavaScript animation library that works with CSS properties, SVG, DOM attributes and JavaScript objects, with staggers and timelines. _Use when:_ you want a small animation library for choreographed web animation with timelines and staggers. <https://github.com/juliangarnier/anime> `id:juliangarnier-anime`
 - **AnimXYZ** (library, MIT) Composable CSS animation library for Vue, React, SCSS and CSS. _Use when:_ you want composable CSS animations. <https://github.com/ingram-projects/animxyz> `id:ingram-projects-animxyz`
@@ -106,6 +107,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **theme-toggle-effect** (library) theme toggle effect using view transitions api _Use when:_ you want a smooth animated dark and light mode toggle using view transitions. <https://github.com/rudrodip/theme-toggle-effect> `id:rudrodip-theme-toggle-effect`
 - **THREE-CustomShaderMaterial** (library, MIT) Adds custom shader code to standard Three.js materials. _Use when:_ a browser 3D scene needs this effect. <https://github.com/FarazzShaikh/THREE-CustomShaderMaterial> `id:farazzshaikh-three-custom-shader-material`
 - **three-ws-retarget** (library, unknown) Retargets animation clips onto any humanoid GLB with rest-pose correction. _Use when:_ one animation set must drive many characters. <https://github.com/nirholas/three-ws-retarget> `id:nirholas-three-ws-retarget`
+- **three.js Procedural Animals** (library, MIT) Animals for Three.js generated entirely in code, with rigs and gaits and no model files. _Use when:_ Use for larger animals seen close up, after testing their frame cost on a phone. <https://github.com/majidmanzarpour/threejs-procedural-animals> `id:majidmanzarpour-threejs-procedural-animals`
 - **THREE.Terrain** (library, MIT) A procedural terrain generation engine for use with the Three.js 3D graphics library for the web. _Use when:_ you want procedural terrain generation inside a three.js scene. <https://github.com/IceCreamYou/THREE.Terrain> `id:icecreamyou-three-terrain`
 - **trimesh** (library, MIT) Python library for loading and using triangular meshes. _Use when:_ scripting mesh cleanup and conversion in Python. <https://github.com/mikedh/trimesh> `id:mikedh-trimesh`
 - **troika** (library, MIT) A JavaScript framework for interactive 3D and 2D visualizations _Use when:_ you want crisp 3D text (troika-three-text) for note labels in a spatial scene. <https://github.com/protectwise/troika> `id:protectwise-troika`

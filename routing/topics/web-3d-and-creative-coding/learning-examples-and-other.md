@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Learning, examples and other
 
-Full detail for 91 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 92 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -93,6 +93,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **webgpu_volume_cloud** (example, MIT) Official three.js example showing a raymarched 3D cloud. _Use when:_ you need working source for a raymarched 3D cloud. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_volume_cloud.html> `id:threejs-example-webgpu-volume-cloud`
 - **webgpu_volume_lighting** (example, MIT) Official three.js example showing volumetric light shafts. _Use when:_ you need working source for volumetric light shafts. <https://github.com/mrdoob/three.js/blob/dev/examples/webgpu_volume_lighting.html> `id:threejs-example-webgpu-volume-lighting`
 - **WebGPU-Ocean** (example, MIT) Real-time 3D particle fluid simulation in WebGPU with screen-space surface rendering. _Use when:_ you need splashy 3D liquid as a showpiece. <https://github.com/matsuoka-601/WebGPU-Ocean> `id:matsuoka-601-webgpu-ocean`
+- **Wings** (example, MIT) React Three Fiber bird flocking demo with perching. _Use when:_ Use as reference code for birds that flock and land. <https://github.com/dannygelman1/Wings> `id:dannygelman1-wings`
 - **World of ClaudeCraft** (repository, MIT) Browser MMO in Three.js with a server-owned simulation that runs without graphics, parties, dungeons and quests. _Use when:_ Use to study how to share one rules core between client, server and tests. <https://github.com/levy-street/world-of-claudecraft> `id:levy-street-world-of-claudecraft`
 - **woscope** (example, MIT) WebGL oscilloscope that draws stereo audio as XY Lissajous figures with a beam-like glow. Not updated since 2017. _Use when:_ you want to draw harmonic ratios as Lissajous figures, where pure intervals make stable shapes. <https://github.com/m1el/woscope> `id:woscope`
 

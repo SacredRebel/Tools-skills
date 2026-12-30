@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 163 across 11 categories
+- Entries: 168 across 11 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (163 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -55,7 +55,7 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 - **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 
-### Frameworks, libraries and SDKs (56) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (61) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
 
 - **godot** (framework): you want a free open-source 2D and 3D engine with a scene editor and animation tools to build worlds, games and gamified interfaces. `id:godotengine-godot`
 - **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
@@ -63,10 +63,12 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **raylib** (library): you want full control with minimal abstraction — from prototypes to shipped small-to-mid games — or want to learn how games actually work. `id:raylib`
 - **spark** (library): you want to render gaussian splats inside a three.js website. `id:sparkjsdev-spark`
 - **three-vrm** (library): you want to load and animate VRM avatars on a three.js website. `id:pixiv-three-vrm`
+- **A-Life SDK** (library): characters should keep living while no player is near. `id:eurusik-alife-sdk`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **ecctrl-vrm** (library): Use to move custom humanoid avatars in React Three Fiber. `id:norio-ecctrl-vrm`
+- **Ensemble** (library): Use to study or script friendships, rivalries and social rules; review the advertising clause in its licence first. `id:ensemble-engine-ensemble`
 - **EZ-Tree** (library): a browser 3D scene needs this effect. `id:dgreenheck-ez-tree`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
 - **FastNoiseLite** (library): you want a fast portable noise library (Perlin, simplex, cellular) in JS, GLSL and other languages for organic motion fields. `id:auburn-fastnoiselite`
@@ -96,16 +98,19 @@ Large list (163 entries): every entry is listed below in brief. Open the group f
 - **Rapier** (library): you need a fast physics engine for Rust or WebAssembly projects in games, animation or robotics. `id:dimforge-rapier`
 - **SPAR3D** (library): the back side of a generated model must be corrected. `id:stability-ai-stable-point-aware-3d`
 - **Stable Fast 3D** (library): you have a small GPU or free hosted demo and want many props. `id:stability-ai-stable-fast-3d`
+- **Talkstate** (library): Use as a reference for free text talk without a paid model; ask the author before reusing code. `id:skorotkiewicz-npc-talkstate`
 - **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
 - **The Forge** (framework): you are building a custom AAA-style engine and want a low-level cross-platform renderer to start from. `id:confettifx-the-forge`
 - **three-simplecloth** (library): capes, skirts or flags should move with a character. `id:bandinopla-three-simplecloth`
 - **three-tile** (library): you want a lightweight 3D tile map and terrain framework on three.js. `id:sxguojf-three-tile`
+- **three.js Procedural Animals** (library): Use for larger animals seen close up, after testing their frame cost on a phone. `id:majidmanzarpour-threejs-procedural-animals`
 - **THREE.Terrain** (library): you want procedural terrain generation inside a three.js scene. `id:icecreamyou-three-terrain`
 - **threejs-worldgen** (library): you want terrain plus grass presets in one package; new and unproven. `id:ahzs645-threejs-worldgen`
 - **TRELLIS.2** (library): you have a concept image and a 24GB-class cloud GPU. `id:microsoft-trellis-2`
 - **TripoSG** (library): you want shape now and will texture separately. `id:vast-ai-research-triposg`
 - **tsl-textures** (library): you want surface variety without image downloads. `id:boytchev-tsl-textures`
 - **UniVRM** (library): you want VRM avatar import and export in Unity. `id:vrm-c-univrm`
+- **UtilitAI** (library): a character should choose what to do from needs and surroundings. `id:westonvincze-utility-ai`
 - **Voxel Tools for Godot** (library): you need Minecraft-style or smooth voxel worlds with digging and building in Godot 4. `id:zylann-godot-voxel`
 - **voxelize** (framework): Use for shared block-building worlds. `id:voxelize-voxelize`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`

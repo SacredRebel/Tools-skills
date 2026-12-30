@@ -1,6 +1,6 @@
 # Game Development & Engines: Learning, examples and other
 
-Full detail for 122 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 124 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -43,6 +43,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Jutsu Hero** (repository, PolyForm-Noncommercial-1.0.0) Fan rhythm game where webcam hand seals cast attacks. _Use when:_ Use to study seal timing; no commercial use. <https://github.com/bunkerapps/Jutsu-Hero> `id:bunkerapps-jutsu-hero`
 - **Kaetram** (repository, MPL-2.0) 2D browser MMORPG descended from BrowserQuest. _Use when:_ Use to study MMO systems such as quests and items. <https://github.com/Kaetram/Kaetram-Open> `id:kaetram-kaetram-open`
 - **last-stop-motel** (example, unknown) Destructible three.js motel with Rapier physics in a worker. _Use when:_ copying a worker-based breakage setup. <https://github.com/cyberdreadx/last-stop-motel> `id:cyberdreadx-last-stop-motel`
+- **Living World (browser village)** (example, unknown) Browser village simulation where people have needs, personality, relationships and memory. _Use when:_ Use as a design reference for needs and daily choices; do not copy code without permission. <https://github.com/lochheadr92-creator/living-world> `id:lochheadr92-living-world`
 - **Meadowlight Farm** (repository, unknown) Browser farming game in Three.js whose whole state is a deterministic state machine, with robots the player programs. _Use when:_ Use to study testable game state, saving and replay. <https://github.com/0xEl1yahu/meadowlight-farm> `id:0xel1yahu-meadowlight-farm`
 - **mmo-engine (justynroberts)** (repository, unknown) Authoritative world server with parties, quests and a bot load tester. _Use when:_ Use to study server tick, parties and load testing; read only, no licence. <https://github.com/justynroberts/mmo-world> `id:justynroberts-mmo-world`
 - **Motion-Matching (reference)** (example, MIT) Source for the article demos on motion matching and learned motion matching. _Use when:_ Use to understand very fluid movement before building or picking a plugin. <https://github.com/orangeduck/Motion-Matching> `id:orangeduck-motion-matching`
@@ -125,5 +126,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **WebGPU-Ocean** (example, MIT) Real-time 3D particle fluid simulation in WebGPU with screen-space surface rendering. _Use when:_ you need splashy 3D liquid as a showpiece. <https://github.com/matsuoka-601/WebGPU-Ocean> `id:matsuoka-601-webgpu-ocean`
 - **webgpu-spring-mesh** (example, MIT) TSL compute spring mesh with CPU fallback. _Use when:_ learning position-based dynamics in TSL. <https://github.com/erik2810/webgpu-spring-mesh> `id:erik2810-webgpu-spring-mesh`
 - **webgpu-water** (example, MIT) WebGPU version of the interactive water simulation. _Use when:_ the project is already on WebGPU and needs pool water. <https://github.com/jeantimex/webgpu-water> `id:jeantimex-webgpu-water`
+- **Wings** (example, MIT) React Three Fiber bird flocking demo with perching. _Use when:_ Use as reference code for birds that flock and land. <https://github.com/dannygelman1/Wings> `id:dannygelman1-wings`
 - **World of ClaudeCraft** (repository, MIT) Browser MMO in Three.js with a server-owned simulation that runs without graphics, parties, dungeons and quests. _Use when:_ Use to study how to share one rules core between client, server and tests. <https://github.com/levy-street/world-of-claudecraft> `id:levy-street-world-of-claudecraft`
 

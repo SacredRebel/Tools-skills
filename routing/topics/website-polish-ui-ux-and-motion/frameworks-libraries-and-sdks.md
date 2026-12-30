@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 82 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 83 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -16,6 +16,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ui** (component-library, MIT) Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. _Use when:_ you want copy-paste accessible React components agents know well. <https://github.com/shadcn-ui/ui> `id:shadcn-ui-ui`
 - **web-vitals** (library, Apache-2.0) Essential metrics for a healthy site. _Use when:_ you want to measure Core Web Vitals from real visitors in your site code. <https://github.com/GoogleChrome/web-vitals> `id:googlechrome-web-vitals`
 - **AIEV** (framework, MIT) Automatic AI video editing where Claude directs HyperFrames (HTML plus GSAP motion graphics) and Remotion. _Use when:_ you want Claude to direct a full motion-graphics edit. <https://github.com/notivn/AIEV> `id:notivn-aiev`
+- **animaJS** (library, MIT) Library of animated animals for Three.js with an optional simulation where they hunt, flee and raise young. _Use when:_ Use to study or add animals with richer motion than simple code-drawn shapes. <https://github.com/maxliebscher/animaJS> `id:maxliebscher-animajs`
 - **Animate.css** (library) Ready-to-use cross-browser CSS animations library. _Use when:_ you need quick CSS animation classes. <https://github.com/animate-css/animate.css> `id:animate-css-animate-css`
 - **Anime.js** (library, MIT) Lightweight JavaScript animation library that works with CSS properties, SVG, DOM attributes and JavaScript objects, with staggers and timelines. _Use when:_ you want a small animation library for choreographed web animation with timelines and staggers. <https://github.com/juliangarnier/anime> `id:juliangarnier-anime`
 - **AnimXYZ** (library, MIT) Composable CSS animation library for Vue, React, SCSS and CSS. _Use when:_ you want composable CSS animations. <https://github.com/ingram-projects/animxyz> `id:ingram-projects-animxyz`

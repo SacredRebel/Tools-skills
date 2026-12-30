@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 111 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 113 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **@pmndrs/upscaler** (library, MIT) Temporal upscaler that renders fewer pixels and rebuilds the full frame on WebGPU. _Use when:_ Use on a WebGPU project that is limited by pixel cost; it has no WebGL fallback. <https://github.com/pmndrs/upscaler> `id:pmndrs-upscaler`
 - **AllWeatherJS** (library, MIT) Three.js library for procedural skies, rain, snow, wind and weather sound on WebGPU and WebGL 2. _Use when:_ Use to give an outdoor game one weather system that drives sky, rain, wind and sound. <https://github.com/maxliebscher/AllWeatherJS> `id:maxliebscher-allweatherjs`
 - **Aniface** (library, MIT) Drives a Three.js avatar's face from a webcam using MediaPipe face tracking and ARKit blendshapes. _Use when:_ Use as a starting point for optional webcam expressions on a player's avatar. <https://github.com/alysachan830/aniface> `id:alysachan830-aniface`
+- **animaJS** (library, MIT) Library of animated animals for Three.js with an optional simulation where they hunt, flee and raise young. _Use when:_ Use to study or add animals with richer motion than simple code-drawn shapes. <https://github.com/maxliebscher/animaJS> `id:maxliebscher-animajs`
 - **Babylon.js** (framework, Apache-2.0) Powerful 3D engine for the web with animation tools. _Use when:_ building interactive 3D motion for the web beyond three.js. <https://github.com/BabylonJS/Babylon.js> `id:babylonjs-babylon-js`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
@@ -99,6 +100,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **three-nebula** (library, MIT) Particle system engine for three.js with a designer. _Use when:_ you want data-driven particle effects. <https://github.com/creativelifeform/three-nebula> `id:creativelifeform-three-nebula`
 - **three-pathfinding** (library, MIT) Navigation mesh pathfinding for three.js. _Use when:_ Use for simple pathfinding over a prepared navmesh. <https://github.com/donmccurdy/three-pathfinding> `id:donmccurdy-three-pathfinding`
 - **three-player-controller** (library, MIT) First and third person controller for three.js with camera obstacle avoidance, vehicles, flying animations and foot IK. _Use when:_ a plain three.js game needs a player with camera, vehicles and feet that plant on slopes. <https://github.com/hh-hang/three-player-controller> `id:hh-hang-three-player-controller`
+- **three.js Procedural Animals** (library, MIT) Animals for Three.js generated entirely in code, with rigs and gaits and no model files. _Use when:_ Use for larger animals seen close up, after testing their frame cost on a phone. <https://github.com/majidmanzarpour/threejs-procedural-animals> `id:majidmanzarpour-threejs-procedural-animals`
 - **Three.js Water Free** (library, MIT) FFT ocean for Three.js WebGPU with sky, buoyancy and underwater effects. _Use when:_ Use as a second ocean option when you want a small TSL implementation. <https://github.com/baditaflorin/threejs-water-free> `id:baditaflorin-threejs-water-free`
 - **threejs-water** (library, BSD-3-Clause) Pool water with reflection, refraction and caustics in Three.js; last pushed 2021. _Use when:_ a browser 3D scene needs this effect. <https://github.com/martinRenou/threejs-water> `id:martinrenou-threejs-water`
 - **threejs-weather** (library, unknown) An npm package offering weather effects for three.js. _Use when:_ checking for a small ready-made weather package; inspect before use. <https://www.npmjs.org/package/threejs-weather> `id:threejs-weather-npm`

@@ -1,6 +1,6 @@
 # Research and knowledge tools: Frameworks, libraries and SDKs
 
-Full detail for 24 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 26 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`
 - **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`
 - **music-fns** (library, MIT) a JavaScript music utility library that contains small music notation related functions. _Use when:_ you want small JavaScript helpers for music maths such as note names and frequencies. <https://github.com/madewithlove/music-fns> `id:madewithlove-music-fns`
+- **Neighborly** (library, MIT) Sandbox for simulating a settlement of characters for emergent stories. _Use when:_ Use to prototype town histories offline. <https://github.com/ShiJbey/neighborly> `id:shijbey-neighborly`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **rust-music-theory** (library, MIT) A music theory guide written in Rust. _Use when:_ you want a Rust music theory crate. <https://github.com/ozankasikci/rust-music-theory> `id:ozankasikci-rust-music-theory`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`
@@ -27,5 +28,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **SWE-agent** (framework, MIT) SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] _Use when:_ you want an agent that fixes GitHub issues and a research baseline. <https://github.com/SWE-agent/SWE-agent> `id:swe-agent-swe-agent`
 - **swin2sr** (library, Apache-2.0) [ECCV] Swin2SR: SwinV2 Transformer for Compressed Image Super-Resolution and Restoration. Advances in Image Manipulation (AIM) workshop ECCV 2022. Try it out! over 3.3M runs https://replicate.com/mv-lab/swin2sr _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/mv-lab/swin2sr> `id:mv-lab-swin2sr`
 - **SwinIR** (library, Apache-2.0) SwinIR: Image Restoration Using Swin Transformer (official repository) _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/JingyunLiang/SwinIR> `id:jingyunliang-swinir`
+- **Talk of the Town** (library, MIT) Research simulation of a town whose people build up knowledge and relationships over years. _Use when:_ Use as a design reference for town histories and what each person knows. <https://github.com/james-owen-ryan/talktown> `id:james-owen-ryan-talktown`
 - **tiefvision** (library, Apache-2.0) End-to-end deep-learning image-similarity search engine. _Use when:_ you want image similarity search built from learned features. <https://github.com/paucarre/tiefvision> `id:paucarre-tiefvision`
 
