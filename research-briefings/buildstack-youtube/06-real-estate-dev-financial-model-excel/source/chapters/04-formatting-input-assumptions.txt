@@ -1,0 +1,79 @@
+# Formatting input assumptions  [00:05:37 - 00:08:49]
+[00:05:37] we're going to need is we're going to be
+[00:05:38] in cell E3 and we're going to type out
+[00:05:41] the development budget. We're going to
+[00:05:43] need to know the equity required and
+[00:05:46] we're going to need to know the hold
+[00:05:48] period. And now to format this whole
+[00:05:52] thing, we're going to click control
+[00:05:53] space and then we're going to select alt
+[00:05:56] hoi. That's going to automatically
+[00:05:59] adjust the column width. And we're going
+[00:06:00] to do that the same thing over here too.
+[00:06:02] Alt hoi. All right. Once we got that
+[00:06:05] done, we can just we'll do this. So
+[00:06:08] these are all going to be input cells,
+[00:06:10] which means that we're going to be
+[00:06:11] inputting our own information to here.
+[00:06:13] And these are going to be output cells.
+[00:06:14] So that's going to be we'll learn a
+[00:06:16] little bit more about that as we
+[00:06:17] continue, but we'll just select these
+[00:06:18] cells and click alt h. So I don't like
+[00:06:21] any of the color options that we have
+[00:06:23] available. So we're going to click alt.
+[00:06:25] We're going to go p to go into page
+[00:06:27] layout. And then we're going to click
+[00:06:29] for colors. And I like this old color
+[00:06:32] scheme that we had in office 2013 to
+[00:06:35] 2020. Um, so I'm going to select that.
+[00:06:37] Then we're going going to go back to alt
+[00:06:39] h. And there we go. I like this light
+[00:06:42] yellow color. So, I'm going to copy
+[00:06:44] that. All right. And now to bring that
+[00:06:45] down, we're going to click controll C,
+[00:06:48] go down, and then we're just going to
+[00:06:51] copy the formatting. So, you can just
+[00:06:53] crlv,
+[00:06:54] but we'll have to do this a little bit
+[00:06:56] more often. And so, I'm going to show
+[00:06:58] you. We're going to click alt h
+[00:07:02] and then r to copy the formatting. And
+[00:07:04] you notice we lose this. So then we're
+[00:07:06] going to just fill that in with alt h
+[00:07:11] and then o for the bottom border. And
+[00:07:13] then we see we got that back. Next thing
+[00:07:15] we're going to do is we're just going to
+[00:07:16] put in a fake address. So one, two,
+[00:07:18] three, for Las Vegas is Las Los Vegas.
+[00:07:26] There we go. So we need some more space
+[00:07:29] there. Yeah, that's not that's not
+[00:07:31] working out for me. So, we're going to
+[00:07:34] click alt h a l. There we go. So, to
+[00:07:38] change the direction that this text
+[00:07:40] goes, we're going to click alt h a r.
+[00:07:44] That's going to change the direction of
+[00:07:46] that. And then I want some more space.
+[00:07:50] And so, I'm also going to do alt h o i.
+[00:07:54] There we go. Now, we have more space.
+[00:07:57] Acres, we're going to put in 2.5. That's
+[00:08:00] what we have at Royal Oak Retreat. And
+[00:08:02] then for square footage, we're just
+[00:08:03] going to do 1,00. Now, since these are
+[00:08:06] all input cells, and that's why we have
+[00:08:07] this beige background, we're going to
+[00:08:09] make all these cells blue. And now with
+[00:08:11] our new shortcut, we just have to click
+[00:08:13] command shiftB. And that's a standard in
+[00:08:17] financial modeling is that all input
+[00:08:19] cells are blue. And the the color that
+[00:08:23] we make our text is 00255,
+[00:08:28] which is like the industry standard for
+[00:08:31] the color for input cells in real estate
+[00:08:33] financial modeling. Interesting stuff.
+[00:08:36] So there we go. We got that formatted
+[00:08:39] and we're going to go back to filling
+[00:08:40] this out. So we're just going to
+[00:08:41] highlight these cells yellow by clicking
+[00:08:44] control shift Y to highlight these cells
+[00:08:47] yellow. And we'll continue. So, next

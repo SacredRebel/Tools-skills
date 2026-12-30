@@ -1,0 +1,56 @@
+# Creating return summary  [00:08:49 - 00:11:05]
+[00:08:49] thing we're going to do is our return
+[00:08:51] summary. Now, we can just copy a lot of
+[00:08:53] this formatting. So, I'm just going to
+[00:08:55] hold shift, click my left or my right
+[00:08:57] arrow, select all this, copy, and then
+[00:09:00] paste it. We're going to rename this
+[00:09:03] return summary. And we're going to break
+[00:09:05] this out into two different blocks. So
+[00:09:08] the first thing, so the first thing is
+[00:09:10] I'm going to click shift space to select
+[00:09:12] all this. Control shift ++ to add more
+[00:09:15] rows. And then we're going to select all
+[00:09:17] this and delete it. And then I'm going
+[00:09:20] to also get rid of all this formatting.
+[00:09:22] So I'm going to click alt hn
+[00:09:25] to get rid of the uh the highlights. So,
+[00:09:30] we're going to do make this our
+[00:09:31] unlevered
+[00:09:33] returns, which means our returns without
+[00:09:36] leverage. Leverage is debt. And so, we
+[00:09:40] want to see our unlevered returns, and
+[00:09:41] we want to see our lever levered
+[00:09:43] returns. And so, our unlevered returns
+[00:09:45] are going to be our yield on cost, and
+[00:09:48] we're going to see how that's all
+[00:09:50] calculated. We're going to want to know
+[00:09:51] our irr, our equity multiple, and our
+[00:09:56] profit. But, we want to see a couple
+[00:09:58] more things. So again, shift space,
+[00:10:00] control, shift plus. We're going to do
+[00:10:03] our profit. I think we gave ourselves an
+[00:10:06] extra one. So shift space and then
+[00:10:08] control shift minus or control minus to
+[00:10:10] get rid of that. There we go. Then our
+[00:10:12] levered returns. We have our cash on
+[00:10:16] cash. We have our DSCR,
+[00:10:18] our IR, our equity multiple, and our
+[00:10:24] profit. There we go. If you see me
+[00:10:26] looking up, it's because I built this a
+[00:10:29] while back. And so just kind of like
+[00:10:32] looking up to see everything that we
+[00:10:34] need for this financial model. So then
+[00:10:36] I'm going to click shift, right arrow,
+[00:10:37] right arrow, right arrow to select all
+[00:10:39] this. Then alt h. And then we're going
+[00:10:42] to select this white background right
+[00:10:44] here. Uh I think that's like a little
+[00:10:46] too light. So alt h.
+[00:10:50] Too dark. Too dark. Yeah. Okay, that's
+[00:10:52] fine. That first one. Okay. Now, these
+[00:10:55] are all returns that are going to get
+[00:10:56] calculated later. So, we're just going
+[00:10:58] to select them. Control shift Y because
+[00:11:01] we're going to be coming back to fill
+[00:11:03] this out. There we go. Moving on. We're

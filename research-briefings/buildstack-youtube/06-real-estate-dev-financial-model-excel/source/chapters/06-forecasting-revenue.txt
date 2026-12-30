@@ -1,0 +1,147 @@
+# Forecasting revenue  [00:11:05 - 00:17:16]
+[00:11:06] going to forecast our revenue. So, I'm
+[00:11:08] going to select this again. Again, shift
+[00:11:11] shift control down arrow to select all
+[00:11:13] that. And then shift right arrow. Boom.
+[00:11:18] Copy that. We'll call this revenue.
+[00:11:21] Select all this all HHN. and then delete
+[00:11:24] all the text inside. So I want to add
+[00:11:26] some dotted two, three, four. So we're
+[00:11:28] going to need another row in here. And
+[00:11:31] then we're going to select all of this
+[00:11:34] and add alt hb. So anytime you want to
+[00:11:38] go to borders, it's alt hb. We're going
+[00:11:40] to click m for more borders. And then
+[00:11:43] we're going to select this dotted one.
+[00:11:46] And we're going to put it on the bottom,
+[00:11:48] the top. There we go. Just like that.
+[00:11:51] and it's going to give us this like grid
+[00:11:53] area. Then we're going to click shift,
+[00:11:55] select this whole area again, alt hbs
+[00:11:59] to give us that outside border. Boom.
+[00:12:02] Then we go to then these are where we're
+[00:12:04] going to input our comps. So our comps
+[00:12:06] are comparable properties um that we're
+[00:12:09] going to be building similar to.
+[00:12:10] [snorts] Um and we're going to average
+[00:12:12] out about three. So depending on the
+[00:12:14] size of the project, sometimes you might
+[00:12:16] average three, sometimes you might
+[00:12:17] average five. But now that you guys know
+[00:12:19] how to like add columns or take away
+[00:12:22] columns with control shift plus or
+[00:12:24] control minus, you can add more comps if
+[00:12:27] you want. So we'll just call this comp
+[00:12:29] number one. Copy that down. Will give us
+[00:12:32] three comps. And then in order to open
+[00:12:35] up the text in this cell, I'm going to
+[00:12:37] click F2. It's going to bring my cursor
+[00:12:39] into the cell. And then I'm going to
+[00:12:40] backspace, put two, enter. F2,
+[00:12:44] backspace, three, enter. And then I'm
+[00:12:46] going to select all these. and then
+[00:12:48] control shiftb because these are input
+[00:12:50] cells. Eventually I'll have the name. So
+[00:12:53] I'll name all of these comps. So I could
+[00:12:55] call one da house shannondoa
+[00:12:59] yurt or ava shenanoa. Right? So I I know
+[00:13:04] which comp I'm talking about. But
+[00:13:06] because we're making a template, we're
+[00:13:08] just going to call it comp one two
+[00:13:10] three. And then here we have total
+[00:13:14] revenue. We're going to bold that with
+[00:13:16] controllb and then we go over to the
+[00:13:19] right. Now over here we're going to have
+[00:13:20] our occupancy and then we're going to
+[00:13:22] show our monthly revenue and our annual
+[00:13:26] revenue. Now I want all this centered.
+[00:13:29] So I'm going to shift left arrow left
+[00:13:31] arrow to select it all. And then to
+[00:13:33] center it I'm going to click alt h a c.
+[00:13:36] That's going to center my text. Um now
+[00:13:39] for our occupancy this is all stuff
+[00:13:40] that's going to get inputed. And so for
+[00:13:42] input cells, we're making it also have a
+[00:13:45] background of that beige color. So I'm
+[00:13:47] going to alt h give it that beige.
+[00:13:50] And I'm gonna also give this the beige.
+[00:13:53] And then in order to select these cells
+[00:13:57] as well, I'm going to select these three
+[00:13:59] cells. I'm going to hold control and
+[00:14:00] then I'm going to select with my cursor
+[00:14:02] like that. Then alt h, select that.
+[00:14:06] Boom. And now since I'm also in these,
+[00:14:08] I'm going to select them again and make
+[00:14:10] them blue. So, control shiftb to make
+[00:14:13] them blue. Our occupancy is going, we'll
+[00:14:16] just say 90%. But we need to format this
+[00:14:19] to make it a percentage. So, I'm going
+[00:14:21] to click control shift 5 to make it a
+[00:14:25] percentage. There we go. Then, I'm going
+[00:14:27] to copy this down. There we go. Then,
+[00:14:30] this annual number is what we're going
+[00:14:32] to be drawing from AirDNA. So, we'll
+[00:14:35] call this one 100,000.
+[00:14:38] Again, this is an input cell, so it's
+[00:14:40] blue. This one will be 120. This one
+[00:14:43] will be 110. Now, I don't like that
+[00:14:45] formatting, so I'm going to select all
+[00:14:47] of it. Control shift A. There we go. All
+[00:14:50] right. All right. So, I like the
+[00:14:51] accounting with no decimals. And this is
+[00:14:54] what we're going to use for a lot of our
+[00:14:56] stuff because we're going to have cells
+[00:14:57] that have a zero. And instead of it
+[00:14:59] showing a zero, we want it just to show
+[00:15:01] this dash. Um, and then to go back, you
+[00:15:04] just click control- Z or control Y.
+[00:15:06] There we go.
+[00:15:08] And then moving forward, we're going to
+[00:15:11] want to take the average. Well, first of
+[00:15:13] all, I'm going to center this. Alt hac.
+[00:15:16] And then I want to take an average of
+[00:15:18] this. So I click alt equals. No, that's
+[00:15:21] not what I'm going to do. So to take an
+[00:15:23] average, I click equals. Average.
+[00:15:26] Tab to select it. And then I'm just
+[00:15:29] going to click my cursor arrow up, hold
+[00:15:31] shift, and select all these. Click
+[00:15:34] enter. And now I got my average to
+[00:15:35] center it. Alt H a c boom moving forward
+[00:15:39] over here I'm also going to take an
+[00:15:41] average but I can just copy this format
+[00:15:44] but if I just control C and then whoa
+[00:15:47] and then Ctrl +V it's going to get rid
+[00:15:49] of my formatting right here which isn't
+[00:15:51] terrible but it's good to get into the
+[00:15:53] practice of just copying over the
+[00:15:55] formatting. So I can control C and then
+[00:15:57] alt alt h VF
+[00:16:01] to copy just the formula. So now if you
+[00:16:04] look up here, you can see the formula
+[00:16:06] copied over and it continue to select
+[00:16:09] all three cells. All right. And then the
+[00:16:12] last thing is we need to calculate this
+[00:16:14] monthly revenue. So I'm just going to do
+[00:16:16] equals,
+[00:16:18] move my right arrow over, divide that by
+[00:16:20] 12 to get our monthly. And then we want
+[00:16:22] to have the same format. So I'm going to
+[00:16:24] click control shift A to make it that
+[00:16:26] format that we like. Ctrl + C. Move it
+[00:16:30] down. Alt HVF
+[00:16:33] for the for the formula. Okay. But you
+[00:16:36] see the the formatting didn't copy. So
+[00:16:40] we can select this. Alt HV. Okay.
+[00:16:43] Values. Values and source formatting
+[00:16:46] values. Ah. All right. So I thought that
+[00:16:50] there would be an easier way. We'll just
+[00:16:51] go down here. Um alt hvf and then we'll
+[00:16:55] click shift control shift a. There we
+[00:16:58] go. to make it that formatting we like.
+[00:17:00] And then I'm going to copy over the
+[00:17:02] formula. Alt HVF. There we go. And then
+[00:17:06] control shift A to get the average. Yep,
+[00:17:09] that's right. And then I'm just clicking
+[00:17:10] F2 to open up the the formula. There we
+[00:17:14] go. So that's looking good. Next thing

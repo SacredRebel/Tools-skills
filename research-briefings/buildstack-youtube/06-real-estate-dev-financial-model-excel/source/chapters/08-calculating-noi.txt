@@ -1,0 +1,100 @@
+# Calculating NOI  [00:32:20 - 00:36:15]
+[00:32:20] Moving on, we got to calculate our net
+[00:32:23] operating income. So far, we've covered
+[00:32:26] revenue. These are all projections,
+[00:32:28] right? You do this financial model
+[00:32:30] before you spend a single dollar on the
+[00:32:31] deal. just to make sure that your
+[00:32:33] projected returns are in line with what
+[00:32:36] you want to see based on the amount of
+[00:32:37] risk you're going to take. And we'll get
+[00:32:39] into showing what the appropriate
+[00:32:41] returns look like for these types of
+[00:32:43] deals later. But next thing to calculate
+[00:32:45] is our net operating income. Net
+[00:32:47] operating income. And this is just
+[00:32:49] revenue minus expenses. Oo, and this is
+[00:32:52] blue. So, control shift K to make that
+[00:32:54] black. And then these two should also be
+[00:32:57] black. Control shift K. Yep, that should
+[00:32:59] be net operating income. And I just
+[00:33:00] click tab once it's popped up to
+[00:33:03] autofill that. I'll unbold these top
+[00:33:05] ones. We just want to have the bottoms
+[00:33:06] be bold. There we go. And then moving on
+[00:33:09] to the right, we can just take our
+[00:33:11] revenue. Our revenue just equals this
+[00:33:14] number right here, the average of all
+[00:33:16] our comps. Boom. Then our expenses equal
+[00:33:19] the sum of all of our annual expenses,
+[00:33:20] which we just calculated. And I can just
+[00:33:22] c and v that to the left. And you can
+[00:33:25] see this number is equal to this and
+[00:33:27] this number is equal to that. And if you
+[00:33:29] want to see how the formulas are being
+[00:33:31] traced, you can just click F2 and it
+[00:33:33] opens it up. All right, next thing to do
+[00:33:36] is just to take the difference between
+[00:33:37] the two. So now operating income equals
+[00:33:39] revenue minus expenses. Then I can just
+[00:33:42] copy that over. We're going to underline
+[00:33:44] this right here. So controll U to
+[00:33:46] underline that. And one thing I want to
+[00:33:48] know is my expense ratio. So that's what
+[00:33:52] percentage my expenses are relative to
+[00:33:55] my total income. So an expense ratio,
+[00:33:58] well I'll just show you how it's
+[00:33:59] calculated would just be this divided by
+[00:34:02] this. So an expense ratio of one would
+[00:34:05] be expenses are 100% of the total
+[00:34:08] revenue. Expense ratio of.5
+[00:34:11] or we'll make this a percentage and I
+[00:34:14] made done that by clicking control shift
+[00:34:16] 5 and I'm going to add some decimals. So
+[00:34:18] control alt right arrow right arrow
+[00:34:19] excuse me. So an expense ratio of 0.5
+[00:34:22] would be my expenses are 50% of my
+[00:34:26] excuse me of my revenue. Make sense? So
+[00:34:28] I'm just going to change this like say
+[00:34:30] this were equal to 20% of my revenue
+[00:34:35] then my expense ratio is going to be
+[00:34:36] 20%. You can see that. So I just control
+[00:34:39] Z to back into the actual number that it
+[00:34:41] is. There we go. And I want the
+[00:34:43] formatting for this to look a little bit
+[00:34:45] different. So I'm going to click control
+[00:34:47] one and then I'm going to go over to
+[00:34:48] number. I'm going to click custom and
+[00:34:51] then I'm going to click into this box
+[00:34:54] right here. I'm going to go space
+[00:34:56] quotation marks. I'm going to type out
+[00:34:58] expense ratio. Close the quotation
+[00:35:01] marks. Click enter. Now you can see that
+[00:35:04] this number now has expense ratio right
+[00:35:06] after it. But what I can do is I can
+[00:35:08] still click into this cell, multiply it
+[00:35:10] by one, and it still functions as a
+[00:35:13] number. it still functions as a number
+[00:35:15] as compared to if I typed out 41.32%
+[00:35:20] and then also added expense ratio then
+[00:35:24] it stops functioning as a number and so
+[00:35:26] that becomes helpful later down the line
+[00:35:28] to be able to format format numbers like
+[00:35:30] that so there we go and then I can alt
+[00:35:34] hfk to make it smaller alt hfk to make
+[00:35:38] it even smaller and I'm going to
+[00:35:40] controll i to to italicize it there
+[00:35:43] There we go. I'm going to control shift
+[00:35:45] left arrow, left arrow up to select all
+[00:35:47] it. Select all of it. Alt hbs to give us
+[00:35:51] that border. Select this top part. Alt
+[00:35:54] hh get that beautiful green that we
+[00:35:56] like. Boom. And then bold those bottom
+[00:35:59] two cells. And we are done with net
+[00:36:02] operating income. So the next thing,
+[00:36:04] these are three things that we really
+[00:36:06] need to assume well in our financial
+[00:36:08] model. how much we're going to earn, the
+[00:36:10] revenue, the expenses, and then how much
+[00:36:12] it's going to cost to build. So that's
+[00:36:14] what we're going to do next. We're going

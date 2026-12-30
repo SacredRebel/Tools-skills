@@ -1,0 +1,3589 @@
+[00:00:00] This is going to be the best financial
+[00:00:01] analysis class you've ever taken in real
+[00:00:03] estate because we are going to build
+[00:00:05] together this whole financial model from
+[00:00:08] scratch that I use to build Virginia's
+[00:00:10] number one vacation getaway, Royal Oak
+[00:00:13] Retreat. Understanding your numbers
+[00:00:15] comes before any of this. Before you can
+[00:00:17] make any investment in real estate, you
+[00:00:19] have to understand the numbers. Um, and
+[00:00:22] essentially understanding the numbers is
+[00:00:24] onethird of being a real estate
+[00:00:26] developer. Because once you understand
+[00:00:28] how to run the numbers, the only two
+[00:00:29] things left to do is find the correct
+[00:00:32] assumptions to put inside of your
+[00:00:33] financial model and then turn your
+[00:00:35] financial model wa middle finger. Turn
+[00:00:37] your financial model into reality, which
+[00:00:39] is actually raising the capital and
+[00:00:42] spending all the money to make this
+[00:00:44] investment. So, we're going to go from a
+[00:00:47] blank sheet um and we're going to end up
+[00:00:49] with this exact financial model. There
+[00:00:52] are some interesting formulas in here.
+[00:00:54] Um, and we're going to go through every
+[00:00:56] single step. I think I covered
+[00:00:57] everything on my agenda. Yeah. So, one
+[00:01:00] quick disclaimer is that AI is
+[00:01:02] eventually going to be able Well, AI can
+[00:01:04] already build a financial model, but
+[00:01:06] what it can't do is explain to you how
+[00:01:08] numbers flow in real estate, which is
+[00:01:10] exactly what building this financial
+[00:01:12] model will teach you. Once you do it
+[00:01:15] from scratch one time, it will actually
+[00:01:17] change your life. It's like uh it's like
+[00:01:20] learning a new language. Um and you're
+[00:01:21] going to approach real estate completely
+[00:01:23] different after you understand this
+[00:01:25] process. So um what you're going to
+[00:01:26] need, you're going to need to open up
+[00:01:28] Excel. Open up this video in a different
+[00:01:31] tab. Ideally, you have two monitors. So
+[00:01:33] you have this video on one tab and then
+[00:01:35] you have a blank Excel screen on a
+[00:01:37] Windows computer because all the
+[00:01:39] shortcuts that we do, we're going to
+[00:01:40] build this whole financial model without
+[00:01:42] using our touchpad. Um all that's going
+[00:01:44] to be shortcuts because that's how real
+[00:01:46] financial analysts do it. Hey, we're
+[00:01:48] wearing our uh padaguchi today, you
+[00:01:51] know. Um going full finance, bro on it.
+[00:01:53] But yeah, so open up this this video in
+[00:01:56] a different tab. Have a blank Excel
+[00:01:59] worksheet open in your Windows laptop
+[00:02:02] because all the shortcuts that I'm going
+[00:02:03] to be discussing are done through
+[00:02:05] Windows. Um the Mac shortcuts just uh
+[00:02:08] they just don't one I don't know them,
+[00:02:10] but two, everyone that does financial
+[00:02:12] analysis in real estate doesn't uh
+[00:02:14] doesn't use Mac. So before anything
+[00:02:16] else, we're going to need to go to
+[00:02:19] Adventures in Siri, type this into your
+[00:02:22] favorite web browser, click enter, and
+[00:02:24] go to Supercharge XL with Excel for
+[00:02:28] commercial real estate. So you're going
+[00:02:30] to go through all the instructions to
+[00:02:32] download this addin, add it to your
+[00:02:34] cart. It is completely free, and
+[00:02:36] Adventures in CR is the best place for
+[00:02:38] all of your real estate financial
+[00:02:39] modeling needs. Um they offer a course
+[00:02:42] in financial underwriting for real
+[00:02:44] estate which I highly recommend. It's
+[00:02:46] something that was recommended to me by
+[00:02:48] um a Harvard professor. Um and so very
+[00:02:51] very highly recommended. But everything
+[00:02:53] that I'm going to teach you is from the
+[00:02:55] things that I learned from this course.
+[00:02:56] So uh if you have a thirst for more
+[00:02:58] knowledge after you go through this
+[00:03:00] entire process, um you can go to
+[00:03:02] Adventures in CR to learn more. So I'm
+[00:03:04] going to go through this process and
+[00:03:05] I'll see you when we install it. All
+[00:03:07] right. So, make sure you get that
+[00:03:09] downloaded and then once you got it
+[00:03:10] downloaded, come back um and join us to
+[00:03:13] continue. So, once you got it
+[00:03:14] downloaded, you'll see forc here in the
+[00:03:16] top right hand corner. Um and there are
+[00:03:18] a bunch of shortcuts that we're going to
+[00:03:20] be using from this that are only
+[00:03:21] available if you have it downloaded. So,
+[00:03:23] go ahead and make sure you download it
+[00:03:24] correctly before moving forward. All
+[00:03:26] right. So, the first thing that we're
+[00:03:27] going to do is now that we can now that
+[00:03:29] we're building this model, we're going
+[00:03:30] to navigate everything using our arrow
+[00:03:32] keys. So, first thing we're going to do
+[00:03:33] is go to the lefthand corner, click
+[00:03:35] controll space to select the whole row.
+[00:03:38] Then we're going to click alt or the
+[00:03:40] whole column. There we go. Alt, excuse
+[00:03:42] me. Ctrl space to select the whole
+[00:03:44] column. Alt ho w to select the column
+[00:03:48] width. Then click one. Then click enter.
+[00:03:51] Next thing we're going to do is going to
+[00:03:52] select six columns up here. So we'll do
+[00:03:55] one, two, three, four, five, six. Then
+[00:03:58] we're going to then we're going to go
+[00:03:58] down four. One, two, one, two, three,
+[00:04:01] four. Then we're going to click alt hbs
+[00:04:05] and that's going to create a box. Just
+[00:04:07] like that. Next thing we're going to do
+[00:04:09] is going to select the top by just
+[00:04:10] clicking shift and then left arrow key.
+[00:04:13] So we're on this cell. Shift left arrow
+[00:04:15] key. Select that whole area. Then we're
+[00:04:18] going to click alt h to open up the
+[00:04:21] theme colors. Now okay, these colors are
+[00:04:24] actually okay. Um then you're going to
+[00:04:25] click shift left arrow left arrow left
+[00:04:28] arrow all the way. Or you can do control
+[00:04:31] shift left arrow to select the whole
+[00:04:32] thing. Let go of the control while still
+[00:04:34] holding the shift and move back one cell
+[00:04:36] to just select that top part. And you're
+[00:04:38] going to click alt h. And then we're
+[00:04:41] going to make it this green color. There
+[00:04:43] we go. And we're going to call this the
+[00:04:44] deal summary, but we're going to bold
+[00:04:46] the text. So we're going to clickb and
+[00:04:48] then we're going to type out deal
+[00:04:50] summary. There we go. Then we're going
+[00:04:51] to type out the address here. This is
+[00:04:53] the address of the property. Then we're
+[00:04:55] going to do deal. Then we're going to do
+[00:04:58] then we're going to need to know the
+[00:04:59] acres. And then we're going to know And
+[00:05:00] then we're going to need to know the
+[00:05:01] square. So we made one row too many. So
+[00:05:05] we're going to click shift space. And
+[00:05:07] then we're going to click control shift
+[00:05:09] minus. Now that's going to get rid of
+[00:05:10] that. And then we're going to reselect
+[00:05:12] this whole area. So I'm going to hold
+[00:05:15] controll and shift and then click the
+[00:05:17] left arrow once and then the up arrow
+[00:05:19] once and that's going to select this
+[00:05:20] whole area. So hold control shift then
+[00:05:22] left arrow up arrow and then we're going
+[00:05:24] to let go of control maintaining holding
+[00:05:27] shift and click the down arrow once to
+[00:05:28] select all that and then we're going to
+[00:05:30] do the shortcut again to put the box
+[00:05:32] around it which is alt hbs and then we
+[00:05:36] get it all right after that. Next thing
+[00:05:37] we're going to need is we're going to be
+[00:05:38] in cell E3 and we're going to type out
+[00:05:41] the development budget. We're going to
+[00:05:43] need to know the equity required and
+[00:05:46] we're going to need to know the hold
+[00:05:48] period. And now to format this whole
+[00:05:52] thing, we're going to click control
+[00:05:53] space and then we're going to select alt
+[00:05:56] hoi. That's going to automatically
+[00:05:59] adjust the column width. And we're going
+[00:06:00] to do that the same thing over here too.
+[00:06:02] Alt hoi. All right. Once we got that
+[00:06:05] done, we can just we'll do this. So
+[00:06:08] these are all going to be input cells,
+[00:06:10] which means that we're going to be
+[00:06:11] inputting our own information to here.
+[00:06:13] And these are going to be output cells.
+[00:06:14] So that's going to be we'll learn a
+[00:06:16] little bit more about that as we
+[00:06:17] continue, but we'll just select these
+[00:06:18] cells and click alt h. So I don't like
+[00:06:21] any of the color options that we have
+[00:06:23] available. So we're going to click alt.
+[00:06:25] We're going to go p to go into page
+[00:06:27] layout. And then we're going to click
+[00:06:29] for colors. And I like this old color
+[00:06:32] scheme that we had in office 2013 to
+[00:06:35] 2020. Um, so I'm going to select that.
+[00:06:37] Then we're going going to go back to alt
+[00:06:39] h. And there we go. I like this light
+[00:06:42] yellow color. So, I'm going to copy
+[00:06:44] that. All right. And now to bring that
+[00:06:45] down, we're going to click controll C,
+[00:06:48] go down, and then we're just going to
+[00:06:51] copy the formatting. So, you can just
+[00:06:53] crlv,
+[00:06:54] but we'll have to do this a little bit
+[00:06:56] more often. And so, I'm going to show
+[00:06:58] you. We're going to click alt h
+[00:07:02] and then r to copy the formatting. And
+[00:07:04] you notice we lose this. So then we're
+[00:07:06] going to just fill that in with alt h
+[00:07:11] and then o for the bottom border. And
+[00:07:13] then we see we got that back. Next thing
+[00:07:15] we're going to do is we're just going to
+[00:07:16] put in a fake address. So one, two,
+[00:07:18] three, for Las Vegas is Las Los Vegas.
+[00:07:26] There we go. So we need some more space
+[00:07:29] there. Yeah, that's not that's not
+[00:07:31] working out for me. So, we're going to
+[00:07:34] click alt h a l. There we go. So, to
+[00:07:38] change the direction that this text
+[00:07:40] goes, we're going to click alt h a r.
+[00:07:44] That's going to change the direction of
+[00:07:46] that. And then I want some more space.
+[00:07:50] And so, I'm also going to do alt h o i.
+[00:07:54] There we go. Now, we have more space.
+[00:07:57] Acres, we're going to put in 2.5. That's
+[00:08:00] what we have at Royal Oak Retreat. And
+[00:08:02] then for square footage, we're just
+[00:08:03] going to do 1,00. Now, since these are
+[00:08:06] all input cells, and that's why we have
+[00:08:07] this beige background, we're going to
+[00:08:09] make all these cells blue. And now with
+[00:08:11] our new shortcut, we just have to click
+[00:08:13] command shiftB. And that's a standard in
+[00:08:17] financial modeling is that all input
+[00:08:19] cells are blue. And the the color that
+[00:08:23] we make our text is 00255,
+[00:08:28] which is like the industry standard for
+[00:08:31] the color for input cells in real estate
+[00:08:33] financial modeling. Interesting stuff.
+[00:08:36] So there we go. We got that formatted
+[00:08:39] and we're going to go back to filling
+[00:08:40] this out. So we're just going to
+[00:08:41] highlight these cells yellow by clicking
+[00:08:44] control shift Y to highlight these cells
+[00:08:47] yellow. And we'll continue. So, next
+[00:08:49] thing we're going to do is our return
+[00:08:51] summary. Now, we can just copy a lot of
+[00:08:53] this formatting. So, I'm just going to
+[00:08:55] hold shift, click my left or my right
+[00:08:57] arrow, select all this, copy, and then
+[00:09:00] paste it. We're going to rename this
+[00:09:03] return summary. And we're going to break
+[00:09:05] this out into two different blocks. So
+[00:09:08] the first thing, so the first thing is
+[00:09:10] I'm going to click shift space to select
+[00:09:12] all this. Control shift ++ to add more
+[00:09:15] rows. And then we're going to select all
+[00:09:17] this and delete it. And then I'm going
+[00:09:20] to also get rid of all this formatting.
+[00:09:22] So I'm going to click alt hn
+[00:09:25] to get rid of the uh the highlights. So,
+[00:09:30] we're going to do make this our
+[00:09:31] unlevered
+[00:09:33] returns, which means our returns without
+[00:09:36] leverage. Leverage is debt. And so, we
+[00:09:40] want to see our unlevered returns, and
+[00:09:41] we want to see our lever levered
+[00:09:43] returns. And so, our unlevered returns
+[00:09:45] are going to be our yield on cost, and
+[00:09:48] we're going to see how that's all
+[00:09:50] calculated. We're going to want to know
+[00:09:51] our irr, our equity multiple, and our
+[00:09:56] profit. But, we want to see a couple
+[00:09:58] more things. So again, shift space,
+[00:10:00] control, shift plus. We're going to do
+[00:10:03] our profit. I think we gave ourselves an
+[00:10:06] extra one. So shift space and then
+[00:10:08] control shift minus or control minus to
+[00:10:10] get rid of that. There we go. Then our
+[00:10:12] levered returns. We have our cash on
+[00:10:16] cash. We have our DSCR,
+[00:10:18] our IR, our equity multiple, and our
+[00:10:24] profit. There we go. If you see me
+[00:10:26] looking up, it's because I built this a
+[00:10:29] while back. And so just kind of like
+[00:10:32] looking up to see everything that we
+[00:10:34] need for this financial model. So then
+[00:10:36] I'm going to click shift, right arrow,
+[00:10:37] right arrow, right arrow to select all
+[00:10:39] this. Then alt h. And then we're going
+[00:10:42] to select this white background right
+[00:10:44] here. Uh I think that's like a little
+[00:10:46] too light. So alt h.
+[00:10:50] Too dark. Too dark. Yeah. Okay, that's
+[00:10:52] fine. That first one. Okay. Now, these
+[00:10:55] are all returns that are going to get
+[00:10:56] calculated later. So, we're just going
+[00:10:58] to select them. Control shift Y because
+[00:11:01] we're going to be coming back to fill
+[00:11:03] this out. There we go. Moving on. We're
+[00:11:06] going to forecast our revenue. So, I'm
+[00:11:08] going to select this again. Again, shift
+[00:11:11] shift control down arrow to select all
+[00:11:13] that. And then shift right arrow. Boom.
+[00:11:18] Copy that. We'll call this revenue.
+[00:11:21] Select all this all HHN. and then delete
+[00:11:24] all the text inside. So I want to add
+[00:11:26] some dotted two, three, four. So we're
+[00:11:28] going to need another row in here. And
+[00:11:31] then we're going to select all of this
+[00:11:34] and add alt hb. So anytime you want to
+[00:11:38] go to borders, it's alt hb. We're going
+[00:11:40] to click m for more borders. And then
+[00:11:43] we're going to select this dotted one.
+[00:11:46] And we're going to put it on the bottom,
+[00:11:48] the top. There we go. Just like that.
+[00:11:51] and it's going to give us this like grid
+[00:11:53] area. Then we're going to click shift,
+[00:11:55] select this whole area again, alt hbs
+[00:11:59] to give us that outside border. Boom.
+[00:12:02] Then we go to then these are where we're
+[00:12:04] going to input our comps. So our comps
+[00:12:06] are comparable properties um that we're
+[00:12:09] going to be building similar to.
+[00:12:10] [snorts] Um and we're going to average
+[00:12:12] out about three. So depending on the
+[00:12:14] size of the project, sometimes you might
+[00:12:16] average three, sometimes you might
+[00:12:17] average five. But now that you guys know
+[00:12:19] how to like add columns or take away
+[00:12:22] columns with control shift plus or
+[00:12:24] control minus, you can add more comps if
+[00:12:27] you want. So we'll just call this comp
+[00:12:29] number one. Copy that down. Will give us
+[00:12:32] three comps. And then in order to open
+[00:12:35] up the text in this cell, I'm going to
+[00:12:37] click F2. It's going to bring my cursor
+[00:12:39] into the cell. And then I'm going to
+[00:12:40] backspace, put two, enter. F2,
+[00:12:44] backspace, three, enter. And then I'm
+[00:12:46] going to select all these. and then
+[00:12:48] control shiftb because these are input
+[00:12:50] cells. Eventually I'll have the name. So
+[00:12:53] I'll name all of these comps. So I could
+[00:12:55] call one da house shannondoa
+[00:12:59] yurt or ava shenanoa. Right? So I I know
+[00:13:04] which comp I'm talking about. But
+[00:13:06] because we're making a template, we're
+[00:13:08] just going to call it comp one two
+[00:13:10] three. And then here we have total
+[00:13:14] revenue. We're going to bold that with
+[00:13:16] controllb and then we go over to the
+[00:13:19] right. Now over here we're going to have
+[00:13:20] our occupancy and then we're going to
+[00:13:22] show our monthly revenue and our annual
+[00:13:26] revenue. Now I want all this centered.
+[00:13:29] So I'm going to shift left arrow left
+[00:13:31] arrow to select it all. And then to
+[00:13:33] center it I'm going to click alt h a c.
+[00:13:36] That's going to center my text. Um now
+[00:13:39] for our occupancy this is all stuff
+[00:13:40] that's going to get inputed. And so for
+[00:13:42] input cells, we're making it also have a
+[00:13:45] background of that beige color. So I'm
+[00:13:47] going to alt h give it that beige.
+[00:13:50] And I'm gonna also give this the beige.
+[00:13:53] And then in order to select these cells
+[00:13:57] as well, I'm going to select these three
+[00:13:59] cells. I'm going to hold control and
+[00:14:00] then I'm going to select with my cursor
+[00:14:02] like that. Then alt h, select that.
+[00:14:06] Boom. And now since I'm also in these,
+[00:14:08] I'm going to select them again and make
+[00:14:10] them blue. So, control shiftb to make
+[00:14:13] them blue. Our occupancy is going, we'll
+[00:14:16] just say 90%. But we need to format this
+[00:14:19] to make it a percentage. So, I'm going
+[00:14:21] to click control shift 5 to make it a
+[00:14:25] percentage. There we go. Then, I'm going
+[00:14:27] to copy this down. There we go. Then,
+[00:14:30] this annual number is what we're going
+[00:14:32] to be drawing from AirDNA. So, we'll
+[00:14:35] call this one 100,000.
+[00:14:38] Again, this is an input cell, so it's
+[00:14:40] blue. This one will be 120. This one
+[00:14:43] will be 110. Now, I don't like that
+[00:14:45] formatting, so I'm going to select all
+[00:14:47] of it. Control shift A. There we go. All
+[00:14:50] right. All right. So, I like the
+[00:14:51] accounting with no decimals. And this is
+[00:14:54] what we're going to use for a lot of our
+[00:14:56] stuff because we're going to have cells
+[00:14:57] that have a zero. And instead of it
+[00:14:59] showing a zero, we want it just to show
+[00:15:01] this dash. Um, and then to go back, you
+[00:15:04] just click control- Z or control Y.
+[00:15:06] There we go.
+[00:15:08] And then moving forward, we're going to
+[00:15:11] want to take the average. Well, first of
+[00:15:13] all, I'm going to center this. Alt hac.
+[00:15:16] And then I want to take an average of
+[00:15:18] this. So I click alt equals. No, that's
+[00:15:21] not what I'm going to do. So to take an
+[00:15:23] average, I click equals. Average.
+[00:15:26] Tab to select it. And then I'm just
+[00:15:29] going to click my cursor arrow up, hold
+[00:15:31] shift, and select all these. Click
+[00:15:34] enter. And now I got my average to
+[00:15:35] center it. Alt H a c boom moving forward
+[00:15:39] over here I'm also going to take an
+[00:15:41] average but I can just copy this format
+[00:15:44] but if I just control C and then whoa
+[00:15:47] and then Ctrl +V it's going to get rid
+[00:15:49] of my formatting right here which isn't
+[00:15:51] terrible but it's good to get into the
+[00:15:53] practice of just copying over the
+[00:15:55] formatting. So I can control C and then
+[00:15:57] alt alt h VF
+[00:16:01] to copy just the formula. So now if you
+[00:16:04] look up here, you can see the formula
+[00:16:06] copied over and it continue to select
+[00:16:09] all three cells. All right. And then the
+[00:16:12] last thing is we need to calculate this
+[00:16:14] monthly revenue. So I'm just going to do
+[00:16:16] equals,
+[00:16:18] move my right arrow over, divide that by
+[00:16:20] 12 to get our monthly. And then we want
+[00:16:22] to have the same format. So I'm going to
+[00:16:24] click control shift A to make it that
+[00:16:26] format that we like. Ctrl + C. Move it
+[00:16:30] down. Alt HVF
+[00:16:33] for the for the formula. Okay. But you
+[00:16:36] see the the formatting didn't copy. So
+[00:16:40] we can select this. Alt HV. Okay.
+[00:16:43] Values. Values and source formatting
+[00:16:46] values. Ah. All right. So I thought that
+[00:16:50] there would be an easier way. We'll just
+[00:16:51] go down here. Um alt hvf and then we'll
+[00:16:55] click shift control shift a. There we
+[00:16:58] go. to make it that formatting we like.
+[00:17:00] And then I'm going to copy over the
+[00:17:02] formula. Alt HVF. There we go. And then
+[00:17:06] control shift A to get the average. Yep,
+[00:17:09] that's right. And then I'm just clicking
+[00:17:10] F2 to open up the the formula. There we
+[00:17:14] go. So that's looking good. Next thing
+[00:17:17] we're going to do is our expenses. So
+[00:17:20] after forecasting our revenue, we also
+[00:17:24] want to do our expenses. And it just
+[00:17:25] makes sense to do next. So, select all
+[00:17:28] this. Ctrl C. Ctrl +V. Select this.
+[00:17:34] Delete all the contents. You know what?
+[00:17:36] Probably doesn't make sense to do all
+[00:17:38] this, but whatever. I'm just going to
+[00:17:39] select everything.
+[00:17:41] [laughter]
+[00:17:42] Alt HBN
+[00:17:45] alt HHN. And then delete all that. All
+[00:17:48] right. We're just going in circles,
+[00:17:51] guys. All right. Now, this is what I'll
+[00:17:53] do. I'll just type out expenses. And
+[00:17:55] then we'll also do monthly annual. Copy
+[00:17:59] that over. Alt H. Select that green that
+[00:18:02] we like. And I'm going to center these
+[00:18:05] two. Alt H A. Alt H A. There we go. And
+[00:18:10] we're going to start with our utilities.
+[00:18:12] So, we're going to categorize these uh
+[00:18:14] expenses somewhat. So, utilities,
+[00:18:19] water, gas, electric. We'll take care of
+[00:18:23] the formatting later. Internet. Now,
+[00:18:26] we're going to move into our short-term
+[00:18:28] rental specific expenses, which is our
+[00:18:32] clean,
+[00:18:34] cleaning, our repairs, and
+[00:18:39] repairs and maintenance, supplies,
+[00:18:43] software. Now, we're going to move into
+[00:18:46] our taxes
+[00:18:48] and insurance, which we're breaking out
+[00:18:51] because we have our sales tax.
+[00:18:55] We have our occupancy tax, have our
+[00:18:59] property tax, and our insurance. Then,
+[00:19:04] I'm assuming that we're going to have
+[00:19:06] some other expenses too that I'm not
+[00:19:08] going to be able to think of completely
+[00:19:10] on the spot. And so we're gonna select
+[00:19:13] or we're we're going to give ourselves
+[00:19:15] three additional expenses that you know
+[00:19:18] if they don't fall into any of these
+[00:19:19] categories, we can just add our own. So
+[00:19:22] we'll call this other expense
+[00:19:26] number one. Copy that down. F2 to enter.
+[00:19:32] F2. Call that three. And then we bring
+[00:19:35] that brings us to total
+[00:19:38] expenses. All right. Going to select all
+[00:19:41] this, make it black. So I'm clicking
+[00:19:43] control shift K to make it all black.
+[00:19:47] And then controll B to unbold it. Now
+[00:19:52] some of these need to be bolded. We'll
+[00:19:53] bold that. We're going to underline and
+[00:19:56] indent or underline and italicize our
+[00:19:59] headers. So utilities, that's just
+[00:20:02] controll.
+[00:20:04] So control U and I. There we go. Control
+[00:20:07] U and I. Control U and I. and then
+[00:20:10] control U and I. There we go. We're
+[00:20:14] going to make these blue. Control
+[00:20:16] shiftB. And we're going to select all
+[00:20:19] this alt hbs to give ourselves that
+[00:20:23] boundary. And then we're going to give
+[00:20:24] ourselves that special um dotted
+[00:20:27] formatting here. So, we're going to do
+[00:20:29] alt hb
+[00:20:31] m.
+[00:20:33] That's incorrect. Alt hbm.
+[00:20:37] We're going to select that dotted line,
+[00:20:39] top, middle, bottom. Okay, there we go.
+[00:20:44] Now, we're going to start at the top.
+[00:20:46] So, our water is build monthly. And so,
+[00:20:49] we're going to So, all of our utilities
+[00:20:51] are essentially build monthly. So, we're
+[00:20:52] going to select all these, alt h, make
+[00:20:55] it yellow, and then we're going to
+[00:20:58] control shift A to make it that
+[00:21:00] formatting we like, and then control
+[00:21:02] shiftB to make it an input cell. So, our
+[00:21:05] water, we'll call it $50 a month. Gas,
+[00:21:09] $50 a month. Electric $300 a month. And
+[00:21:12] then internet 150. I'm just throwing out
+[00:21:15] numbers, guys. And then for this is just
+[00:21:18] the monthly time 12. And we can control
+[00:21:21] copy this formula and formatting down.
+[00:21:24] So that's C and Ctrl +V. Then we're
+[00:21:27] going to select this and then control
+[00:21:28] shift K because these are output cells.
+[00:21:31] You know, they're calculated while these
+[00:21:33] are input cells. So, moving forward, we
+[00:21:35] have our short-term rental expenses.
+[00:21:39] So, a little bit of calculation goes
+[00:21:41] into this. And so, I kind of need these
+[00:21:44] cells. So, I'm going to control space
+[00:21:47] and then alt hoi to give myself these
+[00:21:51] three cells to work with. Then over
+[00:21:53] here, we're going to need our cleaning
+[00:21:57] fee, our average stay duration, and then
+[00:22:02] our turnovers per month. Going to select
+[00:22:06] all this, and then we're going to make
+[00:22:07] it smaller, it italicized, and centered.
+[00:22:11] So to do that, alt h a c to center it.
+[00:22:15] Alt h f k to make it smaller and ctrl i
+[00:22:21] to italicize it. There we go. So I'm
+[00:22:24] going to give myself a little more space
+[00:22:26] here. So to make the column a little
+[00:22:28] wider, alt ho
+[00:22:31] and then we'll make it 22. There we go.
+[00:22:35] So our cleaning fee, we'll just call
+[00:22:36] this 100. our essentially we're trying
+[00:22:39] to calculate here how much our monthly
+[00:22:43] cleaning is going to be. Um and so to do
+[00:22:46] that we need to know how much our fee is
+[00:22:49] on average how long people are staying
+[00:22:52] and then how many turnovers we have per
+[00:22:54] month. And so I'll show you how to do
+[00:22:56] that. So our cleaning fee is essentially
+[00:22:58] how much we pay each turnover. I'm going
+[00:23:00] to center this. Actually I'll finish
+[00:23:02] typing this out. Our average stay
+[00:23:04] duration. This is some data that we're
+[00:23:07] going to take from AirDNA. Um, and so in
+[00:23:09] my market it's 2.1. And so our turnovers
+[00:23:13] per month. So our turnovers per month is
+[00:23:15] calculated by taking the amount of days
+[00:23:17] in a standard month, multiplying that by
+[00:23:21] the average occupancy that we expect to
+[00:23:23] have, and then dividing that by the
+[00:23:26] average stay duration. And then I'm
+[00:23:29] going to reduce the amount of decimals
+[00:23:32] here. So, I'm just going to do control
+[00:23:34] shift A to get into that formatting. And
+[00:23:37] then Ctrl Alt
+[00:23:39] this like here, I'm going to show you
+[00:23:42] that that key on your keyboard is the
+[00:23:46] key that I'm using to add decimals while
+[00:23:49] I'm holding controll and alt. And then
+[00:23:52] this is the one essentially these are
+[00:23:55] the two keys that I'm using to change
+[00:23:56] the decimal. So, um, holding Ctrl Alt
+[00:24:00] and then hitting those buttons to add or
+[00:24:02] take away decimals. So, one decimal is
+[00:24:05] good. So, that'll tell me how many
+[00:24:07] turnovers I'm typically doing per month.
+[00:24:10] So, if my occupancy increases, I'll pick
+[00:24:14] up more turnovers because there's more
+[00:24:16] people at the property, right? So, we
+[00:24:18] can see how that's being calculated. And
+[00:24:20] then if our stay duration,
+[00:24:23] let's see, increases to three, it's
+[00:24:25] going to be less turnovers, which is
+[00:24:27] going to impact how much we're spending
+[00:24:30] on cleaning every month. So that's why
+[00:24:32] we kind of want to have this be dynamic.
+[00:24:34] But I'm already getting confused with
+[00:24:35] which cells are inputs and which cells
+[00:24:37] are outputs. So I'm going to select
+[00:24:39] this. Well, first I'm going to copy this
+[00:24:41] formatting and apply over here. So Alt
+[00:24:44] HV
+[00:24:46] R for formatting. There we go. and then
+[00:24:50] all HAC
+[00:24:51] all HAC.
+[00:24:54] Oh, okay. So, since it's accounting, I
+[00:24:56] can't center it. So, I'm just going to
+[00:24:58] make it a standard number format. So, to
+[00:25:00] do that, shift right, control shift M to
+[00:25:04] make it a standard number and then alt
+[00:25:06] hac. There we can center it. Okay.
+[00:25:11] So, we're going to revert this back to
+[00:25:12] 2.1. And I want to see that decimal. So,
+[00:25:15] controll alt right arrow. There we go.
+[00:25:17] And then our monthly cleaning expenses
+[00:25:20] is the average amount of turnovers
+[00:25:24] times the cleaning fee.
+[00:25:28] And that's what we can expect to spend
+[00:25:29] on cleaning every month. And we can get
+[00:25:33] rid of the decimals here. There we go.
+[00:25:36] And then the annual is just this times
+[00:25:38] 12. We can also get rid of those
+[00:25:40] numbers. I'm just going to copy that
+[00:25:42] number formatting down. Alt HV. Just
+[00:25:45] going to select that. all this and make
+[00:25:47] it the accounting formatting that we
+[00:25:50] like. So let's just control shift A.
+[00:25:53] Okay.
+[00:25:55] So then
+[00:25:57] these follow on expenses are going to be
+[00:26:00] very similar. So repairs and maintenance
+[00:26:01] supplies software. We can just copy this
+[00:26:04] down. I just shift right arrow. Ctrl + C
+[00:26:07] went down. Crl + V. Repairs and
+[00:26:10] maintenance.
+[00:26:12] Again, all these numbers are going to
+[00:26:14] different be differ be different for
+[00:26:16] each deal. I'm just putting in
+[00:26:19] placeholder numbers just to make sure
+[00:26:20] all my formulas are working. Okay. And
+[00:26:23] there we go. Next thing, taxes and
+[00:26:26] insurance. So, sales tax, occupancy tax.
+[00:26:31] Yeah, sales tax and occupancy tax are
+[00:26:33] taken as a percentage of your revenue.
+[00:26:36] So the county or whoever taxes you or
+[00:26:40] the state because this is state sales
+[00:26:42] tax um taxes you based on your your
+[00:26:45] total revenue. So we need to create a
+[00:26:47] formula for that. So we're going to call
+[00:26:49] this percentage of revenue. I'm going to
+[00:26:53] copy this formatting down. This is 5.3%
+[00:26:57] in my area. And then we're doing control
+[00:26:59] shift five to make it a a percentage
+[00:27:03] format. And then Ctrl Alt right arrow to
+[00:27:07] add a percentage point. And we'll add
+[00:27:08] two. We'll also make this text smaller.
+[00:27:11] And I want this centered. So control
+[00:27:14] shiftm to make it a standard number. And
+[00:27:16] control right arrow to change that. And
+[00:27:19] then I want all this text smaller. So or
+[00:27:22] alt h fk to make it smaller. There we
+[00:27:27] go. Alt hfk to make that smaller. We can
+[00:27:31] just copy that down. All right. And then
+[00:27:34] we can assume our property tax is 5%.
+[00:27:36] Our occupancy tax is 5% because in my
+[00:27:38] county that's what it is. But you're
+[00:27:40] going to have to find out what your uh
+[00:27:42] sales tax and occupancy tax are for your
+[00:27:44] own counties. Then in order to calculate
+[00:27:47] our we'll do annual. We'll calculate our
+[00:27:50] annual.
+[00:27:52] This is equal to
+[00:27:54] my total revenue. And I'm going to click
+[00:27:56] F4
+[00:27:58] to lock this this cell in place. Okay.
+[00:28:02] F2 to enter back into it and then
+[00:28:05] multiply this by F2 to get out of it by
+[00:28:10] this percentage right here. Now, instead
+[00:28:13] of clicking the the left arrow so many
+[00:28:16] times, I can just hold control and click
+[00:28:18] my left navigator button to just jump to
+[00:28:21] it. If I'm holding control, then I click
+[00:28:24] enter. And there we have it calculating.
+[00:28:26] And now because I have that blue cell
+[00:28:30] locked, I can just control C and then
+[00:28:33] Ctrl +V. And now this cell is being
+[00:28:37] drawn down because it's unlocked, but my
+[00:28:40] total revenue is sticking in place.
+[00:28:42] There we go. And [clears throat] now our
+[00:28:45] property tax is based on our assessed
+[00:28:47] value from the county and then our mill
+[00:28:50] rate. Um, and I'll go ahead and show you
+[00:28:52] guys what that mill rate looks like. But
+[00:28:54] right here, we'll type out SS value and
+[00:28:58] then mill rate. I'll copy this
+[00:29:00] formatting here. Alt HV
+[00:29:04] R. Beautiful. And then copy this from up
+[00:29:08] here. Our assessed value, we'll just
+[00:29:10] call it 400,000.
+[00:29:14] Whoa. Get rid of that decimal point. And
+[00:29:17] then our mill rate. So, I'll show you an
+[00:29:19] example.
+[00:29:20] Warren County, Virginia.
+[00:29:24] real estate tax rate. So, here's how
+[00:29:27] taxes are calculated.
+[00:29:29] This rate per $100 of assessed value.
+[00:29:34] So, we're already getting taxed uh 60
+[00:29:37] 56.9
+[00:29:41] for every $100 of assessed value. So, in
+[00:29:44] order to calculate that, we're going to
+[00:29:46] do equals
+[00:29:48] this cell divided by 100. put that in
+[00:29:51] parenthesis and then multiply that by
+[00:29:55] the mill rate and the mill rate is 0.569
+[00:30:00] going to show all decimals there and we
+[00:30:02] can even show mill rate dollars per h I
+[00:30:07] don't think that is too helpful I think
+[00:30:09] you guys get it so there we go this is
+[00:30:12] if we assess for this amount and the
+[00:30:13] mill rate in 2026 is this it's going to
+[00:30:15] change every year this is how much we're
+[00:30:17] going to pay in annual taxes then our
+[00:30:19] insurance is just a quote that we're
+[00:30:21] going to get from an insurance company,
+[00:30:23] which makes it an input cell. And you
+[00:30:25] see all these are output cells, so
+[00:30:27] they're black, but this is an input
+[00:30:28] cell. So, we're going to alt h
+[00:30:32] give that beautiful yellow color. Then,
+[00:30:33] control shift B to make it that input
+[00:30:36] blue. And we're going to just call this
+[00:30:39] 3500. Boom. Now, we can take our
+[00:30:42] monthly, which is just the cell to the
+[00:30:44] right, divided by 12. Okay. And then our
+[00:30:47] other expenses. I'm just going to make
+[00:30:49] up numbers here. We'll have these
+[00:30:51] expenses all be annual. Um, but
+[00:30:54] ultimately you guys know how to
+[00:30:55] calculate now. So, if it is an input
+[00:30:58] monthly, you guys can shift over which
+[00:31:00] cells are the input. But we'll just call
+[00:31:02] these all annual expenses. Control shift
+[00:31:05] V to give us our input blue. We'll call
+[00:31:08] this 800, 240, and 120. You know, this
+[00:31:12] could be like a landscaping contract
+[00:31:14] that you pay monthly or it could be I
+[00:31:18] don't. It could it could really be
+[00:31:19] anything. Any anything that isn't over
+[00:31:21] here. And then we're just taking that
+[00:31:23] divided by 12. Oh, Crl Ctrl +V. I'm just
+[00:31:28] clicking F2 to open up. Make sure that
+[00:31:32] it's calculating correctly. All right.
+[00:31:34] There we're done with our expenses. So,
+[00:31:36] last thing to do is just to sum up
+[00:31:38] everything above. So, I'm just clicking
+[00:31:40] equals, typing out sum, hitting tab, and
+[00:31:45] then clicking my up arrow, holding
+[00:31:47] shift, holding control, and then
+[00:31:49] clicking the up arrow. There we go.
+[00:31:52] Click enter. There are all of our
+[00:31:54] expenses. And then I can just copy this
+[00:31:56] formula over to the left. C. Alt alt hv
+[00:32:02] f to copy over that formula. Then
+[00:32:05] hitting F2 to make sure it's calculating
+[00:32:07] correctly. There we go. That's our
+[00:32:09] expenses. Last thing to do is just to
+[00:32:11] bold our expenses and we're good to go.
+[00:32:15] I'll go up here and bold our total
+[00:32:17] revenue as well. Make it look pretty.
+[00:32:20] Moving on, we got to calculate our net
+[00:32:23] operating income. So far, we've covered
+[00:32:26] revenue. These are all projections,
+[00:32:28] right? You do this financial model
+[00:32:30] before you spend a single dollar on the
+[00:32:31] deal. just to make sure that your
+[00:32:33] projected returns are in line with what
+[00:32:36] you want to see based on the amount of
+[00:32:37] risk you're going to take. And we'll get
+[00:32:39] into showing what the appropriate
+[00:32:41] returns look like for these types of
+[00:32:43] deals later. But next thing to calculate
+[00:32:45] is our net operating income. Net
+[00:32:47] operating income. And this is just
+[00:32:49] revenue minus expenses. Oo, and this is
+[00:32:52] blue. So, control shift K to make that
+[00:32:54] black. And then these two should also be
+[00:32:57] black. Control shift K. Yep, that should
+[00:32:59] be net operating income. And I just
+[00:33:00] click tab once it's popped up to
+[00:33:03] autofill that. I'll unbold these top
+[00:33:05] ones. We just want to have the bottoms
+[00:33:06] be bold. There we go. And then moving on
+[00:33:09] to the right, we can just take our
+[00:33:11] revenue. Our revenue just equals this
+[00:33:14] number right here, the average of all
+[00:33:16] our comps. Boom. Then our expenses equal
+[00:33:19] the sum of all of our annual expenses,
+[00:33:20] which we just calculated. And I can just
+[00:33:22] c and v that to the left. And you can
+[00:33:25] see this number is equal to this and
+[00:33:27] this number is equal to that. And if you
+[00:33:29] want to see how the formulas are being
+[00:33:31] traced, you can just click F2 and it
+[00:33:33] opens it up. All right, next thing to do
+[00:33:36] is just to take the difference between
+[00:33:37] the two. So now operating income equals
+[00:33:39] revenue minus expenses. Then I can just
+[00:33:42] copy that over. We're going to underline
+[00:33:44] this right here. So controll U to
+[00:33:46] underline that. And one thing I want to
+[00:33:48] know is my expense ratio. So that's what
+[00:33:52] percentage my expenses are relative to
+[00:33:55] my total income. So an expense ratio,
+[00:33:58] well I'll just show you how it's
+[00:33:59] calculated would just be this divided by
+[00:34:02] this. So an expense ratio of one would
+[00:34:05] be expenses are 100% of the total
+[00:34:08] revenue. Expense ratio of.5
+[00:34:11] or we'll make this a percentage and I
+[00:34:14] made done that by clicking control shift
+[00:34:16] 5 and I'm going to add some decimals. So
+[00:34:18] control alt right arrow right arrow
+[00:34:19] excuse me. So an expense ratio of 0.5
+[00:34:22] would be my expenses are 50% of my
+[00:34:26] excuse me of my revenue. Make sense? So
+[00:34:28] I'm just going to change this like say
+[00:34:30] this were equal to 20% of my revenue
+[00:34:35] then my expense ratio is going to be
+[00:34:36] 20%. You can see that. So I just control
+[00:34:39] Z to back into the actual number that it
+[00:34:41] is. There we go. And I want the
+[00:34:43] formatting for this to look a little bit
+[00:34:45] different. So I'm going to click control
+[00:34:47] one and then I'm going to go over to
+[00:34:48] number. I'm going to click custom and
+[00:34:51] then I'm going to click into this box
+[00:34:54] right here. I'm going to go space
+[00:34:56] quotation marks. I'm going to type out
+[00:34:58] expense ratio. Close the quotation
+[00:35:01] marks. Click enter. Now you can see that
+[00:35:04] this number now has expense ratio right
+[00:35:06] after it. But what I can do is I can
+[00:35:08] still click into this cell, multiply it
+[00:35:10] by one, and it still functions as a
+[00:35:13] number. it still functions as a number
+[00:35:15] as compared to if I typed out 41.32%
+[00:35:20] and then also added expense ratio then
+[00:35:24] it stops functioning as a number and so
+[00:35:26] that becomes helpful later down the line
+[00:35:28] to be able to format format numbers like
+[00:35:30] that so there we go and then I can alt
+[00:35:34] hfk to make it smaller alt hfk to make
+[00:35:38] it even smaller and I'm going to
+[00:35:40] controll i to to italicize it there
+[00:35:43] There we go. I'm going to control shift
+[00:35:45] left arrow, left arrow up to select all
+[00:35:47] it. Select all of it. Alt hbs to give us
+[00:35:51] that border. Select this top part. Alt
+[00:35:54] hh get that beautiful green that we
+[00:35:56] like. Boom. And then bold those bottom
+[00:35:59] two cells. And we are done with net
+[00:36:02] operating income. So the next thing,
+[00:36:04] these are three things that we really
+[00:36:06] need to assume well in our financial
+[00:36:08] model. how much we're going to earn, the
+[00:36:10] revenue, the expenses, and then how much
+[00:36:12] it's going to cost to build. So that's
+[00:36:14] what we're going to do next. We're going
+[00:36:15] to do the development budget. We're
+[00:36:18] going to break this out into various
+[00:36:20] things. So the first one is the land.
+[00:36:22] Select all this. Well, first we'll give
+[00:36:24] us that green top border. Boom. Then
+[00:36:28] we're going to get make this gray. Each
+[00:36:30] header is going to have its own, you
+[00:36:32] know. There we go. We're going to copy
+[00:36:35] that. We're going to give ourselves
+[00:36:38] Okay. And this is going to be our hard
+[00:36:41] cost.
+[00:36:43] This is going to be our soft cost.
+[00:36:46] And yeah, there we go. So, for our land,
+[00:36:50] we have our purchase price. And then
+[00:36:53] there's various expenses that are
+[00:36:55] associated with your purchase. So,
+[00:36:58] there's a lot of different expenses that
+[00:37:00] come associated with the purchase price.
+[00:37:02] It could be like the appraisal. You have
+[00:37:04] your um your soil inspection. You could
+[00:37:08] have a survey. You could have a deposit
+[00:37:12] for the land that gets reimbursed to you
+[00:37:13] at closing. And so there's a bunch of
+[00:37:16] things that go into purchase price, but
+[00:37:18] the one that we know for certain is the
+[00:37:19] purchase price. And then we're going to
+[00:37:21] call these other ones land at
+[00:37:25] acquisition expense number one. All hoi
+[00:37:29] to give us more space. Crl C. Bring that
+[00:37:32] down. and then F2 to enter in. Subtract
+[00:37:36] that out. F2. There we go. And we're
+[00:37:39] going to make all these blue. So, I
+[00:37:42] think we're doing these beige cells.
+[00:37:45] Since nothing is being calculated based
+[00:37:47] off of this input, I'm not going to give
+[00:37:49] it that beige cuz this beige is kind of
+[00:37:52] indicating to me that the cell is
+[00:37:57] impacting a number that will eventually
+[00:37:59] flow to our returns. So since like for
+[00:38:03] here I could type whatever I want and it
+[00:38:05] won't impact my returns. But if I change
+[00:38:07] the assessed value that's going to
+[00:38:09] change my expenses which is going to
+[00:38:10] flow to my NOI which is ultimately going
+[00:38:12] to hit my returns. So I'll take this out
+[00:38:15] alt hn to get rid of the fill because
+[00:38:18] none of that is hitting the returns.
+[00:38:20] It's not an input that's going to impact
+[00:38:22] the returns. Similar to here we might
+[00:38:25] use this later. So I might get rid of
+[00:38:27] that, but that's kind of a convention
+[00:38:29] that I'm going to follow here. So next
+[00:38:31] thing is what this actually costs. So
+[00:38:35] alt h there we go. Um and ultimately
+[00:38:39] this is all going to flow down to our
+[00:38:40] total development budget. So I'm going
+[00:38:42] to select all this alt hb
+[00:38:47] give us that border on the top, middle,
+[00:38:49] and bottom. Beautiful. Now we're going
+[00:38:52] to make these all the accounting
+[00:38:54] formatting that we like. So that's
+[00:38:56] control shift A and then we're going to
+[00:38:58] put input numbers here. Oh, and then we
+[00:39:00] also need to make this blue. So control
+[00:39:02] shiftB and then there we go. Control
+[00:39:06] shift B. [snorts] All right.
+[00:39:10] [cough and clears throat]
+[00:39:11] So now our hard costs. So our hard costs
+[00:39:14] are the money that we're going to end up
+[00:39:17] giving to a contractor. So typically you
+[00:39:19] just have one contract that you'll give
+[00:39:21] to one contractor. Um, this will be the
+[00:39:24] total contract value. So, when you sign
+[00:39:26] a construction contract with your
+[00:39:27] builder, the total value of that
+[00:39:30] contract is what you're going to put
+[00:39:31] into this cost. So, we'll just call this
+[00:39:35] um I'll give you guys some extra space.
+[00:39:38] So, if you guys do have multiple
+[00:39:40] contractors on your project, you could
+[00:39:42] show how much the value of each contract
+[00:39:45] is here. So, we'll call this contract
+[00:39:49] number one. Alt HVF.
+[00:39:53] Nope. Alt HVR.
+[00:39:56] There we go. And we copy all that
+[00:39:58] formatting down. Beautiful. Um, and
+[00:40:00] we'll put some big numbers in here. So,
+[00:40:02] 300. Then maybe this is like a
+[00:40:05] landscaping contract and this is like a
+[00:40:07] utility contract. There we go. So, our
+[00:40:10] soft costs are going to be extensive.
+[00:40:13] There's going to be a lot of stuff here.
+[00:40:15] Um,
+[00:40:16] [clears throat]
+[00:40:18] so this first one is all of our permits
+[00:40:19] and inspection fees. Now, make it black
+[00:40:22] and italicized. Control shift K to make
+[00:40:25] it black and control I to make it
+[00:40:27] indented or sorry, italicized. So,
+[00:40:30] [snorts] our permanent inspection fees,
+[00:40:32] our builder is likely going to pay or
+[00:40:35] I'm going to have it in my contract that
+[00:40:36] my builder pays my permits. There's
+[00:40:38] going to be some permits that are
+[00:40:40] outside of their scope, like my
+[00:40:41] short-term rental permit or my
+[00:40:43] short-term rental ex um inspection, or
+[00:40:45] maybe an inspection that I do before I
+[00:40:47] hire my contractor, like my soil
+[00:40:50] inspection when I do my land purchase,
+[00:40:52] or maybe I design my uh septic system
+[00:40:56] after [snorts]
+[00:40:58] um after I do my land purchase. And so I
+[00:41:00] I'm carrying some inspection fees over
+[00:41:02] here. That's what I'm going to put over
+[00:41:05] here. They're typically small fees. Um,
+[00:41:08] for for me, there was like three or four
+[00:41:10] fees for short-term rentals that I had
+[00:41:11] to pay out. Um, and there was a permit
+[00:41:14] fee to my property owners association.
+[00:41:17] So, that's kind of stuff that you want
+[00:41:18] to carry in this area. So, we'll call
+[00:41:20] this permit inspection fee. There are so
+[00:41:24] many ways the government makes money off
+[00:41:26] of construction. And so it's your job to
+[00:41:30] do your due diligence to make sure that
+[00:41:33] you know all the fees that you're going
+[00:41:35] to have to pay on your project before
+[00:41:37] you go into it. Now, we're going to do
+[00:41:39] typically they're all, you know, we'll
+[00:41:42] call them all 500 bucks, but they're
+[00:41:45] going to vary. I think the biggest one I
+[00:41:46] paid was $2500.
+[00:41:49] I mean, that probably averages out to
+[00:41:50] more like this. And I want to see this
+[00:41:53] all in my accounting formatting that I
+[00:41:55] like. But I'll end up just copying this
+[00:41:58] formatting down.
+[00:42:00] Alt H V R for formatting. And you can
+[00:42:06] see by doing that it doesn't change the
+[00:42:07] numbers, it just changes the formatting.
+[00:42:09] All right. And then I'll also underline
+[00:42:12] this just to kind of make it stand out a
+[00:42:14] little more. So I'll copy that. And next
+[00:42:17] thing that we have in our soft cost is
+[00:42:19] our design. So, this could be the design
+[00:42:22] of our cabin. This could be the design
+[00:42:24] of our landscaping. This could be the
+[00:42:26] design of our website. Um,
+[00:42:30] this could [clears throat] be the design
+[00:42:33] of maybe you're you have hire a social
+[00:42:35] media manager to design your Instagram
+[00:42:38] page. That might fall under like
+[00:42:40] miscellaneous, but everything design
+[00:42:42] related we want to keep track of. So,
+[00:42:45] this might be your interior design if
+[00:42:47] you hire an interior designer. So, we'll
+[00:42:49] just show three here. And ultimately,
+[00:42:52] like like I mentioned earlier, this is
+[00:42:53] going to be like you typing out interior
+[00:42:56] designer or landscape architect or
+[00:43:01] architect.
+[00:43:03] You see, I misspelled. But that's kind
+[00:43:05] of like how I how you guys should be
+[00:43:06] using it right now. Since each project
+[00:43:08] is different, we're just showing design
+[00:43:10] fee number one. And if you need to add
+[00:43:12] more permanent inspection fees, you can
+[00:43:14] just control shift space, control shift
+[00:43:17] plus, and then add in your extra design
+[00:43:20] fee or permanent inspection fee. Then
+[00:43:23] over here, there we go. Crl Ctrl HVR.
+[00:43:30] Oh, controll HVF.
+[00:43:32] H, why are my borders? Crl Ctrl
+[00:43:37] H.
+[00:43:39] I have to select all of this. There we
+[00:43:41] go. Okay,
+[00:43:43] we're good. So, next thing we have our
+[00:43:46] surveys. You might do a survey during
+[00:43:48] construction, but for for my case, we
+[00:43:51] paid surveys um after or sorry, you may
+[00:43:55] pay surveys during your land
+[00:43:56] acquisition, but um in my county, you
+[00:43:59] have to pay a survey
+[00:44:01] um once your foundation is put in. And
+[00:44:04] this wasn't something that was
+[00:44:05] originally included in my con my con my
+[00:44:08] contractor's contract. And so this had
+[00:44:11] to come out of pocket. And so moving
+[00:44:13] forward, this would be in my development
+[00:44:15] budget before I spent any money on the
+[00:44:16] deal. And we'd carry it under this
+[00:44:19] survey amount under the survey line
+[00:44:21] item. Control shift K. I underwrite.
+[00:44:25] There we go. We can just we can just
+[00:44:28] copy this. Boom. We'll call it a,000
+[00:44:31] bucks each. Next thing we have our
+[00:44:33] furniture fixtures and equipment.
+[00:44:36] [clears throat] So FFN um this would be
+[00:44:38] your hot tub, your sauna, your cold
+[00:44:41] plunge, your rug, your paper towel
+[00:44:43] holder, everything that is movable
+[00:44:46] inside of the cabin um inside of your
+[00:44:48] unit falls into FFN. Appliances don't
+[00:44:51] fall into FFN, but like hot tub wood,
+[00:44:54] sauna wood, if it's not carried under
+[00:44:57] your your contractor's stuff, um
+[00:45:00] furniture, rug, pillows, couches, this
+[00:45:03] all falls under FFN. And we typically I
+[00:45:07] think $5 to $15 per square foot for FFN
+[00:45:11] is a good assumption. There we go.
+[00:45:13] That's formatted. Then we'll also give
+[00:45:15] us some miscellaneous as well. Make that
+[00:45:18] black. We'll copy this format from HVR.
+[00:45:23] And so these miscellaneous expenses,
+[00:45:26] this might be meals, this might be
+[00:45:28] movers, this might be gas on the way to
+[00:45:31] your property. This is all this all
+[00:45:33] should be carried in your financial
+[00:45:35] model and in your development budget
+[00:45:38] because ultimately every meal that you
+[00:45:39] eat, every dollar on gas you spend going
+[00:45:42] to the property is all part of the
+[00:45:44] investment. um the investment doesn't
+[00:45:46] make sense if you have to spend say it's
+[00:45:49] on on Mars, you have to spend like
+[00:45:51] millions of dollars to go on gas. Now,
+[00:45:53] this is like a terrible example because
+[00:45:55] it's like maybe not realistic, but um if
+[00:45:58] you're spending too much time on gas or
+[00:46:00] maybe just like too much time driving,
+[00:46:01] that makes the deal not feasible. Um and
+[00:46:04] so that's why we carry those little
+[00:46:07] things in the budget, too. Oh, HVR. Copy
+[00:46:10] that formatting down. Shift space.
+[00:46:13] Control shift plus to add more rows.
+[00:46:16] Now, this is going to be our financing
+[00:46:18] cost. We'll just call it financing. Then
+[00:46:21] closing cost.
+[00:46:24] Shift space control minus to get rid of
+[00:46:27] that. Um, now if you could have one
+[00:46:30] closing for your construction, two perm
+[00:46:33] loan. So, one loan for your permanent
+[00:46:36] financing and your construction
+[00:46:37] financing, or you could do two closes.
+[00:46:39] We talked about this a little bit on uh
+[00:46:42] our editor, cut that last part out
+[00:46:43] because we want to use this for YouTube.
+[00:46:45] So, [clears throat] so depending on the
+[00:46:47] type of loan that you get, you could
+[00:46:49] have a one close loan or a two close
+[00:46:51] loan. The one closed loan, you would
+[00:46:53] just, you know, get rid of this row um
+[00:46:55] and you just have your fi your closing
+[00:46:57] costs one time. But in my case, I did a
+[00:47:00] two close loan because I projected
+[00:47:02] interest rates to go down. And so you
+[00:47:04] might have to close twice. So that might
+[00:47:06] be Ours was like $8,000 each time, but
+[00:47:09] we'll call it $10,000. There we go. Now,
+[00:47:12] if there's stuff that comes along in
+[00:47:13] your mind that would be an extra soft
+[00:47:16] cost, you know, soft costs are pretty
+[00:47:19] much everything that isn't land or a
+[00:47:20] hard cost. A lot of soft costs. There we
+[00:47:23] go. Just clicking F2. Minus - space.
+[00:47:28] There we go. Other costs number three.
+[00:47:33] Call this There we go. Now, in our
+[00:47:36] budget, [clears throat]
+[00:47:38] we don't always know um how the deal is
+[00:47:42] going to go, right? So, we want to carry
+[00:47:44] some contingency to make sure that if we
+[00:47:47] have some overages, we're still able to,
+[00:47:50] [snorts] you know, complete the deal.
+[00:47:53] Like if if I complete my development
+[00:47:54] budget and it says it's going to cost me
+[00:47:56] $400,000,
+[00:47:58] I want to have a 10% contingency to make
+[00:48:01] sure that if the project goes over, I
+[00:48:03] still actually have the funds to
+[00:48:04] complete the project because it would be
+[00:48:05] a terrible situation if I'm halfway
+[00:48:07] through construction and I don't have
+[00:48:08] the money to continue the deal. So we
+[00:48:10] bake that into our development budget.
+[00:48:13] So, we'll put our contingent. I'll just
+[00:48:17] show you guys here. Contingency, our
+[00:48:19] interest reserve, and I'll get to
+[00:48:22] explaining what that is later. Our
+[00:48:24] developer fee, and then over here, we'll
+[00:48:27] have our total development
+[00:48:30] budget. So, our contingency, we want
+[00:48:34] this cell to be flexible. Um, and so
+[00:48:37] I'll I'll do that cool thing with a
+[00:48:40] number. We want this uh this model to be
+[00:48:42] flexible, right? So we'll carry a 10%
+[00:48:46] contingency. This interest reserve will
+[00:48:49] get calculated later. So we'll just make
+[00:48:51] this yellow. Then our developer fee will
+[00:48:55] be 5%. Um now let's make this let's
+[00:48:59] change this formatting. So I'm going to
+[00:49:00] click control 1. I'm going to go into
+[00:49:02] number custom and then add contingency.
+[00:49:08] And I'll add some decimal points here.
+[00:49:10] There we go. And since it is an input
+[00:49:12] cell now, I will make it blue. I'll get
+[00:49:15] rid of this. And I'll center it left.
+[00:49:17] So, alt h a l to bring it over to the
+[00:49:20] left. Interest reserve. This now goes
+[00:49:23] here. I can delete that. Then our
+[00:49:26] developer fee. Again, control 1. Go to
+[00:49:29] custom add decimal points. And then
+[00:49:32] developer
+[00:49:34] fee. All h.
+[00:49:36] Make that blue. Delete that. Make this
+[00:49:39] bold. And we'll make all of these cells
+[00:49:43] the gray color. And then we'll also give
+[00:49:45] it HB M our favorite dotted line. Top,
+[00:49:49] middle, and bottom. Bring this cell
+[00:49:52] yellow again. And then 10% contingency.
+[00:49:55] That is that is as a percentage of the
+[00:50:00] hard cost and the soft cost. So I just
+[00:50:02] want to make sure I'm communicating that
+[00:50:04] to anybody that uses model in the future
+[00:50:07] of hard plus soft cost. That doesn't
+[00:50:11] need to be huge. So all HFK all HFK and
+[00:50:15] then I can italicize that. Copy that.
+[00:50:17] There we go. Now contingency
+[00:50:20] ultimately this is like a subjective
+[00:50:22] thing. This is my financial model. Um
+[00:50:25] and so there's no one right way to do
+[00:50:27] everything. But the reason why we just
+[00:50:29] have it taken from hard costs and soft
+[00:50:32] costs is because I don't want to add
+[00:50:34] contingency on say the developer fee
+[00:50:38] because then we get into like some
+[00:50:40] circular references like the developer
+[00:50:43] or the developer fee is sized based off
+[00:50:45] of it just gets confusing with the
+[00:50:47] calculations also. Um the land purchase
+[00:50:51] price just is what the land purchase
+[00:50:53] price is. I don't have to carry
+[00:50:55] contingency on the land purchase price
+[00:50:58] because it just will be whatever it is.
+[00:51:01] When it comes to contracts, you might
+[00:51:03] have overages in construction, but it
+[00:51:06] doesn't mean that the land value is
+[00:51:07] going to change over time. Same thing
+[00:51:10] with
+[00:51:11] everything that goes on in soft costs.
+[00:51:13] Like these permit inspection fees are
+[00:51:15] pretty known, but we may not have paid
+[00:51:18] the designers yet. We may not have paid
+[00:51:20] all the surveyors yet. We haven't closed
+[00:51:22] on all the loans yet. And so those are
+[00:51:25] kind of like more variable, which is why
+[00:51:27] we're just going to be taking this as a
+[00:51:28] percentage of hard cost plus soft costs.
+[00:51:31] So in order to do that, I'm going to
+[00:51:34] this equals the sum from here down to
+[00:51:38] here. And I'm going to lock that by
+[00:51:41] clicking F4. I'm going to lock both. So
+[00:51:44] I can copy this down here as well. And
+[00:51:47] it doesn't shift down. Notice like what
+[00:51:49] what would happen if I didn't do that?
+[00:51:51] If I take that now, copy it down. You
+[00:51:53] can see the numbers are different. Oh,
+[00:51:55] because it dragged. It's not capturing
+[00:51:57] these two numbers, you know? So, you
+[00:52:01] have to make sure that you're locking
+[00:52:02] your cells. Okay. Once we got that, we
+[00:52:05] multiply that number, the sum of the
+[00:52:07] hard and soft costs by this number right
+[00:52:11] here. Now, I can copy that and bring it
+[00:52:13] down. You can see the sum of the hard
+[00:52:15] and soft costs are now being multiplied
+[00:52:17] by this 5% which is my developer fee.
+[00:52:20] And the developer fee is a fee that if
+[00:52:23] you were building for someone else um
+[00:52:27] you they would be paying this to you for
+[00:52:30] your services. For being the developer,
+[00:52:32] you get paid the developer fee on top of
+[00:52:35] more fees that we can talk about if
+[00:52:37] you're raising capital for your deal.
+[00:52:39] Um, but the developer fee can be
+[00:52:40] anywhere from three to eight% of the
+[00:52:44] total project costs. The smaller the
+[00:52:46] project, the higher the fee. Um, that's
+[00:52:48] negotiated between you and the passive
+[00:52:50] capital. Um, but you can see now with
+[00:52:52] how this model works, I can type eight
+[00:52:55] here and then it automatically changes
+[00:52:57] this number here. And interest reserve
+[00:52:59] is super important. We're going to
+[00:53:00] calculate that later, which is why we're
+[00:53:02] leaving it in yellow. And so our total
+[00:53:04] development budget
+[00:53:06] is equal to the sum of everything above
+[00:53:10] it. I can click enter. There we go. Our
+[00:53:13] total development budget. Now it's not
+[00:53:15] calculating interest reserve. So this
+[00:53:17] will change in the future. But I'll just
+[00:53:19] bold that. Select all of this. Alt HBS.
+[00:53:25] There we go. I can get rid of this.
+[00:53:27] Okay. Now my development budget is so
+[00:53:29] spread out. So spread out. I can't
+[00:53:31] really get to see everything like very
+[00:53:34] clearly. And so I'm going to create a
+[00:53:35] development budget summary. Now, this is
+[00:53:38] going to have our land, our hard costs,
+[00:53:40] our soft costs, our contingency,
+[00:53:44] our interest reserve, our developer fee,
+[00:53:48] and our total development
+[00:53:51] budget. Cool. Going to bold that. Select
+[00:53:55] this. Go all the way across. All HBS.
+[00:53:59] Got that? Select the top. Alt H give us
+[00:54:03] the green. Boom. And then our land is
+[00:54:06] just the sum of D. All the land line
+[00:54:10] items. Our hard cost equals the sum of
+[00:54:13] all our hard costs. Soft costs. Select
+[00:54:17] all this. Contingency just equals this
+[00:54:21] cell. Interest reserve just equals this.
+[00:54:24] And I don't have to highlight that
+[00:54:25] because, excuse me, I don't have to
+[00:54:27] highlight that because when this number
+[00:54:29] changes, this number down here will
+[00:54:31] automatically change. And then the
+[00:54:32] developer fee. Oh, and I mean what I
+[00:54:34] could have done here is just contingency
+[00:54:36] equals this. And I could have just
+[00:54:38] copied this down like that. But I'll
+[00:54:40] just alt hvf
+[00:54:43] for the formats or the formulas. Select
+[00:54:46] all this. Control shift a to make it
+[00:54:49] that format that I like. And there we
+[00:54:51] go. That's zeros should always show up
+[00:54:53] as dashes. Perfect. Exactly how it's
+[00:54:56] shown above here. Boom. And then because
+[00:55:01] I see there's a a possibility that you
+[00:55:04] guys are going to add a row here. Add
+[00:55:08] $5,000 or $50,000. And okay, it's being
+[00:55:12] calculated here. But I just want to be
+[00:55:16] 100% sure that the development budget
+[00:55:19] shown up here
+[00:55:21] is
+[00:55:23] adding everything from over here as
+[00:55:27] well. So I'll make this equals the sum
+[00:55:29] of this. Yeah, I just always want to
+[00:55:33] make sure that these numbers are
+[00:55:34] reflecting what's actually going on over
+[00:55:36] here. Just going to get rid of that. So
+[00:55:39] I'm just going to do a test. We'll say
+[00:55:41] that if this equals this, we'll do an if
+[00:55:46] statement. So if this equals this, then
+[00:55:51] spit out true. If not, spit out false.
+[00:55:56] So if I make this one, then we know
+[00:55:58] there's a problem in our financial
+[00:56:00] model. So we want to just be double sure
+[00:56:04] um for something like that. So then
+[00:56:07] we'll just make this alt h.
+[00:56:13] Give it more borders. We'll do an
+[00:56:15] outline of this.
+[00:56:18] All hbm.
+[00:56:20] All hbo to give it the bottom border.
+[00:56:23] All h
+[00:56:26] give it gray. And then make it smaller.
+[00:56:29] All h
+[00:56:31] all hk.
+[00:56:33] So then we'll put in here dev
+[00:56:37] dev budget and dev budget summary
+[00:56:44] are equal.
+[00:56:49] There we go. So that's an 8 point. We'll
+[00:56:52] make that eight point as well. Cool.
+[00:56:55] So that is the development budget
+[00:56:57] summary. And we are almost done. We're
+[00:57:01] almost done with the input side. So
+[00:57:03] these are all of our inputs essentially.
+[00:57:05] And then everything that goes on here is
+[00:57:07] going to be modeled in our cash flows,
+[00:57:10] which [snorts] is the the third or the
+[00:57:13] second step. And then the final step is
+[00:57:14] calculating our returns. So we're almost
+[00:57:17] done with the input side. The mo one of
+[00:57:19] the more important parts or actually all
+[00:57:21] this is important, but the financing
+[00:57:25] assumptions is what we're going to do
+[00:57:27] next. Alt H. Give it that green.
+[00:57:32] And we're going to do our There's two
+[00:57:34] assumptions that we're going to need
+[00:57:35] data for our our construction loan
+[00:57:40] and our permanent financing.
+[00:57:44] Select all that and I'm going to hold
+[00:57:46] control and select all this as well. I'm
+[00:57:48] going to alt hh going to give it this
+[00:57:51] gray. Perfect. And so for our
+[00:57:53] construction loan, we're going to need
+[00:57:55] to know something called direct costs.
+[00:57:59] We'll get into that soon. We'll need to
+[00:58:02] know our loan to cost.
+[00:58:06] In other words, LTC, loan to cost. We're
+[00:58:10] going to need to know our loan amount,
+[00:58:13] our equity required, our interest rate,
+[00:58:19] and our term in months. Okay. Then for
+[00:58:24] our permanent financing, we'll need to
+[00:58:25] know our appraised
+[00:58:28] value, our loan to value, our LTV. So
+[00:58:34] LTV is different than LTC. Okay. loan to
+[00:58:38] value, our loan amount,
+[00:58:41] our interest rate, our term and months,
+[00:58:46] and our monthly
+[00:58:49] payment. Cool.
+[00:58:52] Copy that all the way across. Alt HBS.
+[00:58:55] Boom. And then the last thing because
+[00:58:57] it's so small, um, just so we can just
+[00:59:01] clear the mind is our exit assumptions.
+[00:59:05] These are going to be the things that
+[00:59:06] drive whether uh like how much we sell
+[00:59:10] our property for. And for that, we'll
+[00:59:12] just need to know our hold period. We'll
+[00:59:15] do this in years.
+[00:59:18] We'll need to know our exit cap rate.
+[00:59:22] Yeah. And our closing costs. Oh, we're
+[00:59:26] getting so close. We're getting so
+[00:59:28] close. Alt H.
+[00:59:31] Boom. Control Shift A to make it
+[00:59:36] formatting that we like. I mean, this is
+[00:59:38] actually all going to change. And then
+[00:59:40] we'll make all these blue. So, control
+[00:59:42] shift B. So, our exit cap rate, we can
+[00:59:44] just put in a placeholder number. We'll
+[00:59:46] call it 12%.
+[00:59:49] But I I just want to put 12. And I want
+[00:59:51] to format it as a percentage. So,
+[00:59:54] control shift five to make it a
+[00:59:55] percentage. It's already a percentage,
+[00:59:57] but you can see if I did control shift 5
+[01:00:00] makes it a percentage. Then I just type
+[01:00:01] out 12. Control alt right arrow right
+[01:00:04] arrow to give it more percentage points
+[01:00:05] because what if it's like 12.25,
+[01:00:08] you know. Um, and then our closing costs
+[01:00:11] are typically paid by the seller, which
+[01:00:13] is us, which is why we're going to
+[01:00:14] include it. And we'll assume 5%. I also
+[01:00:19] want to see more decimal points for
+[01:00:20] that. And then our hold period, we'll
+[01:00:22] make that yellow because we're going to
+[01:00:23] get back to it. Okay, let's get into
+[01:00:27] closing this out. So, with our
+[01:00:29] construction loan, my bank is going to
+[01:00:32] look at this number. I'm going to show
+[01:00:33] him my budget. I'm going to say, "Hey,
+[01:00:36] bank, my project's going to cost this
+[01:00:37] much." And the bank is essentially going
+[01:00:40] to say, "Well, I'm not going to consider
+[01:00:43] all this as value that I can lend
+[01:00:45] against because
+[01:00:48] I'm not going to pay for your meals. I'm
+[01:00:50] not going to give you financing for your
+[01:00:52] meals, for your for your uh gas that
+[01:00:57] you're estimating that you're going to
+[01:00:58] spend for your mover because if you
+[01:01:00] don't pay me back my money, I'm not
+[01:01:02] going to be able to get that. I'm not
+[01:01:04] going to be able to foreclose on that
+[01:01:05] value that I paid you for. Or uh or
+[01:01:09] maybe some like miscellaneous stuff. I
+[01:01:11] think we covered everything like food,
+[01:01:13] gas. Oh, another good example. um the
+[01:01:16] bank is probably not going to lend you
+[01:01:17] against your couch that you plan on
+[01:01:19] installing because uh if you don't pay
+[01:01:22] the bank uh and they foreclose on the
+[01:01:25] property, you could still go onto the
+[01:01:26] property and remove the couch, remove
+[01:01:28] the rug, remove the paper towel holder,
+[01:01:30] remove all of that. They're costs that
+[01:01:33] you need to be carrying in your budget,
+[01:01:35] but as far as direct costs that the bank
+[01:01:38] can lend against, they can't include
+[01:01:41] them, you know, and so the bank is going
+[01:01:44] to look through your development budget
+[01:01:47] and they're going to tell you what they
+[01:01:49] can consider as a cost because
+[01:01:52] ultimately they're going to take a loan
+[01:01:54] to cost percentage from your direct
+[01:01:56] costs. They're going to tell you
+[01:01:58] everything that can be included in the
+[01:01:59] cost and everything that can't. So land
+[01:02:02] purchase price all this is good. Design
+[01:02:04] cost is all stuff that should be
+[01:02:06] considered. Closing costs is all stuff
+[01:02:09] that needs to be paid. Right? But this
+[01:02:11] is an exercise that you should go
+[01:02:13] through with your lender. Ask them what
+[01:02:15] are all the direct costs? What are all
+[01:02:16] the things that you guys are considering
+[01:02:18] as value?
+[01:02:20] And so how do we arrive at this? Well,
+[01:02:22] I'm going to create a switch in my in my
+[01:02:26] development budget that I call it direct
+[01:02:29] cost question mark alt hoi to give it
+[01:02:34] the space it deserves.
+[01:02:36] And then I'll make this a switch. So in
+[01:02:39] order to do that, I go to data. I go to
+[01:02:43] I go to data validation. I go to list
+[01:02:47] and then I'll make one that says yes or
+[01:02:51] no. All right. So, apparently I don't
+[01:02:54] need data validation.
+[01:02:57] I don't need quotation marks for this.
+[01:03:00] So, we'll say yes or no. Yes. And then
+[01:03:05] because this is an input, I'll make this
+[01:03:07] all HAC to make it centered. And I'll
+[01:03:10] make it blue because this is
+[01:03:12] fundamentally changing our returns. And
+[01:03:16] so I'll also make it alt h
+[01:03:20] make it yellow. And so for the case, you
+[01:03:23] know, just for simplicity, I'm just
+[01:03:24] going to have all these say yes. But
+[01:03:27] we'll we'll play around with the toggle
+[01:03:29] to make sure that it works. So I'll just
+[01:03:32] ctrl +v
+[01:03:35] on all the areas. I'm just holding
+[01:03:39] control while I select this.
+[01:03:44] Ctrl +V. Boom. And yeah, this is a
+[01:03:47] really So depending on what type of loan
+[01:03:50] it is once we all are doing like massive
+[01:03:53] towers, um the direct costs are going to
+[01:03:56] be more extensive. So a direct the bank
+[01:03:59] will actually finance the developer fee.
+[01:04:02] the bank will actually finance the
+[01:04:06] interest that you're going to have to
+[01:04:07] pay the bank
+[01:04:09] um during construction when the project
+[01:04:11] isn't making any money. Um which is
+[01:04:13] actually really cool. So the bank will
+[01:04:15] give you more money in order to pay them
+[01:04:17] on the money that they gave you. Uh
+[01:04:20] pretty cool pretty cool thing. That's
+[01:04:22] what interest reserve is. Interest
+[01:04:24] reserve is a separate account that you
+[01:04:26] save. if it's like a savings account to
+[01:04:28] pay the interest that you're going to
+[01:04:29] need to pay on the construction loan uh
+[01:04:31] during construction because during
+[01:04:33] construction the project's not making
+[01:04:34] any money and so you need to set those
+[01:04:36] dollars aside to pay interest when the
+[01:04:38] project isn't making any money. That's
+[01:04:40] your interest reserve account.
+[01:04:43] Um and so but for residential loans
+[01:04:48] the amount of these dollars that are
+[01:04:51] considered direct costs are going to be
+[01:04:53] less. um which is why we have this
+[01:04:55] toggle. So now we'll have to create a
+[01:04:59] formula.
+[01:05:00] So we'll call this a sum
+[01:05:03] if formula. So we'll select all of these
+[01:05:07] yeses. That's our range.
+[01:05:11] And the criteria is if says yes, I think
+[01:05:16] we just put yes. Then we'll want to sum
+[01:05:20] everything to the right. Aha, there we
+[01:05:23] go. Okay, so we need a quotation marks.
+[01:05:26] Control shift A. And then we get to see
+[01:05:30] if this cell says yes, then the cell
+[01:05:33] next to it will be added to our sum. So
+[01:05:36] if I make this a no, we can see that it
+[01:05:39] reduced our de our direct cost by
+[01:05:41] $10,000. If we turn this into a yes,
+[01:05:45] then it automatically adds to our direct
+[01:05:47] costs.
+[01:05:48] So, as a developer, you want as many of
+[01:05:51] these things in your development budget
+[01:05:53] to be a direct cost because that means
+[01:05:55] that your bank is considering it a
+[01:05:57] direct cost and is going to give you
+[01:05:58] more money for the project. Um, but the
+[01:06:03] bank might say, "Nope, can't consider
+[01:06:04] that a direct cost. Nope, can't consider
+[01:06:07] that a direct cost. Nope, can't consider
+[01:06:09] that a direct cost." And now your actual
+[01:06:12] budget
+[01:06:13] is $6,000 different than what the bank
+[01:06:17] is considering your project to be. So
+[01:06:19] that's why we have this direct cost um
+[01:06:22] toggle right there.
+[01:06:25] So next thing is our loan to cost. We'll
+[01:06:28] assume 90%. And we'll make that blue and
+[01:06:32] I'll say 90. I think it should be
+[01:06:35] formatted as a percentage already, but
+[01:06:36] control shift five 90. Um, and loan to
+[01:06:41] costs are typically not more decimal
+[01:06:44] places. It's not going to be like 90.5.
+[01:06:47] Um, so we'll just keep it just like
+[01:06:48] that. So our loan amount is equal to our
+[01:06:51] loan to cost times our direct cost.
+[01:06:57] And then we will make this again
+[01:06:59] accounting control shift a
+[01:07:03] which means our equity required is equal
+[01:07:06] to our total development budget minus
+[01:07:09] our loan amount.
+[01:07:12] That's how much cash we need to bring to
+[01:07:13] the deal.
+[01:07:16] There we go.
+[01:07:19] You know, I actually want to add two
+[01:07:20] more rows here.
+[01:07:23] All HHN get rid of that. We'll call this
+[01:07:27] our development budget
+[01:07:34] all H. Nope. All HB L
+[01:07:40] HBR
+[01:07:42] to add that. And then
+[01:07:46] O6
+[01:07:48] O HFK O HFK.
+[01:07:52] So I just want to know the difference.
+[01:07:54] All HFK all HFK I want to know the
+[01:07:58] difference between the development
+[01:08:00] budget and the direct costs.
+[01:08:04] So the development budget is just equal
+[01:08:07] to this
+[01:08:10] and the delta is just this minus that.
+[01:08:14] Cool.
+[01:08:16] So now I get to see how much money I'm
+[01:08:18] spending on the project that the bank is
+[01:08:19] not considering actual costs on the
+[01:08:22] project.
+[01:08:23] Okay.
+[01:08:25] loan amount direct cost times loan to
+[01:08:28] cost equity required.
+[01:08:32] That looks good. I'll just keep this a
+[01:08:34] little bit more local. So I'll have take
+[01:08:37] the development budget
+[01:08:39] from there. Then our interest rate. This
+[01:08:42] is something that the bank's going to
+[01:08:43] tell us.
+[01:08:45] Call 8.5.
+[01:08:48] Make it a percentage. 8.5.
+[01:08:51] And we'll make it blue. and add some
+[01:08:53] decimal places there. So you can see
+[01:08:56] input cells are still being kept in blue
+[01:08:58] and oh we need to add the background
+[01:09:02] to keep consistent. And then the term
+[01:09:06] the term in months. So typically
+[01:09:08] construction loans are 12 months
+[01:09:10] but you have to confirm with your
+[01:09:12] lender. And we could even do this make
+[01:09:15] it a little bit more fancy. Just go to
+[01:09:17] numbers custom add months.
+[01:09:22] There we go. 12 months. And then I can
+[01:09:24] just call this term. There we go. And to
+[01:09:27] pop into the number formatting, I'm
+[01:09:29] clicking control one. And to get rid of
+[01:09:32] that, I'm clicking escape. So there we
+[01:09:34] go. That is our construction loan
+[01:09:37] assumptions. Now, our appraised value is
+[01:09:41] what we project our property to appraise
+[01:09:44] at after we're done construction. Now,
+[01:09:48] this is not something that you can
+[01:09:50] assume. Um, well, I guess it's something
+[01:09:53] that you have to assume. Um, but the
+[01:09:56] person that I would go to to help you
+[01:09:58] assume what your appraised value is
+[01:09:59] going to be after you're done
+[01:10:00] construction is a realtor in the area
+[01:10:03] that has done a lot of sales because
+[01:10:05] they're going to they're going to have
+[01:10:06] the greatest feel on the market to know
+[01:10:08] what your project is likely going to
+[01:10:10] sell for once it's complete or what it's
+[01:10:12] worth or what it's going to appraise
+[01:10:14] for. So, I'm going to assume that number
+[01:10:17] right there. Control shift A. Make that
+[01:10:21] blue. Alt H.
+[01:10:23] Select that. Our loan to value. Now, if
+[01:10:27] we're doing two closes,
+[01:10:29] um, this model is assuming that we're
+[01:10:31] doing two closes because that's kind of
+[01:10:33] like the worst. It kind of reduces the
+[01:10:36] returns more. Um, but you also get to
+[01:10:38] cash out. It's just like it's simpler to
+[01:10:41] model the one close loan. And so, um,
+[01:10:45] we're modeling the two close loan for
+[01:10:47] those people that will be doing two
+[01:10:48] closes. Um, now, if you're doing a
+[01:10:51] two-close loan, you're only going to be
+[01:10:53] able to take out the amount you're only
+[01:10:56] going to be able to take out a loan
+[01:10:58] that's equal to the loan amount that you
+[01:11:00] took out for construction. But if you
+[01:11:02] praise appraise a certain amount higher,
+[01:11:05] you'll be able to take out you'll be
+[01:11:06] able to take cash out. And that loan to
+[01:11:08] value maximum is 80%. The bank's not
+[01:11:11] going to let you take any more than 80%.
+[01:11:14] So, if you want to take cash out, you
+[01:11:16] have to make sure that 80% of what you
+[01:11:18] appraise for is going to be more than
+[01:11:21] what your uh than what your construction
+[01:11:24] loan amount is. Otherwise, you're not
+[01:11:26] going to be a you're not going to have
+[01:11:27] enough cash. Otherwise, you're just
+[01:11:28] going to default to taking the equal
+[01:11:30] amount of that loan, and you're not
+[01:11:33] going to be able to take any cash out.
+[01:11:34] There we go. So, the loan amount is
+[01:11:35] equal to this times that. And here we
+[01:11:38] can see that 80% of what we project to
+[01:11:41] appraise for is not greater than the
+[01:11:44] loan amount for our construction loan.
+[01:11:46] So that which means that the actual loan
+[01:11:49] amount that we're going to take out is
+[01:11:51] going to be this right here. So what we
+[01:11:53] can do is the loan amount is equal to
+[01:11:56] the maximum
+[01:11:59] of this or this times that. So here we
+[01:12:04] can see that because 80% of that is less
+[01:12:09] than our loan amount, the max formula is
+[01:12:13] is using this number instead. So we kind
+[01:12:16] of get to play around and I can
+[01:12:18] essentially do I'll go to data what if
+[01:12:21] analysis goalsek is I'm going to set
+[01:12:24] this I'll set this cell right here.
+[01:12:26] Okay, we got that [music] to $461,238.
+[01:12:33] So, $1 more than our current loan amount
+[01:12:37] by changing our appraisal amount. So,
+[01:12:39] essentially once I click okay, it's
+[01:12:42] going to tell me how much I need to
+[01:12:43] appraise for in order for me to just
+[01:12:46] take $1 out um to me to be able to just
+[01:12:49] take $1 out in our cash out refinance.
+[01:12:52] I'm going to click okay. It's
+[01:12:53] calculating. Calculating. Okay. Okay.
+[01:12:55] And there we go. We have to appraise for
+[01:12:58] $576,000
+[01:13:00] or more in order for us to be able to do
+[01:13:03] a cash out refinance. So, if I'm going
+[01:13:06] into this deal and I know that number um
+[01:13:09] and okay, we got our development budget
+[01:13:12] right here and I don't think or I'm I'm
+[01:13:15] talking to a realtor and the realtor
+[01:13:17] doesn't think that I'm going to be able
+[01:13:18] to appraise for $576,000
+[01:13:21] or more, then it's probably better just
+[01:13:24] to do a onelo construction loan. This is
+[01:13:26] actually really important. It's probably
+[01:13:28] better just to do a one close
+[01:13:29] construction loan because I'll be saving
+[01:13:31] $10,000 on the closing cost alone just
+[01:13:34] to be able to refi. And if I'm not going
+[01:13:35] to be able to take any cash out in the
+[01:13:37] refi, then I better be saving money on
+[01:13:40] the interest rate or Yeah, that's
+[01:13:43] probably it. Then I better just be
+[01:13:44] saving money on the interest rate. And
+[01:13:45] that's exactly why we do financial
+[01:13:47] modeling is uh is to make smarter
+[01:13:49] financial decisions. All right, so here
+[01:13:52] we go. We'll still assume that we
+[01:13:53] appraised for 550, which means we're
+[01:13:56] defaulting back to that. Our interest
+[01:13:59] rate is going to be less than
+[01:14:00] construction. We'll call it 6.75%.
+[01:14:04] 6.75.
+[01:14:07] Boom. Now, our term for a standard
+[01:14:11] 30-year mortgage is going to be 360
+[01:14:13] months. And then our monthly payment,
+[01:14:16] all right, let's do our calculation. Is
+[01:14:17] equal to the PMT function, which is
+[01:14:20] taking our rate, dividing it by 12,
+[01:14:23] taking our amount of periods, which is
+[01:14:26] the amount of the term of our loan. Then
+[01:14:28] we're taking the negative lo of the loan
+[01:14:31] amount, and then closing it, clicking
+[01:14:33] enter. And that is what our monthly
+[01:14:35] payment on our loan will be before
+[01:14:38] interest, before or sorry, before taxes,
+[01:14:42] before insurance, which is sometimes
+[01:14:44] lumped into your uh your monthly
+[01:14:46] payment, but sometimes not. Okay. And
+[01:14:49] that is all of your financing
+[01:14:50] assumptions. Last thing to do is alt
+[01:14:53] hbs, alt h green, and we'll just make a
+[01:14:59] switch here for our hold period. So
+[01:15:02] we'll go to data data validation. We'll
+[01:15:06] give it five years. Fivey year hold
+[01:15:08] period is pretty long and anything after
+[01:15:11] five years maybe the the financial model
+[01:15:14] kind of we don't know how much it's
+[01:15:15] going to appraise for. It's kind of
+[01:15:16] harder to project how much it's going to
+[01:15:17] sell. So we'll just we'll just cap it at
+[01:15:19] five. And actually I need to use this
+[01:15:22] number moving forward. So I have to
+[01:15:25] change this. I actually have to just
+[01:15:26] have to make this one two three four
+[01:15:30] five. There we go. One, two. Okay. Then
+[01:15:35] what I could do, control one, go into
+[01:15:38] custom. Yeah, that's good. Alt H. Now
+[01:15:43] that's filled out. Boom. Alt H. We'll
+[01:15:46] make this standard number. So control
+[01:15:48] shift M. Actually, I want that to the
+[01:15:50] right. Alt H A R. Okay. No, I want to
+[01:15:53] center it. Alt H A C. Okay. Hold period
+[01:15:56] years. Cap rate. Looking good. All
+[01:15:58] right. So we have interest reserve still
+[01:16:01] to calculate and then our returns. Um
+[01:16:04] our development budget we can do right
+[01:16:05] now. This is equal to right there.
+[01:16:10] Enter. Our equity required was
+[01:16:13] calculated in our financing assumptions.
+[01:16:15] It's important to know how much money
+[01:16:17] you need in order to do a deal because
+[01:16:18] then you could determine whether you
+[01:16:20] need to raise capital from family and
+[01:16:21] friends or whatnot. And then the hold
+[01:16:25] period, we got that down here. And that
+[01:16:29] is where I'm going to do custom. And h I
+[01:16:33] might get rid of the one-year option
+[01:16:35] because if you're going to be selling
+[01:16:37] based on a cap rate, if you build in one
+[01:16:39] year and you want to sell, you have no
+[01:16:40] income history. And so it really doesn't
+[01:16:43] make sense to have that. So I will get
+[01:16:45] rid of it. Go to data data validation
+[01:16:48] and get rid of that one. All right. And
+[01:16:51] then we can get rid of that. All HHN.
+[01:16:55] Okay. And okay. Actually, we can
+[01:16:57] calculate yield on cost. So, our yield
+[01:17:00] on cost is just equal to our net
+[01:17:03] operating income divided by our
+[01:17:06] development budget. Click enter. Make
+[01:17:08] that a percentage. Give me some more
+[01:17:11] decimals. Alt hhn. Control shift k to
+[01:17:15] make it black because it's an output
+[01:17:16] cell. And that is about just as much as
+[01:17:21] we can calculate right now. For the rest
+[01:17:23] of it, we'll have to do our cash flow,
+[01:17:24] which is what we're going to do next.
+[01:17:26] Moving into the cash flows, we're going
+[01:17:27] to make this smaller. So, we're going to
+[01:17:29] do alt ho. Click one, then enter. And
+[01:17:33] then we are going to we'll start here.
+[01:17:36] We may need to adjust. Well, we'll start
+[01:17:38] with our land acquisition
+[01:17:42] date. Land acquisition
+[01:17:45] date. I think that's being spelled
+[01:17:46] correctly. Then alt h a r and then alt h
+[01:17:50] fk. Then Ctrl I. Oh, then hold control
+[01:17:54] and then click I. There we go. Then
+[01:17:56] we're going to alt H. Give it that beige
+[01:17:59] color. And then we're going to click
+[01:18:02] control shift3 to format it as a date.
+[01:18:05] And then we're going to we're just going
+[01:18:07] to assume today's date. We're going to
+[01:18:08] assume we acquired the the land today,
+[01:18:11] which is the 1st of August, 2026.
+[01:18:15] There we go. And you can see it
+[01:18:17] automatically formats it in a standard
+[01:18:19] format. So we can control shift3 is how
+[01:18:23] we get there. And since this is an input
+[01:18:25] cell, we're going to click control shift
+[01:18:26] V and make it blue. Next thing is we're
+[01:18:29] going to go above. We're just going to
+[01:18:30] click zero. We're going to go above one
+[01:18:32] more and we're going to do zero. Now I'm
+[01:18:34] going to format this as a month. So
+[01:18:36] using our shortcut, we're going to click
+[01:18:38] control shift alt m. Now it makes it a
+[01:18:41] month. Then right above control shift
+[01:18:43] alt y and it makes that a year. So you
+[01:18:46] can still see it's acting as a as a
+[01:18:49] number, but it says year. So now when I
+[01:18:51] go equals this cell + one, it says this
+[01:18:55] is year one. Then if I go over here,
+[01:18:57] plus one, then it says year two. But
+[01:19:00] we're going to do things a little bit
+[01:19:01] differently. So for months, we're going
+[01:19:03] to go this plus one. And we're going to
+[01:19:05] bring this out to month six six years
+[01:19:09] out worth of months. So five years
+[01:19:12] brings us to 60. Six years brings us to
+[01:19:14] 72 months. Click that and I'm going to
+[01:19:17] hide every column to the right. So I'm
+[01:19:19] going to do control0 to do that to show
+[01:19:22] you what I did again. Controll space to
+[01:19:25] select the column. Control shift right
+[01:19:28] arrow to select everything to the right.
+[01:19:30] And then controll0
+[01:19:32] to hide everything after that. All
+[01:19:35] right. Then we're going to go over here
+[01:19:37] right above month. We're going to do
+[01:19:39] equals. What are we going to do? Equals.
+[01:19:41] Equals. Round up. Click tab. Round up
+[01:19:45] this number divided by 12. Round up to
+[01:19:49] zero digits. There we go. And now if I
+[01:19:51] copy that formula over, then once I get
+[01:19:54] to month 13, it's going to round up to
+[01:19:56] year two. And then in order to advance
+[01:20:00] 12 cells to the right, I'm just going to
+[01:20:02] hold Ctrl Alt and then right arrow,
+[01:20:04] right arrow, right arrow, and it's going
+[01:20:06] to advance me 12 cells to the right.
+[01:20:08] Little little shortcut there. So year
+[01:20:10] six. Oh, bring me out all the way to
+[01:20:13] Yeah. 1 2 3 4 5 6 7 8 9 10 11 12. Okay.
+[01:20:18] Yeah, we're showing all of your six.
+[01:20:19] Then Ctrl Alt left left brings us all
+[01:20:23] the way back to year zero. So that
+[01:20:25] calculation is working correctly. And
+[01:20:28] the next one is just to do our dates. So
+[01:20:31] for our dates, h I'll make this the the
+[01:20:34] h the fifth or halfway through the
+[01:20:36] month. So 15 August 2026. Alt Hoi to
+[01:20:40] give us space. So, anytime you see those
+[01:20:43] uh anytime you see those hashtags, it
+[01:20:45] means that there's not enough space. So,
+[01:20:46] I'm just going to click alt hoi to give
+[01:20:48] me enough space. And then month one is
+[01:20:51] just going to be the end of this
+[01:20:52] previous month. The end of this previous
+[01:20:54] month. So, I'm going to do eo month.
+[01:20:57] Click that date. And then we're not
+[01:20:59] moving forward any months. So, just
+[01:21:00] click zero. And it spits out this code.
+[01:21:03] But if I click control shift3 and then
+[01:21:06] alt hoi to give me enough space, you can
+[01:21:09] see that that code was actually a date,
+[01:21:11] but it just wasn't formatted as a date,
+[01:21:13] which is why we click control shift 3.
+[01:21:15] Then for every month after that, I'm
+[01:21:17] just going to click EO month and then
+[01:21:19] move it forward. So that's start date
+[01:21:21] and then we're going to move it forward
+[01:21:22] one month. So we put it a one right
+[01:21:24] after that. You can see it spits out
+[01:21:26] this code. So control shift 3 alt hoi
+[01:21:29] and it gives me the end of the month of
+[01:21:32] the month after August which is
+[01:21:34] September. So our formulas are working
+[01:21:36] good. If I make this the first of August
+[01:21:39] 2026
+[01:21:40] then this stays as that date. But if I
+[01:21:43] make it the 1st of September 2026 then
+[01:21:47] this is going to be that last day of
+[01:21:48] September. This is going to be the last
+[01:21:49] day of October. So our formulas are
+[01:21:51] working well. Um alt hoi. Let's find out
+[01:21:55] what width this is. So, it's at 8.5. So,
+[01:21:58] what I'm going to do, control space,
+[01:22:00] control, shift, right arrow, right
+[01:22:02] arrow, alt, h o w, and I'll make the
+[01:22:05] width of all them nine just to make sure
+[01:22:06] I I'm not running into this issue where
+[01:22:08] I have to alt hoi every time. So, then
+[01:22:11] we can just copy this formula over.rl
+[01:22:13] crl +v. And then again, I'm just going
+[01:22:16] to controll alt right arrow.
+[01:22:19] Control sharp alt right arrow. And I
+[01:22:22] should be moving forward to each July,
+[01:22:25] one year moving into the future. July,
+[01:22:26] July, July, July, July, July, and then
+[01:22:29] August.
+[01:22:31] Um, there we go. So, it's working. Next
+[01:22:33] thing we're going to do is call this our
+[01:22:35] unlevered cash flow. And you'll get to
+[01:22:39] understand why it's called the unlevered
+[01:22:40] cash flow soon. To fix that, we just do
+[01:22:43] alt h a r. Alt h a r. There we go. We're
+[01:22:46] fixed. Control, shift, right arrow. Alt
+[01:22:49] hh. make it green and we're good. So,
+[01:22:53] we're getting into cash flows. So, cash
+[01:22:55] flows are organized in the same way in
+[01:22:57] every single real estate financial
+[01:22:58] model. And it starts with investment
+[01:23:01] cash flows, then it moves into operating
+[01:23:05] cash flows, then it flows into
+[01:23:08] disposition cash flows, then it flows
+[01:23:12] into net cash flow. But this is the
+[01:23:16] unlevered cash flow. And then we can
+[01:23:19] just shorten this. We all we know this
+[01:23:22] is cash flows because we have this up
+[01:23:23] here. So we'll just call this
+[01:23:24] disposition. We'll call this operating
+[01:23:27] and we'll call this investment. Boom. So
+[01:23:30] our investment cash flows are really
+[01:23:33] just our development budget. But in our
+[01:23:34] development budget, all we see is one
+[01:23:36] number. But how does that number play
+[01:23:38] out over time? How are we spending that
+[01:23:40] number over these months of our
+[01:23:42] investment period? Well, let's model it
+[01:23:44] out. So in our investment, I'll just go
+[01:23:47] to our I'll click equals. I'll go down
+[01:23:49] to our development budget summary. I'll
+[01:23:52] click enter. And then we can see land
+[01:23:54] shows up right there. Ctrl + C. Go down.
+[01:23:57] Ctrl +V. And we get to see everything
+[01:23:59] copies down. Beautiful. Ctrl X. Crl + V
+[01:24:03] just to bring that down. Okay, perfect.
+[01:24:05] Now I'm just going to indent this by
+[01:24:07] clicking alt H6. There we go. Things are
+[01:24:10] looking good now. Now, I want to see I
+[01:24:14] know we have those numbers all the way
+[01:24:16] down there, but I want to see my
+[01:24:17] investment cash flows lining up here as
+[01:24:19] well. So, I'm going to do that by
+[01:24:21] clicking equals, going down to my budget
+[01:24:24] summary, clicking enter, and then there
+[01:24:27] we go. So, now I can just copy that
+[01:24:29] down, and I get to see all my numbers
+[01:24:32] are lining up with what they should be.
+[01:24:34] Beautiful. But because these cells are
+[01:24:37] black, it makes it seem like these are
+[01:24:39] being calculated when in reality they're
+[01:24:41] already being calculated. They're just
+[01:24:43] being referenced on another part of this
+[01:24:45] sheet. And so I'm going to make these
+[01:24:46] cells a different color that we haven't
+[01:24:48] seen so far. I'm going to make them
+[01:24:49] green. So to do that, I'm going to click
+[01:24:50] control shiftG. And that just tells me
+[01:24:53] that they're not calculated, but they're
+[01:24:54] just being referenced from another part
+[01:24:56] of the sheet. And so because of that,
+[01:24:58] there's a couple other places on this
+[01:24:59] model where we're just referencing cells
+[01:25:02] that already exist, like our development
+[01:25:04] budget. We can make that green. Our
+[01:25:06] direct costs are being calculated. This
+[01:25:08] is being calculated. There we go. Okay.
+[01:25:11] It seems like this is the only place
+[01:25:12] where things are being referenced
+[01:25:14] directly. And obviously this is all just
+[01:25:15] like one big reference. So we don't have
+[01:25:17] to make that green. Um but there we go.
+[01:25:19] So green, a new convention in uh real
+[01:25:22] estate financial modeling. Now obviously
+[01:25:24] this is still empty. So I'm going to
+[01:25:26] make that yellow. Now, for our
+[01:25:29] investment cash flows, I'm just going to
+[01:25:31] assume now for our investment cash
+[01:25:33] flows, the land, all of it's going to be
+[01:25:35] spent in month zero. And so, I'm just
+[01:25:38] going to do equals all this when the
+[01:25:41] month equals zero. Oh, so we'll start
+[01:25:44] with land. So, land. So, essentially
+[01:25:46] what we want to do is we want to make
+[01:25:47] one formula right here to where when we
+[01:25:50] drag out that formula, it changes based
+[01:25:52] on what we needed to do. So, I'm going
+[01:25:53] to click enter. And essentially the land
+[01:25:56] is only going to get spent on this date.
+[01:25:58] Land is already bought. Land is bought
+[01:26:00] on this date. And so all of our land
+[01:26:02] expenses are going out the door on this
+[01:26:04] date. And so essentially when month when
+[01:26:07] the month equals zero, we're going to
+[01:26:09] need to spit out this number. But look
+[01:26:12] at what happens if I don't lock it. I
+[01:26:14] move it over and then it just references
+[01:26:16] other cell, which is fine. But really, I
+[01:26:19] want this red cell to be sticking to
+[01:26:21] that point right there. So I'm just
+[01:26:23] going to lock it. Now I can copy this
+[01:26:24] all the way over. And there we go. Our
+[01:26:27] land cash flows are modeled. All right.
+[01:26:29] So let's move on to hard cost. Now I
+[01:26:32] want to give myself some space in
+[01:26:33] between these two um these two numbers.
+[01:26:36] So I'm going to click control space
+[01:26:38] control shift plus. Now I get this here.
+[01:26:41] I'm going to control space alt ho w
+[01:26:45] click one enter. And then we are good.
+[01:26:48] I'm just going to hhn to get rid of
+[01:26:50] that. Boom. So, our hard costs, our hard
+[01:26:54] costs start in month one and they end
+[01:26:58] when constructions when construction is
+[01:27:00] complete, which based on our input,
+[01:27:03] we're going to assume that our
+[01:27:04] construction is going to end at the end
+[01:27:06] of 12 months cuz our construction loan
+[01:27:08] is 12 months. If our construction loan
+[01:27:09] was 18 months, then the conservative
+[01:27:11] assumption would be to assume that
+[01:27:13] construction took all 18 months. It'd be
+[01:27:15] great if we could finish it in 6 months,
+[01:27:17] but we're going to assume that's going
+[01:27:19] to take the entirety of the construction
+[01:27:21] term. If you wanted to, you could have a
+[01:27:24] separate cell in financing assumptions
+[01:27:27] to say construction duration, or we
+[01:27:29] could have that up here. But we want to
+[01:27:31] keep this really simple and we want to
+[01:27:33] keep it conservative. And so, we're just
+[01:27:35] going to assume that construction takes
+[01:27:36] all of the financing period. So I'm
+[01:27:40] going to click equals when month is
+[01:27:43] great greater than zero and when month
+[01:27:49] also by the way for this a lot of these
+[01:27:52] cells moving forward we're going to do
+[01:27:53] this thing where we do equals and then a
+[01:27:55] series of like different statements in
+[01:27:57] parenthesis just like that and this is
+[01:27:59] called boolean logic. So I go up here, I
+[01:28:03] say if this equals zero, if I click
+[01:28:05] enter, it's going to spit out true. And
+[01:28:07] if I copy this over, it's going to spit
+[01:28:09] out false because this cell that it's
+[01:28:11] referencing to does not equal zero. And
+[01:28:14] this cell it's referencing to does not
+[01:28:16] equal zero. But what I can do also is I
+[01:28:19] can so just for example, if I change
+[01:28:21] this to one, then it would spit out
+[01:28:23] true. So when we see true in Excel, it
+[01:28:26] also counts as a one or a zero. So if I
+[01:28:30] did equals this, it says true. Okay. But
+[01:28:33] what if I did this time 10? Because a
+[01:28:36] true is essentially playing the role as
+[01:28:39] a one. 1 * 10 equals 10. But 10 * 0
+[01:28:44] because false counts as zero in Excel.
+[01:28:48] We get left with a zero. So that
+[01:28:50] principle in Excel is going to be very
+[01:28:53] helpful for us moving forward as we
+[01:28:54] continue to financially model. So when
+[01:28:57] month is greater than zero and by
+[01:29:01] multiplying two of these statements
+[01:29:02] together we can create like an and
+[01:29:05] situation and month is less than or
+[01:29:09] equal to our construction duration. I'm
+[01:29:13] going to lock that cell clicking F4 then
+[01:29:16] it's going to give us a zero because
+[01:29:18] because month is not greater than zero
+[01:29:21] it is zero starts with cell zero. So if
+[01:29:23] I copy and paste this, I should
+[01:29:25] essentially see ones for every time
+[01:29:28] month is greater than zero or less than
+[01:29:32] or equal to 12. So we'll copy that over
+[01:29:35] and we see there we go. Once this cell
+[01:29:39] is greater than zero, okay, that's true.
+[01:29:42] But month is no longer less than or
+[01:29:44] equal to 12, which this red cell is 12.
+[01:29:48] So we're starting to get zeros. Perfect.
+[01:29:51] Now, if I were to change this cell down
+[01:29:54] here to 18 months, then after 18, we
+[01:29:57] start to see zeros. So, what can we do
+[01:29:58] with this? So, our hard costs are going
+[01:30:01] to be spent equally or for our financial
+[01:30:04] model, we're going to assume that
+[01:30:05] they're going to be spent equally across
+[01:30:07] the entire construction duration. Which
+[01:30:10] means that we can just take this and
+[01:30:13] multiply it by our hard cost. Lock that
+[01:30:16] in place. Our construction duration is
+[01:30:17] not 18 months. So, we're going to change
+[01:30:19] that back to 12 if we can find it
+[01:30:25] right here. 12. Which means that our
+[01:30:27] formula is stopping at 12. Perfect. So,
+[01:30:31] now what we're going to do is we can
+[01:30:33] multiply this by our hard cost divided
+[01:30:37] by and we want to lock our hard cost
+[01:30:40] divided by our construction duration and
+[01:30:43] lock the construction duration as well.
+[01:30:45] And then if we copy that all the way
+[01:30:47] over, our construction costs are equally
+[01:30:50] expensed across the 12 months of
+[01:30:53] construction. And if I change this to
+[01:30:56] say 24 months, then our construction
+[01:30:59] costs are now spread over equally over
+[01:31:01] 24 months. Perfect. So I'm going to
+[01:31:04] control Z to bring that back to 12
+[01:31:06] months. And now I want to do a check.
+[01:31:08] So, I want to make sure that the sum of
+[01:31:12] all these cash flows are equal to what
+[01:31:15] our budget is reflecting because if it's
+[01:31:17] not, if this is if the sum of all these
+[01:31:20] uh cash flows are say 400, then where's
+[01:31:23] that extra $50,000 coming from? We
+[01:31:25] essentially want to do a check on our
+[01:31:27] work. And so, what I'm going to do is
+[01:31:29] right here, I'm going to do if this
+[01:31:33] equals the sum of all these cash flows
+[01:31:35] to the right, then spit off true. And if
+[01:31:38] not, spit out false. And I have to close
+[01:31:41] this parenthesy right there. Okay. Alt
+[01:31:44] HFK. Alt HFK. Make that smaller. Ctrl +
+[01:31:47] C. Bring that down. Crl + V. Okay. So,
+[01:31:50] we can see all right. Our work on hard
+[01:31:53] cost is complete because this says true.
+[01:31:55] Perfect. Now, let's do our soft cost.
+[01:31:57] So, we're going to assume our hard cost
+[01:31:59] and our contingency. Yep. We're going to
+[01:32:02] assume that our soft cost and our
+[01:32:03] contingency are also equally spread out
+[01:32:06] throughout construction. So which means
+[01:32:09] I can essentially use the same formula
+[01:32:12] but pull it down. The only thing that's
+[01:32:13] different is that this value is
+[01:32:15] different. So how can I change that? So
+[01:32:18] if I just copy this formula down and I
+[01:32:20] opened it, this cell is still taking
+[01:32:22] this this number from up here and um
+[01:32:26] instead of looking at the month, it's
+[01:32:28] looking at this date right here. And
+[01:32:30] let's look at one last thing. Okay, it's
+[01:32:33] correct. It's pulling the same or the
+[01:32:34] the right number for that. So, let's fix
+[01:32:37] this. Let's fix this cell. And let's
+[01:32:39] make it so that when we pull the formula
+[01:32:42] down, just our row stays locked for this
+[01:32:45] blue cell. Which means that if I click
+[01:32:48] F4 once, it locks all of that cell. If I
+[01:32:51] click it one more time, we can see the
+[01:32:53] the dollar sign right here next to the
+[01:32:55] number only, which means that it's only
+[01:32:58] locking the row. Now I want to do the
+[01:33:00] same thing here. So I click F4 twice.
+[01:33:02] Now I want my I want this to be locked
+[01:33:04] completely, which is good. But this cell
+[01:33:06] right here, I just want the column to be
+[01:33:08] locked because when I drag this formula
+[01:33:10] down, I want it to start to pick up the
+[01:33:11] soft cost. But when I drag it across, I
+[01:33:14] still want it to be picking up soft
+[01:33:15] cost, not the cell to the right. So I'm
+[01:33:17] going to lock it. I'm going to click F4
+[01:33:19] three times until the dollar sign is
+[01:33:21] just next to O, just next to the row or
+[01:33:23] the column. And then I'm done. So, I can
+[01:33:26] now copy that formula for the hard cost
+[01:33:29] and everything's going to function the
+[01:33:30] same. But if I drag that formula down to
+[01:33:33] our soft cost, I can see that I'm still
+[01:33:35] pulling our month. I'm still pulling my
+[01:33:37] soft cost. And if I copy this formula to
+[01:33:39] the right, I'm still referencing the
+[01:33:41] correct cells. And of course, this cell
+[01:33:44] didn't change. So, it's still pulling
+[01:33:46] that correctly. So, if I just control
+[01:33:48] CRLV all the way to the right, that is
+[01:33:51] working correctly. And the sum of all
+[01:33:52] these is equal to 52. Perfect. And we're
+[01:33:56] going to assume the same thing occurs
+[01:33:58] with our contingency. And there we go.
+[01:34:01] The sum of this 439
+[01:34:04] four. Yeah. 40,390.
+[01:34:08] $40,390.
+[01:34:10] All right. So, next thing is our
+[01:34:12] interest reserve. So, we're again going
+[01:34:13] to skip this over. We're going to
+[01:34:15] control shift Y to highlight that to
+[01:34:18] remind us to get back to it. Next thing
+[01:34:19] is our developer fee. So typically the
+[01:34:22] developer fee is in is the timing of it
+[01:34:25] is strategic because so the developer
+[01:34:28] fee is strategically placed to align
+[01:34:31] incentives between the general partner
+[01:34:33] which is the developer and the limited
+[01:34:35] partner which is the passive capital. So
+[01:34:37] if the developer got all their fee in
+[01:34:39] month zero when they acquired the land
+[01:34:41] then and that's how they make the most
+[01:34:44] of their money from the deal is the
+[01:34:45] developer fee then why are they going to
+[01:34:48] care for the rest of the project? They
+[01:34:49] already got their fee. And so the
+[01:34:50] developer fee is typically paid out um
+[01:34:52] it could be it depends on how it gets
+[01:34:54] negotiated. It could get paid out in
+[01:34:56] installments. So based on different
+[01:34:58] construction milestones, so once when
+[01:35:00] the foundation's complete, when permits
+[01:35:02] are given, all this. Um but we're going
+[01:35:04] to assume the most conservative route,
+[01:35:06] which is all the fee gets paid out when
+[01:35:09] the project gets built. So in month 12.
+[01:35:12] Um but what if construction takes 18
+[01:35:14] months? So we don't want it to be stuck
+[01:35:16] to month 12. we we actually want it to
+[01:35:18] be paid out the month after construction
+[01:35:20] is complete. And so we'll have it do the
+[01:35:22] month after the construction duration.
+[01:35:24] So in order to do that, we're going to
+[01:35:26] say we want it to return true when this
+[01:35:28] cell equals the construction duration.
+[01:35:31] Fix that by clicking F4 + 1. Close that
+[01:35:34] parenthesis. Copy that formula over. And
+[01:35:37] then you get to see the only time it
+[01:35:38] shows true is for the single month after
+[01:35:41] the 12 months. And so just to confirm
+[01:35:44] that our formula is working correctly,
+[01:35:46] if I make this 18, then not only is our
+[01:35:50] our cash flows extending by an extra 6
+[01:35:52] months, but this cell is true for only
+[01:35:56] the one month after construction is
+[01:35:57] complete. So I'm going to control Z
+[01:35:59] that. There we go. Click developer fee.
+[01:36:01] And then we're going to multiply that by
+[01:36:03] this fee. Fix it by clicking F4. Ctrl +
+[01:36:06] CRLV. And then we can see developer fee
+[01:36:10] gets paid out then. Beautiful. So, which
+[01:36:12] means that the total development budget
+[01:36:14] spend every month is just equal to the
+[01:36:17] sum of everything right above like that.
+[01:36:19] And a shortcut that we could do is just
+[01:36:21] by holding alt equals. Oh, and because
+[01:36:23] nothing is here. So, if I just click
+[01:36:25] zero and I made it the accounting
+[01:36:26] format, copy that all the way over. If I
+[01:36:29] just do alt equals, then it
+[01:36:31] automatically takes the sum of
+[01:36:32] everything moving forward. But instead
+[01:36:34] of doing this for each one, I can just
+[01:36:36] copy this formula. Control shift right
+[01:36:38] arrow. Select that all. then Ctrl +V and
+[01:36:42] paste everything. So it looks like
+[01:36:44] everything is calculating correctly.
+[01:36:45] [clears throat] And so let's go ahead
+[01:36:47] and do interest reserve. So interest
+[01:36:48] reserve is pretty interesting. It can
+[01:36:50] get very complicated with how much you
+[01:36:53] want to calculate it. If we were doing a
+[01:36:55] $300 million tower, um we would do a
+[01:36:58] whole draw schedule and we would compare
+[01:37:00] our equity required compared to our how
+[01:37:03] much you know money is coming from the
+[01:37:04] bank. But we're going to make a general
+[01:37:06] assumption for interest reserve and that
+[01:37:09] is that our down payment or that is that
+[01:37:12] our equity required is going to be
+[01:37:15] relatively similar to our land purchase
+[01:37:18] price. That's the assumption that we're
+[01:37:20] going to make. And when we make that
+[01:37:22] assumption, it allows us to calculate
+[01:37:24] interest reserve a lot easier. So
+[01:37:27] interest reserve is going to be
+[01:37:29] calculated by taking before okay before
+[01:37:31] we go into that your payment on your
+[01:37:33] construction loan we'll back up even
+[01:37:35] further. So interest reserve for each
+[01:37:38] month is essentially calculating how
+[01:37:40] much your interest payment is going to
+[01:37:42] be for each month of construction.
+[01:37:45] That's essentially what we're
+[01:37:46] calculating. We're we're trying to
+[01:37:47] calculate how much we're going to spend
+[01:37:49] in construction interest in month 12 11
+[01:37:51] 10 9 8 7 6 5 4 3 2 1. And the way that
+[01:37:54] construction interest is calculated is
+[01:37:56] by taking the sum of all the spend on
+[01:37:59] the project from the previous month. So
+[01:38:03] our interest payment in month six is
+[01:38:05] going to be the interest rate divided by
+[01:38:08] 12 times the sum of all the spend on the
+[01:38:12] project um in all the months previous
+[01:38:15] which is $185,000.
+[01:38:19] Now, this can get that's why we can get
+[01:38:22] very into the weeds with what's a direct
+[01:38:24] cost, what's not a direct cost, what's
+[01:38:27] the loan to cost. All this is going to,
+[01:38:30] you know, impact what how many of these
+[01:38:33] dollars are actually coming from the
+[01:38:35] bank. Um, and how many of them are not.
+[01:38:37] But we're going to, our interest reserve
+[01:38:39] number is not going to be 100% accurate,
+[01:38:40] but it's going to be 95% accurate when
+[01:38:42] we do it this way. If we were moving
+[01:38:44] millions of dollars, we want to be a
+[01:38:46] little bit more accurate, but we can get
+[01:38:47] away with being a little bit uh we can
+[01:38:50] we can be get away with being a little
+[01:38:52] bit more simple with this model. So
+[01:38:54] interest reserve first we have to find
+[01:38:57] how much spend is on the project in the
+[01:39:00] previous month. So with these
+[01:39:02] complicated formulas because interest
+[01:39:05] reserve is probably going to be one of
+[01:39:06] the more complicated formulas that we
+[01:39:08] make is I like to build it in phases. So
+[01:39:11] the first phase is that I want this cell
+[01:39:14] to equal the sum of everything here. And
+[01:39:15] then I want this cell to equal the sum
+[01:39:17] of everything here. I want this cell to
+[01:39:19] equal the sum of everything here. I want
+[01:39:22] this cell to equal the sum of everything
+[01:39:23] here. But I want to just write one
+[01:39:25] formula for it. So this is how we're
+[01:39:26] going to do it. This equals the sum of
+[01:39:30] all these. There we go. So I'm just
+[01:39:32] going to lock this cell right here. And
+[01:39:35] that's not correct. Sum. There we go.
+[01:39:39] That's calculating correctly. And if I
+[01:39:40] copy that all the way over the cell.
+[01:39:43] There we go. And you might be asking why
+[01:39:46] is why aren't we taking the sum of this
+[01:39:48] month's spend? And it's because think
+[01:39:50] about how your credit card is paid. When
+[01:39:52] you're paying off your credit card,
+[01:39:54] you're paying it from the previous
+[01:39:56] previous statement. Um, and construction
+[01:39:59] loans work the same way. There we go.
+[01:40:02] So, that's working. But one thing that I
+[01:40:04] need to fix is that I'm not going to be
+[01:40:07] paying construction interest in month 13
+[01:40:10] because I'm going to refinance in month
+[01:40:12] 12. The construction loan only works for
+[01:40:14] 12 months. After that, I'm not going to
+[01:40:16] be doing construction interest, which
+[01:40:17] means I'm not going to be spending on
+[01:40:19] interest reserve. And so that means that
+[01:40:22] this cell should only output when the
+[01:40:25] month is less than or equal to the
+[01:40:28] construction duration, which we're
+[01:40:30] saying is this right here. I'm going to
+[01:40:32] lock that, close it, and multiply the
+[01:40:35] sum. There we go. So, I'm I'm now going
+[01:40:38] to copy that over. And now we can see
+[01:40:40] that our formula is working up until
+[01:40:43] month 12. After month 12, it just
+[01:40:45] returns zero, which is what we want to
+[01:40:47] see. Perfect. So now the next thing is
+[01:40:49] now we know that in month two, the sum
+[01:40:52] of all the spend that we're assuming
+[01:40:54] these dollars are all coming from the
+[01:40:56] bank because we assume that this
+[01:40:57] purchase all came out of equity. It all
+[01:41:00] came out of cash. Okay. And that's, you
+[01:41:03] know, part of this interest reserve
+[01:41:05] thing is like we're assuming that our
+[01:41:06] land purchase is going to be similar to
+[01:41:08] our equity required, which is around the
+[01:41:10] same. I think for most projects it's
+[01:41:12] typically going to be 10 to 20%. Which
+[01:41:14] is fine. So then we take this amount and
+[01:41:17] we multiply it by the interest rate for
+[01:41:20] the construction loan. Construction loan
+[01:41:22] interest rate. Lock that and divide it
+[01:41:25] by 12. If we copy that, I'm just
+[01:41:28] clicking C and then control shift right
+[01:41:30] arrow and then control +v. We get to see
+[01:41:33] our construction interest spread out
+[01:41:35] over the course of construction. And
+[01:41:37] then in month 13, it stops. That's
+[01:41:39] perfect. Which means that in month two,
+[01:41:41] we're going to get our first payment.
+[01:41:42] It's only going to be $262. And it's
+[01:41:44] going to slowly increase as our spend on
+[01:41:46] the project increases. Now, this cell
+[01:41:49] equals the sum of everything here, which
+[01:41:52] is $17,000. you're going to spend
+[01:41:55] $17,000
+[01:41:56] on the course of construction on just
+[01:41:58] interest, which is why you need to have
+[01:42:00] that cash readily available to you. And
+[01:42:03] then this cell right here is equal to
+[01:42:06] this right here. And now once now that
+[01:42:08] number has now hit our development
+[01:42:10] budget, which increased our project to
+[01:42:12] $535,000.
+[01:42:16] I'm going to make this cell green
+[01:42:18] because it's being referenced, and I'm
+[01:42:19] going to return it to that gray color.
+[01:42:23] Now, some banks will allow you to have
+[01:42:26] interest reserve be a direct cost, but
+[01:42:28] if I don't make it a direct cost, then
+[01:42:31] my equity required just went up a
+[01:42:33] considerable amount. Um, which is why
+[01:42:35] you want to be asking your lender if
+[01:42:38] they consider interest reserve as a
+[01:42:40] direct cost on the project because
+[01:42:41] you're going to be spending on interest
+[01:42:43] the same way that you're spending on
+[01:42:44] construction. Um, and so most banks, it
+[01:42:49] really depends on the bank whether
+[01:42:50] they're going to consider it a direct
+[01:42:51] cost or not. But it's important to know
+[01:42:53] early on because you can see what effect
+[01:42:55] it has on your project as far as like
+[01:42:57] the capital required to complete the
+[01:42:59] project. So now that that's complete, I
+[01:43:01] can select all that all HHN get rid of
+[01:43:04] that highlight and our budgets are
+[01:43:08] working beautifully. There we go.
+[01:43:12] So moving forward, our operating cash
+[01:43:14] flows are just our revenue. So now
+[01:43:17] before then, our unlevered cash flows,
+[01:43:19] we get to see all the dollars that are
+[01:43:21] going to be spent on our project as the
+[01:43:23] investment. These are all dollars
+[01:43:25] leaving the door. These are our
+[01:43:27] investment cash flows. These are the
+[01:43:29] dollars we spend in order to earn our
+[01:43:31] income, our revenue. That's what we're
+[01:43:33] going to model next. Revenue, our
+[01:43:35] expenses, and then we have our net
+[01:43:38] operating income. And then over here,
+[01:43:41] instead of total development budget,
+[01:43:43] we're actually going to call it net
+[01:43:45] investment cash flow. Okay. And then
+[01:43:49] we're going to make this cell equal to
+[01:43:51] sum of everything above it.
+[01:43:56] We're going to make it black because
+[01:43:57] it's being calculated, not referenced.
+[01:43:59] And we're going to underline everything
+[01:44:01] here like that. And then we're going to
+[01:44:03] bold everything on this row. Going to
+[01:44:06] bold everything in that row. and
+[01:44:08] everything is working correctly. So now
+[01:44:11] we're going to do our operating cash
+[01:44:13] flow. So we're going to indent this by
+[01:44:15] clicking alt h6. There we go. And then
+[01:44:19] we're going to put year one here. We're
+[01:44:22] going to alt h a c center it. Crl i alt
+[01:44:26] hfkrl
+[01:44:27] u to underline it. And we got year one.
+[01:44:31] So our year 1 is going to be equal to
+[01:44:34] what we have over here, our revenue. And
+[01:44:36] we can just copy that down. Our
+[01:44:38] expenses. And we can make this control
+[01:44:41] shiftG. Make it green. Underline it. And
+[01:44:44] then alt equals to take a sum above it.
+[01:44:47] Boom. And everything in this row is
+[01:44:49] going to be bold. So we can just do that
+[01:44:51] right now. Ctrl +b. Beautiful. And
+[01:44:54] that's not working correctly. So this
+[01:44:55] actually should be equals revenue minus
+[01:44:57] expenses net operating income. So now
+[01:45:01] our operating income is only going to
+[01:45:03] start after construction ends. Now, we
+[01:45:05] might do pre-bookings. We might get some
+[01:45:08] revenue before the project's complete,
+[01:45:09] but that would make our returns look
+[01:45:11] better. And we don't know if whether
+[01:45:13] we're going to be able to get bookings.
+[01:45:15] And so, like everything else in
+[01:45:17] financial modeling, we're going to model
+[01:45:19] conservatively. We're going to assume
+[01:45:20] that the first time that we make money
+[01:45:22] is when we open. And the next thing is
+[01:45:24] that there likely is some seasonality to
+[01:45:28] this whole, you know, there there it's
+[01:45:31] just a fact. There is seasonality in
+[01:45:32] short-term rentals, but we're going to
+[01:45:34] assume that we earn the same amount in
+[01:45:36] each month by taking our annual revenue
+[01:45:38] and our annual expenses and dividing
+[01:45:40] them by 12. We could easily assume that
+[01:45:43] our electric is going to increase um
+[01:45:45] during the winter months because we're
+[01:45:47] going to be spending more on heating um
+[01:45:50] or more on the hot tub or or all these
+[01:45:52] different things. But we're just going
+[01:45:53] to assume that it averages all out. The
+[01:45:56] thing that we are going to include in
+[01:45:58] our financial model is that we're going
+[01:45:59] to assume because of inflation that
+[01:46:02] we're going to be able to increase our
+[01:46:04] rent every single year. Um, and that our
+[01:46:07] expenses will also increase every single
+[01:46:09] year. And that's going to be growth. I'm
+[01:46:11] going to copy this formatting over all
+[01:46:13] HVR
+[01:46:15] for formatting. And then we're going to
+[01:46:18] assume 3% revenue growth every year. I'm
+[01:46:21] going to make I'm going to make that a
+[01:46:23] percentage. Control Shift 5, Ctrl Alt,
+[01:46:26] right arrow, right arrow. Make that
+[01:46:28] blue. Since this changes our financial
+[01:46:30] returns, I'm going to give it that
+[01:46:32] yellow backdrop. Ctrl C. Ctrl +V. There
+[01:46:36] we go. So, our growth alt controll H ac.
+[01:46:40] Beautiful. So, now that we have this as
+[01:46:42] an input, we need to fill out what our
+[01:46:44] cash flows look like. So, our cash flows
+[01:46:46] only start our cash flows only start
+[01:46:49] after construction ends. So essentially
+[01:46:51] just like all the other formulas we do,
+[01:46:52] we're going to build it one by one. So
+[01:46:55] the first thing is we only want this to
+[01:46:57] spit out a value when month is greater
+[01:47:01] than the construction period. Let's go
+[01:47:03] over here 12 months. Bold that. And then
+[01:47:06] also we want this formula to work for
+[01:47:08] revenue and expenses, which means that
+[01:47:10] when we drag this down, we don't want
+[01:47:12] the month to drag down as well. So I'm
+[01:47:14] going to click F4 twice to lock in the
+[01:47:16] row. And there we go. So essentially
+[01:47:19] what we should see is falses falses
+[01:47:21] falses until we get into month 13 and
+[01:47:24] then you guys have seen me do it enough
+[01:47:25] times but if we were to change that cell
+[01:47:28] down there we'll do it why not do 24 or
+[01:47:32] let's just change it to four. We can see
+[01:47:33] that we're going to start seeing TRS in
+[01:47:35] month five because construction ends in
+[01:47:37] month four. There we go. So that's
+[01:47:39] working correctly. The next thing is
+[01:47:41] that if our comps are doing $100,000,
+[01:47:46] it means that they did $100,000 in the
+[01:47:49] past 365 days, which means and we and we
+[01:47:54] know that rents increase every single
+[01:47:55] year because of inflation. So this
+[01:47:58] number right here was last year's
+[01:48:00] number. It should increase this year one
+[01:48:04] time because we're building for a whole
+[01:48:06] year. So last year's rents, so this
+[01:48:08] year's rents are going to be greater
+[01:48:10] than 100,000. And then once we start to
+[01:48:12] build or once we start to operate,
+[01:48:14] that's going to be two years of growth
+[01:48:17] from the point that we got this comp. So
+[01:48:19] that's called trend. We're our rents
+[01:48:21] could trend 3% from this point. But we
+[01:48:25] model conservatively, which means that
+[01:48:27] if we're taking an average of these
+[01:48:28] comps and we're not going to operate for
+[01:48:30] this year and we're going to start
+[01:48:32] operations in this year, we're still
+[01:48:34] going to assume that we're going to earn
+[01:48:36] the average of these rents. And so,
+[01:48:39] while some people will financial model 2
+[01:48:42] years of rent growth before operations
+[01:48:45] start, we're not going to do this. We're
+[01:48:46] going to do an unted analysis. So, let's
+[01:48:49] go ahead and do that. Now, we're going
+[01:48:50] to multiply this by year 1 / 12. There
+[01:48:55] we go. And then we want to be able to
+[01:48:56] drag this down, which means I need to
+[01:48:58] lock this column. So, click F4 three
+[01:49:01] times. And there we go. If I select 12
+[01:49:04] of these cells up until year 4, up until
+[01:49:07] year three. There we go. The sum is
+[01:49:10] 110,000,
+[01:49:11] which is the sum here. Perfect. But our
+[01:49:14] rents are not increasing at the end of
+[01:49:15] year two. So, let's fix that. Oh, and
+[01:49:17] our expenses are calculating correctly
+[01:49:19] as well. Let's see. There we go. 45,455.
+[01:49:24] 45,455.
+[01:49:25] Perfect. Now, we'll just do this while
+[01:49:27] we're here. We'll underline this and
+[01:49:30] then we'll take the difference between
+[01:49:31] these two. So, this minus revenue minus
+[01:49:33] expenses equals our monthly net
+[01:49:36] operating income. Paste that. And there
+[01:49:39] we go. We have our NOI right there.
+[01:49:42] Beautiful. So, let's do the rent growth
+[01:49:44] now. So our rent growth is equal to this
+[01:49:48] times 1 plus the growth and we're going
+[01:49:53] to lock the column raised to the year
+[01:49:57] minus
+[01:49:59] if I did that correctly. I did it
+[01:50:01] incorrectly. Okay, I did it incorrectly.
+[01:50:04] Okay, and it was because I raised it
+[01:50:06] only to the one and not to two. So we
+[01:50:09] can see here that our rents increased
+[01:50:12] 3%. because this should be 110
+[01:50:15] um,000, but it's 113,000.
+[01:50:19] So, simple fix to the formula, subtract
+[01:50:22] this by two.
+[01:50:25] Copy that over,
+[01:50:27] which means that our first year of
+[01:50:29] operation should be 110. See, beautiful
+[01:50:33] 110. And then at the end of year two, we
+[01:50:35] can see this steps up 3%.
+[01:50:38] Um, beautiful. So the next thing is just
+[01:50:41] to make sure that this formula before I
+[01:50:44] drag this down is fixed to the row.
+[01:50:48] Perfect. Now I can just copy this down.
+[01:50:52] Alt HVF.
+[01:50:55] Now these first 12 months 45,455
+[01:51:00] 45,455.
+[01:51:01] And then we get to see the expense bump
+[01:51:04] right there in year five. And so if I
+[01:51:08] were to make rent growth five and
+[01:51:10] expense growth five, we get to see that
+[01:51:13] that automatically reflects in these
+[01:51:15] calculations.
+[01:51:17] And it happens every single year. So in
+[01:51:20] between years three and four, we see a
+[01:51:22] rent increase. Years four and five, we
+[01:51:25] see a rent increase. Years five and six,
+[01:51:27] we see a rent increase. Which means that
+[01:51:30] our rent growth is working. If we just
+[01:51:32] made growth zero, which you could do a
+[01:51:34] completely unfriended analysis and
+[01:51:36] assume that you're not going to get any
+[01:51:37] rent growth, um, which would be the most
+[01:51:39] conservative way to do your financial
+[01:51:41] modeling, you can see that even at the
+[01:51:43] end of year six, you're still earning
+[01:51:44] the same as you did when you opened
+[01:51:46] shop. Perfect. So, our calculations are
+[01:51:50] working, which means that the last thing
+[01:51:52] that we have to do is calculate
+[01:51:53] disposition. So, the last step is
+[01:51:55] disposition. And this is when you sell
+[01:51:58] the property. So we have here on the
+[01:52:01] left have our exit value which is the
+[01:52:03] value that you sell for. Um this could
+[01:52:05] also be terminal value. I just use exit
+[01:52:08] value. Then we have our closing costs.
+[01:52:11] Going to indent both of these by
+[01:52:12] selecting them both. Shift up arrow one
+[01:52:15] time. Alt H6. And then that leaves us as
+[01:52:19] the net proceeds from we'll call it net
+[01:52:23] unlevered
+[01:52:24] proceeds from sale. Beautiful. Going to
+[01:52:27] bold that. So our exit value the first
+[01:52:30] thing is when is it going to happen? Our
+[01:52:32] exit is going to occur when we say our
+[01:52:36] hold period ends. So if our hold period
+[01:52:38] is two then our exit is going to occur
+[01:52:42] at the end of year 2. So in month 24.
+[01:52:45] Then if our hold period is 3 years then
+[01:52:47] we want it to be in month 36 and so on.
+[01:52:50] And so we need it to be dynamic based on
+[01:52:54] this cell. So how do we write a formula
+[01:52:56] to do that? So we do that by taking this
+[01:52:58] cell minus this. We'll make that a
+[01:53:01] number. Copy that. Send it over. Oh,
+[01:53:04] incorrect. So I need to make this the
+[01:53:06] year. So this returns a one now at the
+[01:53:09] start at the end of each year. So end of
+[01:53:12] year two, end of year three, end of year
+[01:53:14] four, end of year five, and then that.
+[01:53:16] Okay, perfect. But also the year has to
+[01:53:18] be equal to the year that we want to
+[01:53:20] exit. Block that cell. Close the
+[01:53:23] parenthesis. Enter. Copy that over. and
+[01:53:25] we essentially have it only showing up a
+[01:53:28] one one time throughout the whole cash
+[01:53:31] flow and it's the year that we have in
+[01:53:33] the hold period. So just to make sure
+[01:53:35] that it works, if we convert this to
+[01:53:37] four, we should have the one show up
+[01:53:39] only one time at the end of year four.
+[01:53:41] Beautiful, beautiful, beautiful. Okay,
+[01:53:43] it works. So we're going to change this
+[01:53:44] to two. Boom. And the exit value, we'll
+[01:53:47] calculate it right here and then we'll
+[01:53:49] spread the formula over. The exit value
+[01:53:51] is going to be calculated by taking NOI
+[01:53:54] and dividing it by a cap rate. Now, this
+[01:53:57] might be a foreign concept for some of
+[01:53:58] you, but that's how it's calculated. And
+[01:54:00] if you want more information, I can
+[01:54:02] point you towards more resources, but
+[01:54:04] the way that investors look at valuing
+[01:54:06] these properties is by taking NOI,
+[01:54:08] dividing it by cap rate, and that's how
+[01:54:10] they determine how much it's worth. So,
+[01:54:12] let's calculate that. The thing the
+[01:54:14] thing that we have to know before that
+[01:54:16] is these investors are not looking at
+[01:54:18] last year's cash flow because that's in
+[01:54:20] the past. They're projecting how much
+[01:54:21] it's going to earn in the future 12
+[01:54:23] months. Which is why even though our
+[01:54:25] hold period is at a maximum of 5 years,
+[01:54:29] we show 12 or we show a whole year worth
+[01:54:32] of cash flow after that because we need
+[01:54:34] to know that because we need to know
+[01:54:35] that for our reversion cash flow. So
+[01:54:38] reversion cash flow, disposition cash
+[01:54:40] flow, exit cash flow, they all mean the
+[01:54:42] same thing. So this the year after we're
+[01:54:45] projecting the sale is also called the
+[01:54:47] reversion year. So in order to calculate
+[01:54:49] our exit value, we take the sum right
+[01:54:52] exit value is equal to NOI divided by
+[01:54:55] cap rate. So first we have to do the NOI
+[01:54:57] equals NOI equals the forward looking 12
+[01:55:02] months of cash flows and we divide that
+[01:55:04] by the exit cap rate which is all the
+[01:55:06] way over here. Boom. lock that cell,
+[01:55:08] click enter, and that's the exit value.
+[01:55:10] There we go. Which means that if I take
+[01:55:13] this formula, control C, copy it all the
+[01:55:16] way over, and then if I made this cell
+[01:55:19] right here, A2, then it's calculating
+[01:55:22] the exit value at the end of year 2, but
+[01:55:24] it's taking year 3's NOI 12 months, 1 2
+[01:55:28] 3 4 5 6 7 8 9 10 11 12, perfect, of cash
+[01:55:32] flows, and dividing it by our cap rate
+[01:55:35] down here. So our reversion cash flow is
+[01:55:38] working. The next thing that we have to
+[01:55:40] do is calculate our closing cost. So as
+[01:55:42] the seller we have to pay the closing
+[01:55:43] costs. So we have to calculate that and
+[01:55:46] that is equal to our exit value times
+[01:55:48] the negative or we could even do the
+[01:55:50] negative times the percentage right
+[01:55:53] here. And I click control shift A to
+[01:55:56] turn this into an accounting number. And
+[01:55:57] in accounting negative numbers show up
+[01:55:59] in parenthesis. And this is perfect. So
+[01:56:02] this is 5% of this number right here. So
+[01:56:06] I can just copy that all the way over.
+[01:56:09] So now regardless of when we sell the
+[01:56:12] property, we we sell it in year three.
+[01:56:14] We still have our closing cost being
+[01:56:16] shown right here. So now I can underline
+[01:56:19] this. I can take a sum of that. Ctrl C.
+[01:56:22] And to take the sum again I'm just
+[01:56:24] clicking alt equals clicking enter and
+[01:56:26] then ctrl ctrl +v to get that net
+[01:56:30] unlevered proceeds from sale number.
+[01:56:33] Beautiful. Now the last thing to do is
+[01:56:36] to calculate our net unlevered
+[01:56:39] cash flow which is pretty simple. Our
+[01:56:42] net unlevered cash flow. And for here
+[01:56:44] actually before that I'm going to show
+[01:56:46] what our reversion cash flow looks like.
+[01:56:49] There we go. And some things like
+[01:56:52] expenses are never shown negative.
+[01:56:54] Closing costs are show ne shown
+[01:56:56] negative. And then debt payments are
+[01:56:57] shown negative. Um and so even though
+[01:56:59] both of these are being subtracted,
+[01:57:01] expenses and closing costs, it's just
+[01:57:03] how it's done. Don't don't ask me. Don't
+[01:57:06] ask me why. So we bold that. And then
+[01:57:08] unlevered cash flow equals the negative
+[01:57:12] of our investment cash flows because
+[01:57:13] this is cash out the door plus our net
+[01:57:16] operating income in that month plus our
+[01:57:19] proceeds from sale. Click entertrl ctrl
+[01:57:22] +v and then we get to see how much money
+[01:57:25] is going either out the door or in the
+[01:57:27] door every single month until we exit.
+[01:57:30] The thing that's wrong with our model
+[01:57:32] right now is that we're showing money
+[01:57:33] coming in the door after we sell the
+[01:57:36] property, which is going to cause
+[01:57:37] problems in our financial returns. And
+[01:57:39] so we have to find a way to have these
+[01:57:41] cash flows over here stop the month
+[01:57:43] after we sell the property. And so
+[01:57:45] that's actually a pretty simple thing to
+[01:57:46] do. Starts with another statement at the
+[01:57:49] start of this cell. That statement is
+[01:57:51] when gear and we're going to lock the
+[01:57:54] row is less than or equal to our hold
+[01:57:57] period. And we're going to lock that.
+[01:57:59] Then do your thing. We click enter. Ctrl
+[01:58:02] C. HVF.
+[01:58:05] Then our cash flows stop working. But
+[01:58:09] because okay, we have to fix something.
+[01:58:12] But because we were using those cash
+[01:58:14] flows to calculate our reversion cash
+[01:58:16] flow, it stopped doing that. So we have
+[01:58:18] to fix that. So I will h how do I want
+[01:58:21] to do this? So we have to show the
+[01:58:23] future 12 months of cash flows for a
+[01:58:25] reversion. The thing that we don't need
+[01:58:27] is everything after. Okay, so this is
+[01:58:30] how we're going to do it. We're going to
+[01:58:32] have We're just going to apply that that
+[01:58:34] boolean logic that I took up here. We're
+[01:58:36] just going to controll X this.rl X,
+[01:58:40] actually. Yeah. So, I did only copy
+[01:58:42] right here. So, yeah, perfect. I'm just
+[01:58:44] going to control X that. Click enter.
+[01:58:46] Perfect. I'm just going to apply that at
+[01:58:48] the start of here. Excuse me. And once
+[01:58:50] again, it's not working. Let's see why.
+[01:58:53] So when year 4 is less than or equal to
+[01:58:56] G132.
+[01:58:58] Okay. But it is. So I think this is the
+[01:59:02] last thing that I have to do. I just
+[01:59:03] have to put this in parenthesis. Click
+[01:59:05] enter. Copy that over. And then if I'm
+[01:59:08] not mistaken, boom. There we go. Our
+[01:59:10] formula is now working. And so that is
+[01:59:13] the end of our net unlevered cash flow.
+[01:59:16] Let's select all of this. Control shift
+[01:59:17] right arrow. Right arrow. Alt hbs.
+[01:59:21] We have our boundary. And then I'm just
+[01:59:22] going to bold this right here. And we're
+[01:59:24] done with our unlevered cash flow. Okay.
+[01:59:26] And then we're just going to bold this.
+[01:59:28] Going to turn this into three and three.
+[01:59:30] And you can see what that does to our
+[01:59:32] exit price. If we're growing revenue,
+[01:59:34] then that means we're going to sell it
+[01:59:36] an extra. It's pretty significant what
+[01:59:38] 3% can do to an exit value because
+[01:59:40] you're increasing the amount the
+[01:59:41] property earns, which directly increases
+[01:59:42] how much the property is worth. Very
+[01:59:44] cool. Just making sure this is
+[01:59:46] calculating correctly. So 20,000 is
+[01:59:48] going out the door, 5,000 is coming in
+[01:59:49] the door. So 14,000 makes sense. Just
+[01:59:52] making sure this is calculating
+[01:59:53] correctly. We sell our proceeds are
+[01:59:55] this. We make an extra $5,000 from cash
+[01:59:57] flow. And then we earn nothing after
+[01:59:59] year four. Perfect. So our levered cash
+[02:00:02] flows are a little bit easier. We're
+[02:00:04] going to do alt h the green. We like
+[02:00:07] green. We like oh z. Boom. Perfect. And
+[02:00:10] now we follow the same framework. We
+[02:00:11] have our investment cash flows. We have
+[02:00:13] our operating cash flows. And we have
+[02:00:15] our disposition cash flows. Now we have
+[02:00:18] our net levered cash flow. So now for
+[02:00:22] our levered cash flow, our investment,
+[02:00:24] even though during construction we're
+[02:00:26] seeing these dollars go out the door,
+[02:00:28] that's not exactly cash leaving our
+[02:00:30] pocket, right? And so for our levered
+[02:00:33] cash flow, our investment is really just
+[02:00:35] all of our cash. And this is really just
+[02:00:37] our equity, our equity required. So
+[02:00:39] we'll I'll shorten it to equity. So alt
+[02:00:41] h6 to edit that or to indent that. And
+[02:00:44] then we have net investment cash flow.
+[02:00:48] And so we could just have our equity
+[02:00:51] investment is going to vary greatly. You
+[02:00:53] know, we're going to maybe we have maybe
+[02:00:55] we put down some now and then we pay our
+[02:00:57] equity out over the course of
+[02:00:59] construction to pay down our
+[02:01:00] construction interest. Or maybe we put
+[02:01:02] all of our equity down and then the loan
+[02:01:03] pays itself with our interest reserve
+[02:01:05] and the bank is financing that. And so
+[02:01:08] there's so many ways to model our cash
+[02:01:10] leaving the door, but the most
+[02:01:12] conservative way to do it, which is what
+[02:01:13] we want to do, right, is just model all
+[02:01:15] of it leaving the door at once as early
+[02:01:18] as possible. Um, the more conser the
+[02:01:21] more uh the less conservative way to do
+[02:01:23] it would be to have it all leave later.
+[02:01:26] But the sooner it goes out the door,
+[02:01:28] that's the sooner that our time value of
+[02:01:30] money calculations start, that's the
+[02:01:32] worse it's going to make our returns
+[02:01:33] look. But that's fine because we want to
+[02:01:35] be as conservative as possible. So, we
+[02:01:37] want to just show that equity leaving
+[02:01:38] the door at pretty much as soon as
+[02:01:40] possible. So, how do we model that? All
+[02:01:42] right. So, this is actually a koi. So,
+[02:01:43] how do we model that? So, okay. So, this
+[02:01:45] is before we do that, let's just put our
+[02:01:46] equity that we have to put into the deal
+[02:01:49] right here. That's just this number
+[02:01:50] right here. Boom. And we make that green
+[02:01:53] by clicking control shiftG. Underline
+[02:01:55] that. And then this just equals that.
+[02:01:58] And then we bold. All right. So, our
+[02:01:59] equity investment essentially is however
+[02:02:03] much cash needs to be paid up until all
+[02:02:06] of our equity is depleted, if that makes
+[02:02:08] sense. So, in this case, our equity out
+[02:02:12] the door will be 40 $54,000. And then in
+[02:02:15] the next month is just going to be
+[02:02:16] however much money we have left in our
+[02:02:18] equity account. And then every dollar
+[02:02:20] after that, we'll just we'll just
+[02:02:21] consider be debt. And so, we accomplish
+[02:02:23] that using a min function. That's just
+[02:02:25] the minimum of this or the net
+[02:02:28] investment cash flow minus the sum of
+[02:02:32] everything that happened previously. So,
+[02:02:34] we just need to make sure we lock this,
+[02:02:36] close that, and we're good. And so, if
+[02:02:38] we copy this over, so we accomplish that
+[02:02:40] by using a min function and taking the
+[02:02:43] minimum of either the amount of cash we
+[02:02:45] need or the amount of cash we have
+[02:02:48] available to spend minus the total
+[02:02:50] amount of money we've already spent in
+[02:02:52] equity. There we go. So in this case
+[02:02:55] it's taking the minimum either the total
+[02:02:57] amount of cash that we need since this
+[02:02:58] is less than how much cash we have.
+[02:03:01] We're not going to spend more equity
+[02:03:02] than the project requires right but in
+[02:03:04] this month if I copy this over copy this
+[02:03:06] formula over I didn't there we go. So
+[02:03:09] this go here this red needs to be needs
+[02:03:13] to stay and that should fix it. There we
+[02:03:15] go. So then this month we need 30 or we
+[02:03:18] need $37,000 but we only have $4,979
+[02:03:22] left in equity. and that's what we're
+[02:03:24] able to spend. And that is how you model
+[02:03:26] equity. So we're going to underline
+[02:03:28] this. We're going to this just equals
+[02:03:30] what's right above it. And so that's
+[02:03:32] good. That's our investment cash flow.
+[02:03:34] So then we move to our operating cash
+[02:03:35] flow. So right so this is the situation
+[02:03:38] where this is a situation where the bank
+[02:03:41] is considering this interest reserve as
+[02:03:44] a direct cost. And you can see like all
+[02:03:46] right well how is this possible? I'm
+[02:03:48] able to complete the project with only
+[02:03:49] $4,900. Well, it's because the bank is
+[02:03:52] literally financing every other cost on
+[02:03:54] the project, including everything that
+[02:03:56] you have for your miscellaneous, which
+[02:03:58] is why it's so important to uh to look
+[02:04:01] at all this and see what's actually
+[02:04:02] being a direct cost and what's not. And
+[02:04:04] so here, okay, actually the only
+[02:04:05] difference is a $6,000 difference in
+[02:04:07] direct cost. So, let's just say no, the
+[02:04:10] bank won't consider interest reserve.
+[02:04:12] That increases our equity required,
+[02:04:14] which I'll alt hoi so we're able to see
+[02:04:17] all of that. And no, I don't need all of
+[02:04:19] that. That should be good enough. Then
+[02:04:21] we can see more cash coming out the door
+[02:04:23] um here, right? So you need to playing
+[02:04:26] around with the direct cost is going to
+[02:04:28] be really important. So now we get into
+[02:04:29] our operating cash flow. We already
+[02:04:31] calculated our net operating income. So
+[02:04:33] we can just type that out and we can
+[02:04:35] just bring that from above. So this just
+[02:04:37] equals our net operating income. We can
+[02:04:39] copy that over and we see that the thing
+[02:04:42] that's different in the levered cash
+[02:04:43] flow is that we have our debt. Why did I
+[02:04:45] say debt? our debt service alt h6 to
+[02:04:50] indent that and then after that the
+[02:04:52] difference between these two numbers is
+[02:04:54] called cash flow after financing and
+[02:04:58] that's what you get. So our debt service
+[02:05:00] is equal to what we already calculated
+[02:05:03] it to be which is this. I click f4 to
+[02:05:05] fix it and if I just copy it over well
+[02:05:08] I'm going to change the formatting to
+[02:05:10] accounting. So control shift a and then
+[02:05:12] I'm going to make it negative. So I
+[02:05:13] think debt service should be negative.
+[02:05:15] I'm going to alt hoi. Let's check out
+[02:05:17] the width. Alt ho w. Yeah, we should be
+[02:05:21] good. Crl + c. Now, why are we showing
+[02:05:23] debt service when we're not in
+[02:05:25] operations? And so, what we're going to
+[02:05:26] do here is that we should only ever see
+[02:05:29] something here when the cell above it is
+[02:05:31] greater than zero. So, that's what that
+[02:05:32] does. It references the cell above and
+[02:05:34] then if it's greater than zero, then we
+[02:05:36] get to see the debt service number. So,
+[02:05:37] we can copy that over and there we go.
+[02:05:39] Our debt service is showing. So, after
+[02:05:41] that, we just take the difference
+[02:05:42] between the two after underlining. So to
+[02:05:45] do that I just control shift right arrow
+[02:05:47] control u to underline and then we're
+[02:05:50] back. And because this is already
+[02:05:52] negative I can just alt equals to select
+[02:05:55] that. Now I can copy that formula over.
+[02:05:57] But before I do I'll control to bold it.
+[02:06:00] I'm going to bold that. Ctrl + c control
+[02:06:02] shift right arrow. Crl + v. And we have
+[02:06:06] our cash flow. This is actual money
+[02:06:07] that's hitting our bank account because
+[02:06:09] NOI already reflects taking out
+[02:06:11] expenses. And then we're taking out our
+[02:06:14] debt service. And then this is actual
+[02:06:15] money that we get to keep. Beautiful.
+[02:06:17] After cash flow, after financing, we can
+[02:06:20] take this controll x bring this up. We
+[02:06:22] have our disposition. But actually
+[02:06:24] before that, we have we have to model
+[02:06:27] out what happens if we have a cash out
+[02:06:29] refinance. So I'm just going to controll
+[02:06:31] x all this. Ctrl +v then go up and then
+[02:06:34] we'll call this loan payoff and cash
+[02:06:38] out. I think we need some more space. So
+[02:06:40] I'll crl x crl + v and then for this we
+[02:06:43] need our construction
+[02:06:45] loan amount. We need our permanent
+[02:06:50] financing loan amount. And the
+[02:06:53] difference between the two is our cash
+[02:06:55] out. Bold that. So our construction loan
+[02:06:57] amount is equal to
+[02:07:00] well we have it right here. Loan amount.
+[02:07:02] Then we can make that green. Control
+[02:07:04] shift G. Then our permanent financing
+[02:07:06] loan amount is equal to our permanent
+[02:07:09] financing loan amount which we can also
+[02:07:11] make green. And we can underrite
+[02:07:13] underline that by control U and then
+[02:07:17] taking the difference between the two
+[02:07:18] which would be the permanent loan amount
+[02:07:21] if we cash out would be greater than. So
+[02:07:22] that comes first minus our construction
+[02:07:25] loan amount. In this case there's zero
+[02:07:26] so there's no cash out. But in order to
+[02:07:29] make creating the formulas easier let's
+[02:07:30] get into a situation where we would have
+[02:07:32] a cash out. So all I have to do there is
+[02:07:34] to increase the appraisal amount to
+[02:07:36] let's call it $650
+[02:07:38] optimistic. And so that means that we
+[02:07:40] would take out $43,000.
+[02:07:43] So we have to model that out. And
+[02:07:44] modeling it out really is quite simple.
+[02:07:46] Well, before that we'll just indent
+[02:07:48] this. Controll shift h or alt h6 to
+[02:07:53] indent that. And then essentially
+[02:07:56] whenever the month we'll put this in
+[02:07:59] parenthesis. Whenever the month is equal
+[02:08:02] to the construction duration, which
+[02:08:04] we'll fix with F4, then spit out this
+[02:08:08] value right here. And we'll lock that
+[02:08:10] column by clicking F4 three times. And
+[02:08:14] then we'll also lock this row by
+[02:08:16] clicking F4 twice by locking it in
+[02:08:18] twice, clicking enter. And so there we
+[02:08:21] have it. There we go. In month 12, we
+[02:08:25] are done with construction. At the end
+[02:08:26] of month 12, we're done with
+[02:08:27] construction. At the start of month 13,
+[02:08:30] we're doing operations, which means that
+[02:08:32] the loan trades hands the we pay off the
+[02:08:35] loan in this month. And so, because
+[02:08:37] construction loans are intereston loans,
+[02:08:40] our loan amount, our loan principal
+[02:08:42] started at $476,
+[02:08:45] $814,
+[02:08:47] which is exactly what we see right here.
+[02:08:49] Because there was no principal payoff,
+[02:08:51] the loan amount at the start of
+[02:08:52] construction was the same as the loan
+[02:08:53] amount loan amount at the end of
+[02:08:55] construction. and we pay it off with a
+[02:08:58] bigger loan that we get from the a
+[02:08:59] different bank. The same bank or a
+[02:09:01] different bank, but we pay off the
+[02:09:02] previous loan is what you see going on
+[02:09:04] here. But because we have a bigger loan,
+[02:09:06] we're able to take that cash home with
+[02:09:08] us. It's ultimately a liability because
+[02:09:11] we're paying it down every month after.
+[02:09:13] But we get to keep that cash today. And
+[02:09:15] that's your cash out right here. And
+[02:09:16] that's equal to this minus that fold it.
+[02:09:21] Ctrl CRLV.
+[02:09:23] And that's going to be cash coming in
+[02:09:24] the door which is why we need to model
+[02:09:27] it. Okay. So that is all good. Now we
+[02:09:29] can copy controll X this controll x ctrl
+[02:09:34] +v and then we have our operating cash
+[02:09:36] flows. Okay. Beautiful. We can show what
+[02:09:38] our year why not we'll show what our
+[02:09:41] year 1 cash flow picture looks like.
+[02:09:44] Year one net operating income. This is
+[02:09:47] just equal to what we got up here. And
+[02:09:50] then our debt service is just equal to
+[02:09:52] our monthly payment times 12. We're
+[02:09:55] going to change the formatting of that
+[02:09:56] to accounting by clicking control shift
+[02:09:59] A. And we're going to make it negative.
+[02:10:01] And then we're going to underline it by
+[02:10:03] clicking controllU and then alt equals
+[02:10:06] to take the sum. Click enter. And this
+[02:10:09] is the total cash flow after financing
+[02:10:11] we're going to get in year one. Now we
+[02:10:14] did not copy this down. So just shift
+[02:10:17] select all that. Crl X move it down one.
+[02:10:21] Beautiful. Bold that. And we are looking
+[02:10:25] good. We get to see rent is increasing
+[02:10:29] every month or our cash flow is
+[02:10:30] increasing every month because our debt
+[02:10:32] service is staying the same but our NOI
+[02:10:34] is increasing. So that's really good.
+[02:10:36] Last thing to do is calculate our
+[02:10:38] disposition. So now for our disposition
+[02:10:41] we just take our unlevered
+[02:10:44] proceeds from sale and the only thing so
+[02:10:48] net unlevered proceeds from sale which
+[02:10:50] is our terminal value or our exit value
+[02:10:53] taking out our closing cost and we get
+[02:10:55] our net unlevered proceeds from sale. So
+[02:10:58] we can just take equals this number
+[02:11:01] right here from sale right there. And
+[02:11:03] then the only thing we have to do is pay
+[02:11:05] loan payoff. we have to pay off our loan
+[02:11:08] because they are we're paying the loan
+[02:11:10] down. We're paying down interest and
+[02:11:12] principal every single month, but when
+[02:11:14] we go to sell the property, we have to
+[02:11:16] pay back the we have to pay back the
+[02:11:18] bank for the principal on the mortgage.
+[02:11:21] And so we're going to model that out. So
+[02:11:24] our unlevered proceeds from sale are
+[02:11:26] just this entire row. So we can click
+[02:11:29] enter. So we can just take that from
+[02:11:31] above Ctrl +V and then we get to see
+[02:11:35] right here this number is just being
+[02:11:38] taken down right there. I don't love
+[02:11:40] seeing these. So actually I will um
+[02:11:43] control space control shift right arrow
+[02:11:46] and then alt ho w and then we'll make it
+[02:11:50] I think 10 is probably going to give it
+[02:11:52] enough space. Yeah, perfect. Okay, so
+[02:11:56] our disposition, the cash flows that
+[02:11:58] happen in disposition are our net
+[02:12:00] unlevered proceeds from sale. Now we
+[02:12:02] just have to pay off the loan. So that
+[02:12:05] happens with a very interesting formula.
+[02:12:08] So we use a present value formula. Click
+[02:12:12] tab. Our rate is our permanent financing
+[02:12:15] interest rate right here divided by 12.
+[02:12:18] Now the most interesting part about this
+[02:12:20] formula is the uh periods. So the amount
+[02:12:24] of principal that we paid off which is
+[02:12:26] what this output will share is like the
+[02:12:28] amount of principle left on the loan is
+[02:12:29] relative to how many periods have
+[02:12:31] already occurred. So up until this point
+[02:12:33] 36 periods have occurred. And so for
+[02:12:36] this uh input, we want to show how many
+[02:12:39] periods we have left until the loan
+[02:12:44] needs to be due, which is equal to which
+[02:12:48] is equal to the term, which we're going
+[02:12:50] to fix, minus the amount of periods that
+[02:12:52] have elapsed. Then the payment is just
+[02:12:56] this number right here. We're going to
+[02:12:58] fix that. Close this. Hit enter. And
+[02:13:01] then we are going to make this negative.
+[02:13:03] Actually, no. You know what? It's fine
+[02:13:05] if it shows up like that. I just want to
+[02:13:08] make it There we go. And then alt ho
+[02:13:12] make it 10 just like all the other ones.
+[02:13:14] Uh perfect. So that is the amount that
+[02:13:16] is the amount of principal left due on
+[02:13:19] the mortgage. Now if I just control C
+[02:13:23] and control V this. Yep. It would show
+[02:13:25] everywhere. So we only want to show this
+[02:13:28] number if the number above it is greater
+[02:13:30] than zero. And I didn't completely do
+[02:13:33] that correctly. So we're doing the cell
+[02:13:35] above is greater than zero times the
+[02:13:38] present value. Hit enter. So copy that
+[02:13:41] over. And we have an error. Let's see
+[02:13:44] why. Okay. I didn't fix the rates.
+[02:13:46] That's very important. So over here the
+[02:13:48] interest rate, just hit F4 to fix it.
+[02:13:51] Hit enter. Crl C. Let's copy that across
+[02:13:54] everything. And we get to see it's
+[02:13:56] calculating. Now, to make sure that this
+[02:13:58] is working correctly, I'm going to make
+[02:14:00] an amortization table to show you that
+[02:14:02] this number is the amount of principal
+[02:14:04] left for this loan in month 36 just to
+[02:14:07] show you that this present value because
+[02:14:08] I know a lot of people will build out a
+[02:14:10] full amortization table to find out how
+[02:14:12] much loan needs to be paid off. Um, but
+[02:14:15] this formula does it does exactly that.
+[02:14:17] Um, but just to show you that it does
+[02:14:19] work in month four or if we sold in year
+[02:14:22] four, if we sold in year five, there
+[02:14:23] would be more there would be less
+[02:14:25] principal left. So this number that
+[02:14:26] comes after should be less than 502 if
+[02:14:29] we change the hold period. So let's go
+[02:14:31] ahead and do that. We'll just put it to
+[02:14:32] four. Should be less than 502. And sure
+[02:14:35] enough, it is $495,000.
+[02:14:39] So in those first years of a mortgage,
+[02:14:41] you're really not paying down that much
+[02:14:42] principle, but there you get to see that
+[02:14:43] it's actually working. Beautiful. So
+[02:14:46] we'll just have this equal to sum of
+[02:14:48] everything to the right. There we go.
+[02:14:51] And then the sum or the output of this
+[02:14:54] underline that. And then we have our net
+[02:14:56] unlevered proceedings from sale minus
+[02:14:58] our loan payoff or there we go. That's
+[02:15:01] how much cash flow we're left over with.
+[02:15:03] We can just take the sum. So just alt
+[02:15:05] equals and then the net cash flow is
+[02:15:08] equal to actually we'll go ahead and
+[02:15:10] bold this. Crl +b. And just so you guys
+[02:15:13] can see what's going on here. We start
+[02:15:14] with the sale which occurs here. We pay
+[02:15:17] off our closing costs and we're left
+[02:15:19] with our net unlevered proceeds from
+[02:15:21] sale. Then in our levered cash flow, we
+[02:15:23] pick up where we left off in the
+[02:15:24] unlevered cash flow. We pay off our
+[02:15:26] mortgage and then this is the cash that
+[02:15:28] we're left. So last thing to do is to
+[02:15:30] calculate our net cash flow and we're
+[02:15:32] almost done. This is just equal to the
+[02:15:34] negative investment cash flows because
+[02:15:36] that's cash out the door. And then we
+[02:15:38] have plus our cash out which is really a
+[02:15:41] cash inflow. Then we have our cash after
+[02:15:45] financing. And then we have our net
+[02:15:47] levered proceeds from sale. Hit enter.
+[02:15:50] C. Copy that all the way over. And then
+[02:15:52] we do have to modify that formula just a
+[02:15:54] little bit after I type in here. Net
+[02:15:57] levered proceeds from sale. Bold that.
+[02:16:01] Bold that. Bold all this. And just like
+[02:16:04] we had this problem before, um, every
+[02:16:07] we're showing cash flow after we sell
+[02:16:08] the property, which is going to mess up
+[02:16:10] our financial returns. And so we want to
+[02:16:12] just we can just we'll we'll rewrite the
+[02:16:15] uh we'll rewrite that formula right over
+[02:16:17] here. So if the month is we'll do the
+[02:16:21] year if the year is less than or equal
+[02:16:24] to the whole period which we'll fix
+[02:16:26] there then spit off all of that but
+[02:16:29] we'll put it on parenthesis so that
+[02:16:31] order of operations works. Control shift
+[02:16:35] right arrow controlV and sure enough it
+[02:16:38] works. So right here we have the last
+[02:16:41] thing our cash flow from operations is
+[02:16:43] adding to this and beautiful beautiful
+[02:16:47] from there we can select all this right
+[02:16:50] arrow all hbs
+[02:16:53] okay and then I will also go to view
+[02:16:57] I'll remove grid lines just gives a
+[02:16:59] cleaner look all right and we are almost
+[02:17:02] done now we just have to calculate our
+[02:17:04] returns but before then I just want to
+[02:17:06] make sure I'm calculating everything
+[02:17:07] here on the lefth hand side congruently.
+[02:17:10] So I think this would just look better
+[02:17:11] if I align it to the right. So I'll do
+[02:17:13] alt h a r to align it to the right.
+[02:17:15] Perfect. And then green cells are in
+[02:17:18] fact yep that is taking a difference
+[02:17:21] there. That's taking the difference
+[02:17:23] there. That's taking the difference
+[02:17:24] there. Perfect. This is taking the sum.
+[02:17:27] I just want to make sure that these
+[02:17:28] cells aren't taking the sum of
+[02:17:30] everything to the right. Okay. Good.
+[02:17:32] This needs to be bolded. Bold. Bold.
+[02:17:35] Bold. Everything's underlined. Okay.
+[02:17:37] Could underline this. No, not bold.
+[02:17:40] Underline. H. I don't love that look.
+[02:17:42] We'll unbold that. Okay. Looks good.
+[02:17:45] Looks good. Looks good. I'll just turn
+[02:17:47] this into an accounting and I'll make it
+[02:17:49] negative. That looks right. I like
+[02:17:52] seeing it red. There we go. All right.
+[02:17:53] So, now let's do our returns. So, we'll
+[02:17:55] start with our unlevered returns. And
+[02:17:58] oh, last thing I'll do is just make sure
+[02:18:00] our unlevered cash flow is calculating
+[02:18:02] correctly. So, it's taking the negative
+[02:18:05] investment cash flows. It's adding the
+[02:18:08] operating cash flows and then adding the
+[02:18:10] operating cash flow to the exit.
+[02:18:12] Perfect. Okay, that's why we do our
+[02:18:14] double check because this is not
+[02:18:15] calculating correctly. It's not counting
+[02:18:18] calculating correctly because I changed
+[02:18:20] this number right here. So, this number
+[02:18:22] was showing positive. So, we'll just
+[02:18:24] keep it positive since our formulas are
+[02:18:25] already there, which means that our debt
+[02:18:27] service payments are showing up as
+[02:18:28] negative, which means that our loan
+[02:18:30] payoff is showing up as negative. There
+[02:18:32] we go. That's good. That's good. Let's
+[02:18:34] check one more thing. Make sure that if
+[02:18:37] I move this to two, everything shifts
+[02:18:39] over appropriately, operating for a full
+[02:18:42] year, and then paying off the mortgage
+[02:18:45] right here. Let's turn. And there we go.
+[02:18:48] Things look good. So, we'll do our
+[02:18:50] unlevered returns first. Our IRRa is
+[02:18:53] taken by using the XIRR function. And to
+[02:18:56] learn more about IRRa, I would recommend
+[02:18:58] watching a YouTube video about it. Um,
+[02:19:00] but essentially because so you're trying
+[02:19:03] to compare like a real estate investment
+[02:19:04] to like stocks, but in a stock you don't
+[02:19:07] have, you know, thousands of dollars
+[02:19:09] leaving your bank account before you
+[02:19:11] make tiny upticks in cash and then you
+[02:19:14] have like one big like cash inflow. And
+[02:19:17] so while IRRa isn't an average, you're
+[02:19:20] it's absolutely not an average. You're
+[02:19:22] going to have get people upset thinking
+[02:19:23] about that. And I'm I'm so incorrect for
+[02:19:25] calling it an average, but it's like it
+[02:19:28] kind of makes comparing a real estate
+[02:19:30] investment kind of similar to comparing
+[02:19:32] it to u like an equity investment like a
+[02:19:35] security like a stock. Um but there's
+[02:19:37] like some math that goes behind into it,
+[02:19:39] but that's why I watch I recommend
+[02:19:40] watching a YouTube video about it. So
+[02:19:42] you do XR and you select your values. So
+[02:19:45] control shift right arrow and then you
+[02:19:46] select your dates which are right above.
+[02:19:49] You click enter and there you have your
+[02:19:51] irr. Control shift 5 to make it a
+[02:19:54] percentage. Control alt right arrow
+[02:19:56] right arrow. And then we will alt hn to
+[02:19:59] get rid of that. And then we'll controll
+[02:20:00] shift k to make it black. Our equity
+[02:20:03] multiple is essentially all the positive
+[02:20:06] cash flows the sum of all the positive
+[02:20:09] cash flows divided by the sum of all the
+[02:20:11] negative cash flows. And so let's build
+[02:20:13] this formula in parts. So we do equals
+[02:20:17] sum if and we'll select this whole
+[02:20:19] range. And the criteria is that we'll
+[02:20:22] only sum it if it's greater than zero.
+[02:20:26] Like that in quotation marks if it's
+[02:20:28] greater than zero. Close it. Equals. And
+[02:20:31] there you go. That's the sum of all the
+[02:20:33] positive cash which essentially start
+[02:20:35] right here and end right here. So the
+[02:20:38] sum $690,000744
+[02:20:42] is equal to this right here. Beautiful.
+[02:20:45] Then we divide that by the negative sum
+[02:20:48] if. sum if of this whole range but all
+[02:20:52] the values that are less than zero all
+[02:20:54] the negative values and we put this
+[02:20:56] negative here because we want our equity
+[02:20:58] multiple to show up as a positive
+[02:21:00] number. Um and so if we take a sum of
+[02:21:02] all the negative cash flows which is
+[02:21:04] essentially all these values right here
+[02:21:06] then it would make the equity multiple
+[02:21:08] negative. So we just click enter and we
+[02:21:10] get to see here that our equity multiple
+[02:21:13] is 1.3. So an equity multiple of one is
+[02:21:16] essentially that you put in $1 into the
+[02:21:18] deal and then you got a single dollar
+[02:21:21] back. So an equity multiple of one is
+[02:21:23] like what are we doing? Like we wasted
+[02:21:25] our time. An equity multiple of 1.3
+[02:21:28] means that for every $1 you put in the
+[02:21:30] deal, you got $1.3
+[02:21:32] back. $130 back. That's what equity
+[02:21:35] multiple shows you. to do. But the thing
+[02:21:38] about equity multiple is that it doesn't
+[02:21:39] take into account the time value of
+[02:21:41] money because I could have gotten $1.3
+[02:21:45] back for every $1 I put in 1 million
+[02:21:47] years from now. The way the equity
+[02:21:48] multip equity multiple is calculated is
+[02:21:51] I still would have had an equity
+[02:21:53] multiple of 1.3 versus if my hold period
+[02:21:56] was like 10 million years, my IRRa would
+[02:21:59] be like essentially zero because equity
+[02:22:03] or because irr takes into account the
+[02:22:05] time value of money. If you return the
+[02:22:07] dollars quicker, your IR will get will
+[02:22:09] increase. Okay, so now we'll get rid of
+[02:22:12] we'll do that at the end. And then
+[02:22:13] profit is just equal to the sum of all
+[02:22:16] the cash flows. So select all that, hit
+[02:22:18] enter, and then that is all the profit
+[02:22:21] you put in all the money. This is this
+[02:22:23] is the difference between all the
+[02:22:24] positive cash flows and the negative
+[02:22:26] cash flows. So alt hn to get rid of
+[02:22:29] that. Control shift k. And those are
+[02:22:32] your risk and return metrics for your
+[02:22:34] unlevered cash flow. Now, let's do our
+[02:22:36] levered return. So, I'm just going to
+[02:22:37] get rid of this to not make it
+[02:22:39] distracting. And then I'm going to make
+[02:22:40] it black already. So, our cash on cash
+[02:22:43] return is our cash flow, our year 1's
+[02:22:47] cash flow after financing divided by all
+[02:22:49] the cash that we put into the deal. So,
+[02:22:52] essentially cash on cash. How much cash
+[02:22:55] are you bringing in after relative to
+[02:22:57] how much cash you put in the deal? Hit
+[02:22:59] enter. That's your cash on cash return.
+[02:23:01] Click control shift 5 to turn to a
+[02:23:03] percentage. Control alt right arrow
+[02:23:05] right arrow to give us more decimals.
+[02:23:07] And that is your cash on cash return.
+[02:23:09] That is a really good cash on cash
+[02:23:11] return. Then your DSCR. This is equal to
+[02:23:14] your NOI divided by your debt service in
+[02:23:18] year 1. Hit enter. And we'll make this
+[02:23:21] negative because we want our DSCR to
+[02:23:22] show up as positive. And there you go.
+[02:23:25] Your DSCR is 1.59.
+[02:23:27] Now, if your DSCR is one, that means
+[02:23:30] you're paying as much in debt as your as
+[02:23:33] your operating income. So, you're
+[02:23:35] bringing in zero dollars home, which is
+[02:23:37] a terrible investment, which is why DSCR
+[02:23:39] is so important. You want to be able to
+[02:23:40] see your DSCR before you make your
+[02:23:42] investment. Next thing is our IRRa. So,
+[02:23:44] we calculate the IR the same way. I'm
+[02:23:46] just going to copy this function. Crl C.
+[02:23:49] But I'm going to fix that. Control V.
+[02:23:54] And then I'm just going to drag this
+[02:23:56] down over here. Hit enter. And holy
+[02:23:58] moly, that is huge IRA. That's why we
+[02:24:01] love these deals. Then we're going to do
+[02:24:03] our equity multiple, which is copying
+[02:24:05] the same formula. All HVF. We have to
+[02:24:08] move around some things. I'll just drag
+[02:24:11] this down. Drag this down. Hit enter.
+[02:24:15] You can see the IRA or the equity
+[02:24:17] multiple for the unlevered returns. it
+[02:24:20] like matters. But what really hits your
+[02:24:22] bank account is your your levered equity
+[02:24:25] multiple because this is comparing the
+[02:24:27] actual cash that hits your pocket
+[02:24:29] because you paid all your debt, you paid
+[02:24:31] all your expenses, you paid off the loan
+[02:24:33] compared to or relative to the actual
+[02:24:35] cash that you put in the deal, which is
+[02:24:37] right here, your equity required, your
+[02:24:39] equity investment. So what this is
+[02:24:41] telling you is that in two years of
+[02:24:43] making this investment, you 3xed 3.23xed
+[02:24:46] 23x your capital and then your profit is
+[02:24:49] equal to the sum of all the cash flows.
+[02:24:52] So this essentially tells you on your
+[02:24:55] $58,000
+[02:24:58] cash investment you profited on top of
+[02:25:01] that $131,000.
+[02:25:04] So not including that's already that's
+[02:25:07] after paying off your initial
+[02:25:08] investment. That that's profit. There
+[02:25:10] you go. And with that that is the
+[02:25:13] complete financial model. Um, now that
+[02:25:15] you've completely built it out yourself,
+[02:25:17] you have like a next level of
+[02:25:19] understanding of how numbers flow in
+[02:25:21] these deals, um, you can mess around
+[02:25:23] with the different assumptions and see
+[02:25:25] directly what it does to your returns.
+[02:25:27] Um, and I think the last thing I'll do
+[02:25:30] is just to build out an amortization
+[02:25:32] table to show you guys this payoff
+[02:25:34] actually is like the principal left on
+[02:25:36] this loan is actually that in month 24.
+[02:25:39] So, let's go ahead and do that. Call
+[02:25:41] this amortization
+[02:25:43] table. This is starting
+[02:25:47] period. All right. So, to make this
+[02:25:49] amortization table, we'll need a couple
+[02:25:50] things. We'll need the loan amount.
+[02:25:53] Periods.
+[02:25:55] Periods the payment. So, let's bring all
+[02:25:58] those things over. Alt Hoi. Loan amount
+[02:26:02] equals the loan amount. Make that green.
+[02:26:06] The periods
+[02:26:08] equals
+[02:26:09] 360 months. Payment. There we go. And
+[02:26:14] then the interest rate. We don't really
+[02:26:17] need the interest rate. Yeah, we don't
+[02:26:18] need it. Actually, we do. Equals.
+[02:26:22] All right. All right. So, to make an
+[02:26:23] amortization, we got beginning balance,
+[02:26:27] ending balance plus period.
+[02:26:33] Period is just equal to zero. And then
+[02:26:36] equals this + one. Copy that down all
+[02:26:40] the way to 360.
+[02:26:43] Hey, I was pretty close there. 360. The
+[02:26:47] beginning balance is equal to the loan
+[02:26:50] amount, the interest,
+[02:26:54] principal,
+[02:26:55] the payment, and the ending balance.
+[02:26:58] We'll just give it more space. Alt hoi.
+[02:27:01] Boom. Okay. So, we start like this. This
+[02:27:05] is just all zero. I'll make I'll make
+[02:27:08] make all this the accounting format we
+[02:27:10] like. Perfect. Beginning balance equals
+[02:27:13] the ending balance. Interest equals this
+[02:27:17] times interest rate divided by 12. And
+[02:27:20] we will fix the interest rate by hitting
+[02:27:23] F4. The payment is equal to the payment.
+[02:27:27] And I will just control shift A.
+[02:27:30] Perfect. And then the principal is just
+[02:27:32] the difference between these two. So
+[02:27:33] payment minus interest equals the amount
+[02:27:35] of principle that's being paid down. And
+[02:27:36] so the ending balance is equal to the
+[02:27:38] beginning balance minus the principal.
+[02:27:40] Perfect. And then the beginning balance
+[02:27:42] is just the ending balance. And then we
+[02:27:44] can copy this down. This can be copied
+[02:27:47] down. This can be copied down. And this
+[02:27:49] can be copied down until something
+[02:27:51] breaks. So let's see. Payment. This
+[02:27:53] needs to be fixed. So hit F4. Crl Ctrl
+[02:27:57] +V. And then we can select this whole
+[02:28:00] row. Bring it down 360 periods. And then
+[02:28:04] the ending balance on the last period
+[02:28:07] should be zero. There we go. So we're
+[02:28:08] calculating things correctly, I'm going
+[02:28:10] to select all this, control shift A to
+[02:28:12] give it format we like. And then to
+[02:28:15] verify that our payoff calculation was
+[02:28:17] working correctly right here is we'll
+[02:28:19] just go to period 24 and see what the
+[02:28:22] principal is. Period 24, the principal
+[02:28:26] 958,530
+[02:28:31] which is equal to this. So, you can
+[02:28:33] build a whole amortization table or you
+[02:28:35] can just use this formula, which is why
+[02:28:36] I like this formula so much. That is the
+[02:28:38] end of building the short-term rental
+[02:28:40] development financial model. There is so
+[02:28:42] much that we covered today and you guys
+[02:28:44] followed along with every step. So, um,
+[02:28:47] give yourself a pat on the back and we
+[02:28:49] will see you in the next

@@ -1,0 +1,724 @@
+# Finalizing returns and analysis  [02:00:00 - 02:28:52]
+[02:00:02] flows are a little bit easier. We're
+[02:00:04] going to do alt h the green. We like
+[02:00:07] green. We like oh z. Boom. Perfect. And
+[02:00:10] now we follow the same framework. We
+[02:00:11] have our investment cash flows. We have
+[02:00:13] our operating cash flows. And we have
+[02:00:15] our disposition cash flows. Now we have
+[02:00:18] our net levered cash flow. So now for
+[02:00:22] our levered cash flow, our investment,
+[02:00:24] even though during construction we're
+[02:00:26] seeing these dollars go out the door,
+[02:00:28] that's not exactly cash leaving our
+[02:00:30] pocket, right? And so for our levered
+[02:00:33] cash flow, our investment is really just
+[02:00:35] all of our cash. And this is really just
+[02:00:37] our equity, our equity required. So
+[02:00:39] we'll I'll shorten it to equity. So alt
+[02:00:41] h6 to edit that or to indent that. And
+[02:00:44] then we have net investment cash flow.
+[02:00:48] And so we could just have our equity
+[02:00:51] investment is going to vary greatly. You
+[02:00:53] know, we're going to maybe we have maybe
+[02:00:55] we put down some now and then we pay our
+[02:00:57] equity out over the course of
+[02:00:59] construction to pay down our
+[02:01:00] construction interest. Or maybe we put
+[02:01:02] all of our equity down and then the loan
+[02:01:03] pays itself with our interest reserve
+[02:01:05] and the bank is financing that. And so
+[02:01:08] there's so many ways to model our cash
+[02:01:10] leaving the door, but the most
+[02:01:12] conservative way to do it, which is what
+[02:01:13] we want to do, right, is just model all
+[02:01:15] of it leaving the door at once as early
+[02:01:18] as possible. Um, the more conser the
+[02:01:21] more uh the less conservative way to do
+[02:01:23] it would be to have it all leave later.
+[02:01:26] But the sooner it goes out the door,
+[02:01:28] that's the sooner that our time value of
+[02:01:30] money calculations start, that's the
+[02:01:32] worse it's going to make our returns
+[02:01:33] look. But that's fine because we want to
+[02:01:35] be as conservative as possible. So, we
+[02:01:37] want to just show that equity leaving
+[02:01:38] the door at pretty much as soon as
+[02:01:40] possible. So, how do we model that? All
+[02:01:42] right. So, this is actually a koi. So,
+[02:01:43] how do we model that? So, okay. So, this
+[02:01:45] is before we do that, let's just put our
+[02:01:46] equity that we have to put into the deal
+[02:01:49] right here. That's just this number
+[02:01:50] right here. Boom. And we make that green
+[02:01:53] by clicking control shiftG. Underline
+[02:01:55] that. And then this just equals that.
+[02:01:58] And then we bold. All right. So, our
+[02:01:59] equity investment essentially is however
+[02:02:03] much cash needs to be paid up until all
+[02:02:06] of our equity is depleted, if that makes
+[02:02:08] sense. So, in this case, our equity out
+[02:02:12] the door will be 40 $54,000. And then in
+[02:02:15] the next month is just going to be
+[02:02:16] however much money we have left in our
+[02:02:18] equity account. And then every dollar
+[02:02:20] after that, we'll just we'll just
+[02:02:21] consider be debt. And so, we accomplish
+[02:02:23] that using a min function. That's just
+[02:02:25] the minimum of this or the net
+[02:02:28] investment cash flow minus the sum of
+[02:02:32] everything that happened previously. So,
+[02:02:34] we just need to make sure we lock this,
+[02:02:36] close that, and we're good. And so, if
+[02:02:38] we copy this over, so we accomplish that
+[02:02:40] by using a min function and taking the
+[02:02:43] minimum of either the amount of cash we
+[02:02:45] need or the amount of cash we have
+[02:02:48] available to spend minus the total
+[02:02:50] amount of money we've already spent in
+[02:02:52] equity. There we go. So in this case
+[02:02:55] it's taking the minimum either the total
+[02:02:57] amount of cash that we need since this
+[02:02:58] is less than how much cash we have.
+[02:03:01] We're not going to spend more equity
+[02:03:02] than the project requires right but in
+[02:03:04] this month if I copy this over copy this
+[02:03:06] formula over I didn't there we go. So
+[02:03:09] this go here this red needs to be needs
+[02:03:13] to stay and that should fix it. There we
+[02:03:15] go. So then this month we need 30 or we
+[02:03:18] need $37,000 but we only have $4,979
+[02:03:22] left in equity. and that's what we're
+[02:03:24] able to spend. And that is how you model
+[02:03:26] equity. So we're going to underline
+[02:03:28] this. We're going to this just equals
+[02:03:30] what's right above it. And so that's
+[02:03:32] good. That's our investment cash flow.
+[02:03:34] So then we move to our operating cash
+[02:03:35] flow. So right so this is the situation
+[02:03:38] where this is a situation where the bank
+[02:03:41] is considering this interest reserve as
+[02:03:44] a direct cost. And you can see like all
+[02:03:46] right well how is this possible? I'm
+[02:03:48] able to complete the project with only
+[02:03:49] $4,900. Well, it's because the bank is
+[02:03:52] literally financing every other cost on
+[02:03:54] the project, including everything that
+[02:03:56] you have for your miscellaneous, which
+[02:03:58] is why it's so important to uh to look
+[02:04:01] at all this and see what's actually
+[02:04:02] being a direct cost and what's not. And
+[02:04:04] so here, okay, actually the only
+[02:04:05] difference is a $6,000 difference in
+[02:04:07] direct cost. So, let's just say no, the
+[02:04:10] bank won't consider interest reserve.
+[02:04:12] That increases our equity required,
+[02:04:14] which I'll alt hoi so we're able to see
+[02:04:17] all of that. And no, I don't need all of
+[02:04:19] that. That should be good enough. Then
+[02:04:21] we can see more cash coming out the door
+[02:04:23] um here, right? So you need to playing
+[02:04:26] around with the direct cost is going to
+[02:04:28] be really important. So now we get into
+[02:04:29] our operating cash flow. We already
+[02:04:31] calculated our net operating income. So
+[02:04:33] we can just type that out and we can
+[02:04:35] just bring that from above. So this just
+[02:04:37] equals our net operating income. We can
+[02:04:39] copy that over and we see that the thing
+[02:04:42] that's different in the levered cash
+[02:04:43] flow is that we have our debt. Why did I
+[02:04:45] say debt? our debt service alt h6 to
+[02:04:50] indent that and then after that the
+[02:04:52] difference between these two numbers is
+[02:04:54] called cash flow after financing and
+[02:04:58] that's what you get. So our debt service
+[02:05:00] is equal to what we already calculated
+[02:05:03] it to be which is this. I click f4 to
+[02:05:05] fix it and if I just copy it over well
+[02:05:08] I'm going to change the formatting to
+[02:05:10] accounting. So control shift a and then
+[02:05:12] I'm going to make it negative. So I
+[02:05:13] think debt service should be negative.
+[02:05:15] I'm going to alt hoi. Let's check out
+[02:05:17] the width. Alt ho w. Yeah, we should be
+[02:05:21] good. Crl + c. Now, why are we showing
+[02:05:23] debt service when we're not in
+[02:05:25] operations? And so, what we're going to
+[02:05:26] do here is that we should only ever see
+[02:05:29] something here when the cell above it is
+[02:05:31] greater than zero. So, that's what that
+[02:05:32] does. It references the cell above and
+[02:05:34] then if it's greater than zero, then we
+[02:05:36] get to see the debt service number. So,
+[02:05:37] we can copy that over and there we go.
+[02:05:39] Our debt service is showing. So, after
+[02:05:41] that, we just take the difference
+[02:05:42] between the two after underlining. So to
+[02:05:45] do that I just control shift right arrow
+[02:05:47] control u to underline and then we're
+[02:05:50] back. And because this is already
+[02:05:52] negative I can just alt equals to select
+[02:05:55] that. Now I can copy that formula over.
+[02:05:57] But before I do I'll control to bold it.
+[02:06:00] I'm going to bold that. Ctrl + c control
+[02:06:02] shift right arrow. Crl + v. And we have
+[02:06:06] our cash flow. This is actual money
+[02:06:07] that's hitting our bank account because
+[02:06:09] NOI already reflects taking out
+[02:06:11] expenses. And then we're taking out our
+[02:06:14] debt service. And then this is actual
+[02:06:15] money that we get to keep. Beautiful.
+[02:06:17] After cash flow, after financing, we can
+[02:06:20] take this controll x bring this up. We
+[02:06:22] have our disposition. But actually
+[02:06:24] before that, we have we have to model
+[02:06:27] out what happens if we have a cash out
+[02:06:29] refinance. So I'm just going to controll
+[02:06:31] x all this. Ctrl +v then go up and then
+[02:06:34] we'll call this loan payoff and cash
+[02:06:38] out. I think we need some more space. So
+[02:06:40] I'll crl x crl + v and then for this we
+[02:06:43] need our construction
+[02:06:45] loan amount. We need our permanent
+[02:06:50] financing loan amount. And the
+[02:06:53] difference between the two is our cash
+[02:06:55] out. Bold that. So our construction loan
+[02:06:57] amount is equal to
+[02:07:00] well we have it right here. Loan amount.
+[02:07:02] Then we can make that green. Control
+[02:07:04] shift G. Then our permanent financing
+[02:07:06] loan amount is equal to our permanent
+[02:07:09] financing loan amount which we can also
+[02:07:11] make green. And we can underrite
+[02:07:13] underline that by control U and then
+[02:07:17] taking the difference between the two
+[02:07:18] which would be the permanent loan amount
+[02:07:21] if we cash out would be greater than. So
+[02:07:22] that comes first minus our construction
+[02:07:25] loan amount. In this case there's zero
+[02:07:26] so there's no cash out. But in order to
+[02:07:29] make creating the formulas easier let's
+[02:07:30] get into a situation where we would have
+[02:07:32] a cash out. So all I have to do there is
+[02:07:34] to increase the appraisal amount to
+[02:07:36] let's call it $650
+[02:07:38] optimistic. And so that means that we
+[02:07:40] would take out $43,000.
+[02:07:43] So we have to model that out. And
+[02:07:44] modeling it out really is quite simple.
+[02:07:46] Well, before that we'll just indent
+[02:07:48] this. Controll shift h or alt h6 to
+[02:07:53] indent that. And then essentially
+[02:07:56] whenever the month we'll put this in
+[02:07:59] parenthesis. Whenever the month is equal
+[02:08:02] to the construction duration, which
+[02:08:04] we'll fix with F4, then spit out this
+[02:08:08] value right here. And we'll lock that
+[02:08:10] column by clicking F4 three times. And
+[02:08:14] then we'll also lock this row by
+[02:08:16] clicking F4 twice by locking it in
+[02:08:18] twice, clicking enter. And so there we
+[02:08:21] have it. There we go. In month 12, we
+[02:08:25] are done with construction. At the end
+[02:08:26] of month 12, we're done with
+[02:08:27] construction. At the start of month 13,
+[02:08:30] we're doing operations, which means that
+[02:08:32] the loan trades hands the we pay off the
+[02:08:35] loan in this month. And so, because
+[02:08:37] construction loans are intereston loans,
+[02:08:40] our loan amount, our loan principal
+[02:08:42] started at $476,
+[02:08:45] $814,
+[02:08:47] which is exactly what we see right here.
+[02:08:49] Because there was no principal payoff,
+[02:08:51] the loan amount at the start of
+[02:08:52] construction was the same as the loan
+[02:08:53] amount loan amount at the end of
+[02:08:55] construction. and we pay it off with a
+[02:08:58] bigger loan that we get from the a
+[02:08:59] different bank. The same bank or a
+[02:09:01] different bank, but we pay off the
+[02:09:02] previous loan is what you see going on
+[02:09:04] here. But because we have a bigger loan,
+[02:09:06] we're able to take that cash home with
+[02:09:08] us. It's ultimately a liability because
+[02:09:11] we're paying it down every month after.
+[02:09:13] But we get to keep that cash today. And
+[02:09:15] that's your cash out right here. And
+[02:09:16] that's equal to this minus that fold it.
+[02:09:21] Ctrl CRLV.
+[02:09:23] And that's going to be cash coming in
+[02:09:24] the door which is why we need to model
+[02:09:27] it. Okay. So that is all good. Now we
+[02:09:29] can copy controll X this controll x ctrl
+[02:09:34] +v and then we have our operating cash
+[02:09:36] flows. Okay. Beautiful. We can show what
+[02:09:38] our year why not we'll show what our
+[02:09:41] year 1 cash flow picture looks like.
+[02:09:44] Year one net operating income. This is
+[02:09:47] just equal to what we got up here. And
+[02:09:50] then our debt service is just equal to
+[02:09:52] our monthly payment times 12. We're
+[02:09:55] going to change the formatting of that
+[02:09:56] to accounting by clicking control shift
+[02:09:59] A. And we're going to make it negative.
+[02:10:01] And then we're going to underline it by
+[02:10:03] clicking controllU and then alt equals
+[02:10:06] to take the sum. Click enter. And this
+[02:10:09] is the total cash flow after financing
+[02:10:11] we're going to get in year one. Now we
+[02:10:14] did not copy this down. So just shift
+[02:10:17] select all that. Crl X move it down one.
+[02:10:21] Beautiful. Bold that. And we are looking
+[02:10:25] good. We get to see rent is increasing
+[02:10:29] every month or our cash flow is
+[02:10:30] increasing every month because our debt
+[02:10:32] service is staying the same but our NOI
+[02:10:34] is increasing. So that's really good.
+[02:10:36] Last thing to do is calculate our
+[02:10:38] disposition. So now for our disposition
+[02:10:41] we just take our unlevered
+[02:10:44] proceeds from sale and the only thing so
+[02:10:48] net unlevered proceeds from sale which
+[02:10:50] is our terminal value or our exit value
+[02:10:53] taking out our closing cost and we get
+[02:10:55] our net unlevered proceeds from sale. So
+[02:10:58] we can just take equals this number
+[02:11:01] right here from sale right there. And
+[02:11:03] then the only thing we have to do is pay
+[02:11:05] loan payoff. we have to pay off our loan
+[02:11:08] because they are we're paying the loan
+[02:11:10] down. We're paying down interest and
+[02:11:12] principal every single month, but when
+[02:11:14] we go to sell the property, we have to
+[02:11:16] pay back the we have to pay back the
+[02:11:18] bank for the principal on the mortgage.
+[02:11:21] And so we're going to model that out. So
+[02:11:24] our unlevered proceeds from sale are
+[02:11:26] just this entire row. So we can click
+[02:11:29] enter. So we can just take that from
+[02:11:31] above Ctrl +V and then we get to see
+[02:11:35] right here this number is just being
+[02:11:38] taken down right there. I don't love
+[02:11:40] seeing these. So actually I will um
+[02:11:43] control space control shift right arrow
+[02:11:46] and then alt ho w and then we'll make it
+[02:11:50] I think 10 is probably going to give it
+[02:11:52] enough space. Yeah, perfect. Okay, so
+[02:11:56] our disposition, the cash flows that
+[02:11:58] happen in disposition are our net
+[02:12:00] unlevered proceeds from sale. Now we
+[02:12:02] just have to pay off the loan. So that
+[02:12:05] happens with a very interesting formula.
+[02:12:08] So we use a present value formula. Click
+[02:12:12] tab. Our rate is our permanent financing
+[02:12:15] interest rate right here divided by 12.
+[02:12:18] Now the most interesting part about this
+[02:12:20] formula is the uh periods. So the amount
+[02:12:24] of principal that we paid off which is
+[02:12:26] what this output will share is like the
+[02:12:28] amount of principle left on the loan is
+[02:12:29] relative to how many periods have
+[02:12:31] already occurred. So up until this point
+[02:12:33] 36 periods have occurred. And so for
+[02:12:36] this uh input, we want to show how many
+[02:12:39] periods we have left until the loan
+[02:12:44] needs to be due, which is equal to which
+[02:12:48] is equal to the term, which we're going
+[02:12:50] to fix, minus the amount of periods that
+[02:12:52] have elapsed. Then the payment is just
+[02:12:56] this number right here. We're going to
+[02:12:58] fix that. Close this. Hit enter. And
+[02:13:01] then we are going to make this negative.
+[02:13:03] Actually, no. You know what? It's fine
+[02:13:05] if it shows up like that. I just want to
+[02:13:08] make it There we go. And then alt ho
+[02:13:12] make it 10 just like all the other ones.
+[02:13:14] Uh perfect. So that is the amount that
+[02:13:16] is the amount of principal left due on
+[02:13:19] the mortgage. Now if I just control C
+[02:13:23] and control V this. Yep. It would show
+[02:13:25] everywhere. So we only want to show this
+[02:13:28] number if the number above it is greater
+[02:13:30] than zero. And I didn't completely do
+[02:13:33] that correctly. So we're doing the cell
+[02:13:35] above is greater than zero times the
+[02:13:38] present value. Hit enter. So copy that
+[02:13:41] over. And we have an error. Let's see
+[02:13:44] why. Okay. I didn't fix the rates.
+[02:13:46] That's very important. So over here the
+[02:13:48] interest rate, just hit F4 to fix it.
+[02:13:51] Hit enter. Crl C. Let's copy that across
+[02:13:54] everything. And we get to see it's
+[02:13:56] calculating. Now, to make sure that this
+[02:13:58] is working correctly, I'm going to make
+[02:14:00] an amortization table to show you that
+[02:14:02] this number is the amount of principal
+[02:14:04] left for this loan in month 36 just to
+[02:14:07] show you that this present value because
+[02:14:08] I know a lot of people will build out a
+[02:14:10] full amortization table to find out how
+[02:14:12] much loan needs to be paid off. Um, but
+[02:14:15] this formula does it does exactly that.
+[02:14:17] Um, but just to show you that it does
+[02:14:19] work in month four or if we sold in year
+[02:14:22] four, if we sold in year five, there
+[02:14:23] would be more there would be less
+[02:14:25] principal left. So this number that
+[02:14:26] comes after should be less than 502 if
+[02:14:29] we change the hold period. So let's go
+[02:14:31] ahead and do that. We'll just put it to
+[02:14:32] four. Should be less than 502. And sure
+[02:14:35] enough, it is $495,000.
+[02:14:39] So in those first years of a mortgage,
+[02:14:41] you're really not paying down that much
+[02:14:42] principle, but there you get to see that
+[02:14:43] it's actually working. Beautiful. So
+[02:14:46] we'll just have this equal to sum of
+[02:14:48] everything to the right. There we go.
+[02:14:51] And then the sum or the output of this
+[02:14:54] underline that. And then we have our net
+[02:14:56] unlevered proceedings from sale minus
+[02:14:58] our loan payoff or there we go. That's
+[02:15:01] how much cash flow we're left over with.
+[02:15:03] We can just take the sum. So just alt
+[02:15:05] equals and then the net cash flow is
+[02:15:08] equal to actually we'll go ahead and
+[02:15:10] bold this. Crl +b. And just so you guys
+[02:15:13] can see what's going on here. We start
+[02:15:14] with the sale which occurs here. We pay
+[02:15:17] off our closing costs and we're left
+[02:15:19] with our net unlevered proceeds from
+[02:15:21] sale. Then in our levered cash flow, we
+[02:15:23] pick up where we left off in the
+[02:15:24] unlevered cash flow. We pay off our
+[02:15:26] mortgage and then this is the cash that
+[02:15:28] we're left. So last thing to do is to
+[02:15:30] calculate our net cash flow and we're
+[02:15:32] almost done. This is just equal to the
+[02:15:34] negative investment cash flows because
+[02:15:36] that's cash out the door. And then we
+[02:15:38] have plus our cash out which is really a
+[02:15:41] cash inflow. Then we have our cash after
+[02:15:45] financing. And then we have our net
+[02:15:47] levered proceeds from sale. Hit enter.
+[02:15:50] C. Copy that all the way over. And then
+[02:15:52] we do have to modify that formula just a
+[02:15:54] little bit after I type in here. Net
+[02:15:57] levered proceeds from sale. Bold that.
+[02:16:01] Bold that. Bold all this. And just like
+[02:16:04] we had this problem before, um, every
+[02:16:07] we're showing cash flow after we sell
+[02:16:08] the property, which is going to mess up
+[02:16:10] our financial returns. And so we want to
+[02:16:12] just we can just we'll we'll rewrite the
+[02:16:15] uh we'll rewrite that formula right over
+[02:16:17] here. So if the month is we'll do the
+[02:16:21] year if the year is less than or equal
+[02:16:24] to the whole period which we'll fix
+[02:16:26] there then spit off all of that but
+[02:16:29] we'll put it on parenthesis so that
+[02:16:31] order of operations works. Control shift
+[02:16:35] right arrow controlV and sure enough it
+[02:16:38] works. So right here we have the last
+[02:16:41] thing our cash flow from operations is
+[02:16:43] adding to this and beautiful beautiful
+[02:16:47] from there we can select all this right
+[02:16:50] arrow all hbs
+[02:16:53] okay and then I will also go to view
+[02:16:57] I'll remove grid lines just gives a
+[02:16:59] cleaner look all right and we are almost
+[02:17:02] done now we just have to calculate our
+[02:17:04] returns but before then I just want to
+[02:17:06] make sure I'm calculating everything
+[02:17:07] here on the lefth hand side congruently.
+[02:17:10] So I think this would just look better
+[02:17:11] if I align it to the right. So I'll do
+[02:17:13] alt h a r to align it to the right.
+[02:17:15] Perfect. And then green cells are in
+[02:17:18] fact yep that is taking a difference
+[02:17:21] there. That's taking the difference
+[02:17:23] there. That's taking the difference
+[02:17:24] there. Perfect. This is taking the sum.
+[02:17:27] I just want to make sure that these
+[02:17:28] cells aren't taking the sum of
+[02:17:30] everything to the right. Okay. Good.
+[02:17:32] This needs to be bolded. Bold. Bold.
+[02:17:35] Bold. Everything's underlined. Okay.
+[02:17:37] Could underline this. No, not bold.
+[02:17:40] Underline. H. I don't love that look.
+[02:17:42] We'll unbold that. Okay. Looks good.
+[02:17:45] Looks good. Looks good. I'll just turn
+[02:17:47] this into an accounting and I'll make it
+[02:17:49] negative. That looks right. I like
+[02:17:52] seeing it red. There we go. All right.
+[02:17:53] So, now let's do our returns. So, we'll
+[02:17:55] start with our unlevered returns. And
+[02:17:58] oh, last thing I'll do is just make sure
+[02:18:00] our unlevered cash flow is calculating
+[02:18:02] correctly. So, it's taking the negative
+[02:18:05] investment cash flows. It's adding the
+[02:18:08] operating cash flows and then adding the
+[02:18:10] operating cash flow to the exit.
+[02:18:12] Perfect. Okay, that's why we do our
+[02:18:14] double check because this is not
+[02:18:15] calculating correctly. It's not counting
+[02:18:18] calculating correctly because I changed
+[02:18:20] this number right here. So, this number
+[02:18:22] was showing positive. So, we'll just
+[02:18:24] keep it positive since our formulas are
+[02:18:25] already there, which means that our debt
+[02:18:27] service payments are showing up as
+[02:18:28] negative, which means that our loan
+[02:18:30] payoff is showing up as negative. There
+[02:18:32] we go. That's good. That's good. Let's
+[02:18:34] check one more thing. Make sure that if
+[02:18:37] I move this to two, everything shifts
+[02:18:39] over appropriately, operating for a full
+[02:18:42] year, and then paying off the mortgage
+[02:18:45] right here. Let's turn. And there we go.
+[02:18:48] Things look good. So, we'll do our
+[02:18:50] unlevered returns first. Our IRRa is
+[02:18:53] taken by using the XIRR function. And to
+[02:18:56] learn more about IRRa, I would recommend
+[02:18:58] watching a YouTube video about it. Um,
+[02:19:00] but essentially because so you're trying
+[02:19:03] to compare like a real estate investment
+[02:19:04] to like stocks, but in a stock you don't
+[02:19:07] have, you know, thousands of dollars
+[02:19:09] leaving your bank account before you
+[02:19:11] make tiny upticks in cash and then you
+[02:19:14] have like one big like cash inflow. And
+[02:19:17] so while IRRa isn't an average, you're
+[02:19:20] it's absolutely not an average. You're
+[02:19:22] going to have get people upset thinking
+[02:19:23] about that. And I'm I'm so incorrect for
+[02:19:25] calling it an average, but it's like it
+[02:19:28] kind of makes comparing a real estate
+[02:19:30] investment kind of similar to comparing
+[02:19:32] it to u like an equity investment like a
+[02:19:35] security like a stock. Um but there's
+[02:19:37] like some math that goes behind into it,
+[02:19:39] but that's why I watch I recommend
+[02:19:40] watching a YouTube video about it. So
+[02:19:42] you do XR and you select your values. So
+[02:19:45] control shift right arrow and then you
+[02:19:46] select your dates which are right above.
+[02:19:49] You click enter and there you have your
+[02:19:51] irr. Control shift 5 to make it a
+[02:19:54] percentage. Control alt right arrow
+[02:19:56] right arrow. And then we will alt hn to
+[02:19:59] get rid of that. And then we'll controll
+[02:20:00] shift k to make it black. Our equity
+[02:20:03] multiple is essentially all the positive
+[02:20:06] cash flows the sum of all the positive
+[02:20:09] cash flows divided by the sum of all the
+[02:20:11] negative cash flows. And so let's build
+[02:20:13] this formula in parts. So we do equals
+[02:20:17] sum if and we'll select this whole
+[02:20:19] range. And the criteria is that we'll
+[02:20:22] only sum it if it's greater than zero.
+[02:20:26] Like that in quotation marks if it's
+[02:20:28] greater than zero. Close it. Equals. And
+[02:20:31] there you go. That's the sum of all the
+[02:20:33] positive cash which essentially start
+[02:20:35] right here and end right here. So the
+[02:20:38] sum $690,000744
+[02:20:42] is equal to this right here. Beautiful.
+[02:20:45] Then we divide that by the negative sum
+[02:20:48] if. sum if of this whole range but all
+[02:20:52] the values that are less than zero all
+[02:20:54] the negative values and we put this
+[02:20:56] negative here because we want our equity
+[02:20:58] multiple to show up as a positive
+[02:21:00] number. Um and so if we take a sum of
+[02:21:02] all the negative cash flows which is
+[02:21:04] essentially all these values right here
+[02:21:06] then it would make the equity multiple
+[02:21:08] negative. So we just click enter and we
+[02:21:10] get to see here that our equity multiple
+[02:21:13] is 1.3. So an equity multiple of one is
+[02:21:16] essentially that you put in $1 into the
+[02:21:18] deal and then you got a single dollar
+[02:21:21] back. So an equity multiple of one is
+[02:21:23] like what are we doing? Like we wasted
+[02:21:25] our time. An equity multiple of 1.3
+[02:21:28] means that for every $1 you put in the
+[02:21:30] deal, you got $1.3
+[02:21:32] back. $130 back. That's what equity
+[02:21:35] multiple shows you. to do. But the thing
+[02:21:38] about equity multiple is that it doesn't
+[02:21:39] take into account the time value of
+[02:21:41] money because I could have gotten $1.3
+[02:21:45] back for every $1 I put in 1 million
+[02:21:47] years from now. The way the equity
+[02:21:48] multip equity multiple is calculated is
+[02:21:51] I still would have had an equity
+[02:21:53] multiple of 1.3 versus if my hold period
+[02:21:56] was like 10 million years, my IRRa would
+[02:21:59] be like essentially zero because equity
+[02:22:03] or because irr takes into account the
+[02:22:05] time value of money. If you return the
+[02:22:07] dollars quicker, your IR will get will
+[02:22:09] increase. Okay, so now we'll get rid of
+[02:22:12] we'll do that at the end. And then
+[02:22:13] profit is just equal to the sum of all
+[02:22:16] the cash flows. So select all that, hit
+[02:22:18] enter, and then that is all the profit
+[02:22:21] you put in all the money. This is this
+[02:22:23] is the difference between all the
+[02:22:24] positive cash flows and the negative
+[02:22:26] cash flows. So alt hn to get rid of
+[02:22:29] that. Control shift k. And those are
+[02:22:32] your risk and return metrics for your
+[02:22:34] unlevered cash flow. Now, let's do our
+[02:22:36] levered return. So, I'm just going to
+[02:22:37] get rid of this to not make it
+[02:22:39] distracting. And then I'm going to make
+[02:22:40] it black already. So, our cash on cash
+[02:22:43] return is our cash flow, our year 1's
+[02:22:47] cash flow after financing divided by all
+[02:22:49] the cash that we put into the deal. So,
+[02:22:52] essentially cash on cash. How much cash
+[02:22:55] are you bringing in after relative to
+[02:22:57] how much cash you put in the deal? Hit
+[02:22:59] enter. That's your cash on cash return.
+[02:23:01] Click control shift 5 to turn to a
+[02:23:03] percentage. Control alt right arrow
+[02:23:05] right arrow to give us more decimals.
+[02:23:07] And that is your cash on cash return.
+[02:23:09] That is a really good cash on cash
+[02:23:11] return. Then your DSCR. This is equal to
+[02:23:14] your NOI divided by your debt service in
+[02:23:18] year 1. Hit enter. And we'll make this
+[02:23:21] negative because we want our DSCR to
+[02:23:22] show up as positive. And there you go.
+[02:23:25] Your DSCR is 1.59.
+[02:23:27] Now, if your DSCR is one, that means
+[02:23:30] you're paying as much in debt as your as
+[02:23:33] your operating income. So, you're
+[02:23:35] bringing in zero dollars home, which is
+[02:23:37] a terrible investment, which is why DSCR
+[02:23:39] is so important. You want to be able to
+[02:23:40] see your DSCR before you make your
+[02:23:42] investment. Next thing is our IRRa. So,
+[02:23:44] we calculate the IR the same way. I'm
+[02:23:46] just going to copy this function. Crl C.
+[02:23:49] But I'm going to fix that. Control V.
+[02:23:54] And then I'm just going to drag this
+[02:23:56] down over here. Hit enter. And holy
+[02:23:58] moly, that is huge IRA. That's why we
+[02:24:01] love these deals. Then we're going to do
+[02:24:03] our equity multiple, which is copying
+[02:24:05] the same formula. All HVF. We have to
+[02:24:08] move around some things. I'll just drag
+[02:24:11] this down. Drag this down. Hit enter.
+[02:24:15] You can see the IRA or the equity
+[02:24:17] multiple for the unlevered returns. it
+[02:24:20] like matters. But what really hits your
+[02:24:22] bank account is your your levered equity
+[02:24:25] multiple because this is comparing the
+[02:24:27] actual cash that hits your pocket
+[02:24:29] because you paid all your debt, you paid
+[02:24:31] all your expenses, you paid off the loan
+[02:24:33] compared to or relative to the actual
+[02:24:35] cash that you put in the deal, which is
+[02:24:37] right here, your equity required, your
+[02:24:39] equity investment. So what this is
+[02:24:41] telling you is that in two years of
+[02:24:43] making this investment, you 3xed 3.23xed
+[02:24:46] 23x your capital and then your profit is
+[02:24:49] equal to the sum of all the cash flows.
+[02:24:52] So this essentially tells you on your
+[02:24:55] $58,000
+[02:24:58] cash investment you profited on top of
+[02:25:01] that $131,000.
+[02:25:04] So not including that's already that's
+[02:25:07] after paying off your initial
+[02:25:08] investment. That that's profit. There
+[02:25:10] you go. And with that that is the
+[02:25:13] complete financial model. Um, now that
+[02:25:15] you've completely built it out yourself,
+[02:25:17] you have like a next level of
+[02:25:19] understanding of how numbers flow in
+[02:25:21] these deals, um, you can mess around
+[02:25:23] with the different assumptions and see
+[02:25:25] directly what it does to your returns.
+[02:25:27] Um, and I think the last thing I'll do
+[02:25:30] is just to build out an amortization
+[02:25:32] table to show you guys this payoff
+[02:25:34] actually is like the principal left on
+[02:25:36] this loan is actually that in month 24.
+[02:25:39] So, let's go ahead and do that. Call
+[02:25:41] this amortization
+[02:25:43] table. This is starting
+[02:25:47] period. All right. So, to make this
+[02:25:49] amortization table, we'll need a couple
+[02:25:50] things. We'll need the loan amount.
+[02:25:53] Periods.
+[02:25:55] Periods the payment. So, let's bring all
+[02:25:58] those things over. Alt Hoi. Loan amount
+[02:26:02] equals the loan amount. Make that green.
+[02:26:06] The periods
+[02:26:08] equals
+[02:26:09] 360 months. Payment. There we go. And
+[02:26:14] then the interest rate. We don't really
+[02:26:17] need the interest rate. Yeah, we don't
+[02:26:18] need it. Actually, we do. Equals.
+[02:26:22] All right. All right. So, to make an
+[02:26:23] amortization, we got beginning balance,
+[02:26:27] ending balance plus period.
+[02:26:33] Period is just equal to zero. And then
+[02:26:36] equals this + one. Copy that down all
+[02:26:40] the way to 360.
+[02:26:43] Hey, I was pretty close there. 360. The
+[02:26:47] beginning balance is equal to the loan
+[02:26:50] amount, the interest,
+[02:26:54] principal,
+[02:26:55] the payment, and the ending balance.
+[02:26:58] We'll just give it more space. Alt hoi.
+[02:27:01] Boom. Okay. So, we start like this. This
+[02:27:05] is just all zero. I'll make I'll make
+[02:27:08] make all this the accounting format we
+[02:27:10] like. Perfect. Beginning balance equals
+[02:27:13] the ending balance. Interest equals this
+[02:27:17] times interest rate divided by 12. And
+[02:27:20] we will fix the interest rate by hitting
+[02:27:23] F4. The payment is equal to the payment.
+[02:27:27] And I will just control shift A.
+[02:27:30] Perfect. And then the principal is just
+[02:27:32] the difference between these two. So
+[02:27:33] payment minus interest equals the amount
+[02:27:35] of principle that's being paid down. And
+[02:27:36] so the ending balance is equal to the
+[02:27:38] beginning balance minus the principal.
+[02:27:40] Perfect. And then the beginning balance
+[02:27:42] is just the ending balance. And then we
+[02:27:44] can copy this down. This can be copied
+[02:27:47] down. This can be copied down. And this
+[02:27:49] can be copied down until something
+[02:27:51] breaks. So let's see. Payment. This
+[02:27:53] needs to be fixed. So hit F4. Crl Ctrl
+[02:27:57] +V. And then we can select this whole
+[02:28:00] row. Bring it down 360 periods. And then
+[02:28:04] the ending balance on the last period
+[02:28:07] should be zero. There we go. So we're
+[02:28:08] calculating things correctly, I'm going
+[02:28:10] to select all this, control shift A to
+[02:28:12] give it format we like. And then to
+[02:28:15] verify that our payoff calculation was
+[02:28:17] working correctly right here is we'll
+[02:28:19] just go to period 24 and see what the
+[02:28:22] principal is. Period 24, the principal
+[02:28:26] 958,530
+[02:28:31] which is equal to this. So, you can
+[02:28:33] build a whole amortization table or you
+[02:28:35] can just use this formula, which is why
+[02:28:36] I like this formula so much. That is the
+[02:28:38] end of building the short-term rental
+[02:28:40] development financial model. There is so
+[02:28:42] much that we covered today and you guys
+[02:28:44] followed along with every step. So, um,
+[02:28:47] give yourself a pat on the back and we
+[02:28:49] will see you in the next

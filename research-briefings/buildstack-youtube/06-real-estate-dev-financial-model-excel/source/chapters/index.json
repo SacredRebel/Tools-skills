@@ -1,0 +1,86 @@
+[
+  {
+    "file": "01-introduction-and-setup.txt",
+    "title": "Introduction and setup",
+    "start": "00:00:00",
+    "end": "00:02:15",
+    "bytes": 3254
+  },
+  {
+    "file": "02-installing-excel-add-in.txt",
+    "title": "Installing Excel add-in",
+    "start": "00:02:15",
+    "end": "00:03:26",
+    "bytes": 1780
+  },
+  {
+    "file": "03-building-the-deal-summary.txt",
+    "title": "Building the deal summary",
+    "start": "00:03:26",
+    "end": "00:05:37",
+    "bytes": 3259
+  },
+  {
+    "file": "04-formatting-input-assumptions.txt",
+    "title": "Formatting input assumptions",
+    "start": "00:05:37",
+    "end": "00:08:49",
+    "bytes": 3935
+  },
+  {
+    "file": "05-creating-return-summary.txt",
+    "title": "Creating return summary",
+    "start": "00:08:49",
+    "end": "00:11:05",
+    "bytes": 2754
+  },
+  {
+    "file": "06-forecasting-revenue.txt",
+    "title": "Forecasting revenue",
+    "start": "00:11:05",
+    "end": "00:17:16",
+    "bytes": 7314
+  },
+  {
+    "file": "07-modeling-operating-expenses.txt",
+    "title": "Modeling operating expenses",
+    "start": "00:17:16",
+    "end": "00:32:20",
+    "bytes": 15802
+  },
+  {
+    "file": "08-calculating-noi.txt",
+    "title": "Calculating NOI",
+    "start": "00:32:20",
+    "end": "00:36:15",
+    "bytes": 5015
+  },
+  {
+    "file": "09-building-development-budget.txt",
+    "title": "Building development budget",
+    "start": "00:36:15",
+    "end": "00:57:27",
+    "bytes": 23658
+  },
+  {
+    "file": "10-defining-financing-assumptions.txt",
+    "title": "Defining financing assumptions",
+    "start": "00:57:27",
+    "end": "01:17:26",
+    "bytes": 21582
+  },
+  {
+    "file": "11-developing-cash-flow-projections.txt",
+    "title": "Developing cash flow projections",
+    "start": "01:17:26",
+    "end": "02:00:00",
+    "bytes": 53019
+  },
+  {
+    "file": "12-finalizing-returns-and-analysis.txt",
+    "title": "Finalizing returns and analysis",
+    "start": "02:00:00",
+    "end": "02:28:52",
+    "bytes": 36034
+  }
+]

@@ -1,0 +1,65 @@
+# Introduction and setup  [00:00:00 - 00:02:15]
+[00:00:00] This is going to be the best financial
+[00:00:01] analysis class you've ever taken in real
+[00:00:03] estate because we are going to build
+[00:00:05] together this whole financial model from
+[00:00:08] scratch that I use to build Virginia's
+[00:00:10] number one vacation getaway, Royal Oak
+[00:00:13] Retreat. Understanding your numbers
+[00:00:15] comes before any of this. Before you can
+[00:00:17] make any investment in real estate, you
+[00:00:19] have to understand the numbers. Um, and
+[00:00:22] essentially understanding the numbers is
+[00:00:24] onethird of being a real estate
+[00:00:26] developer. Because once you understand
+[00:00:28] how to run the numbers, the only two
+[00:00:29] things left to do is find the correct
+[00:00:32] assumptions to put inside of your
+[00:00:33] financial model and then turn your
+[00:00:35] financial model wa middle finger. Turn
+[00:00:37] your financial model into reality, which
+[00:00:39] is actually raising the capital and
+[00:00:42] spending all the money to make this
+[00:00:44] investment. So, we're going to go from a
+[00:00:47] blank sheet um and we're going to end up
+[00:00:49] with this exact financial model. There
+[00:00:52] are some interesting formulas in here.
+[00:00:54] Um, and we're going to go through every
+[00:00:56] single step. I think I covered
+[00:00:57] everything on my agenda. Yeah. So, one
+[00:01:00] quick disclaimer is that AI is
+[00:01:02] eventually going to be able Well, AI can
+[00:01:04] already build a financial model, but
+[00:01:06] what it can't do is explain to you how
+[00:01:08] numbers flow in real estate, which is
+[00:01:10] exactly what building this financial
+[00:01:12] model will teach you. Once you do it
+[00:01:15] from scratch one time, it will actually
+[00:01:17] change your life. It's like uh it's like
+[00:01:20] learning a new language. Um and you're
+[00:01:21] going to approach real estate completely
+[00:01:23] different after you understand this
+[00:01:25] process. So um what you're going to
+[00:01:26] need, you're going to need to open up
+[00:01:28] Excel. Open up this video in a different
+[00:01:31] tab. Ideally, you have two monitors. So
+[00:01:33] you have this video on one tab and then
+[00:01:35] you have a blank Excel screen on a
+[00:01:37] Windows computer because all the
+[00:01:39] shortcuts that we do, we're going to
+[00:01:40] build this whole financial model without
+[00:01:42] using our touchpad. Um all that's going
+[00:01:44] to be shortcuts because that's how real
+[00:01:46] financial analysts do it. Hey, we're
+[00:01:48] wearing our uh padaguchi today, you
+[00:01:51] know. Um going full finance, bro on it.
+[00:01:53] But yeah, so open up this this video in
+[00:01:56] a different tab. Have a blank Excel
+[00:01:59] worksheet open in your Windows laptop
+[00:02:02] because all the shortcuts that I'm going
+[00:02:03] to be discussing are done through
+[00:02:05] Windows. Um the Mac shortcuts just uh
+[00:02:08] they just don't one I don't know them,
+[00:02:10] but two, everyone that does financial
+[00:02:12] analysis in real estate doesn't uh
+[00:02:14] doesn't use Mac. So before anything

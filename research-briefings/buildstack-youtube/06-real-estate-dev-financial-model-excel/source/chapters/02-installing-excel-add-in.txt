@@ -1,0 +1,36 @@
+# Installing Excel add-in  [00:02:15 - 00:03:26]
+[00:02:16] else, we're going to need to go to
+[00:02:19] Adventures in Siri, type this into your
+[00:02:22] favorite web browser, click enter, and
+[00:02:24] go to Supercharge XL with Excel for
+[00:02:28] commercial real estate. So you're going
+[00:02:30] to go through all the instructions to
+[00:02:32] download this addin, add it to your
+[00:02:34] cart. It is completely free, and
+[00:02:36] Adventures in CR is the best place for
+[00:02:38] all of your real estate financial
+[00:02:39] modeling needs. Um they offer a course
+[00:02:42] in financial underwriting for real
+[00:02:44] estate which I highly recommend. It's
+[00:02:46] something that was recommended to me by
+[00:02:48] um a Harvard professor. Um and so very
+[00:02:51] very highly recommended. But everything
+[00:02:53] that I'm going to teach you is from the
+[00:02:55] things that I learned from this course.
+[00:02:56] So uh if you have a thirst for more
+[00:02:58] knowledge after you go through this
+[00:03:00] entire process, um you can go to
+[00:03:02] Adventures in CR to learn more. So I'm
+[00:03:04] going to go through this process and
+[00:03:05] I'll see you when we install it. All
+[00:03:07] right. So, make sure you get that
+[00:03:09] downloaded and then once you got it
+[00:03:10] downloaded, come back um and join us to
+[00:03:13] continue. So, once you got it
+[00:03:14] downloaded, you'll see forc here in the
+[00:03:16] top right hand corner. Um and there are
+[00:03:18] a bunch of shortcuts that we're going to
+[00:03:20] be using from this that are only
+[00:03:21] available if you have it downloaded. So,
+[00:03:23] go ahead and make sure you download it
+[00:03:24] correctly before moving forward. All

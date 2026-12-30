@@ -19,7 +19,7 @@
 | 3 | Build an AI estimator in Claude, takeoff to bid | 14m | ✅ complete | `03-ai-estimator-claude-takeoff-to-bid/` | ✅ 6496a2b |
 | 4 | Claude runs a full architecture project in Revit | 21m | ✅ complete | `04-claude-revit-architecture-project/` | ✅ this commit |
 | 5 | Model a full house in Bonsai BIM from scratch | 1h26 | ✅ complete | `05-bonsai-bim-full-house/` | ✅ this commit |
-| 6 | Real estate development financial model in Excel | 2h29 | 🔵 in progress | | |
+| 6 | Real estate development financial model in Excel | 2h29 | ✅ complete | `06-real-estate-dev-financial-model-excel/` | ✅ this commit |
 | 7 | QGIS mapping full course | 4h36 | ✅ complete | `07-qgis-mapping-full-course/` | ✅ this commit |
 | 8 | 3D product configurator, React Three Fiber | 51m | ⬜ queued | | |
 | 9 | High ticket dropshipping with AI, full course | 6h19 | ⬜ queued | | |
@@ -79,6 +79,13 @@
 4. Small queries in QuickOSM/Overpass, bulk in extracts (GeoFabrik daily shapefiles) — large ad-hoc Overpass queries throttle/fail
 5. Circular buffers overestimate access; dissolve before sampling — network isochrones (ORS/Valhalla) are the defensible catchment
 
+**From 06 — development financial model:**
+1. The instructor's permanent-loan payoff clock is wrong — subtracts total project month from the 360-month term though the loan starts after construction; corrected: `permanent_term - MAX(0, month - construction_term)` (~$5,928 error on the tutorial example)
+2. Growth exponent hard-coded to 12-month construction — the skill supplies the dynamic month-based replacement
+3. Structure that transfers: inputs → total project cost → lender-recognized direct cost → equity gap → monthly construction spend → operations → refinance/disposition → dated cash flows → returns
+4. Interest reserve is an early-screening approximation only — build a true draw schedule for material projects
+5. Auto-caption arithmetic can be impossible on its face (balance 958,530 on a positive-amortizing $520K loan) — recompute everything, transcript is not arithmetic evidence
+
 ## What to use first
 - **Right now:** `01/SKILL.md` — adopt the agentic-engineering workflow in every repo we run agents in (starting with the deny-listed secrets baseline). The checkout architecture (webhook-only fulfillment, idempotency keys) is the reference for the 3D product shop.
 
@@ -92,6 +99,7 @@
 | 3 | 762,570 |
 | 4 | 569,469 |
 | 5 | 2,721,707 |
+| 6 | 4,724,866 |
 | 7 | 9,648,431 |
 
 ## Notes for the next agent

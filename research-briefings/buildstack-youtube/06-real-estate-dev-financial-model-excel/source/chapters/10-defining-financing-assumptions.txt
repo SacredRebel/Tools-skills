@@ -1,0 +1,452 @@
+# Defining financing assumptions  [00:57:27 - 01:17:26]
+[00:57:27] next. Alt H. Give it that green.
+[00:57:32] And we're going to do our There's two
+[00:57:34] assumptions that we're going to need
+[00:57:35] data for our our construction loan
+[00:57:40] and our permanent financing.
+[00:57:44] Select all that and I'm going to hold
+[00:57:46] control and select all this as well. I'm
+[00:57:48] going to alt hh going to give it this
+[00:57:51] gray. Perfect. And so for our
+[00:57:53] construction loan, we're going to need
+[00:57:55] to know something called direct costs.
+[00:57:59] We'll get into that soon. We'll need to
+[00:58:02] know our loan to cost.
+[00:58:06] In other words, LTC, loan to cost. We're
+[00:58:10] going to need to know our loan amount,
+[00:58:13] our equity required, our interest rate,
+[00:58:19] and our term in months. Okay. Then for
+[00:58:24] our permanent financing, we'll need to
+[00:58:25] know our appraised
+[00:58:28] value, our loan to value, our LTV. So
+[00:58:34] LTV is different than LTC. Okay. loan to
+[00:58:38] value, our loan amount,
+[00:58:41] our interest rate, our term and months,
+[00:58:46] and our monthly
+[00:58:49] payment. Cool.
+[00:58:52] Copy that all the way across. Alt HBS.
+[00:58:55] Boom. And then the last thing because
+[00:58:57] it's so small, um, just so we can just
+[00:59:01] clear the mind is our exit assumptions.
+[00:59:05] These are going to be the things that
+[00:59:06] drive whether uh like how much we sell
+[00:59:10] our property for. And for that, we'll
+[00:59:12] just need to know our hold period. We'll
+[00:59:15] do this in years.
+[00:59:18] We'll need to know our exit cap rate.
+[00:59:22] Yeah. And our closing costs. Oh, we're
+[00:59:26] getting so close. We're getting so
+[00:59:28] close. Alt H.
+[00:59:31] Boom. Control Shift A to make it
+[00:59:36] formatting that we like. I mean, this is
+[00:59:38] actually all going to change. And then
+[00:59:40] we'll make all these blue. So, control
+[00:59:42] shift B. So, our exit cap rate, we can
+[00:59:44] just put in a placeholder number. We'll
+[00:59:46] call it 12%.
+[00:59:49] But I I just want to put 12. And I want
+[00:59:51] to format it as a percentage. So,
+[00:59:54] control shift five to make it a
+[00:59:55] percentage. It's already a percentage,
+[00:59:57] but you can see if I did control shift 5
+[01:00:00] makes it a percentage. Then I just type
+[01:00:01] out 12. Control alt right arrow right
+[01:00:04] arrow to give it more percentage points
+[01:00:05] because what if it's like 12.25,
+[01:00:08] you know. Um, and then our closing costs
+[01:00:11] are typically paid by the seller, which
+[01:00:13] is us, which is why we're going to
+[01:00:14] include it. And we'll assume 5%. I also
+[01:00:19] want to see more decimal points for
+[01:00:20] that. And then our hold period, we'll
+[01:00:22] make that yellow because we're going to
+[01:00:23] get back to it. Okay, let's get into
+[01:00:27] closing this out. So, with our
+[01:00:29] construction loan, my bank is going to
+[01:00:32] look at this number. I'm going to show
+[01:00:33] him my budget. I'm going to say, "Hey,
+[01:00:36] bank, my project's going to cost this
+[01:00:37] much." And the bank is essentially going
+[01:00:40] to say, "Well, I'm not going to consider
+[01:00:43] all this as value that I can lend
+[01:00:45] against because
+[01:00:48] I'm not going to pay for your meals. I'm
+[01:00:50] not going to give you financing for your
+[01:00:52] meals, for your for your uh gas that
+[01:00:57] you're estimating that you're going to
+[01:00:58] spend for your mover because if you
+[01:01:00] don't pay me back my money, I'm not
+[01:01:02] going to be able to get that. I'm not
+[01:01:04] going to be able to foreclose on that
+[01:01:05] value that I paid you for. Or uh or
+[01:01:09] maybe some like miscellaneous stuff. I
+[01:01:11] think we covered everything like food,
+[01:01:13] gas. Oh, another good example. um the
+[01:01:16] bank is probably not going to lend you
+[01:01:17] against your couch that you plan on
+[01:01:19] installing because uh if you don't pay
+[01:01:22] the bank uh and they foreclose on the
+[01:01:25] property, you could still go onto the
+[01:01:26] property and remove the couch, remove
+[01:01:28] the rug, remove the paper towel holder,
+[01:01:30] remove all of that. They're costs that
+[01:01:33] you need to be carrying in your budget,
+[01:01:35] but as far as direct costs that the bank
+[01:01:38] can lend against, they can't include
+[01:01:41] them, you know, and so the bank is going
+[01:01:44] to look through your development budget
+[01:01:47] and they're going to tell you what they
+[01:01:49] can consider as a cost because
+[01:01:52] ultimately they're going to take a loan
+[01:01:54] to cost percentage from your direct
+[01:01:56] costs. They're going to tell you
+[01:01:58] everything that can be included in the
+[01:01:59] cost and everything that can't. So land
+[01:02:02] purchase price all this is good. Design
+[01:02:04] cost is all stuff that should be
+[01:02:06] considered. Closing costs is all stuff
+[01:02:09] that needs to be paid. Right? But this
+[01:02:11] is an exercise that you should go
+[01:02:13] through with your lender. Ask them what
+[01:02:15] are all the direct costs? What are all
+[01:02:16] the things that you guys are considering
+[01:02:18] as value?
+[01:02:20] And so how do we arrive at this? Well,
+[01:02:22] I'm going to create a switch in my in my
+[01:02:26] development budget that I call it direct
+[01:02:29] cost question mark alt hoi to give it
+[01:02:34] the space it deserves.
+[01:02:36] And then I'll make this a switch. So in
+[01:02:39] order to do that, I go to data. I go to
+[01:02:43] I go to data validation. I go to list
+[01:02:47] and then I'll make one that says yes or
+[01:02:51] no. All right. So, apparently I don't
+[01:02:54] need data validation.
+[01:02:57] I don't need quotation marks for this.
+[01:03:00] So, we'll say yes or no. Yes. And then
+[01:03:05] because this is an input, I'll make this
+[01:03:07] all HAC to make it centered. And I'll
+[01:03:10] make it blue because this is
+[01:03:12] fundamentally changing our returns. And
+[01:03:16] so I'll also make it alt h
+[01:03:20] make it yellow. And so for the case, you
+[01:03:23] know, just for simplicity, I'm just
+[01:03:24] going to have all these say yes. But
+[01:03:27] we'll we'll play around with the toggle
+[01:03:29] to make sure that it works. So I'll just
+[01:03:32] ctrl +v
+[01:03:35] on all the areas. I'm just holding
+[01:03:39] control while I select this.
+[01:03:44] Ctrl +V. Boom. And yeah, this is a
+[01:03:47] really So depending on what type of loan
+[01:03:50] it is once we all are doing like massive
+[01:03:53] towers, um the direct costs are going to
+[01:03:56] be more extensive. So a direct the bank
+[01:03:59] will actually finance the developer fee.
+[01:04:02] the bank will actually finance the
+[01:04:06] interest that you're going to have to
+[01:04:07] pay the bank
+[01:04:09] um during construction when the project
+[01:04:11] isn't making any money. Um which is
+[01:04:13] actually really cool. So the bank will
+[01:04:15] give you more money in order to pay them
+[01:04:17] on the money that they gave you. Uh
+[01:04:20] pretty cool pretty cool thing. That's
+[01:04:22] what interest reserve is. Interest
+[01:04:24] reserve is a separate account that you
+[01:04:26] save. if it's like a savings account to
+[01:04:28] pay the interest that you're going to
+[01:04:29] need to pay on the construction loan uh
+[01:04:31] during construction because during
+[01:04:33] construction the project's not making
+[01:04:34] any money and so you need to set those
+[01:04:36] dollars aside to pay interest when the
+[01:04:38] project isn't making any money. That's
+[01:04:40] your interest reserve account.
+[01:04:43] Um and so but for residential loans
+[01:04:48] the amount of these dollars that are
+[01:04:51] considered direct costs are going to be
+[01:04:53] less. um which is why we have this
+[01:04:55] toggle. So now we'll have to create a
+[01:04:59] formula.
+[01:05:00] So we'll call this a sum
+[01:05:03] if formula. So we'll select all of these
+[01:05:07] yeses. That's our range.
+[01:05:11] And the criteria is if says yes, I think
+[01:05:16] we just put yes. Then we'll want to sum
+[01:05:20] everything to the right. Aha, there we
+[01:05:23] go. Okay, so we need a quotation marks.
+[01:05:26] Control shift A. And then we get to see
+[01:05:30] if this cell says yes, then the cell
+[01:05:33] next to it will be added to our sum. So
+[01:05:36] if I make this a no, we can see that it
+[01:05:39] reduced our de our direct cost by
+[01:05:41] $10,000. If we turn this into a yes,
+[01:05:45] then it automatically adds to our direct
+[01:05:47] costs.
+[01:05:48] So, as a developer, you want as many of
+[01:05:51] these things in your development budget
+[01:05:53] to be a direct cost because that means
+[01:05:55] that your bank is considering it a
+[01:05:57] direct cost and is going to give you
+[01:05:58] more money for the project. Um, but the
+[01:06:03] bank might say, "Nope, can't consider
+[01:06:04] that a direct cost. Nope, can't consider
+[01:06:07] that a direct cost. Nope, can't consider
+[01:06:09] that a direct cost." And now your actual
+[01:06:12] budget
+[01:06:13] is $6,000 different than what the bank
+[01:06:17] is considering your project to be. So
+[01:06:19] that's why we have this direct cost um
+[01:06:22] toggle right there.
+[01:06:25] So next thing is our loan to cost. We'll
+[01:06:28] assume 90%. And we'll make that blue and
+[01:06:32] I'll say 90. I think it should be
+[01:06:35] formatted as a percentage already, but
+[01:06:36] control shift five 90. Um, and loan to
+[01:06:41] costs are typically not more decimal
+[01:06:44] places. It's not going to be like 90.5.
+[01:06:47] Um, so we'll just keep it just like
+[01:06:48] that. So our loan amount is equal to our
+[01:06:51] loan to cost times our direct cost.
+[01:06:57] And then we will make this again
+[01:06:59] accounting control shift a
+[01:07:03] which means our equity required is equal
+[01:07:06] to our total development budget minus
+[01:07:09] our loan amount.
+[01:07:12] That's how much cash we need to bring to
+[01:07:13] the deal.
+[01:07:16] There we go.
+[01:07:19] You know, I actually want to add two
+[01:07:20] more rows here.
+[01:07:23] All HHN get rid of that. We'll call this
+[01:07:27] our development budget
+[01:07:34] all H. Nope. All HB L
+[01:07:40] HBR
+[01:07:42] to add that. And then
+[01:07:46] O6
+[01:07:48] O HFK O HFK.
+[01:07:52] So I just want to know the difference.
+[01:07:54] All HFK all HFK I want to know the
+[01:07:58] difference between the development
+[01:08:00] budget and the direct costs.
+[01:08:04] So the development budget is just equal
+[01:08:07] to this
+[01:08:10] and the delta is just this minus that.
+[01:08:14] Cool.
+[01:08:16] So now I get to see how much money I'm
+[01:08:18] spending on the project that the bank is
+[01:08:19] not considering actual costs on the
+[01:08:22] project.
+[01:08:23] Okay.
+[01:08:25] loan amount direct cost times loan to
+[01:08:28] cost equity required.
+[01:08:32] That looks good. I'll just keep this a
+[01:08:34] little bit more local. So I'll have take
+[01:08:37] the development budget
+[01:08:39] from there. Then our interest rate. This
+[01:08:42] is something that the bank's going to
+[01:08:43] tell us.
+[01:08:45] Call 8.5.
+[01:08:48] Make it a percentage. 8.5.
+[01:08:51] And we'll make it blue. and add some
+[01:08:53] decimal places there. So you can see
+[01:08:56] input cells are still being kept in blue
+[01:08:58] and oh we need to add the background
+[01:09:02] to keep consistent. And then the term
+[01:09:06] the term in months. So typically
+[01:09:08] construction loans are 12 months
+[01:09:10] but you have to confirm with your
+[01:09:12] lender. And we could even do this make
+[01:09:15] it a little bit more fancy. Just go to
+[01:09:17] numbers custom add months.
+[01:09:22] There we go. 12 months. And then I can
+[01:09:24] just call this term. There we go. And to
+[01:09:27] pop into the number formatting, I'm
+[01:09:29] clicking control one. And to get rid of
+[01:09:32] that, I'm clicking escape. So there we
+[01:09:34] go. That is our construction loan
+[01:09:37] assumptions. Now, our appraised value is
+[01:09:41] what we project our property to appraise
+[01:09:44] at after we're done construction. Now,
+[01:09:48] this is not something that you can
+[01:09:50] assume. Um, well, I guess it's something
+[01:09:53] that you have to assume. Um, but the
+[01:09:56] person that I would go to to help you
+[01:09:58] assume what your appraised value is
+[01:09:59] going to be after you're done
+[01:10:00] construction is a realtor in the area
+[01:10:03] that has done a lot of sales because
+[01:10:05] they're going to they're going to have
+[01:10:06] the greatest feel on the market to know
+[01:10:08] what your project is likely going to
+[01:10:10] sell for once it's complete or what it's
+[01:10:12] worth or what it's going to appraise
+[01:10:14] for. So, I'm going to assume that number
+[01:10:17] right there. Control shift A. Make that
+[01:10:21] blue. Alt H.
+[01:10:23] Select that. Our loan to value. Now, if
+[01:10:27] we're doing two closes,
+[01:10:29] um, this model is assuming that we're
+[01:10:31] doing two closes because that's kind of
+[01:10:33] like the worst. It kind of reduces the
+[01:10:36] returns more. Um, but you also get to
+[01:10:38] cash out. It's just like it's simpler to
+[01:10:41] model the one close loan. And so, um,
+[01:10:45] we're modeling the two close loan for
+[01:10:47] those people that will be doing two
+[01:10:48] closes. Um, now, if you're doing a
+[01:10:51] two-close loan, you're only going to be
+[01:10:53] able to take out the amount you're only
+[01:10:56] going to be able to take out a loan
+[01:10:58] that's equal to the loan amount that you
+[01:11:00] took out for construction. But if you
+[01:11:02] praise appraise a certain amount higher,
+[01:11:05] you'll be able to take out you'll be
+[01:11:06] able to take cash out. And that loan to
+[01:11:08] value maximum is 80%. The bank's not
+[01:11:11] going to let you take any more than 80%.
+[01:11:14] So, if you want to take cash out, you
+[01:11:16] have to make sure that 80% of what you
+[01:11:18] appraise for is going to be more than
+[01:11:21] what your uh than what your construction
+[01:11:24] loan amount is. Otherwise, you're not
+[01:11:26] going to be a you're not going to have
+[01:11:27] enough cash. Otherwise, you're just
+[01:11:28] going to default to taking the equal
+[01:11:30] amount of that loan, and you're not
+[01:11:33] going to be able to take any cash out.
+[01:11:34] There we go. So, the loan amount is
+[01:11:35] equal to this times that. And here we
+[01:11:38] can see that 80% of what we project to
+[01:11:41] appraise for is not greater than the
+[01:11:44] loan amount for our construction loan.
+[01:11:46] So that which means that the actual loan
+[01:11:49] amount that we're going to take out is
+[01:11:51] going to be this right here. So what we
+[01:11:53] can do is the loan amount is equal to
+[01:11:56] the maximum
+[01:11:59] of this or this times that. So here we
+[01:12:04] can see that because 80% of that is less
+[01:12:09] than our loan amount, the max formula is
+[01:12:13] is using this number instead. So we kind
+[01:12:16] of get to play around and I can
+[01:12:18] essentially do I'll go to data what if
+[01:12:21] analysis goalsek is I'm going to set
+[01:12:24] this I'll set this cell right here.
+[01:12:26] Okay, we got that [music] to $461,238.
+[01:12:33] So, $1 more than our current loan amount
+[01:12:37] by changing our appraisal amount. So,
+[01:12:39] essentially once I click okay, it's
+[01:12:42] going to tell me how much I need to
+[01:12:43] appraise for in order for me to just
+[01:12:46] take $1 out um to me to be able to just
+[01:12:49] take $1 out in our cash out refinance.
+[01:12:52] I'm going to click okay. It's
+[01:12:53] calculating. Calculating. Okay. Okay.
+[01:12:55] And there we go. We have to appraise for
+[01:12:58] $576,000
+[01:13:00] or more in order for us to be able to do
+[01:13:03] a cash out refinance. So, if I'm going
+[01:13:06] into this deal and I know that number um
+[01:13:09] and okay, we got our development budget
+[01:13:12] right here and I don't think or I'm I'm
+[01:13:15] talking to a realtor and the realtor
+[01:13:17] doesn't think that I'm going to be able
+[01:13:18] to appraise for $576,000
+[01:13:21] or more, then it's probably better just
+[01:13:24] to do a onelo construction loan. This is
+[01:13:26] actually really important. It's probably
+[01:13:28] better just to do a one close
+[01:13:29] construction loan because I'll be saving
+[01:13:31] $10,000 on the closing cost alone just
+[01:13:34] to be able to refi. And if I'm not going
+[01:13:35] to be able to take any cash out in the
+[01:13:37] refi, then I better be saving money on
+[01:13:40] the interest rate or Yeah, that's
+[01:13:43] probably it. Then I better just be
+[01:13:44] saving money on the interest rate. And
+[01:13:45] that's exactly why we do financial
+[01:13:47] modeling is uh is to make smarter
+[01:13:49] financial decisions. All right, so here
+[01:13:52] we go. We'll still assume that we
+[01:13:53] appraised for 550, which means we're
+[01:13:56] defaulting back to that. Our interest
+[01:13:59] rate is going to be less than
+[01:14:00] construction. We'll call it 6.75%.
+[01:14:04] 6.75.
+[01:14:07] Boom. Now, our term for a standard
+[01:14:11] 30-year mortgage is going to be 360
+[01:14:13] months. And then our monthly payment,
+[01:14:16] all right, let's do our calculation. Is
+[01:14:17] equal to the PMT function, which is
+[01:14:20] taking our rate, dividing it by 12,
+[01:14:23] taking our amount of periods, which is
+[01:14:26] the amount of the term of our loan. Then
+[01:14:28] we're taking the negative lo of the loan
+[01:14:31] amount, and then closing it, clicking
+[01:14:33] enter. And that is what our monthly
+[01:14:35] payment on our loan will be before
+[01:14:38] interest, before or sorry, before taxes,
+[01:14:42] before insurance, which is sometimes
+[01:14:44] lumped into your uh your monthly
+[01:14:46] payment, but sometimes not. Okay. And
+[01:14:49] that is all of your financing
+[01:14:50] assumptions. Last thing to do is alt
+[01:14:53] hbs, alt h green, and we'll just make a
+[01:14:59] switch here for our hold period. So
+[01:15:02] we'll go to data data validation. We'll
+[01:15:06] give it five years. Fivey year hold
+[01:15:08] period is pretty long and anything after
+[01:15:11] five years maybe the the financial model
+[01:15:14] kind of we don't know how much it's
+[01:15:15] going to appraise for. It's kind of
+[01:15:16] harder to project how much it's going to
+[01:15:17] sell. So we'll just we'll just cap it at
+[01:15:19] five. And actually I need to use this
+[01:15:22] number moving forward. So I have to
+[01:15:25] change this. I actually have to just
+[01:15:26] have to make this one two three four
+[01:15:30] five. There we go. One, two. Okay. Then
+[01:15:35] what I could do, control one, go into
+[01:15:38] custom. Yeah, that's good. Alt H. Now
+[01:15:43] that's filled out. Boom. Alt H. We'll
+[01:15:46] make this standard number. So control
+[01:15:48] shift M. Actually, I want that to the
+[01:15:50] right. Alt H A R. Okay. No, I want to
+[01:15:53] center it. Alt H A C. Okay. Hold period
+[01:15:56] years. Cap rate. Looking good. All
+[01:15:58] right. So we have interest reserve still
+[01:16:01] to calculate and then our returns. Um
+[01:16:04] our development budget we can do right
+[01:16:05] now. This is equal to right there.
+[01:16:10] Enter. Our equity required was
+[01:16:13] calculated in our financing assumptions.
+[01:16:15] It's important to know how much money
+[01:16:17] you need in order to do a deal because
+[01:16:18] then you could determine whether you
+[01:16:20] need to raise capital from family and
+[01:16:21] friends or whatnot. And then the hold
+[01:16:25] period, we got that down here. And that
+[01:16:29] is where I'm going to do custom. And h I
+[01:16:33] might get rid of the one-year option
+[01:16:35] because if you're going to be selling
+[01:16:37] based on a cap rate, if you build in one
+[01:16:39] year and you want to sell, you have no
+[01:16:40] income history. And so it really doesn't
+[01:16:43] make sense to have that. So I will get
+[01:16:45] rid of it. Go to data data validation
+[01:16:48] and get rid of that one. All right. And
+[01:16:51] then we can get rid of that. All HHN.
+[01:16:55] Okay. And okay. Actually, we can
+[01:16:57] calculate yield on cost. So, our yield
+[01:17:00] on cost is just equal to our net
+[01:17:03] operating income divided by our
+[01:17:06] development budget. Click enter. Make
+[01:17:08] that a percentage. Give me some more
+[01:17:11] decimals. Alt hhn. Control shift k to
+[01:17:15] make it black because it's an output
+[01:17:16] cell. And that is about just as much as
+[01:17:21] we can calculate right now. For the rest
+[01:17:23] of it, we'll have to do our cash flow,
+[01:17:24] which is what we're going to do next.

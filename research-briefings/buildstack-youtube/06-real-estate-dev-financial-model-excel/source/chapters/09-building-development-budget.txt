@@ -1,0 +1,487 @@
+# Building development budget  [00:36:15 - 00:57:27]
+[00:36:15] to do the development budget. We're
+[00:36:18] going to break this out into various
+[00:36:20] things. So the first one is the land.
+[00:36:22] Select all this. Well, first we'll give
+[00:36:24] us that green top border. Boom. Then
+[00:36:28] we're going to get make this gray. Each
+[00:36:30] header is going to have its own, you
+[00:36:32] know. There we go. We're going to copy
+[00:36:35] that. We're going to give ourselves
+[00:36:38] Okay. And this is going to be our hard
+[00:36:41] cost.
+[00:36:43] This is going to be our soft cost.
+[00:36:46] And yeah, there we go. So, for our land,
+[00:36:50] we have our purchase price. And then
+[00:36:53] there's various expenses that are
+[00:36:55] associated with your purchase. So,
+[00:36:58] there's a lot of different expenses that
+[00:37:00] come associated with the purchase price.
+[00:37:02] It could be like the appraisal. You have
+[00:37:04] your um your soil inspection. You could
+[00:37:08] have a survey. You could have a deposit
+[00:37:12] for the land that gets reimbursed to you
+[00:37:13] at closing. And so there's a bunch of
+[00:37:16] things that go into purchase price, but
+[00:37:18] the one that we know for certain is the
+[00:37:19] purchase price. And then we're going to
+[00:37:21] call these other ones land at
+[00:37:25] acquisition expense number one. All hoi
+[00:37:29] to give us more space. Crl C. Bring that
+[00:37:32] down. and then F2 to enter in. Subtract
+[00:37:36] that out. F2. There we go. And we're
+[00:37:39] going to make all these blue. So, I
+[00:37:42] think we're doing these beige cells.
+[00:37:45] Since nothing is being calculated based
+[00:37:47] off of this input, I'm not going to give
+[00:37:49] it that beige cuz this beige is kind of
+[00:37:52] indicating to me that the cell is
+[00:37:57] impacting a number that will eventually
+[00:37:59] flow to our returns. So since like for
+[00:38:03] here I could type whatever I want and it
+[00:38:05] won't impact my returns. But if I change
+[00:38:07] the assessed value that's going to
+[00:38:09] change my expenses which is going to
+[00:38:10] flow to my NOI which is ultimately going
+[00:38:12] to hit my returns. So I'll take this out
+[00:38:15] alt hn to get rid of the fill because
+[00:38:18] none of that is hitting the returns.
+[00:38:20] It's not an input that's going to impact
+[00:38:22] the returns. Similar to here we might
+[00:38:25] use this later. So I might get rid of
+[00:38:27] that, but that's kind of a convention
+[00:38:29] that I'm going to follow here. So next
+[00:38:31] thing is what this actually costs. So
+[00:38:35] alt h there we go. Um and ultimately
+[00:38:39] this is all going to flow down to our
+[00:38:40] total development budget. So I'm going
+[00:38:42] to select all this alt hb
+[00:38:47] give us that border on the top, middle,
+[00:38:49] and bottom. Beautiful. Now we're going
+[00:38:52] to make these all the accounting
+[00:38:54] formatting that we like. So that's
+[00:38:56] control shift A and then we're going to
+[00:38:58] put input numbers here. Oh, and then we
+[00:39:00] also need to make this blue. So control
+[00:39:02] shiftB and then there we go. Control
+[00:39:06] shift B. [snorts] All right.
+[00:39:10] [cough and clears throat]
+[00:39:11] So now our hard costs. So our hard costs
+[00:39:14] are the money that we're going to end up
+[00:39:17] giving to a contractor. So typically you
+[00:39:19] just have one contract that you'll give
+[00:39:21] to one contractor. Um, this will be the
+[00:39:24] total contract value. So, when you sign
+[00:39:26] a construction contract with your
+[00:39:27] builder, the total value of that
+[00:39:30] contract is what you're going to put
+[00:39:31] into this cost. So, we'll just call this
+[00:39:35] um I'll give you guys some extra space.
+[00:39:38] So, if you guys do have multiple
+[00:39:40] contractors on your project, you could
+[00:39:42] show how much the value of each contract
+[00:39:45] is here. So, we'll call this contract
+[00:39:49] number one. Alt HVF.
+[00:39:53] Nope. Alt HVR.
+[00:39:56] There we go. And we copy all that
+[00:39:58] formatting down. Beautiful. Um, and
+[00:40:00] we'll put some big numbers in here. So,
+[00:40:02] 300. Then maybe this is like a
+[00:40:05] landscaping contract and this is like a
+[00:40:07] utility contract. There we go. So, our
+[00:40:10] soft costs are going to be extensive.
+[00:40:13] There's going to be a lot of stuff here.
+[00:40:15] Um,
+[00:40:16] [clears throat]
+[00:40:18] so this first one is all of our permits
+[00:40:19] and inspection fees. Now, make it black
+[00:40:22] and italicized. Control shift K to make
+[00:40:25] it black and control I to make it
+[00:40:27] indented or sorry, italicized. So,
+[00:40:30] [snorts] our permanent inspection fees,
+[00:40:32] our builder is likely going to pay or
+[00:40:35] I'm going to have it in my contract that
+[00:40:36] my builder pays my permits. There's
+[00:40:38] going to be some permits that are
+[00:40:40] outside of their scope, like my
+[00:40:41] short-term rental permit or my
+[00:40:43] short-term rental ex um inspection, or
+[00:40:45] maybe an inspection that I do before I
+[00:40:47] hire my contractor, like my soil
+[00:40:50] inspection when I do my land purchase,
+[00:40:52] or maybe I design my uh septic system
+[00:40:56] after [snorts]
+[00:40:58] um after I do my land purchase. And so I
+[00:41:00] I'm carrying some inspection fees over
+[00:41:02] here. That's what I'm going to put over
+[00:41:05] here. They're typically small fees. Um,
+[00:41:08] for for me, there was like three or four
+[00:41:10] fees for short-term rentals that I had
+[00:41:11] to pay out. Um, and there was a permit
+[00:41:14] fee to my property owners association.
+[00:41:17] So, that's kind of stuff that you want
+[00:41:18] to carry in this area. So, we'll call
+[00:41:20] this permit inspection fee. There are so
+[00:41:24] many ways the government makes money off
+[00:41:26] of construction. And so it's your job to
+[00:41:30] do your due diligence to make sure that
+[00:41:33] you know all the fees that you're going
+[00:41:35] to have to pay on your project before
+[00:41:37] you go into it. Now, we're going to do
+[00:41:39] typically they're all, you know, we'll
+[00:41:42] call them all 500 bucks, but they're
+[00:41:45] going to vary. I think the biggest one I
+[00:41:46] paid was $2500.
+[00:41:49] I mean, that probably averages out to
+[00:41:50] more like this. And I want to see this
+[00:41:53] all in my accounting formatting that I
+[00:41:55] like. But I'll end up just copying this
+[00:41:58] formatting down.
+[00:42:00] Alt H V R for formatting. And you can
+[00:42:06] see by doing that it doesn't change the
+[00:42:07] numbers, it just changes the formatting.
+[00:42:09] All right. And then I'll also underline
+[00:42:12] this just to kind of make it stand out a
+[00:42:14] little more. So I'll copy that. And next
+[00:42:17] thing that we have in our soft cost is
+[00:42:19] our design. So, this could be the design
+[00:42:22] of our cabin. This could be the design
+[00:42:24] of our landscaping. This could be the
+[00:42:26] design of our website. Um,
+[00:42:30] this could [clears throat] be the design
+[00:42:33] of maybe you're you have hire a social
+[00:42:35] media manager to design your Instagram
+[00:42:38] page. That might fall under like
+[00:42:40] miscellaneous, but everything design
+[00:42:42] related we want to keep track of. So,
+[00:42:45] this might be your interior design if
+[00:42:47] you hire an interior designer. So, we'll
+[00:42:49] just show three here. And ultimately,
+[00:42:52] like like I mentioned earlier, this is
+[00:42:53] going to be like you typing out interior
+[00:42:56] designer or landscape architect or
+[00:43:01] architect.
+[00:43:03] You see, I misspelled. But that's kind
+[00:43:05] of like how I how you guys should be
+[00:43:06] using it right now. Since each project
+[00:43:08] is different, we're just showing design
+[00:43:10] fee number one. And if you need to add
+[00:43:12] more permanent inspection fees, you can
+[00:43:14] just control shift space, control shift
+[00:43:17] plus, and then add in your extra design
+[00:43:20] fee or permanent inspection fee. Then
+[00:43:23] over here, there we go. Crl Ctrl HVR.
+[00:43:30] Oh, controll HVF.
+[00:43:32] H, why are my borders? Crl Ctrl
+[00:43:37] H.
+[00:43:39] I have to select all of this. There we
+[00:43:41] go. Okay,
+[00:43:43] we're good. So, next thing we have our
+[00:43:46] surveys. You might do a survey during
+[00:43:48] construction, but for for my case, we
+[00:43:51] paid surveys um after or sorry, you may
+[00:43:55] pay surveys during your land
+[00:43:56] acquisition, but um in my county, you
+[00:43:59] have to pay a survey
+[00:44:01] um once your foundation is put in. And
+[00:44:04] this wasn't something that was
+[00:44:05] originally included in my con my con my
+[00:44:08] contractor's contract. And so this had
+[00:44:11] to come out of pocket. And so moving
+[00:44:13] forward, this would be in my development
+[00:44:15] budget before I spent any money on the
+[00:44:16] deal. And we'd carry it under this
+[00:44:19] survey amount under the survey line
+[00:44:21] item. Control shift K. I underwrite.
+[00:44:25] There we go. We can just we can just
+[00:44:28] copy this. Boom. We'll call it a,000
+[00:44:31] bucks each. Next thing we have our
+[00:44:33] furniture fixtures and equipment.
+[00:44:36] [clears throat] So FFN um this would be
+[00:44:38] your hot tub, your sauna, your cold
+[00:44:41] plunge, your rug, your paper towel
+[00:44:43] holder, everything that is movable
+[00:44:46] inside of the cabin um inside of your
+[00:44:48] unit falls into FFN. Appliances don't
+[00:44:51] fall into FFN, but like hot tub wood,
+[00:44:54] sauna wood, if it's not carried under
+[00:44:57] your your contractor's stuff, um
+[00:45:00] furniture, rug, pillows, couches, this
+[00:45:03] all falls under FFN. And we typically I
+[00:45:07] think $5 to $15 per square foot for FFN
+[00:45:11] is a good assumption. There we go.
+[00:45:13] That's formatted. Then we'll also give
+[00:45:15] us some miscellaneous as well. Make that
+[00:45:18] black. We'll copy this format from HVR.
+[00:45:23] And so these miscellaneous expenses,
+[00:45:26] this might be meals, this might be
+[00:45:28] movers, this might be gas on the way to
+[00:45:31] your property. This is all this all
+[00:45:33] should be carried in your financial
+[00:45:35] model and in your development budget
+[00:45:38] because ultimately every meal that you
+[00:45:39] eat, every dollar on gas you spend going
+[00:45:42] to the property is all part of the
+[00:45:44] investment. um the investment doesn't
+[00:45:46] make sense if you have to spend say it's
+[00:45:49] on on Mars, you have to spend like
+[00:45:51] millions of dollars to go on gas. Now,
+[00:45:53] this is like a terrible example because
+[00:45:55] it's like maybe not realistic, but um if
+[00:45:58] you're spending too much time on gas or
+[00:46:00] maybe just like too much time driving,
+[00:46:01] that makes the deal not feasible. Um and
+[00:46:04] so that's why we carry those little
+[00:46:07] things in the budget, too. Oh, HVR. Copy
+[00:46:10] that formatting down. Shift space.
+[00:46:13] Control shift plus to add more rows.
+[00:46:16] Now, this is going to be our financing
+[00:46:18] cost. We'll just call it financing. Then
+[00:46:21] closing cost.
+[00:46:24] Shift space control minus to get rid of
+[00:46:27] that. Um, now if you could have one
+[00:46:30] closing for your construction, two perm
+[00:46:33] loan. So, one loan for your permanent
+[00:46:36] financing and your construction
+[00:46:37] financing, or you could do two closes.
+[00:46:39] We talked about this a little bit on uh
+[00:46:42] our editor, cut that last part out
+[00:46:43] because we want to use this for YouTube.
+[00:46:45] So, [clears throat] so depending on the
+[00:46:47] type of loan that you get, you could
+[00:46:49] have a one close loan or a two close
+[00:46:51] loan. The one closed loan, you would
+[00:46:53] just, you know, get rid of this row um
+[00:46:55] and you just have your fi your closing
+[00:46:57] costs one time. But in my case, I did a
+[00:47:00] two close loan because I projected
+[00:47:02] interest rates to go down. And so you
+[00:47:04] might have to close twice. So that might
+[00:47:06] be Ours was like $8,000 each time, but
+[00:47:09] we'll call it $10,000. There we go. Now,
+[00:47:12] if there's stuff that comes along in
+[00:47:13] your mind that would be an extra soft
+[00:47:16] cost, you know, soft costs are pretty
+[00:47:19] much everything that isn't land or a
+[00:47:20] hard cost. A lot of soft costs. There we
+[00:47:23] go. Just clicking F2. Minus - space.
+[00:47:28] There we go. Other costs number three.
+[00:47:33] Call this There we go. Now, in our
+[00:47:36] budget, [clears throat]
+[00:47:38] we don't always know um how the deal is
+[00:47:42] going to go, right? So, we want to carry
+[00:47:44] some contingency to make sure that if we
+[00:47:47] have some overages, we're still able to,
+[00:47:50] [snorts] you know, complete the deal.
+[00:47:53] Like if if I complete my development
+[00:47:54] budget and it says it's going to cost me
+[00:47:56] $400,000,
+[00:47:58] I want to have a 10% contingency to make
+[00:48:01] sure that if the project goes over, I
+[00:48:03] still actually have the funds to
+[00:48:04] complete the project because it would be
+[00:48:05] a terrible situation if I'm halfway
+[00:48:07] through construction and I don't have
+[00:48:08] the money to continue the deal. So we
+[00:48:10] bake that into our development budget.
+[00:48:13] So, we'll put our contingent. I'll just
+[00:48:17] show you guys here. Contingency, our
+[00:48:19] interest reserve, and I'll get to
+[00:48:22] explaining what that is later. Our
+[00:48:24] developer fee, and then over here, we'll
+[00:48:27] have our total development
+[00:48:30] budget. So, our contingency, we want
+[00:48:34] this cell to be flexible. Um, and so
+[00:48:37] I'll I'll do that cool thing with a
+[00:48:40] number. We want this uh this model to be
+[00:48:42] flexible, right? So we'll carry a 10%
+[00:48:46] contingency. This interest reserve will
+[00:48:49] get calculated later. So we'll just make
+[00:48:51] this yellow. Then our developer fee will
+[00:48:55] be 5%. Um now let's make this let's
+[00:48:59] change this formatting. So I'm going to
+[00:49:00] click control 1. I'm going to go into
+[00:49:02] number custom and then add contingency.
+[00:49:08] And I'll add some decimal points here.
+[00:49:10] There we go. And since it is an input
+[00:49:12] cell now, I will make it blue. I'll get
+[00:49:15] rid of this. And I'll center it left.
+[00:49:17] So, alt h a l to bring it over to the
+[00:49:20] left. Interest reserve. This now goes
+[00:49:23] here. I can delete that. Then our
+[00:49:26] developer fee. Again, control 1. Go to
+[00:49:29] custom add decimal points. And then
+[00:49:32] developer
+[00:49:34] fee. All h.
+[00:49:36] Make that blue. Delete that. Make this
+[00:49:39] bold. And we'll make all of these cells
+[00:49:43] the gray color. And then we'll also give
+[00:49:45] it HB M our favorite dotted line. Top,
+[00:49:49] middle, and bottom. Bring this cell
+[00:49:52] yellow again. And then 10% contingency.
+[00:49:55] That is that is as a percentage of the
+[00:50:00] hard cost and the soft cost. So I just
+[00:50:02] want to make sure I'm communicating that
+[00:50:04] to anybody that uses model in the future
+[00:50:07] of hard plus soft cost. That doesn't
+[00:50:11] need to be huge. So all HFK all HFK and
+[00:50:15] then I can italicize that. Copy that.
+[00:50:17] There we go. Now contingency
+[00:50:20] ultimately this is like a subjective
+[00:50:22] thing. This is my financial model. Um
+[00:50:25] and so there's no one right way to do
+[00:50:27] everything. But the reason why we just
+[00:50:29] have it taken from hard costs and soft
+[00:50:32] costs is because I don't want to add
+[00:50:34] contingency on say the developer fee
+[00:50:38] because then we get into like some
+[00:50:40] circular references like the developer
+[00:50:43] or the developer fee is sized based off
+[00:50:45] of it just gets confusing with the
+[00:50:47] calculations also. Um the land purchase
+[00:50:51] price just is what the land purchase
+[00:50:53] price is. I don't have to carry
+[00:50:55] contingency on the land purchase price
+[00:50:58] because it just will be whatever it is.
+[00:51:01] When it comes to contracts, you might
+[00:51:03] have overages in construction, but it
+[00:51:06] doesn't mean that the land value is
+[00:51:07] going to change over time. Same thing
+[00:51:10] with
+[00:51:11] everything that goes on in soft costs.
+[00:51:13] Like these permit inspection fees are
+[00:51:15] pretty known, but we may not have paid
+[00:51:18] the designers yet. We may not have paid
+[00:51:20] all the surveyors yet. We haven't closed
+[00:51:22] on all the loans yet. And so those are
+[00:51:25] kind of like more variable, which is why
+[00:51:27] we're just going to be taking this as a
+[00:51:28] percentage of hard cost plus soft costs.
+[00:51:31] So in order to do that, I'm going to
+[00:51:34] this equals the sum from here down to
+[00:51:38] here. And I'm going to lock that by
+[00:51:41] clicking F4. I'm going to lock both. So
+[00:51:44] I can copy this down here as well. And
+[00:51:47] it doesn't shift down. Notice like what
+[00:51:49] what would happen if I didn't do that?
+[00:51:51] If I take that now, copy it down. You
+[00:51:53] can see the numbers are different. Oh,
+[00:51:55] because it dragged. It's not capturing
+[00:51:57] these two numbers, you know? So, you
+[00:52:01] have to make sure that you're locking
+[00:52:02] your cells. Okay. Once we got that, we
+[00:52:05] multiply that number, the sum of the
+[00:52:07] hard and soft costs by this number right
+[00:52:11] here. Now, I can copy that and bring it
+[00:52:13] down. You can see the sum of the hard
+[00:52:15] and soft costs are now being multiplied
+[00:52:17] by this 5% which is my developer fee.
+[00:52:20] And the developer fee is a fee that if
+[00:52:23] you were building for someone else um
+[00:52:27] you they would be paying this to you for
+[00:52:30] your services. For being the developer,
+[00:52:32] you get paid the developer fee on top of
+[00:52:35] more fees that we can talk about if
+[00:52:37] you're raising capital for your deal.
+[00:52:39] Um, but the developer fee can be
+[00:52:40] anywhere from three to eight% of the
+[00:52:44] total project costs. The smaller the
+[00:52:46] project, the higher the fee. Um, that's
+[00:52:48] negotiated between you and the passive
+[00:52:50] capital. Um, but you can see now with
+[00:52:52] how this model works, I can type eight
+[00:52:55] here and then it automatically changes
+[00:52:57] this number here. And interest reserve
+[00:52:59] is super important. We're going to
+[00:53:00] calculate that later, which is why we're
+[00:53:02] leaving it in yellow. And so our total
+[00:53:04] development budget
+[00:53:06] is equal to the sum of everything above
+[00:53:10] it. I can click enter. There we go. Our
+[00:53:13] total development budget. Now it's not
+[00:53:15] calculating interest reserve. So this
+[00:53:17] will change in the future. But I'll just
+[00:53:19] bold that. Select all of this. Alt HBS.
+[00:53:25] There we go. I can get rid of this.
+[00:53:27] Okay. Now my development budget is so
+[00:53:29] spread out. So spread out. I can't
+[00:53:31] really get to see everything like very
+[00:53:34] clearly. And so I'm going to create a
+[00:53:35] development budget summary. Now, this is
+[00:53:38] going to have our land, our hard costs,
+[00:53:40] our soft costs, our contingency,
+[00:53:44] our interest reserve, our developer fee,
+[00:53:48] and our total development
+[00:53:51] budget. Cool. Going to bold that. Select
+[00:53:55] this. Go all the way across. All HBS.
+[00:53:59] Got that? Select the top. Alt H give us
+[00:54:03] the green. Boom. And then our land is
+[00:54:06] just the sum of D. All the land line
+[00:54:10] items. Our hard cost equals the sum of
+[00:54:13] all our hard costs. Soft costs. Select
+[00:54:17] all this. Contingency just equals this
+[00:54:21] cell. Interest reserve just equals this.
+[00:54:24] And I don't have to highlight that
+[00:54:25] because, excuse me, I don't have to
+[00:54:27] highlight that because when this number
+[00:54:29] changes, this number down here will
+[00:54:31] automatically change. And then the
+[00:54:32] developer fee. Oh, and I mean what I
+[00:54:34] could have done here is just contingency
+[00:54:36] equals this. And I could have just
+[00:54:38] copied this down like that. But I'll
+[00:54:40] just alt hvf
+[00:54:43] for the formats or the formulas. Select
+[00:54:46] all this. Control shift a to make it
+[00:54:49] that format that I like. And there we
+[00:54:51] go. That's zeros should always show up
+[00:54:53] as dashes. Perfect. Exactly how it's
+[00:54:56] shown above here. Boom. And then because
+[00:55:01] I see there's a a possibility that you
+[00:55:04] guys are going to add a row here. Add
+[00:55:08] $5,000 or $50,000. And okay, it's being
+[00:55:12] calculated here. But I just want to be
+[00:55:16] 100% sure that the development budget
+[00:55:19] shown up here
+[00:55:21] is
+[00:55:23] adding everything from over here as
+[00:55:27] well. So I'll make this equals the sum
+[00:55:29] of this. Yeah, I just always want to
+[00:55:33] make sure that these numbers are
+[00:55:34] reflecting what's actually going on over
+[00:55:36] here. Just going to get rid of that. So
+[00:55:39] I'm just going to do a test. We'll say
+[00:55:41] that if this equals this, we'll do an if
+[00:55:46] statement. So if this equals this, then
+[00:55:51] spit out true. If not, spit out false.
+[00:55:56] So if I make this one, then we know
+[00:55:58] there's a problem in our financial
+[00:56:00] model. So we want to just be double sure
+[00:56:04] um for something like that. So then
+[00:56:07] we'll just make this alt h.
+[00:56:13] Give it more borders. We'll do an
+[00:56:15] outline of this.
+[00:56:18] All hbm.
+[00:56:20] All hbo to give it the bottom border.
+[00:56:23] All h
+[00:56:26] give it gray. And then make it smaller.
+[00:56:29] All h
+[00:56:31] all hk.
+[00:56:33] So then we'll put in here dev
+[00:56:37] dev budget and dev budget summary
+[00:56:44] are equal.
+[00:56:49] There we go. So that's an 8 point. We'll
+[00:56:52] make that eight point as well. Cool.
+[00:56:55] So that is the development budget
+[00:56:57] summary. And we are almost done. We're
+[00:57:01] almost done with the input side. So
+[00:57:03] these are all of our inputs essentially.
+[00:57:05] And then everything that goes on here is
+[00:57:07] going to be modeled in our cash flows,
+[00:57:10] which [snorts] is the the third or the
+[00:57:13] second step. And then the final step is
+[00:57:14] calculating our returns. So we're almost
+[00:57:17] done with the input side. The mo one of
+[00:57:19] the more important parts or actually all
+[00:57:21] this is important, but the financing
+[00:57:25] assumptions is what we're going to do

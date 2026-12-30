@@ -1,0 +1,64 @@
+# Building the deal summary  [00:03:26 - 00:05:37]
+[00:03:26] right. So, the first thing that we're
+[00:03:27] going to do is now that we can now that
+[00:03:29] we're building this model, we're going
+[00:03:30] to navigate everything using our arrow
+[00:03:32] keys. So, first thing we're going to do
+[00:03:33] is go to the lefthand corner, click
+[00:03:35] controll space to select the whole row.
+[00:03:38] Then we're going to click alt or the
+[00:03:40] whole column. There we go. Alt, excuse
+[00:03:42] me. Ctrl space to select the whole
+[00:03:44] column. Alt ho w to select the column
+[00:03:48] width. Then click one. Then click enter.
+[00:03:51] Next thing we're going to do is going to
+[00:03:52] select six columns up here. So we'll do
+[00:03:55] one, two, three, four, five, six. Then
+[00:03:58] we're going to then we're going to go
+[00:03:58] down four. One, two, one, two, three,
+[00:04:01] four. Then we're going to click alt hbs
+[00:04:05] and that's going to create a box. Just
+[00:04:07] like that. Next thing we're going to do
+[00:04:09] is going to select the top by just
+[00:04:10] clicking shift and then left arrow key.
+[00:04:13] So we're on this cell. Shift left arrow
+[00:04:15] key. Select that whole area. Then we're
+[00:04:18] going to click alt h to open up the
+[00:04:21] theme colors. Now okay, these colors are
+[00:04:24] actually okay. Um then you're going to
+[00:04:25] click shift left arrow left arrow left
+[00:04:28] arrow all the way. Or you can do control
+[00:04:31] shift left arrow to select the whole
+[00:04:32] thing. Let go of the control while still
+[00:04:34] holding the shift and move back one cell
+[00:04:36] to just select that top part. And you're
+[00:04:38] going to click alt h. And then we're
+[00:04:41] going to make it this green color. There
+[00:04:43] we go. And we're going to call this the
+[00:04:44] deal summary, but we're going to bold
+[00:04:46] the text. So we're going to clickb and
+[00:04:48] then we're going to type out deal
+[00:04:50] summary. There we go. Then we're going
+[00:04:51] to type out the address here. This is
+[00:04:53] the address of the property. Then we're
+[00:04:55] going to do deal. Then we're going to do
+[00:04:58] then we're going to need to know the
+[00:04:59] acres. And then we're going to know And
+[00:05:00] then we're going to need to know the
+[00:05:01] square. So we made one row too many. So
+[00:05:05] we're going to click shift space. And
+[00:05:07] then we're going to click control shift
+[00:05:09] minus. Now that's going to get rid of
+[00:05:10] that. And then we're going to reselect
+[00:05:12] this whole area. So I'm going to hold
+[00:05:15] controll and shift and then click the
+[00:05:17] left arrow once and then the up arrow
+[00:05:19] once and that's going to select this
+[00:05:20] whole area. So hold control shift then
+[00:05:22] left arrow up arrow and then we're going
+[00:05:24] to let go of control maintaining holding
+[00:05:27] shift and click the down arrow once to
+[00:05:28] select all that and then we're going to
+[00:05:30] do the shortcut again to put the box
+[00:05:32] around it which is alt hbs and then we
+[00:05:36] get it all right after that. Next thing

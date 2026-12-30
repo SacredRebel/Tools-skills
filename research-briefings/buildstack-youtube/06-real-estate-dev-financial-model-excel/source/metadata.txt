@@ -1,0 +1,22 @@
+id: V9tVkdcyrRk
+title: How to Build a Real Estate Development Financial Model in Excel (Step by Step)
+author: Renzo Sanio
+length_seconds: 8931
+publish_date: 20260811
+thumbnail_url: https://i.ytimg.com/vi/V9tVkdcyrRk/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction and setup
+  02. [00:02:15] Installing Excel add-in
+  03. [00:03:26] Building the deal summary
+  04. [00:05:37] Formatting input assumptions
+  05. [00:08:49] Creating return summary
+  06. [00:11:05] Forecasting revenue
+  07. [00:17:16] Modeling operating expenses
+  08. [00:32:20] Calculating NOI
+  09. [00:36:15] Building development budget
+  10. [00:57:27] Defining financing assumptions
+  11. [01:17:26] Developing cash flow projections
+  12. [02:00:00] Finalizing returns and analysis

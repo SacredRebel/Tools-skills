@@ -1,0 +1,328 @@
+# Modeling operating expenses  [00:17:16 - 00:32:20]
+[00:17:17] we're going to do is our expenses. So
+[00:17:20] after forecasting our revenue, we also
+[00:17:24] want to do our expenses. And it just
+[00:17:25] makes sense to do next. So, select all
+[00:17:28] this. Ctrl C. Ctrl +V. Select this.
+[00:17:34] Delete all the contents. You know what?
+[00:17:36] Probably doesn't make sense to do all
+[00:17:38] this, but whatever. I'm just going to
+[00:17:39] select everything.
+[00:17:41] [laughter]
+[00:17:42] Alt HBN
+[00:17:45] alt HHN. And then delete all that. All
+[00:17:48] right. We're just going in circles,
+[00:17:51] guys. All right. Now, this is what I'll
+[00:17:53] do. I'll just type out expenses. And
+[00:17:55] then we'll also do monthly annual. Copy
+[00:17:59] that over. Alt H. Select that green that
+[00:18:02] we like. And I'm going to center these
+[00:18:05] two. Alt H A. Alt H A. There we go. And
+[00:18:10] we're going to start with our utilities.
+[00:18:12] So, we're going to categorize these uh
+[00:18:14] expenses somewhat. So, utilities,
+[00:18:19] water, gas, electric. We'll take care of
+[00:18:23] the formatting later. Internet. Now,
+[00:18:26] we're going to move into our short-term
+[00:18:28] rental specific expenses, which is our
+[00:18:32] clean,
+[00:18:34] cleaning, our repairs, and
+[00:18:39] repairs and maintenance, supplies,
+[00:18:43] software. Now, we're going to move into
+[00:18:46] our taxes
+[00:18:48] and insurance, which we're breaking out
+[00:18:51] because we have our sales tax.
+[00:18:55] We have our occupancy tax, have our
+[00:18:59] property tax, and our insurance. Then,
+[00:19:04] I'm assuming that we're going to have
+[00:19:06] some other expenses too that I'm not
+[00:19:08] going to be able to think of completely
+[00:19:10] on the spot. And so we're gonna select
+[00:19:13] or we're we're going to give ourselves
+[00:19:15] three additional expenses that you know
+[00:19:18] if they don't fall into any of these
+[00:19:19] categories, we can just add our own. So
+[00:19:22] we'll call this other expense
+[00:19:26] number one. Copy that down. F2 to enter.
+[00:19:32] F2. Call that three. And then we bring
+[00:19:35] that brings us to total
+[00:19:38] expenses. All right. Going to select all
+[00:19:41] this, make it black. So I'm clicking
+[00:19:43] control shift K to make it all black.
+[00:19:47] And then controll B to unbold it. Now
+[00:19:52] some of these need to be bolded. We'll
+[00:19:53] bold that. We're going to underline and
+[00:19:56] indent or underline and italicize our
+[00:19:59] headers. So utilities, that's just
+[00:20:02] controll.
+[00:20:04] So control U and I. There we go. Control
+[00:20:07] U and I. Control U and I. and then
+[00:20:10] control U and I. There we go. We're
+[00:20:14] going to make these blue. Control
+[00:20:16] shiftB. And we're going to select all
+[00:20:19] this alt hbs to give ourselves that
+[00:20:23] boundary. And then we're going to give
+[00:20:24] ourselves that special um dotted
+[00:20:27] formatting here. So, we're going to do
+[00:20:29] alt hb
+[00:20:31] m.
+[00:20:33] That's incorrect. Alt hbm.
+[00:20:37] We're going to select that dotted line,
+[00:20:39] top, middle, bottom. Okay, there we go.
+[00:20:44] Now, we're going to start at the top.
+[00:20:46] So, our water is build monthly. And so,
+[00:20:49] we're going to So, all of our utilities
+[00:20:51] are essentially build monthly. So, we're
+[00:20:52] going to select all these, alt h, make
+[00:20:55] it yellow, and then we're going to
+[00:20:58] control shift A to make it that
+[00:21:00] formatting we like, and then control
+[00:21:02] shiftB to make it an input cell. So, our
+[00:21:05] water, we'll call it $50 a month. Gas,
+[00:21:09] $50 a month. Electric $300 a month. And
+[00:21:12] then internet 150. I'm just throwing out
+[00:21:15] numbers, guys. And then for this is just
+[00:21:18] the monthly time 12. And we can control
+[00:21:21] copy this formula and formatting down.
+[00:21:24] So that's C and Ctrl +V. Then we're
+[00:21:27] going to select this and then control
+[00:21:28] shift K because these are output cells.
+[00:21:31] You know, they're calculated while these
+[00:21:33] are input cells. So, moving forward, we
+[00:21:35] have our short-term rental expenses.
+[00:21:39] So, a little bit of calculation goes
+[00:21:41] into this. And so, I kind of need these
+[00:21:44] cells. So, I'm going to control space
+[00:21:47] and then alt hoi to give myself these
+[00:21:51] three cells to work with. Then over
+[00:21:53] here, we're going to need our cleaning
+[00:21:57] fee, our average stay duration, and then
+[00:22:02] our turnovers per month. Going to select
+[00:22:06] all this, and then we're going to make
+[00:22:07] it smaller, it italicized, and centered.
+[00:22:11] So to do that, alt h a c to center it.
+[00:22:15] Alt h f k to make it smaller and ctrl i
+[00:22:21] to italicize it. There we go. So I'm
+[00:22:24] going to give myself a little more space
+[00:22:26] here. So to make the column a little
+[00:22:28] wider, alt ho
+[00:22:31] and then we'll make it 22. There we go.
+[00:22:35] So our cleaning fee, we'll just call
+[00:22:36] this 100. our essentially we're trying
+[00:22:39] to calculate here how much our monthly
+[00:22:43] cleaning is going to be. Um and so to do
+[00:22:46] that we need to know how much our fee is
+[00:22:49] on average how long people are staying
+[00:22:52] and then how many turnovers we have per
+[00:22:54] month. And so I'll show you how to do
+[00:22:56] that. So our cleaning fee is essentially
+[00:22:58] how much we pay each turnover. I'm going
+[00:23:00] to center this. Actually I'll finish
+[00:23:02] typing this out. Our average stay
+[00:23:04] duration. This is some data that we're
+[00:23:07] going to take from AirDNA. Um, and so in
+[00:23:09] my market it's 2.1. And so our turnovers
+[00:23:13] per month. So our turnovers per month is
+[00:23:15] calculated by taking the amount of days
+[00:23:17] in a standard month, multiplying that by
+[00:23:21] the average occupancy that we expect to
+[00:23:23] have, and then dividing that by the
+[00:23:26] average stay duration. And then I'm
+[00:23:29] going to reduce the amount of decimals
+[00:23:32] here. So, I'm just going to do control
+[00:23:34] shift A to get into that formatting. And
+[00:23:37] then Ctrl Alt
+[00:23:39] this like here, I'm going to show you
+[00:23:42] that that key on your keyboard is the
+[00:23:46] key that I'm using to add decimals while
+[00:23:49] I'm holding controll and alt. And then
+[00:23:52] this is the one essentially these are
+[00:23:55] the two keys that I'm using to change
+[00:23:56] the decimal. So, um, holding Ctrl Alt
+[00:24:00] and then hitting those buttons to add or
+[00:24:02] take away decimals. So, one decimal is
+[00:24:05] good. So, that'll tell me how many
+[00:24:07] turnovers I'm typically doing per month.
+[00:24:10] So, if my occupancy increases, I'll pick
+[00:24:14] up more turnovers because there's more
+[00:24:16] people at the property, right? So, we
+[00:24:18] can see how that's being calculated. And
+[00:24:20] then if our stay duration,
+[00:24:23] let's see, increases to three, it's
+[00:24:25] going to be less turnovers, which is
+[00:24:27] going to impact how much we're spending
+[00:24:30] on cleaning every month. So that's why
+[00:24:32] we kind of want to have this be dynamic.
+[00:24:34] But I'm already getting confused with
+[00:24:35] which cells are inputs and which cells
+[00:24:37] are outputs. So I'm going to select
+[00:24:39] this. Well, first I'm going to copy this
+[00:24:41] formatting and apply over here. So Alt
+[00:24:44] HV
+[00:24:46] R for formatting. There we go. and then
+[00:24:50] all HAC
+[00:24:51] all HAC.
+[00:24:54] Oh, okay. So, since it's accounting, I
+[00:24:56] can't center it. So, I'm just going to
+[00:24:58] make it a standard number format. So, to
+[00:25:00] do that, shift right, control shift M to
+[00:25:04] make it a standard number and then alt
+[00:25:06] hac. There we can center it. Okay.
+[00:25:11] So, we're going to revert this back to
+[00:25:12] 2.1. And I want to see that decimal. So,
+[00:25:15] controll alt right arrow. There we go.
+[00:25:17] And then our monthly cleaning expenses
+[00:25:20] is the average amount of turnovers
+[00:25:24] times the cleaning fee.
+[00:25:28] And that's what we can expect to spend
+[00:25:29] on cleaning every month. And we can get
+[00:25:33] rid of the decimals here. There we go.
+[00:25:36] And then the annual is just this times
+[00:25:38] 12. We can also get rid of those
+[00:25:40] numbers. I'm just going to copy that
+[00:25:42] number formatting down. Alt HV. Just
+[00:25:45] going to select that. all this and make
+[00:25:47] it the accounting formatting that we
+[00:25:50] like. So let's just control shift A.
+[00:25:53] Okay.
+[00:25:55] So then
+[00:25:57] these follow on expenses are going to be
+[00:26:00] very similar. So repairs and maintenance
+[00:26:01] supplies software. We can just copy this
+[00:26:04] down. I just shift right arrow. Ctrl + C
+[00:26:07] went down. Crl + V. Repairs and
+[00:26:10] maintenance.
+[00:26:12] Again, all these numbers are going to
+[00:26:14] different be differ be different for
+[00:26:16] each deal. I'm just putting in
+[00:26:19] placeholder numbers just to make sure
+[00:26:20] all my formulas are working. Okay. And
+[00:26:23] there we go. Next thing, taxes and
+[00:26:26] insurance. So, sales tax, occupancy tax.
+[00:26:31] Yeah, sales tax and occupancy tax are
+[00:26:33] taken as a percentage of your revenue.
+[00:26:36] So the county or whoever taxes you or
+[00:26:40] the state because this is state sales
+[00:26:42] tax um taxes you based on your your
+[00:26:45] total revenue. So we need to create a
+[00:26:47] formula for that. So we're going to call
+[00:26:49] this percentage of revenue. I'm going to
+[00:26:53] copy this formatting down. This is 5.3%
+[00:26:57] in my area. And then we're doing control
+[00:26:59] shift five to make it a a percentage
+[00:27:03] format. And then Ctrl Alt right arrow to
+[00:27:07] add a percentage point. And we'll add
+[00:27:08] two. We'll also make this text smaller.
+[00:27:11] And I want this centered. So control
+[00:27:14] shiftm to make it a standard number. And
+[00:27:16] control right arrow to change that. And
+[00:27:19] then I want all this text smaller. So or
+[00:27:22] alt h fk to make it smaller. There we
+[00:27:27] go. Alt hfk to make that smaller. We can
+[00:27:31] just copy that down. All right. And then
+[00:27:34] we can assume our property tax is 5%.
+[00:27:36] Our occupancy tax is 5% because in my
+[00:27:38] county that's what it is. But you're
+[00:27:40] going to have to find out what your uh
+[00:27:42] sales tax and occupancy tax are for your
+[00:27:44] own counties. Then in order to calculate
+[00:27:47] our we'll do annual. We'll calculate our
+[00:27:50] annual.
+[00:27:52] This is equal to
+[00:27:54] my total revenue. And I'm going to click
+[00:27:56] F4
+[00:27:58] to lock this this cell in place. Okay.
+[00:28:02] F2 to enter back into it and then
+[00:28:05] multiply this by F2 to get out of it by
+[00:28:10] this percentage right here. Now, instead
+[00:28:13] of clicking the the left arrow so many
+[00:28:16] times, I can just hold control and click
+[00:28:18] my left navigator button to just jump to
+[00:28:21] it. If I'm holding control, then I click
+[00:28:24] enter. And there we have it calculating.
+[00:28:26] And now because I have that blue cell
+[00:28:30] locked, I can just control C and then
+[00:28:33] Ctrl +V. And now this cell is being
+[00:28:37] drawn down because it's unlocked, but my
+[00:28:40] total revenue is sticking in place.
+[00:28:42] There we go. And [clears throat] now our
+[00:28:45] property tax is based on our assessed
+[00:28:47] value from the county and then our mill
+[00:28:50] rate. Um, and I'll go ahead and show you
+[00:28:52] guys what that mill rate looks like. But
+[00:28:54] right here, we'll type out SS value and
+[00:28:58] then mill rate. I'll copy this
+[00:29:00] formatting here. Alt HV
+[00:29:04] R. Beautiful. And then copy this from up
+[00:29:08] here. Our assessed value, we'll just
+[00:29:10] call it 400,000.
+[00:29:14] Whoa. Get rid of that decimal point. And
+[00:29:17] then our mill rate. So, I'll show you an
+[00:29:19] example.
+[00:29:20] Warren County, Virginia.
+[00:29:24] real estate tax rate. So, here's how
+[00:29:27] taxes are calculated.
+[00:29:29] This rate per $100 of assessed value.
+[00:29:34] So, we're already getting taxed uh 60
+[00:29:37] 56.9
+[00:29:41] for every $100 of assessed value. So, in
+[00:29:44] order to calculate that, we're going to
+[00:29:46] do equals
+[00:29:48] this cell divided by 100. put that in
+[00:29:51] parenthesis and then multiply that by
+[00:29:55] the mill rate and the mill rate is 0.569
+[00:30:00] going to show all decimals there and we
+[00:30:02] can even show mill rate dollars per h I
+[00:30:07] don't think that is too helpful I think
+[00:30:09] you guys get it so there we go this is
+[00:30:12] if we assess for this amount and the
+[00:30:13] mill rate in 2026 is this it's going to
+[00:30:15] change every year this is how much we're
+[00:30:17] going to pay in annual taxes then our
+[00:30:19] insurance is just a quote that we're
+[00:30:21] going to get from an insurance company,
+[00:30:23] which makes it an input cell. And you
+[00:30:25] see all these are output cells, so
+[00:30:27] they're black, but this is an input
+[00:30:28] cell. So, we're going to alt h
+[00:30:32] give that beautiful yellow color. Then,
+[00:30:33] control shift B to make it that input
+[00:30:36] blue. And we're going to just call this
+[00:30:39] 3500. Boom. Now, we can take our
+[00:30:42] monthly, which is just the cell to the
+[00:30:44] right, divided by 12. Okay. And then our
+[00:30:47] other expenses. I'm just going to make
+[00:30:49] up numbers here. We'll have these
+[00:30:51] expenses all be annual. Um, but
+[00:30:54] ultimately you guys know how to
+[00:30:55] calculate now. So, if it is an input
+[00:30:58] monthly, you guys can shift over which
+[00:31:00] cells are the input. But we'll just call
+[00:31:02] these all annual expenses. Control shift
+[00:31:05] V to give us our input blue. We'll call
+[00:31:08] this 800, 240, and 120. You know, this
+[00:31:12] could be like a landscaping contract
+[00:31:14] that you pay monthly or it could be I
+[00:31:18] don't. It could it could really be
+[00:31:19] anything. Any anything that isn't over
+[00:31:21] here. And then we're just taking that
+[00:31:23] divided by 12. Oh, Crl Ctrl +V. I'm just
+[00:31:28] clicking F2 to open up. Make sure that
+[00:31:32] it's calculating correctly. All right.
+[00:31:34] There we're done with our expenses. So,
+[00:31:36] last thing to do is just to sum up
+[00:31:38] everything above. So, I'm just clicking
+[00:31:40] equals, typing out sum, hitting tab, and
+[00:31:45] then clicking my up arrow, holding
+[00:31:47] shift, holding control, and then
+[00:31:49] clicking the up arrow. There we go.
+[00:31:52] Click enter. There are all of our
+[00:31:54] expenses. And then I can just copy this
+[00:31:56] formula over to the left. C. Alt alt hv
+[00:32:02] f to copy over that formula. Then
+[00:32:05] hitting F2 to make sure it's calculating
+[00:32:07] correctly. There we go. That's our
+[00:32:09] expenses. Last thing to do is just to
+[00:32:11] bold our expenses and we're good to go.
+[00:32:15] I'll go up here and bold our total
+[00:32:17] revenue as well. Make it look pretty.
