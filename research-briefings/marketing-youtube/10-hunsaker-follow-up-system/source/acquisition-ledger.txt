@@ -1,0 +1,32 @@
+ACQUISITION LEDGER — yt-NAARYMenrBU
+compiled 2026-12-31
+
+Retained acquisition artifacts (series ledger number):
+
+  metadata.txt          1,920   yt-dlp metadata summary (in source/)
+  transcript.json      35,376   youtube-transcript-api captions (in source/)
+  tags.txt                476   21 video tags (in source/)
+  thumb.webp           74,620   maxresdefault thumbnail (in source/)
+  sb.mhtml            593,872   storyboard bundle (retained in extraction cache
+                                crv-out/yt-NAARYMenrBU/, not copied to source/;
+                                17 sprites -> 148 frames, tier sb0 320x180)
+  metadata-extra.json   3,443   yt-dlp subset (in source/)
+                      -------
+  TOTAL               709,707 bytes  <-- series bandwidth ledger number
+
+Locally derived, not counted:
+  transcript.txt       21,977   generated from transcript.json
+  chapters/*.txt                regrouped captions
+  chunks/*.txt                  extraction chunks
+
+Non-retained acquisition overhead (disclosed, not counted):
+  yt-dlp.json         881,245   full player response fetched once during
+                                extraction for metadata/engagement/chapters;
+                                only the 3,443-byte subset is archived.
+                                True network acquisition counting it:
+                                1,590,952 bytes.
+  extraction logs      10,061   probe/sprite/transcript/tag logs, cache only
+  web research fetches          not byte-metered (series practice)
+
+MEDIA BYTES: 0 — no .mp4/.webm/.m4a/audio/video stream downloaded at any point.
+All visual evidence derives from the storyboard image bundle (sb.mhtml).

@@ -1,0 +1,359 @@
+[00:00:00 - 00:10:00]
+[00:00:00] If you're running a home service or
+[00:00:01] contracting business, and you're not on
+[00:00:02] a CRM that can auto text and nurture
+[00:00:05] your inbound leads four, five, or six
+[00:00:07] [music] plus times without you touching
+[00:00:09] anything until you get booked quotes or
+[00:00:11] appointments, you are missing out on
+[00:00:13] five to six figures a year of sales
+[00:00:15] depending on where your business is at.
+[00:00:16] I don't care if it's Snipe-It Leads,
+[00:00:18] some other GoHighLevel, Housecall Pro,
+[00:00:20] ServiceTitan, whatever. I just need you
+[00:00:21] to get something that can do an
+[00:00:23] automated nurture sequence. This is
+[00:00:25] non-negotiable in 2026. So, today I'm
+[00:00:27] going to break down the exact text
+[00:00:29] message automation sequence that you
+[00:00:31] should give to all inbound leads that
+[00:00:33] you think are ghosting you because you
+[00:00:34] reach out to them once or twice, and
+[00:00:36] then manually try to follow up with them
+[00:00:37] from there. And then I'm going to take
+[00:00:38] it one step further and give you the
+[00:00:40] prompts to feed to AI so that it can
+[00:00:42] spit you out a bunch of these follow-up
+[00:00:44] sequences. So, if you're the person
+[00:00:45] that's like,
+[00:00:46] "Uh, I don't want to be aggressive.
+[00:00:47] Follow-up's mean. If people want to use
+[00:00:49] my business, they'll come to me. I don't
+[00:00:51] need to follow up." Your business is
+[00:00:52] going to fail. Turn off this video. It's
+[00:00:54] not for you. This is the opposite of
+[00:00:56] conservative. So, button up. We're going
+[00:00:57] to talk about process first. [music] I'm
+[00:00:59] going to show you guys how to do it in
+[00:01:00] your business right in this video. Now,
+[00:01:01] let me rephrase this really quick before
+[00:01:03] we get started because I know some of
+[00:01:04] you have that little voice inside your
+[00:01:06] head that's saying like, "Oh, if I
+[00:01:07] follow up more than once or twice, like
+[00:01:09] that's too much. It makes me look
+[00:01:10] desperate." In the last year, on this
+[00:01:12] channel and through Home Service
+[00:01:13] Accelerator, I have talked to more
+[00:01:15] seven, eight, and nine figure home
+[00:01:17] service business owners [music] than
+[00:01:19] probably 99.999%
+[00:01:21] of people on planet Earth. And there's
+[00:01:22] one thing that I can tell you that every
+[00:01:24] single brand does that is
+[00:01:25] non-negotiable, and it allows you to
+[00:01:26] reach Home Service Valhalla. And that is
+[00:01:29] frequency of follow-up when people ghost
+[00:01:31] you. Every single business owner that I
+[00:01:33] talk to that has businesses that are
+[00:01:35] half or a quarter or a tenth of my size,
+[00:01:37] I regurgitate the same info to them. And
+[00:01:39] that is there is not a successful home
+[00:01:41] service or contracting business at scale
+[00:01:43] that doesn't nurture the ever-living
+[00:01:45] schnoz out of their inbound leads until
+[00:01:47] they get a yes or a no for the next
+[00:01:49] step. [music] But don't just take it
+[00:01:50] from me. Let's go to the data. Harvard
+[00:01:52] Business Review did a study of
+[00:01:54] service-based business and their average
+[00:01:56] response times. The data on this graph,
+[00:01:58] let me walk you through it, is based on
+[00:02:00] a 24-hour baseline for response of
+[00:02:03] inbound leads. What this means, they
+[00:02:04] took a bunch of businesses and they took
+[00:02:06] a bunch of inbound leads and they had
+[00:02:08] these businesses take more than 24 hours
+[00:02:10] to respond. And then what they did is
+[00:02:11] each one of these little boxes is the
+[00:02:14] shorter response time from the company
+[00:02:16] and how much greater their conversion
+[00:02:19] rate got compared to the 24-hour
+[00:02:21] baseline. And so, what this means, the
+[00:02:22] quicker you and your business is to give
+[00:02:25] people a response when they reach out to
+[00:02:27] you, whether that's on the phone,
+[00:02:28] whether that's via text, whether that's
+[00:02:29] dropping a voicemail, email, or
+[00:02:31] combination of all of them, the more
+[00:02:33] money you will make. All the way to the
+[00:02:34] point where businesses that respond
+[00:02:36] within a minute to inbound leads close
+[00:02:38] at a 391%
+[00:02:40] higher rate than businesses that take
+[00:02:42] more than 24 hours to get back to
+[00:02:44] people. And so, if you actually think
+[00:02:45] about it, it makes an incredible amount
+[00:02:47] of sense. So, let me walk you through
+[00:02:49] what happens in your business. Let's say
+[00:02:50] you're running an ad or you have a
+[00:02:51] really high-ranking Google Business page
+[00:02:53] or you have a yard sign and you compel a
+[00:02:55] potential prospect to go get a quote
+[00:02:57] with you. What they do is they go on to
+[00:02:58] your website, they submit on your
+[00:03:00] Facebook ad, whatever they do. They give
+[00:03:01] you their first name, last name, and
+[00:03:03] they express a little bit of interest in
+[00:03:04] the form of a lead. The next logical
+[00:03:06] step, because [music] you made them take
+[00:03:09] action with your marketing, is they go,
+[00:03:11] "Okay, now I'm in the market for insert
+[00:03:13] whatever service you do. So, now I'm in
+[00:03:15] the market for window cleaning." So,
+[00:03:17] what do they do while they're waiting
+[00:03:18] for you to get back? The vast majority
+[00:03:20] of consumers go straight to your
+[00:03:22] competitors' websites and submit [music]
+[00:03:25] forms to them. And so, how do you have
+[00:03:27] an advantage? You respond first. That is
+[00:03:29] the biggest lever you can pull. But on
+[00:03:31] top of that, it goes one step further.
+[00:03:33] Speed is one thing, but then follow-up
+[00:03:35] is another. Look at this chart. 44% of
+[00:03:38] sales people don't follow-up after the
+[00:03:40] initial touch point. So, touch point
+[00:03:42] number one. Outside of that, 92% of
+[00:03:44] sales people give up after the fourth
+[00:03:46] touch point. But you can see with a
+[00:03:48] combination of speed and follow-up to
+[00:03:50] all inbound leads, you will reach home
+[00:03:53] service Valhalla. The proof is in the
+[00:03:55] data. Don't take it from just my
+[00:03:57] experience that it's immediately made my
+[00:03:58] business is more money. Take it from the
+[00:04:00] data that comes straight from the
+[00:04:01] Harvard Business Review. But what I love
+[00:04:03] about this bottom chart is it actually
+[00:04:04] shows how easy it is to stand out versus
+[00:04:07] the competition. The bottom chart, it
+[00:04:08] talks about the persistence gap. And
+[00:04:10] what the persistence gap is is the
+[00:04:11] difference between you if you persist
+[00:04:13] and follow up like crazy versus your
+[00:04:15] competition that doesn't over the course
+[00:04:17] of a long period of time. So, if you see
+[00:04:18] right here, 44% of salespeople stop
+[00:04:20] after the first follow-up and only
+[00:04:22] capture 2% of the sales. So, that means
+[00:04:24] it's like very low-hanging fruit in this
+[00:04:26] scenario. But then, 90% of salespeople
+[00:04:28] stop at the fourth follow-up. And this
+[00:04:29] doesn't have to be just individual
+[00:04:31] salespersons. This can be your
+[00:04:32] business's systems as well. And so, if
+[00:04:33] you want to see like where all of the
+[00:04:35] money is made, look no further. When
+[00:04:37] businesses and salespeople make five or
+[00:04:39] more touchpoint follow-ups, they account
+[00:04:42] for 80% of the sales accumulated in this
+[00:04:44] study. And so, what that means is this
+[00:04:46] doesn't mean that you're calling them
+[00:04:47] five or six times every single time. You
+[00:04:49] can touch people with multiple different
+[00:04:51] touchpoints. You can touch people via
+[00:04:52] phone call. You can send multiple
+[00:04:54] automated text nurtures. You can email.
+[00:04:56] You can add ghosted [music] leads to
+[00:04:58] email newsletters that come out once or
+[00:04:59] twice a month. You can do different
+[00:05:01] campaigns down the line after they've
+[00:05:02] opted in. So, this doesn't mean you just
+[00:05:04] hammer people on the phone 18 times
+[00:05:06] until they answer. Like, you have to
+[00:05:07] have a little bit of tact with it. But
+[00:05:08] the proof is crystal clear. [music]
+[00:05:10] Speed plus amount of follow-up equals
+[00:05:12] more money. So, now you're probably
+[00:05:13] wondering, "Okay, this is great. What do
+[00:05:15] I actually [music] say on the text
+[00:05:16] message side of things in the nurture?"
+[00:05:18] So, this is the trend that I like to
+[00:05:19] follow. So, I like to go jovial in the
+[00:05:21] beginning and then progress to slightly
+[00:05:24] more direct, but not rude as the [music]
+[00:05:26] text message progression keeps going.
+[00:05:27] Because remember, the first message you
+[00:05:29] can be friendly, you can even put a joke
+[00:05:30] in there, you can put some emojis in the
+[00:05:32] text, whatever else. It's friendly, it's
+[00:05:33] jovial. You want them to feel like,
+[00:05:34] "Yeah, this is a happy, fun company,
+[00:05:36] whatever else." You're excited, they're
+[00:05:37] excited, low-hanging fruit's going to
+[00:05:39] come in. But then, as the text messages
+[00:05:40] progress, you want to get more direct.
+[00:05:42] So, it follows this structure and then
+[00:05:43] I'm going to give you the prompts to
+[00:05:44] feed to an AI and have this spin out
+[00:05:45] exactly your nurtures. So, I'm going to
+[00:05:47] read you message one from mine. Hey
+[00:05:49] customer name, thanks for reaching out
+[00:05:50] about blank. We're super excited to get
+[00:05:51] you started on your estimate. What does
+[00:05:53] your schedule look like today or
+[00:05:54] tomorrow for us to come take a look?
+[00:05:55] Then we do another text message an hour
+[00:05:58] and a half after [music] this one gets
+[00:05:59] sent and doesn't get responded. The key
+[00:06:01] here is my system will stop these
+[00:06:03] automations the second [music] they call
+[00:06:05] us back or respond with a text. I'm
+[00:06:07] using Snipe Leads for this, so it shuts
+[00:06:09] off the automations when the customer
+[00:06:10] responds. That way they're not getting
+[00:06:11] automations for like no reason. And it
+[00:06:13] also has a different flow if it's like
+[00:06:15] 2:00 in the morning, so it won't like
+[00:06:16] attempt to call them or anything at 2:00
+[00:06:18] in the morning. [music] So, the second
+[00:06:19] one is friendly but a little bit of a
+[00:06:20] nudge. So, it says, just want to make
+[00:06:22] sure you saw my last message. We'd love
+[00:06:24] the opportunity to help you out. When
+[00:06:25] works for you? Then message three, you
+[00:06:26] start getting a tiny bit more assumptive
+[00:06:29] with [music] it. And so, usually what we
+[00:06:30] do is message three comes 24 hours after
+[00:06:34] the first nurture. So, you let it
+[00:06:35] breathe [music] for a day. You let them
+[00:06:37] do their thing if they're busy, whatever
+[00:06:38] else. And then you touch them again 24
+[00:06:40] hours after. So, this is what I call the
+[00:06:42] assumptive text. And what I mean by
+[00:06:43] assumptive is you start assuming the
+[00:06:45] sale a little bit and you kind of try to
+[00:06:47] start bumping them along. So, you could
+[00:06:48] say something like, hey, just following
+[00:06:49] up on your request. Just want to make
+[00:06:51] sure you had everything you needed after
+[00:06:52] reaching out to us [music] for a quote.
+[00:06:53] Our schedule's filling up fast for this
+[00:06:55] week and I want to make sure I get you
+[00:06:56] taken care of. Boom. It's like still
+[00:06:58] nice. No one's going to be offended or
+[00:06:59] put off by that, but then it's great.
+[00:07:01] But for message four or five, we'll go a
+[00:07:02] little bit more direct. And so, for
+[00:07:03] message four, you could do it like 48
+[00:07:05] [music] hours or 72 hours after the
+[00:07:07] initial first text came in. And so, you
+[00:07:08] could say, hey customer name, I've tried
+[00:07:10] to reach out to you a few times about
+[00:07:11] your interest in our permanent lighting
+[00:07:12] system. I'll assume you found another
+[00:07:14] solution or you're no longer interested
+[00:07:15] from now. not the case, [music] feel
+[00:07:17] free to reply here and we'll get you
+[00:07:18] right back on the quoting schedule. What
+[00:07:19] we're doing in that one is we're being
+[00:07:20] slightly more aggressive, but nothing
+[00:07:22] that could be screenshotted and it have
+[00:07:23] people be like, what a dick. And so, the
+[00:07:25] key with this is like you're reminding
+[00:07:26] them in the fourth and fifth nurtures
+[00:07:28] like, hey, you reached out to [music]
+[00:07:30] me. I'm doing my part. You said you
+[00:07:31] wanted a quote. I am here to give you
+[00:07:33] the quote. I'm trying to give you the
+[00:07:34] quote, but for some reason, you're not
+[00:07:36] allowing me to give you the quote. And
+[00:07:37] you do it in a [music] tone that way
+[00:07:38] that's super easy for them to stomach.
+[00:07:40] So, now let's make it really easy on
+[00:07:41] you. Let's make you a four or five text
+[00:07:43] message nurture sequence for your
+[00:07:44] business. So, I'm going to go into an AI
+[00:07:46] and I'm going to feed it prompts. I'm
+[00:07:47] going to give you the prompts that I
+[00:07:48] gave it. You can copy and paste them,
+[00:07:50] put it into yours, and see what you get
+[00:07:51] out of it. So, here are the prompts. You
+[00:07:52] are my marketing and sales expert for my
+[00:07:54] home service business. You can insert
+[00:07:56] right here. You can just put whatever
+[00:07:57] your trade is. Otherwise, if you just
+[00:07:58] copy and paste what I have here, it'll
+[00:08:00] ask you what your home service business
+[00:08:01] is and naturally tailor it anyway, so it
+[00:08:03] doesn't really matter. But, you can keep
+[00:08:04] going. I'm going to create a bunch of my
+[00:08:05] processes, specifically my lead and
+[00:08:07] sales follow-up process and sequences
+[00:08:09] that come via text message and email to
+[00:08:11] our clients. Before you are to submit or
+[00:08:13] create any results for me, I want you to
+[00:08:15] ask me three to five pre-qualifying
+[00:08:17] questions for you to better understand
+[00:08:19] my business type, my customer type, and
+[00:08:21] the tonality of my business. Do you
+[00:08:22] understand? I like using Manus AI for
+[00:08:25] this because Manus is way smarter than
+[00:08:27] ChatGPT. So, then Manus responds and it
+[00:08:29] asked me some clarifying questions. What
+[00:08:31] type of service do you provide? Who's
+[00:08:32] your ideal customer? What's the
+[00:08:33] personality and tone of your brand? What
+[00:08:35] does your current sales process look
+[00:08:36] like? How do leads typically come in?
+[00:08:37] Phone calls, web forms, etc. And then,
+[00:08:39] what's your biggest challenge right now
+[00:08:40] with follow-up? So, then I'm not going
+[00:08:41] to bore you with these. You're going to
+[00:08:42] answer these for your own business to
+[00:08:44] the AI. And so, I just do it there and
+[00:08:46] then perfect Manus responds, excellent
+[00:08:47] detail, thank you. And then it asks more
+[00:08:49] follow-up questions. The key to training
+[00:08:51] AIs to not be like 40 IQ slop factories
+[00:08:55] is you make it ask you more qualifying
+[00:08:57] questions before it generates a result.
+[00:08:59] Because now you're feeding it more data
+[00:09:00] in and the more data you feed an LLM or
+[00:09:03] an AI that you're using right now in,
+[00:09:05] the better the results and detail you're
+[00:09:07] going to get out. And so, look at this.
+[00:09:08] Manus loves me. It says I gave excellent
+[00:09:10] detail. Thank you very much. And it
+[00:09:12] says, now I have a strong picture of
+[00:09:13] your business. And then it asked my
+[00:09:14] name, what CRM platform, etc. And then
+[00:09:16] boom, it goes perfect. I'm going to
+[00:09:17] build everything out for these
+[00:09:18] sequences. And so, it tells you what
+[00:09:19] it's going to do here and it says ready
+[00:09:21] for me to build these out for you. This
+[00:09:22] is the last prompt I gave it. What I
+[00:09:24] want you to do is make me a four to five
+[00:09:26] separate text message follow-up sequence
+[00:09:27] that goes from really friendly and
+[00:09:29] jovial tonality in the beginning
+[00:09:30] sequence of the text messages because
+[00:09:32] these are new direct and newly inbound
+[00:09:34] leads. Then as the messages progress,
+[00:09:35] get a little bit more direct and
+[00:09:36] transparent towards the end of the four
+[00:09:38] to five message sequence without being
+[00:09:39] rude or off-putting. And so, for the
+[00:09:41] sake of this one, I told it message
+[00:09:43] sequences are right at the moment a lead
+[00:09:44] is submitted, 2 hours after the first
+[00:09:46] one is sent, and the first one hasn't
+[00:09:47] replied, third one comes 24 hours after
+[00:09:50] the first text message, and the fourth
+[00:09:51] one comes 72 hours after the first. Now,
+[00:09:53] for the sake of this video, I kept it
+[00:09:55] shorter. You should do like five or six
+[00:09:56] or seven cuz that's where the sauce
+[00:09:58] comes in. You guys get what's going to
+[00:09:59] happen after. So, now Mana starts

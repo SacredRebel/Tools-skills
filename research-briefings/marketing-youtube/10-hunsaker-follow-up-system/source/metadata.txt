@@ -1,0 +1,39 @@
+id: NAARYMenrBU
+title: The Follow-Up System Every Home Service Business Needs in 2026
+author: Steve Hunsaker | Home Service Accelerator
+length_seconds: 732
+publish_date: 20260205
+thumbnail_url: https://i.ytimg.com/vi/NAARYMenrBU/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Losing sales on follow up
+  02. [00:00:52] Follow up is mandatory
+  03. [00:01:52] Speed to lead data
+  04. [00:03:33] The persistence gap
+  05. [00:05:18] Text nurture framework
+  06. [00:07:41] AI follow up prompts
+
+description:
+💰Want to join Home Service Accelerator? Apply here:
+https://www.homeserviceaccelerator.com/ytviewtraining?el=2_5_the_follow-up_system+&htrafficsource=youtube&hcategory=youtube-video
+
+In this video, I break down why automated CRM follow up is non negotiable for home service and contracting businesses in 2026. I explain how fast response times and consistent multi touch follow up directly translate into more booked jobs and more revenue. You'll see real data showing why speed to lead and persistence outperform almost every other sales lever.
+
+I walk through a proven text message nurture sequence that turns ghosted inbound leads into booked estimates. I also show how to use AI prompts to generate custom follow up sequences without needing to be a copywriter. Finally, I share how this system actually works inside a real home service business using modern CRMs.
+
+
+Timestamps
+0:00 - Losing sales on follow up
+0:52 - Follow up is mandatory
+1:52 - Speed to lead data
+3:33 - The persistence gap
+5:18 - Text nurture framework
+7:41 - AI follow up prompts
+
+Book Keeping: https://startvirtual.com/HSA/
+
+
+💰Want to join Home Service Accelerator? Apply here:
+https://www.homeserviceaccelerator.com/ytviewtraining?el=2_5_the_follow-up_system+&htrafficsource=youtube&hcategory=youtube-video

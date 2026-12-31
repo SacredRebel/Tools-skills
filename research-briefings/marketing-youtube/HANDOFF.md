@@ -21,7 +21,7 @@
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ✅ complete | `07-venveo-getting-specified/` | ✅ this commit |
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ✅ complete | `08-greence-ai-visibility-specifications/` | ✅ this commit |
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ✅ complete | `09-yc-cold-emails/` | ✅ this commit |
-| 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
+| 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ✅ complete | `10-hunsaker-follow-up-system/` | ✅ this commit |
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ✅ complete | `11-bensman-followup-worst-vs-best/` | ✅ this commit |
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ⬜ queued | | |
 | 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ⬜ queued | | |
@@ -54,6 +54,14 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 10 — Hunsaker follow-up system:**
+1. Compress the first response, stretch everything after: hour-level cadences are for consumer urgency; professional long-cycle follow-up breathes in business days and project phases
+2. The post-estimate cadence (T+1bd usability -> T+4bd decision support -> T+7-10bd stakeholder/phase -> T+21-30d transparent close -> trigger-only reactivation) is original series synthesis no source video teaches
+3. The AI pre-qualification meta-prompt: force 3-5 business/tonality questions before generating — reusable across every copy task
+4. The 391% chart is evidence laundering: vendor data redrawn, rebranded, attributed to HBR — grade charts by tracing values to source, never slide attribution
+5. Inbound interest is not consent: automated texting requires prior express written consent + A2P 10DLC; honest default is email-first with permanent suppression of declines — voicemail drops rejected outright
+*Forensic catches: SnipeyLead endorsement with persistent on-screen logo and zero disclosure; Manus visibly proposed a post-quote sequence the speaker never teaches — direct proof the video omits the owner's core gap.*
 
 **From 11 — Bensman worst-vs-best follow-up:**
 1. Never end an interaction in fog: before any conversation closes, the next step is named, dated, owned and useful to the buyer — propose, don't presume
@@ -148,6 +156,7 @@
 | 3 | 1,479,386 |
 | 4 | 509,800 |
 | 5 | 1,147,472 |
+| 10 | 709,707 |
 | 11 | 256,848 |
 | 6 | 16,037,478 |
 | 7 | 2,482,993 |

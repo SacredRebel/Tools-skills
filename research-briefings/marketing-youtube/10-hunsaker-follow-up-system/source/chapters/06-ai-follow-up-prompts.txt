@@ -1,0 +1,166 @@
+# AI follow up prompts  [00:07:41 - 00:12:14]
+[00:07:41] you. Let's make you a four or five text
+[00:07:43] message nurture sequence for your
+[00:07:44] business. So, I'm going to go into an AI
+[00:07:46] and I'm going to feed it prompts. I'm
+[00:07:47] going to give you the prompts that I
+[00:07:48] gave it. You can copy and paste them,
+[00:07:50] put it into yours, and see what you get
+[00:07:51] out of it. So, here are the prompts. You
+[00:07:52] are my marketing and sales expert for my
+[00:07:54] home service business. You can insert
+[00:07:56] right here. You can just put whatever
+[00:07:57] your trade is. Otherwise, if you just
+[00:07:58] copy and paste what I have here, it'll
+[00:08:00] ask you what your home service business
+[00:08:01] is and naturally tailor it anyway, so it
+[00:08:03] doesn't really matter. But, you can keep
+[00:08:04] going. I'm going to create a bunch of my
+[00:08:05] processes, specifically my lead and
+[00:08:07] sales follow-up process and sequences
+[00:08:09] that come via text message and email to
+[00:08:11] our clients. Before you are to submit or
+[00:08:13] create any results for me, I want you to
+[00:08:15] ask me three to five pre-qualifying
+[00:08:17] questions for you to better understand
+[00:08:19] my business type, my customer type, and
+[00:08:21] the tonality of my business. Do you
+[00:08:22] understand? I like using Manus AI for
+[00:08:25] this because Manus is way smarter than
+[00:08:27] ChatGPT. So, then Manus responds and it
+[00:08:29] asked me some clarifying questions. What
+[00:08:31] type of service do you provide? Who's
+[00:08:32] your ideal customer? What's the
+[00:08:33] personality and tone of your brand? What
+[00:08:35] does your current sales process look
+[00:08:36] like? How do leads typically come in?
+[00:08:37] Phone calls, web forms, etc. And then,
+[00:08:39] what's your biggest challenge right now
+[00:08:40] with follow-up? So, then I'm not going
+[00:08:41] to bore you with these. You're going to
+[00:08:42] answer these for your own business to
+[00:08:44] the AI. And so, I just do it there and
+[00:08:46] then perfect Manus responds, excellent
+[00:08:47] detail, thank you. And then it asks more
+[00:08:49] follow-up questions. The key to training
+[00:08:51] AIs to not be like 40 IQ slop factories
+[00:08:55] is you make it ask you more qualifying
+[00:08:57] questions before it generates a result.
+[00:08:59] Because now you're feeding it more data
+[00:09:00] in and the more data you feed an LLM or
+[00:09:03] an AI that you're using right now in,
+[00:09:05] the better the results and detail you're
+[00:09:07] going to get out. And so, look at this.
+[00:09:08] Manus loves me. It says I gave excellent
+[00:09:10] detail. Thank you very much. And it
+[00:09:12] says, now I have a strong picture of
+[00:09:13] your business. And then it asked my
+[00:09:14] name, what CRM platform, etc. And then
+[00:09:16] boom, it goes perfect. I'm going to
+[00:09:17] build everything out for these
+[00:09:18] sequences. And so, it tells you what
+[00:09:19] it's going to do here and it says ready
+[00:09:21] for me to build these out for you. This
+[00:09:22] is the last prompt I gave it. What I
+[00:09:24] want you to do is make me a four to five
+[00:09:26] separate text message follow-up sequence
+[00:09:27] that goes from really friendly and
+[00:09:29] jovial tonality in the beginning
+[00:09:30] sequence of the text messages because
+[00:09:32] these are new direct and newly inbound
+[00:09:34] leads. Then as the messages progress,
+[00:09:35] get a little bit more direct and
+[00:09:36] transparent towards the end of the four
+[00:09:38] to five message sequence without being
+[00:09:39] rude or off-putting. And so, for the
+[00:09:41] sake of this one, I told it message
+[00:09:43] sequences are right at the moment a lead
+[00:09:44] is submitted, 2 hours after the first
+[00:09:46] one is sent, and the first one hasn't
+[00:09:47] replied, third one comes 24 hours after
+[00:09:50] the first text message, and the fourth
+[00:09:51] one comes 72 hours after the first. Now,
+[00:09:53] for the sake of this video, I kept it
+[00:09:55] shorter. You should do like five or six
+[00:09:56] or seven cuz that's where the sauce
+[00:09:58] comes in. You guys get what's going to
+[00:09:59] happen after. So, now Mana starts
+[00:10:00] building it out, and then boom, it gives
+[00:10:03] you an immediate follow-up sequence.
+[00:10:05] Then you can take this, tweak this in
+[00:10:06] your tone, but instead of sitting there
+[00:10:07] and trying to be a copywriter, just have
+[00:10:09] the trained AI do it for you, and then
+[00:10:11] you can kind of tweak these up a little
+[00:10:12] bit, add emojis, remove whatever, and
+[00:10:14] then boom, here you are. So, now here's
+[00:10:15] the result. Hey Tina, this is Steve from
+[00:10:17] Valley View Remodeling. Thanks for
+[00:10:18] reaching out. Your home is about to get
+[00:10:19] a serious glow up. When's a good time
+[00:10:21] for us to have a quick chat to book your
+[00:10:22] free design quote. Then the second one
+[00:10:23] is the gentle nudge, and you can see
+[00:10:25] that it's giving you the tonality of
+[00:10:27] each one. And so, then you can take
+[00:10:28] this, put this into your nurture
+[00:10:29] systems, and then boom, now you have a
+[00:10:31] four text message or five text message
+[00:10:32] nurture system 5 years ago would have
+[00:10:35] been running an agency, and you would
+[00:10:36] have paid $4,000 for a full build out
+[00:10:39] for. And so, I wanted this to be short
+[00:10:41] and concise because I want you guys to
+[00:10:43] actually do [music] this. I want you to
+[00:10:45] one, find a CRM that can do this. Jobber
+[00:10:48] doesn't do this well right now. So, we
+[00:10:49] actually use in my own business, we use
+[00:10:51] Snipe Lead to book appointments, and
+[00:10:53] then Jobber is who we build quotes,
+[00:10:55] build jobs, and then schedule jobs, and
+[00:10:56] then take invoices, and process payment
+[00:10:58] through. And so, Snipe Lead is like my
+[00:10:59] appointment booking CRM because it's got
+[00:11:01] the speed to lead system, it voicemail
+[00:11:03] drops [music] people, it email nurtures
+[00:11:04] people, it does all the text message
+[00:11:06] nurtures we're talking about. But then,
+[00:11:07] Jobber still works as a CRM. Let me make
+[00:11:09] one thing clear about Jobber. I love
+[00:11:11] Jobber. I've used Jobber for 6 years
+[00:11:12] now. But Jobber is really bad as an
+[00:11:14] appointment setting first touch CRM.
+[00:11:16] [music] It's basically non-existent.
+[00:11:18] Jobber is really good at quote building,
+[00:11:20] job creation, job scheduling, and then
+[00:11:23] invoicing and taking payment. And it's
+[00:11:24] like [music] it's good for housing
+[00:11:25] customer data, but it's not very good at
+[00:11:26] like communicating. No one's using like
+[00:11:28] just the Jobber intake [music] phone and
+[00:11:30] text messaging system at scale. It works
+[00:11:32] when you're small, it doesn't work as
+[00:11:34] well as like GoHighLevel, Sniply Lead,
+[00:11:35] other built-out [music] text messaging
+[00:11:37] platforms because it's just like it
+[00:11:39] wasn't made to do that originally. And
+[00:11:40] so, I use Sniply Lead and then Job. And
+[00:11:42] then I build like Zapier Zaps to kind of
+[00:11:44] communicate them into each other. So, if
+[00:11:46] you like this and you want more sauce
+[00:11:48] like this in your business that you
+[00:11:49] don't have to sit there and think, "Does
+[00:11:51] this work or not?" You can join Home
+[00:11:52] Service Accelerator Pro. There's a link
+[00:11:54] in the description. There's also a link
+[00:11:55] pinned in the comments. You can apply
+[00:11:56] there. We can help you set up working
+[00:11:58] campaigns, working systems in your
+[00:12:00] business, and then also optimize your
+[00:12:01] maps SEO, and do a ton of other stuff,
+[00:12:03] and be a part of a group with over 600
+[00:12:05] different home service and contracting
+[00:12:06] business owners that are all trying to
+[00:12:08] do what you're trying to do, too. So, if
+[00:12:09] you like this video, click subscribe,
+[00:12:10] and I'll see you in the next one. Peace.
