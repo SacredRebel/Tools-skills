@@ -83,7 +83,7 @@ Default execution: publish these from the real human representative's profile. T
 
 ### 4. Prefab starts with scope, not cost per square foot
 
-> Most prefab conversations start with cost per square foot.  
+> Prefab conversations often start with cost per square foot.  
 > The useful comparison starts with scope.
 
 **Platform:** LinkedIn — human-profile framing required; company-page-partial if archived there.  
@@ -96,7 +96,7 @@ Default execution: publish these from the real human representative's profile. T
 ### 5. A wide opening is five decisions
 
 > A wide indoor-outdoor opening is not one decision.  
-> Size, operation, glass, hardware and structure/interface questions all enter the price before the look does.
+> Size, operation, glass, hardware and interface questions shape the package before it can be priced honestly.
 
 **Platform:** LinkedIn — human-profile framing required; company-page-partial if archived there.  
 **Intent bucket:** Growth.  
@@ -108,7 +108,7 @@ Default execution: publish these from the real human representative's profile. T
 ### 6. The quote-normalization drill
 
 > Before choosing between two supplier totals, normalize the rows.  
-> Here is the five-minute drill.
+> Here is the short row-by-row drill.
 
 **Platform:** LinkedIn — human-profile framing required; company-page-partial if archived there.  
 **Intent bucket:** Authority.  
@@ -282,7 +282,7 @@ Default execution: prioritize Reels, with carousels when the artifact needs side
 ### 20. No dumb questions: rough opening versus frame size
 
 > No dumb questions: what is the difference between a rough opening and a frame size?  
-> Mixing them up can make sizes, quantities and pricing assumptions go wrong.
+> Mixing them up can make sizes, ordering dimensions and pricing assumptions go wrong.
 
 **Platform:** Instagram carousel or short Reel.  
 **Intent bucket:** Authority.  
@@ -312,7 +312,7 @@ Default execution: prioritize Reels, with carousels when the artifact needs side
 **Intent bucket:** Process proof.  
 **Artifact in frame one:** a sample estimate table overlaid with three large check columns: assumptions, exclusions and open questions. No client data.  
 **Post idea:** show the final internal review that prevents fake precision. Use a calm process voice: what is checked, what is corrected, and what is intentionally left open. Do not claim perfection or guarantee accuracy beyond the real process.  
-**Why it could spread:** **hidden-world curiosity** because buyers almost never see supplier QA; **share-to-colleague** when a stakeholder asks why they should trust a no-review supplier; process specificity is the proof substitute.  
+**Why it could spread:** **hidden-world curiosity** because supplier QA is usually invisible inside a quote; **share-to-colleague** when a stakeholder asks why they should trust a no-review supplier; process specificity is the proof substitute.  
 **Confidence:** (MEDIUM — v15, v18, v19).
 
 ---
@@ -419,7 +419,7 @@ Default execution: validate every candidate keyword in Pinterest Trends before d
 **Artifact in frame one:** a vertical exploded tile cost sheet or layout diagram with readable rows for tile format/size, layout, cuts/waste, trim/edge, substrate/flatness, setting-material responsibility and freight/breakage where genuinely applicable. Technical review required.  
 **Post idea:** candidate keyword lane to validate: `large format tile ideas`. Use the inspiration language only if the destination delivers decision substance. Do not use a pretty bathroom or kitchen image alone; that would satisfy the visual need inside Pinterest and leak the outbound click.  
 **Why it could spread:** **save-for-project** because the rows are a specification reference; **share-to-decision-partner** when a visual choice meets budget and installation reality; cost and consequence questions remain unresolved after seeing the Pin, creating a truthful reason to click.  
-**Confidence:** (LOW — v16, v29). Strong decision-value logic, weakly proven channel fit.
+**Confidence:** (LOW — v16, v29). Strong decision-value logic, unproven channel fit.
 
 ---
 
