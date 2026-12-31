@@ -23,7 +23,7 @@
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ✅ complete | `09-yc-cold-emails/` | ✅ this commit |
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ✅ complete | `10-hunsaker-follow-up-system/` | ✅ this commit |
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ✅ complete | `11-bensman-followup-worst-vs-best/` | ✅ this commit |
-| 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ⬜ queued | | |
+| 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ✅ complete | `12-horton-three-estimates-response/` | ✅ this commit |
 | 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ⬜ queued | | |
 | 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ⬜ queued | | |
 | 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ⬜ queued | | |
@@ -54,6 +54,14 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 12 — Horton 3-estimates response:**
+1. Diagnose before you discount: the master question 'once you have all three, how will you decide?' plus the tiebreaker ('if two came in at the same price, what would make you pick one?') transfers verbatim to professional buyers
+2. Scope-down beats price-down — verified arithmetic: same $2,700 price yields $650 gross profit re-scoped vs $300 discounted across unchanged scope (2.17x) — removed extras carry their costs with them
+3. The estimate format is a competitive weapon: core-scope + optional-extras two subtotals BY DEFAULT — lump-sum competitor quotes can't survive the comparison we can walk buyers through
+4. Deadline backward-planning is stronger for us than roofers: freight/fabrication lead times make the honest roadmap a differentiator against fantasy-date suppliers
+5. Capture-before-parting ritual: buyer's literal exact words, who owes what by when, stop condition — to the standard 'could a teammate act on this note?'
+*Ethically clean scan — zero reject-and-name items; effectiveness asserted not evidenced, graded as such.*
 
 **From 10 — Hunsaker follow-up system:**
 1. Compress the first response, stretch everything after: hour-level cadences are for consumer urgency; professional long-cycle follow-up breathes in business days and project phases
@@ -157,6 +165,7 @@
 | 4 | 509,800 |
 | 5 | 1,147,472 |
 | 10 | 709,707 |
+| 12 | 843,221 |
 | 11 | 256,848 |
 | 6 | 16,037,478 |
 | 7 | 2,482,993 |
