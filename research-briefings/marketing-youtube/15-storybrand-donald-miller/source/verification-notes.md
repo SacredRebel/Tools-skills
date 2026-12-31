@@ -8,11 +8,12 @@ Compiled 2026-12-30. No video/audio media downloaded.
   - https://help.businessmadesimple.com/how-much-does-storybrand.ai-cost
   - https://help.businessmadesimple.com/what-is-the-difference-between-the-free-version-of-storybrand.ai-and-the-pro-version
   - https://app.storybrand.ai/register/free
-- StoryBrand / Guide certification — https://storybrand.com/guide-certification/ — current public page says Certified Guides are independent marketers, more than 1.5 million copies sold, guide community "more than 300" marketers. Help page says initial Guide certification investment is $10K USD:
+- StoryBrand / Guide certification — https://storybrand.com/guide-certification/ — current public page says Certified Guides are independent marketers, more than 1.5 million copies sold, guide community "more than 300" marketers. It also reveals resale economics: charge "$5k or more" for a Messaging Canvas as an order form for thousands more in execution services; showcased individual outcomes include a $100K client and 10x/11x investment returns, with results-vary disclaimers. Freshness catch on 2026-12-31 UTC: the live page still said “Next Certification Day: Thursday, December 3,” although Thursday Dec. 3 was already past in 2026 and Dec. 3 is not Thursday in 2027, so event scheduling copy is stale/dynamic-page noise. Help page says initial Guide certification investment is $10K USD:
   - https://help.businessmadesimple.com/how-much-is-guide-certifiction
-- Hire a Coach directory — https://hireacoach.com/ — official Donald Miller Words, LLC directory. Help says coaches are independent and set their own fees; illustrated range $500–$10K depending on project:
+- Hire a Coach directory — https://hireacoach.com/ — official Donald Miller Words, LLC directory. Help says coaches are independent and set their own fees; illustrated range $500–$10K depending on project. Official help distinguishes this broader business-coach directory from the StoryBrand-specific guide registry at https://marketingmadesimple.com/ (guides trained/tested, HQ-approved, annual renewal):
   - https://help.businessmadesimple.com/i-need-help-with-my-website/marketing/messaging/brand
   - https://help.businessmadesimple.com/how-much-are-the-services-of-a-coach
+  - https://help.businessmadesimple.com/how-do-i-choose-a-certified-coach
 - Building a StoryBrand 2.0 — publisher page verifies author Donald Miller, on sale Jan 7 2025, list price $29.99, 304 pages, and "over one million business leaders" claim. The description-linked book funnel is official Donald Miller Words, LLC and cross-sells Messaging Intervention, custom consulting, workshops, coaching club, mastermind, keynotes and a radio-drama bonus:
   - https://www.harpercollinsleadership.com/9781400248872/building-a-storybrand-2-0/
   - https://buildingastorybrand.com/
@@ -33,7 +34,7 @@ Compiled 2026-12-30. No video/audio media downloaded.
 
 ## Catalog cross-reference
 
-Catalog checked: `tools-skills/catalog/tools.json` (3,800 entries at check time). No exact entry for StoryBrand.ai, StoryBrand, Building a StoryBrand, HireACoach, MarketingMadeSimple, BusinessMadeSimple, Donald Miller, MARTA or Breeze. Catalog has adjacent copywriting collections but no canonical StoryBrand entry; treat these as new to collection.
+Catalog checked: `tools-skills/catalog/tools.json` initially had 3,800 entries at extraction time; after upstream sync it was rechecked at 3,825 entries. No exact entry for StoryBrand.ai, StoryBrand, Building a StoryBrand, HireACoach, MarketingMadeSimple, BusinessMadeSimple, Donald Miller or MARTA. The only "breeze" string hit is an unrelated GitHub username/project (`mikeOnBreeze/cc-crossbeam`), not MARTA Breeze. Catalog has adjacent copywriting collections but no canonical StoryBrand entry; treat these as new to collection.
 
 ## Extraction notes
 

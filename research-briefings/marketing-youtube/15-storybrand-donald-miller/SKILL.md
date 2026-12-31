@@ -77,6 +77,8 @@ I knew it was hurting them. I knew it was crushing them.
 So I created Y, and I sell them Y in order to solve that problem.
 ```
 
+Use this origin script only if the “I got tired of seeing…” motivation is literally true and explainable. Otherwise use a conditional customer-problem opening rather than manufacturing a founder-origin story.
+
 ```text
 Clarity-forcing question:
 What did you mean by that?
@@ -85,7 +87,11 @@ Then: say the clear part, not the clever part.
 
 ```text
 Affirmation close:
-If you are struggling with X, you should buy Y.
+If you are struggling with X, I think you should buy Y.
+Would you like to buy it?
+
+Variant Miller also uses:
+If you are struggling with X, buying Y is the right move.
 Would you like to buy it?
 ```
 
@@ -105,6 +111,14 @@ One-liner:
 ```text
 Identity transformation:
 From [before identity/state] to [after identity/state].
+```
+
+```text
+Operating maxims:
+If you confuse, you'll lose.
+Stop making people think.
+Own a problem.
+The hook that catches the fish is the problem.
 ```
 
 ## Procedure
@@ -167,6 +181,12 @@ or:
 
 ```text
 If you are dealing with [problem], we understand — [short truthful recognition of the pain].
+```
+
+Miller's instantiated example, adaptable only when accurate:
+
+```text
+If you do not know how to talk about your company in order to get the attention that you need, I understand. I feel your pain. I know it can be hard.
 ```
 
 Pass test: specific and credible.  
@@ -277,6 +297,13 @@ Failure:
 Without solving it, the customer risks [real, proportionate consequence].
 ```
 
+Video-native contrast pattern, only when literally true and proportionate:
+
+```text
+Your life/project could look [specific better future], but it does not.
+It looks like [specific current pain].
+```
+
 Pass test:
 
 - success is concrete enough to visualize;
@@ -307,6 +334,15 @@ Use transformation as the emotional destination for copy and, later, as the lens
 
 The controlling idea sits above the BrandScript and acts as the filter for every message. It should compress the umbrella promise into one sentence.
 
+First choose the one thing the brand can be known for. If it sells many products or categories, do not list them all as the positioning; define the umbrella promise every category helps deliver. A useful forcing pair is:
+
+```text
+We are for ______________________________.
+We are against ____________________________.
+```
+
+Example shape: for financial peace / against debt; for transparent comparable material pricing / against hidden scope and incomparable quotes. The second example is a shape, not a claim of superiority.
+
 Pattern:
 
 ```text
@@ -332,9 +368,11 @@ Set three separate three-minute timers.
 **Minute block 1 — problem only.** Write the problem quickly. Useful stems:
 
 ```text
-We've seen a lot of people struggling with…
-A lot of people experience…
-A lot of people lose time/money/confidence because…
+We've seen a lot of people who are struggling with…
+A lot of people experience this and can't stand it.
+A lot of people have sleepless nights because…
+
+(Adapt the stem to the real customer language; do not claim sleeplessness unless it is plausible.)
 ```
 
 **Minute block 2 — product/process as solution.** Name the solution briefly. Do not overexplain features.
@@ -398,6 +436,7 @@ Put the same core soundbites across:
 - estimate/proposal cover pages;
 - social bios and pinned posts;
 - email signatures where appropriate;
+- business/referral cards where appropriate;
 - sales-call openings and close;
 - follow-up messages;
 - internal team language.
@@ -415,6 +454,7 @@ Before/after metrics depend on the funnel, but useful measures include:
 - quote approval rate;
 - sales-cycle length;
 - objections repeated by buyers;
+- whether a listener can repeat or forward the one-liner to someone with the problem;
 - customer language collected after delivery.
 
 No script is guaranteed to increase sales. Treat the framework as a clarity hypothesis and validate it in your own funnel.
