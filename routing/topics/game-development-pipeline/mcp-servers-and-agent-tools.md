@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: MCP servers and agent tools
 
-Full detail for 16 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 17 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,5 +19,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Godot-MCP** (agent-tool, MIT) An MCP for Godot that lets you create and edit games in the Godot game engine with tools like Claude _Use when:_ you want an MCP that lets an assistant create and edit Godot game projects. <https://github.com/ee0pdt/Godot-MCP> `id:ee0pdt-godot-mcp`
 - **godot-mcp-pro** (agent-tool) 162 MCP tools for AI-powered Godot 4 development. Scene, animation, 3D, physics, particles, audio, shader, input simulation, runtime analysis, navigation, testing & more. $15 one-time. _Use when:_ you want an agent to drive Godot 4 (scenes, animation, 3D) through 160+ MCP tools. <https://github.com/youichi-uda/godot-mcp-pro> `id:youichi-uda-godot-mcp-pro`
 - **IvanMurzak Unity-MCP** (agent-tool, unknown) Unity MCP sharing one server with Godot and Unreal variants. _Use when:_ one MCP stack should cover several engines. <https://github.com/IvanMurzak/Unity-MCP> `id:ivanmurzak-unity-mcp`
+- **Luanti Voyager** (agent-tool, MIT) Experimental harness that lets language models act as characters in a Luanti world. _Use when:_ Use to try AI agents living in a local block world. <https://github.com/toddllm/luanti-voyager> `id:toddllm-luanti-voyager`
 - **polyhaven-mcp** (agent-tool, unknown) Search and download links for Poly Haven HDRIs, textures and models. _Use when:_ only Poly Haven is needed. <https://github.com/RN0000/polyhaven-mcp> `id:rn0000-polyhaven-mcp`
 

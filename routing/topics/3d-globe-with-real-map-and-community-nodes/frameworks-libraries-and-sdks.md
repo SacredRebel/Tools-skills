@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Frameworks, libraries and SDKs
 
-Full detail for 72 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 74 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cesium-unreal** (library, Apache-2.0) Bringing the 3D geospatial ecosystem to Unreal Engine _Use when:_ you want a streamed real-world globe inside Unreal Engine. <https://github.com/CesiumGS/cesium-unreal> `id:cesiumgs-cesium-unreal`
 - **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
+- **earthkit** (library, MIT) Early WebGPU globe engine for React Three Fiber. _Use when:_ Use in a new WebGPU project only, since it pins much newer three.js versions. <https://github.com/Romainlg29/earthkit> `id:romainlg29-earthkit`
 - **encom-globe** (library) WebGL globe based on the boardroom scene from Tron: Legacy _Use when:_ you want a sci-fi hologram-style globe look to borrow from. <https://github.com/arscan/encom-globe> `id:arscan-encom-globe`
 - **FastNoise2** (library, MIT) Modular, node-based noise generation library using SIMD, with a visual Node Editor, for fast procedural terrain and textures. _Use when:_ you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. <https://github.com/Auburn/FastNoise2> `id:auburn-fastnoise2`
 - **flutter-maplibre-gl** (library) Flutter plugin for MapLibre: vendor‑neutral vector & raster maps on Android, iOS and Web, with custom styles, offline regions, GeoJSON layers and PMTiles (fork of flutter-mapbox-gl) _Use when:_ your app is Flutter and you want a MapLibre plugin. <https://github.com/maplibre/flutter-maplibre-gl> `id:maplibre-flutter-maplibre-gl`
@@ -36,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
 - **L7** (library, MIT) Large-scale WebGL-powered Geospatial Data Visualization analysis engine. _Use when:_ you want large-scale WebGL geospatial layers with simple declarative config. <https://github.com/antvis/L7> `id:antvis-l7`
 - **leafmap** (library, MIT) A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment _Use when:_ you want interactive maps and geospatial analysis in Python notebooks. <https://github.com/opengeos/leafmap> `id:opengeos-leafmap`
+- **LithoSphere** (library, Apache-2.0) Tiled 3D globe renderer for planetary map data from NASA. _Use when:_ Use to show real or custom map tiles and elevation on a globe. <https://github.com/NASA-AMMOS/LithoSphere> `id:nasa-ammos-lithosphere`
 - **mapbox-gl-draw** (library, ISC) Draw tools for mapbox-gl-js _Use when:_ you want classic draw tools; check its MapLibre-compatible forks and versions first. <https://github.com/mapbox/mapbox-gl-draw> `id:mapbox-mapbox-gl-draw`
 - **mapbox-gl-js** (library) Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL _Use when:_ you want a polished globe-capable vector map; note the v2 and later licence needs a Mapbox token and terms, so MapLibre is the open alternative. <https://github.com/mapbox/mapbox-gl-js> `id:mapbox-mapbox-gl-js`
 - **maplibre-cog-protocol** (library, MIT) Display Cloud Optimized GeoTIFFs, satellite imagery and elevation models directly in MapLibre GL JS _Use when:_ you want to display Cloud Optimized GeoTIFFs and elevation data directly in MapLibre. <https://github.com/geomatico/maplibre-cog-protocol> `id:geomatico-maplibre-cog-protocol`

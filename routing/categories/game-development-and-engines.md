@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 298 | Featured: 7
+- Entries: 323 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (298 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (323 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -49,14 +49,17 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Roblox Dev Skill** (agent-skill): Use so a coding agent writes current Luau and checks engine APIs before using them. `id:msayib-roblox-dev-skill`
 - **roblox-brain** (agent-skill): an agent already writes Luau but trips on Roblox-specific limits and defaults. `id:tabooharmony-roblox-brain`
 
-### MCP servers and agent tools (4) - full detail: [game-development-and-engines/mcp-servers-and-agent-tools.md](game-development-and-engines/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (7) - full detail: [game-development-and-engines/mcp-servers-and-agent-tools.md](game-development-and-engines/mcp-servers-and-agent-tools.md)
 
 - **godot-mcp** (agent-tool): you want an agent to drive Godot directly while building a game. `id:coding-solo-godot-mcp`
+- **Luanti Voyager** (agent-tool): Use to try AI agents living in a local block world. `id:toddllm-luanti-voyager`
+- **Minecraft Agentic Builder** (agent-tool): Use to have agents construct offices or structures from a description. `id:noblerworks-minecraft-agentic`
+- **minecraft-agent-harness** (agent-tool): Use for several AI agents working in a Minecraft Java server you run. `id:yc-software-minecraft-agent-harness`
 - **Roblox Studio MCP (Chrrxs)** (agent-tool): Studio's built-in MCP server lacks the debugging or profiling tools you need; try it on a test place. `id:chrrxs-robloxstudio-mcp`
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (95) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (101) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -78,6 +81,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **BVHEcctrl** (library): you need light walking over detailed scenery without a physics engine. `id:pmndrs-bvhecctrl`
 - **Defold** (framework): Use for performant small-footprint 2D/3D games, especially targeting mobile and web simultaneously. `id:defold`
+- **earthkit** (library): Use in a new WebGPU project only, since it pins much newer three.js versions. `id:romainlg29-earthkit`
 - **ecctrl** (library): a React Three Fiber game needs walking, driving or drone-style flight on Rapier. `id:pmndrs-ecctrl`
 - **ecctrl-vrm** (library): Use to move custom humanoid avatars in React Three Fiber. `id:norio-ecctrl-vrm`
 - **Ensemble** (library): Use to study or script friendships, rivalries and social rules; review the advertising clause in its licence first. `id:ensemble-engine-ensemble`
@@ -93,6 +97,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **inkjs** (library): Use to run ink dialogue scripts in a browser game. `id:y-lohse-inkjs`
 - **Kinema** (framework): Use as a working reference for good movement feel, or as a starting point. `id:2600th-kinema`
 - **Koota** (library): many animals, riders and items need organised state. `id:pmndrs-koota`
+- **LithoSphere** (library): Use to show real or custom map tiles and elevation on a globe. `id:nasa-ammos-lithosphere`
 - **Love2D** (framework): Use for 2D prototypes, jams and small complete games when you want to be playing with ideas within minutes. `id:love2d`
 - **LXR** (library): Use in an Unreal stealth game where light and shadow should matter; read its own licence first. `id:zurra-lxr`
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
@@ -112,8 +117,11 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **PeerJS** (library): Use for a simple two-player peer-to-peer prototype. `id:peerjs`
 - **Perception Package** (library): Use as reading material on sound that goes round corners; no licence file was found. `id:fixer33-perceptionpackage`
 - **Phaser** (framework): Use for 2D games that must run in the browser or embed in web pages. `id:phaser`
+- **Planetory** (library): Use for a good-looking planet seen from orbit, stored as a small JSON description. `id:oscar-green-planetory`
+- **PlanetTech** (library): Use as a reference for planet level of detail and editor design. `id:interstellarjs-planettech`
 - **Playroom Kit** (sdk): Use for casual party games or prototypes; not when the server must enforce rules. `id:playroom-kit`
 - **ply2d** (library): pixel art should become a turnable pseudo-3D object in a page or game. `id:danielwh2-ply2d`
+- **Procedural Planets** (library): you need to design planets visually and show them from space in a web app. `id:zyfou-proceduralplanets`
 - **ProfileStore** (library): Use to save player progress without two servers writing the same profile. `id:madstudioroblox-profilestore`
 - **PULSE** (library): Use as reading material on NPC personality; no licence file was found, so do not copy its code. `id:gh0stfish-pulse`
 - **Questless** (library): Use as a design reference for quests caused by the world. `id:electlive-questless`
@@ -126,6 +134,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **SimpleQBN** (library): lines or quests should appear because of what players have done. `id:videlais-simple-qbn`
 - **Snapshot Interpolation** (library): remote players stutter and you want ready-made interpolation. `id:geckos-snapshot-interpolation`
 - **Socket.IO** (library): Use for turn-based or casual games that need reconnection more than custom netcode. `id:socket-io`
+- **SphereCraft** (library): Use as a reference for a custom WebGPU planet renderer. `id:ai-three-d-spherecraft`
 - **Sprite stack engine** (library): you want a lightweight pseudo-3D sprite-stack renderer a chat agent can extend. `id:loktar00-sprite-stack-engine`
 - **Steamworks** (sdk): shipping on Steam — required for its platform features beyond basic upload. `id:steamworks`
 - **syngen** (library): Use to study synthesised, positioned game sound. `id:nicross-syngen`
@@ -154,7 +163,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 - **yuka-kit** (library): already on Yuka and needing ready patterns for enemies and routines. `id:jbcom-yuka-kit`
 
-### Apps, platforms, APIs and websites (35) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (39) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
 - **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
 - **AI Town** (app): characters should hold open conversations and a model and hosting bill is acceptable. `id:a16z-infra-ai-town`
@@ -173,6 +182,8 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **mod.io** (platform): a game needs mod support or UGC without building hosting, moderation and distribution infrastructure. `id:mod-io`
 - **Patina** (utility): Use to make editable, tileable materials that no free library has. `id:kim2091-patina-toolset`
 - **Photon** (platform): multiplayer must work at scale quickly and managed infrastructure beats running your own servers. `id:photon-engine`
+- **planet-gen** (utility): Use to render planet textures offline. `id:ra100-planet-gen`
+- **Procedural Terrains** (utility): Use to shape landscapes by hand and export them; plugin licences are listed per package. `id:zyfou-proceduralterrains`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
 - **Rivet** (platform): each match should be its own stateful actor you can self-host. `id:rivet`
@@ -184,6 +195,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Source Multiplayer Networking** (website): Read when tuning hit registration and interpolation delay. `id:valve-source-multiplayer-networking`
 - **SpacetimeDB** (platform): game state should live in one database-server; read the license first. `id:spacetimedb`
 - **StyLua** (utility): Use to keep agent-written and hand-written Lua consistent. `id:johnnymorganz-stylua`
+- **tectonics** (utility): Use to study plate-drawing interfaces; ask before reusing code. `id:kgsherman-tectonics`
 - **Third-person controller in a Gaussian splat scene** (app): a character must walk inside a splat capture of a real place. `id:icurtis1-third-person-controller-splat`
 - **three-blendtree** (app): only speed-based blending is needed and a full state machine is too much. `id:jmschrack-three-blendtree`
 - **three.js animation examples** (app): you need the reference way to blend, layer or retarget clips before adding a library. `id:threejs-official-animation-examples`
@@ -191,6 +203,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Unity** (platform): the team knows C#, needs the asset-store ecosystem, or targets many platforms with one codebase. `id:unity`
 - **Unreal Engine** (platform): a project needs a full professional-grade real-time 3D engine for games, virtual production or archviz rather than a lightweight web renderer. `id:unreal-engine`
 - **Wally** (utility): Use to install and pin shared Luau packages. `id:upliftgames-wally`
+- **World Orogen** (utility): Use to author planet maps; check GPL terms before putting its code in your own product. `id:raguilar011095-world-orogen`
 
 ### Models, research and datasets (24) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
 
@@ -219,7 +232,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **web.dev: Slow Roads case study** (research): planning a large outdoor browser world. `id:webdev-slow-roads-case-study`
 - **Yellow light and blue shadows** (research): shadows look grey and dead. `id:hargreaves-yellow-light-blue-shadows`
 
-### Learning, examples and other (124) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
+### Learning, examples and other (136) - full detail: [game-development-and-engines/learning-examples-and-other.md](game-development-and-engines/learning-examples-and-other.md)
 
 - **Ability Casting Sandbox** (repository): Use for ultimate abilities. `id:achrefelouafi-abilitycastingthreejs`
 - **AnimationTest (HyperJail show)** (example): you want the animation project behind the HyperJail VTuber show. `id:storytold-animationtest`
@@ -227,6 +240,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **APS: Advanced Perception System** (digital-product): an Unreal Engine project wants ready-made NPC perception; study its public documentation for design ideas otherwise. `id:auragame-aps`
 - **aqua-threejs-open** (example): studying interactive water. `id:cybrdelic-aqua-threejs-open`
 - **ArcheAge PlayerBots (master)** (repository): studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. `id:jensheitmann-archeage-playerbots`
+- **Asteria** (example): Use to study views across huge scales; confirm the licence before reusing code. `id:adamjsturrock-asteria`
 - **Bending Sandbox** (repository): Use as a starting point for elemental powers. `id:achrefelouafi-avatarcastingabilitiesthreejs`
 - **Biomes** (repository): Use to study the architecture of a large browser world. `id:ill-inc-biomes-game`
 - **BrowserQuest** (repository): Use as a short, readable example of a web MMO. `id:mozilla-browserquest`
@@ -256,6 +270,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Hollowbrook** (repository): Use to study how many life-game functions fit in a browser game without an engine. `id:wolfxxx-hollowbrook-farming`
 - **Hyper-realistic 3D game engine** (repository): studying a from-scratch realistic WebGPU renderer. `id:palych65-hyper-realistic-3d-game-engine`
 - **HyperJail** (example): you want an example of a UE5 VTuber show driven by motion capture. `id:storytold-hyperjail`
+- **jordglob** (example): Use to study block building on a sphere; ask before reusing code. `id:k1eu-jordglob`
 - **Jutsu hand-seal recogniser** (repository): Use for optional webcam gesture casting. `id:parshvcrafts-naruto`
 - **Jutsu Hero** (repository): Use to study seal timing; no commercial use. `id:bunkerapps-jutsu-hero`
 - **Kaetram** (repository): Use to study MMO systems such as quests and items. `id:kaetram-kaetram-open`
@@ -275,11 +290,17 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Parkour Template** (example): Use as a starting point or reference for third-person parkour in three.js. `id:virtuanista-parkour-template`
 - **physics_rapier_character_controller** (example): you need working source for a Rapier character controller. `id:threejs-example-physics-rapier-character-controller`
 - **physics_rapier_vehicle_controller** (example): you need working source for a Rapier vehicle controller. `id:threejs-example-physics-rapier-vehicle-controller`
+- **Planet Factory** (example): Use as compact code to learn how plates shape a sphere. `id:aa-blinov-planet-factory`
+- **Planet Generator** (example): Use to view as a demo only, since no licence has been chosen. `id:askar-turanazarov-planet-generator`
+- **PlanetBuilder** (example): Use as a historical reference for spherical block layouts. `id:svenfrankson-planetbuilder`
+- **Procedural World Generation** (example): Use as a source or reference for believable geography and biomes on a planet. `id:davudk-procedural-world-generation`
 - **procedural-animation-godot** (example): Use to study how legs of a horse or fox can adapt to ground. `id:thebogdichhd-procedural-animation-godot`
+- **procedural-planets** (example): Use as simple starter code for noise-shaped planets. `id:xenoverseup-procedural-planets`
 - **Quick_Grass** (example): ground looks bare and you want to study cheap dense grass. `id:simondevyoutube-quick-grass`
 - **R3F game template** (repository): starting a React Three Fiber adventure game. `id:jclyons52-game-template`
 - **Roblox Game Boilerplate** (repository): Use to start a Roblox game from a structured base after rewriting its author-specific AGENTS.md. `id:frrazer-roblox-game-boilerplate`
 - **sketches** (example): looking for a working pattern for a mechanic or effect. `id:isaac-mason-sketches`
+- **Solar System Demo** (example): Use as a starting point for round planets you walk and reshape. `id:zylann-solar-system-demo`
 - **Splash** (example): comparing fluid rendering approaches. `id:matsuoka-601-splash`
 - **spooky-eyeball** (example): making an eye with iris and glossy cornea. `id:dgreenheck-spooky-eyeball`
 - **Spring-It-On** (example): animation changes pop or feel stiff and you want the underlying formulas. `id:orangeduck-spring-it-on`
@@ -306,10 +327,13 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **Threejs-WebGPU-IFFT-Ocean** (example): an open sea needs many wave scales on a GPU machine. `id:spiri0-threejs-webgpu-ifft-ocean`
 - **ThreeNative** (repository): the same game should ship to web and desktop. `id:threenativehq-threenative-engine`
 - **tidewater** (example): you want to see and copy how a whole realistic scene fits together. `id:dgreenheck-tidewater`
+- **Tinyplanet** (example): Use as a look reference for small planets; ask before reusing code. `id:lasseastrup-tinyplanet`
 - **Ultra Elements** (repository): spell effects must run on phones. `id:humpalumps-ultra-elements`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
 - **UnrealEngineSkyAtmosphere** (example): porting a fast lookup-table sky to WebGPU. `id:sebh-unrealengineskyatmosphere`
 - **Veloren** (repository): Use for design ideas on travel and groups; copying its code requires GPL. `id:veloren-veloren`
+- **Voxel Planet** (example): Use as code for exploring a round block world; no block editing was found. `id:bhudiaxyz-voxel-planet`
+- **voxel-engine (vigasilva)** (example): Use to study storing only edits on a huge planet. `id:vigasilva-voxel-engine`
 - **vrm-game-starter** (repository): starting a third-person game with avatars. `id:norio-vrm-game-starter`
 - **wasm-boids** (example): Use as a reference for bird flocks or fish schools. `id:tokachi269-wasm-boids`
 - **WaterBall** (example): a stylised water planet or orb. `id:matsuoka-601-waterball`
@@ -318,6 +342,7 @@ Large list (298 entries): every entry is listed below in brief. Open the group f
 - **waves** (example): you want a compact WebGL FFT ocean example. `id:dli-waves`
 - **Web Ocean 3D** (example): Use as reference code for sea and island scenes on strong hardware. `id:2600th-web-ocean-3d`
 - **webgl-water** (example): learning how heightfield water and caustics are done. `id:evanw-webgl-water`
+- **WebGPU Planetary World** (example): Use as a reference for sharing one planet between players. `id:estebanrfp-webgpu-planetary-world`
 - **webgpu_animation_retargeting** (example): you need working source for animation retargeting. `id:threejs-example-webgpu-animation-retargeting`
 - **webgpu_baking_lightprobes** (example): you need working source for baking light probes. `id:threejs-example-webgpu-baking-lightprobes`
 - **webgpu_compute_cloth** (example): you need working source for GPU cloth. `id:threejs-example-webgpu-compute-cloth`

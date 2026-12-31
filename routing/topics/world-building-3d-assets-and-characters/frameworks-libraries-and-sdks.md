@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 61 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 63 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **nerfstudio** (framework, Apache-2.0) A collaboration friendly studio for NeRFs _Use when:_ you want a collaborative studio to train and view NeRFs and splats from photos or video. <https://github.com/nerfstudio-project/nerfstudio> `id:nerfstudio-project-nerfstudio`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **Pixal3D** (library, unknown) Image to 3D on a TRELLIS.2 backbone that sticks closer to the input picture. _Use when:_ the generated mesh must match the reference image. <https://github.com/TencentARC/Pixal3D> `id:tencentarc-pixal3d`
+- **Planetory** (library, MIT) Seeded planets and stars for Three.js with terrain, oceans, weather, moons and rings. _Use when:_ Use for a good-looking planet seen from orbit, stored as a small JSON description. <https://github.com/oscar-green/planetory> `id:oscar-green-planetory`
+- **Procedural Planets** (library, MIT) Three.js package and browser studio for generating planets, gas giants and stars that can be saved and exported. _Use when:_ you need to design planets visually and show them from space in a web app. <https://github.com/ZyFou/ProceduralPlanets> `id:zyfou-proceduralplanets`
 - **psrdnoise** (library, MIT) Tiling simplex flow noise for GLSL. _Use when:_ animated water, clouds or lava need good noise. <https://github.com/stegu/psrdnoise> `id:stegu-psrdnoise`
 - **PULSE** (library, unknown) Engine-independent module that decides how each character reacts from personality, relationship, memories and mood. _Use when:_ Use as reading material on NPC personality; no licence file was found, so do not copy its code. <https://github.com/gh0stfish/PULSE> `id:gh0stfish-pulse`
 - **py-maplibregl** (library, MIT) Python Bindings for MapLibre GL JS _Use when:_ you want Python bindings for MapLibre GL JS. <https://github.com/eoda-dev/py-maplibregl> `id:eoda-dev-py-maplibregl`

@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 55 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 56 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -38,6 +38,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mixamo-llm-mocap** (utility) Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent. _Use when:_ you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. <https://github.com/squall01337/mixamo-llm-mocap> `id:squall01337-mixamo-llm-mocap`
 - **Open-LLM-VTuber** (app) Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms _Use when:_ you want a hands-free voice chat with an LLM through an animated Live2D character. <https://github.com/Open-LLM-VTuber/Open-LLM-VTuber> `id:open-llm-vtuber-open-llm-vtuber`
 - **OSM2World** (utility) Converts OpenStreetMap data into 3D city models exportable as OBJ and glTF, usable outside Blender pipelines. _Use when:_ generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. <https://osm2world.org> `id:osm2world`
+- **Procedural Terrains** (utility, MIT) Browser terrain studio with sculpting, biomes, roads, rivers, a planet mode and mesh and map export. _Use when:_ Use to shape landscapes by hand and export them; plugin licences are listed per package. <https://github.com/ZyFou/ProceduralTerrains> `id:zyfou-proceduralterrains`
 - **prompt2rig** (app, Apache-2.0) Type a motion, watch a rigged character perform it: fast video model + GVHMR + live Mixamo retargeting, by Patch _Use when:_ you want a prompt-to-rigged-character-performance pipeline to learn from. <https://github.com/blendi-remade/prompt2rig> `id:blendi-remade-prompt2rig`
 - **psd2live** (utility, GPL-3.0) Turn layered PSDs into editable Live2D models — automatic rigging, mesh/deformer generation, physics, animation, and .cmo3/ .moc3 export. _Use when:_ you want layered PSDs turned into rigged Live2D models automatically. <https://github.com/tsunehimatoi/psd2live> `id:tsunehimatoi-psd2live`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`

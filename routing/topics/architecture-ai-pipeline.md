@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 177 across 14 categories
+- Entries: 179 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (177 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (179 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -63,7 +63,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 
-### Frameworks, libraries and SDKs (57) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (58) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
 
 - **build123d** (library): you want a modern Python CAD API for precise solids. `id:gumyr-build123d`
 - **cadquery** (library): an agent should generate parametric CAD models from Python code. `id:cadquery-cadquery`
@@ -109,6 +109,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **Revideo** (framework): you need code-driven video rendered via an API. `id:midrender-revideo`
 - **satori** (library): an agent must render a layout to SVG or an OG image without a browser. `id:vercel-satori`
 - **Speckle connectors (speckle-sharp)** (framework): moving design data between AEC applications. `id:specklesystems-speckle-sharp`
+- **SphereCraft** (library): Use as a reference for a custom WebGPU planet renderer. `id:ai-three-d-spherecraft`
 - **Sprite stack engine** (library): you want a lightweight pseudo-3D sprite-stack renderer a chat agent can extend. `id:loktar00-sprite-stack-engine`
 - **Terrain3D** (library): a Godot 4 game needs large, sculptable terrain without building your own terrain system. `id:tokisangames-terrain3d`
 - **The Forge** (framework): you are building a custom AAA-style engine and want a low-level cross-platform renderer to start from. `id:confettifx-the-forge`
@@ -123,7 +124,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (74) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (75) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -176,6 +177,7 @@ Large list (177 entries): every entry is listed below in brief. Open the group f
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **photon** (utility): you want fast search-as-you-type geocoding on OpenStreetMap data. `id:komoot-photon`
 - **Polyfork** (website): you need ready 3D models a coding agent can import and tweak. `id:polyfork-dev`
+- **Procedural Terrains** (utility): Use to shape landscapes by hand and export them; plugin licences are listed per package. `id:zyfou-proceduralterrains`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
 - **Radiance** (app): daylight or glare must be calculated rather than guessed. `id:lbnl-eta-radiance`
 - **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`

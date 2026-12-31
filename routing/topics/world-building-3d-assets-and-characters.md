@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 168 across 11 categories
+- Entries: 180 across 11 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (168 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (180 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -48,14 +48,15 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **motion-capture-data** (collection): you want raw mocap session data to experiment with. `id:storytold-motion-capture-data`
 
-### MCP servers and agent tools (4) - full detail: [world-building-3d-assets-and-characters/mcp-servers-and-agent-tools.md](world-building-3d-assets-and-characters/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (5) - full detail: [world-building-3d-assets-and-characters/mcp-servers-and-agent-tools.md](world-building-3d-assets-and-characters/mcp-servers-and-agent-tools.md)
 
 - **Aleph** (agent-tool): you want to give an LLM satellite imagery, terrain and building data of a location. `id:belluxx-aleph`
 - **Animake** (agent-tool): Use to study how to fit an editable character to reference views. `id:realtaki-animake`
+- **Luanti Voyager** (agent-tool): Use to try AI agents living in a local block world. `id:toddllm-luanti-voyager`
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 - **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 
-### Frameworks, libraries and SDKs (61) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (63) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
 
 - **godot** (framework): you want a free open-source 2D and 3D engine with a scene editor and animation tools to build worlds, games and gamified interfaces. `id:godotengine-godot`
 - **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
@@ -91,6 +92,8 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **nerfstudio** (framework): you want a collaborative studio to train and view NeRFs and splats from photos or video. `id:nerfstudio-project-nerfstudio`
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
 - **Pixal3D** (library): the generated mesh must match the reference image. `id:tencentarc-pixal3d`
+- **Planetory** (library): Use for a good-looking planet seen from orbit, stored as a small JSON description. `id:oscar-green-planetory`
+- **Procedural Planets** (library): you need to design planets visually and show them from space in a web app. `id:zyfou-proceduralplanets`
 - **psrdnoise** (library): animated water, clouds or lava need good noise. `id:stegu-psrdnoise`
 - **PULSE** (library): Use as reading material on NPC personality; no licence file was found, so do not copy its code. `id:gh0stfish-pulse`
 - **py-maplibregl** (library): you want Python bindings for MapLibre GL JS. `id:eoda-dev-py-maplibregl`
@@ -119,7 +122,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **yuka-kit** (library): already on Yuka and needing ready patterns for enemies and routines. `id:jbcom-yuka-kit`
 - **ZzFX** (library): you need UI and arcade blips at zero download size. `id:killedbyapixel-zzfx`
 
-### Apps, platforms, APIs and websites (55) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (56) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Fantasy-Map-Generator** (app): you want to generate and edit interactive fantasy world maps with states, religions, cultures and burgs, and export for lore or games. `id:azgaar-fantasy-map-generator`
@@ -155,6 +158,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **mixamo-llm-mocap** (utility): you want any video turned into a Mixamo-rig animation, with an LLM-friendly spec flow. `id:squall01337-mixamo-llm-mocap`
 - **Open-LLM-VTuber** (app): you want a hands-free voice chat with an LLM through an animated Live2D character. `id:open-llm-vtuber-open-llm-vtuber`
 - **OSM2World** (utility): generating 3D city geometry from OpenStreetMap in a headless or non-Blender pipeline. `id:osm2world`
+- **Procedural Terrains** (utility): Use to shape landscapes by hand and export them; plugin licences are listed per package. `id:zyfou-proceduralterrains`
 - **prompt2rig** (app): you want a prompt-to-rigged-character-performance pipeline to learn from. `id:blendi-remade-prompt2rig`
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
@@ -196,7 +200,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
-### Learning, examples and other (23) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)
+### Learning, examples and other (31) - full detail: [world-building-3d-assets-and-characters/learning-examples-and-other.md](world-building-3d-assets-and-characters/learning-examples-and-other.md)
 
 - **APS: Advanced Perception System** (digital-product): an Unreal Engine project wants ready-made NPC perception; study its public documentation for design ideas otherwise. `id:auragame-aps`
 - **ArcheAge PlayerBots (master)** (repository): studying companion bot behavior, route graphs or server-side NPC control; needs your own matching game client and server. `id:jensheitmann-archeage-playerbots`
@@ -206,9 +210,15 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **Hearsay** (example): Use to study how rumours travel and weaken between characters. `id:yashgurav002-hearsay`
 - **img2threejs** (repository): you want an agent to rebuild an object from a reference image as a procedural, animation-ready Three.js model. `id:img2threejs-img2threejs`
 - **Infinigen** (repository): a project needs generated natural surroundings, synthetic training scenes or endless environment variation rather than hand-placed assets. `id:infinigen`
+- **jordglob** (example): Use to study block building on a sphere; ask before reusing code. `id:k1eu-jordglob`
 - **NPC RAG System** (example): Use as reading material on forgetting curves; no licence file was found, so do not copy its code. `id:olil123-npcragsystem`
 - **Patch Motion Lab** (example): you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. `id:patch-blendi-motion-lab`
 - **physics_rapier_character_controller** (example): you need working source for a Rapier character controller. `id:threejs-example-physics-rapier-character-controller`
+- **Planet Factory** (example): Use as compact code to learn how plates shape a sphere. `id:aa-blinov-planet-factory`
+- **Planet Generator** (example): Use to view as a demo only, since no licence has been chosen. `id:askar-turanazarov-planet-generator`
+- **PlanetBuilder** (example): Use as a historical reference for spherical block layouts. `id:svenfrankson-planetbuilder`
+- **procedural-planets** (example): Use as simple starter code for noise-shaped planets. `id:xenoverseup-procedural-planets`
+- **Solar System Demo** (example): Use as a starting point for round planets you walk and reshape. `id:zylann-solar-system-demo`
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
 - **spooky-eyeball** (example): making an eye with iris and glossy cornea. `id:dgreenheck-spooky-eyeball`
 - **stable dreamfusion** (repository): you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. `id:ashawkey-stable-dreamfusion`
@@ -220,5 +230,7 @@ Large list (168 entries): every entry is listed below in brief. Open the group f
 - **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
 - **toyxyz RGB MoCap** (repository): walkthroughs or presentations need human motion/avatars captured without mocap hardware. `id:toyxyz-rgbmocap`
 - **Veloren** (repository): Use for design ideas on travel and groups; copying its code requires GPL. `id:veloren-veloren`
+- **Voxel Planet** (example): Use as code for exploring a round block world; no block editing was found. `id:bhudiaxyz-voxel-planet`
+- **voxel-engine (vigasilva)** (example): Use to study storing only edits on a huge planet. `id:vigasilva-voxel-engine`
 - **vrm-game-starter** (repository): starting a third-person game with avatars. `id:norio-vrm-game-starter`
 

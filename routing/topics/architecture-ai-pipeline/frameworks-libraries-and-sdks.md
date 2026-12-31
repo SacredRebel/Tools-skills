@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Frameworks, libraries and SDKs
 
-Full detail for 57 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 58 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -48,6 +48,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Revideo** (framework, MIT) Create videos programmatically with TypeScript, a Motion Canvas fork focused on rendering and APIs. _Use when:_ you need code-driven video rendered via an API. <https://github.com/midrender/revideo> `id:midrender-revideo`
 - **satori** (library, MPL-2.0) Library that converts HTML and CSS to SVG, widely used to generate Open Graph images. _Use when:_ an agent must render a layout to SVG or an OG image without a browser. <https://github.com/vercel/satori> `id:vercel-satori`
 - **Speckle connectors (speckle-sharp)** (framework) Speckle connectors and SDK for exchanging design data between AEC tools such as Revit and Rhino. _Use when:_ moving design data between AEC applications. <https://github.com/specklesystems/speckle-sharp> `id:specklesystems-speckle-sharp`
+- **SphereCraft** (library, MIT) WebGPU engine for spherical worlds that does not use three.js. _Use when:_ Use as a reference for a custom WebGPU planet renderer. <https://github.com/AI-Three-D/spherecraft> `id:ai-three-d-spherecraft`
 - **Sprite stack engine** (library, MIT) Small plain-WebGL2 sprite-stacking renderer with no libraries: scenes are stacks of flat slices drawn as textured quads with a freely turning, tilting camera. Designed by loktar00 and written by Claude. _Use when:_ you want a lightweight pseudo-3D sprite-stack renderer a chat agent can extend. <https://github.com/loktar00/sprite-stack-engine> `id:loktar00-sprite-stack-engine`
 - **Terrain3D** (library, MIT) High performance, editable terrain system for Godot 4, written in C++ as a GDExtension addon and usable from GDScript, C# and other languages. Terrains from 64m to 65.5km regions. _Use when:_ a Godot 4 game needs large, sculptable terrain without building your own terrain system. <https://github.com/TokisanGames/Terrain3D> `id:tokisangames-terrain3d`
 - **The Forge** (framework, Apache-2.0) Cross-platform rendering framework for building a custom engine, supporting DirectX 12, Vulkan and console-class APIs across desktop, Steam Deck and more. _Use when:_ you are building a custom AAA-style engine and want a low-level cross-platform renderer to start from. <https://github.com/ConfettiFX/The-Forge> `id:confettifx-the-forge`

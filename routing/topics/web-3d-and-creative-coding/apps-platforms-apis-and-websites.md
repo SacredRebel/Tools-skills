@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Apps, platforms, APIs and websites
 
-Full detail for 92 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 93 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -65,6 +65,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenGeoWorld** (app) Free MIT-licensed research project by Urban Geo Analytics that turns any chosen coordinate into an interactive 3D city entirely in the browser from open data, with drone and walk modes and no account, API key, server or install. _Use when:_ you need a quick interactive 3D model of a real-world place for visualization, demos or geographic storytelling. <https://github.com/perezjoan/opengeoworld> `id:opengeoworld`
 - **PlotPlanner** (app, unknown) Draws a site plan on a parcel you outline, with 2D and 3D views, units, parking, costs and returns. _Use when:_ Use as a reference for live re-planning as setbacks and building types change. <https://github.com/manandhameliya888/real-estate-map-planner> `id:manandhameliya888-real-estate-map-planner`
 - **Poly Haven Assets add-on** (app, unknown) Blender add-on that brings the Poly Haven library into the asset browser. _Use when:_ you assemble scenes in Blender from Poly Haven assets. <https://github.com/Poly-Haven/polyhavenassets> `id:poly-haven-polyhavenassets`
+- **Procedural Terrains** (utility, MIT) Browser terrain studio with sculpting, biomes, roads, rivers, a planet mode and mesh and map export. _Use when:_ Use to shape landscapes by hand and export them; plugin licences are listed per package. <https://github.com/ZyFou/ProceduralTerrains> `id:zyfou-proceduralterrains`
 - **Rapier kinematic character controller example** (app, unknown) Small example of a kinematic character controller with Rapier and three.js. _Use when:_ movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. <https://github.com/doppl3r/kinematic-character-controller-example> `id:doppl3r-kinematic-character-controller-example`
 - **rigcheck** (app, unknown) Plays every animation on a rigged three.js character and flags torn skin, smeared heads and broken retargets. _Use when:_ many clips or characters were retargeted and broken ones must be caught before players see them. <https://github.com/Gourav2609/rigcheck> `id:gourav2609-rigcheck`
 - **Rigi-All** (utility, GPL-3.0-or-later) Blender add-on with macros that convert an existing model and skeleton into a Rigify control rig with fewer manual steps. _Use when:_ an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. <https://extensions.blender.org/add-ons/rigi-all/> `id:rigi-all`

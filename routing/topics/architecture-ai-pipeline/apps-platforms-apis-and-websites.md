@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Apps, platforms, APIs and websites
 
-Full detail for 74 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 75 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -55,6 +55,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Pascal Editor** (app, MIT) Open-source browser-first 3D architecture editor for AECO and scan-to-BIM workflows, with MCP and CLI interfaces. _Use when:_ Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. <https://github.com/pascalorg/editor> `id:pascal-editor`
 - **photon** (utility, Apache-2.0) an open source geocoder for openstreetmap data _Use when:_ you want fast search-as-you-type geocoding on OpenStreetMap data. <https://github.com/komoot/photon> `id:komoot-photon`
 - **Polyfork** (website) Store of free, remixable low-poly 3D assets that are small programs with adjustable knobs, importable into three.js with one line or downloaded as GLB, FBX, USDZ and OBJ; includes an agent guide. _Use when:_ you need ready 3D models a coding agent can import and tweak. <https://polyfork.dev/> `id:polyfork-dev`
+- **Procedural Terrains** (utility, MIT) Browser terrain studio with sculpting, biomes, roads, rivers, a planet mode and mesh and map export. _Use when:_ Use to shape landscapes by hand and export them; plugin licences are listed per package. <https://github.com/ZyFou/ProceduralTerrains> `id:zyfou-proceduralterrains`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **Radiance** (app, unknown) Validated daylight and lighting simulation tool. _Use when:_ daylight or glare must be calculated rather than guessed. <https://github.com/LBNL-ETA/Radiance> `id:lbnl-eta-radiance`
 - **Rayon** (platform) Collaborative browser-based architectural design tool for floor plans, sections and 3D massing with real-time multiplayer editing and a modern block/component system. _Use when:_ Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. <https://www.rayon.so> `id:rayon`

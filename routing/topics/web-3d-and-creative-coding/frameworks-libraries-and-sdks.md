@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 113 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 116 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -63,7 +63,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **N8AO** (library, CC0-1.0) Screen-space ambient occlusion for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/N8python/n8ao> `id:n8python-n8ao`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **pixijs** (library, MIT) The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. _Use when:_ you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. <https://github.com/pixijs/pixijs> `id:pixijs-pixijs`
+- **Planetory** (library, MIT) Seeded planets and stars for Three.js with terrain, oceans, weather, moons and rings. _Use when:_ Use for a good-looking planet seen from orbit, stored as a small JSON description. <https://github.com/oscar-green/planetory> `id:oscar-green-planetory`
+- **PlanetTech** (library, Apache-2.0) Alpha Three.js planet renderer with level of detail and a planet editing interface. _Use when:_ Use as a reference for planet level of detail and editor design. <https://github.com/InterstellarJS/PlanetTech> `id:interstellarjs-planettech`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
+- **Procedural Planets** (library, MIT) Three.js package and browser studio for generating planets, gas giants and stars that can be saved and exported. _Use when:_ you need to design planets visually and show them from space in a web app. <https://github.com/ZyFou/ProceduralPlanets> `id:zyfou-proceduralplanets`
 - **procedural-weather-threejs** (library, MIT) Procedural rain, snow, fog and lightning for three.js with WebGPU compute and WebGL2 fallback. _Use when:_ a scene needs weather quickly. <https://github.com/CK42BB/procedural-weather-threejs> `id:ck42bb-procedural-weather-threejs`
 - **r3f-perf** (library, MIT) Performance overlay for R3F. _Use when:_ you need draw calls and GPU time on screen. <https://github.com/utsuboco/r3f-perf> `id:utsuboco-r3f-perf`
 - **r3f-scroll-rig** (library, MIT) A react-three-fiber scroll-rig for syncing 3D meshes and DOM elements. _Use when:_ you want 3D meshes synced with DOM elements while scrolling. <https://github.com/14islands/r3f-scroll-rig> `id:14islands-r3f-scroll-rig`

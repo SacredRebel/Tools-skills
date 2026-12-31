@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 120 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 122 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -71,11 +71,13 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **pixelfx** (library) Collection of 244 pixel-art effects and animations as small pieces of code, playable and recolorable in the browser, exportable as sprite sheets, with a Claude Code skill for authoring new effects, MIT licensed. _Use when:_ a game, video or web project needs retro pixel-art effects as code rather than hand-drawn assets. <https://github.com/patch-gg/pixelfx> `id:pixelfx`
 - **pixijs** (library, MIT) The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. _Use when:_ you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. <https://github.com/pixijs/pixijs> `id:pixijs-pixijs`
+- **Planetory** (library, MIT) Seeded planets and stars for Three.js with terrain, oceans, weather, moons and rings. _Use when:_ Use for a good-looking planet seen from orbit, stored as a small JSON description. <https://github.com/oscar-green/planetory> `id:oscar-green-planetory`
 - **player** (library, Apache-2.0) A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. _Use when:_ you want a lightweight 2.5D animated character player for a website. <https://github.com/livliv-dev/player> `id:livliv-dev-player`
 - **Playroom Kit** (sdk, unknown) Hosted SDK adding rooms and shared state to web and engine games without your own backend. _Use when:_ Use for casual party games or prototypes; not when the server must enforce rules. <https://docs.joinplayroom.com/> `id:playroom-kit`
 - **ply2d** (library) Small 2.5D pixel-art engine with sprite stacking, model importers, React components and a coding-agent skill. _Use when:_ pixel art should become a turnable pseudo-3D object in a page or game. <https://github.com/danielwh2/ply2d> `id:danielwh2-ply2d`
 - **Popmotion** (library) Functional JavaScript animation library for springs, keyframes and inertia. _Use when:_ you need low-level spring and inertia animation. <https://github.com/Popmotion/popmotion> `id:popmotion-popmotion`
 - **pqoqubbw icons** (component-library, MIT) Animated icon set for React projects, copy-paste components. _Use when:_ a React UI needs animated icons without adding an icon font. <https://github.com/pqoqubbw/icons> `id:pqoqubbw-icons`
+- **Procedural Planets** (library, MIT) Three.js package and browser studio for generating planets, gas giants and stars that can be saved and exported. _Use when:_ you need to design planets visually and show them from space in a web app. <https://github.com/ZyFou/ProceduralPlanets> `id:zyfou-proceduralplanets`
 - **psrdnoise** (library, MIT) Tiling simplex flow noise for GLSL. _Use when:_ animated water, clouds or lava need good noise. <https://github.com/stegu/psrdnoise> `id:stegu-psrdnoise`
 - **pyxel** (framework) A retro game engine for Python _Use when:_ you want a tiny Python retro game engine with built-in pixel editor and sound tools. <https://github.com/kitao/pyxel> `id:kitao-pyxel`
 - **r3f-scroll-rig** (library, MIT) A react-three-fiber scroll-rig for syncing 3D meshes and DOM elements. _Use when:_ you want 3D meshes synced with DOM elements while scrolling. <https://github.com/14islands/r3f-scroll-rig> `id:14islands-r3f-scroll-rig`

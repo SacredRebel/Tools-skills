@@ -52,4 +52,5 @@
 - [Space race game: twelve words that make it look like a film](space-race-twelve-words.md) - Twelve named techniques that turn a flat-shaded space race into a cinematic one, with how to build each in Three.js. (documented)
 - [Make the whole short video the call to action](story-as-call-to-action.md) - A creator's method for short video, taken from his spoken reel, that builds the story around the one action you want and makes the viewer feel something before asking. (documented)
 - [Terrain, grass, trees and scattered detail](terrain-vegetation-and-scatter.md) - How to fill a landscape with believable ground, grass and trees using instancing, LOD and impostors. (documented)
+- [Planets you can walk, edit and fill with agent offices](voxel-planets-and-agent-offices.md) - How to build many local worlds that a person and AI agents walk and build in, with the round-versus-blocks choice and the open projects checked for it. (documented)
 - [Why a 3D scene looks fake, and the fix for each cause](why-it-looks-fake.md) - A diagnosis list of the mistakes practitioners most often name when a render looks artificial. (documented)

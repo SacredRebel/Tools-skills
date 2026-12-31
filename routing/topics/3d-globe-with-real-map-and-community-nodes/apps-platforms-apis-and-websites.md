@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Apps, platforms, APIs and websites
 
-Full detail for 53 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 54 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -41,6 +41,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **pipewire** (utility) Mirror of the PipeWire repository (see https://gitlab.freedesktop.org/pipewire/pipewire/) _Use when:_ you want to understand and route low-latency audio devices on Linux. <https://github.com/PipeWire/pipewire> `id:pipewire-pipewire`
 - **PMTiles** (utility) Pyramids of map tiles in a single file on static storage _Use when:_ you want to host map tiles as one static file with no tile server. <https://github.com/protomaps/PMTiles> `id:protomaps-pmtiles`
 - **PostSider** (app, AGPL-3.0) Self-hosted scheduler with many connectors, approval stages and an MCP server. _Use when:_ an agent should draft posts and a person approves them. <https://github.com/lumizone/postsider> `id:lumizone-postsider`
+- **Procedural Terrains** (utility, MIT) Browser terrain studio with sculpting, biomes, roads, rivers, a planet mode and mesh and map export. _Use when:_ Use to shape landscapes by hand and export them; plugin licences are listed per package. <https://github.com/ZyFou/ProceduralTerrains> `id:zyfou-proceduralterrains`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **Regrid Parcel API** (api) Nationwide US (plus Canada and parts of Europe) parcel boundaries, ownership, zoning, addresses and matched building footprints through REST and a token; also has a tile server and a data store. _Use when:_ you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. <https://regrid.com/api> `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api) Parcel outlines as seamless vector (MVT) and raster tiles at zoom 10 to 21 for MapLibre, Mapbox GL and Leaflet, with a TileJSON endpoint; needs a tileserver subscription. _Use when:_ you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. <https://support.regrid.com/docs/tileserver-api> `id:regrid-tileserver-api-docs`

@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Learning, examples and other
 
-Full detail for 23 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 25 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,7 +22,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **machine-learning-for-trading** (repository, MIT) Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. _Use when:_ learning machine learning for trading from worked code. Education only. <https://github.com/stefan-jansen/machine-learning-for-trading> `id:stefan-jansen-machine-learning-for-trading`
 - **Made-With-ML** (repository, MIT) Learn how to develop, deploy and iterate on production-grade ML applications. _Use when:_ learning to ship production ML applications. <https://github.com/GokuMohandas/Made-With-ML> `id:gokumohandas-made-with-ml`
 - **Opus 5.5 Video Prompts** (repository) Chinese-language collection of copy-ready prompts and public cases for Claude Opus 5.5 code-rendered videos with 18 full prompts, 54 public cases and 9 technical routes. _Use when:_ looking for compact copy-ready Claude video prompts and you can read or translate Chinese documentation. <https://github.com/joeseesun/opus-video-prompts> `id:opus-video-prompts`
+- **Planet Factory** (example, MIT) Seeded planet generator that assigns surface cells to moving tectonic plates. _Use when:_ Use as compact code to learn how plates shape a sphere. <https://github.com/aa-blinov/planet-factory> `id:aa-blinov-planet-factory`
 - **ponytail** (repository, MIT) Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. _Use when:_ you want an agent instruction set that biases it towards writing less code and reusing what exists. <https://github.com/DietrichGebert/ponytail> `id:dietrichgebert-ponytail`
+- **procedural-planets** (example, MIT) Small procedural planet demo for the web. _Use when:_ Use as simple starter code for noise-shaped planets. <https://github.com/XenoverseUp/procedural-planets> `id:xenoverseup-procedural-planets`
 - **Prompt Engineering Interactive Tutorial** (example) Anthropic's step-by-step interactive course on engineering effective prompts for Claude: prompt structure, common failure modes and the 80/20 techniques. _Use when:_ you or an agent need a structured, hands-on way to learn prompt engineering for Claude. <https://github.com/anthropics/prompt-eng-interactive-tutorial> `id:anthropics-prompt-eng-interactive-tutorial`
 - **Prompt_Engineering** (repository) 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs. _Use when:_ you want runnable prompt engineering notebooks. <https://github.com/NirDiamant/Prompt_Engineering> `id:nirdiamant-prompt-engineering`
 - **Sprite stack animation** (example) Starter kit for walking sprite-stacked characters on a plain 2D canvas: PNG slice strips, a distance-based gait with planted feet and two-bone IK, and a step-by-step tutorial. _Use when:_ you want a worked example of animating stacked-sprite characters, with nothing to install. <https://github.com/loktar00/sprite-stack-animation> `id:loktar00-sprite-stack-animation`
