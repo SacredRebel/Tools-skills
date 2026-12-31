@@ -1,0 +1,133 @@
+[00:25:00 - 00:30:00]
+[00:25:01] website it's only after I click submit
+[00:25:04] on this page that it's actually going to
+[00:25:06] track this as a conversion which means
+[00:25:09] I'm actually basically getting a
+[00:25:11] customer if they do these instant price
+[00:25:12] forms from our site but what's cool is
+[00:25:15] when you are doing a tracking code on
+[00:25:18] Google I want to actually take them to a
+[00:25:20] different URL so when I click that
+[00:25:22] submit button and I'm not going to do it
+[00:25:24] because it's a live website but if I
+[00:25:26] click submit it's going to go to a
+[00:25:27] different URL like make a thank you page
+[00:25:29] for example saying just something like
+[00:25:31] thank you for submitting your
+[00:25:32] information our office will get back to
+[00:25:34] you within 24 hours something like that
+[00:25:35] is fine you're going to put your Google
+[00:25:37] tracking code on that page that way
+[00:25:40] anytime a user hits that page we know
+[00:25:43] they've submitted an estimate request
+[00:25:45] form now let's actually look at what
+[00:25:47] this looks like on a funnel cuz all
+[00:25:49] things start and end with a great funnel
+[00:25:52] so if we look at this and we think of
+[00:25:54] everything at the top of the funnel
+[00:25:55] coming in as a click this would be like
+[00:25:58] what we just talked about paying for a
+[00:26:00] click from Google and in this case it
+[00:26:02] was like $5 per click all right so we
+[00:26:04] had like $5 coming in here in order to
+[00:26:07] get one click at the top of this funnel
+[00:26:09] now what we call this is our cost per
+[00:26:12] click or CPC and we've just found out
+[00:26:14] that it's $5 but as we go in the funnel
+[00:26:17] not all clicks become paying customers
+[00:26:20] and so I like to think this is a filter
+[00:26:22] this is our conversion ratio all right
+[00:26:25] what percentage of people that come to
+[00:26:27] our site actually fill out an estim
+[00:26:29] request form that's going to give us our
+[00:26:31] cost per lead now we've already
+[00:26:33] identified in this example that's about
+[00:26:35] $40 as our cost per lead but that's not
+[00:26:38] what we're really needing we're needing
+[00:26:40] paying customers people actually choose
+[00:26:42] our service and actually give us money
+[00:26:44] so there's another filter and this is
+[00:26:46] where your close ratio comes into play
+[00:26:48] your close ratio is what percentage of
+[00:26:50] leads do you close and turn into actual
+[00:26:55] customers and that's where your customer
+[00:26:57] acquisition cost comes into play and in
+[00:27:00] this case let's just assume that our
+[00:27:02] close ratio was let's just call it 50%
+[00:27:05] which means half of the estimates that
+[00:27:07] we send to customers get accepted if
+[00:27:09] that was the case that would mean that
+[00:27:11] half of these leads become paying
+[00:27:13] customers which means my customer
+[00:27:15] acquisition cost would be
+[00:27:17] $80 not bad if I'm a like $2 or $3,000
+[00:27:20] per year per customer this is the
+[00:27:23] breakdown of a cost per click cost per
+[00:27:25] lead and customer acquisition cost and
+[00:27:27] knowing just cost per click not good
+[00:27:29] enough someone selling you on low cost
+[00:27:32] per lead also not good enough it needs
+[00:27:34] to come down to what am I paying per
+[00:27:36] customer and being able to track this is
+[00:27:38] super important using Google
+[00:27:42] analytics all right the next way to get
+[00:27:45] more customers for your business comes
+[00:27:47] from Mr Mary Zucker buuk
+[00:27:50] zuer we're going to go with that now Mr
+[00:27:53] Mark Zuckerberg from Facebook also known
+[00:27:55] as meta is the next way to get customers
+[00:27:58] see Meta includes Facebook and Instagram
+[00:28:02] and I could care less I just want money
+[00:28:04] I want customers and so when we look at
+[00:28:06] Facebook the thing that we got to
+[00:28:08] realize is that unlike Facebook ads
+[00:28:11] where people have intent to buy and
+[00:28:13] they're actually looking for lawn care
+[00:28:15] landscaping and your services over here
+[00:28:17] we got Facebook where people are simply
+[00:28:19] looking for little pictures of babies
+[00:28:22] and kittens I can't draw a cat there you
+[00:28:26] go uh that's what they're goinging to
+[00:28:27] face Facebook 4 they're coming Instagram
+[00:28:29] for and so the challenging part with
+[00:28:32] Facebook and Instagram is that people do
+[00:28:34] not have intent to buy in fact you are
+[00:28:36] disrupting them you are getting in the
+[00:28:38] way of them looking for the things that
+[00:28:40] they're wanting to find
+[00:28:43] now good books by the way all right now
+[00:28:46] we look at Facebook a lot of times
+[00:28:48] people will make videos and they'll
+[00:28:49] pitch their services to customers Etc if
+[00:28:52] you're wondering how to make a piece of
+[00:28:53] content for Facebook I'm going to give
+[00:28:56] you the actual method to do so the
+[00:28:58] reason this is important because unlike
+[00:29:00] Google we're just doing keywords and
+[00:29:01] it's text based when it comes to
+[00:29:03] Facebook your creative matters all right
+[00:29:06] so your creative matters this is your
+[00:29:08] picture this is your video this is your
+[00:29:10] headline this is the text that you use
+[00:29:12] in your ads for Facebook very important
+[00:29:14] I recommend changing them out every 7 to
+[00:29:17] 14 days because otherwise if people
+[00:29:19] start seeing your same ad three four
+[00:29:21] five times you literally start to become
+[00:29:22] Whit space on this screen now the whole
+[00:29:25] goal is for them to stop scrolling and
+[00:29:28] if they've seen the same ad 10 times
+[00:29:30] they're just going to keep scrolling and
+[00:29:32] that leads me into the framework for the
+[00:29:34] creative which is first and foremost we
+[00:29:36] must have a hook in other words we need
+[00:29:39] them to stop scrolling and the number
+[00:29:41] one way to do that for most Home Service
+[00:29:43] businesses is to call out the customer
+[00:29:45] and be like hey homeowners in this area
+[00:29:48] your service area or something that's
+[00:29:50] going to call them out hook them in and
+[00:29:52] so this is essentially get them to stop
+[00:29:54] scrolling after the hook then we're
+[00:29:57] going to have our meat this is is going
+[00:29:58] to be where you can present your offer

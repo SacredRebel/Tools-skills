@@ -41,7 +41,7 @@
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ✅ complete | `27-bathroom-remodeling-9m-to-101m/` | ✅ this commit |
 | 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ✅ complete | `28-30x40-architecture-clients/` | ✅ this commit |
 | 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ✅ complete | `29-pinterest-keyword-board-drip/` | ✅ this commit |
-| 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ⬜ queued | | |
+| 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ✅ complete | \`30-mike-andes-top-1-percent-playbook/\` | ✅ this commit |
 
 ## Final synthesis deliverables (after all videos pushed)
 
@@ -312,6 +312,15 @@
 4. Respect scheduler reality: the video's 35-day, overlapping six-Pin cadence cannot be preloaded within the documented native 30-day/10-future-Pin constraints.
 5. In home/design/building products, measure outbound clicks and qualified plan-pricing movement rather than impressions, saves or recipe-blog benchmarks.
 
+
+### Video 30 lessons
+
+1. CPC and CPL are diagnostics, not decision metrics — reconstruct the whole funnel to cost per customer vs gross profit and cash timing. At zero ad budget, calculate time-CAC in hours. (The captioned "$428 per lead / $8 CAC" is arithmetically impossible; corrected: $899/21 = $42.81 CPL, ~$85.62 CAC at 50% close.)
+2. Own demand instead of renting attention: marketplaces create dependency; owned pages, technical artifacts, professional relationships, email permission and attribution data compound.
+3. The permissioned referral handoff is the strongest transferable mechanic: ask permission, send the introduction yourself, preserve attribution, make the referred professional's work easier.
+4. Instrument the conversion event before spending money or heavy time: a distinct plan-pricing submission-success state plus a disciplined lead/time ledger before any media experiment.
+5. Platform facts expire or are simply wrong — date-stamp and verify: four claims here were false or expired (Google Guarantee was $2,000 lifetime not $100k; EDDM $0.26 in 2026; LSA dispute mechanics; Meta creative-replacement rule). Fitness: weak direct fit, strong discipline transfer — door knocking, EDDM, LSA, consumer lead marketplaces all non-transferable.
+
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
 | # | Bytes |
@@ -345,6 +354,7 @@
 | 27 | 2,930,413 |
 | 28 | 1,072,866 |
 | 29 | 1,672,406 |
+| 30 | 1,589,737 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 

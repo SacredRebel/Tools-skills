@@ -1,0 +1,144 @@
+# How to use Google Ads to get a good return on investment  [00:22:31 - 00:27:41]
+[00:22:31] good all right so we've talked about
+[00:22:33] Google listings where you're going to be
+[00:22:35] able to put up your profile for free
+[00:22:37] then we moved on to Google local
+[00:22:39] Services which is at the very top of the
+[00:22:41] search below that is Google ads where
+[00:22:43] you're going to be able to run ads to
+[00:22:45] customers that search certain keywords
+[00:22:48] and that's going to drive them to your
+[00:22:49] website so you're not getting a lead but
+[00:22:50] you are getting a click now the best
+[00:22:53] thing about Google ads is the fact that
+[00:22:56] you're actually going to have customers
+[00:22:57] that have intent to buy which means they
+[00:23:00] are looking for lawn care mowing
+[00:23:03] Landscaping painting fence building
+[00:23:05] whatever service you offer you're have
+[00:23:07] certain keywords which means you're only
+[00:23:09] going to show up if they use a certain
+[00:23:11] service name that you know you're going
+[00:23:13] to be relevant for so this is what it
+[00:23:16] looks like on the front end we've talked
+[00:23:18] about Google listing Google local
+[00:23:19] services and Google ads three completely
+[00:23:21] different channels from Google but then
+[00:23:24] let's look at the back end what this is
+[00:23:25] going to look like on the back end this
+[00:23:26] is a real live up to to date account
+[00:23:30] from Google ads and this is what's
+[00:23:32] currently being run from a location at
+[00:23:34] Augusta lawn care and you can see here
+[00:23:36] the noun of Impressions 3,000 people
+[00:23:39] have actually seen this advertisement
+[00:23:41] okay in the same one month we had a 5%
+[00:23:44] clickthrough rate which means that 5% of
+[00:23:47] the people that saw the ad it was
+[00:23:49] impress it was impression it was on
+[00:23:51] their page clicked on it 21 people
+[00:23:53] converted now you're not going to get
+[00:23:55] conversions unless you have a Google
+[00:23:57] tracking code and what what we've done
+[00:23:58] recently at Augusta is make sure
+[00:24:00] everyone has what we call done for you
+[00:24:01] ads where they have the exact
+[00:24:03] instructions to use Google analytics to
+[00:24:06] be able to make sure you actually know
+[00:24:08] not just when someone clicks but when
+[00:24:10] they actually have submitted an estimate
+[00:24:12] request form and I'm going to show you
+[00:24:13] that in a moment but we have 21
+[00:24:15] conversions let's do the quick math on
+[00:24:17] this and find out what are we what are
+[00:24:19] we paying per lead because that's really
+[00:24:21] what I'm trying to focus on so I'm going
+[00:24:22] to take
+[00:24:23] $899 my was my spend for Google ads this
+[00:24:26] month I'm going to divide it by the 21
+[00:24:28] confirmed estimates that I received and
+[00:24:30] I'm going to show you how that was done
+[00:24:31] in a second so that's
+[00:24:34] $428 approximately per lead that I am
+[00:24:37] getting from Google ads now if I can
+[00:24:39] convert half of those leads into paying
+[00:24:42] customers I would have about $8 customer
+[00:24:45] acquisition cost let's break down the
+[00:24:47] math on customer acquisition cost in
+[00:24:49] just a moment let's look at the actual
+[00:24:51] website because where we're tracking
+[00:24:52] those conversions is very very important
+[00:24:55] once I put my information in I actually
+[00:24:57] get an instant price and I actually
+[00:24:59] submit for an actual price from the
+[00:25:01] website it's only after I click submit
+[00:25:04] on this page that it's actually going to
+[00:25:06] track this as a conversion which means
+[00:25:09] I'm actually basically getting a
+[00:25:11] customer if they do these instant price
+[00:25:12] forms from our site but what's cool is
+[00:25:15] when you are doing a tracking code on
+[00:25:18] Google I want to actually take them to a
+[00:25:20] different URL so when I click that
+[00:25:22] submit button and I'm not going to do it
+[00:25:24] because it's a live website but if I
+[00:25:26] click submit it's going to go to a
+[00:25:27] different URL like make a thank you page
+[00:25:29] for example saying just something like
+[00:25:31] thank you for submitting your
+[00:25:32] information our office will get back to
+[00:25:34] you within 24 hours something like that
+[00:25:35] is fine you're going to put your Google
+[00:25:37] tracking code on that page that way
+[00:25:40] anytime a user hits that page we know
+[00:25:43] they've submitted an estimate request
+[00:25:45] form now let's actually look at what
+[00:25:47] this looks like on a funnel cuz all
+[00:25:49] things start and end with a great funnel
+[00:25:52] so if we look at this and we think of
+[00:25:54] everything at the top of the funnel
+[00:25:55] coming in as a click this would be like
+[00:25:58] what we just talked about paying for a
+[00:26:00] click from Google and in this case it
+[00:26:02] was like $5 per click all right so we
+[00:26:04] had like $5 coming in here in order to
+[00:26:07] get one click at the top of this funnel
+[00:26:09] now what we call this is our cost per
+[00:26:12] click or CPC and we've just found out
+[00:26:14] that it's $5 but as we go in the funnel
+[00:26:17] not all clicks become paying customers
+[00:26:20] and so I like to think this is a filter
+[00:26:22] this is our conversion ratio all right
+[00:26:25] what percentage of people that come to
+[00:26:27] our site actually fill out an estim
+[00:26:29] request form that's going to give us our
+[00:26:31] cost per lead now we've already
+[00:26:33] identified in this example that's about
+[00:26:35] $40 as our cost per lead but that's not
+[00:26:38] what we're really needing we're needing
+[00:26:40] paying customers people actually choose
+[00:26:42] our service and actually give us money
+[00:26:44] so there's another filter and this is
+[00:26:46] where your close ratio comes into play
+[00:26:48] your close ratio is what percentage of
+[00:26:50] leads do you close and turn into actual
+[00:26:55] customers and that's where your customer
+[00:26:57] acquisition cost comes into play and in
+[00:27:00] this case let's just assume that our
+[00:27:02] close ratio was let's just call it 50%
+[00:27:05] which means half of the estimates that
+[00:27:07] we send to customers get accepted if
+[00:27:09] that was the case that would mean that
+[00:27:11] half of these leads become paying
+[00:27:13] customers which means my customer
+[00:27:15] acquisition cost would be
+[00:27:17] $80 not bad if I'm a like $2 or $3,000
+[00:27:20] per year per customer this is the
+[00:27:23] breakdown of a cost per click cost per
+[00:27:25] lead and customer acquisition cost and
+[00:27:27] knowing just cost per click not good
+[00:27:29] enough someone selling you on low cost
+[00:27:32] per lead also not good enough it needs
+[00:27:34] to come down to what am I paying per
+[00:27:36] customer and being able to track this is
+[00:27:38] super important using Google

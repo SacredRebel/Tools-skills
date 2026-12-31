@@ -1,0 +1,617 @@
+{
+  "generated_at": "2026-12-31T20:46:13.815844Z",
+  "video_id": "sysyL5IVdog",
+  "folder": "C:\\AI-Work\\Sacred-Rebel Ai\\tools-skills\\research-briefings\\marketing-youtube\\30-mike-andes-top-1-percent-playbook",
+  "overall_pass": true,
+  "critical_failures": [],
+  "warnings": [
+    "The video itself contains false, expired or legally unsafe claims; these are intentionally preserved and rejected, not treated as recommendations.",
+    "Timestamp links added in the completion pass use nearest caption-supported start times; they are evidence navigation aids, not frame-exact edit points.",
+    "External verification pages were not byte-metered and are not included in acquisition bandwidth, as documented in acquisition-ledger.txt."
+  ],
+  "artifacts": {
+    "index_html": {
+      "exists": true,
+      "bytes": 742087,
+      "sha256": "44fbd944601bb2979b0cfab731419c79f0164b0465eacccf70f94e5e05529a0d"
+    },
+    "skill_md": {
+      "exists": true,
+      "bytes": 38601,
+      "sha256": "bf33bf67216a4a99799c5a062ba4b8b853777dbaf33c6a4958d6e4b451718575"
+    }
+  },
+  "checks": {
+    "index_html_exists": {
+      "pass": true,
+      "path": "C:\\AI-Work\\Sacred-Rebel Ai\\tools-skills\\research-briefings\\marketing-youtube\\30-mike-andes-top-1-percent-playbook\\index.html",
+      "bytes": 742087
+    },
+    "skill_md_exists": {
+      "pass": true,
+      "path": "C:\\AI-Work\\Sacred-Rebel Ai\\tools-skills\\research-briefings\\marketing-youtube\\30-mike-andes-top-1-percent-playbook\\SKILL.md",
+      "bytes": 38601
+    },
+    "html_ends_with_closing_html": {
+      "pass": true,
+      "tail": "tion or law, the conflict is documented in place.</p>\n</footer>\n</body>\n</html>\n"
+    },
+    "html_zero_double_brace_placeholders": {
+      "pass": true,
+      "count": 0
+    },
+    "html_zero_assembly_placeholders": {
+      "pass": true,
+      "count": 0,
+      "examples": []
+    },
+    "html_has_doctype_and_utf8": {
+      "pass": true
+    },
+    "html_sections_s1_s11_and_blueprint_present": {
+      "pass": true,
+      "positions": {
+        "s1": 10793,
+        "s2": 18188,
+        "s3": 23047,
+        "s4": 28465,
+        "s5": 144720,
+        "s6": 654415,
+        "s7": 690402,
+        "s8": 698099,
+        "s9": 723191,
+        "s10": 727327,
+        "s11": 730446,
+        "blueprint": 735167
+      },
+      "all_section_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "blueprint"
+      ]
+    },
+    "html_sections_in_order": {
+      "pass": true
+    },
+    "json_ld_valid_videoobject": {
+      "pass": true,
+      "error": null,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "The TOP 1% of Service Businesses Use This Marketing Playbook!",
+        "url": "https://www.youtube.com/watch?v=sysyL5IVdog",
+        "duration": "PT47M29S",
+        "uploadDate": "2024-08-30",
+        "isBasedOn": "https://youtu.be/sysyL5IVdog"
+      }
+    },
+    "embedded_images_decode": {
+      "pass": true,
+      "embedded_count": 20,
+      "img_tag_count": 20,
+      "decode_errors": [],
+      "total_decoded_bytes": 371370,
+      "images": [
+        {
+          "index": 1,
+          "mime": "jpeg",
+          "base64_chars": 84752,
+          "decoded_bytes": 63562,
+          "format": "JPEG",
+          "width": 720,
+          "height": 675
+        },
+        {
+          "index": 2,
+          "mime": "jpeg",
+          "base64_chars": 45684,
+          "decoded_bytes": 34261,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 3,
+          "mime": "jpeg",
+          "base64_chars": 20224,
+          "decoded_bytes": 15166,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 4,
+          "mime": "jpeg",
+          "base64_chars": 15064,
+          "decoded_bytes": 11296,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 5,
+          "mime": "jpeg",
+          "base64_chars": 19916,
+          "decoded_bytes": 14936,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 6,
+          "mime": "jpeg",
+          "base64_chars": 19028,
+          "decoded_bytes": 14270,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 7,
+          "mime": "jpeg",
+          "base64_chars": 17064,
+          "decoded_bytes": 12798,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 8,
+          "mime": "jpeg",
+          "base64_chars": 27260,
+          "decoded_bytes": 20443,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 9,
+          "mime": "jpeg",
+          "base64_chars": 23620,
+          "decoded_bytes": 17714,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 10,
+          "mime": "jpeg",
+          "base64_chars": 23400,
+          "decoded_bytes": 17549,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 11,
+          "mime": "jpeg",
+          "base64_chars": 27360,
+          "decoded_bytes": 20520,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 12,
+          "mime": "jpeg",
+          "base64_chars": 15028,
+          "decoded_bytes": 11269,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 13,
+          "mime": "jpeg",
+          "base64_chars": 14576,
+          "decoded_bytes": 10931,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 14,
+          "mime": "jpeg",
+          "base64_chars": 15264,
+          "decoded_bytes": 11446,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 15,
+          "mime": "jpeg",
+          "base64_chars": 15664,
+          "decoded_bytes": 11746,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 16,
+          "mime": "jpeg",
+          "base64_chars": 16264,
+          "decoded_bytes": 12196,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 17,
+          "mime": "jpeg",
+          "base64_chars": 26712,
+          "decoded_bytes": 20032,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 18,
+          "mime": "jpeg",
+          "base64_chars": 24232,
+          "decoded_bytes": 18172,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 19,
+          "mime": "jpeg",
+          "base64_chars": 28460,
+          "decoded_bytes": 21345,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        },
+        {
+          "index": 20,
+          "mime": "jpeg",
+          "base64_chars": 15624,
+          "decoded_bytes": 11718,
+          "format": "JPEG",
+          "width": 560,
+          "height": 315
+        }
+      ]
+    },
+    "all_img_sources_are_data_uris": {
+      "pass": true,
+      "nondata_count": 0
+    },
+    "embedded_frame_count_contract": {
+      "pass": true,
+      "frame_images": 18,
+      "total_images": 20,
+      "expected": "18 evidence frames + montage + thumbnail"
+    },
+    "html_balanced_tags": {
+      "pass": true,
+      "parser_exception": null,
+      "errors": [],
+      "unclosed": [],
+      "tag_counts": {
+        "section": {
+          "open": 12,
+          "close": 12
+        },
+        "table": {
+          "open": 11,
+          "close": 11
+        },
+        "div": {
+          "open": 150,
+          "close": 150
+        },
+        "tr": {
+          "open": 129,
+          "close": 129
+        },
+        "td": {
+          "open": 349,
+          "close": 349
+        },
+        "th": {
+          "open": 32,
+          "close": 32
+        },
+        "ul": {
+          "open": 13,
+          "close": 13
+        },
+        "ol": {
+          "open": 1,
+          "close": 1
+        },
+        "li": {
+          "open": 65,
+          "close": 65
+        },
+        "p": {
+          "open": 1435,
+          "close": 1435
+        },
+        "span": {
+          "open": 1593,
+          "close": 1593
+        },
+        "a": {
+          "open": 136,
+          "close": 136
+        },
+        "script": {
+          "open": 1,
+          "close": 1
+        },
+        "style": {
+          "open": 1,
+          "close": 1
+        }
+      }
+    },
+    "timestamp_links_valid": {
+      "pass": true,
+      "count": 122,
+      "unique": 100,
+      "invalid": [],
+      "max_seconds": 2830,
+      "duration_s": 2849
+    },
+    "source_transcript_json_txt_integrity": {
+      "pass": true,
+      "json_rows": 1389,
+      "txt_rows": 1389,
+      "text_mismatches": 0,
+      "examples": [],
+      "transcript_words": 10230
+    },
+    "html_transcript_matches_source_with_visible_corrections": {
+      "pass": true,
+      "html_rows": 1389,
+      "source_rows": 1389,
+      "same_timestamp_sequence": true,
+      "exact_rows": 1348,
+      "changed_rows": 41,
+      "visible_correction_rows": 48,
+      "changed_without_correction": [],
+      "html_visible_words": 10225,
+      "source_words": 10230
+    },
+    "chapter_files_complete_and_match_transcript": {
+      "pass": true,
+      "chapter_files": 16,
+      "chapter_rows": 1389,
+      "matches_transcript": true
+    },
+    "method_extraction_depth_and_timestamps": {
+      "pass": true,
+      "s6_chars": 35987,
+      "h3_count": 16,
+      "list_items": 49,
+      "timestamped_list_items": 49,
+      "bracketed_hhmmss_count": 87,
+      "verbatim_blocks": 3,
+      "repair_note": "completion pass added direct timestamp links to all 49 list items and principal procedural paragraphs"
+    },
+    "evidence_grading_present": {
+      "pass": true,
+      "counts": {
+        "speakers_own_claim": 6,
+        "proven_by_a_source": 5,
+        "not_verified": 1
+      }
+    },
+    "fitness_dedupe_zero_budget_sections_present": {
+      "pass": true,
+      "fitness_present": true,
+      "zero_budget_present": true,
+      "dedupe_present": true
+    },
+    "reject_and_name_present": {
+      "pass": true,
+      "reject_present": true,
+      "warnbox_count": 7,
+      "terms": {
+        "incentivized_or_free_work_reviews": true,
+        "canvassing_soliciting_workaround": true,
+        "loss_leader": true,
+        "pressure": true,
+        "address_gaming": true
+      }
+    },
+    "skill_md_frontmatter_and_required_content": {
+      "pass": true,
+      "error": null,
+      "frontmatter_keys": [
+        "description",
+        "keywords",
+        "name",
+        "source_briefing",
+        "source_video",
+        "version"
+      ],
+      "skill_name": "service-unit-economics-owned-demand-triage",
+      "description_chars": 650,
+      "bytes": 38601,
+      "lines": 752,
+      "headings": {
+        "when_to_use": true,
+        "prerequisites": true,
+        "procedure": true,
+        "failure_modes": true,
+        "mistakes": true,
+        "completion": true
+      }
+    },
+    "source_archive_required_files": {
+      "pass": true,
+      "missing": [],
+      "entries": {
+        "metadata.txt": {
+          "exists": true,
+          "bytes": 2814,
+          "type": "file"
+        },
+        "metadata-compact.json": {
+          "exists": true,
+          "bytes": 4830,
+          "type": "file"
+        },
+        "transcript.json": {
+          "exists": true,
+          "bytes": 114254,
+          "type": "file"
+        },
+        "transcript.txt": {
+          "exists": true,
+          "bytes": 69726,
+          "type": "file"
+        },
+        "tags.txt": {
+          "exists": true,
+          "bytes": 514,
+          "type": "file"
+        },
+        "thumb.webp": {
+          "exists": true,
+          "bytes": 136192,
+          "type": "file"
+        },
+        "montage.jpg": {
+          "exists": true,
+          "bytes": 60792,
+          "type": "file"
+        },
+        "acquisition-ledger.txt": {
+          "exists": true,
+          "bytes": 1555,
+          "type": "file"
+        },
+        "verification-notes.md": {
+          "exists": true,
+          "bytes": 13628,
+          "type": "file"
+        },
+        "extraction-log.md": {
+          "exists": true,
+          "bytes": 6164,
+          "type": "file"
+        },
+        "README.md": {
+          "exists": true,
+          "bytes": 1230,
+          "type": "file"
+        },
+        "chapters": {
+          "exists": true,
+          "bytes": null,
+          "type": "dir"
+        },
+        "chunks": {
+          "exists": true,
+          "bytes": null,
+          "type": "dir"
+        },
+        "frames": {
+          "exists": true,
+          "bytes": null,
+          "type": "dir"
+        }
+      },
+      "chapter_files": 16,
+      "chunk_files": 10,
+      "selected_frame_jpgs": 18,
+      "storyboard_json": true
+    },
+    "media_bytes_zero_archive_scan": {
+      "pass": true,
+      "media_hits": [],
+      "media_bytes": 0
+    },
+    "archived_images_decode": {
+      "pass": true,
+      "archive_images": [
+        {
+          "file": "thumb.webp",
+          "format": "WEBP",
+          "width": 1280,
+          "height": 720,
+          "bytes": 136192,
+          "ok": true
+        },
+        {
+          "file": "montage.jpg",
+          "format": "JPEG",
+          "width": 480,
+          "height": 450,
+          "bytes": 60792,
+          "ok": true
+        }
+      ],
+      "frame_count": 18,
+      "frame_errors": []
+    },
+    "raw_archive_matches_cache": {
+      "pass": true,
+      "hash_matches": {
+        "metadata.txt": true,
+        "transcript.json": true,
+        "tags.txt": true,
+        "thumb.webp": true,
+        "montage.jpg": true
+      }
+    },
+    "bandwidth_exact_acquisition_bytes": {
+      "pass": true,
+      "breakdown": {
+        "metadata.txt": 2814,
+        "metadata-full.json": 784930,
+        "transcript.json": 114254,
+        "tags.txt": 514,
+        "thumb.webp": 136192,
+        "sb.mhtml": 551033
+      },
+      "total_bytes": 1589737,
+      "expected_total": 1589737,
+      "media_bytes": 0,
+      "note": "metadata-full.json is counted as acquired working metadata but deliberately not copied into lean source archive"
+    }
+  },
+  "substantive_assessment": {
+    "index_quality": "substantively complete after additive timestamp repair",
+    "method_extraction": "16 chapter-level method subsections plus operating model; all 49 operating-detail list items carry direct timestamp links; scripts, numbers, corrections and channel mechanics are present",
+    "evidence_grading": "claims are separated into speaker self-report, externally supported facts, false/expired claims and unverified claims; math is recalculated",
+    "fitness": "channel-by-channel transfer table separates strong transfers, partial/conditional uses, future-budget items and non-transferable consumer-local tactics",
+    "dedupe": "overlaps with videos 17/19/21/22/24/27/28 and founder-playbook are explicitly bounded",
+    "skill": "standalone zero-budget/time-CAC operating skill written in completion pass",
+    "known_evidence_limits": [
+      "auto-generated captions; 48 visible corrections and several unresolved artifacts documented",
+      "no audio/video bytes, so caption-vs-speech numeric anomalies cannot be resolved by ear",
+      "storyboard native frames are 160x90, making small dashboard/interface text illegible",
+      "comments were not extracted"
+    ]
+  },
+  "bandwidth": {
+    "breakdown_bytes": {
+      "metadata.txt": 2814,
+      "metadata-full.json": 784930,
+      "transcript.json": 114254,
+      "tags.txt": 514,
+      "thumb.webp": 136192,
+      "sb.mhtml": 551033
+    },
+    "total_bytes": 1589737,
+    "media_bytes": 0,
+    "ledger_expected_bytes": 1589737,
+    "matches_ledger": true
+  }
+}
