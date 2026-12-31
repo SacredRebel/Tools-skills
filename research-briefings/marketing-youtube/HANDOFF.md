@@ -35,7 +35,7 @@
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ✅ complete | `21-google-business-profile-checklist/` | ✅ this commit |
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ✅ complete | `22-ben-heath-facebook-ads-small-budget/` | ✅ this commit |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
-| 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ⬜ queued | | |
+| 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ✅ complete | `24-luxury-client-experience-referrals/` | ✅ this commit |
 | 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ⬜ queued | | |
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ⬜ queued | | |
@@ -228,6 +228,15 @@
 *Forensic catches: no checklist, Gantt chart, portal, variation form, complaint procedure or client outcome is ever shown; the hamper/referral story is self-report; the generalized 14-day cooling-off line is misleading across consumer/B2B, UK/US/California and contract exceptions; “all that profit is gone” confuses contract revenue with margin-dependent profit; added scope doubling price does not mathematically determine schedule impact. The video is a first-party funnel into a free Scale Session and Develop Mastermind; one official page lists £15,000 paid in full or £18,000 by instalments while the VSL says the exact price appears only on a second call. The wider funnel includes free tools/lead magnets, first-party CostTracker Pro/software interests and self-serve software trials.*
 *Fitness: strong fit for post-yes operations, professional proof-of-process, written change control and honest lead-time/freight communication. Weak/directly rejected fit for consumer-style alcohol gifts as default, pressure/sunk-cost retention, using onboarding to obscure cancellation rights, WhatsApp as contractual record, fake early reviews or B2B legal terms copied from consumer cooling-off shorthand.*
 
+**From 24 — Contractor Growth Network / Devon Vought luxury client experience and referrals:**
+1. This is referral-environment design, not a referral program: the video supplies no systematic verbal ask, reward, CRM attribution, referral count or close-rate denominator. Its actual mechanism is experience → finished proof → neighbors/design team/prospects physically present → live discussion → warranty/photo-book memory.
+2. Professional luxury is certainty with evidence, not champagne or truck theater. The supplier transfer is line-by-line pricing, visible assumptions/exclusions, proactive risk disclosure, clean logistics, fast correction and closeout documentation the buyer can safely forward.
+3. Concentrated visibility beats broad shallow visibility: Vought repeats fences/signs/vehicles in a few expensive neighborhoods; our zero-proof equivalent is repeated artifact-level competence in one buyer tribe — consistent estimates, delivery-readiness documents, packaging evidence and closeout binder pages — never fake projects or bought visibility.
+4. The completion party's transferable core is permissioned proof at the moment of maximum pride. Replace the consumer event with a closeout review, redacted proof artifact or small technical/reference session; replace the coffee-table book with a closeout binder that saves the buyer time months later.
+5. Experience control includes partners: written expectations, milestone communication, scope/change discipline and correction ownership matter. Centralize commitments without silencing technical experts. Referral asks belong only after a measurable win or corrected problem, and low-volume/paid-estimate economics cannot be copied without close-rate, capacity, margin and backlog evidence.
+*Forensic catches: the office lunch produced a $4M project to bid, not a sale; “anybody can swing a hammer” is positioning rhetoric; the client-advocacy pronouns are ambiguous and it is Devon who invites prospects; no party/jobsite/truck/book/software artifact is visually shown; the exact 2010 founding chronology conflicts with later public corporate/license evidence; the vague house award remains unresolved and distinct from the later JobTread award; current FenceScreen pricing contradicts the casual cost minimization; the February 2025 Buildertrend reference conflicts or overlaps with later JobTread evidence; and the video's quarterly warranty cadence differs from the current site's 6-month/1-year check-in language.*
+*Fitness: strong conditional fit for certainty-as-luxury, artifact-first outreach, closeout binders, permissioned references, concentrated buyer-tribe visibility and disciplined aftercare. Weak/direct fit for copying alcohol hospitality, consumer house parties, expensive vehicles/fences, fake team theater, paid-estimate gates or low-volume lead targets before proof. Reject-and-name: fake reviews/projects, pressure referral asks, hidden procurement-influencing gifts, bought lists, automated cold calls/texts, exposing confidential client details and claiming referral ROI without attribution.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -268,6 +277,7 @@
 | 8 | 2,354,925 |
 | 9 | 967,913 |
 | 23 | 999,289 |
+| 24 | 1,556,149 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
@@ -280,3 +290,5 @@ Video 16 note: the 3,459,306-byte total includes the YouTube metadata/caption/th
 Video 21 note: the 1,482,576-byte total is a measured acquisition proxy consisting of 878,786 bytes of retained YouTube/checklist artifacts (metadata, captions, tags, thumbnail, storyboard MHTML and workbook/CSV) plus 603,790 bytes of transient full yt-dlp response bytes that were parsed and discarded. Frame extraction, montages, compact metadata, normalized transcripts, validation and synthesis files are derivatives and not counted as new acquisition. External verification pages were accessed but not byte-metered. Video/audio media bytes remain zero.
 
 Video 23 note: the 999,289-byte total is an exact acquisition proxy consisting of 366,465 bytes of retained YouTube artifacts (metadata, transcript JSON, tags, thumbnail and storyboard MHTML) plus 632,824 bytes of transient yt-dlp/player response measured and discarded. Frame extraction, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
+
+Video 24 note: the 1,556,149-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, manually created transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.

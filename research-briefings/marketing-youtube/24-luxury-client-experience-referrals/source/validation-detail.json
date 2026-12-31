@@ -1,0 +1,303 @@
+{
+  "file_bytes": 453123,
+  "closing_html": true,
+  "double_open_braces": 0,
+  "data_jpeg_count": 23,
+  "external_image_refs": 0,
+  "timestamp_link_count": 126,
+  "image_decode_errors": [],
+  "image_dimensions_unique": [
+    [
+      320,
+      180
+    ],
+    [
+      960,
+      720
+    ]
+  ],
+  "embedded_raw_image_bytes": 184690,
+  "section_positions": [
+    [
+      "s1",
+      10162
+    ],
+    [
+      "s2",
+      15328
+    ],
+    [
+      "s3",
+      18250
+    ],
+    [
+      "s4",
+      31840
+    ],
+    [
+      "s5",
+      114592
+    ],
+    [
+      "s6",
+      371412
+    ],
+    [
+      "s7",
+      398436
+    ],
+    [
+      "s8",
+      403898
+    ],
+    [
+      "s9",
+      428405
+    ],
+    [
+      "s10",
+      430795
+    ],
+    [
+      "s11",
+      434086
+    ],
+    [
+      "blueprint",
+      437914
+    ]
+  ],
+  "sections_present_ordered": true,
+  "blueprint_is_last_major_section": true,
+  "tag_errors": [],
+  "unclosed_tag_count": 0,
+  "transcript_rows_html": 671,
+  "transcript_rows_source": 671,
+  "transcript_corrected_exact": true,
+  "transcript_mismatch_count": 0,
+  "transcript_mismatches_first3": [],
+  "transcript_words_source": 9238,
+  "transcript_words_html_corrected": 9233,
+  "visible_correction_count": 12,
+  "required_content": {
+    "machine summary": true,
+    "video map": true,
+    "full transcript section": true,
+    "visual record": true,
+    "method extraction": true,
+    "tools verified": true,
+    "claims graded": true,
+    "fitness": true,
+    "dedupe": true,
+    "reject": true,
+    "funnel": true,
+    "skill extraction": true,
+    "provenance": true,
+    "blueprint": true,
+    "after yes milestones": true,
+    "all 22 chapters": true,
+    "no fake scan": true
+  },
+  "grade_counts": {
+    "proven_by_source_rows": 6,
+    "speakers_own_claim_rows": 23,
+    "not_verified_rows": 12,
+    "projected_rows": 0
+  },
+  "internal_anchor_missing": [],
+  "raw_hrefs_with_bare_ampersand": [],
+  "img_tags": 23,
+  "imgs_missing_alt": 0,
+  "jsonld_valid": true,
+  "jsonld_name": "How Luxury Client Experience Drives Remodeling Referrals (ft. Devon Vought)",
+  "jsonld_duration": "PT49M0S",
+  "metadata_exact": {
+    "title_in_source_row": true,
+    "channel_id": true,
+    "handle_case": true,
+    "tags_exact": true,
+    "skill_title": true,
+    "extraction_log_title": true,
+    "readme_title": true
+  },
+  "skill_bytes": 27473,
+  "skill_has_frontmatter": true,
+  "skill_required_headings": {
+    "## When to use this skill": true,
+    "## Inputs": true,
+    "## Output": true,
+    "## Procedure": true,
+    "## Non-negotiable policy boundaries": true
+  },
+  "skill_supplier_milestones": true,
+  "skill_marks_video_vs_adaptation": true,
+  "source_file_count_excluding_validation": 61,
+  "source_bytes_excluding_validation": 663314,
+  "source_required_files": {
+    "metadata.txt": true,
+    "metadata-compact.json": true,
+    "transcript.json": true,
+    "transcript.txt": true,
+    "tags.txt": true,
+    "thumb.webp": true,
+    "verification-notes.md": true,
+    "extraction-log.md": true,
+    "acquisition-ledger.txt": true,
+    "README.md": true
+  },
+  "source_frames": [
+    "f0001.jpg",
+    "f0014.jpg",
+    "f0021.jpg",
+    "f0032.jpg",
+    "f0044.jpg",
+    "f0050.jpg",
+    "f0062.jpg",
+    "f0075.jpg",
+    "f0098.jpg",
+    "f0121.jpg",
+    "f0123.jpg",
+    "f0147.jpg",
+    "f0170.jpg",
+    "f0183.jpg",
+    "f0193.jpg",
+    "f0205.jpg",
+    "f0225.jpg",
+    "f0231.jpg",
+    "f0243.jpg",
+    "f0253.jpg",
+    "f0267.jpg",
+    "f0285.jpg"
+  ],
+  "source_frames_exact": true,
+  "source_chapter_count": 22,
+  "source_chunk_count": 5,
+  "forbidden_media_files": [],
+  "large_player_response_files": [],
+  "ledger_component_sum": 1556149,
+  "ledger_total": 1556149,
+  "ledger_total_matches_components": true,
+  "checks": [
+    [
+      "closing html",
+      true
+    ],
+    [
+      "zero double braces",
+      true
+    ],
+    [
+      "23 embedded images",
+      true
+    ],
+    [
+      "no external images",
+      true
+    ],
+    [
+      "all images decode",
+      true
+    ],
+    [
+      "sections ordered",
+      true
+    ],
+    [
+      "blueprint final",
+      true
+    ],
+    [
+      "balanced tags",
+      true
+    ],
+    [
+      "transcript row count",
+      true
+    ],
+    [
+      "corrected transcript exact",
+      true
+    ],
+    [
+      "visible corrections present",
+      true
+    ],
+    [
+      "timestamp links >= 40",
+      true
+    ],
+    [
+      "required content",
+      true
+    ],
+    [
+      "grade counts match machine block",
+      true
+    ],
+    [
+      "internal anchors valid",
+      true
+    ],
+    [
+      "no bare ampersands in hrefs",
+      true
+    ],
+    [
+      "all images have alt",
+      true
+    ],
+    [
+      "jsonld valid",
+      true
+    ],
+    [
+      "metadata exact across outputs",
+      true
+    ],
+    [
+      "skill frontmatter",
+      true
+    ],
+    [
+      "skill headings",
+      true
+    ],
+    [
+      "skill supplier milestones",
+      true
+    ],
+    [
+      "skill labels adaptation",
+      true
+    ],
+    [
+      "source required files",
+      true
+    ],
+    [
+      "source frames exact",
+      true
+    ],
+    [
+      "source chapters/chunks",
+      true
+    ],
+    [
+      "no forbidden media",
+      true
+    ],
+    [
+      "no player response dumps",
+      true
+    ],
+    [
+      "ledger sum exact",
+      true
+    ],
+    [
+      "size floors",
+      true
+    ]
+  ],
+  "passed": true
+}
