@@ -1,0 +1,69 @@
+[00:09:00 - 00:12:00]
+[00:09:01] before, stop everything you're doing cuz
+[00:09:04] you're going to start in a really rough
+[00:09:05] patch. If you've already done that, then
+[00:09:07] we can continue. So, the second thing I
+[00:09:09] want you to make sure you have is a set
+[00:09:12] of three assets. I want you to build a
+[00:09:16] small document, not a 49-page
+[00:09:20] presentation doc that you will never use
+[00:09:23] again, a small document that will be
+[00:09:26] about your content strategy and your
+[00:09:28] positioning. What are you going to put
+[00:09:30] in this doc? What is the challenge your
+[00:09:32] ICP has that you can solve? So, what's
+[00:09:35] the problem and what is your solution?
+[00:09:38] Then, we're going to talk about
+[00:09:39] positioning. So, what is your primary
+[00:09:41] positioning? An alternative framing to
+[00:09:44] that, why it works, what style
+[00:09:47] inspirations you have, again, the heroes
+[00:09:50] that you were researching before, you're
+[00:09:51] going to add that there, what to avoid,
+[00:09:54] and then what your company specifically
+[00:09:58] solves. After that, you're going to put
+[00:10:00] your ideal customer profile, your
+[00:10:03] specific, you know, by industry,
+[00:10:05] geographic focus, company size, that
+[00:10:08] ICP's pain points, and then you can add
+[00:10:13] in this document the content strategy
+[00:10:15] framework that I'm going to mention in a
+[00:10:17] few. So, you'll understand why we need
+[00:10:20] this. This is to be able to upload into
+[00:10:23] your desired AI writing tool. I
+[00:10:26] recommend Claude. Out of the most
+[00:10:27] popular LLMs, it is the best tool to
+[00:10:31] write LinkedIn posts. And the last
+[00:10:33] section is where your content is coming
+[00:10:36] from. So, this will also be very helpful
+[00:10:40] because we are going to connect your
+[00:10:41] drive and any other tools using the
+[00:10:44] connectors in this case that Claude
+[00:10:46] offers, so that it can have maximum
+[00:10:48] context possible. The second document is
+[00:10:52] your content North Stars.
+[00:10:55] There is no point in creating content if
+[00:10:57] you talk about you're going that way one
+[00:11:00] day, you're going that way another day,
+[00:11:01] you're going the other way another day,
+[00:11:03] and there is no clear alignment with
+[00:11:06] what we call at Distinctiva your North
+[00:11:09] Stars. You should always be looking
+[00:11:11] towards the same direction, going that
+[00:11:13] direction, or else you're going to
+[00:11:14] confuse your audience. You're not even
+[00:11:16] going to have clear what it is, and
+[00:11:18] content market fit is going to be
+[00:11:21] extremely hard to find. So, these are
+[00:11:24] going to be your guiding principles that
+[00:11:26] every or most piece of content must
+[00:11:29] align with at least one or preferably
+[00:11:32] multiple, North Stars at a tone and
+[00:11:35] format guideline. In this case, this
+[00:11:38] tone and format guideline is super
+[00:11:40] important so that Claude can understand
+[00:11:44] your specific writing style. Depending
+[00:11:47] on how much resources and how much
+[00:11:49] content you can upload to Claude is the
+[00:11:53] quality of the content we're going to
+[00:11:55] get.

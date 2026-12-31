@@ -1,0 +1,610 @@
+[00:00:00] This content strategy helped me build a
+[00:00:02] six-figure agency from scratch, get
+[00:00:06] invited to speak at conferences all
+[00:00:07] around the world, and generate close to
+[00:00:09] a million dollars in revenue, all from
+[00:00:12] LinkedIn, all organic. But, with content
+[00:00:17] strategy, I don't mean a 45-page
+[00:00:20] document [music]
+[00:00:21] that is going to be in your Slack
+[00:00:24] channel collecting dust. A real content
+[00:00:26] strategy is a system. It's knowing
+[00:00:28] exactly what to post, when to post it,
+[00:00:31] why you are posting it, and [music] how
+[00:00:33] it connects to actual business outcomes.
+[00:00:36] In this video, I'm breaking down the
+[00:00:38] exact content system I use for myself
+[00:00:40] and every client at my agency,
+[00:00:42] >> [music]
+[00:00:42] >> the four content types you need, the
+[00:00:44] infrastructure that makes it
+[00:00:46] sustainable, and the writing process
+[00:00:48] that turns your expertise into posts
+[00:00:51] that actually convert. So, let's get
+[00:00:53] into it.
+[00:00:58] Before we build the system, let's talk
+[00:01:02] about why most approaches don't work.
+[00:01:05] The biggest mistake I see and I did as
+[00:01:07] well is optimizing for wrong metrics. We
+[00:01:11] chase impressions. We chase followers.
+[00:01:14] We see a post hit 100K views and think
+[00:01:16] that that's the goal. But, I've had a
+[00:01:18] post hit 5,000 impressions that
+[00:01:20] generated more qualified leads and posts
+[00:01:23] that hit 100,000.
+[00:01:25] And I also know creators with double my
+[00:01:28] following that don't make a single penny
+[00:01:31] out of LinkedIn. It sounds crazy, but
+[00:01:33] it's true. Why? Because reach without
+[00:01:36] relevance is worthless. If you are
+[00:01:39] getting eyeballs from people who will
+[00:01:40] never buy from you, never refer you,
+[00:01:43] never become valuable connections, then
+[00:01:46] what is the point? The second mistake is
+[00:01:49] posting without a funnel. Most people
+[00:01:52] post whatever comes to mind. I did that
+[00:01:54] as well. Monday, it's a hot take.
+[00:01:57] Tuesday, it's a case study. Wednesday,
+[00:01:58] it's a personal story. There's no
+[00:02:00] strategy connecting any of it. Your
+[00:02:03] content needs to do different jobs. Some
+[00:02:06] posts bring new people. Some posts build
+[00:02:08] trust. Some posts convert. If you're
+[00:02:11] only doing one of those, you are leaving
+[00:02:13] money on the table. The third mistake,
+[00:02:17] no infrastructure. We think a content
+[00:02:20] strategy is about the posts or the
+[00:02:23] woo-woo idea that's in the business, and
+[00:02:26] it's not. It's the system that actually
+[00:02:28] produces the posts. Without
+[00:02:29] infrastructure, you're starting from
+[00:02:31] zero every time you sit down to write.
+[00:02:34] You are relying on motivation instead of
+[00:02:37] process. That's why most people burn out
+[00:02:41] after 3 weeks. So, here's what we are
+[00:02:44] building today. A complete system with
+[00:02:48] three parts. First, the content funnel.
+[00:02:51] What types of content you need and how
+[00:02:53] they work together. Second, the
+[00:02:56] infrastructure. The back end that makes
+[00:02:59] consistent posting actually sustainable.
+[00:03:02] Third, the execution. How to actually
+[00:03:04] write posts that perform. So, let's
+[00:03:08] start with the funnel.
+[00:03:14] Every piece of content you create should
+[00:03:16] fall into one of four buckets. Each
+[00:03:18] bucket does a different job in moving
+[00:03:20] someone from stranger to client. Bucket
+[00:03:23] one, growth content. This is content
+[00:03:27] designed to reach new people. Industry
+[00:03:30] observations, trend commentary, pattern
+[00:03:33] recognition, hot takes that make people
+[00:03:36] stop scrolling. Growth content is broad
+[00:03:39] by design. You're not trying to convert
+[00:03:41] anyone here. You're trying to get
+[00:03:43] discovered. Here are some examples of
+[00:03:45] growth content. You can be commenting on
+[00:03:47] industry news. You can be sharing
+[00:03:49] observations about what you are seeing
+[00:03:51] across clients, challenging conventional
+[00:03:54] wisdom in your space. The goal is very
+[00:03:57] simple. Someone who's never heard of you
+[00:04:00] sees this post, finds it interesting,
+[00:04:02] and thinks, "Who is this person?" Bucket
+[00:04:05] two, authority content, my favorite.
+[00:04:09] This is where you prove you actually
+[00:04:11] know what you are talking about.
+[00:04:13] Frameworks, case studies, deep
+[00:04:15] expertise, client results, authority
+[00:04:18] content builds trust. It's the
+[00:04:20] difference between someone thinking,
+[00:04:22] "This person has interesting opinions."
+[00:04:25] and "This person can actually help me,
+[00:04:28] and they are credible enough for me to
+[00:04:30] believe in what they're saying." Here's
+[00:04:32] some examples. Breaking down a framework
+[00:04:34] you use with clients, walking through a
+[00:04:37] very specific case study with specific
+[00:04:39] results, explaining your methodology for
+[00:04:42] solving a common problem. Authority
+[00:04:44] content attracts a narrower audience
+[00:04:47] than growth content, and that's actually
+[00:04:49] the point. the right people paying
+[00:04:51] attention, not everyone. Bucket three,
+[00:04:55] conversion content. This is content that
+[00:04:58] actually asks for the business. Lead
+[00:05:01] magnets, direct offers, CTAs that move
+[00:05:04] people from engaged followers to
+[00:05:06] qualified conversations. And we're
+[00:05:09] scared of conversion content because it
+[00:05:11] feels salesy, but if you've built trust
+[00:05:14] with growth and authority content,
+[00:05:16] conversion posts feel like a natural
+[00:05:19] next step. Here's some examples. You can
+[00:05:22] be offering a free resource in exchange
+[00:05:24] for a comment or DM. You can be sharing
+[00:05:26] that you are opening up spots for new
+[00:05:29] clients, promoting a newsletter or lead
+[00:05:32] magnet, a new feature within your
+[00:05:33] product. The key is that conversion
+[00:05:36] content only works if the other buckets
+[00:05:39] have done their job. You can't convert
+[00:05:41] people who don't trust you yet. Bucket
+[00:05:45] four, personal content. This is where
+[00:05:47] you show the human behind the expertise.
+[00:05:51] Your story, your perspective, behind the
+[00:05:54] scenes of what you are building.
+[00:05:56] Personal content deepens connection with
+[00:05:58] people who already follow you. It's what
+[00:06:01] makes them remember you specifically,
+[00:06:04] not just your advice. Till today, I have
+[00:06:07] people remembering me because of a post
+[00:06:09] I did with my mom. But the important
+[00:06:12] note is that personal content is not
+[00:06:14] what my dog taught me about B2B sales.
+[00:06:17] It's real updates that your community
+[00:06:19] actually cares about because they're
+[00:06:21] invested in your journey. And personal
+[00:06:24] content only works once you've built a
+[00:06:28] community. If nobody knows you yet, they
+[00:06:30] might not care about your personal
+[00:06:32] updates. So you need to earn the right
+[00:06:34] to share personal content by providing
+[00:06:36] value first through growth content and
+[00:06:39] through authority content. So what's the
+[00:06:42] mix? Here's how I think about the ratio.
+[00:06:44] And it can vary depending if you're just
+[00:06:46] starting out, but growth content should
+[00:06:48] be about 35%. This is how we get people
+[00:06:51] finding you. Authority content, another
+[00:06:53] 35%. This is how we convert attention
+[00:06:55] into trust. Conversion content should be
+[00:06:57] about 20%. This turns trust into
+[00:07:00] business. And personal content could be
+[00:07:01] about 10%. This deepens connection with
+[00:07:05] your core audience. And these aren't
+[00:07:07] hard rules. Like I mentioned before,
+[00:07:09] some weeks you'll lean heavier on one
+[00:07:11] bucket, but if you zoom out over a
+[00:07:13] month, you want all four represented.
+[00:07:16] And here's something that I was
+[00:07:18] struggling when I was building this
+[00:07:20] funnel is your voice and point of view
+[00:07:23] should shine through all of them. These
+[00:07:26] buckets are about intent, not style.
+[00:07:30] That's why a growth post and an
+[00:07:32] authority post can both be storytelling.
+[00:07:35] They can both educate. The difference is
+[00:07:38] what they're doing in your funnel. Okay,
+[00:07:42] but before we start, there are two
+[00:07:45] things I want you to do. The first one
+[00:07:48] is go into deep research mode. If you
+[00:07:54] haven't already understood who are the
+[00:07:56] key players within your industry posting
+[00:07:58] on LinkedIn, if you haven't gone and
+[00:08:02] stalked your favorite LinkedIn creators
+[00:08:05] and what are the posts that do well for
+[00:08:07] them, what are their outliers, if you
+[00:08:10] haven't gone in and checked if your ICP
+[00:08:13] is more of a lurker or they're posting,
+[00:08:15] stop everything and do that right now
+[00:08:18] before you keep watching this video.
+[00:08:20] Because that is super important. In a
+[00:08:23] video where I talk about how I stole my
+[00:08:25] way to $1 million
+[00:08:28] through LinkedIn, I talk about this more
+[00:08:30] in depth, so go check that out. But we
+[00:08:32] want to get as much inspiration from the
+[00:08:35] people that have done this well.
+[00:08:37] Understanding what are the outliers,
+[00:08:40] what are the things that perform the
+[00:08:41] best, what is our ICP mostly interacting
+[00:08:44] with, what formats, how are they doing
+[00:08:47] things, just to get some inspo. If
+[00:08:49] you're going to just start posting and
+[00:08:51] creating a content strategy and a
+[00:08:53] positioning doc without actually
+[00:08:55] understanding and doing some benchmark
+[00:08:57] and some research within your industry
+[00:08:59] within LinkedIn, again, like I mentioned
+[00:09:01] before, stop everything you're doing cuz
+[00:09:04] you're going to start in a really rough
+[00:09:05] patch. If you've already done that, then
+[00:09:07] we can continue. So, the second thing I
+[00:09:09] want you to make sure you have is a set
+[00:09:12] of three assets. I want you to build a
+[00:09:16] small document, not a 49-page
+[00:09:20] presentation doc that you will never use
+[00:09:23] again, a small document that will be
+[00:09:26] about your content strategy and your
+[00:09:28] positioning. What are you going to put
+[00:09:30] in this doc? What is the challenge your
+[00:09:32] ICP has that you can solve? So, what's
+[00:09:35] the problem and what is your solution?
+[00:09:38] Then, we're going to talk about
+[00:09:39] positioning. So, what is your primary
+[00:09:41] positioning? An alternative framing to
+[00:09:44] that, why it works, what style
+[00:09:47] inspirations you have, again, the heroes
+[00:09:50] that you were researching before, you're
+[00:09:51] going to add that there, what to avoid,
+[00:09:54] and then what your company specifically
+[00:09:58] solves. After that, you're going to put
+[00:10:00] your ideal customer profile, your
+[00:10:03] specific, you know, by industry,
+[00:10:05] geographic focus, company size, that
+[00:10:08] ICP's pain points, and then you can add
+[00:10:13] in this document the content strategy
+[00:10:15] framework that I'm going to mention in a
+[00:10:17] few. So, you'll understand why we need
+[00:10:20] this. This is to be able to upload into
+[00:10:23] your desired AI writing tool. I
+[00:10:26] recommend Claude. Out of the most
+[00:10:27] popular LLMs, it is the best tool to
+[00:10:31] write LinkedIn posts. And the last
+[00:10:33] section is where your content is coming
+[00:10:36] from. So, this will also be very helpful
+[00:10:40] because we are going to connect your
+[00:10:41] drive and any other tools using the
+[00:10:44] connectors in this case that Claude
+[00:10:46] offers, so that it can have maximum
+[00:10:48] context possible. The second document is
+[00:10:52] your content North Stars.
+[00:10:55] There is no point in creating content if
+[00:10:57] you talk about you're going that way one
+[00:11:00] day, you're going that way another day,
+[00:11:01] you're going the other way another day,
+[00:11:03] and there is no clear alignment with
+[00:11:06] what we call at Distinctiva your North
+[00:11:09] Stars. You should always be looking
+[00:11:11] towards the same direction, going that
+[00:11:13] direction, or else you're going to
+[00:11:14] confuse your audience. You're not even
+[00:11:16] going to have clear what it is, and
+[00:11:18] content market fit is going to be
+[00:11:21] extremely hard to find. So, these are
+[00:11:24] going to be your guiding principles that
+[00:11:26] every or most piece of content must
+[00:11:29] align with at least one or preferably
+[00:11:32] multiple, North Stars at a tone and
+[00:11:35] format guideline. In this case, this
+[00:11:38] tone and format guideline is super
+[00:11:40] important so that Claude can understand
+[00:11:44] your specific writing style. Depending
+[00:11:47] on how much resources and how much
+[00:11:49] content you can upload to Claude is the
+[00:11:53] quality of the content we're going to
+[00:11:55] get.
+[00:12:00] Now, let's talk about the back end
+[00:12:02] because the best content strategy in the
+[00:12:05] world fails if you can't execute it
+[00:12:08] consistently. There are three pieces of
+[00:12:11] infrastructure I set up for every client
+[00:12:14] and use myself. Piece one is our content
+[00:12:18] calendar framework. This is where
+[00:12:21] everything lives, and I mean
+[00:12:23] everything. So, let me walk you through
+[00:12:26] how this actually works. So, I run a
+[00:12:30] Kanban board in Notion. Every piece of
+[00:12:32] content starts as a card, and it moves
+[00:12:34] through the pipeline. The first column
+[00:12:36] is ideas. Right now, I have over 100
+[00:12:40] sitting here. These are raw, half-formed
+[00:12:42] thoughts, a hook that came to me at a
+[00:12:46] random moment during a walk, a framework
+[00:12:49] I explained on a client call, a topic I
+[00:12:51] want to tackle eventually. Nothing
+[00:12:53] polished, just captured. Next, I have in
+[00:12:57] progress. This is where I'm actively
+[00:12:59] writing, taking those raw ideas and
+[00:13:02] turning in them into actual posts.
+[00:13:04] Design, the copy is done. Now, it needs
+[00:13:06] visuals, carousels, one-pagers, images,
+[00:13:08] whatever formats fits. So, because I
+[00:13:11] have a design team, I have a section
+[00:13:14] that's needs design edits or needs
+[00:13:16] content edits. Edits, you don't
+[00:13:18] necessarily, again, like I mentioned,
+[00:13:20] have to have these. This is because I
+[00:13:22] have an agency team members, and we you
+[00:13:25] to know when someone needs to come in
+[00:13:28] and do some sort of edit. And then
+[00:13:31] posted. I've got 449
+[00:13:34] posts tracked in there. That means that
+[00:13:38] I've posted I didn't even notice that.
+[00:13:39] I've posted 449 times. Every single
+[00:13:42] thing I've published dated and tagged by
+[00:13:45] format. And there is an extra column I
+[00:13:47] have here called for this in Thiva
+[00:13:49] because a lot of my posts can be
+[00:13:51] repurposed for other team members to
+[00:13:52] use. Contents that become templates,
+[00:13:55] frameworks that gets adapted for the
+[00:13:57] rest of the team to use. And it's
+[00:13:59] something that we're trying to implement
+[00:14:00] more, which is employee advocacy. So
+[00:14:03] every card is tagged by format,
+[00:14:05] carousel, one-pager, video, images, text
+[00:14:07] posts. So when I need a specific type of
+[00:14:10] content, I can filter it instantly. This
+[00:14:12] content calendar framework solves the
+[00:14:14] biggest problem people have, sitting
+[00:14:17] down to write with no idea what to write
+[00:14:20] about, especially this column of content
+[00:14:23] bank. When your bank has ideas waiting
+[00:14:26] for you, you're never starting from
+[00:14:28] zero. You're just picking what to work
+[00:14:30] on next. Piece two is our Google Drive.
+[00:14:33] This is where I keep all my source
+[00:14:35] material, meeting transcripts, SOPs,
+[00:14:38] conference presentation, client
+[00:14:39] onboarding docs, strategy decks.
+[00:14:42] And this is why this actually matters
+[00:14:44] because Drive is connected to my cloud.
+[00:14:48] So when I need to create something, I'm
+[00:14:49] not starting from scratch. I'm not
+[00:14:51] staring at a blank page trying to think
+[00:14:53] of something smart to say. I can pull up
+[00:14:56] a transcript from my latest sales calls
+[00:14:58] and say, "Turn this objection handling
+[00:15:00] into a post. Tell me the prospects'
+[00:15:03] biggest pain points and how I solved
+[00:15:05] them and give me a hook based on that."
+[00:15:07] Like there's so many different ways you
+[00:15:09] can use your source materials that are
+[00:15:11] already in Drive or grab a conference
+[00:15:13] presentation and extract three LinkedIn
+[00:15:16] ideas from it. The content already
+[00:15:18] exists. It's buried in calls I've
+[00:15:21] already had, presentations I've already
+[00:15:23] given, documents I've already written.
+[00:15:26] And Drive is just my way of making it
+[00:15:27] accessible and the Claude connection
+[00:15:29] makes it actually usable. So, in this
+[00:15:32] case, you don't need that many tools.
+[00:15:34] With an organized Notion content
+[00:15:37] calendar, a Drive, and then your desired
+[00:15:40] AI writing tool, you have enough and
+[00:15:43] that is the difference between creating
+[00:15:45] content and extracting content because
+[00:15:49] one is exhausting, the other is an
+[00:15:52] actual system. Can we add more
+[00:15:54] automations into it? Have we for
+[00:15:56] clients? Yes. Am I going to show them in
+[00:15:58] this post? Don't have enough time, but
+[00:16:01] there are so many automations you can
+[00:16:02] build in here in Slack, with Zapier,
+[00:16:06] with n8n for repurposing.
+[00:16:09] There's so many other things, but it is
+[00:16:11] as easy and all these years that I've
+[00:16:13] been creating posts on LinkedIn as
+[00:16:16] having a good content calendar in
+[00:16:17] Notion, being able to source your
+[00:16:19] information from somewhere, and an AI
+[00:16:21] writing tool to help you out.
+[00:16:28] Now, let's talk about actually writing
+[00:16:31] posts because even with the best
+[00:16:33] infrastructure, you need a process for
+[00:16:36] turning raw insights into finished
+[00:16:38] content. Here's the five-step process I
+[00:16:40] follow. Step one, choose your intent.
+[00:16:43] Before you write anything, decide what
+[00:16:45] bucket this is for. Is this growth,
+[00:16:47] authority, conversion, or personal? This
+[00:16:50] decision shapes everything else. The
+[00:16:53] hook, the structure, the CTA. Step two,
+[00:16:56] we are going to write the body first.
+[00:16:59] So, most people start with the hook. My
+[00:17:02] theory is that that is backwards because
+[00:17:04] you need to write the actual content
+[00:17:06] first. Get your ideas done. Include the
+[00:17:08] specific numbers, the frameworks, the
+[00:17:10] examples. Make it useful. And once you
+[00:17:13] have the body, finding the hook becomes
+[00:17:16] much easier. Step three, when you've
+[00:17:18] already written the body or your word
+[00:17:22] vomit, we're going to mine for your
+[00:17:24] hook. Read through what you wrote, find
+[00:17:26] the most interesting, surprising, or
+[00:17:28] provocative line, move it to the top.
+[00:17:31] The best hooks already exist in your
+[00:17:33] content. You just have to find them.
+[00:17:35] Your hook needs to do one of three
+[00:17:38] things, which is important for you to
+[00:17:39] keep in mind. Create curiosity,
+[00:17:42] challenge a belief, or promise a
+[00:17:44] specific value. And then step four is to
+[00:17:48] add a visual if it helps. Not every post
+[00:17:51] needs an image, but my recommendation,
+[00:17:53] according to a few studies that we've
+[00:17:56] been analyzing about the LinkedIn
+[00:17:59] formats that do the best, you should
+[00:18:01] always try to include a visual. Either
+[00:18:05] if it's an image, a one-pager, a
+[00:18:07] screenshot, it just performs naturally a
+[00:18:10] lot better than just text posts. So, a
+[00:18:14] visual can help you get your point
+[00:18:16] clear. It makes the post more scannable,
+[00:18:19] or it adds credibility. So, I would
+[00:18:22] include one. There's so many things you
+[00:18:23] can do. Frameworks,
+[00:18:25] framework diagrams, screenshots,
+[00:18:27] before-and-after data, photos of you
+[00:18:29] speaking or working. These all add
+[00:18:32] dimension if the context is right. Step
+[00:18:35] five, we end with a CTA that matches
+[00:18:37] your intent. Growth posts can be
+[00:18:39] anything as asking a question that
+[00:18:41] sparks discussion. Authority posts can
+[00:18:43] be anything like DM me for the template,
+[00:18:46] comment X for the full framework.
+[00:18:49] Conversion posts, you can actually put
+[00:18:51] the link, let's say, under your name, DM
+[00:18:54] them the keyword, or no CTAs in all of
+[00:18:57] them. And then personal posts, often,
+[00:19:00] you don't really need a CTA, just
+[00:19:02] connection. So, what are the formatting
+[00:19:04] basics? We're going to try to keep
+[00:19:05] paragraphs short, two to three lines max
+[00:19:08] on mobile. We use white space. We let
+[00:19:10] the post breathe. We write at seventh or
+[00:19:13] eighth grade reading level, simple
+[00:19:15] language, clear ideas, and read it out
+[00:19:17] loud before you post. If you wouldn't
+[00:19:19] say it in a conversation, rewrite it.
+[00:19:22] Again, as I've mentioned in other posts,
+[00:19:25] formatting is completely personal to
+[00:19:28] you. The idea is to be able to make your
+[00:19:31] post readable. But, if you've seen any
+[00:19:33] of my previous videos, I will link that
+[00:19:36] one right here, I broke all the LinkedIn
+[00:19:40] rules for a client's post that we were
+[00:19:43] strategizing, and it went insanely
+[00:19:47] viral. So, everything I say here can be
+[00:19:52] adapted according to the situation, the
+[00:19:54] context, and that's what makes a good
+[00:19:57] content strategy. It's adapted. Just
+[00:20:00] like I said, some will end with CTA,
+[00:20:03] some won't. Some posts you will easily
+[00:20:06] write using AI. Some others you'll need
+[00:20:09] more of yourself. So, every single post
+[00:20:12] it's a world in itself. Every single
+[00:20:14] client that we have at The Singularity
+[00:20:16] is a world in itself. Now, what should a
+[00:20:18] Claude project have to be able to write
+[00:20:22] good LinkedIn posts?
+[00:20:24] The first thing is the instructions
+[00:20:27] should be super clear. You should add
+[00:20:30] what Claude's role is in this specific
+[00:20:33] project, your identity, who you are,
+[00:20:36] what you do, who you help, your origin
+[00:20:38] story, your opinions, so spicy
+[00:20:41] contrarian beliefs, things you hate in
+[00:20:43] your industry, your writing rules, so
+[00:20:45] any banned words you have. In this case,
+[00:20:47] I would try to get banned words like
+[00:20:49] leverage, unlock, game changer, dive
+[00:20:52] deep, formatting, no M dashes, one to
+[00:20:55] three line paragraphs, line breaks
+[00:20:58] between paragraphs, and then your tone,
+[00:21:00] conversational, and use contractions.
+[00:21:02] Next, your knowledge base. This is in
+[00:21:05] the section where you add the files. So,
+[00:21:09] you can add a few of your best LinkedIn
+[00:21:11] posts so it understands your writing
+[00:21:13] style if you have already written
+[00:21:15] LinkedIn posts, call transcripts, client
+[00:21:18] conversations if you can't just easily
+[00:21:20] connect it to your drive, case studies,
+[00:21:24] frameworks you use, and then also
+[00:21:26] examples of posts you hate so Claude
+[00:21:28] knows what not to do. A clear example is
+[00:21:31] you can upload a document called posts I
+[00:21:33] love with screenshots and then upload
+[00:21:35] upload another one called AI slop
+[00:21:37] examples so Claude sees what to avoid.
+[00:21:40] And here are a few prompts that actually
+[00:21:43] work. Feel free to pause the video and
+[00:21:46] take a screenshot.
+[00:22:17] Content gets you seen, but engagement is
+[00:22:20] what builds relationships. When you are
+[00:22:22] starting out, your comments matter more
+[00:22:26] than your posts. When you post to a
+[00:22:28] small audience, few people see it. But
+[00:22:31] when you comment on a post with 50,000
+[00:22:34] impressions, you are borrowing someone
+[00:22:36] else's audience. Strategic commenting
+[00:22:40] means finding posts from people's whose
+[00:22:43] audiences matches your ICP, leaving
+[00:22:46] comments that actually add value, not
+[00:22:49] just great post, an insight, a story, a
+[00:22:52] respectful [music] challenge, being
+[00:22:54] consistent 15 to 30 minutes a day every
+[00:22:58] day. The goal isn't to be everywhere,
+[00:23:00] [music] it's to be visible in the right
+[00:23:03] places, adding genuine value, and over
+[00:23:05] time this builds familiarity. People
+[00:23:08] start recognizing your name. They click
+[00:23:10] your profile. They follow you. The
+[00:23:12] flywheel [music]
+[00:23:13] starts spinning, and the psychological
+[00:23:16] reciprocity effect [music] kicks in.
+[00:23:18] People want to support you because you
+[00:23:19] support them. And don't forget to also
+[00:23:21] engage in your own post. Reply to every
+[00:23:23] comment. Ask follow-up questions. Keep
+[00:23:25] the conversation going. Hit their DMs.
+[00:23:28] The algorithm rewards active engagement,
+[00:23:30] but more importantly, it's how you
+[00:23:32] actually build relationships with the
+[00:23:35] people paying attention to you. One
+[00:23:38] little tip I will give you here for
+[00:23:41] engaging a lot easier is creating an
+[00:23:44] engagement list. A simple Excel sheet
+[00:23:47] will do where you divide it from
+[00:23:49] category, name, LinkedIn URL, and then
+[00:23:52] you can add a little checklist box if
+[00:23:54] you've done it or not. One thing that is
+[00:23:57] very important for you to take into
+[00:23:59] account with the LinkedIn URL is don't
+[00:24:01] add the person's link to their profile
+[00:24:06] because then you are going to appear
+[00:24:08] like you are stalking this person every
+[00:24:10] single day. If they have activated being
+[00:24:13] able to see who sees their profile,
+[00:24:15] they're going to see you looking at
+[00:24:17] their profile every single day, and
+[00:24:19] that's going to be a bit creepy. So,
+[00:24:21] make sure you add link of recent
+[00:24:24] activity. How do you find this link? You
+[00:24:26] go into their profile, you press show
+[00:24:30] all posts, and then that is the link
+[00:24:32] you're adding to your Excel sheet. Or
+[00:24:34] else, you're going to look very creepy.
+[00:24:42] Now, let me recap the complete system.
+[00:24:46] The content funnel, four buckets working
+[00:24:48] together. Growth brings people in,
+[00:24:51] authority builds trust, conversion
+[00:24:53] creates business, and personal deepens
+[00:24:57] connection. The infrastructure, your
+[00:25:00] content calendar for all your raw and
+[00:25:03] finished material, drive for
+[00:25:05] organization, Cloud Project or any AI
+[00:25:08] tool for efficient writing. The writing
+[00:25:10] process, you choose your intent, you
+[00:25:12] write your body first, you mine for your
+[00:25:14] hook, you add a visual, and you match a
+[00:25:16] CTA to intent. The engagement layer is
+[00:25:19] strategic commenting to borrow audiences
+[00:25:21] and build relationships. And this is the
+[00:25:24] system we use. This is what I built for
+[00:25:27] every client at Distinctiva. It's not
+[00:25:29] complicated, but it requires
+[00:25:31] consistency. The compound effect only
+[00:25:34] kicks in if you stick with it long
+[00:25:36] enough. Commit to 90 days minimum.
+[00:25:40] That's about 40 to 50 posts if you are
+[00:25:43] posting three to five times a week. Your
+[00:25:45] first 20 posts are practice. Post 21
+[00:25:49] through 40 are where you find your
+[00:25:51] voice, your community. Post 41 and
+[00:25:54] beyond are where momentum kicks in. You
+[00:25:56] find content market fit. Don't quit
+[00:26:00] before you get there. If this was
+[00:26:02] useful, subscribe. I'm breaking down
+[00:26:04] LinkedIn strategy, content systems, and
+[00:26:07] what's actually working for B2B
+[00:26:09] companies right now. And if you want us
+[00:26:12] to build this for you, if you're a
+[00:26:14] founder or executive who wants to become
+[00:26:16] the recognizable voice in your industry,
+[00:26:19] but you don't have time to figure this
+[00:26:20] out yourself or create a personalized
+[00:26:23] content strategy for yourself, that's
+[00:26:25] exactly what we do at Distinctiva. We
+[00:26:27] extract your expertise, build your
+[00:26:29] content system, and turn LinkedIn into
+[00:26:33] your main content engine. Link's in the
+[00:26:35] description or DM me on LinkedIn,
+[00:26:38] DeAndre Escobar. See you in the next
+[00:26:40] one.

@@ -1,0 +1,58 @@
+# Google Drive + Claude setup  [00:15:06 - 00:17:31]
+[00:15:07] Like there's so many different ways you
+[00:15:09] can use your source materials that are
+[00:15:11] already in Drive or grab a conference
+[00:15:13] presentation and extract three LinkedIn
+[00:15:16] ideas from it. The content already
+[00:15:18] exists. It's buried in calls I've
+[00:15:21] already had, presentations I've already
+[00:15:23] given, documents I've already written.
+[00:15:26] And Drive is just my way of making it
+[00:15:27] accessible and the Claude connection
+[00:15:29] makes it actually usable. So, in this
+[00:15:32] case, you don't need that many tools.
+[00:15:34] With an organized Notion content
+[00:15:37] calendar, a Drive, and then your desired
+[00:15:40] AI writing tool, you have enough and
+[00:15:43] that is the difference between creating
+[00:15:45] content and extracting content because
+[00:15:49] one is exhausting, the other is an
+[00:15:52] actual system. Can we add more
+[00:15:54] automations into it? Have we for
+[00:15:56] clients? Yes. Am I going to show them in
+[00:15:58] this post? Don't have enough time, but
+[00:16:01] there are so many automations you can
+[00:16:02] build in here in Slack, with Zapier,
+[00:16:06] with n8n for repurposing.
+[00:16:09] There's so many other things, but it is
+[00:16:11] as easy and all these years that I've
+[00:16:13] been creating posts on LinkedIn as
+[00:16:16] having a good content calendar in
+[00:16:17] Notion, being able to source your
+[00:16:19] information from somewhere, and an AI
+[00:16:21] writing tool to help you out.
+[00:16:28] Now, let's talk about actually writing
+[00:16:31] posts because even with the best
+[00:16:33] infrastructure, you need a process for
+[00:16:36] turning raw insights into finished
+[00:16:38] content. Here's the five-step process I
+[00:16:40] follow. Step one, choose your intent.
+[00:16:43] Before you write anything, decide what
+[00:16:45] bucket this is for. Is this growth,
+[00:16:47] authority, conversion, or personal? This
+[00:16:50] decision shapes everything else. The
+[00:16:53] hook, the structure, the CTA. Step two,
+[00:16:56] we are going to write the body first.
+[00:16:59] So, most people start with the hook. My
+[00:17:02] theory is that that is backwards because
+[00:17:04] you need to write the actual content
+[00:17:06] first. Get your ideas done. Include the
+[00:17:08] specific numbers, the frameworks, the
+[00:17:10] examples. Make it useful. And once you
+[00:17:13] have the body, finding the hook becomes
+[00:17:16] much easier. Step three, when you've
+[00:17:18] already written the body or your word
+[00:17:22] vomit, we're going to mine for your
+[00:17:24] hook. Read through what you wrote, find
+[00:17:26] the most interesting, surprising, or
+[00:17:28] provocative line, move it to the top.

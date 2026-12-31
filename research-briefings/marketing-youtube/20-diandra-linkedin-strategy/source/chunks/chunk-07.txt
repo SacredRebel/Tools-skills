@@ -1,0 +1,69 @@
+[00:18:00 - 00:21:00]
+[00:18:01] always try to include a visual. Either
+[00:18:05] if it's an image, a one-pager, a
+[00:18:07] screenshot, it just performs naturally a
+[00:18:10] lot better than just text posts. So, a
+[00:18:14] visual can help you get your point
+[00:18:16] clear. It makes the post more scannable,
+[00:18:19] or it adds credibility. So, I would
+[00:18:22] include one. There's so many things you
+[00:18:23] can do. Frameworks,
+[00:18:25] framework diagrams, screenshots,
+[00:18:27] before-and-after data, photos of you
+[00:18:29] speaking or working. These all add
+[00:18:32] dimension if the context is right. Step
+[00:18:35] five, we end with a CTA that matches
+[00:18:37] your intent. Growth posts can be
+[00:18:39] anything as asking a question that
+[00:18:41] sparks discussion. Authority posts can
+[00:18:43] be anything like DM me for the template,
+[00:18:46] comment X for the full framework.
+[00:18:49] Conversion posts, you can actually put
+[00:18:51] the link, let's say, under your name, DM
+[00:18:54] them the keyword, or no CTAs in all of
+[00:18:57] them. And then personal posts, often,
+[00:19:00] you don't really need a CTA, just
+[00:19:02] connection. So, what are the formatting
+[00:19:04] basics? We're going to try to keep
+[00:19:05] paragraphs short, two to three lines max
+[00:19:08] on mobile. We use white space. We let
+[00:19:10] the post breathe. We write at seventh or
+[00:19:13] eighth grade reading level, simple
+[00:19:15] language, clear ideas, and read it out
+[00:19:17] loud before you post. If you wouldn't
+[00:19:19] say it in a conversation, rewrite it.
+[00:19:22] Again, as I've mentioned in other posts,
+[00:19:25] formatting is completely personal to
+[00:19:28] you. The idea is to be able to make your
+[00:19:31] post readable. But, if you've seen any
+[00:19:33] of my previous videos, I will link that
+[00:19:36] one right here, I broke all the LinkedIn
+[00:19:40] rules for a client's post that we were
+[00:19:43] strategizing, and it went insanely
+[00:19:47] viral. So, everything I say here can be
+[00:19:52] adapted according to the situation, the
+[00:19:54] context, and that's what makes a good
+[00:19:57] content strategy. It's adapted. Just
+[00:20:00] like I said, some will end with CTA,
+[00:20:03] some won't. Some posts you will easily
+[00:20:06] write using AI. Some others you'll need
+[00:20:09] more of yourself. So, every single post
+[00:20:12] it's a world in itself. Every single
+[00:20:14] client that we have at The Singularity
+[00:20:16] is a world in itself. Now, what should a
+[00:20:18] Claude project have to be able to write
+[00:20:22] good LinkedIn posts?
+[00:20:24] The first thing is the instructions
+[00:20:27] should be super clear. You should add
+[00:20:30] what Claude's role is in this specific
+[00:20:33] project, your identity, who you are,
+[00:20:36] what you do, who you help, your origin
+[00:20:38] story, your opinions, so spicy
+[00:20:41] contrarian beliefs, things you hate in
+[00:20:43] your industry, your writing rules, so
+[00:20:45] any banned words you have. In this case,
+[00:20:47] I would try to get banned words like
+[00:20:49] leverage, unlock, game changer, dive
+[00:20:52] deep, formatting, no M dashes, one to
+[00:20:55] three line paragraphs, line breaks
+[00:20:58] between paragraphs, and then your tone,

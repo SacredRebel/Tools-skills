@@ -1,0 +1,65 @@
+id: ZAqIUNAvXXo
+title: The Best LinkedIn Content Strategy in 2026
+author: Diandra Escobar
+length_seconds: 1601
+publish_date: 20260305
+thumbnail_url: https://i.ytimg.com/vi/ZAqIUNAvXXo/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Why most content strategies fail
+  02. [00:00:58] The 3 mistakes killing your results
+  03. [00:03:14] The 4-bucket content funnel
+  04. [00:07:41] Before you build anything: do this first
+  05. [00:10:02] The 3 assets you need to start
+  06. [00:12:45] The infrastructure stack
+  07. [00:15:06] Google Drive + Claude setup
+  08. [00:17:31] The 5-step writing process
+  09. [00:19:52] Formatting basics + Claude project setup
+  10. [00:23:20] The engagement layer
+  11. [00:25:45] Full system recap + next steps
+
+description:
+The best LinkedIn content strategy for 2026. A complete system from funnel to execution.
+
+🔧 FREE Claude Project setup guide→ https://get.diandraescobar.com/Claude-project
+
+⚙️ The LinkedIn Engine community is LIVE → join everyone building LinkedIn content systems that actually drives growth → https://www.skool.com/the-linkedin-flywheel-8618
+
+📩 Subscribe to my newsletter — LinkedIn, YouTube, newsletters and content flywheel breakdowns → https://diandraescobar.com/
+
+🔗 Want us to build your LinkedIn content system? Book a call with me → https://distinctiva.io/
+
+WATCH NEXT:
+▶️ I Stole My Way to $1M on LinkedIn (Here's How) → https://www.youtube.com/watch?v=Z3jHnYT8iJo&list=PLp2mEf96ossXSQZBzoy9GShUKPNqQA-V9&index=3
+▶️ How to Grow on LinkedIn in 2026 (What's Actually Working) → https://www.youtube.com/watch?v=w3_109ygioY&list=PLp2mEf96ossXSQZBzoy9GShUKPNqQA-V9&index=1
+▶️ The NEW LinkedIn Algorithm Explained → https://www.youtube.com/watch?v=BPbf3JUm_dw&list=PLp2mEf96ossXSQZBzoy9GShUKPNqQA-V9&index=2
+
+The reason most LinkedIn content doesn't generate business has nothing to do with posting frequency or follower count. It's a missing system.
+Here's the exact content system I use for myself and every client at distinctiva.io:
+
+IN THIS VIDEO I BREAK DOWN:
+→ The 4-bucket content funnel and what job each type of post does 
+→ Why reach without relevance is worthless (and what to optimize for instead) 
+→ The Notion content bank setup with 450+ ideas ready to go 
+→ How to connect Google Drive and Claude to stop writing from scratch 
+→ A 5-step writing process for posts that actually convert 
+→ The engagement strategy that builds relationships at scale
+
+🚀 Ready to turn LinkedIn into your top inbound channel? → https://distinctiva.io/
+
+📩 Subscribe to my FREE newsletter — LinkedIn, YouTube, newsletters and content flywheel breakdowns → https://diandraescobar.com/
+
+⏱️ Timestamps:
+0:00 – Why most content strategies fail 
+0:58 – The 3 mistakes killing your results 
+3:14 – The 4-bucket content funnel 
+7:41 – Before you build anything: do this first 
+10:02 – The 3 assets you need to start 
+12:45 – The infrastructure stack 
+15:06 – Google Drive + Claude setup 
+17:31 – The 5-step writing process 
+19:52 – Formatting basics + Claude project setup 
+23:20 – The engagement layer 
+25:45 – Full system recap + next steps

@@ -1,0 +1,61 @@
+[00:21:00 - 00:24:00]
+[00:21:00] conversational, and use contractions.
+[00:21:02] Next, your knowledge base. This is in
+[00:21:05] the section where you add the files. So,
+[00:21:09] you can add a few of your best LinkedIn
+[00:21:11] posts so it understands your writing
+[00:21:13] style if you have already written
+[00:21:15] LinkedIn posts, call transcripts, client
+[00:21:18] conversations if you can't just easily
+[00:21:20] connect it to your drive, case studies,
+[00:21:24] frameworks you use, and then also
+[00:21:26] examples of posts you hate so Claude
+[00:21:28] knows what not to do. A clear example is
+[00:21:31] you can upload a document called posts I
+[00:21:33] love with screenshots and then upload
+[00:21:35] upload another one called AI slop
+[00:21:37] examples so Claude sees what to avoid.
+[00:21:40] And here are a few prompts that actually
+[00:21:43] work. Feel free to pause the video and
+[00:21:46] take a screenshot.
+[00:22:17] Content gets you seen, but engagement is
+[00:22:20] what builds relationships. When you are
+[00:22:22] starting out, your comments matter more
+[00:22:26] than your posts. When you post to a
+[00:22:28] small audience, few people see it. But
+[00:22:31] when you comment on a post with 50,000
+[00:22:34] impressions, you are borrowing someone
+[00:22:36] else's audience. Strategic commenting
+[00:22:40] means finding posts from people's whose
+[00:22:43] audiences matches your ICP, leaving
+[00:22:46] comments that actually add value, not
+[00:22:49] just great post, an insight, a story, a
+[00:22:52] respectful [music] challenge, being
+[00:22:54] consistent 15 to 30 minutes a day every
+[00:22:58] day. The goal isn't to be everywhere,
+[00:23:00] [music] it's to be visible in the right
+[00:23:03] places, adding genuine value, and over
+[00:23:05] time this builds familiarity. People
+[00:23:08] start recognizing your name. They click
+[00:23:10] your profile. They follow you. The
+[00:23:12] flywheel [music]
+[00:23:13] starts spinning, and the psychological
+[00:23:16] reciprocity effect [music] kicks in.
+[00:23:18] People want to support you because you
+[00:23:19] support them. And don't forget to also
+[00:23:21] engage in your own post. Reply to every
+[00:23:23] comment. Ask follow-up questions. Keep
+[00:23:25] the conversation going. Hit their DMs.
+[00:23:28] The algorithm rewards active engagement,
+[00:23:30] but more importantly, it's how you
+[00:23:32] actually build relationships with the
+[00:23:35] people paying attention to you. One
+[00:23:38] little tip I will give you here for
+[00:23:41] engaging a lot easier is creating an
+[00:23:44] engagement list. A simple Excel sheet
+[00:23:47] will do where you divide it from
+[00:23:49] category, name, LinkedIn URL, and then
+[00:23:52] you can add a little checklist box if
+[00:23:54] you've done it or not. One thing that is
+[00:23:57] very important for you to take into
+[00:23:59] account with the LinkedIn URL is don't

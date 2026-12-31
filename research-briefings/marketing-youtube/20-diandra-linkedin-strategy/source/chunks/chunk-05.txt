@@ -1,0 +1,73 @@
+[00:12:00 - 00:15:00]
+[00:12:00] Now, let's talk about the back end
+[00:12:02] because the best content strategy in the
+[00:12:05] world fails if you can't execute it
+[00:12:08] consistently. There are three pieces of
+[00:12:11] infrastructure I set up for every client
+[00:12:14] and use myself. Piece one is our content
+[00:12:18] calendar framework. This is where
+[00:12:21] everything lives, and I mean
+[00:12:23] everything. So, let me walk you through
+[00:12:26] how this actually works. So, I run a
+[00:12:30] Kanban board in Notion. Every piece of
+[00:12:32] content starts as a card, and it moves
+[00:12:34] through the pipeline. The first column
+[00:12:36] is ideas. Right now, I have over 100
+[00:12:40] sitting here. These are raw, half-formed
+[00:12:42] thoughts, a hook that came to me at a
+[00:12:46] random moment during a walk, a framework
+[00:12:49] I explained on a client call, a topic I
+[00:12:51] want to tackle eventually. Nothing
+[00:12:53] polished, just captured. Next, I have in
+[00:12:57] progress. This is where I'm actively
+[00:12:59] writing, taking those raw ideas and
+[00:13:02] turning in them into actual posts.
+[00:13:04] Design, the copy is done. Now, it needs
+[00:13:06] visuals, carousels, one-pagers, images,
+[00:13:08] whatever formats fits. So, because I
+[00:13:11] have a design team, I have a section
+[00:13:14] that's needs design edits or needs
+[00:13:16] content edits. Edits, you don't
+[00:13:18] necessarily, again, like I mentioned,
+[00:13:20] have to have these. This is because I
+[00:13:22] have an agency team members, and we you
+[00:13:25] to know when someone needs to come in
+[00:13:28] and do some sort of edit. And then
+[00:13:31] posted. I've got 449
+[00:13:34] posts tracked in there. That means that
+[00:13:38] I've posted I didn't even notice that.
+[00:13:39] I've posted 449 times. Every single
+[00:13:42] thing I've published dated and tagged by
+[00:13:45] format. And there is an extra column I
+[00:13:47] have here called for this in Thiva
+[00:13:49] because a lot of my posts can be
+[00:13:51] repurposed for other team members to
+[00:13:52] use. Contents that become templates,
+[00:13:55] frameworks that gets adapted for the
+[00:13:57] rest of the team to use. And it's
+[00:13:59] something that we're trying to implement
+[00:14:00] more, which is employee advocacy. So
+[00:14:03] every card is tagged by format,
+[00:14:05] carousel, one-pager, video, images, text
+[00:14:07] posts. So when I need a specific type of
+[00:14:10] content, I can filter it instantly. This
+[00:14:12] content calendar framework solves the
+[00:14:14] biggest problem people have, sitting
+[00:14:17] down to write with no idea what to write
+[00:14:20] about, especially this column of content
+[00:14:23] bank. When your bank has ideas waiting
+[00:14:26] for you, you're never starting from
+[00:14:28] zero. You're just picking what to work
+[00:14:30] on next. Piece two is our Google Drive.
+[00:14:33] This is where I keep all my source
+[00:14:35] material, meeting transcripts, SOPs,
+[00:14:38] conference presentation, client
+[00:14:39] onboarding docs, strategy decks.
+[00:14:42] And this is why this actually matters
+[00:14:44] because Drive is connected to my cloud.
+[00:14:48] So when I need to create something, I'm
+[00:14:49] not starting from scratch. I'm not
+[00:14:51] staring at a blank page trying to think
+[00:14:53] of something smart to say. I can pull up
+[00:14:56] a transcript from my latest sales calls
+[00:14:58] and say, "Turn this objection handling

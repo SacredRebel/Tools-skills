@@ -1,0 +1,61 @@
+# The 3 assets you need to start  [00:10:02 - 00:12:45]
+[00:10:03] specific, you know, by industry,
+[00:10:05] geographic focus, company size, that
+[00:10:08] ICP's pain points, and then you can add
+[00:10:13] in this document the content strategy
+[00:10:15] framework that I'm going to mention in a
+[00:10:17] few. So, you'll understand why we need
+[00:10:20] this. This is to be able to upload into
+[00:10:23] your desired AI writing tool. I
+[00:10:26] recommend Claude. Out of the most
+[00:10:27] popular LLMs, it is the best tool to
+[00:10:31] write LinkedIn posts. And the last
+[00:10:33] section is where your content is coming
+[00:10:36] from. So, this will also be very helpful
+[00:10:40] because we are going to connect your
+[00:10:41] drive and any other tools using the
+[00:10:44] connectors in this case that Claude
+[00:10:46] offers, so that it can have maximum
+[00:10:48] context possible. The second document is
+[00:10:52] your content North Stars.
+[00:10:55] There is no point in creating content if
+[00:10:57] you talk about you're going that way one
+[00:11:00] day, you're going that way another day,
+[00:11:01] you're going the other way another day,
+[00:11:03] and there is no clear alignment with
+[00:11:06] what we call at Distinctiva your North
+[00:11:09] Stars. You should always be looking
+[00:11:11] towards the same direction, going that
+[00:11:13] direction, or else you're going to
+[00:11:14] confuse your audience. You're not even
+[00:11:16] going to have clear what it is, and
+[00:11:18] content market fit is going to be
+[00:11:21] extremely hard to find. So, these are
+[00:11:24] going to be your guiding principles that
+[00:11:26] every or most piece of content must
+[00:11:29] align with at least one or preferably
+[00:11:32] multiple, North Stars at a tone and
+[00:11:35] format guideline. In this case, this
+[00:11:38] tone and format guideline is super
+[00:11:40] important so that Claude can understand
+[00:11:44] your specific writing style. Depending
+[00:11:47] on how much resources and how much
+[00:11:49] content you can upload to Claude is the
+[00:11:53] quality of the content we're going to
+[00:11:55] get.
+[00:12:00] Now, let's talk about the back end
+[00:12:02] because the best content strategy in the
+[00:12:05] world fails if you can't execute it
+[00:12:08] consistently. There are three pieces of
+[00:12:11] infrastructure I set up for every client
+[00:12:14] and use myself. Piece one is our content
+[00:12:18] calendar framework. This is where
+[00:12:21] everything lives, and I mean
+[00:12:23] everything. So, let me walk you through
+[00:12:26] how this actually works. So, I run a
+[00:12:30] Kanban board in Notion. Every piece of
+[00:12:32] content starts as a card, and it moves
+[00:12:34] through the pipeline. The first column
+[00:12:36] is ideas. Right now, I have over 100
+[00:12:40] sitting here. These are raw, half-formed
+[00:12:42] thoughts, a hook that came to me at a

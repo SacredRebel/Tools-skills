@@ -1,0 +1,71 @@
+# Formatting basics + Claude project setup  [00:19:52 - 00:23:20]
+[00:19:52] adapted according to the situation, the
+[00:19:54] context, and that's what makes a good
+[00:19:57] content strategy. It's adapted. Just
+[00:20:00] like I said, some will end with CTA,
+[00:20:03] some won't. Some posts you will easily
+[00:20:06] write using AI. Some others you'll need
+[00:20:09] more of yourself. So, every single post
+[00:20:12] it's a world in itself. Every single
+[00:20:14] client that we have at The Singularity
+[00:20:16] is a world in itself. Now, what should a
+[00:20:18] Claude project have to be able to write
+[00:20:22] good LinkedIn posts?
+[00:20:24] The first thing is the instructions
+[00:20:27] should be super clear. You should add
+[00:20:30] what Claude's role is in this specific
+[00:20:33] project, your identity, who you are,
+[00:20:36] what you do, who you help, your origin
+[00:20:38] story, your opinions, so spicy
+[00:20:41] contrarian beliefs, things you hate in
+[00:20:43] your industry, your writing rules, so
+[00:20:45] any banned words you have. In this case,
+[00:20:47] I would try to get banned words like
+[00:20:49] leverage, unlock, game changer, dive
+[00:20:52] deep, formatting, no M dashes, one to
+[00:20:55] three line paragraphs, line breaks
+[00:20:58] between paragraphs, and then your tone,
+[00:21:00] conversational, and use contractions.
+[00:21:02] Next, your knowledge base. This is in
+[00:21:05] the section where you add the files. So,
+[00:21:09] you can add a few of your best LinkedIn
+[00:21:11] posts so it understands your writing
+[00:21:13] style if you have already written
+[00:21:15] LinkedIn posts, call transcripts, client
+[00:21:18] conversations if you can't just easily
+[00:21:20] connect it to your drive, case studies,
+[00:21:24] frameworks you use, and then also
+[00:21:26] examples of posts you hate so Claude
+[00:21:28] knows what not to do. A clear example is
+[00:21:31] you can upload a document called posts I
+[00:21:33] love with screenshots and then upload
+[00:21:35] upload another one called AI slop
+[00:21:37] examples so Claude sees what to avoid.
+[00:21:40] And here are a few prompts that actually
+[00:21:43] work. Feel free to pause the video and
+[00:21:46] take a screenshot.
+[00:22:17] Content gets you seen, but engagement is
+[00:22:20] what builds relationships. When you are
+[00:22:22] starting out, your comments matter more
+[00:22:26] than your posts. When you post to a
+[00:22:28] small audience, few people see it. But
+[00:22:31] when you comment on a post with 50,000
+[00:22:34] impressions, you are borrowing someone
+[00:22:36] else's audience. Strategic commenting
+[00:22:40] means finding posts from people's whose
+[00:22:43] audiences matches your ICP, leaving
+[00:22:46] comments that actually add value, not
+[00:22:49] just great post, an insight, a story, a
+[00:22:52] respectful [music] challenge, being
+[00:22:54] consistent 15 to 30 minutes a day every
+[00:22:58] day. The goal isn't to be everywhere,
+[00:23:00] [music] it's to be visible in the right
+[00:23:03] places, adding genuine value, and over
+[00:23:05] time this builds familiarity. People
+[00:23:08] start recognizing your name. They click
+[00:23:10] your profile. They follow you. The
+[00:23:12] flywheel [music]
+[00:23:13] starts spinning, and the psychological
+[00:23:16] reciprocity effect [music] kicks in.
+[00:23:18] People want to support you because you
+[00:23:19] support them. And don't forget to also

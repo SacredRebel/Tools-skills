@@ -31,7 +31,7 @@
 | 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ✅ complete | `17-kallaway-hooks/` | ✅ this commit |
 | 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ✅ complete | `18-pat-flynn-instagram-from-zero/` | ✅ this commit |
 | 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ✅ complete | `19-orenmeetsworld-viral-playbook/` | ✅ this commit |
-| 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
+| 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ✅ complete | `20-diandra-linkedin-strategy/` | ✅ this commit |
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ✅ complete | `21-google-business-profile-checklist/` | ✅ this commit |
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ⬜ queued | | |
@@ -237,6 +237,7 @@
 | 14 | 348,870 |
 | 17 | 1,294,037 |
 | 18 | 997,570 |
+| 20 | 905,098 |
 | 19 | 6,222,082 |
 | 21 | 1,482,576 |
 | 16 | 3,459,306 |
