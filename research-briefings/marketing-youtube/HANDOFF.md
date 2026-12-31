@@ -28,7 +28,7 @@
 | 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ✅ complete | `14-chris-voss-negotiation-tips/` | ✅ this commit |
 | 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ✅ complete | `15-storybrand-donald-miller/` | ✅ this commit |
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ⬜ queued | | |
-| 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ⬜ queued | | |
+| 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ✅ complete | `17-kallaway-hooks/` | ✅ this commit |
 | 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ⬜ queued | | |
 | 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ⬜ queued | | |
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
@@ -71,6 +71,14 @@
 4. A written line-by-line like-for-like comparison policy replaces Thokey's undefined price/value guarantee; competing quotes are reconciled by product/system, quantity, performance, lead time, delivery scope, service, payment terms and exclusions
 5. Payment language must be plain and consent-based: no lender euphemisms, no driver's-license/credit-application momentum close, no pressure-label dodges; California recording of confidential conversations requires all-party consent before any Rilla-style call-review system
 *Forensic catches: the video never defines the 65% denominator; Thokey escalates Able Roofing from the host's 28→45% to “over 60%,” while his older public self-description says 28→over45%; no visual artifact ever shows the guarantee, dashboard, presentation, AI bot or financing terms; thumbnail “65% Close Rate Every Time” is stronger than anything evidenced; host/guest funnels include consulting, bootcamp/membership/coaching and tracked referral links without clear affiliate labels.*
+
+**From 17 — Kallaway hooks:**
+1. A hook is an opt-in decision, not a clever first line: sentence one creates topic clarity, the next 1-2 create relevance and contrast
+2. Delay is the easiest failure to fix: cut fluff lines, move the topic into the first line/first 1-2 seconds
+3. Clarity means comprehension hit rate, not brevity: isolate the hook and test for alternate interpretations
+4. Relevance is mechanical: shift I/me to conditional you/your, attach to active need-to-have pain not nice-to-have topics
+5. Curiosity comes from A/B contrast: viewer's current baseline vs truthful alternative — stated names both sides, implied relies on known baseline
+*50 derived homes/building hook candidates already drafted inside the doc's blueprint — raw material for the templates deliverable. No-face rule: the artifact must be legible in frame one (plans, quote rows, 3D houses).*
 
 **From 14 — Chris Voss negotiation:**
 1. Make 'no' cheap when decision load is high: no-oriented forms — 'Is now a bad time to talk?', 'Is it a ridiculous idea?' — instead of yes-seeking questions
@@ -192,6 +200,7 @@
 | 10 | 709,707 |
 | 12 | 843,221 |
 | 14 | 348,870 |
+| 17 | 1,294,037 |
 | 15 | 2,325,865 |
 | 13 | 1,499,071 |
 | 11 | 256,848 |

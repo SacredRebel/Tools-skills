@@ -1,0 +1,82 @@
+# Hook Mistake 1 - Delay  [00:01:38 - 00:04:10]
+[00:01:39] first hook mistake is called delay. And
+[00:01:41] the good news is this one is the easiest
+[00:01:42] one to fix. When I say delay, what I
+[00:01:44] mean is that the context on what the
+[00:01:46] video is going to be about is delayed
+[00:01:48] too long in the video. If you were to
+[00:01:50] visualize a script, let's say it has 13
+[00:01:52] lines and the third line is the first
+[00:01:54] time you introduce the topic. This is
+[00:01:56] delay because those first two lines are
+[00:01:58] fluff and unnecessary details. You need
+[00:02:00] to cut those first two lines, move the
+[00:02:02] third line up to the top so your topic
+[00:02:04] introduction can happen in the first 1
+[00:02:06] to 2 seconds. I often refer to this
+[00:02:08] concept as speed to value. You want to
+[00:02:10] increase the speed that the viewer can
+[00:02:12] get to clarity or get to value. Here's
+[00:02:14] an example of what bad delay looks like.
+[00:02:16] Let's say you start your video with
+[00:02:17] something like this. Guys, this is one
+[00:02:19] of the craziest things I've ever seen.
+[00:02:20] And when you see it, you're never going
+[00:02:21] to believe it. That is an example of a
+[00:02:23] legit hook that many people try to use
+[00:02:25] when they're beginners. Now, in theory,
+[00:02:27] this kind of sounds like it might be a
+[00:02:28] good hook because it's building suspense
+[00:02:31] and curiosity about what that thing is.
+[00:02:33] You might hear that and wonder, "What
+[00:02:34] did the creator see? I have to stick
+[00:02:36] around to find out." But the problem
+[00:02:37] with that sentence and generally hooks
+[00:02:39] like this is that it gives me as the
+[00:02:41] viewer zero context on what is coming
+[00:02:43] next. A crazy thing you saw could be
+[00:02:45] literally anything. So, if I have to
+[00:02:47] decide with my time if I want to keep
+[00:02:49] watching, I'm now unable to do it after
+[00:02:51] just that sentence because I don't have
+[00:02:52] the context. The typical chart for short
+[00:02:54] form video retention looks like this.
+[00:02:56] It's exponential decay. You see how
+[00:02:58] steep those first two seconds are going
+[00:02:59] down? That viewership falls off like a
+[00:03:02] cliff. Every second you go without
+[00:03:04] telling somebody what the video is
+[00:03:05] about, so they have the information to
+[00:03:07] decide to opt in, a large portion of
+[00:03:09] your viewers are bouncing. Now, certain
+[00:03:11] creators with these vague hooks are able
+[00:03:13] to get some people to stay. If you look
+[00:03:15] on Tik Tok specifically, it feels like
+[00:03:17] these type of vague open-ended hooks
+[00:03:19] work a lot. But the people that are
+[00:03:20] staying are only staying because of how
+[00:03:23] the creator looks, the emotion on the
+[00:03:24] creator's face, or the text hook that
+[00:03:26] they're putting on the screen. The
+[00:03:28] spoken words actually add zero value to
+[00:03:30] getting them to stay. So, it's not that
+[00:03:32] these types of open-ended vague hooks
+[00:03:34] can't ever work, it's just that they
+[00:03:35] work way less often. So, to recap, hook
+[00:03:37] problem number one is delay. And the fix
+[00:03:39] is to stop delaying the introduction and
+[00:03:42] the clarity of the context on the video.
+[00:03:44] Use that first sentence in as few words
+[00:03:46] as possible to give the context that the
+[00:03:48] viewer needs to have to decide whether
+[00:03:50] or not to opt in. An example of good
+[00:03:52] rapid context would be something like
+[00:03:53] this. Here are three simple ways to
+[00:03:55] improve your gut health or if you have
+[00:03:57] gut issues, these three remedies will
+[00:03:59] help you immediately. If you get those
+[00:04:01] hooks right away as the viewer, I know
+[00:04:02] exactly what these videos are going to
+[00:04:04] be about. Gut health and herbal remedies
+[00:04:06] that can help me solve it. There is zero
+[00:04:08] delay in the context and so I can opt in

@@ -1,0 +1,92 @@
+# Hook Mistake 2 - Confusion  [00:04:10 - 00:06:55]
+[00:04:10] as soon as possible. All right, hook
+[00:04:11] problem and mistake number two is
+[00:04:13] confusion. And when I say confusion,
+[00:04:15] what I really mean is comprehension
+[00:04:17] loss. So, in this case, the viewer is
+[00:04:19] just not understanding or comprehending
+[00:04:21] what you're saying. At this point,
+[00:04:23] you've eliminated the delay, which is
+[00:04:24] good, but the words you're using or the
+[00:04:26] phrasing of those sentences is just not
+[00:04:29] clear and it's confusing the viewer. So,
+[00:04:31] the problem here is really just a lack
+[00:04:32] of clarity in your words. And the reason
+[00:04:34] this is a problem is again, if the
+[00:04:36] viewer can't assess if this video is
+[00:04:38] actually for them because they're only
+[00:04:40] understanding like half the words you
+[00:04:41] say, then they have trouble deciding
+[00:04:43] whether or not to opt in. Here's an
+[00:04:45] example to illustrate exactly what I
+[00:04:46] mean by lack of clarity and confusion.
+[00:04:48] Imagine I started a hook like this.
+[00:04:50] These guys built a $30 million empire
+[00:04:52] and the online money they made is most
+[00:04:54] difficult to earn if you don't develop a
+[00:04:56] journaling practice like they did. And
+[00:04:57] this is a bit exaggerated obviously. Few
+[00:04:59] people actually talk like that, but you
+[00:05:00] get the point of how difficult and
+[00:05:02] confusing it was to actually parse
+[00:05:04] through what I was trying to say. If you
+[00:05:06] hear just that, you can kind of gather
+[00:05:07] the video is going to be about an online
+[00:05:09] business and maybe something to do with
+[00:05:11] journaling, but you're really struggling
+[00:05:12] to put the pieces together clearly
+[00:05:14] because of the way I framed the
+[00:05:16] sentence. And this is a classic clarity
+[00:05:18] issue. Instead, for that exact same
+[00:05:20] idea, you could write the hook like
+[00:05:22] this. These guys built a $30 million
+[00:05:24] empire and their secret for earning
+[00:05:25] money online was their insane journaling
+[00:05:28] practice. See how just changing the
+[00:05:29] words slightly and the way the sentence
+[00:05:31] is ordered makes it way easier to
+[00:05:33] understand what I'm saying. Essentially,
+[00:05:34] you as the viewer are able to absorb
+[00:05:36] more of the words. Your hit rate for
+[00:05:38] comprehension goes up and then confusion
+[00:05:40] goes down. Now, the tactics for how to
+[00:05:42] improve clarity is really about becoming
+[00:05:43] a better writer. You want to use fewer
+[00:05:45] words, but enough that the viewer can't
+[00:05:47] misunderstand you. You want to use
+[00:05:49] simpler words, ideally at a sixth grade
+[00:05:51] reading level. And you want to use
+[00:05:52] direct active voice instead of passive
+[00:05:54] voice on the sentences so they're easier
+[00:05:56] to understand. The dog jumped verse the
+[00:05:58] jump of the dog. Here are two quick tips
+[00:06:00] for immediately improving hook clarity
+[00:06:02] and reducing confusion. For the first
+[00:06:04] tip, you could just take the hook you've
+[00:06:06] written and drop it into chatbt or
+[00:06:08] claude with this prompt. I've written a
+[00:06:10] hook for a short form video about X
+[00:06:12] topic. I need help increasing the
+[00:06:14] clarity and the framing of the sentences
+[00:06:15] I used. I want the meaning to be the
+[00:06:17] exact same, but can you rewrite this in
+[00:06:19] a sixth grade reading level so that
+[00:06:20] there's no misunderstanding from the
+[00:06:22] viewer? This prompt will automatically
+[00:06:24] remix and rewrite the hook for you. You
+[00:06:25] could also just use sandcastle.ai, which
+[00:06:27] is my AI scriptw writing tool. You just
+[00:06:30] put the topic in and we'll write it for
+[00:06:31] you in a very clear way. All right, the
+[00:06:32] last tip for clarity proofing your hooks
+[00:06:34] would be to do this. When you read just
+[00:06:36] the hook, those one to two sentences in
+[00:06:38] isolation without anything else. Ask
+[00:06:40] yourself this question. Is it possible
+[00:06:42] for the viewer to misunderstand what I'm
+[00:06:44] saying in the wrong way? Is there more
+[00:06:46] than one way these sentences could be
+[00:06:48] interpreted? If so, rewrite the hook so
+[00:06:50] that you eliminate those alternative
+[00:06:52] understanding paths so there's only the
+[00:06:54] one that you want. All right. Now,

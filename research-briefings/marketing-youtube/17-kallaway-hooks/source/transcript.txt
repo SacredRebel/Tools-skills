@@ -1,0 +1,513 @@
+[00:00:00] Today we're talking about hooks. If you
+[00:00:01] want your videos to perform better, you
+[00:00:03] need to focus on leveling up your hooks.
+[00:00:05] Now look, I've studied literally
+[00:00:07] thousands of videos. And it turns out if
+[00:00:09] your hooks are not working, there's only
+[00:00:11] four mistakes you could be making. If
+[00:00:13] you solve for these, your views will
+[00:00:15] skyrocket immediately. So, in this
+[00:00:17] video, I'm going to break all four of
+[00:00:18] them down. These are the four hook
+[00:00:20] mistakes holding back your videos with
+[00:00:22] tactical examples and tips for how to
+[00:00:24] fix each of them. By the way, I'm
+[00:00:25] Callaway. I have a million followers.
+[00:00:27] I've done billions of views. and content
+[00:00:29] is all I do all day long. All right, now
+[00:00:30] before I walk through the four main
+[00:00:32] mistakes you're making with your hooks,
+[00:00:34] let's just quickly talk about what a
+[00:00:35] winning hook actually looks like.
+[00:00:37] Understanding this one thing will help
+[00:00:38] you a ton. Hooks really only have one
+[00:00:41] job, to help a viewer decide to opt in
+[00:00:43] and continue watching the video. The
+[00:00:45] hook needs to stop the scroll and get
+[00:00:47] the viewer to stay put. It's very
+[00:00:48] simple. Now, in order to get the viewer
+[00:00:50] to opt in and stay put, the hook only
+[00:00:52] has to give them two things: topic
+[00:00:54] clarity and ontarget curiosity. Topic
+[00:00:57] clarity means the viewer has a crystal
+[00:00:59] clear understanding of what the video is
+[00:01:01] going to be about. And on target
+[00:01:03] curiosity means that they believe the
+[00:01:05] topic is for them. The video will give
+[00:01:07] them some value and they have general
+[00:01:08] curiosity on what comes next. So all the
+[00:01:11] hook needs to do is drive those two
+[00:01:13] points home. If you do this these two
+[00:01:15] things, you win. I guarantee the viewer
+[00:01:17] will be hooked. Now, of course, the
+[00:01:18] million-dollar question is this. How do
+[00:01:20] I make sure that every time I make a
+[00:01:22] hook, the viewer gets those two things,
+[00:01:24] topic clarity and ontarget curiosity?
+[00:01:26] And this really is where the four
+[00:01:27] horsemen hook mistakes come in. The
+[00:01:30] reason bad hooks flop and don't deliver
+[00:01:32] those two things is because you're
+[00:01:34] making one or more of these four
+[00:01:36] mistakes. If you fix all four of these,
+[00:01:37] you'll be good to go. All right, the
+[00:01:39] first hook mistake is called delay. And
+[00:01:41] the good news is this one is the easiest
+[00:01:42] one to fix. When I say delay, what I
+[00:01:44] mean is that the context on what the
+[00:01:46] video is going to be about is delayed
+[00:01:48] too long in the video. If you were to
+[00:01:50] visualize a script, let's say it has 13
+[00:01:52] lines and the third line is the first
+[00:01:54] time you introduce the topic. This is
+[00:01:56] delay because those first two lines are
+[00:01:58] fluff and unnecessary details. You need
+[00:02:00] to cut those first two lines, move the
+[00:02:02] third line up to the top so your topic
+[00:02:04] introduction can happen in the first 1
+[00:02:06] to 2 seconds. I often refer to this
+[00:02:08] concept as speed to value. You want to
+[00:02:10] increase the speed that the viewer can
+[00:02:12] get to clarity or get to value. Here's
+[00:02:14] an example of what bad delay looks like.
+[00:02:16] Let's say you start your video with
+[00:02:17] something like this. Guys, this is one
+[00:02:19] of the craziest things I've ever seen.
+[00:02:20] And when you see it, you're never going
+[00:02:21] to believe it. That is an example of a
+[00:02:23] legit hook that many people try to use
+[00:02:25] when they're beginners. Now, in theory,
+[00:02:27] this kind of sounds like it might be a
+[00:02:28] good hook because it's building suspense
+[00:02:31] and curiosity about what that thing is.
+[00:02:33] You might hear that and wonder, "What
+[00:02:34] did the creator see? I have to stick
+[00:02:36] around to find out." But the problem
+[00:02:37] with that sentence and generally hooks
+[00:02:39] like this is that it gives me as the
+[00:02:41] viewer zero context on what is coming
+[00:02:43] next. A crazy thing you saw could be
+[00:02:45] literally anything. So, if I have to
+[00:02:47] decide with my time if I want to keep
+[00:02:49] watching, I'm now unable to do it after
+[00:02:51] just that sentence because I don't have
+[00:02:52] the context. The typical chart for short
+[00:02:54] form video retention looks like this.
+[00:02:56] It's exponential decay. You see how
+[00:02:58] steep those first two seconds are going
+[00:02:59] down? That viewership falls off like a
+[00:03:02] cliff. Every second you go without
+[00:03:04] telling somebody what the video is
+[00:03:05] about, so they have the information to
+[00:03:07] decide to opt in, a large portion of
+[00:03:09] your viewers are bouncing. Now, certain
+[00:03:11] creators with these vague hooks are able
+[00:03:13] to get some people to stay. If you look
+[00:03:15] on Tik Tok specifically, it feels like
+[00:03:17] these type of vague open-ended hooks
+[00:03:19] work a lot. But the people that are
+[00:03:20] staying are only staying because of how
+[00:03:23] the creator looks, the emotion on the
+[00:03:24] creator's face, or the text hook that
+[00:03:26] they're putting on the screen. The
+[00:03:28] spoken words actually add zero value to
+[00:03:30] getting them to stay. So, it's not that
+[00:03:32] these types of open-ended vague hooks
+[00:03:34] can't ever work, it's just that they
+[00:03:35] work way less often. So, to recap, hook
+[00:03:37] problem number one is delay. And the fix
+[00:03:39] is to stop delaying the introduction and
+[00:03:42] the clarity of the context on the video.
+[00:03:44] Use that first sentence in as few words
+[00:03:46] as possible to give the context that the
+[00:03:48] viewer needs to have to decide whether
+[00:03:50] or not to opt in. An example of good
+[00:03:52] rapid context would be something like
+[00:03:53] this. Here are three simple ways to
+[00:03:55] improve your gut health or if you have
+[00:03:57] gut issues, these three remedies will
+[00:03:59] help you immediately. If you get those
+[00:04:01] hooks right away as the viewer, I know
+[00:04:02] exactly what these videos are going to
+[00:04:04] be about. Gut health and herbal remedies
+[00:04:06] that can help me solve it. There is zero
+[00:04:08] delay in the context and so I can opt in
+[00:04:10] as soon as possible. All right, hook
+[00:04:11] problem and mistake number two is
+[00:04:13] confusion. And when I say confusion,
+[00:04:15] what I really mean is comprehension
+[00:04:17] loss. So, in this case, the viewer is
+[00:04:19] just not understanding or comprehending
+[00:04:21] what you're saying. At this point,
+[00:04:23] you've eliminated the delay, which is
+[00:04:24] good, but the words you're using or the
+[00:04:26] phrasing of those sentences is just not
+[00:04:29] clear and it's confusing the viewer. So,
+[00:04:31] the problem here is really just a lack
+[00:04:32] of clarity in your words. And the reason
+[00:04:34] this is a problem is again, if the
+[00:04:36] viewer can't assess if this video is
+[00:04:38] actually for them because they're only
+[00:04:40] understanding like half the words you
+[00:04:41] say, then they have trouble deciding
+[00:04:43] whether or not to opt in. Here's an
+[00:04:45] example to illustrate exactly what I
+[00:04:46] mean by lack of clarity and confusion.
+[00:04:48] Imagine I started a hook like this.
+[00:04:50] These guys built a $30 million empire
+[00:04:52] and the online money they made is most
+[00:04:54] difficult to earn if you don't develop a
+[00:04:56] journaling practice like they did. And
+[00:04:57] this is a bit exaggerated obviously. Few
+[00:04:59] people actually talk like that, but you
+[00:05:00] get the point of how difficult and
+[00:05:02] confusing it was to actually parse
+[00:05:04] through what I was trying to say. If you
+[00:05:06] hear just that, you can kind of gather
+[00:05:07] the video is going to be about an online
+[00:05:09] business and maybe something to do with
+[00:05:11] journaling, but you're really struggling
+[00:05:12] to put the pieces together clearly
+[00:05:14] because of the way I framed the
+[00:05:16] sentence. And this is a classic clarity
+[00:05:18] issue. Instead, for that exact same
+[00:05:20] idea, you could write the hook like
+[00:05:22] this. These guys built a $30 million
+[00:05:24] empire and their secret for earning
+[00:05:25] money online was their insane journaling
+[00:05:28] practice. See how just changing the
+[00:05:29] words slightly and the way the sentence
+[00:05:31] is ordered makes it way easier to
+[00:05:33] understand what I'm saying. Essentially,
+[00:05:34] you as the viewer are able to absorb
+[00:05:36] more of the words. Your hit rate for
+[00:05:38] comprehension goes up and then confusion
+[00:05:40] goes down. Now, the tactics for how to
+[00:05:42] improve clarity is really about becoming
+[00:05:43] a better writer. You want to use fewer
+[00:05:45] words, but enough that the viewer can't
+[00:05:47] misunderstand you. You want to use
+[00:05:49] simpler words, ideally at a sixth grade
+[00:05:51] reading level. And you want to use
+[00:05:52] direct active voice instead of passive
+[00:05:54] voice on the sentences so they're easier
+[00:05:56] to understand. The dog jumped verse the
+[00:05:58] jump of the dog. Here are two quick tips
+[00:06:00] for immediately improving hook clarity
+[00:06:02] and reducing confusion. For the first
+[00:06:04] tip, you could just take the hook you've
+[00:06:06] written and drop it into chatbt or
+[00:06:08] claude with this prompt. I've written a
+[00:06:10] hook for a short form video about X
+[00:06:12] topic. I need help increasing the
+[00:06:14] clarity and the framing of the sentences
+[00:06:15] I used. I want the meaning to be the
+[00:06:17] exact same, but can you rewrite this in
+[00:06:19] a sixth grade reading level so that
+[00:06:20] there's no misunderstanding from the
+[00:06:22] viewer? This prompt will automatically
+[00:06:24] remix and rewrite the hook for you. You
+[00:06:25] could also just use sandcastle.ai, which
+[00:06:27] is my AI scriptw writing tool. You just
+[00:06:30] put the topic in and we'll write it for
+[00:06:31] you in a very clear way. All right, the
+[00:06:32] last tip for clarity proofing your hooks
+[00:06:34] would be to do this. When you read just
+[00:06:36] the hook, those one to two sentences in
+[00:06:38] isolation without anything else. Ask
+[00:06:40] yourself this question. Is it possible
+[00:06:42] for the viewer to misunderstand what I'm
+[00:06:44] saying in the wrong way? Is there more
+[00:06:46] than one way these sentences could be
+[00:06:48] interpreted? If so, rewrite the hook so
+[00:06:50] that you eliminate those alternative
+[00:06:52] understanding paths so there's only the
+[00:06:54] one that you want. All right. Now,
+[00:06:55] before I go on to the last two hook
+[00:06:57] mistakes, and these ones really are the
+[00:06:58] biggest, I just want to mention
+[00:06:59] something. I think becoming a master at
+[00:07:01] hooks is the single biggest lever you
+[00:07:04] can pull if you're trying to get your
+[00:07:05] content to perform better. Hooks are the
+[00:07:07] 80 of the 8020 in the content flow. Now,
+[00:07:09] if you want to become god tier at hooks
+[00:07:11] and just write bangers every single time
+[00:07:13] without thinking about it, I just filmed
+[00:07:15] the most comprehensive training on short
+[00:07:17] form hooks ever created. So, if you make
+[00:07:19] Instagram reels, Tik Toks, LinkedIn
+[00:07:21] shorts, YouTube shorts, this will feel
+[00:07:23] like a cheat code for you. What I'm
+[00:07:25] covering in this video right now, it's
+[00:07:26] like 1 to 2% of the full hook playbook
+[00:07:29] that I give in this training. In that
+[00:07:31] training, I covered these things in
+[00:07:32] depth. One, hook psychology. How do
+[00:07:34] hooks actually work under the surface
+[00:07:36] and manipulate viewers' brains? Two,
+[00:07:39] what is my 10-minute cheat code hook
+[00:07:41] framework? Literally a checklist that
+[00:07:43] you can follow every single time you're
+[00:07:44] going to write a hook that works without
+[00:07:46] fail. And three, what are examples of
+[00:07:48] good and bad hooks from 11 different
+[00:07:51] categories and niches, breaking them
+[00:07:53] down, analyzing why the good ones are
+[00:07:54] good and why the bad ones are bad? I
+[00:07:56] also built a full hooks database with
+[00:07:58] over 400 different videos, deep tagging
+[00:08:01] across hook format, strategy, visuals,
+[00:08:04] text, audio, all the components. And I
+[00:08:06] built a system for analyzing that
+[00:08:08] database and then coming up with new
+[00:08:10] hooks for yourself. I literally went
+[00:08:11] out, found the best creators in every
+[00:08:13] niche, extracted their top videos,
+[00:08:15] analyzed their hooks, and then created
+[00:08:17] frameworks and patterns in that
+[00:08:18] database. I also in this training teach
+[00:08:20] the full research method that I use to
+[00:08:22] go look at other videos, extract their
+[00:08:24] hooks. How do I actually do that? How do
+[00:08:26] you find the top videos? I teach that
+[00:08:28] whole thing. Like I said, my goal was to
+[00:08:29] make this the undisputed god tier short
+[00:08:32] form hooks resource. So, if you like the
+[00:08:33] videos on my channel and most
+[00:08:34] importantly the way I break things down
+[00:08:36] and explain things, this training will
+[00:08:38] be the best way to go from zero to 100
+[00:08:40] on short form hooks, you watch this and
+[00:08:42] you'll be set. You can access it at the
+[00:08:44] link here or in the description. All
+[00:08:45] right, hook problem number three is
+[00:08:46] irrelevance. And at this point, so far
+[00:08:48] you have solved for the first two. So,
+[00:08:50] you've eliminated delay and you've
+[00:08:52] maximized the clarity, getting rid of
+[00:08:54] the confusion so the viewer knows
+[00:08:55] exactly what the video is going to be
+[00:08:56] about. Problem number three, irrelevance
+[00:08:58] means that the viewer is not confident
+[00:09:00] that what's coming next in the video
+[00:09:02] after the hook is going to be valuable
+[00:09:04] enough to help them solve a problem. So,
+[00:09:06] they know what the video is about, but
+[00:09:07] they're unclear if it's relevant for
+[00:09:09] them. Now, there are two easy ways to
+[00:09:11] solve this problem. The first way is to
+[00:09:13] say the word you or your instead of the
+[00:09:15] words me or I when you're delivering the
+[00:09:18] hook. Most people think you should make
+[00:09:19] hooks like this. I've struggled with
+[00:09:21] skin problems my whole life. The problem
+[00:09:23] is this opens a door in the viewer's
+[00:09:25] mind to question if they see themselves
+[00:09:27] in the creator because they're thinking
+[00:09:29] this, well, if you struggle with these
+[00:09:30] problems, do I also struggle with the
+[00:09:32] same problems you do? That's what
+[00:09:34] they're questioning in their mind. If
+[00:09:35] the viewer doesn't see themsel in the
+[00:09:37] creator for a number of different
+[00:09:38] reasons, they're going to put less value
+[00:09:40] in the incoming solution, and they'll
+[00:09:42] stop watching. This is the irrelevance
+[00:09:44] problem. The viewer doesn't feel like
+[00:09:45] what's coming next will be relevant for
+[00:09:47] them. So, to solve this problem, all you
+[00:09:49] have to do is frame your hooks using you
+[00:09:51] and your. So instead of saying, "I've
+[00:09:53] struggled with skin problems my whole
+[00:09:54] life," you say, "If you've struggled
+[00:09:56] with skin problems your whole life," dot
+[00:09:58] dot dot. When you do this, the viewer
+[00:10:00] feels like the video is targeted for
+[00:10:01] them. There's no possible question or
+[00:10:03] misunderstanding because you're saying
+[00:10:04] it's for you for your problems. And this
+[00:10:06] makes the viewer hold on longer for the
+[00:10:08] hook. Now, the second way to solve for
+[00:10:10] the relevance problem is to frame your
+[00:10:12] hooks around expected value. There are
+[00:10:14] two types of videos: entertainment and
+[00:10:16] education. Both of these offer solutions
+[00:10:18] to a painoint. That solution is value.
+[00:10:20] Entertainment offers a solve for
+[00:10:21] boredom. Education offers a solve for a
+[00:10:24] specific problem. If you want your hook
+[00:10:26] to feel more relevant for your viewer,
+[00:10:27] all you have to do is agitate a painoint
+[00:10:30] that they already have so that you can
+[00:10:31] tee up a solution that is for them. For
+[00:10:34] example, can you tell the difference
+[00:10:35] between these two hooks? The first one
+[00:10:37] is these are three common trends in
+[00:10:39] skincare. And the second one is if you
+[00:10:41] struggle with acne, try these three
+[00:10:42] things. Learning about trends in
+[00:10:44] skincare is a nice to have. Solving my
+[00:10:46] acne problem is a need to have. So, if
+[00:10:48] you frame the hook around a known
+[00:10:50] painoint and you deliver it using you
+[00:10:52] and your instead of me and my, the video
+[00:10:54] will seem more targeted for the viewer
+[00:10:56] and it will hook them more. Okay, the
+[00:10:57] last hook problem number four is
+[00:10:59] disinterest. And this is the one that
+[00:11:01] most people fixate on the most. At this
+[00:11:03] point, the viewer is clear on the topic,
+[00:11:05] believes there is some relevance or
+[00:11:07] value incoming for them, but the hook
+[00:11:09] still just doesn't grab them enough.
+[00:11:11] This is the curiosity problem. The hook
+[00:11:13] just doesn't make the viewer curious
+[00:11:15] enough to want to keep watching. So,
+[00:11:16] what you want to do in the hook to solve
+[00:11:18] the disinterest problem is build a
+[00:11:20] curiosity loop. And everybody talks
+[00:11:22] about curiosity loop, but nobody ever
+[00:11:23] explains what it is. A curiosity loop is
+[00:11:25] when the viewer sees something, asks a
+[00:11:27] hypothetical question in their mind,
+[00:11:29] gets some additional context to answer
+[00:11:31] it, but that spurs a new question, more
+[00:11:33] context, new question, more context, and
+[00:11:35] so on. They keep opening loops
+[00:11:37] throughout the entire video. That's what
+[00:11:38] a curiosity loop really is. So, your job
+[00:11:40] in the hook is to open that initial
+[00:11:42] curiosity loop and start the spiral.
+[00:11:44] What is that initial question that the
+[00:11:46] viewer has where they can't look away?
+[00:11:48] They just have to wait for more context
+[00:11:49] to answer it. So, the $10 million
+[00:11:51] content question really is this. How do
+[00:11:53] you always drive curiosity and build
+[00:11:56] that curiosity loop every single time,
+[00:11:58] no matter what type of video you're
+[00:11:59] making? And the way you do this is by
+[00:12:01] setting up contrast or comparison in the
+[00:12:04] hook. Contrast is simply the distance
+[00:12:06] between the current common belief of the
+[00:12:08] viewer and some contrarian or
+[00:12:10] alternative perspective that you offer.
+[00:12:12] So, for example, if I say in the hook,
+[00:12:14] this one trick will clear up all your
+[00:12:16] acne in 45 minutes without any side
+[00:12:18] effects. What I'm really doing is
+[00:12:20] creating a comparison in your mind to
+[00:12:22] the current baseline. You got to wait 6
+[00:12:23] months, take Accutane, go through all
+[00:12:25] these side effects versus my contrarian
+[00:12:27] offer, 45 minutes, no side effects,
+[00:12:29] quick solve. That distance is contrast.
+[00:12:32] What happens when you do this in the
+[00:12:34] viewer subconscious is that when you
+[00:12:35] frame a comparison, A something they
+[00:12:38] know and B something they don't, B
+[00:12:40] triggers the sticky pain point they have
+[00:12:42] from A not solving their pain. And so
+[00:12:45] essentially that comparison acts as a
+[00:12:47] reagitator of that painoint which gets
+[00:12:49] them curious because they want to solve
+[00:12:51] it. To simplify all this, if you're not
+[00:12:53] following what I'm saying, it's A versus
+[00:12:55] B. A is what they already believe. B is
+[00:12:58] some alternative that you're suggesting
+[00:12:59] that makes their pain point solved
+[00:13:01] faster, better, or cheaper. Now, getting
+[00:13:03] good at learning how to create this
+[00:13:04] contrast with words is really the secret
+[00:13:07] to driving curiosity whenever you want.
+[00:13:08] It's honestly the secret to storytelling
+[00:13:10] at a macro level. Now, I'm not going to
+[00:13:12] go too deep into exactly how to build
+[00:13:14] this contrast and curiosity because it
+[00:13:16] really does differ for every scenario.
+[00:13:18] But what I will say is this, there are
+[00:13:20] two types of contrast. Implied contrast
+[00:13:23] and stated contrast. Stated contrast is
+[00:13:26] when you share verbally both A and B
+[00:13:29] explicitly. So, for example, saying
+[00:13:30] something like this, "Most people solve
+[00:13:32] their acne with Accutane, but I have an
+[00:13:34] herbal remedy that does it three times
+[00:13:36] faster." You're stating Accutane verse
+[00:13:38] herbal remedy, so it's impossible to
+[00:13:40] miss what that contrast is. The other
+[00:13:42] type of contrast, which is way more
+[00:13:44] subtle, is implied. And in this case,
+[00:13:46] you say what the contrarian alternative
+[00:13:48] is, but you don't reference the base
+[00:13:50] because it's implied. People know what
+[00:13:52] the base solution is. So for example, if
+[00:13:54] I say if you want to solve your acne,
+[00:13:56] this herbal supplement is eight times
+[00:13:57] more effective. If the common viewer
+[00:13:59] already knows what the baseline
+[00:14:01] solutions are, nothing, Accutane,
+[00:14:03] whatever they are, then you don't need
+[00:14:04] to say it again because it's implied
+[00:14:06] what their baseline understanding is.
+[00:14:08] Essentially, it's your contrarian take
+[00:14:10] versus the field of all other options.
+[00:14:12] So you really have two options to create
+[00:14:13] the contrast. You can go stated, which
+[00:14:15] is way more blunt, A versus B,
+[00:14:17] impossible to misunderstand, or you can
+[00:14:18] go implied, which is a little bit more
+[00:14:20] savvy and you don't really call it out
+[00:14:21] specifically. Now, tactically, when
+[00:14:23] you're writing hooks, typically the
+[00:14:24] topic clarity comes in the first
+[00:14:26] sentence, and then you set up that
+[00:14:28] contrast in the following one to two
+[00:14:30] sentences. This is why I consider hooks
+[00:14:32] to really be like two to three lines.
+[00:14:33] They're not always just a single punchy
+[00:14:35] line. Sometimes you can achieve the
+[00:14:37] clarity and the contrast all together in
+[00:14:39] one line. And if you can, those are the
+[00:14:41] easiest hooks that you can reuse. Again,
+[00:14:42] if you want the full master class on how
+[00:14:44] to do this tactically, and you want a
+[00:14:45] bunch of examples of good and bad across
+[00:14:47] every niche, and you also want a
+[00:14:48] checklist to just follow every time you
+[00:14:50] make hooks, I have that all in the hooks
+[00:14:52] master class. It's linked below. All
+[00:14:53] right, guys. That is all I've got for
+[00:14:54] this video. As a recap, we covered the
+[00:14:56] four main hook mistakes that you're
+[00:14:58] making that are preventing your videos
+[00:14:59] from outperforming. Those mistakes are
+[00:15:01] delay, confusion, irrelevance, and
+[00:15:04] disinterest. As always, please leave a
+[00:15:06] comment below if you like this video,
+[00:15:07] and just in general for feedback. I'm
+[00:15:09] always reading the comments, trying to
+[00:15:11] take those and improve. So, if this gave
+[00:15:13] you value and you liked it or didn't
+[00:15:14] like it, please leave a comment and let
+[00:15:16] me know. And remember guys, there is a
+[00:15:17] ton of free stuff in the description.
+[00:15:19] I'm literally just giving away the
+[00:15:21] answers for content. Please check the
+[00:15:22] description. If you're struggling with
+[00:15:24] any of these pain points, there's always
+[00:15:25] something in the description to help
+[00:15:26] you. And lastly, one more thing. If
+[00:15:28] you're a business owner and you really
+[00:15:29] want help improving your content, I
+[00:15:31] created a free community of only
+[00:15:33] entrepreneurs and creators. There's over
+[00:15:35] 22,000 people in there that are all
+[00:15:37] helping each other get better. There's a
+[00:15:39] bunch of free trainings. It's called
+[00:15:40] Wavy World. I got a free invite for you
+[00:15:42] in the description if you want to join
+[00:15:43] that. It's the easiest way to get
+[00:15:45] started. All right, with that, we will
+[00:15:46] see you guys on the next one.
