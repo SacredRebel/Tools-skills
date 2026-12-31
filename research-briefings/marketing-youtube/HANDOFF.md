@@ -29,7 +29,7 @@
 | 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ✅ complete | `15-storybrand-donald-miller/` | ✅ this commit |
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ✅ complete | `16-jobtread-endless-customers/` | ✅ this commit |
 | 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ✅ complete | `17-kallaway-hooks/` | ✅ this commit |
-| 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ⬜ queued | | |
+| 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ✅ complete | `18-pat-flynn-instagram-from-zero/` | ✅ this commit |
 | 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ✅ complete | `19-orenmeetsworld-viral-playbook/` | ✅ this commit |
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ⬜ queued | | |
@@ -88,6 +88,15 @@
 4. The no-face adaptation is one repeatable artifact-led constraint: red pen on one quote line, lump-sum vs line-by-line split screen, one cursor path through a plan — replaces creator charisma
 5. Measure qualified attention not virality: saves/sends by the right roles, plan submissions, estimate-review conversations — never raw views
 *Division of labor mapped: Oren = upstream ideation (which vehicle), Kallaway = first-seconds gate, StoryBrand = umbrella clarity, Sheridan = trust agenda.*
+
+**From 18 — Pat Flynn × Brock Johnson Instagram from zero:**
+1. The durable cadence lesson is sustainable volume as many independent creative tests, not literal creator-scale 4/day posting: Brock's own experiment changes multiple variables and the correct small-team translation is 4–5 strong artifact-led Reels/week if quality and follow-up survive.
+2. Hooks are multisensory first frames, not just sentences: words, visual cue/prop/motion/artifact and audio must be designed together. For no-face execution, the plan/quote/3D artifact must be legible and moving in frame one.
+3. Repeatable series/challenges need a real stake, progression, transformation or product-proving constraint; copy the structure of Gage/Discovery Deadlift/Wants and Needs, never the consumer spectacle, danger or bait.
+4. SHARE operationalizes short-form craft: Simple, Hook, Authentic, Relatable through specificity, Entertainment. For professional buyers, “entertainment” means watchable tension/reveal/contrast/clarity, not dancing or trivialization.
+5. Instagram conversion should be consent-based and human-ended: Reels create non-follower discovery, followers enable Stories/DM, keyword/comment automation can deliver a promised resource and measure intent, but expensive custom materials still convert through plan submission and human estimate review. Follow-to-DM is beta/eligibility-limited, so zero-follower accounts cannot depend on it.
+*Forensic catches: the 8% monthly benchmark, posting-causality, Bollywood account, outside-filming lift, challenge-virality prediction, exact Gage/pet-photographer numbers, DM engagement/sales lift and follower-welcome ranking effect are self-report or unverified. Recalculation: 2.5/day ≈43.8 followers/post vs 4/day ≈82.2, but confounded; 8% compounded makes 100 followers ≈251.8 in a year and is meaningless from zero. ManyChat/SPI/Brock conflicts documented. Bio/profile optimization, hashtags/SEO, collab tactics and a literal 30/60/90 calendar are not taught.*
+*Fitness: strong fit for artifact-led Reels, transparent proof-of-work, plan-pricing checklist lead magnet, inbound-only DM delivery and human consultative close. Weak fit for 4/day production, consumer stunts, pressure deadlines, automated cold DMs, fake proof/reviews or measuring raw views instead of qualified plan submissions. Division of labor: Oren = vehicle, Kallaway = verbal hook gate, Brock = visual/series/DM conversion wrapper, Sheridan/StoryBrand = substance and message.*
 
 **From 17 — Kallaway hooks:**
 1. A hook is an opt-in decision, not a clever first line: sentence one creates topic clarity, the next 1-2 create relevance and contrast
@@ -218,6 +227,7 @@
 | 12 | 843,221 |
 | 14 | 348,870 |
 | 17 | 1,294,037 |
+| 18 | 997,570 |
 | 19 | 6,222,082 |
 | 16 | 3,459,306 |
 | 15 | 2,325,865 |
