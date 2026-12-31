@@ -26,7 +26,7 @@
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ✅ complete | `12-horton-three-estimates-response/` | ✅ this commit |
 | 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ✅ complete | `13-thokey-close-65-percent/` | ⬜ ✅ this commit |
 | 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ✅ complete | `14-chris-voss-negotiation-tips/` | ✅ this commit |
-| 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ⬜ queued | | |
+| 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ✅ complete | `15-storybrand-donald-miller/` | ✅ this commit |
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ⬜ queued | | |
 | 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ⬜ queued | | |
 | 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ⬜ queued | | |
@@ -54,6 +54,15 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 15 — Donald Miller StoryBrand framework:**
+1. The usable delta beyond the StoryBrand baseline is operational rather than scientific: ask “What did you mean by that?”, say the clear part rather than the clever part, choose one umbrella promise, own one recognizable customer problem, run the Sharpie audit (target ten problem mentions), and repeat short soundbites across every surface.
+2. The customer is the hero and the company is the guide; the guide needs empathy plus competence. For a company with no US proof, competence must be verifiable proof-of-work — transparent assumptions/exclusions, sample line-by-line pricing, specifications, lead-time literacy and responsive technical answers — never invented testimonials, logos, years of results or outcome guarantees.
+3. Three-step plans, direct CTAs and the affirmation close transfer to high-consideration B2B only when the ask matches the real decision point: send plans, schedule a line-by-line review, approve a corrected scope or shortlist a system. Do not use “buy now” pressure before purchase is actually being requested.
+4. Success/failure stakes, identity transformation and the controlling idea are useful only when proportionate; the main quality gate is story-loop consistency — the product/process must visibly close the same tension the opening problem created.
+5. The practical one-liner drill is cheap and reusable: three minutes for the problem, three for the product/process as solution, three for the customer result, then assemble and test. AI can rough-draft BrandScripts and assets, but every factual authority claim must be human-verified before use.
+*Forensic catches: the 600–800 resting-calorie figure, 5,000 ads/day statistic, 30% daydreaming statistic, ancient/evolutionary attention formula, unnamed candidate financing, Ramsey revenue, supplement doubling and causal “sales will go up” lines are unverified or contradicted. The MARTA demonstration's 4,500 employees/APTA framing conflicts with MARTA's own October 2024 release quoting 5,000 employees; its fare-payment instructions are stale because MARTA's newer Breeze system replaced old cards/tickets/app behavior. The AI-generated “700 certified coaches” line conflicts with the current certification page's “more than 300” community count. The description timestamp “101:35 Outro” is malformed for a 61:52 video and should be read as 1:01:35. The funnel is first-party free video → limited free StoryBrand.ai → paid Pro/book/coach directory/$10K certification; no affiliate parameters appear in the description itself, but a downstream official book page exposes an Amazon affiliate-style tag for at least one Miller book.*
+*Fitness: strong fit for homepage/offer/outreach soundbite discipline, the free line-by-line plan-pricing offer, three-step professional plans, ethical direct CTAs and zero-proof authority design. Weak fit for consumer-product pressure closes, invented catastrophe stakes, AI copy pasted without verification, or claims that require existing reviews/logos/results. Reject-and-name: fake authority, fake scarcity/urgency, exaggerated failure stakes, guaranteed sales outcomes and follow-up after opt-out.*
 
 **From 13 — Thokey close-65% interview:**
 1. A close percentage without a denominator card is uninterpretable: population, stage, numerator, time window, exclusions, lead mix and margin/cancellation quality must be defined before any conversion claim is repeated
@@ -183,6 +192,7 @@
 | 10 | 709,707 |
 | 12 | 843,221 |
 | 14 | 348,870 |
+| 15 | 2,325,865 |
 | 13 | 1,499,071 |
 | 11 | 256,848 |
 | 6 | 16,037,478 |
@@ -193,3 +203,5 @@
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
 Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation, plus a 55,290-byte local text copy of the Elixir article whose upstream web-content fetch was not byte-metered; neither is included in the retained-artifact total above.
+
+Video 15 note: the 2,325,865-byte total is the exact YouTube metadata/caption/thumbnail/storyboard acquisition ledger (including the retained storyboard MHTML and full metadata JSON working artifacts); official verification pages used for fact checks were accessed through search/web fetch but not byte-metered or retained, so they are not included. Video/audio media bytes remain zero.

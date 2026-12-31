@@ -1,0 +1,17 @@
+Acquisition ledger — YouTube video S8lH_TdQZgs
+Compiled 2026-12-30. Video/audio media bytes: 0.
+
+Retained acquisition artifacts (byte sizes):
+metadata.txt .......... 3,467
+transcript.json ....... 123,472
+tags.txt .............. 317
+thumb.webp ............ 49,324
+sb.mhtml .............. 1,444,622
+metadata-full.json .... 704,663
+TOTAL ................. 2,325,865 bytes
+
+Notes:
+- sb.mhtml and metadata-full.json are retained in the extraction cache crv-out/yt-S8lH_TdQZgs/ as working evidence; the canonical source archive carries lean metadata, captions, chapters, tags, thumbnail, selected frames and verification notes.
+- transcript.txt, chapter files, metadata-summary.json, contact sheets and resized embedded frames are derived locally and are not counted as acquisition bytes.
+- Official verification pages used for fact checks were accessed through search/web fetch but were not byte-metered or retained, so they are not included in the acquisition total.
+- No video or audio stream bytes were downloaded.
