@@ -1,0 +1,39 @@
+id: 9sRnsvKKQpo
+title: How to Sell Architects
+author: Mark Mitchell
+length_seconds: 4796
+publish_date: 20160617
+thumbnail_url: https://i.ytimg.com/vi/9sRnsvKKQpo/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction and Roadmap
+  02. [00:01:48] Understanding the Industry
+  03. [00:03:42] Adopting a Contrarian Approach
+  04. [00:05:59] Actionable Sales Strategies
+  05. [00:08:43] The Core Keys to Success
+  06. [00:12:46] Educating Before Selling
+  07. [00:16:48] Industry Disruption
+  08. [00:20:03] Online Presence and Marketing
+  09. [00:23:16] Market Consolidation Trends
+  10. [00:26:04] Green Building and Multifamily
+  11. [00:29:31] Marketing Automation
+  12. [00:32:24] Panelized Construction
+  13. [00:34:02] Design Build Dynamics
+  14. [00:36:48] Revisiting Commercial Warranties
+  15. [00:39:49] Global Competition
+  16. [00:42:12] Common Company Mistakes
+  17. [00:45:47] The Importance of Contractors
+  18. [00:47:31] Secret Weapons: Service and Knowledge
+  19. [00:51:54] Executing the Sales Call
+  20. [00:55:29] Architect Specialization
+  21. [00:58:42] Project Power Dynamics
+  22. [01:02:41] Understanding Motivations
+  23. [01:05:48] Lunch and Learns vs. Webinars
+  24. [01:08:21] Strategic Targeting
+  25. [01:12:19] Proactive Relationship Building
+  26. [01:15:17] Webinar Summary and Resources
+
+description:
+Mark Mitchell of Whizard Strategy gives you key information on how to grow your sales in the Building Materials industry by teaching you how to sell to Architects.

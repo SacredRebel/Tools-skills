@@ -17,7 +17,7 @@
 | 3 | [How To Get Customers So Fast It Feels ILLEGAL — Hormozi](https://www.youtube.com/watch?v=FMzKk73iUhw) | 42m | A | ✅ complete | `03-hormozi-customers-fast/` | ✅ this commit |
 | 4 | [6 Lead Magnet Examples — Carly Meyers](https://www.youtube.com/watch?v=o09sgJIKyf4) | 18m | A | ✅ complete | `04-carly-meyers-lead-magnets/` | ✅ this commit |
 | 5 | [How to Package Your Service Correctly — The Futur](https://www.youtube.com/watch?v=LdPHurNaIec) | 12m39s | A | ✅ complete | `05-futur-package-your-service/` | ✅ this commit |
-| 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
+| 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ✅ complete | `06-mark-mitchell-sell-architects/` | ✅ this commit |
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ✅ complete | `07-venveo-getting-specified/` | ✅ this commit |
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ✅ complete | `08-greence-ai-visibility-specifications/` | ✅ this commit |
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ✅ complete | `09-yc-cold-emails/` | ✅ this commit |
@@ -86,6 +86,15 @@
 5. The three questions as standing hygiene: What does it mean? / How do you know that? / Who cares? — vague market fear never survives the drill
 *Forensic catch: the 75m compilation is 4 stitched recordings; minutes 29:02-42:20 are a verbatim replay of 0:00-13:18 (unique content ~61m). Zero scarcity/urgency teaching — a win for our constraints.*
 
+**From 06 — Mark Mitchell selling to architects:**
+1. Do not chase projects; convert specialist firms into repeat customers. The architect matters, but the video's own power/knowledge map and Mitchell's later writing both correct the naive reading: owners/developers, facilities managers, contractors, distributors and manufacturers can control different decisions, so architects are a high-value route when they truly influence the building type — not a universal center of the universe.
+2. Educate before selling and build the 10pm answer layer: ungated applications, dimensions, configurations, performance data, installation constraints, warranty, lead time, samples, downloads and expert contact. AIA 2016/2019/2023 evidence strongly supports manufacturer websites + education as primary research behavior, while warning that education must teach rather than become a thinly disguised pitch.
+3. The focus procedure is the targeting delta: choose best-fit building types, check three-to-five-year activity, then map specialist firms. For us that means one hero category and one/two building types first, not every architect in California; top-firm rankings are only a dated starting point and smaller specialists may be better first customers.
+4. Service and knowledge leadership are operational capabilities, not adjectives: fast truthful answers, transparent assumptions/exclusions, real lead-time/logistics knowledge, installation-interface competence, specification/submittal help, contractor readiness and post-specification defense. The free line-by-line plan-pricing offer should be packaged as exactly this kind of educate-first artifact.
+5. The 2026 reading must include Mitchell's later caution: spec defense and “or equal” positions favor larger manufacturers; treating all architects alike, idealizing them, or underestimating the cost/risk of changing a specification are named mistakes. Use architect education where architects matter, while also serving design-builders, contractors, owners and owner-builders through the routes they actually use.
+*Forensic catches: the design-build slide's >50%-by-2015 implication is contradicted by DBIA/RSMeans and later DBIA/FMI evidence; “Elon invented Tesla” and “power-generator business” are factual compressions; Mini Sky City and 461 Dean Street are separate projects, and Mini Sky City's 19 days were above-ground assembly bursts after months of fabrication/foundation work and a long stoppage — not total project duration; exact architect/firm/new-entrant numbers are only approximately right; “seven-star service” is a metaphor; the Manhattan tear-down anecdote remains unverified.*
+*Fitness: strong fit for educate-first technical assets, manual curated outreach, free plan-pricing as initial value, specialist-focus targeting and service-led follow-up. Weak/late fit for HubSpot-scale automation, expensive trade-show/CE programs, high-volume outreach and broad multi-category targeting before proof. Reject-and-name: bought lists, automated cold calls/texts, fake reviews or US project proof, invented scarcity, pressure cadence, lowball-then-change-order bidding and follow-up after opt-out.*
+
 **From 07 — Venveo getting specified:**
 1. Specification is friction management, not persuasion: architects reuse familiar Frankenstein specs because new products are hard to research/draw/defend under deadline — win by being easier than the recycled default
 2. Give an initial return on value BEFORE capture: ungated spec sheets/application guidance/installation details; the free line-by-line plan pricing IS a strong initial-value mechanism
@@ -131,8 +140,11 @@
 | 3 | 1,479,386 |
 | 4 | 509,800 |
 | 5 | 1,147,472 |
+| 6 | 16,037,478 |
 | 7 | 2,482,993 |
 | 8 | 2,354,925 |
 | 9 | 967,913 |
+
+Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
 Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation, plus a 55,290-byte local text copy of the Elixir article whose upstream web-content fetch was not byte-metered; neither is included in the retained-artifact total above.
