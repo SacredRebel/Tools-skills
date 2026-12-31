@@ -1,0 +1,153 @@
+# Writing content AI can't just summarize away  [00:48:19 - 00:56:05]
+[00:48:19] >> Logan Shinholser: Different types of articles mirror different like.
+[00:48:26] Like think about Buzzfeed.
+[00:48:27] Buzzfeed's whole thing is like 14 types of restaurants that you never want to go to again.
+[00:48:35] It's a listicle.
+[00:48:35] >> Aaron Horner: Yeah, right.
+[00:48:36] >> Logan Shinholser: That's hard to summarize.
+[00:48:37] But for a pricing thing, like, a lot of people just want, like a ballpark summary
+[00:48:40] of, like, what this thing costs.
+[00:48:42] >> Aaron Horner: Yeah.
+[00:48:42] >> Logan Shinholser: You still want to write about that stuff on your website
+[00:48:46] because it still helps to inform people of what things cost.
+[00:48:49] And you're the one that's actually informing them of doing it.
+[00:48:52] Now, on that page, you would love to be able to have, like, yes, you have a summary.
+[00:48:55] But the idea would be that if you have this summary that gets listed in AI
+[00:48:59] overviews, it would then have like, hey, here's the actual, like, link to this page.
+[00:49:04] And people click on that link to go to the cost page.
+[00:49:06] You would then be able to have, like, examples of like, this kitchen costs 150.
+[00:49:10] Here's a quick blurb. Why?
+[00:49:12] And then here's a link to the actual page.
+[00:49:14] >> Aaron Horner: I see.
+[00:49:14] So then you're drawing them in.
+[00:49:16] >> Logan Shinholser: You're.
+[00:49:17] >> Aaron Horner: You're saying like, yes, on average, this is what it cost.
+[00:49:20] But I can give you specific examples if you'll come see this. Yes, essentially, yes.
+[00:49:24] Yeah.
+[00:49:24] >> Logan Shinholser: And that's much harder to just have ChatGPT write a generic thing.
+[00:49:28] >> Aaron Horner: Yeah.
+[00:49:28] >> Logan Shinholser: So with that, so now we're, we're going through like what blogs
+[00:49:31] are still meant to be used for.
+[00:49:33] Now on top of this, let's take the example of maybe they never get to your website,
+[00:49:38] maybe they never actually go there, but they're just on their own chat GPT and
+[00:49:42] they're saying, I need to find a remodeler that can do a kitchen that is in a transitional style.
+[00:49:48] I want an appliance garage.
+[00:49:49] They need to be somebody that's reputable in the area and I don't want to spend more than 200 grand.
+[00:49:54] >> Aaron Horner: Okay.
+[00:49:55] >> Logan Shinholser: What I will do is go out and try to find and be a professional
+[00:49:58] matchmaker and find people that will actually do those things. Yeah.
+[00:50:01] Now what ends up happening is I will go out and if we have an article that helps to
+[00:50:06] summarize what your pricing is, that can help.
+[00:50:08] Check that box of can we even do a kitchen that's transitional with an appliance
+[00:50:12] garage for less than 200 grand or not?
+[00:50:15] >> Aaron Horner: Okay.
+[00:50:15] >> Logan Shinholser: If we simply say here's a bunch of feature project pages and
+[00:50:18] it's up to AI to try to decipher it and figure it out.
+[00:50:21] It costs AI money to crawl through more and more pages.
+[00:50:24] >> Aaron Horner: Yeah.
+[00:50:25] >> Logan Shinholser: So you would love to have like a overview of what costs is on
+[00:50:30] your website but be able to use real life examples and link out to them.
+[00:50:34] But when AI is doing this search, they're not searching for, you know, remodeling
+[00:50:39] website with a bunch of examples of different projects that have this on it and
+[00:50:44] this, they just want to like, hey, cost of, you know, like maybe they, they deem
+[00:50:49] like the criteria of like remodeler kitchen cost is under 200 grand.
+[00:50:53] They go, okay, I found four people that talk through on their website that they can
+[00:50:57] do a kitchen for under 200 grand.
+[00:50:59] Now once I look through those four people, what I noticed was that two of them
+[00:51:03] talked about appliance garages.
+[00:51:05] So we're going to kick out the other two that do not.
+[00:51:07] So now we're down to two people that have conversation on the website around appliance garages.
+[00:51:12] The big difference was contractor Remodeler A, which is Aaron's Remodeling has a
+[00:51:17] bunch of different examples of different projects on their site.
+[00:51:21] As we've dove deeper into it, they've been in business for four years, they have a
+[00:51:25] ton of reviews and they talk about the different styles they build in.
+[00:51:28] Transitional is one of them contractor B Just has a generic blog post that says we
+[00:51:33] can do a kitchen for under 200 grand.
+[00:51:35] >> Aaron Horner: Okay.
+[00:51:36] So it's kind of a dance you're having to do here with giving the right amount of
+[00:51:40] information in, in the right way to make sure that you're getting people back to your site still.
+[00:51:45] >> Logan Shinholser: Yes.
+[00:51:46] >> Aaron Horner: Yeah.
+[00:51:46] >> Logan Shinholser: So you still want those feature project pages because
+[00:51:49] ultimately those are still going to be the things that they're going to go there and
+[00:51:52] like, ooh and awe about.
+[00:51:53] And like in, in this industry, it's still very much is a slower sales cycle.
+[00:51:57] Like, you're not going to go to somebody's website and go, dan, that looks good.
+[00:52:01] I'm calling them right now.
+[00:52:01] You're still going to like come back and forth, like over the next couple of months,
+[00:52:05] like as you're slowly deciding and there's going to be some instance in your life
+[00:52:09] that you go to somebody else's kitchen and they go, wow, this is amazing.
+[00:52:13] Let's just pull the trigger.
+[00:52:14] You've been looking at this person's website for four months now.
+[00:52:16] Let's pull the trigger.
+[00:52:18] But you need to basically take the information that we had in that 45 minute
+[00:52:22] interview in the project, build out a project page, but then build out a bunch of
+[00:52:27] other helpful pieces of content that will then align with what other things people want to know about.
+[00:52:34] >> Aaron Horner: Okay. Okay.
+[00:52:35] >> Logan Shinholser: So, and we're even getting to the point where there's like a
+[00:52:38] type of blog post that's called like the job that needs to be done.
+[00:52:42] And what that is is writing about topics that people may not explicitly be searching for in Google.
+[00:52:48] So and I a concept of that would be you are going to Google, you're going to type in
+[00:52:53] what does a kitchen remodel cost?
+[00:52:55] >> Aaron Horner: Okay.
+[00:52:56] >> Logan Shinholser: Okay.
+[00:52:56] Would that be a realistic search that you would type in?
+[00:52:58] >> Aaron Horner: Yeah.
+[00:53:00] >> Logan Shinholser: What an unrealistic search would type would be is, I just got
+[00:53:03] quoted $150,000 to remodel my kitchen. Am I getting scammed?
+[00:53:07] Yeah, nobody's really going to search for that.
+[00:53:09] >> Aaron Horner: Yeah, like maybe that becomes a conversation you have with an AI.
+[00:53:13] >> Logan Shinholser: Like, and that's the thing though is AI, when you write these
+[00:53:17] other types of blogs, it's basically saying, we know people are not specifically
+[00:53:21] going to be seeking this thing out, but we're going to actually help to educate
+[00:53:25] people on these topics and basically go, hey, look, you don't know if you're
+[00:53:28] actually like, you know, you're not going to search for this thing.
+[00:53:32] But ChatGPT saw that you wrote this.
+[00:53:34] We actually have a relevant article that talks about what should happen in $150,000 kitchen.
+[00:53:40] Now we're able to start to connect the dots.
+[00:53:42] >> Aaron Horner: Interesting.
+[00:53:43] >> Logan Shinholser: So it's almost like taking like the nuancey things of like,
+[00:53:46] hey, I know what you're saying is what does the kitchen model cost?
+[00:53:49] But what you're really thinking is, am I getting scammed on $150,000 kitchen?
+[00:53:53] And guess what?
+[00:53:54] We have an article for both of those things.
+[00:53:55] >> Aaron Horner: Yeah.
+[00:53:56] >> Logan Shinholser: So that's where some of this like nuance of this stuff starts
+[00:54:01] to come in, where you're trying to cover a wide range of topics.
+[00:54:06] Because it used to be you want to write around what's a kitchen model cost in
+[00:54:09] Charlotte, but now you take all the information from a project and you could
+[00:54:13] basically take one project and if you do a 45 minute interview on them, tons of information.
+[00:54:18] So the one that we talked through earlier would be like all about appliance garages,
+[00:54:22] talking about types of like, first off, do you even need a design for your project?
+[00:54:26] Next one would be what types of designs are beneficial in the remodeling space?
+[00:54:31] Or hey, I have an interior designer, Can I hire a remodeler on top of that, like
+[00:54:36] there's a bunch of different subtopics that you can cover within the, the actual
+[00:54:42] conversation in that 45 minute piece that starts to like really show, you know, all
+[00:54:47] elements of what went into that kitchen project.
+[00:54:51] >> Aaron Horner: Okay, okay.
+[00:54:52] >> Logan Shinholser: So you're, you're really starting that kitchen project, which
+[00:54:55] again is the experience part that is hard to fake.
+[00:54:56] It's hard to just have ChatGPT whip one of those things out.
+[00:54:59] You're actually talking through real life examples and that makes you unique because
+[00:55:04] nobody else has those photos with that story online.
+[00:55:07] >> Aaron Horner: Okay.
+[00:55:08] So now what I'm, I'm hearing is yes, we're.
+[00:55:10] That project is very important.
+[00:55:12] And like those conversations that you're having with the, the remodelers about like
+[00:55:16] the more intricate details of the design process and the pre construction where I
+[00:55:21] previously said like that was a lot.
+[00:55:23] How do you actually use all of that?
+[00:55:25] What you're essentially what you're saying is that it all gets used in all of these
+[00:55:31] like surrounding articles designed to, for both Google and AI to bring people back
+[00:55:36] to those central pages of the project.
+[00:55:39] >> Logan Shinholser: Yes.
+[00:55:40] >> Aaron Horner: Okay, okay.
+[00:55:41] >> Logan Shinholser: So you're basically taking one project and turning it into a
+[00:55:44] ton of different pieces of content.
+[00:55:46] Yeah, we even gone through the fact that podcasting, YouTube videos, social media
+[00:55:52] posts, all those also piggyback off of this as well. But like that's your.
+[00:55:57] Let's just call it.
+[00:55:58] Your intent base is going to be.
+[00:55:59] Now we're going to write blog posts all around the information that we get from this one project.
+[00:56:03] With examples.
+[00:56:04] >> Aaron Horner: Yeah.

@@ -1,0 +1,19 @@
+ACQUISITION LEDGER — yt-G7LzHHMCWbA — 2026-12-31
+Retained acquisition artifacts (bytes):
+  metadata.txt          4,196
+  transcript.json     151,908
+  tags.txt                216  (recovered from yt-dlp metadata; YoutubeTags bot-blocked)
+  thumb.webp           46,614
+  sb.mhtml          2,102,866  (50 storyboard sprites)
+  -------------------------
+  retained subtotal 2,305,800
+
+Transient (parsed and discarded, not retained):
+  yt-dlp full dump 11,663,757  (--dump-json player response; compact metadata extracted first)
+
+TOTAL acquisition proxy: 13,969,557 bytes
+Media bytes (video/audio): 0 — invariant, cardinal rule observed.
+
+Derivatives (not counted as new acquisition): transcript.txt, metadata-compact.json,
+chapter/chunk files, transcript-grouped.json, transcript-html.txt, frame extraction,
+montage, base64 encoding, validation files.

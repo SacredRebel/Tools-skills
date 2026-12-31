@@ -1,0 +1,55 @@
+id: G7LzHHMCWbA
+title: The 6-Step Marketing Strategy for a Remodeling Company
+author: Contractor Growth Network
+length_seconds: 4435
+publish_date: 20260708
+thumbnail_url: https://i.ytimg.com/vi/G7LzHHMCWbA/maxresdefault.jpg
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Why CGN is updating the strategy from episode 466
+  02. [00:03:36] The six-step framework, recapped
+  03. [00:09:56] Traffic: intention-based vs. demographic-based
+  04. [00:18:10] How AI search changed SEO, and the Reddit-gaming era
+  05. [00:21:44] Why AI writing actually reads like AI
+  06. [00:26:26] Ideal client: pick one real person, not a generic avatar
+  07. [00:31:18] Reverse-engineering a featured project, step by step
+  08. [00:39:33] Turning one project into a featured project page
+  09. [00:48:19] Writing content AI can't just summarize away
+  10. [00:56:05] "Digital yard signs": social ads to the neighbors
+
+description:
+A year ago, in episode 466, we laid out the entire six-step marketing strategy for a remodeling company. A lot has changed since — the market has slowed, AI search has gone from a curiosity to a real force, and the tactics that used to move the needle have shifted. In this episode of the Contractor Growth Network podcast, Logan Shinholser and Aaron Horner give you a "State of the Union" on what CGN is now doing differently for its remodeling clients, and why.
+
+The foundation hasn't changed: know your ideal client and their real problem, articulate how you solve it, back it up with strong branding and media, and tie it all together on a website that reads like a tailored resume for your business. 
+
+What's changed is everything above the foundation — the traffic layer. Logan and Aaron break down how Google's AI search is reshaping SEO, why the Reddit-gaming era already came and went, and why "by the book" still wins even if it's the slowest lane. 
+
+They also get into why AI writing reads like AI — it's the uniform sentence length and the talking-a-lot-about-nothing, not just the word "delve" — and what that means for how you should produce content now.
+
+From there it gets practical. As AI makes generic content effortless, the only real edge left is proof, so the whole strategy now centers on specific, real projects. Logan walks through capturing a project in a 45-minute interview instead of a fill-in-the-blank form, turning that one project into a featured project page, and then spinning it into a web of supporting content — informational blogs, "am I getting scammed?" job-to-be-done posts, cost pages with real examples — that builds topical authority and gives people (and AI) a reason to land on your site instead of a summary. Then he covers the demographic side: running social ads as "digital yard signs" that put a finished project in front of the exact neighborhood it's in.
+
+If you're doing scattered marketing tactics without an overall strategy — or you're wondering how to fold AI into your business without sounding like everyone else — this episode gives you a clear, current playbook.
+
+
+00:00 — Why CGN is updating the strategy from episode 466
+03:36 — The six-step framework, recapped
+09:56 — Traffic: intention-based vs. demographic-based
+18:10 — How AI search changed SEO, and the Reddit-gaming era
+21:44 — Why AI writing actually reads like AI
+26:26 — Ideal client: pick one real person, not a generic avatar
+31:18 — Reverse-engineering a featured project, step by step
+39:33 — Turning one project into a featured project page
+48:19 — Writing content AI can't just summarize away
+56:05 — "Digital yard signs": social ads to the neighbors
+
+💻 Ready to grow your contracting business? 
+
+Visit https://www.contractorgrowthnetwork.com for expert resources and support!
+
+Connect With Us:
+📸 Instagram: https://www.instagram.com/contractorgrowthnetwork1/
+📘 Facebook: https://www.facebook.com/contractorgrowthnetwork/
+✨ View Recent Projects: https://www.contractorgrowthnetwork.com/featured-projects/
+🎙️ Listen to Our Podcast: https://www.contractorgrowthnetwork.com/podcast/

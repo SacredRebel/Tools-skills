@@ -1,0 +1,1433 @@
+[00:00:00] >> Aaron Horner: About a year ago, we released episode 466, which was an overview of
+[00:00:04] your company's entire marketing strategy.
+[00:00:06] It was a high level overview of everything that you should be doing to consistently
+[00:00:10] be attracting and landing your ideal clients.
+[00:00:13] Well, now we're about a year later and things have changed, both in the market and with AI.
+[00:00:17] And so Logan's coming on the show to talk about everything that we've seen change
+[00:00:21] with all of our remodeling clients over the past year and what we are changing to our marketing strategy.
+[00:00:26] So to make sure that our clients are staying ahead of the game when it comes to
+[00:00:30] showing up and being the company that people trust, even in this new era of AI.
+[00:00:35] So even if you're not using CGN as your marketing company, this is a helpful episode
+[00:00:39] for anybody that feels like they're doing kind of random marketing tactics and
+[00:00:42] they're trying a few different things, but they don't have an overall strategy and
+[00:00:46] they're not sure what to do.
+[00:00:47] How do they incorporate AI into the business, how they do that while still
+[00:00:50] maintaining trust with their clients?
+[00:00:52] Today we're answering all of those questions and sharing.
+[00:00:54] Here's exactly what we're doing with our remodeling clients as a result of what we've seen,.
+[00:01:01] >> Logan Shinholser: Everyone.
+[00:01:01] Welcome back to the Contractor Growth Network podcast.
+[00:01:03] I'm Logan Shinholser and I'm joined by Aaron Again. Aaron again.
+[00:01:08] So we're going to be revisiting an older episode that just, you know, the top right is it.
+[00:01:14] Does that show low battery?
+[00:01:16] >> Aaron Horner: No, that's a recording design.
+[00:01:18] >> Logan Shinholser: Oh, I'm an idiot. Should you start over?
+[00:01:20] >> Aaron Horner: No, that's cool.
+[00:01:21] That's a little behind the scenes for people.
+[00:01:23] >> Logan Shinholser: Oh, okay. All right, Cool.
+[00:01:24] All right, we'll keep it going.
+[00:01:25] So we're gonna be revisiting an episode that is one of our most popular ones.
+[00:01:30] It's all like the six steps of, like, marketing your remodeling company.
+[00:01:33] And the reason that we're doing this is we recorded that one a year ago.
+[00:01:36] And in the world of digital marketing, it moves so quickly that it's like dog years.
+[00:01:41] We're like a year on earth is like seven years in, like the digital space.
+[00:01:47] So this stuff constantly is updated and changed, and there's certain things that we
+[00:01:52] want to dive into that are like, hey, this stuff is still the exact same and it
+[00:01:56] probably will be the exact same for a very long time.
+[00:01:59] And then these are some of the things that have updated since then.
+[00:02:02] And we're going to kind of put a bit of A a different spin on today and focus on how
+[00:02:07] to probably make that last episode, the 466 one, a little bit easier to go through and comprehend.
+[00:02:14] >> Aaron Horner: Okay, so am I right in thinking this is kind of like a State of the
+[00:02:18] Union, like cgns, like, hey, just so you guys are aware, here's what we're seeing as far as marketing.
+[00:02:23] Here's working.
+[00:02:24] Here's our updated marketing strategy.
+[00:02:26] Just so everybody's aware.
+[00:02:27] Working with us, not working with us.
+[00:02:29] Here's what we're seeing is working best right now.
+[00:02:31] >> Logan Shinholser: Yeah, we like live in this stuff a lot.
+[00:02:33] And it's a lot of like deciphering what's real, what's not real.
+[00:02:37] There's a lot of like, especially like I see a lot of like LinkedIn and Facebook
+[00:02:42] where people like, oh, I, I fired my entire operations, you know, department, or I
+[00:02:47] find my whole marketing department and now I just have like AI run the whole thing.
+[00:02:52] And then when you like dive into it, you realize like that person's a one person company.
+[00:02:56] Like they never actually had anybody.
+[00:02:58] Yeah, but it's good like clickbait stuff.
+[00:03:01] But a lot of like what those tools are that they're telling you, like, oh, you could
+[00:03:05] do this for, you know, using AI.
+[00:03:07] Like a lot of those things when you actually look at it, like I would say most of
+[00:03:10] the time, because I'll read through them most of the time.
+[00:03:13] It's better than nothing.
+[00:03:15] >> Aaron Horner: Yeah.
+[00:03:15] >> Logan Shinholser: But if you have some sort of operations or some sort of
+[00:03:18] marketing department, it's usually going to be very generic and kind of sloppy with
+[00:03:22] how it's approaching things.
+[00:03:23] And it's not actually like that beneficial.
+[00:03:25] It's more of a waste of time.
+[00:03:26] But it's a really good like buzz, clickbaity worthy post.
+[00:03:32] >> Aaron Horner: Sure.
+[00:03:32] >> Logan Shinholser: So hopefully today we'll kind of dispel some of those as well.
+[00:03:35] >> Aaron Horner: Cool.
+[00:03:35] >> Logan Shinholser: Cool.
+[00:03:36] >> Aaron Horner: Okay.
+[00:03:36] >> Logan Shinholser: All right, so just kind of recap what 466 was and it's the
+[00:03:40] episode title or episode number.
+[00:03:41] But like we reference it so much that it's kind of just like synonymous with what it peak market.
+[00:03:47] Yeah, yeah, you just know it.
+[00:03:50] It's six steps and it's the same six steps that we've always really approached this
+[00:03:54] with is step one is understanding who your ideal client is, what problems are,
+[00:03:58] dealing with, what they really want.
+[00:04:00] Basically it's the whole premise of like why they're going to be hiring you.
+[00:04:04] And it's not necessarily that they're hiring you because you're good at customer service.
+[00:04:08] It's.
+[00:04:08] They have some sort of problem in their home that they want solved or fixed.
+[00:04:13] >> Aaron Horner: Yeah.
+[00:04:13] >> Logan Shinholser: So step two is going to be unique selling proposition.
+[00:04:17] The biggest gripe I, I think I get from people is like, we don't really do things
+[00:04:20] necessarily super different from everybody else in my area. So a lot of it is more.
+[00:04:24] So think of it as like if the ideal client avatar is like the problems that
+[00:04:29] somebody's facing, you're now highlighting and articulating the solutions.
+[00:04:34] So it doesn't have to necessarily be unique. Sometimes it is unique.
+[00:04:37] Sometimes you do things in a different way where you're able to do things faster or
+[00:04:41] you have access to a certain type of material, or you're overall just better at
+[00:04:45] design or better at project management.
+[00:04:47] So it is a little bit more unique, but a lot of times it's really just showing the
+[00:04:52] certainty of being able to hire you specifically for that project and then go, wow,
+[00:04:57] this is exactly what I want. I'm in.
+[00:04:59] >> Aaron Horner: Okay.
+[00:05:00] >> Logan Shinholser: So it doesn't that necessarily have to be the, you know, unique
+[00:05:03] and different than everybody else, but it has to basically show them like, if you
+[00:05:06] have a problem, we will solve it.
+[00:05:07] And here's exactly how we will solve it.
+[00:05:09] >> Aaron Horner: Okay.
+[00:05:10] >> Logan Shinholser: Step three is going to be all coming down to media branding, basically.
+[00:05:14] Do we have the right visuals associated with what we do for work?
+[00:05:20] So it starts with your logo and your branding.
+[00:05:23] So, you know, our take is kind of like the logo has to look good.
+[00:05:27] It doesn't have to be the most immaculate thing in this industry.
+[00:05:31] You know, remodeling, design, build things that are more like, like, you know, restoration hardware.
+[00:05:36] I don't think has like a super sexy logo. It's just an rh.
+[00:05:40] >> Aaron Horner: Yeah.
+[00:05:41] >> Logan Shinholser: So fancy font though.
+[00:05:42] Right, right, right, font.
+[00:05:44] But like the work itself kind of carries a lot of it.
+[00:05:47] So in other trades, like home services, where it's a lot more commoditized, then you
+[00:05:51] need something that stands out a lot more.
+[00:05:54] >> Aaron Horner: Yeah.
+[00:05:54] >> Logan Shinholser: And it works really well if you have a ton of service vehicles on the road.
+[00:05:58] But if you're in the revaling space, you typically aren't.
+[00:06:00] You know, you maybe have a half a dozen vehicles on the road.
+[00:06:03] You're not going to have 50 vehicles on the road having something that stands out that much.
+[00:06:09] Like it's.
+[00:06:10] I'm not saying it's not important, it's just not the end all be all.
+[00:06:13] Like it would be in like a home service space.
+[00:06:15] >> Aaron Horner: Sure.
+[00:06:16] >> Logan Shinholser: Visuals also being photos, videos, design, renderings, anything
+[00:06:20] that's like a visual thing that gets somebody more bought into what you do that is the third step.
+[00:06:25] >> Aaron Horner: Okay.
+[00:06:26] So we're identifying your ideal client, their deeper problem.
+[00:06:30] We're finding basically the solutions that we can provide that answered those, those
+[00:06:35] specific problems and then having media that backs that up.
+[00:06:39] So it's not just our words saying what we do, but now we're proving it with our
+[00:06:43] photos, our videos, our logo, our brand.
+[00:06:45] >> Logan Shinholser: Yeah, like the, the branding is, is separate from like the
+[00:06:48] actual photos and videos because like the branding is more of like company focused
+[00:06:52] while like the photos of, let's say like the work, like photo is just like a medium,
+[00:06:56] it's just a way to capture something.
+[00:06:58] But like headshots of the team that, you know, if you show off, you know, head, like
+[00:07:03] a nice looking headshot where it looks like it was professionally done, everybody is smiling.
+[00:07:08] That shows a happy team.
+[00:07:10] Happy team is more trusting to be inside the home.
+[00:07:12] >> Aaron Horner: Yep.
+[00:07:12] >> Logan Shinholser: Photos of the work itself.
+[00:07:13] We've, we've talked at length around good photos versus bad photos versus mediocre photos.
+[00:07:20] And it's almost as if like mediocre photos are like the kiss of death.
+[00:07:23] Because it's not bad enough that you're like, oh, I have to make a big change, but
+[00:07:26] it's not good enough that's going to move the needle with anybody.
+[00:07:29] So yeah, photos are really just a medium of like capturing projects.
+[00:07:32] And we'll talk more about that today.
+[00:07:33] But basically it's like we need, as a marketing company, we like in this industry,
+[00:07:39] we need to have great photos to be able to then sell what you do.
+[00:07:44] Because the whole point is like people are going to build trust and rapport with
+[00:07:47] your projects first rather than build trust and rapport with you as a company.
+[00:07:51] Because ultimately they're going to spend $200,000.
+[00:07:54] >> Aaron Horner: Sure.
+[00:07:54] >> Logan Shinholser: On their end goal first and foremost, rather than like, who do
+[00:07:58] I hire to do this thing?
+[00:07:59] >> Aaron Horner: Okay, okay, sure.
+[00:08:00] >> Logan Shinholser: Step four then becomes the website.
+[00:08:03] So the website is a culmination of how do you bring everything together?
+[00:08:06] How are you able to talk specifically to your ideal client?
+[00:08:09] How are you then able to articulate the selling propositions or the value
+[00:08:13] propositions that you do in a way that people can understand it?
+[00:08:16] And then how are you actually showing off your photos, your videos, your media in a
+[00:08:21] way that it keeps people engaged, gets them excited, but also builds certainty and
+[00:08:26] safety that you are the company for them to then be able to do that thing.
+[00:08:30] >> Aaron Horner: Okay, okay.
+[00:08:31] >> Logan Shinholser: And quick analogy is the website is like the resume for the business.
+[00:08:36] So very similar to if you're going to go out and try to apply and get a new job.
+[00:08:39] Your resume needs to be tailored specifically to either the company or the industry
+[00:08:45] that you're going after.
+[00:08:46] So if you're trying to apply to a remodeling company, having a bunch of, you know,
+[00:08:52] experience about how you're a line cook probably is not going to be very relevant.
+[00:08:57] In fact, it's probably going to hurt because then the hiring manager at the
+[00:09:00] remodeling company is probably thinking, if they're a good hiring manager, not oh,
+[00:09:04] well, they're a line cook, they've been on their feet all day.
+[00:09:07] They're going to be thinking, why would you include this?
+[00:09:10] >> Aaron Horner: Yeah.
+[00:09:10] >> Logan Shinholser: Is this all you've done?
+[00:09:11] >> Aaron Horner: Yeah.
+[00:09:12] >> Logan Shinholser: So it's the resume for the business.
+[00:09:14] So it needs to be tailored to the actual person.
+[00:09:16] It needs to highlight the specifics of what you have done.
+[00:09:19] How are you able to help whatever the future company is that kind of comes into like
+[00:09:23] your unique value propositions.
+[00:09:25] And then when it comes to like work experience on your resume, that's a lot of
+[00:09:29] actually showing off like the photos and the videos on your website to prove you
+[00:09:33] have done these things before.
+[00:09:35] So there's a lot of overlap between if you are trying to get a job somewhere and
+[00:09:40] you're going to beef out a really nice resume that looks good and it's clean and it reads well.
+[00:09:45] Your web, your website needs to basically embody very, very similar styles of
+[00:09:50] information and types of information.
+[00:09:53] >> Aaron Horner: Okay. Okay, cool. Yeah.
+[00:09:56] >> Logan Shinholser: Next piece is, and this is like the part that starts to change
+[00:09:59] a lot more with today's day and age is going to be traffic.
+[00:10:02] Traffic, meaning how do we actually get people back to that website?
+[00:10:06] >> Aaron Horner: Sure.
+[00:10:07] >> Logan Shinholser: So last episode we talked about SEO, AI, searched some Google Ads, things like that.
+[00:10:14] But you're, I'm basically going to break down, you have like step four, five,
+[00:10:17] because step four is website.
+[00:10:18] Step five is going to be like, we'll call it intention based traffic.
+[00:10:23] And step six is more of demographic
+[00:10:26] based traffic, if you will, higher up.
+[00:10:30] >> Aaron Horner: In the sales funnel.
+[00:10:31] People not necessarily looking to buy right now.
+[00:10:33] >> Logan Shinholser: Correct.
+[00:10:34] >> Aaron Horner: Yeah.
+[00:10:34] >> Logan Shinholser: So intention based traffic.
+[00:10:35] Traffic just means like, just like traffic on the road.
+[00:10:38] People going from point A to point B.
+[00:10:40] In this case, point B is going to be back to your website.
+[00:10:43] >> Aaron Horner: Yeah.
+[00:10:43] >> Logan Shinholser: So we want to drive traffic back to the website.
+[00:10:46] You've got intention based, which people are actively going online and seeking
+[00:10:51] either your company specifically out or seeking out a company like yours.
+[00:10:56] And just to give you a good example, if they type in Aaron's remodeling into Google,
+[00:11:01] they're seeking Out Aaron's remodeling.
+[00:11:03] Yeah, if they type in remodeling company near me, they're still seeking something out proactively.
+[00:11:08] They're just now doing it not knowing your brand name.
+[00:11:11] But both of those are gonna be like intent based or intention as far as like what
+[00:11:16] the user is trying to do.
+[00:11:18] >> Aaron Horner: Okay. Okay.
+[00:11:19] So from what you're saying, we have the six steps that we talked about last time.
+[00:11:24] We have the ideal client, we understand their problems.
+[00:11:27] Our unique selling proposition speaks directly as the solution to those problems.
+[00:11:32] We take all of that and through our branding that is aligned with that, we create a
+[00:11:38] website that directly appeals to that ideal client.
+[00:11:42] So it's all kind of foundationally tying back to who that ideal client is and what their problems are.
+[00:11:47] So making sure that we have a strong foundation there with both conceptually our
+[00:11:52] marketing that aligns with what their problems are.
+[00:11:55] But then visually through the branding, the website and the media, we are also
+[00:12:00] basically proving that same message.
+[00:12:03] And now you're saying the part that's changing from what we talked about last time
+[00:12:07] is now that we have that stable foundation, how do we get people into it to convert into clients?
+[00:12:13] >> Logan Shinholser: Correct. Because.
+[00:12:14] And these shift based off of the market.
+[00:12:18] So like at the time of this recording, it's a slower market where you know, people
+[00:12:22] are still searching for this stuff but like buying decisions are taking longer.
+[00:12:26] >> Aaron Horner: Meaning.
+[00:12:27] >> Logan Shinholser: You know, I was talking to a client the other day, he's like, I
+[00:12:30] have about 600 grand in design right now of people that I was like for sure thought
+[00:12:33] they were going to move through really quickly and now they're just kind of taking
+[00:12:36] their time to make that final decision.
+[00:12:38] Yeah, so it, that's part of it is like the shift in just, I don't know, like the
+[00:12:43] macro of the economy as a whole and like how people are feeling about things.
+[00:12:47] But on top of that a shift in like just typical customer journey.
+[00:12:52] And like, you know, Google is starting to shift with all the AI search stuff.
+[00:12:56] Like this time last year it was starting to become a thing.
+[00:12:59] Now it's really starting to become more of a thing and I'm sure this time next year
+[00:13:02] we'll be like, oh yeah, what was that Google thing all about?
+[00:13:05] So yeah, yeah, part of it is going to be external circumstances and part of it's
+[00:13:10] going to be just the nature of how as technology updates and how people get used to
+[00:13:16] new ways of buying things, the more that this stuff will shift.
+[00:13:20] >> Aaron Horner: Yeah.
+[00:13:20] >> Logan Shinholser: So you have your intent based stuff which is going to be people
+[00:13:23] actively seeking you Out.
+[00:13:24] A good example of how it shifted was 20 years ago we had Yellow pages.
+[00:13:28] Yeah, Yellow Pages was intent based.
+[00:13:29] You went to the yellow Pages to find a specific type of company to do a specific service for you.
+[00:13:35] On the flip side, you have your demographic base which is basically you just saying,
+[00:13:40] I think my ideal clients live in this area or go to this type of website or do this specific thing.
+[00:13:47] I want to get some sort of advertisement up there.
+[00:13:49] >> Aaron Horner: Yeah, much more targeted.
+[00:13:51] >> Logan Shinholser: Yeah, well, targeted in a way of like you're.
+[00:13:53] They're not actively seeking it out, but it's more of like, okay, my ideal client
+[00:13:58] drives to, you know, to and from this city on this highway every single day.
+[00:14:03] So because of that, I'm going to put a billboard up on this highway.
+[00:14:06] >> Aaron Horner: Yeah, yeah, yeah.
+[00:14:07] >> Logan Shinholser: Okay.
+[00:14:07] >> Aaron Horner: Yeah.
+[00:14:08] Like you're positioning like who you're actually looking to give the.
+[00:14:13] Deliver the ads to or the like.
+[00:14:16] That is much more targeted. It's people.
+[00:14:18] You have much more control over that than in the yellow Pages example. Correct?
+[00:14:22] Yeah. Yep.
+[00:14:23] >> Logan Shinholser: So that's the six steps that we talked through last time.
+[00:14:25] Big shifts, I would say before we go into like the, the re.
+[00:14:28] Packaging of how to approach it is really going to be the first.
+[00:14:31] What's their problem?
+[00:14:32] How are you able to help them solve it?
+[00:14:34] What's the media look like?
+[00:14:36] Then the website does have some like.
+[00:14:38] As you kind of go from like the very beginning of like the six steps, which is who
+[00:14:42] the ideal client is all the way through the end, each step changes a little bit more
+[00:14:46] than the previous step because who your ideal client is, you're still.
+[00:14:50] The whole point of that step is to identify who the ideal client is, what they're
+[00:14:53] buying, why they're buying it, what's important to them, what's not important to them.
+[00:14:58] Yeah, things like that. That really is not.
+[00:15:01] That doesn't change nearly as fast as the very six step, which is like social media
+[00:15:07] ads and things like that.
+[00:15:08] Because that's like dependent on Facebook's algorithm.
+[00:15:11] So you understanding who you're going after and then you being able to then
+[00:15:15] articulate how you specifically help them, which is step two.
+[00:15:18] Those don't shift nearly as much because you're not reinventing your systems eight
+[00:15:23] times a day like Google is reinventing their algorithm eight times a day.
+[00:15:26] >> Aaron Horner: Okay.
+[00:15:27] So you're shifting from like those lower down steps.
+[00:15:29] I mean it's more the theory and the strategy behind everything, but as you get
+[00:15:33] higher up, it's more the practical day to day.
+[00:15:35] Here's what you actually need to do to make that happen.
+[00:15:38] >> Logan Shinholser: Correct.
+[00:15:38] >> Aaron Horner: Yeah.
+[00:15:39] >> Logan Shinholser: 20 Years ago, back to the, you know, yellow.
+[00:15:41] You go to yellow pages, find the remodeler that you want to work with.
+[00:15:43] But 20 years ago, as the homeowner, you still wanted a nice kitchen that felt like
+[00:15:48] you finally made it in life.
+[00:15:50] It's good for the family.
+[00:15:51] It changes the family dynamic when they're in there where everybody's, like, making
+[00:15:55] memories, things like that. Now the styles were. Were different.
+[00:15:58] Where 20 years ago, it was like, all right, we got this peninsula island.
+[00:16:01] Like, let's really hammer that thing home.
+[00:16:03] And now it's more like a waterfall island.
+[00:16:06] So, like, those styles and trends differ.
+[00:16:08] But the reason that people got their kitchen remodel
+[00:16:12] 20 years ago versus now is not all that different. Yeah.
+[00:16:16] >> Aaron Horner: You still have empty nesters, you still have growing families.
+[00:16:19] You still have people coming over for the hol days.
+[00:16:21] >> Logan Shinholser: Exactly. So that's more.
+[00:16:23] So of what we're going through today is just like, with those shifts, how do you
+[00:16:27] now, especially on, like, steps like 4, 5, and 6, so like the website, the intent
+[00:16:31] traffic, and the demographic traffic.
+[00:16:33] So website, you know, Google and AI search, social media, ads, branding, all that
+[00:16:37] stuff, how are those shifting and how do we approach that moving forward?
+[00:16:41] >> Aaron Horner: Okay, cool.
+[00:16:42] So that sounds good to me.
+[00:16:44] I think my main question at this point is how have those things changed in the last year?
+[00:16:50] And then what specifically made you, like, think about updating basically our approach at cgn?
+[00:16:57] >> Logan Shinholser: Yeah. So loaded question.
+[00:17:00] So good.
+[00:17:02] How does it change? Is.
+[00:17:03] Is just people making slower buying decisions.
+[00:17:05] I think the further that we come out of COVID which was like, basically like the
+[00:17:11] heyday of a lot of this stuff, like, that was very much like, that was a buyer's, a seller's market.
+[00:17:18] Excuse me.
+[00:17:19] So basically, it's like, if you were a modeling company, somebody was gonna, like,
+[00:17:23] whether you liked it or not, they were gonna hire you.
+[00:17:25] >> Aaron Horner: Yeah.
+[00:17:26] >> Logan Shinholser: And you were just, like, holding on for dear life.
+[00:17:28] And now it's slowed down.
+[00:17:29] So now it's swung from, like, hey, we know you're gonna get this thing done. So you.
+[00:17:34] You know, we're busy.
+[00:17:35] >> Aaron Horner: Yeah.
+[00:17:36] >> Logan Shinholser: Take longer.
+[00:17:37] It may not be as doubted in.
+[00:17:38] But now it's shifting into, like, people are slowing down a little bit more.
+[00:17:42] So as that trend happens, you know, you're going to have to update how you approach certain things.
+[00:17:48] Which then also means that your marketing tactics need to stick, need to move, need to change.
+[00:17:52] Sure.
+[00:17:53] It's also us learning more about the tools and going, actually, this is some of the
+[00:17:57] things that we are seeing this is how you need to now update what is happening for your own marketing.
+[00:18:02] Okay.
+[00:18:03] So that's a big part of it is just as, like the, I don't know, economics and stuff
+[00:18:07] changes and like, how people, like, buy things change.
+[00:18:10] But also, like now with AI search becoming more of a thing, we are now updating how
+[00:18:16] we actually do the marketing around SEO and AI search and stuff like that.
+[00:18:21] Because that has changed.
+[00:18:23] You know, like this time last year, I think Reddit was the big thing.
+[00:18:26] So, you know, they, you.
+[00:18:28] They even have services out there now that you can hire somebody to basically go
+[00:18:32] into Reddit and like, kind of not spam the system, but kind of spamming or game the
+[00:18:36] system and try to go into, like, specific subreddits.
+[00:18:39] So Reddit's a forum and they have, within the, like the digital forum, like, sub forum.
+[00:18:44] So there might be like a Charlotte specific forum.
+[00:18:48] Yeah, Maybe Charlotte Home Improvement.
+[00:18:50] And then I could go in there and go, oh, Aaron's remodeling in Charlotte is the best
+[00:18:54] remodeling company out there.
+[00:18:56] That is a service that people will like, you can hire them to do.
+[00:19:00] But as Google, because.
+[00:19:02] Because Google and the AI search stuff and ChatGPT is big on this, will reference
+[00:19:06] Reddit because in their mind, they're like, well, Reddit is like an open forum.
+[00:19:11] Very trustworthy, very trustworthy people.
+[00:19:13] This is like more like user base.
+[00:19:15] It's not anybody gaming the system.
+[00:19:16] Well, marketers are great at gaming the system. Yeah.
+[00:19:19] So what ChatGPT was doing for a while was saying, we trust Reddit. A lot.
+[00:19:22] People picked up on that.
+[00:19:24] And because this is America and capitalism wins, you can hire somebody to go in and
+[00:19:28] game the system for you.
+[00:19:29] They figure that out and then they totally devalued it compared to where it was at one point.
+[00:19:34] >> Aaron Horner: Yeah.
+[00:19:35] So it's like, like I remember years ago when I was first learning about SEO, like, I
+[00:19:39] couldn't understand why Google was so secretive about, like, how their rankings work.
+[00:19:44] And like, there's general tactics, but they would never tell you. Exactly.
+[00:19:47] But that's exactly why as soon as people know, they'll game it.
+[00:19:50] And now it becomes immediately flooded with like, fake advertising, basically.
+[00:19:55] >> Logan Shinholser: Correct.
+[00:19:56] And then it's harder on Google because then you got to make a big shift, which costs
+[00:19:59] them money and stuff like that.
+[00:20:00] So basically they're just trying to say, put out good, helpful, useful content and
+[00:20:06] we will reward the best.
+[00:20:08] >> Aaron Horner: But they'll do their best to do.
+[00:20:10] >> Logan Shinholser: They'll do their best. But, like, there's still.
+[00:20:12] There's always the ways that you can game it.
+[00:20:14] There's like, you know, things that you can go very much by the book, which is by the book is great.
+[00:20:18] But by the book takes the longest.
+[00:20:20] >> Aaron Horner: Yeah.
+[00:20:21] >> Logan Shinholser: It's also one that weathers most of the storms.
+[00:20:23] Most people don't want 100% by the book.
+[00:20:26] Like that's like going the speed limit at all times.
+[00:20:28] >> Aaron Horner: Yeah.
+[00:20:29] >> Logan Shinholser: Most people want to drive nine miles an hour over the speed
+[00:20:33] limit where it's like if you get pulled over, you may get your wrist slap, but
+[00:20:36] you're not going 200 miles an hour over the speed limit where you're immediately going to jail.
+[00:20:41] >> Aaron Horner: Yeah.
+[00:20:41] >> Logan Shinholser: And some people do play that game where they try to game it too
+[00:20:46] much with Google and it works very briefly and then it tanks because either Google
+[00:20:50] figures it out really quickly and just does a massive update, which they're doing a
+[00:20:54] lot of major overhauls at this point, or they can specifically target your website
+[00:20:58] and say, actually it looks like they're trying to manipulate this too much.
+[00:21:02] We're just going to go ahead and basically give them like a black listing of saying
+[00:21:07] like, we're not going to show you in Google anymore until you make all these fixes and appease us.
+[00:21:13] >> Aaron Horner: Okay.
+[00:21:13] >> Logan Shinholser: Which is like way worse.
+[00:21:15] >> Aaron Horner: So, so for the remodelers listening to this, like what practically
+[00:21:19] would need to change for them?
+[00:21:20] Like, like is it more of a change that you're saying, like we need to worry about internally?
+[00:21:25] Like our SEO department, they are making changes and like for remodeler listening,
+[00:21:29] like still find a marketing company and SEO or should they be doing something
+[00:21:34] entirely differently at this point?
+[00:21:36] >> Logan Shinholser: Well, a lot of this, and this is like what we've been shifting
+[00:21:39] more into is like the whole like showing off the work that you're doing and
+[00:21:42] basically leaning into that first and foremost.
+[00:21:43] >> Aaron Horner: Okay.
+[00:21:44] >> Logan Shinholser: So it's like the.
+[00:21:46] I was reading a study that talked about why, why does AI writing sound like AI?
+[00:21:53] And when everybody thinks, well, why do you think AI writing sounds like AI?
+[00:21:57] >> Aaron Horner: To me it sounds like AI because it says a lot of generic things
+[00:22:02] that don't there that aren't really true but not necessarily wrong.
+[00:22:06] And it has a lot of similar cadences.
+[00:22:08] Like you have the example of like, you know, you're not doing this, you're doing
+[00:22:13] this and it's not this, it's this.
+[00:22:15] Like I've seen a bunch of stuff with that already.
+[00:22:17] >> Logan Shinholser: Yes, it's a lot of that.
+[00:22:18] So a lot of people think it's like the word.
+[00:22:20] So it uses like the words.
+[00:22:22] Like it has to earn its place or like, let's delve into this thing.
+[00:22:25] >> Aaron Horner: Yeah.
+[00:22:26] >> Logan Shinholser: And that's like a minor part of it, but it's not the words
+[00:22:30] themselves, it's the consistency that AI puts into things.
+[00:22:33] So every sentence is like 10 to 15 words every single time.
+[00:22:39] >> Aaron Horner: Yeah.
+[00:22:39] >> Logan Shinholser: But a human rights where one sentence could be five words and
+[00:22:42] the next one could be 30 words.
+[00:22:43] >> Aaron Horner: Yeah.
+[00:22:44] >> Logan Shinholser: So there's a lack of like variability in like sentence length.
+[00:22:49] That is part of it.
+[00:22:51] They also, like, what most humans will do is
+[00:22:54] most humans will use like a couple phrases repeatedly.
+[00:22:59] AI tries not to repeat those phrases.
+[00:23:02] So they basically find a bunch of different ways to say the same thing.
+[00:23:05] So everything feels too smooth too.
+[00:23:08] Even humans also, like, do a lot of like, they want you to infer things.
+[00:23:13] So like, you know, they want you to like visualize.
+[00:23:16] So if I said, you know, when Aaron walked into his kitchen, he was proud.
+[00:23:22] That's what human would say.
+[00:23:23] But what AI would say is when Aaron walked into his kitchen and he saw what was in
+[00:23:27] front of him, he stood taller, his chin was up and his chest was sticking out because he was proud.
+[00:23:33] >> Aaron Horner: Yeah.
+[00:23:33] >> Logan Shinholser: So what AI will do is it will try to articulate the emotion too
+[00:23:40] much and not leave it room for human interpretation.
+[00:23:44] And it tries to like over describe things.
+[00:23:47] >> Aaron Horner: And are you saying that like, that's probably true at this point?
+[00:23:51] You know, July of 2026 across, like the various models or.
+[00:23:56] >> Logan Shinholser: Yes.
+[00:23:57] >> Aaron Horner: Yeah. Okay.
+[00:23:57] >> Logan Shinholser: Yeah. Each model, like they.
+[00:23:59] I was looking at the report I was reading was like showing each one has like their
+[00:24:03] own different ways that they do it, but it's all very consistent where it's a lot of very similar stuff.
+[00:24:08] >> Aaron Horner: Interesting.
+[00:24:09] >> Logan Shinholser: So, okay, that so and the reason I bring all that stuff up is
+[00:24:14] because with all this, this new shift in AI, like for a lot of people, like the AI
+[00:24:18] writing has basically eradicated sloppy writing, sloppy grammar.
+[00:24:22] Like things that are just like, at this point pretty much like inadmissible.
+[00:24:26] Like that's like when somebody submits a resume to me and I'm like, this looks terrible.
+[00:24:30] Like, at least put this into ChatGPT ahead of time and say, make this look better formatting wise.
+[00:24:35] Like the like AI should basically this point, like, you
+[00:24:39] should not write bad copy or not write bad things.
+[00:24:43] It's just going to feel very generic.
+[00:24:45] But it shouldn't be like, wow, how do they like totally misuse this word repeatedly.
+[00:24:49] >> Aaron Horner: Yeah.
+[00:24:49] >> Logan Shinholser: So that goes away.
+[00:24:51] But with now everything being easier to use now we need to lean into the more human
+[00:24:55] side and the most human way of doing things is going to be actually showing off the
+[00:25:00] things that you've actually done.
+[00:25:02] And that's the other part of what makes AI writing
+[00:25:05] feel more like AI is they talk a lot about nothing.
+[00:25:09] >> Aaron Horner: Yeah, that's the generic part I was getting on.
+[00:25:11] Like, it can say a lot of things, but if you look at it like, because it doesn't
+[00:25:15] have real examples a lot of times to pull from.
+[00:25:18] >> Logan Shinholser: Yes.
+[00:25:18] >> Aaron Horner: It just is saying a lot of vague sentences that don't reference
+[00:25:21] anything that truly happened.
+[00:25:22] >> Logan Shinholser: Correct.
+[00:25:23] So to get out of that, you need to basically seed it with real information, real
+[00:25:29] examples, real unique thoughts, things that are not the same as what AI knows it to be.
+[00:25:37] That's how it can then take your thoughts and then write, you know, then you set the
+[00:25:41] various stuff up and still write it.
+[00:25:43] Where it's like, okay, this is fact based.
+[00:25:45] It is saying the word delve.
+[00:25:46] It is saying this had to earn it, but now it's actually showing proof.
+[00:25:50] And it gets humans more bought into actually going, okay, even if this was AI
+[00:25:55] written because it uses an EM dash or it throws a colon into the middle of a
+[00:25:59] sentence when it very easily could have just done like a list, it still now is going
+[00:26:05] to feel more emotionally, like charged, which is what you want.
+[00:26:09] >> Aaron Horner: Yeah, I feel like less people are like extremely strict about it
+[00:26:14] can't be written by AI, but more so, like, I don't want it to be lazy, I don't want
+[00:26:18] it to be inaccurate, or I don't want it to waste my time, which is what often you like.
+[00:26:24] That's what you think of when you think of written by AI.
+[00:26:26] >> Logan Shinholser: Correct.
+[00:26:26] So what is now happening?
+[00:26:28] And the best example I can give you is like the reason that like step one is ideal client avatar.
+[00:26:33] Like when we talk to that about a client, like, the best way that you can go about
+[00:26:37] this is what most people will do is they will go, let me think about my ideal client avatar.
+[00:26:41] It is somebody that lives in this area and they're about this age and they're this
+[00:26:46] income level and it's usually just a bunch of generic stuff.
+[00:26:49] Like you do what you think you're supposed to do.
+[00:26:52] And I remember I was like talking to someone last week and I was like, yep, we're
+[00:26:55] gonna dive deep in your ideal client.
+[00:26:57] She's like, oh, I've done this so many times. I already have it.
+[00:27:00] Like, I already know exactly who my ideal client avatar is.100 of the time that I've
+[00:27:03] done this with somebody where they've already come in with like, I already know all my stuff.
+[00:27:07] All their stuff is basically just chat GPT giving a very generic thing that if I
+[00:27:15] said, okay, great, this is quote unquote, your ideal client avatar.
+[00:27:21] Who else's ideal client avatar is this?
+[00:27:23] You know, from a competitor standpoint, it's going to be everybody's.
+[00:27:26] >> Aaron Horner: Yeah.
+[00:27:26] So it's like middle to upper class, mid-40s family.
+[00:27:31] >> Logan Shinholser: Yeah, that's what everybody says. But we don't.
+[00:27:33] They don't dive deep into like the exact specifics of things.
+[00:27:36] So what we do is instead we go, okay, great, pick one individual person, like your
+[00:27:40] favorite client that would fit into that bucket of what you're saying.
+[00:27:43] And let's actually talk through them specifically.
+[00:27:45] And that's where we're diving in and actually gaining the right information to go.
+[00:27:50] What was this specific problem that they were trying to solve?
+[00:27:53] And it's not like, oh, they just didn't like their kitchen.
+[00:27:54] It's like, yeah, they just moved here from overseas.
+[00:27:58] They knew that they were going to come back home.
+[00:28:02] Like, the husband's already over here for work, but the, the wife and the kids are still living overseas.
+[00:28:08] So his job is to basically fly back and forth.
+[00:28:10] So it's like there's a whole backstory to a lot of this stuff that's like very rich in detail.
+[00:28:14] >> Aaron Horner: Yeah. It makes it real. Okay.
+[00:28:16] >> Logan Shinholser: It makes it super real.
+[00:28:17] Because then if you, if you were able to say this entire story or take a sales call
+[00:28:22] with this person and say, this is the exact problem, now build me out a story using AI with it.
+[00:28:27] It's going to sound a hell of a lot better because it's going to feel more real.
+[00:28:31] So the projects are really the heart of what we've been focusing on over here, where
+[00:28:36] it's like, great, how do we first do something that I can't do?
+[00:28:40] And that is basically proving that you have done specific projects in specific areas.
+[00:28:45] >> Aaron Horner: Okay, so I'm hearing from this, from a remodeler.
+[00:28:48] The things to me that are more important is having a specific ideal client, not a
+[00:28:53] generic one, but literally maybe a past client that I've worked with, identifying
+[00:28:58] them specifically and then highlighting my past projects, making sure whatever
+[00:29:03] marketing, I'm doing it.
+[00:29:04] Whereas previously you could have a blog about pricing information, like, now the.
+[00:29:09] The main thing that's going to help you is standing out is showing here's a specific
+[00:29:14] project I did in a specific area for these specific people.
+[00:29:17] >> Logan Shinholser: Yes.
+[00:29:18] Like when we came up with like core values for cgn, like, what I've done
+[00:29:21] historically was like, what are good core values.
+[00:29:23] I'm like, oh, punctuality.
+[00:29:24] Okay, they're always on time.
+[00:29:25] Or like, I don't know, they get better every day.
+[00:29:30] Like just generic stuff.
+[00:29:31] But what we did instead was we identified, okay, who are like three people.
+[00:29:36] Like, each of us, like, sat down on the leadership team and said, who are three
+[00:29:40] people in the company that we really like from a culture perspective?
+[00:29:43] So each of us identified three people and then from there we figure out the
+[00:29:47] commonalities, figured out the commonalities, figured out what.
+[00:29:51] So, like, and that's what kind of drove it.
+[00:29:53] So it was more of like, pick specifics rather than going very generic. Okay.
+[00:29:57] So that's where it's easier.
+[00:29:59] Instead of going, I let me get a generic ica.
+[00:30:02] It's more of like, let me pick a project that we just did.
+[00:30:05] And what we're going to do is we're really going to dissect all the different
+[00:30:09] elements of that project.
+[00:30:11] And it has to be a project that in paper on a perfect world, it's for a client that we like.
+[00:30:17] >> Aaron Horner: Yeah.
+[00:30:18] >> Logan Shinholser: It's in an area that we want to be in.
+[00:30:19] And it's for a type of project that we would like to do more of.
+[00:30:23] >> Aaron Horner: Okay.
+[00:30:24] >> Logan Shinholser: What happens sometimes is people will pick.
+[00:30:26] Their ideal client is like a needle in a haystack.
+[00:30:29] And it's not that you have to pick somebody that, oh, well, they came in from the
+[00:30:32] Internet and they came in from this way.
+[00:30:33] It's just that they're like, oh, this person hit the lottery and then they had extra
+[00:30:39] money and it's like, yeah, but like, it's too tough to find.
+[00:30:43] They just hit the lottery. People like.
+[00:30:45] So you want to find something that's commonality because we want to tell the story
+[00:30:49] of like, this person just hit the lottery and then that exact story is going to
+[00:30:52] appeal to other people in the area that have also hit the lottery, which is few and far between.
+[00:30:57] >> Aaron Horner: Yeah.
+[00:30:57] So you're trying to find like the commonalities in your market, like, ideally.
+[00:31:02] Yeah, yeah.
+[00:31:02] >> Logan Shinholser: It just has to be like, perfect world.
+[00:31:04] It's going to be for somebody that was cool to work with, somebody that lives in an
+[00:31:07] area that you want to do more work in and is for a type of project that you'd like to do more of.
+[00:31:11] >> Aaron Horner: Yeah.
+[00:31:11] >> Logan Shinholser: Just saying, not doing like, oh, this person.
+[00:31:14] We did a killer powder room.
+[00:31:16] But I really want to focus on home editions.
+[00:31:18] >> Aaron Horner: Yeah.
+[00:31:18] >> Logan Shinholser: Because their thought processes are different. Different.
+[00:31:21] So what you want to do on.
+[00:31:22] On that is to identify the ideal client and what you did and all that kind of stuff
+[00:31:26] is reverse engineer the whole project.
+[00:31:27] So you're starting off with first overview what exactly was done on that project?
+[00:31:34] So what was the scope?
+[00:31:35] What were the things that the client actually wanted that were unique and different?
+[00:31:39] What was the process of getting there?
+[00:31:42] Do we go through design? Did they like, design?
+[00:31:45] Talk to me more about the design.
+[00:31:47] Did we do just 2D, you know, like just before and after, you know, as built versus
+[00:31:53] after floor planes, and that was the extent of the design.
+[00:31:57] Did we also then do selections or did we send them off to a bunch of showrooms to
+[00:32:02] pick out their own selections?
+[00:32:04] Because we gave them allowances and let's say we did do the finishes.
+[00:32:07] Did we then take those finishes and put them back into a 3D rendering that actually
+[00:32:12] shows that the final hyper realistic visual of what the project looks like.
+[00:32:17] Did we then add in their specific furniture that they want to move into this space or not?
+[00:32:22] So all of those things, when you start to dive into the actual like, project itself,
+[00:32:27] starts to paint a picture of like, what did we do for this specific client that was beneficial to them?
+[00:32:34] They liked it.
+[00:32:35] They're willing to refer us out to other people because that then starts to show
+[00:32:39] real proof that your process on that specific project was something that other
+[00:32:43] people would also probably want as well.
+[00:32:46] >> Aaron Horner: Okay, okay.
+[00:32:47] So you're saying specifically go through and like, just write this down somewhere.
+[00:32:50] Like, essentially, like, go through, write it down.
+[00:32:52] >> Logan Shinholser: We do an interview style at cgn.
+[00:32:54] So we interview of like, all right, like, because we used to just say, here's a form, fill it out.
+[00:32:57] But now we're like, we realize you get so much more information by having a
+[00:33:01] conversation around it of, you know, if I said, hey, talk to me about your design
+[00:33:05] process, you'd be like, oh, I did design.
+[00:33:08] We did, you know, floor plans.
+[00:33:11] We did mood boards, we did 3D renderings.
+[00:33:13] And that's what you're going to type out.
+[00:33:14] But if I said, okay, great, floor plans, talk to me about that.
+[00:33:16] Do you just give them one floor plan as a proposed or give them three floor plans
+[00:33:20] based off different layout options? Did you do. Then is it.
+[00:33:24] Some people do floor plans where it's like an actual, like 3D walkthrough that's like already created.
+[00:33:30] So it's not just a floor plan.
+[00:33:31] It's like actual render, you know, so, like, there's different ways of doing it, but
+[00:33:34] basically all you're trying to do is capture exactly how you did it for this client and go, okay, great.
+[00:33:40] As you went through this process with this client, did they explicitly say, I like
+[00:33:44] this process or is it more of like just hoops to jump through?
+[00:33:48] >> Aaron Horner: Okay.
+[00:33:48] >> Logan Shinholser: And most people are going to say hoops to jump through opposite.
+[00:33:52] Most people like the process.
+[00:33:53] Most homeowners liked going through design once they got through it, as long as it was a good experience.
+[00:33:58] >> Aaron Horner: I see.
+[00:33:59] >> Logan Shinholser: Okay.
+[00:33:59] So basically it then goes, okay, great.
+[00:34:01] Like, did they like being able to pick out floor plans?
+[00:34:04] Do they like the way that they went through finishes?
+[00:34:06] Do they like how they went to your showroom?
+[00:34:08] And if they go, yeah, they actually did, the next question is, do other people like that as well?
+[00:34:13] >> Aaron Horner: Yeah.
+[00:34:14] >> Logan Shinholser: And then that's how we start to kind of build up.
+[00:34:16] Like, what are the things that you're doing in your business that we need to talk through?
+[00:34:20] Because we're basically just finding patterns.
+[00:34:22] But like, the design portion of it is a really big part of it because it shows how
+[00:34:26] your brain thinks and what life will look like if you are the client.
+[00:34:30] >> Aaron Horner: Okay.
+[00:34:30] >> Logan Shinholser: Okay with that.
+[00:34:32] So now you kind of have your overview of what was done just from a conversation standpoint.
+[00:34:38] We then have started to dive through the actual step by step of either the pre
+[00:34:42] construction process, whether that you did in house design or you worked with an architect.
+[00:34:48] And at which point we'll say, great, did that architect provide renderings?
+[00:34:51] Did you then have to do some sort of professional service agreement where you had to
+[00:34:55] do like an actual, like, scope and deliverable list with the architect?
+[00:34:59] So like, all we're trying to do is understand how you work with that.
+[00:35:01] So you're building up this, like, whole experience of how the actual project went.
+[00:35:06] Then what we want to talk through is your actual photos of the final project.
+[00:35:12] And with the photos, that's.
+[00:35:14] That's step three of what do we actually do here on this project.
+[00:35:18] Like, I want to see the photos.
+[00:35:20] We have a whole thing on, like how to take good photos versus bad photos.
+[00:35:22] But basically the better the photos are, the easier it is to then market that project.
+[00:35:28] >> Aaron Horner: Yeah.
+[00:35:29] >> Logan Shinholser: Better being.
+[00:35:30] Yes.
+[00:35:31] It's got to be right angles, right lighting.
+[00:35:32] But it's also like, this is a boring ass project.
+[00:35:35] It's going to be tough to make that thing sexy even with like the best.
+[00:35:39] >> Aaron Horner: Yeah.
+[00:35:39] The best staging, the best lighting, best photographer.
+[00:35:42] >> Logan Shinholser: Yeah.
+[00:35:43] Like you can make it look better, but it's like back to that resume example.
+[00:35:46] Like, if you've never done any sort of job that is relevant to the role that you're
+[00:35:51] trying to apply for, you can kind of dress up how like you being a camp counselor
+[00:35:57] would Help you in enterprise sales of like, you led a bunch of people.
+[00:36:01] But, like, at some point somebody's gonna see through that and be like, you just.
+[00:36:06] You're a camp counselor.
+[00:36:07] Like, I'm just gonna call a spade.
+[00:36:08] You're probably a great camp counselor.
+[00:36:10] >> Aaron Horner: Yeah, yeah.
+[00:36:10] >> Logan Shinholser: And if it was all about, if I was hiring you for a different
+[00:36:13] role, maybe, but like, I need you to be a killer and like, be able to cold call and
+[00:36:16] like get out there and pound the pavement.
+[00:36:17] And none of what you have done speaks to that.
+[00:36:20] >> Aaron Horner: Okay.
+[00:36:21] >> Logan Shinholser: So we need to make sure it's still relevant.
+[00:36:23] But with the photography having great photos that actually you're able to show off
+[00:36:27] the things that you were proud of on that project that were also very important to the client themselves.
+[00:36:33] So an example of that, I was talking to somebody else, somebody who just signed on
+[00:36:37] with us is they are not in house design.
+[00:36:39] They do in house drafting, but they have somebody else that does a design.
+[00:36:43] We were talking through an appliance garage.
+[00:36:45] An appliance garage was simply just a cabinet that click it, it lifts up and you had
+[00:36:51] basically just like a strip of outlets that you can have all your appliances on.
+[00:36:56] But when you're done with the appliances, you close it back off so it doesn't look
+[00:37:00] like your countertop is littered with appliances.
+[00:37:02] And we talk through, okay, great, you just have like, like a, a very, like stand
+[00:37:07] back in the corner and just kind of have a photo of that.
+[00:37:11] But like, how big of a deal was that to the client?
+[00:37:14] And they were like, oh, they really wanted the appliance garage.
+[00:37:16] They do a lot of cooking.
+[00:37:17] And I was like, okay, great.
+[00:37:18] On top of that, in my personal kitchen, if I plug in two appliances at the same
+[00:37:24] time, my breaker is going to trip.
+[00:37:27] I was like, did you guys think through that at all when you did this?
+[00:37:29] And they're like, oh, yeah.
+[00:37:30] Like, you could, you could plug six things into like six hairdryers into those
+[00:37:33] things and they'll all stay right there.
+[00:37:35] And I was like, okay, that now is showing that you think through things that maybe
+[00:37:39] other people are not going to think through.
+[00:37:42] But by you doing that, what you are doing is selling the idea that you're going to
+[00:37:45] think through a lot of the problems that the homeowner may face.
+[00:37:48] And you're probably getting in front of it.
+[00:37:50] But on top of that, we want to, we don't want to just have like a write up that
+[00:37:53] says, oh, by the way, we had this thing called an appliance garage.
+[00:37:56] You still want to as best as Possible show off a nice photo of that appliance garage.
+[00:38:01] And then say we create an appliance garage where you can have six hair dryers
+[00:38:05] plugged in if you wanted, although we wouldn't suggest it.
+[00:38:07] And then it talks a little bit through.
+[00:38:09] We set it up where we have an extra breaker and this and that.
+[00:38:12] So if you're now cooking for Thanksgiving, you could have two mixtures running in, I
+[00:38:17] don't know, an air fryer, you know, at all, at the same time, without worrying about
+[00:38:21] is it going to trip downstairs.
+[00:38:23] >> Aaron Horner: Okay, so I'm hearing like you're getting a ton of information and
+[00:38:27] maybe you're, you're getting to this, but like, what are we doing with all of this information?
+[00:38:33] Because it like I could also see as being overwhelming.
+[00:38:35] Like we're talking through the design process, the pre construction process.
+[00:38:39] Are you saying, like, we need to inform future clients of all of this information,
+[00:38:45] like make sure they have all of this detailed understanding?
+[00:38:49] >> Logan Shinholser: Yes and no.
+[00:38:49] >> Aaron Horner: Okay.
+[00:38:50] >> Logan Shinholser: There's ways to do it.
+[00:38:51] So basically, Mark Twain had that famous quote, I would have written a shorter
+[00:38:54] letter if I had the time.
+[00:38:56] >> Aaron Horner: Yeah.
+[00:38:56] >> Logan Shinholser: So our role is to basically take tons and tons and tons of
+[00:39:00] information and then whittle it down to the most important things and present it in
+[00:39:05] a way that people are still going to consume it.
+[00:39:08] Okay, so that is the goal of, with all this information is.
+[00:39:11] So basically, if you sat there and spent 45 minutes showing off these great photos
+[00:39:16] and talking through your, your process and highlighting all these things, you now
+[00:39:21] have all this great information.
+[00:39:24] >> Aaron Horner: Okay.
+[00:39:24] >> Logan Shinholser: But for most people, they're not going to sit there and want to
+[00:39:28] just off the street, listen to 45 minutes of you diving through all this stuff.
+[00:39:31] Some will, most won't.
+[00:39:33] >> Aaron Horner: Yeah.
+[00:39:33] >> Logan Shinholser: So now it becomes great, we have all this great information.
+[00:39:35] What do we do with it?
+[00:39:36] Yeah, the main thing that we like to do with this is we like to build all these feature project pages.
+[00:39:41] >> Aaron Horner: Yep.
+[00:39:41] >> Logan Shinholser: We have talked about that many times in these podcasts.
+[00:39:43] Basically it is a mini case study for the projects that you are wanting to do more
+[00:39:48] of in the areas that you want to do more of in.
+[00:39:52] Yeah, that's going to highlight the.
+[00:39:54] Before the process, it's going to show off the photos, it's going to have
+[00:39:58] explanations of what it was done, it's going to talk through pricing timelines, what
+[00:40:03] drove the cost up, what drove the cost down, things like that.
+[00:40:07] But basically, in the span of five minutes, somebody's able to go through, from top
+[00:40:12] to bottom, a page on your website that highlights all these things about a specific
+[00:40:17] project that gets them excited about the project, but then also shows that, hey, we
+[00:40:22] thought through a lot of things on this project.
+[00:40:26] That from a process perspective, from a strategy perspective, from a just basically
+[00:40:30] like, how can we actually make sure that we get this job done the right way
+[00:40:34] perspective, we thought through all these things and here's our way of proving that
+[00:40:38] we have done this on this project specifically, and we're doing it on this feature project page.
+[00:40:43] >> Aaron Horner: Okay. Okay.
+[00:40:45] >> Logan Shinholser: Does that make sense?
+[00:40:46] >> Aaron Horner: Yeah. Yeah.
+[00:40:47] >> Logan Shinholser: Okay.
+[00:40:47] >> Aaron Horner: Condensing it down to a single page that tells the story of the project.
+[00:40:50] Yeah.
+[00:40:51] >> Logan Shinholser: And making the page beautiful, making it exciting.
+[00:40:53] Like, that's the biggest thing is that you can have all this information, but if
+[00:40:56] it's not formatted correctly or if it's too much information, it's not the perfect balance.
+[00:41:00] Nobody's going to want to stop and read through all that stuff.
+[00:41:03] And it starts to become.
+[00:41:04] It's like Steve Jobs whole thing was like function follows form, meaning the iPhone
+[00:41:09] looks beautiful and it's simple.
+[00:41:11] And as a result of that, more people are more likely to use it.
+[00:41:15] Then it's all about what's the use case for it?
+[00:41:17] >> Aaron Horner: Okay.
+[00:41:18] >> Logan Shinholser: Versus, you know, PC, which is like you get customized and do
+[00:41:22] all this nerdy stuff, but vast majority of people aren't good. Yeah.
+[00:41:25] Most normal people are going to be using an iPhone at this point, not like a
+[00:41:29] notebook 3 because of like how simple it is.
+[00:41:31] >> Aaron Horner: Yeah. Okay.
+[00:41:32] >> Logan Shinholser: So, okay, that's a big part is you have your feature project
+[00:41:36] page now that becomes almost like its own hub in and of itself where now that we
+[00:41:41] have all this information, you can then build basically many marketing campaigns
+[00:41:45] around each of those projects.
+[00:41:46] So let's take the same example we talked through, which is they have an outside interior design firm.
+[00:41:53] They have a.
+[00:41:56] They're remodeling the kitchen, they like to cook.
+[00:41:59] They have an appliance garage. They also have.
+[00:42:01] We'll call it like a cool.
+[00:42:03] Like another special thing on this project was they did like an island that has a
+[00:42:07] breakfast bar at it because the people have two young kids basically have all this
+[00:42:11] information now to actually be able to build out a campaign.
+[00:42:14] What we want to do is you go back
+[00:42:17] to the idea of intent based versus demographic based marketing.
+[00:42:23] >> Aaron Horner: Okay.
+[00:42:24] >> Logan Shinholser: Intent based marketing is somebody that is specifically looking
+[00:42:29] up something or someone to do that service.
+[00:42:32] Our goal is to basically take the information from that project and make sure that
+[00:42:38] we can either write blog content or write copy on the website to then explain what was done.
+[00:42:45] And this is separate from the feature project page that will then drive people from,
+[00:42:50] let's say, Google to that feature project page.
+[00:42:53] >> Aaron Horner: Even though that copy isn't on the.
+[00:42:55] >> Logan Shinholser: Feature project page, it's on a different page, which would be,
+[00:42:58] you could take all the information from that because some of that, let's say like the appliance garage.
+[00:43:01] >> Aaron Horner: Yeah.
+[00:43:01] >> Logan Shinholser: Like a lot of people know what appliance garage is, but not
+[00:43:06] everybody fully understands what it is. Things like that.
+[00:43:09] >> Aaron Horner: Yeah.
+[00:43:10] >> Logan Shinholser: So what you could then do is based off that project, you could
+[00:43:14] talk through, have a blog, talks all about appliance garages and it's all about what
+[00:43:18] is an appliance garage, how do they function, what's realistic, what's it going to cost?
+[00:43:23] You know, are there any like specifications for what needs to happen for it?
+[00:43:27] So you can have a whole blog all about appliance garages.
+[00:43:30] So now what ends up happening is people that are trying to seek out information
+[00:43:33] around like, hey, I want to have this, this and this, and I want to have an
+[00:43:37] appliance garage with it.
+[00:43:38] They want to look up anything relating to appliance garages.
+[00:43:41] They're hopefully able to find your blog.
+[00:43:44] But what it's also doing is also proving to Google that you are more of an expert on
+[00:43:50] specific things relating to your industry.
+[00:43:54] So if you're remodeling a kitchen, you would want to have a blog all around appliance garages.
+[00:43:59] One's all about types of breakfast bars, one
+[00:44:02] about appliances as a whole, what about flooring options.
+[00:44:06] So basically what you're trying to do is prove to Google you know about all
+[00:44:11] different facets of whatever topic or whatever service it is that you're trying to sell.
+[00:44:17] It's called topical authority.
+[00:44:19] So basically you're showing full authority over a specific topic.
+[00:44:24] >> Aaron Horner: Okay, okay.
+[00:44:25] So it's not enough to just do the one page.
+[00:44:27] You need the whole site to kind of reinforce
+[00:44:30] that like you, your voice is worth listening to correctly. Okay.
+[00:44:35] >> Logan Shinholser: And you're trying to prove it.
+[00:44:36] Now what is starting to shift is you have your intent based pages on your website
+[00:44:41] which are things that are like geared around kitchen remodeling in this area,
+[00:44:46] kitchen project done in this specific area that is like a feature project page is
+[00:44:51] geared around like, hey, we did this service in this area.
+[00:44:55] So somebody who's going to Google and typing in this service in this area, Google's
+[00:45:00] pretty likely to show a page like a feature project page or a specific service page relating to that thing.
+[00:45:06] Okay, okay, that's going to be one type of page.
+[00:45:10] Then you have Other pages.
+[00:45:11] One's called like an informational based page.
+[00:45:15] Basically you're just providing information.
+[00:45:17] But the point of that page is to just inform or educate somebody, not actually get
+[00:45:22] them to then buy something.
+[00:45:24] >> Aaron Horner: Sure.
+[00:45:24] >> Logan Shinholser: So if you're writing all about appliance garages, what works,
+[00:45:28] what doesn't work, you know, the styles and whatever it is, you're writing that not
+[00:45:31] to say, hey, this is all about an appliance garage, by the way, buy my stuff.
+[00:45:35] You're basically just saying, this is like, let me inform you of like what.
+[00:45:38] >> Aaron Horner: This thing is and then point them over to like an example of when you've done it.
+[00:45:43] >> Logan Shinholser: 100%. Okay.
+[00:45:44] So in that blog itself, let's say you had two different feature project pages that
+[00:45:49] had an appliance garage in it.
+[00:45:51] You could talk through in that blog, like the different styles.
+[00:45:54] And maybe you say, hey, for style A, we do one single appliance garage where it's
+[00:45:58] basically you have all your appliances in one section and then you're going to say,
+[00:46:03] hey, as an example, here's a feature project page that or a feature project that we
+[00:46:08] did that actually had this in it.
+[00:46:09] And you can link over to that page.
+[00:46:11] So if they want to explore more, they can do that.
+[00:46:13] But maybe style B is you have a bunch of smaller appliance garages hidden throughout the kitchen.
+[00:46:18] >> Aaron Horner: Sure.
+[00:46:18] >> Logan Shinholser: Because you're not going to like, you know, you have like your, your golden triangle.
+[00:46:22] Like you're not going to sit there and have like four air fryers next to each other.
+[00:46:25] Maybe you have one each corner.
+[00:46:26] For whatever reason, if you have that style on a different project page, you could
+[00:46:30] link over to that one as well.
+[00:46:31] Okay, so you're still trying to draw people into your website, but then get them
+[00:46:35] over to like what we call as the money pages.
+[00:46:37] Money pages being the things where people are likely to then turn into an actual lead.
+[00:46:42] >> Aaron Horner: Yeah.
+[00:46:42] >> Logan Shinholser: But that's part of what the blogs have always been meant to do.
+[00:46:47] But now, okay, that AI search is becoming a bigger and bigger thing.
+[00:46:51] There's less people that are actually going to the blog.
+[00:46:55] So what it used to be is they go to Google, they say, what's an appliance garage?
+[00:46:59] They see, you know, your post right there, they click on it, they go through the
+[00:47:03] whole page, and there's that.
+[00:47:04] What is happening now is ChatGPT or AI overviews or Claude or whatever it is is
+[00:47:09] starting to summarize those things already for people.
+[00:47:12] >> Aaron Horner: Yeah.
+[00:47:13] >> Logan Shinholser: So if they have their question answered.
+[00:47:15] >> Aaron Horner: Yeah. There's no reason to go.
+[00:47:16] >> Logan Shinholser: There's no reason to go there.
+[00:47:18] So then what needs to end up happening is if you still want people go to your page,
+[00:47:23] which is still very beneficial from like a authority standpoint, then what ends up
+[00:47:27] happening is you need to be able to provide information that is harder to just be
+[00:47:32] simply summarized by ChatGPT or AI overviews.
+[00:47:35] >> Aaron Horner: Okay, what's an example of that?
+[00:47:37] >> Logan Shinholser: Styles of appliance garages with visuals associated with it.
+[00:47:41] Great.
+[00:47:42] >> Aaron Horner: Okay.
+[00:47:42] >> Logan Shinholser: Because in AI Overview, they're not going to show a bunch of
+[00:47:46] photos of, like, different styles where it's this and like.
+[00:47:49] >> Aaron Horner: Yeah.
+[00:47:50] >> Logan Shinholser: So you need to basically have it where it's like, less likely
+[00:47:53] that it can just simply summarize your life away and actually show a better version of what that could be.
+[00:47:58] >> Aaron Horner: Okay, so like a bad example would be how much does a kitchen remodel cost?
+[00:48:02] Or how much does a specific thing cost in my area Area.
+[00:48:04] Because that could be a little blurb.
+[00:48:06] But if I'm looking for style examples, what I'm actually wanting to find is like, photo description.
+[00:48:11] Photo description. Photo description, yes.
+[00:48:14] >> Logan Shinholser: Now here's where the nuance comes in, and this is where it's
+[00:48:16] going to make it confusing because you're going to go, well, you just told me not to do that.
+[00:48:18] >> Aaron Horner: Oh, boy.
+[00:48:19] >> Logan Shinholser: Different types of articles mirror different like.
+[00:48:26] Like think about Buzzfeed.
+[00:48:27] Buzzfeed's whole thing is like 14 types of restaurants that you never want to go to again.
+[00:48:35] It's a listicle.
+[00:48:35] >> Aaron Horner: Yeah, right.
+[00:48:36] >> Logan Shinholser: That's hard to summarize.
+[00:48:37] But for a pricing thing, like, a lot of people just want, like a ballpark summary
+[00:48:40] of, like, what this thing costs.
+[00:48:42] >> Aaron Horner: Yeah.
+[00:48:42] >> Logan Shinholser: You still want to write about that stuff on your website
+[00:48:46] because it still helps to inform people of what things cost.
+[00:48:49] And you're the one that's actually informing them of doing it.
+[00:48:52] Now, on that page, you would love to be able to have, like, yes, you have a summary.
+[00:48:55] But the idea would be that if you have this summary that gets listed in AI
+[00:48:59] overviews, it would then have like, hey, here's the actual, like, link to this page.
+[00:49:04] And people click on that link to go to the cost page.
+[00:49:06] You would then be able to have, like, examples of like, this kitchen costs 150.
+[00:49:10] Here's a quick blurb. Why?
+[00:49:12] And then here's a link to the actual page.
+[00:49:14] >> Aaron Horner: I see.
+[00:49:14] So then you're drawing them in.
+[00:49:16] >> Logan Shinholser: You're.
+[00:49:17] >> Aaron Horner: You're saying like, yes, on average, this is what it cost.
+[00:49:20] But I can give you specific examples if you'll come see this. Yes, essentially, yes.
+[00:49:24] Yeah.
+[00:49:24] >> Logan Shinholser: And that's much harder to just have ChatGPT write a generic thing.
+[00:49:28] >> Aaron Horner: Yeah.
+[00:49:28] >> Logan Shinholser: So with that, so now we're, we're going through like what blogs
+[00:49:31] are still meant to be used for.
+[00:49:33] Now on top of this, let's take the example of maybe they never get to your website,
+[00:49:38] maybe they never actually go there, but they're just on their own chat GPT and
+[00:49:42] they're saying, I need to find a remodeler that can do a kitchen that is in a transitional style.
+[00:49:48] I want an appliance garage.
+[00:49:49] They need to be somebody that's reputable in the area and I don't want to spend more than 200 grand.
+[00:49:54] >> Aaron Horner: Okay.
+[00:49:55] >> Logan Shinholser: What I will do is go out and try to find and be a professional
+[00:49:58] matchmaker and find people that will actually do those things. Yeah.
+[00:50:01] Now what ends up happening is I will go out and if we have an article that helps to
+[00:50:06] summarize what your pricing is, that can help.
+[00:50:08] Check that box of can we even do a kitchen that's transitional with an appliance
+[00:50:12] garage for less than 200 grand or not?
+[00:50:15] >> Aaron Horner: Okay.
+[00:50:15] >> Logan Shinholser: If we simply say here's a bunch of feature project pages and
+[00:50:18] it's up to AI to try to decipher it and figure it out.
+[00:50:21] It costs AI money to crawl through more and more pages.
+[00:50:24] >> Aaron Horner: Yeah.
+[00:50:25] >> Logan Shinholser: So you would love to have like a overview of what costs is on
+[00:50:30] your website but be able to use real life examples and link out to them.
+[00:50:34] But when AI is doing this search, they're not searching for, you know, remodeling
+[00:50:39] website with a bunch of examples of different projects that have this on it and
+[00:50:44] this, they just want to like, hey, cost of, you know, like maybe they, they deem
+[00:50:49] like the criteria of like remodeler kitchen cost is under 200 grand.
+[00:50:53] They go, okay, I found four people that talk through on their website that they can
+[00:50:57] do a kitchen for under 200 grand.
+[00:50:59] Now once I look through those four people, what I noticed was that two of them
+[00:51:03] talked about appliance garages.
+[00:51:05] So we're going to kick out the other two that do not.
+[00:51:07] So now we're down to two people that have conversation on the website around appliance garages.
+[00:51:12] The big difference was contractor Remodeler A, which is Aaron's Remodeling has a
+[00:51:17] bunch of different examples of different projects on their site.
+[00:51:21] As we've dove deeper into it, they've been in business for four years, they have a
+[00:51:25] ton of reviews and they talk about the different styles they build in.
+[00:51:28] Transitional is one of them contractor B Just has a generic blog post that says we
+[00:51:33] can do a kitchen for under 200 grand.
+[00:51:35] >> Aaron Horner: Okay.
+[00:51:36] So it's kind of a dance you're having to do here with giving the right amount of
+[00:51:40] information in, in the right way to make sure that you're getting people back to your site still.
+[00:51:45] >> Logan Shinholser: Yes.
+[00:51:46] >> Aaron Horner: Yeah.
+[00:51:46] >> Logan Shinholser: So you still want those feature project pages because
+[00:51:49] ultimately those are still going to be the things that they're going to go there and
+[00:51:52] like, ooh and awe about.
+[00:51:53] And like in, in this industry, it's still very much is a slower sales cycle.
+[00:51:57] Like, you're not going to go to somebody's website and go, dan, that looks good.
+[00:52:01] I'm calling them right now.
+[00:52:01] You're still going to like come back and forth, like over the next couple of months,
+[00:52:05] like as you're slowly deciding and there's going to be some instance in your life
+[00:52:09] that you go to somebody else's kitchen and they go, wow, this is amazing.
+[00:52:13] Let's just pull the trigger.
+[00:52:14] You've been looking at this person's website for four months now.
+[00:52:16] Let's pull the trigger.
+[00:52:18] But you need to basically take the information that we had in that 45 minute
+[00:52:22] interview in the project, build out a project page, but then build out a bunch of
+[00:52:27] other helpful pieces of content that will then align with what other things people want to know about.
+[00:52:34] >> Aaron Horner: Okay. Okay.
+[00:52:35] >> Logan Shinholser: So, and we're even getting to the point where there's like a
+[00:52:38] type of blog post that's called like the job that needs to be done.
+[00:52:42] And what that is is writing about topics that people may not explicitly be searching for in Google.
+[00:52:48] So and I a concept of that would be you are going to Google, you're going to type in
+[00:52:53] what does a kitchen remodel cost?
+[00:52:55] >> Aaron Horner: Okay.
+[00:52:56] >> Logan Shinholser: Okay.
+[00:52:56] Would that be a realistic search that you would type in?
+[00:52:58] >> Aaron Horner: Yeah.
+[00:53:00] >> Logan Shinholser: What an unrealistic search would type would be is, I just got
+[00:53:03] quoted $150,000 to remodel my kitchen. Am I getting scammed?
+[00:53:07] Yeah, nobody's really going to search for that.
+[00:53:09] >> Aaron Horner: Yeah, like maybe that becomes a conversation you have with an AI.
+[00:53:13] >> Logan Shinholser: Like, and that's the thing though is AI, when you write these
+[00:53:17] other types of blogs, it's basically saying, we know people are not specifically
+[00:53:21] going to be seeking this thing out, but we're going to actually help to educate
+[00:53:25] people on these topics and basically go, hey, look, you don't know if you're
+[00:53:28] actually like, you know, you're not going to search for this thing.
+[00:53:32] But ChatGPT saw that you wrote this.
+[00:53:34] We actually have a relevant article that talks about what should happen in $150,000 kitchen.
+[00:53:40] Now we're able to start to connect the dots.
+[00:53:42] >> Aaron Horner: Interesting.
+[00:53:43] >> Logan Shinholser: So it's almost like taking like the nuancey things of like,
+[00:53:46] hey, I know what you're saying is what does the kitchen model cost?
+[00:53:49] But what you're really thinking is, am I getting scammed on $150,000 kitchen?
+[00:53:53] And guess what?
+[00:53:54] We have an article for both of those things.
+[00:53:55] >> Aaron Horner: Yeah.
+[00:53:56] >> Logan Shinholser: So that's where some of this like nuance of this stuff starts
+[00:54:01] to come in, where you're trying to cover a wide range of topics.
+[00:54:06] Because it used to be you want to write around what's a kitchen model cost in
+[00:54:09] Charlotte, but now you take all the information from a project and you could
+[00:54:13] basically take one project and if you do a 45 minute interview on them, tons of information.
+[00:54:18] So the one that we talked through earlier would be like all about appliance garages,
+[00:54:22] talking about types of like, first off, do you even need a design for your project?
+[00:54:26] Next one would be what types of designs are beneficial in the remodeling space?
+[00:54:31] Or hey, I have an interior designer, Can I hire a remodeler on top of that, like
+[00:54:36] there's a bunch of different subtopics that you can cover within the, the actual
+[00:54:42] conversation in that 45 minute piece that starts to like really show, you know, all
+[00:54:47] elements of what went into that kitchen project.
+[00:54:51] >> Aaron Horner: Okay, okay.
+[00:54:52] >> Logan Shinholser: So you're, you're really starting that kitchen project, which
+[00:54:55] again is the experience part that is hard to fake.
+[00:54:56] It's hard to just have ChatGPT whip one of those things out.
+[00:54:59] You're actually talking through real life examples and that makes you unique because
+[00:55:04] nobody else has those photos with that story online.
+[00:55:07] >> Aaron Horner: Okay.
+[00:55:08] So now what I'm, I'm hearing is yes, we're.
+[00:55:10] That project is very important.
+[00:55:12] And like those conversations that you're having with the, the remodelers about like
+[00:55:16] the more intricate details of the design process and the pre construction where I
+[00:55:21] previously said like that was a lot.
+[00:55:23] How do you actually use all of that?
+[00:55:25] What you're essentially what you're saying is that it all gets used in all of these
+[00:55:31] like surrounding articles designed to, for both Google and AI to bring people back
+[00:55:36] to those central pages of the project.
+[00:55:39] >> Logan Shinholser: Yes.
+[00:55:40] >> Aaron Horner: Okay, okay.
+[00:55:41] >> Logan Shinholser: So you're basically taking one project and turning it into a
+[00:55:44] ton of different pieces of content.
+[00:55:46] Yeah, we even gone through the fact that podcasting, YouTube videos, social media
+[00:55:52] posts, all those also piggyback off of this as well. But like that's your.
+[00:55:57] Let's just call it.
+[00:55:58] Your intent base is going to be.
+[00:55:59] Now we're going to write blog posts all around the information that we get from this one project.
+[00:56:03] With examples.
+[00:56:04] >> Aaron Horner: Yeah.
+[00:56:05] >> Logan Shinholser: The demographic base, which is, hey, they're not ready yet.
+[00:56:09] And they want, you know, right now we did this one really cool project.
+[00:56:14] Younger Family, Waterfall Island Appliance Garage.
+[00:56:18] We did it in, I don't know, we'll call it Long Beach, California.
+[00:56:24] >> Aaron Horner: Okay.
+[00:56:25] >> Logan Shinholser: And now what we want to do is say, hey, everybody in Long
+[00:56:28] beach, if you got a family, whether you want to remodel right now or not, we just
+[00:56:32] want to show off a project to you.
+[00:56:34] That's all we want to do right now.
+[00:56:35] The way to do that is you're basically setting up your social media ads that go back
+[00:56:39] to that feature project page.
+[00:56:41] >> Aaron Horner: Yeah.
+[00:56:41] >> Logan Shinholser: So now your feature project page is not just waiting for
+[00:56:45] somebody to go to Google or go to AI search and find it, whether they go directly to
+[00:56:49] it or they go through a blog to that page.
+[00:56:51] Now what you're doing is you're practically just getting it in front of people that
+[00:56:55] are living around that house that you actually did the project on.
+[00:56:58] Because the likelihood that like in my exact neighborhood, I got two young kids.
+[00:57:02] I would say out of the 15 houses on my road, half those people have kids under the age of 10.
+[00:57:07] >> Aaron Horner: Yeah.
+[00:57:08] >> Logan Shinholser: So you kind of like live amongst each other.
+[00:57:11] >> Aaron Horner: Yeah.
+[00:57:12] >> Logan Shinholser: So now what you're trying to do is basically just introduce
+[00:57:15] yourself to the area around it, saying, hey, we've already done a really cool
+[00:57:19] project that we're proud of.
+[00:57:20] For somebody that's probably similar to you in your area, instead of just saying, hey, we just did this.
+[00:57:25] Buy our stuff, all we want to do is introduce ourselves to you.
+[00:57:29] But instead of saying, hey, we're great, just saying, hey, let me show you off a
+[00:57:33] project that we have done in your area.
+[00:57:35] >> Aaron Horner: And what are the various ways of doing that? Like we.
+[00:57:40] We've talked about blogging for the intent based.
+[00:57:42] But like, what practical like how.
+[00:57:45] How are you seeing is the best way for them to get those projects in front of the neighbors?
+[00:57:49] >> Logan Shinholser: Social media ads are gonna be the easiest way to do it.
+[00:57:51] >> Aaron Horner: Okay.
+[00:57:52] >> Logan Shinholser: So basically what ends up happening is.
+[00:57:54] So the difference of like social media versus radio or TV is first, you have a lot
+[00:58:00] more control with who's actually seeing it on social media.
+[00:58:05] Facebook is a much better
+[00:58:07] collector of information rather than NBC.
+[00:58:12] >> Aaron Horner: Yeah. Almost too good. Some say.
+[00:58:14] >> Logan Shinholser: Yeah, so they got trouble for that at one point.
+[00:58:16] But basically it's like you are able to say, I want to get this project within a one
+[00:58:22] mile race of already this house to these types of people.
+[00:58:27] Medic can do that for you and they can send people directly over to it and show off those projects.
+[00:58:33] Like, we just did this with a client of ours.
+[00:58:35] It's funny because, like, the actual clients we built on a feature project page for
+[00:58:39] them, we actually use, like their first names on it.
+[00:58:41] And then the client reached out to our client, said, hey, I don't want you using my first name.
+[00:58:45] So it shows that, like, the actual homeowner saw that project.
+[00:58:49] >> Aaron Horner: Their own ad.
+[00:58:50] >> Logan Shinholser: They saw their own ad, and they said, hey, you can leave it up.
+[00:58:52] Looks good, but just don't use my actual, like, first. Like our first names.
+[00:58:56] But like, otherwise.
+[00:58:57] >> Aaron Horner: Yeah, the targeting is so close by that point.
+[00:58:59] >> Logan Shinholser: Correct.
+[00:59:00] >> Aaron Horner: So, yeah, it's literally going to their neighbors and stuff.
+[00:59:03] And yeah.
+[00:59:04] >> Logan Shinholser: And now all their neighbors are like.
+[00:59:06] My neighbor, when we were doing our project, said, hey, after, and we talked about
+[00:59:10] this four or five months.
+[00:59:11] Hey, who did your project?
+[00:59:12] And I'm like, there's been a yard sign up front for four or five months.
+[00:59:15] Yeah, like, just look at the yard sign.
+[00:59:16] But he still texted me and said, who has done your project for you?
+[00:59:19] >> Aaron Horner: Yeah.
+[00:59:20] >> Logan Shinholser: Versus, like, now if you had an ad, he would be able to like,
+[00:59:23] see the ad and go, oh, this is the same company that has the yard sign out front of Logan's house.
+[00:59:28] >> Aaron Horner: Yeah.
+[00:59:28] >> Logan Shinholser: And they're showing off another project.
+[00:59:29] Let me now explore it that way.
+[00:59:31] >> Aaron Horner: Is he the neighbor?
+[00:59:32] Like, if he's coming into his house, does he drive by your house every day? Wow.
+[00:59:36] Yep.
+[00:59:36] >> Logan Shinholser: Every single day.
+[00:59:37] >> Aaron Horner: I was hoping maybe he was the, like the house right before yours.
+[00:59:40] So then you had an excuse of,.
+[00:59:41] >> Logan Shinholser: Like, every single day he walks his dog at least twice a day.
+[00:59:45] So, like, it's not like he's driving by really fast.
+[00:59:48] It's like he just didn't stand out enough.
+[00:59:49] >> Aaron Horner: He's just literally blind to the marketing. He just.
+[00:59:52] >> Logan Shinholser: Yeah, he just.
+[00:59:52] He knew I had a project done because of everything going on.
+[00:59:55] And he knew what the project was because we talked, but he didn't know what the name was.
+[00:59:58] And I was like, oh, that's a big mistake.
+[00:59:59] >> Aaron Horner: Yeah.
+[01:00:00] >> Logan Shinholser: Okay.
+[01:00:00] So now when you have social ads out in front of it, you're basically putting up all
+[01:00:04] these digital yard signs all over the town or the areas that you've been in.
+[01:00:08] You're not blasting it to 10 mile radius because you want to get this in a tight
+[01:00:13] window and basically saying, hey, we just did this project on Ideal way right?
+[01:00:17] Off Freedom park in Dilworth.
+[01:00:19] And if you live off ideal way, you're definitely going to look at that.
+[01:00:22] >> Aaron Horner: Yeah.
+[01:00:23] >> Logan Shinholser: And if you live off Freedom park, you're more likely to look at that.
+[01:00:25] And if you live in Dilworth, you're, you know, you're.
+[01:00:28] >> Aaron Horner: Yeah. You still likely.
+[01:00:29] >> Logan Shinholser: You still likely.
+[01:00:30] So it's basically goes from like, hyper targeted to basically, like, hey, if your
+[01:00:33] name is Aaron and your wife's name is Tori, we got a project to show you.
+[01:00:36] >> Aaron Horner: Yeah.
+[01:00:37] >> Logan Shinholser: And you're just like, well, that's too specific.
+[01:00:38] >> Aaron Horner: Yeah, I don't care for that. Yeah.
+[01:00:39] >> Logan Shinholser: So, but that's the idea is you just want to introduce yourself
+[01:00:42] in front of people and say, this is a project that we've done that we're proud of.
+[01:00:45] >> Aaron Horner: Okay.
+[01:00:45] >> Logan Shinholser: And as you get more projects in different areas, you can just set this up again.
+[01:00:48] And it's just like a constant, like, adding more and more and more to show, hey, we
+[01:00:53] have done more and more and more projects in your area.
+[01:00:56] >> Aaron Horner: Yeah.
+[01:00:56] >> Logan Shinholser: I was at dinner and one of Audrey's, my wife's friend, showed
+[01:01:00] up and she was explaining how she was getting her whole house remodeled.
+[01:01:04] I was like, oh, who'd you use? And she said, person.
+[01:01:06] I had no idea who it was.
+[01:01:08] I know a lot of people here in Charlotte.
+[01:01:09] No idea who this person was. How'd you find them?
+[01:01:12] And she's like, well, they, like, their yard signs are all over our neighborhood.
+[01:01:14] Like, they've done so many other projects for other people like us.
+[01:01:17] And I was like, oh, did you.
+[01:01:19] Did they also, like, design it?
+[01:01:20] And she's like, oh, no, we went through an architect for that.
+[01:01:22] And I said, oh, did the architect, like, recommend them?
+[01:01:24] And she was like, yeah, but, like, we just saw the yard signs.
+[01:01:27] So I even tried to give her, like, an out of saying, like, it was actually a
+[01:01:31] referral from the architect. Yeah, but it was.
+[01:01:32] The architect basically validated the yard signs.
+[01:01:37] >> Aaron Horner: Okay. So, I mean.
+[01:01:39] Yeah.
+[01:01:40] So essentially what I'm hearing you say is people just.
+[01:01:43] When you finish a project in an area like your ideal area, like, you need to make
+[01:01:47] absolutely sure that the neighbors and the surrounding people know that you complete the project there.
+[01:01:53] It's almost like staking your claim or like putting up like a beacon, like, hey, this one's ours.
+[01:01:57] We just finished one here.
+[01:01:58] And then they see another one.
+[01:01:59] Oh, they also did this one here.
+[01:02:01] They also did this one here.
+[01:02:02] And as they're seeing that, it's building up, like, trust that you are actively
+[01:02:08] doing work for people just like them.
+[01:02:11] And it seems like People are having good experiences because people keep buying 100.
+[01:02:15] Okay.
+[01:02:16] >> Logan Shinholser: So that's where the other side of it comes in.
+[01:02:17] If they're not intent based now, they're actually like, we just want to get in front of them.
+[01:02:22] And again, it's much easier to show off the projects rather than doing it from a
+[01:02:27] lens of like, hey, I'm Aaron.
+[01:02:29] I own Aaron's Remodeling. We're great.
+[01:02:31] >> Aaron Horner: Yeah.
+[01:02:31] >> Logan Shinholser: So that's the big difference here, is that the intent based
+[01:02:35] side of things and the demographic based side of things is flipping way more into.
+[01:02:41] In the world of AI.
+[01:02:41] I mean, AI or not, people still want to see the projects because like, once I
+[01:02:45] remember, like we had a client early on, it was like one of the first remodeling
+[01:02:49] clients who's like, yeah, the first thing people want to see is they just want to see my work.
+[01:02:53] >> Aaron Horner: Yeah.
+[01:02:53] >> Logan Shinholser: I was like, okay, like, I guess that makes sense.
+[01:02:55] So we kind of built stuff around that.
+[01:02:57] And then lo and behold, a couple years later, I was like, oh, this is like a really big deal.
+[01:03:00] >> Aaron Horner: Yeah.
+[01:03:01] >> Logan Shinholser: Because this is not like I was used to the pawn world where
+[01:03:06] it's like they still want to be excited by pawn work, but like, pawn work is so
+[01:03:10] foreign that like, it's kind of hard to like decipher bad pawn work from great pawn
+[01:03:15] work unless they're side by side.
+[01:03:17] >> Aaron Horner: Yeah.
+[01:03:18] People are less hip to like current design trends with pawns.
+[01:03:22] And what makes a good pond versus a bad one.
+[01:03:24] >> Logan Shinholser: Correct.
+[01:03:24] >> Aaron Horner: There's not an architectural digest for pawns,.
+[01:03:27] >> Logan Shinholser: But people so used to great, you know, remodeling versus okay
+[01:03:31] versus bad that now the bar is a lot higher.
+[01:03:34] So it makes a little bit different.
+[01:03:35] So the, the projects themselves, you build out these mini campaigns.
+[01:03:39] So when you now launch a new feature project page, you're then able to write a new set of blogs around it.
+[01:03:44] You're able to launch new social media ads around it.
+[01:03:47] If you are running Google Ads because, you know, that's something that we've started
+[01:03:52] to have to do because as things have slowed down, we need to now drive more traffic
+[01:03:57] to websites on top of what's already happening.
+[01:04:00] We also want to make sure that like, we're articulating the elements of what we do,
+[01:04:05] what clients do on these projects onto the landing pages for Google Ads, things like that.
+[01:04:10] If you want to get creative, you can write emails out to past clients that are
+[01:04:14] basically saying, not, hey, Fourth of July is coming up.
+[01:04:17] Here's like 10 barbecue chicken recipes.
+[01:04:19] It's like, hey, we see this really cool project.
+[01:04:22] Check out the like, check this out.
+[01:04:26] Like show a couple of photos in like the actual email, but then link back to the feature project page.
+[01:04:31] You can do mailers that are like actually being sent out to past customers, but also
+[01:04:36] mailers sent out to like sphere of influence.
+[01:04:38] People saying like, hey, we do a lot of aging in place. You're a ot.
+[01:04:42] We just did a really cool project for a client that needed a safer space but didn't
+[01:04:46] want it to feel like the VA stepped into their home and did their bathroom.
+[01:04:50] Check out a couple photos of it.
+[01:04:52] And by the way, if you want to actually see the full thing with a breakdown, you
+[01:04:55] guess what this QR code links back to.
+[01:04:57] >> Aaron Horner: Yeah, the page page.
+[01:04:58] >> Logan Shinholser: So basically you're creating these mini campaigns around the
+[01:05:02] projects that you're doing because that's your proof.
+[01:05:05] And then that gets in front of the next person who's similar to the person that you did the project for.
+[01:05:11] They're able to see it.
+[01:05:12] That then turns into a lead.
+[01:05:14] You then get the project.
+[01:05:15] Project then becomes complete that project.
+[01:05:18] You then go out and you get photos of it, you get videos of it, you get review from it.
+[01:05:23] Then you go back into that 45 minute interview.
+[01:05:26] You, you sit back down, you walk through what you did, why you did it, how you did
+[01:05:29] it, and you just run the page back up and you just repeat.
+[01:05:32] >> Aaron Horner: Yeah, so, okay, so the, the main difference I'm seeing from the,
+[01:05:36] what we talked about in that previous episode in our previous strategy and this one
+[01:05:40] is like previously I think I, I've understood it as the website is the central hub
+[01:05:43] and you're almost just kind of reaching out to the, your general service area,
+[01:05:47] trying to get people back to that.
+[01:05:49] But this sounds like essentially you're trying to do that on a much smaller, more specialized scale.
+[01:05:56] Like instead of the pro, the website itself being the hub, which maybe it still in a
+[01:06:01] sense is it's really more.
+[01:06:02] So you're doing that same strategy but for each individual project that you want to highlight.
+[01:06:07] >> Logan Shinholser: Yes.
+[01:06:08] The website still needs to have like, kind of like that blog idea where like you
+[01:06:12] could show five different kitchens that have all appliance garages and they all have different price points.
+[01:06:18] But what makes it even easier for people to understand is just also having a blog
+[01:06:23] that basically summarizes what stuff costs and then links back out to those.
+[01:06:26] So you still need to have like, like a kitchen remodeling service page which is
+[01:06:31] basically saying we do this service in this area.
+[01:06:33] >> Aaron Horner: Yeah.
+[01:06:34] >> Logan Shinholser: And then what that's going to do is basically talk about like,
+[01:06:36] these are like the way that we do it is we talk about a lot of problem solution.
+[01:06:39] So like with a kitchen, there's typically three main problems that people have that
+[01:06:43] makes them want to redo their kitchen.
+[01:06:45] It's either aesthetically unpleasing, it is not functional, or there's bad storage options.
+[01:06:49] >> Aaron Horner: Yeah.
+[01:06:49] >> Logan Shinholser: So what we want to do, instead of saying, hey, if it's ugly, we make it look better.
+[01:06:53] If it's not functional, we make it more functional.
+[01:06:56] If it had like, we actually want to show proof of what we did to say if it's ugly.
+[01:07:01] Here's a specific project where this was a, you know, we build in the transitional and the modern style.
+[01:07:07] We can do mid century modern.
+[01:07:09] But here's a couple examples of projects that we have done.
+[01:07:12] By the way, if you want to explore more of those projects, here's a link to the project pages.
+[01:07:18] >> Aaron Horner: Yeah, okay.
+[01:07:19] >> Logan Shinholser: So it all kind of, you're basically summarizing throughout the
+[01:07:23] rest of the pages all of those things to make sure that if somebody just wants the
+[01:07:26] high level information, they can find it.
+[01:07:28] And that's still super relevant for Google and AI search.
+[01:07:30] But at the end of the day, it is hard to find fake experience.
+[01:07:36] So you need to have those project pages.
+[01:07:37] Like the, the analogy that we've been talking about here at CGN is like we used to
+[01:07:42] look at like the project pages as like a thing and then we moved into like, well,
+[01:07:46] it's kind of like on a, in a football game, like it's the quarterback.
+[01:07:49] But in reality, like the feature project pages were like the football where like the
+[01:07:53] whole game can't happen without the football.
+[01:07:55] And in this case the whole flywheel of yeah, everything can't happen without those
+[01:08:00] project pages and, and the information with it because that drives everything else.
+[01:08:04] >> Aaron Horner: Okay, so I'm seeing the bigger picture here now.
+[01:08:06] It's like this is almost like the antidote to like AI slop. Essentially.
+[01:08:10] Like everybody's marketing the business, everybody is writing blogs, everybody's
+[01:08:14] doing all this generic content.
+[01:08:16] The only way at this point to have a meaningful separation between you and somebody
+[01:08:22] else is being able to stake your claim on.
+[01:08:24] No, this is an actual thing that we did in your actual neighborhood.
+[01:08:28] >> Logan Shinholser: Correct?
+[01:08:28] >> Aaron Horner: Yeah.
+[01:08:29] >> Logan Shinholser: And it makes it so much easier.
+[01:08:30] And that's like, we've even been like very guilty of like the AI slop stuff because
+[01:08:33] it's a lot of like, hey, I get it, but this is what's ranking on Google.
+[01:08:37] But as we're starting to see the writing on the wall.
+[01:08:40] It's like, okay, we can't, like, we're going to have to slow it down and do less
+[01:08:43] things, but do them better and make them more specific.
+[01:08:46] So that's where like, we have that whole like C gen client brain that we have talked
+[01:08:50] to, you know, talked about on like the AI podcast.
+[01:08:53] But all the information that gets fed into it is going to be the information from
+[01:08:56] the feature project pages.
+[01:08:58] Because it's really, yes, it's about that specific project, but it's really more
+[01:09:02] about what are those things that you did on that project?
+[01:09:05] Because that kind of starts to play out like, you know, what are the specific things
+[01:09:11] that you do in your business?
+[01:09:14] And it just happens to be that you do the same style of design on every single project.
+[01:09:19] That then is what drives the information for the design page.
+[01:09:23] Yeah, like we have on our websites, we have that like, like what it looks like if
+[01:09:27] we're in your homepage and it talks to like, these are the major concerns that most homeowners have.
+[01:09:32] It's going to be going over budget, going over timeline, poor communication, poor
+[01:09:37] quality of work, safety and cleanup issues.
+[01:09:40] And basically instead of just saying, we know those things exist, trust us, we got it.
+[01:09:44] We're actually saying, if you're afraid of budgets, this is how we operate.
+[01:09:47] First, we have a very detailed scope of work.
+[01:09:50] Second, we do this thing called fixed price contracts.
+[01:09:52] Third, yeah, you know, like, if there is a change order, we will expl.
+[01:09:55] So it's like basically saying like, this are the major things that we know that
+[01:10:00] you're going to be fearful of, because, yes, you want this very expensive top of
+[01:10:04] Maslow's hierarchy of needs thing, but you're basically sacrificing the very bottom
+[01:10:09] level of Maslow's hierarchy of needs, which is like safety, security, shelter.
+[01:10:14] Like, you're basically saying, come into my home to build me this beautiful thing,
+[01:10:17] but I want you to take sledgehammers to the walls and basically mess up my way of living.
+[01:10:22] So we need to still sell the sexy thing at the top, which is the end result, but we
+[01:10:26] need to build uncertainty at the bottom.
+[01:10:28] To say you're basically sacrificing your own peace of mind for a certain period of
+[01:10:34] time to get to the beautiful end result.
+[01:10:37] That's not even, like, it's not going to make or break your life.
+[01:10:40] Like, you're not going to be on your deathbed going, God, I, I'm so glad I went
+[01:10:43] with, you know, as a leash tile pattern in my bathroom.
+[01:10:46] Yeah, yeah, you're not going to do that.
+[01:10:48] But if that thing goes poorly, you are going to think of, like, damn, I wish I would
+[01:10:52] not have, you know, those three years that it took to redo my kitchen.
+[01:10:55] I wish I wouldn't have taken three years.
+[01:10:57] I wish we just didn't do it at all.
+[01:10:59] So basically trying to prove both ends of getting them excited to do it, but then
+[01:11:02] backing it up with, like, and this is how we will build certainty that we are the
+[01:11:05] right person and do it for your project. But you need both.
+[01:11:09] But what most people do is they do a very generic bottom level of maslow of just
+[01:11:12] saying, hey, we're really good at this stuff, recommunicate, we communicate really
+[01:11:16] well, but they don't actually have any ways to prove it.
+[01:11:19] And they're also not getting, excuse me, getting people bought in at the very top of
+[01:11:23] the pyramid to say, by the way, this thing is worth it at the end because this is
+[01:11:27] how beautiful your kitchen could actually look.
+[01:11:29] >> Aaron Horner: Yeah.
+[01:11:29] >> Logan Shinholser: So the.
+[01:11:30] The biggest shifts here are going to be focusing, especially with, like, the way
+[01:11:35] that people are buying today is one, getting way more into actually showing off the
+[01:11:40] real work with the backstories to it and then building off campaigns around it.
+[01:11:46] And then two, making sure that because people are taking longer with decisions,
+[01:11:51] like, we are starting to dive more into sales process, how can we then infuse these
+[01:11:57] feature project pages into the actual sale?
+[01:11:59] >> Aaron Horner: Okay.
+[01:12:00] >> Logan Shinholser: Like, we have a whole podcast that talks through selling using your website.
+[01:12:03] And it's this exact thing of saying, instead of giving a ballpark of 200 grand over
+[01:12:07] the phone, say, hey, can I show you a page on my website?
+[01:12:10] Hey, you see that kitchen right there?
+[01:12:11] That sounds a lot like your kitchen.
+[01:12:13] >> Aaron Horner: Yeah.
+[01:12:13] >> Logan Shinholser: That kitchen is 200 grand.
+[01:12:15] >> Aaron Horner: Yeah.
+[01:12:15] >> Logan Shinholser: Now it's associating a whole story and photos and visuals with
+[01:12:20] 200 grand, and it makes it much easier to truly understand.
+[01:12:24] Oh, this is why it costs what it costs.
+[01:12:26] >> Aaron Horner: Yeah.
+[01:12:26] >> Logan Shinholser: So you're just shifting a little bit of, like, what needs to
+[01:12:31] get across, but you're really just leaning into experience and being able to
+[01:12:35] properly articulate the backstory to all this stuff that then drives the rest of the marketing.
+[01:12:41] >> Aaron Horner: Okay. Okay.
+[01:12:42] So, I mean, just in general, it's a much more specific approach around your featured projects.
+[01:12:48] Like, it's like you're saying, like, those have just become more and more important.
+[01:12:51] >> Logan Shinholser: Over the years because it's hard to fake.
+[01:12:53] >> Aaron Horner: Yeah. Cool. Cool. Yeah.
+[01:12:55] >> Logan Shinholser: Is there anything we're missing?
+[01:12:57] >> Aaron Horner: I don't think so.
+[01:12:57] I think that seems like the, like, that makes sense in the world of AI that that would be the solution.
+[01:13:03] Yeah, yeah.
+[01:13:04] >> Logan Shinholser: Just getting more real with it. So yeah. Cool.
+[01:13:06] All right, well hopefully that's helpful.
+[01:13:08] It's, you know, if you want to dive deeper into any of these different elements.
+[01:13:11] Episode 466 is like a good like it goes through each of those six steps in like a
+[01:13:14] bit of a different way than we talked about today.
+[01:13:16] And then each of like the subsequent episodes like 467,
+[01:13:21] 468 dives into like ICA and USP even more in depth.
+[01:13:25] >> Aaron Horner: Yeah.
+[01:13:25] So each of those concepts and gives it a whole episode.
+[01:13:28] >> Logan Shinholser: Correct.
+[01:13:28] Yeah, it was a good top level overview of like this is how the flywheel is spun but it's all geared around.
+[01:13:32] If you do awesome projects, you're in a very good spot for all the marketing stuff.
+[01:13:37] If you do very generic projects, it's going to be tougher. Cool, cool.
+[01:13:40] See you guys next time.
+[01:13:41] >> Aaron Horner: Yep.

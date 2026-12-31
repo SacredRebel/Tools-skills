@@ -1,0 +1,86 @@
+# Why AI writing actually reads like AI  [00:21:44 - 00:26:26]
+[00:21:44] >> Logan Shinholser: So it's like the.
+[00:21:46] I was reading a study that talked about why, why does AI writing sound like AI?
+[00:21:53] And when everybody thinks, well, why do you think AI writing sounds like AI?
+[00:21:57] >> Aaron Horner: To me it sounds like AI because it says a lot of generic things
+[00:22:02] that don't there that aren't really true but not necessarily wrong.
+[00:22:06] And it has a lot of similar cadences.
+[00:22:08] Like you have the example of like, you know, you're not doing this, you're doing
+[00:22:13] this and it's not this, it's this.
+[00:22:15] Like I've seen a bunch of stuff with that already.
+[00:22:17] >> Logan Shinholser: Yes, it's a lot of that.
+[00:22:18] So a lot of people think it's like the word.
+[00:22:20] So it uses like the words.
+[00:22:22] Like it has to earn its place or like, let's delve into this thing.
+[00:22:25] >> Aaron Horner: Yeah.
+[00:22:26] >> Logan Shinholser: And that's like a minor part of it, but it's not the words
+[00:22:30] themselves, it's the consistency that AI puts into things.
+[00:22:33] So every sentence is like 10 to 15 words every single time.
+[00:22:39] >> Aaron Horner: Yeah.
+[00:22:39] >> Logan Shinholser: But a human rights where one sentence could be five words and
+[00:22:42] the next one could be 30 words.
+[00:22:43] >> Aaron Horner: Yeah.
+[00:22:44] >> Logan Shinholser: So there's a lack of like variability in like sentence length.
+[00:22:49] That is part of it.
+[00:22:51] They also, like, what most humans will do is
+[00:22:54] most humans will use like a couple phrases repeatedly.
+[00:22:59] AI tries not to repeat those phrases.
+[00:23:02] So they basically find a bunch of different ways to say the same thing.
+[00:23:05] So everything feels too smooth too.
+[00:23:08] Even humans also, like, do a lot of like, they want you to infer things.
+[00:23:13] So like, you know, they want you to like visualize.
+[00:23:16] So if I said, you know, when Aaron walked into his kitchen, he was proud.
+[00:23:22] That's what human would say.
+[00:23:23] But what AI would say is when Aaron walked into his kitchen and he saw what was in
+[00:23:27] front of him, he stood taller, his chin was up and his chest was sticking out because he was proud.
+[00:23:33] >> Aaron Horner: Yeah.
+[00:23:33] >> Logan Shinholser: So what AI will do is it will try to articulate the emotion too
+[00:23:40] much and not leave it room for human interpretation.
+[00:23:44] And it tries to like over describe things.
+[00:23:47] >> Aaron Horner: And are you saying that like, that's probably true at this point?
+[00:23:51] You know, July of 2026 across, like the various models or.
+[00:23:56] >> Logan Shinholser: Yes.
+[00:23:57] >> Aaron Horner: Yeah. Okay.
+[00:23:57] >> Logan Shinholser: Yeah. Each model, like they.
+[00:23:59] I was looking at the report I was reading was like showing each one has like their
+[00:24:03] own different ways that they do it, but it's all very consistent where it's a lot of very similar stuff.
+[00:24:08] >> Aaron Horner: Interesting.
+[00:24:09] >> Logan Shinholser: So, okay, that so and the reason I bring all that stuff up is
+[00:24:14] because with all this, this new shift in AI, like for a lot of people, like the AI
+[00:24:18] writing has basically eradicated sloppy writing, sloppy grammar.
+[00:24:22] Like things that are just like, at this point pretty much like inadmissible.
+[00:24:26] Like that's like when somebody submits a resume to me and I'm like, this looks terrible.
+[00:24:30] Like, at least put this into ChatGPT ahead of time and say, make this look better formatting wise.
+[00:24:35] Like the like AI should basically this point, like, you
+[00:24:39] should not write bad copy or not write bad things.
+[00:24:43] It's just going to feel very generic.
+[00:24:45] But it shouldn't be like, wow, how do they like totally misuse this word repeatedly.
+[00:24:49] >> Aaron Horner: Yeah.
+[00:24:49] >> Logan Shinholser: So that goes away.
+[00:24:51] But with now everything being easier to use now we need to lean into the more human
+[00:24:55] side and the most human way of doing things is going to be actually showing off the
+[00:25:00] things that you've actually done.
+[00:25:02] And that's the other part of what makes AI writing
+[00:25:05] feel more like AI is they talk a lot about nothing.
+[00:25:09] >> Aaron Horner: Yeah, that's the generic part I was getting on.
+[00:25:11] Like, it can say a lot of things, but if you look at it like, because it doesn't
+[00:25:15] have real examples a lot of times to pull from.
+[00:25:18] >> Logan Shinholser: Yes.
+[00:25:18] >> Aaron Horner: It just is saying a lot of vague sentences that don't reference
+[00:25:21] anything that truly happened.
+[00:25:22] >> Logan Shinholser: Correct.
+[00:25:23] So to get out of that, you need to basically seed it with real information, real
+[00:25:29] examples, real unique thoughts, things that are not the same as what AI knows it to be.
+[00:25:37] That's how it can then take your thoughts and then write, you know, then you set the
+[00:25:41] various stuff up and still write it.
+[00:25:43] Where it's like, okay, this is fact based.
+[00:25:45] It is saying the word delve.
+[00:25:46] It is saying this had to earn it, but now it's actually showing proof.
+[00:25:50] And it gets humans more bought into actually going, okay, even if this was AI
+[00:25:55] written because it uses an EM dash or it throws a colon into the middle of a
+[00:25:59] sentence when it very easily could have just done like a list, it still now is going
+[00:26:05] to feel more emotionally, like charged, which is what you want.
+[00:26:09] >> Aaron Horner: Yeah, I feel like less people are like extremely strict about it
+[00:26:14] can't be written by AI, but more so, like, I don't want it to be lazy, I don't want
+[00:26:18] it to be inaccurate, or I don't want it to waste my time, which is what often you like.
+[00:26:24] That's what you think of when you think of written by AI.

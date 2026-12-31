@@ -1,0 +1,163 @@
+# Reverse-engineering a featured project, step by step  [00:31:18 - 00:39:33]
+[00:31:18] >> Aaron Horner: Yeah.
+[00:31:18] >> Logan Shinholser: Because their thought processes are different. Different.
+[00:31:21] So what you want to do on.
+[00:31:22] On that is to identify the ideal client and what you did and all that kind of stuff
+[00:31:26] is reverse engineer the whole project.
+[00:31:27] So you're starting off with first overview what exactly was done on that project?
+[00:31:34] So what was the scope?
+[00:31:35] What were the things that the client actually wanted that were unique and different?
+[00:31:39] What was the process of getting there?
+[00:31:42] Do we go through design? Did they like, design?
+[00:31:45] Talk to me more about the design.
+[00:31:47] Did we do just 2D, you know, like just before and after, you know, as built versus
+[00:31:53] after floor planes, and that was the extent of the design.
+[00:31:57] Did we also then do selections or did we send them off to a bunch of showrooms to
+[00:32:02] pick out their own selections?
+[00:32:04] Because we gave them allowances and let's say we did do the finishes.
+[00:32:07] Did we then take those finishes and put them back into a 3D rendering that actually
+[00:32:12] shows that the final hyper realistic visual of what the project looks like.
+[00:32:17] Did we then add in their specific furniture that they want to move into this space or not?
+[00:32:22] So all of those things, when you start to dive into the actual like, project itself,
+[00:32:27] starts to paint a picture of like, what did we do for this specific client that was beneficial to them?
+[00:32:34] They liked it.
+[00:32:35] They're willing to refer us out to other people because that then starts to show
+[00:32:39] real proof that your process on that specific project was something that other
+[00:32:43] people would also probably want as well.
+[00:32:46] >> Aaron Horner: Okay, okay.
+[00:32:47] So you're saying specifically go through and like, just write this down somewhere.
+[00:32:50] Like, essentially, like, go through, write it down.
+[00:32:52] >> Logan Shinholser: We do an interview style at cgn.
+[00:32:54] So we interview of like, all right, like, because we used to just say, here's a form, fill it out.
+[00:32:57] But now we're like, we realize you get so much more information by having a
+[00:33:01] conversation around it of, you know, if I said, hey, talk to me about your design
+[00:33:05] process, you'd be like, oh, I did design.
+[00:33:08] We did, you know, floor plans.
+[00:33:11] We did mood boards, we did 3D renderings.
+[00:33:13] And that's what you're going to type out.
+[00:33:14] But if I said, okay, great, floor plans, talk to me about that.
+[00:33:16] Do you just give them one floor plan as a proposed or give them three floor plans
+[00:33:20] based off different layout options? Did you do. Then is it.
+[00:33:24] Some people do floor plans where it's like an actual, like 3D walkthrough that's like already created.
+[00:33:30] So it's not just a floor plan.
+[00:33:31] It's like actual render, you know, so, like, there's different ways of doing it, but
+[00:33:34] basically all you're trying to do is capture exactly how you did it for this client and go, okay, great.
+[00:33:40] As you went through this process with this client, did they explicitly say, I like
+[00:33:44] this process or is it more of like just hoops to jump through?
+[00:33:48] >> Aaron Horner: Okay.
+[00:33:48] >> Logan Shinholser: And most people are going to say hoops to jump through opposite.
+[00:33:52] Most people like the process.
+[00:33:53] Most homeowners liked going through design once they got through it, as long as it was a good experience.
+[00:33:58] >> Aaron Horner: I see.
+[00:33:59] >> Logan Shinholser: Okay.
+[00:33:59] So basically it then goes, okay, great.
+[00:34:01] Like, did they like being able to pick out floor plans?
+[00:34:04] Do they like the way that they went through finishes?
+[00:34:06] Do they like how they went to your showroom?
+[00:34:08] And if they go, yeah, they actually did, the next question is, do other people like that as well?
+[00:34:13] >> Aaron Horner: Yeah.
+[00:34:14] >> Logan Shinholser: And then that's how we start to kind of build up.
+[00:34:16] Like, what are the things that you're doing in your business that we need to talk through?
+[00:34:20] Because we're basically just finding patterns.
+[00:34:22] But like, the design portion of it is a really big part of it because it shows how
+[00:34:26] your brain thinks and what life will look like if you are the client.
+[00:34:30] >> Aaron Horner: Okay.
+[00:34:30] >> Logan Shinholser: Okay with that.
+[00:34:32] So now you kind of have your overview of what was done just from a conversation standpoint.
+[00:34:38] We then have started to dive through the actual step by step of either the pre
+[00:34:42] construction process, whether that you did in house design or you worked with an architect.
+[00:34:48] And at which point we'll say, great, did that architect provide renderings?
+[00:34:51] Did you then have to do some sort of professional service agreement where you had to
+[00:34:55] do like an actual, like, scope and deliverable list with the architect?
+[00:34:59] So like, all we're trying to do is understand how you work with that.
+[00:35:01] So you're building up this, like, whole experience of how the actual project went.
+[00:35:06] Then what we want to talk through is your actual photos of the final project.
+[00:35:12] And with the photos, that's.
+[00:35:14] That's step three of what do we actually do here on this project.
+[00:35:18] Like, I want to see the photos.
+[00:35:20] We have a whole thing on, like how to take good photos versus bad photos.
+[00:35:22] But basically the better the photos are, the easier it is to then market that project.
+[00:35:28] >> Aaron Horner: Yeah.
+[00:35:29] >> Logan Shinholser: Better being.
+[00:35:30] Yes.
+[00:35:31] It's got to be right angles, right lighting.
+[00:35:32] But it's also like, this is a boring ass project.
+[00:35:35] It's going to be tough to make that thing sexy even with like the best.
+[00:35:39] >> Aaron Horner: Yeah.
+[00:35:39] The best staging, the best lighting, best photographer.
+[00:35:42] >> Logan Shinholser: Yeah.
+[00:35:43] Like you can make it look better, but it's like back to that resume example.
+[00:35:46] Like, if you've never done any sort of job that is relevant to the role that you're
+[00:35:51] trying to apply for, you can kind of dress up how like you being a camp counselor
+[00:35:57] would Help you in enterprise sales of like, you led a bunch of people.
+[00:36:01] But, like, at some point somebody's gonna see through that and be like, you just.
+[00:36:06] You're a camp counselor.
+[00:36:07] Like, I'm just gonna call a spade.
+[00:36:08] You're probably a great camp counselor.
+[00:36:10] >> Aaron Horner: Yeah, yeah.
+[00:36:10] >> Logan Shinholser: And if it was all about, if I was hiring you for a different
+[00:36:13] role, maybe, but like, I need you to be a killer and like, be able to cold call and
+[00:36:16] like get out there and pound the pavement.
+[00:36:17] And none of what you have done speaks to that.
+[00:36:20] >> Aaron Horner: Okay.
+[00:36:21] >> Logan Shinholser: So we need to make sure it's still relevant.
+[00:36:23] But with the photography having great photos that actually you're able to show off
+[00:36:27] the things that you were proud of on that project that were also very important to the client themselves.
+[00:36:33] So an example of that, I was talking to somebody else, somebody who just signed on
+[00:36:37] with us is they are not in house design.
+[00:36:39] They do in house drafting, but they have somebody else that does a design.
+[00:36:43] We were talking through an appliance garage.
+[00:36:45] An appliance garage was simply just a cabinet that click it, it lifts up and you had
+[00:36:51] basically just like a strip of outlets that you can have all your appliances on.
+[00:36:56] But when you're done with the appliances, you close it back off so it doesn't look
+[00:37:00] like your countertop is littered with appliances.
+[00:37:02] And we talk through, okay, great, you just have like, like a, a very, like stand
+[00:37:07] back in the corner and just kind of have a photo of that.
+[00:37:11] But like, how big of a deal was that to the client?
+[00:37:14] And they were like, oh, they really wanted the appliance garage.
+[00:37:16] They do a lot of cooking.
+[00:37:17] And I was like, okay, great.
+[00:37:18] On top of that, in my personal kitchen, if I plug in two appliances at the same
+[00:37:24] time, my breaker is going to trip.
+[00:37:27] I was like, did you guys think through that at all when you did this?
+[00:37:29] And they're like, oh, yeah.
+[00:37:30] Like, you could, you could plug six things into like six hairdryers into those
+[00:37:33] things and they'll all stay right there.
+[00:37:35] And I was like, okay, that now is showing that you think through things that maybe
+[00:37:39] other people are not going to think through.
+[00:37:42] But by you doing that, what you are doing is selling the idea that you're going to
+[00:37:45] think through a lot of the problems that the homeowner may face.
+[00:37:48] And you're probably getting in front of it.
+[00:37:50] But on top of that, we want to, we don't want to just have like a write up that
+[00:37:53] says, oh, by the way, we had this thing called an appliance garage.
+[00:37:56] You still want to as best as Possible show off a nice photo of that appliance garage.
+[00:38:01] And then say we create an appliance garage where you can have six hair dryers
+[00:38:05] plugged in if you wanted, although we wouldn't suggest it.
+[00:38:07] And then it talks a little bit through.
+[00:38:09] We set it up where we have an extra breaker and this and that.
+[00:38:12] So if you're now cooking for Thanksgiving, you could have two mixtures running in, I
+[00:38:17] don't know, an air fryer, you know, at all, at the same time, without worrying about
+[00:38:21] is it going to trip downstairs.
+[00:38:23] >> Aaron Horner: Okay, so I'm hearing like you're getting a ton of information and
+[00:38:27] maybe you're, you're getting to this, but like, what are we doing with all of this information?
+[00:38:33] Because it like I could also see as being overwhelming.
+[00:38:35] Like we're talking through the design process, the pre construction process.
+[00:38:39] Are you saying, like, we need to inform future clients of all of this information,
+[00:38:45] like make sure they have all of this detailed understanding?
+[00:38:49] >> Logan Shinholser: Yes and no.
+[00:38:49] >> Aaron Horner: Okay.
+[00:38:50] >> Logan Shinholser: There's ways to do it.
+[00:38:51] So basically, Mark Twain had that famous quote, I would have written a shorter
+[00:38:54] letter if I had the time.
+[00:38:56] >> Aaron Horner: Yeah.
+[00:38:56] >> Logan Shinholser: So our role is to basically take tons and tons and tons of
+[00:39:00] information and then whittle it down to the most important things and present it in
+[00:39:05] a way that people are still going to consume it.
+[00:39:08] Okay, so that is the goal of, with all this information is.
+[00:39:11] So basically, if you sat there and spent 45 minutes showing off these great photos
+[00:39:16] and talking through your, your process and highlighting all these things, you now
+[00:39:21] have all this great information.
+[00:39:24] >> Aaron Horner: Okay.
+[00:39:24] >> Logan Shinholser: But for most people, they're not going to sit there and want to
+[00:39:28] just off the street, listen to 45 minutes of you diving through all this stuff.
+[00:39:31] Some will, most won't.

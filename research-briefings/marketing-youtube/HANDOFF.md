@@ -37,7 +37,7 @@
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ✅ complete | `24-luxury-client-experience-referrals/` | ✅ this commit |
 | 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
-| 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ⬜ queued | | |
+| 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ✅ complete | `26-cgn-6-step-marketing-strategy/` | ✅ this commit |
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ⬜ queued | | |
 | 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ⬜ queued | | |
 | 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ⬜ queued | | |
@@ -266,6 +266,7 @@
 | 18 | 997,570 |
 | 20 | 905,098 |
 | 22 | 2,055,745 |
+| 26 | 13,969,557 |
 | 19 | 6,222,082 |
 | 21 | 1,482,576 |
 | 16 | 3,459,306 |
