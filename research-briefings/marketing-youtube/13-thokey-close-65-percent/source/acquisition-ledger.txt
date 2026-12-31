@@ -1,0 +1,42 @@
+ACQUISITION LEDGER — yt-MvdZX2Kfzs8
+compiled 2026-12-30
+
+Retained acquisition artifacts (series ledger number):
+
+  metadata.txt            2,192   yt-dlp metadata summary (in source/)
+  transcript.json        87,839   English automatic captions, de-duplicated rolling captions (in source/)
+  tags.txt                   91   tag-probe result: no tags available/empty tags array (in source/)
+  thumb.webp             64,860   maxresdefault thumbnail 1280x720 (in source/)
+  sb.mhtml            1,339,768   YouTube storyboard bundle (retained in extraction cache
+                                  crv-out/yt-MvdZX2Kfzs8/, not copied to source/;
+                                  tier used 320x180, 257 frames, about 10 s/frame)
+  metadata-extra.json     4,321   retained subset of yt-dlp player metadata (in source/)
+                      -----------
+  TOTAL               1,499,071 bytes  <-- series bandwidth ledger number
+
+Locally derived, not counted:
+
+  transcript.txt        53,607   generated from transcript.json (in source/)
+  chapters/*.txt                 captions regrouped by the video's own 14 chapters
+  chunks/*.txt                   extraction chunks
+  montage-full.jpg      240,569   locally constructed 16-frame contact sheet from storyboard frames
+  frames/*.jpg                   257 extracted storyboard frames in cache
+  source/frames/*.jpg             16 selected native storyboard frames archived as evidence derivatives
+  frames-upscaled/*.jpg          16 locally resized evidence frames embedded in index.html
+  index.html                     generated briefing; base64 images are derivatives
+
+Non-retained acquisition overhead (disclosed, not counted):
+
+  yt-dlp player JSON     unknown   fetched transiently by the extraction script for metadata,
+                                  chapters, engagement and captions; the full response was not
+                                  retained, so its exact byte size cannot honestly be reported.
+                                  Only metadata.txt and metadata-extra.json are archived.
+  repeated probes/logs   small     transcript/tag/thumbnail/storyboard command output, cache only
+  web research fetches             not byte-metered (series practice): official tool sites,
+                                  Phlash official pages, California Penal Code 632,
+                                  DOL/Federal Register worker-classification sources,
+                                  public profile/search evidence
+
+MEDIA BYTES: 0 — no .mp4, .webm, .m4a or any video/audio stream was downloaded at any point.
+All visual evidence derives from the YouTube storyboard image bundle (sb.mhtml) plus the
+publicly exposed thumbnail image.

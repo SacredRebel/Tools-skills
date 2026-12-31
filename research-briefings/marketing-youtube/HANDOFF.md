@@ -24,7 +24,7 @@
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ✅ complete | `10-hunsaker-follow-up-system/` | ✅ this commit |
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ✅ complete | `11-bensman-followup-worst-vs-best/` | ✅ this commit |
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ✅ complete | `12-horton-three-estimates-response/` | ✅ this commit |
-| 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ⬜ queued | | |
+| 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ✅ complete | `13-thokey-close-65-percent/` | ⬜ ✅ this commit |
 | 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ⬜ queued | | |
 | 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ⬜ queued | | |
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ⬜ queued | | |
@@ -54,6 +54,14 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 13 — Thokey close-65% interview:**
+1. A close percentage without a denominator card is uninterpretable: population, stage, numerator, time window, exclusions, lead mix and margin/cancellation quality must be defined before any conversion claim is repeated
+2. The usable transfer is operational discipline, not one-call-close pressure: standardized intake (not standardized persuasion), live estimate review instead of naked totals, written pricing authority, controlled drops, margin-aware pipeline metrics, leader reinforcement, and AI/human roleplay only when scoring rewards technical accuracy and ethical disqualification
+3. The professional-materials “close” is a legitimate advance — permission to price, review held, corrected scope, comparison reconciled, technical documentation delivered, spec/shortlist progress, sample/mockup, trial order or PO — not a same-day signature
+4. A written line-by-line like-for-like comparison policy replaces Thokey's undefined price/value guarantee; competing quotes are reconciled by product/system, quantity, performance, lead time, delivery scope, service, payment terms and exclusions
+5. Payment language must be plain and consent-based: no lender euphemisms, no driver's-license/credit-application momentum close, no pressure-label dodges; California recording of confidential conversations requires all-party consent before any Rilla-style call-review system
+*Forensic catches: the video never defines the 65% denominator; Thokey escalates Able Roofing from the host's 28→45% to “over 60%,” while his older public self-description says 28→over45%; no visual artifact ever shows the guarantee, dashboard, presentation, AI bot or financing terms; thumbnail “65% Close Rate Every Time” is stronger than anything evidenced; host/guest funnels include consulting, bootcamp/membership/coaching and tracked referral links without clear affiliate labels.*
 
 **From 12 — Horton 3-estimates response:**
 1. Diagnose before you discount: the master question 'once you have all three, how will you decide?' plus the tiebreaker ('if two came in at the same price, what would make you pick one?') transfers verbatim to professional buyers
@@ -166,6 +174,7 @@
 | 5 | 1,147,472 |
 | 10 | 709,707 |
 | 12 | 843,221 |
+| 13 | 1,499,071 |
 | 11 | 256,848 |
 | 6 | 16,037,478 |
 | 7 | 2,482,993 |

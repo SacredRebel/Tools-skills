@@ -1,0 +1,129 @@
+# Tracking KPIs  [00:26:48 - 00:32:19]
+[00:26:48] things so we look at the kpis that I
+[00:26:52] like to look at I first look at my nsli
+[00:26:55] that's net sale per lead issued so
+[00:26:58] you're n SLI some people call it their
+[00:27:00] slugging average their nesly uh but that
+[00:27:04] has your your close rate your average
+[00:27:06] sale and your profitability all wrapped
+[00:27:08] up in one big number and if it's off
+[00:27:11] then we start to drill down but what I'm
+[00:27:13] looking at like on close rate I have my
+[00:27:15] close rate and my adjusted close rate I
+[00:27:18] very seldomly let sales reps know that
+[00:27:21] I'm actually looking at an adjusted
+[00:27:23] close rate because they're going to play
+[00:27:24] games sales reps or sales reps what's an
+[00:27:27] adjusted how it Justin so my close rate
+[00:27:30] is uh if they ran it it's it's uh it's
+[00:27:33] on the books and then I look at they
+[00:27:36] what uh what they issued versus what
+[00:27:39] they sold that's an actual close rate my
+[00:27:42] adjusted close rate takes out Finance
+[00:27:44] turndowns it might take out um if they
+[00:27:47] got porched at the door uh the F the
+[00:27:50] fact that it was a rental uh we couldn't
+[00:27:52] do the work those types of things we
+[00:27:55] actually take that out because now I
+[00:27:57] really want do a deep dive on my team uh
+[00:28:01] sometimes that close rate can be a
+[00:28:02] little skewed and uh the reason why is
+[00:28:06] because maybe somebody had just a bad
+[00:28:08] batch of of appointments come out and
+[00:28:11] that adjusted close rate will show that
+[00:28:14] uh also their sit or demo rate is very
+[00:28:17] very important so you want to know did
+[00:28:20] they give a price in the
+[00:28:21] house and a sales rep that is giving
+[00:28:26] pricing underneath of
+[00:28:28] 75% either it's the sales rep they don't
+[00:28:31] know how to get through an appointment
+[00:28:34] or it's the phone room they're sending
+[00:28:36] us out on calls we shouldn't be on but
+[00:28:38] we again we don't start casting blame we
+[00:28:41] start doing doing research yeah I think
+[00:28:44] that's really important a lot of times
+[00:28:46] we get the data but in one of the
+[00:28:49] listener questions I asked a bunch of
+[00:28:50] listeners and and they said how long
+[00:28:52] should you give a sales rep you know a
+[00:28:54] shot and it's like okay well you have
+[00:28:57] the but you can't just go blaming people
+[00:28:59] but you have to like uncover the issue
+[00:29:01] and work together as a team I would
+[00:29:03] imagine right now when you say give him
+[00:29:05] a shot give him a shot for rehash or
+[00:29:07] what give them a shot like as your sales
+[00:29:10] rep like okay you give them six months
+[00:29:12] and if you can't figure out how to get
+[00:29:14] over 75% buddy you're out of here you
+[00:29:16] know so we give them uh we give them 60
+[00:29:20] days up front and we can extend it to 90
+[00:29:22] days to make a decision on a rep okay
+[00:29:25] and are you what is it really come down
+[00:29:28] to like that nsli number or is it is
+[00:29:31] there what are you looking at as far as
+[00:29:34] yeah um it's all you know so your
+[00:29:37] numbers are going to tell a story yes
+[00:29:39] and what I mean by this is um you know I
+[00:29:43] had a sales rep that when I came into
+[00:29:46] one of the organizations I'm not gonna
+[00:29:48] say which one uh they said man this guy
+[00:29:50] is one of our top guys you know we give
+[00:29:52] him a lot of leads and he just he just
+[00:29:55] closes them and I started looking at the
+[00:29:57] numbers I'm like all right I see it and
+[00:30:00] I mean he was selling consistently
+[00:30:02] anywhere between $140 and $300,000 a
+[00:30:05] month I'm like wow that's really good
+[00:30:08] and went to the close rate and his close
+[00:30:10] rate was pretty good he was he
+[00:30:12] fluctuated between 45 and 60% I'm like
+[00:30:15] that's not bad I like that and and while
+[00:30:19] we're going through these numbers
+[00:30:21] something was just odd and I pulled my
+[00:30:25] own uh numbers because the number they
+[00:30:28] didn't pull was was
+[00:30:30] profit profitable he sold a lot all Le
+[00:30:35] and he was underneath I I'll tell you
+[00:30:37] anything under 30% gross margin is
+[00:30:41] unprofitable and that should always go
+[00:30:44] to well I'm not going to say I never
+[00:30:46] like to say always that should typically
+[00:30:48] be a house deal anything under 30%
+[00:30:50] should be a house deal yeah your sales
+[00:30:52] reps don't know how to sell and they're
+[00:30:54] discounting everything I mean that's you
+[00:30:57] you built that beast that's right that's
+[00:31:00] right um okay so that makes sense um you
+[00:31:03] had a guy he's closing everything but
+[00:31:05] not profitable which is why you want to
+[00:31:06] track your profitability on all the jobs
+[00:31:08] tells a story you got to know what
+[00:31:10] you're so the to answer their question
+[00:31:13] um what we're actually looking at is
+[00:31:16] more on the close rate side when we're
+[00:31:18] looking at that first 60 to 90 days we
+[00:31:21] are really focused in on the close rate
+[00:31:23] the profitability one thing that we have
+[00:31:27] stopped is sales reps that can can run a
+[00:31:31] muck with pricing everything is standard
+[00:31:33] pricing now we I mean there's leap and
+[00:31:36] and Sumo quote and there's all these
+[00:31:38] other I think most crms will even do it
+[00:31:40] now and so your sales rep should not
+[00:31:43] have say on what that price is in that
+[00:31:46] house they pull up the pricing and
+[00:31:48] they're to sell it at that pricing now
+[00:31:51] if you have a drop that they're allowed
+[00:31:54] to do because you have some sort of
+[00:31:56] marketing discount or whatever uh then
+[00:31:58] that's fine but again it should be a
+[00:32:00] very calculated drop and that drop
+[00:32:02] should be your actual pricing um so you
+[00:32:05] know your profitability should not be
+[00:32:07] hurting if it is again you built that
+[00:32:10] Beast yeah and this goes back to kind of
+[00:32:12] standardizing the process one guy can't
+[00:32:14] be oh I get that 10% another 20% you
+[00:32:17] know silliness um this kind of goes to
