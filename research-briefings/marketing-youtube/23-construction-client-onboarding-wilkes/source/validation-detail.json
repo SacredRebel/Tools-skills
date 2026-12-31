@@ -1,0 +1,280 @@
+{
+  "file_bytes": 399864,
+  "closing_html": true,
+  "double_open_braces": 0,
+  "data_jpeg_count": 15,
+  "external_image_refs": 0,
+  "timestamp_link_count": 69,
+  "image_decode_errors": [],
+  "image_dimensions_unique": [
+    [
+      560,
+      315
+    ],
+    [
+      780,
+      585
+    ]
+  ],
+  "embedded_raw_image_bytes": 176723,
+  "section_positions": [
+    [
+      "s1",
+      12365
+    ],
+    [
+      "s2",
+      16209
+    ],
+    [
+      "s3",
+      18426
+    ],
+    [
+      "s4",
+      21582
+    ],
+    [
+      "s5",
+      68890
+    ],
+    [
+      "s6",
+      312027
+    ],
+    [
+      "s7",
+      342037
+    ],
+    [
+      "s8",
+      348597
+    ],
+    [
+      "s9",
+      367081
+    ],
+    [
+      "s10",
+      371167
+    ],
+    [
+      "s11",
+      378372
+    ],
+    [
+      "blueprint",
+      383857
+    ]
+  ],
+  "sections_present_ordered": true,
+  "blueprint_is_last_major_section": true,
+  "tag_errors": [],
+  "unclosed_tag_count": 0,
+  "transcript_rows_html": 582,
+  "transcript_rows_source": 582,
+  "transcript_words_source": 3945,
+  "transcript_words_html": 3945,
+  "transcript_words_source_regex": 3953,
+  "transcript_words_html_regex": 3953,
+  "transcript_exact": true,
+  "required_content": {
+    "machine summary": true,
+    "video map": true,
+    "full transcript": true,
+    "visual warning": true,
+    "method extraction": true,
+    "artifact inventory": true,
+    "direction reversal": true,
+    "supplier milestones": true,
+    "tools verified": true,
+    "claims graded": true,
+    "fitness": true,
+    "dedupe": true,
+    "reject": true,
+    "funnel": true,
+    "funnel price": true,
+    "skill extraction": true,
+    "provenance": true,
+    "blueprint": true,
+    "blueprint timeline": true,
+    "legal correction": true,
+    "missing checklist": true
+  },
+  "grade_counts": {
+    "proven_by_source_rows": 5,
+    "speakers_own_claim_rows": 11,
+    "not_verified_rows": 8,
+    "projected_rows": 0
+  },
+  "internal_anchor_missing": [],
+  "raw_hrefs_with_bare_ampersand": [],
+  "img_tags": 15,
+  "imgs_missing_alt": 0,
+  "jsonld_valid": true,
+  "jsonld_framesEmbedded": 14,
+  "jsonld_bandwidthBytes": 999289,
+  "skill_bytes": 23338,
+  "skill_has_frontmatter": true,
+  "skill_required_headings": {
+    "## When to use this skill": true,
+    "## Inputs": true,
+    "## Output": true,
+    "## Procedure": true,
+    "## Non-negotiable policy boundaries": true
+  },
+  "skill_supplier_milestones": true,
+  "skill_marks_blueprint_timing": true,
+  "source_file_count_excluding_validation": 32,
+  "source_bytes_excluding_validation": 324199,
+  "source_required_files": {
+    "metadata.txt": true,
+    "metadata-compact.json": true,
+    "transcript.json": true,
+    "transcript.txt": true,
+    "tags.txt": true,
+    "thumb.webp": true,
+    "verification-notes.md": true,
+    "extraction-log.md": true,
+    "acquisition-ledger.txt": true,
+    "README.md": true
+  },
+  "source_frames": [
+    "f0001.jpg",
+    "f0008.jpg",
+    "f0018.jpg",
+    "f0026.jpg",
+    "f0046.jpg",
+    "f0062.jpg",
+    "f0072.jpg",
+    "f0083.jpg",
+    "f0091.jpg",
+    "f0097.jpg",
+    "f0100.jpg",
+    "f0109.jpg",
+    "f0113.jpg"
+  ],
+  "source_frames_exact": true,
+  "source_chapter_count": 7,
+  "source_chunk_count": 2,
+  "forbidden_media_files": [],
+  "large_player_response_files": [],
+  "ledger_component_sum": 999289,
+  "ledger_total": 999289,
+  "ledger_total_matches_components": true,
+  "checks": [
+    [
+      "closing html",
+      true
+    ],
+    [
+      "zero double braces",
+      true
+    ],
+    [
+      "15 embedded images",
+      true
+    ],
+    [
+      "no external images",
+      true
+    ],
+    [
+      "all images decode",
+      true
+    ],
+    [
+      "sections ordered",
+      true
+    ],
+    [
+      "blueprint final",
+      true
+    ],
+    [
+      "balanced tags",
+      true
+    ],
+    [
+      "transcript row count",
+      true
+    ],
+    [
+      "transcript exact",
+      true
+    ],
+    [
+      "transcript regex word count",
+      true
+    ],
+    [
+      "timestamp links >= 40",
+      true
+    ],
+    [
+      "required content",
+      true
+    ],
+    [
+      "grade counts match machine block",
+      true
+    ],
+    [
+      "internal anchors valid",
+      true
+    ],
+    [
+      "no bare ampersands in hrefs",
+      true
+    ],
+    [
+      "all images have alt",
+      true
+    ],
+    [
+      "jsonld valid",
+      true
+    ],
+    [
+      "skill frontmatter",
+      true
+    ],
+    [
+      "skill headings",
+      true
+    ],
+    [
+      "skill supplier milestones",
+      true
+    ],
+    [
+      "skill timing labeled",
+      true
+    ],
+    [
+      "source required files",
+      true
+    ],
+    [
+      "source frames exact",
+      true
+    ],
+    [
+      "source chapters/chunks",
+      true
+    ],
+    [
+      "no forbidden media",
+      true
+    ],
+    [
+      "no player response dumps",
+      true
+    ],
+    [
+      "ledger sum exact",
+      true
+    ]
+  ],
+  "passed": true
+}

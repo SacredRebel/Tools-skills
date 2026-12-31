@@ -1,0 +1,23 @@
+Acquisition ledger — video 23 / k_U_uP7Oqik
+Compiled 2026-12-31
+
+Media bytes: 0
+No video or audio stream was downloaded or retained.
+
+Exact acquisition proxy: 999,289 bytes
+
+Breakdown:
+- metadata.txt: 3,571
+- transcript.json: 46,327
+- tags.txt: 451
+- thumb.webp: 50,642
+- sb.mhtml: 265,474
+- transient yt-dlp response: 632,824
+Total: 999,289 bytes
+
+Treatment notes:
+- The transient yt-dlp response is counted because those bytes were acquired as a working metadata artifact. It was parsed into metadata-compact.json and then discarded; it is not copied into source/.
+- metadata-compact.json, transcript.txt, chapter/chunk files, montage creation, frame extraction/copies, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- Storyboard frames are derivatives of sb.mhtml. Copying selected frames into source/frames/ does not add acquisition bytes.
+- External verification pages were accessed through search/web tools and direct checks. They were not byte-metered consistently or retained as source copies, so they are not included in this acquisition proxy. Their verification substance and observed response lengths are recorded in verification-notes.md.
+- No player-response dump is retained in the source archive.

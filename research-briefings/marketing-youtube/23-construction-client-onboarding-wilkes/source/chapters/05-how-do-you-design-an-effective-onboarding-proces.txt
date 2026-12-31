@@ -1,0 +1,189 @@
+# How Do You Design an Effective Onboarding Process?  [00:10:05 - 00:16:20]
+[00:10:05] So, how do you design a effective
+[00:10:09] onboarding process?
+[00:10:12] Well, we really want to think about what
+[00:10:14] steps it takes in order to get to the
+[00:10:17] actual start of the project. So, there
+[00:10:20] may be a few things that we just want to
+[00:10:21] list out initially of how long it's
+[00:10:24] going to take from when we sign a
+[00:10:26] contract to actually starting on site.
+[00:10:29] And you're going to have an internal
+[00:10:30] process that you go through, but you
+[00:10:32] really want to list down. So, some of
+[00:10:35] that process might start with, right,
+[00:10:36] we've got to get our permits in place
+[00:10:39] before we start work. We've got to get
+[00:10:41] the site set up. We've got to order
+[00:10:43] materials. We've got to have a pre-start
+[00:10:45] meeting with the client. We've got to
+[00:10:47] discuss communication channels. We've
+[00:10:48] got to get them set up on software that
+[00:10:50] we're going to communicate over and and
+[00:10:52] track. So, there there's going to be a
+[00:10:54] load of things that you do in the
+[00:10:56] background, and sometimes you might do
+[00:10:57] this without your client even knowing,
+[00:11:00] but it'd be really good if you listed
+[00:11:01] out those steps and just advise the
+[00:11:04] client of what those steps are. So, even
+[00:11:06] if you're not necessarily including them
+[00:11:08] in those steps, you could just send them
+[00:11:10] a quick email and just say, right, week
+[00:11:12] one, just want to let you know what's
+[00:11:13] happening. We're going to be applying
+[00:11:15] for this permit and that permit, and
+[00:11:17] we'll let you know once that's approved.
+[00:11:19] Week two, we're doing this. Week three,
+[00:11:20] we're doing that. And if we can give
+[00:11:22] them a little bit of a a program or an
+[00:11:24] outline of how the onboarding process
+[00:11:26] works, that can really put their mind at
+[00:11:28] ease, and they just know exactly what to
+[00:11:30] expect going forward. You're just
+[00:11:32] keeping them in the loop throughout.
+[00:11:35] One thing we found was really useful was
+[00:11:37] having a pre-start meeting with a client
+[00:11:40] to run through all of this. So, we would
+[00:11:43] we would get on site, we would sit there
+[00:11:45] with the client, and actually at this
+[00:11:47] meeting we would have the sales person
+[00:11:49] at the meeting, and we'd also have the
+[00:11:50] project manager at the meeting. We
+[00:11:52] thought it was it was quite important to
+[00:11:54] have both of them there together.
+[00:11:56] Just in case something was said at this
+[00:11:58] on the sales call that the project
+[00:12:00] manager didn't understand and and hasn't
+[00:12:01] interpreted. So, we would make sure
+[00:12:04] there was a clear and easy transition
+[00:12:06] between the sales side and the project
+[00:12:08] management side. And during this
+[00:12:10] pre-start meeting, again, we'd be
+[00:12:12] running through things like how long are
+[00:12:14] things going to take? What's the
+[00:12:15] timeline going to look like? Um what
+[00:12:17] materials or what things does the client
+[00:12:20] need to source? They may have to make
+[00:12:21] decisions about, as we said before, what
+[00:12:24] type of kitchen they're going to have or
+[00:12:25] bathroom or whatever else. So, you want
+[00:12:26] to try and nail all that early on before
+[00:12:29] the build even starts to get them making
+[00:12:31] decisions cuz it's going to make the
+[00:12:32] build a lot easier, and it keeps the
+[00:12:34] ball rolling while you're waiting to
+[00:12:36] start on site. You might want to set the
+[00:12:39] communication channels. How are you
+[00:12:40] going to communicate? Is it going to be
+[00:12:42] via email? Is it going to be by
+[00:12:43] something like Slack? Is it going to be
+[00:12:45] by WhatsApp? I highly encourage it not
+[00:12:47] to be by WhatsApp for your project
+[00:12:50] manager's sake because, you know,
+[00:12:51] there's nothing worse than that. Phone
+[00:12:53] going off all night to to deal with
+[00:12:54] clients unless you've got like a
+[00:12:56] separate separate phone that you're
+[00:12:57] going to be able to deal with that. So,
+[00:12:59] think about all those things. Talk about
+[00:13:01] the roles and responsibility of of every
+[00:13:03] member. The client has also got
+[00:13:05] responsibilities. The architect may have
+[00:13:07] responsibilities. So, talk about those
+[00:13:09] roles. Get it nice and clear because
+[00:13:11] your client isn't going to understand
+[00:13:13] who's got to do what. They may be
+[00:13:14] expecting you to do everything, but some
+[00:13:16] of the responsibility might be down to
+[00:13:18] someone else. So, it's really important
+[00:13:20] to in that pre-start meeting to get them
+[00:13:22] to understand who's doing what on the
+[00:13:24] project.
+[00:13:25] If possible, can you use a project
+[00:13:28] management app to keep your clients
+[00:13:30] feeling in the loop? There's some great
+[00:13:32] apps out there like Buildertrend. We've
+[00:13:34] got a personal app that we use that
+[00:13:36] we've developed called Cost Tracker. Can
+[00:13:38] your clients be involved in that? Can
+[00:13:39] they see what stages you're at? And on a
+[00:13:42] lot of these apps, if they're good ones,
+[00:13:44] you can actually show your clients
+[00:13:45] certain things but not other things. So,
+[00:13:48] you want to
+[00:13:50] establish with the client how the how
+[00:13:51] the communication channels are going to
+[00:13:53] be and what project management tools
+[00:13:55] you're going to use. Get them set up on
+[00:13:57] all of that and make sure they
+[00:13:58] understand it all so that they're ready
+[00:14:00] to go.
+[00:14:01] Another thing we can do during this
+[00:14:03] pre-start meeting is really manage the
+[00:14:05] client expectations
+[00:14:07] because sometimes, and you've probably
+[00:14:09] experienced it, clients can have
+[00:14:11] completely unrealistic expectations
+[00:14:13] about what's going to happen. So, you've
+[00:14:15] probably seen it all the time where you
+[00:14:17] tell a client, "Right, this is a a
+[00:14:18] 12-week project. It's worth 100k." And
+[00:14:21] then all of a sudden the client adds
+[00:14:23] another 100k worth of extras, but they
+[00:14:24] still expect the project done to be done
+[00:14:26] in 12 weeks. And you think, you know,
+[00:14:28] "What are you talking about?" It's
+[00:14:29] that's not realistic. But how much
+[00:14:31] easier it is to have that conversation
+[00:14:33] before you even start. So, set those
+[00:14:35] expectations and be realistic with the
+[00:14:38] client about how it goes. So, we can say
+[00:14:41] to the client, "Look, we've got this
+[00:14:42] project scope and schedule. This is what
+[00:14:45] it's going to look like if we stick to
+[00:14:47] that. But if you change your mind on
+[00:14:49] anything, we need to know in advance and
+[00:14:51] that may impact the schedule. It may
+[00:14:53] increase the time. It may change the way
+[00:14:56] our project schedule looks. It's
+[00:14:58] obviously going to increase the cost."
+[00:15:00] And then let them know how you're going
+[00:15:01] to send cost over variation orders and
+[00:15:04] change orders. How do you send them? How
+[00:15:06] should they be approved? Should they be
+[00:15:07] signed?
+[00:15:08] How they shouldn't just be verbally
+[00:15:10] given orders to people on site. You'll
+[00:15:13] have a communication channel of how you
+[00:15:14] want extras and variations communicated
+[00:15:17] back to you as a company. So, all these
+[00:15:20] expectations need to be managed. Um the
+[00:15:23] client may have in mind the way they
+[00:15:25] want to do it, but it needs to fit in
+[00:15:27] with the way you do it as a business.
+[00:15:29] So, if you outline exactly how you want
+[00:15:31] that process to look, it makes things a
+[00:15:33] lot easier.
+[00:15:34] One thing we used to do was ensure that
+[00:15:36] a client understood the boundaries of
+[00:15:38] when they could contact their project
+[00:15:40] managers or site foreman.
+[00:15:42] So, we would say to a client that the
+[00:15:44] site manager or foreman
+[00:15:46] is working from 8:00 till 5:00 p.m.
+[00:15:49] That's the time that you can get hold of
+[00:15:51] that person. And at 5:00 p.m. they go
+[00:15:53] home and they're with their family.
+[00:15:55] So, they're not going to be responding
+[00:15:57] to texts or emails at 7:00, 8:00 at
+[00:16:00] night. However, if there's an emergency,
+[00:16:02] this is the number you call or if there
+[00:16:04] is an emergency, you do this and give
+[00:16:06] your process of what they need to do in
+[00:16:08] that situation. So, set those
+[00:16:10] boundaries. It's really important to set
+[00:16:12] those boundaries at the pre-start
+[00:16:14] meeting. Otherwise, you will get clients
+[00:16:16] texting you at 10:00 at night expecting
+[00:16:18] a reply.

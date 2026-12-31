@@ -34,7 +34,7 @@
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ✅ complete | `20-diandra-linkedin-strategy/` | ✅ this commit |
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ✅ complete | `21-google-business-profile-checklist/` | ✅ this commit |
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
-| 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ⬜ queued | | |
+| 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ⬜ queued | | |
 | 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ⬜ queued | | |
@@ -219,6 +219,15 @@
 5. Founder-sent manual email is the strategy, not a phase: smallness is the advantage, but labor math is honest — 10–20 minutes of research per prospect means volume is capped by depth, and any decline means permanent suppression with no follow-up ever
 *Fitness: strong fit for founder-led manual copy doctrine, targeting-over-volume and the benefit-first rewrite pattern; poor fit for 50/day volume rhetoric, donut-drop office stunts, any-hour personal-cell promises and SaaS demo-speed expectations. Reject-and-name: bought/scraped lists, automated cold calls/texts, fake exclusivity copied from the Creative Market template, invented proof, pressure deadlines, follow-up after opt-out.*
 
+**From 23 — Greg Wilkes construction client onboarding:**
+1. The sale/deposit is the start of the highest-anxiety gap, not the finish line: invisible work after commitment reads as neglect, so truthful progress must become customer-visible before delivery begins.
+2. The joint handoff is the operational gem: salesperson/estimator plus fulfillment/project owner plus customer decision owner in one kickoff, because sales assumptions otherwise decay before execution. For us this becomes an order-kickoff, not an on-site builder meeting.
+3. The transferable system is expectation architecture: milestone visibility, client decision deadlines/freeze dates, explicit roles, one written change channel, contact/emergency boundaries, escalation chain and early bad news paired with options/recovery.
+4. Direction reversal is mandatory: builder-onboards-homeowner becomes supplier-onboards-architect/builder/developer/owner-builder. The homeowner hamper is replaced by a useful professional welcome packet; the missing supplier backbone we must add is order confirmation, approvals/freeze, production status, freight tracking, delivery coordination, installation-support boundary and warranty registration.
+5. Low-cost implementation is stronger than software-first copying: one truthful spreadsheet/tracker, disciplined emails and enforcement beat a portal full of vague dates. Software can be evaluated only after the manual artifact proves it reduces silent gaps, handoff loss and undocumented changes.
+*Forensic catches: no checklist, Gantt chart, portal, variation form, complaint procedure or client outcome is ever shown; the hamper/referral story is self-report; the generalized 14-day cooling-off line is misleading across consumer/B2B, UK/US/California and contract exceptions; “all that profit is gone” confuses contract revenue with margin-dependent profit; added scope doubling price does not mathematically determine schedule impact. The video is a first-party funnel into a free Scale Session and Develop Mastermind currently £15,000 paid in full or £18,000 by instalments, with first-party CostTracker Pro/software interests.*
+*Fitness: strong fit for post-yes operations, professional proof-of-process, written change control and honest lead-time/freight communication. Weak/directly rejected fit for consumer-style alcohol gifts as default, pressure/sunk-cost retention, using onboarding to obscure cancellation rights, WhatsApp as contractual record, fake early reviews or B2B legal terms copied from consumer cooling-off shorthand.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -248,6 +257,7 @@
 | 7 | 2,482,993 |
 | 8 | 2,354,925 |
 | 9 | 967,913 |
+| 23 | 999,289 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
@@ -258,3 +268,5 @@ Video 15 note: the 2,325,865-byte total is the exact YouTube metadata/caption/th
 Video 16 note: the 3,459,306-byte total includes the YouTube metadata/caption/thumbnail/storyboard/raw-dump artifacts (2,072,875 bytes) plus two retained official Gartner verification PDFs (1,386,431 bytes). Other verification pages were search/web fetched but not byte-metered or retained. Video/audio media bytes remain zero.
 
 Video 21 note: the 1,482,576-byte total is a measured acquisition proxy consisting of 878,786 bytes of retained YouTube/checklist artifacts (metadata, captions, tags, thumbnail, storyboard MHTML and workbook/CSV) plus 603,790 bytes of transient full yt-dlp response bytes that were parsed and discarded. Frame extraction, montages, compact metadata, normalized transcripts, validation and synthesis files are derivatives and not counted as new acquisition. External verification pages were accessed but not byte-metered. Video/audio media bytes remain zero.
+
+Video 23 note: the 999,289-byte total is an exact acquisition proxy consisting of 366,465 bytes of retained YouTube artifacts (metadata, transcript JSON, tags, thumbnail and storyboard MHTML) plus 632,824 bytes of transient yt-dlp/player response measured and discarded. Frame extraction, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
