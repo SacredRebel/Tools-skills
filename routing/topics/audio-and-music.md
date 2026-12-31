@@ -2,7 +2,7 @@
 
 Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
-- Entries: 102 across 13 categories
+- Entries: 103 across 13 categories
 - Categories to also check: [`Audio & Music`](../categories/audio-and-music.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Music generation, sound effects, audio analysis, DAWs and audio libraries.
 
 ## Everything tagged for this topic
 
-Large list (102 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (103 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (4) - full detail: [audio-and-music/agent-skills-and-collections.md](audio-and-music/agent-skills-and-collections.md)
 
@@ -133,8 +133,9 @@ Large list (102 entries): every entry is listed below in brief. Open the group f
 - **web-synth** (app): you want a browser DAW and modular synth with many modules as a design and engine reference. `id:ameobea-web-synth`
 - **zrythm** (app): you want a highly automated open-source DAW as a UI reference. `id:zrythm-zrythm`
 
-### Models, research and datasets (10) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
+### Models, research and datasets (11) - full detail: [audio-and-music/models-research-and-datasets.md](audio-and-music/models-research-and-datasets.md)
 
+- **ACE Music v1 Flash** (model): Use to make background music on a machine with about 8 GB of graphics memory. `id:ace-music-v1-flash`
 - **ACE-Step** (model): you want an open music generation foundation model; check the licence before commercial use. `id:ace-music-ace-step`
 - **ACE-Step 1.5** (model): you need to generate music tracks locally from text prompts. `id:ace-step-ace-step-1-5`
 - **ACE-Step-1.5** (model): you want a strong local music generation model. `id:ace-music-ace-step-1-5`

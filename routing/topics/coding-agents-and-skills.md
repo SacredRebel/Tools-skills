@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 404 across 28 categories
+- Entries: 408 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (404 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (408 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (272) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (276) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -106,8 +106,10 @@ Large list (404 entries): every entry is listed below in brief. Open the group f
 - **Branded Dropshipping Skills** (agent-skill): building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
 - **charles-video-maker** (agent-skill): you want a script turned into a complete, publish-ready video by a repeatable agent pipeline. `id:anneheartrecord-charles-video-maker`
+- **Cinecode** (agent-skill): Use for short explainers or story films built in code; the guide is in Turkish. `id:sarpstar-cinecode`
 - **cinematic-scroll** (agent-skill): one product or building story should unfold on scroll. `id:motionsites-ai-cinematic-scroll`
 - **claude anatomy** (agent-skill): you are deciding whether to build a skill, subagent, hook, MCP server, plugin or nothing in Claude Code (guide is in Spanish). `id:hainrixz-claude-anatomy`
+- **Claude animation skills** (collection): Use for quick code-made reels; do not imitate brands or their characters. `id:artemnovitckii-claude-animation-skills`
 - **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **Claude Code System Prompts** (collection): you want to see exactly what Claude Code is instructed to do and how that changes between versions. `id:piebald-ai-claude-code-system-prompts`
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
@@ -229,6 +231,7 @@ Large list (404 entries): every entry is listed below in brief. Open the group f
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **planning with files** (agent-skill): Persist multi-step agent plans and state in files so work can resume reliably. `id:github-othmanadi-planning-with-files`
 - **pm-skills** (collection): you want agent skills for product discovery, strategy and execution. `id:phuryn-pm-skills`
+- **Popost** (agent-skill): Use for your own organisation's posts; a commercial licence is needed to sell it or offer it to others. `id:popostai-popost`
 - **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **PrintKK Agent Skill** (agent-skill): Research agent-assisted management of PrintKK products and print-on-demand workflows; check API credentials. `id:pizzzzzza-printkk-agent-skill`
 - **pro-workflow** (collection): you want a workflow where Claude Code learns from your corrections. `id:rohitg00-pro-workflow`
@@ -238,6 +241,7 @@ Large list (404 entries): every entry is listed below in brief. Open the group f
 - **ProjectArchitect** (agent-skill): you want an idea-to-roadmap-to-complete-project workflow for Claude Code. `id:druthulu-projectarchitect`
 - **prompt-cache-skills** (agent-skill): you want drop-in prompt-caching fixes for your agent harness. `id:onlyterp-prompt-cache-skills`
 - **qiaomu-design** (agent-skill): choosing a visual direction by comparing styles on your own content. `id:joeseesun-qiaomu-design`
+- **rea-video** (agent-skill): you want to study why a reference video works before making your own. `id:juneyaooo-rea-video`
 - **reactbits.dev skill** (agent-skill): you want Claude Code to fetch real React Bits component source from the live registry instead of guessing it. `id:philotheephilix-reactbits-dev-skill`
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **refactoring-ui-skill** (agent-skill): working on typography and design systems with an agent skill. `id:jaywilburn-refactoring-ui-skill`

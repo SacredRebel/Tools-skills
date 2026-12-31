@@ -1,9 +1,10 @@
 # Video & Motion: Models, research and datasets
 
-Full detail for 11 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 12 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **ACE Music v1 Flash** (model, Apache-2.0) Music model and desktop app that generates songs or instrumentals locally from a description. _Use when:_ Use to make background music on a machine with about 8 GB of graphics memory. <https://github.com/ACE-Music/ACE-Music-V1-Flash> `id:ace-music-v1-flash`
 - **AnimateDiff** (model, Apache-2.0) Motion modules that animate Stable Diffusion image checkpoints into short video clips. _Use when:_ you want to animate an existing Stable Diffusion style or character checkpoint. <https://github.com/guoyww/AnimateDiff> `id:guoyww-animatediff`
 - **CogVideo** (model, Apache-2.0) text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023) _Use when:_ you want an open model for text and image to video you can run yourself. <https://github.com/zai-org/CogVideo> `id:zai-org-cogvideo`
 - **FramePack** (model, Apache-2.0) Image-to-video diffusion that generates long clips frame pack by frame pack; upstream requires an NVIDIA RTX 30-series or newer GPU with 6 GB. _Use when:_ you need clips up to a minute long on your own NVIDIA card with limited video memory. <https://github.com/lllyasviel/FramePack> `id:lllyasviel-framepack`

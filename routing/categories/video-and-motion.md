@@ -2,7 +2,7 @@
 
 Video editing and clipping, programmatic video, motion design and animation skills.
 
-- Entries: 240 | Featured: 19
+- Entries: 251 | Featured: 19
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`motion`](../topics/motion.md), [`video-editing-and-clipping`](../topics/video-editing-and-clipping.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`storytelling-and-visualization`](../topics/storytelling-and-visualization.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -40,9 +40,9 @@ Video editing and clipping, programmatic video, motion design and animation skil
 
 ## Full list by group (every entry in this category)
 
-Large list (240 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (251 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (89) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (94) - full detail: [video-and-motion/agent-skills-and-collections.md](video-and-motion/agent-skills-and-collections.md)
 
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
 - **iart-ai/motion-skills** (collection): you want one install that gives an agent motion-design, animation and programmatic-video know-how across Remotion, Manim and WebGL. `id:iart-ai-motion-skills`
@@ -68,9 +68,12 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
 - **BB-Video** (agent-skill): you want explainer videos rendered from code without filming. `id:bubblebrainbb-bb-video`
 - **brief2mp4** (agent-skill): a short brief should come back as a verified file. `id:qualixar-brief2mp4`
+- **C++ 3D Styles** (agent-skill): you want a 3D film rendered from code without a 3D program. `id:petergpt-cpp-3d-styles`
 - **charles-video-maker** (agent-skill): you want a script turned into a complete, publish-ready video by a repeatable agent pipeline. `id:anneheartrecord-charles-video-maker`
+- **Cinecode** (agent-skill): Use for short explainers or story films built in code; the guide is in Turkish. `id:sarpstar-cinecode`
 - **cinetic** (agent-skill): an agent should make polished product launch videos from code. `id:leonxlnx-cinetic`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
+- **Claude animation skills** (collection): Use for quick code-made reels; do not imitate brands or their characters. `id:artemnovitckii-claude-animation-skills`
 - **Claude Video** (agent-skill): you want a coding agent to direct a styled short film, or to wrap a presenter's video in an animated explainer. `id:zhgarylu-claude-video`
 - **claude-video-2** (agent-skill): Use for motion graphics with a look picked from examples. `id:itsssssjack-claude-video-2`
 - **claude-youtube-editor** (agent-skill): you record talking-head footage and want Claude Code to perform the edit rather than cutting manually. `id:github-hassancs91-claude-youtube-editor`
@@ -103,7 +106,9 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **onetake** (agent-skill): Use for continuous cinematic title or promo sequences. `id:feitangyuan-onetake`
 - **open-edits** (agent-skill): you want a Claude-driven editing pipeline or want to reverse-engineer the structure of an existing video edit. `id:github-kevinbadi-open-edits`
 - **OpenVideo** (agent-skill): one skill should direct a video across code rendering and generators; some need paid keys. `id:bomx-openvideo`
+- **Popost** (agent-skill): Use for your own organisation's posts; a commercial licence is needed to sell it or offer it to others. `id:popostai-popost`
 - **product-launch-motion** (agent-skill): Use for trailers and launch films of a product or season. `id:abubakrchan-product-launch-motion`
+- **rea-video** (agent-skill): you want to study why a reference video works before making your own. `id:juneyaooo-rea-video`
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **REM (Reverse Engineer Motion)** (agent-skill): you need measured timing and ease numbers from a video animation before rebuilding it. `id:sidart10-rem`
 - **Remotion Agent Skills for Claude Code** (agent-skill): generating or editing Remotion video code with Claude Code; pair with github-remotion-dev-remotion itself. `id:github-remotion-dev-claude-code-plugin`
@@ -147,7 +152,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **YouTube Automation Agent** (agent-tool): Faceless AI-generated channels only. Not for real gameplay channels: mass AI content risks YouTube monetization (inauthentic content) rules. `id:github-darkzogx-youtube-automation-agent`
 
-### Frameworks, libraries and SDKs (40) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (42) - full detail: [video-and-motion/frameworks-libraries-and-sdks.md](video-and-motion/frameworks-libraries-and-sdks.md)
 
 - **Editly** (library): you want to assemble videos from clips and images through code or a JSON spec, for example in an automated pipeline. `id:mifi-editly`
 - **Lottie Web** (library): you need lightweight vector animations from After Effects playing in a web page instead of video files. `id:airbnb-lottie-web`
@@ -167,9 +172,11 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **helios** (framework): web animation should become video without rewriting it. `id:bintzgavin-helios`
 - **html-video** (framework): Use for data-driven or templated episodes rendered locally. `id:nexu-io-html-video`
 - **kinetograph** (framework): render speed matters and you can test a young project. `id:0xs4n4tg-kinetograph`
+- **line-art-animation** (library): Use to show a service at work as a living line drawing on a web page. `id:jdhruv14-line-art-animation`
 - **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
 - **Manim Community** (framework): you need programmatic, precise animations for math, science or algorithm explainers. `id:manimcommunity-manim`
+- **ManimGL** (library): Use for maths-style explanations; the community edition is a separate project already listed. `id:3b1b-manim`
 - **ManimGX** (library): an agent must make mathematical or 3D explainer animations quickly. `id:academa-labs-manimgx`
 - **MLT Multimedia Framework** (framework): an agent should build a long timeline as a file and render it without a window. `id:mltframework-mlt`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
@@ -190,7 +197,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **vork** (framework): Use for 3D motion shots on a machine with a capable graphics card. `id:voyager-so-vork`
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 
-### Apps, platforms, APIs and websites (67) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (70) - full detail: [video-and-motion/apps-platforms-apis-and-websites.md](video-and-motion/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -234,6 +241,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **ManimGX documentation** (website): an agent needs ManimGX's install steps and API before writing a scene. `id:manimgx-docs`
 - **MoneyPrinterTurbo Extended** (app): you want automated short videos with karaoke-style word highlighting. `id:asad-ismail-moneyprinterturbo-extended`
 - **Natron** (app): Use to combine layers, keys and effects that a timeline editor cannot. `id:natrongithub-natron`
+- **NeonClipping** (utility): Use to cut shorts from recordings you have the rights to; check AGPL terms before building on it. `id:iamajmeena-neonclipping`
 - **Olive** (app): Use only to evaluate; prefer Kdenlive or Shotcut for real work. `id:olive-editor-olive`
 - **omnimux-client** (app): you want a local AI video studio and editor for e-commerce product videos and UGC ads, usable from agent workflows (macOS and Windows). `id:omnimux-ai-omnimux-client`
 - **OpenChatCut** (app): chatting an edit into an editable multi-track project. `id:0xsline-openchatcut`
@@ -247,6 +255,7 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **Pixelle-Video** (app): you want a fully automated short-video pipeline; review output and check rights. `id:ath-maas-pixelle-video`
 - **rhubarb-lip-sync** (utility): a 2D character's mouth should follow recorded speech. `id:danielswolf-rhubarb-lip-sync`
 - **Rive** (platform): you need interactive animated UI or characters. `id:rive-app-site`
+- **Scarlet** (app): Use to cut retakes and pauses from talking videos. `id:forward-future-scarlet`
 - **ShortsCrop-AutoVerticalVideo** (utility): you need to convert 16:9 gameplay or podcast clips to 9:16 quickly. `id:springmagecairn-shortscrop-autoverticalvideo`
 - **Shorty** (app): you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. `id:shorty`
 - **Submagic** (platform): you want polished animated captions without running your own pipeline. `id:submagic`
@@ -258,10 +267,12 @@ Large list (240 entries): every entry is listed below in brief. Open the group f
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 - **Vizard** (platform): you want a hosted clipper with editing tools. `id:vizard-ai`
+- **Voicebox** (app): Use for voiceovers on your own machine; clone only voices you have permission for. `id:jamiepine-voicebox`
 - **yap-editor** (app): you record yourself talking and need a captioned vertical reel; on Windows it needs WSL2, and it is not a gameplay highlight finder. `id:jensheitmann-yap-editor`
 
-### Models, research and datasets (11) - full detail: [video-and-motion/models-research-and-datasets.md](video-and-motion/models-research-and-datasets.md)
+### Models, research and datasets (12) - full detail: [video-and-motion/models-research-and-datasets.md](video-and-motion/models-research-and-datasets.md)
 
+- **ACE Music v1 Flash** (model): Use to make background music on a machine with about 8 GB of graphics memory. `id:ace-music-v1-flash`
 - **AnimateDiff** (model): you want to animate an existing Stable Diffusion style or character checkpoint. `id:guoyww-animatediff`
 - **CogVideo** (model): you want an open model for text and image to video you can run yourself. `id:zai-org-cogvideo`
 - **FramePack** (model): you need clips up to a minute long on your own NVIDIA card with limited video memory. `id:lllyasviel-framepack`

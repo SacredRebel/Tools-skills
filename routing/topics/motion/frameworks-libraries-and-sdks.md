@@ -1,6 +1,6 @@
 # Motion design and animation: Frameworks, libraries and SDKs
 
-Full detail for 48 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 50 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,9 +23,11 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **dotLottie web** (library, MIT) Web player for dotLottie animations from LottieFiles. _Use when:_ playing compact Lottie files in the browser. <https://github.com/LottieFiles/dotlottie-web> `id:lottiefiles-dotlottie-web`
 - **godot-motion-matching** (library, MIT) Motion matching extension integrated with Godot AnimationTree. _Use when:_ Use only in Godot when blend trees feel stiff. <https://github.com/GuilhermeGSousa/godot-motion-matching> `id:guilhermegsousa-godot-motion-matching`
 - **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
+- **line-art-animation** (library, MIT) Agent plugin and TypeScript library for animated SVG line-art scenes that react to the pointer. _Use when:_ Use to show a service at work as a living line drawing on a web page. <https://github.com/JDhruv14/line-art-animation> `id:jdhruv14-line-art-animation`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **maath** (library, MIT) Math helpers including frame-rate independent damping for camera and motion. _Use when:_ motion should ease the same at any frame rate. <https://github.com/pmndrs/maath> `id:pmndrs-maath`
+- **ManimGL** (library, MIT) The original Manim engine by the 3Blue1Brown author for precise maths explanation animations. _Use when:_ Use for maths-style explanations; the community edition is a separate project already listed. <https://github.com/3b1b/manim> `id:3b1b-manim`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
 - **Motion for Vue** (library, MIT) Motion animation library for Vue. _Use when:_ animating a Vue app. <https://github.com/motiondivision/motion-vue> `id:motiondivision-motion-vue`
 - **MotionMatching for Unity** (library, MIT) Motion matching implementation for the Unity engine. _Use when:_ Use only if the game is built in Unity. <https://github.com/JLPM22/MotionMatching> `id:jlpm22-motionmatching`

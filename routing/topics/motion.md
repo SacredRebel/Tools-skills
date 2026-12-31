@@ -2,7 +2,7 @@
 
 Everything for making motion: skills that teach timing and easing, render-from-code engines, animation libraries, Lottie and Rive, motion-graphics templates, motion-transfer research and pro-editor MCPs.
 
-- Entries: 173 across 11 categories
+- Entries: 178 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`3D & Immersive`](../categories/3d-and-immersive.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/motion-design-toolkit.md`](../../workflows/motio
 
 ## Everything tagged for this topic
 
-Large list (173 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (178 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (53) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
+### Agent skills and collections (56) - full detail: [motion/agent-skills-and-collections.md](motion/agent-skills-and-collections.md)
 
 - **cloudai-x/threejs-skills** (agent-skill): an agent needs to generate or debug Three.js scenes and animations without trial-and-error on the API. `id:cloudai-x-threejs-skills`
 - **gsap skills** (agent-skill): an AI coding agent should write correct GSAP code, with the official best practices and plugin patterns. `id:greensock-gsap-skills`
@@ -44,8 +44,11 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Awesome Code Animation** (collection): Use to find a project that already produces a look you want. `id:syydaniel-awesome-code-animation`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
+- **C++ 3D Styles** (agent-skill): you want a 3D film rendered from code without a 3D program. `id:petergpt-cpp-3d-styles`
+- **Cinecode** (agent-skill): Use for short explainers or story films built in code; the guide is in Turkish. `id:sarpstar-cinecode`
 - **cinetic** (agent-skill): an agent should make polished product launch videos from code. `id:leonxlnx-cinetic`
 - **Claude Animated Shorts** (agent-skill): you want an agent to produce a stylised animated short end to end on your own PC. `id:mromidev-claude-animated-shorts`
+- **Claude animation skills** (collection): Use for quick code-made reels; do not imitate brands or their characters. `id:artemnovitckii-claude-animation-skills`
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
 - **claude-remotion-skill** (agent-skill): Claude should write Remotion video code. `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill): Claude should turn long videos into short-form clips with Remotion graphics. `id:agricidaniel-claude-shorts`
@@ -95,7 +98,7 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **Orkas VideoStudio** (agent-tool): an agent should cut episodes from files on this machine. `id:orkas-ai-orkas-videostudio`
 - **ReelMimic** (agent-tool): a series look should be derived from a reference you are allowed to learn from. `id:edenfunf-reelmimic`
 
-### Frameworks, libraries and SDKs (48) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (50) - full detail: [motion/frameworks-libraries-and-sdks.md](motion/frameworks-libraries-and-sdks.md)
 
 - **arwes** (framework): you want a futuristic sci-fi UI framework with animated frames, text effects and UI sounds for a holographic look. `id:arwes-arwes`
 - **lenis** (library): a site needs buttery smooth scrolling; pairs well with GSAP ScrollTrigger; respect reduced-motion preferences. `id:darkroomengineering-lenis`
@@ -116,9 +119,11 @@ Large list (173 entries): every entry is listed below in brief. Open the group f
 - **dotLottie web** (library): playing compact Lottie files in the browser. `id:lottiefiles-dotlottie-web`
 - **godot-motion-matching** (library): Use only in Godot when blend trees feel stiff. `id:guilhermegsousa-godot-motion-matching`
 - **itshover** (component-library): buttons and menus need icons that animate on hover. `id:itshover-itshover`
+- **line-art-animation** (library): Use to show a service at work as a living line drawing on a web page. `id:jdhruv14-line-art-animation`
 - **lottie-ios** (library): shipping Lottie animations in an iOS app. `id:airbnb-lottie-ios`
 - **lottie-react-native** (library): shipping Lottie animations in a React Native app. `id:lottie-react-native-lottie-react-native`
 - **maath** (library): motion should ease the same at any frame rate. `id:pmndrs-maath`
+- **ManimGL** (library): Use for maths-style explanations; the community edition is a separate project already listed. `id:3b1b-manim`
 - **motion anything** (library): you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. `id:nexu-io-motion-anything`
 - **Motion for Vue** (library): animating a Vue app. `id:motiondivision-motion-vue`
 - **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`

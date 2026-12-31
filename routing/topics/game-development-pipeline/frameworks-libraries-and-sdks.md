@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 122 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 124 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -47,11 +47,13 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **godot-motion-matching** (library, MIT) Motion matching extension integrated with Godot AnimationTree. _Use when:_ Use only in Godot when blend trees feel stiff. <https://github.com/GuilhermeGSousa/godot-motion-matching> `id:guilhermegsousa-godot-motion-matching`
 - **itshover** (component-library, Apache-2.0) Animated hover icon components for React and Next.js interfaces. _Use when:_ buttons and menus need icons that animate on hover. <https://github.com/itshover/itshover> `id:itshover-itshover`
 - **JoltPhysics.js** (library, MIT) WebAssembly port of the Jolt physics engine. _Use when:_ you need stable large stacks, vehicles or ragdolls. <https://github.com/jrouwe/JoltPhysics.js> `id:jrouwe-joltphysics-js`
+- **line-art-animation** (library, MIT) Agent plugin and TypeScript library for animated SVG line-art scenes that react to the pointer. _Use when:_ Use to show a service at work as a living line drawing on a web page. <https://github.com/JDhruv14/line-art-animation> `id:jdhruv14-line-art-animation`
 - **liquid-logo** (library) Turn your logo into liquid metal with Paper Shaders _Use when:_ you want to turn a logo into a flowing liquid-metal effect on a landing page with Paper Shaders. <https://github.com/paper-design/liquid-logo> `id:paper-design-liquid-logo`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **Love2D** (framework) Tiny, beloved Lua 2D game engine with a fast iteration loop and a large jam community. _Use when:_ Use for 2D prototypes, jams and small complete games when you want to be playing with ideas within minutes. <https://love2d.org> `id:love2d`
 - **luanti** (framework) Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation _Use when:_ you want an open-source voxel world platform scriptable in Lua. <https://github.com/luanti-org/luanti> `id:luanti-org-luanti`
+- **ManimGL** (library, MIT) The original Manim engine by the 3Blue1Brown author for precise maths explanation animations. _Use when:_ Use for maths-style explanations; the community edition is a separate project already listed. <https://github.com/3b1b/manim> `id:3b1b-manim`
 - **ManimGX** (library, MIT) Animation engine for agents: math and 3D videos from Manim CE's Python API on a Rust and wgpu core, with an inspect command for layout checks, in-browser rendering and speech sync. _Use when:_ an agent must make mathematical or 3D explainer animations quickly. <https://github.com/academa-labs/manimgx> `id:academa-labs-manimgx`
 - **maplibre-gl-lidar** (library, MIT) A MapLibre plugin for visualizing LiDAR Point Cloud _Use when:_ you want LiDAR point clouds visualised inside MapLibre. <https://github.com/opengeos/maplibre-gl-lidar> `id:opengeos-maplibre-gl-lidar`
 - **MarkovJunior** (library, MIT) Probabilistic language based on pattern matching and constraint propagation, 153 examples _Use when:_ you want a probabilistic rewrite-rule language to generate dungeons, mazes, buildings and textures. <https://github.com/mxgmn/MarkovJunior> `id:mxgmn-markovjunior`

@@ -1,6 +1,6 @@
 # Video & Motion: Frameworks, libraries and SDKs
 
-Full detail for 40 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
+Full detail for 42 entries. Back to the index: [../video-and-motion.md](../video-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,9 +22,11 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **helios** (framework, Apache-2.0) Programmatic video engine where ordinary CSS animations render to video. _Use when:_ web animation should become video without rewriting it. <https://github.com/BintzGavin/helios> `id:bintzgavin-helios`
 - **html-video** (framework, Apache-2.0) Turns HTML, CSS and data into MP4 on your own machine for coding agents. _Use when:_ Use for data-driven or templated episodes rendered locally. <https://github.com/nexu-io/html-video> `id:nexu-io-html-video`
 - **kinetograph** (framework, Apache-2.0) Programmatic video engine built for agents. _Use when:_ render speed matters and you can test a young project. <https://github.com/0xS4N4TG/kinetograph> `id:0xs4n4tg-kinetograph`
+- **line-art-animation** (library, MIT) Agent plugin and TypeScript library for animated SVG line-art scenes that react to the pointer. _Use when:_ Use to show a service at work as a living line drawing on a web page. <https://github.com/JDhruv14/line-art-animation> `id:jdhruv14-line-art-animation`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **Manim Community** (framework, MIT) Python animation engine for explanatory math videos, used to create precise animations programmatically as in 3Blue1Brown videos. _Use when:_ you need programmatic, precise animations for math, science or algorithm explainers. <https://github.com/ManimCommunity/manim> `id:manimcommunity-manim`
+- **ManimGL** (library, MIT) The original Manim engine by the 3Blue1Brown author for precise maths explanation animations. _Use when:_ Use for maths-style explanations; the community edition is a separate project already listed. <https://github.com/3b1b/manim> `id:3b1b-manim`
 - **ManimGX** (library, MIT) Animation engine for agents: math and 3D videos from Manim CE's Python API on a Rust and wgpu core, with an inspect command for layout checks, in-browser rendering and speech sync. _Use when:_ an agent must make mathematical or 3D explainer animations quickly. <https://github.com/academa-labs/manimgx> `id:academa-labs-manimgx`
 - **MLT Multimedia Framework** (framework, LGPL-2.1) The editing engine under Kdenlive and Shotcut, able to render a timeline described in a file. _Use when:_ an agent should build a long timeline as a file and render it without a window. <https://github.com/mltframework/mlt> `id:mltframework-mlt`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`

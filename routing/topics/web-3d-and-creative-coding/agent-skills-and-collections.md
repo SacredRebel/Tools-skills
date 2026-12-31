@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Agent skills and collections
 
-Full detail for 40 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 41 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Awesome-3D-Scene-Generation** (collection) A curated list of awesome 3D scene generation papers. (IJCV 2026) _Use when:_ you want a curated list of 3D scene generation research. <https://github.com/hzxie/Awesome-3D-Scene-Generation> `id:hzxie-awesome-3d-scene-generation`
 - **Blender Hyperrealism skill** (agent-skill, MIT) Photoreal Blender rules: colour management first, real scale, light from black, imperfections, physical camera. _Use when:_ making renders or baked assets that must look photographed. <https://github.com/Bartindigital/blender-hyperrealism-skill> `id:bartindigital-blender-hyperrealism-skill`
 - **Blender101** (agent-skill, unknown) Blender skills covering shot pipeline, lookdev, lighting, compositing and bpy scripting. _Use when:_ lookdev of assets before export. <https://github.com/YatharthJorwal/Blender101> `id:yatharthjorwal-blender101`
+- **C++ 3D Styles** (agent-skill, MIT) Library of 630 short 3D film styles with recipes and C++ source, plus a skill for adapting them. _Use when:_ you want a 3D film rendered from code without a 3D program. <https://github.com/petergpt/cpp-3d-styles> `id:petergpt-cpp-3d-styles`
 - **Claude Design Skillstack** (collection, MIT) Claude Code plugin marketplace of 22 3D, animation and web-design skills, including React Three Fiber, Rive, Lottie, Spline, PixiJS, PlayCanvas, Framer Motion and scroll-reveal libraries. _Use when:_ you want a broad pre-built set of 3D and animation skills installed into an agent in one go. <https://github.com/freshtechbro/claudedesignskills> `id:freshtechbro-claudedesignskills`
 - **claude-modeling-skills** (agent-skill, unknown) Skill for modelling real objects in Blender from reference photos. _Use when:_ an asset must match a real object. <https://github.com/colinurbs/claude-modeling-skills> `id:colinurbs-claude-modeling-skills`
 - **claude-skill-awwwards** (agent-skill, MIT) Claude Code skill for Awwwards-level creative direction, with reference files on typography, color, layout, GSAP motion, CSS techniques, WebGL/3D and studio design philosophies. MIT licensed. _Use when:_ an agent is building a portfolio or marketing site and needs art direction and motion patterns before it writes UI. <https://github.com/tponscr-debug/claude-skill-awwwards> `id:tponscr-debug-claude-skill-awwwards`

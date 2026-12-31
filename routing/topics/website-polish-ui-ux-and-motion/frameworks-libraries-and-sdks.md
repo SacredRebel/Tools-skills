@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Frameworks, libraries and SDKs
 
-Full detail for 83 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 85 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -41,11 +41,13 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **jest-axe** (library, MIT) Custom Jest matcher for aXe for testing accessibility ♿️🃏 _Use when:_ you want axe accessibility assertions inside Jest tests. <https://github.com/NickColley/jest-axe> `id:nickcolley-jest-axe`
 - **jest-image-snapshot** (library, Apache-2.0) Jest matcher for image comparisons. Most commonly used for visual regression testing. _Use when:_ you want image snapshot assertions in Jest for visual regression. <https://github.com/americanexpress/jest-image-snapshot> `id:americanexpress-jest-image-snapshot`
 - **Kokonut UI** (library) Open-source React component collection focused on AI chat and agent interfaces plus the inputs, cards and buttons around them, installable through the shadcn CLI or MCP. _Use when:_ building a React chat or agent interface and you want ready-made conversation, prompt-input and action components in the shadcn style. <https://kokonutui.com/> `id:kokonut-ui`
+- **line-art-animation** (library, MIT) Agent plugin and TypeScript library for animated SVG line-art scenes that react to the pointer. _Use when:_ Use to show a service at work as a living line drawing on a web page. <https://github.com/JDhruv14/line-art-animation> `id:jdhruv14-line-art-animation`
 - **locomotive-scroll** (library, MIT) Detection of elements in viewport & smooth scrolling with parallax. _Use when:_ you want viewport detection and parallax with smooth scrolling. <https://github.com/locomotivemtl/locomotive-scroll> `id:locomotivemtl-locomotive-scroll`
 - **looseleaf** (component-library, MIT) shadcn/ui, drawn by hand: 123 accessible React components that look drawn on paper, with a shadcn registry. _Use when:_ you want a hand-drawn paper look for shadcn/ui components, with an accessible registry. <https://github.com/kevintngo/looseleaf> `id:kevintngo-looseleaf`
 - **lottie-ios** (library, Apache-2.0) Renders After Effects vector animations natively on iOS. _Use when:_ shipping Lottie animations in an iOS app. <https://github.com/airbnb/lottie-ios> `id:airbnb-lottie-ios`
 - **lottie-react-native** (library, Apache-2.0) Lottie wrapper for React Native. _Use when:_ shipping Lottie animations in a React Native app. <https://github.com/lottie-react-native/lottie-react-native> `id:lottie-react-native-lottie-react-native`
 - **Magic UI Pro** (component-library) Premium animated React/Tailwind sections, templates and components. _Use when:_ you want paid, polished animated landing-page sections and templates for a React/Tailwind site. <https://pro.magicui.design/> `id:magic-ui-pro`
+- **ManimGL** (library, MIT) The original Manim engine by the 3Blue1Brown author for precise maths explanation animations. _Use when:_ Use for maths-style explanations; the community edition is a separate project already listed. <https://github.com/3b1b/manim> `id:3b1b-manim`
 - **Material Line Icons (line-md)** (library, MIT) Animated icons in SVG and CSS animation formats. _Use when:_ you need ready animated icons. <https://github.com/cyberalien/line-md> `id:cyberalien-line-md`
 - **mona-sans** (library) Mona Sans, a variable font from GitHub _Use when:_ you want a free variable font with width and weight axes for headings and UI. <https://github.com/github/mona-sans> `id:github-mona-sans`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`

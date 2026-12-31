@@ -1,6 +1,6 @@
 # Brand image and video studio: Apps, platforms, APIs and websites
 
-Full detail for 91 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 92 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -64,6 +64,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **mockup-generator** (utility) MockupGenerator is a Ruby tool that generates realistic mockups from templates, masks and graphic arts using the RMagick library. _Use when:_ you need product mockups of your designs on apparel generated in bulk instead of by hand. <https://github.com/JohnAnon9771/mockup-generator> `id:johnanon9771-mockup-generator`
 - **MoneyPrinterTurbo Extended** (app, MIT) Fork of MoneyPrinterTurbo that adds word-by-word subtitle highlighting synchronised to TTS word boundaries and improved text-to-speech for auto-generated videos. _Use when:_ you want automated short videos with karaoke-style word highlighting. <https://github.com/Asad-Ismail/MoneyPrinterTurbo-Extended> `id:asad-ismail-moneyprinterturbo-extended`
 - **Namelix** (platform, unknown) Business name generator that creates short brandable names with matching logo suggestions. _Use when:_ starting a business and you need name ideas with a logo preview. <https://namelix.com/> `id:namelix`
+- **NeonClipping** (utility, AGPL-3.0) Local tool that turns long videos into captioned vertical clips with titles and hooks. _Use when:_ Use to cut shorts from recordings you have the rights to; check AGPL terms before building on it. <https://github.com/iamajmeena/neonclipping> `id:iamajmeena-neonclipping`
 - **Open Generative AI** (app, MIT) Open-source generative image and video studio, named in a video as a free Higgsfield alternative. Generation may need a MuAPI key, so it is not necessarily free to run. _Use when:_ you want an open-source AI image and video studio you can modify; check API costs before relying on it. <https://github.com/Anil-matcha/Open-Generative-AI> `id:anil-matcha-open-generative-ai`
 - **Open Higgsfield AI** (app) Self-hostable AI image-generation studio supporting multiple models. _Use when:_ you want a self-hostable image-generation studio that supports multiple models. <https://github.com/ClabstreamTeam/Open-Higgsfield-AI> `id:open-higgsfield-ai`
 - **OpenChatCut** (app, AGPL-3.0) Local-first conversational video editor that agents can read, edit and export. _Use when:_ chatting an edit into an editable multi-track project. <https://github.com/0xsline/OpenChatCut> `id:0xsline-openchatcut`

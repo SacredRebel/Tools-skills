@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 84 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 86 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -62,6 +62,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Luma: 50 AI video prompts** (website) Luma's collection of example video prompts across styles, shots and scenes. _Use when:_ you want prompt examples to adapt for brand videos. <https://lumalabs.ai/news/ai-video-prompts> `id:luma-50-ai-video-prompts`
 - **Luma: video generation API docs** (api) Luma API documentation for video generation including camera motion strings and start and end keyframes. _Use when:_ generating video through Luma's API with controlled camera moves. <https://docs.lumalabs.ai/docs/video-generation> `id:luma-video-generation-api-docs`
 - **MiniMax** (platform, unknown) AI model provider with text, speech, image and video generation through a web app and API. _Use when:_ you need speech or video generation through one API, as an alternative to ElevenLabs for voice. <https://www.minimax.io/> `id:minimax`
+- **NeonClipping** (utility, AGPL-3.0) Local tool that turns long videos into captioned vertical clips with titles and hooks. _Use when:_ Use to cut shorts from recordings you have the rights to; check AGPL terms before building on it. <https://github.com/iamajmeena/neonclipping> `id:iamajmeena-neonclipping`
 - **oh-sheet** (app, MIT) Turn any song into playable piano sheet music. Paste a YouTube link or upload audio — get a PDF score. Open-source pipeline: Basic Pitch transcription, two-hand arrangement, RL-trained engraving. _Use when:_ you want an example of turning audio into playable sheet music. <https://github.com/Oh-Sheet-Team/oh-sheet> `id:oh-sheet-team-oh-sheet`
 - **OpenChatCut** (app, AGPL-3.0) Local-first conversational video editor that agents can read, edit and export. _Use when:_ chatting an edit into an editable multi-track project. <https://github.com/0xsline/OpenChatCut> `id:0xsline-openchatcut`
 - **OpenClipper** (app, MIT) Open-source local-first desktop Opus Clip alternative that turns long videos and podcasts into editable shorts. _Use when:_ you want to review and edit AI-picked clips before export. <https://github.com/GrepCut/OpenClipper> `id:grepcut-openclipper`
@@ -73,6 +74,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Replicate** (platform) Platform to run open models through a simple API. _Use when:_ you want to call image, video or audio models without hosting them. <https://replicate.com/> `id:replicate`
 - **Runway** (platform) AI video generation and editing platform. _Use when:_ you need generative video and AI editing tools. <https://runwayml.com/> `id:runway`
 - **Runway: introduction to prompting** (website) Runway's official introduction to prompting its video models, covering visual and motion descriptions. _Use when:_ starting with Runway and you want the vendor's prompt structure. <https://help.runwayml.com/hc/en-us/articles/47313698911891-Introduction-to-Prompting> `id:runway-introduction-to-prompting`
+- **Scarlet** (app, MIT) Desktop video editor for macOS and Windows where an agent makes edits you can compare and revise. _Use when:_ Use to cut retakes and pauses from talking videos. <https://github.com/Forward-Future/scarlet> `id:forward-future-scarlet`
 - **ShortsCrop-AutoVerticalVideo** (utility, MIT) Convert horizontal 16:9 gameplay and podcast clips into vertical 9:16 (1080x1920) YouTube Shorts, TikTok, and Reels with blurred background and SRT captions. _Use when:_ you need to convert 16:9 gameplay or podcast clips to 9:16 quickly. <https://github.com/springmagecairn/ShortsCrop-AutoVerticalVideo> `id:springmagecairn-shortscrop-autoverticalvideo`
 - **Shorty** (app) AI short-form video editor using raw footage, references and creative briefs. _Use when:_ you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. <https://shortyedit.com/> `id:shorty`
 - **Submagic** (platform) Commercial captioning and short-form editing SaaS with animated captions, B-roll and zooms. Verify pricing and API terms. _Use when:_ you want polished animated captions without running your own pipeline. <https://www.submagic.co/> `id:submagic`

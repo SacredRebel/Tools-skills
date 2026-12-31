@@ -1,9 +1,10 @@
 # Audio, music and sound effects: Models, research and datasets
 
-Full detail for 10 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
+Full detail for 11 entries. Back to the index: [../audio-and-music.md](../audio-and-music.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
+- **ACE Music v1 Flash** (model, Apache-2.0) Music model and desktop app that generates songs or instrumentals locally from a description. _Use when:_ Use to make background music on a machine with about 8 GB of graphics memory. <https://github.com/ACE-Music/ACE-Music-V1-Flash> `id:ace-music-v1-flash`
 - **ACE-Step** (model, Apache-2.0) ACE-Step: A Step Towards Music Generation Foundation Model _Use when:_ you want an open music generation foundation model; check the licence before commercial use. <https://github.com/ACE-Music/ACE-Step> `id:ace-music-ace-step`
 - **ACE-Step 1.5** (model) Open music-generation foundation model for fast, controllable song and instrumental creation on consumer hardware. _Use when:_ you need to generate music tracks locally from text prompts. <https://github.com/ace-step/ACE-Step-1.5> `id:ace-step-ace-step-1-5`
 - **ACE-Step-1.5** (model, MIT) The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices. _Use when:_ you want a strong local music generation model. <https://github.com/ACE-Music/ACE-Step-1.5> `id:ace-music-ace-step-1-5`

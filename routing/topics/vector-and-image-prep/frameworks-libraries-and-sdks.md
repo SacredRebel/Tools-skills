@@ -1,6 +1,6 @@
 # Vectorizing, upscaling and cutting out images: Frameworks, libraries and SDKs
 
-Full detail for 39 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
+Full detail for 40 entries. Back to the index: [../vector-and-image-prep.md](../vector-and-image-prep.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **iconoir** (library, MIT) Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, Figma and Framer. _Use when:_ you want a free MIT icon set with solid variants as an alternative to Lucide. <https://github.com/iconoir-icons/iconoir> `id:iconoir-icons-iconoir`
 - **KAIR** (library, MIT) Image Restoration Toolbox (PyTorch). Training and testing codes for DPIR, USRNet, DnCNN, FFDNet, SRMD, DPSR, BSRGAN, SwinIR _Use when:_ you want research-grade image restoration and super-resolution models you can run in your own pipeline. <https://github.com/cszn/KAIR> `id:cszn-kair`
 - **lancedb** (library, Apache-2.0) Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. _Use when:_ you want an embedded vector store with no server. <https://github.com/lancedb/lancedb> `id:lancedb-lancedb`
+- **line-art-animation** (library, MIT) Agent plugin and TypeScript library for animated SVG line-art scenes that react to the pointer. _Use when:_ Use to show a service at work as a living line drawing on a web page. <https://github.com/JDhruv14/line-art-animation> `id:jdhruv14-line-art-animation`
 - **lunasvg** (library, MIT) Standalone SVG rendering and manipulation library in C++. _Use when:_ a C++ project needs to render or edit SVG. <https://github.com/sammycage/lunasvg> `id:sammycage-lunasvg`
 - **Material Line Icons (line-md)** (library, MIT) Animated icons in SVG and CSS animation formats. _Use when:_ you need ready animated icons. <https://github.com/cyberalien/line-md> `id:cyberalien-line-md`
 - **node-potrace** (library, GPL-2.0) Potrace port for Node.js that traces bitmaps into SVG paths. _Use when:_ a Node script or agent tool needs to vectorize bitmaps. <https://github.com/iwsfg/node-potrace> `id:iwsfg-node-potrace`

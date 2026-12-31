@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 75 across 9 categories
+- Entries: 76 across 9 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 
 ## Everything tagged for this topic
 
-Large list (75 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
 
@@ -68,7 +68,7 @@ Large list (75 entries): every entry is listed below in brief. Open the group fi
 - **storyteller-ml** (library): you want the team's early Tacotron training code. `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library): you want to fine-tune a VITS text-to-speech voice on modest hardware. `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (33) - full detail: [voice-and-calling-agents/apps-platforms-apis-and-websites.md](voice-and-calling-agents/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (34) - full detail: [voice-and-calling-agents/apps-platforms-apis-and-websites.md](voice-and-calling-agents/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform): you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. `id:dograh-hq-dograh`
@@ -100,6 +100,7 @@ Large list (75 entries): every entry is listed below in brief. Open the group fi
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 - **voder-proxy** (utility): studying how a TTS backend was fronted by a proxy. `id:storytold-voder-proxy`
 - **voice-pro** (app): creators want a local web UI for TTS and voice cloning. Clone only with consent. `id:abus-aikorea-voice-pro`
+- **Voicebox** (app): Use for voiceovers on your own machine; clone only voices you have permission for. `id:jamiepine-voicebox`
 - **VoiceStudio** (app): Create synthetic voiceovers, transcribe speech or dub videos on local hardware; check model requirements and consent. `id:debpalash-voicestudio`
 - **voicesummary** (utility): you want to score and analyze what your calling agents said. `id:drdroidlab-voicesummary`
 - **Wispr Flow** (platform): you want to write by voice everywhere. `id:wispr-flow`

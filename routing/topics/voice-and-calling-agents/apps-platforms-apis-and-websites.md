@@ -1,6 +1,6 @@
 # Voice, speech and AI calling agents: Apps, platforms, APIs and websites
 
-Full detail for 33 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
+Full detail for 34 entries. Back to the index: [../voice-and-calling-agents.md](../voice-and-calling-agents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -34,6 +34,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`
 - **voder-proxy** (utility) Rust proxy in front of the backend voder and TTS service. _Use when:_ studying how a TTS backend was fronted by a proxy. <https://github.com/storytold/voder-proxy> `id:storytold-voder-proxy`
 - **voice-pro** (app, GPL-3.0) Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation. _Use when:_ creators want a local web UI for TTS and voice cloning. Clone only with consent. <https://github.com/abus-aikorea/voice-pro> `id:abus-aikorea-voice-pro`
+- **Voicebox** (app, MIT) Local app for speech generation, voice cloning and dictation with several voice engines. _Use when:_ Use for voiceovers on your own machine; clone only voices you have permission for. <https://github.com/jamiepine/voicebox> `id:jamiepine-voicebox`
 - **VoiceStudio** (app, AGPL-3.0) Locally run open-source voice studio for speech synthesis, voice design or cloning, transcription, dubbing and audiobooks; a proposed ElevenLabs alternative. _Use when:_ Create synthetic voiceovers, transcribe speech or dub videos on local hardware; check model requirements and consent. <https://github.com/debpalash/VoiceStudio> `id:debpalash-voicestudio`
 - **voicesummary** (utility, MIT) Open-source database for voice agent transcripts with call analysis and insights. _Use when:_ you want to score and analyze what your calling agents said. <https://github.com/DrDroidLab/voicesummary> `id:drdroidlab-voicesummary`
 - **Wispr Flow** (platform) Voice dictation tool that turns speech into polished text in any app. _Use when:_ you want to write by voice everywhere. <https://wisprflow.ai/> `id:wispr-flow`
