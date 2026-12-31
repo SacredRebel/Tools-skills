@@ -19,7 +19,7 @@ description: >-
 
 ---
 
-## 1. Source-integrity note — read before using
+## Source-integrity note — read before using
 
 Wilkes teaches a builder-to-homeowner onboarding method. This skill deliberately **reverses the direction** into supplier-to-professional-customer order onboarding. The reversal is necessary but changes the object:
 
@@ -31,7 +31,7 @@ Wilkes teaches a builder-to-homeowner onboarding method. This skill deliberately
 
 ---
 
-## 2. What this skill does
+## What this skill does
 
 Creates a visible, written operating system for the period after a professional customer commits and before the supplier has fully delivered, supported and closed the order.
 
@@ -100,7 +100,7 @@ Do **not** use it as a pressure mechanism to make cancellation harder. Use it to
 
 ---
 
-## 5. The operating chain
+## The operating chain
 
 ```text
 yes defined
@@ -387,9 +387,9 @@ Use failures to update the checklist. The system is operational only if it chang
 
 ---
 
-## 7. Copy blocks
+## Copy blocks
 
-### 7.1 Order confirmation / kickoff invitation — blueprint copy
+### Order confirmation / kickoff invitation — blueprint copy
 
 ```text
 Subject: Order confirmation and next steps for [project/package]
@@ -410,7 +410,7 @@ Next step: a [30/45]-minute order kickoff on [two real options]. [Sales/estimati
 After the call you will have one written milestone tracker. If something slips later, we will tell you what happened, what it changes, what does not change, the available options and when the next update will arrive.
 ```
 
-### 7.2 Bad-news update — blueprint copy
+### Bad-news update — blueprint copy
 
 ```text
 Subject: [Order/project] schedule impact and recovery options
@@ -432,7 +432,7 @@ Next update: [exact date/time or trigger]
 I am sorry for the disruption. We will keep the facts and the recovery path visible rather than letting this sit quietly.
 ```
 
-### 7.3 Boundary/communication rule — blueprint copy
+### Boundary/communication rule — blueprint copy
 
 ```text
 Routine order questions: [channel], monitored [days/hours/time zone].
@@ -443,7 +443,7 @@ Urgent delivery/site emergency: [define emergency] → [phone/contact route].
 Messages outside office hours are reviewed the next business day unless they meet the emergency definition.
 ```
 
-### 7.4 Change-control rule — blueprint copy
+### Change-control rule — blueprint copy
 
 ```text
 After the approval freeze, product, finish, quantity, dimension, delivery or timing changes need written confirmation before execution. We will respond with the effect on price, production time, freight, documents and dependent decisions. Work proceeds only after written approval of that revision.
@@ -451,7 +451,7 @@ After the approval freeze, product, finish, quantity, dimension, delivery or tim
 
 ---
 
-## 8. Proposed cadence — blueprint timing, not source-video claims
+## Proposed cadence — blueprint timing, not source-video claims
 
 | When | Milestone | Minimum communication |
 |---|---|---|
@@ -473,7 +473,7 @@ Adjust the cadence to product and supplier reality. The invariant is not the exa
 
 ---
 
-## 9. Failure modes and fixes
+## Failure modes and fixes
 
 | Failure mode | Why it happens | Fix |
 |---|---|---|
@@ -503,7 +503,7 @@ Adjust the cadence to product and supplier reality. The invariant is not the exa
 
 ---
 
-## 11. First implementation plan under near-zero budget
+## First implementation plan under near-zero budget
 
 1. **Day 1:** build the spreadsheet tracker, decision-freeze register, responsibility matrix and email templates. No software purchase.
 2. **Day 2:** run one hypothetical order end-to-end and expose every missing answer: who confirms production, who knows freight status, who owns damage claims, where warranty registration lives.

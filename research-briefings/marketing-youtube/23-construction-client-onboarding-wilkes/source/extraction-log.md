@@ -59,15 +59,15 @@ Artifact files:
 
 - `thumb.webp` — 50,642 bytes; SHA256 prefix `2a9b7e4930a38e11`
 - `sb.mhtml` — 265,474 bytes, storyboard/image archive retained in cache but not duplicated into `source/` because the extracted frames are the working evidence
-- `frames/` — 13 selected storyboard JPEGs copied into `source/frames/`
-- `montage.jpg` — retained in cache and embedded in HTML; not copied as a separate source image because it is a derivative composite
+- `frames/` — 13 selected storyboard JPEGs plus `storyboard.json` copied into `source/frames/`
+- `montage.jpg` — derivative composite copied into `source/` and embedded in HTML
 
 Observed storyboard properties:
 
 - Available tier used: YouTube storyboard `sb0`
-- Sprite grid: 3 columns × 4 rows per sprite, 320×180 cells
-- Sprite coverage interval: approximately 10 seconds per cell in the first sprites, with the final sprite covering the end portion
-- 14 sprites decoded; 118 usable frames after trimming trailing black padding cells
+- Sprite grid: the first 13 sprites are 3 columns × 3 rows, 320×180 cells; the 14th is a trimmed 640×180 partial strip with two cells, of which the second is black padding (verified in `frames/storyboard.json` and by pixel comparison)
+- Sprite coverage interval: each full sprite covers 88.865 seconds, so each 3×3 cell covers approximately 9.874 seconds; the final sprite covers 19.747 seconds (two nominal cell intervals)
+- 14 sprites decoded; 117 full-sprite cells + 1 final content cell = 118 usable frames after excluding the trailing black padding cell
 - Thumbnail treated as first-class frame 1 because it is the only text-dense packaging frame
 - 13 storyboard frames + 1 thumbnail = **14 first-class frames embedded**
 - A 12-cell montage is embedded for orientation but is not counted as an additional first-class frame
@@ -105,7 +105,8 @@ Copied into `tools-skills/research-briefings/marketing-youtube/23-construction-c
 - `thumb.webp`
 - `chapters/` — 7 chapter text files
 - `chunks/` — 2 chunk text files
-- `frames/` — 13 selected storyboard JPEGs
+- `frames/` — 13 selected storyboard JPEGs plus `storyboard.json` sprite/grid provenance
+- `montage.jpg` — derivative orientation composite
 - `verification-notes.md`
 - `extraction-log.md`
 
@@ -114,7 +115,6 @@ Not copied:
 - transient yt-dlp/player JSON — deliberately discarded after byte measurement
 - audio/video streams — never downloaded
 - external verification web pages — cited in notes, not archived as source copies
-- `montage.jpg` — derivative composite embedded in the HTML; cache original remains in `crv-out/yt-k_U_uP7Oqik/`
 
 ## Bandwidth ledger
 
@@ -138,6 +138,6 @@ External verification pages were accessed through search/web tooling and direct 
 ## Build provenance
 
 - Generator script retained in cache: `crv-out/yt-k_U_uP7Oqik/build_briefing.py`
-- Generated output: `index.html`, 399,864 bytes at generation time
+- Generated output: `index.html`, 402,951 bytes at final generation time
 - Images embedded as JPEG base64 at standard width: thumbnail/storyboard frames 560px wide, montage 780px wide, quality 65
 - HTML includes one Tailwind CDN dependency and is otherwise self-contained

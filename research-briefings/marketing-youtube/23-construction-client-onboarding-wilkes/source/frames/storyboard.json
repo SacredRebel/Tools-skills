@@ -1,0 +1,174 @@
+{
+ "sprites": 14,
+ "frames": 118,
+ "layout": [
+  {
+   "sprite": 0,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 1,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 2,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 3,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 4,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 5,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 6,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 7,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 8,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 9,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 10,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 11,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 12,
+   "size": [
+    960,
+    540
+   ],
+   "grid": [
+    3,
+    3
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 13,
+   "size": [
+    640,
+    180
+   ],
+   "grid": [
+    2,
+    1
+   ],
+   "partial": true
+  }
+ ]
+}

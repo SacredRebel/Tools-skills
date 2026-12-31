@@ -6,7 +6,8 @@ Evidence retained for `../index.html`. No video or audio bytes were downloaded o
 - `transcript.json`, `transcript.txt`: automatic-caption evidence, 582 snippets / 3,953 spoken words counted by the build regex.
 - `tags.txt`, `thumb.webp`: public metadata artifacts.
 - `chapters/`, `chunks/`: transcript grouped for review; chunk files are retained analysis derivatives.
-- `frames/`: 13 selected storyboard frames. The thumbnail is the fourteenth first-class frame in the HTML. Final storyboard frame indexes are 1, 8, 18, 26, 46, 62, 72, 83, 91, 97, 100, 109 and 113. Native storyboard frames are approximately 320×180, so fine detail cannot be invented.
+- `frames/`: 13 selected storyboard frames plus `storyboard.json` grid/sprite provenance. The thumbnail is the fourteenth first-class frame in the HTML. Final storyboard frame indexes are 1, 8, 18, 26, 46, 62, 72, 83, 91, 97, 100, 109 and 113. Native storyboard frames are approximately 320×180, so fine detail cannot be invented.
+- `montage.jpg`: derivative 12-cell orientation montage embedded in the HTML.
 - `verification-notes.md`: official-source, funnel, product, legal and catalog verification notes.
 - `extraction-log.md`: narrative acquisition/transformation provenance.
 - `acquisition-ledger.txt`: exact acquisition byte accounting.

@@ -1,5 +1,5 @@
 {
-  "file_bytes": 399864,
+  "file_bytes": 402951,
   "closing_html": true,
   "double_open_braces": 0,
   "data_jpeg_count": 15,
@@ -20,51 +20,51 @@
   "section_positions": [
     [
       "s1",
-      12365
+      12520
     ],
     [
       "s2",
-      16209
+      16364
     ],
     [
       "s3",
-      18426
+      18581
     ],
     [
       "s4",
-      21582
+      21737
     ],
     [
       "s5",
-      68890
+      69045
     ],
     [
       "s6",
-      312027
+      312182
     ],
     [
       "s7",
-      342037
+      342192
     ],
     [
       "s8",
-      348597
+      349141
     ],
     [
       "s9",
-      367081
+      368663
     ],
     [
       "s10",
-      371167
+      374180
     ],
     [
       "s11",
-      378372
+      381385
     ],
     [
       "blueprint",
-      383857
+      386870
     ]
   ],
   "sections_present_ordered": true,
@@ -114,7 +114,7 @@
   "jsonld_valid": true,
   "jsonld_framesEmbedded": 14,
   "jsonld_bandwidthBytes": 999289,
-  "skill_bytes": 23338,
+  "skill_bytes": 23300,
   "skill_has_frontmatter": true,
   "skill_required_headings": {
     "## When to use this skill": true,
@@ -125,8 +125,8 @@
   },
   "skill_supplier_milestones": true,
   "skill_marks_blueprint_timing": true,
-  "source_file_count_excluding_validation": 32,
-  "source_bytes_excluding_validation": 324199,
+  "source_file_count_excluding_validation": 34,
+  "source_bytes_excluding_validation": 420481,
   "source_required_files": {
     "metadata.txt": true,
     "metadata-compact.json": true,
