@@ -1,0 +1,160 @@
+# Map your funnel  [00:01:47 - 00:07:49]
+[00:01:48] talk about here is mapping out your
+[00:01:50] funnel and to do this you want to start
+[00:01:52] with your goal and for many of you if
+[00:01:54] this is a sales context your goal is
+[00:01:57] going to be I want to get new customers
+[00:01:59] so your goal is to get one new customer
+[00:02:01] let's say and then what you want to do
+[00:02:03] is you want to work backwards from that
+[00:02:05] goal to build your funnel which I'll
+[00:02:07] walk you through now so we're going to
+[00:02:09] take a look at what a typical conversion
+[00:02:11] funnel might look like if you're a B2B
+[00:02:14] software company I'll give some sample
+[00:02:16] conversion rates as we go through this
+[00:02:18] example here um but it's important to
+[00:02:20] note that yours may differ and you're
+[00:02:22] going to need to figure that out through
+[00:02:23] trial and error yourselves so let's say
+[00:02:25] your goal is to get that one customer
+[00:02:27] and then let's say you have a a funnel
+[00:02:30] where you actually need to give product
+[00:02:32] demos to convert people to a customer
+[00:02:34] and so let's say you know that your demo
+[00:02:36] to customer conversion rate is 10% well
+[00:02:39] in order to get one customer that means
+[00:02:42] you're going to have to give 10 demos to
+[00:02:44] get that one customer now in order to
+[00:02:46] get 10 demos let's say you know that you
+[00:02:48] have a
+[00:02:49] 25% conversion rate from people that
+[00:02:53] respond to your email to people that
+[00:02:55] actually sign up and show up for a demo
+[00:02:57] so that means that you need 40 responses
+[00:03:01] from the emails that you send in order
+[00:03:03] to get 10 demos now in order to get 40
+[00:03:06] responses you need 400 people to open
+[00:03:10] your email if you have a 10% conversion
+[00:03:13] rate from opens to
+[00:03:14] responses and then in order to get 400
+[00:03:17] people to open your email if you have a
+[00:03:20] 50% conversion rate from emails sent to
+[00:03:23] emails opened that means that you need
+[00:03:25] to have you need to send 800 emails to
+[00:03:28] get those 400 opens so when you look at
+[00:03:31] this all in aggregate basically what
+[00:03:33] that means is you need to send 800
+[00:03:35] emails in order to get one customer
+[00:03:38] conversion so if you're expecting to
+[00:03:40] just send a handful of emails every day
+[00:03:43] every week every month and see results
+[00:03:46] that's not going to cut it you're going
+[00:03:47] to need to send dozens of emails per day
+[00:03:52] possibly even 50 per day in order to see
+[00:03:54] meaningful results with conversion rates
+[00:03:57] similar to those that I showed and you
+[00:03:59] should plan to start this writing these
+[00:04:01] emails manually and personalized doing
+[00:04:05] it yourself not starting with automation
+[00:04:09] you have to do it manually first so that
+[00:04:11] you can learn and figure out what works
+[00:04:14] so that you can then start to scale the
+[00:04:16] process more and it's important to
+[00:04:18] remember that the goal is not to make
+[00:04:20] the sale right away in the first email
+[00:04:22] your goal should be actually to get to
+[00:04:25] the next step in the funnel that's all
+[00:04:28] you should be focused on here and as
+[00:04:30] you're optimizing your funnel you want
+[00:04:32] to make sure that you're tracking and
+[00:04:33] measuring your conversion rates so you
+[00:04:35] can figure out what they are for your
+[00:04:37] specific situation and this is really
+[00:04:40] important because it helps you
+[00:04:41] understand where to focus your efforts
+[00:04:43] if you have an especially low conversion
+[00:04:45] rate at one step in the funnel it might
+[00:04:47] mean that there's a lot of room for
+[00:04:49] improvement that you can do to bring
+[00:04:51] those numbers up which will help improve
+[00:04:53] your conversion rates across the entire
+[00:04:55] funnel and I wish I could give you
+[00:04:58] industry standard conversion rates for
+[00:05:00] each of these steps but the truth is
+[00:05:02] they're all different it really depends
+[00:05:04] on your industry your brand your product
+[00:05:07] and even the customer type that you're
+[00:05:09] going after but one thing that's
+[00:05:10] important to note is that conversion
+[00:05:12] rates will decrease as you scale so if
+[00:05:16] you're starting out in the early days
+[00:05:18] and you're writing these emails manually
+[00:05:20] and you're not getting good conversion
+[00:05:21] rates then that's something you should
+[00:05:23] fix before you start to scale because
+[00:05:26] they're only going to get worse as you
+[00:05:28] grow in scale because by definition
+[00:05:31] you're going to be going after potential
+[00:05:33] customers that are not your most ideal
+[00:05:35] Target as you are starting to grow all
+[00:05:38] right now let's talk about how you can
+[00:05:39] increase open rates the most effective
+[00:05:41] way to increase your open rates is going
+[00:05:43] to come through better targeting we talk
+[00:05:46] a lot at YC about making something
+[00:05:48] people want and targeting is really all
+[00:05:50] about finding the people that want it
+[00:05:53] and this is the highest leverage thing
+[00:05:54] that you can do to improve your open
+[00:05:56] rates and your responses because it's
+[00:05:59] better to send send 100 targeted emails
+[00:06:01] that are going to have a much higher
+[00:06:03] open rate much higher likelihood to
+[00:06:06] respond rather than a thousand
+[00:06:08] untargeted emails that are mostly going
+[00:06:10] to be deleted and the thing is you
+[00:06:12] should get better at this over time as
+[00:06:14] you learn to qualify your leads better
+[00:06:16] so this is an iterative process this is
+[00:06:19] effectively the screen that your
+[00:06:21] recipients are going to see when they're
+[00:06:23] trying to decide if they should open
+[00:06:24] your email or delete it it's an email
+[00:06:27] client you basically see the name of the
+[00:06:29] sender and you see the subject line and
+[00:06:32] maybe a tiny preview of that first
+[00:06:34] sentence in the email so the from in
+[00:06:37] your email should just be your personal
+[00:06:40] name it's better because it feels like
+[00:06:42] it's coming from a human rather than a
+[00:06:44] company and the subject should be
+[00:06:46] something that's short relevant
+[00:06:48] interesting hey quick question can I get
+[00:06:50] your advice help a fellow founder hello
+[00:06:54] from your company name these are all
+[00:06:57] great examples that are just really
+[00:06:58] simple don't feel over ly salesy and
+[00:07:00] feels like you know your friend could
+[00:07:02] have written it and when reaching out to
+[00:07:04] people I found that the ideal channels
+[00:07:06] to contact our email is usually better
+[00:07:10] LinkedIn is usually worse and if you're
+[00:07:14] text messaging somebody it can be even
+[00:07:16] more personal but only do that if you
+[00:07:19] have their explicit permission otherwise
+[00:07:21] if you get a text from somebody and you
+[00:07:23] don't know them it can almost feel like
+[00:07:24] an invasion of privacy sometimes now
+[00:07:27] this isn't always true for all
+[00:07:29] Industries there's some people where you
+[00:07:32] know they get LinkedIn messages all the
+[00:07:33] time and it feels overwhelming for them
+[00:07:36] and they're feel like it's filled with
+[00:07:37] Spam and so you don't want to fall in
+[00:07:39] that category there's some people that
+[00:07:41] never get LinkedIn messages and it feels
+[00:07:43] special to them when somebody reaches
+[00:07:44] out so you're going to have to adapt
+[00:07:46] this for your own specific industry and
+[00:07:48] use case when it comes to finding

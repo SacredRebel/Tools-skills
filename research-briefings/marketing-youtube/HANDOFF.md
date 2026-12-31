@@ -20,7 +20,7 @@
 | 6 | [How to Sell Architects — Mark Mitchell](https://www.youtube.com/watch?v=9sRnsvKKQpo) | 80m | B | ⬜ queued | | |
 | 7 | [Get Building Products Spec'd — Venveo](https://www.youtube.com/watch?v=KHEO8VgH8ok) | 23m | B | ✅ complete | `07-venveo-getting-specified/` | ✅ this commit |
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ✅ complete | `08-greence-ai-visibility-specifications/` | ✅ this commit |
-| 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ⬜ queued | | |
+| 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ✅ complete | `09-yc-cold-emails/` | ✅ this commit |
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ⬜ queued | | |
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ⬜ queued | | |
@@ -110,6 +110,14 @@
 5. Use first-milestone risk reversal and conditional speed lanes with pre-agreed boundaries; never hidden penalties, surprise surcharges, fake urgency or promises to compress factory/freight time without confirmation
 *Forensic catches: the method has zero outcome evidence inside the video; even Chris says the live result is "not an irresistible offer yet"; the four whiteboard lanes exist visually but their labels are illegible, so the fourth effort/sacrifice lane is inference; the video does NOT explicitly teach that kickoff is post-sale; "build another 2K" is likely a caption error for "bill another 2K".*
 
+**From 09 — YC cold emails:**
+1. Map the funnel backward before writing a word: the video's 800 sends → 400 opens → 40 responses → 10 demos → 1 customer arithmetic is internally correct (0.125% overall) but explicitly illustrative — for us the funnel is prospect → verified email → reply → plan/schedule permission → estimate delivered → review call → shortlist/specification, and the only legitimate rates are the ones we measure ourselves
+2. Target before copy: the strongest autopsy shows even perfect copy cannot convert a wrong-fit recipient — and irrelevant email is spam in deliverability terms regardless of intent; 100 fit-proven manual prospect rows beat any database export
+3. Uncommon commonalities + write-to-one-real-person-in-the-editor + standalone CTA paragraph are the non-duplicative copy delta; the free line-by-line plan-pricing offer is our smoothie-party rewrite — recipient-centered concrete benefit, one bounded reciprocal ask
+4. The video's biggest omission is deliverability: it never mentions SPF/DKIM/DMARC, warm-up, spam-rate or CAN-SPAM — official-source overlay is mandatory before any sending, "dozens per day / possibly 50" must never become a target on an irreplaceable small-company domain, and B2B email has no legal exemption
+5. Founder-sent manual email is the strategy, not a phase: smallness is the advantage, but labor math is honest — 10–20 minutes of research per prospect means volume is capped by depth, and any decline means permanent suppression with no follow-up ever
+*Fitness: strong fit for founder-led manual copy doctrine, targeting-over-volume and the benefit-first rewrite pattern; poor fit for 50/day volume rhetoric, donut-drop office stunts, any-hour personal-cell promises and SaaS demo-speed expectations. Reject-and-name: bought/scraped lists, automated cold calls/texts, fake exclusivity copied from the Creative Market template, invented proof, pressure deadlines, follow-up after opt-out.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -125,5 +133,6 @@
 | 5 | 1,147,472 |
 | 7 | 2,482,993 |
 | 8 | 2,354,925 |
+| 9 | 967,913 |
 
 Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained Chaos PDF research overhead fetched during validation, plus a 55,290-byte local text copy of the Elixir article whose upstream web-content fetch was not byte-metered; neither is included in the retained-artifact total above.

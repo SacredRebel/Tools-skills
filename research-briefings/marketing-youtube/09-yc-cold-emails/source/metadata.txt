@@ -1,0 +1,30 @@
+id: 7Kh_fpxP1yY
+title: How To Convert Customers With Cold Emails | Startup School
+author: Y Combinator
+length_seconds: 1966
+publish_date: 20240912
+thumbnail_url: https://i.ytimg.com/vi_webp/7Kh_fpxP1yY/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Intro
+  02. [00:01:47] Map your funnel
+  03. [00:07:49] Finding emails
+  04. [00:09:52] How to get more responses?
+  05. [00:22:12] Examples
+  06. [00:30:59] Final thoughts
+
+description:
+Whether it's for sales, recruiting or making new connections, cold outreach is a necessary tool for helping build your startup. But as you probably know, most cold emails either are ignored or end up in the trash. So what can you do to make sure your emails break through the noise? In this episode of Startup School, YC Group Partner Aaron Epstein shares expert advice on how to write cold emails that have all the right ingredients to get noticed and convert new customers. 
+
+Apply to Y Combinator: https://yc.link/DandM-apply
+Work at a Startup: https://yc.link/DandM-jobs
+
+Chapters (Powered by https://bit.ly/chapterme-yc) -
+00:00 - Intro
+01:47 - Map your funnel
+07:49 - Finding emails
+09:52 - How to get more responses?
+22:12 - Examples
+30:59 - Final thoughts

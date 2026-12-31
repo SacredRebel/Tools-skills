@@ -1,0 +1,322 @@
+# How to get more responses?  [00:09:52 - 00:22:12]
+[00:09:52] let's talk about ways to get more
+[00:09:53] responses once people have opened your
+[00:09:55] email it all comes down to what you
+[00:09:58] write and what you say in that email
+[00:10:00] whether they're going to respond or take
+[00:10:01] the action that you want and so in order
+[00:10:03] to guide you through this I've come up
+[00:10:05] with seven principles of effective email
+[00:10:08] copy that are going to help you write
+[00:10:10] emails that stand out the first is to
+[00:10:13] have a focus specific goal your goal can
+[00:10:16] be getting to the next step in the
+[00:10:18] funnel and starting a conversation with
+[00:10:20] them and you want to keep it focused on
+[00:10:22] a single outcome you want them to
+[00:10:25] respond to click to intro you to
+[00:10:27] somebody whatever the action is that
+[00:10:29] that you want them to take and you want
+[00:10:31] to focus just on that one outcome and
+[00:10:34] moving them towards that action if you
+[00:10:36] have multiple asks or multiple things
+[00:10:39] that you want them to do in the email it
+[00:10:41] can create a paradox of choice and then
+[00:10:43] this feels hard and overwhelming for the
+[00:10:45] recipient if they have too many things
+[00:10:47] they want to do or it's not clear which
+[00:10:49] is important and they're just going to
+[00:10:51] either delete your email or shelf it and
+[00:10:54] archive it and forget about it and move
+[00:10:56] on so that's why it's really important
+[00:10:58] that you have this one Focus goal and
+[00:11:01] all the copy in your email should drive
+[00:11:04] towards that single goal and every word
+[00:11:07] counts if there's anything that doesn't
+[00:11:09] move the recipient towards that goal you
+[00:11:12] should delete it the second principle
+[00:11:15] for writing effective emails is to be
+[00:11:17] human this really helps to talk about
+[00:11:19] emotions things like I'd love to it
+[00:11:22] would mean a lot I'd really appreciate
+[00:11:25] thanks you have no idea how much this
+[00:11:26] helped because humans talk about emot
+[00:11:30] and Bots or llms or whatever else you're
+[00:11:32] using to try to automate this process is
+[00:11:35] not good at this type of thing and it
+[00:11:36] helps to be informal instead of hello or
+[00:11:40] sometimes I get emails hello Mr Epstein
+[00:11:42] and I don't take those very seriously
+[00:11:44] versus if somebody says hey or hey Aaron
+[00:11:47] and you can even have no capitalization
+[00:11:50] typos can be okay these are all things
+[00:11:53] that make me think that a human has
+[00:11:54] written this email rather than a robot
+[00:11:57] and you can even get creative with gifts
+[00:11:59] or videos or other types of custom
+[00:12:01] content to get people's attention and
+[00:12:03] the more personalized it is the better I
+[00:12:06] remember one time somebody sent me an
+[00:12:08] email and in it they had an animated
+[00:12:10] gift of them holding a little whiteboard
+[00:12:12] and it said Aaron it had my name on it
+[00:12:14] it said hi Aon and she's waving to me
+[00:12:17] and so that got my attention I clicked
+[00:12:19] through I wanted to see what this was
+[00:12:20] about because it felt like they had done
+[00:12:22] something that was very personalized
+[00:12:24] that probably took time to create and
+[00:12:26] that made me think that they actually
+[00:12:28] cared about building a connection with
+[00:12:30] me rather than just spamming thousands
+[00:12:32] of people of which I was one of them and
+[00:12:34] I think the main point to emphasize here
+[00:12:37] is that you really want to write how you
+[00:12:38] talk to a friend this is super important
+[00:12:41] a lot of times people will go and
+[00:12:43] they'll open up a Google doc and they'll
+[00:12:45] start writing out a generic email with
+[00:12:47] sequences and placeholder variables for
+[00:12:50] company name and recipient name and all
+[00:12:52] these things and that's not a good way
+[00:12:55] to do it instead you want to open up
+[00:12:58] your email editor just like you're
+[00:13:01] composing an actual email to a single
+[00:13:03] person put the specific person's name or
+[00:13:06] email address in the two field and then
+[00:13:09] write the email with that specific
+[00:13:12] person in mind and I know it's tempting
+[00:13:14] to use llms and other techniques to try
+[00:13:16] to automate a lot of this but they often
+[00:13:18] struggle with a lot of this personal
+[00:13:20] connection here and then final trick
+[00:13:22] here once you've written that
+[00:13:24] personalized email to one specific
+[00:13:26] person read it out loud either to your
+[00:13:28] co-found founder if you have one or to
+[00:13:30] yourself and see if it feels awkward
+[00:13:33] anything that you're saying if there's
+[00:13:35] something that you've written that you
+[00:13:37] wouldn't feel comfortable saying out
+[00:13:39] loud to somebody that's probably an
+[00:13:41] indication that you should change it to
+[00:13:42] be a little more human the third
+[00:13:44] principle here is to
+[00:13:46] personalize everyone's used to getting
+[00:13:48] tons of spam and people can smell spam
+[00:13:51] from a mile away so that's why
+[00:13:53] personalization and making it feel
+[00:13:55] targeted is super important to avoid the
+[00:13:57] delete button everyone loves their name
+[00:14:00] so the difference between hi there which
+[00:14:03] feels generic versus hey Aaron feels
+[00:14:06] like it was written for me very simple
+[00:14:08] to do very simple bar across and it
+[00:14:11] helps to be specific in the
+[00:14:12] personalization that you're writing a
+[00:14:15] lot of times I see Founders say things
+[00:14:17] like hey love what you're doing at
+[00:14:19] creative Market which was my startup
+[00:14:21] which feels kind of generic it feels
+[00:14:22] like there was a a placeholder variable
+[00:14:25] for company name and they just swapped
+[00:14:26] my company name in instead
+[00:14:29] if somebody writes to me and they say
+[00:14:31] something like I'm a huge creative
+[00:14:33] Market fan ever since you launched the
+[00:14:35] photos category it's now my go-to
+[00:14:37] resource that shows me that the very
+[00:14:39] least they've done some research on my
+[00:14:42] product and the history of of what we've
+[00:14:45] built and how it's evolved and at the
+[00:14:48] highest level maybe they're actually a
+[00:14:50] user of my product in which case I would
+[00:14:52] be super excited to respond to them and
+[00:14:54] get to know them so the key takeaway
+[00:14:56] here is that if you're just swapping out
+[00:14:58] a few words it's probably not specific
+[00:15:01] enough and one really important Point
+[00:15:03] here to help with personalization is you
+[00:15:05] want to try to find the uncommon
+[00:15:07] commonalities with the people that
+[00:15:09] you're reaching out to now uncommon
+[00:15:12] commonalities are things that you have
+[00:15:14] uniquely in common with somebody else
+[00:15:17] things that are not obvious to have in
+[00:15:19] common with other people so for example
+[00:15:22] if I'm reaching out to somebody and I
+[00:15:24] say hey I see that you are a man I also
+[00:15:27] am a man we should do business this
+[00:15:29] together then they're going to be like
+[00:15:31] okay that's a little weird it's a lot of
+[00:15:33] people that are like that versus if
+[00:15:35] somebody reaches out to me and they say
+[00:15:37] hey we went to the same college and went
+[00:15:40] to class in the same buildings instantly
+[00:15:43] I'm starting to build a connection with
+[00:15:45] them or I feel like we have something in
+[00:15:46] common and I want to get to know them
+[00:15:48] better and I want to help support them
+[00:15:50] because I know what it's like to be in
+[00:15:52] their shoes as well and it's not easy to
+[00:15:54] figure out what these uncommon
+[00:15:56] commonalities are and so that means that
+[00:15:58] you have to do the work you have to put
+[00:16:01] in the work to research the company find
+[00:16:04] the right contact look them up on
+[00:16:06] LinkedIn use their product so you
+[00:16:10] understand at a deep level how it works
+[00:16:12] and then reach out to the person and
+[00:16:14] that's how you're going to be able to
+[00:16:16] build the deepest connections and get
+[00:16:17] the most responses all right the next
+[00:16:19] principle is to keep it short if you've
+[00:16:22] got a wall of text that's just going to
+[00:16:24] be an instant delete for most recipients
+[00:16:27] and really what you want to focus on on
+[00:16:29] here is you want it to be short because
+[00:16:31] your email will then be easy to read and
+[00:16:34] respond to right away most people are
+[00:16:37] pulling up emails on their phone and if
+[00:16:39] you can make it so simple that they can
+[00:16:41] just hit reply fire off a quick response
+[00:16:44] quick a link whatever the thing is that
+[00:16:47] you want they're going to do it right
+[00:16:49] there in the moment if it's something
+[00:16:50] that has more cognitive overhead longer
+[00:16:53] to read then it means that people are
+[00:16:55] going to put it on archive maybe flag it
+[00:16:58] to try to resp respond later or else
+[00:17:00] just delete it all together and your
+[00:17:01] email will be lost the fifth principle
+[00:17:04] for effective cold emails is to
+[00:17:06] establish credibility if you're in YC
+[00:17:10] often that can be credibility enough to
+[00:17:12] open doors but if you're not in YC this
+[00:17:15] can be through former schools that
+[00:17:17] you've attended companies that you've
+[00:17:19] worked at or other impressive things
+[00:17:21] that you've done you can include all of
+[00:17:23] this in your email to get people to take
+[00:17:25] you seriously right out of the gate also
+[00:17:27] if your company is live and you have
+[00:17:30] customers you can share some well-known
+[00:17:32] customer names as social proof in the
+[00:17:34] email too if people see that either
+[00:17:37] they're competitors or other well-known
+[00:17:39] customer names that they know are using
+[00:17:42] your product then that can provide a lot
+[00:17:44] of credibility for them to get excited
+[00:17:45] to use you too and if you have any
+[00:17:47] interesting or useful data or Trends or
+[00:17:50] anything that's industry specific that
+[00:17:53] your customers might find interesting or
+[00:17:55] relevant you can publish that too to
+[00:17:57] help establish your yourself as an
+[00:17:59] expert in the space and if you have any
+[00:18:01] shared connections people that you know
+[00:18:03] in Comm and that sort of thing it can be
+[00:18:06] great to mention that too because
+[00:18:08] that'll create a baseline of trust the
+[00:18:10] sixth principle here is that it's all
+[00:18:13] about the reader not about you and so
+[00:18:16] this means as you're writing your copy
+[00:18:18] you want to reframe all the eyes as you
+[00:18:21] and yours and really the trick here is
+[00:18:24] to tell your story as the quest to solve
+[00:18:27] the problems for your users and this
+[00:18:30] works especially well if you are solving
+[00:18:33] a problem that you have felt yourself so
+[00:18:36] for example if you know at your past
+[00:18:38] company you ran into this problem it was
+[00:18:41] a huge headache for you and now you're
+[00:18:43] building this company to solve it you
+[00:18:45] should tell the user that and tell them
+[00:18:48] that you're dedicating the next 10 years
+[00:18:51] of your life to build this company to
+[00:18:53] solve this problem that you felt so
+[00:18:55] deeply that you know that they feel too
+[00:18:58] people are really going to connect if
+[00:19:00] they know that you understand their
+[00:19:02] problem too and they're going to want to
+[00:19:04] share everything with you so that you
+[00:19:06] can hopefully fix it for them it's also
+[00:19:08] important that you use the language that
+[00:19:10] your users use to describe you not
+[00:19:13] necessarily how you think about how you
+[00:19:16] describe your company a good trick for
+[00:19:18] this is to ask your users say how would
+[00:19:21] you describe my company and they'll
+[00:19:24] typically tell you in a short phrase how
+[00:19:27] they would describe it and and you want
+[00:19:28] to take that exact phrase and use that
+[00:19:31] as the language when reaching out to
+[00:19:33] other customers and I would even
+[00:19:35] recommend putting that exact phrase
+[00:19:38] right as the header on your website
+[00:19:40] because the language that your users use
+[00:19:42] to describe you is almost certainly the
+[00:19:45] same language that's going to resonate
+[00:19:46] with other people just like them and
+[00:19:48] then it's important to remember you
+[00:19:50] shouldn't make demands in these emails
+[00:19:52] respond to me by this date or whatever
+[00:19:55] you're on their time you're in their
+[00:19:57] inbox and it's not their responsibility
+[00:20:00] to get back to you finally the last
+[00:20:02] principle number seven here is to have a
+[00:20:04] clear call to action you want to end
+[00:20:07] with a concrete Next Step reply to let
+[00:20:10] me know click here to get started Can
+[00:20:12] You intro me to Aaron Or whoever you're
+[00:20:15] trying to get in touch with this makes
+[00:20:17] it really clear what action you want the
+[00:20:20] user to take and then it's really
+[00:20:21] important to make this its own paragraph
+[00:20:24] make it its own Standalone sentence
+[00:20:26] right before you sign off at the end
+[00:20:29] often times people will scan an email
+[00:20:31] get down to the end and try to figure
+[00:20:33] out what is it they're asking me to do
+[00:20:35] is this something that I could take care
+[00:20:36] of right now in just a few seconds or is
+[00:20:39] this something that's going to take more
+[00:20:40] time and effort in which case I'm going
+[00:20:43] to have to think about it and process it
+[00:20:44] some more so by ending with a clear call
+[00:20:46] to action you're more likely to get
+[00:20:48] somebody to take that next step all
+[00:20:51] right so these are the seven principles
+[00:20:53] of effective email copy have a focus
+[00:20:56] specific goal be human human
+[00:21:00] personalize keep it short establish
+[00:21:03] credibility make sure it's all about the
+[00:21:05] reader not about you and have a clear
+[00:21:08] call to action and if you do all of
+[00:21:11] these things the good news is you'll be
+[00:21:14] the top 5% of all emails that are sent
+[00:21:18] and it's going to be hard for your
+[00:21:19] recipients to ignore them but one email
+[00:21:23] is often not enough people are busy
+[00:21:26] they're out on vacation they get
+[00:21:27] distracted
+[00:21:29] and so you should plan to manually
+[00:21:30] follow up two three four times as needed
+[00:21:34] and now there's a fine line between
+[00:21:36] being persistent and being annoying so
+[00:21:38] you want to give it a few days between
+[00:21:40] emails and also you can get creative
+[00:21:43] with each follow-up I've done this in
+[00:21:45] the past I was emailing somebody they
+[00:21:47] weren't responding send an email subject
+[00:21:50] line free donuts they opened that one
+[00:21:53] and I went and brought some donuts to
+[00:21:54] their office to get them to talk to me
+[00:21:56] so sometimes you just got to get
+[00:21:57] creative and then if somebody doesn't
+[00:21:59] respond don't get angry don't get
+[00:22:01] frustrated nobody owes you anything here
+[00:22:04] just move on you can check back in in a
+[00:22:07] couple months maybe it's not a problem
+[00:22:09] for them right now maybe it will be in
+[00:22:10] the future all right so let's see some
