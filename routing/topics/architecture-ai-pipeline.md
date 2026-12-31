@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 186 across 14 categories
+- Entries: 188 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (186 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (188 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (11) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -207,13 +207,14 @@ Large list (186 entries): every entry is listed below in brief. Open the group f
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Models, research and datasets (13) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
+### Models, research and datasets (15) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
 
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
 - **deepsvg** (model): you want a learned model for generating or interpolating SVG icons. `id:alexandre01-deepsvg`
 - **GarmageNet** (model): studying generative models that output complete sewing pattern sets. `id:style3d-garmagenet-impl`
 - **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
+- **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
 - **Multi-Agent CAD (MAC)** (research): Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. `id:multi-agent-cad-mac`
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
@@ -222,6 +223,7 @@ Large list (186 entries): every entry is listed below in brief. Open the group f
 - **Three.js Journey: Realistic render lesson** (research): a person wants a guided walkthrough. `id:threejs-journey-realistic-render`
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
+- **Ventura County GIS Data Downloads** (dataset): Use as the official starting point for parcel and map layers in Ventura County. `id:ventura-county-gis-downloads`
 
 ### Learning, examples and other (18) - full detail: [architecture-ai-pipeline/learning-examples-and-other.md](architecture-ai-pipeline/learning-examples-and-other.md)
 

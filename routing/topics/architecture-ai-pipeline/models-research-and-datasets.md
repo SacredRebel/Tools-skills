@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Models, research and datasets
 
-Full detail for 13 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 15 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -9,6 +9,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **deepsvg** (model, MIT) Official NeurIPS 2020 code for DeepSVG, a hierarchical generative network for vector graphics animation. _Use when:_ you want a learned model for generating or interpolating SVG icons. <https://github.com/alexandre01/deepsvg> `id:alexandre01-deepsvg`
 - **GarmageNet** (model) Official implementation of a multimodal generative framework for sewing pattern design and garment modeling. _Use when:_ studying generative models that output complete sewing pattern sets. <https://github.com/Style3D/garmagenet-impl> `id:style3d-garmagenet-impl`
 - **GarmentDiffusion** (model) Official implementation of a generative diffusion model for sewing patterns, for generating garment pattern pieces. _Use when:_ you want a diffusion approach to producing sewing patterns. <https://github.com/Shenfu-Research/GarmentDiffusion> `id:shenfu-research-garmentdiffusion`
+- **Microsoft US Building Footprints** (dataset, ODbL-1.0) Computer-generated outlines of buildings across the United States, published by state. _Use when:_ Use to draw building shapes on a city map when local data lacks them. <https://github.com/microsoft/USBuildingFootprints> `id:microsoft-usbuildingfootprints`
 - **Multi-Agent CAD (MAC)** (research, MIT) Multi-agent framework for text-to-CAD generation using a decoupled design and constrained test-time computation. _Use when:_ Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. <https://github.com/Pan-Chera/Multi-Agent-CAD> `id:multi-agent-cad-mac`
 - **OpenStreetMap** (dataset, ODbL-1.0) Community-built open map of the world, free to use under the ODbL licence. _Use when:_ you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. <https://www.openstreetmap.org/> `id:openstreetmap`
 - **osm-liberty** (dataset) A free Mapbox GL basemap style for everyone _Use when:_ you want a free ready-made OSM basemap style to restyle for your app. <https://github.com/maputnik/osm-liberty> `id:maputnik-osm-liberty`
@@ -17,4 +18,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Three.js Journey: Realistic render lesson** (research, proprietary) Paid course lesson on environment maps, tone mapping, antialiasing and shadow settings. _Use when:_ a person wants a guided walkthrough. <https://threejs-journey.com/lessons/realistic-render> `id:threejs-journey-realistic-render`
 - **TripoSR** (model) Fast open-source image-to-3D model producing a draft mesh from a single photo in seconds, runnable locally. _Use when:_ Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. <https://github.com/VAST-AI-Research/TripoSR> `id:triposr`
 - **USGS 3D Elevation Program (3DEP)** (dataset) USGS program providing free high-resolution lidar point clouds and DEMs for the United States, downloadable by project area. _Use when:_ you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. <https://www.usgs.gov/3d-elevation-program> `id:usgs-3dep`
+- **Ventura County GIS Data Downloads** (dataset, unknown) County of Ventura page linking to downloadable map data for its GIS users. _Use when:_ Use as the official starting point for parcel and map layers in Ventura County. <https://rma.venturacounty.gov/en/divisions/rma-gis> `id:ventura-county-gis-downloads`
 

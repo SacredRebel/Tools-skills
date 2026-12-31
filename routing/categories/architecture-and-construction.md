@@ -2,7 +2,7 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 88 | Featured: 10
+- Entries: 90 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (88 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (8) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
 
@@ -124,10 +124,12 @@ Large list (88 entries): every entry is listed below in brief. Open the group fi
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Models, research and datasets (2) - full detail: [architecture-and-construction/models-research-and-datasets.md](architecture-and-construction/models-research-and-datasets.md)
+### Models, research and datasets (4) - full detail: [architecture-and-construction/models-research-and-datasets.md](architecture-and-construction/models-research-and-datasets.md)
 
 - **floorplan-to-3d** (model): an existing plan image should become rough 3D walls. `id:yytsi-floorplan-to-3d`
+- **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
 - **OpenConstruction Estimate (DDC CWICR)** (dataset): Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. `id:openconstruction-estimate-ddc-cwicr`
+- **Ventura County GIS Data Downloads** (dataset): Use as the official starting point for parcel and map layers in Ventura County. `id:ventura-county-gis-downloads`
 
 ### Learning, examples and other (7) - full detail: [architecture-and-construction/learning-examples-and-other.md](architecture-and-construction/learning-examples-and-other.md)
 

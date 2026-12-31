@@ -87494,5 +87494,53 @@
       "pentest"
     ],
     "verification_note": "Named in a video 2026-12-31; not installed or run."
+  },
+  {
+    "id": "microsoft-usbuildingfootprints",
+    "name": "Microsoft US Building Footprints",
+    "url": "https://github.com/microsoft/USBuildingFootprints",
+    "source": "github",
+    "access": "cost: free",
+    "license": "ODbL-1.0",
+    "language": "GeoJSON",
+    "description": "Computer-generated outlines of buildings across the United States, published by state.",
+    "use_when": "Use to draw building shapes on a city map when local data lacks them.",
+    "tags": [
+      "buildings",
+      "gis",
+      "map",
+      "open-data"
+    ],
+    "verification_note": "README and licence information read 2026-12-31; imagery dates vary; not downloaded.",
+    "category": "Architecture & Construction",
+    "status": "unverified-active",
+    "added_at": "2026-12-31",
+    "last_reviewed": "2026-12-31",
+    "featured": false,
+    "kind": "dataset"
+  },
+  {
+    "id": "ventura-county-gis-downloads",
+    "name": "Ventura County GIS Data Downloads",
+    "url": "https://rma.venturacounty.gov/en/divisions/rma-gis",
+    "source": "website",
+    "access": "cost: check county terms",
+    "license": "unknown",
+    "language": "GIS",
+    "description": "County of Ventura page linking to downloadable map data for its GIS users.",
+    "use_when": "Use as the official starting point for parcel and map layers in Ventura County.",
+    "tags": [
+      "parcels",
+      "gis",
+      "open-data",
+      "california"
+    ],
+    "verification_note": "Found by web search 2026-12-31; terms and layers not checked.",
+    "category": "Architecture & Construction",
+    "status": "unverified-active",
+    "added_at": "2026-12-31",
+    "last_reviewed": "2026-12-31",
+    "featured": false,
+    "kind": "dataset"
   }
 ]
