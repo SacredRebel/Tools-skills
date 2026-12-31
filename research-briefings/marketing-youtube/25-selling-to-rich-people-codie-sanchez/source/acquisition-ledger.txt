@@ -1,0 +1,24 @@
+Acquisition ledger — video 25 / _RPjMk3NNzU
+Compiled 2026-12-31
+
+Media bytes: 0
+No video or audio stream was downloaded or retained. A directory scan found no .mp4, .webm, .m4a, .mp3, .mov, .avi, .mkv or .wav artifact.
+
+Exact acquisition proxy: 1,833,179 bytes
+
+Breakdown:
+- metadata.txt: 4,083
+- player-response.json working player/metadata response: 983,371
+- transcript.json: 67,171
+- tags.txt: 6
+- thumb.webp: 51,862
+- sb.mhtml: 726,686
+Total: 1,833,179 bytes
+
+Treatment notes:
+- player-response.json is counted because those bytes were acquired as a working metadata artifact. It is not copied into source/; metadata-compact.json is the lean derivative.
+- transcript.json is the retained caption evidence returned through youtube-transcript-api. Any underlying API response overhead is not separately measurable from the retained artifact and is not double-counted.
+- metadata-compact.json, transcript.txt, chapter/chunk files, montage/contact-sheet creation, frame extraction/copies, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- Storyboard frames are derivatives of sb.mhtml. Copying selected frames into source/frames/ does not add acquisition bytes.
+- External verification pages were accessed through search/web tools. They were not byte-metered consistently or retained as source copies, so they are not included in this acquisition proxy. Their substance is recorded in verification-notes.md.
+- No media file or player-response dump is retained in the source archive.

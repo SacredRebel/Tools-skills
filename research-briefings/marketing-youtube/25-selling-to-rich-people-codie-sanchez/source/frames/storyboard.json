@@ -1,0 +1,121 @@
+{
+  "video_id": "_RPjMk3NNzU",
+  "storyboard_source": "sb.mhtml / YouTube storyboard sprite sheet",
+  "frames_extracted_total": 166,
+  "frame_interval_seconds_approx": 10,
+  "selected_frames": [
+    {
+      "file": "frames/f0004.jpg",
+      "approx_time_s": 30,
+      "timestamp": "00:00:30",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0009.jpg",
+      "approx_time_s": 80,
+      "timestamp": "00:01:20",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0010.jpg",
+      "approx_time_s": 90,
+      "timestamp": "00:01:30",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0019.jpg",
+      "approx_time_s": 180,
+      "timestamp": "00:03:00",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0024.jpg",
+      "approx_time_s": 230,
+      "timestamp": "00:03:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0037.jpg",
+      "approx_time_s": 360,
+      "timestamp": "00:06:00",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0040.jpg",
+      "approx_time_s": 390,
+      "timestamp": "00:06:30",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0054.jpg",
+      "approx_time_s": 530,
+      "timestamp": "00:08:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0069.jpg",
+      "approx_time_s": 680,
+      "timestamp": "00:11:20",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0078.jpg",
+      "approx_time_s": 770,
+      "timestamp": "00:12:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0079.jpg",
+      "approx_time_s": 780,
+      "timestamp": "00:13:00",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0084.jpg",
+      "approx_time_s": 830,
+      "timestamp": "00:13:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0085.jpg",
+      "approx_time_s": 840,
+      "timestamp": "00:14:00",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0132.jpg",
+      "approx_time_s": 1310,
+      "timestamp": "00:21:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0144.jpg",
+      "approx_time_s": 1430,
+      "timestamp": "00:23:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    },
+    {
+      "file": "frames/f0156.jpg",
+      "approx_time_s": 1550,
+      "timestamp": "00:25:50",
+      "source": "YouTube storyboard sprite derivative; 320x180 JPEG",
+      "selected": true
+    }
+  ],
+  "note": "Frame timestamps are approximate because they are storyboard sample times, not exact scene cuts."
+}

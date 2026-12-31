@@ -36,7 +36,7 @@
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ✅ complete | `22-ben-heath-facebook-ads-small-budget/` | ✅ this commit |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ✅ complete | `24-luxury-client-experience-referrals/` | ✅ this commit |
-| 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
+| 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ✅ complete | \`25-selling-to-rich-people-codie-sanchez/\` | ✅ this commit |
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ✅ complete | `26-cgn-6-step-marketing-strategy/` | ✅ this commit |
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ✅ complete | `27-bathroom-remodeling-9m-to-101m/` | ✅ this commit |
 | 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ⬜ queued | | |
@@ -268,6 +268,15 @@
 4. Content triage for the AI-summarization era: visual-comparison content resists summarization; cost pages get summarized but earn citations when written with real examples behind the click. The AI-matchmaker buyer model (cost page, topical mention, proof density) is the design target.
 5. ICA equals one real person, never demographics. Fitness warning: the entire flywheel presupposes completed projects and job flow — every harvest step needs zero-proof adaptation. Hired Reddit astroturfing reject-and-named.
 
+
+### Video 25 lessons
+
+1. Do not say price is irrelevant; sell certainty against consequence. For professional buyers, price competes with time loss, wrong-scope risk, schedule exposure, reputation and loss of control.
+2. Diagnose rather than self-describe: replace "high quality / we care" with an observable constraint drawn from plans, scope, schedule, exclusions or stakeholder incentives.
+3. EGO only in corrected form: factual respect, evidence-backed gap, buyer-stated outcome — never compliments as a status-insecurity yes ladder.
+4. State a defensible price once, with scope/assumptions/exclusions, then stop talking. No pre-discounting, no padding for later negotiation.
+5. Replace "just checking in" with Point-Proof-Path and close with control: follow-up names the project issue, adds a real observation or proof artifact, offers a low-pressure next step. Fitness: PARTIAL — adapt to estimate reviews and B2B; class binaries, ego pressure and emotional theater rejected or bounded.
+
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
 | # | Bytes |
@@ -284,6 +293,7 @@
 | 18 | 997,570 |
 | 20 | 905,098 |
 | 22 | 2,055,745 |
+| 25 | 1,833,179 |
 | 26 | 13,969,557 |
 | 19 | 6,222,082 |
 | 21 | 1,482,576 |

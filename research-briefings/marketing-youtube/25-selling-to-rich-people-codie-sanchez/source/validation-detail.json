@@ -1,0 +1,377 @@
+{
+  "validated_at": "2026-12-31",
+  "index_bytes_disk": 621498,
+  "skill_bytes_disk": 35497,
+  "ends_html": true,
+  "template_markers_percent": 0,
+  "template_markers_curly": 0,
+  "tailwind_cdn": true,
+  "cover_doc_number": true,
+  "sections": {
+    "s1": true,
+    "s2": true,
+    "s3": true,
+    "s4": true,
+    "s5": true,
+    "s6": true,
+    "s7": true,
+    "s8": true,
+    "s9": true,
+    "s10": true,
+    "s11": true
+  },
+  "blueprint": true,
+  "machineblock": true,
+  "json_ld_valid": true,
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "briefingVersion": "2.0-marketing",
+    "videoId": "_RPjMk3NNzU",
+    "url": "https://www.youtube.com/watch?v=_RPjMk3NNzU",
+    "title": "3 Rules For Selling To Rich People (Make A TON of Money)",
+    "creator": "Codie Sanchez",
+    "channel": "BigDeal by Codie Sanchez",
+    "durationSeconds": 1654,
+    "uploadDate": "2026-06-08",
+    "pieceType": "essay",
+    "toolsNamed": [
+      "Contrarian Boardroom / Growth Boardroom",
+      "Contrarian Academy",
+      "Contrarian Thinking newsletter",
+      "ResiBrands",
+      "Contrarian Thinking Capital / CT Capital",
+      "Main St. Hold Co",
+      "Own or Be Owned",
+      "Typeform community application",
+      "Bain/HBR B2B Elements of Value",
+      "Tversky & Kahneman anchoring research",
+      "Kunda motivated-reasoning research",
+      "FINRA BrokerCheck"
+    ],
+    "toolsVerified": [
+      "Contrarian Boardroom / Growth Boardroom",
+      "Contrarian Academy destination",
+      "Contrarian Thinking newsletter destination",
+      "ResiBrands",
+      "CT Capital",
+      "Main St. Hold Co destination",
+      "Own or Be Owned official page and Publishers Weekly listing",
+      "Bain/HBR B2B Elements of Value",
+      "Tversky & Kahneman anchoring paper",
+      "Kunda motivated-reasoning paper",
+      "FINRA BrokerCheck registration history"
+    ],
+    "claimsGraded": {
+      "demonstrated": 0,
+      "verifiable": 8,
+      "selfReport": 9,
+      "framing": 27
+    },
+    "funnelType": "community",
+    "framesEmbedded": 16,
+    "transcriptWords": 5555,
+    "sectionsPresent": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "blueprint"
+    ],
+    "compiled": "2026-12-31",
+    "bandwidthBytes": 1833179,
+    "marketingClaimsGraded": {
+      "provenBySource": 8,
+      "speakerOwnClaim": 9,
+      "notVerified": 27
+    }
+  },
+  "json_ld_required_keys": {
+    "briefingVersion": true,
+    "videoId": true,
+    "url": true,
+    "title": true,
+    "creator": true,
+    "channel": true,
+    "durationSeconds": true,
+    "uploadDate": true,
+    "pieceType": true,
+    "toolsNamed": true,
+    "toolsVerified": true,
+    "claimsGraded": true,
+    "funnelType": true,
+    "framesEmbedded": true,
+    "transcriptWords": true,
+    "sectionsPresent": true,
+    "compiled": true,
+    "bandwidthBytes": true
+  },
+  "timestamp_links": 935,
+  "data_images": 18,
+  "decoded_images": 18,
+  "bad_images": [],
+  "image_detail": [
+    {
+      "index": 1,
+      "mime": "image/webp",
+      "bytes": 51862,
+      "size": [
+        1280,
+        720
+      ],
+      "format": "WEBP"
+    },
+    {
+      "index": 2,
+      "mime": "image/jpeg",
+      "bytes": 77395,
+      "size": [
+        960,
+        720
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 3,
+      "mime": "image/jpeg",
+      "bytes": 9908,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 4,
+      "mime": "image/jpeg",
+      "bytes": 6473,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 5,
+      "mime": "image/jpeg",
+      "bytes": 11420,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 6,
+      "mime": "image/jpeg",
+      "bytes": 12530,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 7,
+      "mime": "image/jpeg",
+      "bytes": 3746,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 8,
+      "mime": "image/jpeg",
+      "bytes": 13088,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 9,
+      "mime": "image/jpeg",
+      "bytes": 13179,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 10,
+      "mime": "image/jpeg",
+      "bytes": 3599,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 11,
+      "mime": "image/jpeg",
+      "bytes": 5212,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 12,
+      "mime": "image/jpeg",
+      "bytes": 13411,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 13,
+      "mime": "image/jpeg",
+      "bytes": 9795,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 14,
+      "mime": "image/jpeg",
+      "bytes": 11800,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 15,
+      "mime": "image/jpeg",
+      "bytes": 12570,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 16,
+      "mime": "image/jpeg",
+      "bytes": 12859,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 17,
+      "mime": "image/jpeg",
+      "bytes": 12734,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    },
+    {
+      "index": 18,
+      "mime": "image/jpeg",
+      "bytes": 13146,
+      "size": [
+        320,
+        180
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "image_alt_missing": 0,
+  "image_alt_empty": 0,
+  "nondata_img_srcs": [],
+  "bare_ampersand_count": 0,
+  "duplicate_ids": [],
+  "internal_anchor_missing": [],
+  "tag_balance_errors": [],
+  "tag_balance_error_count": 0,
+  "unclosed_tags_end": [],
+  "transcript_snippet_lines_in_html": 859,
+  "transcript_visible_corrections": 27,
+  "framefull_blocks": 18,
+  "claims_table_rows": 44,
+  "claims_grade_counts_in_html": {
+    "proven_by_source": 8,
+    "speaker_own_claim": 9,
+    "not_verified": 27
+  },
+  "source_files": {
+    "metadata.txt": true,
+    "metadata-compact.json": true,
+    "transcript.json": true,
+    "transcript.txt": true,
+    "tags.txt": true,
+    "thumb.webp": true,
+    "montage.jpg": true,
+    "verification-notes.md": true,
+    "extraction-log.md": true,
+    "acquisition-ledger.txt": true,
+    "README.md": true
+  },
+  "chapter_files": 10,
+  "chunk_files": 3,
+  "frame_files": [
+    "f0004.jpg",
+    "f0009.jpg",
+    "f0010.jpg",
+    "f0019.jpg",
+    "f0024.jpg",
+    "f0037.jpg",
+    "f0040.jpg",
+    "f0054.jpg",
+    "f0069.jpg",
+    "f0078.jpg",
+    "f0079.jpg",
+    "f0084.jpg",
+    "f0085.jpg",
+    "f0132.jpg",
+    "f0144.jpg",
+    "f0156.jpg"
+  ],
+  "frame_count": 16,
+  "transcript_lines_source": 859,
+  "transcript_words_whitespace": 5555,
+  "media_files_found": [],
+  "skill_checks": {
+    "frontmatter": true,
+    "when_exact": true,
+    "inputs": true,
+    "output": true,
+    "procedure": true,
+    "prerequisites": true,
+    "boundaries": true,
+    "failure_modes": true,
+    "mistakes": true,
+    "acceptance_tests": true,
+    "procedure_steps": 16
+  },
+  "acquisition_bytes_proxy": 1833179,
+  "media_bytes": 0,
+  "target_file_count": 44,
+  "target_bytes_total_including_current_validation_file": 1282884,
+  "catalog_entries_at_validation": 3861,
+  "catalog_direct_hits": 0,
+  "note": "Byte totals are a post-edit snapshot; validation-detail.json contributes its prior/current size to the total."
+}
