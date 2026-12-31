@@ -1,0 +1,47 @@
+id: srBGQd_27RU
+title: How To Optimize A Google Business Profile (Free Checklist For 2025)
+author: John Reinesch
+length_seconds: 1498
+publish_date: 20250107
+thumbnail_url: https://i.ytimg.com/vi_webp/srBGQd_27RU/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Introduction & Free Checklist
+  02. [00:01:40] Before & After Results
+  03. [00:02:14] Verifying & Setting Up GBP (Name, Categories)
+  04. [00:08:14] Photos & Media Strategy
+  05. [00:10:02] Detailed Info, Hours & UTM Tracking
+  06. [00:15:41] Products, Services & Q&A
+  07. [00:19:06] GBP Posts & Updates
+  08. [00:21:15] Reviews & Reputation Management
+  09. [00:24:04] Summary & Final Checklist
+
+description:
+Subscribe below for the GBP optimization checklist:
+https://exponentialgrowthmarketing.substack.com/
+
+Struggling to rank higher on Google Maps? In this in-depth walkthrough, I’ll show you the exact Google Business Profile optimization process I use to help clients dominate their local markets. From setting up categories to leveraging reviews, I’ll cover the key steps to getting you into the coveted top 3 map results. 
+
+Plus, access my free GBP optimization checklist—your roadmap to quickly boosting local rankings and conversions!
+
+What You’ll Learn:
+1) How to properly set up and verify your Google Business Profile
+2) The importance of consistent tracking and map grid scans
+3) Categories, photos, and detailed optimization for best visibility
+4) Generating and managing reviews effectively
+5) Bonus: How to get my free Google Business Checklist to maximize results
+
+Chapters:
+00:00 Introduction & Free Checklist
+01:40 Before & After Results
+02:14 Verifying & Setting Up GBP (Name, Categories)
+08:14 Photos & Media Strategy
+10:02 Detailed Info, Hours & UTM Tracking
+15:41 Products, Services & Q&A
+19:06 GBP Posts & Updates
+21:15 Reviews & Reputation Management
+24:04 Summary & Final Checklist
+
+#googlebusinessprofile #localseo

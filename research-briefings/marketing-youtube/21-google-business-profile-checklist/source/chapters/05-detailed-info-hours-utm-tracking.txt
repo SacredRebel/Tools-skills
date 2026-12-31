@@ -1,0 +1,167 @@
+# Detailed Info, Hours & UTM Tracking  [00:10:02 - 00:15:41]
+[00:10:03] down this list one by one and make sure
+[00:10:05] everything is set up correctly now your
+[00:10:07] description is important um having a
+[00:10:11] keyword in here doesn't really help
+[00:10:12] ranking that much I tend to do it anyway
+[00:10:15] like have my service and the name of my
+[00:10:17] cities in the description it's not
+[00:10:19] really a direct ranking Factor but as
+[00:10:21] long as you do it in a way that reads
+[00:10:22] well because people are going to see
+[00:10:24] this description on your actual profile
+[00:10:26] here so you want to make sure it reads
+[00:10:28] well and is going to help people
+[00:10:30] ultimately click on your profile and
+[00:10:32] visit your website and ideally call you
+[00:10:33] or convert so don't worry about stuffing
+[00:10:36] keywords too much just make sure this
+[00:10:37] reads well and it's compelling uh
+[00:10:39] opening date is I like to fill in
+[00:10:41] everything when possible so ideally this
+[00:10:43] one would have the opening date that
+[00:10:44] your business open filled in and
+[00:10:46] sometimes it'll say how many years
+[00:10:47] you've been in business uh your phone
+[00:10:49] number is really
+[00:10:51] important um if you're using a tracking
+[00:10:53] number like call rail or what converts
+[00:10:56] what I like to do is put my real number
+[00:10:58] as additional and the tracking number as
+[00:11:01] the primary um and that'll allow you to
+[00:11:03] track phone calls a lot of people will
+[00:11:06] say about uh name address phone number
+[00:11:08] it's really important for that to be
+[00:11:09] consistent through your Google Business
+[00:11:11] your directories your citations and your
+[00:11:13] website I find the benefits of call
+[00:11:16] tracking typically outweigh that so I
+[00:11:17] wouldn't be worried about this if you
+[00:11:19] really want to track phone calls to get
+[00:11:20] an understanding of how many leads
+[00:11:21] you're getting um that's how I would do
+[00:11:23] it if you don't have call tracking you
+[00:11:24] just need a primary phone number and
+[00:11:26] that's it and that should match what
+[00:11:27] your website shows
+[00:11:29] then you want to put your website URL
+[00:11:31] here now normally what I would do is I
+[00:11:34] would typically link to a location page
+[00:11:37] this business here only has one location
+[00:11:39] so we're we've chosen to link to the
+[00:11:41] homepage but in general I prefer to go
+[00:11:46] to uh the actual location page or this
+[00:11:48] was a multilocation business you want to
+[00:11:50] link directly to the page of this
+[00:11:52] location you don't want to go to the
+[00:11:54] homepage if you're a solo location you
+[00:11:56] have the option of going to the homepage
+[00:11:59] or if you or if you have a location page
+[00:12:02] you can kind of choose which one makes
+[00:12:03] sense for you now I like to add UTM
+[00:12:06] tracking here there's a lot of different
+[00:12:08] ways you can do this this is just how I
+[00:12:09] do it there's no real right or wrong
+[00:12:11] this will allow your Google Business
+[00:12:12] data to show up separately inside your
+[00:12:14] Google analytics now some people don't
+[00:12:16] put local here they just keep it Google
+[00:12:18] organic and then use the campaign I've
+[00:12:21] been doing the kind of this method just
+[00:12:23] because I want it split out but you kind
+[00:12:24] of can play around with this we're not
+[00:12:26] going to go too deep into UTM tracking
+[00:12:27] you could just copy this exactly if you
+[00:12:29] want your Google analytics reports to
+[00:12:31] maintain the same with your organic
+[00:12:33] search data I would actually do it this
+[00:12:35] way Source Google medium organic and
+[00:12:38] then campaign you could say local or GBP
+[00:12:41] and then you could use the campaign
+[00:12:42] reporting to break out your Google
+[00:12:44] Business traffic separately but this uh
+[00:12:47] helps you
+[00:12:49] evaluate if we go back to this result
+[00:12:51] here the traffic coming from this vers
+[00:12:54] the traffic coming from the regular
+[00:12:56] organic results so you could actually
+[00:12:57] see your conversions and your traff
+[00:12:59] separately what's often interesting is
+[00:13:01] the map results for a lot of the
+[00:13:03] industries that I work in like Self
+[00:13:04] Storage typically convert the best and
+[00:13:06] you can actually have your data prove
+[00:13:09] that by setting up this UTM tracking so
+[00:13:11] that's the main reason I do that now
+[00:13:14] social profiles it's important I would
+[00:13:15] link to all your social profiles you can
+[00:13:17] see all the options here that Google has
+[00:13:19] that you can link to so as many social
+[00:13:22] profiles as you have I would link to
+[00:13:23] them right here and it's going to show
+[00:13:25] up on your profile uh your address it's
+[00:13:27] important to make this consistent with
+[00:13:29] the way it's written on your website
+[00:13:30] make sure it's all dialed in uh the map
+[00:13:33] pin as well if you click adjust you
+[00:13:35] could actually move the map pin so in
+[00:13:38] this case we're right on target where we
+[00:13:39] need to be but if you found it was a
+[00:13:40] little bit off it's important to line
+[00:13:42] this up with your actual address so it's
+[00:13:45] all dialed
+[00:13:47] in now service area we're kind of
+[00:13:49] testing on this one if adding a service
+[00:13:51] area does anything um in general if you
+[00:13:55] have a physical location you don't
+[00:13:57] always need a service area now if you're
+[00:13:59] a business without a physical location
+[00:14:01] and you're just a service area business
+[00:14:03] well then these are very important and I
+[00:14:05] would choose your top top locations that
+[00:14:07] you service here um we're kind of
+[00:14:09] testing if this actually helps us show
+[00:14:11] up in other cities it doesn't really
+[00:14:13] look like it does um but that's why it's
+[00:14:15] filled in
+[00:14:16] here now for your hours hours are also
+[00:14:19] really important you want to make sure
+[00:14:20] this matches what your website says um
+[00:14:23] and you also want to use additional
+[00:14:25] hours when they're needed so for some
+[00:14:28] storage businesses you will have
+[00:14:29] different office hours and access hours
+[00:14:31] so you could actually click access and
+[00:14:33] set up separate access hours so you
+[00:14:36] could have different hours when you have
+[00:14:37] a customer service rep available and
+[00:14:39] different hours when people can access
+[00:14:40] their facility so you can kind of look
+[00:14:42] through the options here but these are
+[00:14:44] all your options for additional hours
+[00:14:46] where if you have multiple sets of hours
+[00:14:48] for different things you want to fill
+[00:14:49] those in accurately
+[00:14:52] here now after this you're going to get
+[00:14:54] into a bunch of just settings at the
+[00:14:56] bottom um we don't need to go into these
+[00:14:58] too deep you can click on on each one
+[00:14:59] and if any of these are relevant for you
+[00:15:01] you can check off yes so basically what
+[00:15:03] you want to do is just go through each
+[00:15:04] of these and mark off the ones that are
+[00:15:06] relevant to you um same thing here do
+[00:15:10] you have parking options those are free
+[00:15:11] parking on-site or paid parking um
+[00:15:15] there's this recycling section what
+[00:15:17] payments do you accept um and then
+[00:15:19] service options if you have any of these
+[00:15:23] or on-site services so the main thing
+[00:15:25] here is just double check what's
+[00:15:26] relevant for you and just make sure you
+[00:15:27] fill in everything and then that's
+[00:15:29] really going to be your core settings on
+[00:15:32] your Google business profile after that
+[00:15:35] we're going to get into some extra items
+[00:15:37] like q&as products and services and some
+[00:15:40] different things so when I go here

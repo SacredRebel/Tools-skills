@@ -1,0 +1,26 @@
+Acquisition ledger — video 21 / srBGQd_27RU
+Compiled 2026-12-31
+
+Media bytes: 0
+No video or audio stream was downloaded or retained.
+
+Exact acquisition proxy: 1,482,576 bytes
+
+Breakdown:
+- metadata.txt: 2,044
+- transcript.json: 58,316
+- tags.txt: 292
+- thumb.webp: 76,440
+- sb.mhtml: 602,250
+- checklist.xlsx: 137,220
+- checklist.csv: 2,224
+- transient yt-dlp response: 603,790
+Total: 1,482,576 bytes
+
+Treatment notes:
+- The transient yt-dlp response is counted because those bytes were acquired as a working metadata artifact. It was parsed into metadata-compact.json and then discarded; it is not copied into source/.
+- metadata-compact.json, transcript.txt, chapter/chunk files, montage creation, frame extraction/copies, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- The public checklist workbook and CSV export are counted because both were retrieved as external artifacts. The workbook is the canonical artifact; the CSV is redundant evidence retained for easy inspection.
+- External verification pages were accessed through search/web tools. They were not byte-metered or retained unless explicitly listed above, so they are not included in this acquisition proxy.
+- Storyboard frames are derivatives of sb.mhtml. Copying selected frames into source/frames/ does not add acquisition bytes.
+- No player-response dump is retained in the source archive.

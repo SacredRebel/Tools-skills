@@ -1,0 +1,296 @@
+[00:10:00 - 00:20:00]
+[00:10:01] profile this is where we're going to go
+[00:10:03] down this list one by one and make sure
+[00:10:05] everything is set up correctly now your
+[00:10:07] description is important um having a
+[00:10:11] keyword in here doesn't really help
+[00:10:12] ranking that much I tend to do it anyway
+[00:10:15] like have my service and the name of my
+[00:10:17] cities in the description it's not
+[00:10:19] really a direct ranking Factor but as
+[00:10:21] long as you do it in a way that reads
+[00:10:22] well because people are going to see
+[00:10:24] this description on your actual profile
+[00:10:26] here so you want to make sure it reads
+[00:10:28] well and is going to help people
+[00:10:30] ultimately click on your profile and
+[00:10:32] visit your website and ideally call you
+[00:10:33] or convert so don't worry about stuffing
+[00:10:36] keywords too much just make sure this
+[00:10:37] reads well and it's compelling uh
+[00:10:39] opening date is I like to fill in
+[00:10:41] everything when possible so ideally this
+[00:10:43] one would have the opening date that
+[00:10:44] your business open filled in and
+[00:10:46] sometimes it'll say how many years
+[00:10:47] you've been in business uh your phone
+[00:10:49] number is really
+[00:10:51] important um if you're using a tracking
+[00:10:53] number like call rail or what converts
+[00:10:56] what I like to do is put my real number
+[00:10:58] as additional and the tracking number as
+[00:11:01] the primary um and that'll allow you to
+[00:11:03] track phone calls a lot of people will
+[00:11:06] say about uh name address phone number
+[00:11:08] it's really important for that to be
+[00:11:09] consistent through your Google Business
+[00:11:11] your directories your citations and your
+[00:11:13] website I find the benefits of call
+[00:11:16] tracking typically outweigh that so I
+[00:11:17] wouldn't be worried about this if you
+[00:11:19] really want to track phone calls to get
+[00:11:20] an understanding of how many leads
+[00:11:21] you're getting um that's how I would do
+[00:11:23] it if you don't have call tracking you
+[00:11:24] just need a primary phone number and
+[00:11:26] that's it and that should match what
+[00:11:27] your website shows
+[00:11:29] then you want to put your website URL
+[00:11:31] here now normally what I would do is I
+[00:11:34] would typically link to a location page
+[00:11:37] this business here only has one location
+[00:11:39] so we're we've chosen to link to the
+[00:11:41] homepage but in general I prefer to go
+[00:11:46] to uh the actual location page or this
+[00:11:48] was a multilocation business you want to
+[00:11:50] link directly to the page of this
+[00:11:52] location you don't want to go to the
+[00:11:54] homepage if you're a solo location you
+[00:11:56] have the option of going to the homepage
+[00:11:59] or if you or if you have a location page
+[00:12:02] you can kind of choose which one makes
+[00:12:03] sense for you now I like to add UTM
+[00:12:06] tracking here there's a lot of different
+[00:12:08] ways you can do this this is just how I
+[00:12:09] do it there's no real right or wrong
+[00:12:11] this will allow your Google Business
+[00:12:12] data to show up separately inside your
+[00:12:14] Google analytics now some people don't
+[00:12:16] put local here they just keep it Google
+[00:12:18] organic and then use the campaign I've
+[00:12:21] been doing the kind of this method just
+[00:12:23] because I want it split out but you kind
+[00:12:24] of can play around with this we're not
+[00:12:26] going to go too deep into UTM tracking
+[00:12:27] you could just copy this exactly if you
+[00:12:29] want your Google analytics reports to
+[00:12:31] maintain the same with your organic
+[00:12:33] search data I would actually do it this
+[00:12:35] way Source Google medium organic and
+[00:12:38] then campaign you could say local or GBP
+[00:12:41] and then you could use the campaign
+[00:12:42] reporting to break out your Google
+[00:12:44] Business traffic separately but this uh
+[00:12:47] helps you
+[00:12:49] evaluate if we go back to this result
+[00:12:51] here the traffic coming from this vers
+[00:12:54] the traffic coming from the regular
+[00:12:56] organic results so you could actually
+[00:12:57] see your conversions and your traff
+[00:12:59] separately what's often interesting is
+[00:13:01] the map results for a lot of the
+[00:13:03] industries that I work in like Self
+[00:13:04] Storage typically convert the best and
+[00:13:06] you can actually have your data prove
+[00:13:09] that by setting up this UTM tracking so
+[00:13:11] that's the main reason I do that now
+[00:13:14] social profiles it's important I would
+[00:13:15] link to all your social profiles you can
+[00:13:17] see all the options here that Google has
+[00:13:19] that you can link to so as many social
+[00:13:22] profiles as you have I would link to
+[00:13:23] them right here and it's going to show
+[00:13:25] up on your profile uh your address it's
+[00:13:27] important to make this consistent with
+[00:13:29] the way it's written on your website
+[00:13:30] make sure it's all dialed in uh the map
+[00:13:33] pin as well if you click adjust you
+[00:13:35] could actually move the map pin so in
+[00:13:38] this case we're right on target where we
+[00:13:39] need to be but if you found it was a
+[00:13:40] little bit off it's important to line
+[00:13:42] this up with your actual address so it's
+[00:13:45] all dialed
+[00:13:47] in now service area we're kind of
+[00:13:49] testing on this one if adding a service
+[00:13:51] area does anything um in general if you
+[00:13:55] have a physical location you don't
+[00:13:57] always need a service area now if you're
+[00:13:59] a business without a physical location
+[00:14:01] and you're just a service area business
+[00:14:03] well then these are very important and I
+[00:14:05] would choose your top top locations that
+[00:14:07] you service here um we're kind of
+[00:14:09] testing if this actually helps us show
+[00:14:11] up in other cities it doesn't really
+[00:14:13] look like it does um but that's why it's
+[00:14:15] filled in
+[00:14:16] here now for your hours hours are also
+[00:14:19] really important you want to make sure
+[00:14:20] this matches what your website says um
+[00:14:23] and you also want to use additional
+[00:14:25] hours when they're needed so for some
+[00:14:28] storage businesses you will have
+[00:14:29] different office hours and access hours
+[00:14:31] so you could actually click access and
+[00:14:33] set up separate access hours so you
+[00:14:36] could have different hours when you have
+[00:14:37] a customer service rep available and
+[00:14:39] different hours when people can access
+[00:14:40] their facility so you can kind of look
+[00:14:42] through the options here but these are
+[00:14:44] all your options for additional hours
+[00:14:46] where if you have multiple sets of hours
+[00:14:48] for different things you want to fill
+[00:14:49] those in accurately
+[00:14:52] here now after this you're going to get
+[00:14:54] into a bunch of just settings at the
+[00:14:56] bottom um we don't need to go into these
+[00:14:58] too deep you can click on on each one
+[00:14:59] and if any of these are relevant for you
+[00:15:01] you can check off yes so basically what
+[00:15:03] you want to do is just go through each
+[00:15:04] of these and mark off the ones that are
+[00:15:06] relevant to you um same thing here do
+[00:15:10] you have parking options those are free
+[00:15:11] parking on-site or paid parking um
+[00:15:15] there's this recycling section what
+[00:15:17] payments do you accept um and then
+[00:15:19] service options if you have any of these
+[00:15:23] or on-site services so the main thing
+[00:15:25] here is just double check what's
+[00:15:26] relevant for you and just make sure you
+[00:15:27] fill in everything and then that's
+[00:15:29] really going to be your core settings on
+[00:15:32] your Google business profile after that
+[00:15:35] we're going to get into some extra items
+[00:15:37] like q&as products and services and some
+[00:15:40] different things so when I go here
+[00:15:41] you'll notice there's products Services
+[00:15:44] booking Q&A add update there's a lot of
+[00:15:46] additional features here so what
+[00:15:49] depending on your category you might
+[00:15:50] have different options um so it's
+[00:15:53] important to see based on your business
+[00:15:55] type what options are available and then
+[00:15:57] fully utilize them and fill limit for
+[00:15:59] storage what we do is we set up products
+[00:16:01] for the different units that they offer
+[00:16:03] so in this case they have 5x 10 10 x10
+[00:16:06] they also have vehicle storage and then
+[00:16:09] we also set up categories for those as
+[00:16:11] well the product categories are
+[00:16:13] important because they actually show up
+[00:16:15] right here what we should really do on
+[00:16:17] this one is probably have separate
+[00:16:18] categories for RV storage boat storage
+[00:16:20] vehicle and then we'll actually get more
+[00:16:22] of these buttons here showing up so
+[00:16:24] that's something I would look to do with
+[00:16:25] this facility but when you go to add a
+[00:16:27] product you'll see all the options you
+[00:16:29] can name it you can create your category
+[00:16:31] you'll see I have two created but I can
+[00:16:32] create a new one you want to add a photo
+[00:16:35] if you want to show pricing you don't
+[00:16:37] have to I generally like to but if
+[00:16:39] depending on your business you don't
+[00:16:40] have to and you could add a description
+[00:16:42] and then you could add a a URL to go to
+[00:16:44] and you want to build out as many of
+[00:16:45] those as possible and you get this
+[00:16:47] section now services are based on your
+[00:16:51] categories what I like to do with
+[00:16:52] Services is I like to always select any
+[00:16:56] of the ones that Google is giving us
+[00:16:57] that are relevant and then you could
+[00:16:59] also add custom ones so these are based
+[00:17:02] on your category so if this facility had
+[00:17:04] climate control I would want to select
+[00:17:06] this um we do have online payment so we
+[00:17:08] probably should select that and then
+[00:17:10] what you want to do as well is you also
+[00:17:12] want to fill in a description so this
+[00:17:13] one does not have any descriptions so
+[00:17:15] what I would go in and do is click on
+[00:17:17] this and actually add a few sentences of
+[00:17:18] a description now you can use some AI
+[00:17:20] tools to help you write it and then just
+[00:17:22] edit but adding the right services and
+[00:17:25] then descriptions are important now this
+[00:17:27] one has no automatic categories uh
+[00:17:30] services from Google but you'll see this
+[00:17:31] one does so again you want to check off
+[00:17:34] the ones that Google is providing and
+[00:17:35] then add any custom ones on top of it a
+[00:17:38] lot of ways you can go with this
+[00:17:39] sometimes we we'll write about like C
+[00:17:40] excellent customer service we'll write
+[00:17:42] about things like that easy access but
+[00:17:44] whatever you think is relevant for you
+[00:17:47] and then if Google provides some
+[00:17:49] suggested
+[00:17:50] Services definitely utilize any of the
+[00:17:53] ones that are relevant for you and then
+[00:17:54] just fill in all the
+[00:17:56] information now bookings what this does
+[00:17:58] if you have like a calendar tool where
+[00:18:00] people can book things you can set up a
+[00:18:02] booking feature and you'll see it shows
+[00:18:04] like this we were kind of testing it on
+[00:18:05] the storage facility and just driving
+[00:18:08] this to their location page where you
+[00:18:09] could book units so in ideally this is
+[00:18:12] more used for like a calendly or any
+[00:18:14] like scheduling tool but it allows
+[00:18:16] people to book a meeting with you right
+[00:18:18] from your Google business profile or
+[00:18:19] schedule an
+[00:18:21] appointment now q&as are important what
+[00:18:23] I like to do with q&as they show up
+[00:18:25] right here is if any customer asks you
+[00:18:28] something it's very important to answer
+[00:18:30] it but you don't have to wait for the a
+[00:18:32] customer to ask I like to put in common
+[00:18:35] questions somebody would have before
+[00:18:37] converting and reaching out to me so in
+[00:18:39] this case we're doing what type of
+[00:18:40] things uh Vehicles do we store and
+[00:18:42] you'll see we've answered each question
+[00:18:44] ourselves is the facility secure what
+[00:18:46] are the hours what are the amenities how
+[00:18:49] do I rent a unit so all of those things
+[00:18:51] you can put in here to ultimately help
+[00:18:53] convergence so any question somebody may
+[00:18:56] ask that you think will help conversion
+[00:18:59] you can put that in right
+[00:19:00] here now and that's kind of uh what the
+[00:19:03] Q&A feature is for then we'll get to
+[00:19:06] updates so updates are going to be your
+[00:19:07] posting feature here this is where you
+[00:19:09] could set up posts now these by
+[00:19:12] themselves are not the most impactful
+[00:19:13] thing but it does add this nice section
+[00:19:15] on your Google business profile that you
+[00:19:18] can control the image the text there's
+[00:19:20] call Now options there's learn more
+[00:19:22] there's different call to actions on
+[00:19:23] these I like to set up ideally at least
+[00:19:26] a few of these per month I know some
+[00:19:28] people try and do these daily some
+[00:19:29] people do these once per week I lean to
+[00:19:32] doing them more once a week or a few
+[00:19:34] times per month but you can use
+[00:19:36] scheduling tools there's a bunch of
+[00:19:37] scheduling tools now that exist um but
+[00:19:40] the main thing is here every month it's
+[00:19:42] good to add at least a few of these so
+[00:19:43] you just click on ADD update and then
+[00:19:46] you could choose which option is
+[00:19:47] relevant for you so typically most of
+[00:19:49] you are going to do add update but if
+[00:19:52] you have an event coming up you can do
+[00:19:53] this and actually put in the details of
+[00:19:55] the event if you have an offer or a
+[00:19:57] discount you can do that here you could
+[00:19:59] upload a custom image and then give

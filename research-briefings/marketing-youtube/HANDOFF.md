@@ -32,7 +32,7 @@
 | 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ✅ complete | `18-pat-flynn-instagram-from-zero/` | ✅ this commit |
 | 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ✅ complete | `19-orenmeetsworld-viral-playbook/` | ✅ this commit |
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
-| 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ⬜ queued | | |
+| 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ✅ complete | `21-google-business-profile-checklist/` | ✅ this commit |
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ⬜ queued | | |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ⬜ queued | | |
@@ -54,6 +54,15 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 21 — John Reinesch Google Business Profile checklist:**
+1. Google Business Profile is conditional infrastructure, not a universal acquisition channel: first classify storefront, hybrid, service-area or ineligible; online-only operations, lead-generation surfaces, virtual offices, mailboxes and ranking-only addresses are rejected before any optimization work.
+2. The externally supported foundation is boring accuracy: exact real-world business name, the most specific truthful primary category, minimum additional categories, correct address/service area, pin, hours, phone, website, media and review operations. Keyword-stuffing the profile name may appear in practitioner checklists but carries explicit policy/suspension risk and is rejected.
+3. Measure before editing, then compare like with like: one market/query, baseline local visibility, grid/geography/date recorded, GBP actions and UTM-separated analytics. Paid geo-grid trackers and call tracking are optional later; for a no-demand small business, manual/free measurement must precede subscriptions.
+4. The durable buyer-answer lesson survives the interface change: answer pre-conversion questions, but do not build on static public Q&A because the Q&A API was discontinued 2025-11-03 and Google is moving toward Ask/AI answers in Maps. Put canonical answers on the website first; use live GBP answer surfaces only as exposed. Current Google help also documents native post scheduling/recurrence, reducing the need for third-party schedulers.
+5. Reviews cannot be manufactured into proof: use neutral direct-link asks after genuine customer experience, never incentives/gating/star instructions/scripts/fake accounts, reply professionally to all reviews and report only policy-violating content. For a zero-US-customer supplier, process transparency and proof-of-work remain substitutes until real reviews exist.
+*Forensic catches: the displayed client improvement is self-reported and causality uncontrolled; if the visible grid is 7×7/49 points, the claimed move from 6 to 46 top-three points is 93.9% coverage, +40 points/+666.7%, with average rank improving 6.7 positions/76.1%. The 1–3 month timeline, quarterly/monthly media cadence, conversion-quality claim, review-velocity claim, 4.7+ target and review-driven click advantage remain unverified. The workbook carries affiliate-style AppSumo/SEMrush/Surfer links. During verification the Substack remained reachable, but the visible/agency consulting domains failed DNS or TLS/fetch, so the exact downstream funnel is not durable evidence.*
+*Fitness: conditional/supporting fit only if the California supplier genuinely receives customers at a staffed location or directly visits/delivers itself; otherwise GBP is ineligible and effort should go to plan-upload conversion, Search Console, architect/builder search assets and manual outreach. Reject-and-name: keyword-stuffed names, fake/virtual locations, fake/incentivized/gated reviews, negative-review suppression and paid measurement before local demand.*
 
 **From 15 — Donald Miller StoryBrand framework:**
 1. The usable delta beyond the StoryBrand baseline is operational rather than scientific: ask “What did you mean by that?”, say the clear part rather than the clever part, choose one umbrella promise, own one recognizable customer problem, run the Sharpie audit (target ten problem mentions), and repeat short soundbites across every surface.
@@ -229,6 +238,7 @@
 | 17 | 1,294,037 |
 | 18 | 997,570 |
 | 19 | 6,222,082 |
+| 21 | 1,482,576 |
 | 16 | 3,459,306 |
 | 15 | 2,325,865 |
 | 13 | 1,499,071 |
@@ -245,3 +255,5 @@ Video 8 note: its source ledger also discloses 7,647,368 bytes of non-retained C
 Video 15 note: the 2,325,865-byte total is the exact YouTube metadata/caption/thumbnail/storyboard acquisition ledger (including the retained storyboard MHTML and full metadata JSON working artifacts); official verification pages used for fact checks were accessed through search/web fetch but not byte-metered or retained, so they are not included. Video/audio media bytes remain zero.
 
 Video 16 note: the 3,459,306-byte total includes the YouTube metadata/caption/thumbnail/storyboard/raw-dump artifacts (2,072,875 bytes) plus two retained official Gartner verification PDFs (1,386,431 bytes). Other verification pages were search/web fetched but not byte-metered or retained. Video/audio media bytes remain zero.
+
+Video 21 note: the 1,482,576-byte total is a measured acquisition proxy consisting of 878,786 bytes of retained YouTube/checklist artifacts (metadata, captions, tags, thumbnail, storyboard MHTML and workbook/CSV) plus 603,790 bytes of transient full yt-dlp response bytes that were parsed and discarded. Frame extraction, montages, compact metadata, normalized transcripts, validation and synthesis files are derivatives and not counted as new acquisition. External verification pages were accessed but not byte-metered. Video/audio media bytes remain zero.
