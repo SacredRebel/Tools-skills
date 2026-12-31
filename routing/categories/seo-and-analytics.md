@@ -2,7 +2,7 @@
 
 SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 
-- Entries: 66 | Featured: 10
+- Entries: 71 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,84 +31,91 @@ SEO audits, Search Console and keyword MCPs, YouTube SEO helpers.
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (10)
+Large list (71 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **Open SEO MCP Skills** (agent-skill) SEO and GEO skills with MCP integration for search and marketing data. _Use when:_ an agent needs SEO and GEO skills wired to search and marketing data through MCP. <https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills> `id:open-seo-mcp-skills`
-- **seo-skills** (agent-skill, MIT) Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. _Use when:_ Claude should run SEO research through the SE Ranking MCP. <https://github.com/seranking/seo-skills> `id:seranking-seo-skills`
-- **web-quality-skills** (agent-skill, MIT) Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. _Use when:_ an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. <https://github.com/addyosmani/web-quality-skills> `id:addyosmani-web-quality-skills`
-- **awesome-seo** (collection, MIT) Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization. _Use when:_ you need a curated map of SEO and AI-search resources. <https://github.com/i365dev/awesome-seo> `id:i365dev-awesome-seo`
-- **awesome-seo-tools** (collection) Curated list of awesome SEO tools _Use when:_ choosing SEO tools for a niche site. <https://github.com/serpapi/awesome-seo-tools> `id:serpapi-awesome-seo-tools`
-- **beyondseo** (agent-skill, MIT) Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. _Use when:_ an AI agent should audit a site, write useful content and compare competitors. <https://github.com/beyondtahir/beyondseo> `id:beyondtahir-beyondseo`
-- **dataforseo-claude** (agent-skill, MIT) SEO Agency Killer for Claude Code — powered by DataForSEO. 13 skills + 5 subagents for keyword research, rank tracking, backlink audits, technical crawls, competitor analysis, and PDF reporting. One-command install. _Use when:_ Claude Code should run agency-style SEO work using DataForSEO data. <https://github.com/zubair-trabzada/dataforseo-claude> `id:zubair-trabzada-dataforseo-claude`
-- **seo skills** (agent-skill, unknown) 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO. _Use when:_ you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. <https://github.com/Illyism/seo-skills> `id:illyism-seo-skills`
-- **seo-landing** (agent-skill, MIT) SEO Landing: Give your AI coding agent the capabilities of a senior Technical SEO engineer. An agent skill for building high-performance, technically optimized SEO landing pages. Turn an AI coding agent into a technical SEO specialist. Build and improve landing pages with: • 🚀 100/100 Google PageSpeed target • ⚡ Core Web Vitals optimization _Use when:_ an AI coding agent should apply technical SEO to landing pages. <https://github.com/aleksandr-alhoff/seo-landing> `id:aleksandr-alhoff-seo-landing`
-- **seobuild-onpage** (agent-skill, MIT) SEOBuild Onpage - The first AI agent that writes pages Google ranks AND LLMs cite. One command in, ranking page out. Built on DeerFlow, powered by 2026 SEO + GEO strategies tested / working. Forensic competitive analysis, 500-token chunk architecture, entity consensus, verification tags. BYOK GSC, DataforSEO. Works w/ OpenClaw, Claude Code, Codex _Use when:_ an agent writes pages meant to rank in Google and be cited by LLMs. <https://github.com/gbessoni/seobuild-onpage> `id:gbessoni-seobuild-onpage`
+### Agent skills and collections (15) - full detail: [seo-and-analytics/agent-skills-and-collections.md](seo-and-analytics/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (7)
+- **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
+- **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
+- **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
+- **Agentic SEO Skills** (collection): Use to audit and fix a client's website. `id:agentfirsthq-agentic-seo-skills`
+- **AI Visibility Skills** (collection): Use to run a paid visibility audit for a local client with no paid data tool. `id:jmedia65-ai-visibility-skills`
+- **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
+- **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
+- **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
+- **dataforseo-claude** (agent-skill): Claude Code should run agency-style SEO work using DataForSEO data. `id:zubair-trabzada-dataforseo-claude`
+- **Local SEO Skills (asimcreative)** (collection): Use to deliver monthly local search work with owner approval before publishing. `id:asimcreative-local-seo-skills`
+- **localseoskills** (collection): Use for agency-style local search reporting. `id:garrettjsmith-localseoskills`
+- **Optimizer agent skills** (collection): Use for a one-page audit to open a sales conversation. `id:optimizerteam-agent-skills`
+- **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
+- **seo-landing** (agent-skill): an AI coding agent should apply technical SEO to landing pages. `id:aleksandr-alhoff-seo-landing`
+- **seobuild-onpage** (agent-skill): an agent writes pages meant to rank in Google and be cited by LLMs. `id:gbessoni-seobuild-onpage`
 
-- **DataForSEO MCP server** (agent-tool, MIT) Comprehensive stdio MCP server for the DataForSEO API: SERP, keyword and backlink data, paid by usage. _Use when:_ you want pay-as-you-go keyword and SERP research for affiliate niches. <https://github.com/Skobyn/dataforseo-mcp-server> `id:skobyn-dataforseo-mcp-server`
-- **Google Search Console MCP** (agent-tool, MIT) MCP server that lets Claude query Google Search Console data for rankings, queries and pages. _Use when:_ Claude should find which affiliate pages gain or lose search traffic. <https://github.com/surendranb/google-search-console-mcp> `id:surendranb-google-search-console-mcp`
-- **ads-mcp** (agent-tool, MIT) MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works with ChatGPT, Claude, Gemini CLI, Cursor, Codex, and Windsurf. _Use when:_ an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. <https://github.com/amekala/ads-mcp> `id:amekala-ads-mcp`
-- **DataForSEO MCP Server** (agent-tool, Apache-2.0) Official Model Context Protocol server exposing DataForSEO API endpoints for keyword, SERP and backlink data. _Use when:_ an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. <https://github.com/dataforseo/mcp-server-typescript> `id:dataforseo-mcp-server-typescript`
-- **Search Console MCP (mcp-gsc)** (agent-tool, MIT) MCP server that connects Google Search Console to Claude for performance, indexing and sitemap insights. _Use when:_ an agent has to pull Search Console queries, pages and indexing data for an SEO audit. <https://github.com/AminForou/mcp-gsc> `id:aminforou-mcp-gsc`
-- **Semrush MCP** (agent-tool, MIT) MCP server exposing Semrush SEO APIs such as keyword and domain data to MCP clients; needs a Semrush API key. _Use when:_ Claude should research keywords and competitor affiliate sites. <https://github.com/mrkooblu/semrush-mcp> `id:mrkooblu-semrush-mcp`
-- **YouTube MCP Server (pauling-ai)** (agent-tool, MIT) MCP server with 40 tools over the YouTube Data, Analytics and Reporting APIs: retention curves, traffic sources, revenue, uploads, playlists, comments, transcripts, autocomplete and quota tracking. _Use when:_ Give an agent full YouTube Analytics (retention curves, reporting) when a hosted connector such as Composio is not enough; requires your own Google Cloud OAuth app. <https://github.com/pauling-ai/youtube-mcp-server> `id:github-pauling-ai-youtube-mcp-server`
+### MCP servers and agent tools (7) - full detail: [seo-and-analytics/mcp-servers-and-agent-tools.md](seo-and-analytics/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (5)
+- **DataForSEO MCP server** (agent-tool): you want pay-as-you-go keyword and SERP research for affiliate niches. `id:skobyn-dataforseo-mcp-server`
+- **Google Search Console MCP** (agent-tool): Claude should find which affiliate pages gain or lose search traffic. `id:surendranb-google-search-console-mcp`
+- **ads-mcp** (agent-tool): an agent should manage ad campaigns across Google, Meta, LinkedIn and TikTok; set spend limits. `id:amekala-ads-mcp`
+- **DataForSEO MCP Server** (agent-tool): an agent needs keyword volumes, SERP results or backlink data from the DataForSEO API. `id:dataforseo-mcp-server-typescript`
+- **Search Console MCP (mcp-gsc)** (agent-tool): an agent has to pull Search Console queries, pages and indexing data for an SEO audit. `id:aminforou-mcp-gsc`
+- **Semrush MCP** (agent-tool): Claude should research keywords and competitor affiliate sites. `id:mrkooblu-semrush-mcp`
+- **YouTube MCP Server (pauling-ai)** (agent-tool): Give an agent full YouTube Analytics (retention curves, reporting) when a hosted connector such as Composio is not enough; requires your own Google Cl `id:github-pauling-ai-youtube-mcp-server`
 
-- **web-vitals** (library, Apache-2.0) Essential metrics for a healthy site. _Use when:_ you want to measure Core Web Vitals from real visitors in your site code. <https://github.com/GoogleChrome/web-vitals> `id:googlechrome-web-vitals`
-- **advertools** (library, MIT) Online marketing productivity library: SEO crawling, sitemaps, robots.txt, keyword generation, text analysis and YouTube / social API wrappers. _Use when:_ Bulk SEO and keyword analysis in Python notebooks or scripts. <https://github.com/eliasdabbas/advertools> `id:github-eliasdabbas-advertools`
-- **geolook** (framework, MIT) Open-source end-to-end GEO implementation: status analysis, diagnosis, strategy, tickets, execution, verification _Use when:_ optimizing for AI search answers (GEO) with an end-to-end open implementation. <https://github.com/aigclink/geolook> `id:aigclink-geolook`
-- **SEOstats** (library) PHP library for collecting SEO-related metrics; original repository is archived. _Use when:_ Use only for reference: a PHP SEO-metrics collector whose original repository is archived. <https://github.com/eyecatchup/SEOstats> `id:seostats`
-- **YoutubeTags** (library, MIT) Python tool that extracts a YouTube video's tags without the official API. _Use when:_ Look up competitors' tags; yt-dlp's tags field does the same. <https://github.com/nuhmanpk/YoutubeTags> `id:github-nuhmanpk-youtubetags`
+### Frameworks, libraries and SDKs (5) - full detail: [seo-and-analytics/frameworks-libraries-and-sdks.md](seo-and-analytics/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (38)
+- **web-vitals** (library): you want to measure Core Web Vitals from real visitors in your site code. `id:googlechrome-web-vitals`
+- **advertools** (library): Bulk SEO and keyword analysis in Python notebooks or scripts. `id:github-eliasdabbas-advertools`
+- **geolook** (framework): optimizing for AI search answers (GEO) with an end-to-end open implementation. `id:aigclink-geolook`
+- **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
+- **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-- **Google Search Console** (website) Free Google tool showing search queries, clicks, indexing status and page issues for your site. _Use when:_ you need to see which pages and queries earn search traffic. <https://search.google.com/search-console/about> `id:google-search-console`
-- **Google: helpful, people-first content** (website) Google's guidance on creating helpful, reliable, people-first content. _Use when:_ Use before scaling AI-assisted affiliate content, to avoid thin or spammy pages. <https://developers.google.com/search/docs/fundamentals/creating-helpful-content> `id:google-helpful-people-first-content`
-- **Google: write high-quality product reviews** (website) Google's guidance for product review content: first-hand evidence, comparisons and original research. _Use when:_ writing review and best-of pages that should rank without being thin. <https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-product-reviews> `id:google-write-high-quality-product-reviews`
-- **Advanced YouTube SEO Generator** (utility, Apache-2.0) Python script using the YouTube Data API to recommend titles, descriptions and tags. Not updated since 2024. _Use when:_ Use only as a reference for generating YouTube SEO text; the repository looks stale, so check it before relying on it. <https://github.com/Avinashricky211/Advanced-Youtube-Seo-Generator> `id:github-avinashricky211-advanced-youtube-seo-generator`
-- **Ahrefs Webmaster Tools** (website) Free Ahrefs tools for auditing your own verified site and seeing backlinks and organic keywords. _Use when:_ you want free site audits and backlink data for your own domain. <https://ahrefs.com/webmaster-tools> `id:ahrefs-webmaster-tools`
-- **All-In-One-Free-SEO-Tool** (platform, MIT) Free SEO tool — open-source, self-hosted alternative to Ahrefs, Semrush & Moz. 96 tools: site audits, rank tracking, keyword research, AI search visibility (ChatGPT, Perplexity, Gemini, AI Overviews), content briefs, backlinks, local SEO, white-label reports, and an agent that applies fixes. One-click Windows installer. No paid APIs required. MIT. _Use when:_ you want a free self-hosted bundle of many SEO tools. <https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool> `id:iamramgarhia-all-in-one-free-seo-tool`
-- **AnswerThePublic** (platform) Search-listening tool that visualizes questions and phrases people ask around a keyword, sourced from autocomplete data. _Use when:_ you need the actual questions people type around a topic for content and FAQ planning. <https://answerthepublic.com/> `id:answerthepublic`
-- **Arvow** (platform) Commercial AI blog and SEO article writer. _Use when:_ you want automated SEO blog drafts; review for quality and originality. <https://arvow.com/> `id:arvow`
-- **bisibility** (platform, AGPL-3.0) Open-source SEO platform. Track Google rankings. Research keywords. Inspect backlinks. _Use when:_ you need open-source rank tracking, keyword research and backlink inspection. <https://github.com/CorgiCorner/bisibility> `id:corgicorner-bisibility`
-- **crawlseo** (platform, MIT) Open-source SEO monitoring. GSC + Site Crawler + Core Web Vitals in one dashboard. _Use when:_ you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. <https://github.com/crawlseo/crawlseo> `id:crawlseo-crawlseo`
-- **DataFast** (platform) Revenue-attribution web analytics that ties visitors and marketing channels to the payments they generate, from first click to customer. _Use when:_ you need to know which marketing channel actually produces paying customers, not just traffic. <https://datafa.st/> `id:datafast`
-- **Frase** (platform) Commercial tool for SEO research, content briefs and AI drafts. _Use when:_ planning and writing SEO content briefs. <https://www.frase.io/> `id:frase`
-- **Google Business Profile** (platform) Google platform for managing how a business appears in Search and Maps: listing, reviews, photos, posts and local performance. _Use when:_ Use for any local-business client - it is the primary lever for local pack visibility; pair with a review-generation process. <https://business.google.com/us/business-profile/> `id:google-business-profile`
-- **Google Keyword Planner** (platform) Google Ads keyword research tool with search volumes, forecasts and bid estimates; free with a Google Ads account. _Use when:_ you need first-party search-volume ranges and keyword ideas without paying for a third-party SEO suite. <https://business.google.com/us/ad-tools/keyword-planner/> `id:google-keyword-planner`
-- **Google Trends** (website) Free tool for comparing search interest over time and by region. _Use when:_ sanity-checking niche demand and seasonality. <https://trends.google.com/trends/> `id:google-trends`
-- **Google: qualify your outbound links** (website) Google's documentation asking sites to mark affiliate and paid links with rel=sponsored or rel=nofollow. _Use when:_ setting up affiliate links so your site follows Google's link guidance. <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> `id:google-qualify-outbound-links`
-- **jampack** (utility, MIT) Optimizes static websites for best user experience and best Core Web Vitals scores. _Use when:_ you want a tool that optimises a built static site for Core Web Vitals. <https://github.com/divriots/jampack> `id:divriots-jampack`
-- **Junia AI** (platform) Commercial AI blog writer focused on SEO content. _Use when:_ you want SEO blog drafts to edit and publish. <https://www.junia.ai/> `id:junia-ai`
-- **keywordpro** (app, Apache-2.0) Local-first keyword research with guided reports, charts, saved sessions, and PDF, CSV, and JSON exports. _Use when:_ you want local-first keyword research with exportable reports. <https://github.com/AgriciDaniel/keywordpro> `id:agricidaniel-keywordpro`
-- **Koala AI** (platform) Commercial AI writer for long-form SEO articles. _Use when:_ you want long-form SEO drafts with built-in research. <https://koala.sh/> `id:koala-ai`
-- **lighthouse-ci** (utility, Apache-2.0) Automate running Lighthouse for every commit, viewing the changes, and preventing regressions _Use when:_ you want Lighthouse to run on every commit and fail on regressions. <https://github.com/GoogleChrome/lighthouse-ci> `id:googlechrome-lighthouse-ci`
-- **lighthouse-ci-action** (utility, MIT) Audit URLs using Lighthouse and test performance with Lighthouse CI. _Use when:_ you want a GitHub Action that audits URLs with Lighthouse. <https://github.com/treosh/lighthouse-ci-action> `id:treosh-lighthouse-ci-action`
-- **linkinator** (utility, MIT) Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD. _Use when:_ auditing a site for broken links, including affiliate links. <https://github.com/JustinBeckwith/linkinator> `id:justinbeckwith-linkinator`
-- **Open SEO** (app) Open-source SEO research platform positioned as an alternative to commercial suites. _Use when:_ you want an open-source SEO research platform as an alternative to commercial suites. <https://github.com/every-app/open-seo> `id:open-seo`
-- **OpenTube SEO** (app, MIT) Open-source VidIQ alternative for YouTube SEO. _Use when:_ Free VidIQ-style keyword and video scoring; small project, check maturity first. <https://github.com/BizMapper/Open-Tube-SEO> `id:github-bizmapper-open-tube-seo`
-- **PageSpeed Insights** (utility) Google performance analysis tool reporting Core Web Vitals and Lighthouse diagnostics for a URL, with field and lab data. _Use when:_ checking whether a page passes Core Web Vitals and what specifically to fix first. <https://pagespeed.web.dev/> `id:pagespeed-insights`
-- **Plausible Analytics** (website) Privacy-friendly, lightweight web analytics; also self-hostable. _Use when:_ you want simple traffic stats without cookie banners. <https://plausible.io/> `id:plausible-analytics`
-- **rankme.fast** (platform, AGPL-3.0) Self-hosted SEO platform for rank tracking and site monitoring without paid suite subscriptions. _Use when:_ you want a self-hosted SEO platform instead of paid suites. <https://github.com/SelmiAbderrahim/rankme.fast> `id:selmiabderrahim-rankme-fast`
-- **Rich Results Test** (utility) Google tool that validates structured data on a page and reports which rich result types it is eligible for. _Use when:_ verifying that schema markup on a page is valid and eligible for rich results before shipping it. <https://search.google.com/test/rich-results> `id:rich-results-test`
-- **Screaming Frog SEO Spider** (app) Desktop website crawler that audits URLs, titles, metadata, broken links, redirects and structured data for technical SEO. _Use when:_ you need a full technical crawl of a site you control; the free tier crawls up to 500 URLs. <https://www.screamingfrog.co.uk/seo-spider/> `id:screaming-frog-seo-spider`
-- **Semrush** (platform) Commercial platform for SEO, keyword research, competitor analysis, PPC and AI-search visibility tracking. _Use when:_ you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. <https://www.semrush.com/> `id:semrush`
-- **Seo-Promt-Master** (utility, MIT) Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them. _Use when:_ you want a zero-dependency SEO and GEO audit CLI and agent skill. <https://github.com/umutxyp/Seo-Promt-Master> `id:umutxyp-seo-promt-master`
-- **Seonaut** (app) Open-source technical SEO auditing and website-crawling tool. _Use when:_ you want to self-host a technical SEO audit that crawls a site and reports issues. <https://github.com/StJudeWasHere/seonaut> `id:seonaut`
-- **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`
-- **trends-checker** (utility, MIT) Python CLI for Google Trends analysis with advanced rate limiting, cookie auth, and beautiful terminal output. Built on pytrends with enterprise features. _Use when:_ checking search demand trends before picking a niche. <https://github.com/akvise/trends-checker> `id:akvise-trends-checker`
-- **Ubersuggest** (platform) Keyword research and site-audit SEO tool by Neil Patel with keyword volumes, difficulty, backlinks and content ideas. _Use when:_ you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. <https://neilpatel.com/ubersuggest/> `id:ubersuggest`
-- **Umami** (platform, MIT) Simple, fast, privacy-focused open-source web analytics, a self-hosted alternative to Google Analytics. _Use when:_ you want your own simple site analytics for affiliate pages without cookie banners. <https://github.com/umami-software/umami> `id:umami-software-umami`
-- **Yoast SEO** (app) WordPress SEO plugin handling metadata, XML sitemaps, schema markup and readability analysis inside the editor. _Use when:_ a WordPress site needs baseline on-page SEO machinery without custom development. <https://yoast.com/product/yoast-seo-wordpress/> `id:yoast-seo`
+### Apps, platforms, APIs and websites (38) - full detail: [seo-and-analytics/apps-platforms-apis-and-websites.md](seo-and-analytics/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (6)
+- **Google Search Console** (website): you need to see which pages and queries earn search traffic. `id:google-search-console`
+- **Google: helpful, people-first content** (website): Use before scaling AI-assisted affiliate content, to avoid thin or spammy pages. `id:google-helpful-people-first-content`
+- **Google: write high-quality product reviews** (website): writing review and best-of pages that should rank without being thin. `id:google-write-high-quality-product-reviews`
+- **Advanced YouTube SEO Generator** (utility): Use only as a reference for generating YouTube SEO text; the repository looks stale, so check it before relying on it. `id:github-avinashricky211-advanced-youtube-seo-generator`
+- **Ahrefs Webmaster Tools** (website): you want free site audits and backlink data for your own domain. `id:ahrefs-webmaster-tools`
+- **All-In-One-Free-SEO-Tool** (platform): you want a free self-hosted bundle of many SEO tools. `id:iamramgarhia-all-in-one-free-seo-tool`
+- **AnswerThePublic** (platform): you need the actual questions people type around a topic for content and FAQ planning. `id:answerthepublic`
+- **Arvow** (platform): you want automated SEO blog drafts; review for quality and originality. `id:arvow`
+- **bisibility** (platform): you need open-source rank tracking, keyword research and backlink inspection. `id:corgicorner-bisibility`
+- **crawlseo** (platform): you want open-source SEO monitoring combining Search Console, a crawler and Core Web Vitals. `id:crawlseo-crawlseo`
+- **DataFast** (platform): you need to know which marketing channel actually produces paying customers, not just traffic. `id:datafast`
+- **Frase** (platform): planning and writing SEO content briefs. `id:frase`
+- **Google Business Profile** (platform): Use for any local-business client - it is the primary lever for local pack visibility; pair with a review-generation process. `id:google-business-profile`
+- **Google Keyword Planner** (platform): you need first-party search-volume ranges and keyword ideas without paying for a third-party SEO suite. `id:google-keyword-planner`
+- **Google Trends** (website): sanity-checking niche demand and seasonality. `id:google-trends`
+- **Google: qualify your outbound links** (website): setting up affiliate links so your site follows Google's link guidance. `id:google-qualify-outbound-links`
+- **jampack** (utility): you want a tool that optimises a built static site for Core Web Vitals. `id:divriots-jampack`
+- **Junia AI** (platform): you want SEO blog drafts to edit and publish. `id:junia-ai`
+- **keywordpro** (app): you want local-first keyword research with exportable reports. `id:agricidaniel-keywordpro`
+- **Koala AI** (platform): you want long-form SEO drafts with built-in research. `id:koala-ai`
+- **lighthouse-ci** (utility): you want Lighthouse to run on every commit and fail on regressions. `id:googlechrome-lighthouse-ci`
+- **lighthouse-ci-action** (utility): you want a GitHub Action that audits URLs with Lighthouse. `id:treosh-lighthouse-ci-action`
+- **linkinator** (utility): auditing a site for broken links, including affiliate links. `id:justinbeckwith-linkinator`
+- **Open SEO** (app): you want an open-source SEO research platform as an alternative to commercial suites. `id:open-seo`
+- **OpenTube SEO** (app): Free VidIQ-style keyword and video scoring; small project, check maturity first. `id:github-bizmapper-open-tube-seo`
+- **PageSpeed Insights** (utility): checking whether a page passes Core Web Vitals and what specifically to fix first. `id:pagespeed-insights`
+- **Plausible Analytics** (website): you want simple traffic stats without cookie banners. `id:plausible-analytics`
+- **rankme.fast** (platform): you want a self-hosted SEO platform instead of paid suites. `id:selmiabderrahim-rankme-fast`
+- **Rich Results Test** (utility): verifying that schema markup on a page is valid and eligible for rich results before shipping it. `id:rich-results-test`
+- **Screaming Frog SEO Spider** (app): you need a full technical crawl of a site you control; the free tier crawls up to 500 URLs. `id:screaming-frog-seo-spider`
+- **Semrush** (platform): you need a full commercial SEO suite; open-seo is the open-source alternative and mrkooblu-semrush-mcp exposes Semrush to agents. `id:semrush`
+- **Seo-Promt-Master** (utility): you want a zero-dependency SEO and GEO audit CLI and agent skill. `id:umutxyp-seo-promt-master`
+- **Seonaut** (app): you want to self-host a technical SEO audit that crawls a site and reports issues. `id:seonaut`
+- **Surfer AI** (platform): optimizing articles against search competitors. `id:surfer-ai`
+- **trends-checker** (utility): checking search demand trends before picking a niche. `id:akvise-trends-checker`
+- **Ubersuggest** (platform): you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. `id:ubersuggest`
+- **Umami** (platform): you want your own simple site analytics for affiliate pages without cookie banners. `id:umami-software-umami`
+- **Yoast SEO** (app): a WordPress site needs baseline on-page SEO machinery without custom development. `id:yoast-seo`
 
-- **claude seo** (repository, MIT) Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data. _Use when:_ you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. <https://github.com/AgriciDaniel/claude-seo> `id:agricidaniel-claude-seo`
-- **geo seo claude** (repository, MIT) GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community _Use when:_ you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. <https://github.com/zubair-trabzada/geo-seo-claude> `id:zubair-trabzada-geo-seo-claude`
-- **pseo-next** (example) Next.js programmatic SEO template for generating many search-targeted pages from data. _Use when:_ you plan many comparison or best-of pages from a dataset; keep content genuinely useful. <https://github.com/agamm/pseo-next> `id:agamm-pseo-next`
-- **santifer-irepair** (example) Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline. _Use when:_ planning a programmatic SEO site generated from a database; keep every page genuinely useful. <https://github.com/santifer/santifer-irepair> `id:santifer-santifer-irepair`
-- **seomachine** (repository, MIT) A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience. _Use when:_ you want a Claude Code workspace for researching, writing and optimising long-form SEO blog content. <https://github.com/TheCraigHewitt/seomachine> `id:thecraighewitt-seomachine`
-- **seotools** (repository, MIT) SEO Tools for Laravel _Use when:_ a Laravel app needs SEO tooling such as meta and social tags. <https://github.com/artesaos/seotools> `id:artesaos-seotools`
+### Learning, examples and other (6) - full detail: [seo-and-analytics/learning-examples-and-other.md](seo-and-analytics/learning-examples-and-other.md)
+
+- **claude seo** (repository): you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. `id:agricidaniel-claude-seo`
+- **geo seo claude** (repository): you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. `id:zubair-trabzada-geo-seo-claude`
+- **pseo-next** (example): you plan many comparison or best-of pages from a dataset; keep content genuinely useful. `id:agamm-pseo-next`
+- **santifer-irepair** (example): planning a programmatic SEO site generated from a database; keep every page genuinely useful. `id:santifer-santifer-irepair`
+- **seomachine** (repository): you want a Claude Code workspace for researching, writing and optimising long-form SEO blog content. `id:thecraighewitt-seomachine`
+- **seotools** (repository): a Laravel app needs SEO tooling such as meta and social tags. `id:artesaos-seotools`
 

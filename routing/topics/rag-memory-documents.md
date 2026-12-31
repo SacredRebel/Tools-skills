@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 84 across 19 categories
+- Entries: 89 across 19 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-Large list (84 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (89 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (5) - full detail: [rag-memory-documents/agent-skills-and-collections.md](rag-memory-documents/agent-skills-and-collections.md)
 
@@ -42,7 +42,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
 - **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
 
-### Frameworks, libraries and SDKs (32) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (34) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
 
 - **docling** (library): you need to parse PDFs, tables and layouts for AI. `id:docling-project-docling`
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
@@ -56,11 +56,13 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **unstructured** (library): ingesting many document types into structured data. `id:unstructured-io-unstructured`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
 - **Creator Studio Document Format** (library): a script or agent must generate or edit Keynote decks programmatically on any platform. `id:apple-creator-studio-doc-format`
+- **ExtractThinker** (library): Use to build invoice or form processing for a client. `id:enoch3712-extractthinker`
 - **graphrag** (framework): questions need relationships across a large document set. `id:microsoft-graphrag`
 - **haystack** (framework): building production RAG and agent pipelines. `id:deepset-ai-haystack`
 - **hermes-agent** (framework): you want a self-hosted agent that keeps learning skills and memory across sessions. `id:nousresearch-hermes-agent`
 - **img2vec** (library): an agent needs image embeddings for similarity or clustering. `id:christiansafka-img2vec`
 - **js-yaml** (library): YAML config must be read or written from JavaScript. `id:nodeca-js-yaml`
+- **LangExtract** (library): extracted figures must be checkable against the original document. `id:google-langextract`
 - **liteparse** (library): you need a fast, lightweight document parser for LLM pipelines. `id:run-llama-liteparse`
 - **maplibre-gl-export** (library): you want an export-to-PDF or image control for a MapLibre map. `id:watergis-maplibre-gl-export`
 - **marked** (library): Markdown must be rendered to HTML in the browser or Node. `id:markedjs-marked`
@@ -77,7 +79,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
 - **WeKnora** (framework): you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. `id:tencent-weknora`
 
-### Apps, platforms, APIs and websites (35) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (38) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
 
 - **Anthropic: effective context engineering for AI agents** (website): long agent sessions waste tokens or lose track of the goal. `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform): you want the simplest vector store to prototype RAG. `id:chroma-core-chroma`
@@ -91,9 +93,11 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **qdrant** (platform): you need a fast vector database with filtering. `id:qdrant-qdrant`
 - **ragflow** (platform): you want a full RAG engine with document understanding. `id:infiniflow-ragflow`
 - **Anki** (app): Turn notes and research concepts into spaced-repetition study cards for durable learning. `id:anki-flashcards`
+- **Answerline** (app): the receptionist needs to answer from a client's own documents. `id:khantseithu-answerline`
 - **AnythingLLM** (platform): Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. `id:github-mintplex-labs-anything-llm`
 - **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
 - **Chatbase** (platform): a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. `id:chatbase`
+- **Chatty** (app): Use for a client who needs support chat with handover to staff. `id:personaliai-chatty`
 - **Gamma** (platform): you need a polished deck from an outline. `id:gamma`
 - **Jellykit** (app): a file task (PDF, image, data conversion) must be done locally in the browser without sending the file to a server. `id:jellykitsite-jellykit`
 - **khoj** (app): you want a self-hostable AI assistant over your notes and the web. `id:khoj-ai-khoj`
@@ -109,6 +113,7 @@ Large list (84 entries): every entry is listed below in brief. Open the group fi
 - **PdfCraft** (app): you need an offline, native tool to merge, split, protect or read PDF files. `id:storytold-printcraft`
 - **PDFStitcher** (utility): you need to rejoin or edit tiled pattern PDFs. `id:cfcurtis-pdfstitcher`
 - **SignWell** (platform): you need hosted e-signatures fast; docusealco-docuseal is the self-hosted alternative. `id:signwell`
+- **SiteChat** (app): Use as a reference only until a licence is confirmed. `id:raksbisht-sitechat`
 - **Skill_Seekers** (utility): you want to turn documentation sites, repos or PDFs into agent skills. `id:yusufkaraaslan-skill-seekers`
 - **SolidKG** (utility): you want an advanced knowledge graph of a codebase for agents. `id:valid-systems-solidkg`
 - **Stirling-PDF** (app): Process and edit PDF documents without relying entirely on a commercial desktop PDF suite; check edition restrictions. `id:github-stirling-tools-stirling-pdf`

@@ -2,7 +2,7 @@
 
 Zoning, parcels, market, feasibility, design, BIM, construction, site, permits and sales tools for property work, routed by stage in property-studio/routes/.
 
-- Entries: 279 across 7 categories
+- Entries: 280 across 7 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Finance & Trading`](../categories/finance-and-trading.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/property-studio.md`](../../workflows/property-st
 
 ## Everything tagged for this topic
 
-Large list (279 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (280 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (36) - full detail: [property-studio/agent-skills-and-collections.md](property-studio/agent-skills-and-collections.md)
 
@@ -184,7 +184,7 @@ Large list (279 entries): every entry is listed below in brief. Open the group f
 - **us-building-codes-dataset** (dataset): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:thexqin-us-building-codes-dataset`
 - **zoning-gpt** (research): Use as a reference for zoning extraction and its evaluation. `id:national-zoning-atlas-zoning-gpt`
 
-### Learning, examples and other (140) - full detail: [property-studio/learning-examples-and-other.md](property-studio/learning-examples-and-other.md)
+### Learning, examples and other (141) - full detail: [property-studio/learning-examples-and-other.md](property-studio/learning-examples-and-other.md)
 
 - **360-MLS-Downloader** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:fjimenez77-360-mls-downloader`
 - **360-Virtual-Tour-Creator-Softwares** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:gadlol-360-virtual-tour-creator-softwares`
@@ -312,6 +312,7 @@ Large list (279 entries): every entry is listed below in brief. Open the group f
 - **SimplePdfGenAPI** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:shuhanmirza-simplepdfgenapi`
 - **Smart-Rent-System** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:hitesh-kumar123-smart-rent-system`
 - **sofia-voice-agent** (repository): Use for giving an AI agent property skills; check it against the property's own country and city. `id:santmun-sofia-voice-agent`
+- **Splat Real Estate Viewer** (example): Use as a design reference for a property tour service; no licence was found. `id:retr0-ss-splat-real-estate-viewer`
 - **tpt-building-designer** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:tpt-solutions-tpt-building-designer`
 - **trexo-pdf-signer** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:trexolab-solution-trexo-pdf-signer`
 - **UKCensusAPI** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:virgesmith-ukcensusapi`

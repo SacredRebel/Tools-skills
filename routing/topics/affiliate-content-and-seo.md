@@ -2,7 +2,7 @@
 
 SEO audits and keyword tools, Google's review guidelines, blog and CMS templates, programmatic SEO examples, newsletter tools and analytics for affiliate content sites.
 
-- Entries: 95 across 10 categories
+- Entries: 98 across 10 categories
 - Categories to also check: [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Developer Tools`](../categories/developer-tools.md), [`Email & Outreach`](../categories/email-and-outreach.md), [`Marketing & Launch`](../categories/marketing-and-launch.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,14 +31,16 @@ Step-by-step guide: [`workflows/affiliate-zero-to-revenue-30-days.md`](../../wor
 
 ## Everything tagged for this topic
 
-Large list (95 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (98 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (26) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
+### Agent skills and collections (29) - full detail: [affiliate-content-and-seo/agent-skills-and-collections.md](affiliate-content-and-seo/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **Open SEO MCP Skills** (agent-skill): an agent needs SEO and GEO skills wired to search and marketing data through MCP. `id:open-seo-mcp-skills`
 - **seo-skills** (agent-skill): Claude should run SEO research through the SE Ranking MCP. `id:seranking-seo-skills`
+- **Agentic SEO Skills** (collection): Use to audit and fix a client's website. `id:agentfirsthq-agentic-seo-skills`
 - **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
+- **AI Visibility Skills** (collection): Use to run a paid visibility audit for a local client with no paid data tool. `id:jmedia65-ai-visibility-skills`
 - **awesome-seo** (collection): you need a curated map of SEO and AI-search resources. `id:i365dev-awesome-seo`
 - **awesome-seo-tools** (collection): choosing SEO tools for a niche site. `id:serpapi-awesome-seo-tools`
 - **beyondseo** (agent-skill): an AI agent should audit a site, write useful content and compare competitors. `id:beyondtahir-beyondseo`
@@ -55,6 +57,7 @@ Large list (95 entries): every entry is listed below in brief. Open the group fi
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
 - **marketing-engineering-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:ryze-ai-adgent-marketing-engineering-skills`
 - **mcp-google-map** (agent-skill): working on SEO and AI search with an agent skill. `id:cablate-mcp-google-map`
+- **Optimizer agent skills** (collection): Use for a one-page audit to open a sales conversation. `id:optimizerteam-agent-skills`
 - **postiz-content-skills** (agent-skill): Claude Code should turn one article into an SEO post and a short video script. `id:gitroomhq-postiz-content-skills`
 - **seo skills** (agent-skill): you want 30 SEO skills for coding agents, including technical SEO, SERP workflows and backlink research. `id:illyism-seo-skills`
 - **seo-landing** (agent-skill): an AI coding agent should apply technical SEO to landing pages. `id:aleksandr-alhoff-seo-landing`

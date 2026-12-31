@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 408 across 28 categories
+- Entries: 413 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (408 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (413 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (276) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (281) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -66,6 +66,7 @@ Large list (408 entries): every entry is listed below in brief. Open the group f
 - **add-zooms** (agent-skill): a flat talking-head clip needs automatic punch-ins timed to the transcript. `id:github-louisedesadeleer-add-zooms`
 - **Agent-Skills-for-Context-Engineering** (collection): you want skills that teach agents context engineering and multi-agent architecture patterns. `id:muratcankoylan-agent-skills-for-context-engineering`
 - **agent-video-editor** (agent-skill): raw takes need a clean cut. `id:rahadexe-agent-video-editor`
+- **Agentic SEO Skills** (collection): Use to audit and fix a client's website. `id:agentfirsthq-agentic-seo-skills`
 - **AI Business Skills (Marketing & Dropshipping)** (agent-skill): Explore a broader marketing skill library for developing and promoting a commerce brand. `id:minhnv0807-ai-business-skills`
 - **ai marketing skills** (agent-skill): you want open-source marketing skills for coding agents covering SEO, copy, competitor research and ad campaigns. `id:superamped-ai-marketing-skills`
 - **AI Marketing Skills (ericosiu)** (agent-skill): an agent needs ready-made marketing and sales-ops skills for growth and outbound work. `id:ericosiu-ai-marketing-skills`
@@ -120,6 +121,7 @@ Large list (408 entries): every entry is listed below in brief. Open the group f
 - **claude plugins official** (collection): Find Anthropic-maintained Claude Code plugin listings. `id:github-anthropics-claude-plugins-official`
 - **Claude Red** (agent-skill): Security research and authorized red-team assessment only; do not use against systems without permission. `id:github-snailsploit-claude-red`
 - **Claude Video** (agent-skill): you want a coding agent to direct a styled short film, or to wrap a presenter's video in an animated explainer. `id:zhgarylu-claude-video`
+- **Claude Video Skills (Neel Shah)** (collection): Use for launch films, explainers and product walkthroughs made from plain requests. `id:neelshah1810-claude-video-skills`
 - **claude-ai-music-skills** (agent-skill): you want a human plus AI music production workflow with skills and templates for Suno. `id:bitwize-music-studio-claude-ai-music-skills`
 - **claude-code-construction** (agent-skill): working through real drawing sets and specifications. `id:dleerdefi-claude-code-construction`
 - **claude-code-orchestrator-kit** (collection): you want a kit of agents for bug fixing and security workflows. `id:maslennikov-ig-claude-code-orchestrator-kit`
@@ -204,6 +206,8 @@ Large list (408 entries): every entry is listed below in brief. Open the group f
 - **Lemo Opuscar** (agent-skill): you want stylised short films made with Claude Code and code-rendered animation instead of video-generation models. `id:lemomo-lemo-opuscar`
 - **Letadev parkour skill and kit** (agent-skill): a three.js character needs vaulting, climbing, sliding and rolling with obstacle detection. `id:leta-gamedev`
 - **linkedin-skills** (agent-skill): working on social posts with an agent skill. `id:sergebulaev-linkedin-skills`
+- **Local SEO Skills (asimcreative)** (collection): Use to deliver monthly local search work with owner approval before publishing. `id:asimcreative-local-seo-skills`
+- **localseoskills** (collection): Use for agency-style local search reporting. `id:garrettjsmith-localseoskills`
 - **logo-brand-designer** (agent-skill): exporting a chosen logo into clean SVG and icon files with a review record. `id:webkubor-logo-brand-designer`
 - **logo-design-skill** (agent-skill): designing or testing a logo and you want a method, not one-shot output. `id:kaankiziltug-logo-design-skill`
 - **logo-designer-skill** (agent-skill): iterating on logo directions as editable SVG files. `id:neonwatty-logo-designer-skill`
@@ -254,6 +258,7 @@ Large list (408 entries): every entry is listed below in brief. Open the group f
 - **Roblox Dev Skill** (agent-skill): Use so a coding agent writes current Luau and checks engine APIs before using them. `id:msayib-roblox-dev-skill`
 - **roblox-brain** (agent-skill): an agent already writes Luau but trips on Roblox-specific limits and defaults. `id:tabooharmony-roblox-brain`
 - **Rocket Fuel skill** (agent-skill): you want a second model to attack a plan before code is written; needs the Codex CLI and a ChatGPT login. `id:jensheitmann-rocket-fuel-skill`
+- **rossark motion skill** (agent-skill): Use to bring a brand illustration or mascot of your own to life on a page. `id:rossark0-motion-skill`
 - **rymac skills** (agent-skill): you want drop-in Claude Code skills for copywriting, sales pages, VSLs, SEO/AEO and code audits. `id:oathdriven-rymac-skills`
 - **Salesably Marketplace** (collection): you want Claude to follow established sales and marketing playbooks via installable plugins. `id:salesably-salesably-marketplace`
 - **scientific-agent-skills** (collection): an agent needs scientific research skills across many domains. `id:k-dense-ai-scientific-agent-skills`

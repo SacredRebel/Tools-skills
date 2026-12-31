@@ -1,6 +1,6 @@
 # Learning AI, prompts and cookbooks: Agent skills and collections
 
-Full detail for 67 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
+Full detail for 68 entries. Back to the index: [../learning-and-prompting.md](../learning-and-prompting.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -44,6 +44,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`
 - **awesome-minimax-h3-prompts** (collection) Curated MiniMax H3 video generation prompts — cinematic, ads, anime, UGC, product videos, and more. Includes playable examples and creator attribution. _Use when:_ you want example prompts for MiniMax video models. <https://github.com/BeatAPI/awesome-minimax-h3-prompts> `id:beatapi-awesome-minimax-h3-prompts`
 - **awesome-nano-banana-pro-prompts** (collection) World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source. _Use when:_ you want a very large prompt library for Nano Banana image generation. <https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts> `id:youmind-openlab-awesome-nano-banana-pro-prompts`
+- **awesome-open-agents** (collection, CC0-1.0) List of open-source agents for people and businesses with licence notes. _Use when:_ Use to look for an existing agent before building a business service. <https://github.com/shahriarkabir280/awesome-open-agents> `id:shahriarkabir280-awesome-open-agents`
 - **awesome-openclaw-skills** (collection, MIT) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 _Use when:_ you need skills for OpenClaw or a broad filtered skills list. <https://github.com/VoltAgent/awesome-openclaw-skills> `id:voltagent-awesome-openclaw-skills`
 - **Awesome-Prompt-Engineering** (collection, Apache-2.0) This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc _Use when:_ you need curated prompt engineering resources. <https://github.com/promptslab/Awesome-Prompt-Engineering> `id:promptslab-awesome-prompt-engineering`
 - **awesome-regression-testing** (collection) A curated list of resources around the topic: visual regression testing _Use when:_ you want a curated list of visual regression testing tools. <https://github.com/mojoaxel/awesome-regression-testing> `id:mojoaxel-awesome-regression-testing`

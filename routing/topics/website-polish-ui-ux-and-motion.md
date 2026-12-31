@@ -2,7 +2,7 @@
 
 Design-direction files (DESIGN.md), taste and anti-slop skills, React Bits, Magic UI and other component and effect libraries, icons and fonts, animation engines, smooth scroll and page transitions, and accessibility, performance and visual-regression checks.
 
-- Entries: 199 across 13 categories
+- Entries: 200 across 13 categories
 - Categories to also check: [`Design & UI`](../categories/design-and-ui.md), [`Creative Coding`](../categories/creative-coding.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Security & Compliance`](../categories/security-and-compliance.md), [`Developer Tools`](../categories/developer-tools.md), [`Video & Motion`](../categories/video-and-motion.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -37,9 +37,9 @@ Step-by-step guide: [`workflows/website-polish-ui-ux-motion-toolkit.md`](../../w
 
 ## Everything tagged for this topic
 
-Large list (199 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (200 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (46) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
+### Agent skills and collections (47) - full detail: [website-polish-ui-ux-and-motion/agent-skills-and-collections.md](website-polish-ui-ux-and-motion/agent-skills-and-collections.md)
 
 - **awesome-design-md** (collection): you want ready-made DESIGN.md files describing popular brands' design systems to drop into a project so a coding agent builds on-style UI. `id:voltagent-awesome-design-md`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
@@ -73,6 +73,7 @@ Large list (199 entries): every entry is listed below in brief. Open the group f
 - **papercraft** (agent-skill): an agent should build pop-up paper-style games, scenes, pages or animations. `id:xikhar-papercraft`
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
 - **refactoring-ui-skill** (agent-skill): an agent should apply practical UI design rules to polish layouts. `id:edisonmbli-refactoring-ui-skill`
+- **rossark motion skill** (agent-skill): Use to bring a brand illustration or mascot of your own to life on a page. `id:rossark0-motion-skill`
 - **scroll-craft** (agent-skill): building a landing page that plays as the visitor scrolls. `id:nateherkai-scroll-craft`
 - **scroll-video** (agent-skill): a rendered house or product video should be scrubbed by scrolling. `id:matheusmongarde-scroll-video`
 - **scroll-video-website-skill** (agent-skill): a video must scroll smoothly on a web page. `id:musoyangrigor-scroll-video-website-skill`

@@ -1,6 +1,6 @@
 # AI Agents & Skills: Agent skills and collections
 
-Full detail for 205 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
+Full detail for 206 entries. Back to the index: [../ai-agents-and-skills.md](../ai-agents-and-skills.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -47,6 +47,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **awesome-geospatial-data-sources** (collection, unknown) This is the repo for awesome geospatial data download sites. _Use when:_ Use for giving an AI agent property skills; check it against the property's own country and city. <https://github.com/iamtekson/awesome-geospatial-data-sources> `id:iamtekson-awesome-geospatial-data-sources`
 - **awesome-gis** (collection, unknown) 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference & communities, news, massive open online course, some amazing map sites, and more. _Use when:_ Use for giving an AI agent property skills; check it against the property's own country and city. <https://github.com/sshuair/awesome-gis> `id:sshuair-awesome-gis`
 - **awesome-mcp-servers** (collection, MIT) A curated list of Model Context Protocol (MCP) servers _Use when:_ Use as a second MCP server list to cross-check availability. <https://github.com/wong2/awesome-mcp-servers> `id:wong2-awesome-mcp-servers`
+- **awesome-open-agents** (collection, CC0-1.0) List of open-source agents for people and businesses with licence notes. _Use when:_ Use to look for an existing agent before building a business service. <https://github.com/shahriarkabir280/awesome-open-agents> `id:shahriarkabir280-awesome-open-agents`
 - **awesome-openclaw-skills** (collection, MIT) The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 _Use when:_ you need skills for OpenClaw or a broad filtered skills list. <https://github.com/VoltAgent/awesome-openclaw-skills> `id:voltagent-awesome-openclaw-skills`
 - **awesome-real-estate** (collection, unknown) A curated list of awesome real estate related resources and projects _Use when:_ Use for giving an AI agent property skills; check it against the property's own country and city. <https://github.com/etewiah/awesome-real-estate> `id:etewiah-awesome-real-estate`
 - **awesome-real-estate-investing** (collection, unknown) A curated collection of top tools, platforms, and projects for real estate investors, operators, agents & tech innovators. _Use when:_ Use for giving an AI agent property skills; check it against the property's own country and city. <https://github.com/Deal-Scale/awesome-real-estate-investing> `id:deal-scale-awesome-real-estate-investing`

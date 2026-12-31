@@ -48,6 +48,7 @@
 - [Twelve words that turn a block horse ride into a film scene](samurai-ride-twelve-words.md) - The twelve graphics words from a samurai horse-ride video, what each one changed on screen, and how to add each in Three.js. (documented)
 - [Scale, edges, texture density and wear](scale-detail-and-wear.md) - How to keep object size, texture sharpness and surface ageing consistent so a scene reads as real. (documented)
 - [Making your own assets by scanning or AI generation](scanned-and-generated-assets.md) - When to photograph, splat or generate an object, and the clean-up every such asset needs before it looks right in a game. (documented)
+- [AI services you can offer local businesses](services-to-offer-businesses.md) - Service packages built from open tools for calls, leads, local search, video and documents, with the order to test them and the risks to check. (documented)
 - [Sky, clouds, water and weather](sky-water-and-weather.md) - Cheap, medium and heavy ways to build sky, clouds, water, rain, snow and wet ground in Three.js. (documented)
 - [Space race game: twelve words that make it look like a film](space-race-twelve-words.md) - Twelve named techniques that turn a flat-shaded space race into a cinematic one, with how to build each in Three.js. (documented)
 - [Make the whole short video the call to action](story-as-call-to-action.md) - A creator's method for short video, taken from his spoken reel, that builds the story around the one action you want and makes the viewer feel something before asking. (documented)

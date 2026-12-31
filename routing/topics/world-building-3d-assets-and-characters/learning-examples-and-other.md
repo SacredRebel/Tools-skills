@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Learning, examples and other
 
-Full detail for 31 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 32 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -22,6 +22,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **procedural-planets** (example, MIT) Small procedural planet demo for the web. _Use when:_ Use as simple starter code for noise-shaped planets. <https://github.com/XenoverseUp/procedural-planets> `id:xenoverseup-procedural-planets`
 - **Solar System Demo** (example, MIT) Godot 4 demo with walkable planets whose smooth voxel terrain can be edited and saved per planet. _Use when:_ Use as a starting point for round planets you walk and reshape. <https://github.com/Zylann/solar_system_demo> `id:zylann-solar-system-demo`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
+- **Splat Real Estate Viewer** (example, unknown) Web platform for sharing 3D splat tours of property listings with an admin panel. _Use when:_ Use as a design reference for a property tour service; no licence was found. <https://github.com/retr0-ss/Splat-Real-Estate-Viewer> `id:retr0-ss-splat-real-estate-viewer`
 - **spooky-eyeball** (example, unknown) A whole eyeball drawn by one custom shader. _Use when:_ making an eye with iris and glossy cornea. <https://github.com/dgreenheck/spooky-eyeball> `id:dgreenheck-spooky-eyeball`
 - **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
 - **storyteller-bevy** (example) A team member's exploration of the Bevy game engine in Rust, with a Node.js front end. _Use when:_ you want a small Rust and Bevy experiment to read. <https://github.com/storytold/storyteller-bevy> `id:storytold-storyteller-bevy`

@@ -1,6 +1,6 @@
 # 3D & Immersive: Learning, examples and other
 
-Full detail for 93 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 94 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -84,6 +84,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Scenario for Blender** (repository) Experimental GPL Blender 5.0+ extension bringing Scenario's image, video, 3D-model, PBR-material, audio and environment generation into the Blender viewport, with a local MCP server for agent control. _Use when:_ you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. <https://github.com/scenario-labs/blender-plugin> `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository) Roughly 1 MB pure-Rust headless 3D modeling engine for AI agents with B-rep and polyhedral modeling, CLI, WASM library (forma-3d on npm) and MCP server. _Use when:_ an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. <https://github.com/wrong-nebula/sculta> `id:sculta-forma`
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
+- **Splat Real Estate Viewer** (example, unknown) Web platform for sharing 3D splat tours of property listings with an admin panel. _Use when:_ Use as a design reference for a property tour service; no licence was found. <https://github.com/retr0-ss/Splat-Real-Estate-Viewer> `id:retr0-ss-splat-real-estate-viewer`
 - **stable dreamfusion** (repository, Apache-2.0) Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. _Use when:_ you want to generate 3D models from text or an image with NeRF plus diffusion and export a mesh. <https://github.com/ashawkey/stable-dreamfusion> `id:ashawkey-stable-dreamfusion`
 - **stlTexturizer** (repository) Add a phyiscal texture to your 3D Print. _Use when:_ you want to add a physical surface texture to a 3D-print model. <https://github.com/CNCKitchen/stlTexturizer> `id:cnckitchen-stltexturizer`
 - **text2room** (repository, MIT) Text2Room generates textured 3D meshes from a given text prompt using 2D text-to-image models (ICCV2023). _Use when:_ you want research code that builds textured 3D room meshes from a text prompt (ICCV 2023). <https://github.com/lukasHoel/text2room> `id:lukashoel-text2room`

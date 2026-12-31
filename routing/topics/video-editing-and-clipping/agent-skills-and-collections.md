@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Agent skills and collections
 
-Full detail for 66 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 67 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Claude Animated Shorts** (agent-skill, MIT) Free Claude skill for 55-70 second vertical animated story shorts with 2D characters in a 3D world, rendered with three.js and Remotion, including a style bible measured from 20 reference shorts. _Use when:_ you want an agent to produce a stylised animated short end to end on your own PC. <https://github.com/mromidev/claude-animated-shorts> `id:mromidev-claude-animated-shorts`
 - **Claude animation skills** (collection, MIT) Sixteen agent skills that render vertical animations in styles such as block worlds, explainers and maps. _Use when:_ Use for quick code-made reels; do not imitate brands or their characters. <https://github.com/artemnovitckii/claude-animation-skills> `id:artemnovitckii-claude-animation-skills`
 - **Claude Video** (agent-skill, MIT) Derivative of Lemo-Opuscar: 91 code-made film styles, each with a short film, plus a workflow that draws an animated explainer around a presenter's talking-head video. Includes a style gallery. _Use when:_ you want a coding agent to direct a styled short film, or to wrap a presenter's video in an animated explainer. <https://github.com/zhgarylu/claude-video> `id:zhgarylu-claude-video`
+- **Claude Video Skills (Neel Shah)** (collection, MIT) Eleven Claude skills that turn a prompt into an HTML motion film and an MP4. _Use when:_ Use for launch films, explainers and product walkthroughs made from plain requests. <https://github.com/Neelshah1810/Claude-Video-Skills> `id:neelshah1810-claude-video-skills`
 - **claude-ffmpeg-skill** (agent-skill, MIT) Claude skill for driving FFmpeg to convert, cut, scale and encode video and audio from plain-language requests. _Use when:_ Claude should run ffmpeg jobs for you; compare with kajisho5/ffmpeg-skill. <https://github.com/ychoi-kr/claude-ffmpeg-skill> `id:ychoi-kr-claude-ffmpeg-skill`
 - **claude-remotion-skill** (agent-skill, MIT) Open-source skill that teaches Claude Code, Desktop and web to create Remotion videos. _Use when:_ Claude should write Remotion video code. <https://github.com/haidrrrry/claude-remotion-skill> `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill, MIT) Interactive longform-to-shortform video creator, a Claude Code skill with Remotion-rendered output. _Use when:_ Claude should turn long videos into short-form clips with Remotion graphics. <https://github.com/AgriciDaniel/claude-shorts> `id:agricidaniel-claude-shorts`

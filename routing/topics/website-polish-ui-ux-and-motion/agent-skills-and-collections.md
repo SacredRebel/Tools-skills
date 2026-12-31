@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Agent skills and collections
 
-Full detail for 46 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 47 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`
 - **reanimate** (agent-skill, MIT) Claude Code skill that reverse-engineers any animation from a live site, recording, gif or Lottie file frame by frame, then records the copy and compares until timing and easing match. _Use when:_ you want to rebuild an animation you like in your own code and prove it moves the same. <https://github.com/NiazMorshed2007/reanimate> `id:niazmorshed2007-reanimate`
 - **refactoring-ui-skill** (agent-skill) Unofficial Claude Skill derived from the book Refactoring UI — a design rulebook and diagnostic layer for web UI. 151 tracked rules, design token generation, and Tailwind mappings. _Use when:_ an agent should apply practical UI design rules to polish layouts. <https://github.com/edisonmbli/refactoring-ui-skill> `id:edisonmbli-refactoring-ui-skill`
+- **rossark motion skill** (agent-skill, MIT) Agent skill for making drawings and illustrations move with lifelike animation. _Use when:_ Use to bring a brand illustration or mascot of your own to life on a page. <https://github.com/rossark0/rossark-motion-skill> `id:rossark0-motion-skill`
 - **scroll-craft** (agent-skill, MIT) Agent skill for premium scroll-driven websites. _Use when:_ building a landing page that plays as the visitor scrolls. <https://github.com/nateherkai/scroll-craft> `id:nateherkai-scroll-craft`
 - **scroll-video** (agent-skill, MIT) Turns any video into a scroll-driven landing page, such as a property or product tour (Portuguese). _Use when:_ a rendered house or product video should be scrubbed by scrolling. <https://github.com/matheusmongarde/scroll-video> `id:matheusmongarde-scroll-video`
 - **scroll-video-website-skill** (agent-skill, MIT) Portable agent skill that turns videos into smooth scroll-controlled canvas pages. _Use when:_ a video must scroll smoothly on a web page. <https://github.com/musoyangrigor/scroll-video-website-skill> `id:musoyangrigor-scroll-video-website-skill`

@@ -1,6 +1,6 @@
 # Brand image and video studio: Agent skills and collections
 
-Full detail for 72 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 73 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -32,6 +32,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **brand-design-skill** (agent-skill) Image-first brand design skill: guided interview, logo exploration, final assets, industry applications and an HTML brand guide (Chinese). _Use when:_ you want logo exploration plus applications on real items and a brand guide page. <https://github.com/ziguishian/brand-design-skill> `id:ziguishian-brand-design-skill`
 - **brand-identity-skill** (agent-skill, MIT) Designs logo, typography and colour palette together from one brief as a single identity system. _Use when:_ a brand needs logo, fonts and colours decided as one system. <https://github.com/fatihaydost/brand-identity-skill> `id:fatihaydost-brand-identity-skill`
 - **Claude Animated Shorts** (agent-skill, MIT) Free Claude skill for 55-70 second vertical animated story shorts with 2D characters in a 3D world, rendered with three.js and Remotion, including a style bible measured from 20 reference shorts. _Use when:_ you want an agent to produce a stylised animated short end to end on your own PC. <https://github.com/mromidev/claude-animated-shorts> `id:mromidev-claude-animated-shorts`
+- **Claude Video Skills (Neel Shah)** (collection, MIT) Eleven Claude skills that turn a prompt into an HTML motion film and an MP4. _Use when:_ Use for launch films, explainers and product walkthroughs made from plain requests. <https://github.com/Neelshah1810/Claude-Video-Skills> `id:neelshah1810-claude-video-skills`
 - **claude-remotion-skill** (agent-skill, MIT) Open-source skill that teaches Claude Code, Desktop and web to create Remotion videos. _Use when:_ Claude should write Remotion video code. <https://github.com/haidrrrry/claude-remotion-skill> `id:haidrrrry-claude-remotion-skill`
 - **claude-shorts** (agent-skill, MIT) Interactive longform-to-shortform video creator, a Claude Code skill with Remotion-rendered output. _Use when:_ Claude should turn long videos into short-form clips with Remotion graphics. <https://github.com/AgriciDaniel/claude-shorts> `id:agricidaniel-claude-shorts`
 - **claude-youtube-editor** (agent-skill, MIT) Claude Code skills that edit talking-head YouTube videos end to end: the cut, visuals, voiceover cleanup and packaging after you record (400+ stars, MIT). _Use when:_ you record talking-head footage and want Claude Code to perform the edit rather than cutting manually. <https://github.com/hassancs91/claude-youtube-editor> `id:github-hassancs91-claude-youtube-editor`

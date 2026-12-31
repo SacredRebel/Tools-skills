@@ -1,0 +1,13 @@
+# SEO & Analytics: Learning, examples and other
+
+Full detail for 6 entries. Back to the index: [../seo-and-analytics.md](../seo-and-analytics.md)
+
+Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
+
+- **claude seo** (repository, MIT) Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data. _Use when:_ you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. <https://github.com/AgriciDaniel/claude-seo> `id:agricidaniel-claude-seo`
+- **geo seo claude** (repository, MIT) GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community _Use when:_ you want to optimise a site for AI search with citability scoring, AI-crawler analysis and schema checks. <https://github.com/zubair-trabzada/geo-seo-claude> `id:zubair-trabzada-geo-seo-claude`
+- **pseo-next** (example) Next.js programmatic SEO template for generating many search-targeted pages from data. _Use when:_ you plan many comparison or best-of pages from a dataset; keep content genuinely useful. <https://github.com/agamm/pseo-next> `id:agamm-pseo-next`
+- **santifer-irepair** (example) Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline. _Use when:_ planning a programmatic SEO site generated from a database; keep every page genuinely useful. <https://github.com/santifer/santifer-irepair> `id:santifer-santifer-irepair`
+- **seomachine** (repository, MIT) A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience. _Use when:_ you want a Claude Code workspace for researching, writing and optimising long-form SEO blog content. <https://github.com/TheCraigHewitt/seomachine> `id:thecraighewitt-seomachine`
+- **seotools** (repository, MIT) SEO Tools for Laravel _Use when:_ a Laravel app needs SEO tooling such as meta and social tags. <https://github.com/artesaos/seotools> `id:artesaos-seotools`
+

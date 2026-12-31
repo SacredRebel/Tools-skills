@@ -2,7 +2,7 @@
 
 Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.
 
-- Entries: 65 | Featured: 14
+- Entries: 67 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`token-and-cost-management`](../topics/token-and-cost-management.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -46,7 +46,7 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **repo-context-mcp** (agent-tool, MIT) MCP server: repo map, code search, and token-aware context packs for AI coding agents _Use when:_ agents need token-aware context packs and code search over a repo. <https://github.com/nduc99911/repo-context-mcp> `id:nduc99911-repo-context-mcp`
 - **semble** (agent-tool, MIT) Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read _Use when:_ agents burn tokens grepping code and you want fast accurate search instead. <https://github.com/MinishLab/semble> `id:minishlab-semble`
 
-### Frameworks, libraries and SDKs (24)
+### Frameworks, libraries and SDKs (26)
 
 - **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
 - **graphiti** (framework, Apache-2.0) Framework for building real-time, temporally aware knowledge graphs that give AI agents memory. _Use when:_ agents need a real-time knowledge graph memory. <https://github.com/getzep/graphiti> `id:getzep-graphiti`
@@ -55,10 +55,12 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 - **memvid** (library, Apache-2.0) Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. _Use when:_ you want agent memory without running a RAG stack. <https://github.com/memvid/memvid> `id:memvid-memvid`
 - **unstructured** (library, Apache-2.0) Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding. _Use when:_ ingesting many document types into structured data. <https://github.com/Unstructured-IO/unstructured> `id:unstructured-io-unstructured`
 - **Camelot** (library, MIT) Extracts tables from text based PDFs. _Use when:_ Use for area schedules and rent rolls in PDFs. <https://github.com/camelot-dev/camelot> `id:camelot-dev-camelot`
+- **ExtractThinker** (library, Apache-2.0) Library that loads, classifies, splits and extracts documents into typed data. _Use when:_ Use to build invoice or form processing for a client. <https://github.com/enoch3712/ExtractThinker> `id:enoch3712-extractthinker`
 - **GPTCache** (library, MIT) Semantic cache for LLMs. Fully integrated with LangChain and llama_index. _Use when:_ repeated LLM questions should be answered from a semantic cache. <https://github.com/zilliztech/GPTCache> `id:zilliztech-gptcache`
 - **graphrag** (framework, MIT) A modular graph-based Retrieval-Augmented Generation (RAG) system _Use when:_ questions need relationships across a large document set. <https://github.com/microsoft/graphrag> `id:microsoft-graphrag`
 - **jsPDF** (library, MIT) Make PDF one-pagers and price sheets in code. _Use when:_ a brand kit, website or campaign needs jsPDF for design and content work. <https://github.com/parallax/jsPDF> `id:parallax-jspdf`
 - **lancedb** (library, Apache-2.0) Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. _Use when:_ you want an embedded vector store with no server. <https://github.com/lancedb/lancedb> `id:lancedb-lancedb`
+- **LangExtract** (library, Apache-2.0) Library that pulls structured data from text and ties each value to its place in the source. _Use when:_ extracted figures must be checkable against the original document. <https://github.com/google/langextract> `id:google-langextract`
 - **liteparse** (library, Apache-2.0) Fast open-source document parser from LlamaIndex for turning files into text for LLM pipelines. _Use when:_ you need a fast, lightweight document parser for LLM pipelines. <https://github.com/run-llama/liteparse> `id:run-llama-liteparse`
 - **mammoth.js** (library, BSD-2-Clause) Converts Word .docx documents to HTML and plain text. _Use when:_ .docx content must be turned into clean HTML or text for an agent or web page. <https://github.com/mwilliamson/mammoth.js> `id:mwilliamson-mammoth-js`
 - **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`

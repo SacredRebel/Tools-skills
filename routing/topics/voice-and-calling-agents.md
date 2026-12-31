@@ -2,7 +2,7 @@
 
 Speech-to-text, text-to-speech, voice cloning, real-time voice agent frameworks and AI phone agents.
 
-- Entries: 76 across 9 categories
+- Entries: 79 across 9 categories
 - Categories to also check: [`Voice & Speech`](../categories/voice-and-speech.md), [`Business Operations`](../categories/business-operations.md), [`Audio & Music`](../categories/audio-and-music.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,7 +30,7 @@ Step-by-step guide: [`workflows/ai-calling-agents.md`](../../workflows/ai-callin
 
 ## Everything tagged for this topic
 
-Large list (76 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [voice-and-calling-agents/agent-skills-and-collections.md](voice-and-calling-agents/agent-skills-and-collections.md)
 
@@ -68,12 +68,13 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **storyteller-ml** (library): you want the team's early Tacotron training code. `id:storytold-storyteller-ml`
 - **VITS Finetuning** (library): you want to fine-tune a VITS text-to-speech voice on modest hardware. `id:storytold-vits-finetuning`
 
-### Apps, platforms, APIs and websites (34) - full detail: [voice-and-calling-agents/apps-platforms-apis-and-websites.md](voice-and-calling-agents/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (37) - full detail: [voice-and-calling-agents/apps-platforms-apis-and-websites.md](voice-and-calling-agents/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **Dograh** (platform): you want a self-hosted calling-agent platform instead of paying per minute to a hosted one. `id:dograh-hq-dograh`
 - **ElevenLabs** (platform): you need high-quality synthetic voices or voice agents. `id:elevenlabs`
 - **Kokoro-FastAPI** (utility): you want a local OpenAI-compatible text-to-speech server. `id:remsky-kokoro-fastapi`
+- **Answerline** (app): the receptionist needs to answer from a client's own documents. `id:khantseithu-answerline`
 - **Aplisay** (platform): you want one API in front of several open voice-agent stacks. `id:aplisay-aplisay`
 - **AssemblyAI** (platform): you need a hosted transcription API. `id:assemblyai`
 - **clipforge** (app): you want an open-source app that takes one product image and produces a short-form sales video (selling points, script, voiceover); the interface and  `id:xixihhhh-clipforge`
@@ -83,6 +84,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **fakeyou-recast** (app): studying how FakeYou served voice models from Rust with libtorch. `id:storytold-fakeyou-recast`
 - **Fireflies** (platform): meeting notes should flow into CRM and task tools. `id:fireflies`
 - **Fonoster** (platform): you want an open-source stack that handles real phone numbers and SIP for AI agents. `id:fonoster-fonoster`
+- **Linedesk** (app): Use to offer a client call answering and booking on a server you control. `id:linedesk-linedesk`
 - **LobbyStack** (app): you want a ready receptionist agent for calls and texts. `id:lobbystack-lobbystack`
 - **MacWhisper** (platform): you want private on-device transcription on a Mac. `id:macwhisper`
 - **MiniMax** (platform): you need speech or video generation through one API, as an alternative to ElevenLabs for voice. `id:minimax`
@@ -90,6 +92,7 @@ Large list (76 entries): every entry is listed below in brief. Open the group fi
 - **Murf** (platform): you want studio-style voiceovers from text. `id:murf`
 - **NeuralNote** (app): you want an audio-to-MIDI plugin built on Basic Pitch, to record a guitar and get notes. `id:damrsn-neuralnote`
 - **oh-sheet** (app): you want an example of turning audio into playable sheet music. `id:oh-sheet-team-oh-sheet`
+- **open-receptionist** (app): Use as a small, readable starting point for a phone receptionist. `id:andriidrok1-open-receptionist`
 - **OpenWhispr** (app): Dictate into desktop applications and transcribe audio with local models or optional cloud services. `id:openwhispr-openwhispr`
 - **Otter** (platform): you need searchable meeting transcripts. `id:otter`
 - **Parrot AI** (app): Use only for clearly labelled personal novelty clips; using a real person's voice commercially or deceptively carries likeness-rights and deepfake ris `id:parrot-ai`
