@@ -1,0 +1,1128 @@
+{
+  "summary": {
+    "total": 158,
+    "ok_2xx_3xx": 157,
+    "auth_or_bot_blocked": 1,
+    "client_errors": 0,
+    "server_errors": 0,
+    "exceptions": 0,
+    "elapsed_sec": 17.56
+  },
+  "results": [
+    {
+      "url": "https://aitrustsignals.com/",
+      "status": 200,
+      "final_url": "https://aitrustsignals.com/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://aitrustsignals.com/about",
+      "status": 200,
+      "final_url": "https://aitrustsignals.com/about",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://aitrustsignals.com/pricing",
+      "status": 200,
+      "final_url": "https://aitrustsignals.com/pricing",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://emt.gartnerweb.com/ngw/eventassets/en/conferences/2024/csmus24/documents/csmus24_research_articles_how_to_adapt_sales.pdf",
+      "status": 200,
+      "final_url": "https://emt.gartnerweb.com/ngw/eventassets/en/conferences/2024/csmus24/documents/csmus24_research_articles_how_to_adapt_sales.pdf",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://openai.com/index/chatgpt/",
+      "status": 200,
+      "final_url": "https://openai.com/index/chatgpt/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/about-us/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/about-us/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/case-study-build-with-you-pools/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/case-study-build-with-you-pools/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/integrity-home-exteriors-case-study/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/integrity-home-exteriors-case-study/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/pricing/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/pricing/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://priceguide.ai/whyte-mchanical-case-study/",
+      "status": 200,
+      "final_url": "https://priceguide.ai/whyte-mchanical-case-study/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://shastapools.com/blog/top-pool-builders-arizona",
+      "status": 200,
+      "final_url": "https://shastapools.com/blog/top-pool-builders-arizona",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://support.google.com/websearch/answer/16421135?hl=en",
+      "status": 200,
+      "final_url": "https://support.google.com/websearch/answer/16421135?hl=en",
+      "method": "GET-range",
+      "error": null
+    },
+    {
+      "url": "https://www.adobe.com/express/learn/blog/chatgpt-vs-google-search-statistics",
+      "status": 403,
+      "final_url": "https://www.adobe.com/express/learn/blog/chatgpt-vs-google-search-statistics",
+      "method": "GET-range",
+      "error": null
+    },
+    {
+      "url": "https://www.altavistasp.com/google-online-estimates-filter-for-contractors/",
+      "status": 200,
+      "final_url": "https://www.altavistasp.com/google-online-estimates-filter-for-contractors/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.impactplus.com/awards-recognition-impact",
+      "status": 200,
+      "final_url": "https://www.impactplus.com/awards-recognition-impact",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.impactplus.com/learn/assignment-selling",
+      "status": 200,
+      "final_url": "https://www.impactplus.com/learn/assignment-selling",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.impactplus.com/learn/perfect-pricing-page",
+      "status": 200,
+      "final_url": "https://www.impactplus.com/learn/perfect-pricing-page",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.impactplus.com/team/marcus-sheridan",
+      "status": 200,
+      "final_url": "https://www.impactplus.com/team/marcus-sheridan",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.jobtread.com",
+      "status": 200,
+      "final_url": "https://www.jobtread.com/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.jobtread.com/connect/2026/schedule",
+      "status": 200,
+      "final_url": "https://www.jobtread.com/connect/2026/schedule",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.jobtread.com/news/jobtread-reaches-15000-contracting-companies-surpassing-its-2026-growth-expectations",
+      "status": 200,
+      "final_url": "https://www.jobtread.com/news/jobtread-reaches-15000-contracting-companies-surpassing-its-2026-growth-expectations",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7404528629373849600",
+      "status": 200,
+      "final_url": "https://www.linkedin.com/feed/update/urn:li:activity:7404528629373849600",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.riverpoolsandspas.com/",
+      "status": 200,
+      "final_url": "https://www.riverpoolsandspas.com/",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.riverpoolsandspas.com/blog/fiberglass-vs-vinyl-liner-vs-concrete-pools-comparison",
+      "status": 200,
+      "final_url": "https://www.riverpoolsandspas.com/blog/fiberglass-vs-vinyl-liner-vs-concrete-pools-comparison",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.riverpoolsandspas.com/blog/top-fiberglass-pool-problems-and-solutions",
+      "status": 200,
+      "final_url": "https://www.riverpoolsandspas.com/blog/top-fiberglass-pool-problems-and-solutions",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/endless-customers-a-proven-system-to-build-trust-drive-sales-and-become-the-market-leader-p-9781394282784",
+      "status": 200,
+      "final_url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/endless-customers-a-proven-system-to-build-trust-drive-sales-and-become-the-market-leader-p-9781394282784",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ii-ji-2BgRI",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?v=Ii-ji-2BgRI",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=0",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=0&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=100",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=100&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1003",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1003&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=102",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=102&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1021",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1021&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1075",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1075&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1080",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1080&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1133",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1133&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1141",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1141&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=119",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=119&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1191",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1191&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1200",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1200&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=123",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=123&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1258",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1258&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1261",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1261&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1265",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1265&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1321",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1321&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1375",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1375&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1384",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1384&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1439",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1439&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1440",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1440&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1491",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1491&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1501",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1501&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1560",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1560&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1591",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1591&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1599",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1599&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1619",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1619&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1620",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1620&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1624",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1624&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1625",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1625&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=166",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=166&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=167",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=167&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1670",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1670&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1682",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1682&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1728",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1728&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1731",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1731&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1741",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1741&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1786",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1786&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=179",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=179&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1797",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1797&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=180",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=180&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1800",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1800&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1817",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1817&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1849",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1849&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1861",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1861&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1890",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1890&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1921",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1921&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1926",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1926&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1978",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1978&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1981",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1981&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=1996",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=1996&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2040",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2040&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2099",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2099&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2101",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2101&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2125",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2125&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2156",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2156&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2161",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2161&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2211",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2211&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2213",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2213&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2220",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2220&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2274",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2274&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2278",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2278&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2281",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2281&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=232",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=232&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2335",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2335&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2340",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2340&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2395",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2395&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2401",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2401&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=242",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=242&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2444",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2444&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2461",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2461&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2517",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2517&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2521",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2521&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2533",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2533&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2535",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2535&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2581",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2581&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2641",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2641&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2702",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2702&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2758",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2758&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2761",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2761&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2820",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2820&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2872",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2872&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2880",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2880&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2917",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2917&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2942",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2942&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2997",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2997&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=2999",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=2999&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=30",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=30&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3000",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3000&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=305",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=305&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3061",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3061&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3121",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3121&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3168",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3168&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3177",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3177&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3179",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3179&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=3181",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=3181&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=350",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=350&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=357",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=357&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=361",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=361&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=382",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=382&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=387",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=387&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=422",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=422&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=455",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=455&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=456",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=456&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=467",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=467&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=481",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=481&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=514",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=514&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=515",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=515&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=540",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=540&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=57",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=57&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=576",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=576&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=599",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=599&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=6",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=6&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=60",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=60&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=600",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=600&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=648",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=648&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=662",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=662&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=721",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=721&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=74",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=74&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=781",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=781&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=789",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=789&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=79",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=79&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=790",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=790&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=824",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=824&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=840",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=840&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=900",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=900&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=954",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=954&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=961",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=961&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=964",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=964&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    },
+    {
+      "url": "https://youtu.be/Ii-ji-2BgRI?t=965",
+      "status": 204,
+      "final_url": "https://www.youtube.com/watch?t=965&v=Ii-ji-2BgRI&feature=youtu.be",
+      "method": "HEAD",
+      "error": null
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://www.adobe.com/express/learn/blog/chatgpt-vs-google-search-statistics",
+      "status": 403,
+      "final_url": "https://www.adobe.com/express/learn/blog/chatgpt-vs-google-search-statistics",
+      "method": "GET-range",
+      "error": null
+    }
+  ]
+}

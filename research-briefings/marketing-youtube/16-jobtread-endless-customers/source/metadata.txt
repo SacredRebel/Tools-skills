@@ -1,0 +1,95 @@
+id: Ii-ji-2BgRI
+title: Endless Customers for Home Services | Marcus Sheridan | JobTread Connect 2026
+author: JobTread
+length_seconds: 3245
+publish_date: 20260121
+view_count: 1176
+like_count: 22
+comment_count: 4
+channel_follower_count: 5820
+language: en
+thumbnail_url: https://i.ytimg.com/vi/Ii-ji-2BgRI/maxresdefault.jpg
+via: yt-dlp direct dump-json
+note: initial fetch_and_chunk metadata success was overwritten by a transient second-run parse failure; canonical metadata rebuilt from direct yt-dlp dump
+
+chapters:
+  01. [00:00:00] Introduction and Marcus Sheridan's Impact
+  02. [00:01:14] Marcus Sheridan Takes the Stage
+  03. [00:01:40] The Evolution of the Trades Industry
+  04. [00:02:46] The 2008 Financial Crisis and Its Impact
+  05. [00:05:05] The Birth of 'They Ask, You Answer'
+  06. [00:06:22] Introduction to Endless Customers
+  07. [00:07:35] The Importance of Trust in Business
+  08. [00:08:34] The Rise of AI and Its Impact on Search
+  09. [00:13:09] AI Trust Signals and Their Importance
+  10. [00:16:04] The Four Pillars of a Known and Trusted Brand
+  11. [00:26:31] The Power of Addressing Customer Questions
+  12. [00:27:04] Tracking Revenue from Content
+  13. [00:28:51] Creating the Perfect Pricing Page
+  14. [00:29:57] Addressing Customer Concerns Openly
+  15. [00:31:30] The Importance of Honest Comparisons
+  16. [00:33:16] Dominating 'Best' Searches with Transparency
+  17. [00:36:51] The Rise of Self-Service Tools
+  18. [00:42:13] The Future of Online Estimators
+  19. [00:48:37] The Impact of Assignment Selling
+  20. [00:52:57] Final Thoughts and Encouragement
+
+description:
+Marcus Sheridan, Author | Entrepreneur | Master Storyteller
+
+Based on Marcus Sheridan’s bestselling book They Ask, You Answer—named a “Top 5 Marketing Book of All Time” and with over 100,000 copies sold—Endless Customers shows home service and home improvement companies how to earn trust, attract qualified homeowners, and grow in the AI era. Learn what today’s digital-first homeowners expect, how to use content, video, and self-service tools to meet them where they are, and why businesses that embrace transparency and empowerment win more leads, sales, and lifelong customers.
+
+---
+00:00 Introduction and Marcus Sheridan's Impact
+01:14 Marcus Sheridan Takes the Stage
+01:40 The Evolution of the Trades Industry
+02:46 The 2008 Financial Crisis and Its Impact
+05:05 The Birth of 'They Ask, You Answer'
+06:22 Introduction to Endless Customers
+07:35 The Importance of Trust in Business
+08:34 The Rise of AI and Its Impact on Search
+13:09 AI Trust Signals and Their Importance
+16:04 The Four Pillars of a Known and Trusted Brand
+26:31 The Power of Addressing Customer Questions
+27:04 Tracking Revenue from Content
+28:51 Creating the Perfect Pricing Page
+29:57 Addressing Customer Concerns Openly
+31:30 The Importance of Honest Comparisons
+33:16 Dominating 'Best' Searches with Transparency
+36:51 The Rise of Self-Service Tools
+42:13 The Future of Online Estimators
+48:37 The Impact of Assignment Selling
+52:57 Final Thoughts and Encouragement
+---
+
+What is JobTread Connect?
+The annual JobTread Connect User Conference is an exclusive three-day event that offers JobTread users a unique opportunity to learn, share, and grow.
+
+Join us to connect live with JobTread staff, industry experts, and peers to gain the knowledge and resources needed to elevate your business. With inspiring keynotes, educational breakouts, hands-on workshops, this event is essential for anyone looking to grow and improve their business!
+
+Why Attend Connect?
+JobTread Connect brings together everything you need to build a better business. Whether you're a seasoned contractor or just getting started with JobTread, this is the one event you can't afford to miss.
+
+75+ Education Sessions
+Become a JobTread Pro and gain insights from top industry experts.
+
+1,000+ Contractors
+Network with similar businesses, exchange ideas, and share best practices.
+
+50+ Trusted Partners
+Discover solutions and services to help you grow your business faster.
+
+Countless Tips & Tricks
+Walk away with actionable strategies to improve your business operations.
+
+Face to Face Support
+Go behind the scenes and connect with the people behind the software.
+
+Free Food, Drinks, & Fun
+Enjoy all meals, coffee breaks, happy hours, and social events at no added cost.
+
+Bring Your Entire Team
+JobTread Connect offers something for everyone, with multiple tracks and sessions covering every aspect of using JobTread.
+
+What's Included in Your Registration?
+Get incredible value for your money with JobTread Connect’s comprehensive conference experience.

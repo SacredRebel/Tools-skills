@@ -1,0 +1,155 @@
+# The Rise of Self-Service Tools  [00:36:51 - 00:42:13]
+[00:36:53] recently did a study that says 75% of
+[00:36:55] all buyers would prefer to have a
+[00:36:56] seller-free sales experience. What does
+[00:36:58] this mean? It doesn't mean they don't
+[00:37:00] like you. It just MEANS THEY DON'T WANT
+[00:37:02] TO TALK TO YOU UNTIL THEY are ready,
+[00:37:05] until they're confident, until they're
+[00:37:06] comfortable, until they're informed. So,
+[00:37:08] your job is to help them feel informed
+[00:37:10] and to help them feel like they're in
+[00:37:12] control. They're in charge. HOW DO YOU
+[00:37:13] DO THAT? YOU DO IT THROUGH WHAT'S CALLED
+[00:37:15] SELF-SERVICE. NOW, we talk about this a
+[00:37:17] ton and endless customers. I don't have
+[00:37:20] time to talk about each type of
+[00:37:22] self-service tool, but I can tell you
+[00:37:26] each one of these allows the buyer to do
+[00:37:28] an interactive tool on your website. And
+[00:37:32] by doing that, they're able to get an
+[00:37:34] answer or take an action that previously
+[00:37:37] they would have had to have done by
+[00:37:38] talking with a human first. So, an
+[00:37:41] assessment tool gives them a score. A
+[00:37:44] selection tool allows them to choose
+[00:37:46] between options. So, hypothetically,
+[00:37:47] let's say that you're a patio contractor
+[00:37:50] and you want to put a create a tool on
+[00:37:53] your site that says, "What is the best
+[00:37:55] type of patio for me?" They answer a
+[00:37:58] series of questions and at the end they
+[00:37:59] get a recommendation for the right type
+[00:38:01] of surface or the right color or
+[00:38:03] whatever material, whatever that might
+[00:38:04] be. That's an example of a self-
+[00:38:06] selection tool, self-configurator tools
+[00:38:08] that allows people to build the thing
+[00:38:11] they're interested in. This is going to
+[00:38:12] be a major part of home improvement
+[00:38:14] going forward, especially now that the
+[00:38:17] tools AI is making it simpler for the
+[00:38:20] homeowner without CAD skills, without
+[00:38:22] pool studio or whatever that
+[00:38:24] construction software was, that design
+[00:38:26] software. Now, everyone is going to be
+[00:38:28] able to do this. And those companies
+[00:38:29] that lean into this on the front end
+[00:38:31] with their site, you're going to see
+[00:38:32] homeowners starting to come to you with
+[00:38:34] very nice professional designs that they
+[00:38:36] did through tools ideally on your
+[00:38:40] website. Then you've got self-pricing,
+[00:38:43] which we're going to talk about in
+[00:38:44] self-scheduling, which is when they can
+[00:38:45] schedule time often times with a
+[00:38:47] salesperson without having to talk to a
+[00:38:50] human first. Now each one of these
+[00:38:53] because it's interactive creates what's
+[00:38:55] called sunk cost fallacy which means the
+[00:38:58] person is more invested now in that
+[00:39:00] organization and they desire strongly to
+[00:39:03] work with them more because of that
+[00:39:05] interaction. Now let me show you how
+[00:39:07] this completely revolutionized
+[00:39:08] riverpools. With riverpools we've got
+[00:39:11] different tools that we help people to
+[00:39:14] have these interactive experiences. If
+[00:39:16] you go to our site, you're able to see a
+[00:39:19] tool that enables you to choose what is
+[00:39:21] the best type of inground pool for me.
+[00:39:23] AND WE LITERALLY recommend in this tool
+[00:39:26] for many of the people that they don't
+[00:39:27] buy fiberglass and that's all we sell.
+[00:39:30] We have a tool that helps people choose
+[00:39:32] the perfect shape based on their needs
+[00:39:35] interactive. But we also were the first
+[00:39:37] in the industry to have a pricing
+[00:39:39] estimator. Now, this is the part that is
+[00:39:41] going to really shock many of you. what
+[00:39:43] I'm going to show you here in a couple
+[00:39:45] in in just a minute. Sell pricing is
+[00:39:47] changing the world. And people told us
+[00:39:50] there's no way you could have an
+[00:39:51] estimator because you're now a
+[00:39:53] manufacturer. You see, we became a
+[00:39:54] manufacturer. We had dealers all over
+[00:39:55] the country. How do you have an
+[00:39:56] estimator? Well, you give ranges because
+[00:39:59] the key is not necessarily to have a
+[00:40:01] quote tool. You want to have an estimate
+[00:40:04] tool on your site. And oh, by the way,
+[00:40:06] that's what AI wants you to have and
+[00:40:07] that's what Google wants you to have, as
+[00:40:09] I'm going to show you in a second. So,
+[00:40:10] how does this work? You go to the
+[00:40:12] Riverpool site. You say, "I want to
+[00:40:13] build and price my pool." We show you
+[00:40:15] the different shapes and sizes. You get
+[00:40:16] to choose the different shapes you want.
+[00:40:18] Once you choose the shape you want,
+[00:40:20] we're going to tell you what you get
+[00:40:21] with the base package. We're going to
+[00:40:22] explain that to you like we're walking
+[00:40:24] you through the sales process. As we're
+[00:40:26] doing that, and once you do that, now
+[00:40:27] you get to choose things like, "Okay,
+[00:40:29] what type of patio do I want with my
+[00:40:31] pool? Do I want it to be regular
+[00:40:32] concrete? Do I want it to be stamped
+[00:40:34] concrete? Do I want it to be pavers? Do
+[00:40:35] I want it to be stone?" We explain each
+[00:40:37] one as we go. Once they choose that,
+[00:40:39] then they're able to choose their
+[00:40:41] upgrades. Once they choose their
+[00:40:43] upgrades, by the way, each one, if you
+[00:40:44] notice, has a what is this next to it
+[00:40:46] where they can learn what it is. So,
+[00:40:48] they're being educated as they go.
+[00:40:50] They're more informed. Then they're able
+[00:40:52] to see hidden costs even, which this
+[00:40:55] industry is famous for. We make them
+[00:40:57] aware of what are some of those hidden
+[00:40:59] costs that might come up during the
+[00:41:01] project. And then finally, we've got the
+[00:41:03] gate or the form that they fill out.
+[00:41:05] Once they fill this form out, they get
+[00:41:07] an instant estimate sent to them in that
+[00:41:10] moment. Now, this is where the magic
+[00:41:12] occurs because they're invested. Because
+[00:41:14] they're invested, they fill out the
+[00:41:16] form, they get a return, something that
+[00:41:18] no other contractor or most contractors
+[00:41:20] aren't willing to give. And you now get
+[00:41:22] the lead. What do they see as a result
+[00:41:25] of this? What they see, and you can see
+[00:41:27] it on the screen, they get a report
+[00:41:29] basically of everything they said. But
+[00:41:30] look at the bottom left. THEY SEE A
+[00:41:33] BALLPARK PRICE RANGE. That's the key.
+[00:41:36] You notice we didn't say, "Here's your
+[00:41:37] quote. Here's a ballpark price range,
+[00:41:40] which is what everybody wants at the
+[00:41:41] beginning of the JOURNEY ANYWAY. YOU'RE
+[00:41:43] NOT PUTTING YOURSELF IN A CORNER. And it
+[00:41:46] says $12 to $160,000.
+[00:41:49] Estimated monthly payment. We give a
+[00:41:51] ballpark price range for their monthly
+[00:41:54] payment. This became along with they ask
+[00:41:57] you answer the most important marketing
+[00:41:59] thing we ever did at Riverpools. What
+[00:42:01] was the result? During the summertime,
+[00:42:03] during the summertime, a tool like this
+[00:42:05] could get 100 to 200 leads a day.
+[00:42:08] Now,
+[00:42:11] are you willing to do this? Well,

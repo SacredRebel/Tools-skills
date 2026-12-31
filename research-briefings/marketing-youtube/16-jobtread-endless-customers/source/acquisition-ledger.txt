@@ -1,0 +1,25 @@
+Acquisition ledger — YouTube video Ii-ji-2BgRI
+Compiled 2026-12-31. Video/audio media bytes: 0.
+
+Retained acquisition artifacts (byte sizes):
+metadata.txt .................... 4,715
+yt-dlp-dump.raw.json ............ 582,568
+transcript.json ................. 118,458
+tags.txt ........................ 317
+thumb.webp ...................... 82,870
+sb.mhtml ........................ 1,283,947
+VIDEO-ARTIFACT SUBTOTAL ......... 2,072,875 bytes
+
+External verification PDFs retained:
+gartner-research.pdf ............ 914,760
+gartner-b2b-buying-report.pdf ... 471,671
+VERIFICATION-PDF SUBTOTAL ....... 1,386,431 bytes
+
+TOTAL COUNTED ................... 3,459,306 bytes
+
+Notes:
+- yt-dlp-dump.raw.json and sb.mhtml are retained in the extraction cache `crv-out/yt-Ii-ji-2BgRI/` as working evidence; the canonical source archive carries lean metadata, captions, chapter chunks, tags, thumbnail, selected frames and verification artifacts.
+- metadata-select.json / metadata-summary.json, transcript.txt, chapter files, visual-transcriptions, frame crops, contact sheets and the embedded base64 renditions are derived locally and are not counted as additional acquisition artifacts.
+- The byte total is an exact retained-artifact ledger, not a claim of unique network payload bytes; lean metadata and the raw dump necessarily overlap in content.
+- Additional verification web pages were accessed through search/web fetch but were not byte-metered or retained, so they are not included in the acquisition total.
+- No video or audio stream bytes were downloaded. Media bytes remain zero.
