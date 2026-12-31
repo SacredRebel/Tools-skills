@@ -36,10 +36,10 @@
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ✅ complete | `22-ben-heath-facebook-ads-small-budget/` | ✅ this commit |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ✅ complete | `24-luxury-client-experience-referrals/` | ✅ this commit |
-| 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ✅ complete | \`25-selling-to-rich-people-codie-sanchez/\` | ✅ this commit |
+| 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ✅ complete | `25-selling-to-rich-people-codie-sanchez/` | ✅ this commit |
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ✅ complete | `26-cgn-6-step-marketing-strategy/` | ✅ this commit |
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ✅ complete | `27-bathroom-remodeling-9m-to-101m/` | ✅ this commit |
-| 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ⬜ queued | | |
+| 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ✅ complete | `28-30x40-architecture-clients/` | ✅ this commit |
 | 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ⬜ queued | | |
 | 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ⬜ queued | | |
 
@@ -246,6 +246,15 @@
 *Forensic catches: the $9.5M baseline exists only in the speaker's own posts (Power100 says $8.2M, ActiveProspect says $10M); the host's "doing 9.5 million when you joined" compresses the 2020 baseline into the March 2021 start date; "launching in 32 new markets" is 36 minus 4 arithmetic over five years, not a campaign; no conversion rate, cost per lead, close rate or sales revenue is ever disclosed; the lead scoring agency is never named (and remains unidentified externally — Opta exists in the category but no Zintex tie); the AI voice vendor is never named (best evidence: Regal.ai); the veterans-program mechanics may be marketing structure as much as generosity; auto-captions needed 35 visible corrections including Rilla misheard as "RI/real" three times.*
 *Fitness: strong transfer for funnel-stage definition, per-source kill criteria applied to hours not dollars, response-speed discipline, open quality-opportunity definitions, capacity-before-demand sequencing, boring trust deposits, seasonal effort calendars and mistake ownership. No transfer for purchased leads, retail agents, TV brand campaigns, credit-scored suppression or market-count replication. Reject-and-name: nothing in the transferable layer requires deception; credit suppression, AI voice and call recording carry FCRA/ECOA, bot-disclosure (CA BPC §17940-43) and all-party-consent duties the video never mentions — copying them without legal review is rejected.*
 
+**From 28 — Eric Reinholdt / 30X40 architecture-client acquisition mirror:**
+1. The unique delta is the buyer-side mirror: architects are trying to win trust by answering cost/schedule/team/problem questions, publishing process proof, curating a focused portfolio, saving referral partners time and measuring where leads originate. A materials supplier can enter before specification as a truthful technical/commercial input — not as another interruptive product pitch.
+2. Referrals must be earned and then asked for; the named professional nodes are realtors, contractors and other architects, and the sample site analysis shows the power of one bounded artifact. The supplier analogue is the free line-by-line plan-pricing offer plus cost-driver, lead-time, responsibility-map and specification-readiness artifacts with explicit scope, assumptions, exclusions and capacity.
+3. Portfolio-as-mirror is both a targeting and self-audit rule. Read architects' visible work before outreach; publish only supplier proof that matches desired professional buyers; use labeled sample/hypothetical estimate or 3D artifacts until real permissioned proof exists. Never fill the gap with fake US projects, reviews or stock-photo theater.
+4. The content system is an asset cascade: one search-aware pillar answer becomes platform-native visual/process pieces, a permissioned educational email sequence and an attribution habit. The no-face supplier translation is artifact-led motion — plans, quote rows, details, lead-time flows and 3D walkthroughs — not imitation of Reinholdt's personal creator brand or purchase of his 2019 camera gear.
+5. The ethical boundary is sharp: the video's $1,000-per-converted-lead thought experiment cannot be copied into architect-supplier relationships. NCARB/AIA conflict rules make hidden compensation for specification, endorsement or referral influence a kickback hazard; supplier education must remain transparent and architect-judgment-neutral.
+*Forensic catches: the referral-to-content-majority shift, jobs from every social platform, drum-teacher causality, bigger-firm social neglect, hashtag discovery and follower-count value are self-reported or unverified. No lead log, conversion rate, client artifact or analytics dashboard appears. Mailchimp's roughly 2,000-contact free-tier line was historically plausible but is stale in 2026. The video itself is top-of-funnel for courses/products, and the examined gear/music paths carry Amazon/Artlist affiliate parameters without a clear archived-description disclosure.*
+*Fitness: PARTIAL — strong buyer-intelligence, low-budget artifact, referral-ecosystem, email-nurture and attribution fit; weak direct fit for copying the architect personal brand, camera purchases, follower valuation, dated 2019 platform mechanics or paid-lead bounties. Dedupe: this is the mirror of videos 06/07 supplier-side specification doctrine, not a replacement for current Instagram/LinkedIn execution or Sheridan-style pricing transparency.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -253,7 +262,7 @@
 
 ### Video 22 lessons
 
-1. Small-budget Meta is a conversion-volume problem before a patience problem:  /month buys only 4-16 raw leads at benchmark CPLs, while 50 weekly optimization events cost \,867-\,250. Calculate feasible CPL, close rate, CAC and learning volume BEFORE any launch.
+1. Small-budget Meta is a conversion-volume problem before a patience problem: $600/month buys only 4-16 raw leads at benchmark CPLs, while 50 weekly optimization events cost $1,867-$7,250. Calculate feasible CPL, close rate, CAC and learning volume BEFORE any launch.
 2. One offer, one campaign, few variables, no emotional micro-editing — but consolidation cannot manufacture conversion density. Lifetime/account spending cap is the hard cash backstop.
 3. Buyer qualification lives in creative, offer and form — Advantage+ treats job-title targeting as suggestions; housing-related creative may trigger special-category restrictions.
 4. Meta Instant Forms cannot receive plan files — the send-plans funnel needs a secure website upload flow or post-submit upload link.
@@ -276,6 +285,15 @@
 3. EGO only in corrected form: factual respect, evidence-backed gap, buyer-stated outcome — never compliments as a status-insecurity yes ladder.
 4. State a defensible price once, with scope/assumptions/exclusions, then stop talking. No pre-discounting, no padding for later negotiation.
 5. Replace "just checking in" with Point-Proof-Path and close with control: follow-up names the project issue, adds a real observation or proof artifact, offers a low-pressure next step. Fitness: PARTIAL — adapt to estimate reviews and B2B; class binaries, ego pressure and emotional theater rejected or bounded.
+
+
+### Video 28 lessons
+
+1. Build supplier assets around the architect's first client-meeting questions: cost logic, procurement schedule/lead time, team/responsibility interfaces and problem/risk reduction. These are the points where technical supplier input can help the architect win trust.
+2. Treat free line-by-line plan pricing as the bounded value-first artifact: one plan set or schedule in, line-item budget logic plus assumptions/exclusions/missing questions out, truthful turnaround and capacity, optional review only.
+3. Use portfolio evidence and hyperlocal listening for manual targeting; engage publicly with useful technical contributions before any private ask. Never mass-tag, buy lists, automate cold calls/texts or make the first message a request for time.
+4. Atomize artifact-led proof without a face: annotated details, estimate excerpts, lead-time flows, comparison matrices, plan/quote screen recordings and labeled 3D samples. Then use consent-based educational follow-up, not pressure.
+5. Ask “Great to meet you — how did you find us?” every time and record source/artifact/role/project type. Protect the ethics boundary: no paid specification influence, hidden referral compensation or fabricated proof.
 
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
@@ -308,6 +326,7 @@
 | 23 | 999,289 |
 | 24 | 1,556,149 |
 | 27 | 2,930,413 |
+| 28 | 1,072,866 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
@@ -324,3 +343,5 @@ Video 23 note: the 999,289-byte total is an exact acquisition proxy consisting o
 Video 24 note: the 1,556,149-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, manually created transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
 
 Video 27 note: the 2,930,413-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, auto-generated transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montage, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
+
+Video 28 note: the 1,072,866-byte total is an exact counted acquisition total consisting of probe metadata 2,526 bytes, full yt-dlp/player metadata 750,216 bytes retained in the extraction cache, manual English transcript JSON 34,293 bytes, tags 472 bytes, thumbnail 38,606 bytes, storyboard MHTML 139,666 bytes and the NCARB Model Rules PDF 107,087 bytes. Compact metadata, transcript renderings, chapter/chunk slices, frame crops, montages, validation files and HTML embeds are derivatives. Verification web pages/redirect checks are disclosed in `source/tool-verification.md` and `source/redirect-evidence.json` but not byte-metered. Video/audio media bytes remain zero.

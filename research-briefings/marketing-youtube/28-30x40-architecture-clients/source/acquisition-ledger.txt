@@ -1,0 +1,47 @@
+ACQUISITION LEDGER — yt-GfaCN0-RkP0
+Compiled: 2026-12-31
+
+COUNTED VIDEO/RESEARCH ACQUISITION ARTIFACTS
+
+metadata.txt                  2,526 bytes   probe metadata/description/chapters
+player-response.json        750,216 bytes   yt-dlp metadata/player response, retained in extraction cache only
+transcript.json              34,293 bytes   manual English captions, 270 snippets
+tags.txt                        472 bytes   YoutubeTags/yt-dlp tag record
+thumb.webp                   38,606 bytes   original 1280x720 thumbnail
+sb.mhtml                    139,666 bytes   YouTube storyboard MHTML archive
+ncarb-rules.pdf             107,087 bytes   NCARB Model Rules of Conduct research artifact
+                            -----------
+TOTAL COUNTED             1,072,866 bytes
+
+MEDIA BYTES: 0
+No YouTube video or audio stream/format was downloaded.
+
+DERIVED LOCAL TRANSFORMS — NOT COUNTED AS NEW ACQUISITION
+
+metadata-compact.json           compact selected metadata fields derived from player-response.json
+transcript.txt                  timestamped rendering of transcript.json
+chapters/*.txt                  chapter transcript slices
+chunks/*.txt                    transcript chunk slices
+frames/*.jpg                    storyboard crops extracted locally from sb.mhtml sprites
+frames/key-*-560.jpg            enlarged local derivatives for embedded visual reading
+frames/montage-12.jpg           local montage transform
+ncarb-rules.txt                 local text extraction of ncarb-rules.pdf
+index.html embedded base64      local transform of the same image bytes
+
+VERIFICATION WEB PAGES/SEARCHES
+
+Ordinary web-search and web-page verification payloads for tools, platform facts,
+course prices, AIA/FTC guidance, Google/Mailchimp/Canon documentation and similar
+sources are not byte-metered by this pipeline, consistent with prior marketing-youtube
+briefings. `redirect-evidence.json` is a small local record of HTTP status/Location
+headers from verification redirects; `photo-gear-snippets.txt` is a small local extract
+of relevant text from the verified 30X40 gear page. Both document verification and are
+not included in the counted video-acquisition total above.
+
+ARCHIVE RETENTION NOTE
+
+The multi-field `player-response.json` remains in the extraction cache
+`crv-out/yt-GfaCN0-RkP0/` but is not copied into this public source folder. The
+compact `metadata-compact.json` archived here preserves the fields needed for review:
+identity, channel, engagement counts, duration, upload date/timestamp, tags,
+description, chapters, thumbnail URL, visibility/embed status and caption notes.

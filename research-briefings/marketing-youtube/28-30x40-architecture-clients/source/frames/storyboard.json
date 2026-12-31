@@ -1,0 +1,66 @@
+{
+ "sprites": 5,
+ "frames": 124,
+ "layout": [
+  {
+   "sprite": 0,
+   "size": [
+    800,
+    450
+   ],
+   "grid": [
+    5,
+    5
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 1,
+   "size": [
+    800,
+    450
+   ],
+   "grid": [
+    5,
+    5
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 2,
+   "size": [
+    800,
+    450
+   ],
+   "grid": [
+    5,
+    5
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 3,
+   "size": [
+    800,
+    450
+   ],
+   "grid": [
+    5,
+    5
+   ],
+   "partial": false
+  },
+  {
+   "sprite": 4,
+   "size": [
+    800,
+    450
+   ],
+   "grid": [
+    5,
+    5
+   ],
+   "partial": false
+  }
+ ]
+}
