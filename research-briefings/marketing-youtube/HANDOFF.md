@@ -22,7 +22,7 @@
 | 8 | [Building Product AI Visibility — GreenCE](https://www.youtube.com/watch?v=ezp28fgcrxw) | 44m | B | ✅ complete | `08-greence-ai-visibility-specifications/` | ✅ this commit |
 | 9 | [Convert Customers With Cold Emails — YC](https://www.youtube.com/watch?v=7Kh_fpxP1yY) | 33m | C | ✅ complete | `09-yc-cold-emails/` | ✅ this commit |
 | 10 | [Follow-Up System Home Services — Steve Hunsaker](https://www.youtube.com/watch?v=NAARYMenrBU) | 12m | C | ⬜ queued | | |
-| 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ⬜ queued | | |
+| 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ✅ complete | `11-bensman-followup-worst-vs-best/` | ✅ this commit |
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ⬜ queued | | |
 | 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ⬜ queued | | |
 | 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ⬜ queued | | |
@@ -54,6 +54,14 @@
 | Test — 3 made-up requests through the skill | ⬜ |
 
 ## Top lessons per video (accumulates as videos land)
+
+**From 11 — Bensman worst-vs-best follow-up:**
+1. Never end an interaction in fog: before any conversation closes, the next step is named, dated, owned and useful to the buyer — propose, don't presume
+2. The four-part follow-up message formula: gratitude, one project-specific detail proving attention, next step with buyer homework, thank+invitation — 'just checking in' fails all four
+3. Buyer homework is the most underused B2B follow-up device: circle-one-line, send-just-the-revision, forward-the-stuck-question — follow-up that serves the buyer inside processes we can't see
+4. Backup offer ladder: downgrade the commitment never to zero — full review -> 15-min single-scope call -> annotated artifact to a named person on a named date
+5. Three terminal states not two: yes-advance, no-suppressed, not-now-with-timing calendared — permission is conversion optimization, not softness
+*Heaviest fitness translation of the series: 19-row worst-vs-best translation table; assumptive-close presumption and close-on-the-spot pressure rejected, substance kept.*
 
 **From 01 — YC first 10 customers:**
 1. The staged sequence: customers 1-3 from warm network/one-intro-away trust, 4-10 manual unscalable work, 10-50 automation ONLY after proof and a message worth scaling
@@ -140,6 +148,7 @@
 | 3 | 1,479,386 |
 | 4 | 509,800 |
 | 5 | 1,147,472 |
+| 11 | 256,848 |
 | 6 | 16,037,478 |
 | 7 | 2,482,993 |
 | 8 | 2,354,925 |
