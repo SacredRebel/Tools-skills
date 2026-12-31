@@ -1,0 +1,891 @@
+[00:00:00] If you think you need hundreds of
+[00:00:01] thousands of dollars to succeed with
+[00:00:02] Facebook ads,
+[00:00:04] I've got good news for you. You
+[00:00:05] absolutely can succeed with a small
+[00:00:08] Facebook ads budget, and in this video,
+[00:00:09] I'm going to show you how. So, let's
+[00:00:11] start by quickly defining what a small
+[00:00:13] Facebook ads budget actually is. So, I
+[00:00:15] would classify a small Facebook ads
+[00:00:17] budget as anything less than $3,000 per
+[00:00:20] month, so $100 or so per day. And I
+[00:00:23] totally get that for a lot of people
+[00:00:24] watching that, they would be like,
+[00:00:26] "That's a small Facebook ads budget. I
+[00:00:27] can't spend that or anywhere near it." I
+[00:00:30] totally get that. I understand. I
+[00:00:31] started my business with no money. I
+[00:00:33] couldn't have spent anywhere near that.
+[00:00:34] I started working with clients that
+[00:00:36] couldn't have spent anywhere near that.
+[00:00:37] So, I know for a lot of people that
+[00:00:38] would not seem small, but when you've
+[00:00:40] had the experience that I've had running
+[00:00:42] campaigns with as little as $100 a month
+[00:00:44] right at the beginning, all the way up
+[00:00:46] to clients that were spending multiple
+[00:00:47] millions per month, $3,000 or less seems
+[00:00:50] like a good line to draw and a good
+[00:00:52] classification because there are things
+[00:00:53] that need to change in terms of your
+[00:00:56] strategy and how you're approaching
+[00:00:57] things. Things that we're going to go
+[00:00:58] through in this video if you are
+[00:00:59] spending less than that. Within a small
+[00:01:01] budget, I classify a tiny Facebook ads
+[00:01:04] budget as $600 per month or less, so $20
+[00:01:08] or less per day, which is also where a
+[00:01:09] lot of businesses start. I certainly
+[00:01:11] started in the tiny budget category,
+[00:01:13] upgraded to small budgets, and we've
+[00:01:14] gone on to to much larger things since.
+[00:01:16] But, the important thing to know is that
+[00:01:18] you can succeed with a small or a tiny
+[00:01:19] budget, but there are changes you need
+[00:01:21] to make. You need to do things
+[00:01:22] differently than what might be the
+[00:01:24] default way of doing things and
+[00:01:25] conventional strategy that you may well
+[00:01:27] have seen. So, let's uh let's run
+[00:01:30] through those now. Starting with the
+[00:01:31] first point, which is don't helicopter
+[00:01:34] parent your ad campaigns.
+[00:01:36] So, a lot of you will already be
+[00:01:37] familiar with this, but Meta ads, when
+[00:01:40] you create a new campaign or a new ad
+[00:01:42] set or make an adjustment to a campaign
+[00:01:45] ad set, will go through the learning
+[00:01:47] phase. Now, during the learning phase,
+[00:01:49] Meta is going through
+[00:01:51] really fast iterations of tests to try
+[00:01:54] and get you the the result. So, if you
+[00:01:56] set up your campaign for sales, for
+[00:01:57] example, Meta's going to test who within
+[00:02:00] your target audience should actually see
+[00:02:02] your ads to get you the best results.
+[00:02:03] And some of those tests might go really
+[00:02:05] well, you get great results, and some of
+[00:02:06] those tests might go really poorly, and
+[00:02:07] you get terrible results. They're going
+[00:02:08] to test what should ad impression
+[00:02:10] frequency look like. Should we do lots
+[00:02:12] of ad impressions to each individual
+[00:02:14] user in a short time period, or should
+[00:02:15] we space out those ad impressions? Which
+[00:02:17] of the ads within your ad set should we
+[00:02:19] put in front of people? Which placement
+[00:02:21] options perform best? What time of day
+[00:02:23] is the best to advertise? What the week
+[00:02:25] is the best to advertise? So, all these
+[00:02:26] variables that Meta's going to test to
+[00:02:28] try and get you the best results
+[00:02:29] possible, sales, leads, whatever it is
+[00:02:31] you've optimized your campaign for.
+[00:02:33] So, that's happening all the time.
+[00:02:36] Meta's constantly testing, but they're
+[00:02:37] testing much more aggressively during
+[00:02:40] the learning phase, like I said, when
+[00:02:42] you first launch your campaign, ad set,
+[00:02:43] etc. So, your results during that time
+[00:02:45] period are very volatile. You can have
+[00:02:48] great results, poor results, they're all
+[00:02:49] over the place. If you make a
+[00:02:51] significant adjustment to a campaign, ad
+[00:02:54] set, so for example, you create a new
+[00:02:56] ad, you change some of the settings at
+[00:02:57] the ad set level, potentially even
+[00:02:58] change some of the settings at the
+[00:02:59] campaign level, you will re-enter the
+[00:03:02] learning phase. The learning phase lasts
+[00:03:04] typically, let's say, 24 to 48 hours,
+[00:03:06] but it is dependent on conversion
+[00:03:08] volume. So, the more conversions you
+[00:03:10] generate, the faster Meta is able to
+[00:03:12] learn, because they have more data,
+[00:03:14] and the shorter that learning phase will
+[00:03:16] last, too. So, if you're working on a
+[00:03:18] campaign that's generating thousands of
+[00:03:19] sales a day, the learning phase can last
+[00:03:22] hardly any time at all, because you
+[00:03:23] really quickly have a lot of data.
+[00:03:25] Meta's like, "Right, got it. Made the
+[00:03:26] adjustments, new ads, understand it. We
+[00:03:28] tested it. We worked out this is the way
+[00:03:29] to go, and we're off."
+[00:03:31] The smaller your budget, typically, the
+[00:03:33] lower number of conversions you're going
+[00:03:34] to generate, the longer it is going to
+[00:03:37] take for you to exit the learning phase.
+[00:03:38] So, if you are helicopter parenting your
+[00:03:40] ad campaigns, you're constantly in
+[00:03:42] there, constantly making tweaks and
+[00:03:44] adjustments, you keep re-entering the
+[00:03:46] learning phase, you're not allowing Meta
+[00:03:48] time to optimize and get you the best
+[00:03:51] performance possible. So, what I
+[00:03:53] typically recommend advertisers do is
+[00:03:55] try and set an optimization schedule.
+[00:03:59] So, decide I'm going to adjust my
+[00:04:01] campaigns no more than once every 7 days
+[00:04:04] or 10 days. And you need to extend that
+[00:04:07] time period because you are operating
+[00:04:09] with a small budget and you are going to
+[00:04:10] typically be generating lower conversion
+[00:04:12] volumes. Now, you might
+[00:04:14] set that schedule and realize that
+[00:04:16] actually we could adjust more often
+[00:04:17] this. We are getting good data within
+[00:04:18] those time periods or you need to extend
+[00:04:20] it and go the other way. That's going to
+[00:04:21] depend on your business. Even within
+[00:04:23] small budgets, if you're running an ad
+[00:04:24] campaign that's designed to generate
+[00:04:25] leads via a lead magnet, you're going to
+[00:04:27] generate many, many more conversions
+[00:04:29] than someone who's selling a high-ticket
+[00:04:30] service well. So, again, you need to
+[00:04:32] adjust the time frame accordingly. There
+[00:04:35] is no one-size-fits-all when it comes
+[00:04:36] time frame. One of the most common
+[00:04:37] questions I get asked and I always say
+[00:04:39] it's based on conversion volume is how
+[00:04:42] often you should be making adjustments.
+[00:04:43] It's not a we do it every 7 days across
+[00:04:45] the board. Some campaigns generate
+[00:04:47] thousands of conversions a day. Some
+[00:04:49] campaigns generate six conversions a
+[00:04:51] week. Well, the campaign that generates
+[00:04:53] six conversions a week, it might take a
+[00:04:54] month to know if a new ad is performing
+[00:04:56] well, whereas the one that's generating
+[00:04:58] thousands a day, it might take 3 hours.
+[00:05:00] Like literally, I'm not over
+[00:05:01] exaggerating that. That can absolutely
+[00:05:02] be the case. So, you need to adjust the
+[00:05:04] time frame according to conversion
+[00:05:06] volume.
+[00:05:07] One of the easiest ways if you're like,
+[00:05:08] "Right, how do I know what's right for
+[00:05:10] me?" is to use a statistical
+[00:05:12] significance calculator. Free online
+[00:05:14] tool, you enter in your numbers and the
+[00:05:16] calculator will tell you, "Ad A is
+[00:05:18] indeed outperforming Ad B with a 90%
+[00:05:21] statistical significance, right?" And
+[00:05:23] then you can go about making decisions.
+[00:05:25] That doesn't mean that you can't do any
+[00:05:28] work on your meta ad campaigns in
+[00:05:31] between those gaps, 7 days, 10 days, 14
+[00:05:33] days, something like that, because you
+[00:05:35] could be producing new ad creative ready
+[00:05:37] to go. You could be analyzing the data,
+[00:05:39] drawing conclusions, and thinking,
+[00:05:40] "Right, okay, this ad had a really good
+[00:05:42] hook rate versus this ad had a much
+[00:05:44] better return on ad spend. Let's take
+[00:05:46] this hook and put it" This sort of
+[00:05:47] analysis I talk about in other videos of
+[00:05:49] of how you go about improving
+[00:05:50] performance. You can be doing that, but
+[00:05:52] when it comes to actually physically
+[00:05:53] making the changes, try and limit
+[00:05:56] yourself. Don't constantly tinker.
+[00:05:59] Okay, second point I want to talk about
+[00:06:00] is to really really get specific about
+[00:06:04] your ideal customers and create ads that
+[00:06:07] are only designed for them, both from an
+[00:06:10] ad copy messaging standpoint, but also
+[00:06:12] in the creative.
+[00:06:14] If you've got a small budget, you don't
+[00:06:16] want to be an also-ran against
+[00:06:18] businesses that have much larger budgets
+[00:06:20] and are going for much larger market
+[00:06:21] share. The way you compete with those
+[00:06:23] bigger businesses that have much larger
+[00:06:25] budgets is you say, "We're not going to
+[00:06:27] touch 99% of this market that
+[00:06:30] technically could buy our product or
+[00:06:31] service. Instead, we're going to be
+[00:06:33] hyper-specific for this 1% or sometimes
+[00:06:36] even less that we can tailor everything
+[00:06:38] towards and we can serve them better
+[00:06:41] than the bigger company that is trying
+[00:06:42] to sell cross-market because we can
+[00:06:45] tailor our offering, but also we can
+[00:06:47] market to them in a way that really
+[00:06:50] resonates with those people. It's a much
+[00:06:52] better way to stand out, to niche down,
+[00:06:55] and to to approach things that way. A
+[00:06:57] lot of smaller businesses, which are
+[00:06:58] typically the ones operating with
+[00:06:59] smaller budgets, they're nervous to do
+[00:07:01] that because they feel like they're
+[00:07:02] missing out on potential sales, but
+[00:07:03] that's poor thinking. Much better to
+[00:07:05] think about it the other way. You are
+[00:07:06] much more likely to stand out in
+[00:07:09] comparison to the competition, which
+[00:07:10] have significant advantages. They're
+[00:07:12] spending a lot more than you. They
+[00:07:13] probably have more brand recognition. A
+[00:07:15] lot more of the market may have bought
+[00:07:16] from them previously, so you have loads
+[00:07:18] of things to overcome. They probably
+[00:07:20] have larger budgets for content creation
+[00:07:22] and ad creative and production. They
+[00:07:24] might be working with influencers. Like,
+[00:07:25] you are up against it against those
+[00:07:27] bigger businesses. How can you win in
+[00:07:29] that scenario? By being more specific.
+[00:07:31] It's why they say there's riches in
+[00:07:33] niches, right? So, how do you go about
+[00:07:34] doing this? So, if you have a customer
+[00:07:36] base already, you've been running ads or
+[00:07:38] you generate customers from other ways,
+[00:07:40] then you can do analysis on those
+[00:07:43] customers and work out which customers
+[00:07:45] are worth the most to you, which either
+[00:07:47] buy again the most or stick around if
+[00:07:49] you're on some sort of recurring or
+[00:07:50] subscription model, which stick around
+[00:07:52] longest. Those will typically often be
+[00:07:54] the ones that give you the less
+[00:07:55] headaches as well. There might be
+[00:07:56] customers that you can make money from,
+[00:07:58] but oh, they're just a nightmare. We
+[00:07:59] don't want to work with them. And go
+[00:08:01] through those and and be like, "Right,
+[00:08:03] you know what? Out of this entire
+[00:08:04] market, we've worked out that this
+[00:08:06] subsection is the best. Those are the
+[00:08:09] people we've worked with. Let's
+[00:08:10] re-engineer our marketing messaging.
+[00:08:12] It's just all about them. Talk about the
+[00:08:14] things they care about, talk about the
+[00:08:16] problems they have specifically, which
+[00:08:18] might differ from the rest of the
+[00:08:19] market, and then really narrow it in."
+[00:08:21] One of the biggest reasons small budgets
+[00:08:22] fail on Meta isn't targeting, it's the
+[00:08:24] creatives. Because testing properly
+[00:08:26] requires variations, and variations cost
+[00:08:28] money. A single UGC video from a
+[00:08:30] creator, hundreds if not thousands of
+[00:08:32] dollars. An agency to consistently
+[00:08:34] produce and test new creatives,
+[00:08:35] thousands if not tens of thousands of
+[00:08:37] dollars per month. And that's before you
+[00:08:39] even know if the ads convert. If you're
+[00:08:41] working with a small budget, that math
+[00:08:42] just doesn't work. Hollow flips that
+[00:08:44] part of the equation. You just paste in
+[00:08:46] only your website URL, and it analyzes
+[00:08:49] your brand voice, positioning, and
+[00:08:50] visuals. Then generates ready-to-publish
+[00:08:52] ads, social posts, and email campaigns.
+[00:08:54] But what makes this powerful for small
+[00:08:56] budgets is the variations. Instead of
+[00:08:58] giving you one creative, it can generate
+[00:09:00] batches of different hooks, angles,
+[00:09:01] formats, and layouts in seconds. You can
+[00:09:03] tweak the size, swap visuals, adjust
+[00:09:05] colors, change the messaging, translate
+[00:09:07] it into another language, or even turn a
+[00:09:09] static image into a video without
+[00:09:11] starting from scratch each time. No
+[00:09:13] prompts, no Canva marathons, no waiting
+[00:09:15] weeks on freelancers. And here's why
+[00:09:16] this matters for small budget
+[00:09:18] advertisers. Meta rewards iteration. The
+[00:09:20] people who win aren't always the ones
+[00:09:22] spending the most, they're the ones
+[00:09:23] testing the most. If you can create 10
+[00:09:25] to 20 creative variations quickly
+[00:09:27] without spending thousands on
+[00:09:28] production, you suddenly have leverage.
+[00:09:30] Instead of spending your budget on
+[00:09:31] creative production, you can spend it on
+[00:09:33] actual ad testing. What used to take
+[00:09:35] hours or cost thousands now takes
+[00:09:38] minutes. For solo founders and small
+[00:09:40] teams, that removes the biggest
+[00:09:41] bottleneck in Facebook ads, producing
+[00:09:43] enough creatives to find a winner. If
+[00:09:45] creative costs have been holding you
+[00:09:46] back from testing properly, Hollow is
+[00:09:48] definitely worth looking at. There is a
+[00:09:50] link in the description and a discount
+[00:09:51] code if you want to try it. So, one of
+[00:09:53] the classic scenarios you'll often see
+[00:09:55] with a lot of businesses
+[00:09:56] that go through that process of
+[00:09:57] analysis, is they will work out we only
+[00:10:00] want to work with high net worth
+[00:10:01] individuals because they spend the most,
+[00:10:03] they give us the least headaches,
+[00:10:04] they're the best either on a BTC or you
+[00:10:06] could do the equivalent of B2B, right?
+[00:10:08] We're only going to work with companies
+[00:10:09] over X revenue.
+[00:10:10] And how would you therefore go about
+[00:10:13] talking to to those people? Well, like I
+[00:10:16] just said, think about the things they
+[00:10:18] really care about from a ben- benefit
+[00:10:19] standpoint. Think about their pain
+[00:10:22] points as well. So, if you are looking
+[00:10:24] to target only the high net worth
+[00:10:26] individuals within your marketplace,
+[00:10:29] don't emphasize the price
+[00:10:30] competitiveness of your product service
+[00:10:33] in comparison to your competition.
+[00:10:34] That's not who you're going after, they
+[00:10:37] don't care about that as much. Instead,
+[00:10:39] emphasize say the time saving or the
+[00:10:41] convenience or the status associated
+[00:10:43] with having a product or service of this
+[00:10:46] quality or of this brand. And things
+[00:10:48] that they are much more likely to be
+[00:10:50] interested in. You buy this once, you
+[00:10:52] don't have to bother with it again, you
+[00:10:53] don't have to worry about it. And and
+[00:10:55] that's going to be different from the
+[00:10:56] rest of the market that might be far
+[00:10:57] more price sensitive or might be
+[00:10:59] interested in different things. So, for
+[00:11:00] example, us as a as an agency, we do I
+[00:11:03] mean, we specialize because we
+[00:11:04] specialize in Meta ads, we specialize in
+[00:11:06] Google ads, we're not like full service
+[00:11:08] and everything else. So, we do this
+[00:11:09] niching within our own service
+[00:11:11] offerings. But within that, we will work
+[00:11:13] with a broad range of of different types
+[00:11:15] of businesses. We work with service and
+[00:11:17] SaaS and e-com and all sorts, right? We
+[00:11:20] now have a large enough team to have
+[00:11:21] specialists within each one of of those
+[00:11:23] fields. But if we were operating with a
+[00:11:25] smaller budget, if we were newer, what
+[00:11:28] we could do is look at all our clients
+[00:11:29] and be like, you know what? E-commerce
+[00:11:31] businesses that generate more than $10
+[00:11:34] million a year in revenue typically are
+[00:11:36] highest value customers. So then we
+[00:11:38] would re-engineer our marketing. You'd
+[00:11:40] see someone like me just creating videos
+[00:11:42] specifically targeted at e-commerce
+[00:11:44] businesses over a certain size. All our
+[00:11:46] ads would be updated specifically to
+[00:11:47] speak to those people. It'd be in the
+[00:11:48] messaging. It'd be what do they care
+[00:11:50] about? They care about scale. They care
+[00:11:52] about maintaining return on ad spend as
+[00:11:54] they scale up. They're not interested in
+[00:11:56] things like lead quality. Doesn't apply
+[00:11:57] to them. So we wouldn't be talking about
+[00:12:00] lead quality in our advertising. So you
+[00:12:02] see how how we would tailor it if we
+[00:12:04] wanted to further niche down in those
+[00:12:06] instances and hopefully you can apply
+[00:12:08] that to your business as well. If you go
+[00:12:10] over specific and find that your ads
+[00:12:11] just aren't reaching my people, you can
+[00:12:12] always broaden back out. But in my
+[00:12:14] experience most businesses, particularly
+[00:12:17] those operating with small budgets, are
+[00:12:18] far too broad as opposed to too niche.
+[00:12:21] Next is to copy what already works best
+[00:12:23] in your industry. There are likely
+[00:12:25] bigger players with bigger budgets that
+[00:12:27] have spent a fortune testing and working
+[00:12:30] things out. You can analyze what they
+[00:12:32] are doing, draw conclusions, and save
+[00:12:35] yourself a ton of time, a ton of money
+[00:12:38] in experimentation by modeling from what
+[00:12:41] they have demonstrated works best. How
+[00:12:43] do you do that? One of the easiest ways
+[00:12:45] is to use the Meta Ads Library. A free
+[00:12:47] tool. I'm going to show you how to do
+[00:12:48] that, right? So I'm here in the Meta Ads
+[00:12:49] Library. Just Google it, it'll come
+[00:12:50] right up. The way this works is you
+[00:12:52] select your location, you select your
+[00:12:53] category. So if you operate within a
+[00:12:54] specialized category, select that.
+[00:12:56] Otherwise you can select all ads. And
+[00:12:57] then I'm going to use myself as the
+[00:12:59] example here. So if I enter Ben Heath in
+[00:13:00] here, we can see all the ads that that
+[00:13:02] we're running and you can check these
+[00:13:03] out if you're interested, by the way.
+[00:13:05] And you can see the details, you can see
+[00:13:06] the primary text, you can see where
+[00:13:07] they're running, you can see the videos
+[00:13:09] themselves, the headlines, you can click
+[00:13:10] through to the landing pages. You've got
+[00:13:11] all the information that that you would
+[00:13:13] want to to take a look at to see see
+[00:13:14] what they're doing. So what you want to
+[00:13:16] do here is think about the competitors
+[00:13:18] that you know are advertising well. You
+[00:13:19] see their ads pop up often, they look
+[00:13:21] good. You just know based on the size of
+[00:13:24] the business that their marketing is
+[00:13:25] really switched on. You think this is a
+[00:13:26] good company to to model from based on
+[00:13:27] your interaction. Then you come through
+[00:13:29] to Meta Ads Library, you search for
+[00:13:30] them, and then what you're looking for
+[00:13:31] are the ads that have been running quite
+[00:13:33] a while. So, for example, if you were to
+[00:13:35] do this with us, you could see that
+[00:13:36] these ads up here at the top, these have
+[00:13:38] been running since May 2025. So, not far
+[00:13:42] off a year as of the recording of this
+[00:13:43] video, 9 months or so as of the
+[00:13:45] recording of this video. Now, I can tell
+[00:13:47] you right now that these ads are
+[00:13:48] performing well. I know that cuz this is
+[00:13:50] these are our ads. But, we would have
+[00:13:52] turned them off if they weren't.
+[00:13:54] And that's basically true for just about
+[00:13:56] every advertiser that you would look at.
+[00:13:58] If they've been running an ad for, you
+[00:14:00] know, cuz if they only launched an ad
+[00:14:01] last week, you don't know that thing's
+[00:14:03] working. They might just be
+[00:14:04] experimenting. If they've been
+[00:14:05] consistently running an ad for more than
+[00:14:07] say 6 months, particularly if it's
+[00:14:09] longer than that, that ad is almost
+[00:14:11] certainly working for them, and you
+[00:14:12] could look to model from it. Now, if
+[00:14:14] you're looking at bigger competitors,
+[00:14:15] more successful competitors, which is
+[00:14:16] what I'd recommend, sometimes you won't
+[00:14:18] be able to replicate what they've
+[00:14:19] produced. You might be like, "Okay,
+[00:14:21] they've been running this ad for a year
+[00:14:22] and a half, but it's a partnership ad
+[00:14:24] with an influencer in the space. We
+[00:14:25] couldn't afford to work with them." You
+[00:14:27] might be able to, by the way. People
+[00:14:28] always think that influencers cost a lot
+[00:14:29] more than they do. They're wrong. But,
+[00:14:32] in that instance, maybe you can't
+[00:14:33] replicate what they're doing. But, just
+[00:14:34] keep going. Keep looking at more
+[00:14:35] competitors, keep finding other options
+[00:14:37] and be like, "Oh, we can do that. That's
+[00:14:39] an interesting product demonstration
+[00:14:40] video. That's a UGC video. They've
+[00:14:42] actually got some static images that
+[00:14:44] seem to be performing well for them.
+[00:14:45] Let's go ahead and use that." And you
+[00:14:46] can look to model from what works and
+[00:14:48] replicate that. Save yourself a ton of
+[00:14:51] time and budget and test that way.
+[00:14:54] You have a limited budget with a small
+[00:14:56] budget to test. And also, the emphasis
+[00:14:59] on testing becomes less important
+[00:15:01] because what you're really looking to do
+[00:15:03] with a small budget, what I think you
+[00:15:04] should be looking to do with a small
+[00:15:05] budget, is establish proof of concept.
+[00:15:08] Can we generate leads? Can we generate
+[00:15:09] sales? Yes. And then get that campaign
+[00:15:11] as quickly as possible to be as
+[00:15:13] profitable as possible because that will
+[00:15:14] fund reinvestment. If you can get that
+[00:15:16] campaign to produce a 4x return on ad
+[00:15:19] spend, well, you could then reinvest
+[00:15:22] more into your ad campaigns and scale
+[00:15:23] them and try and maintain that ROAS or
+[00:15:26] improve it and grow your business and
+[00:15:27] acquire a lot more customers. It very
+[00:15:29] much wants to be seen as a stepping
+[00:15:31] stone that can be profitable and can
+[00:15:33] work to higher budget levels if you want
+[00:15:35] to succeed, grow your business and all
+[00:15:37] that sort of stuff. Moving on to another
+[00:15:38] piece of advice that is very important
+[00:15:40] for advertisers operating with a small
+[00:15:42] budget and that is no brand awareness. I
+[00:15:45] don't want you to be running awareness
+[00:15:47] campaigns. I don't want you to be
+[00:15:48] running engagement campaigns, traffic
+[00:15:50] campaigns. I want you to be running
+[00:15:51] leads or sales campaigns that are direct
+[00:15:53] offer, directly selling what it is that
+[00:15:55] you advertise in order to get leads, in
+[00:15:57] order to get sales so that you can
+[00:16:00] generate a short-term return on your
+[00:16:03] small budget which like I said in the
+[00:16:05] previous point will allow you to
+[00:16:07] reinvest. I've heard so many
+[00:16:08] advertisers, particularly when they're
+[00:16:10] new to advertising, say things like I
+[00:16:12] just kind of want to get my business out
+[00:16:13] there.
+[00:16:14] That doesn't really mean anything. It's
+[00:16:16] like you just want to get your business
+[00:16:18] out there,
+[00:16:19] why?
+[00:16:21] You want to get your business out there
+[00:16:22] because you want leads, you want sales,
+[00:16:25] you want that coming in. Well, much
+[00:16:26] better to go directly for those things
+[00:16:28] instead of running an awareness campaign
+[00:16:31] and just sort of magically thinking
+[00:16:32] that's somehow going to end up coming
+[00:16:33] back to you in the long term. There is
+[00:16:36] one very specific exception and that's
+[00:16:37] my omnipresent content campaign only
+[00:16:39] applies specific businesses, typically
+[00:16:41] those offering a very involved purchase.
+[00:16:44] So, high ticket service, something
+[00:16:46] consulting, expertise based, something
+[00:16:48] like that. I've got videos on that in
+[00:16:50] case you want to check that out. That
+[00:16:51] does use either an awareness or
+[00:16:52] engagement campaign structure, but it is
+[00:16:53] very different thing. We're doing it for
+[00:16:55] different reasons and we're often
+[00:16:56] advertising that alongside our
+[00:16:59] conversion campaigns at sales or leads.
+[00:17:01] And if you're a small business, I would
+[00:17:02] be even less keen for you to focus on
+[00:17:04] the omnipresent content strategy and
+[00:17:05] instead go for what it is that you
+[00:17:07] really want. Get that return so that you
+[00:17:09] can reinvest. Meta's optimization
+[00:17:12] systems and how the campaign delivers is
+[00:17:15] completely literal. If you say you want
+[00:17:16] sales, Meta's going to do its best
+[00:17:18] possible to get you sales. If you say
+[00:17:19] you want leads, vice versa. If you say
+[00:17:21] you want traffic, they're going to find
+[00:17:23] really clicky people. Those people won't
+[00:17:24] necessarily go on and convert. Brand
+[00:17:27] awareness is much better for larger
+[00:17:29] companies, often larger companies that
+[00:17:31] don't have a direct path to conversion.
+[00:17:34] So, if you think of like Coca-Cola
+[00:17:36] running ads, for example, well, no one's
+[00:17:38] like clicking through on an ad to then
+[00:17:41] come through and buy like it's it's top
+[00:17:43] of mind. So, the next time you're in a
+[00:17:44] restaurant, next time in the
+[00:17:45] supermarket, you buy Coke products. You
+[00:17:48] get one out of the fridge because of the
+[00:17:50] reminder, you drink it now, that creates
+[00:17:52] a space so that next time you're more
+[00:17:53] likely to buy more. So, the businesses
+[00:17:55] that run brand awareness on Meta ads as
+[00:17:57] well typically fall into that category
+[00:17:59] where there's much less of a direct lead
+[00:18:01] to the conversion. Not something we want
+[00:18:03] to mess with as smaller businesses.
+[00:18:06] Another tip that I've really encouraged
+[00:18:09] small budget advertisers to do recently
+[00:18:12] and found a number of us have a lot of
+[00:18:13] success with this is to use your organic
+[00:18:17] content on Meta, typically on Instagram,
+[00:18:20] as basically free testing for ad
+[00:18:22] creative. Now, this requires you to
+[00:18:24] create content and it will be more
+[00:18:26] valuable if you already have a bit of an
+[00:18:27] organic audience than if you don't.
+[00:18:30] But because we talked about before, you
+[00:18:31] don't have much budget for budget for
+[00:18:32] testing. That's why we are modeling from
+[00:18:35] other businesses that have done a lot of
+[00:18:36] testing. But this is another great way
+[00:18:37] to do it. You can, for example, produce
+[00:18:39] Instagram Reels, put those out there,
+[00:18:41] and then the ones that get significantly
+[00:18:43] more engagement than others, you can
+[00:18:45] take those, add a 5-10 second call to
+[00:18:48] action to the end, and run that as an
+[00:18:50] ad. You could do the same with static
+[00:18:51] images, which ones get a lot more
+[00:18:53] reaction, use that in your ad, maybe add
+[00:18:55] some text overlay, accompany it
+[00:18:57] obviously within the ad structure,
+[00:18:58] headline, etc., in order to get people
+[00:18:59] to to take action. And it won't always
+[00:19:02] translate. So, sometimes things perform
+[00:19:04] really well organically and it just
+[00:19:05] doesn't translate to ads. But often they
+[00:19:07] do, and often it's a really good way to
+[00:19:10] find extra ideas easily, produce ad
+[00:19:13] creative, kind of two birds, one stone
+[00:19:15] situation. We got some organic content
+[00:19:16] and we got some ad creative out of this.
+[00:19:18] And it could be an easy way to iterate
+[00:19:20] and test and find what works. You may
+[00:19:21] even find that something works really
+[00:19:23] well organically, doesn't necessarily do
+[00:19:24] well as an ad, but you're thinking,
+[00:19:25] "Yeah, but we can use that concept or we
+[00:19:27] can use that hook in that reel in our
+[00:19:30] ads going forward. We just need to
+[00:19:31] change the rest of it to be more
+[00:19:32] focused."
+[00:19:33] To do this well, your organic content
+[00:19:35] needs to be closely related to your ads
+[00:19:37] and what it is that you talk about. I
+[00:19:39] would hope that would be true anyway,
+[00:19:40] because that's [clears throat] going to
+[00:19:41] help drive business outcomes, lead to
+[00:19:42] sales, revenue, etc. But that's just a
+[00:19:45] an important caveat to which quickly
+[00:19:47] mention. If you're watching this now on
+[00:19:48] a small budget and you can think, "Yeah,
+[00:19:50] I've posted quite a bit of organic
+[00:19:51] content." Take a bit of time and go back
+[00:19:53] through and find the ones that have done
+[00:19:54] well and just chuck them into an ad
+[00:19:56] campaign. Like I said, maybe stick a
+[00:19:57] call to action on the end and see how it
+[00:19:59] does. And real quick, we've created the
+[00:20:01] perfect offer for Facebook and Instagram
+[00:20:03] advertisers with a small budget. We call
+[00:20:05] it Facebook Ads Mastery. It's a school
+[00:20:07] community complete with exclusive
+[00:20:09] education material. We also do live
+[00:20:11] calls and Q&As with me and my team
+[00:20:13] members. If you're interested, there's a
+[00:20:14] link in the video description. The next
+[00:20:16] point is going to sting for some of you.
+[00:20:18] And that's to be willing to spend more
+[00:20:20] on conversions than what you're
+[00:20:22] currently willing to spend.
+[00:20:24] Most beginner Facebook and Instagram
+[00:20:26] advertisers, those operating with a
+[00:20:28] small budget typically,
+[00:20:29] have unrealistic expectations of A,
+[00:20:32] what's possible, B, what they should
+[00:20:33] expect, and C, what will allow their
+[00:20:36] business to grow. Part of that is
+[00:20:38] because there are many people within
+[00:20:40] this space that will over promise. It's
+[00:20:42] one of the reasons why if you see, for
+[00:20:44] example, the case studies on our
+[00:20:45] website, the result screenshots that I
+[00:20:47] put out on my Instagram stories, we
+[00:20:50] cover a range. We will show the
+[00:20:52] businesses that we're able to get a 20x
+[00:20:53] return on ad spend for, which is just
+[00:20:55] incredible and that's amazing and
+[00:20:57] everyone wants that, but for some
+[00:20:58] businesses that is completely
+[00:20:59] impossible. We will also show businesses
+[00:21:01] that get a 3.2 x return on ad spend, but
+[00:21:04] have done so at scale and that's really
+[00:21:06] profitable and a successful outcome for
+[00:21:07] that business. It's not the massive
+[00:21:09] headline attention grabbing, but it's
+[00:21:10] done well and it is it is success and it
+[00:21:13] works for that business and it allows
+[00:21:14] them to scale and do the things that
+[00:21:15] they want them to do.
+[00:21:17] I've spoken to many beginners that will
+[00:21:18] say things like, "Oh, I want a 10x
+[00:21:20] return on ad spend." And typically if
+[00:21:22] someone is talking in those terms, they
+[00:21:24] don't understand the dynamic well
+[00:21:25] enough. So often I've had to tease that
+[00:21:27] out of them. So I might say, "What are
+[00:21:28] you willing to pay to acquire a
+[00:21:29] customer?" Which is one of the most
+[00:21:30] common questions. If you're ever on a
+[00:21:31] Q&A with me, that's almost certainly one
+[00:21:33] of the things I'm going to ask if I want
+[00:21:34] to to delve deeper with you. And often
+[00:21:36] people say, "I don't know." So I'll sort
+[00:21:39] of work it back through with them. Okay,
+[00:21:41] what are your customers worth? My
+[00:21:42] customers are worth $2,000. Okay,
+[00:21:44] excellent. So what are you willing to
+[00:21:45] pay to get that customer? And someone
+[00:21:47] might say, "I don't know.
+[00:21:50] $100, $200."
+[00:21:52] I go, "Okay.
+[00:21:54] So you're telling me that you wouldn't
+[00:21:55] be willing if you had a magic machine
+[00:21:58] and you could put $400 in it or $500 in
+[00:22:01] it and it just spits out a $2,000
+[00:22:03] customer, you wouldn't do it."
+[00:22:05] And they nearly always go, "Oh no, yeah.
+[00:22:07] No, I would. Yeah, yeah, no, that I can
+[00:22:08] make that work." Obviously this is going
+[00:22:10] to be dependent on margins. Some
+[00:22:11] businesses can be a much more
+[00:22:13] aggressive. Like for some businesses a
+[00:22:14] 1.5 x return on ad spend is fantastic
+[00:22:18] because let's say they're selling
+[00:22:19] software or info and there's no cost of
+[00:22:24] goods associated with selling the thing
+[00:22:26] and they want massive scale and they can
+[00:22:29] do it. Then there are businesses where
+[00:22:31] they spend 10 million a year and they
+[00:22:32] make 15 million direct from sales from
+[00:22:34] those ads and they've got 5 million
+[00:22:36] profit cuz there's hardly any cost
+[00:22:38] associated and that's a successful
+[00:22:40] business outcome. There are obviously
+[00:22:41] others that need a much larger return on
+[00:22:43] ad spend because they do have cost of
+[00:22:45] service deliverable or they have cost of
+[00:22:47] goods in order to to make it work.
+[00:22:49] But I've I've seen a lot of ad campaigns
+[00:22:51] where, "Okay, the $2,000 customer is
+[00:22:54] what my customer is worth to my
+[00:22:55] business. In my mind I'm only willing to
+[00:22:57] pay $200 for a customer. Therefore, I
+[00:22:59] convert one in, let's say, 10 leads. So
+[00:23:02] I'm only willing to pay $20 per lead.
+[00:23:04] And then they cap out and they can
+[00:23:05] barely scale and they think, "Oh, the
+[00:23:07] campaign's not working. I've got to
+[00:23:08] limit to $25 a lead." And you actually
+[00:23:09] run through the numbers and you're like,
+[00:23:10] "You know, $25 a lead is really
+[00:23:12] profitable for you, right?"
+[00:23:14] Advanced meta advertisers, and the
+[00:23:16] businesses that do the best, they don't
+[00:23:18] typically generate the best return on ad
+[00:23:21] spends.
+[00:23:23] Because as you scale, your return on ad
+[00:23:25] spend will decrease, inevitably. It is
+[00:23:27] harder to acquire, it is more expensive,
+[00:23:29] I should say, to acquire your 10,000th
+[00:23:32] customer than your 50th customer,
+[00:23:34] because there's always a proportion of
+[00:23:36] the market that is just so keen and
+[00:23:38] loves whatever it is that you sell that
+[00:23:40] they kind of buy everything and you can
+[00:23:41] gather up these people. But there's not
+[00:23:42] many of them, the more you scale, that
+[00:23:44] the harder that is. But there is a
+[00:23:46] trade-off that a lot of businesses
+[00:23:48] understand where
+[00:23:50] they think,
+[00:23:51] "I don't mind if my return on ad spends
+[00:23:53] drops
+[00:23:54] if my overall profit number, not as a
+[00:23:57] percentage, as a number, is
+[00:24:00] significantly better. That's a better
+[00:24:02] business outcome. Much better to
+[00:24:04] generate a 4x return on ad spend
+[00:24:06] spending a million dollars a month than
+[00:24:09] a 10x return on ad spend spending
+[00:24:12] $10,000 a month. You make a lot more
+[00:24:13] money at the lower return on ad spend
+[00:24:16] number because you've achieved scale.
+[00:24:19] So, really have a think about what could
+[00:24:22] you be willing to pay to acquire a
+[00:24:24] customer?
+[00:24:25] I'll give you some examples. I want to
+[00:24:26] go even further for some businesses.
+[00:24:28] There are many, many businesses where
+[00:24:30] initial customer acquisition is
+[00:24:32] loss-making. Many of the biggest, most
+[00:24:34] successful businesses, that is true.
+[00:24:36] Almost anything finance-related.
+[00:24:39] Banks, they pay way more to acquire you
+[00:24:41] than they make from you initially.
+[00:24:43] Mortgage companies are often the same.
+[00:24:44] Insurance, they are playing a game of we
+[00:24:48] will turn you into repeat revenue over
+[00:24:52] many years, most likely, and we'll end
+[00:24:55] up with a fantastic return on ad spend,
+[00:24:56] but it might take 6 months or more for
+[00:24:58] us to pay the initial cost of customer
+[00:25:00] acquisition in the first place.
+[00:25:02] And there's some of the biggest, most
+[00:25:03] successful businesses in the world that
+[00:25:04] operate this way. Lots of businesses in
+[00:25:05] that category.
+[00:25:07] It's actually one another advantage that
+[00:25:09] bigger advertisers have, is typically
+[00:25:10] they have more cash reserves and they
+[00:25:12] can afford to be more aggressive on
+[00:25:14] their customer acquisition than smaller
+[00:25:15] businesses. I think that a lot of small
+[00:25:18] budget advertisers have this idea of
+[00:25:20] like, "I'm at a 2x ROAS. If I could just
+[00:25:22] get to a 10x ROAS,
+[00:25:24] I'll be like the big boys." And you're
+[00:25:25] like, "Actually, some of the big boys
+[00:25:27] might be operating at a 2x ROAS. They're
+[00:25:29] just doing it much better in terms of
+[00:25:31] retention and customer
+[00:25:32] reactivation than you are. So, it works
+[00:25:34] for them in in a way that a 2x ROAS
+[00:25:37] doesn't work for you."
+[00:25:39] I'm not saying you have to lose money as
+[00:25:40] a small budget advertiser. Often, you
+[00:25:42] need profitability to be able to
+[00:25:43] reinvest.
+[00:25:44] But,
+[00:25:46] you might be fine with a four or five x
+[00:25:48] ROAS. You might not need a 10x ROAS to
+[00:25:50] make it worth your while. My next
+[00:25:52] recommendation is to reduce the number
+[00:25:54] of variables. So, we want to concentrate
+[00:25:57] and consolidate both from your resource
+[00:26:00] capacity, mentally, time, within your
+[00:26:03] business, but also within your ad
+[00:26:04] account so that we consolidate that
+[00:26:06] conversion data and Meta has the best
+[00:26:08] possible chance of getting out of the
+[00:26:10] learning phase and then optimizing your
+[00:26:11] campaigns to get you the outcome that
+[00:26:13] you want to get. So, I typically
+[00:26:14] recommend that you focus on one offer
+[00:26:16] only. If you sell a big range of
+[00:26:18] products or you have multiple service
+[00:26:19] offerings, which are sold the best,
+[00:26:21] which do you make the most money from,
+[00:26:22] focus in on that exclusively. Don't have
+[00:26:25] lots of different campaigns. Don't have
+[00:26:27] lots of different ad sets. You want to
+[00:26:29] consolidate that down. So, let's say we
+[00:26:30] had five ad sets and we're generating 20
+[00:26:33] conversions a week. Well, that's four
+[00:26:36] conversions per [clears throat] ad set
+[00:26:37] on average.
+[00:26:38] Much better to have the one ad set and
+[00:26:40] have those 20 conversions going through
+[00:26:41] the one ad set. Like I said, much more
+[00:26:43] likely to get out of learning phase,
+[00:26:44] much easier for Meta to be able to
+[00:26:46] optimize and draw conclusions, and then
+[00:26:48] put your ads in front of the right
+[00:26:49] people and get you the results that you
+[00:26:51] want. If you don't have historical data
+[00:26:53] around which offer is most profitable,
+[00:26:56] which sells the best, take a best guess.
+[00:26:58] What are your competitors focusing on
+[00:26:59] mostly? What do you have the best
+[00:27:01] margins in? You can always adjust once
+[00:27:03] you've got up and running, but fewer
+[00:27:05] campaigns, often just one campaign, one
+[00:27:06] ad set is the way to go. You can always
+[00:27:08] look to scale and add complexity later
+[00:27:11] on. In fact, if you do want more
+[00:27:12] information about Facebook ad campaign
+[00:27:14] structure and how we've adjusted this
+[00:27:16] cuz there are significant differences
+[00:27:18] now to what we used to recommend. Then I
+[00:27:20] recommend you check out this video cuz I
+[00:27:21] go through it all and I talk about how
+[00:27:23] you want to start, which businesses want
+[00:27:24] to stick with the one campaign, one ad
+[00:27:26] set um setup versus the alternative
+[00:27:29] options and when you might want to
+[00:27:30] change that as you go through your Meta
+[00:27:32] Ads journey. Just go and check it out.

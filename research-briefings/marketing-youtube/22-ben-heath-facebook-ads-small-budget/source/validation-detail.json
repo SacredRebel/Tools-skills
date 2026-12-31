@@ -1,0 +1,153 @@
+{
+  "file": "../index.html",
+  "valid_basic_structure": true,
+  "ends_html": true,
+  "template_markers": false,
+  "sections": {
+    "s1": true,
+    "s2": true,
+    "s3": true,
+    "s4": true,
+    "s5": true,
+    "s6": true,
+    "s7": true,
+    "s8": true,
+    "s9": true,
+    "s10": true,
+    "s11": true,
+    "blueprint": true
+  },
+  "images": [
+    {
+      "index": 0,
+      "type": "data:image/webp",
+      "bytes": 68254
+    },
+    {
+      "index": 1,
+      "type": "data:image/jpeg",
+      "bytes": 35888
+    },
+    {
+      "index": 2,
+      "type": "data:image/jpeg",
+      "bytes": 59406
+    },
+    {
+      "index": 3,
+      "type": "data:image/jpeg",
+      "bytes": 6196
+    },
+    {
+      "index": 4,
+      "type": "data:image/jpeg",
+      "bytes": 6723
+    },
+    {
+      "index": 5,
+      "type": "data:image/jpeg",
+      "bytes": 7703
+    },
+    {
+      "index": 6,
+      "type": "data:image/jpeg",
+      "bytes": 4152
+    },
+    {
+      "index": 7,
+      "type": "data:image/jpeg",
+      "bytes": 5465
+    },
+    {
+      "index": 8,
+      "type": "data:image/jpeg",
+      "bytes": 3998
+    },
+    {
+      "index": 9,
+      "type": "data:image/jpeg",
+      "bytes": 4058
+    },
+    {
+      "index": 10,
+      "type": "data:image/jpeg",
+      "bytes": 5191
+    },
+    {
+      "index": 11,
+      "type": "data:image/jpeg",
+      "bytes": 5896
+    },
+    {
+      "index": 12,
+      "type": "data:image/jpeg",
+      "bytes": 4210
+    },
+    {
+      "index": 13,
+      "type": "data:image/jpeg",
+      "bytes": 4443
+    },
+    {
+      "index": 14,
+      "type": "data:image/jpeg",
+      "bytes": 6564
+    },
+    {
+      "index": 15,
+      "type": "data:image/jpeg",
+      "bytes": 3773
+    },
+    {
+      "index": 16,
+      "type": "data:image/jpeg",
+      "bytes": 3108
+    },
+    {
+      "index": 17,
+      "type": "data:image/jpeg",
+      "bytes": 3139
+    },
+    {
+      "index": 18,
+      "type": "data:image/jpeg",
+      "bytes": 5307
+    }
+  ],
+  "counts": {
+    "index_bytes": 467307,
+    "skill_bytes": 18966,
+    "source_bytes_total": 837036,
+    "all_output_bytes_total": 1323309,
+    "images": 19,
+    "image_decoded_bytes_total": 243474,
+    "claim_rows": 27,
+    "transcript_paragraphs": 57,
+    "frame_figcaption_refs": 16,
+    "blueprint_cards": 10,
+    "source_frames": 16,
+    "source_constructed_chapters": 11,
+    "source_chunks": 6
+  },
+  "json_checks": {
+    "metadata-compact.json": {
+      "valid": true,
+      "type": "dict",
+      "length": 28
+    },
+    "transcript.json": {
+      "valid": true,
+      "type": "list",
+      "length": 891
+    },
+    "comments-compact.json": {
+      "valid": true,
+      "type": "list",
+      "length": 268
+    }
+  },
+  "skill_yaml_ok": true,
+  "parser_errors": [],
+  "errors": [],
+  "notes": "Static HTML; no remote img/script assets. HTMLParser tag-balance validation passed. Source artifact counts validated. Exact acquisition proxy before synthesis: 2,055,745 bytes; no media bytes."
+}

@@ -1,0 +1,25 @@
+Acquisition ledger — video 22 / XLagiyzYYpE
+Compiled 2026-12-31
+
+Media bytes: 0
+No video or audio stream was downloaded or retained.
+
+Exact acquisition proxy: 2,055,745 bytes
+
+Breakdown:
+- metadata.txt: 1,482
+- transcript.json: 71,499
+- tags.txt: 286
+- thumb.webp: 68,254
+- sb.mhtml: 413,953
+- yt-dlp full metadata response retained in working cache as metadata-full.json: 683,312
+- yt-dlp comments probe response retained in working cache as comments-probe.info.json: 816,959
+Total: 2,055,745 bytes
+
+Treatment notes:
+- The two yt-dlp JSON responses are counted because those bytes were acquired as working metadata/comment artifacts. They are parsed and analyzed but not copied into source/ because they duplicate public metadata and contain much more raw payload than the public briefing needs.
+- metadata-compact.json, transcript.txt, comments-compact.json, comments.txt, chapter/chunk files, montage creation, thumbnail crop creation, frame extraction/copies, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- External verification pages were accessed through search/web tools. They were not byte-metered or retained unless explicitly listed above, so they are not included in this acquisition proxy.
+- Storyboard frames are derivatives of sb.mhtml. Copying selected frames into source/frames/ does not add acquisition bytes.
+- Failed pytube/player probes and cache reuse are not byte-metered.
+- No player-response dump is retained in the source archive.

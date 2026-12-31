@@ -33,7 +33,7 @@
 | 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ✅ complete | `19-orenmeetsworld-viral-playbook/` | ✅ this commit |
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ✅ complete | `20-diandra-linkedin-strategy/` | ✅ this commit |
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ✅ complete | `21-google-business-profile-checklist/` | ✅ this commit |
-| 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
+| 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ✅ complete | `22-ben-heath-facebook-ads-small-budget/` | ✅ this commit |
 | 23 | [Client Onboarding Construction — Greg Wilkes](https://www.youtube.com/watch?v=k_U_uP7Oqik) | 20m | F | ✅ complete | `23-construction-client-onboarding-wilkes/` | ✅ this commit |
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ⬜ queued | | |
 | 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
@@ -232,6 +232,15 @@
 
 (pending)
 
+
+### Video 22 lessons
+
+1. Small-budget Meta is a conversion-volume problem before a patience problem:  /month buys only 4-16 raw leads at benchmark CPLs, while 50 weekly optimization events cost \,867-\,250. Calculate feasible CPL, close rate, CAC and learning volume BEFORE any launch.
+2. One offer, one campaign, few variables, no emotional micro-editing — but consolidation cannot manufacture conversion density. Lifetime/account spending cap is the hard cash backstop.
+3. Buyer qualification lives in creative, offer and form — Advantage+ treats job-title targeting as suggestions; housing-related creative may trigger special-category restrictions.
+4. Meta Instant Forms cannot receive plan files — the send-plans funnel needs a secure website upload flow or post-submit upload link.
+5. Zero-budget delta: Ads Library pattern research, organic creative rehearsal, transparent proof assets and unit-economics work cost no media money. Cold Meta is NOT the first-customer channel at almost-zero budget.
+
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
 | # | Bytes |
@@ -247,6 +256,7 @@
 | 17 | 1,294,037 |
 | 18 | 997,570 |
 | 20 | 905,098 |
+| 22 | 2,055,745 |
 | 19 | 6,222,082 |
 | 21 | 1,482,576 |
 | 16 | 3,459,306 |

@@ -1,0 +1,145 @@
+# Tip 1 — do not helicopter parent campaigns
+# Constructed analysis segment 00:01:31–00:06:00; source video has no chapter markers.
+[00:01:31] first point, which is don't helicopter
+[00:01:34] parent your ad campaigns.
+[00:01:36] So, a lot of you will already be
+[00:01:37] familiar with this, but Meta ads, when
+[00:01:40] you create a new campaign or a new ad
+[00:01:42] set or make an adjustment to a campaign
+[00:01:45] ad set, will go through the learning
+[00:01:47] phase. Now, during the learning phase,
+[00:01:49] Meta is going through
+[00:01:51] really fast iterations of tests to try
+[00:01:54] and get you the the result. So, if you
+[00:01:56] set up your campaign for sales, for
+[00:01:57] example, Meta's going to test who within
+[00:02:00] your target audience should actually see
+[00:02:02] your ads to get you the best results.
+[00:02:03] And some of those tests might go really
+[00:02:05] well, you get great results, and some of
+[00:02:06] those tests might go really poorly, and
+[00:02:07] you get terrible results. They're going
+[00:02:08] to test what should ad impression
+[00:02:10] frequency look like. Should we do lots
+[00:02:12] of ad impressions to each individual
+[00:02:14] user in a short time period, or should
+[00:02:15] we space out those ad impressions? Which
+[00:02:17] of the ads within your ad set should we
+[00:02:19] put in front of people? Which placement
+[00:02:21] options perform best? What time of day
+[00:02:23] is the best to advertise? What the week
+[00:02:25] is the best to advertise? So, all these
+[00:02:26] variables that Meta's going to test to
+[00:02:28] try and get you the best results
+[00:02:29] possible, sales, leads, whatever it is
+[00:02:31] you've optimized your campaign for.
+[00:02:33] So, that's happening all the time.
+[00:02:36] Meta's constantly testing, but they're
+[00:02:37] testing much more aggressively during
+[00:02:40] the learning phase, like I said, when
+[00:02:42] you first launch your campaign, ad set,
+[00:02:43] etc. So, your results during that time
+[00:02:45] period are very volatile. You can have
+[00:02:48] great results, poor results, they're all
+[00:02:49] over the place. If you make a
+[00:02:51] significant adjustment to a campaign, ad
+[00:02:54] set, so for example, you create a new
+[00:02:56] ad, you change some of the settings at
+[00:02:57] the ad set level, potentially even
+[00:02:58] change some of the settings at the
+[00:02:59] campaign level, you will re-enter the
+[00:03:02] learning phase. The learning phase lasts
+[00:03:04] typically, let's say, 24 to 48 hours,
+[00:03:06] but it is dependent on conversion
+[00:03:08] volume. So, the more conversions you
+[00:03:10] generate, the faster Meta is able to
+[00:03:12] learn, because they have more data,
+[00:03:14] and the shorter that learning phase will
+[00:03:16] last, too. So, if you're working on a
+[00:03:18] campaign that's generating thousands of
+[00:03:19] sales a day, the learning phase can last
+[00:03:22] hardly any time at all, because you
+[00:03:23] really quickly have a lot of data.
+[00:03:25] Meta's like, "Right, got it. Made the
+[00:03:26] adjustments, new ads, understand it. We
+[00:03:28] tested it. We worked out this is the way
+[00:03:29] to go, and we're off."
+[00:03:31] The smaller your budget, typically, the
+[00:03:33] lower number of conversions you're going
+[00:03:34] to generate, the longer it is going to
+[00:03:37] take for you to exit the learning phase.
+[00:03:38] So, if you are helicopter parenting your
+[00:03:40] ad campaigns, you're constantly in
+[00:03:42] there, constantly making tweaks and
+[00:03:44] adjustments, you keep re-entering the
+[00:03:46] learning phase, you're not allowing Meta
+[00:03:48] time to optimize and get you the best
+[00:03:51] performance possible. So, what I
+[00:03:53] typically recommend advertisers do is
+[00:03:55] try and set an optimization schedule.
+[00:03:59] So, decide I'm going to adjust my
+[00:04:01] campaigns no more than once every 7 days
+[00:04:04] or 10 days. And you need to extend that
+[00:04:07] time period because you are operating
+[00:04:09] with a small budget and you are going to
+[00:04:10] typically be generating lower conversion
+[00:04:12] volumes. Now, you might
+[00:04:14] set that schedule and realize that
+[00:04:16] actually we could adjust more often
+[00:04:17] this. We are getting good data within
+[00:04:18] those time periods or you need to extend
+[00:04:20] it and go the other way. That's going to
+[00:04:21] depend on your business. Even within
+[00:04:23] small budgets, if you're running an ad
+[00:04:24] campaign that's designed to generate
+[00:04:25] leads via a lead magnet, you're going to
+[00:04:27] generate many, many more conversions
+[00:04:29] than someone who's selling a high-ticket
+[00:04:30] service well. So, again, you need to
+[00:04:32] adjust the time frame accordingly. There
+[00:04:35] is no one-size-fits-all when it comes
+[00:04:36] time frame. One of the most common
+[00:04:37] questions I get asked and I always say
+[00:04:39] it's based on conversion volume is how
+[00:04:42] often you should be making adjustments.
+[00:04:43] It's not a we do it every 7 days across
+[00:04:45] the board. Some campaigns generate
+[00:04:47] thousands of conversions a day. Some
+[00:04:49] campaigns generate six conversions a
+[00:04:51] week. Well, the campaign that generates
+[00:04:53] six conversions a week, it might take a
+[00:04:54] month to know if a new ad is performing
+[00:04:56] well, whereas the one that's generating
+[00:04:58] thousands a day, it might take 3 hours.
+[00:05:00] Like literally, I'm not over
+[00:05:01] exaggerating that. That can absolutely
+[00:05:02] be the case. So, you need to adjust the
+[00:05:04] time frame according to conversion
+[00:05:06] volume.
+[00:05:07] One of the easiest ways if you're like,
+[00:05:08] "Right, how do I know what's right for
+[00:05:10] me?" is to use a statistical
+[00:05:12] significance calculator. Free online
+[00:05:14] tool, you enter in your numbers and the
+[00:05:16] calculator will tell you, "Ad A is
+[00:05:18] indeed outperforming Ad B with a 90%
+[00:05:21] statistical significance, right?" And
+[00:05:23] then you can go about making decisions.
+[00:05:25] That doesn't mean that you can't do any
+[00:05:28] work on your meta ad campaigns in
+[00:05:31] between those gaps, 7 days, 10 days, 14
+[00:05:33] days, something like that, because you
+[00:05:35] could be producing new ad creative ready
+[00:05:37] to go. You could be analyzing the data,
+[00:05:39] drawing conclusions, and thinking,
+[00:05:40] "Right, okay, this ad had a really good
+[00:05:42] hook rate versus this ad had a much
+[00:05:44] better return on ad spend. Let's take
+[00:05:46] this hook and put it" This sort of
+[00:05:47] analysis I talk about in other videos of
+[00:05:49] of how you go about improving
+[00:05:50] performance. You can be doing that, but
+[00:05:52] when it comes to actually physically
+[00:05:53] making the changes, try and limit
+[00:05:56] yourself. Don't constantly tinker.
+[00:05:59] Okay, second point I want to talk about
