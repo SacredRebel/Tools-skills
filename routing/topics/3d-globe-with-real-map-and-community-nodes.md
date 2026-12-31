@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 203 across 19 categories
+- Entries: 204 across 19 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (203 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (204 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
@@ -242,7 +242,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
-### Learning, examples and other (20) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
+### Learning, examples and other (21) - full detail: [3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md](3d-globe-with-real-map-and-community-nodes/learning-examples-and-other.md)
 
 - **GSAP** (repository): you need a mature, framework-agnostic JavaScript animation library, including ScrollTrigger scroll animation. `id:greensock-gsap`
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
@@ -260,6 +260,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **OpenShorts** (repository): you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. `id:mutonby-openshorts`
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
+- **Snyk Agent Scan** (security-tool): Use to review third-party skills; it sends component details to Snyk and can run server commands. `id:snyk-agent-scan`
 - **storytelling** (example): telling a place-based story with a scrolling map. `id:mapbox-storytelling`
 - **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
 - **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`

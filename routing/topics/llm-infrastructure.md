@@ -2,7 +2,7 @@
 
 Running, serving, routing and fine-tuning models: inference engines, gateways, local apps and training toolkits.
 
-- Entries: 51 across 15 categories
+- Entries: 52 across 15 categories
 - Categories to also check: [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -86,8 +86,9 @@ Running, serving, routing and fine-tuning models: inference engines, gateways, l
 - **LTX-2** (model, Apache-2.0) Audio and video generation model with inference and LoRA trainer code. _Use when:_ a strong graphics card or rented GPU is available for consistent video shots. <https://github.com/Lightricks/LTX-2> `id:lightricks-ltx-2`
 - **Practical Malware Analysis (book)** (research) No Starch Press textbook on static and dynamic malware analysis, debugging and hands-on labs. _Use when:_ you want the classic structured textbook for learning defensive malware analysis; some tools in it are dated but the method holds. <https://nostarch.com/malware> `id:practical-malware-analysis-book`
 
-### Learning, examples and other (3)
+### Learning, examples and other (4)
 
+- **Damn Vulnerable AI Agent** (example, Apache-2.0) Deliberately weak AI agents to attack on your own machine for training. _Use when:_ Use as a legal practice lab; never expose it to the internet. <https://github.com/opena2a-org/damn-vulnerable-ai-agent> `id:opena2a-damn-vulnerable-ai-agent`
 - **llama-cookbook** (repository, MIT) Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services _Use when:_ building with Llama models using official examples. <https://github.com/meta-llama/llama-cookbook> `id:meta-llama-llama-cookbook`
 - **Music-Source-Separation-Training** (repository, MIT) Repository for training models for music source separation. _Use when:_ you want to train or run state-of-the-art source separation models. <https://github.com/ZFTurbo/Music-Source-Separation-Training> `id:zfturbo-music-source-separation-training`
 - **PMAT Labs** (repository, unknown) Lab files for the Practical Malware Analysis & Triage course by HuskyHacks (TCM Security). _Use when:_ you want hands-on malware-triage practice labs to pair with the PMAT course. <https://github.com/HuskyHacks/PMAT-labs> `id:huskyhacks-pmat-labs`

@@ -1,6 +1,6 @@
 # MCP servers and tooling: Learning, examples and other
 
-Full detail for 10 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 11 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,6 +12,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenShorts** (repository, MIT) Open-source AI clip generator that turns long videos into 9:16 shorts with moment detection, face tracking, subtitles and dubbing; self-hostable via Docker, with an MCP server and API for agents. _Use when:_ you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. <https://github.com/mutonby/openshorts> `id:mutonby-openshorts`
 - **Scenario for Blender** (repository) Experimental GPL Blender 5.0+ extension bringing Scenario's image, video, 3D-model, PBR-material, audio and environment generation into the Blender viewport, with a local MCP server for agent control. _Use when:_ you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. <https://github.com/scenario-labs/blender-plugin> `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository) Roughly 1 MB pure-Rust headless 3D modeling engine for AI agents with B-rep and polyhedral modeling, CLI, WASM library (forma-3d on npm) and MCP server. _Use when:_ an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. <https://github.com/wrong-nebula/sculta> `id:sculta-forma`
+- **Snyk Agent Scan** (security-tool, Apache-2.0) Scans installed agents, MCP servers and skills for hidden instructions and risky capabilities. _Use when:_ Use to review third-party skills; it sends component details to Snyk and can run server commands. <https://github.com/snyk/agent-scan> `id:snyk-agent-scan`
 - **Unreal Engine Skills for Claude Code** (repository) Official Epic Games plugin for Claude Code that exposes hundreds of Unreal Editor tools through MCP with a discover-and-dispatch flow of toolset listing, schema description and validated invocation. _Use when:_ driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. <https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin> `id:unreal-engine-skills-for-claude-code`
 - **voice-mcp-agent** (example, MIT) Voice assistant built with LiveKit Agents that calls MCP tools. _Use when:_ you want a voice agent whose tools are MCP servers. <https://github.com/den-vasyliev/voice-mcp-agent> `id:den-vasyliev-voice-mcp-agent`
 

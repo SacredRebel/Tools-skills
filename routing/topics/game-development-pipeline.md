@@ -2,7 +2,7 @@
 
 The full rail system for game development: fast prototyping and fantasy consoles, engine choice (Godot/Bevy/Unity/Unreal/raylib/Phaser), art and CC0 assets, world and level building, gameplay physics/AI/narrative systems, audio, multiplayer netcode, polish/juice/shaders, and distribution. Read workflows/game-development-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 369 across 18 categories
+- Entries: 370 across 18 categories
 - Categories to also check: [`Game Development & Engines`](../categories/game-development-and-engines.md), [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -36,7 +36,7 @@ Step-by-step guide: [`workflows/game-development-pipeline.md`](../../workflows/g
 
 ## Everything tagged for this topic
 
-Large list (369 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (370 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (54) - full detail: [game-development-pipeline/agent-skills-and-collections.md](game-development-pipeline/agent-skills-and-collections.md)
 
@@ -115,7 +115,7 @@ Large list (369 entries): every entry is listed below in brief. Open the group f
 - **Luanti Voyager** (agent-tool): Use to try AI agents living in a local block world. `id:toddllm-luanti-voyager`
 - **polyhaven-mcp** (agent-tool): only Poly Haven is needed. `id:rn0000-polyhaven-mcp`
 
-### Frameworks, libraries and SDKs (124) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (125) - full detail: [game-development-pipeline/frameworks-libraries-and-sdks.md](game-development-pipeline/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
@@ -179,6 +179,7 @@ Large list (369 entries): every entry is listed below in brief. Open the group f
 - **Netcode for GameObjects** (library): Use for Unity games that stay with first-party networking. `id:unity-netcode-gameobjects`
 - **netfox** (library): Use for Godot games that need prediction and rollback. `id:netfox`
 - **NetplayJS** (framework): a small deterministic web game should use rollback. `id:netplayjs`
+- **newton-neural** (library): Use for research on learned physics, not yet for a shipped game. `id:newton-physics-newton-neural`
 - **NOSHOT First Person Controller** (library): Use for first-person parkour movement in Godot. `id:godot-noshot-controller`
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
 - **PartyKit and PartyServer** (framework): you want one server object per room without running your own machines. `id:partykit`

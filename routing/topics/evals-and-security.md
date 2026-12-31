@@ -2,7 +2,7 @@
 
 LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerability scanning.
 
-- Entries: 43 across 10 categories
+- Entries: 45 across 10 categories
 - Categories to also check: [`Evals, Observability & Safety`](../categories/evals-observability-and-safety.md), [`Security & Compliance`](../categories/security-and-compliance.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -72,7 +72,7 @@ LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerabili
 - **voicesummary** (utility, MIT) Open-source database for voice agent transcripts with call analysis and insights. _Use when:_ you want to score and analyze what your calling agents said. <https://github.com/DrDroidLab/voicesummary> `id:drdroidlab-voicesummary`
 - **zoetrope** (utility, MIT) Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. _Use when:_ you want to watch an agent session as a live flow graph. <https://github.com/furkankly/zoetrope> `id:furkankly-zoetrope`
 
-### Learning, examples and other (8)
+### Learning, examples and other (10)
 
 - **agentshield** (security-tool, MIT) AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️ _Use when:_ auditing agent configs, MCP servers and tool permissions for vulnerabilities before you trust them. <https://github.com/affaan-m/agentshield> `id:affaan-m-agentshield`
 - **garak** (security-tool, Apache-2.0) NVIDIA's LLM vulnerability scanner that probes models for jailbreaks, prompt injection, data leakage and more. _Use when:_ scanning an LLM for jailbreaks, leaks and other weaknesses. <https://github.com/NVIDIA/garak> `id:nvidia-garak`
@@ -81,5 +81,7 @@ LLM evals, tracing, red-teaming, agent and MCP scanners, secrets and vulnerabili
 - **trufflehog** (security-tool, AGPL-3.0) Finds, verifies and analyzes leaked credentials across git history, files and cloud sources. _Use when:_ finding and verifying leaked credentials in code and history. <https://github.com/trufflesecurity/trufflehog> `id:trufflesecurity-trufflehog`
 - **agentic-engineering-handbook** (repository, MIT) The definitive OpenAI, Claude, MCP, Harness, Evals, and Production Agent Systems learning roadmap. _Use when:_ you want a learning handbook covering Claude, MCP, harnesses, evals and production agents. <https://github.com/keyuchen21/agentic-engineering-handbook> `id:keyuchen21-agentic-engineering-handbook`
 - **AI-Infra-Guard** (security-tool, Apache-2.0) A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation. _Use when:_ red-teaming AI infrastructure and MCP ecosystems you own. <https://github.com/Tencent/AI-Infra-Guard> `id:tencent-ai-infra-guard`
+- **Augustus** (security-tool, Apache-2.0) Scanner that tests language models against prompt injection, jailbreak and data leak attacks. _Use when:_ Use to test your own AI features before release, as one program with no Python. <https://github.com/praetorian-inc/augustus> `id:praetorian-inc-augustus`
 - **AWS Observability Accelerator (Terraform fork)** (repository, Apache-2.0) storytold's copy of upstream aws-observability/terraform-aws-observability-accelerator: the AWS Observability Accelerator for Terraform, a set of opinionated modules for observability setup on AWS. _Use when:_ you want opinionated Terraform modules for AWS monitoring; for current releases prefer the upstream repository. <https://github.com/storytold/terraform-aws-observability-accelerator> `id:storytold-terraform-aws-observability-accelerator`
+- **Snyk Agent Scan** (security-tool, Apache-2.0) Scans installed agents, MCP servers and skills for hidden instructions and risky capabilities. _Use when:_ Use to review third-party skills; it sends component details to Snyk and can run server commands. <https://github.com/snyk/agent-scan> `id:snyk-agent-scan`
 

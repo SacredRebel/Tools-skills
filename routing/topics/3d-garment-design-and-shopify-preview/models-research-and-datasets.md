@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Models, research and datasets
 
-Full detail for 31 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 32 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -23,6 +23,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IMAGGarment** (research, Apache-2.0) TVCG 2026 research code for fine-grained controllable garment generation from structure, color and logo conditions. _Use when:_ researching controllable garment image generation. <https://github.com/muzishen/IMAGGarment> `id:muzishen-imaggarment`
 - **ISP (Implicit Sewing Patterns)** (model) Code for multi-layered garment draping with implicit sewing patterns. _Use when:_ studying how to drape layered garments from learned sewing patterns. <https://github.com/liren2515/ISP> `id:liren2515-isp`
 - **Magic-TryOn** (model) MagicTryOn is a video virtual try-on framework based on a large-scale video diffusion Transformer. _Use when:_ you need research code for video virtual try-on; check its licence before any commercial use. <https://github.com/vivoCameraResearch/Magic-TryOn> `id:vivocameraresearch-magic-tryon`
+- **NeDO (Neural Deformable Optimizer)** (research, Apache-2.0) Research code for a small learned solver that moves cloth and soft bodies without pass-through. _Use when:_ Use to study learned cloth simulation; the reference code targets NVIDIA cards. <https://github.com/zhojyu/nedo> `id:zhojyu-nedo`
 - **NeuralClothSim** (model) Neural cloth simulation research code for fast learned garment drape. _Use when:_ exploring learned cloth models faster than physics solvers. <https://github.com/hbertiche/NeuralClothSim> `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`
 - **OOTDiffusion** (model) [AAAI 2025] Official implementation of "OOTDiffusion: Outfitting Fusion based Latent Diffusion for Controllable Virtual Try-on" _Use when:_ you want to preview designs on garments or models, or study how fashion image generation works. <https://github.com/levihsu/OOTDiffusion> `id:levihsu-ootdiffusion`

@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 323 | Featured: 7
+- Entries: 326 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (323 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (326 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -59,7 +59,7 @@ Large list (323 entries): every entry is listed below in brief. Open the group f
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (101) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (103) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -108,8 +108,10 @@ Large list (323 entries): every entry is listed below in brief. Open the group f
 - **Netcode for GameObjects** (library): Use for Unity games that stay with first-party networking. `id:unity-netcode-gameobjects`
 - **netfox** (library): Use for Godot games that need prediction and rollback. `id:netfox`
 - **NetplayJS** (framework): a small deterministic web game should use rollback. `id:netplayjs`
+- **newton-neural** (library): Use for research on learned physics, not yet for a shipped game. `id:newton-physics-newton-neural`
 - **nipplejs** (library): the game must be playable on a phone. `id:yoannmoinet-nipplejs`
 - **NOSHOT First Person Controller** (library): Use for first-person parkour movement in Godot. `id:godot-noshot-controller`
+- **Open Cloth Sim** (library): Use first for moving capes and robes in a browser game. `id:ig-shadow-walker-openclothsim`
 - **Open Match** (framework): Use as a reference when designing skill-based matchmaking at scale. `id:open-match`
 - **OpenAL Soft** (library): Use for positional/spatial audio in custom engines or games without built-in 3D sound. `id:openal-soft`
 - **ozz-animation** (library): a game needs efficient runtime character animation, blending and skinning outside a commercial engine. `id:guillaumeblanc-ozz-animation`
@@ -205,7 +207,7 @@ Large list (323 entries): every entry is listed below in brief. Open the group f
 - **Wally** (utility): Use to install and pin shared Luau packages. `id:upliftgames-wally`
 - **World Orogen** (utility): Use to author planet maps; check GPL terms before putting its code in your own product. `id:raguilar011095-world-orogen`
 
-### Models, research and datasets (24) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
+### Models, research and datasets (25) - full detail: [game-development-and-engines/models-research-and-datasets.md](game-development-and-engines/models-research-and-datasets.md)
 
 - **80.lv: cheap visual tricks behind games** (research): an effect is too expensive to simulate. `id:80lv-cheap-visual-tricks`
 - **Adobe: The PBR Guide part 2** (research): textures react wrongly to light. `id:adobe-pbr-guide-part-2`
@@ -216,6 +218,7 @@ Large list (323 entries): every entry is listed below in brief. Open the group f
 - **GDC: Juicing Your Cameras With Math** (research): a camera feels stiff or shake feels random. `id:gdcvault-juicing-cameras`
 - **Godot docs: Environment and post-processing** (research): working on visuals in Godot. `id:godot-docs-environment-post`
 - **Godot forum: realistic lighting in Godot 4** (research): you need starting numbers for sun colour, energy and fog. `id:godot-forum-realistic-lighting`
+- **NeDO (Neural Deformable Optimizer)** (research): Use to study learned cloth simulation; the reference code targets NVIDIA cards. `id:zhojyu-nedo`
 - **PBRify Remix** (model): Use to give an old flat colour texture depth and roughness. `id:kim2091-pbrify-remix`
 - **Scroll Back: cameras in side-scrollers** (research): designing how a camera follows a player. `id:gamedeveloper-scroll-back-cameras`
 - **The Orange Duck: Dead Blending** (research): implementing smooth animation switches in code. `id:theorangeduck-dead-blending`

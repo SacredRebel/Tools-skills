@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 419 across 28 categories
+- Entries: 420 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (419 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (420 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (287) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
@@ -436,7 +436,7 @@ Large list (419 entries): every entry is listed below in brief. Open the group f
 
 - **threejsresources AI skills directory** (research): looking for newer Three.js agent skills. `id:threejsresources-ai-skills`
 
-### Learning, examples and other (28) - full detail: [coding-agents-and-skills/learning-examples-and-other.md](coding-agents-and-skills/learning-examples-and-other.md)
+### Learning, examples and other (29) - full detail: [coding-agents-and-skills/learning-examples-and-other.md](coding-agents-and-skills/learning-examples-and-other.md)
 
 - **claude seo** (repository): you want an all-in-one SEO skill for Claude Code covering technical SEO, E-E-A-T, schema and GEO/AEO. `id:agricidaniel-claude-seo`
 - **claude-code-best-practice** (repository): you want proven Claude Code habits for moving from vibe coding to agentic engineering. `id:shanraisshan-claude-code-best-practice`
@@ -463,6 +463,7 @@ Large list (419 entries): every entry is listed below in brief. Open the group f
 - **oil motion** (repository): you want Claude Code or Codex to build scroll- and mouse-driven web animation. `id:oil-oil-oil-motion`
 - **ponytail** (repository): you want an agent instruction set that biases it towards writing less code and reusing what exists. `id:dietrichgebert-ponytail`
 - **ralph-loop-quickstart** (example): you want a clean quickstart for running a Ralph loop correctly. `id:coleam00-ralph-loop-quickstart`
+- **Snyk Agent Scan** (security-tool): Use to review third-party skills; it sends component details to Snyk and can run server commands. `id:snyk-agent-scan`
 - **Studio in a Folder — elasthic** (digital-product): Explore a reusable Claude + Blender/Python workflow for creating and rendering 3D motion films. Check the creator's current terms, purchase access, fi `id:elasthic-studio-in-a-folder`
 - **token saver** (repository): your coding assistant spends too many tokens on CLI output from git, pytest, npm, kubectl and similar tools. `id:ppgranger-token-saver`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`

@@ -1,6 +1,6 @@
 # Game Development & Engines: Frameworks, libraries and SDKs
 
-Full detail for 101 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 103 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -51,8 +51,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Netcode for GameObjects** (library, Unity Companion License) Unity official high-level networking library for GameObject projects. _Use when:_ Use for Unity games that stay with first-party networking. <https://github.com/Unity-Technologies/com.unity.netcode.gameobjects> `id:unity-netcode-gameobjects`
 - **netfox** (library, MIT) Godot add-ons for responsive multiplayer, including rollback and interpolation. _Use when:_ Use for Godot games that need prediction and rollback. <https://github.com/foxssake/netfox> `id:netfox`
 - **NetplayJS** (framework, ISC) Peer-to-peer JavaScript game framework with rollback and lockstep netcode. _Use when:_ a small deterministic web game should use rollback. <https://github.com/rameshvarun/netplayjs> `id:netplayjs`
+- **newton-neural** (library, Apache-2.0) Preview library for training neural physics models and running them in the Newton simulator. _Use when:_ Use for research on learned physics, not yet for a shipped game. <https://github.com/newton-physics/newton-neural> `id:newton-physics-newton-neural`
 - **nipplejs** (library, MIT) Virtual joystick for touch screens. _Use when:_ the game must be playable on a phone. <https://github.com/yoannmoinet/nipplejs> `id:yoannmoinet-nipplejs`
 - **NOSHOT First Person Controller** (library, MIT) Godot first-person controller with sprint, slide, wall run and vertical wall run. _Use when:_ Use for first-person parkour movement in Godot. <https://github.com/theRealUnd3rdog/Godot_Noshot_Controller> `id:godot-noshot-controller`
+- **Open Cloth Sim** (library, Apache-2.0) Real-time cloth for capes, skirts and coats on game characters in three.js, Unity and Unreal. _Use when:_ Use first for moving capes and robes in a browser game. <https://github.com/ig-shadow-walker/openClothSim> `id:ig-shadow-walker-openclothsim`
 - **Open Match** (framework, Apache-2.0) Matchmaking framework for custom match functions; its last commit seen was in 2024. _Use when:_ Use as a reference when designing skill-based matchmaking at scale. <https://github.com/googleforgames/open-match> `id:open-match`
 - **OpenAL Soft** (library) Open implementation of the OpenAL 3D positional audio API, used by many engines and games for spatial sound. _Use when:_ Use for positional/spatial audio in custom engines or games without built-in 3D sound. <https://github.com/kcat/openal-soft> `id:openal-soft`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`

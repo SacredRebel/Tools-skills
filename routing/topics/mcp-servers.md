@@ -2,7 +2,7 @@
 
 MCP servers for many services, MCP directories and registries, SDKs and frameworks for building servers.
 
-- Entries: 252 across 34 categories
+- Entries: 253 across 34 categories
 - Categories to also check: [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Developer Tools`](../categories/developer-tools.md), [`Browser & Web Automation`](../categories/browser-and-web-automation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -27,7 +27,7 @@ MCP servers for many services, MCP directories and registries, SDKs and framewor
 
 ## Everything tagged for this topic
 
-Large list (252 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (253 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [mcp-servers/agent-skills-and-collections.md](mcp-servers/agent-skills-and-collections.md)
 
@@ -283,7 +283,7 @@ Large list (252 entries): every entry is listed below in brief. Open the group f
 - **Vapi MCP server docs** (api): connecting Claude to Vapi. `id:vapi-mcp-docs`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`
 
-### Learning, examples and other (10) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [mcp-servers/learning-examples-and-other.md](mcp-servers/learning-examples-and-other.md)
 
 - **agentshield** (security-tool): auditing agent configs, MCP servers and tool permissions for vulnerabilities before you trust them. `id:affaan-m-agentshield`
 - **mcp-for-beginners** (repository): learning the Model Context Protocol from scratch. `id:microsoft-mcp-for-beginners`
@@ -293,6 +293,7 @@ Large list (252 entries): every entry is listed below in brief. Open the group f
 - **OpenShorts** (repository): you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. `id:mutonby-openshorts`
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository): an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. `id:sculta-forma`
+- **Snyk Agent Scan** (security-tool): Use to review third-party skills; it sends component details to Snyk and can run server commands. `id:snyk-agent-scan`
 - **Unreal Engine Skills for Claude Code** (repository): driving Unreal Editor from Claude Code and you want Epic's maintained MCP tool surface instead of community bridges. `id:unreal-engine-skills-for-claude-code`
 - **voice-mcp-agent** (example): you want a voice agent whose tools are MCP servers. `id:den-vasyliev-voice-mcp-agent`
 

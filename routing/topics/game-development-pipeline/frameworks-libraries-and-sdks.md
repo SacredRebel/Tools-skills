@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 124 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 125 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -66,6 +66,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Netcode for GameObjects** (library, Unity Companion License) Unity official high-level networking library for GameObject projects. _Use when:_ Use for Unity games that stay with first-party networking. <https://github.com/Unity-Technologies/com.unity.netcode.gameobjects> `id:unity-netcode-gameobjects`
 - **netfox** (library, MIT) Godot add-ons for responsive multiplayer, including rollback and interpolation. _Use when:_ Use for Godot games that need prediction and rollback. <https://github.com/foxssake/netfox> `id:netfox`
 - **NetplayJS** (framework, ISC) Peer-to-peer JavaScript game framework with rollback and lockstep netcode. _Use when:_ a small deterministic web game should use rollback. <https://github.com/rameshvarun/netplayjs> `id:netplayjs`
+- **newton-neural** (library, Apache-2.0) Preview library for training neural physics models and running them in the Newton simulator. _Use when:_ Use for research on learned physics, not yet for a shipped game. <https://github.com/newton-physics/newton-neural> `id:newton-physics-newton-neural`
 - **NOSHOT First Person Controller** (library, MIT) Godot first-person controller with sprint, slide, wall run and vertical wall run. _Use when:_ Use for first-person parkour movement in Godot. <https://github.com/theRealUnd3rdog/Godot_Noshot_Controller> `id:godot-noshot-controller`
 - **ozz-animation** (library, MIT) Open-source C++ 3D skeletal animation library and toolset for runtime playback, blending and skinning. _Use when:_ a game needs efficient runtime character animation, blending and skinning outside a commercial engine. <https://github.com/guillaumeblanc/ozz-animation> `id:guillaumeblanc-ozz-animation`
 - **PartyKit and PartyServer** (framework, ISC) Libraries for real-time rooms on Cloudflare Durable Objects. _Use when:_ you want one server object per room without running your own machines. <https://github.com/cloudflare/partykit> `id:partykit`

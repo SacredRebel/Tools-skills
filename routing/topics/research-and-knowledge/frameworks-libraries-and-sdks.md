@@ -1,6 +1,6 @@
 # Research and knowledge tools: Frameworks, libraries and SDKs
 
-Full detail for 26 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 27 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -21,6 +21,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`
 - **music-fns** (library, MIT) a JavaScript music utility library that contains small music notation related functions. _Use when:_ you want small JavaScript helpers for music maths such as note names and frequencies. <https://github.com/madewithlove/music-fns> `id:madewithlove-music-fns`
 - **Neighborly** (library, MIT) Sandbox for simulating a settlement of characters for emergent stories. _Use when:_ Use to prototype town histories offline. <https://github.com/ShiJbey/neighborly> `id:shijbey-neighborly`
+- **newton-neural** (library, Apache-2.0) Preview library for training neural physics models and running them in the Newton simulator. _Use when:_ Use for research on learned physics, not yet for a shipped game. <https://github.com/newton-physics/newton-neural> `id:newton-physics-newton-neural`
 - **PyTorch-SVGRender** (library) Open-source PyTorch toolkit collecting SVG rendering and text-to-SVG research methods built on differentiable rasterization such as DiffVG. _Use when:_ you want to try generating or optimizing SVGs with text or image guidance. <https://github.com/ximinng/PyTorch-SVGRender> `id:ximinng-pytorch-svgrender`
 - **rust-music-theory** (library, MIT) A music theory guide written in Rust. _Use when:_ you want a Rust music theory crate. <https://github.com/ozankasikci/rust-music-theory> `id:ozankasikci-rust-music-theory`
 - **SMPL-X** (library) Expressive parametric 3D human body model code, the standard body model used by garment and try-on research. _Use when:_ you need parametric human bodies to fit and drape garments on. <https://github.com/vchoutas/smplx> `id:vchoutas-smplx`

@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 116 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 118 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -61,6 +61,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **motion anything** (library, Apache-2.0) ✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation. _Use when:_ you want an open-source, chat-driven motion engine where you describe the feel and the AI ships the animation. <https://github.com/nexu-io/motion-anything> `id:nexu-io-motion-anything`
 - **N8AO** (library, CC0-1.0) Screen-space ambient occlusion for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/N8python/n8ao> `id:n8python-n8ao`
+- **newton-neural** (library, Apache-2.0) Preview library for training neural physics models and running them in the Newton simulator. _Use when:_ Use for research on learned physics, not yet for a shipped game. <https://github.com/newton-physics/newton-neural> `id:newton-physics-newton-neural`
+- **Open Cloth Sim** (library, Apache-2.0) Real-time cloth for capes, skirts and coats on game characters in three.js, Unity and Unreal. _Use when:_ Use first for moving capes and robes in a browser game. <https://github.com/ig-shadow-walker/openClothSim> `id:ig-shadow-walker-openclothsim`
 - **Phaser** (framework) The established HTML5 2D game framework: canvas/WebGL rendering, physics, input and scene management, huge plugin ecosystem. _Use when:_ Use for 2D games that must run in the browser or embed in web pages. <https://github.com/phaserjs/phaser> `id:phaser`
 - **pixijs** (library, MIT) The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. _Use when:_ you want the fastest 2D WebGL and WebGPU renderer for rich animated canvas UI and particle-heavy pages. <https://github.com/pixijs/pixijs> `id:pixijs-pixijs`
 - **Planetory** (library, MIT) Seeded planets and stars for Three.js with terrain, oceans, weather, moons and rings. _Use when:_ Use for a good-looking planet seen from orbit, stored as a small JSON description. <https://github.com/oscar-green/planetory> `id:oscar-green-planetory`

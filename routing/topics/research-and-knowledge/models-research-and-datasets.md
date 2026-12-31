@@ -1,6 +1,6 @@
 # Research and knowledge tools: Models, research and datasets
 
-Full detail for 38 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
+Full detail for 39 entries. Back to the index: [../research-and-knowledge.md](../research-and-knowledge.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -29,6 +29,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **MotionClone (LPengYang)** (research) ICLR 2025 research code: training-free motion cloning for controllable video generation, copying the motion of a reference video. No licence listed. _Use when:_ you need to transfer motion from a reference clip to new generated video. <https://github.com/LPengYang/MotionClone> `id:lpengyang-motionclone`
 - **mt3** (model, Apache-2.0) MT3: Multi-Task Multitrack Music Transcription _Use when:_ you want multitrack music transcription research code. <https://github.com/magenta/mt3> `id:magenta-mt3`
 - **Multi-Agent CAD (MAC)** (research, MIT) Multi-agent framework for text-to-CAD generation using a decoupled design and constrained test-time computation. _Use when:_ Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. <https://github.com/Pan-Chera/Multi-Agent-CAD> `id:multi-agent-cad-mac`
+- **NeDO (Neural Deformable Optimizer)** (research, Apache-2.0) Research code for a small learned solver that moves cloth and soft bodies without pass-through. _Use when:_ Use to study learned cloth simulation; the reference code targets NVIDIA cards. <https://github.com/zhojyu/nedo> `id:zhojyu-nedo`
 - **NeuralClothSim** (model) Neural cloth simulation research code for fast learned garment drape. _Use when:_ exploring learned cloth models faster than physics solvers. <https://github.com/hbertiche/NeuralClothSim> `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model) CVPR 2026 code for non-isometric image-based garment texture generation, producing PBR textures for garment meshes. _Use when:_ generating physically based fabric textures for garment meshes from images. <https://github.com/SII-Hui/NI-Tex> `id:sii-hui-ni-tex`
 - **OmniSVG** (model, Apache-2.0) [NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters. _Use when:_ you want a model that outputs editable SVG code directly from an image or a prompt. <https://github.com/OmniSVG/OmniSVG> `id:omnisvg-omnisvg`

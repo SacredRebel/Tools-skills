@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Learning, examples and other
 
-Full detail for 20 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 21 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -20,6 +20,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **OpenShorts** (repository, MIT) Open-source AI clip generator that turns long videos into 9:16 shorts with moment detection, face tracking, subtitles and dubbing; self-hostable via Docker, with an MCP server and API for agents. _Use when:_ you need to batch-cut long videos or streams into vertical shorts on your own hardware, or let an agent drive clipping through MCP. <https://github.com/mutonby/openshorts> `id:mutonby-openshorts`
 - **Scenario for Blender** (repository) Experimental GPL Blender 5.0+ extension bringing Scenario's image, video, 3D-model, PBR-material, audio and environment generation into the Blender viewport, with a local MCP server for agent control. _Use when:_ you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. <https://github.com/scenario-labs/blender-plugin> `id:scenario-for-blender`
 - **Sculta (formerly Forma)** (repository) Roughly 1 MB pure-Rust headless 3D modeling engine for AI agents with B-rep and polyhedral modeling, CLI, WASM library (forma-3d on npm) and MCP server. _Use when:_ an agent needs to create or edit real 3D geometry through a tiny scriptable engine instead of driving the full Blender application. <https://github.com/wrong-nebula/sculta> `id:sculta-forma`
+- **Snyk Agent Scan** (security-tool, Apache-2.0) Scans installed agents, MCP servers and skills for hidden instructions and risky capabilities. _Use when:_ Use to review third-party skills; it sends component details to Snyk and can run server commands. <https://github.com/snyk/agent-scan> `id:snyk-agent-scan`
 - **storytelling** (example, BSD-3-Clause) Template for scroll-driven map stories (scrollytelling) built on Mapbox. _Use when:_ telling a place-based story with a scrolling map. <https://github.com/mapbox/storytelling> `id:mapbox-storytelling`
 - **terra** (example, unknown) WebGL grass over terrain. _Use when:_ reading how blade grass follows a heightmap. <https://github.com/spacejack/terra> `id:spacejack-terra`
 - **threejs-procedural-planets** (example, MIT) Procedural planet generation in three.js. _Use when:_ building a planet seen from space. <https://github.com/dgreenheck/threejs-procedural-planets> `id:dgreenheck-threejs-procedural-planets`

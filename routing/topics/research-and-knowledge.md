@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 132 across 22 categories
+- Entries: 135 across 23 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,7 +25,7 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (132 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (135 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
@@ -51,7 +51,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **video-editing-mcp** (agent-tool): an agent should search and edit videos through the Video Jungle MCP. `id:burningion-video-editing-mcp`
 - **youtube-mcp-server (research)** (agent-tool): an agent must find and cite moments inside many videos. `id:coyasong-youtube-mcp-server`
 
-### Frameworks, libraries and SDKs (26) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (27) - full detail: [research-and-knowledge/frameworks-libraries-and-sdks.md](research-and-knowledge/frameworks-libraries-and-sdks.md)
 
 - **qlib** (framework): doing AI-oriented quantitative research and backtests. `id:microsoft-qlib`
 - **tonal** (library): you need a JavaScript music theory engine for notes, intervals, scales, chords, keys and chord-scale relationships in the browser or Node, ideal for r `id:tonaljs-tonal`
@@ -70,6 +70,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
 - **music-fns** (library): you want small JavaScript helpers for music maths such as note names and frequencies. `id:madewithlove-music-fns`
 - **Neighborly** (library): Use to prototype town histories offline. `id:shijbey-neighborly`
+- **newton-neural** (library): Use for research on learned physics, not yet for a shipped game. `id:newton-physics-newton-neural`
 - **PyTorch-SVGRender** (library): you want to try generating or optimizing SVGs with text or image guidance. `id:ximinng-pytorch-svgrender`
 - **rust-music-theory** (library): you want a Rust music theory crate. `id:ozankasikci-rust-music-theory`
 - **SMPL-X** (library): you need parametric human bodies to fit and drape garments on. `id:vchoutas-smplx`
@@ -123,7 +124,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **Vibe-Trading** (app): exploring an agent-based personal trading research tool. Not financial advice. `id:hkuds-vibe-trading`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`
 
-### Models, research and datasets (38) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
+### Models, research and datasets (39) - full detail: [research-and-knowledge/models-research-and-datasets.md](research-and-knowledge/models-research-and-datasets.md)
 
 - **opensanctions** (dataset): Explore sanctions, PEP and entity datasets for compliance and investigative research, checking legal context. `id:github-opensanctions-opensanctions`
 - **star-vector** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:joanrod-star-vector`
@@ -150,6 +151,7 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **MotionClone (LPengYang)** (research): you need to transfer motion from a reference clip to new generated video. `id:lpengyang-motionclone`
 - **mt3** (model): you want multitrack music transcription research code. `id:magenta-mt3`
 - **Multi-Agent CAD (MAC)** (research): Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. `id:multi-agent-cad-mac`
+- **NeDO (Neural Deformable Optimizer)** (research): Use to study learned cloth simulation; the reference code targets NVIDIA cards. `id:zhojyu-nedo`
 - **NeuralClothSim** (model): exploring learned cloth models faster than physics solvers. `id:hbertiche-neuralclothsim`
 - **NI-Tex** (model): generating physically based fabric textures for garment meshes from images. `id:sii-hui-ni-tex`
 - **OmniSVG** (model): you want a model that outputs editable SVG code directly from an image or a prompt. `id:omnisvg-omnisvg`
@@ -164,10 +166,11 @@ Large list (132 entries): every entry is listed below in brief. Open the group f
 - **vto-garment-collisions** (model): you want garments to fit bodies without mesh intersections. `id:isantesteban-vto-garment-collisions`
 - **YuE** (model): generating full songs with vocals from lyrics locally. `id:multimodal-art-projection-yue`
 
-### Learning, examples and other (10) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
+### Learning, examples and other (11) - full detail: [research-and-knowledge/learning-examples-and-other.md](research-and-knowledge/learning-examples-and-other.md)
 
 - **Prompt-Engineering-Guide** (repository): learning prompt and context engineering methods. `id:dair-ai-prompt-engineering-guide`
 - **advanced-context-engineering-for-coding-agents** (repository): you want the advanced research-plan-implement approach for coding agents on large codebases. `id:humanlayer-advanced-context-engineering-for-coding-agents`
+- **Anamorpher** (security-tool): Use to check whether your own image uploads are exposed to hidden instructions. `id:trailofbits-anamorpher`
 - **Context-Engineering** (repository): you want a deep first-principles guide to context engineering. `id:jasontang-ai-context-engineering`
 - **GhostTrack** (security-tool): For consent-based education or authorized security research; do not use to track individuals without their permission. `id:github-hunxbyts-ghosttrack`
 - **ignorant** (security-tool): Analyze potential phone-account exposure only for your own numbers or with explicit authorization. `id:github-megadose-ignorant`
