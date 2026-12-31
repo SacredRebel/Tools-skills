@@ -29,6 +29,8 @@ ANY   decline, opt-out, wrong person, request not to be contacted
       → permanent suppression, logged same day — no exceptions, ever
 ```
 
+**Reading HOT correctly:** "buyer engaged" means the thread is *alive* — estimate delivered, no decline, no stated timing, no booked review yet — not that the buyer is actively replying. **Silence does not make the deal non-HOT.** The cadence spine is designed precisely for the silent nonresponder; a HOT deal with zero replies stays HOT and follows the spine until a reply, a decline, stated timing or the transparent close changes its state. Do not invent a "silent = cold" downgrade — that would end the cadence the first week it is needed. (MEDIUM — operational synthesis of v10, v11)
+
 (HIGH — v11 bensman-followup temperature translation; v10 consent classification.)
 
 ### 1.3 The three rules that outrank every template
@@ -62,6 +64,70 @@ A message with none of the three does not get sent. Proof must pass the anyone-e
 | Any day 0–60, trigger only | Reactivation | serve real timing, never manufacture it | one trigger-specific message | refresh of affected lines, revived review | stays closed |
 
 Confidence on the spine itself: the T+1/T+4/T+7–10/T+21–30 shape is an adaptation built from v10's principles plus the long-cycle translation — it is practitioner-plausible, not measured law (MEDIUM — v10; the series is explicit that these exact timings are adaptation, not Hunsaker's advice). What is HIGH confidence is the convergence behind its rules: stop-on-reply (v10, v11), transparent close (v9, v10, v11), no hollow touches (v10, v11, v12), suppression permanence (v9, v10, v11, owner rule).
+
+### 2.1 Missed touches, late starts and off-cadence states — the decision tree
+
+The cadence table assumes every touch fires on schedule. Real operation does not: the founder gets busy, an estimate sits untouched, the owner asks for "the follow-up" on a day that matches nothing in the table. This tree decides what to do when the calendar and the cadence no longer match. It is an operational adaptation of the same principles — stop-on-reply, no hollow touches, never end in fog — not new strategy. (MEDIUM — operational synthesis)
+
+**Rule of thumb: never stack missed touches. Send the next-most-useful single touch for the buyer's current decision state, say nothing about lateness to the buyer, and reset the clock from the actual send date.**
+
+**STEP 0 — cadence history before anything else.** Establish from the lead ledger which touches were actually sent (with dates), whether any reply arrived on any channel, and whether any decline signal exists. **Unknown cadence history = ask the owner; do not send.** Silence in the thread does not prove no touches were sent, and a missing touch does not prove no reply arrived elsewhere. Wrong-state follow-up is a system failure — guessing is how it happens. (HIGH — v10, v11)
+
+**STEP 1 — state beats cadence.** Before any positioning: a reply on any channel means the deal is in live conversation, not cadence — a human answers, and the rest of this tree is irrelevant. A booked review means `sales-call-script.md`. An order yes means `onboarding-checklist.md`. Any decline means permanent suppression. Only if none of those apply, continue.
+
+**STEP 2 — position by decision job, not by calendar.** Each cadence position is a job the buyer benefits from, not a date:
+
+```text
+T+1     usability — can they open and use the file?
+T+4     decision support — do they know the 2–3 decisions that move
+        cost/lead-time most, and the bounded-alternative offer?
+T+7–10  stakeholder/phase — do we know who else decides and when?
+T+21–30 transparent close — is the active loop honestly ended?
+```
+
+Ask: **which of these jobs has the buyer not yet received the benefit of?** The answer positions the touch — the number of days since delivery is only context.
+
+**STEP 3 — apply the six rules:**
+
+1. **Never stack.** Two missed touches never merge into one combined message and never send back-to-back to catch up. Catching up only ever *skips* touches; it never adds or compresses them. The total post-estimate touches never exceed the cadence's own count.
+2. **Send the next-most-useful single touch** for the buyer's current decision state — usually the earliest unsent job that is still useful, written as if timely, because for the buyer's decision it *is* timely.
+3. **Stale jobs expire.** The T+1 usability check is only useful while delivery is fresh (about 1–2 business days). If it was missed, it expires — do not send a usability check a week later; it reads as the hollow touch it is. Move to the next unexpired job. Decision support, stakeholder/phase and the transparent close do not expire inside the active window; their content adapts to what is true now.
+4. **Never label anything late to the buyer.** No "sorry for the delay," no "circling back," no reference to a schedule the buyer never agreed to. The buyer has no contract with our cadence; every message must read as if sent exactly when it should be — because the rule is that it is.
+5. **Reset the clock from the actual send date.** Whatever touch goes out becomes the new anchor: the next interval counts from when it was actually sent, not from day 0. Example: decision support sent at day 6 → the stakeholder/phase prompt falls 3–6 business days after that send, not at day 7–10 of the original count.
+6. **A user request does not create a touchpoint.** If the owner asks for a follow-up on a day when no job is due — e.g., T+4 already sent, day 6, no reply — the correct output is **send nothing**: state the next legitimate touch and its date instead. If the owner insists, ask which job the message would serve. If none, decline to draft it and explain why: a touch without a job is a hollow touch, and hollow touches are banned in every wording.
+
+**Reply arrived mid-cadence — where do you re-enter?** You do not "resume" a cadence after a live reply; the reply already reset the state. If the live thread ended in a named, dated next step, that step *is* the schedule — honor it instead of any cadence position. If the reply revealed timing, the deal is WARM — calendar their stated month. If the thread went quiet again without a dated next step, treat the last substantive interaction as the new anchor and re-enter at the earliest unsent job that still serves the decision state. Never re-send a touch whose job the reply already accomplished — if they asked a line-number question, the usability and decision-support jobs are done. (MEDIUM — operational synthesis from v10, v11)
+
+**The dormant-reactivation boundary.** If the T+21–30 window passed with the active loop never closed:
+
+- **Within roughly two weeks after the close window** (up to about day 45): the transparent close is still the next-most-useful touch — ending the loop honestly benefits the buyer whenever it happens. Send it with no reference to lateness. After it, the file is dormant.
+- **Beyond that:** silence has already closed the loop in practice. A late close now is theater, and any cadence touch is a reactivation without a trigger. The file is dormant: section 7 trigger rules govern — nothing sends without a real trigger.
+
+**Worked edge cases:**
+
+```text
+day 6, T+1 sent, T+4 not sent, no reply
+  → send the decision-support touch now, written as timely (no lateness
+    reference); reset the clock — stakeholder/phase prompt 3–6 business
+    days after this send.
+day 6, T+1 missed, T+4 not sent, no reply
+  → T+1 has expired; skip it. Same as above: decision support now.
+day 6, T+4 already sent, no reply
+  → send nothing. Next legitimate touch: stakeholder/phase prompt 3–6
+    business days after the day T+4 actually went out. If the owner asked
+    for "the day-6 follow-up," the deliverable is this answer, not a message.
+day 6, cadence history unknown
+  → ask the owner which touches were sent and whether any reply arrived
+    anywhere. Do not send. The conditional draft may be prepared, marked
+    blocked-pending-history, but nothing leaves.
+day 6, buyer replied on LinkedIn yesterday
+  → not a cadence situation at all: live conversation; a human answers
+    the reply; cadence stops.
+day 40, T+4 and T+7–10 sent, close never sent
+  → send the transparent close now, no lateness reference; file then dormant.
+day 55+, close never sent, no trigger
+  → file is dormant; nothing sends without a section-7 trigger.
+```
 
 ---
 
@@ -112,7 +178,7 @@ parks, just say so and I'll close the file. You can reopen it any time
 with one email; the estimate stays a valid reference as of [date].
 
 Thanks for the trust so far —
-[Founder name] · [Company] · [phone]
+[Founder name] · [Company] · [real physical postal address] · [phone]
 ```
 
 **WHY the key parts exist:**
@@ -132,6 +198,8 @@ for your review, or would a spreadsheet/PDF breakdown by [windows / doors /
 floors / tile / facade / package] be easier?
 
 If one line looks off, send the line number and I'll check the assumption.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 Purpose: remove file/format friction fast, while delivery is fresh — this is the one touch that stays compressed because freshness genuinely matters here (HIGH — v10 translation table: compress the first response). It also re-invites the line-number reply path, the lowest-friction response a busy professional has.
@@ -152,6 +220,8 @@ Path: if any of the three is still open, I can price one bounded alternative
 rather than redoing the whole set. Which one is closest to the current
 decision? Or if timing has moved, tell me the month and I'll work to that
 instead of bumping this thread.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 **Rules:**
@@ -173,6 +243,8 @@ of these:
 
 If purchasing isn't active this month, tell me the expected phase or month
 and I'll check back then instead of bumping this thread.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 Then — in the same message or the live reply it produces — the one smokescreen question, asked once, without pressure (MEDIUM — v11 §3.5):
@@ -197,6 +269,8 @@ The estimate remains a budget reference as of [date]. Freight, factory and
 lead-time assumptions may need a refresh when procurement nears. If the
 project becomes active again, reply with the updated plan or schedule and
 I'll refresh only the affected lines rather than starting over.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 **Rules:** end the active sequence without pretending the relationship is dead; never threaten expiry unless a real, stated validity window exists (HIGH — v10 Step 4). Two independent practitioner sources converge on transparent loop-closing as conversion optimization, not softness (HIGH — v10, v11). A closed loop stays closed until a real timing event reopens it — no "one more thing" after this message (HIGH — v11 mistake 7).
@@ -225,7 +299,7 @@ Rules for all four: project details only, never private-life details about a pro
 1. **Offered once, early** — in the day-0 delivery message: "if priorities change or the project parks, just say so and I'll close the file. You can reopen it any time with one email" (HIGH — v11 §5.3).
 2. **Trivially easy to use** — any wording counts: "no thanks," "not now," "wrong person," a bare "no," or silence after the transparent close. There is no magic-word requirement (HIGH — v9, v10).
 3. **Honored permanently** — logged same day in the suppression field with the reason; never re-mailed, never reactivated, no exceptions. Suppression survives CRM migrations and staff changes (HIGH — v9, v10; owner's absolute rule).
-4. **CAN-SPAM floor** — the legal outer bound is honoring opt-outs within 10 business days; our standard is same-day. Every message carries the real postal address; sender identity and subjects stay truthful throughout the cadence (HIGH — v9, v10 — legal overlay).
+4. **CAN-SPAM floor** — the legal outer bound is honoring opt-outs within 10 business days; our standard is same-day. Every message carries the real postal address; sender identity and subjects stay truthful throughout the cadence (HIGH — v9, v10 — legal overlay). **Precisely what is required where:** the sign-off `[Founder name] · [Company] · [real physical postal address]` is part of every template in this file — every cadence touch, every reactivation — because these are commercial emails even inside an existing thread. Phone may be added where useful (the day-0 delivery shows this). The cold-outreach opt-out line ("reply 'no thanks' and I won't write again — ever") is **not** repeated inside this cadence: the close-file permission embedded in the day-0 delivery and the transparent close is the in-thread opt-out mechanism, and any decline in any wording — once received — triggers permanent suppression exactly as in first-touch mail. (HIGH — v9, v10 — legal overlay)
 5. **Never resent non-response.** Nobody owes a reply. Silence after the transparent close means file closed — it is information about timing, not a verdict to appeal (HIGH — v9 Step 8 rule 5).
 
 ---
@@ -273,6 +347,8 @@ rather than starting over — freight and lead-time assumptions have [changed/
 not changed] since [month].
 
 If it's still parked, no need to reply; I'll leave the file closed.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 **Reactivation template — their stated month arrives (WARM conversion):**
@@ -283,6 +359,8 @@ likely around [their month]. Checking as promised: if timing is real, I'll
 refresh the affected lines so the numbers are current rather than historic.
 If it moved again, one line with the new month is enough — I'll work to
 that instead.
+
+[Founder name] · [Company] · [real physical postal address]
 ```
 
 Rules: send once. If silent, do not re-reactivate monthly — wait for a materially new phase or buyer-initiated contact. Never use creepy surveillance language; reference public/permissioned triggers plainly and without flourish (HIGH — v10 Step 5–6). If the dormant thread never had mutual project substance, do not use "Have you given up on X?" style reopeners at all — Voss's own boundary: without a real prior thread it is a manipulative trap (HIGH — v14 chris-voss script #4 context rule).

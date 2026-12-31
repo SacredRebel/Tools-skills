@@ -55,6 +55,8 @@ CAN-SPAM covers all commercial email including B2B — there is no B2B exemption
 Not relevant? Reply "no thanks" and I won't write again — ever.
 ```
 
+**This is the canonical footer format for the whole system.** The postal-address line (`[Founder name] · [Company] · [real physical postal address]`) is mandatory in **every** commercial email the company sends — first touch, every post-estimate follow-up touch, every reactivation, every sales-call recap — because CAN-SPAM covers all commercial email, not only cold email. The opt-out *line* adapts to the thread state: the "no thanks — ever" form belongs to cold/first-contact mail, where the recipient owes us nothing; inside a live post-estimate thread or after a call, the close-file permission already embedded in those templates ("if priorities change or the project parks, just say so and I'll close the file…" / "if this is no longer a fit, tell me and I'll close the file cleanly") is the opt-out mechanism, and adding the cold line there would be noise. What never changes in either context: any decline in any wording, once received, means permanent same-day suppression. (HIGH — v9, v10 — legal overlay)
+
 Rules behind the footer (HIGH — v9, v10):
 
 - truthful From/To/Reply-To — the founder's real name, never the company name alone, never "info@";
@@ -106,8 +108,9 @@ decision visible in their portfolio, e.g. "the large-format glazing in your
 
 We price European window and door packages line by line from plans, free,
 so architects can see cost drivers before a specification hardens. The
-breakdown exposes assumptions, exclusions and lead-time allowances most
-quotes hide — useful even if you never buy from us.
+breakdown makes assumptions, exclusions and lead-time allowances visible
+as their own lines, so the pricing can be compared line by line — useful
+even if you never buy from us.
 
 If it would help, send one window/door schedule or plan section and I'll
 return the priced lines plus the missing-decision questions.
@@ -123,7 +126,7 @@ Not relevant? Reply "no thanks" and I won't write again — ever.
 1. **Subject — "window pricing on [project type]"**: the inbox decision happens on sender name + subject + first-line preview; all three must be human, truthful and specific (HIGH — v9). A project-type subject passes the relevance test without clickbait.
 2. **"I noticed [specific evidence]… and the window/door decisions it involves"**: the observable-constraint rule — proof of research in the first two lines, framed around THEIR design decisions, not our company (HIGH — v9, v25). Fill only with real portfolio evidence. If nothing specific exists, this prospect does not qualify — do not send.
 3. **"so architects can see cost drivers before a specification hardens"**: names the architect's real constraint — specification timing. The best engagement window is schematic design through early design development; cost visibility before the spec hardens is the actual service (HIGH — v6, v7). This is diagnosis of their world, not self-description (MEDIUM — v25).
-4. **"exposes assumptions, exclusions and lead-time allowances most quotes hide"**: differentiates on the artifact's structure, which is true and demonstrable — not on unverifiable quality claims (HIGH — v12 horton-three-estimates: line-item format as weapon). Also plants the comparison-usefulness seed for later.
+4. **"makes assumptions, exclusions and lead-time allowances visible as their own lines, so the pricing can be compared line by line"**: differentiates on the artifact's structure, which is true and demonstrable — not on unverifiable quality claims (HIGH — v12 horton-three-estimates: line-item format as weapon). Also plants the comparison-usefulness seed for later. An earlier version of this sentence read "…most quotes hide" — do not restore it. "Most quotes" is an unverified market-wide claim and borders on competitor disparagement; the artifact's own visible structure is the claim, and it is the stronger one because it can be demonstrated (HIGH — spec voice rules 2, 7).
 5. **"useful even if you never buy from us"**: explicit disinterest lowers the cost of yes — agreeing to serve their process even if the outcome is someone else (MEDIUM — v11 bensman-followup). Must be true, not a tactic — with zero US proof, it has to be true.
 6. **"send one window/door schedule or plan section"**: the bounded ask — one artifact, not a project, not a meeting (HIGH — v9). Architects think in schedules and plan sections; naming their artifact format lowers friction (MEDIUM — v7 venveo-getting-specified).
 7. **"plus the missing-decision questions"**: pre-frames the deliverable as decision support, not just numbers — the pricing is most accurate when sizes, performance, finish and lead-time assumptions are visible, and the questions expose what is still open (HIGH — v10 hunsaker-follow-up).

@@ -32,6 +32,7 @@ description: "Operate the zero-proof B2B marketing system for a small California
 | [templates/lead-magnets-10.md](templates/lead-magnets-10.md) | Ten lead magnets, quick-win/sort/route tests, the three to build first, scoring questions, measurement protocol | Intake assets, sample estimate, scorecard, templates, calculator decisions |
 | [templates/first-emails-6.md](templates/first-emails-6.md) | Hard deliverability gate, four buyer-type first-touch emails, two conservative follow-ups, pre-send audit | Founder-sent manual first-touch email |
 | [templates/hooks-50-homes-building.md](templates/hooks-50-homes-building.md) | Fifty artifact-led hooks in seven themes, frame-one/payoff notes, delay diagnostic, production rules | Hooks, posts, Reels/carousels, LinkedIn openers |
+| [templates/post-ideas-30-by-platform.md](templates/post-ideas-30-by-platform.md) | Thirty platform-fit post ideas (14 LinkedIn / 8 Instagram / 5 Facebook / 3 Pinterest), artifact intake checklist, multi-artifact rule, assembly skeletons for Instagram carousel/Reel and LinkedIn text/document posts, weekly scoreboard | Turning a real artifact into a finished, platform-correct post |
 | [templates/follow-up-plan-day0-to-60.md](templates/follow-up-plan-day0-to-60.md) | Post-estimate cadence, exact day 0/T+1/T+4/T+7–10/T+21–30 messages, buyer homework, suppression and reactivation triggers | Any post-estimate or dormant-thread follow-up |
 | [templates/sales-call-script.md](templates/sales-call-script.md) | Pre-call checklist, seven-stage estimate-review flow, master questions, objection mechanics, buyer branches, never-say list, recap | Call prep, roleplay, agendas, recaps |
 | [templates/objection-answers-10.md](templates/objection-answers-10.md) | Ten objections with diagnosis questions, honest branch answers, proof artifacts and owner-dependent fact brackets | Objection replies, call plans, follow-up answers |
@@ -73,7 +74,18 @@ Never produce, recommend, script or operationalize:
 ### 1.2 Zero-proof honesty
 
 - Treat “no US customers, no reviews, no case studies” as the default truth until the owner explicitly updates it with documented proof. (HIGH — spec constraint 1)
-- Never blur proof categories. Label every artifact exactly as one of: `real completed project with written permission`, `redacted real artifact`, `manufacturer/factory evidence`, `hypothetical/sample`, or `free-estimate feedback only`. (HIGH — v2, v3, v15, v16, v26)
+- Never blur proof categories. Label every artifact with exactly one of the system's canonical labels, and use these working forms everywhere — templates, posts, captions, pages (HIGH — v2, v3, v15, v16, v26):
+
+  | Canonical label | Use for | Synonyms you may see in older text — same thing |
+  |---|---|---|
+  | `sample` | a made-up example artifact (estimate, worksheet, schedule) | — |
+  | `hypothetical` | a made-up scenario, plan, package or comparison | `concept`, `archetype` — the 3D-house/render forms; write them paired, e.g. “sample pricing archetype — not a customer home” |
+  | `anonymized with permission` | a real artifact, redacted, used with written permission | `redacted real artifact`, `redacted with permission` |
+  | `real permissioned example` | a real completed project artifact with written permission | `real completed project with written permission` |
+  | `manufacturer/factory evidence` | supplier/manufacturer documents that genuinely exist and may be shared | — |
+  | `free-estimate feedback only` | buyer feedback on a free estimate, never presented as a customer project | — |
+
+  Never upgrade a label, never blend two, and never drop the label off a visual artifact. With zero US proof, the default is `sample` or `hypothetical`.
 - Acceptable proof substitutes are manufacturer references/certifications that genuinely exist and may be shared, product documentation, clearly labeled sample/anonymized estimates, process proof, transparent assumptions/exclusions, logistics documentation and founder-level accountability. (HIGH — spec constraint 1)
 - The strongest trust move is often a damaging admission told plainly: **“We do not yet have US customer installations to show you. What we can show now is the work itself: line items, assumptions, manufacturer documentation where available, logistics notes and direct founder review.”** Use only if literally true and current. (MEDIUM — v3; HIGH — spec voice rules)
 
@@ -81,7 +93,7 @@ Never produce, recommend, script or operationalize:
 
 - Content must be artifact-led: plans, redlines, estimate rows, quote comparisons, schedules, supplier documents, cross-sections, logistics maps, screen recordings, diagrams and clearly labeled 3D houses. (HIGH — v17, v18, v19, v20, v28)
 - The artifact must be legible in frame one. A logo, mood render or vague text overlay is not a hook. (HIGH — v17, v18)
-- Never imply a 3D house, rendering or sample estimate is completed customer work. Label it `sample`, `concept`, `hypothetical`, `archetype` or `redacted with permission` as applicable. (HIGH — v18, v19, v28)
+- Never imply a 3D house, rendering or sample estimate is completed customer work. Label it with the canonical vocabulary in §1.2 — for visual artifacts usually `hypothetical` in its paired form (e.g. `concept`/`archetype` written together with `sample`), or `anonymized with permission` when a real redacted artifact exists. (HIGH — v18, v19, v28)
 
 ### 1.4 Privacy and public-repo discipline
 
@@ -214,6 +226,8 @@ Then close the file. No third cold nudge.
 
 (HIGH for stop/rules — v10, v11; MEDIUM for exact timings — v10, v11)
 
+When the calendar and the cadence no longer match — a missed touch, a late start, an off-cadence request — do not improvise: apply the missed-touch decision tree (`templates/follow-up-plan-day0-to-60.md` §2.1, mirrored in §4.5 step 13). Rule of thumb: never stack missed touches; send the next-most-useful single touch for the buyer's current decision state; label nothing late to the buyer; reset the clock from the actual send date. Unknown cadence history = ask; do not send. (MEDIUM — operational synthesis)
+
 **Content cadence:** in month one, one useful artifact-led post per week plus selective manual commenting; conversations and fulfillment outrank publishing. After capacity and proof improve, minimum professional cadence is two authority/growth posts plus one conversion/process post per week on one primary surface, repurposed into one or two short-form assets. Audit the monthly mix around growth/authority/conversion/personal-process at roughly 35/35/20/10, never as a law. (MEDIUM — v18, v20)
 
 **Onboarding chain:** order confirmation same business day → welcome packet T+1 → joint kickoff T+2–3 → approvals/decision freeze → production events → QC/packing → freight/customs → delivery coordination/acceptance → installation-support boundary → warranty handoff → proof capture. The invariant is no unexplained silent gaps. (HIGH — v23)
@@ -264,13 +278,173 @@ Next update:
 
 Use the phrasing as structure, not as a script to recite robotically. (HIGH — v10, v11, v12, v13, v14, v23, v25)
 
+### 2.8 Per-request intake schemas and the source-of-truth map
+
+Procedures say “check suppression,” “check the thread,” “confirm capacity” — those checks need named locations. The locations below are **canonical names, not yet-built systems**. `FIRST-30-DAYS.md` defines the tracking spreadsheet tabs (`Prospects`, `Touches`, `Opportunities`, `Weekly + deliverability`); the rest are named placeholders until the owner creates them. If a location does not exist yet, the check is impossible — mark the fact missing and escalate; never pretend the check happened. (HIGH — operational necessity)
+
+```text
+THE SOURCE-OF-TRUTH MAP — where each fact lives
+
+[LEAD LEDGER] ......... the single prospect/opportunity record: buyer type,
+                        evidence of fit, project phase if known, lifecycle
+                        state, temperature, the suppression/decline field,
+                        cadence history (which touches were sent, on which
+                        dates), next step + owner + date.
+                        Lives in the FIRST-30-DAYS tabs: Prospects / Touches /
+                        Opportunities. Never scattered across inbox, memory
+                        and social DMs.
+[THREAD] .............. the real conversation: the email thread itself, plus
+                        anything the owner knows arrived by phone, LinkedIn
+                        or another channel. Ask the owner — the agent cannot
+                        see channels it is not sitting in.
+[ESTIMATE RECORD] ..... the estimate exactly as delivered: revision number
+                        and date, scope priced / not priced, assumptions and
+                        exclusions, core+optional line structure, the real
+                        top 2–3 cost/lead-time decisions, validity window.
+[ARTIFACT LIBRARY] .... the artifact inventory per asset: file/path, what it
+                        visibly shows, proof label, rights/permission status,
+                        technical-review status and reviewer, allowed crops.
+[OWNER FACT FILE] ..... founder name, company name, real physical postal
+                        address, service area, support hours/time zone, real
+                        capacity/turnaround, lead-time facts, manufacturer
+                        documents and share permissions, warranty/payment/
+                        contract terms, pricing authority and margin floor.
+[DELIVERABILITY RECORD] SPF/DKIM/DMARC status, Google Postmaster Tools
+                        registration and weekly spam rate, hard-bounce
+                        suppression handling. Lives in the FIRST-30-DAYS
+                        `Weekly + deliverability` tab once running.
+[PROOF REGISTER] ...... written permissions: which real project, artifact,
+                        review or image may be shown, in what redaction,
+                        granted by whom, filed where.
+```
+
+Each intake schema lists the facts to gather **before drafting**, where each lives, and what to do when it is missing. A fact marked “ask” means one targeted owner question — ask them together, once, not as a drip.
+
+**INTAKE — first-touch email / warm intro** (procedure §4.3)
+
+```text
+buyer type + firm type + geography     [LEAD LEDGER] prospect row — missing: do not draft
+recipient name + contact path          [LEAD LEDGER] — missing: ask
+exact fit evidence (public project,    [LEAD LEDGER] evidence field — missing: research
+  portfolio detail, visible pattern)     the prospect or discard; interchangeable
+                                         flattery is not evidence. A recurring
+                                         pattern in published work counts when it
+                                         is real and cited; an exact named project
+                                         is stronger but not mandatory if the
+                                         pattern passes the swap test
+warm-path/connector status             ask — “no prior contact” does NOT prove no
+                                         connector exists
+suppression/decline status             [LEAD LEDGER] suppression field — unknown: BLOCKED,
+                                         do not send
+deliverability gate status             [DELIVERABILITY RECORD] — unknown/failed:
+                                         conditional draft only, never send-ready
+sender facts (founder/company/postal)  [OWNER FACT FILE] — missing: bracket, escalate
+fulfillment capacity for the offered   [OWNER FACT FILE] — unverified: escalate
+  bounded review
+project phase                          not applicable at first touch — never infer a
+                                         live project from portfolio fit; the template
+                                         copy is phase-neutral, so do not block the
+                                         draft waiting for phase information
+```
+
+**INTAKE — post-estimate follow-up / reactivation** (procedure §4.5)
+
+```text
+lifecycle state + temperature          [LEAD LEDGER] — uncertain: ask, do not guess
+days since delivery + revision         [ESTIMATE RECORD] + [LEAD LEDGER]
+cadence history: which of day 0 /      [LEAD LEDGER] Touches — UNKNOWN CADENCE HISTORY
+  T+1 / T+4 / T+7–10 / T+21–30 sent,     = ask the owner; do not send. Never infer
+  with dates                             silence means nothing was sent
+reply on ANY channel since last touch  [THREAD] + ask owner — a reply moves the deal
+                                         out of cadence entirely
+decline/opt-out/wrong-person signal    [LEAD LEDGER] suppression field — any sign:
+                                         permanent suppression, nothing is sent
+the estimate's real top 2–3 cost/      [ESTIMATE RECORD] — missing: use the fallback
+  lead-time decisions                    (one precise question), never manufacture proof
+recipient name + footer facts          [LEAD LEDGER] + [OWNER FACT FILE]
+capacity for a bounded alternative/    [OWNER FACT FILE] — unverified: escalate or
+  refresh offer                          drop the offer from the copy
+then apply the missed-touch decision tree in follow-up-plan-day0-to-60.md §2.1
+```
+
+**INTAKE — post / social content** (procedure §4.1)
+
+```text
+target buyer slice — exactly one       ask — there is no default buyer. If unanswered,
+                                         state the assumption visibly and keep the
+                                         output conditional; never blend buyers
+surface + its role this week           ask — default hypothesis: founder LinkedIn
+                                         primary, Instagram/Facebook support/repurpose.
+                                         A native-Instagram request is legitimate;
+                                         confirm whether it is a repurpose of primary
+                                         content or this week's primary surface
+content job (growth/authority/         infer from the request; conversion posts get
+  conversion/process)                    the plan-submission CTA, others lighter
+artifact(s): file/path/access          [ARTIFACT LIBRARY] — no artifact: ask for one
+                                         or use a clearly labeled sample/hypothetical;
+                                         never draft around an unseen artifact
+artifact proof label + rights          [ARTIFACT LIBRARY] / [PROOF REGISTER] — unknown:
+                                         conditional, label conservatively
+technical-review status + reviewer     [ARTIFACT LIBRARY] review field — unreviewed:
+                                         mark the post conditional pending owner/
+                                         estimator review; the owner names the reviewer
+CTA fulfillment capacity               [OWNER FACT FILE] — unverified: escalate
+multi-artifact posts                   allowed only when the artifacts serve ONE
+                                         decision chain (see the assembly section in
+                                         templates/post-ideas-30-by-platform.md)
+```
+
+**INTAKE — offer / offer block / guarantee** (procedure §4.2)
+
+```text
+buyer type + project stage             ask / [LEAD LEDGER] context — decides which of
+                                         the five constructions fits
+labor minutes + monthly capacity       [OWNER FACT FILE] — unverified: use the strict
+                                         first-30-days caps and bracket the numbers
+turnaround, fees, deposits, refund/    [OWNER FACT FILE] — missing: bracket; never
+  credit terms, validity windows         publish unverified
+proof substitute available             [ARTIFACT LIBRARY] labeled sample / process proof
+                                         / manufacturer documents
+```
+
+**INTAKE — objection response** (procedure §4.7)
+
+```text
+the objection verbatim                 [THREAD] exact words — never paraphrase into
+                                         marketing language
+buyer type + lifecycle state           [LEAD LEDGER]
+what drives the question               [THREAD] — unclear: the first output is the
+                                         diagnosis question, not the answer
+owner-dependent facts the answer       [OWNER FACT FILE] — warranty, payment milestones,
+  needs                                  insurance/incoterms, lead times, manufacturer
+                                         names/certifications. Missing: “I'll confirm
+                                         in writing today” + escalate; never improvise
+proof artifact for the branch          [ARTIFACT LIBRARY] — check it exists before
+                                         promising it
+```
+
+**INTAKE — sales-call prep / recap** (procedure §4.6)
+
+```text
+estimate revision + date               [ESTIMATE RECORD] — wrong revision = wrong call
+buyer exact words from prior thread    [THREAD]
+top 2–3 cost/lead-time decisions       [ESTIMATE RECORD]
+pricing authority + margin floor       [OWNER FACT FILE] — missing: the scope-down
+                                         move is fiction; flag it in the prep
+competing-quote status                 ask / [THREAD] — known, unknown or denied
+stakeholders + buyer type              [LEAD LEDGER] + what the thread revealed
+proposed advance + two downgrades      agent drafts, owner confirms
+```
+
+(HIGH — operational synthesis of the system's checks into intake form; the underlying rules are graded where they appear in §§1–4.)
+
 ---
 
 ## 3. REQUEST ROUTER — choose the row before drafting
 
 | Request type | Start from | Governed by | First classification | Procedure |
 |---|---|---|---|---|
-| Post / social content / carousel / Reel / LinkedIn post | `templates/hooks-50-homes-building.md` plus a real artifact | PLAYBOOK §5 Content | surface, buyer type, content job, artifact/proof label | §4.1 |
+| Post / social content / carousel / Reel / LinkedIn post | `templates/hooks-50-homes-building.md` plus a real artifact; assembly skeletons in `templates/post-ideas-30-by-platform.md` | PLAYBOOK §5 Content | surface, buyer type, content job, artifact/proof label | §4.1 |
 | Offer / offer block / guarantee / package / landing-page offer | `templates/offers-5-honest-guarantees.md` | PLAYBOOK §1 The offer | buyer type, project stage, labor cost/capacity, which of five offers | §4.2 |
 | First-touch email / warm intro / connector forwardable text | `templates/first-emails-6.md` | PLAYBOOK §4 Outreach | suppression + deliverability gate, warm/cold, buyer type, exact fit evidence | §4.3 |
 | Ad / paid social / Meta campaign / ad copy | no direct template; use hooks only after economics and gates pass | PLAYBOOK §7 Ads | whether ads are permissible at all; gate status; budget/economics | §4.4 |
@@ -296,7 +470,7 @@ Use the phrasing as structure, not as a script to recite robotically. (HIGH — 
 
 Before the specialized steps, always:
 
-1. **Classify the request and lifecycle state.** Identify buyer type, project type, geography, project phase, prior thread, exact buyer words, current stage, next legitimate advance and suppression status. If one of these is material and unknown, ask one targeted question or use visible placeholders. (HIGH — v1, v9, v13)
+1. **Classify the request and lifecycle state.** Identify buyer type, project type, geography, project phase, prior thread, exact buyer words, current stage, next legitimate advance and suppression status. If one of these is material and unknown, ask one targeted question or use visible placeholders. **Work the intake schema in §2.8 for this request type first** — it lists the exact facts to gather before drafting and the source-of-truth location for each. (HIGH — v1, v9, v13)
 2. **Check the suppression/decline field before any outreach or follow-up.** A suppressed contact receives nothing. (HIGH — v9, v10)
 3. **Choose the closest template, not a blank page.** Templates are starting structures, not copy-paste permission. (MEDIUM — operational synthesis)
 4. **Gather owner facts.** Mark missing facts as `[OWNER INPUT: …]`; never fill gaps with plausible-sounding claims. (HIGH — spec voice rules 4, 7)
@@ -328,7 +502,7 @@ Include check details only when useful to the owner; never clutter the customer-
 5. **Write body first, then mine the hook from the body.** Use the extraction workflow: real artifact → objection/insight → body → hook → visual → CTA → fact-check → publish manually → log result. (HIGH — v20)
 6. **Use the 2–3-line hook structure:** sentence 1 names the topic; sentence 2 attaches live pain/baseline; sentence 3 gives truthful contrast/payoff. Example pattern: “If your window quote is one lump sum, check these scope rows before comparing it.” (HIGH — v17)
 7. **Specify frame one.** Describe the exact legible artifact visual: table rows visible, redline arrow, split quote, cursor path, exploded wall layer. If the artifact cannot be read in frame one, redesign the post. (HIGH — v17, v18)
-8. **Apply platform constraints manually:** LinkedIn as a real human profile, substantive comments, no automation/pods; Instagram/Facebook artifact-led Reels/carousels, no mass DMs or engagement bait; no fake persona on any platform. (HIGH — v18, v20)
+8. **Apply platform constraints manually:** LinkedIn as a real human profile, substantive comments, no automation/pods; Instagram/Facebook artifact-led Reels/carousels, no mass DMs or engagement bait; no fake persona on any platform. Assemble the finished post with the matching skeleton in `templates/post-ideas-30-by-platform.md` (assembly section): Instagram carousel, Instagram Reel + caption, LinkedIn text post or LinkedIn document-post — including its artifact intake checklist and proof-label placement. (HIGH — v18, v20)
 9. **Match the CTA to the job.** Conversion posts normally route to “Send one plan set/schedule for a bounded review”; authority posts may route to an ungated resource; growth posts may need no hard CTA. Never stack multiple CTAs. (HIGH — v4, v20)
 10. **Measure qualified attention.** Log first-frame hold/retention where available, completion, saves, sends/shares, comments from target roles, resource clicks, plan submissions and downstream reviews. Relevance beats virality. (HIGH — v17, v18, v19, v20)
 
@@ -460,6 +634,33 @@ If the user insists on ads despite failed gates, state the boundary and provide 
 10. **Use buyer homework as service:** circle-one-line, send-the-revision, forward-the-stuck-question, comparison note. It must produce something useful for the buyer; no surveillance or humiliation. (MEDIUM — v11)
 11. **End every live thread with a named, dated, owned next step or a clean close.** If the full step is declined, downgrade the commitment but never to zero: smaller review → annotated artifact → defined document to a named person on a named date. (HIGH — v11, v13)
 12. **Never send “just checking in,” “any update?” or a message that could go to ten buyers with only the name swapped.** Rewrite or do not send. (HIGH — v10, v11, v12)
+13. **Apply the missed-touch decision tree when the calendar and cadence no longer match** — the full tree with worked edge cases is `templates/follow-up-plan-day0-to-60.md` §2.1. The operating rules: (MEDIUM — operational synthesis)
+
+    ```text
+    0. unknown cadence history = ask the owner; do not send.
+       Silence does not say which touches already happened.
+    1. state beats cadence — reply = live conversation, review booked =
+       sales call, order yes = onboarding, decline = suppression.
+    2. position by decision JOB (usability / decision support /
+       stakeholder-phase / close), not by days since delivery.
+    3. never stack missed touches; catching up only ever skips touches.
+    4. send the next-most-useful single touch for the buyer's current
+       decision state; stale jobs expire (a T+1 usability check is dead
+       after ~1–2 business days — never send it late).
+    5. never label anything late to the buyer; the message reads as timely
+       because for their decision state it is.
+    6. reset the clock from the actual send date; the next interval counts
+       from when the touch really went out.
+    7. a user request does not create a touchpoint — if no job is due, the
+       correct deliverable is "send nothing; next legitimate touch is X
+       on date Y," not a manufactured message.
+    8. a reply mid-cadence does not "resume cadence" — the agreed dated
+       next step replaces the cadence; re-enter only at jobs whose
+       benefit the buyer has not already received.
+    9. dormant boundary: up to ~day 45 a transparent close is still useful;
+       beyond that the file is dormant and trigger rules govern — no
+       cadence touch without a real trigger.
+    ```
 
 ---
 
@@ -628,6 +829,25 @@ If the user insists on ads despite failed gates, state the boundary and provide 
 
 Run this audit before delivery. Every question must be answerable **yes**, or the output is not send-ready/publish-ready. If the honest answer is `unknown`, either make the uncertainty visible as an owner-input placeholder or escalate. Do not hide failures because the copy “sounds good.” (HIGH — spec voice rules)
 
+### 5.0 Check-result semantics — what each outcome means and what the agent does
+
+Every individual check receives exactly one of four results. These definitions are machine-actionable: do not improvise intermediate states.
+
+| Result | Meaning | When it is legitimate | What the agent does |
+|---|---|---|---|
+| `PASS` | the check applies and the answer is verified yes | the evidence is in hand, not assumed | continue |
+| `N/A` | the check's object does not exist in this output type | the check references an element the output cannot contain: frame-one/artifact checks on a plain text email; ad-economics checks on a non-ad; suppression checks on a public post with no recipient; buyer-exact-words when none exist yet. **Record the one-line reason** (e.g. `N/A — text email, no visual`). Never use `N/A` for “unknown” — if the check DOES apply and the answer is unknown, the result is `CONDITIONAL` or `BLOCKED`, never `N/A` | continue; the reason travels in the audit trail |
+| `CONDITIONAL` | the check applies, the copy is structurally sound, but resolution needs a named owner fact, gate or artifact inspection | the missing item can be placeholdered or awaited without the copy itself being unsafe — owner facts, capacity confirmation, artifact inspection, technical review, cadence confirmation in a draft being prepared | mark it exactly: `CONDITIONAL — [the one named fact or gate]`; copy the named item into OPEN FACTS / ESCALATIONS; the output is not send-ready until it resolves. Every `CONDITIONAL` must name its missing fact — an unnamed conditional is a hidden failure |
+| `BLOCKED` | the check fails in a way no placeholder can make safe, or a required fact cannot be awaited because guessing it is the failure itself | a truth/ethics violation exists in the copy; suppression status unknown before outreach; cadence/reply history unknown before follow-up; an owner-dependent fact was guessed; a reject-list item is present | stop. Do not deliver the unsafe version as usable copy. Produce the escalation block (§6 format) plus the safe alternative where one exists. The agent never “sends anyway” on a blocked item |
+
+**Failure actions** — when a check is not a clean `PASS`, exactly one of three actions applies, as keyed per check in §5.6:
+
+- `FIX` — the agent repairs the draft itself: reword, remove the claim, restructure, add the missing label or footer. Then re-run the check.
+- `PLACEHOLDER` — insert a visible `[OWNER INPUT: …]` bracket for the missing fact and deliver the draft as `CONDITIONAL`. Never use for safety-critical unknowns (suppression, cadence history, reply state, lifecycle state) — those are never placeholderable.
+- `ESCALATE` — stop and ask the owner one precise question (§6 format); the deliverable waits or ships as a clearly labeled conditional/blocked draft depending on severity.
+
+**Severity rule:** ethics violations and wrong-state outreach are always `BLOCKED`; missing owner facts and unverified gates are `CONDITIONAL` unless the copy asserts them as fact — asserting an unverified fact is a truth failure and therefore `BLOCKED`.
+
 ### 5.1 Truth checks
 
 1. Is every customer, project, review, testimonial, case-study, result, saving or performance claim real, current, documented and permissioned?
@@ -680,21 +900,108 @@ Run this audit before delivery. Every question must be answerable **yes**, or th
 ### 5.5 Owner-fact checks
 
 1. Is every bracket either filled with a verified owner fact or clearly flagged as `[OWNER INPUT REQUIRED]`?
-2. Are primary buyer slice, hero product category, service area, founder contact, support hours/time zone and postal address accurate where used?
-3. Are verified lead-time range, monthly capacity, turnaround, manufacturer documents, plan-confidentiality language and free-review boundaries accurate where used?
+2. Are the identity facts accurate **where used** — answer each sub-item separately so one missing fact cannot blur the rest:
+   - 2a. primary buyer slice correct?
+   - 2b. hero product category correct?
+   - 2c. service area accurate?
+   - 2d. founder name/contact accurate?
+   - 2e. support hours/time zone accurate?
+   - 2f. real physical postal address present and accurate? *(this one is never `N/A` for email — CAN-SPAM)*
+3. Are the operations facts accurate **where used** — answer each sub-item separately:
+   - 3a. lead-time range verified?
+   - 3b. monthly capacity verified?
+   - 3c. turnaround verified?
+   - 3d. manufacturer documents shareable?
+   - 3e. plan-confidentiality language accurate?
+   - 3f. free-review boundaries accurate?
 4. Are prices, fees, deposits, refund/credit terms, discount authority and margin floors explicitly owner-approved where used?
 5. Are warranty, payment, insurance/incoterms, cancellation, installation-support and contract terms counsel/owner verified where used?
 6. Are manufacturer names, references, certifications and test documents actually shareable?
 7. Is any real proof unit backed by written permission and filed evidence?
 8. Is there anything owner-dependent that the agent guessed rather than asked about? If yes, stop.
 
-**Audit result labels:**
+**Audit result labels — output level:**
 
-- `PASS` — every applicable answer is yes.
-- `CONDITIONAL` — copy is structurally sound but named owner facts/gates are unresolved; mark not send-ready.
-- `BLOCKED` — a truth/ethics/fitness failure exists; do not deliver the unsafe version as usable copy. Provide the safe alternative or escalation instead.
+- `PASS` — every check is `PASS` or `N/A` (with reasons), and every minimum send-ready gate item in §5.7 is a clean `PASS`.
+- `CONDITIONAL` — no check is `BLOCKED`, but one or more are `CONDITIONAL`, each naming its missing fact in OPEN FACTS / ESCALATIONS; mark the output not send-ready.
+- `BLOCKED` — at least one check is `BLOCKED`; do not deliver the unsafe version as usable copy. Provide the safe alternative or escalation instead.
 
 (MEDIUM — operational synthesis of the system's gates)
+
+### 5.6 Per-check failure key — severity and action when a check is not a clean PASS
+
+`asserted` means the copy states the unverified/false thing as fact. `missing` means the fact simply is not in hand. Where two paths exist, the worse state governs.
+
+| Check | If missing/unknown | If asserted wrong in copy | Action |
+|---|---|---|---|
+| Truth 1 — claims real/permissioned | CONDITIONAL | BLOCKED | FIX (remove the claim); ESCALATE for permission evidence if the claim is load-bearing |
+| Truth 2 — no implied US history | — | BLOCKED | FIX — remove the implication |
+| Truth 3 — proof labels correct | CONDITIONAL (category unknown — check the proof register) | BLOCKED (wrong/absent label on a visual artifact) | FIX (add/correct label); ESCALATE if the category itself is unknown |
+| Truth 4 — numbers verified | CONDITIONAL | BLOCKED | PLACEHOLDER or FIX (mark `unknown`/remove); ESCALATE owner-supplied numbers |
+| Truth 5 — capacity/legal claims documented | CONDITIONAL | BLOCKED | PLACEHOLDER + ESCALATE; never improvise |
+| Truth 6 — guarantee controllable | — | BLOCKED | FIX — cut the guarantee back to process |
+| Truth 7 — no fake scarcity/urgency | — | BLOCKED | FIX — remove; reject-list class |
+| Truth 8 — missing facts flagged | — | BLOCKED (a guessed fact presented as known) | FIX / PLACEHOLDER |
+| Truth 9 — confidence labels honest | — | CONDITIONAL | FIX — downgrade the label |
+| Fitness 1 — buyer type correct | CONDITIONAL (unspecified — ask; no default exists) | — | FIX (redraft for one slice); ESCALATE the buyer question |
+| Fitness 2 — project phase correct | CONDITIONAL; N/A at first touch (phase-neutral copy) | BLOCKED if the copy assumes a live project | FIX / ESCALATE |
+| Fitness 3 — lifecycle state correct | **BLOCKED** — never placeholderable | BLOCKED | ESCALATE — wrong-state outreach is a system failure |
+| Fitness 4 — suppression checked | **BLOCKED** when unknown; N/A — public content with no recipient | — | ESCALATE — hard gate, no exceptions |
+| Fitness 5 — professional pacing | — | CONDITIONAL | FIX — re-time or rewrite |
+| Fitness 6 — ask sized correctly | — | CONDITIONAL | FIX — shrink the ask |
+| Fitness 7 — exactly one CTA | — | CONDITIONAL | FIX — delete the extra CTAs |
+| Fitness 8 — platform/capacity fit | CONDITIONAL | — | FIX / ESCALATE the capacity question |
+| Fitness 9 — fulfillment capacity exists | CONDITIONAL | BLOCKED (a promise the company cannot fulfill) | ESCALATE — owner verifies; otherwise cut the promise |
+| Fitness 10 — ad economics/gates | N/A — not an ad; BLOCKED if it IS an ad and gates failed | — | ESCALATE — redirect per §4.4 |
+| Ethics 1 — reject list free | — | **BLOCKED, always** | refuse the unsafe part; offer the honest alternative (§6 item 7) |
+| Ethics 2 — no pressure/shame | — | BLOCKED | FIX or refuse |
+| Ethics 3 — no hollow touch | — | BLOCKED | FIX — rewrite or do not send |
+| Ethics 4 — decline rule honored | BLOCKED if the suppression process cannot be verified | — | ESCALATE — operational, never copy-level |
+| Ethics 5 — no hidden compensation | — | BLOCKED | FIX — disclose or remove |
+| Ethics 6 — no fake personas/pods/scraping | — | BLOCKED | refuse |
+| Ethics 7 — no confidential details | CONDITIONAL (artifact rights unknown) | BLOCKED | FIX (remove) / ESCALATE for permission |
+| Ethics 8 — no competitor disparagement | — | CONDITIONAL | FIX — neutralize; market-wide claims about competitors fail here too |
+| Ethics 9 — buyer control/clean no path | — | CONDITIONAL | FIX — add the out |
+| Voice 1 — opening diagnoses evidence | CONDITIONAL (exact evidence not yet in hand) | — | FIX / PLACEHOLDER the evidence bracket; ESCALATE if none exists — discard the prospect |
+| Voice 2 — buyer hero, company guide | — | CONDITIONAL | FIX — reframe |
+| Voice 3 — artifact-led, legible frame one | N/A — non-visual output; CONDITIONAL if the artifact cannot be inspected | — | FIX (redesign) / ESCALATE artifact access |
+| Voice 4 — payoff decision-useful | — | CONDITIONAL | FIX — strengthen substance, not packaging |
+| Voice 5 — plain, no self-adjectives | — | CONDITIONAL | FIX — delete adjectives |
+| Voice 6 — buyer exact words | N/A — none exist yet | — | FIX — use their words where the thread has them |
+| Voice 7 — founder would say it aloud | CONDITIONAL — verified only by the founder's read-aloud in human review | — | FIX unnatural sentences now; final verdict belongs to human review |
+| Voice 8 — swap test | — | CONDITIONAL | FIX — add buyer-specific substance |
+| Voice 9 — no LLM padding/hype | — | CONDITIONAL | FIX — cut |
+| Owner-fact 1 — brackets filled/flagged | — | BLOCKED (a bracket silently filled with a guess) | FIX / PLACEHOLDER |
+| Owner-fact 2a–f — identity facts | CONDITIONAL each | BLOCKED if asserted wrong | PLACEHOLDER + ESCALATE; 2f postal is never N/A for email |
+| Owner-fact 3a–f — operations facts | CONDITIONAL each | BLOCKED if asserted unverified | PLACEHOLDER + ESCALATE |
+| Owner-fact 4 — prices/fees approved | CONDITIONAL | BLOCKED | ESCALATE — never improvise numbers |
+| Owner-fact 5 — legal/payment/warranty terms | CONDITIONAL | BLOCKED | ESCALATE — counsel/owner facts only |
+| Owner-fact 6 — manufacturer shareable | CONDITIONAL | BLOCKED | ESCALATE — permission evidence |
+| Owner-fact 7 — proof unit permissioned/filed | CONDITIONAL | BLOCKED (unpermissioned use) | ESCALATE — written permission or do not use |
+| Owner-fact 8 — nothing guessed | — | BLOCKED — by definition | stop; replace every guess with a bracket or question |
+
+### 5.7 The minimum send-ready gate — the short version
+
+Before any output may be called send-ready/publish-ready, **all** of these must be clean `PASS` — not conditional, not N/A. Everything else may ship as `CONDITIONAL` with named facts; these may not.
+
+```text
+□ 1. suppression checked and clear — every direct outreach/follow-up (fitness 4)
+□ 2. correct lifecycle/cadence state KNOWN — every follow-up; unknown
+     history means the output is blocked, however good the copy (fitness 3)
+□ 3. no reject-list item, no pressure, no hollow touch (ethics 1–3)
+□ 4. no implied proof; every artifact canonically labeled (truth 1–3)
+□ 5. no unverified owner-dependent fact asserted as fact anywhere
+     (truth 4–5, owner-fact 4–5)
+□ 6. CAN-SPAM footer facts present in every email — founder, company, real
+     postal address (owner-fact 2f) — plus the deliverability gate for any
+     cold send (§4.3)
+□ 7. exactly one primary CTA (fitness 7)
+□ 8. fulfillment capacity verified for whatever the copy promises (fitness 9)
+□ 9. the founder/human reviewer has actually read it aloud — voice 7's final
+     verdict is human, not the agent's
+```
+
+If a gate item cannot be verified, the output is `BLOCKED` (items 1–2; item 3 if the copy actually contains a violation) or `CONDITIONAL` (items 4–9, each naming its fact) — never send-ready. The full audit is the diagnostic; this gate is the floor. (MEDIUM — operational synthesis)
 
 ---
 

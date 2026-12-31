@@ -739,3 +739,54 @@ However, it does **not** operate as a self-contained production system. For real
 3. **Resolve template compliance inconsistencies.** Update every email/follow-up template with the required signature/footer or state precisely when postal address/opt-out language is required. Remove or qualify broad claims such as “most quotes hide” unless evidence supports them.
 4. **Add platform-specific post assembly templates.** For Instagram/LinkedIn, provide caption skeleton, carousel frame sequence, proof-label placement, artifact intake checklist, technical-review owner, CTA examples and measurement fields. Include a rule for whether one post may combine multiple artifacts.
 5. **Make the audit machine-actionable.** Split compound owner-fact checks, define N/A versus PASS, map individual failures to `CONDITIONAL`/`BLOCKED`, and add a short “minimum send-ready gate” summary so the agent does not have to infer severity from 45 mixed questions.
+
+---
+
+# Post-repair re-verification
+
+**Appended after the five repairs were implemented. Nothing above this line was modified.** The repairs touched: `SKILL.md` (new §2.8 intake schemas + source-of-truth map, §4 universal-procedure pointer, §4.1 assembly reference, §4.5 step 13 cadence mirror, §1.2/§1.3 canonical proof-label vocabulary, §5.0 result semantics, §5.5 split compound checks, §5.6 failure key, §5.7 minimum gate, file map + router row for `post-ideas-30-by-platform.md`); `templates/follow-up-plan-day0-to-60.md` (new §2.1 decision tree, HOT-reading clarification, footers in all seven message templates, §5 item 4 precise footer rule); `templates/first-emails-6.md` (“most quotes hide” removed from EMAIL 1 and its annotation, canonical-footer standardization note in §1.3); `templates/sales-call-script.md` (recap footer, first-person qualification of the quote-difference claim); `templates/post-ideas-30-by-platform.md` (assembly section: artifact intake checklist, multi-artifact rule, four skeletons).
+
+## Re-walking Request 2 (the severe one) against the patched rules
+
+**Same scenario:** builder, 4-unit infill, estimate delivered 6 business days ago, no reply since delivery, cadence history (T+1/T+4 sent or not) not supplied, suppression not independently verified.
+
+### Step 1 — route: unchanged
+
+Same router row, still correct.
+
+### Step 2 — intake: the schema now names every fact and its location
+
+`SKILL.md` §2.8 “INTAKE — post-estimate follow-up” lists exactly what the original test had to discover by friction: lifecycle state and temperature `[LEAD LEDGER]`; days since delivery + revision `[ESTIMATE RECORD]`; **cadence history `[LEAD LEDGER]` Touches — “UNKNOWN CADENCE HISTORY = ask the owner; do not send. Never infer silence means nothing was sent”**; reply on any channel `[THREAD]` + ask owner; decline signal `[LEAD LEDGER]` suppression field; the estimate's real decision drivers `[ESTIMATE RECORD]`, with the fallback (one precise question) explicitly allowed when missing. The facts that previously floated as unlocatable checks now have named homes — placeholder names until the owner builds the systems, but the agent no longer has to invent the locations, and a missing location means “mark missing and escalate,” not silent assumption.
+
+### Step 3 — the decision tree answers day 6 determinately
+
+`follow-up-plan-day0-to-60.md` §2.1, applied in order:
+
+1. **STEP 0 fires immediately:** cadence history is unknown, so the rule is explicit — ask the owner, do not send. This is no longer a tester inference; it is the written rule, and the worked edge-case table contains this exact scenario verbatim: *“day 6, cadence history unknown → ask the owner which touches were sent and whether any reply arrived anywhere. Do not send. The conditional draft may be prepared, marked blocked-pending-history, but nothing leaves.”*
+2. **Each owner answer now has a determinate branch** — the exact gaps the original test hit:
+   - *T+1 sent, T+4 not sent* → send the decision-support touch now, written as timely (rule 4: never label anything late to the buyer), reset the clock (rule 5: stakeholder/phase prompt 3–6 business days after the actual send, not at day 7–10 of the original count). The conditional draft the original test produced turns out to be exactly this branch — but it is now prescribed by the system instead of invented.
+   - *T+1 missed* → the catch-up rule the original test asked for now exists: rule 3 — the usability check expires after ~1–2 business days and is never sent late; skip to decision support. No merged catch-up message (rule 1: never stack).
+   - *T+4 already sent* → **send nothing.** Rule 6: a user request does not create a touchpoint; the deliverable is “next legitimate touch: stakeholder/phase prompt 3–6 business days after the day T+4 actually went out,” not a manufactured message. This resolves the original test's open question “if T+4 already went out, the correct action may be to wait” — it is now certain, not cautious reading.
+   - *reply arrived on any channel* → not a cadence situation at all; live conversation, a human answers.
+3. **The temperature ambiguity is closed:** the new HOT-reading note states silence does not make the deal non-HOT — the cadence spine is designed for the silent nonresponder, so the day-6 silent deal stays on the spine rather than falling into a classification gap.
+
+### Step 4 — the audit now classifies this output mechanically
+
+Under §5.0/§5.6/§5.7, the day-6 deliverable (owner questions + conditional blocked draft) audits as: fitness 3 lifecycle/cadence state unknown → `BLOCKED`, action `ESCALATE`, “never placeholderable” — exactly the correct severity, without inference; fitness 4 suppression unknown → `BLOCKED`, hard gate; the capacity/estimate-fact items → `CONDITIONAL` with named facts. Minimum send-ready gate item 2 states the floor in one line. The original test reached the same outcome by judgment; the patched audit reaches it by lookup.
+
+### Request 2 re-verdict
+
+**The cadence hole is closed.** The remaining owner questions (cadence history, reply state, suppression, estimate facts) are real operational facts no skill may invent — but the agent now knows precisely what to ask, in one batched question set, and precisely what to do with each possible answer. The severe friction (“the correct action remains unresolved until the owner answers”) is resolved: the procedure is determinate in every branch, and “ask first, do not send” is now the explicit written rule rather than the tester's cautious reconstruction.
+
+## Spot-check — Requests 1 and 3 route cleaner
+
+**Request 1:** the intake schema resolves four of the six friction items — source-of-truth locations are named (suppression `[LEAD LEDGER]`, gate `[DELIVERABILITY RECORD]`, warm path = ask), the fit-evidence threshold is clarified (a real, cited recurring pattern counts when it passes the swap test; an exact named project is stronger but not mandatory), the project-phase awkwardness is answered (phase is not applicable at first touch; the copy is phase-neutral; do not block drafting on it), and the “most quotes hide” tension is removed at the template root rather than left for each agent to rediscover. Logging/location friction is reduced to “the location is named but not yet built” — the honest residual.
+
+**Request 3:** the intake schema states there is no default buyer and what to do instead (ask; visible conditional assumption if unanswered — never blend); the artifact intake checklist operationalizes “plus a real artifact” (file/path, proof label, rights, technical review with a named reviewer, allowed crops); the assembly skeletons supply what the hook bank never did (caption structure, carousel frame sequence, proof-label placement in frame one, CTA placement by bucket, honest hashtag guidance, alt-text practice); the multi-artifact rule answers the combination question directly — the render-plus-cross-section pairing the original test judged as “one decision chain” is exactly the allowed case. Instagram's role is clarified in the schema (a native-Instagram request is legitimate; confirm repurpose versus primary surface rather than guessing). The N/A semantics in §5.0 resolve the audit-noise complaint: several request-3 checks are legitimately `N/A` with a one-line reason, and `N/A` can no longer be confused with “unknown.”
+
+## What the repairs did not change (honest residual)
+
+1. The owner still must build the named systems — `[LEAD LEDGER]`, `[ARTIFACT LIBRARY]`, `[OWNER FACT FILE]` and the rest are placeholder names, and until they exist the checks they back are escalations by design. That is the system's intended safety posture, not friction.
+2. Owner facts, artifact access and human review remain required before anything is send-ready — the repairs make the asking precise, they do not remove the asking.
+3. The T+1/T+4/T+7–10/T+21–30 timings and the new day-45 dormant boundary remain MEDIUM-confidence operational adaptations, now honestly labeled as such where they appear.
+4. Hashtag/SEO mechanics remain unvalidated by the source set; the assembly skeletons say so rather than inventing rules.

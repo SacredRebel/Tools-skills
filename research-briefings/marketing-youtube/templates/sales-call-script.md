@@ -173,12 +173,13 @@ Then the comparison invitation — said aloud, early, before any objection (HIGH
 "If you're comparing this against other quotes, the useful thing to check
 line by line is: same product or a substitution, same quantities, same
 accessories, is freight-to-site a visible line or folded in, same lead-
-time allowance, same warranty scope. Most quotes differ most in what's
-missing, not in what's priced. I'm happy to reconcile any competing quote
-line by line with you — even if the outcome is that theirs fits better."
+time allowance, same warranty scope. In my experience, the biggest
+differences are usually in what's missing, not in what's priced. I'm happy
+to reconcile any competing quote line by line with you — even if the
+outcome is that theirs fits better."
 ```
 
-**Why this matters:** inviting comparison rather than suppressing it is both the ethical rule and the structural advantage — the estimate was built to survive exactly this comparison (HIGH — v12, v13). The "even if theirs fits better" close is explicit disinterest: it must be true, and it is cheap to mean because a wrong-fit order costs more than a lost sale (MEDIUM — v11).
+**Why this matters:** inviting comparison rather than suppressing it is both the ethical rule and the structural advantage — the estimate was built to survive exactly this comparison (HIGH — v12, v13). The "even if theirs fits better" close is explicit disinterest: it must be true, and it is cheap to mean because a wrong-fit order costs more than a lost sale (MEDIUM — v11). The experience sentence is deliberately first-person: say it only if reconciling real quotes has actually shown it — an unqualified "most quotes" market claim does not belong in customer-facing speech or copy. If the founder's experience is too thin to say it honestly, delete the sentence; the checklist before it carries the point on its own. (HIGH — spec voice rules 2, 7)
 
 ---
 
@@ -383,10 +384,10 @@ Agreed next step:
 
 If this is no longer a fit, tell me and I'll close the file cleanly.
 
-[Founder name]
+[Founder name] · [Company] · [real physical postal address]
 ```
 
-(HIGH — v13 Step 12, fused with v11's four-part message discipline.) The final line is the standing out — clean closeout path offered in writing, which makes every future touch permissioned rather than bold.
+(HIGH — v13 Step 12, fused with v11's four-part message discipline.) The final line is the standing out — clean closeout path offered in writing, which makes every future touch permissioned rather than bold. The postal address is not optional decoration: the recap is still a commercial email, so the same CAN-SPAM footer rule applies here as everywhere else in the system; the close-file line above it is the in-thread opt-out mechanism. (HIGH — v9, v10 — legal overlay)
 
 ---
 

@@ -47,11 +47,11 @@
 
 | Deliverable | Status |
 |---|---|
-| PLAYBOOK.md — A-to-Z marketing system | ⬜ |
-| SKILL.md — marketing-agent operating procedure | ⬜ |
-| templates/ — offers, lead magnets, hooks, posts, emails, follow-up, sales script, objections, onboarding | ⬜ |
-| FIRST-30-DAYS.md — day-by-day plan, 1-2h/day, no ad budget | ⬜ |
-| Test — 3 made-up requests through the skill | ⬜ |
+| PLAYBOOK.md — A-to-Z marketing system | ✅ pushed |
+| SKILL.md — marketing-agent operating procedure | ✅ pushed, post-test repaired |
+| templates/ — 9 files complete | ✅ pushed, post-test repaired |
+| FIRST-30-DAYS.md — day-by-day plan, 1-2h/day, no ad budget | ✅ pushed |
+| Test — 3 made-up requests through the skill | ✅ done: operates-with-friction, 5 repairs applied + re-verified PASS |
 
 ## Top lessons per video (accumulates as videos land)
 

@@ -423,6 +423,176 @@ Default execution: validate every candidate keyword in Pinterest Trends before d
 
 ---
 
+## Assembly templates — how an idea becomes a finished post
+
+These are assembly skeletons for the four formats the ideas above use most. They change no strategy; they exist so that executing idea 7 or 21 is a filling-in exercise, not an improvisation. Everything in them is derived from the mechanics already cited in this file — v17 hook construction, v18 first-frame/series discipline, v20 body-first extraction. Where the source set validates nothing (hashtags, exact caption lengths), the skeleton says so rather than inventing a rule. (MEDIUM — operational synthesis)
+
+### 0. Artifact intake checklist — before any assembly
+
+A post cannot be assembled around an artifact nobody has inspected. Intake every artifact through these fields (they mirror the `[ARTIFACT LIBRARY]` record in `SKILL.md` §2.8); any unknown field makes the post conditional, not publish-ready:
+
+```text
+□ file/path in hand — the agent or owner can actually see the artifact
+□ what it visibly shows, in one sentence (the frame-one test input)
+□ proof label assigned — sample / hypothetical / anonymized with permission /
+  real permissioned example / manufacturer evidence (canonical vocabulary,
+  SKILL.md §1.2)
+□ rights/permission status — owner-created, supplier-approved, or written
+  permission filed; no client plans, project photos or pricing without both
+□ technical-review status — who reviewed the product/scope/terminology
+  claims (the owner names the reviewer — founder or senior estimator;
+  unreviewed = the post is marked conditional pending review, never waived)
+□ allowed crops/edits — what may be cropped, zoomed or redacted without
+  breaking accuracy or permission
+```
+
+**The multi-artifact rule.** One post carries one decision. Multiple artifacts may appear in one post **only** when they serve one decision chain — e.g., a 3D render (what the buyer sees) plus a cross-section (what the render cannot decide) is one chain: render → questions → estimate rows. Two artifacts that each support a *different* decision are two posts. Frame one still shows a single legible lead artifact; the second artifact enters no earlier than frame two or the second beat. If combining them makes frame one busier rather than sharper, they were two posts. (MEDIUM — operational synthesis of v17 frame-one legibility and the one-idea-per-post rule above)
+
+### 1. Instagram carousel — assembly skeleton
+
+```text
+FORMAT: 4–8 frames, one decision per frame, static end card.
+
+FRAME 1 (the hook frame):
+  [the lead artifact, legible on mobile — table rows, redline, cross-section,
+   layer stack; NOT a logo or mood render]
+  overlay text: [HOOK LINE 1 — topic, ≤8 words where possible]
+  proof label visible without zooming: [SAMPLE / HYPOTHETICAL — as applicable]
+
+FRAME 2–3:
+  [what the artifact shows / what it cannot decide — one point per frame,
+   arrows/annotations only if legible]
+
+MIDDLE FRAMES (as needed):
+  [the drill, the rows, the questions — one per frame; kill any frame whose
+   content could have been a caption bullet]
+
+FINAL FRAME (end card):
+  restate the payoff in one line: "After this you know [payoff] well enough
+   to [decision]"
+  CTA by bucket — conversion: "Send one window/door schedule or plan section
+   for a bounded line-by-line price check" / authority: the resource or none /
+   growth: the discussion question or none. ONE CTA.
+
+CAPTION:
+  line 1: [HOOK LINE 1 repeated or tightened — the first line is the only
+   line most readers see]
+  body: 3–6 short lines — the payoff logic, not a transcript of the frames
+  proof-label line where visuals need it: "Visual proof label: [label]. No
+   completed customer project is shown or implied." — when applicable
+  CTA line: [same single CTA as the end card]
+  hashtags: the source set validates no hashtag mechanics (v18 does not teach
+   them) — use zero to three plain descriptive professional tags or none;
+   never keyword-stuff; measure rather than assume
+  alt text on every frame: one plain sentence describing what the artifact
+   shows — operational accessibility practice, not a growth tactic
+```
+
+### 2. Instagram Reel + caption — assembly skeleton
+
+```text
+FORMAT: screen recording, 3D zoom or stepped artifact sequence, typically
+15–45 seconds; first frame, first line and sound-off text state the SAME
+topic (v18).
+
+BEAT 1 (0–2s — the hook frame):
+  [lead artifact already visible mid-motion — plan page with schedule,
+   redlined row, cross-section zoom start]
+  sound-off text overlay: [HOOK LINE 1]
+  spoken/first line if voiceover is used: [same topic, plain words]
+
+BEAT 2 (the transformation):
+  [the process: plan → rows filling in, wall → layers separating,
+   palette → scope rows changing; keep the artifact readable at every step]
+
+BEAT 3 (the payoff landing):
+  end ON the substance — the assumptions/open-questions panel, the layer
+   stack labeled, the row reconciled — not on a logo or a total
+  proof label visible where the artifact is sample/hypothetical: e.g.
+   "Sample plan. Concept pricing, not a final quote."
+
+CAPTION:
+  line 1: [HOOK LINE 1]
+  body: 2–5 short lines — what the viewer just saw and the one decision it
+   serves; buyer-language, no hype
+  CTA: ONE, matched to bucket — conversion routes to the plan/schedule
+   review; DM-keyword mechanics (e.g. "DM PLANS") only when the asset
+   exists, delivery is immediate, automation is inbound-only with a human
+   escalation path, and never on every post (v18)
+  hashtags: as in the carousel skeleton — unvalidated, minimal or none
+```
+
+### 3. LinkedIn text post — assembly skeleton
+
+```text
+FORMAT: text-first post from the real human representative's profile;
+body written FIRST, hook mined from the body, never the reverse (v20).
+
+LINE 1 (the hook — mined from the finished body):
+  [the strongest line already in the body, pulled to the top: topic clear,
+   buyer self-identifies, no clickbait — v17 two-to-three-line structure
+   compressed into one scrolling-stop line, e.g. "A render is not a price."]
+
+LINES 2–3:
+  [relevance — why this matters to the one buyer slice this post is for]
+
+BODY:
+  [the substance: the drill, the rows, the scope questions, the correction —
+   short lines, generous white space, concrete nouns; bullets only for
+   genuine lists of checkable items]
+  [the honest boundary line where needed: what this post does NOT claim —
+   no performance, savings or suitability claims without documents]
+
+CLOSE:
+  CTA matched to bucket — conversion: "Send one plan set for a free
+   line-by-line price check" / authority: the ungated resource or a real
+   question / growth: the discussion question (e.g. "Which row is most often
+   missing when you compare supplier quotes?"). ONE CTA.
+  proof-label line where an artifact is referenced: "The worksheet is a
+   sample — not a client quote."
+
+HASHTAGS/KEYWORDS: write for humans; the source set validates no LinkedIn
+hashtag tactic. Zero to three plain professional tags maximum; never stuff.
+The real distribution mechanic in the evidence is substantive manual
+commenting, not tag gaming (v20).
+```
+
+### 4. LinkedIn document-post — assembly skeleton
+
+```text
+FORMAT: uploaded multi-page document (PDF carousel) + short text body;
+human profile, company-page-partial if archived there.
+
+PAGE 1 (cover — the hook frame):
+  [lead artifact as the cover visual, legible at thumbnail size]
+  title text: [HOOK LINE 1 — the decision the document serves]
+  proof label legible without zooming where applicable
+
+PAGES 2–6 (one move per page):
+  [the comparison matrix rows, the drill steps, the layer stack, the
+   responsibility split — one idea per page, large type, no dense tables
+   that require zooming]
+
+FINAL PAGE:
+  payoff restated + the ONE CTA + where to send plans/questions
+
+TEXT BODY (short — the document carries the substance):
+  line 1: [HOOK LINE 1 or its tightened variant]
+  2–4 lines: why the document exists and who it serves
+  the single CTA repeated once
+```
+
+### Assembly rules that apply to all four
+
+1. **The payoff exists before assembly begins.** If “After this, the viewer will know ___ well enough to decide ___” cannot be completed, stop — improve the artifact or pick a smaller promise. (HIGH — v17, v19)
+2. **The hook is mined, not written.** Draft the body/frames first; pull the strongest line to the top; test it against the delay diagnostic. (HIGH — v17, v20)
+3. **The proof label is part of frame one**, not a caption footnote — legible without zooming wherever the artifact is sample/hypothetical/anonymized. (HIGH — spec constraint 1)
+4. **Technical review is a named gate, not a vibe.** The owner/founder or senior estimator reviews product, scope, terminology, logistics and cost-driver claims before publication; the marketing agent marks the post `conditional — pending technical review` until that review is signed off, and never self-certifies. (HIGH — v16, v17, v19)
+5. **One CTA, matched to the bucket** — conversion asks for the plan/schedule; authority offers the resource or nothing; growth may end in a question or nothing; process proof usually needs nothing. (HIGH — v18, v20)
+6. **Measurement fields come from the weekly scoreboard below** — platform, idea number, buyer target, bucket, artifact label, first-frame hold where available, saves, sends/shares, relevant comments, outbound clicks, plan submissions. Relevance beats virality. (HIGH — v17, v18, v19, v20)
+
+---
+
 ## Selection and measurement protocol
 
 Do not publish all thirty. Build a monthly slate from the buyer questions and artifacts already in hand:
