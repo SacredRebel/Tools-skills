@@ -38,7 +38,7 @@
 | 24 | [Luxury Client Experience Referrals — CGN](https://www.youtube.com/watch?v=x7n2nRuUqr0) | 49m | F | ✅ complete | `24-luxury-client-experience-referrals/` | ✅ this commit |
 | 25 | [Selling To Rich People — Codie Sanchez](https://www.youtube.com/watch?v=_RPjMk3NNzU) | 28m | X | ⬜ queued | | |
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ✅ complete | `26-cgn-6-step-marketing-strategy/` | ✅ this commit |
-| 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ⬜ queued | | |
+| 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ✅ complete | `27-bathroom-remodeling-9m-to-101m/` | ✅ this commit |
 | 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ⬜ queued | | |
 | 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ⬜ queued | | |
 | 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ⬜ queued | | |
@@ -237,6 +237,15 @@
 *Forensic catches: the office lunch produced a $4M project to bid, not a sale; “anybody can swing a hammer” is positioning rhetoric; the client-advocacy pronouns are ambiguous and it is Devon who invites prospects; no party/jobsite/truck/book/software artifact is visually shown; the exact 2010 founding chronology conflicts with later public corporate/license evidence; the vague house award remains unresolved and distinct from the later JobTread award; current FenceScreen pricing contradicts the casual cost minimization; the February 2025 Buildertrend reference conflicts or overlaps with later JobTread evidence; and the video's quarterly warranty cadence differs from the current site's 6-month/1-year check-in language.*
 *Fitness: strong conditional fit for certainty-as-luxury, artifact-first outreach, closeout binders, permissioned references, concentrated buyer-tribe visibility and disciplined aftercare. Weak/direct fit for copying alcohol hospitality, consumer house parties, expensive vehicles/fences, fake team theater, paid-estimate gates or low-volume lead targets before proof. Reject-and-name: fake reviews/projects, pressure referral asks, hidden procurement-influencing gifts, bought lists, automated cold calls/texts, exposing confidential client details and claiming referral ROI without attribution.*
 
+**From 27 — Zintex Remodeling $9.5M to $101M lead-machine operations:**
+1. The transferable layer is discipline, not machinery: named funnel stages with owners, per-source measurement with pre-decided kill criteria, speed-to-lead, precise quality definitions, incentive alignment, capacity-before-demand sequencing, boring trust work, written mistake ownership — all free. The machine itself (12,000-15,000 bought leads/month implied, $2,366-$3,094 marketing cost per sale, 60-agent call center, retail agents, lender waterfalls) is structurally unaffordable and wrong-shaped for a B2B supplier.
+2. Always reconstruct the fuel before admiring a growth story: revenue × cost-of-marketing % = spend; spend ÷ sales = cost per sale; sales ÷ lead-to-sale rate = required lead volume. If those numbers are impossible for you, copy the operating loop instead of the tactics. This video is the series' first negative calibration — a masterclass in what paid demand costs at scale.
+3. Verify the baseline, not just the endpoint: three company-tied revenue series exist ($8.2M vs $9.5M vs $10M for the same 2020 year) and the title picked the most flattering one. Third-party-verified rankings (Qualified Remodeler's audited $98.9M on 5,434 jobs) outrank vendor case studies, which outrank self-report, which outrank titles. Growth was real but not smooth: +18.8% to +131.7% by year and series.
+4. Incentive precision beats incentive size: the $50 same-day vs $5 seven-day demo bonus moved behavior immediately not because of money (≈$100/sale at most) but because it rewarded exactly one measurable behavior — and was paired with anti-gaming audits. Whatever you reward will eventually be gamed; design the audit at the same time as the reward.
+5. Market-count and tool claims are time-stamped evidence, not facts: 4→8→24→30→31→36→40+ "markets" across dated sources; every vendor relationship (ActiveProspect, EverConnect, HomeBuddy, Leap, Sleight, Regal) is confirmed by vendor marketing that the same customer also stars in — mutually confirming loops, directionally reliable but selection-biased.
+*Forensic catches: the $9.5M baseline exists only in the speaker's own posts (Power100 says $8.2M, ActiveProspect says $10M); the host's "doing 9.5 million when you joined" compresses the 2020 baseline into the March 2021 start date; "launching in 32 new markets" is 36 minus 4 arithmetic over five years, not a campaign; no conversion rate, cost per lead, close rate or sales revenue is ever disclosed; the lead scoring agency is never named (and remains unidentified externally — Opta exists in the category but no Zintex tie); the AI voice vendor is never named (best evidence: Regal.ai); the veterans-program mechanics may be marketing structure as much as generosity; auto-captions needed 35 visible corrections including Rilla misheard as "RI/real" three times.*
+*Fitness: strong transfer for funnel-stage definition, per-source kill criteria applied to hours not dollars, response-speed discipline, open quality-opportunity definitions, capacity-before-demand sequencing, boring trust deposits, seasonal effort calendars and mistake ownership. No transfer for purchased leads, retail agents, TV brand campaigns, credit-scored suppression or market-count replication. Reject-and-name: nothing in the transferable layer requires deception; credit suppression, AI voice and call recording carry FCRA/ECOA, bot-disclosure (CA BPC §17940-43) and all-party-consent duties the video never mentions — copying them without legal review is rejected.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -249,6 +258,15 @@
 3. Buyer qualification lives in creative, offer and form — Advantage+ treats job-title targeting as suggestions; housing-related creative may trigger special-category restrictions.
 4. Meta Instant Forms cannot receive plan files — the send-plans funnel needs a secure website upload flow or post-submit upload link.
 5. Zero-budget delta: Ads Library pattern research, organic creative rehearsal, transparent proof assets and unit-economics work cost no media money. Cold Meta is NOT the first-customer channel at almost-zero budget.
+
+
+### Video 26 lessons
+
+1. The six-step order and its stability gradient is the durable export: ideal client, certainty proposition, proof media, website hub, intention traffic, demographic traffic — bottom layers decay in years, top in months. Audit traffic tactics quarterly; never churn positioning over platform noise. Proof is the prerequisite, not the product.
+2. The featured project page is the football, not the quarterback — a five-minute mini case study everything else spins from. Zero-proof translation: the featured plan-pricing page, a real anonymized estimate as artifact — a purer form competitors cannot copy.
+3. The 45-minute interview beats every form: verbatim question ladder plus micro-story write-up pattern (named detail, proof-of-thought number, humor hedge, mechanism, buyer life scenario).
+4. Content triage for the AI-summarization era: visual-comparison content resists summarization; cost pages get summarized but earn citations when written with real examples behind the click. The AI-matchmaker buyer model (cost page, topical mention, proof density) is the design target.
+5. ICA equals one real person, never demographics. Fitness warning: the entire flywheel presupposes completed projects and job flow — every harvest step needs zero-proof adaptation. Hired Reddit astroturfing reject-and-named.
 
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
@@ -279,6 +297,7 @@
 | 9 | 967,913 |
 | 23 | 999,289 |
 | 24 | 1,556,149 |
+| 27 | 2,930,413 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
@@ -293,3 +312,5 @@ Video 21 note: the 1,482,576-byte total is a measured acquisition proxy consisti
 Video 23 note: the 999,289-byte total is an exact acquisition proxy consisting of 366,465 bytes of retained YouTube artifacts (metadata, transcript JSON, tags, thumbnail and storyboard MHTML) plus 632,824 bytes of transient yt-dlp/player response measured and discarded. Frame extraction, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
 
 Video 24 note: the 1,556,149-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, manually created transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montages, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
+
+Video 27 note: the 2,930,413-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, auto-generated transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montage, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.

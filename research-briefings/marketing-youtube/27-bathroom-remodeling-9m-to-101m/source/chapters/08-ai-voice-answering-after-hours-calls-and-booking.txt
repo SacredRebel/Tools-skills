@@ -1,0 +1,95 @@
+# AI voice answering after-hours calls and booking appointments  [00:13:38 - 00:16:48]
+[00:13:38] >> yeah so we've got a we've got a partner
+[00:13:39] that we worked with for this entire year
+[00:13:42] that's that's basically helping us with
+[00:13:44] with a with AI voice as well as uh you
+[00:13:47] know AI uh texting. What we try to look
+[00:13:50] at is is out of all the agents that we
+[00:13:53] have on the retail locations, they're
+[00:13:55] going to capture the customer's
+[00:13:57] information and then we're going to do a
+[00:13:58] phone handoff to where they're calling
+[00:14:00] in. We've got it set up to where AI
+[00:14:02] Voice is basically able to doublech
+[00:14:04] checkck, make sure that what we're
+[00:14:07] looking for to be able to schedule this
+[00:14:08] appointment is is being given by the by
+[00:14:11] the customer and then let the customer
+[00:14:13] know what's going to happen when we come
+[00:14:15] out on the initial inhome consultation.
+[00:14:17] The other way that we're using AI voice
+[00:14:19] is after hours. So, we've got it set up
+[00:14:22] to where it's integrated with our CRM.
+[00:14:24] So any phone call that comes in after
+[00:14:27] our inside sales center closes is picked
+[00:14:29] up by AI voice and then they do have the
+[00:14:31] ability to go through our entire script
+[00:14:33] as well as qualify the appointment and
+[00:14:35] set it uh based on the next available
+[00:14:38] time slot that's open. So that's kind of
+[00:14:40] how we're using AI on the marketing
+[00:14:41] side. There's a number of other ways
+[00:14:43] that we're using AI within the business
+[00:14:44] to be able to, you know, make
+[00:14:46] calculations, try to, you know, get
+[00:14:48] answers faster. there there's I don't
+[00:14:51] want to say that there's other
+[00:14:52] departments that are that are using it
+[00:14:55] more than the marketing department is,
+[00:14:56] but when it comes to like inventorying
+[00:14:58] product and and knowing where
+[00:15:00] everything's at, you know, AI's been a
+[00:15:02] huge help for our our production and
+[00:15:04] installation team on that. So, you know,
+[00:15:06] I think it's it's something where it's
+[00:15:07] it's the newest thing. Yes. But you have
+[00:15:10] to find ways that it's like this is
+[00:15:11] going to make us faster, smarter, pick
+[00:15:15] up on things quicker that might be going
+[00:15:18] wrong, you know, just saving time, but
+[00:15:21] it's also something where you have to
+[00:15:22] teach it. And I think the expectation
+[00:15:24] sometimes of, okay, we're going to use
+[00:15:26] this and we don't have to ever look at
+[00:15:28] it. Like, I think you're you're setting
+[00:15:30] yourself up to where there are going to
+[00:15:31] be things that are wrong in it. So the
+[00:15:34] time that it's saving you to use AI
+[00:15:36] partially time that you need to go
+[00:15:38] through it and make sure like this does
+[00:15:40] in fact line up, this is in fact
+[00:15:42] correct. And if it's not correct, being
+[00:15:45] able to go back through uh give it an
+[00:15:47] additional prompt or two, make sure it's
+[00:15:49] correct then and then going forward
+[00:15:51] you're able to save that and use that,
+[00:15:53] you know, once you know that it's
+[00:15:54] correct. M I saw a uh a meme yesterday
+[00:15:57] and it was this guy on on Twitter and
+[00:15:59] LinkedIn basically writing that uh he
+[00:16:01] went out for dinner with his friend and
+[00:16:03] the waiter came over and asked him what
+[00:16:04] what do you want for what do you want to
+[00:16:05] eat and instead of you know ordering the
+[00:16:08] guy you know gets out claude builds an
+[00:16:10] agent to go through the menu look at the
+[00:16:12] reviews blah blah blah blah blah and you
+[00:16:14] know by the time he answered the waiter
+[00:16:16] had left but I think the point is that
+[00:16:18] sometimes something that is simple you
+[00:16:21] don't need to use AI and you can
+[00:16:23] actually spend more time or waste time.
+[00:16:25] Instead, you could just say to the
+[00:16:26] waiter, you know what? This is what I
+[00:16:27] want to eat. And I think knowing that
+[00:16:28] balance of great, we can use AI for this
+[00:16:31] and it's going to save us time versus
+[00:16:33] why are you spending time almost more
+[00:16:36] time maybe reteing or reprompting on
+[00:16:38] stuff that is actually that's taking you
+[00:16:40] an extra 20 minutes than if you done
+[00:16:42] just done it yourself? And I think that
+[00:16:43] balance is hard.
+[00:16:45] >> Yeah.
+[00:16:46] >> Yeah. It's it's it's a really really
+[00:16:47] good point.

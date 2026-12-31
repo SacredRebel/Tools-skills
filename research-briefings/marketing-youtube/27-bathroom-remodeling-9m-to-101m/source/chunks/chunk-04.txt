@@ -1,0 +1,146 @@
+[00:15:00 - 00:20:00]
+[00:15:00] everything's at, you know, AI's been a
+[00:15:02] huge help for our our production and
+[00:15:04] installation team on that. So, you know,
+[00:15:06] I think it's it's something where it's
+[00:15:07] it's the newest thing. Yes. But you have
+[00:15:10] to find ways that it's like this is
+[00:15:11] going to make us faster, smarter, pick
+[00:15:15] up on things quicker that might be going
+[00:15:18] wrong, you know, just saving time, but
+[00:15:21] it's also something where you have to
+[00:15:22] teach it. And I think the expectation
+[00:15:24] sometimes of, okay, we're going to use
+[00:15:26] this and we don't have to ever look at
+[00:15:28] it. Like, I think you're you're setting
+[00:15:30] yourself up to where there are going to
+[00:15:31] be things that are wrong in it. So the
+[00:15:34] time that it's saving you to use AI
+[00:15:36] partially time that you need to go
+[00:15:38] through it and make sure like this does
+[00:15:40] in fact line up, this is in fact
+[00:15:42] correct. And if it's not correct, being
+[00:15:45] able to go back through uh give it an
+[00:15:47] additional prompt or two, make sure it's
+[00:15:49] correct then and then going forward
+[00:15:51] you're able to save that and use that,
+[00:15:53] you know, once you know that it's
+[00:15:54] correct. M I saw a uh a meme yesterday
+[00:15:57] and it was this guy on on Twitter and
+[00:15:59] LinkedIn basically writing that uh he
+[00:16:01] went out for dinner with his friend and
+[00:16:03] the waiter came over and asked him what
+[00:16:04] what do you want for what do you want to
+[00:16:05] eat and instead of you know ordering the
+[00:16:08] guy you know gets out claude builds an
+[00:16:10] agent to go through the menu look at the
+[00:16:12] reviews blah blah blah blah blah and you
+[00:16:14] know by the time he answered the waiter
+[00:16:16] had left but I think the point is that
+[00:16:18] sometimes something that is simple you
+[00:16:21] don't need to use AI and you can
+[00:16:23] actually spend more time or waste time.
+[00:16:25] Instead, you could just say to the
+[00:16:26] waiter, you know what? This is what I
+[00:16:27] want to eat. And I think knowing that
+[00:16:28] balance of great, we can use AI for this
+[00:16:31] and it's going to save us time versus
+[00:16:33] why are you spending time almost more
+[00:16:36] time maybe reteing or reprompting on
+[00:16:38] stuff that is actually that's taking you
+[00:16:40] an extra 20 minutes than if you done
+[00:16:42] just done it yourself? And I think that
+[00:16:43] balance is hard.
+[00:16:45] >> Yeah.
+[00:16:46] >> Yeah. It's it's it's a really really
+[00:16:47] good point.
+[00:16:48] >> Yeah. You've got to you got to check
+[00:16:49] yourself sometimes, you know, it's it's
+[00:16:51] one of those where it's like, okay, I
+[00:16:54] need it I I need the right answer, but I
+[00:16:56] also need it quick. How am I going to be
+[00:16:58] able to get that? Because there's been
+[00:17:01] times where we've had meetings where
+[00:17:02] it's like, you know, okay, that that
+[00:17:04] number seems a little off. We need to
+[00:17:06] investigate that and find out, okay,
+[00:17:08] what is the, you know, what is the real
+[00:17:11] answer? Or did AI give us something that
+[00:17:13] didn't didn't pass muster? You know, it
+[00:17:15] was like, okay, this was this was a
+[00:17:17] little bit off. But I think being able
+[00:17:18] to lean into it a lot more is something
+[00:17:21] that's you know I always encourage
+[00:17:23] everybody to do and that's I have to
+[00:17:25] remind myself that you know every day
+[00:17:27] it's like okay is this something I can
+[00:17:28] use AI for that's going to solve for
+[00:17:30] these things or is it something where I
+[00:17:32] do need to go through and do some manual
+[00:17:34] work to try to be able to grasp what is
+[00:17:37] actually going on versus just asking the
+[00:17:40] computer to spit it out to me. you know,
+[00:17:42] you kind of have to be a little bit of
+[00:17:44] an investigator sometimes to go like,
+[00:17:46] well, is this what I was really trying
+[00:17:48] to solve for or is it spitting back
+[00:17:50] information where it just doesn't know
+[00:17:51] enough yet needs to be taught. So, I
+[00:17:53] think that going into it with the right
+[00:17:54] expectations is is really, really
+[00:17:56] important.
+[00:17:57] >> 100%. There was a great podcast with the
+[00:17:59] CPO of Netflix and she's talking about
+[00:18:01] the basically one of the the most
+[00:18:03] important skills that will come out over
+[00:18:04] the next six months and I think you're
+[00:18:05] already starting to see it is systems
+[00:18:07] thinking and to your point it's okay
+[00:18:09] within your day whoever's day it's
+[00:18:11] actually really hard for us to go almost
+[00:18:14] reimagine our day through the lens of AI
+[00:18:16] and the things and tasks we do almost to
+[00:18:19] look at it in binary or you know in in
+[00:18:21] in Ns and zeros ns and ones in that
+[00:18:25] sense of okay what am I doing and what
+[00:18:28] portion do I give to AI versus I do as a
+[00:18:31] human and I think that is a whole
+[00:18:33] reimagining of the stuff that we do in
+[00:18:36] our day because also we like familiarity
+[00:18:38] and we're comfortable with the tasks or
+[00:18:40] the things that we do and I think
+[00:18:41] there's part of it where you have to get
+[00:18:43] out of your comfort zone to go actually
+[00:18:46] like yeah AI can do this but then I have
+[00:18:48] an extra hour to do this what how do I
+[00:18:51] spend my time
+[00:18:51] >> yeah I'm big on process and procedures
+[00:18:53] and and prioritization you know for for
+[00:18:56] everybody I mean being able to teach
+[00:18:58] everybody on our team like if if this
+[00:19:00] happens, this is a red flag priority
+[00:19:03] that needs to be jumped on immediately
+[00:19:05] because it impacts everybody else's work
+[00:19:08] down the funnel versus, you know, hey, I
+[00:19:10] need to go through and look at reports
+[00:19:11] to try to figure out is this source
+[00:19:13] working well in half of our markets and
+[00:19:15] not working well in the other half. you
+[00:19:18] know, being able to go through and and
+[00:19:19] and read data and be able to look at it
+[00:19:22] to see, okay, what's the reason that the
+[00:19:25] cost of marketing on this source in this
+[00:19:28] market is off? You know, usually it's
+[00:19:30] one of three things. It's either either
+[00:19:33] the the sales close rate is not where we
+[00:19:36] normally like it to be. It's a inside
+[00:19:39] sales center conversion issue of okay,
+[00:19:42] we're getting the leads, but they're not
+[00:19:43] getting set, confirmed, issued, and then
+[00:19:46] run. and and they're becoming demos that
+[00:19:48] are good opportunities for the sales
+[00:19:49] reps to close or it's a lead volume or
+[00:19:52] lead quality or customer intent is kind
+[00:19:55] of more of what I call it, you know, on
+[00:19:57] the on the on the lead source, you know,
+[00:19:59] is making sure that like, okay, are

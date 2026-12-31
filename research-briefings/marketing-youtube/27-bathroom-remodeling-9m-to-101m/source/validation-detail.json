@@ -1,0 +1,196 @@
+{
+ "file_bytes": 955734,
+ "closing_html": true,
+ "double_open_braces": 0,
+ "data_jpeg_count": 20,
+ "external_image_refs": 0,
+ "image_decode_errors": [],
+ "image_dimensions_unique": [
+  [
+   560,
+   315
+  ],
+  [
+   720,
+   675
+  ]
+ ],
+ "embedded_raw_image_bytes": 526050,
+ "timestamp_link_count": 114,
+ "timestamp_links_in_range": true,
+ "section_positions": [
+  [
+   "s1",
+   10325
+  ],
+  [
+   "s2",
+   16218
+  ],
+  [
+   "s3",
+   20028
+  ],
+  [
+   "s4",
+   36824
+  ],
+  [
+   "s5",
+   152968
+  ],
+  [
+   "s6",
+   865876
+  ],
+  [
+   "s7",
+   899000
+  ],
+  [
+   "s8",
+   908062
+  ],
+  [
+   "s9",
+   935195
+  ],
+  [
+   "s10",
+   938539
+  ],
+  [
+   "s11",
+   941421
+  ],
+  [
+   "blueprint",
+   944883
+  ]
+ ],
+ "sections_present_ordered": true,
+ "blueprint_is_last_major_section": true,
+ "tag_errors": [],
+ "unclosed_tag_count": 0,
+ "transcript_rows_html": 1355,
+ "transcript_rows_source": 1355,
+ "transcript_row_match": true,
+ "visible_correction_count": 35,
+ "transcript_verbatim_missing_count": 35,
+ "transcript_missing_first5": [
+  [
+   10.4,
+   ">> Sure. My name's Eric Pesky. I'm the vice"
+  ],
+  [
+   88.56,
+   "obviously our owner Nick Synindell. Uh,"
+  ],
+  [
+   150.56,
+   "myself. I've never done canvasing, so"
+  ],
+  [
+   153.36,
+   "door knockocking, and I've also never"
+  ],
+  [
+   165.04,
+   "Anderson dealer in Northeast Wisconsin."
+  ]
+ ],
+ "transcript_missing_all_corrections": true,
+ "correction_entries": 35,
+ "required_content": {
+  "machine summary": true,
+  "video map": true,
+  "full transcript section": true,
+  "visual record": true,
+  "method extraction": true,
+  "tools verified": true,
+  "claims graded": true,
+  "fitness": true,
+  "dedupe": true,
+  "reject": true,
+  "funnel": true,
+  "skill extraction": true,
+  "provenance": true,
+  "blueprint": true,
+  "after yes milestones": true,
+  "all 20 chapters": true,
+  "no fake scan": true,
+  "growth timeline": true
+ },
+ "grade_counts": {
+  "proven_by_source_rows": 8,
+  "speakers_own_claim_rows": 17,
+  "not_verified_rows": 6
+ },
+ "machineblock_grade_match": true,
+ "internal_anchor_missing": [],
+ "raw_hrefs_with_bare_ampersand": [],
+ "img_tags": 20,
+ "imgs_missing_alt": 0,
+ "jsonld_valid": true,
+ "jsonld_name": "How a bathroom remodeling company went from $9.5M to $101M | Eric Peschke, Zintex",
+ "jsonld_duration": "PT46M55S",
+ "skill_bytes": 15402,
+ "skill_has_frontmatter": true,
+ "skill_required_headings": {
+  "## When to use this skill": true,
+  "## Inputs": true,
+  "## Output": true,
+  "## Procedure": true,
+  "## Non-negotiable policy boundaries": true
+ },
+ "skill_marks_video_vs_adaptation": true,
+ "source_file_count_excluding_validation": 60,
+ "source_bytes_excluding_validation": 988293,
+ "source_required_files": {
+  "metadata.txt": true,
+  "metadata-compact.json": true,
+  "transcript.json": true,
+  "transcript.txt": true,
+  "tags.txt": true,
+  "thumb.webp": true,
+  "verification-notes.md": true,
+  "extraction-log.md": true,
+  "acquisition-ledger.txt": true,
+  "README.md": true,
+  "montage.jpg": true
+ },
+ "source_frames": [
+  "f0001.jpg",
+  "f0002.jpg",
+  "f0007.jpg",
+  "f0015.jpg",
+  "f0030.jpg",
+  "f0044.jpg",
+  "f0064.jpg",
+  "f0071.jpg",
+  "f0085.jpg",
+  "f0090.jpg",
+  "f0118.jpg",
+  "f0139.jpg",
+  "f0162.jpg",
+  "f0190.jpg",
+  "f0201.jpg",
+  "f0224.jpg",
+  "f0246.jpg",
+  "f0283.jpg"
+ ],
+ "source_chapter_count": 20,
+ "source_chunk_count": 10,
+ "forbidden_media_files": [],
+ "large_player_response_files": [],
+ "ledger_component_sum": 2930413,
+ "ledger_total": 2930413,
+ "ledger_total_matches_components": true,
+ "spec_checks": {
+  "frames_embedded_14_to_18": true,
+  "thumbnail_embedded": true,
+  "montage_embedded": true,
+  "no_placeholder_tokens": true,
+  "machine_yaml_present": true
+ }
+}
