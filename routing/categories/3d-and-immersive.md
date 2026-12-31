@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 590 | Featured: 39
+- Entries: 598 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,9 +60,9 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (590 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (598 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (26) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
+### Agent skills and collections (27) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **awesome-maplibre** (collection): you want the community map of everything that uses or supports MapLibre: plugins, tools, styles and examples. `id:maplibre-awesome-maplibre`
@@ -80,6 +80,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **Awesome-3D-Scene-Generation** (collection): you want a curated list of 3D scene generation research. `id:hzxie-awesome-3d-scene-generation`
 - **awesome-3d-skills** (collection): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:zhuyansen-awesome-3d-skills`
 - **Awesome-AECO** (collection): Use for floor plans, massing and design; check it against the property's own country and city. `id:awesome-aeco-awesome-aeco`
+- **Browser 3D realism skills (Saad Waraich)** (collection): a web scene looks flat or runs slowly. `id:saad-git-007-claude-skills`
 - **Conceptual Smooth Rigging** (agent-skill): a Blender character pinches, loses volume or slides its feet, or an agent must build an editable 3D performance from a brief or reference. `id:gokayfem-conceptual-smooth-rigging`
 - **glTF-Sample-Assets** (collection): checking that materials render correctly. `id:khronosgroup-gltf-sample-assets`
 - **Godot4-OpenAnimationLibraries** (collection): you want ready animation libraries to retarget to Godot 4 skeletons. `id:catprisbrey-godot4-openanimationlibraries`
@@ -135,7 +136,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **solidworks-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:just1step-solidworks-mcp`
 - **Solidworks-MCP-Server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:harrierpigeon-solidworks-mcp-server`
 
-### Frameworks, libraries and SDKs (217) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (218) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -240,6 +241,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **maplibre-react-native** (library): your mobile app is React Native and you want MapLibre maps. `id:maplibre-maplibre-react-native`
 - **maplibre-three-plugin** (library): you want a bridge that renders three.js models inside a MapLibre GL JS map. `id:dvt3d-maplibre-three-plugin`
 - **maptiler-sdk-js** (library): you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. `id:maptiler-maptiler-sdk-js`
+- **Marzipano** (library): Use for simple photo-based tours that run on phones. `id:google-marzipano`
 - **mediapipe** (framework): you want on-device hand, pose and face tracking for gesture control of an interface in the browser or apps. `id:google-ai-edge-mediapipe`
 - **meshline** (library): trails in an R3F app. `id:pmndrs-meshline`
 - **Mitsuba 3** (library): Use for scripted or research rendering from Python. `id:mitsuba-renderer-mitsuba3`
@@ -355,7 +357,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **xr** (library): you want WebXR VR and AR for react-three-fiber, for immersive and hand-driven music interfaces. `id:pmndrs-xr`
 - **ZzFX** (library): you need UI and arcade blips at zero download size. `id:killedbyapixel-zzfx`
 
-### Apps, platforms, APIs and websites (162) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (163) - full detail: [3d-and-immersive/apps-platforms-apis-and-websites.md](3d-and-immersive/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Drapewright** (website): you need a free way to see how a pattern drapes in 3D before cutting. `id:drapewright`
@@ -479,6 +481,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **rigcheck** (app): many clips or characters were retargeted and broken ones must be caught before players see them. `id:gourav2609-rigcheck`
 - **Rigi-All** (utility): an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. `id:rigi-all`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
+- **Shapespark** (platform): Use to deliver a realistic browser walkthrough from SketchUp or Revit without coding. `id:shapespark`
 - **ShareTextures** (website): you need grime, imperfection or architecture textures. `id:sharetextures`
 - **Sketchfab** (platform): sourcing CC0 or CC-BY assets legally, or embedding interactive 3D models in client presentations and web pages. `id:sketchfab`
 - **Smithsonian 3D open access** (website): a scene needs real historical or natural-history objects. `id:smithsonian-3d-cc0`
@@ -573,14 +576,17 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **Ubisoft La Forge Animation Dataset (LAFAN1)** (dataset): Use for research only; it may not be used commercially or shared in modified form. `id:ubisoft-lafan1`
 - **UniRig** (model): you want automatic skeleton rigging for diverse 3D models. `id:vast-ai-research-unirig`
 
-### Learning, examples and other (94) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
+### Learning, examples and other (99) - full detail: [3d-and-immersive/learning-examples-and-other.md](3d-and-immersive/learning-examples-and-other.md)
 
 - **3d-tiles** (repository): you need the 3D Tiles specification for streaming geospatial 3D data. `id:cesiumgs-3d-tiles`
+- **3darchstuffs UE5 archviz templates** (digital-product): Use to judge Unreal quality or start from a template; check each item's terms. `id:3darchstuffs-ue5-archviz`
 - **3DTopia** (repository): you want research code for fast text-to-3D generation, in about five minutes per asset. `id:3dtopia-3dtopia`
 - **acme-cad-converter** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:vallurihemanth-acme-cad-converter`
 - **aeris** (example): you want a reference for a polished real-time 3D map experience in the browser. `id:kewonit-aeris`
+- **apartment3d** (example): Use to study turning a plan image into a clickable unit viewer. `id:bayasakh-ai-apartment3d`
 - **architectural-floor-plan** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:cansik-architectural-floor-plan`
 - **architecture-floorplan-automatic** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:nickorzha-architecture-floorplan-automatic`
+- **Aster House** (example): Use to study how a full unit picker handles filters, links and weak devices. `id:tryharder782-aster-house`
 - **atlas-scanner** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:eecornwell-atlas-scanner`
 - **Azure Kinect Sample for Unity** (example): you want a starting Unity project that reads an Azure Kinect. `id:storytold-azure-kinect-sample-for-unity`
 - **buildingenergygeeks** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:srouchier-buildingenergygeeks`
@@ -650,6 +656,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **pvlib-python** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:pvlib-pvlib-python`
 - **QuantityTakeoff-Python** (repository): Use for estimating, takeoff and site work; check it against the property's own country and city. `id:datadrivenconstruction-quantitytakeoff-python`
 - **RealityCapture-to-PostShot** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:azadbal-realitycapture-to-postshot`
+- **Residence scroll tour** (example): Use to study a scroll camera path from building to interior. `id:spectertechnologies9-scroll-residence`
 - **RevitMCP** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:oakplank-revitmcp`
 - **rosnav** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:darshmenon-rosnav`
 - **Scenario for Blender** (repository): you want AI generation lanes inside Blender itself, including blockout-to-scene workflows drivable by agents through MCP. `id:scenario-for-blender`
@@ -663,6 +670,7 @@ Large list (590 entries): every entry is listed below in brief. Open the group f
 - **UnityGaussianCapture** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:killiancartelier-unitygaussiancapture`
 - **Universal Animation Library** (digital-product): Use for the base walk, jog, sprint and jump set on one humanoid rig. `id:quaternius-universal-animation-library`
 - **UrbanEye3D** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:zkir-urbaneye3d`
+- **Video to 3D walkthrough** (example): Use to study how to reach photo-like quality in a browser walkthrough. `id:echris6-video-to-3d-walkthrough`
 - **web-ifc-viewer** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:thatopen-web-ifc-viewer`
 - **webxr** (repository): you need the WebXR Device API specification. `id:immersive-web-webxr`
 - **Wonder3D** (repository): you want research code that builds a 3D asset from a single image using cross-domain diffusion. `id:xxlong0-wonder3d`

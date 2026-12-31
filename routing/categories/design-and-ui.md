@@ -2,7 +2,7 @@
 
 Component libraries, design systems, design-to-code and UI skills.
 
-- Entries: 147 | Featured: 14
+- Entries: 148 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`brand-image-and-video-studio`](../topics/brand-image-and-video-studio.md), [`ui-design-and-design-to-code`](../topics/ui-design-and-design-to-code.md), [`website-polish-ui-ux-and-motion`](../topics/website-polish-ui-ux-and-motion.md), [`sound-wave-music-studio-app`](../topics/sound-wave-music-studio-app.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`whiteboards-canvases-and-dashboards`](../topics/whiteboards-canvases-and-dashboards.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,7 +35,7 @@ Component libraries, design systems, design-to-code and UI skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (147 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (148 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (31) - full detail: [design-and-ui/agent-skills-and-collections.md](design-and-ui/agent-skills-and-collections.md)
 
@@ -142,7 +142,7 @@ Large list (147 entries): every entry is listed below in brief. Open the group f
 - **Unlumen UI** (component-library): you need shadcn-compatible React components with canvas or WebGL effects. `id:unlumen-ui`
 - **uselayouts** (component-library): you want animated React components and micro-interactions with Framer Motion and Tailwind. `id:iurvish-uselayouts`
 
-### Apps, platforms, APIs and websites (42) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (43) - full detail: [design-and-ui/apps-platforms-apis-and-websites.md](design-and-ui/apps-platforms-apis-and-websites.md)
 
 - **GetLayers AI** (platform): you need design components, backgrounds or assets that an AI agent can pull in directly. `id:getlayers-ai`
 - **0xProto** (utility): you need a legible code font for UI mockups, docs or editors. `id:0xtype-0xproto`
@@ -158,6 +158,7 @@ Large list (147 entries): every entry is listed below in brief. Open the group f
 - **Figma AI** (platform): your design work already lives in Figma. `id:figma-ai`
 - **fontforge** (app): you need font editor, for a custom wordmark font. `id:fontforge-fontforge`
 - **Framer** (platform): you want polished animated marketing sites without code. `id:framer`
+- **GAVETA apartment picker (Daniil Filatov)** (website): Use as a design reference for a property picker; the maker's terms forbid reselling it as a template. `id:filatov-gaveta-web-system`
 - **Google Stitch** (platform): you want AI-generated UI mockups with code export. `id:google-stitch`
 - **Instatic** (platform): you want a Webflow- or WordPress-style visual site builder you host and own, with plain HTML output. `id:corebunch-instatic`
 - **Kittl** (platform): you need typography-heavy graphics and merch designs. `id:kittl`

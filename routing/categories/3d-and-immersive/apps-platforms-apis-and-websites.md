@@ -1,6 +1,6 @@
 # 3D & Immersive: Apps, platforms, APIs and websites
 
-Full detail for 162 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 163 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -126,6 +126,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **rigcheck** (app, unknown) Plays every animation on a rigged three.js character and flags torn skin, smeared heads and broken retargets. _Use when:_ many clips or characters were retargeted and broken ones must be caught before players see them. <https://github.com/Gourav2609/rigcheck> `id:gourav2609-rigcheck`
 - **Rigi-All** (utility, GPL-3.0-or-later) Blender add-on with macros that convert an existing model and skeleton into a Rigify control rig with fewer manual steps. _Use when:_ an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. <https://extensions.blender.org/add-ons/rigi-all/> `id:rigi-all`
 - **ScanDot** (app, MIT) Experimental Android app for capturing and viewing ARCore depth point clouds, plus a separate workstation video-photogrammetry pipeline using FFmpeg and COLMAP. Early stage. _Use when:_ you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. <https://github.com/faizwashere/scandot> `id:faizwashere-scandot`
+- **Shapespark** (platform, proprietary) Tool that bakes lighting and publishes walkable architectural scenes to the web. _Use when:_ Use to deliver a realistic browser walkthrough from SketchUp or Revit without coding. <https://shapespark.com/> `id:shapespark`
 - **ShareTextures** (website, CC0 (site claim)) PBR textures, models and surface-imperfection decals. _Use when:_ you need grime, imperfection or architecture textures. <https://www.sharetextures.com> `id:sharetextures`
 - **Sketchfab** (platform) Large library of Creative Commons 3D models with downloads in glTF, plus a polished embeddable interactive web viewer. _Use when:_ sourcing CC0 or CC-BY assets legally, or embedding interactive 3D models in client presentations and web pages. <https://sketchfab.com> `id:sketchfab`
 - **Smithsonian 3D open access** (website, CC0 for open access items) Thousands of museum 3D scans, many CC0, with an alpha API and the Voyager viewer. _Use when:_ a scene needs real historical or natural-history objects. <https://3d.si.edu/open-source-resources> `id:smithsonian-3d-cc0`

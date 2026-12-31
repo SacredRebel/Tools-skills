@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 217 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 218 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -107,6 +107,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **maplibre-react-native** (library, MIT) MapLibre React Native – Interactive vector tile maps with MapLibre Native in Expo and React Native supporting Android & iOS. _Use when:_ your mobile app is React Native and you want MapLibre maps. <https://github.com/maplibre/maplibre-react-native> `id:maplibre-maplibre-react-native`
 - **maplibre-three-plugin** (library, Apache-2.0) a bridge plugin that cleverly connects MapLibre GL JS with Three.js, enabling developers to implement 3D rendering and animation on maps. _Use when:_ you want a bridge that renders three.js models inside a MapLibre GL JS map. <https://github.com/dvt3d/maplibre-three-plugin> `id:dvt3d-maplibre-three-plugin`
 - **maptiler-sdk-js** (library, BSD-3-Clause) Maps SDK tailored for MapTiler Cloud powered by MapLibre GL JS _Use when:_ you want a MapLibre-based SDK tied to MapTiler Cloud hosted maps, geocoding and terrain. <https://github.com/maptiler/maptiler-sdk-js> `id:maptiler-maptiler-sdk-js`
+- **Marzipano** (library, Apache-2.0) Web viewer library for 360 degree panorama tours. _Use when:_ Use for simple photo-based tours that run on phones. <https://github.com/google/marzipano> `id:google-marzipano`
 - **mediapipe** (framework, Apache-2.0) Cross-platform, customizable ML solutions for live and streaming media. _Use when:_ you want on-device hand, pose and face tracking for gesture control of an interface in the browser or apps. <https://github.com/google-ai-edge/mediapipe> `id:google-ai-edge-mediapipe`
 - **meshline** (library, MIT) Maintained-for-R3F variant of MeshLine. _Use when:_ trails in an R3F app. <https://github.com/pmndrs/meshline> `id:pmndrs-meshline`
 - **Mitsuba 3** (library, unknown) Research renderer for forward and inverse light transport with a CPU backend and an Nvidia GPU backend. _Use when:_ Use for scripted or research rendering from Python. <https://github.com/mitsuba-renderer/mitsuba3> `id:mitsuba-renderer-mitsuba3`

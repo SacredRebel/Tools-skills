@@ -1,6 +1,6 @@
 # Design & UI: Apps, platforms, APIs and websites
 
-Full detail for 42 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
+Full detail for 43 entries. Back to the index: [../design-and-ui.md](../design-and-ui.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -18,6 +18,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Figma AI** (platform) Figma's AI features for generating and editing designs. _Use when:_ your design work already lives in Figma. <https://www.figma.com/ai/> `id:figma-ai`
 - **fontforge** (app) Font editor, for a custom wordmark font. _Use when:_ you need font editor, for a custom wordmark font. <https://github.com/fontforge/fontforge> `id:fontforge-fontforge`
 - **Framer** (platform) Design-first website builder with AI generation and animation. _Use when:_ you want polished animated marketing sites without code. <https://www.framer.com/> `id:framer`
+- **GAVETA apartment picker (Daniil Filatov)** (website, unknown) Demo and paid prompt for an apartment picker where the camera rises from a photo to a floor plan. _Use when:_ Use as a design reference for a property picker; the maker's terms forbid reselling it as a template. <https://filatov.design/sites/gaveta> `id:filatov-gaveta-web-system`
 - **Google Stitch** (platform) Google Labs tool that generates UI designs and front-end code from prompts. _Use when:_ you want AI-generated UI mockups with code export. <https://stitch.withgoogle.com/> `id:google-stitch`
 - **Instatic** (platform, MIT) Self-hosted, MIT-licensed visual CMS and site builder: canvas editor, content engine, forms, plugins and publisher in one Bun server that outputs clean static HTML. Pre-1.0. _Use when:_ you want a Webflow- or WordPress-style visual site builder you host and own, with plain HTML output. <https://github.com/CoreBunch/Instatic> `id:corebunch-instatic`
 - **Kittl** (platform) Online design tool with AI features for logos, typography and print graphics. _Use when:_ you need typography-heavy graphics and merch designs. <https://www.kittl.com/> `id:kittl`

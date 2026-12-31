@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 413 across 28 categories
+- Entries: 419 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (413 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (419 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (281) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (287) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -100,12 +100,15 @@ Large list (413 entries): every entry is listed below in brief. Open the group f
 - **b-roll-finder** (agent-skill): an edit needs contextually matching b-roll selected from the transcript rather than manual stock searching. `id:github-louisedesadeleer-b-roll-finder`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
 - **BB-Video** (agent-skill): you want explainer videos rendered from code without filming. `id:bubblebrainbb-bb-video`
+- **blender-for-architecture** (agent-skill): Use to catch geometry faults before spending time on renders. `id:pereljon-blender-for-architecture`
+- **blueprint house skill** (agent-skill): Use for scripted house models that can be edited and re-rendered. `id:nyxera0x-blueprint`
 - **boring-marketing-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:boringmarketer-boring-marketing-skills`
 - **brand-design-skill** (agent-skill): you want logo exploration plus applications on real items and a brand guide page. `id:ziguishian-brand-design-skill`
 - **brand-identity-skill** (agent-skill): a brand needs logo, fonts and colours decided as one system. `id:fatihaydost-brand-identity-skill`
 - **brand-skills** (agent-skill): working on brand identity with an agent skill. `id:cofoundy-brand-skills`
 - **Branded Dropshipping Skills** (agent-skill): building a branded (not generic) dropshipping store and you want the canonical skill pack rather than the zero-star forks in circulation. `id:branded-dropshipping-skills`
 - **Branded Dropshipping Skills (Unconfirmed Screenshot Match)** (agent-skill): Evaluate a possible branded-dropshipping skill pack while verifying provenance and individual skill instructions. `id:piotrnien-branded-dropshipping`
+- **Browser 3D realism skills (Saad Waraich)** (collection): a web scene looks flat or runs slowly. `id:saad-git-007-claude-skills`
 - **charles-video-maker** (agent-skill): you want a script turned into a complete, publish-ready video by a repeatable agent pipeline. `id:anneheartrecord-charles-video-maker`
 - **Cinecode** (agent-skill): Use for short explainers or story films built in code; the guide is in Turkish. `id:sarpstar-cinecode`
 - **cinematic-scroll** (agent-skill): one product or building story should unfold on scroll. `id:motionsites-ai-cinematic-scroll`
@@ -169,6 +172,7 @@ Large list (413 entries): every entry is listed below in brief. Open the group f
 - **favstash-ai-video-editing-skills** (agent-skill): an agent should create Reels, TikToks and Shorts with captions and adaptive editing. `id:alisadiq-ai-favstash-ai-video-editing-skills`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
 - **Film Studio Skills** (agent-skill): characters and places must stay identical across many generated shots. `id:machina-exm-film-studio-skills`
+- **floorplan-to-3d-home** (agent-skill): the plan is a PDF and dimensions must follow the drawing. `id:drkhaledalrefay-floorplan-to-3d-home`
 - **founder-marketing-skills** (collection): a founder needs open-source marketing skills from keyword research to social. `id:scalebrick-founder-marketing-skills`
 - **Frontend Slides** (agent-skill): you want an agent to produce a single-file web slide deck. `id:zarazhangrui-frontend-slides`
 - **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
@@ -196,6 +200,8 @@ Large list (413 entries): every entry is listed below in brief. Open the group f
 - **ICM Architect** (agent-skill): a repo, vault or knowledge base must be navigable by an agent with zero prior context - small routing entry files, per-folder contracts, walk-test val `id:icm-architect`
 - **Impeccable** (agent-skill): your agent's UI output looks generic and you want design commands and automatic design checks. `id:pbakaus-impeccable`
 - **inkworks-skill** (agent-skill): explaining how a window, roof or wall system works on an interactive page. `id:moh4696-inkworks-skill`
+- **Interior design skills (lelemilee)** (collection): Use to go from a client's floor plan to a first 3D model. `id:lelemilee-interior-design-skills`
+- **interior-restyle** (agent-skill): Use to show a buyer the same layout in another style. `id:okirasov-interior-restyle`
 - **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
 - **kicad-happy** (agent-skill): Claude Code or Codex should help with KiCad electronics design. `id:aklofas-kicad-happy`
 - **kinetic-skill** (agent-skill): producing narrated motion graphics for YouTube or shorts. `id:kineticvideo-kinetic-skill`

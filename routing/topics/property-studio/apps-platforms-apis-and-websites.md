@@ -1,6 +1,6 @@
 # Property studio: showcase, stress test and site analysis: Apps, platforms, APIs and websites
 
-Full detail for 17 entries. Back to the index: [../property-studio.md](../property-studio.md)
+Full detail for 18 entries. Back to the index: [../property-studio.md](../property-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -11,6 +11,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **eCode360** (website, unknown) Library of codified municipal codes and zoning ordinances. _Use when:_ Use for zoning, land use or building code checks; check it against the property's own country and city. <https://www.generalcode.com/library/> `id:ecode360-library`
 - **FEMA flood map service** (website, unknown) Official US flood hazard maps by address. _Use when:_ Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. <https://msc.fema.gov/portal/home> `id:fema-flood-maps`
 - **floorplan-detection** (utility, MIT) Wall and room detection in floor plan images, returning geometry. _Use when:_ Use to read walls and rooms from a scanned or exported plan. <https://github.com/xmarva/floorplan-detection> `id:xmarva-floorplan-detection`
+- **GAVETA apartment picker (Daniil Filatov)** (website, unknown) Demo and paid prompt for an apartment picker where the camera rises from a photo to a floor plan. _Use when:_ Use as a design reference for a property picker; the maker's terms forbid reselling it as a template. <https://filatov.design/sites/gaveta> `id:filatov-gaveta-web-system`
 - **Giraffe** (platform, unknown) Browser urban design and feasibility on real parcels; trial then paid. _Use when:_ Use for floor plans, massing and design; check it against the property's own country and city. <https://www.giraffe.build/> `id:giraffe-build`
 - **ICC codes** (website, unknown) The International Building, Residential and related model codes that many places adopt. _Use when:_ Use for zoning, land use or building code checks; check it against the property's own country and city. <https://codes.iccsafe.org/> `id:icc-model-codes`
 - **Landstats** (api, unknown) US and Canadian parcel data with zoning codes and source links; paid. _Use when:_ Use for finding parcel, listing and ownership data; check it against the property's own country and city. <https://landstats.com/> `id:landstats`

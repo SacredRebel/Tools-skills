@@ -2,7 +2,7 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 79 | Featured: 10
+- Entries: 88 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,13 +31,18 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (79 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (88 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (3) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
+### Agent skills and collections (8) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
 
 - **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`
 - **Architecture Grind Skills** (collection): assembling architecture-specific agent skills for documentation and design-development tasks. `id:thearchitecturegrind-ag-skills`
 - **awesome-ai-archviz** (collection): Use to look for more architectural visualization tools. `id:quantgeekdev-awesome-ai-archviz`
+- **blender-for-architecture** (agent-skill): Use to catch geometry faults before spending time on renders. `id:pereljon-blender-for-architecture`
+- **blueprint house skill** (agent-skill): Use for scripted house models that can be edited and re-rendered. `id:nyxera0x-blueprint`
+- **floorplan-to-3d-home** (agent-skill): the plan is a PDF and dimensions must follow the drawing. `id:drkhaledalrefay-floorplan-to-3d-home`
+- **Interior design skills (lelemilee)** (collection): Use to go from a client's floor plan to a first 3D model. `id:lelemilee-interior-design-skills`
+- **interior-restyle** (agent-skill): Use to show a buyer the same layout in another style. `id:okirasov-interior-restyle`
 
 ### MCP servers and agent tools (5) - full detail: [architecture-and-construction/mcp-servers-and-agent-tools.md](architecture-and-construction/mcp-servers-and-agent-tools.md)
 
@@ -64,13 +69,14 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **TopologicPy** (library): Use to analyse how rooms and spaces connect. `id:wassimj-topologicpy`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (48) - full detail: [architecture-and-construction/apps-platforms-apis-and-websites.md](architecture-and-construction/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (52) - full detail: [architecture-and-construction/apps-platforms-apis-and-websites.md](architecture-and-construction/apps-platforms-apis-and-websites.md)
 
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
 - **mnml.ai** (platform): Use for instant concept-quality renders from rough massing models or sketches before committing to a full render pipeline. `id:mnml-ai`
 - **TestFit** (platform): Use for rapid feasibility studies answering how many units or how much area fits a parcel before any concept design begins. `id:testfit`
 - **Twinmotion** (app): Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. `id:twinmotion`
 - **3D New Era** (app): you want to describe a room or house and get an editable 3D design. `id:3dneweraai-3d-new-era-ai`
+- **ai-floorplan-3d** (utility): Use to keep a house model accurate while an agent changes it. `id:rbritta-ai-floorplan-3d`
 - **Arcada** (app): you need a simple 2D planner or code to build one from. `id:mehanix-arcada`
 - **ArchiVinci** (platform): Use for rapid client-facing visualization of design directions when a full render pipeline is not yet set up. `id:archivinci`
 - **ArkDesign** (platform): Use for developer-grade feasibility-to-schematic work where yield studies must respect building codes. `id:arkdesign-ai`
@@ -103,12 +109,15 @@ Large list (79 entries): every entry is listed below in brief. Open the group fi
 - **Open Construction Simulator** (app): Exploring construction-site simulation and robotics-oriented construction modeling workflows. `id:open-construction-simulator`
 - **OpenConstruction ERP** (platform): Evaluating construction project management, quantity takeoff, budgeting and cost estimation in one ERP system. `id:openconstruction-erp`
 - **OpenConstructionDesign** (app): experimenting with agent-driven BIM editing through MCP with preview-then-apply semantics; young project, so prototype before production reliance. `id:openconstructiondesign`
+- **OpenPlan3D** (app): Use to draw or scan a home and export a measured plan. `id:laanlabs-openplan3d`
 - **OpenTakeoff** (app): a plan set has to become quantities and a price. `id:kentucky-ai-opentakeoff`
 - **Pascal Editor** (app): Editing or automating architectural 3D models and scan-to-BIM processes through a web editor, CLI or agent interface. `id:pascal-editor`
 - **Radiance** (app): daylight or glare must be calculated rather than guessed. `id:lbnl-eta-radiance`
 - **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
+- **Roomsmith** (app): Use for redesign proposals of an existing room. `id:rumeasiyan-roomsmith`
 - **speckle-server** (platform): AEC teams need to exchange and version design data. `id:specklesystems-speckle-server`
+- **Sweet Home 3D** (app): Use to draft a furnished plan quickly without CAD skills. `id:sweet-home-3d`
 - **VEXOS by The Render Pros** (platform): Use as a benchmark or vendor when scoping interactive sales-gallery experiences for property developments; not a downloadable tool. `id:the-render-pros-vexos`
 - **Vibe3D** (platform): you need the no-code version of a floor-plan-to-3D-to-cinematic-video pipeline; the code alternative is the Claude+Blender+Seedance workflow documente `id:vibe3d`
 - **WebODM** (app): drone photos of a plot should become a map and terrain. `id:webodm-webodm`

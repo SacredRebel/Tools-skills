@@ -2,7 +2,7 @@
 
 Zoning, parcels, market, feasibility, design, BIM, construction, site, permits and sales tools for property work, routed by stage in property-studio/routes/.
 
-- Entries: 280 across 7 categories
+- Entries: 284 across 8 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md), [`Finance & Trading`](../categories/finance-and-trading.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Step-by-step guide: [`workflows/property-studio.md`](../../workflows/property-st
 
 ## Everything tagged for this topic
 
-Large list (280 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (284 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (36) - full detail: [property-studio/agent-skills-and-collections.md](property-studio/agent-skills-and-collections.md)
 
@@ -146,7 +146,7 @@ Large list (280 entries): every entry is listed below in brief. Open the group f
 - **UrbanSim developer** (library): Use to test what is financially feasible on many parcels. `id:udst-developer`
 - **WeasyPrint** (library): Use to print reports and letters. `id:kozea-weasyprint`
 
-### Apps, platforms, APIs and websites (17) - full detail: [property-studio/apps-platforms-apis-and-websites.md](property-studio/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (18) - full detail: [property-studio/apps-platforms-apis-and-websites.md](property-studio/apps-platforms-apis-and-websites.md)
 
 - **American Legal code library** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:american-legal-codes`
 - **Archistar** (platform): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:archistar`
@@ -155,6 +155,7 @@ Large list (280 entries): every entry is listed below in brief. Open the group f
 - **eCode360** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:ecode360-library`
 - **FEMA flood map service** (website): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:fema-flood-maps`
 - **floorplan-detection** (utility): Use to read walls and rooms from a scanned or exported plan. `id:xmarva-floorplan-detection`
+- **GAVETA apartment picker (Daniil Filatov)** (website): Use as a design reference for a property picker; the maker's terms forbid reselling it as a template. `id:filatov-gaveta-web-system`
 - **Giraffe** (platform): Use for floor plans, massing and design; check it against the property's own country and city. `id:giraffe-build`
 - **ICC codes** (website): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:icc-model-codes`
 - **Landstats** (api): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:landstats`
@@ -184,15 +185,17 @@ Large list (280 entries): every entry is listed below in brief. Open the group f
 - **us-building-codes-dataset** (dataset): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:thexqin-us-building-codes-dataset`
 - **zoning-gpt** (research): Use as a reference for zoning extraction and its evaluation. `id:national-zoning-atlas-zoning-gpt`
 
-### Learning, examples and other (141) - full detail: [property-studio/learning-examples-and-other.md](property-studio/learning-examples-and-other.md)
+### Learning, examples and other (144) - full detail: [property-studio/learning-examples-and-other.md](property-studio/learning-examples-and-other.md)
 
 - **360-MLS-Downloader** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:fjimenez77-360-mls-downloader`
 - **360-Virtual-Tour-Creator-Softwares** (repository): Use for selling, leasing and managing property; check it against the property's own country and city. `id:gadlol-360-virtual-tour-creator-softwares`
 - **acme-cad-converter** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:vallurihemanth-acme-cad-converter`
 - **actor-zillow-api-scraper** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:cermak-petr-actor-zillow-api-scraper`
 - **AI-CAD-Audit-System** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:2sellyogurt-ai-cad-audit-system`
+- **apartment3d** (example): Use to study turning a plan image into a clickable unit viewer. `id:bayasakh-ai-apartment3d`
 - **architectural-floor-plan** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:cansik-architectural-floor-plan`
 - **architecture-floorplan-automatic** (repository): Use for floor plans, massing and design; check it against the property's own country and city. `id:nickorzha-architecture-floorplan-automatic`
+- **Aster House** (example): Use to study how a full unit picker handles filters, links and weak devices. `id:tryharder782-aster-house`
 - **atlas-scanner** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:eecornwell-atlas-scanner`
 - **bidcraft** (repository): Use for giving an AI agent property skills; check it against the property's own country and city. `id:zeronezer-bidcraft`
 - **Building_Code_RAG_Using_CodeLlama_and_Qdrant** (repository): Use for zoning, land use or building code checks; check it against the property's own country and city. `id:aniket-work-building-code-rag-using-codellama-and-qdrant`
@@ -302,6 +305,7 @@ Large list (280 entries): every entry is listed below in brief. Open the group f
 - **realtor** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:cjchika-realtor`
 - **realtor-agent** (repository): Use for giving an AI agent property skills; check it against the property's own country and city. `id:tysonthomas9-realtor-agent`
 - **RedfinScraper** (repository): Use for finding parcel, listing and ownership data; check it against the property's own country and city. `id:ryansherby-redfinscraper`
+- **Residence scroll tour** (example): Use to study a scroll camera path from building to interior. `id:spectertechnologies9-scroll-residence`
 - **RevitMCP** (repository): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:oakplank-revitmcp`
 - **rosnav** (repository): Use for mapping, terrain, scanning and site conditions; check it against the property's own country and city. `id:darshmenon-rosnav`
 - **routingpy** (repository): Use for market, demand and location research; check it against the property's own country and city. `id:routingpy-routingpy`

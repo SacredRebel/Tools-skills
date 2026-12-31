@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 179 across 14 categories
+- Entries: 186 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,9 +38,9 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (179 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (186 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (9) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
+### Agent skills and collections (11) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
 - **3D Warehouse** (collection): populating interiors with actual branded real-world products and furniture rather than generic placeholders. `id:sketchup-3d-warehouse`
 - **Blender Skills (EL4CTEO)** (agent-skill): you want an agent to follow real Blender production workflows from modeling to export. `id:el4cteo-blender-skills`
@@ -49,6 +49,8 @@ Large list (179 entries): every entry is listed below in brief. Open the group f
 - **awesome-ai-archviz** (collection): Use to look for more architectural visualization tools. `id:quantgeekdev-awesome-ai-archviz`
 - **CADCraft Corpus** (collection): you need sample DXF and DWG files for testing CAD import and export. `id:storytold-cadcraft-corpus`
 - **DDC construction skills** (collection): an agent needs a ready procedure for a construction office task. `id:datadrivenconstruction-ddc-skills-for-ai-agents-in-construction`
+- **Interior design skills (lelemilee)** (collection): Use to go from a client's floor plan to a first 3D model. `id:lelemilee-interior-design-skills`
+- **interior-restyle** (agent-skill): Use to show a buyer the same layout in another style. `id:okirasov-interior-restyle`
 - **opus-video-skills** (agent-skill): exploring code-generated video skills. `id:tuzhechen2005-opus-video-skills`
 - **umbrella** (collection): you want a large set of small TypeScript packages for geometry, colour, hex grids and generative systems. `id:thi-ng-umbrella`
 
@@ -124,7 +126,7 @@ Large list (179 entries): every entry is listed below in brief. Open the group f
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 - **xeokit SDK** (sdk): building a browser BIM viewer that must open large IFC or point-cloud files fast without a game engine. `id:xeokit-sdk`
 
-### Apps, platforms, APIs and websites (75) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (78) - full detail: [architecture-ai-pipeline/apps-platforms-apis-and-websites.md](architecture-ai-pipeline/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Bonsai BIM** (app): you must author or edit real IFC BIM models without a Revit license, especially when the rest of the pipeline already lives in Blender. `id:bonsai-bim`
@@ -183,13 +185,16 @@ Large list (179 entries): every entry is listed below in brief. Open the group f
 - **Rayon** (platform): Use for fast collaborative early-stage architectural design in the browser, especially when non-CAD stakeholders must participate. `id:rayon`
 - **REimagineHome** (platform): Use for fast client-facing interior style variants and virtual staging of existing rooms without any 3D work. `id:reimaginehome`
 - **Rhino + Grasshopper** (platform): Use for parametric facade and form-finding work, complex surface modeling, or when collaborators exchange .3dm files. `id:rhino-grasshopper`
+- **Roomsmith** (app): Use for redesign proposals of an existing room. `id:rumeasiyan-roomsmith`
 - **ScanDot** (app): you want to experiment with phone-based 3D point-cloud capture on an ARCore Depth device. `id:faizwashere-scandot`
 - **Seamly2D** (app): you need to draft parametric patterns that regrade automatically for every size. `id:fashionfreedom-seamly2d`
+- **Shapespark** (platform): Use to deliver a realistic browser walkthrough from SketchUp or Revit without coding. `id:shapespark`
 - **SketchCraft** (app): you want SketchUp-style modeling without SketchUp. `id:jasonsutter87-sketchcraft`
 - **SolidCraft** (app): you want free parametric 3D CAD that an AI agent can also drive through MCP. `id:tangency-labs-solidcraft`
 - **solvespace** (app): you want a small parametric CAD with constraint solving. `id:solvespace-solvespace`
 - **speckle-server** (platform): AEC teams need to exchange and version design data. `id:specklesystems-speckle-server`
 - **Sverchok** (utility): shapes such as domes, lattices or sacred geometry should be driven by rules. `id:nortikin-sverchok`
+- **Sweet Home 3D** (app): Use to draft a furnished plan quickly without CAD skills. `id:sweet-home-3d`
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
 - **Text to CAD (AI Product Design)** (app): Exploring AI-assisted creation of CAD models and physical product designs from natural-language requirements. `id:text-to-cad-ai-product-design`
 - **tilemaker** (utility): you want OpenStreetMap vector tiles built without a database stack. `id:systemed-tilemaker`
@@ -218,10 +223,11 @@ Large list (179 entries): every entry is listed below in brief. Open the group f
 - **TripoSR** (model): Use for quick draft meshes of furniture or objects from one product photo when speed matters more than fidelity. `id:triposr`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 
-### Learning, examples and other (16) - full detail: [architecture-ai-pipeline/learning-examples-and-other.md](architecture-ai-pipeline/learning-examples-and-other.md)
+### Learning, examples and other (18) - full detail: [architecture-ai-pipeline/learning-examples-and-other.md](architecture-ai-pipeline/learning-examples-and-other.md)
 
 - **Architectural Design Pipeline** (repository): Generating consistent architectural concept deliverables and drawings from one parametric building definition. `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository): Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by han `id:floorplan-to-blender3d`
+- **3darchstuffs UE5 archviz templates** (digital-product): Use to judge Unreal quality or start from a template; check each item's terms. `id:3darchstuffs-ue5-archviz`
 - **AEC Model Bridge** (repository): giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. `id:aec-model-bridge`
 - **CAD Coder** (repository): you want research code for generating CAD models from text prompts with chain-of-thought and geometric rewards. `id:gudo7208-cad-coder`
 - **ClaudeAnimationBase** (example): you want a starter for Claude-made animations. `id:johnheibel-claudeanimationbase`
@@ -235,5 +241,6 @@ Large list (179 entries): every entry is listed below in brief. Open the group f
 - **Spark (fork)** (repository): you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. `id:storytold-spark`
 - **terra** (example): reading how blade grass follows a heightmap. `id:spacejack-terra`
 - **threejs-procedural-planets** (example): building a planet seen from space. `id:dgreenheck-threejs-procedural-planets`
+- **Video to 3D walkthrough** (example): Use to study how to reach photo-like quality in a browser walkthrough. `id:echris6-video-to-3d-walkthrough`
 - **wgpu (fork)** (repository): you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. `id:storytold-wgpu`
 

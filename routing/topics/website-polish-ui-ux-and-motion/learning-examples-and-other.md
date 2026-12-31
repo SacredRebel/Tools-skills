@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Learning, examples and other
 
-Full detail for 21 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 22 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **open-react-template** (repository) A free React / Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. Made by _Use when:_ you want a free React and Next.js landing page template for SaaS or open-source projects. <https://github.com/cruip/open-react-template> `id:cruip-open-react-template`
 - **Patch Motion Lab** (example, unknown) Demo project comparing AI-generated video with animated 3D rigs, with joint inspection, 40 matched performances, 11 characters, export to Blender or Three.js and local Python fitting tools. _Use when:_ you want ready motion clips as GLB files for a Three.js scene, or to see how video-derived motion transfers onto a rig before building your own. <https://patch.gg/blendi/motion-lab> `id:patch-blendi-motion-lab`
 - **react native motion** (repository, MIT) Animate it! Easily! _Use when:_ you want an animation helper library for React Native. <https://github.com/xotahal/react-native-motion> `id:xotahal-react-native-motion`
+- **Residence scroll tour** (example, unknown) Scroll-driven tour that goes from a tower to one floor, lifts the ceiling and visits each room. _Use when:_ Use to study a scroll camera path from building to interior. <https://github.com/spectertechnologies9-automation/real-estate> `id:spectertechnologies9-scroll-residence`
 - **Sheer kit** (repository) GPL one-file Blender engine plus agent prompt that turns a letter, digit, symbol or SVG logo into a 12-second seamless vertical video of the shape inside a breathing sheer chrome-knit pouch at 1080x1920 and 60 fps. _Use when:_ you need a quick branded logo-reveal loop and want a single-prompt agent-driven Blender recipe to adapt. <https://github.com/amirmushichge/sheer-kit> `id:sheer-kit`
 - **Spring-It-On** (example, MIT) Small example programs and an article on springs for games, including the maths behind inertialization. _Use when:_ animation changes pop or feel stiff and you want the underlying formulas. <https://github.com/orangeduck/Spring-It-On> `id:orangeduck-spring-it-on`
 - **The Wanted Engine** (digital-product) Paid kit for producing animated 3D explainer reels: the creator's toolset, a monetization guide and reference reels. _Use when:_ you want a ready-made production kit for 3D explainer reels and accept creator-reported results as marketing claims. <https://wantedengineer.com/> `id:wanted-engine`

@@ -1,12 +1,13 @@
 # Sacred geometry, shaders and spatial motion for creative websites: Apps, platforms, APIs and websites
 
-Full detail for 17 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
+Full detail for 18 entries. Back to the index: [../sacred-geometry-and-spatial-motion.md](../sacred-geometry-and-spatial-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **hydra** (utility, AGPL-3.0) Livecoding networked visuals in the browser _Use when:_ you want browser live-coding video-synth visuals (feedback, kaleidoscope, oscillators) for generative backgrounds and motion studies. <https://github.com/hydra-synth/hydra> `id:hydra-synth-hydra`
 - **Bomomo** (website) Playful browser-based drawing toy featuring expressive procedural brushes and interactive generative marks. _Use when:_ Explore playful procedural drawing behaviors and creative web interaction patterns. <https://bomomo.com/> `id:bomomo-interactive-drawing`
 - **cables** (platform) Node-based visual programming tool for real-time WebGL content, with audio analysis operators; exports to the web. _Use when:_ you want to prototype audio-reactive visuals by patching nodes before writing code. <https://cables.gl/> `id:cables-gl`
+- **GAVETA apartment picker (Daniil Filatov)** (website, unknown) Demo and paid prompt for an apartment picker where the camera rises from a photo to a floor plan. _Use when:_ Use as a design reference for a property picker; the maker's terms forbid reselling it as a template. <https://filatov.design/sites/gaveta> `id:filatov-gaveta-web-system`
 - **glslViewer** (utility, BSD-3-Clause) Console-based GLSL Sandbox for 2D/3D shaders _Use when:_ you want a console GLSL sandbox to live-edit 2D and 3D shaders quickly. <https://github.com/patriciogonzalezvivo/glslViewer> `id:patriciogonzalezvivo-glslviewer`
 - **Lando Norris official site (OFF+BRAND)** (website) Official Lando Norris website by OFF+BRAND combining WebGL, Webflow, 3D and Rive work, notable for a cursor-driven helmet reveal over the opening portrait. _Use when:_ collecting references for high-end interactive site design, especially cursor-driven 3D reveals. <https://landonorris.com> `id:lando-norris-site`
 - **Patatap** (website) Interactive keyboard-triggered sound and animation kit combining colorful motion graphics with musical samples. _Use when:_ Explore immediate sound-reactive visual patterns and keyboard-driven motion interaction. <https://patatap.com/> `id:patatap-sound-animation`

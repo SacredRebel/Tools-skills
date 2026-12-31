@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 86 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 87 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -14,6 +14,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **tiled** (app) Flexible level editor _Use when:_ you want the standard flexible tilemap and level editor with export to most engines. <https://github.com/mapeditor/tiled> `id:mapeditor-tiled`
 - **Twinmotion** (app) Real-time archviz application with one-click sync from CAD and BIM tools, fast high-quality stills, animations and walkthroughs; free for many use cases. _Use when:_ Use for fast client walkthrough videos and real-time presentations of BIM models with minimal setup time. <https://www.twinmotion.com> `id:twinmotion`
 - **10 Claude Animation Styles (prompts)** (website) Copy-paste prompt guide: one base prompt plus ten style lines (Hologram through Claymation) for generating animations with Claude, with notes on exporting MP4. _Use when:_ you need named animation style vocabularies to steer Claude-generated motion pieces. <https://withhammad.com/resources/claude-animation-styles-prompts> `id:hammad-claude-animation-styles`
+- **ai-floorplan-3d** (utility, MIT) Toolkit where an agent edits a house as JSON and checks measurements against photos. _Use when:_ Use to keep a house model accurate while an agent changes it. <https://github.com/rbritta/ai-floorplan-3d> `id:rbritta-ai-floorplan-3d`
 - **Animouse** (app, MIT) Animation state machine and blend trees for three.js, including 2D directional blending. _Use when:_ walk, run and strafe clips must blend by speed and direction in plain three.js. <https://github.com/jango-git/animouse> `id:jango-git-animouse`
 - **ArmorPaint** (app, zlib) Desktop tool for painting PBR textures directly onto 3D models. _Use when:_ Use to hand-paint wear, decals and materials on a model. <https://github.com/armory3d/armortools> `id:armory3d-armorpaint`
 - **ArtCraft-X** (app) Tauri 2 app aimed at images, video, audio, 3D meshes and worlds, built with Rust and Node. Builds are listed as forthcoming. _Use when:_ following ArtCraft's next-generation app; there are no releases yet. <https://github.com/storytold/artcraftx> `id:storytold-artcraftx`

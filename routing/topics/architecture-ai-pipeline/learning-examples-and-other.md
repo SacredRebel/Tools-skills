@@ -1,11 +1,12 @@
 # Architecture AI pipeline: plans to real 3D concepts: Learning, examples and other
 
-Full detail for 16 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 18 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
 - **Architectural Design Pipeline** (repository, MIT) Parametric concept-stage architectural design pipeline producing CAD drawings (DXF/PDF), a furnished Three.js model, and verified area schedules. _Use when:_ Generating consistent architectural concept deliverables and drawings from one parametric building definition. <https://github.com/Mhrnqaruni/architectural-design-pipeline> `id:architectural-design-pipeline`
 - **FloorplanToBlender3d** (repository) Open-source pipeline detecting walls, doors, windows and rooms in 2D floorplan images with computer vision and rebuilding them as 3D Blender models. _Use when:_ Use at the intake stage when a client supplies plan images or PDFs and you need a first-pass 3D shell generated automatically instead of traced by hand. <https://github.com/grebtsew/FloorplanToBlender3d> `id:floorplan-to-blender3d`
+- **3darchstuffs UE5 archviz templates** (digital-product, unknown) Unreal Engine apartment templates and demos with walkthrough and pixel streaming. _Use when:_ Use to judge Unreal quality or start from a template; check each item's terms. <https://3darchstuffs.com/> `id:3darchstuffs-ue5-archviz`
 - **AEC Model Bridge** (repository) Open-source MCP server and native Revit add-in for live model inspection, QA checks and controlled AI-assisted changes, where writes are drafted as plans, reviewed in a Revit panel and executed only after approval. _Use when:_ giving AI assistants read access to a live Revit model and approval-gated write operations instead of uncontrolled edits. <https://github.com/Sam-AEC/aec-model-bridge> `id:aec-model-bridge`
 - **CAD Coder** (repository, unknown) CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward _Use when:_ you want research code for generating CAD models from text prompts with chain-of-thought and geometric rewards. <https://github.com/gudo7208/CAD-Coder> `id:gudo7208-cad-coder`
 - **ClaudeAnimationBase** (example, MIT) Base project for generating animations with Claude. _Use when:_ you want a starter for Claude-made animations. <https://github.com/JohnHeibel/ClaudeAnimationBase> `id:johnheibel-claudeanimationbase`
@@ -19,5 +20,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Spark (fork)** (repository, MIT) storytold's copy of upstream sparkjsdev/spark: Spark, an advanced 3D Gaussian Splatting renderer for three.js that fuses splats with mesh objects. _Use when:_ you want Gaussian splats inside a three.js scene; for current releases prefer the upstream repository. <https://github.com/storytold/spark> `id:storytold-spark`
 - **terra** (example, unknown) WebGL grass over terrain. _Use when:_ reading how blade grass follows a heightmap. <https://github.com/spacejack/terra> `id:spacejack-terra`
 - **threejs-procedural-planets** (example, MIT) Procedural planet generation in three.js. _Use when:_ building a planet seen from space. <https://github.com/dgreenheck/threejs-procedural-planets> `id:dgreenheck-threejs-procedural-planets`
+- **Video to 3D walkthrough** (example, MIT) A short video rebuilt as a walkable house in the browser with baked light and a build guide. _Use when:_ Use to study how to reach photo-like quality in a browser walkthrough. <https://github.com/echris6/video-to-3d-walkthrough> `id:echris6-video-to-3d-walkthrough`
 - **wgpu (fork)** (repository, Apache-2.0) storytold's copy of upstream gfx-rs/wgpu: wgpu, the cross-platform, safe, pure-Rust graphics API based on WebGPU. _Use when:_ you need portable GPU rendering in Rust, native and in the browser; for current releases prefer the upstream repository. <https://github.com/storytold/wgpu> `id:storytold-wgpu`
 
