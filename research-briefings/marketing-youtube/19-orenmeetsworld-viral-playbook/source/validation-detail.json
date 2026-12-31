@@ -1,0 +1,130 @@
+{
+  "video": "KZX1nqrF6f4",
+  "compiled": "2026-12-30",
+  "passed": true,
+  "index_bytes": 832952,
+  "skill_bytes": 23687,
+  "transcript_rows": 545,
+  "transcript_words": 3846,
+  "timestamp_links": 625,
+  "embedded_images": 27,
+  "embedded_image_binary_bytes": 468917,
+  "claim_counts": {
+    "provenBySource": 10,
+    "speakersOwnClaim": 13,
+    "notVerified": 6
+  },
+  "checks": [
+    {
+      "check": "index exists",
+      "ok": true,
+      "detail": "832952"
+    },
+    {
+      "check": "skill exists",
+      "ok": true,
+      "detail": "23687"
+    },
+    {
+      "check": "ends html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "zero double-curly template markers",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "all required sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "section order",
+      "ok": true,
+      "detail": "[13444, 16983, 19836, 23225, 659720, 737791, 770948, 780367, 798185, 801697, 809181, 816311]"
+    },
+    {
+      "check": "timestamp links >=5",
+      "ok": true,
+      "detail": "625"
+    },
+    {
+      "check": "balanced markup",
+      "ok": true,
+      "detail": "errors=[] stack=[]"
+    },
+    {
+      "check": "JSON-LD parses",
+      "ok": true,
+      "detail": "{'provenBySource': 10, 'speakersOwnClaim': 13, 'notVerified': 6}"
+    },
+    {
+      "check": "27 embedded jpeg images valid",
+      "ok": true,
+      "detail": "count=27 bytes=468917 dims=[(560, 315)] bad=0"
+    },
+    {
+      "check": "all images have alt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "transcript exact fidelity",
+      "ok": true,
+      "detail": "545/545 rows"
+    },
+    {
+      "check": "transcript word count matches metadata",
+      "ok": true,
+      "detail": "3846"
+    },
+    {
+      "check": "claim table counts match JSON-LD",
+      "ok": true,
+      "detail": "{'provenBySource': 10, 'speakersOwnClaim': 13, 'notVerified': 6}"
+    },
+    {
+      "check": "source required files",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "8 chapter files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "14 source key frames + montages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "blueprint covers all ten funnel stages",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "SKILL frontmatter and output format",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "zero media files",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "acquisition ledger exact total",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no unicode replacement/control chars",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,28 @@
+id: KZX1nqrF6f4
+title: How to make viral content for ANY business (full playbook)
+author: orenmeetsworld
+length_seconds: 910
+publish_date: 20250615
+thumbnail_url: https://i.ytimg.com/vi_webp/KZX1nqrF6f4/maxresdefault.webp
+via: yt-dlp
+note: pytube failed (HTTP Error 400: Bad Request); used yt-dlp metadata
+
+chapters:
+  01. [00:00:00] Killer social content
+  02. [00:01:00] Content techniques
+  03. [00:03:44] Workflow and tools
+  04. [00:05:11] Establishing personality
+  05. [00:06:28] Trend hijacking
+  06. [00:09:07] Educational content
+  07. [00:10:31] Niche depth and lore
+  08. [00:12:26] Content case studies
+
+description:
+Try today and see how Dropbox can help your team create faster: https://bit.ly/orenmeetsworlddropbox. Thanks to Dropbox for sponsoring this video!
+
+Join the next Cut30 short form bootcamp: cut30.co
+
+In this video I walk through how normal businesses that might think they aren't exciting, can succeed with short form video and content on TikTok and Instagram.  
+
+About Me: https://orenjohn.com/
+For Brand Partnerships: oren@delucamediagroup.com

@@ -30,7 +30,7 @@
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ✅ complete | `16-jobtread-endless-customers/` | ✅ this commit |
 | 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ✅ complete | `17-kallaway-hooks/` | ✅ this commit |
 | 18 | [Instagram from Zero 2026 — Pat Flynn](https://www.youtube.com/watch?v=ZVEfS6yAIcc) | 35m | D | ⬜ queued | | |
-| 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ⬜ queued | | |
+| 19 | [Viral content for ANY business — orenmeetsworld](https://www.youtube.com/watch?v=KZX1nqrF6f4) | 15m | D | ✅ complete | `19-orenmeetsworld-viral-playbook/` | ✅ this commit |
 | 20 | [Best LinkedIn Strategy 2026 — Diandra Escobar](https://www.youtube.com/watch?v=ZAqIUNAvXXo) | 27m | D | ⬜ queued | | |
 | 21 | [Google Business Profile Checklist — John Reinesch](https://www.youtube.com/watch?v=srBGQd_27RU) | 25m | E | ⬜ queued | | |
 | 22 | [Facebook Ads Small Budget — Ben Heath](https://www.youtube.com/watch?v=XLagiyzYYpE) | 28m | E | ⬜ queued | | |
@@ -80,6 +80,14 @@
 4. A written line-by-line like-for-like comparison policy replaces Thokey's undefined price/value guarantee; competing quotes are reconciled by product/system, quantity, performance, lead time, delivery scope, service, payment terms and exclusions
 5. Payment language must be plain and consent-based: no lender euphemisms, no driver's-license/credit-application momentum close, no pressure-label dodges; California recording of confidential conversations requires all-party consent before any Rilla-style call-review system
 *Forensic catches: the video never defines the 65% denominator; Thokey escalates Able Roofing from the host's 28→45% to “over 60%,” while his older public self-description says 28→over45%; no visual artifact ever shows the guarantee, dashboard, presentation, AI bot or financing terms; thumbnail “65% Close Rate Every Time” is stronger than anything evidenced; host/guest funnels include consulting, bootcamp/membership/coaching and tracked referral links without clear affiliate labels.*
+
+**From 19 — orenmeetsworld viral playbook:**
+1. Attention vehicles are containers not substance: choose ONE truthful vehicle per post — format, speed, artifact, scenario, comparison, lore or hidden access — attached to a buyer-relevant payoff
+2. The strongest transferable move is hidden-world positioning: don't say what you sell — guide buyers through the supplier/pricing/logistics world behind the quote, using real permissioned artifacts never staged access
+3. Speed is a creative event not an algorithmic law: platform evidence does not support 'shorter is always better'
+4. The no-face adaptation is one repeatable artifact-led constraint: red pen on one quote line, lump-sum vs line-by-line split screen, one cursor path through a plan — replaces creator charisma
+5. Measure qualified attention not virality: saves/sends by the right roles, plan submissions, estimate-review conversations — never raw views
+*Division of labor mapped: Oren = upstream ideation (which vehicle), Kallaway = first-seconds gate, StoryBrand = umbrella clarity, Sheridan = trust agenda.*
 
 **From 17 — Kallaway hooks:**
 1. A hook is an opt-in decision, not a clever first line: sentence one creates topic clarity, the next 1-2 create relevance and contrast
@@ -210,6 +218,7 @@
 | 12 | 843,221 |
 | 14 | 348,870 |
 | 17 | 1,294,037 |
+| 19 | 6,222,082 |
 | 16 | 3,459,306 |
 | 15 | 2,325,865 |
 | 13 | 1,499,071 |

@@ -1,0 +1,23 @@
+Acquisition ledger — video 19 / KZX1nqrF6f4
+Compiled 2026-12-30
+
+Media bytes: 0
+No video or audio stream was downloaded.
+
+Exact YouTube artifact acquisition proxy: 6,222,082 bytes
+
+Breakdown:
+- metadata.txt: 1,103
+- transcript.json: 44,469
+- tags.txt: 199
+- thumb.webp: 136,760
+- sb.mhtml: 466,041
+- yt-dlp-full.json: 5,573,510
+Total: 6,222,082 bytes
+
+Treatment notes:
+- yt-dlp-full.json is counted because it was acquired as a working metadata artifact, even though it is not copied into source/.
+- metadata-selected.json (5,933,572 bytes) is a local derivative of the full metadata dump and is not counted as new acquisition.
+- metadata-compact.json, transcript.txt, chapter files, montages, frame extraction/copies, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- External verification pages were accessed through search/web tools. They were not byte-metered or retained unless explicitly listed above, so they are not included in this YouTube artifact ledger.
+- Storyboard frames are derivatives of sb.mhtml. Copying them into source/frames/ does not add acquisition bytes.
