@@ -25,7 +25,7 @@
 | 11 | [WORST vs BEST Follow Up Roofing — Adam Bensman](https://www.youtube.com/watch?v=rTXqS3El70M) | 15m | C | ✅ complete | `11-bensman-followup-worst-vs-best/` | ✅ this commit |
 | 12 | [We're getting 3 estimates — Mitch Horton](https://www.youtube.com/watch?v=OM3-MFfVUVg) | 17m | C | ✅ complete | `12-horton-three-estimates-response/` | ✅ this commit |
 | 13 | [How to Close 65% — Chuck Thokey](https://www.youtube.com/watch?v=MvdZX2Kfzs8) | 43m | C | ✅ complete | `13-thokey-close-65-percent/` | ⬜ ✅ this commit |
-| 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ⬜ queued | | |
+| 14 | [Top 10 Negotiation Tips — Chris Voss](https://www.youtube.com/watch?v=V-IVYaRJ9Ow) | 19m | C | ✅ complete | `14-chris-voss-negotiation-tips/` | ✅ this commit |
 | 15 | [StoryBrand Framework — Donald Miller](https://www.youtube.com/watch?v=S8lH_TdQZgs) | 62m | D | ⬜ queued | | |
 | 16 | [Endless Customers Home Services — JobTread](https://www.youtube.com/watch?v=Ii-ji-2BgRI) | 54m | D | ⬜ queued | | |
 | 17 | [Hooks impossible to skip — Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q) | 16m | D | ⬜ queued | | |
@@ -62,6 +62,14 @@
 4. A written line-by-line like-for-like comparison policy replaces Thokey's undefined price/value guarantee; competing quotes are reconciled by product/system, quantity, performance, lead time, delivery scope, service, payment terms and exclusions
 5. Payment language must be plain and consent-based: no lender euphemisms, no driver's-license/credit-application momentum close, no pressure-label dodges; California recording of confidential conversations requires all-party consent before any Rilla-style call-review system
 *Forensic catches: the video never defines the 65% denominator; Thokey escalates Able Roofing from the host's 28→45% to “over 60%,” while his older public self-description says 28→over45%; no visual artifact ever shows the guarantee, dashboard, presentation, AI bot or financing terms; thumbnail “65% Close Rate Every Time” is stronger than anything evidenced; host/guest funnels include consulting, bootcamp/membership/coaching and tracked referral links without clear affiliate labels.*
+
+**From 14 — Chris Voss negotiation:**
+1. Make 'no' cheap when decision load is high: no-oriented forms — 'Is now a bad time to talk?', 'Is it a ridiculous idea?' — instead of yes-seeking questions
+2. Diagnose before defending price: 'What makes you ask?' then silence long enough for the real constraint to surface
+3. Turn impossible demands into implementation problems: 'How am I supposed to do that?' forces scope/freight/lead-time constraints into the open without blunt refusal
+4. Re-open only real stalled threads, once: 'Have you given up on X?' is legitimate ONLY when the counterpart actually started X — never as a pressure trap
+5. Refuse without cornering: acknowledge honestly, offer legitimate implementation variables rather than inventing a discount
+*Honesty catch: the video does NOT teach mirroring/accusation audits despite its own metadata implying it — content separated from Black Swan canon rather than invented.*
 
 **From 12 — Horton 3-estimates response:**
 1. Diagnose before you discount: the master question 'once you have all three, how will you decide?' plus the tiebreaker ('if two came in at the same price, what would make you pick one?') transfers verbatim to professional buyers
@@ -174,6 +182,7 @@
 | 5 | 1,147,472 |
 | 10 | 709,707 |
 | 12 | 843,221 |
+| 14 | 348,870 |
 | 13 | 1,499,071 |
 | 11 | 256,848 |
 | 6 | 16,037,478 |
