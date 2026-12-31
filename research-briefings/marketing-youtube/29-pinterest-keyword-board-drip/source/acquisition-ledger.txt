@@ -1,0 +1,32 @@
+Acquisition ledger — video 29 / m9vnKPnVocA
+Compiled 2026-12-31
+
+Media bytes: 0
+No video or audio stream was downloaded or retained. A directory scan found no .mp4, .webm, .m4a, .mp3, .mov, .avi, .mkv or .wav artifact.
+
+Exact acquisition proxy: 1,672,406 bytes
+
+Primary video breakdown:
+- metadata.txt: 2,102
+- yt-dlp-full.json working player/metadata response: 949,637
+- transcript.json: 25,422
+- tags.txt: 377
+- thumb.webp: 67,258
+- sb.mhtml: 528,959
+Primary subtotal: 1,573,755 bytes
+
+Longitudinal creator-evidence captions (metadata/caption-only verification; no media):
+- DzaQghmq2Sc-transcript.json: 33,533
+- hjl09kHYbMY-transcript.json: 27,997
+- IQy1cz-P0E0-transcript.json: 37,121
+Longitudinal subtotal: 98,651 bytes
+
+Total: 1,672,406 bytes
+
+Treatment notes:
+- yt-dlp-full.json is counted because those bytes were acquired as a working metadata artifact. It is not copied into source/; metadata-compact.json is the lean derivative.
+- transcript.json and the three longitudinal transcript JSON files are retained caption evidence. youtube-transcript-api response overhead, one repeated transcript fetch, blocked/retry requests, YouTube RSS/oEmbed lookups, search results and external verification pages were not consistently byte-metered and are not double-counted.
+- metadata-compact.json, transcript.txt, chapter/chunk copies, montage/contact-sheet use, frame extraction/copies, visual-timestamps.csv, validation files, SKILL.md and index.html are local transformations or synthesis and are not counted as new acquisition.
+- Storyboard frames are derivatives of sb.mhtml. Copying selected frames into source/frames/ does not add acquisition bytes.
+- External verification pages were accessed through search/web tools. They were not byte-metered consistently or retained as source copies, so they are not included in this acquisition proxy. Their substance is recorded in verification-notes.md.
+- No player-response dump is retained in the source archive.

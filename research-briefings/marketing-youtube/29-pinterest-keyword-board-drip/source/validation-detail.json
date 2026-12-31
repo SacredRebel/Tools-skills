@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "html_bytes": 927714,
+  "html_sha256": "0ab75287d2b0a3a061592d1c738fab86f4c54287cc9b24f80649c46074c6fc48",
+  "source_file_count": 47,
+  "checks": [
+    {
+      "check": "sections_exact",
+      "ok": true,
+      "detail": "['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8', 's9', 's10', 's11', 'blueprint']"
+    },
+    {
+      "check": "embedded_image_count",
+      "ok": true,
+      "detail": "24 data images of 24 total"
+    },
+    {
+      "check": "embedded_images_decode",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "transcript_rows_313",
+      "ok": true,
+      "detail": "313"
+    },
+    {
+      "check": "caption_corrections_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "check": "timestamp_links_present",
+      "ok": true,
+      "detail": "371"
+    },
+    {
+      "check": "timestamp_link_format",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no_media_tags",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "zero_media_files",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "local_links_resolve",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no_placeholders",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "source_required_files",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "source_frame_count_22",
+      "ok": true,
+      "detail": "22"
+    },
+    {
+      "check": "chapter_chunk_counts",
+      "ok": true,
+      "detail": "chapters=6, chunks=2"
+    },
+    {
+      "check": "longitudinal_transcripts_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "check": "ledger_arithmetic",
+      "ok": true,
+      "detail": "primary=1573755, longitudinal=98651, total=1672406"
+    },
+    {
+      "check": "ledger_zero_media_statement",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "jsonld_valid_counts",
+      "ok": true,
+      "detail": "{'bandwidthBytes': 1672406, 'mediaBytes': 0, 'framesEmbedded': 22, 'claimsGraded': {'provenBySource': 5, 'speakersOwnClaimOrScreenshot': 4, 'notVerifiedOrContradicted': 7}}"
+    },
+    {
+      "check": "key_phrase_859.38K",
+      "ok": true,
+      "detail": "859.38K"
+    },
+    {
+      "check": "key_phrase_18.38K outbound cl",
+      "ok": true,
+      "detail": "18.38K outbound clicks"
+    },
+    {
+      "check": "key_phrase_Add at least 10 RE",
+      "ok": true,
+      "detail": "Add at least 10 RELEVANT pins"
+    },
+    {
+      "check": "key_phrase_visual niches such",
+      "ok": true,
+      "detail": "visual niches such as home decor"
+    },
+    {
+      "check": "key_phrase_decision-focused o",
+      "ok": true,
+      "detail": "decision-focused organic discovery support"
+    },
+    {
+      "check": "skill_frontmatter",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "skill_scheduler_correction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "skill_home_decor_warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "headless_browser_render",
+      "ok": true,
+      "detail": "45 pages, 2,085,498 bytes; PDF regenerated from final HTML and end-of-document text verified"
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

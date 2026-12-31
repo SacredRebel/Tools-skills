@@ -40,7 +40,7 @@
 | 26 | [6-Step Marketing Remodeling — CGN](https://www.youtube.com/watch?v=G7LzHHMCWbA) | 74m | X | ✅ complete | `26-cgn-6-step-marketing-strategy/` | ✅ this commit |
 | 27 | [$9.5M to $101M bathroom remodeling — Noah Horner](https://www.youtube.com/watch?v=WIfv0R3YzkA) | 47m | X | ✅ complete | `27-bathroom-remodeling-9m-to-101m/` | ✅ this commit |
 | 28 | [How to Get Architecture Clients — 30X40](https://www.youtube.com/watch?v=GfaCN0-RkP0) | 20m | X | ✅ complete | `28-30x40-architecture-clients/` | ✅ this commit |
-| 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ⬜ queued | | |
+| 29 | [Pinterest Strategy 2026 — Meghan's Media](https://www.youtube.com/watch?v=m9vnKPnVocA) | 12m | X | ✅ complete | `29-pinterest-keyword-board-drip/` | ✅ this commit |
 | 30 | [TOP 1% Service Business Playbook — Mike Andes](https://www.youtube.com/watch?v=sysyL5IVdog) | 47m | X | ⬜ queued | | |
 
 ## Final synthesis deliverables (after all videos pushed)
@@ -255,6 +255,15 @@
 *Forensic catches: the referral-to-content-majority shift, jobs from every social platform, drum-teacher causality, bigger-firm social neglect, hashtag discovery and follower-count value are self-reported or unverified. No lead log, conversion rate, client artifact or analytics dashboard appears. Mailchimp's roughly 2,000-contact free-tier line was historically plausible but is stale in 2026. The video itself is top-of-funnel for courses/products, and the examined gear/music paths carry Amazon/Artlist affiliate parameters without a clear archived-description disclosure.*
 *Fitness: PARTIAL — strong buyer-intelligence, low-budget artifact, referral-ecosystem, email-nurture and attribution fit; weak direct fit for copying the architect personal brand, camera purchases, follower valuation, dated 2019 platform mechanics or paid-lead bounties. Dedupe: this is the mirror of videos 06/07 supplier-side specification doctrine, not a replacement for current Instagram/LinkedIn execution or Sheridan-style pricing transparency.*
 
+**From 29 — Meghan's Media Pinterest keyword-board drip:**
+1. Pinterest's durable value is demand-language discovery plus long-life visual-search distribution: finish a real destination first, use Trends/autocomplete with the correct region and normalized-data caveat, choose fit over broad volume, then build differentiated Pin angles rather than cosmetic clones.
+2. The transferable system is keyword lane → distinct click reason → durable board → spaced release → measurement. Exact-match boards, two new boards per post, exactly six Pins, one-week spacing and ten-Pin seeding are creator heuristics, not validated laws; thin board sprawl is rejected.
+3. The exact five-week all-at-once schedule fails native scheduler arithmetic: Pinterest documents a 30-day horizon, one-at-a-time scheduling and a 10-future-Pin cap, while the example extends 35 days and weekly production overflows the queue. Use rolling/manual backlog or verify bulk/approved scheduling.
+4. The thumbnail analytics panel shows 859.38K impressions (+15%), 63.73K engagements (+26%), 18.38K outbound clicks (+26%) and 32.34K engaged audience (+20%) for 12/27/2025-1/26/2026, but it remains creator-edited evidence in a seasonal one-month window. Causality is unproven.
+5. The decisive buyer-fit correction comes from the creator's own later evidence: visual niches such as home decor can be consumed inside Pinterest, so impressions/saves are not the goal. For the supplier, Pins must create unresolved decision value — cost drivers, specification consequences, lead-time risk, plan readiness — and the north star is qualified plan-pricing submissions.
+*Forensic catches: the rebound is real-looking but not causal; the exact recipe is unstable because the creator later moved to AI-assisted bulk CSVs and denser cadence; Pinterest itself warns against duplicate/repetitive Pins; official scheduling documentation is internally inconsistent; the visual-only ten-seed-Pin instruction is absent from narration. ChatGPT board copy, exact-match titles and time-based testing claims are unverified.*
+*Fitness: PARTIAL-to-strong for low-budget demand-language and decision-content distribution; reject recipe-blog click benchmarks, mass same-URL posting, exact six-Pin dogma, thin exact-match board sprawl, fake AI interiors/project proof and impressions as success. Dedupe: first Pinterest-native mechanics packet; complements but does not replace architect/specification, outreach, Google Business Profile or portfolio trust systems.*
+
 ## What to use first (updated as evidence accumulates)
 
 (pending)
@@ -295,6 +304,14 @@
 4. Atomize artifact-led proof without a face: annotated details, estimate excerpts, lead-time flows, comparison matrices, plan/quote screen recordings and labeled 3D samples. Then use consent-based educational follow-up, not pressure.
 5. Ask “Great to meet you — how did you find us?” every time and record source/artifact/role/project type. Protect the ethics boundary: no paid specification influence, hidden referral compensation or fabricated proof.
 
+### Video 29 lessons
+
+1. Research Pinterest demand language before designing Pins; treat Trends as normalized relative evidence, not absolute search volume, and record region/date range.
+2. Build differentiated Pin angles that create a truthful unresolved reason to click; never manufacture cosmetic same-URL clones.
+3. Use durable boards and reuse/merge them before creating exact-match thin boards; AI may draft descriptions only with human editing.
+4. Respect scheduler reality: the video's 35-day, overlapping six-Pin cadence cannot be preloaded within the documented native 30-day/10-future-Pin constraints.
+5. In home/design/building products, measure outbound clicks and qualified plan-pricing movement rather than impressions, saves or recipe-blog benchmarks.
+
 ## Bandwidth ledger (bytes, acquisition only — media bytes always zero)
 
 | # | Bytes |
@@ -327,6 +344,7 @@
 | 24 | 1,556,149 |
 | 27 | 2,930,413 |
 | 28 | 1,072,866 |
+| 29 | 1,672,406 |
 
 Video 6 note: the 16,037,478-byte acquisition total is unusually high because it includes the official 76-slide SlideShare image set plus longitudinal AIA/DBIA evidence PDFs retained for claim verification; video/audio media bytes remain zero.
 
@@ -345,3 +363,5 @@ Video 24 note: the 1,556,149-byte total is an exact acquisition proxy consisting
 Video 27 note: the 2,930,413-byte total is an exact acquisition proxy consisting of compact/full yt-dlp metadata working artifacts, auto-generated transcript JSON, tags, thumbnail and storyboard MHTML. Selected storyboard frames, montage, compact metadata, chapter/chunk normalization, validation and synthesis files are derivatives. External verification pages are disclosed in `source/verification-notes.md` but not included because their byte use was not consistently metered. Video/audio media bytes remain zero.
 
 Video 28 note: the 1,072,866-byte total is an exact counted acquisition total consisting of probe metadata 2,526 bytes, full yt-dlp/player metadata 750,216 bytes retained in the extraction cache, manual English transcript JSON 34,293 bytes, tags 472 bytes, thumbnail 38,606 bytes, storyboard MHTML 139,666 bytes and the NCARB Model Rules PDF 107,087 bytes. Compact metadata, transcript renderings, chapter/chunk slices, frame crops, montages, validation files and HTML embeds are derivatives. Verification web pages/redirect checks are disclosed in `source/tool-verification.md` and `source/redirect-evidence.json` but not byte-metered. Video/audio media bytes remain zero.
+
+Video 29 note: the 1,672,406-byte total is an exact acquisition proxy consisting of 1,573,755 bytes of primary YouTube metadata/caption/thumbnail/storyboard working artifacts plus 98,651 bytes of retained caption transcripts from three later same-channel videos used as longitudinal verification. Selected frames, montage/contact-sheet derivatives, compact metadata, chapter/chunk normalization, validation files and HTML embeds are derivatives. External verification pages/RSS/oEmbed/search results are disclosed in `source/verification-notes.md` but not consistently byte-metered or retained. Video/audio media bytes remain zero.
