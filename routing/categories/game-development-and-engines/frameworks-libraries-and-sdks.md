@@ -1,6 +1,6 @@
 # Game Development & Engines: Frameworks, libraries and SDKs
 
-Full detail for 103 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 104 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -46,6 +46,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
 - **Mirror** (library) The leading open-source high-level networking library for Unity: server-authoritative, no per-CCU fees. _Use when:_ Use for Unity multiplayer without per-user SaaS costs or lock-in. <https://github.com/MirrorNetworking/Mirror> `id:mirror-networking`
 - **Mistreevous** (library, MIT) Behaviour tree library for Node and the browser, with trees written in JSON or a small text language. _Use when:_ character decisions in a web game outgrow if statements and need readable, reusable trees. <https://github.com/nikkorn/mistreevous> `id:nikkorn-mistreevous`
+- **Modular Avatar** (library, MIT) Unity tools that attach outfits to avatars and hide covered body parts without destroying the source. _Use when:_ Use for swappable clothing in Unity, or to learn how covered skin is masked. <https://github.com/bdunderscore/modular-avatar> `id:bdunderscore-modular-avatar`
 - **MotionMatching for Unity** (library, MIT) Motion matching implementation for the Unity engine. _Use when:_ Use only if the game is built in Unity. <https://github.com/JLPM22/MotionMatching> `id:jlpm22-motionmatching`
 - **Neighborly** (library, MIT) Sandbox for simulating a settlement of characters for emergent stories. _Use when:_ Use to prototype town histories offline. <https://github.com/ShiJbey/neighborly> `id:shijbey-neighborly`
 - **Netcode for GameObjects** (library, Unity Companion License) Unity official high-level networking library for GameObject projects. _Use when:_ Use for Unity games that stay with first-party networking. <https://github.com/Unity-Technologies/com.unity.netcode.gameobjects> `id:unity-netcode-gameobjects`

@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Apps, platforms, APIs and websites
 
-Full detail for 87 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 88 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -66,6 +66,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **rigby2d** (app, Apache-2.0) Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs _Use when:_ you want an open-source 2D skeletal animation editor with auto-rig. <https://github.com/jaisurya-dev-art/rigby2d> `id:jaisurya-dev-art-rigby2d`
 - **rigcheck** (app, unknown) Plays every animation on a rigged three.js character and flags torn skin, smeared heads and broken retargets. _Use when:_ many clips or characters were retargeted and broken ones must be caught before players see them. <https://github.com/Gourav2609/rigcheck> `id:gourav2609-rigcheck`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
 - **Rivet** (platform, Apache-2.0) Actor runtime for stateful servers, with a multiplayer game patterns example covering matchmaking, tick loops and validation. _Use when:_ each match should be its own stateful actor you can self-host. <https://github.com/rivet-dev/rivet> `id:rivet`
 - **Seiche** (app, MIT) An open-source application for 3D acoustic simulation _Use when:_ you want to model how sound moves through a 3D space such as a hall or temple and compare the result with measured recordings. <https://github.com/SeicheAcoustics/Seiche> `id:seicheacoustics-seiche`

@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Agent skills and collections
 
-Full detail for 47 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 49 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -31,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **material-3-skill** (agent-skill, MIT) Material Design 3 skill for Claude Code — 30+ components, design tokens, theming, responsive layout, and MD3 compliance audit _Use when:_ an agent should build UI that follows Material Design 3 rules. <https://github.com/hamen/material-3-skill> `id:hamen-material-3-skill`
 - **Motion Video Kit** (agent-skill, MIT) Claude Code skill for launch-style commercials built from AI footage plus HTML/GSAP motion and Three.js, distilled from 28 SaaS launch films, with an independent critic loop, audio rules and measurable quality checks. _Use when:_ an agent should make a polished product commercial and have its own cut critiqued before delivery. <https://github.com/echris6/motion-video-kit> `id:echris6-motion-video-kit`
 - **MotionVariants** (collection) A collection of handmade Framer Motion variants made for your next project. _Use when:_ you want ready-made Framer Motion variants to paste into a project. <https://github.com/ChrisAbdo/MotionVariants> `id:chrisabdo-motionvariants`
+- **Nothing Design Skill** (agent-skill, MIT) Design skill for black and white, type-led, industrial-looking interfaces. _Use when:_ you want a monochrome dot-matrix style for an interface. <https://github.com/dominikmartn/nothing-design-skill> `id:dominikmartn-nothing-design-skill`
 - **oh-my-design** (agent-skill, MIT) Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls. _Use when:_ you want one command to install hundreds of graded company DESIGN.md references and skills into an agent project. <https://github.com/kwakseongjae/oh-my-design> `id:kwakseongjae-oh-my-design`
 - **open-3d-skills** (agent-skill, MIT) Eight skills for 3D and animated websites: three.js scenes, scroll films, transparent video and exploded views. _Use when:_ a page needs a 3D scene or an exploded view of a product or wall build-up. <https://github.com/Moh4696/open-3d-skills> `id:moh4696-open-3d-skills`
 - **papercraft** (agent-skill, MIT) Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style _Use when:_ an agent should build pop-up paper-style games, scenes, pages or animations. <https://github.com/xikhar/papercraft> `id:xikhar-papercraft`
@@ -51,4 +52,5 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **unslop-anything** (agent-skill, MIT) Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. _Use when:_ you want an agent to find and fix AI-looking patterns across an app. <https://github.com/erkamyaman/unslop-anything> `id:erkamyaman-unslop-anything`
 - **unslop-ui** (agent-skill, MIT) Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules. _Use when:_ dashboards and UI copy read like AI boilerplate. <https://github.com/felipebasurto/unslop-ui> `id:felipebasurto-unslop-ui`
 - **ux-ui-agent-skills** (agent-skill, MIT) Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the ag _Use when:_ working on design work with an agent skill. <https://github.com/plugin87/ux-ui-agent-skills> `id:plugin87-ux-ui-agent-skills`
+- **Wondel.ai Skills** (agent-skill, MIT) Skills built on product, design, marketing and sales frameworks. _Use when:_ you want an agent to apply a named business or design framework. <https://github.com/wondelai/skills> `id:wondelai-skills`
 

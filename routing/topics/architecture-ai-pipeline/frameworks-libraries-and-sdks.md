@@ -1,6 +1,6 @@
 # Architecture AI pipeline: plans to real 3D concepts: Frameworks, libraries and SDKs
 
-Full detail for 58 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
+Full detail for 60 entries. Back to the index: [../architecture-ai-pipeline.md](../architecture-ai-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -12,12 +12,14 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **postprocessing** (library) Post processing library for three.js with many effects and a merged-pass pipeline. _Use when:_ adding film looks and effects to a three.js render. <https://github.com/pmndrs/postprocessing> `id:pmndrs-postprocessing`
 - **abcjs** (library) javascript for rendering abc music notation _Use when:_ you want to render and play ABC notation in a web app. <https://github.com/paulrosen/abcjs> `id:paulrosen-abcjs`
 - **Anny** (library, Apache-2.0 (some assets NC)) Parametric human body covering infants to elders, built on MakeHuman knowledge. _Use when:_ you generate varied realistic body shapes by code. <https://github.com/naver/anny> `id:naver-anny`
+- **bgfx** (library, BSD-2-Clause) Cross-platform rendering library that works over many graphics APIs. _Use when:_ writing a custom engine renderer in native code, not for a three.js game. <https://github.com/bkaradzic/bgfx> `id:bkaradzic-bgfx`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **BOSL2** (library, BSD-2-Clause) The Belfry OpenScad Library, v2.0. An OpenSCAD library of shapes, masks, and manipulators to make working with OpenSCAD easier. BETA _Use when:_ writing OpenSCAD and you need a rich shape and helper library. <https://github.com/BelfrySCAD/BOSL2> `id:belfryscad-bosl2`
 - **brepjs** (library, Apache-2.0) TypeScript CAD library producing exact solids that agents can write and check. _Use when:_ parts or building elements must be exact solids generated from code. <https://github.com/andymai/brepjs> `id:andymai-brepjs`
 - **canvg** (library, MIT) JavaScript SVG parser and renderer that draws SVG onto a canvas. _Use when:_ you must rasterize SVG on a canvas in JavaScript. <https://github.com/canvg/canvg> `id:canvg-canvg`
 - **ComfyUI Pascal Editor** (library, unknown) ComfyUI extension that integrates Pascal Editor, a browser-first architectural 3D editor, into ComfyUI workflows. _Use when:_ Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. <https://github.com/jtydhr88/ComfyUI-PascalEditor> `id:comfyui-pascal-editor`
 - **css-doodle** (library, MIT) Web component for drawing patterns with CSS and generating art. _Use when:_ generating pattern art and loops with CSS. <https://github.com/css-doodle/css-doodle> `id:css-doodle-css-doodle`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **FastNoise2** (library, MIT) Modular, node-based noise generation library using SIMD, with a visual Node Editor, for fast procedural terrain and textures. _Use when:_ you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. <https://github.com/Auburn/FastNoise2> `id:auburn-fastnoise2`
 - **FLIP** (library, unknown) NVIDIA's perceptual image difference metric built for comparing renders. _Use when:_ pixel counts mislead and you need how different it looks. <https://github.com/NVlabs/flip> `id:nvlabs-flip`

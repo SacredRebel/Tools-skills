@@ -2,7 +2,7 @@
 
 3D generation, three.js and R3F, Blender control, scene tools. Start here for anything 3D on the web or in Blender.
 
-- Entries: 598 | Featured: 39
+- Entries: 599 | Featured: 39
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`motion`](../topics/motion.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`web-3d-and-creative-coding`](../topics/web-3d-and-creative-coding.md), [`cad-and-hardware`](../topics/cad-and-hardware.md), [`sacred-geometry-and-spatial-motion`](../topics/sacred-geometry-and-spatial-motion.md), [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`3d-globe-with-real-map-and-community-nodes`](../topics/3d-globe-with-real-map-and-community-nodes.md), [`sacred-geometry-music-interfaces`](../topics/sacred-geometry-music-interfaces.md), [`agent-team-for-devin-3d-pipeline`](../topics/agent-team-for-devin-3d-pipeline.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`game-development-pipeline`](../topics/game-development-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -60,7 +60,7 @@
 
 ## Full list by group (every entry in this category)
 
-Large list (598 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (599 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (27) - full detail: [3d-and-immersive/agent-skills-and-collections.md](3d-and-immersive/agent-skills-and-collections.md)
 
@@ -136,7 +136,7 @@ Large list (598 entries): every entry is listed below in brief. Open the group f
 - **solidworks-mcp** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:just1step-solidworks-mcp`
 - **Solidworks-MCP-Server** (agent-tool): Use for CAD, BIM and building analysis; check it against the property's own country and city. `id:harrierpigeon-solidworks-mcp-server`
 
-### Frameworks, libraries and SDKs (218) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (219) - full detail: [3d-and-immersive/frameworks-libraries-and-sdks.md](3d-and-immersive/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -170,6 +170,7 @@ Large list (598 entries): every entry is listed below in brief. Open the group f
 - **basis_universal** (library): textures use too much video memory. `id:binomialllc-basis-universal`
 - **batched-mesh-extensions** (library): many different meshes share one material and draw calls are the limit. `id:agargaro-batched-mesh-extensions`
 - **bevy-mocap** (library): a Bevy character should be driven by ARKit facial capture. `id:storytold-bevy-mocap`
+- **bgfx** (library): writing a custom engine renderer in native code, not for a three.js game. `id:bkaradzic-bgfx`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **blueprint3d** (library): Use as a base for a room planner; older code. `id:furnishup-blueprint3d`
 - **breakable.js** (library): a showpiece collapse on a strong GPU; very new. `id:adriisuizo-breakable-js`

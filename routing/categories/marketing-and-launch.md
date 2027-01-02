@@ -2,7 +2,7 @@
 
 Marketing skills, launch lists, affiliate and fashion-business tools.
 
-- Entries: 130 | Featured: 25
+- Entries: 131 | Featured: 25
 - Related topics (cross-category, read these too when they match): [`3d-garment-design-and-shopify-preview`](../topics/3d-garment-design-and-shopify-preview.md), [`creator-economy-and-clipping-income`](../topics/creator-economy-and-clipping-income.md), [`affiliate-programs-and-tracking`](../topics/affiliate-programs-and-tracking.md), [`print-on-demand-and-fashion`](../topics/print-on-demand-and-fashion.md), [`affiliate-and-marketing`](../topics/affiliate-and-marketing.md), [`affiliate-content-and-seo`](../topics/affiliate-content-and-seo.md), [`product-listing-and-ad-creative`](../topics/product-listing-and-ad-creative.md), [`ai-income-plays-and-agency-services`](../topics/ai-income-plays-and-agency-services.md), [`social-algorithms-and-growth`](../topics/social-algorithms-and-growth.md), [`episodic-content-studio`](../topics/episodic-content-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -46,7 +46,7 @@ Marketing skills, launch lists, affiliate and fashion-business tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (130 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (131 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (19) - full detail: [marketing-and-launch/agent-skills-and-collections.md](marketing-and-launch/agent-skills-and-collections.md)
 
@@ -81,7 +81,7 @@ Large list (130 entries): every entry is listed below in brief. Open the group f
 - **affiliate-link-manager** (library): a site or script should refer to stable link keys instead of hard-coded affiliate URLs. `id:brandonhimpfen-affiliate-link-manager`
 - **django-referral-system** (library): a Django app needs promoters, referral tracking and commissions. `id:soldatov-ss-django-referral-system`
 
-### Apps, platforms, APIs and websites (92) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (93) - full detail: [marketing-and-launch/apps-platforms-apis-and-websites.md](marketing-and-launch/apps-platforms-apis-and-websites.md)
 
 - **affeasy** (platform): you want to create and manage affiliate links across many networks in one open-source app. `id:afftester-affeasy`
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
@@ -167,6 +167,7 @@ Large list (130 entries): every entry is listed below in brief. Open the group f
 - **telegram-bot-amazon** (utility): a community shares Amazon links and you want your tag applied where policy allows. `id:lucatnt-telegram-bot-amazon`
 - **The New Black AI** (platform): you want one account that covers AI design, mockups, tech packs and store publishing. `id:the-new-black-ai`
 - **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
+- **TubeBuddy** (app): Use to research video topics and check competing YouTube channels. `id:tubebuddy-extension`
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
 - **Typedream** (platform): a simple site or landing page is needed without code. `id:typedream`
 - **Typeform** (platform): you want polished hosted forms quickly; github-formbricks-formbricks is the open-source alternative. `id:typeform`

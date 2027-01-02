@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Frameworks, libraries and SDKs
 
-Full detail for 63 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 65 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -13,7 +13,9 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **A-Life SDK** (library, MIT) TypeScript SDK for off-screen character simulation, factions, social systems, economy and save/load. _Use when:_ characters should keep living while no player is near. <https://github.com/eurusik/alife-sdk> `id:eurusik-alife-sdk`
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
+- **BuildingNodes** (library, unknown) Blender add-on that assembles procedural buildings from panels you model. _Use when:_ Use to study panel-based facade generation; get permission before reusing its code. <https://github.com/durman/buildingnodes> `id:durman-buildingnodes`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **ecctrl-vrm** (library, MIT) Fork of the ecctrl character controller that drives VRM avatars with foot placement and a climbing demo. _Use when:_ Use to move custom humanoid avatars in React Three Fiber. <https://github.com/norio/ecctrl-vrm> `id:norio-ecctrl-vrm`
 - **Ensemble** (library, BSD-4-Clause) Rule-based social simulation engine in JavaScript, successor to the system behind Prom Week. _Use when:_ Use to study or script friendships, rivalries and social rules; review the advertising clause in its licence first. <https://github.com/ensemble-engine/ensemble> `id:ensemble-engine-ensemble`
 - **EZ-Tree** (library, MIT) Procedural tree generator for Three.js. _Use when:_ a browser 3D scene needs this effect. <https://github.com/dgreenheck/ez-tree> `id:dgreenheck-ez-tree`

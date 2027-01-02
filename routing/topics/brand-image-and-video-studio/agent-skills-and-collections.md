@@ -1,6 +1,6 @@
 # Brand image and video studio: Agent skills and collections
 
-Full detail for 73 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
+Full detail for 74 entries. Back to the index: [../brand-image-and-video-studio.md](../brand-image-and-video-studio.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -46,6 +46,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **eva-video-style** (agent-skill, MIT) Open-source AI video editing skill for talking-head videos with ready-to-use templates, driven by an agent. _Use when:_ editing talking-head videos with ready templates through an agent. <https://github.com/RoverEva/eva-video-style> `id:rovereva-eva-video-style`
 - **favstash-ai-video-editing-skills** (agent-skill, Apache-2.0) Create Instagram Reels, TikToks and YouTube Shorts with adaptive AI editing, captions and motion graphics. Connect FavStash for planning, publishing and analytics. _Use when:_ an agent should create Reels, TikToks and Shorts with captions and adaptive editing. <https://github.com/alisadiq-ai/favstash-ai-video-editing-skills> `id:alisadiq-ai-favstash-ai-video-editing-skills`
 - **Film Studio Skills** (agent-skill, unknown) Seven agent skills that take a script to generation-ready shot prompts, with asset passports and consistency gates. _Use when:_ characters and places must stay identical across many generated shots. <https://github.com/machina-exm/film-studio-skills> `id:machina-exm-film-studio-skills`
+- **Generative Media Skills** (agent-skill, MIT) Skills for agents to make and edit images, video and audio through muapi. _Use when:_ Use for media generation when a paid muapi account is acceptable. <https://github.com/SamurAIGPT/Generative-Media-Skills> `id:samuraigpt-generative-media-skills`
 - **Ghost Editor** (agent-skill, MIT) Open-source AI video editor for Claude Code that takes a raw talking-head take and produces a finished edit. _Use when:_ you want Claude to edit raw talking-head footage into a finished video. <https://github.com/kurbaitaev/ghost-editor> `id:kurbaitaev-ghost-editor`
 - **gpt-image-2-skill** (agent-skill, MIT) Skill, CLI, web UI and Tauri desktop workbench for generating and editing images with GPT Image from Claude Code and Codex. README is largely in Chinese. _Use when:_ Claude Code or Codex should generate and edit images with GPT Image, with a CLI, web UI and desktop workbench. <https://github.com/Wangnov/gpt-image-2-skill> `id:wangnov-gpt-image-2-skill`
 - **gpt-image-2.5-for-e-commerce** (collection) GPT Image 2.5 for e-commerce: prompt cookbook for listing photos, model try-on, product showcases, interaction scenes, and social commerce creatives. _Use when:_ you need a prompt cookbook for listing photos, model try-on, product showcases and interaction scenes with GPT Image. <https://github.com/Evolink-AI/gpt-image-2.5-for-e-commerce> `id:evolink-ai-gpt-image-2-5-for-e-commerce`

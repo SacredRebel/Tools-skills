@@ -1,6 +1,6 @@
 # Architecture & Construction: Frameworks, libraries and SDKs
 
-Full detail for 14 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
+Full detail for 17 entries. Back to the index: [../architecture-and-construction.md](../architecture-and-construction.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -8,7 +8,10 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **IfcOpenShell** (library, LGPL-3.0) Open-source IFC library and geometry engine for reading, writing and analyzing BIM models in Python and C++. _Use when:_ reading, writing or checking BIM models in code. <https://github.com/IfcOpenShell/IfcOpenShell> `id:ifcopenshell-ifcopenshell`
 - **pyRevit** (framework, GPL-3.0) Rapid Application Development (RAD) Environment for Autodesk Revit® _Use when:_ automating Autodesk Revit with Python. <https://github.com/pyrevitlabs/pyRevit> `id:pyrevitlabs-pyrevit`
 - **ArchLang** (library, MIT) Floor plan language that compiles text source to SVG, DXF and PDF with linting and geometric checks. _Use when:_ an agent should write and correct a floor plan as cheap, diffable text. <https://github.com/ChanMeng666/archlang> `id:chanmeng666-archlang`
+- **Building Tools** (library, MIT) Blender add-on for quickly modelling floors, windows, doors and roofs. _Use when:_ Use to block out a house with openings before detailed modelling or export. <https://github.com/ranjian0/building_tools> `id:ranjian0-building-tools`
+- **BuildingNodes** (library, unknown) Blender add-on that assembles procedural buildings from panels you model. _Use when:_ Use to study panel-based facade generation; get permission before reusing its code. <https://github.com/durman/buildingnodes> `id:durman-buildingnodes`
 - **ComfyUI Pascal Editor** (library, unknown) ComfyUI extension that integrates Pascal Editor, a browser-first architectural 3D editor, into ComfyUI workflows. _Use when:_ Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. <https://github.com/jtydhr88/ComfyUI-PascalEditor> `id:comfyui-pascal-editor`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **engine_components** (library, MIT) Open BIM components for the web: build IFC viewers and tools on three.js. _Use when:_ building BIM viewers and tools on the web. <https://github.com/ThatOpen/engine_components> `id:thatopen-engine-components`
 - **IFC-Lite** (library) Browser-first toolkit to parse, view, query, edit, validate and export IFC building models with a TypeScript SDK, CLI, MCP server and Rust/WASM core, supporting IFC2X3 through IFC5. _Use when:_ you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. <https://github.com/LTplus-AG/ifc-lite> `id:ifc-lite`
 - **Pynite** (library, MIT) Python 3D elastic finite element library for structures. _Use when:_ Use for early structural checks; a licensed engineer still signs off. <https://github.com/JWock82/Pynite> `id:jwock82-pynite`

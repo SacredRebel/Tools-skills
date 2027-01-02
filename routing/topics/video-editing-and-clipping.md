@@ -2,7 +2,7 @@
 
 Cutting, clipping, captioning, reframing and publishing video in bulk: AI clippers, ffmpeg MCPs and skills, scene and silence tools, YouTube MCPs, faceless video pipelines and pro-editor MCPs.
 
-- Entries: 203 across 11 categories
+- Entries: 205 across 11 categories
 - Categories to also check: [`Video & Motion`](../categories/video-and-motion.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Voice & Speech`](../categories/voice-and-speech.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,9 +31,9 @@ Step-by-step guide: [`workflows/youtube-clipping-and-video-automation.md`](../..
 
 ## Everything tagged for this topic
 
-Large list (203 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (205 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (67) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
+### Agent skills and collections (68) - full detail: [video-editing-and-clipping/agent-skills-and-collections.md](video-editing-and-clipping/agent-skills-and-collections.md)
 
 - **ai-clipping-skill** (agent-skill): an agent should clip content for pay-per-view campaigns such as Content Rewards, following each campaign's rules. `id:social-media-skills-ai-clipping-skill`
 - **ffmpeg-skill** (agent-skill): an agent should edit footage locally with FFmpeg and check its own output. `id:kajisho5-ffmpeg-skill`
@@ -68,6 +68,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **ecommerce-video-skills** (agent-skill): an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpe `id:xianyu110-ecommerce-video-skills`
 - **eva-video-style** (agent-skill): editing talking-head videos with ready templates through an agent. `id:rovereva-eva-video-style`
 - **favstash-ai-video-editing-skills** (agent-skill): an agent should create Reels, TikToks and Shorts with captions and adaptive editing. `id:alisadiq-ai-favstash-ai-video-editing-skills`
+- **Generative Media Skills** (agent-skill): Use for media generation when a paid muapi account is acceptable. `id:samuraigpt-generative-media-skills`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
 - **Herk Edit Kit** (agent-skill): an agent edits short-form videos from a ready kit. `id:nateherkai-herk-edit-kit`
 - **Hermes video editing skill** (agent-skill): you want a ready toolkit of video operations an agent can call. `id:argus-metis-hermes-video-editing`
@@ -144,7 +145,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **youtube-transcript-api** (library): Pull a video's transcript as text; falls back to yt-dlp when YouTube blocks the request. `id:github-jdepoix-youtube-transcript-api`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (86) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (87) - full detail: [video-editing-and-clipping/apps-platforms-apis-and-websites.md](video-editing-and-clipping/apps-platforms-apis-and-websites.md)
 
 - **AI YouTube Shorts Generator** (app): an agent should turn many long YouTube videos into ranked vertical shorts in bulk. `id:anil-matcha-ai-youtube-shorts-generator`
 - **auto-editor** (utility): you need a fast first-pass cut of many raw videos in bulk. `id:wyattblue-auto-editor`
@@ -223,6 +224,7 @@ Large list (203 entries): every entry is listed below in brief. Open the group f
 - **Synthesia** (platform): you need talking-avatar videos without filming. Follow consent rules for likenesses. `id:synthesia`
 - **The Coding Train: Islamic Star Patterns** (website): you want a step-by-step tutorial to build star patterns in code. `id:the-coding-train-islamic-star-patterns`
 - **Timeline Studio** (app): Use for light editing in the browser; some AI features use WebGPU. `id:martindelophy-ai-video-editor`
+- **TubeBuddy** (app): Use to research video topics and check competing YouTube channels. `id:tubebuddy-extension`
 - **video2x** (utility): upscaling or smoothing video with machine learning. `id:k4yt3x-video2x`
 - **videoclipper (IMG.LY)** (app): Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app): exploring an LLM-driven YouTube Shorts generator with research and voiceover. `id:mikeoller82-videographai`

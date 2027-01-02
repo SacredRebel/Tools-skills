@@ -2,7 +2,7 @@
 
 three.js and react-three-fiber, particles, shaders, physics, Blender control and generative art.
 
-- Entries: 402 across 16 categories
+- Entries: 405 across 16 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Creative Coding`](../categories/creative-coding.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ three.js and react-three-fiber, particles, shaders, physics, Blender control and
 
 ## Everything tagged for this topic
 
-Large list (402 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (405 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (47) - full detail: [web-3d-and-creative-coding/agent-skills-and-collections.md](web-3d-and-creative-coding/agent-skills-and-collections.md)
 
@@ -96,7 +96,7 @@ Large list (402 entries): every entry is listed below in brief. Open the group f
 - **Threesmith** (agent-tool): verifying a scene renders at all after a change. `id:laaielichter-threesmith`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (118) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (121) - full detail: [web-3d-and-creative-coding/frameworks-libraries-and-sdks.md](web-3d-and-creative-coding/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -120,6 +120,8 @@ Large list (402 entries): every entry is listed below in brief. Open the group f
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **Box2D** (library): Use for any 2D game needing robust, battle-tested physics. `id:box2d`
+- **Building Tools** (library): Use to block out a house with openings before detailed modelling or export. `id:ranjian0-building-tools`
+- **BuildingNodes** (library): Use to study panel-based facade generation; get permission before reusing its code. `id:durman-buildingnodes`
 - **Bullet Physics** (library): a custom or open engine needs proven 3D physics. `id:bullet3`
 - **Butterchurn** (library): you want rich ready-made audio-reactive visuals in a web app with little work. `id:butterchurn`
 - **camera-controls** (library): camera moves must glide between views instead of snapping. `id:yomotsu-camera-controls`
@@ -129,6 +131,7 @@ Large list (402 entries): every entry is listed below in brief. Open the group f
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
 - **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
+- **Delatin** (library): Use to draw a parcel's terrain in the browser without a very heavy model. `id:mapbox-delatin`
 - **ecctrl-vrm** (library): Use to move custom humanoid avatars in React Three Fiber. `id:norio-ecctrl-vrm`
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **engine** (library): you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. `id:playcanvas-engine`

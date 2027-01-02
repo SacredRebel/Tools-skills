@@ -1,6 +1,6 @@
 # Game development pipeline: prototype to shipped game: Frameworks, libraries and SDKs
 
-Full detail for 125 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
+Full detail for 127 entries. Back to the index: [../game-development-pipeline.md](../game-development-pipeline.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -27,9 +27,11 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **boardgame.io** (framework, MIT) Engine for turn-based games with synced state and lobbies. _Use when:_ Use for table and card games inside a larger game. <https://github.com/boardgameio/boardgame.io> `id:boardgameio-boardgame-io`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
+- **BuildingNodes** (library, unknown) Blender add-on that assembles procedural buildings from panels you model. _Use when:_ Use to study panel-based facade generation; get permission before reusing its code. <https://github.com/durman/buildingnodes> `id:durman-buildingnodes`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
 - **cannon-es** (library, MIT) Lightweight JavaScript physics engine. _Use when:_ a small project needs basic rigid bodies; little recent activity. <https://github.com/pmndrs/cannon-es> `id:pmndrs-cannon-es`
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **dialogic** (library, MIT) Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! _Use when:_ you want dialogue, visual-novel and character management tooling for Godot games. <https://github.com/dialogic-godot/dialogic> `id:dialogic-godot-dialogic`
 - **dotLottie web** (library, MIT) Web player for dotLottie animations from LottieFiles. _Use when:_ playing compact Lottie files in the browser. <https://github.com/LottieFiles/dotlottie-web> `id:lottiefiles-dotlottie-web`
 - **engine** (library, MIT) Open-source web graphics engine built on WebGPU and WebGL2 _Use when:_ you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. <https://github.com/playcanvas/engine> `id:playcanvas-engine`

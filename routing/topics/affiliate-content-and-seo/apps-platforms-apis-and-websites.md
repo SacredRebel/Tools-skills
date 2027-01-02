@@ -1,6 +1,6 @@
 # Affiliate content, SEO, blogs and newsletters: Apps, platforms, APIs and websites
 
-Full detail for 43 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
+Full detail for 44 entries. Back to the index: [../affiliate-content-and-seo.md](../affiliate-content-and-seo.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -45,6 +45,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Surfer AI** (platform) Commercial SEO content tool with AI article generation and on-page optimization. _Use when:_ optimizing articles against search competitors. <https://surferseo.com/> `id:surfer-ai`
 - **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **trends-checker** (utility, MIT) Python CLI for Google Trends analysis with advanced rate limiting, cookie auth, and beautiful terminal output. Built on pytrends with enterprise features. _Use when:_ checking search demand trends before picking a niche. <https://github.com/akvise/trends-checker> `id:akvise-trends-checker`
+- **TubeBuddy** (app, unknown) Browser extension for YouTube keyword research, competitor review and channel tasks. _Use when:_ Use to research video topics and check competing YouTube channels. <https://chrome.google.com/webstore/detail/tubebuddy/mhkhmbddkmdggbhaaaodilponhnccicb> `id:tubebuddy-extension`
 - **Ubersuggest** (platform) Keyword research and site-audit SEO tool by Neil Patel with keyword volumes, difficulty, backlinks and content ideas. _Use when:_ you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. <https://neilpatel.com/ubersuggest/> `id:ubersuggest`
 - **Yoast SEO** (app) WordPress SEO plugin handling metadata, XML sitemaps, schema markup and readability analysis inside the editor. _Use when:_ a WordPress site needs baseline on-page SEO machinery without custom development. <https://yoast.com/product/yoast-seo-wordpress/> `id:yoast-seo`
 

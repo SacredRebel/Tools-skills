@@ -2,7 +2,7 @@
 
 Globe and map engines (CesiumJS, MapLibre, deck.gl, three-globe), 3D Tiles and photorealistic tiles, vector tile pipelines (tippecanoe, PMTiles), open and paid parcel, building and address data, force-graph and H3 aggregation, geocoding and routing, and MCP servers for maps.
 
-- Entries: 206 across 19 categories
+- Entries: 210 across 19 categories
 - Categories to also check: [`3D & Immersive`](../categories/3d-and-immersive.md), [`Data & Analytics`](../categories/data-and-analytics.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -42,7 +42,7 @@ Step-by-step guide: [`workflows/3d-globe-real-maps-and-community-nodes.md`](../.
 
 ## Everything tagged for this topic
 
-Large list (206 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (210 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (6) - full detail: [3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md](3d-globe-with-real-map-and-community-nodes/agent-skills-and-collections.md)
 
@@ -53,7 +53,7 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **hyperrealistic3d** (agent-skill): modelling a hero prop to realistic standard. `id:hyper3dp-hyperrealistic3d`
 - **jithinolickal/blender** (agent-skill): driving Blender from an agent for general 3D work. `id:jithinolickal-blender`
 
-### MCP servers and agent tools (42) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
+### MCP servers and agent tools (43) - full detail: [3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md](3d-globe-with-real-map-and-community-nodes/mcp-servers-and-agent-tools.md)
 
 - **Chrome DevTools MCP** (agent-tool): an agent should read real network calls and debug pages in Chrome. `id:chromedevtools-chrome-devtools-mcp`
 - **Google Maps Grounding Lite MCP** (agent-tool): an agent must find local businesses and their details, for example shops with no website. `id:google-maps-grounding-lite-mcp`
@@ -96,9 +96,10 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **Tripo MCP** (agent-tool): generating a model with Tripo from an agent. `id:vast-ai-research-tripo-mcp`
 - **TubeLab YouTube MCP** (agent-tool): Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. `id:tubelab-youtube-mcp`
 - **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
+- **Vexor** (agent-tool): an agent must locate things in a large project by describing them. `id:scarletkc-vexor`
 - **vidIQ for Claude** (agent-tool): you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. `id:vidiq-claude-connector`
 
-### Frameworks, libraries and SDKs (74) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (75) - full detail: [3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md](3d-globe-with-real-map-and-community-nodes/frameworks-libraries-and-sdks.md)
 
 - **3d-force-graph** (library): you want a 3D force-directed network of nodes and links to show communities and connections. `id:vasturiano-3d-force-graph`
 - **deck.gl** (library): you want WebGL layers for large geospatial and 3D map visualisations. `id:visgl-deck-gl`
@@ -121,6 +122,7 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
 - **cesium-unreal** (library): you want a streamed real-world globe inside Unreal Engine. `id:cesiumgs-cesium-unreal`
 - **cobe** (library): you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. `id:shuding-cobe`
+- **Delatin** (library): Use to draw a parcel's terrain in the browser without a very heavy model. `id:mapbox-delatin`
 - **earthkit** (library): Use in a new WebGPU project only, since it pins much newer three.js versions. `id:romainlg29-earthkit`
 - **encom-globe** (library): you want a sci-fi hologram-style globe look to borrow from. `id:arscan-encom-globe`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
@@ -175,7 +177,7 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **vue-maplibre-gl** (library): your app is Vue 3 and you want a MapLibre plugin. `id:indoorequal-vue-maplibre-gl`
 - **WebWorldWind** (library): you want an open NASA SDK for a 3D globe with terrain and imagery layers. `id:nasaworldwind-webworldwind`
 
-### Apps, platforms, APIs and websites (54) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (55) - full detail: [3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md](3d-globe-with-real-map-and-community-nodes/apps-platforms-apis-and-websites.md)
 
 - **bifrost** (platform): you want a high-performance open-source LLM gateway. `id:maximhq-bifrost`
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
@@ -218,6 +220,7 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
 - **Regrid Parcel API** (api): you need real property lines for a map, ideally by streaming parcel vector tiles for the viewed area rather than loading the whole country. `id:regrid-parcel-api`
 - **Regrid Tileserver API docs** (api): you want real parcel lines to appear only as the user zooms into an area, without storing every parcel yourself. `id:regrid-tileserver-api-docs`
+- **Rigmatik** (app): Use to turn a few key poses into a game animation, or to try its free attack clips. `id:rigmatik`
 - **spreet** (utility): you need to build MapLibre sprite sheets from your own SVG icons. `id:flother-spreet`
 - **Stalkr** (platform): you want brand or competitor mentions across social platforms pushed to your team or an AI agent through MCP or a webhook. `id:stalkr`
 - **TerraForge3D** (app): you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. `id:jaysmito101-terraforge3d`
@@ -232,11 +235,12 @@ Large list (206 entries): every entry is listed below in brief. Open the group f
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **YellowTDS** (app): you need to split traffic between offers or landing pages. `id:dvygolov-yellowtds`
 
-### Models, research and datasets (9) - full detail: [3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md](3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md)
+### Models, research and datasets (10) - full detail: [3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md](3d-globe-with-real-map-and-community-nodes/models-research-and-datasets.md)
 
 - **data** (dataset): you want free global open map data (buildings, places, roads, divisions) in cloud-native formats for a base layer. `id:overturemaps-data`
 - **mapterhorn** (dataset): you want public global terrain tiles for 3D relief on web maps. `id:mapterhorn-mapterhorn`
 - **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
+- **National Wetlands Inventory** (dataset): Use for a first screen of wet areas on a site before paying for a field survey. `id:fws-national-wetlands-inventory`
 - **openaddresses** (dataset): you want a global repository of open address, building and some parcel data; coverage and licences vary by source. `id:openaddresses-openaddresses`
 - **openfreemap-styles** (dataset): you want the style JSON files for OpenFreeMap to copy and customise. `id:hyperknot-openfreemap-styles`
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`

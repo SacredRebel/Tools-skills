@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: Frameworks, libraries and SDKs
 
-Full detail for 74 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 75 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cesium-unreal** (library, Apache-2.0) Bringing the 3D geospatial ecosystem to Unreal Engine _Use when:_ you want a streamed real-world globe inside Unreal Engine. <https://github.com/CesiumGS/cesium-unreal> `id:cesiumgs-cesium-unreal`
 - **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **earthkit** (library, MIT) Early WebGPU globe engine for React Three Fiber. _Use when:_ Use in a new WebGPU project only, since it pins much newer three.js versions. <https://github.com/Romainlg29/earthkit> `id:romainlg29-earthkit`
 - **encom-globe** (library) WebGL globe based on the boardroom scene from Tron: Legacy _Use when:_ you want a sci-fi hologram-style globe look to borrow from. <https://github.com/arscan/encom-globe> `id:arscan-encom-globe`
 - **FastNoise2** (library, MIT) Modular, node-based noise generation library using SIMD, with a visual Node Editor, for fast procedural terrain and textures. _Use when:_ you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. <https://github.com/Auburn/FastNoise2> `id:auburn-fastnoise2`

@@ -1,6 +1,6 @@
 # Motion design and animation: Apps, platforms, APIs and websites
 
-Full detail for 36 entries. Back to the index: [../motion.md](../motion.md)
+Full detail for 37 entries. Back to the index: [../motion.md](../motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **rigby2d** (app, Apache-2.0) Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs _Use when:_ you want an open-source 2D skeletal animation editor with auto-rig. <https://github.com/jaisurya-dev-art/rigby2d> `id:jaisurya-dev-art-rigby2d`
 - **rigcheck** (app, unknown) Plays every animation on a rigged three.js character and flags torn skin, smeared heads and broken retargets. _Use when:_ many clips or characters were retargeted and broken ones must be caught before players see them. <https://github.com/Gourav2609/rigcheck> `id:gourav2609-rigcheck`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
 - **three-blendtree** (app, MIT) Small one-dimensional blend tree for three.js animation actions. _Use when:_ only speed-based blending is needed and a full state machine is too much. <https://github.com/jmschrack/three-blendtree> `id:jmschrack-three-blendtree`
 - **three.js animation examples** (app, MIT) Official three.js demos of clip blending, additive layers, IK and retargeting. _Use when:_ you need the reference way to blend, layer or retarget clips before adding a library. <https://threejs.org/examples/?q=animation> `id:threejs-official-animation-examples`

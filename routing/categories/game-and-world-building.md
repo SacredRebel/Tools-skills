@@ -2,7 +2,7 @@
 
 Game engines, level and map editors, procedural world and terrain generators, fantasy map makers, voxel tools, engine MCP servers and agent skills, LLM-driven NPCs and companions, gamification platforms and interactive-fiction tools. Start here for building worlds, games or gamified interfaces; use 3D & Immersive for assets, characters, mocap and maps.
 
-- Entries: 47 | Featured: 5
+- Entries: 48 | Featured: 5
 - Related topics (cross-category, read these too when they match): [`world-building-3d-assets-and-characters`](../topics/world-building-3d-assets-and-characters.md), [`game-development-pipeline`](../topics/game-development-pipeline.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -83,6 +83,10 @@ Game engines, level and map editors, procedural world and terrain generators, fa
 - **TerraForge3D** (app, MIT) Cross Platform Professional Procedural Terrain Generation & Texturing Tool _Use when:_ you want a procedural terrain generator and texturing tool exporting heightmaps and meshes. <https://github.com/Jaysmito101/TerraForge3D> `id:jaysmito101-terraforge3d`
 - **TrenchBroom** (app, GPL-3.0) Cross-Platform Level Editor _Use when:_ you want a cross-platform 3D brush level editor for Quake-style maps. <https://github.com/TrenchBroom/TrenchBroom> `id:trenchbroom-trenchbroom`
 - **workadventure** (platform) A collaborative web application (virtual office) presented as a 16-bit RPG video game _Use when:_ you want a 16-bit-style web world with spatial proximity video chat as a gamified interface base. <https://github.com/workadventure/workadventure> `id:workadventure-workadventure`
+
+### Models, research and datasets (1)
+
+- **Mundus Dev** (model, custom (Mundus Dev Open Weights License)) World model that turns text or photos into explorable Gaussian splat scenes on a 24 GB NVIDIA GPU. _Use when:_ Use to try generated scenes for concepts, after reading the licence limits on commercial and hosted use. <https://github.com/speridlabs/mundus-dev> `id:speridlabs-mundus-dev`
 
 ### Learning, examples and other (1)
 

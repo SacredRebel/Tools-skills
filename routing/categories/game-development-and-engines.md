@@ -2,7 +2,7 @@
 
 Game engines, physics, navigation and game-dev agent skills.
 
-- Entries: 326 | Featured: 7
+- Entries: 328 | Featured: 7
 - Related topics (cross-category, read these too when they match): [`game-development-pipeline`](../topics/game-development-pipeline.md), [`game-movement-and-animation`](../topics/game-movement-and-animation.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,7 +28,7 @@ Game engines, physics, navigation and game-dev agent skills.
 
 ## Full list by group (every entry in this category)
 
-Large list (326 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (328 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (16) - full detail: [game-development-and-engines/agent-skills-and-collections.md](game-development-and-engines/agent-skills-and-collections.md)
 
@@ -59,7 +59,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **UnrealClaude** (agent-tool): you want Claude working inside the Unreal editor on a UE 5.7 project. `id:natfii-unrealclaude`
 - **VibeTextureDesigner** (agent-tool): a model needs believable wear and materials and Blender is available. `id:vinicortez-vibetexturedesigner`
 
-### Frameworks, libraries and SDKs (103) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (104) - full detail: [game-development-and-engines/frameworks-libraries-and-sdks.md](game-development-and-engines/frameworks-libraries-and-sdks.md)
 
 - **Colyseus** (framework): Use for multiplayer web and indie games where you own the authoritative server instead of renting lock-in SaaS. `id:colyseus`
 - **Dear ImGui** (library): Use for debug interfaces, level/entity tools, profilers and engine editors during development. `id:dear-imgui`
@@ -103,6 +103,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **meshoptimizer** (library): 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. `id:zeux-meshoptimizer`
 - **Mirror** (library): Use for Unity multiplayer without per-user SaaS costs or lock-in. `id:mirror-networking`
 - **Mistreevous** (library): character decisions in a web game outgrow if statements and need readable, reusable trees. `id:nikkorn-mistreevous`
+- **Modular Avatar** (library): Use for swappable clothing in Unity, or to learn how covered skin is masked. `id:bdunderscore-modular-avatar`
 - **MotionMatching for Unity** (library): Use only if the game is built in Unity. `id:jlpm22-motionmatching`
 - **Neighborly** (library): Use to prototype town histories offline. `id:shijbey-neighborly`
 - **Netcode for GameObjects** (library): Use for Unity games that stay with first-party networking. `id:unity-netcode-gameobjects`
@@ -165,7 +166,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **Yuka** (library): animals or NPCs should wander, flock, follow or flee. `id:mugen87-yuka`
 - **yuka-kit** (library): already on Yuka and needing ready patterns for enemies and routines. `id:jbcom-yuka-kit`
 
-### Apps, platforms, APIs and websites (39) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (40) - full detail: [game-development-and-engines/apps-platforms-apis-and-websites.md](game-development-and-engines/apps-platforms-apis-and-websites.md)
 
 - **Agones** (platform): you run many dedicated server processes on a cluster. `id:agones`
 - **AI Town** (app): characters should hold open conversations and a model and hosting bill is acceptable. `id:a16z-infra-ai-town`
@@ -188,6 +189,7 @@ Large list (326 entries): every entry is listed below in brief. Open the group f
 - **Procedural Terrains** (utility): Use to shape landscapes by hand and export them; plugin licences are listed per package. `id:zyfou-proceduralterrains`
 - **Quaternius asset packs** (website): the game needs an animated horse, animals or people without modelling them. `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app): movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. `id:doppl3r-kinematic-character-controller-example`
+- **Rigmatik** (app): Use to turn a few key poses into a game animation, or to try its free attack clips. `id:rigmatik`
 - **Rivet** (platform): each match should be its own stateful actor you can self-host. `id:rivet`
 - **Rojo** (utility): the whole project should live in Git or be built in CI, beyond what Script Sync covers. `id:rojo-rbx-rojo`
 - **Rokit** (utility): Use so every machine and agent runs the same Rojo, selene and Wally versions. `id:rojo-rbx-rokit`

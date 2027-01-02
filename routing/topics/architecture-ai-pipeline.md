@@ -2,7 +2,7 @@
 
 The full rail system for architecture work: plan intake and floorplan parsing, photogrammetry, site/GIS/terrain and urban context, feasibility and generative planning, BIM authoring and IFC, 3D modeling and AI asset generation, real-product catalogs, rendering/walkthroughs/AI archviz, quantities and delivery. Read workflows/architecture-ai-pipeline.md first - it is the stage-by-stage verdict map.
 
-- Entries: 188 across 14 categories
+- Entries: 191 across 14 categories
 - Categories to also check: [`Architecture & Construction`](../categories/architecture-and-construction.md), [`CAD & Parametric Design`](../categories/cad-and-parametric-design.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -38,7 +38,7 @@ Step-by-step guide: [`workflows/architecture-ai-pipeline.md`](../../workflows/ar
 
 ## Everything tagged for this topic
 
-Large list (188 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (191 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (11) - full detail: [architecture-ai-pipeline/agent-skills-and-collections.md](architecture-ai-pipeline/agent-skills-and-collections.md)
 
@@ -65,7 +65,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 - **open-streetmap-mcp** (agent-tool): you want an MCP server giving an agent OpenStreetMap search, geocoding and routing with no paid key. `id:jagan-shanmugam-open-streetmap-mcp`
 
-### Frameworks, libraries and SDKs (58) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (60) - full detail: [architecture-ai-pipeline/frameworks-libraries-and-sdks.md](architecture-ai-pipeline/frameworks-libraries-and-sdks.md)
 
 - **build123d** (library): you want a modern Python CAD API for precise solids. `id:gumyr-build123d`
 - **cadquery** (library): an agent should generate parametric CAD models from Python code. `id:cadquery-cadquery`
@@ -75,12 +75,14 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **postprocessing** (library): adding film looks and effects to a three.js render. `id:pmndrs-postprocessing`
 - **abcjs** (library): you want to render and play ABC notation in a web app. `id:paulrosen-abcjs`
 - **Anny** (library): you generate varied realistic body shapes by code. `id:naver-anny`
+- **bgfx** (library): writing a custom engine renderer in native code, not for a three.js game. `id:bkaradzic-bgfx`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
 - **BOSL2** (library): writing OpenSCAD and you need a rich shape and helper library. `id:belfryscad-bosl2`
 - **brepjs** (library): parts or building elements must be exact solids generated from code. `id:andymai-brepjs`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
 - **ComfyUI Pascal Editor** (library): Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. `id:comfyui-pascal-editor`
 - **css-doodle** (library): generating pattern art and loops with CSS. `id:css-doodle-css-doodle`
+- **Delatin** (library): Use to draw a parcel's terrain in the browser without a very heavy model. `id:mapbox-delatin`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **FastNoise2** (library): you need fast procedural noise for terrain, caves or textures and want to design it in a node graph. `id:auburn-fastnoise2`
 - **FLIP** (library): pixel counts mislead and you need how different it looks. `id:nvlabs-flip`
@@ -207,7 +209,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Models, research and datasets (15) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
+### Models, research and datasets (16) - full detail: [architecture-ai-pipeline/models-research-and-datasets.md](architecture-ai-pipeline/models-research-and-datasets.md)
 
 - **Microsoft TRELLIS** (model): generating textured 3D props, furniture or product models from reference images at higher quality than fast baselines, locally and free. `id:trellis`
 - **bark** (model): generating speech, music-like audio and effects with a transformer model. `id:suno-ai-bark`
@@ -216,6 +218,7 @@ Large list (188 entries): every entry is listed below in brief. Open the group f
 - **GarmentDiffusion** (model): you want a diffusion approach to producing sewing patterns. `id:shenfu-research-garmentdiffusion`
 - **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
 - **Multi-Agent CAD (MAC)** (research): Researching or adapting multi-agent approaches for generating CAD designs from natural-language input. `id:multi-agent-cad-mac`
+- **National Wetlands Inventory** (dataset): Use for a first screen of wet areas on a site before paying for a field survey. `id:fws-national-wetlands-inventory`
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **osm-liberty** (dataset): you want a free ready-made OSM basemap style to restyle for your app. `id:maputnik-osm-liberty`
 - **sketch-rnn** (model): you want a classic model that draws strokes as vector paths. `id:hardmaru-sketch-rnn`

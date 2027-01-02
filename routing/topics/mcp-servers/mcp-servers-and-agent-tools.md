@@ -1,6 +1,6 @@
 # MCP servers and tooling: MCP servers and agent tools
 
-Full detail for 152 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 153 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -149,6 +149,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **unreal-mcp** (agent-tool) Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP). _Use when:_ you want an AI client to control Unreal Engine through natural language via MCP. <https://github.com/chongdashu/unreal-mcp> `id:chongdashu-unreal-mcp`
 - **UnrealClaude** (agent-tool, MIT) Integrates the Claude Code CLI into the Unreal Engine 5.7 editor with a docked chat panel and built-in UE docs context, and runs an MCP server with 20+ tools so other coding agents can use the editor. _Use when:_ you want Claude working inside the Unreal editor on a UE 5.7 project. <https://github.com/Natfii/UnrealClaude> `id:natfii-unrealclaude`
 - **Vapi MCP server** (agent-tool, MIT) Vapi's MCP server for managing assistants, phone numbers and calls, including create_call for outbound calls now or scheduled, from Claude and other MCP clients. _Use when:_ Claude should create assistants and place or schedule real outbound calls through Vapi. <https://github.com/VapiAI/mcp-server> `id:vapiai-mcp-server`
+- **Vexor** (agent-tool, MIT) Search engine that finds files and code by meaning rather than exact words. _Use when:_ an agent must locate things in a large project by describing them. <https://github.com/scarletkc/vexor> `id:scarletkc-vexor`
 - **video-editing-mcp** (agent-tool) MCP server for the Video Jungle service: let an agent search, analyze and edit video collections. _Use when:_ an agent should search and edit videos through the Video Jungle MCP. <https://github.com/burningion/video-editing-mcp> `id:burningion-video-editing-mcp`
 - **vidIQ for Claude** (agent-tool) Official vidIQ connector for Claude providing YouTube analytics, keyword research and competitor data, listed in Claude's connector directory. _Use when:_ you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. <https://vidiq.com/claude/> `id:vidiq-claude-connector`
 - **yahoo-finance-mcp** (agent-tool, MIT) This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news. _Use when:_ an agent should look up stock data through MCP. <https://github.com/Alex2Yang97/yahoo-finance-mcp> `id:alex2yang97-yahoo-finance-mcp`

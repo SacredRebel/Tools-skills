@@ -1,6 +1,6 @@
 # RAG, memory and document parsing: Apps, platforms, APIs and websites
 
-Full detail for 38 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
+Full detail for 40 entries. Back to the index: [../rag-memory-documents.md](../rag-memory-documents.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Answerline** (app, MIT) Self-hosted voice receptionist on LiveKit with a knowledge base, booking and call logs. _Use when:_ the receptionist needs to answer from a client's own documents. <https://github.com/khantseithu/answerline> `id:khantseithu-answerline`
 - **AnythingLLM** (platform, MIT) Open-source local-first AI workspace for chatting with documents, retrieval-augmented knowledge bases and configurable AI agents. _Use when:_ Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. <https://github.com/Mintplex-Labs/anything-llm> `id:github-mintplex-labs-anything-llm`
 - **Bidwright** (platform) Open-source takeoff-to-quote workspace: 2D PDF takeoff with calibration and AI assist plus 3D BIM model takeoff, both linked to worksheet line items and BOM exports. _Use when:_ Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. <https://github.com/braedonsaunders/bidwright> `id:bidwright`
+- **Building Agentic RAG with LlamaIndex (course)** (website, unknown) Short course on agents that choose tools and reason over documents. _Use when:_ Use after building a basic document search, to learn agent routing. <https://deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex> `id:deeplearning-ai-agentic-rag-llamaindex`
 - **Chatbase** (platform) AI chatbot builder trained on your own content: websites, files, Q&A pairs, Notion pages and helpdesk tickets, embedded as a site widget. No live-chat layer; paid plans only after trial, from about $32/month. _Use when:_ a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. <https://www.chatbase.co/> `id:chatbase`
 - **Chatty** (app, MIT) Self-hostable support chat with shared inbox, voice, document answers and lead capture. _Use when:_ Use for a client who needs support chat with handover to staff. <https://github.com/PersonaliAI/chatty> `id:personaliai-chatty`
 - **Gamma** (platform) AI tool that generates presentations, documents and simple sites. _Use when:_ you need a polished deck from an outline. <https://gamma.app/> `id:gamma`
@@ -30,6 +31,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Neomas** (app) Local-first AI knowledge-management app for macOS that connects notes and documents into a personal memory you own as files. _Use when:_ you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. <https://neomas.app/> `id:neomas`
 - **Obsidian** (app) Markdown-based knowledge management and note-taking application with backlinks, graph views and a plugin ecosystem. _Use when:_ Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. <https://obsidian.md/> `id:obsidian-notes`
 - **OCRmyPDF** (utility, MPL-2.0) OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched _Use when:_ scanned PDFs must become searchable. <https://github.com/ocrmypdf/OCRmyPDF> `id:ocrmypdf-ocrmypdf`
+- **Onyx** (platform, unknown) Self-hosted search and chat over connected company apps and documents. _Use when:_ a team wants ready-made internal search before building one. <https://github.com/onyx-dot-app/onyx> `id:onyx-dot-app-onyx`
 - **OpenTakeoff** (app, AGPL-3.0) Takeoff and estimating app that measures walls, floors, doors and fixtures on PDF plans and builds bids. _Use when:_ a plan set has to become quantities and a price. <https://github.com/Kentucky-ai/opentakeoff> `id:kentucky-ai-opentakeoff`
 - **PDF Trend Lab** (app) Research app that surfaces real-time questions and problems people search for and scores them as PDF-guide ideas with demand ratings. One-time payment (around $15-25 lifetime) rather than a subscription. _Use when:_ you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. <https://pdftrendlabapp.com/> `id:pdf-trend-lab`
 - **pdf2svg** (utility, GPL-2.0) Simple PDF to SVG converter using the Poppler and Cairo libraries. _Use when:_ you need to extract PDF pages as SVG. <https://github.com/dawbarton/pdf2svg> `id:dawbarton-pdf2svg`

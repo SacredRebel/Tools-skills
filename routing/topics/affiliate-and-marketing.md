@@ -2,7 +2,7 @@
 
 Affiliate networks and MCPs, link tracking, SEO audits and keyword tools, marketing skills, social scheduling and email outreach.
 
-- Entries: 201 across 12 categories
+- Entries: 204 across 12 categories
 - Categories to also check: [`Marketing & Launch`](../categories/marketing-and-launch.md), [`SEO & Analytics`](../categories/seo-and-analytics.md), [`Email & Outreach`](../categories/email-and-outreach.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -29,9 +29,9 @@ Step-by-step guide: [`workflows/affiliate-marketing.md`](../../workflows/affilia
 
 ## Everything tagged for this topic
 
-Large list (201 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (204 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (60) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
+### Agent skills and collections (62) - full detail: [affiliate-and-marketing/agent-skills-and-collections.md](affiliate-and-marketing/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **awesome-affiliates** (collection): you want a human-curated list of affiliate programs to shortlist from. `id:lbalceda-awesome-affiliates`
@@ -73,6 +73,7 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **head-of-content** (agent-skill): researching what performs before writing content. `id:bradautomates-head-of-content`
 - **Humanizer** (agent-skill): drafts for product pages, captions or emails sound machine-written and need a natural rewrite. `id:blader-humanizer`
 - **humanizer-stack** (agent-skill): titles, descriptions, emails or site copy still read as machine written after a wording-only pass. `id:jensheitmann-humanizer-stack`
+- **Kim Barrett Advertising Skills** (agent-skill): Use to draft ad copy, offers and funnels for review before spending. `id:realkimbarrett-advertising-skills`
 - **linkedin-skills** (agent-skill): working on social posts with an agent skill. `id:sergebulaev-linkedin-skills`
 - **Marketing for Engineers** (collection): Discover practical marketing references for technical products or indie startups; check that linked resources are still current. `id:goabstract-marketing-for-engineers`
 - **Marketing Skills for Claude** (agent-skill): Equip Claude or a compatible agent with workflows for ad campaigns, marketing audits, SEO and AI visibility; verify account, advertising API and MCP p `id:irinabuht12-oss-marketing-skills`
@@ -91,6 +92,7 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **software-engineer-affiliate-program-hub** (collection): your audience is developers and you need affiliate programs for dev tools, hosting and software. `id:digital-marketing-engineer-software-engineer-affiliate-program-hub`
 - **superCMO-skills** (agent-skill): an agent should generate end-to-end marketing campaigns including UGC-style content from open-source skills. `id:supercmohq-supercmo-skills`
 - **viraloop** (agent-skill): turning website content into carousels; review before anything is posted. `id:upload-post-viraloop`
+- **Wondel.ai Skills** (agent-skill): you want an agent to apply a named business or design framework. `id:wondelai-skills`
 - **YouTube Marketing Skills** (agent-skill): Tutorial or authority channels that also run a WordPress blog; needs a Google Cloud OAuth project. `id:github-adityaarsharma-youtube-marketing-skills`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 
@@ -119,7 +121,7 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **SEOstats** (library): Use only for reference: a PHP SEO-metrics collector whose original repository is archived. `id:seostats`
 - **YoutubeTags** (library): Look up competitors' tags; yt-dlp's tags field does the same. `id:github-nuhmanpk-youtubetags`
 
-### Apps, platforms, APIs and websites (99) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (100) - full detail: [affiliate-and-marketing/apps-platforms-apis-and-websites.md](affiliate-and-marketing/apps-platforms-apis-and-websites.md)
 
 - **Amazon Associates program** (website): starting affiliate marketing with physical products and a trusted store. `id:amazon-associates`
 - **Awin** (platform): starting with a big multi-merchant network that accepts beginners. `id:awin`
@@ -215,6 +217,7 @@ Large list (201 entries): every entry is listed below in brief. Open the group f
 - **Synctually** (platform): you want the upload-photos-get-a-listing flow for a Shopify store. `id:synctually`
 - **Tapfiliate** (platform): you run your own program and prefer a hosted tracker. `id:tapfiliate`
 - **Tolt** (platform): you want a lightweight hosted affiliate tool for a SaaS. `id:tolt`
+- **TubeBuddy** (app): Use to research video topics and check competing YouTube channels. `id:tubebuddy-extension`
 - **Tweet Hunter** (platform): you plan X content from proven examples. `id:tweet-hunter`
 - **Ubersuggest** (platform): you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. `id:ubersuggest`
 - **WoopSocial MCP for agents** (api): an agent should schedule finished clips across several platforms after your approval. `id:woopsocial-agents`

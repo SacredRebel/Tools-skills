@@ -2,7 +2,7 @@
 
 Parsing documents, vector databases, RAG engines, knowledge graphs and agent memory.
 
-- Entries: 89 across 19 categories
+- Entries: 96 across 19 categories
 - Categories to also check: [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md), [`Visual Development & OCR`](../categories/visual-development-and-ocr.md), [`LLM Infrastructure & Fine-tuning`](../categories/llm-infrastructure-and-fine-tuning.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Parsing documents, vector databases, RAG engines, knowledge graphs and agent mem
 
 ## Everything tagged for this topic
 
-Large list (89 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (96 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (5) - full detail: [rag-memory-documents/agent-skills-and-collections.md](rag-memory-documents/agent-skills-and-collections.md)
 
@@ -42,7 +42,7 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
 - **HTML Anything** (agent-tool): you need documents, logs or source files turned into interactive, shareable HTML. `id:html-anything`
 
-### Frameworks, libraries and SDKs (34) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (38) - full detail: [rag-memory-documents/frameworks-libraries-and-sdks.md](rag-memory-documents/frameworks-libraries-and-sdks.md)
 
 - **docling** (library): you need to parse PDFs, tables and layouts for AI. `id:docling-project-docling`
 - **ECC (Everything Claude Code)** (framework): setting up Claude Code, Codex, Cursor or OpenCode with a full ready-made harness of skills, rules, hooks, memory and security checks instead of buildi `id:affaan-m-ecc`
@@ -55,8 +55,11 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **ragas** (framework): measuring the quality of RAG pipelines. `id:vibrantlabsai-ragas`
 - **unstructured** (library): ingesting many document types into structured data. `id:unstructured-io-unstructured`
 - **canvg** (library): you must rasterize SVG on a canvas in JavaScript. `id:canvg-canvg`
+- **Chonkie** (library): Use to compare chunking methods before indexing documents. `id:chonkie-inc-chonkie`
 - **Creator Studio Document Format** (library): a script or agent must generate or edit Keynote decks programmatically on any platform. `id:apple-creator-studio-doc-format`
+- **datasketch** (library): Use to find near-duplicate documents before they pollute a search index. `id:ekzhu-datasketch`
 - **ExtractThinker** (library): Use to build invoice or form processing for a client. `id:enoch3712-extractthinker`
+- **FlagEmbedding (BGE)** (library): Use for self-hosted multilingual search and second-pass reranking. `id:flagopen-flagembedding`
 - **graphrag** (framework): questions need relationships across a large document set. `id:microsoft-graphrag`
 - **haystack** (framework): building production RAG and agent pipelines. `id:deepset-ai-haystack`
 - **hermes-agent** (framework): you want a self-hosted agent that keeps learning skills and memory across sessions. `id:nousresearch-hermes-agent`
@@ -75,11 +78,12 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **PDF.js** (library): PDF text or page images must be extracted or rendered in the browser. `id:mozilla-pdf-js`
 - **PULSE** (library): Use as reading material on NPC personality; no licence file was found, so do not copy its code. `id:gh0stfish-pulse`
 - **schema-dts** (library): you need structured data types for schema.org. `id:google-schema-dts`
+- **Sentence Transformers** (library): Use to try different embedding models and rerankers with little code. `id:huggingface-sentence-transformers`
 - **tiefvision** (library): you want image similarity search built from learned features. `id:paucarre-tiefvision`
 - **Vanna** (framework): you want a text-to-SQL layer trained on your own schema. `id:vanna-ai-vanna`
 - **WeKnora** (framework): you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. `id:tencent-weknora`
 
-### Apps, platforms, APIs and websites (38) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (40) - full detail: [rag-memory-documents/apps-platforms-apis-and-websites.md](rag-memory-documents/apps-platforms-apis-and-websites.md)
 
 - **Anthropic: effective context engineering for AI agents** (website): long agent sessions waste tokens or lose track of the goal. `id:anthropic-effective-context-engineering-for-ai-agents`
 - **chroma** (platform): you want the simplest vector store to prototype RAG. `id:chroma-core-chroma`
@@ -96,6 +100,7 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **Answerline** (app): the receptionist needs to answer from a client's own documents. `id:khantseithu-answerline`
 - **AnythingLLM** (platform): Build a private AI knowledge assistant or agent workspace backed by supported local or hosted models. `id:github-mintplex-labs-anything-llm`
 - **Bidwright** (platform): Use for contractor-style workflows where drawing/model takeoff must stay linked to the quote lines it drives. `id:bidwright`
+- **Building Agentic RAG with LlamaIndex (course)** (website): Use after building a basic document search, to learn agent routing. `id:deeplearning-ai-agentic-rag-llamaindex`
 - **Chatbase** (platform): a business needs a support bot answering from its own documents and the answers already exist in writing somewhere. `id:chatbase`
 - **Chatty** (app): Use for a client who needs support chat with handover to staff. `id:personaliai-chatty`
 - **Gamma** (platform): you need a polished deck from an outline. `id:gamma`
@@ -107,6 +112,7 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **Neomas** (app): you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. `id:neomas`
 - **Obsidian** (app): Organize an interconnected personal knowledge base or serve local notes to an AI research and memory workflow. `id:obsidian-notes`
 - **OCRmyPDF** (utility): scanned PDFs must become searchable. `id:ocrmypdf-ocrmypdf`
+- **Onyx** (platform): a team wants ready-made internal search before building one. `id:onyx-dot-app-onyx`
 - **OpenTakeoff** (app): a plan set has to become quantities and a price. `id:kentucky-ai-opentakeoff`
 - **PDF Trend Lab** (app): you need validated demand data before writing a PDF guide or ebook to sell, instead of picking topics by intuition. `id:pdf-trend-lab`
 - **pdf2svg** (utility): you need to extract PDF pages as SVG. `id:dawbarton-pdf2svg`
@@ -120,10 +126,11 @@ Large list (89 entries): every entry is listed below in brief. Open the group fi
 - **Toolbench** (website): a Claude user needs a quick local utility, such as packing files into a prompt or estimating tokens, without installing anything. `id:toolbench-claude-artifact`
 - **weaviate** (platform): you want a vector database that also stores objects and does hybrid search. `id:weaviate-weaviate`
 
-### Models, research and datasets (2) - full detail: [rag-memory-documents/models-research-and-datasets.md](rag-memory-documents/models-research-and-datasets.md)
+### Models, research and datasets (3) - full detail: [rag-memory-documents/models-research-and-datasets.md](rag-memory-documents/models-research-and-datasets.md)
 
 - **clamp3** (model): you want music embeddings for similarity and retrieval across formats. `id:sanderwood-clamp3`
 - **Embeat** (model): you want an item-to-item music recommendation system approach. `id:gdstudio-org-embeat`
+- **Qwen3 Embedding and Reranker** (model): open weight retrieval models are needed on your own hardware. `id:qwenlm-qwen3-embedding`
 
 ### Learning, examples and other (7) - full detail: [rag-memory-documents/learning-examples-and-other.md](rag-memory-documents/learning-examples-and-other.md)
 

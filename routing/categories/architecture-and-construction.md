@@ -2,7 +2,7 @@
 
 BIM, Revit MCP, architectural design agents and construction tools.
 
-- Entries: 90 | Featured: 10
+- Entries: 94 | Featured: 10
 - Related topics (cross-category, read these too when they match): [`architecture-and-bim`](../topics/architecture-and-bim.md), [`architecture-ai-pipeline`](../topics/architecture-ai-pipeline.md), [`construction-modeling-and-rendering`](../topics/construction-modeling-and-rendering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -31,7 +31,7 @@ BIM, Revit MCP, architectural design agents and construction tools.
 
 ## Full list by group (every entry in this category)
 
-Large list (90 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (94 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (8) - full detail: [architecture-and-construction/agent-skills-and-collections.md](architecture-and-construction/agent-skills-and-collections.md)
 
@@ -52,13 +52,16 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **idfkit-mcp** (agent-tool): an agent should run energy studies; simulation needs EnergyPlus installed. `id:idfkit-idfkit-mcp`
 - **MCP Servers for Revit (Sparx Fork)** (agent-tool): Exploring a C# MCP bridge for Revit automation and agent-driven BIM editing; compare with other Revit MCP implementations. `id:mcp-servers-for-revit-sparx-fork`
 
-### Frameworks, libraries and SDKs (14) - full detail: [architecture-and-construction/frameworks-libraries-and-sdks.md](architecture-and-construction/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (17) - full detail: [architecture-and-construction/frameworks-libraries-and-sdks.md](architecture-and-construction/frameworks-libraries-and-sdks.md)
 
 - **engine_web-ifc** (library): reading and writing IFC files in the browser at native speed. `id:thatopen-engine-web-ifc`
 - **IfcOpenShell** (library): reading, writing or checking BIM models in code. `id:ifcopenshell-ifcopenshell`
 - **pyRevit** (framework): automating Autodesk Revit with Python. `id:pyrevitlabs-pyrevit`
 - **ArchLang** (library): an agent should write and correct a floor plan as cheap, diffable text. `id:chanmeng666-archlang`
+- **Building Tools** (library): Use to block out a house with openings before detailed modelling or export. `id:ranjian0-building-tools`
+- **BuildingNodes** (library): Use to study panel-based facade generation; get permission before reusing its code. `id:durman-buildingnodes`
 - **ComfyUI Pascal Editor** (library): Combining AI image workflows in ComfyUI with architectural 3D editing in Pascal Editor. `id:comfyui-pascal-editor`
+- **Delatin** (library): Use to draw a parcel's terrain in the browser without a very heavy model. `id:mapbox-delatin`
 - **engine_components** (library): building BIM viewers and tools on the web. `id:thatopen-engine-components`
 - **IFC-Lite** (library): you need lightweight browser-based IFC viewing or want to expose BIM data to agents through MCP without a heavy desktop application. `id:ifc-lite`
 - **Pynite** (library): Use for early structural checks; a licensed engineer still signs off. `id:jwock82-pynite`
@@ -124,10 +127,11 @@ Large list (90 entries): every entry is listed below in brief. Open the group fi
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 - **xeokit BIM viewer** (app): people must view a model in the browser. `id:xeokit-xeokit-bim-viewer`
 
-### Models, research and datasets (4) - full detail: [architecture-and-construction/models-research-and-datasets.md](architecture-and-construction/models-research-and-datasets.md)
+### Models, research and datasets (5) - full detail: [architecture-and-construction/models-research-and-datasets.md](architecture-and-construction/models-research-and-datasets.md)
 
 - **floorplan-to-3d** (model): an existing plan image should become rough 3D walls. `id:yytsi-floorplan-to-3d`
 - **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
+- **National Wetlands Inventory** (dataset): Use for a first screen of wet areas on a site before paying for a field survey. `id:fws-national-wetlands-inventory`
 - **OpenConstruction Estimate (DDC CWICR)** (dataset): Looking up construction cost items and resources to support estimating, BOQs and agent-based cost research; verify regional and currency coverage. `id:openconstruction-estimate-ddc-cwicr`
 - **Ventura County GIS Data Downloads** (dataset): Use as the official starting point for parcel and map layers in Ventura County. `id:ventura-county-gis-downloads`
 

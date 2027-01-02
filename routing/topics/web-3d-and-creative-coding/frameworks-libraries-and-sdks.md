@@ -1,6 +1,6 @@
 # Web 3D and creative coding: Frameworks, libraries and SDKs
 
-Full detail for 118 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
+Full detail for 121 entries. Back to the index: [../web-3d-and-creative-coding.md](../web-3d-and-creative-coding.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -26,6 +26,8 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **bevy** (framework, Apache-2.0) A refreshingly simple data-driven game engine built in Rust _Use when:_ you want a data-driven Rust game engine for performant simulations and worlds. <https://github.com/bevyengine/bevy> `id:bevyengine-bevy`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **Box2D** (library) The standard open 2D physics engine: rigid bodies, joints, continuous collision, ported or wrapped into most 2D engines. _Use when:_ Use for any 2D game needing robust, battle-tested physics. <https://github.com/erincatto/box2d> `id:box2d`
+- **Building Tools** (library, MIT) Blender add-on for quickly modelling floors, windows, doors and roofs. _Use when:_ Use to block out a house with openings before detailed modelling or export. <https://github.com/ranjian0/building_tools> `id:ranjian0-building-tools`
+- **BuildingNodes** (library, unknown) Blender add-on that assembles procedural buildings from panels you model. _Use when:_ Use to study panel-based facade generation; get permission before reusing its code. <https://github.com/durman/buildingnodes> `id:durman-buildingnodes`
 - **Bullet Physics** (library) Widely used open 3D physics: collision detection, rigid and soft body dynamics, integrated in many engines and film tools. _Use when:_ a custom or open engine needs proven 3D physics. <https://github.com/bulletphysics/bullet3> `id:bullet3`
 - **Butterchurn** (library, MIT) WebGL implementation of the MilkDrop music visualiser with thousands of community presets. _Use when:_ you want rich ready-made audio-reactive visuals in a web app with little work. <https://github.com/jberg/butterchurn> `id:butterchurn`
 - **camera-controls** (library, MIT) Camera control for three.js with smooth transitions. _Use when:_ camera moves must glide between views instead of snapping. <https://github.com/yomotsu/camera-controls> `id:yomotsu-camera-controls`
@@ -35,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **cesium** (library, Apache-2.0) An open-source JavaScript library for world-class 3D globes and maps :earth_americas: _Use when:_ you need a 3D globe or 3D geospatial scene in the browser. <https://github.com/CesiumGS/cesium> `id:cesiumgs-cesium`
 - **cobe** (library, MIT) 5KB WebGL globe lib. _Use when:_ you want a tiny 5KB WebGL globe with markers for hero sections and lightweight community maps. <https://github.com/shuding/cobe> `id:shuding-cobe`
 - **css-doodle** (library, MIT) Web component for drawing patterns with CSS and generating art. _Use when:_ generating pattern art and loops with CSS. <https://github.com/css-doodle/css-doodle> `id:css-doodle-css-doodle`
+- **Delatin** (library, ISC) Turns a grid of ground heights into a light triangle mesh for 3D terrain. _Use when:_ Use to draw a parcel's terrain in the browser without a very heavy model. <https://github.com/mapbox/delatin> `id:mapbox-delatin`
 - **ecctrl-vrm** (library, MIT) Fork of the ecctrl character controller that drives VRM avatars with foot placement and a climbing demo. _Use when:_ Use to move custom humanoid avatars in React Three Fiber. <https://github.com/norio/ecctrl-vrm> `id:norio-ecctrl-vrm`
 - **encom-globe** (library) WebGL globe based on the boardroom scene from Tron: Legacy _Use when:_ you want a sci-fi hologram-style globe look to borrow from. <https://github.com/arscan/encom-globe> `id:arscan-encom-globe`
 - **engine** (library, MIT) Open-source web graphics engine built on WebGPU and WebGL2 _Use when:_ you want an open-source WebGL and WebGPU 3D engine with an editor for interactive 3D web experiences. <https://github.com/playcanvas/engine> `id:playcanvas-engine`

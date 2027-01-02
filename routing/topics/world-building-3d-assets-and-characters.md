@@ -2,7 +2,7 @@
 
 Game engines and engine MCP servers, map and level editors, procedural world and fantasy map generators, text and image to 3D, gaussian splatting, rigging, VRM and Live2D characters, motion capture and text-to-motion, spatial maps and 3D tiles, NPCs and gamification.
 
-- Entries: 181 across 11 categories
+- Entries: 184 across 11 categories
 - Categories to also check: [`Game & World Building`](../categories/game-and-world-building.md), [`3D & Immersive`](../categories/3d-and-immersive.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -34,7 +34,7 @@ Step-by-step guide: [`workflows/world-building-3d-assets-and-characters.md`](../
 
 ## Everything tagged for this topic
 
-Large list (181 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (184 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (9) - full detail: [world-building-3d-assets-and-characters/agent-skills-and-collections.md](world-building-3d-assets-and-characters/agent-skills-and-collections.md)
 
@@ -56,7 +56,7 @@ Large list (181 entries): every entry is listed below in brief. Open the group f
 - **mcp** (agent-tool): you need maps, geocoding and routing coverage inside China through an official MCP server. `id:baidu-maps-mcp`
 - **unreal-engine-mcp** (agent-tool): building in Unreal from an agent. `id:flopperam-unreal-engine-mcp`
 
-### Frameworks, libraries and SDKs (63) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
+### Frameworks, libraries and SDKs (65) - full detail: [world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md](world-building-3d-assets-and-characters/frameworks-libraries-and-sdks.md)
 
 - **godot** (framework): you want a free open-source 2D and 3D engine with a scene editor and animation tools to build worlds, games and gamified interfaces. `id:godotengine-godot`
 - **Jolt Physics** (library): you need a production-proven C++ physics engine for a custom game engine or VR title. `id:jrouwe-joltphysics`
@@ -67,7 +67,9 @@ Large list (181 entries): every entry is listed below in brief. Open the group f
 - **A-Life SDK** (library): characters should keep living while no player is near. `id:eurusik-alife-sdk`
 - **bevy** (framework): you want a data-driven Rust game engine for performant simulations and worlds. `id:bevyengine-bevy`
 - **BlenderProc** (library): many scenes or views must be rendered by script. `id:dlr-rm-blenderproc`
+- **BuildingNodes** (library): Use to study panel-based facade generation; get permission before reusing its code. `id:durman-buildingnodes`
 - **cesium** (library): you need a 3D globe or 3D geospatial scene in the browser. `id:cesiumgs-cesium`
+- **Delatin** (library): Use to draw a parcel's terrain in the browser without a very heavy model. `id:mapbox-delatin`
 - **ecctrl-vrm** (library): Use to move custom humanoid avatars in React Three Fiber. `id:norio-ecctrl-vrm`
 - **Ensemble** (library): Use to study or script friendships, rivalries and social rules; review the advertising clause in its licence first. `id:ensemble-engine-ensemble`
 - **EZ-Tree** (library): a browser 3D scene needs this effect. `id:dgreenheck-ez-tree`
@@ -122,7 +124,7 @@ Large list (181 entries): every entry is listed below in brief. Open the group f
 - **yuka-kit** (library): already on Yuka and needing ready patterns for enemies and routines. `id:jbcom-yuka-kit`
 - **ZzFX** (library): you need UI and arcade blips at zero download size. `id:killedbyapixel-zzfx`
 
-### Apps, platforms, APIs and websites (56) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
+### Apps, platforms, APIs and websites (57) - full detail: [world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md](world-building-3d-assets-and-characters/apps-platforms-apis-and-websites.md)
 
 - **Blender-OSM** (app): a project needs the real urban context around a site as a 3D massing environment in minutes rather than modeled by hand. `id:blender-osm`
 - **Fantasy-Map-Generator** (app): you want to generate and edit interactive fantasy world maps with states, religions, cultures and burgs, and export for lore or games. `id:azgaar-fantasy-map-generator`
@@ -163,6 +165,7 @@ Large list (181 entries): every entry is listed below in brief. Open the group f
 - **psd2live** (utility): you want layered PSDs turned into rigged Live2D models automatically. `id:tsunehimatoi-psd2live`
 - **QGIS** (app): working with maps and geospatial data. `id:qgis-qgis`
 - **Rigi-All** (utility): an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. `id:rigi-all`
+- **Rigmatik** (app): Use to turn a few key poses into a game animation, or to try its free attack clips. `id:rigmatik`
 - **skills-service** (platform): you want a gamification platform that adds skills, points and badges to training apps. `id:nationalsecurityagency-skills-service`
 - **splat-transform** (utility): you want to convert and compress splat files for web delivery. `id:playcanvas-splat-transform`
 - **springbones** (utility): you want bouncy secondary motion on hair, tails and cloth bones in Blender. `id:artellblender-springbones`

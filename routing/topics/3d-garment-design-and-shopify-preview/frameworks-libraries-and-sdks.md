@@ -1,6 +1,6 @@
 # 3D garment design and Shopify previews (free CLO3D alternatives): Frameworks, libraries and SDKs
 
-Full detail for 31 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
+Full detail for 32 entries. Back to the index: [../3d-garment-design-and-shopify-preview.md](../3d-garment-design-and-shopify-preview.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -19,6 +19,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **glTF Asset Auditor** (library, Apache-2.0) Checks GLB files against budgets such as triangles, texture size and file size. _Use when:_ you want assets to fail automatically when over budget. <https://github.com/KhronosGroup/glTF-Asset-Auditor> `id:khronosgroup-gltf-asset-auditor`
 - **maplibre-three-plugin** (library, Apache-2.0) a bridge plugin that cleverly connects MapLibre GL JS with Three.js, enabling developers to implement 3D rendering and animation on maps. _Use when:_ you want a bridge that renders three.js models inside a MapLibre GL JS map. <https://github.com/dvt3d/maplibre-three-plugin> `id:dvt3d-maplibre-three-plugin`
 - **meshoptimizer** (library, MIT) Mesh optimization library for faster rendering and smaller files, with gltfpack for optimizing glTF assets. C and C++ interface. _Use when:_ 3D models load or render too slowly and you want to compress and reorder meshes, for example with gltfpack. <https://github.com/zeux/meshoptimizer> `id:zeux-meshoptimizer`
+- **Modular Avatar** (library, MIT) Unity tools that attach outfits to avatars and hide covered body parts without destroying the source. _Use when:_ Use for swappable clothing in Unity, or to learn how covered skin is masked. <https://github.com/bdunderscore/modular-avatar> `id:bdunderscore-modular-avatar`
 - **NvidiaWarp-GarmentCode** (library) Extension of NVIDIA Warp with cloth-simulation improvements used to drape GarmentCode garments on GPU. _Use when:_ you need local GPU cloth simulation for generated garments. <https://github.com/maria-korosteleva/NvidiaWarp-GarmentCode> `id:maria-korosteleva-nvidiawarp-garmentcode`
 - **Open Cloth Sim** (library, Apache-2.0) Real-time cloth for capes, skirts and coats on game characters in three.js, Unity and Unreal. _Use when:_ Use first for moving capes and robes in a browser game. <https://github.com/ig-shadow-walker/openClothSim> `id:ig-shadow-walker-openclothsim`
 - **OpenUSD** (library) Universal Scene Description, Pixar's open-source 3D scene format and library; the usd-core Python package can inspect USD and USDZ files. _Use when:_ you want the reference USD library (usd-core Python wheel) to inspect or validate USDZ files. <https://github.com/PixarAnimationStudios/OpenUSD> `id:pixaranimationstudios-openusd`

@@ -1,6 +1,6 @@
 # 3D & Immersive: Frameworks, libraries and SDKs
 
-Full detail for 218 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
+Full detail for 219 entries. Back to the index: [../3d-and-immersive.md](../3d-and-immersive.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **basis_universal** (library, Apache-2.0) The GPU texture compressor behind KTX2. _Use when:_ textures use too much video memory. <https://github.com/BinomialLLC/basis_universal> `id:binomialllc-basis-universal`
 - **batched-mesh-extensions** (library, MIT) Faster culling, raycasting and LOD for three.js BatchedMesh. _Use when:_ many different meshes share one material and draw calls are the limit. <https://github.com/agargaro/batched-mesh-extensions> `id:agargaro-batched-mesh-extensions`
 - **bevy-mocap** (library) Rust crate for Bevy that imports ARKit face-tracking data and uses it to drive shape keys; built for storyteller.ai. _Use when:_ a Bevy character should be driven by ARKit facial capture. <https://github.com/storytold/bevy-mocap> `id:storytold-bevy-mocap`
+- **bgfx** (library, BSD-2-Clause) Cross-platform rendering library that works over many graphics APIs. _Use when:_ writing a custom engine renderer in native code, not for a three.js game. <https://github.com/bkaradzic/bgfx> `id:bkaradzic-bgfx`
 - **BlenderProc** (library, GPL-3.0) Python pipeline for procedural photorealistic rendering in Blender. _Use when:_ many scenes or views must be rendered by script. <https://github.com/DLR-RM/BlenderProc> `id:dlr-rm-blenderproc`
 - **blueprint3d** (library, MIT) Draw and furnish interior spaces in 3D in the browser. _Use when:_ Use as a base for a room planner; older code. <https://github.com/furnishup/blueprint3d> `id:furnishup-blueprint3d`
 - **breakable.js** (library, MIT) GPU destruction with Voronoi fracture and collapse for three.js WebGPU. _Use when:_ a showpiece collapse on a strong GPU; very new. <https://github.com/AdriiSuizo/breakable.js> `id:adriisuizo-breakable-js`

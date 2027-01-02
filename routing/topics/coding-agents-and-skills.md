@@ -2,7 +2,7 @@
 
 Coding agents, harnesses, skills collections, subagents, hooks, templates and best-practice guides for Claude Code, Codex, Cursor and similar.
 
-- Entries: 420 across 28 categories
+- Entries: 433 across 28 categories
 - Categories to also check: [`Coding Agents & Harnesses`](../categories/coding-agents-and-harnesses.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md), [`Learning & Prompt Engineering`](../categories/learning-and-prompt-engineering.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -28,9 +28,9 @@ Coding agents, harnesses, skills collections, subagents, hooks, templates and be
 
 ## Everything tagged for this topic
 
-Large list (420 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (433 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (287) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
+### Agent skills and collections (300) - full detail: [coding-agents-and-skills/agent-skills-and-collections.md](coding-agents-and-skills/agent-skills-and-collections.md)
 
 - **Affitor — Affiliate Skills** (agent-skill): Choose specialized agent skills for researching affiliate opportunities, creating promotional content and landing pages, and iterating on affiliate ma `id:github-affitor-affiliate-skills`
 - **agent-skills** (collection): a coding agent needs production-grade engineering skills such as testing, review and shipping. `id:addyosmani-agent-skills`
@@ -63,6 +63,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **ultracode-workflows** (collection): you want ready-made, portable ultracode workflow scripts and a safe way to author new ones for large jobs. `id:hesreallyhim-ultracode-workflows`
 - **web-quality-skills** (agent-skill): an agent should optimise a site's quality using Lighthouse and Core Web Vitals guidance. `id:addyosmani-web-quality-skills`
 - **37studio** (agent-skill): Claude Code should make on-brand videos and posts from your brand assets. `id:shaitrish-37studio`
+- **Academic Research Skills** (agent-skill): Use for non-commercial academic writing with reference and number checks. `id:imbad0202-academic-research-skills`
 - **add-zooms** (agent-skill): a flat talking-head clip needs automatic punch-ins timed to the transcript. `id:github-louisedesadeleer-add-zooms`
 - **Agent-Skills-for-Context-Engineering** (collection): you want skills that teach agents context engineering and multi-agent architecture patterns. `id:muratcankoylan-agent-skills-for-context-engineering`
 - **agent-video-editor** (agent-skill): raw takes need a clean cut. `id:rahadexe-agent-video-editor`
@@ -80,6 +81,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **Andrej Karpathy Skills** (agent-skill): you want a short drop-in CLAUDE.md that steers an agent away from typical over-engineering and sloppy edits. `id:forrestchang-andrej-karpathy-skills`
 - **animaciones (30 animation styles)** (agent-skill): you want to name an animation look and have Claude redraw a scene in it as a 1080x1920 video. `id:remonkevin99-collab-animaciones`
 - **Anime Pilot** (agent-skill): Use to build an original stylised character in code, or to borrow its pace settings and compare-with-a-drawing loop. `id:andrewtdiz-anime-pilot`
+- **Anthony Fu Skills** (agent-skill): Use for Vue, Vite and related web projects that follow these conventions. `id:antfu-skills`
 - **anything2explainer** (agent-skill): you want an agent to produce a full explainer video from just a topic. `id:vincentwei1021-anything2explainer`
 - **Archify** (agent-skill): you want an agent to explain a system or plan as an interactive page rather than plain text. `id:tt-a1i-archify`
 - **Architectural Concept Design Agent Skill** (agent-skill): Equipping an AI coding agent to transform an architectural brief into validated drawings, visualizations and area calculations. `id:architectural-concept-design-agent-skill`
@@ -87,6 +89,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **archlayers-skill** (agent-skill): a technical document needs an editable layered diagram. `id:wei-yuming-archlayers-skill`
 - **ArtCraft Skills** (agent-skill): an agent should operate ArtCraft apps correctly instead of guessing at their automation surfaces. `id:midasmatterhorn-artcraft-skills`
 - **ArtIfexia3D** (agent-skill): Use to turn a photo of a real surface into game materials. `id:donaldtuttle-artifexia3d`
+- **Autoresearch for agents** (agent-skill): Use for improvement work with a number that can be checked automatically. `id:uditgoenka-autoresearch`
 - **awesome ai anatomy** (agent-skill): you want source-code teardowns of 15 AI coding agents, such as Claude Code, Cline and Goose, to compare architectures. `id:neuzhou-awesome-ai-anatomy`
 - **awesome claude skills** (collection): Browse curated Claude skills and agent integration resources. `id:github-travisvn-awesome-claude-skills`
 - **Awesome GitHub Copilot** (collection): you want ready-made Copilot skills and agents, or SKILL.md examples that port to other agents. `id:github-awesome-copilot`
@@ -100,6 +103,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **b-roll-finder** (agent-skill): an edit needs contextually matching b-roll selected from the transcript rather than manual stock searching. `id:github-louisedesadeleer-b-roll-finder`
 - **Bang Motion** (agent-skill): you want an agent to produce motion-designed openers, promos or explainers instead of slide-like output. `id:bangtutorial-bang-motion`
 - **BB-Video** (agent-skill): you want explainer videos rendered from code without filming. `id:bubblebrainbb-bb-video`
+- **Beautiful Prose** (agent-skill): Use to make drafted text plainer and more concrete. `id:shadowpr0-beautiful-prose`
 - **blender-for-architecture** (agent-skill): Use to catch geometry faults before spending time on renders. `id:pereljon-blender-for-architecture`
 - **blueprint house skill** (agent-skill): Use for scripted house models that can be edited and re-rendered. `id:nyxera0x-blueprint`
 - **boring-marketing-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:boringmarketer-boring-marketing-skills`
@@ -116,6 +120,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **Claude animation skills** (collection): Use for quick code-made reels; do not imitate brands or their characters. `id:artemnovitckii-claude-animation-skills`
 - **Claude Blog** (agent-skill): you need long-form blog posts written and reviewed by an agent for search and AI-answer visibility. `id:agricidaniel-claude-blog`
 - **Claude Code System Prompts** (collection): you want to see exactly what Claude Code is instructed to do and how that changes between versions. `id:piebald-ai-claude-code-system-prompts`
+- **Claude Deep Research Skill** (agent-skill): Use for a longer cited report when built-in research is not available. `id:199-biotechnologies-claude-deep-research-skill`
 - **Claude Design Skillstack** (collection): you want a broad pre-built set of 3D and animation skills installed into an agent in one go. `id:freshtechbro-claudedesignskills`
 - **Claude Drawing Skill** (agent-skill): you want an agent to paint or illustrate in code, with exact control, no image model and reproducible output. `id:cloveric-claude-drawing-skill`
 - **Claude Game Skills** (agent-skill): an agent must pick a netcode model before building a co-op or versus web game. `id:xyloforge-claude-game-skills`
@@ -168,6 +173,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **email marketing bible** (collection): you want an email-marketing skill that plans, writes, audits and sends with strict send-safety checks. `id:cosmoblk-email-marketing-bible`
 - **everything claude code** (agent-skill): Review a community Claude Code toolkit of agent instructions, skills, rules, hooks and commands; exact video source is uncertain. `id:github-worldflowai-everything-claude-code`
 - **Everything Claude Code** (agent-skill): you want one installable setup of skills, agents and commands that enforces plan, test and review steps in Claude Code. `id:affaan-m-everything-claude-code`
+- **Excalidraw Diagram Skill** (agent-skill): Use to explain a process or system as an editable sketch. `id:coleam00-excalidraw-diagram-skill`
 - **extract-design-system** (agent-skill): working on typography and design systems with an agent skill. `id:arvindrk-extract-design-system`
 - **favstash-ai-video-editing-skills** (agent-skill): an agent should create Reels, TikToks and Shorts with captions and adaptive editing. `id:alisadiq-ai-favstash-ai-video-editing-skills`
 - **Figma MCP Server Guide** (agent-skill): an MCP-capable agent should read Figma designs to generate code or create and edit Figma content. `id:figma-mcp-server-guide`
@@ -178,8 +184,10 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **Game Creator add-multiplayer** (collection): a single-player browser game made with this kit needs rooms. `id:playableintelligence-game-creator`
 - **game-dev-skill (Make It Realistic)** (agent-skill): Use as a checklist of realism upgrades for a browser game; ask the author about reuse before copying code. `id:junaedkhandakar-game-dev-skill`
 - **game-dev-skills (chenho1998)** (agent-skill): Use to brief a coding agent on a Three.js game stack. `id:chenho1998-game-dev-skills`
+- **Generative Media Skills** (agent-skill): Use for media generation when a paid muapi account is acceptable. `id:samuraigpt-generative-media-skills`
 - **GEO-Content-Optimizer-Skill** (agent-skill): working on SEO and AI search with an agent skill. `id:liangdabiao-geo-content-optimizer-skill`
 - **Ghost Editor** (agent-skill): you want Claude to edit raw talking-head footage into a finished video. `id:kurbaitaev-ghost-editor`
+- **Gleb Kalinin Claude Skills** (agent-skill): Use to find unexpected links across your notes or run a customer jobs interview. `id:glebis-claude-skills`
 - **GodModeSkill** (agent-skill): you want a multi-model cross-review workflow that plans, implements and fixes bugs under one command. `id:99xagency-godmodeskill`
 - **godogen** (agent-skill): you want agent skills that build complete Godot games and 3D projects from a prompt. `id:htdt-godogen`
 - **goose-skills** (agent-skill): working on SEO and AI search with an agent skill. `id:gooseworks-ai-goose-skills`
@@ -204,6 +212,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **interior-restyle** (agent-skill): Use to show a buyer the same layout in another style. `id:okirasov-interior-restyle`
 - **jstack (JensAI skills collection)** (collection): you need one ready skill for a brand, UI or video chore; install only the folder you need. `id:jensheitmann-jstack`
 - **kicad-happy** (agent-skill): Claude Code or Codex should help with KiCad electronics design. `id:aklofas-kicad-happy`
+- **Kim Barrett Advertising Skills** (agent-skill): Use to draft ad copy, offers and funnels for review before spending. `id:realkimbarrett-advertising-skills`
 - **kinetic-skill** (agent-skill): producing narrated motion graphics for YouTube or shorts. `id:kineticvideo-kinetic-skill`
 - **knowledge-work-plugins** (collection): you want ready role-based plugin bundles to customise for your team's workflows. `id:anthropics-knowledge-work-plugins`
 - **KY Design to HTML skill** (agent-skill): you have a finished design screenshot and want a pixel-faithful HTML/CSS rebuild by an agent. `id:kyriecheungyep-ky-design-to-html-skill`
@@ -231,6 +240,7 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **Motion-graphics-skill** (agent-skill): an agent should plan and produce motion graphics end to end. `id:mattypark-motion-graphics-skill`
 - **motionmaxxing** (agent-skill): an AI-generated video looks flat and you want an agent to raise it to motion-design quality. `id:tejashmakwana-motionmaxxing`
 - **n8n-skills** (agent-skill): Claude Code should build correct n8n workflows. `id:czlonkowski-n8n-skills`
+- **Nothing Design Skill** (agent-skill): you want a monochrome dot-matrix style for an interface. `id:dominikmartn-nothing-design-skill`
 - **obsidian-skills** (collection): an agent should read and write Obsidian vaults and open formats correctly. `id:obsidianmd-obsidian-skills`
 - **oh-my-design** (agent-skill): you want one command to install hundreds of graded company DESIGN.md references and skills into an agent project. `id:kwakseongjae-oh-my-design`
 - **Onepage** (agent-skill): structured project material has to be presented as a polished report page. `id:wjhuang88-onepage-skill`
@@ -313,6 +323,9 @@ Large list (420 entries): every entry is listed below in brief. Open the group f
 - **viraloop** (agent-skill): turning website content into carousels; review before anything is posted. `id:upload-post-viraloop`
 - **Visual Explainer** (agent-skill): an agent's answer about a system or plan would be unreadable as terminal text. `id:nicobailon-visual-explainer`
 - **Vox Director** (agent-skill): you need a collage-style explainer or ad video produced end to end from a topic, and you can use the Atlas Cloud API. `id:alisa0808-vox-director`
+- **Web Scraper Skill** (agent-skill): Use to collect public data where the site's terms allow it. `id:yfe404-web-scraper`
+- **Wondel.ai Skills** (agent-skill): you want an agent to apply a named business or design framework. `id:wondelai-skills`
+- **X Article Publisher Skill** (agent-skill): Use to move a written article into X; review the draft before publishing. `id:wshuyi-x-article-publisher-skill`
 - **YouTube SEO Skills (deeploy)** (agent-skill): Alternative YouTube SEO skill set; overlaps with claude-youtube. `id:github-deeployco-youtube-seo-skills`
 - **YouTube Skills (Bulaev)** (agent-skill): Second opinion on titles and hooks; overlaps with claude-youtube. `id:github-sergebulaev-youtube-skills`
 - **youtube-agent-skill** (agent-skill): Claude should run the scripting, title and thumbnail, and editing-plan stages of a YouTube channel with explicit quality gates. `id:jakeschincariol-youtube-agent-skill`

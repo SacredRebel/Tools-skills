@@ -2,7 +2,7 @@
 
 Document parsing, vector databases, RAG engines and agent memory. Start here when an LLM must read files or remember things.
 
-- Entries: 67 | Featured: 14
+- Entries: 73 | Featured: 14
 - Related topics (cross-category, read these too when they match): [`deep-development-and-agent-orchestration`](../topics/deep-development-and-agent-orchestration.md), [`rag-memory-documents`](../topics/rag-memory-documents.md), [`research-and-knowledge`](../topics/research-and-knowledge.md), [`token-and-cost-management`](../topics/token-and-cost-management.md), [`property-studio`](../topics/property-studio.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -35,85 +35,96 @@ Document parsing, vector databases, RAG engines and agent memory. Start here whe
 
 ## Full list by group (every entry in this category)
 
-### Agent skills and collections (1)
+Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-- **ai-second-brain-skills (LLM wiki)** (agent-skill, MIT) Two Claude Code skills that set up and self-heal a Markdown LLM wiki from raw sources, without a database or embeddings. _Use when:_ an agent keeps losing context and you want a compounding Markdown knowledge folder. <https://github.com/JensHeitmann/ai-second-brain-skills> `id:jensheitmann-ai-second-brain-skills`
+### Agent skills and collections (1) - full detail: [rag-memory-and-documents/agent-skills-and-collections.md](rag-memory-and-documents/agent-skills-and-collections.md)
 
-### MCP servers and agent tools (4)
+- **ai-second-brain-skills (LLM wiki)** (agent-skill): an agent keeps losing context and you want a compounding Markdown knowledge folder. `id:jensheitmann-ai-second-brain-skills`
 
-- **claude-context** (agent-tool, MIT) Code search MCP for Claude Code. Make entire codebase the context for any coding agent. _Use when:_ Claude Code should search an entire codebase semantically through MCP. <https://github.com/zilliztech/claude-context> `id:zilliztech-claude-context`
-- **codebase-memory-mcp** (agent-tool, MIT) Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. _Use when:_ agents need a local graph and memory of your code, docs and infrastructure. <https://github.com/DeusData/codebase-memory-mcp> `id:deusdata-codebase-memory-mcp`
-- **repo-context-mcp** (agent-tool, MIT) MCP server: repo map, code search, and token-aware context packs for AI coding agents _Use when:_ agents need token-aware context packs and code search over a repo. <https://github.com/nduc99911/repo-context-mcp> `id:nduc99911-repo-context-mcp`
-- **semble** (agent-tool, MIT) Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read _Use when:_ agents burn tokens grepping code and you want fast accurate search instead. <https://github.com/MinishLab/semble> `id:minishlab-semble`
+### MCP servers and agent tools (4) - full detail: [rag-memory-and-documents/mcp-servers-and-agent-tools.md](rag-memory-and-documents/mcp-servers-and-agent-tools.md)
 
-### Frameworks, libraries and SDKs (26)
+- **claude-context** (agent-tool): Claude Code should search an entire codebase semantically through MCP. `id:zilliztech-claude-context`
+- **codebase-memory-mcp** (agent-tool): agents need a local graph and memory of your code, docs and infrastructure. `id:deusdata-codebase-memory-mcp`
+- **repo-context-mcp** (agent-tool): agents need token-aware context packs and code search over a repo. `id:nduc99911-repo-context-mcp`
+- **semble** (agent-tool): agents burn tokens grepping code and you want fast accurate search instead. `id:minishlab-semble`
 
-- **docling** (library, MIT) Document parsing toolkit that converts PDFs and other files into structured, AI-ready data including layout and tables. _Use when:_ you need to parse PDFs, tables and layouts for AI. <https://github.com/docling-project/docling> `id:docling-project-docling`
-- **graphiti** (framework, Apache-2.0) Framework for building real-time, temporally aware knowledge graphs that give AI agents memory. _Use when:_ agents need a real-time knowledge graph memory. <https://github.com/getzep/graphiti> `id:getzep-graphiti`
-- **LightRAG** (framework, MIT) EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation _Use when:_ you want a simple, fast graph-based RAG. <https://github.com/HKUDS/LightRAG> `id:hkuds-lightrag`
-- **mem0** (library, Apache-2.0) The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. _Use when:_ an agent needs persistent memory across sessions. <https://github.com/mem0ai/mem0> `id:mem0ai-mem0`
-- **memvid** (library, Apache-2.0) Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. _Use when:_ you want agent memory without running a RAG stack. <https://github.com/memvid/memvid> `id:memvid-memvid`
-- **unstructured** (library, Apache-2.0) Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding. _Use when:_ ingesting many document types into structured data. <https://github.com/Unstructured-IO/unstructured> `id:unstructured-io-unstructured`
-- **Camelot** (library, MIT) Extracts tables from text based PDFs. _Use when:_ Use for area schedules and rent rolls in PDFs. <https://github.com/camelot-dev/camelot> `id:camelot-dev-camelot`
-- **ExtractThinker** (library, Apache-2.0) Library that loads, classifies, splits and extracts documents into typed data. _Use when:_ Use to build invoice or form processing for a client. <https://github.com/enoch3712/ExtractThinker> `id:enoch3712-extractthinker`
-- **GPTCache** (library, MIT) Semantic cache for LLMs. Fully integrated with LangChain and llama_index. _Use when:_ repeated LLM questions should be answered from a semantic cache. <https://github.com/zilliztech/GPTCache> `id:zilliztech-gptcache`
-- **graphrag** (framework, MIT) A modular graph-based Retrieval-Augmented Generation (RAG) system _Use when:_ questions need relationships across a large document set. <https://github.com/microsoft/graphrag> `id:microsoft-graphrag`
-- **jsPDF** (library, MIT) Make PDF one-pagers and price sheets in code. _Use when:_ a brand kit, website or campaign needs jsPDF for design and content work. <https://github.com/parallax/jsPDF> `id:parallax-jspdf`
-- **lancedb** (library, Apache-2.0) Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. _Use when:_ you want an embedded vector store with no server. <https://github.com/lancedb/lancedb> `id:lancedb-lancedb`
-- **LangExtract** (library, Apache-2.0) Library that pulls structured data from text and ties each value to its place in the source. _Use when:_ extracted figures must be checkable against the original document. <https://github.com/google/langextract> `id:google-langextract`
-- **liteparse** (library, Apache-2.0) Fast open-source document parser from LlamaIndex for turning files into text for LLM pipelines. _Use when:_ you need a fast, lightweight document parser for LLM pipelines. <https://github.com/run-llama/liteparse> `id:run-llama-liteparse`
-- **mammoth.js** (library, BSD-2-Clause) Converts Word .docx documents to HTML and plain text. _Use when:_ .docx content must be turned into clean HTML or text for an agent or web page. <https://github.com/mwilliamson/mammoth.js> `id:mwilliamson-mammoth-js`
-- **PageIndex** (framework, MIT) PageIndex: Document Index for Vectorless, Reasoning-based RAG _Use when:_ you want reasoning-based retrieval without vector databases. <https://github.com/VectifyAI/PageIndex> `id:vectifyai-pageindex`
-- **pdf-lib** (library, MIT) Library to create and modify PDF documents in any JavaScript environment. _Use when:_ code must merge, split, fill forms in or draw on PDF files in the browser or Node. <https://github.com/Hopding/pdf-lib> `id:hopding-pdf-lib`
-- **pdf-lib (Cantoo fork)** (library, MIT) Maintained fork of pdf-lib for creating and modifying PDF documents in JavaScript. _Use when:_ you need pdf-lib with fixes the original has not released, for example encrypted-PDF handling. <https://github.com/cantoo-scribe/pdf-lib> `id:cantoo-scribe-pdf-lib`
-- **PDF.js** (library, Apache-2.0) PDF reader and renderer written in JavaScript, maintained by Mozilla. _Use when:_ PDF text or page images must be extracted or rendered in the browser. <https://github.com/mozilla/pdf.js> `id:mozilla-pdf-js`
-- **pdfplumber** (library, MIT) Extracts text and tables from PDFs. _Use when:_ Use to read rent rolls, loan terms and listings out of PDFs. <https://github.com/jsvine/pdfplumber> `id:jsvine-pdfplumber`
-- **pgvector** (library) Postgres extension for vector similarity search, so embeddings live next to your relational data. _Use when:_ you already run Postgres and want vector search inside it. <https://github.com/pgvector/pgvector> `id:pgvector-pgvector`
-- **PyMuPDF** (library, AGPL-3.0) Reads text, vector lines and images from PDFs. _Use when:_ Use to pull dimensions and vector geometry out of plan PDFs; AGPL or commercial. <https://github.com/pymupdf/PyMuPDF> `id:pymupdf-pymupdf`
-- **pypdf** (library, unknown) Split, merge and fill PDFs in pure Python. _Use when:_ Use to fill official PDF forms. <https://github.com/py-pdf/pypdf> `id:py-pdf-pypdf`
-- **python-docx-template** (library, LGPL-2.1) Fill Word templates with data. _Use when:_ Use to fill application and report documents. <https://github.com/elapouya/python-docx-template> `id:elapouya-python-docx-template`
-- **WeasyPrint** (library, BSD-3-Clause) Turns HTML and CSS into PDF documents. _Use when:_ Use to print reports and letters. <https://github.com/Kozea/WeasyPrint> `id:kozea-weasyprint`
-- **WeKnora** (framework, MIT (third-party components excepted)) Tencent's open-source LLM knowledge platform that turns raw documents into a queryable RAG store, a reasoning agent and a self-maintaining wiki. _Use when:_ you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. <https://github.com/Tencent/WeKnora> `id:tencent-weknora`
+### Frameworks, libraries and SDKs (30) - full detail: [rag-memory-and-documents/frameworks-libraries-and-sdks.md](rag-memory-and-documents/frameworks-libraries-and-sdks.md)
 
-### Apps, platforms, APIs and websites (16)
+- **docling** (library): you need to parse PDFs, tables and layouts for AI. `id:docling-project-docling`
+- **graphiti** (framework): agents need a real-time knowledge graph memory. `id:getzep-graphiti`
+- **LightRAG** (framework): you want a simple, fast graph-based RAG. `id:hkuds-lightrag`
+- **mem0** (library): an agent needs persistent memory across sessions. `id:mem0ai-mem0`
+- **memvid** (library): you want agent memory without running a RAG stack. `id:memvid-memvid`
+- **unstructured** (library): ingesting many document types into structured data. `id:unstructured-io-unstructured`
+- **Camelot** (library): Use for area schedules and rent rolls in PDFs. `id:camelot-dev-camelot`
+- **Chonkie** (library): Use to compare chunking methods before indexing documents. `id:chonkie-inc-chonkie`
+- **datasketch** (library): Use to find near-duplicate documents before they pollute a search index. `id:ekzhu-datasketch`
+- **ExtractThinker** (library): Use to build invoice or form processing for a client. `id:enoch3712-extractthinker`
+- **FlagEmbedding (BGE)** (library): Use for self-hosted multilingual search and second-pass reranking. `id:flagopen-flagembedding`
+- **GPTCache** (library): repeated LLM questions should be answered from a semantic cache. `id:zilliztech-gptcache`
+- **graphrag** (framework): questions need relationships across a large document set. `id:microsoft-graphrag`
+- **jsPDF** (library): a brand kit, website or campaign needs jsPDF for design and content work. `id:parallax-jspdf`
+- **lancedb** (library): you want an embedded vector store with no server. `id:lancedb-lancedb`
+- **LangExtract** (library): extracted figures must be checkable against the original document. `id:google-langextract`
+- **liteparse** (library): you need a fast, lightweight document parser for LLM pipelines. `id:run-llama-liteparse`
+- **mammoth.js** (library): .docx content must be turned into clean HTML or text for an agent or web page. `id:mwilliamson-mammoth-js`
+- **PageIndex** (framework): you want reasoning-based retrieval without vector databases. `id:vectifyai-pageindex`
+- **pdf-lib** (library): code must merge, split, fill forms in or draw on PDF files in the browser or Node. `id:hopding-pdf-lib`
+- **pdf-lib (Cantoo fork)** (library): you need pdf-lib with fixes the original has not released, for example encrypted-PDF handling. `id:cantoo-scribe-pdf-lib`
+- **PDF.js** (library): PDF text or page images must be extracted or rendered in the browser. `id:mozilla-pdf-js`
+- **pdfplumber** (library): Use to read rent rolls, loan terms and listings out of PDFs. `id:jsvine-pdfplumber`
+- **pgvector** (library): you already run Postgres and want vector search inside it. `id:pgvector-pgvector`
+- **PyMuPDF** (library): Use to pull dimensions and vector geometry out of plan PDFs; AGPL or commercial. `id:pymupdf-pymupdf`
+- **pypdf** (library): Use to fill official PDF forms. `id:py-pdf-pypdf`
+- **python-docx-template** (library): Use to fill application and report documents. `id:elapouya-python-docx-template`
+- **Sentence Transformers** (library): Use to try different embedding models and rerankers with little code. `id:huggingface-sentence-transformers`
+- **WeasyPrint** (library): Use to print reports and letters. `id:kozea-weasyprint`
+- **WeKnora** (framework): you want a self-hosted document-to-RAG knowledge platform as an alternative to Notion AI or hosted RAG services. `id:tencent-weknora`
 
-- **chroma** (platform, Apache-2.0) Open-source search and vector database for AI apps, known for being the simplest to start with. _Use when:_ you want the simplest vector store to prototype RAG. <https://github.com/chroma-core/chroma> `id:chroma-core-chroma`
-- **cognee** (platform, Apache-2.0) Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free _Use when:_ you want an open-source memory layer for agents. <https://github.com/topoteretes/cognee> `id:topoteretes-cognee`
-- **marker** (utility, Apache-2.0) Convert PDF to markdown + JSON quickly with high accuracy _Use when:_ you need fast accurate PDF to Markdown. <https://github.com/datalab-to/marker> `id:datalab-to-marker`
-- **markitdown** (utility, MIT) Python tool for converting files and office documents to Markdown. _Use when:_ files such as PDF, Word and Excel must become clean Markdown for an LLM. <https://github.com/microsoft/markitdown> `id:microsoft-markitdown`
-- **MinerU** (utility) Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. _Use when:_ complex PDFs and Office files must become LLM-ready Markdown or JSON. <https://github.com/opendatalab/MinerU> `id:opendatalab-mineru`
-- **qdrant** (platform, Apache-2.0) High-performance vector database and search engine written in Rust, with filtering and a cloud option. _Use when:_ you need a fast vector database with filtering. <https://github.com/qdrant/qdrant> `id:qdrant-qdrant`
-- **ragflow** (platform, Apache-2.0) RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. _Use when:_ you want a full RAG engine with document understanding. <https://github.com/infiniflow/ragflow> `id:infiniflow-ragflow`
-- **RepoMapper** (utility, MIT) A tool to produce a map of a codebase within a git repository. Based entirely on the "Repo Map" functionality in Aider.chat _Use when:_ you want a compact map of a repository so agents read less. <https://github.com/pdavis68/RepoMapper> `id:pdavis68-repomapper`
-- **khoj** (app, AGPL-3.0) Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. _Use when:_ you want a self-hostable AI assistant over your notes and the web. <https://github.com/khoj-ai/khoj> `id:khoj-ai-khoj`
-- **meilisearch** (platform) A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. _Use when:_ you need fast typo-tolerant and hybrid search for a site or app. <https://github.com/meilisearch/meilisearch> `id:meilisearch-meilisearch`
-- **milvus** (platform, Apache-2.0) Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search _Use when:_ you need a scalable vector database. <https://github.com/milvus-io/milvus> `id:milvus-io-milvus`
-- **Neomas** (app) Local-first AI knowledge-management app for macOS that connects notes and documents into a personal memory you own as files. _Use when:_ you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. <https://neomas.app/> `id:neomas`
-- **python-repomix** (utility) python-repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, and Gemini. _Use when:_ you want to pack a whole repo into one AI-friendly file from Python. <https://github.com/AndersonBY/python-repomix> `id:andersonby-python-repomix`
-- **repo-map** (utility, Apache-2.0) Map a repository as a Markdown tree with LLM-written notes on each file. _Use when:_ you want a Markdown tree of a repo with notes on each file. <https://github.com/cyanheads/repo-map> `id:cyanheads-repo-map`
-- **SolidKG** (utility, MIT) Advanced codebase knowledge graph for agents. _Use when:_ you want an advanced knowledge graph of a codebase for agents. <https://github.com/Valid-Systems/SolidKG> `id:valid-systems-solidkg`
-- **weaviate** (platform) Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​. _Use when:_ you want a vector database that also stores objects and does hybrid search. <https://github.com/weaviate/weaviate> `id:weaviate-weaviate`
+### Apps, platforms, APIs and websites (17) - full detail: [rag-memory-and-documents/apps-platforms-apis-and-websites.md](rag-memory-and-documents/apps-platforms-apis-and-websites.md)
 
-### Learning, examples and other (20)
+- **chroma** (platform): you want the simplest vector store to prototype RAG. `id:chroma-core-chroma`
+- **cognee** (platform): you want an open-source memory layer for agents. `id:topoteretes-cognee`
+- **marker** (utility): you need fast accurate PDF to Markdown. `id:datalab-to-marker`
+- **markitdown** (utility): files such as PDF, Word and Excel must become clean Markdown for an LLM. `id:microsoft-markitdown`
+- **MinerU** (utility): complex PDFs and Office files must become LLM-ready Markdown or JSON. `id:opendatalab-mineru`
+- **qdrant** (platform): you need a fast vector database with filtering. `id:qdrant-qdrant`
+- **ragflow** (platform): you want a full RAG engine with document understanding. `id:infiniflow-ragflow`
+- **RepoMapper** (utility): you want a compact map of a repository so agents read less. `id:pdavis68-repomapper`
+- **khoj** (app): you want a self-hostable AI assistant over your notes and the web. `id:khoj-ai-khoj`
+- **meilisearch** (platform): you need fast typo-tolerant and hybrid search for a site or app. `id:meilisearch-meilisearch`
+- **milvus** (platform): you need a scalable vector database. `id:milvus-io-milvus`
+- **Neomas** (app): you want an AI second brain that keeps all notes as local files on a Mac rather than in a cloud workspace. `id:neomas`
+- **Onyx** (platform): a team wants ready-made internal search before building one. `id:onyx-dot-app-onyx`
+- **python-repomix** (utility): you want to pack a whole repo into one AI-friendly file from Python. `id:andersonby-python-repomix`
+- **repo-map** (utility): you want a Markdown tree of a repo with notes on each file. `id:cyanheads-repo-map`
+- **SolidKG** (utility): you want an advanced knowledge graph of a codebase for agents. `id:valid-systems-solidkg`
+- **weaviate** (platform): you want a vector database that also stores objects and does hybrid search. `id:weaviate-weaviate`
 
-- **cc-crossbeam** (repository, unknown) CrossBeam Permits — AI-assisted building-permit plan review for cities and builders. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/mikeOnBreeze/cc-crossbeam> `id:mikeonbreeze-cc-crossbeam`
-- **documenso** (repository, unknown) The Open Source DocuSign Alternative. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/documenso/documenso> `id:documenso-documenso`
-- **docxtemplater** (repository, unknown) Generate docx, pptx, and xlsx from templates (Word, Powerpoint and Excel documents), from Node.js or the browser. Demo: https://www.docxtemplater.com/demo. #docx #office #generator #templating #report #json #generate #generation #template #create #pptx... _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/open-xml-templating/docxtemplater> `id:open-xml-templating-docxtemplater`
-- **ebau** (repository, unknown) Electronic building permit application for swiss cantons. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/inosca/ebau> `id:inosca-ebau`
-- **fdf-utility** (repository, unknown) FDF utility library to assist in filling PDF Forms. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/wesnick/fdf-utility> `id:wesnick-fdf-utility`
-- **fdfgen** (repository, unknown) port of PDF fdfgen library for filling in PDF forms to Python _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/ccnmtl/fdfgen> `id:ccnmtl-fdfgen`
-- **Form-Flow-AI** (repository, unknown) 🤖 The Ultimate AI Form Filler. Automate complex web forms & PDFs with Voice, generic LLMs (Gemini/Phi-2), and Playwright. The best open-source autonomous form filling agent. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/atharvakarval-dev/Form-Flow-AI> `id:atharvakarval-dev-form-flow-ai`
-- **formPDF** (repository, unknown) FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/nodemode-dev/formPDF> `id:nodemode-dev-formpdf`
-- **freesign** (repository, unknown) A free and open-source document signing alternative built with React, TypeScript, and Supabase for secure document signing and storage. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/salocin93/freesign> `id:salocin93-freesign`
-- **HOUS-permit-portal** (repository, unknown) The Housing Innovation Branch has partnered with Latero Labs to develop BC's "Building Permit Hub." This innovative web app streamlines the permit process with automated compliance checks. Leveraging modern technology and user-centric design, it... _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/bcgov/HOUS-permit-portal> `id:bcgov-hous-permit-portal`
-- **jsreport** (repository, unknown) javascript based business reporting platform :rocket: _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/jsreport/jsreport> `id:jsreport-jsreport`
-- **lupapiste** (repository, unknown) Building, planning and land use permitting in the cloud _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/lupapiste/lupapiste> `id:lupapiste-lupapiste`
-- **OpenSign** (repository, unknown) 🔥 The free & Open Source DocuSign alternative _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/OpenSignLabs/OpenSign> `id:opensignlabs-opensign`
-- **paperwing** (repository, unknown) The free, open-source desktop alternative to Adobe Acrobat for Windows, macOS and Linux. Built on BentoPDF. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/rohanvijaykumar/paperwing> `id:rohanvijaykumar-paperwing`
-- **Parchment** (repository, unknown) Parchment is a Word (.docx) document generation library with support for rendering from a templated word doc or a markdown doc _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/Papyrine/Parchment> `id:papyrine-parchment`
-- **pdf** (repository, unknown) Free, open-source PDF editor that works on your device — edit text & images, sign (certified PKCS#7), true redaction, OCR & scan-to-PDF, forms, 25+ tools (split, compress, convert, protect, compare). Web, desktop & React SDK. Apache-2.0. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/CasualOffice/pdf> `id:casualoffice-pdf`
-- **pdf-filler-desktop** (repository, unknown) Free PDF form filling desktop app powered by Google Gemini AI and the Vercel AI SDK _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/silverstein/pdf-filler-desktop> `id:silverstein-pdf-filler-desktop`
-- **signcraft** (repository, unknown) Open-source AI contract review & e-signature platform. Free alternative to DocuSign, Adobe Sign & PandaDoc. Draft, review, and sign legal contracts with AI-powered clause analysis. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/Steviewonders99/signcraft> `id:steviewonders99-signcraft`
-- **SimplePdfGenAPI** (repository, unknown) 📑 Document Generation as a REST service. It supports PDF Generation from LaTex and HTML templates. _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/shuhanmirza/SimplePdfGenAPI> `id:shuhanmirza-simplepdfgenapi`
-- **trexo-pdf-signer** (repository, unknown) Trexo PDF Signer is a professional-grade, open-source application designed for creating legally binding digital signatures on PDF documents. Built with enterprise security standards in mind, it provides seamless integration with hardware security modules... _Use when:_ Use for permit documents, forms and signatures; check it against the property's own country and city. <https://github.com/trexolab-solution/trexo-pdf-signer> `id:trexolab-solution-trexo-pdf-signer`
+### Models, research and datasets (1) - full detail: [rag-memory-and-documents/models-research-and-datasets.md](rag-memory-and-documents/models-research-and-datasets.md)
+
+- **Qwen3 Embedding and Reranker** (model): open weight retrieval models are needed on your own hardware. `id:qwenlm-qwen3-embedding`
+
+### Learning, examples and other (20) - full detail: [rag-memory-and-documents/learning-examples-and-other.md](rag-memory-and-documents/learning-examples-and-other.md)
+
+- **cc-crossbeam** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:mikeonbreeze-cc-crossbeam`
+- **documenso** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:documenso-documenso`
+- **docxtemplater** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:open-xml-templating-docxtemplater`
+- **ebau** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:inosca-ebau`
+- **fdf-utility** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:wesnick-fdf-utility`
+- **fdfgen** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:ccnmtl-fdfgen`
+- **Form-Flow-AI** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:atharvakarval-dev-form-flow-ai`
+- **formPDF** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:nodemode-dev-formpdf`
+- **freesign** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:salocin93-freesign`
+- **HOUS-permit-portal** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:bcgov-hous-permit-portal`
+- **jsreport** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:jsreport-jsreport`
+- **lupapiste** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:lupapiste-lupapiste`
+- **OpenSign** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:opensignlabs-opensign`
+- **paperwing** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:rohanvijaykumar-paperwing`
+- **Parchment** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:papyrine-parchment`
+- **pdf** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:casualoffice-pdf`
+- **pdf-filler-desktop** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:silverstein-pdf-filler-desktop`
+- **signcraft** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:steviewonders99-signcraft`
+- **SimplePdfGenAPI** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:shuhanmirza-simplepdfgenapi`
+- **trexo-pdf-signer** (repository): Use for permit documents, forms and signatures; check it against the property's own country and city. `id:trexolab-solution-trexo-pdf-signer`
 

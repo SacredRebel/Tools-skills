@@ -1,6 +1,6 @@
 # Marketing & Launch: Apps, platforms, APIs and websites
 
-Full detail for 92 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
+Full detail for 93 entries. Back to the index: [../marketing-and-launch.md](../marketing-and-launch.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -88,6 +88,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **telegram-bot-amazon** (utility) Telegram bot that replaces Amazon affiliate tags in shared links. _Use when:_ a community shares Amazon links and you want your tag applied where policy allows. <https://github.com/LucaTNT/telegram-bot-amazon> `id:lucatnt-telegram-bot-amazon`
 - **The New Black AI** (platform) AI platform for fashion brands with 77 studio workflows (design, sketch, fabric, e-commerce visuals, motion), a tech pack tool, lookbooks, Shopify manager, REST API, CLI and MCP; plans from about 15 dollars a month. _Use when:_ you want one account that covers AI design, mockups, tech packs and store publishing. <https://thenewblack.ai/> `id:the-new-black-ai`
 - **Tolt** (platform) Affiliate program software for SaaS that connects to payment processors. _Use when:_ you want a lightweight hosted affiliate tool for a SaaS. <https://tolt.io/> `id:tolt`
+- **TubeBuddy** (app, unknown) Browser extension for YouTube keyword research, competitor review and channel tasks. _Use when:_ Use to research video topics and check competing YouTube channels. <https://chrome.google.com/webstore/detail/tubebuddy/mhkhmbddkmdggbhaaaodilponhnccicb> `id:tubebuddy-extension`
 - **Tweet Hunter** (platform) Tool for finding viral tweets, writing posts and scheduling on X. _Use when:_ you plan X content from proven examples. <https://tweethunter.io/> `id:tweet-hunter`
 - **Typedream** (platform, unknown) No-code website builder for landing pages and small sites with a block editor. _Use when:_ a simple site or landing page is needed without code. <https://typedream.com/> `id:typedream`
 - **Typeform** (platform) Conversational form and survey builder with AI and automation features. _Use when:_ you want polished hosted forms quickly; github-formbricks-formbricks is the open-source alternative. <https://www.typeform.com/> `id:typeform`

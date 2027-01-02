@@ -1,6 +1,6 @@
 # MCP servers and tooling: Apps, platforms, APIs and websites
 
-Full detail for 61 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
+Full detail for 62 entries. Back to the index: [../mcp-servers.md](../mcp-servers.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -55,6 +55,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Printify MCP (official help article)** (website) Printify's official MCP connector for Claude: read the catalog, create and update products and prices in bulk, manage orders and artwork. Products are created as drafts unless you ask to publish. _Use when:_ you want Claude to create Printify products without any API key or code. <https://help.printify.com/hc/en-us/articles/51429937093777-What-is-Printify-MCP-and-how-do-I-use-it-with-my-AI-assistant> `id:printify-mcp-official-help-article`
 - **Resend** (platform) Email API for developers covering transactional and marketing email, inbound mail, an MCP server, skills and SDKs. Free plan of 3,000 emails a month. _Use when:_ an app or agent needs to send or receive email through an API, with a free tier to start. <https://resend.com/> `id:resend`
 - **Retell Voice AI API** (platform) Retell's developer overview: create agents, place outbound and inbound calls, web calls, webhooks for call started, ended and analyzed, and bring your own LLM over WebSocket; has a hosted MCP server. _Use when:_ evaluating Retell for programmatic calling agents. <https://www.retellai.com/features/voice-ai-api> `id:retell-voice-api`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **Shorty** (app) AI short-form video editor using raw footage, references and creative briefs. _Use when:_ you want an AI editor to cut short-form videos from raw footage, reference clips and a written brief. <https://shortyedit.com/> `id:shorty`
 - **SolidCraft** (app, Apache-2.0) Open-source parametric 3D CAD in pure Rust: sketch, constrain and build solids with a feature timeline on desktop or in the browser, with a built-in MCP server for AI agents. Community app in the ArtCraft launcher. _Use when:_ you want free parametric 3D CAD that an AI agent can also drive through MCP. <https://github.com/tangency-labs/solidcraft> `id:tangency-labs-solidcraft`
 - **Sovrn Commerce MCP docs** (api) Sovrn's MCP documentation: 12 tools for price search, product recommendations, link conversion to affiliate links and transaction reporting; reporting tools are rate limited. _Use when:_ you monetize content with Sovrn Commerce and want Claude to build links and read earnings. <https://developer.sovrn.com/docs/mcp> `id:sovrn-commerce-mcp-docs`

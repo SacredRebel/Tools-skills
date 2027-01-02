@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Apps, platforms, APIs and websites
 
-Full detail for 86 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 87 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -81,6 +81,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Synthesia** (platform) AI avatar video platform for presenter-style videos. _Use when:_ you need talking-avatar videos without filming. Follow consent rules for likenesses. <https://www.synthesia.io/> `id:synthesia`
 - **The Coding Train: Islamic Star Patterns** (website) Coding challenge that implements Hankin star patterns in p5.js with references to Kaplan's paper. _Use when:_ you want a step-by-step tutorial to build star patterns in code. <https://thecodingtrain.com/challenges/54-islamic-star-patterns> `id:the-coding-train-islamic-star-patterns`
 - **Timeline Studio** (app, MIT) Browser multi-track editor shared by creators and AI agents. _Use when:_ Use for light editing in the browser; some AI features use WebGPU. <https://github.com/MartinDelophy/ai-video-editor> `id:martindelophy-ai-video-editor`
+- **TubeBuddy** (app, unknown) Browser extension for YouTube keyword research, competitor review and channel tasks. _Use when:_ Use to research video topics and check competing YouTube channels. <https://chrome.google.com/webstore/detail/tubebuddy/mhkhmbddkmdggbhaaaodilponhnccicb> `id:tubebuddy-extension`
 - **video2x** (utility, AGPL-3.0) A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018. _Use when:_ upscaling or smoothing video with machine learning. <https://github.com/k4yt3x/video2x> `id:k4yt3x-video2x`
 - **videoclipper (IMG.LY)** (app) IMG.LY's browser video clipper example: trims and reframes long videos into short clips. _Use when:_ Reference for an in-browser clipping UI; no licence declared, so don't reuse its code. <https://github.com/imgly/videoclipper> `id:github-imgly-videoclipper`
 - **VideoGraphAI** (app) AI-powered YouTube Shorts automation tool using LLMs, real-time search, and text-to-speech. Create engaging short-form videos with automated research, voiceovers, and subtitles. _Use when:_ exploring an LLM-driven YouTube Shorts generator with research and voiceover. <https://github.com/mikeoller82/VideoGraphAI> `id:mikeoller82-videographai`

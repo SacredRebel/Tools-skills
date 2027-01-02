@@ -1,6 +1,6 @@
 # Video editing, clipping and YouTube automation: Agent skills and collections
 
-Full detail for 67 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
+Full detail for 68 entries. Back to the index: [../video-editing-and-clipping.md](../video-editing-and-clipping.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -37,6 +37,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **ecommerce-video-skills** (agent-skill, MIT) 12 agent skills for short e-commerce videos: 3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voiceover, captions, ffmpeg assembly, multi-language dubbing and cover A/B tests. Chinese-first. _Use when:_ an agent should make short e-commerce product videos (3-second hook, selling-point storyboard, image-to-video prompts, edge-tts voice, captions, ffmpeg assembly); docs mostly Chinese. <https://github.com/xianyu110/ecommerce-video-skills> `id:xianyu110-ecommerce-video-skills`
 - **eva-video-style** (agent-skill, MIT) Open-source AI video editing skill for talking-head videos with ready-to-use templates, driven by an agent. _Use when:_ editing talking-head videos with ready templates through an agent. <https://github.com/RoverEva/eva-video-style> `id:rovereva-eva-video-style`
 - **favstash-ai-video-editing-skills** (agent-skill, Apache-2.0) Create Instagram Reels, TikToks and YouTube Shorts with adaptive AI editing, captions and motion graphics. Connect FavStash for planning, publishing and analytics. _Use when:_ an agent should create Reels, TikToks and Shorts with captions and adaptive editing. <https://github.com/alisadiq-ai/favstash-ai-video-editing-skills> `id:alisadiq-ai-favstash-ai-video-editing-skills`
+- **Generative Media Skills** (agent-skill, MIT) Skills for agents to make and edit images, video and audio through muapi. _Use when:_ Use for media generation when a paid muapi account is acceptable. <https://github.com/SamurAIGPT/Generative-Media-Skills> `id:samuraigpt-generative-media-skills`
 - **Ghost Editor** (agent-skill, MIT) Open-source AI video editor for Claude Code that takes a raw talking-head take and produces a finished edit. _Use when:_ you want Claude to edit raw talking-head footage into a finished video. <https://github.com/kurbaitaev/ghost-editor> `id:kurbaitaev-ghost-editor`
 - **Herk Edit Kit** (agent-skill) Kit for editing videos, reels and YouTube Shorts with Codex or Claude. Non-standard licence; read it before reuse. _Use when:_ an agent edits short-form videos from a ready kit. <https://github.com/nateherkai/herk-edit-kit> `id:nateherkai-herk-edit-kit`
 - **Hermes video editing skill** (agent-skill, MIT) Free Hermes Agent skill for captioning, silence removal, scene detection, stabilisation, face-tracking reframing and platform export using ffmpeg, MoviePy, Whisper and PySceneDetect. _Use when:_ you want a ready toolkit of video operations an agent can call. <https://github.com/argus-metis/hermes-video-editing> `id:argus-metis-hermes-video-editing`

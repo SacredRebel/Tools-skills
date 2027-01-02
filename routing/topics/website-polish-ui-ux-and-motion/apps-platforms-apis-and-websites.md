@@ -1,6 +1,6 @@
 # Website polish: UI, UX, motion, React Bits and quality checks: Apps, platforms, APIs and websites
 
-Full detail for 42 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
+Full detail for 43 entries. Back to the index: [../website-polish-ui-ux-and-motion.md](../website-polish-ui-ux-and-motion.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -36,6 +36,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **React Bits — Animated Components** (website) React Bits showcase and library of animated React UI components, text effects, animations and visual backgrounds. _Use when:_ Find ready-to-adapt animated React components and interactive frontend effects. <https://reactbits.dev/> `id:reactbits-website`
 - **rigcheck** (app, unknown) Plays every animation on a rigged three.js character and flags torn skin, smeared heads and broken retargets. _Use when:_ many clips or characters were retargeted and broken ones must be caught before players see them. <https://github.com/Gourav2609/rigcheck> `id:gourav2609-rigcheck`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **Rive** (platform) Interactive vector animation editor and runtimes for apps, games and the web. Free and paid plans; check current terms. _Use when:_ you need interactive animated UI or characters. <https://rive.app/> `id:rive-app-site`
 - **storybook-design-token** (utility, MIT) Display design token documentation generated from your stylesheets and icon files. Preview design token changes in the browser. Add your design tokens to your Storybook Docs pages using the custom Doc Blocks. _Use when:_ you want design tokens from your stylesheets documented inside Storybook. <https://github.com/UX-and-I/storybook-design-token> `id:ux-and-i-storybook-design-token`
 - **SuperDesign** (app, unknown) Open-source AI product design agent that generates UI mockups and design variations inside the editor. _Use when:_ you want an agent to produce and iterate UI design options before coding the front end. <https://github.com/superdesigndev/superdesign> `id:superdesigndev-superdesign`

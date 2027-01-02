@@ -1,6 +1,6 @@
 # Game Development & Engines: Apps, platforms, APIs and websites
 
-Full detail for 39 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
+Full detail for 40 entries. Back to the index: [../game-development-and-engines.md](../game-development-and-engines.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -25,6 +25,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Procedural Terrains** (utility, MIT) Browser terrain studio with sculpting, biomes, roads, rivers, a planet mode and mesh and map export. _Use when:_ Use to shape landscapes by hand and export them; plugin licences are listed per package. <https://github.com/ZyFou/ProceduralTerrains> `id:zyfou-proceduralterrains`
 - **Quaternius asset packs** (website, unknown) Free low-poly game asset packs including animated animals and characters. _Use when:_ the game needs an animated horse, animals or people without modelling them. <https://quaternius.com> `id:quaternius-asset-packs`
 - **Rapier kinematic character controller example** (app, unknown) Small example of a kinematic character controller with Rapier and three.js. _Use when:_ movement should be fully code-driven for tight feel while Rapier still handles collisions, slopes and steps. <https://github.com/doppl3r/kinematic-character-controller-example> `id:doppl3r-kinematic-character-controller-example`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **Rivet** (platform, Apache-2.0) Actor runtime for stateful servers, with a multiplayer game patterns example covering matchmaking, tick loops and validation. _Use when:_ each match should be its own stateful actor you can self-host. <https://github.com/rivet-dev/rivet> `id:rivet`
 - **Rojo** (utility, MPL-2.0) Syncs files on disk into Roblox Studio and builds place and model files from a project file. _Use when:_ the whole project should live in Git or be built in CI, beyond what Script Sync covers. <https://github.com/rojo-rbx/rojo> `id:rojo-rbx-rojo`
 - **Rokit** (utility, MIT) Toolchain manager that installs and pins Roblox command-line tools per project. _Use when:_ Use so every machine and agent runs the same Rojo, selene and Wally versions. <https://github.com/rojo-rbx/rokit> `id:rojo-rbx-rokit`

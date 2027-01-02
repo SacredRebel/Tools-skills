@@ -1,6 +1,6 @@
 # 3D globe with real maps, parcel lines and community nodes: MCP servers and agent tools
 
-Full detail for 42 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
+Full detail for 43 entries. Back to the index: [../3d-globe-with-real-map-and-community-nodes.md](../3d-globe-with-real-map-and-community-nodes.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -45,5 +45,6 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Tripo MCP** (agent-tool, unknown) Tripo's MCP server for 3D generation, typically used with Blender. _Use when:_ generating a model with Tripo from an agent. <https://github.com/VAST-AI-Research/tripo-mcp> `id:vast-ai-research-tripo-mcp`
 - **TubeLab YouTube MCP** (agent-tool) MCP server that gives Claude live YouTube channel data and outlier/viral-video detection for content strategy. _Use when:_ Claude needs real YouTube channel and outlier data for content research instead of guessing from training data. <https://tubelab.net/youtube-mcp/claude> `id:tubelab-youtube-mcp`
 - **unreal-engine-mcp** (agent-tool, unknown) Natural-language control of Unreal 5.5+ for scenes, blueprints and world building; now tied to a commercial product. _Use when:_ building in Unreal from an agent. <https://github.com/flopperam/unreal-engine-mcp> `id:flopperam-unreal-engine-mcp`
+- **Vexor** (agent-tool, MIT) Search engine that finds files and code by meaning rather than exact words. _Use when:_ an agent must locate things in a large project by describing them. <https://github.com/scarletkc/vexor> `id:scarletkc-vexor`
 - **vidIQ for Claude** (agent-tool) Official vidIQ connector for Claude providing YouTube analytics, keyword research and competitor data, listed in Claude's connector directory. _Use when:_ you want YouTube keyword and competitor data inside Claude; the connector is free on every vidIQ plan. <https://vidiq.com/claude/> `id:vidiq-claude-connector`
 

@@ -2,7 +2,7 @@
 
 Cited AI search, literature review, notebooks, OSINT-style lookups and personal knowledge bases.
 
-- Entries: 135 across 23 categories
+- Entries: 138 across 23 categories
 - Categories to also check: [`Research & Data`](../categories/research-and-data.md), [`Productivity & Learning`](../categories/productivity-and-learning.md), [`RAG, Memory & Documents`](../categories/rag-memory-and-documents.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -25,11 +25,12 @@ Cited AI search, literature review, notebooks, OSINT-style lookups and personal 
 
 ## Everything tagged for this topic
 
-Large list (135 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (138 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (12) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
+### Agent skills and collections (15) - full detail: [research-and-knowledge/agent-skills-and-collections.md](research-and-knowledge/agent-skills-and-collections.md)
 
 - **eCommerce-Skills** (collection): agents need e-commerce skills for product research, marketing and supply chain. `id:nexscope-ai-ecommerce-skills`
+- **Academic Research Skills** (agent-skill): Use for non-commercial academic writing with reference and number checks. `id:imbad0202-academic-research-skills`
 - **Awesome 3D Garments** (collection): you want a map of the 3D garment research landscape. `id:shanthika-awesome-3d-garments`
 - **Awesome Cloth Simulation** (collection): you want a reading list for cloth simulation methods. `id:coreqode-awesome-cloth-simulation`
 - **awesome-3D-gaussian-splatting** (collection): you want a curated list of 3D Gaussian Splatting papers and tools. `id:mrnerf-awesome-3d-gaussian-splatting`
@@ -37,6 +38,8 @@ Large list (135 entries): every entry is listed below in brief. Open the group f
 - **Awesome-Context-Engineering** (collection): you want a survey and curated list on context engineering. `id:meirtz-awesome-context-engineering`
 - **Awesome-Prompt-Engineering** (collection): you need curated prompt engineering resources. `id:promptslab-awesome-prompt-engineering`
 - **Awesome-Story-Generation** (collection): researching LLM story generation methods. `id:yingpengma-awesome-story-generation`
+- **Claude Deep Research Skill** (agent-skill): Use for a longer cited report when built-in research is not available. `id:199-biotechnologies-claude-deep-research-skill`
+- **Gleb Kalinin Claude Skills** (agent-skill): Use to find unexpected links across your notes or run a customer jobs interview. `id:glebis-claude-skills`
 - **last30days-skill** (agent-skill): an agent should research what people said about a topic in the last 30 days across social sites. `id:mvanhorn-last30days-skill`
 - **obsidian-skills** (collection): an agent should read and write Obsidian vaults and open formats correctly. `id:obsidianmd-obsidian-skills`
 - **Paper2Anything** (agent-skill): you need an academic paper turned into slides, a poster, a web page or social posts. `id:paper2anything`

@@ -2,7 +2,7 @@
 
 Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geospatial analysis.
 
-- Entries: 72 across 19 categories
+- Entries: 73 across 19 categories
 - Categories to also check: [`Data & Analytics`](../categories/data-and-analytics.md), [`Storytelling & Visualization`](../categories/storytelling-and-visualization.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -26,7 +26,7 @@ Notebooks, BI dashboards, text-to-SQL, data quality, labeling, pipelines and geo
 
 ## Everything tagged for this topic
 
-Large list (72 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (73 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
 ### Agent skills and collections (2) - full detail: [data-and-analytics/agent-skills-and-collections.md](data-and-analytics/agent-skills-and-collections.md)
 
@@ -106,9 +106,10 @@ Large list (72 entries): every entry is listed below in brief. Open the group fi
 - **Visual-Regression-Tracker** (app): you want a self-hosted tool to review screenshot differences across builds. `id:visual-regression-tracker-visual-regression-tracker`
 - **WhiteboxTools** (utility): Use for terrain analysis of a site's elevation data, slope, drainage and watershed questions before design decisions. `id:whitebox-tools`
 
-### Models, research and datasets (4) - full detail: [data-and-analytics/models-research-and-datasets.md](data-and-analytics/models-research-and-datasets.md)
+### Models, research and datasets (5) - full detail: [data-and-analytics/models-research-and-datasets.md](data-and-analytics/models-research-and-datasets.md)
 
 - **Microsoft US Building Footprints** (dataset): Use to draw building shapes on a city map when local data lacks them. `id:microsoft-usbuildingfootprints`
+- **National Wetlands Inventory** (dataset): Use for a first screen of wet areas on a site before paying for a field survey. `id:fws-national-wetlands-inventory`
 - **OpenStreetMap** (dataset): you need free, licence-clear map data or tiles for an app instead of a paid commercial maps API. `id:openstreetmap`
 - **USGS 3D Elevation Program (3DEP)** (dataset): you need free US terrain data for feasibility studies, grading estimates or site analysis instead of commissioning a survey for screening-grade work. `id:usgs-3dep`
 - **Ventura County GIS Data Downloads** (dataset): Use as the official starting point for parcel and map layers in Ventura County. `id:ventura-county-gis-downloads`

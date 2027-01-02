@@ -2,7 +2,7 @@
 
 Browser agents, headless browsers, crawlers, scrapers and site-to-API tools.
 
-- Entries: 100 across 19 categories
+- Entries: 101 across 19 categories
 - Categories to also check: [`Browser & Web Automation`](../categories/browser-and-web-automation.md), [`Developer Tools`](../categories/developer-tools.md), [`AI Agents & Skills`](../categories/ai-agents-and-skills.md)
 - Router: [ROUTER.md](../ROUTER.md)
 
@@ -30,11 +30,12 @@ Step-by-step guide: [`workflows/website-to-api-reverse-engineering.md`](../../wo
 
 ## Everything tagged for this topic
 
-Large list (100 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
+Large list (101 entries): every entry is listed below in brief. Open the group file for full descriptions of any candidate.
 
-### Agent skills and collections (1) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
+### Agent skills and collections (2) - full detail: [browser-and-web-automation/agent-skills-and-collections.md](browser-and-web-automation/agent-skills-and-collections.md)
 
 - **reanimate** (agent-skill): you want to rebuild an animation you like in your own code and prove it moves the same. `id:niazmorshed2007-reanimate`
+- **Web Scraper Skill** (agent-skill): Use to collect public data where the site's terms allow it. `id:yfe404-web-scraper`
 
 ### MCP servers and agent tools (11) - full detail: [browser-and-web-automation/mcp-servers-and-agent-tools.md](browser-and-web-automation/mcp-servers-and-agent-tools.md)
 

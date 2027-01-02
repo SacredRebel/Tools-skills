@@ -1,6 +1,6 @@
 # Affiliate, marketing and SEO: Apps, platforms, APIs and websites
 
-Full detail for 99 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
+Full detail for 100 entries. Back to the index: [../affiliate-and-marketing.md](../affiliate-and-marketing.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -98,6 +98,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **Synctually** (platform) Shopify app that turns 1 to 5 product photos into an SEO listing (title, description, tags), enhanced photos and variants, then saves a draft or publishes to Shopify in six languages. _Use when:_ you want the upload-photos-get-a-listing flow for a Shopify store. <https://www.synctually.com/> `id:synctually`
 - **Tapfiliate** (platform) Commercial affiliate and referral tracking software. _Use when:_ you run your own program and prefer a hosted tracker. <https://tapfiliate.com/> `id:tapfiliate`
 - **Tolt** (platform) Affiliate program software for SaaS that connects to payment processors. _Use when:_ you want a lightweight hosted affiliate tool for a SaaS. <https://tolt.io/> `id:tolt`
+- **TubeBuddy** (app, unknown) Browser extension for YouTube keyword research, competitor review and channel tasks. _Use when:_ Use to research video topics and check competing YouTube channels. <https://chrome.google.com/webstore/detail/tubebuddy/mhkhmbddkmdggbhaaaodilponhnccicb> `id:tubebuddy-extension`
 - **Tweet Hunter** (platform) Tool for finding viral tweets, writing posts and scheduling on X. _Use when:_ you plan X content from proven examples. <https://tweethunter.io/> `id:tweet-hunter`
 - **Ubersuggest** (platform) Keyword research and site-audit SEO tool by Neil Patel with keyword volumes, difficulty, backlinks and content ideas. _Use when:_ you need affordable all-in-one keyword and audit data without an Ahrefs or Semrush subscription. <https://neilpatel.com/ubersuggest/> `id:ubersuggest`
 - **WoopSocial MCP for agents** (api) MCP for AI agents that posts and schedules to TikTok, Instagram, YouTube, Facebook, LinkedIn, X, Threads and Bluesky via each platform's own API; free plan covers 2 accounts. _Use when:_ an agent should schedule finished clips across several platforms after your approval. <https://woopsocial.com/agents> `id:woopsocial-agents`

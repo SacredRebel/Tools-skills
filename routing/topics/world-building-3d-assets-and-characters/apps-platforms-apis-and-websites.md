@@ -1,6 +1,6 @@
 # World building, 3D assets, characters and gamified interfaces: Apps, platforms, APIs and websites
 
-Full detail for 56 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
+Full detail for 57 entries. Back to the index: [../world-building-3d-assets-and-characters.md](../world-building-3d-assets-and-characters.md)
 
 Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER.md).
 
@@ -43,6 +43,7 @@ Shortlist 1-3 per need, then name what you rejected in the TOOL PLAN (see ROUTER
 - **psd2live** (utility, GPL-3.0) Turn layered PSDs into editable Live2D models — automatic rigging, mesh/deformer generation, physics, animation, and .cmo3/ .moc3 export. _Use when:_ you want layered PSDs turned into rigged Live2D models automatically. <https://github.com/tsunehimatoi/psd2live> `id:tsunehimatoi-psd2live`
 - **QGIS** (app, GPL-2.0) QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) _Use when:_ working with maps and geospatial data. <https://github.com/qgis/QGIS> `id:qgis-qgis`
 - **Rigi-All** (utility, GPL-3.0-or-later) Blender add-on with macros that convert an existing model and skeleton into a Rigify control rig with fewer manual steps. _Use when:_ an imported or game-asset skeleton needs to become an animator-friendly Rigify rig quickly. <https://extensions.blender.org/add-ons/rigi-all/> `id:rigi-all`
+- **Rigmatik** (app, unknown) Browser and desktop tool that rigs, dresses and animates a character and exports it to game engines. _Use when:_ Use to turn a few key poses into a game animation, or to try its free attack clips. <https://rigmatik.com/> `id:rigmatik`
 - **skills-service** (platform, Apache-2.0) SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. _Use when:_ you want a gamification platform that adds skills, points and badges to training apps. <https://github.com/NationalSecurityAgency/skills-service> `id:nationalsecurityagency-skills-service`
 - **splat-transform** (utility, MIT) CLI tool and library for 3D Gaussian splat processing and conversion _Use when:_ you want to convert and compress splat files for web delivery. <https://github.com/playcanvas/splat-transform> `id:playcanvas-splat-transform`
 - **springbones** (utility) Blender addon to add spring/bouncy dynamic effect to bones _Use when:_ you want bouncy secondary motion on hair, tails and cloth bones in Blender. <https://github.com/artellblender/springbones> `id:artellblender-springbones`
