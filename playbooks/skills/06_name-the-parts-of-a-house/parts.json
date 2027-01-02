@@ -1,0 +1,527 @@
+[
+ {
+  "n": 1,
+  "phase": "Foundation",
+  "part": "Rebar",
+  "job": "Steel that strengthens concrete",
+  "attaches_to": "inside footing, before the pour"
+ },
+ {
+  "n": 2,
+  "phase": "Foundation",
+  "part": "Footing",
+  "job": "Spreads the weight on the soil",
+  "attaches_to": "on undisturbed soil"
+ },
+ {
+  "n": 3,
+  "phase": "Foundation",
+  "part": "Foundation wall",
+  "job": "Carries the house to the footing",
+  "attaches_to": "on the footing"
+ },
+ {
+  "n": 4,
+  "phase": "Foundation",
+  "part": "Anchor bolt",
+  "job": "Bolts the frame to the concrete",
+  "attaches_to": "set in the wall top"
+ },
+ {
+  "n": 5,
+  "phase": "Foundation",
+  "part": "Footing drain",
+  "job": "Carries water away from the base",
+  "attaches_to": "outside, beside the footing"
+ },
+ {
+  "n": 6,
+  "phase": "Foundation",
+  "part": "Pier footing",
+  "job": "The same job, under a pier",
+  "attaches_to": "on soil, inside the wall line"
+ },
+ {
+  "n": 7,
+  "phase": "Foundation",
+  "part": "Pier",
+  "job": "Holds up the middle of the floor",
+  "attaches_to": "on the pier footing"
+ },
+ {
+  "n": 8,
+  "phase": "Foundation",
+  "part": "Pier cap",
+  "job": "Solid top the beam sits on",
+  "attaches_to": "on the pier"
+ },
+ {
+  "n": 9,
+  "phase": "Foundation",
+  "part": "Foundation vent",
+  "job": "Lets the crawl space breathe",
+  "attaches_to": "in the foundation wall"
+ },
+ {
+  "n": 10,
+  "phase": "Slab",
+  "part": "Drain line",
+  "job": "Takes waste water out",
+  "attaches_to": "in the ground under the slab"
+ },
+ {
+  "n": 11,
+  "phase": "Slab",
+  "part": "Gravel base",
+  "job": "A firm, dry bed for the slab",
+  "attaches_to": "on compacted soil"
+ },
+ {
+  "n": 12,
+  "phase": "Slab",
+  "part": "Vapor barrier",
+  "job": "Keeps ground moisture out",
+  "attaches_to": "on the gravel"
+ },
+ {
+  "n": 13,
+  "phase": "Slab",
+  "part": "Slab",
+  "job": "The concrete floor",
+  "attaches_to": "on the vapor barrier"
+ },
+ {
+  "n": 14,
+  "phase": "Floor",
+  "part": "Sill plate",
+  "job": "The first wood on the concrete",
+  "attaches_to": "on the foundation wall, through the anchor bolts"
+ },
+ {
+  "n": 15,
+  "phase": "Floor",
+  "part": "Girder",
+  "job": "The main beam under the floor",
+  "attaches_to": "on pier caps and foundation wall"
+ },
+ {
+  "n": 16,
+  "phase": "Floor",
+  "part": "Floor joist",
+  "job": "Carries the floor",
+  "attaches_to": "on sill plate and girder"
+ },
+ {
+  "n": 17,
+  "phase": "Floor",
+  "part": "Rim joist",
+  "job": "Closes off the ends of the joists",
+  "attaches_to": "on the sill, across joist ends"
+ },
+ {
+  "n": 18,
+  "phase": "Floor",
+  "part": "Blocking",
+  "job": "Keeps the joists from twisting",
+  "attaches_to": "between joists"
+ },
+ {
+  "n": 19,
+  "phase": "Floor",
+  "part": "Subfloor",
+  "job": "The deck the walls stand on",
+  "attaches_to": "on the joists"
+ },
+ {
+  "n": 20,
+  "phase": "Walls",
+  "part": "Bottom plate",
+  "job": "The base of the wall",
+  "attaches_to": "on the subfloor"
+ },
+ {
+  "n": 21,
+  "phase": "Walls",
+  "part": "Stud",
+  "job": "Carries the load down",
+  "attaches_to": "on the bottom plate"
+ },
+ {
+  "n": 22,
+  "phase": "Walls",
+  "part": "Corner post",
+  "job": "Studs joined where walls meet",
+  "attaches_to": "at wall intersections"
+ },
+ {
+  "n": 23,
+  "phase": "Walls",
+  "part": "Top plate",
+  "job": "Ties the studs together on top",
+  "attaches_to": "on the studs"
+ },
+ {
+  "n": 24,
+  "phase": "Walls",
+  "part": "Header",
+  "job": "Carries the load over an opening",
+  "attaches_to": "across the top of an opening"
+ },
+ {
+  "n": 25,
+  "phase": "Walls",
+  "part": "King stud",
+  "job": "Full height, beside the opening",
+  "attaches_to": "bottom plate to top plate"
+ },
+ {
+  "n": 26,
+  "phase": "Walls",
+  "part": "Jack stud",
+  "job": "Shorter, holds up the header",
+  "attaches_to": "against the king stud"
+ },
+ {
+  "n": 27,
+  "phase": "Walls",
+  "part": "Rough sill",
+  "job": "The bottom of the window opening",
+  "attaches_to": "between jack studs"
+ },
+ {
+  "n": 28,
+  "phase": "Walls",
+  "part": "Cripple stud",
+  "job": "Short stud above or below an opening",
+  "attaches_to": "above header or below rough sill"
+ },
+ {
+  "n": 29,
+  "phase": "Walls",
+  "part": "Temporary brace",
+  "job": "Holds the wall straight while you build",
+  "attaches_to": "wall to floor; removed later"
+ },
+ {
+  "n": 30,
+  "phase": "Roof",
+  "part": "Ceiling joist",
+  "job": "Holds the ceiling, ties the walls",
+  "attaches_to": "on the top plates"
+ },
+ {
+  "n": 31,
+  "phase": "Roof",
+  "part": "Ridge board",
+  "job": "Where the rafters meet",
+  "attaches_to": "at the roof peak"
+ },
+ {
+  "n": 32,
+  "phase": "Roof",
+  "part": "Rafter",
+  "job": "Carries the roof to the walls",
+  "attaches_to": "ridge to top plate"
+ },
+ {
+  "n": 33,
+  "phase": "Roof",
+  "part": "Collar tie",
+  "job": "Keeps rafters from pulling apart",
+  "attaches_to": "between opposite rafters, high up"
+ },
+ {
+  "n": 34,
+  "phase": "Roof",
+  "part": "Ridge beam",
+  "job": "Holds the rafters up, not just together",
+  "attaches_to": "at the peak, carried by posts"
+ },
+ {
+  "n": 35,
+  "phase": "Roof",
+  "part": "Fly rafter",
+  "job": "The last rafter, out past the wall",
+  "attaches_to": "outboard of the gable"
+ },
+ {
+  "n": 36,
+  "phase": "Roof",
+  "part": "Lookout",
+  "job": "Holds the fly rafter out there",
+  "attaches_to": "from an inner rafter over the gable wall"
+ },
+ {
+  "n": 37,
+  "phase": "Roof",
+  "part": "Rafter tail",
+  "job": "The end that hangs past the wall",
+  "attaches_to": "lower end of each rafter"
+ },
+ {
+  "n": 38,
+  "phase": "Roof",
+  "part": "Hurricane tie",
+  "job": "Straps the roof down to the wall",
+  "attaches_to": "rafter to top plate"
+ },
+ {
+  "n": 39,
+  "phase": "Shell",
+  "part": "Wall sheathing",
+  "job": "Panels that stop the wall leaning",
+  "attaches_to": "on the studs"
+ },
+ {
+  "n": 40,
+  "phase": "Shell",
+  "part": "Roof sheathing",
+  "job": "The deck the roofing goes on",
+  "attaches_to": "on the rafters"
+ },
+ {
+  "n": 41,
+  "phase": "Shell",
+  "part": "Drip edge",
+  "job": "Sends water off the roof edge",
+  "attaches_to": "on roof edges"
+ },
+ {
+  "n": 42,
+  "phase": "Shell",
+  "part": "Underlayment",
+  "job": "Second layer against water",
+  "attaches_to": "on roof sheathing"
+ },
+ {
+  "n": 43,
+  "phase": "Shell",
+  "part": "House wrap",
+  "job": "Sheds water that gets past siding",
+  "attaches_to": "on wall sheathing"
+ },
+ {
+  "n": 44,
+  "phase": "Shell",
+  "part": "Window",
+  "job": "Glass, sash and frame in one unit",
+  "attaches_to": "in the rough opening"
+ },
+ {
+  "n": 45,
+  "phase": "Shell",
+  "part": "Roof panel",
+  "job": "Metal, with raised seams",
+  "attaches_to": "over underlayment"
+ },
+ {
+  "n": 46,
+  "phase": "Shell",
+  "part": "Ridge cap",
+  "job": "Covers the peak",
+  "attaches_to": "over the panels at the ridge"
+ },
+ {
+  "n": 47,
+  "phase": "Inside the walls",
+  "part": "Vent pipe",
+  "job": "Lets air into the drains",
+  "attaches_to": "drain line up through the roof"
+ },
+ {
+  "n": 48,
+  "phase": "Inside the walls",
+  "part": "Water line",
+  "job": "Brings water to the fixtures",
+  "attaches_to": "through studs and joists"
+ },
+ {
+  "n": 49,
+  "phase": "Inside the walls",
+  "part": "Duct",
+  "job": "Carries warm and cool air",
+  "attaches_to": "in floor, wall or ceiling cavities"
+ },
+ {
+  "n": 50,
+  "phase": "Inside the walls",
+  "part": "Duct boot",
+  "job": "Where the duct meets the room",
+  "attaches_to": "duct end at a floor or ceiling opening"
+ },
+ {
+  "n": 51,
+  "phase": "Inside the walls",
+  "part": "Electrical box",
+  "job": "Holds the wire connections",
+  "attaches_to": "fixed to a stud or joist"
+ },
+ {
+  "n": 52,
+  "phase": "Inside the walls",
+  "part": "Cable",
+  "job": "Carries the power",
+  "attaches_to": "box to box through the framing"
+ },
+ {
+  "n": 53,
+  "phase": "Inside the walls",
+  "part": "Insulation",
+  "job": "Slows heat moving through",
+  "attaches_to": "between studs and joists"
+ },
+ {
+  "n": 54,
+  "phase": "Inside the walls",
+  "part": "Drywall",
+  "job": "The wall you see and paint",
+  "attaches_to": "on studs and ceiling joists"
+ },
+ {
+  "n": 55,
+  "phase": "Inside the walls",
+  "part": "Joint compound",
+  "job": "Hides the seams",
+  "attaches_to": "over drywall joints and screws"
+ },
+ {
+  "n": 56,
+  "phase": "Outside",
+  "part": "Siding",
+  "job": "The weather layer you see",
+  "attaches_to": "over house wrap"
+ },
+ {
+  "n": 57,
+  "phase": "Outside",
+  "part": "Stone veneer",
+  "job": "A thin face of stone",
+  "attaches_to": "lower wall or chimney face"
+ },
+ {
+  "n": 58,
+  "phase": "Outside",
+  "part": "Corner board",
+  "job": "Trims the corner",
+  "attaches_to": "outside wall corners"
+ },
+ {
+  "n": 59,
+  "phase": "Outside",
+  "part": "Gable",
+  "job": "The triangle under the roof",
+  "attaches_to": "end wall below the rake"
+ },
+ {
+  "n": 60,
+  "phase": "Outside",
+  "part": "Chimney",
+  "job": "Carries smoke up and out",
+  "attaches_to": "from hearth through the roof"
+ },
+ {
+  "n": 61,
+  "phase": "Outside",
+  "part": "Chimney crown",
+  "job": "Sheds rain off the top",
+  "attaches_to": "chimney top"
+ },
+ {
+  "n": 62,
+  "phase": "Outside",
+  "part": "Flashing",
+  "job": "Seals where roof meets chimney",
+  "attaches_to": "roof-to-chimney joint"
+ },
+ {
+  "n": 63,
+  "phase": "Outside",
+  "part": "Rake board",
+  "job": "Trims the sloped roof edge",
+  "attaches_to": "on the fly rafter"
+ },
+ {
+  "n": 64,
+  "phase": "Outside",
+  "part": "Fascia",
+  "job": "Trims the ends of the rafters",
+  "attaches_to": "on the rafter tails"
+ },
+ {
+  "n": 65,
+  "phase": "Outside",
+  "part": "Soffit",
+  "job": "Covers the underside of the eave",
+  "attaches_to": "under rafter tails"
+ },
+ {
+  "n": 66,
+  "phase": "Outside",
+  "part": "Frieze board",
+  "job": "Trim where siding meets soffit",
+  "attaches_to": "top of the wall"
+ },
+ {
+  "n": 67,
+  "phase": "Outside",
+  "part": "Eave",
+  "job": "Where the roof hangs past the wall",
+  "attaches_to": "the overhang itself"
+ },
+ {
+  "n": 68,
+  "phase": "Outside",
+  "part": "Gutter",
+  "job": "Catches water off the roof",
+  "attaches_to": "on the fascia"
+ },
+ {
+  "n": 69,
+  "phase": "Outside",
+  "part": "Downspout",
+  "job": "Takes that water to the ground",
+  "attaches_to": "from gutter down the wall"
+ },
+ {
+  "n": 70,
+  "phase": "Finish",
+  "part": "Finish floor",
+  "job": "The floor you walk on",
+  "attaches_to": "on subfloor or slab"
+ },
+ {
+  "n": 71,
+  "phase": "Finish",
+  "part": "Backsplash",
+  "job": "Protects the wall behind the counter",
+  "attaches_to": "on drywall above the counter"
+ },
+ {
+  "n": 72,
+  "phase": "Finish",
+  "part": "Casing",
+  "job": "Covers the gap around a window",
+  "attaches_to": "around the window, inside"
+ },
+ {
+  "n": 73,
+  "phase": "Finish",
+  "part": "Window stool",
+  "job": "The ledge inside the window",
+  "attaches_to": "at the bottom of the window"
+ },
+ {
+  "n": 74,
+  "phase": "Finish",
+  "part": "Apron",
+  "job": "The trim under the stool",
+  "attaches_to": "on the wall under the stool"
+ },
+ {
+  "n": 75,
+  "phase": "Finish",
+  "part": "Baseboard",
+  "job": "Covers the gap at the floor",
+  "attaches_to": "bottom of the wall"
+ }
+]
